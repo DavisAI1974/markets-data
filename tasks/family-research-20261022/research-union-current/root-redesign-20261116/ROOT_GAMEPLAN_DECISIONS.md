@@ -9968,3 +9968,20 @@ figure. To bring back when the work reaches what moves the market and price-curv
   --record`: THE PLATFORM'S 30 CHECKED, 23 HAVE A PATH, 7 STILL ASK (five rest on a claim its document marks as an
   inference, two on claims whose quoted words are no longer in the document); the old runner's 30 all still ask.
   The graph's check: "no breach". What each command printed is kept outside git (`/home/user/out/real-write-two/`).
+- BEFORE THE RUN OF THE 30 MINUTE TEST (his go: "go test P1"): THE MAIN SESSION'S OWN RUN OF THE BUILD'S CHECK FILE ON THE TIP, once
+  (Markets `0d2ffb9`, the platform at `5eef294`): `tests/agent_program/test_row_feed_run.py` 24 passed in 47.81 s, exit code
+  0. (`test_feed_rows.py` was not run again: its code has not changed since `3e21540`; its saved count of 27 stands.)
+  THE PAGE: the service `ng-paper-test` is live on the platform's commit `5eef294` and answers from this machine (its
+  health address 200; the page 401 without the view password and 200 with it). THE JOURNAL'S BRANCH: a push of a new
+  branch `paper-runs/...` to markets-data, sent the way the platform sends it, was tried WITHOUT creating anything
+  (`git push --dry-run`) and was accepted. THE GO FILE (kept in git with the run's output afterwards): his words "go
+  test P1, mark, go 48"; it allows the program `tools.decider.paper_from_rows`, trade day 2023-10-02, the stretch
+  1696199400000000000 to 1696201200000000000, answers on. THE COMMAND: `python3 -m tools.decider.paper_from_rows --rows
+  <the stored files of root-rows-20231002 at 360fdaa> --platform /home/user/paper-trading-platform --data <a
+  checkout of markets-data made for the run> --trade-day 2023-10-02 --from-ns 1696199400000000000 --to-ns
+  1696201200000000000 --expect-rows 2271 --go <the go file> --pace tape --publish-url
+  https://github.com/DavisAI1974/markets-data`. While it runs nothing heavy runs beside it on the machine (a marker
+  file the builders wait on). ONE RUN.
+- BUILDER 430'S LAST POINT IS IN (`618ca52`, checked in git): three checks of `test_rule_ties.py` on the real record at
+  `7a076b93` (all 30 tied, 591 ties, each CX version's own count, every tie made by the main session); by its own
+  run the file whole: 34 passed in 215 s; `test_stage7f_rule_versions.py` 7 passed, unchanged (it builds its own graph).
