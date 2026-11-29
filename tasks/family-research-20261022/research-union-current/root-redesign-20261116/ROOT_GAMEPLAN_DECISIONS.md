@@ -9313,3 +9313,50 @@ figure. To bring back when the work reaches what moves the market and price-curv
   files, Codex's reads, the ties, the first decider's revised claim and its challenge); ticket 20's content test and
   ticket 12's box; the label beside the -0.20; ticket 48's new plan; the manifest entries. Start page AI holds all of
   it.
+
+## Thirty-second session (2026-11-29, in a code session): the fault the 30 minute test showed, the ties, ticket 48's new plan
+
+- HIS WORDS AT THE START (Greg, 2026-11-29, session_017eY1WPpA7XsLacsURzVynU): "Don't test things that haven't changed and
+  keep agent group on tickets until completed". DECIDED BY HIM, said again: only what is new or changed is tested; a
+  group of agents stays on its tickets until they are done. THE ONE JOB of the drop-in: the 49 tickets by group, the
+  four kinds of agent, no general agent; what needs no word of his, in his order: (1) the fault the 30 minute test
+  showed (a scout, then a builder, from the kept files, no tape pass; also why the trial's four decider counts read
+  0), then told to him with its limits for his go on a second trial; (2) tickets 07 and 08; (3) ticket 20's content
+  test and ticket 12's box; (4) a plain line beside the -0.20; (5) ticket 48's new plan and its reviewer's read, then
+  his go; (6) the manifest entries owed. Ticket 47 last.
+- SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-81b67877-w00f5n` in Markets, markets-data and
+  paper-trading-platform) were put on top of `ccr-57e9d43c-rwvpjl` (Markets `50b42f1`, markets-data `d43d3247`, the
+  platform `de2d342`) and pushed. Only that one branch of Markets was fetched. In the platform checkout
+  `codex/strategy-trades-and-mbo-capture` (`47fa1c5`) and `claude/tasty-runner` (`bd5e51b`) were fetched by name and
+  the checkout is on its branch tip (the session's branch had been cut from `main`, `c79b7ea`; `main` is unchanged). In
+  markets-data `codex/ng-blind-20261123` (`ad109214`) was fetched by name; nothing of it is merged. The link
+  `/home/user/wt/paper-trading-platform` is in place. networkx 3.7 is on the machine. Read in full, each whole: the
+  eight files of `frankie_handoff_20261123_2/`, the verifier plan, start page AI with every line of its foot (its last
+  line: NOTHING IS IN FLIGHT), the read-first page, this file from "## Thirty-first session", the standing brief. THE
+  SESSION HAS NO MEMORY FOLDER of its own: the folder in git stays where the eight are kept. THE POCOCK SKILLS in this
+  session's list, under `mattpocock-skills:`: `diagnosing-bugs`, `tdd`, `prototype`, `research`, `domain-modeling`,
+  `codebase-design`, `code-review`, `resolving-merge-conflicts`, `wizard`, `grilling`, `writing-for-agents` (the same
+  eleven). paper-trading-platform HAS PUSH ACCESS: the session's branch was pushed to it. The GitHub connection of
+  the session failed to connect (the proxy refused it); plain git works.
+- THE MAIN SESSION'S OWN RUNS ON THE TIP, started in the first turn, one after the other (Markets `50b42f1`, the data as
+  it stands at markets-data `d43d3247`): `test_rule_ties.py` whole, then `test_stage7f_rule_versions.py` whole (the two
+  files builder 368's work changed or whose module it changed). No other check file is run.
+- THE GROUPS OF AGENTS OF THE SESSION, limits in `paper-trading-20261123/run-plans/`, in git before any starts, told to
+  him in the first message; no general agent; nothing goes through the engine or the tape; no agent writes into the
+  real graph; each figure is one the run reports against, not a stop (tool calls, tokens, minutes):
+  - THE FAULT OF THE 30 MINUTE TEST (G12; tickets 40, 41, 05): scout 396, locating (40, 300,000, 30) and its auditor
+    397 (12, 120,000, 15); builder 398 (70, 700,000, 120); reviewer 399, the one read (40, 450,000, 60); their auditor
+    400 (16, 200,000, 20).
+  - TICKETS 07 AND 08 (G02), plans of the thirty-first session as written: scouts 384, 385, 386, Codex's two documents
+    read into claims (each 6, 250,000, 15) and their auditor 387 (16, 200,000, 20); new: reviewer 401, the fresh
+    challenge of the first decider's revised claim from its sealed brief (15, 200,000, 30) and its auditor 402 (12,
+    120,000, 15).
+  - TICKET 20 (G06), plans of the thirty-first session as written: scout 365 (15, 250,000, 20) and its auditor 366
+    (12, 120,000, 15).
+  - THE LINE BESIDE THE -0.20: builder 403 (20, 200,000, 30) and its auditor 404 (12, 120,000, 15). No reviewer run:
+    it is three added lines of words, read by the main session against his words; said to him.
+  - TICKET 48, THE NEW PLAN: reviewer 405, the one read of the plan (30, 400,000, 45) and its auditor 406 (12,
+    120,000, 15). No builder until his go.
+  The token limits of the seventeen add to 4,250,000 (the eleven new: 2,930,000; the six written before: 1,320,000).
+  THE READING SCOUTS of the session are four and no more: 384, 385, 386 and 365. Scout 396 locates and reads nothing
+  into claims.
