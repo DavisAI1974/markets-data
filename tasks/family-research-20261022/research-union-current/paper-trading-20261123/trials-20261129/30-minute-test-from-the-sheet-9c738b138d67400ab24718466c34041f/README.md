@@ -77,3 +77,12 @@ of `ea4c1d2e`).
   and the first tape minute (322 ticks, 114 kept up). Those ticks are to be read apart.
 - A SKIPPED SIGNAL'S CARD shows its bid and ask in the tape's whole units, not as a price; an open trade's card shows
   no open figure. For the builder.
+
+## ADDED after auditor 434's read of builder 432's transcript (2026-11-29, thirty-third session)
+
+The line above "A BUILDER'S CHECK RAN BESIDE THE RUN for about two minutes from 20:23 UTC" is made exact here; the line
+is kept as written. Builder 432 ran TWO checks and TWO small runs of its own program between 20:22:15 and 20:25:36 UTC.
+The first check (65 s) and the first program run (17 s) ended by 20:23:45, during the seating of the book. The second
+pair (a check of 63 s and a program run of about 17 s, from 20:24:15) fell INSIDE the stretch at the tape's pace, about
+tape time 18:30:12 to 18:31:35. THE TICKS TO READ APART are those before tape 18:31:40 (the `first_tape_minute` count of
+`KEEP_UP.json` covers the ticks before 18:31:00: 322 ticks, 114 kept up).
