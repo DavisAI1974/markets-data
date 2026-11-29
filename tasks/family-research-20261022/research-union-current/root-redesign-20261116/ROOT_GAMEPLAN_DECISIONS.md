@@ -9856,3 +9856,22 @@ figure. To bring back when the work reaches what moves the market and price-curv
   document a rule points at and makes no choice. PUT TO HIM. The seventeen check files that read what the two
   writes change or add are running on the scratch copy, one at a time; then reviewer 426's one read; then the
   real writes.
+- HIS WORDS (Greg, 2026-11-29, thirty-third session), to the four things put to him as A, B, C and D: "Do your leans".
+  DECIDED BY HIM, the two of the four where the main session had stated a lean:
+  - A, THE INVENTORY, WHAT GOES INTO THE 30 MINUTE TEST: (1) the price graph's final version and the gross figure on
+    each trade's card: in (already the page's code); (2) THE DIPOLE LINE AND THE EXHAUSTION LINE DRAWN ON THE PAGE: in,
+    to be built (the page draws neither today; both stand on every row of the sheet); (3) THE DECIDER'S ANSWER ON EACH
+    TRADE'S CARD, take or skip with its reason, and a skipped signal shown: in, to be built; (4) the every-tick record
+    (did the setup keep up, what it was handed): in, as a file of the run; (5) the give-back rule for a trade never
+    in profit: OUT (it would change the hold rule, and the test would no longer sit beside last time's); (6) with
+    or against after each take and skip, and the steps left: in, afterwards only, never handed to a decider; (7) the
+    CX and CL texts and count tables: nothing to add, they are the 32 rules. Points (2) and (3) go to builder 423
+    by message, the same run, as two more points of its group.
+  - D, TICKET 07, THE THIRTEEN CX VERSIONS: D1. One fixed rule is added to the tying code: where the page a rule version
+    points at names no rule in a heading, the `VERSIONS.md` beside it at the same commit is used. No new read.
+    Builder 430 (60 tool calls, 500,000 tokens, 90 minutes), its auditor 431 (12, 120,000, 15); limits in git
+    before it starts. No reviewer run of its own: reviewer 426 is reading the write as it stands, and the ticket's
+    one read (run 363) is used; said to him.
+  NOT TAKEN AS ANSWERED, because the main session had stated no lean and a go of his is for the one thing last put to
+  him: B (ticket 08's second half: mark, or reword) and C (the go for ticket 48). Both are put to him again, each
+  by its own word.
