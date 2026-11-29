@@ -9173,3 +9173,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   line and the two counts of every table. TAKEN AS, his to correct: the same two words are what the 30 minute test's
   journal and the after-the-fact record of each decision are read for first (after-the-fact stays out of what a
   decider reads at the instant).
+- HIS NEXT WORD (Greg, 2026-11-29, thirty-first session): "If it's going with us then we ride it as long as we can".
+  DECIDED BY HIM, a standing word: A TRADE THAT IS GOING WITH US IS STAYED IN FOR AS LONG AS IT GOES WITH US. HOW IT IS
+  HELD in ticket 48's plan: every step's line also says HOW MUCH OF THE RIDE WAS LEFT (how many more steps the same
+  run took after this one, and the tick it ended at), and the tables count it per cell, so the flow at a step can be
+  read against how long the move went on, not only against the very next step. No clock, no span. TAKEN AS, his to
+  correct: it is a word on how staying in and getting out are judged; no rule file, exit rule or decider is changed
+  on it by the main session; where the tables show something for the exits, it is put to him.

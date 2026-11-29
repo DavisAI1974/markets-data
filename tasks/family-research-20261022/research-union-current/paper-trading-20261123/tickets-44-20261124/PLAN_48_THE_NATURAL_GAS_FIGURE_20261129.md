@@ -75,3 +75,13 @@ every step is written from the side of a trade taken WITH the step: WITH (the pr
 AGAINST (the run ended: the next move is against us). It is the first column after the flow on every line, and the
 two counts in every cell of every table. A rule that trades against the step reads the same line from the other
 side; nothing is recomputed for it.
+
+## Added on his word, 2026-11-29: how much of the ride was left
+
+Greg: "If it's going with us then we ride it as long as we can". So each step's line carries, beside WITH or AGAINST for
+the very next move: THE STEPS LEFT (how many more steps the same run took after this one: 0 when it ended here), and
+the place on the tape and the received nanosecond of the run's end (its `first step back`), or "still going at the
+trade day's last tick". The tables count, in each cell (trade day, bid or ask, up or down, step number, line, the
+flow's sign), how many steps had 0 left, 1 left, 2 left and so on, each its own count; no mean of steps left, no
+rate. Like the after, the steps left are known only afterwards: they are in their own columns, named so, and are not
+part of what a decider would read at the step.
