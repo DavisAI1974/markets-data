@@ -9151,3 +9151,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   readers of ticket 45 are audited (runs 378 and 379: no limit passed; neither reader of a pair opened the other's
   file; no reader ran a check file; reader 376's `auditor_called` call was refused by the permission classifier, so
   its "exited 0" stands on the ticket files).
+- "DO A" (Greg, 2026-11-29, thirty-first session), to "once the flow is read at a tick, what do we watch the price for
+  afterwards? A. The next price step: did it go with the trade or against it. No clock, no fixed span; the data says
+  where it ends". DECIDED BY HIM: the natural gas figure is measured against THE NEXT PRICE STEP. The plan is written
+  (`paper-trading-20261123/tickets-44-20261124/PLAN_48_THE_NATURAL_GAS_FIGURE_20261129.md`): one line for each step of
+  the best bid and of the best ask on the four trade days (148,585 lines by the counts already in git: 35,493;
+  37,571; 38,618; 36,903), the two stored natural gas lines read at the step's tick, and whether the same run took
+  another step or ended; tables of counts per trade day, quote, direction, step number and line; the code chooses
+  no figure; the leakage gate first. THE MAIN SESSION'S CHOICES in it, his to correct: an event is a step as
+  `quote_runs` follows it (not a trade print, not a rule's signal); both lines are read, each in its own columns;
+  the gate is run at about 1,500 ticks (the first, the last and every hundredth step of each trade day). NOT RUN:
+  the reviewer reads the plan first (run 390, its auditor 391: 30 tool calls, 400,000 tokens, 45 minutes; 12,
+  120,000, 15); then the go is put to him with the plan's limits; the builder (run 392: 70, 700,000, 120 minutes;
+  its auditor 393: 14, 150,000, 15) starts only on that go. Builder 380 is audited (run 381: no limit passed; each
+  of the five checks seen failing first; its own tally 13 short).
