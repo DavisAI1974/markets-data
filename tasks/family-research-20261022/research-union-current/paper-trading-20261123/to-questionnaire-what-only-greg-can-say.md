@@ -149,3 +149,7 @@ Found by the reviewer's one read of ticket 38 (run 286). The 20-second line itse
 
 ### When a packet gives a decider no ground either way, is the answer SKIP or TAKE? Two texts of ours say opposite things: the door's brief to a live decider says "Say skip when the packet gives no ground to take"; the rules given to the agent that writes a decider program say the answer is take.
 Found by the reviewer's read of ticket 14 (run 183) and left unbuilt by builder run 298 because it is a decision about how a decider behaves at the tick. Neither text was changed.
+
+## ANSWERED BY HIM, 2026-11-29 (twenty-ninth session): not asked again
+
+- The follower's graph question above (bring `graph-follow/7be0085aaafd44478039048fdbc87512` into the real graph, or leave it on its branch): "Leave". It stays on its branch as the evidence of ticket 43's one run; nothing of it is written into the real graph. He asked first what each does; what he was told is in the decisions file under "## Twenty-ninth session".

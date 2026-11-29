@@ -8495,3 +8495,28 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - THE CLOSE OF THE TWENTY-EIGHTH SESSION is the main session's call, told to him: the context is long. No agent is
   in flight at the close; every part of every run (286 to 309) has its auditor's row. MARKED IN THIS SESSION: 43,
   32, 02, 01, 03, 38, 14, 04. With the ten before, eighteen of the 48. Built and not read: 05 and 06.
+
+## Twenty-ninth session (2026-11-29, in a code session): the follower's graph stays on its branch
+
+- THE FOLLOWER'S GRAPH OF THE ONE RUN FOR TICKET 43 STAYS ON ITS BRANCH (Greg, 2026-11-29: "Leave"). The branch is
+  markets-data `graph-follow/7be0085aaafd44478039048fdbc87512`, one commit `2b6ddcec` on top of `82bb4832`: 923
+  orders, 902 fills, 20 source lines, their links and one trial line. Nothing of it is written into the real graph.
+  It is ticket 43's evidence and is not to be removed.
+- WHAT HE WAS TOLD BEFORE HE ANSWERED (he asked "What does bringing in the graphs do as opposed to leaving on
+  branch?"), read from git by the main session, nothing calculated:
+  - In the real graph the run would change two count lines at the foot of a decider's packet for trade day
+    2023-10-02 ("every other run of the same tape" and the trials that name the trade day), as
+    `tools/kgraph/signal_packet.py` writes them at Markets `23444fd`; a packet shows none of those orders or fills.
+  - It is not a plain merge: the real graph moved after `82bb4832` (744 lines in 13 files of `graph/`), and both
+    sides added to `graph/MANIFEST.json`, `graph/edges/DERIVED_FROM.jsonl` and `graph/nodes/Source.jsonl`, and the
+    follower changed `experiments/frankie_exp_dag.sqlite`. It would be written in again on the graph as it stands,
+    under the rule for a write into the real graph (which checks read it as it stands; a scratch copy first).
+  - The real graph already holds platform run `064df1c2b58f46999f0276304c10d49e`: trade day 2023-10-02, the same
+    execution plan (`ngx3-12be6ea6e40347def5f574b1c2f36093bba99200.json`), the same first paced tape time
+    (1696199400000000000 ns), 2,183 journal rows and 923 orders. The new run's counts are the same. COUNTS ONLY
+    WERE COMPARED: the two runs' orders were not read line against line.
+  - Left on its branch nothing is lost: the run's own record branch `paper-runs/7be0085aaafd44478039048fdbc87512`
+    (`e9b4136a`) is kept, so the run can be brought in on a later day if he says so.
+- SET-UP DONE SO FAR IN THIS SESSION: this session's markets-data branch `ccr-588c1e7c-mzmdb6` was put on top of
+  `ccr-c5bddb47-56g29o` (`c31cd39f`). Markets and the platform are fetched and not yet moved. The files of the
+  start have not been read whole, and no agent has been sent.
