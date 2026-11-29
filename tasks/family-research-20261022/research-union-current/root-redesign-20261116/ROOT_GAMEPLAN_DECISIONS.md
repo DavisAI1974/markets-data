@@ -8575,3 +8575,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   of each claim. Nothing in the plan is a trial. SECOND GROUP: builder run 319 (as proposer) and its auditor 320;
   limits in `run-plans/`, in git before the builder started: 70 tool calls, 700,000 tokens, 90 minutes; the
   auditor 14, 150,000, 15 minutes.
+- TICKET 16: THE THREE AWS AGENT FILES ARE RETIRED (Greg, 2026-11-29, twenty-ninth session: "16 retire the 3").
+  DECIDED BY HIM: Markets `.claude/agents/aws-infra-reviewer.md`, `aws-operator.md` and `aws-skills-guide.md` are
+  removed. TAKEN AS, his to correct: "the 3" is the three agent files. The `aws-mcp` entry of Markets `.mcp.json`,
+  which the same ticket names, is NOT covered by those words and is left exactly as it is until he says; so is
+  everything else of AWS (the bucket, its data, the S3 code paths, `deploy/aws/`). HOW IT IS DONE: by a builder
+  (run 321; its auditor 322), one commit marked PROPOSED on the session's branch, which also makes the two lines
+  of Markets `CLAUDE.md` that name the three files say they were retired on his word. The files stay in git's
+  history. Nothing goes to the trunk. Limits, in git before the builder started: builder 15 tool calls, 150,000
+  tokens, 15 minutes; auditor 12, 120,000, 15 minutes.

@@ -153,3 +153,4 @@ Found by the reviewer's read of ticket 14 (run 183) and left unbuilt by builder 
 ## ANSWERED BY HIM, 2026-11-29 (twenty-ninth session): not asked again
 
 - The follower's graph question above (bring `graph-follow/7be0085aaafd44478039048fdbc87512` into the real graph, or leave it on its branch): "Leave". It stays on its branch as the evidence of ticket 43's one run; nothing of it is written into the real graph. He asked first what each does; what he was told is in the decisions file under "## Twenty-ninth session".
+- Ticket 16 (retiring the three `aws-*` agent files and the `aws-mcp` entry): "16 retire the 3". The three agent files are removed (builder run 321). The `aws-mcp` entry of `.mcp.json` is not covered by those words and is left as it is: STILL HIS, one word (remove it too, or leave it).
