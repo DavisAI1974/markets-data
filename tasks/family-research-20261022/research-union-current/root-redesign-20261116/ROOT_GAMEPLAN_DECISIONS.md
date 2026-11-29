@@ -10120,3 +10120,64 @@ figure. To bring back when the work reaches what moves the market and price-curv
   trade days are HELD BACK UNSEEN, to be the different data he names; ticket 50's plan and every run of it stay on
   the half hour and are laid trade by trade against run `9c738b138d67400ab24718466c34041f`. Where ticket 48's tables
   are kept is still his.
+
+## Thirty-fourth session (2026-11-29, in a code session): the plan for the hold rule (ticket 50), the half hour of ticket 48's table
+
+- HIS WORDS AT THE START (Greg, 2026-11-29, session_017eY1WQFfGmkeTySop4tgWc): "#run mattpocock-skills to stay focused and finish quickly"; "Only
+  test what has changed or added and keep agents on the ticket until it's completed". THE ONE JOB of the drop-in: the 51
+  tickets by group, groups of agents at the same time, a full suite of the four kinds of agent, no general agent;
+  twenty-nine are marked; what needs no word of his, in his order: (1) TICKET 50, THE HOLD RULE ("my yes is given"): the
+  plan for the decider's stay-or-close call in place of the 20% give-back; look first at what is stored (ticket 48's
+  counts of 2023-10-02 and the run's own sheet of every trade); then the plan, one reviewer read, and it is put to
+  him; a claim registered and challenged before anything is tried; a run only on his go; (2) ticket 48: the table of
+  2023-10-02 made again when the plan for 50 needs it, only its lines inside the half hour read; the rest of that
+  trade day and the other three trade days held back unseen; where the tables are kept waits on his word; (3) the
+  manifest entries of the session's files; the sheet. Ticket 47 last.
+- SETTLED BY HIM IN THE DROP-IN, new or said again (do not ask again): we stay on the same 30 minutes (trade day
+  2023-10-02, 18:30 to 19:00 Eastern) until it is nailed; refine, do not tune; different data only afterwards, as the
+  test of what was refined; no other half hour and no other trade day is brought in to refine anything. The second
+  decider runs as it stands. The dipole and exhaustion lines, the decider's answers and each trade's P/L (open trades
+  too) belong on the page. The Render page `ng-paper-test` is kept and reused: the main session reaches it through the
+  Render connection and sets its token and view password anew, telling him the password. "The calculations are
+  already done for each tick: the layers are the trade day's sheet." How many steps are left in a trade is the
+  unknown: never handed to a decider, only laid against its call afterwards. The deleted number stays deleted. A
+  "go" of his is for the one thing last put to him. A "stop" of his may be a stop to talk: the other tickets go on.
+  STILL HIS, named by him: the plan for the hold rule when it is put to him, and its go; where ticket 48's tables are
+  kept; the wording of the done-lines of 40, 41 and 05; what "with or against" means; ticket 20's "passing"; the
+  crypto and ng program's 20 trade columns; ticket 22's figure. HIS HOLDS, as written in the drop-in: nothing is
+  calculated and nothing goes through the engine or the tape without his go, told first; no paper run without his
+  go; no Frankie, Granite, pod, swarm or token test; AWS is off limits; nothing to the trunk; at most four reading
+  scouts; a run that must be alone on the machine starts only when every agent has handed back.
+- SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-df71820c-op1hut` in Markets, markets-data and
+  paper-trading-platform) were put on top of `ccr-3809c430-7fecp0` (Markets `289c6ce`, markets-data `2fb15fb3`, the
+  platform `5334617`) and pushed. Only that one branch of each was fetched; nothing was fetched into markets-data
+  with a filter. In the platform checkout `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` were
+  fetched by name and the checkout is on its branch tip (the session's branch had been cut from `main`, `c79b7ea`;
+  `main` is unchanged). In markets-data `codex/ng-blind-20261123` was fetched by name; nothing of it is merged. The
+  stored rows of trade day 2023-10-02 are on the machine (`/home/user/planes.git`, `root-rows-20231002`, `360fdaa`).
+  Read in full, each whole: the eight files of `frankie_handoff_20261123_2/`, the verifier plan, start page AK with
+  its foot at the close and the section added after the close (NOTHING IS IN FLIGHT), the read-first page, this file
+  from "## Thirty-third session", the standing brief, the README of run `9c738b13...`, the sheet from "## ANSWERED BY
+  HIM, 2026-11-29 (thirty-third session)". THE SESSION HAS NO MEMORY FOLDER of its own: the folder in git stays where
+  the eight are kept. THE POCOCK SKILLS in this session's list, under `mattpocock-skills:`: `diagnosing-bugs`, `tdd`,
+  `prototype`, `research`, `domain-modeling`, `codebase-design`, `code-review`, `resolving-merge-conflicts`, `wizard`,
+  `grilling`, `writing-for-agents` (the same eleven, eight sessions running). paper-trading-platform HAS PUSH ACCESS:
+  the session's branch was pushed to it. The session's GitHub connection and its Render connection are both up.
+  The four agent types are not in the session's list in the first turn (the trap held again): nothing is started.
+- THE GROUP OF AGENTS OF THE SESSION, limits in `paper-trading-20261123/run-plans/`, in git before any starts, told to him
+  in the first message; no general agent; nothing goes through the engine or the tape; no agent writes into the real
+  graph; each figure is one the run reports against, not a stop (tool calls, tokens, minutes). TICKET 50, THE HOLD
+  RULE: scout 436, locating the seams of a stay-or-close call (40, 300,000, 30); scout 437, A READING SCOUT, the
+  first of at most four: his words on holding and the second decider's registered claims (40, 350,000, 30); their
+  auditor 438 (16, 200,000, 20); reviewer 439, the one read of the plan before it is put to him (30, 400,000, 45);
+  builder 440, the build of the call as the plan settles it, NOT STARTED before his word on the plan and the claim's
+  registration and challenge (150, 1,500,000, 300); auditor 441 for 439, and for 440 if it has run (16, 250,000,
+  25). The token limits of the six plans add to 3,000,000. The reviewer's challenge of the registered claim is its
+  own run with its own auditor: their plans are written when the plan for the rule is settled. THE BRIEFS ARE KEPT IN
+  GIT AS SENT this time (`run-plans/briefs-s34-20261129/`): last session's were scratch files and were lost with the
+  machine.
+- THE MAIN SESSION'S OWN RUN, made in the first turn: ticket 48's table of trade day 2023-10-02 again, by the command
+  in `item48-20261129/COUNTS_20231002.md` (stored files only, Markets `289c6ce`), the table kept outside git; of it only
+  the lines inside the half hour are read. THE MAIN SESSION'S FAULT with its start, the same kind as last time: the
+  first start command (23:09:56Z) called a timing program this machine does not have and ended in the same second
+  (exit code 127; no stored file read, nothing written). Started again properly at 23:11:11Z: that is the run.
