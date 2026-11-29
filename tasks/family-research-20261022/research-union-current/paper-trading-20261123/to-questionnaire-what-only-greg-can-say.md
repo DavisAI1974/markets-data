@@ -177,3 +177,8 @@ The data at the signal reaches a question only in a run with answers on, and non
 - Ticket 28 (the 97 unread documents): "E. Not yet". Not read; the ticket waits.
 - The first decider's -0.20: he asked "What is the number and how did we get it?"; answered to him; STILL HIS after the answer.
 - The second decider has no real state until the 30 minute test: "G. I'm fine either way". It stands as it is.
+- Ticket 10 (the refute wave): "H-L. I agree with you": not yet; after the 30 minute test.
+- Ticket 36 (Frankie's own events as the trigger): the same words: after the test.
+- Ticket 42 (the gate for a paced or live run): the same words: not yet.
+- Ticket 28 (the 97 unread documents): "E. Only when needed": a document is read when a ticket needs it.
+STILL HIS after the thirtieth session: the first decider's -0.20 (leave it as a record and try only the second, or a natural gas figure measured on the four trade days); Codex's two strategy documents (bring over and read, or leave).

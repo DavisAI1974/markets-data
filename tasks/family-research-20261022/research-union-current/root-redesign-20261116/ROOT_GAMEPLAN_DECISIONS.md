@@ -8858,3 +8858,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   five of its six points are pushed (Markets `96ded7b`, `e683693`, `6cccef8`, `01b1c18`, `55812f7`, read from git).
 - "TELL ME WHEN IT IS TIME FOR A NEW CHAT" (his standing word): told to him at this point of the session. Start
   page AH is written with its foot; the next session starts from it.
+- HIS ANSWERS TO H, K, L, D AND E (Greg, 2026-11-29, thirtieth session: "H-L. I agree with you Yes for D. E. Only
+  when needed"). DECIDED BY HIM, each as the lean put to him:
+  - H, TICKET 10 (the refute wave on the first decider's ten claims): NOT YET; after the 30 minute test.
+  - K, TICKET 36 (Frankie's own events as the trigger): AFTER the test.
+  - L, TICKET 42 (the gate for a paced or live run on a GitHub runner): NOT YET.
+  - D (tickets 07 and 08's reads): yes, said again; the reads are made.
+  - E, TICKET 28 (the 97 unread documents): ONLY WHEN NEEDED: a document is read when a ticket needs it, told to
+    him with its limits as the reads of ticket 20 were; no read of the whole pile.
+  NOT ANSWERED in that message, still his: F (the first decider's -0.20) and Codex's two strategy documents.
+- THE AUDITOR CHECK AT THIS POINT: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 1.
+  Its last line: `COUNTS runs=351 not_audited=11 record_only=106 with_own_row=152 outside_roster=26 auditor_runs=82
+  no_report=0 plan_no_line=6` (the eleven not audited are scouts 345 to 355; the six plans with no line are runs
+  325, 326, 335, 336, 356, 357).

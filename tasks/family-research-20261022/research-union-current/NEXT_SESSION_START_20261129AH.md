@@ -172,3 +172,6 @@ the diff and wait" is brought to his "As is". Ticket 28: "Not yet". The gos: the
   and builder 335's (336) were not made. That is the first thing the next session owes after the set-up.
 - MANIFEST ENTRIES for the files this session added to `paper-trading-20261123/` are owed if the close below does
   not name them (`python3 -m tools.kgraph.manifest_check --data <data> --range ad208ee9..HEAD` lists them).
+- ADDED AFTER THE FOOT ABOVE: his answers "H-L. I agree with you Yes for D. E. Only when needed": tickets 10 and 42
+  NOT YET, ticket 36 AFTER the test, ticket 28 a document ONLY WHEN A TICKET NEEDS IT. Still his: F (the -0.20) and
+  Codex's two documents. Do not ask H, K, L, D or E again.
