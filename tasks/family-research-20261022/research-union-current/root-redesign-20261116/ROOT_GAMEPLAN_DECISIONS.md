@@ -9577,3 +9577,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
     skip; an open trade is stayed in or closed as its rule says; "nothing" is the answer where no rule speaks. No
     new decider program of the main session's making, no new claim, no new challenge round. The plan carries both
     in a second section added at its foot.
+- HIS QUESTION (Greg, 2026-11-29, thirty-second session): "And do we have other questions that we need to look at like the
+  217 or was that for something else?" A QUESTION OF HIS, no decision in it. ANSWERED TO HIM: the 217 were not
+  questions for him. They were the 217 times in the first trial that a rule gave an opening signal and the platform
+  asked the decider program take or skip. The questions that are his stand on the sheet
+  (`paper-trading-20261123/to-questionnaire-what-only-greg-can-say.md`); the ones that bear on the test are put to him
+  first, a few at a time, each with the main session's lean.
+- SCOUT 414 IS BACK AND RECORDED (its auditor 415 is out). WHAT IT FOUND that the feeder stands on: the 32 rules need no
+  engine of the exchange kind: the CL rules are code in the platform's `paper_platform/claude_rules.py`, the CX rules
+  are data (`paper_platform/rules/CX*.json`) read by `rulebook.py`, and every event reaches them through
+  `Engine.tick(message)` (`engine.py:214`) and `StrategyInputs.at(message)` (`inputs.py:55`), which take plain values;
+  those files import nothing of NautilusTrader. So the same rule code can be handed a message made from a stored
+  row; the rules are not written again. Two things it leaves for the builder's plan: `inputs.py` makes the two
+  natural gas lines itself as ticks pass (with the crypto and ng `line`), where the stored row already carries them
+  (the two are laid side by side at every tick and any difference listed); CL16 and CL17 were not located in
+  `claude_rules.py` (the auditor is asked where they stand).
