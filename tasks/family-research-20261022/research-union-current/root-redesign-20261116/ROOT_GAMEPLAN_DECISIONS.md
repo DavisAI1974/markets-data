@@ -8895,3 +8895,50 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `55812f7`, `080e5d3`, each checked in git; the harness's total 132,692 tokens, 55 tool uses, 3,131 s, most of it
   waiting on the main session's heavy checks). Its auditor (336) is owed. Ticket 09's box waits on that and on
   the main session's own runs on the tip.
+
+## Thirty-first session (2026-11-29, in a code session): the auditors owed, ticket 09's box, ticket 39's challenges, the second write
+
+- HIS WORDS AT THE START (Greg, 2026-11-29, session_017eY1WRk7aoM3UuyCUvkuSc): "We need to get multiple agent groups
+  working on multiple tickets at the same time. And those agents stay on the tickets until they are completed. They
+  can go through the limits to complete tasks." DECIDED BY HIM, said again: groups of agents at the same time, the
+  four kinds, no general agent; a limit is a figure reported against; a builder stays on its ticket or group.
+  ALSO HIS, of the drop-in: at most four reading scouts in the session and none before a write; ticket 47 last,
+  after the 30 minute test without the operator coefficients; still his from the thirtieth session: the first
+  decider's -0.20 and Codex's two strategy documents.
+- SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-57e9d43c-rwvpjl` in Markets, markets-data and
+  paper-trading-platform) were put on top of `ccr-6fa6aea4-gjc4jo` (Markets `080e5d3`, markets-data `a4ce566b`, the
+  platform `de2d342`) and pushed. Only that one branch of Markets was fetched. In the platform checkout
+  `codex/strategy-trades-and-mbo-capture` (`47fa1c5`) and `claude/tasty-runner` (`bd5e51b`) were fetched by name and
+  the checkout is on its branch tip (the session's branch had been cut from `main`, `c79b7ea`, and was put at
+  `de2d342`; `main` is unchanged). In markets-data `codex/ng-blind-20261123` (`ad109214`) was fetched by name;
+  nothing of it is merged. The link `/home/user/wt/paper-trading-platform` is in place. networkx is on the machine.
+  Read in full, each whole: the eight files of `frankie_handoff_20261123_2/`, the verifier plan, start page AH with
+  every line of its foot (THE FIRST WRITE IS MADE: markets-data `9ca710bc`; ticket 30 marked), the read-first page,
+  this file from "## Thirtieth session", the standing brief. THE SESSION HAS NO MEMORY FOLDER of its own: the folder
+  in git stays where the eight are kept. THE POCOCK SKILLS in this session's list, under `mattpocock-skills:`:
+  `diagnosing-bugs`, `tdd`, `prototype`, `research`, `domain-modeling`, `codebase-design`, `code-review`,
+  `resolving-merge-conflicts`, `wizard`, `grilling`, `writing-for-agents` (the same eleven).
+  paper-trading-platform HAS PUSH ACCESS: the session's branch was pushed to it.
+- THE MAIN SESSION'S OWN RUN OF `test_verify.py` WHOLE was started in the first turn, in the background: Markets
+  `080e5d3`, the data as it stands (`/home/user/markets-data` at `a4ce566b`, not written to while the run reads it:
+  the session's records are written in `/home/user/rec/markets-data` and pushed from there).
+- THE SIXTEEN SEALED BRIEFS of ticket 39 were made again from the real graph (`defend challenge-brief --claim <id>
+  --out <file>`, one for each claim `defend undefended` lists; 19,030 to 28,221 characters each, the same sizes as
+  on the scratch graph of the thirtieth session), into a folder outside git. They are not kept: `defend challenge`
+  builds each again and compares its bytes.
+- THE GROUPS OF AGENTS OF THE SESSION, limits in `paper-trading-20261123/run-plans/`, in git before any starts, told
+  to him in the first message; no general agent; nothing goes through the engine or the tape; no agent writes into
+  the real graph; each figure is one the run reports against, not a stop:
+  - AUDITORS OWED (plans of the thirtieth session, as written): 336 (builder 335; 14 tool calls, 150,000 tokens, 15
+    minutes), 356 (scouts 345 to 350; 16, 200,000, 20), 357 (scouts 351 to 355; 16, 200,000, 20).
+  - TICKET 39 (plans of the twenty-ninth session, as written; the count is now sixteen claims): reviewer 325 (45,
+    450,000, 60 minutes) and its auditor 326 (12, 120,000, 15).
+  - THE FOUR CHECKS OF `test_ingest_artifacts.py` (ticket 44's kind): builder 358 (40, 400,000, 60 minutes) and its
+    auditor 359 (14, 150,000, 15).
+  - TICKETS 07 AND 08, THE TIES: scout 360, locating only (35, 250,000, 20 minutes) and its auditor 361 (12,
+    120,000, 15); after the second write and the main session's plan: builder 362 (70, 700,000, 120 minutes),
+    reviewer 363, the one read (40, 450,000, 60), their auditor 364 (16, 200,000, 20).
+  - TICKET 20, THE CONTENT TEST AGAIN after the second write: scout 365 (15, 250,000, 20 minutes; counted among the
+    session's reading scouts) and its auditor 366 (12, 120,000, 15).
+  The token limits of the fourteen add to 3,810,000 (150,000 + 200,000 + 200,000 + 450,000 + 120,000 + 400,000 +
+  150,000 + 250,000 + 120,000 + 700,000 + 450,000 + 200,000 + 250,000 + 120,000).
