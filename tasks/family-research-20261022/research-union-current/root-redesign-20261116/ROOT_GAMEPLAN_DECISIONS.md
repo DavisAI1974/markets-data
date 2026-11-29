@@ -10211,3 +10211,8 @@ figure. To bring back when the work reaches what moves the market and price-curv
   for anyone who opens it (the `after.` columns are afterwards only; only the half hour's lines are read). FETCHED
   BACK from GitHub and compared: the same fingerprint. A later session gets it with `git fetch origin
   research-steps-20231002`; it is not made again. The session branch does not carry the 69 MB.
+- HIS WORDS (Greg, 2026-11-29, thirty-fourth session), his third message, after the main session said scouts 436 and 437 were
+  out and what follows them (auditor 438, the plan for ticket 50, reviewer 439, then the plan to him): "Go for agent".
+  TAKEN AS, his to correct: the agents go as told (a go of his is for the one thing last put to him: the agent runs
+  of ticket 50's group as listed with their limits). NOT TAKEN AS a go for builder 440 (it waits on his word on the
+  plan and on the claim's registration and challenge), nor for any run, calculation or paper run.
