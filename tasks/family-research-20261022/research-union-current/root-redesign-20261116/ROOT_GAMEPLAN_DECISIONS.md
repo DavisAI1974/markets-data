@@ -8470,3 +8470,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   own (a check on a real record names the commit it reads it at); the main session wrote to the real graph without
   first asking which checks read it as it stands. FIFTEEN of the 48 are marked. Builder run 287 has the fix by
   message; the box is looked at again after the main session's own run on the graph as it stands.
+- TICKETS 38 AND 14 ARE MARKED DONE (2026-11-29, twenty-eighth session; seventeen of the 48), each on the main
+  session's own run of the check files on Markets `b266cd9` with the stored planes present: `test_decider.py` 50
+  checks clean in eight slices, `test_known_at.py` 9, `test_live_platform.py` 9. Ticket 38 is the one he said
+  again and again ("every data layer has to be available to agents"): all 63 stored layers go through the
+  known-at table, 50 placed in the packet by the time each row became known, the rest named with their reason.
+  What each box does not say is written under its evidence.
