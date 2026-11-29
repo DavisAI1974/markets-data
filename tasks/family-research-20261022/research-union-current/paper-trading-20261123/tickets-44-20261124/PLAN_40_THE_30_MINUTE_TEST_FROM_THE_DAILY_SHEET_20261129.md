@@ -1,0 +1,89 @@
+# Tickets 40, 41, 05: the 30 minute test, fed from the trade day's sheet one tick at a time, the decider looking at every tick (2026-11-29, thirty-second session)
+
+NOT RUN. NOTHING IS STARTED until the reviewer has read this plan and Greg has given his go, told first with the
+limits below. His go for the first trial is used.
+
+## His words this plan is held to (Greg, 2026-11-29)
+
+"the calcs should be exposed 1 tick at a time as the time moves for our 30 minute test. We will pretend that they are
+being calculated in real time"; "We should use the excel sheets for the data feeds for the 30 minute tests because it
+already has all of the mbo and other layers pinned together by timestamps"; "The decider should look at every tick like
+they would in real trading. This is part of what we're trying to figure out is if this new agent setup can handle it
+and what gaps we have"; "We don't know how many steps are left in the trade. That's what we need to be figuring out
+from the data"; and before: with or against the trade is the first thing tracked; a trade going with us is ridden as
+long as it goes; all the data depth is looked at to decide.
+
+## What the first trial was, and why its fault is not mended
+
+The first trial (kept in `../trials-20261129/`) replayed the raw tape through the platform's engine; the 32 rules fired
+217 opening signals; at each one the platform built a state, hashed it and asked the door; the door hashed the state
+again, the two hashes differed for all 217, and the decider program never read a question. The packet it would have
+read was cut to a budget of 3,000 (49 to 58 lines kept, 4,817 to 34,319 cut). This plan does not mend that path. It
+feeds the test another way, in which there is one state (the stored row), no second hash, and no cut.
+
+## What exists (scout run 410, `../scout-20261124/SCOUT_RUN_410_...md`; each pointer its own)
+
+- THE SHEET OF THE TRADE DAY: the stored rows of `root-rows-20231002` (commit `360fdaa`, on this machine in
+  `/home/user/planes.git`): one row for every tick, 408 columns (the order message, the book, sections A to G), with
+  each calculation's columns in files beside them in the same row order (`calc-<name>-20231002-partNNN.parquet`, among
+  them `calc-research_columns`: 327 columns, the two natural gas lines and the information measure on every tick).
+- READ IN TAPE ORDER THROUGH THE GATE: `root/tape.py:229` `rows_for_calculations(rows_folder, trade_day, columns, built)`
+  yields each eligible row with its place on the tape, in order, and stops if places do not rise.
+- WHAT IS KNOWN AT A TICK: `tools/kgraph/known_at.py` (72 entries: 50 placed at a tick by the kinds `tick`, `known`,
+  `moment`, `end`; 18 kept `afterwards`; 4 `out`). `tools/kgraph/signal_packet.py:830` `plane_state`, `:901`
+  `plane_lines`, `:956` `plane_since`, `:963` `plane_afterwards` read the stored planes at a moment.
+- THE DOOR: `tools/decider/serve.py` (a question folder in, an answer out, every answer a line of `decisions.jsonl`
+  with how long it took); a decider program is `decide(packet)` run by `tools/decider/_run_program.py`.
+- NOT THERE, each a gap already: `signal_packet.build` (`:1120`) serves a rule's signal only, never a bare tick, and
+  cuts to a budget; `trial_with_decider.py` can be fed by the engine only; the platform has no feed from stored rows;
+  the second decider (`decider_v2.py:105`) answers ONE question, take or skip a written rule's signal, and reads a
+  `rule` in every packet: it has nothing to say at a tick where no rule fired, and it has no words for stay or get out.
+
+## What is built (a builder, on this plan after the reviewer's read; nothing runs on the stretch before his go)
+
+1. THE FEEDER, `tools/decider/feed_rows.py`: for one trade day and one stretch (from a nanosecond, to a nanosecond) it
+   walks the stored rows through `rows_for_calculations`, in tape order, and at EVERY tick hands the door one
+   question that holds: the tick's own row whole (all 408 columns); the row of every per-tick column file at that
+   tick; for every layer of facts the known-at table places at a tick, its rows known at or before this tick and
+   after the tick before (so nothing is handed twice and nothing early); the paper position as it stands (flat, or
+   in a trade: its side, the tick and the bid and offer it was opened at). NOTHING of a later row. NOTHING the
+   known-at table keeps `afterwards` or `out`. NO BUDGET CUT: the whole row every time; if the door or a program
+   cannot take a whole row, that is written down as a gap, not cut away. The feeder proves before it starts that the
+   count of rows in the stretch is the count it was told, and stops if not.
+2. THE TICK QUESTION (the contract of a decider that looks at every tick): given the question, answer one of
+   `nothing`, `open buy`, `open sell` (when flat), `stay`, `close` (when in a trade), with its reasons and the
+   columns it rested on. A trade is a record, not a fill: opened and closed at a tick, with that row's best bid and
+   best offer written beside it, each on its own. No fill model, no fee, no slippage (gross only).
+3. THE AFTERWARDS RECORD, written only after the stretch has ended and never handed to a decider: for every answer,
+   whether the price then went WITH the trade or AGAINST it, and how many steps the move it stood in still had left
+   (from the stored step lines and the rows after), laid beside the answer. This is what the answers are read for.
+4. WHAT IS WRITTEN FOR EVERY TICK, because the test is also of the setup: the answer; the time from question to
+   answer; the size of the question; anything the decider asked for and did not find; and whether the answer came
+   before the next tick's own received time (could it have kept up, had the ticks come at their real pace).
+5. THE FIRST EVERY-TICK DECIDER. None exists. THE MAIN SESSION'S CHOICE, his to correct: the second decider's own
+   reading (the two natural gas lines and the depth, no number) put behind the tick question as a new program,
+   `decider_v3.py`, with its claims registered and challenged before it is tried, as ticket 39 did for the second.
+
+## The run, for his go (told with its limits; nothing starts before it)
+
+- THE STRETCH: trade day 2023-10-02, 18:30 to 19:00 Eastern (tape nanoseconds 1696199400000000000 to
+  1696201200000000000), the same as the first trial, whose receipt counts 9,699 tape messages in it. So about 9,700
+  questions, one for each tick (the feeder's own count is told before the go is asked).
+- WHO ANSWERS: A, the written program, no model, no tokens (the main session's lean, put to him). B, a model at every
+  tick, is a token test and is not in this go.
+- LIMITS told for the go: ONE run on the session's machine, from stored files only (no tape file opened, the engine
+  not started, nothing pushed to the platform, nothing written to the graph); 30 minutes of wall clock at most; the
+  output kept under `../trials-20261129/` with a README.
+- BEFORE THE GO, built and checked on real stored rows at the named commit (a check file of its own; no made-up
+  data): a row is handed whole; a later row is never in a question; an `afterwards` column is never in a question;
+  the count of questions is the count of rows.
+
+## For the reviewer's one read
+
+1. Is anything known only afterwards reachable by a decider through what item 1 hands over (a column of the 408 or
+   of a column file that is filled at a later tick)? Name the column and the line of code.
+2. "Its rows known at or before this tick and after the tick before": is that right for every kind (`known`,
+   `moment`, `end`), and for the first tick of the stretch (what of the trade day before 18:30 is handed, if any)?
+3. Does the tick question keep his rules: no fill model, nothing averaged, pooled, capped or ranked, no layer dropped?
+4. Is the door's guard on the state's hash still wanted when the question is the stored row itself?
+5. Item 5: may a third decider be tried in the test before its claims are challenged, or is ticket 39's order kept?
