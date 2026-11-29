@@ -34,3 +34,21 @@ Each file is a claim file for `python3 -m tools.kgraph.defend register`. Every q
 No MANIFEST.json entry was written: the writes are in this folder only.
 
 reasoning_files listed in each claim: the page and this README.
+
+## ADDED 2026-11-29 (thirtieth session): SIXTEEN files, for the program at Markets `344ca08`
+
+Everything above is builder run 319's text for the fifteen files at `1459049`; those files are kept as written in
+`second-set-not-registered-20261129/`. The files in this folder now are the set that is registered:
+- Builder run 343 (proposer of the change) changed the program on Greg's words of 2026-11-29 on no ground
+  (Markets `344ca08`): it skips when it cannot read (no signal line, no state at the signal's tick, a packet that
+  raises) and takes when the state is there and no condition speaks against the signal.
+- `inference-8.json` is written again: with the state at the tick and no condition against, the signal stands and
+  the answer is take. The table's line for it above ("with no ground the answer is take (Greg's to answer)") is
+  the old statement.
+- `inference-9.json` is NEW: the cannot-read skip.
+- The other fourteen differ from run 319's files in `code_commit` (now
+  `344ca080e392d9f9a30482603a8f00f6119c32fe`) and `artifact_sha256` (now
+  `d9f44fae822071b4c50cf3f2862a3bd005c931896ab2bb77fbe43cf3322a2dc4`) and in nothing else (compared key by key
+  by the main session); their statements are run 319's.
+- Each of the sixteen was registered on a scratch graph by run 343 with no refusal.
+The page is `tools/decider/programs/decider_v2.md` at Markets `9af42cb`.

@@ -2,8 +2,8 @@
  "claim_key": "decider_v2/inference-8",
  "artifact_repo": "Markets",
  "artifact_path": "tools/decider/programs/decider_v2.py",
- "code_commit": "1459049c3f9e685f5c8d23e1c804572160dd47a0",
- "artifact_sha256": "d64e24cbe983d6b2829a74e19cd81bc3d0daef78046bd87135b076d3f90a03ac",
+ "code_commit": "344ca080e392d9f9a30482603a8f00f6119c32fe",
+ "artifact_sha256": "d9f44fae822071b4c50cf3f2862a3bd005c931896ab2bb77fbe43cf3322a2dc4",
  "outcome_visibility": {
   "outcome_seen": true,
   "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
@@ -16,31 +16,31 @@
   "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
  ],
  "inference": true,
- "inference_reason": "No file says take or skip when nothing is known; the platform today takes every signal and v1's page says so. It is on Greg's sheet.",
- "hypothesis": "When the packet gives no ground the answer is take.",
- "exact_claim": "The page (inference 8): NO_GROUND_ACTION is take, one named constant, as decider_v1 and the platform today.",
- "scope": "Every packet where no condition applies.",
- "boundaries": "Says nothing of the other inferences of the same condition.",
- "mechanism": "Taking is the platform's own standing answer.",
+ "inference_reason": "Greg's words do not say what a decider does when a signal is present, its state is in the packet and nothing speaks against it. The main session's choice on his words (recorded under the thirtieth session in the decisions file) is that the rule's own signal stands and the answer is take. His to correct.",
+ "hypothesis": "When the state at the signal's tick is in the packet and no condition speaks against the signal, the rule's own signal stands and the answer is take.",
+ "exact_claim": "The page (inference 8, first part): at the end of the conditions, with the state at the signal's tick in the packet and no condition against the signal, decider_v2 returns action take (STANDS_ACTION) with the words 'no ground in the packet to skip; the rule's own signal stands' (TAKE_WHY), unchanged from decider_v1. The cases where the packet does not hold what is needed to read are inference 9.",
+ "scope": "Every packet that holds a signal line and the state at the signal's tick, where no condition skips.",
+ "boundaries": "Says nothing of the packet that cannot be read (inference 9) nor of the other inferences of the same condition.",
+ "mechanism": "The rule's own signal is the ground to take; a skip needs something in the packet that speaks against it.",
  "alternatives": [
-  "Skipping when nothing is known is the cautious answer."
+  "Skipping when no condition speaks against the signal is the cautious answer (Greg: 'If we don't have a good signal we should skip'); the choice here is that the rule's own signal is the good signal."
  ],
  "falsifiers": [
   {
-   "observation": "A statement by Greg that the answer with no ground is skip.",
+   "observation": "A statement by Greg that a signal with its state in the packet and nothing against it is to be skipped.",
    "record": "his sheet of open questions"
   }
  ],
  "rests_on": [
   {
    "kind": "cited",
-   "repo": "Markets",
-   "path": "tools/decider/programs/decider_v1.md",
-   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
-   "line_start": 3,
-   "line_end": 4,
-   "quote": "If the packet gives no ground, the answer is take",
-   "said_by": "Markets decider_v1.md as committed (builder run 119's page)"
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/paper-trading-20261123/to-questionnaire-what-only-greg-can-say.md",
+   "commit": "ccaf7e71a3ebdddba9087191c7e5966f6a00e984",
+   "line_start": 173,
+   "line_end": 173,
+   "quote": "If we don't have a good signal we should skip",
+   "said_by": "Greg Davis, 2026-11-29, as recorded in the questionnaire file line 173 (with his later 'Do what is best'); the choice made on those words is the main session's"
   }
  ]
 }

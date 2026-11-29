@@ -1,0 +1,63 @@
+{
+ "claim_key": "decider_v2/inference-5a",
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/programs/decider_v2.py",
+ "code_commit": "1459049c3f9e685f5c8d23e1c804572160dd47a0",
+ "artifact_sha256": "d64e24cbe983d6b2829a74e19cd81bc3d0daef78046bd87135b076d3f90a03ac",
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
+ },
+ "data_manifest_hashes": {
+  "none": "no data file bears on this claim yet: it is about what rule texts and CLAUDE.md say and what the program does with them; nothing was run on the tape or the engine"
+ },
+ "reasoning_files": [
+  "tools/decider/programs/decider_v2.md",
+  "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
+ ],
+ "inference": true,
+ "inference_reason": "CLAUDE.md says the dipole collapses 'toward 0.5' and does not state the scale or the span between reads; the platform's field exhaustion_before is the line before the tick's trade, which the rule CL07 calls 'as it stood just before that trade'.",
+ "hypothesis": "'Toward 0.5' on the research's scale is 'toward 0' on ours, and the line's value just before this tick's trade is the earlier read of a move.",
+ "exact_claim": "The page (inference 5a): the exhaustion collapse is read as the 20-second line's absolute value falling toward zero between exhaustion_before and now.",
+ "scope": "Opening signals of CL01, CL03, CL06, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
+ "boundaries": "Says nothing of the other inferences of the same condition.",
+ "mechanism": "Both lines are bought minus sold over bought plus sold, so balance is zero; the earlier read is the nearest one the packet carries.",
+ "alternatives": [
+  "The research's 0.5 may be on a 0-to-1 buy share, whose balance maps to 0, but its 'collapse' may be over a longer span than one trade.",
+  "exhaustion_prior_read may be the better earlier read."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A line giving the research's imbalance on a scale where balance is not the middle of its range, or a collapse span stated as longer than one trade.",
+   "record": "CLAUDE.md and research/shape_s71 at Markets 75b15fa (not read by the proposer)"
+  }
+ ],
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 392,
+   "line_end": 394,
+   "quote": "**EXHAUSTION** — the dipole COLLAPSING toward 0.5 (leader weakening; the MOVE toward balance, NOT the discrete crossing, which is a coin flip)",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 197,
+   "line_end": 198,
+   "quote": "Both are ONE figure, bought minus sold over bought plus sold",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL07",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "the dipole line as it stood just before that trade"
+  }
+ ]
+}

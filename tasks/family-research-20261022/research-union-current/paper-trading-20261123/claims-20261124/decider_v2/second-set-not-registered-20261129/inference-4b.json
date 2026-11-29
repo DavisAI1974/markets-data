@@ -1,0 +1,57 @@
+{
+ "claim_key": "decider_v2/inference-4b",
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/programs/decider_v2.py",
+ "code_commit": "1459049c3f9e685f5c8d23e1c804572160dd47a0",
+ "artifact_sha256": "d64e24cbe983d6b2829a74e19cd81bc3d0daef78046bd87135b076d3f90a03ac",
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
+ },
+ "data_manifest_hashes": {
+  "none": "no data file bears on this claim yet: it is about what rule texts and CLAUDE.md say and what the program does with them; nothing was run on the tape or the engine"
+ },
+ "reasoning_files": [
+  "tools/decider/programs/decider_v2.md",
+  "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
+ ],
+ "inference": true,
+ "inference_reason": "CLAUDE.md gives 'strong' only by a crypto figure; no natural gas figure exists in any file read, so the program drops 'strong' and keeps the sign.",
+ "hypothesis": "Any aligned flow below zero stands for the research's 'strong divergence'.",
+ "exact_claim": "The page (inference 4b): with the research's figure not carried, any aligned flow below zero is treated as a divergence.",
+ "scope": "Opening signals of CL01, CL03, CL06, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
+ "boundaries": "Says nothing of the other inferences of the same condition.",
+ "mechanism": "A sign needs no figure; it makes the skip wider than the research's.",
+ "alternatives": [
+  "A natural gas measurement may put the useful line far from zero, so the sign alone skips noise.",
+  "Greg may prefer no divergence skip until a natural gas figure is measured."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A natural gas measurement of the 20-second line at entries that shows no difference between aligned flow just below zero and just above it.",
+   "record": "a later check after a trial (ticket 05); none exists"
+  }
+ ],
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 391,
+   "line_end": 391,
+   "quote": "**DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 227,
+   "line_end": 227,
+   "quote": "The crypto work gives the FORMULAS and nothing else.",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  }
+ ]
+}

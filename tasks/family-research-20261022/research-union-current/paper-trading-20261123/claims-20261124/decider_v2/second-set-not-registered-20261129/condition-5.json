@@ -1,0 +1,107 @@
+{
+ "claim_key": "decider_v2/condition-5",
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/programs/decider_v2.py",
+ "code_commit": "1459049c3f9e685f5c8d23e1c804572160dd47a0",
+ "artifact_sha256": "d64e24cbe983d6b2829a74e19cd81bc3d0daef78046bd87135b076d3f90a03ac",
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
+ },
+ "data_manifest_hashes": {
+  "none": "no data file bears on this claim yet: it is about what rule texts and CLAUDE.md say and what the program does with them; nothing was run on the tape or the engine"
+ },
+ "reasoning_files": [
+  "tools/decider/programs/decider_v2.md",
+  "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
+ ],
+ "inference": false,
+ "hypothesis": "For the same six rules, a trade made on the 20-second line's own side while that line has moved toward zero since its earlier read, and has not crossed, is entering a leader that is weakening, so the decider should skip it. No number is carried.",
+ "exact_claim": "decider_v2 skips, with the reason tag [leader-weakening], an opening signal of CL01, CL03, CL06, CL13, CL15 and CL16 when, for the trade's side (buy +, sell -), the 20-second line just before this tick's trade (state:before, exhaustion_before) is above zero and the line now (state:exhaustion) is at or above zero and below it.",
+ "scope": "Opening signals of CL01, CL03, CL06, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
+ "boundaries": "Reads one earlier value (the line just before the tick's trade), so the move compared can be one trade. A crossing is not this condition's (it is condition 4's). Depends on inferences 5a and 5b. The research's reversal shares are crypto's and are not carried.",
+ "mechanism": "CLAUDE.md names the exhaustion read as the dipole collapsing toward balance, the move and not the crossing. For a with-the-move entry, the line on the trade's side shrinking toward zero is the leader weakening.",
+ "alternatives": [
+  "The research's own table puts with-trend+exhaust (52%) above with-trend+strengthen (49%) only slightly; skipping may remove trades that are no worse.",
+  "The earlier read (the line just before one trade) may move for reasons of the window leaving trades, not of exhaustion.",
+  "'Toward 0.5' may be on a 0-to-1 scale whose balance is not our 0."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A skip tagged [leader-weakening] whose cited state:before line gives exhaustion_before at or below zero (for a buy) or at or above zero (for a sell), or whose state:exhaustion value is not between zero and the earlier value on the trade's side.",
+   "record": "the decision's skip reason, the cited state:exhaustion and state:before lines"
+  },
+  {
+   "observation": "A line of CLAUDE.md giving the exhaustion read on another scale than bought minus sold over bought plus sold.",
+   "record": "CLAUDE.md, the bullet 'DIPOLE AND EXHAUSTION MEAN THE CRYPTO FORMULAS'"
+  }
+ ],
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 392,
+   "line_end": 394,
+   "quote": "**EXHAUSTION** — the dipole COLLAPSING toward 0.5 (leader weakening; the MOVE toward balance, NOT the discrete crossing, which is a coin flip)",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 389,
+   "line_end": 390,
+   "quote": "markets are follow-the-leader (a trend = a flow) until the leader exhausts → new leader, usually opposite",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 197,
+   "line_end": 198,
+   "quote": "Both are ONE figure, bought minus sold over bought plus sold",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL01",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY for the best offer up. SELL for the best bid down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL03",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY for the best offer up. SELL for the best bid down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL06",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY when both stepped up. SELL when both stepped down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL13",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY when a buyer paid up. SELL when a seller did."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL15",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: the ORIGINAL direction: BUY when the first run was up, SELL when it was down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL16",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: with the step. BUY for a step up. SELL for a step down."
+  }
+ ]
+}
