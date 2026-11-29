@@ -8797,3 +8797,39 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - THE SHEET, PUT TO HIM NEXT (questions D to L of the session's messages, each with the main session's lean said
   as a lean): tickets 07 and 08's reads; ticket 28's 97 documents; the first decider's -0.20; the second decider
   with no real state until the 30 minute test; ticket 10's refute wave; ticket 36; ticket 42. Not answered yet.
+- HIS ANSWERS TO D, E, F AND G (Greg, 2026-11-29, thirtieth session: "D. Read E. Not yet F. What is the number and
+  how did we get it? G. I'm fine either way"):
+  - D, TICKETS 07 AND 08'S READS: "Read". DECIDED BY HIM. TAKEN AS, his to correct: the documents the platform's
+    rule files name and that are in the working branch are read now: `strategy-20261123-claude/EVIDENCE.md` (388
+    lines) and `strategy-20261123-claude/VERSIONS.md` (785 lines), cut by the reader's own rule (at a heading or
+    a top-level bullet) into nine pieces of at most 150 lines; and for ticket 08 the two sections of Markets
+    `CLAUDE.md` its done-line names (the trading rules, lines 116 to 260; the dipole research, lines 382 to 413).
+    Eleven scouts (runs 345 to 355), each one piece, extraction mode; their auditors 356 (345 to 350) and 357
+    (351 to 355). Limits, in git before any starts: each scout 6 tool calls, 250,000 tokens, 15 minutes; each
+    auditor 16, 200,000, 20 minutes; the thirteen token limits add to 3,150,000. By the three reads of this
+    session (64,713 tokens for 51 lines, 126,313 for 201, 135,986 for 184) the eleven are expected well under
+    their limits; that is an expectation, not a measure.
+    FOUND WHILE PLANNING IT, put to him: the rule files also name TWO DOCUMENTS OF CODEX'S
+    (`strategy-20261123-codex/VERSIONS.md`, 171 lines, and `EVIDENCE.md`, 34 lines, at markets-data `ad109214`),
+    which are on the branch `codex/ng-blind-20261123` and NOT in the working branch (the build checklist counted
+    "3 documents"; the rule files name four paths). That branch was fetched by name to see them; nothing of it
+    is merged. They are not read: the reader takes a document from the working copy only, and that folder was
+    made blind of Claude's (its `BLIND_FORMATION.md`), so bringing it over is his to say.
+  - E, TICKET 28 (the 97 unread documents): "Not yet". DECIDED BY HIM: they are not read; ticket 28 waits.
+  - F, THE FIRST DECIDER'S -0.20: "What is the number and how did we get it?" A QUESTION OF HIS: answered to him;
+    nothing is changed until he says.
+  - G, THE SECOND DECIDER HAS NO REAL STATE TO BE CHECKED ON UNTIL THE 30 MINUTE TEST: "I'm fine either way". TAKEN
+    AS: it stands as it is; its first check on a real state is the 30 minute test.
+- REVIEWER RUN 333 HANDED BACK (ticket 09, the one read; audited by run 334, no limit passed): six points for the
+  builder, two put-backs no check noticed. THE ONE BUILDER PASS is run 335 (its auditor 336), started at once on
+  Markets `21b358f`. THE MAIN SESSION'S ANSWER to the reviewer's one question, his to correct: "the decider program
+  that answered" is the program's whole path as the claim's `artifact_path` holds it (not its file name alone);
+  the commit is not compared (a claim is about the program; a decision by a later commit of the same file still
+  bears on it), and the tie carries the commit of the program that answered.
+- BUILDER RUN 343 HANDED BACK (the no-ground rule; Markets `344ca08`, `9af42cb`, `bf34b14`, `20ffb81`, each id
+  checked in git): the second decider skips when it cannot read (no signal line, no state at the tick, a packet
+  that raises) and takes when the state is there and nothing speaks against the signal; both texts hold the one
+  rule; `inference-8.json` written again and a new `inference-9.json` (the cannot-read skip), so the second
+  decider has SIXTEEN claims. SENT ON BY MESSAGE, the same run: the other fourteen claim files still name the
+  program at `1459049`; as proposer it brings each to the program as it is now (`344ca08`) and proves all sixteen
+  register on a scratch graph.
