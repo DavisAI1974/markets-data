@@ -9069,3 +9069,28 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `7f6f9019`: `strategy-20261123-codex/EVIDENCE.md` and `VERSIONS.md`, byte for byte from `ad109214`). Nothing has
   read them; no scout was started. They stay as they are, untouched, until he says read them or take them out
   again (taking something saved out goes to him first). The -0.20: still his; more is told to him.
+- "GO" (Greg, 2026-11-29, thirty-first session), to the message whose last line was "Still open from my last message: your
+  go for the 30 minute test". DECIDED BY HIM: THE 30 MINUTE TEST HAS HIS GO, with the limits told first. TAKEN AS
+  THAT AND NOTHING WIDER (the main session over-read his last "Go"): ONE trial on the session's machine, trade day
+  2023-10-02, the 18:30 to 19:00 Eastern stretch of the stored tape, the SECOND written decider answering at each
+  signal; no model call, no tokens, nothing pushed, nothing written to the real graph; 15 minutes of wall clock at
+  most; started only after builder 380's five points are in and the claims' next revisions are registered and
+  challenged. NOT taken as a word on: the first decider beside it (not run), Codex's two files (untouched), or the
+  -0.20. The go file: `paper-trading/go/go-20261129-30-minute-test-decider-v2.json` (allows `paper_platform.trial`,
+  2023-10-02, market nymex-ng, from minute 30, 30 minutes, answers on; one run). THE DRY CHECK of the trial command
+  (it starts nothing; it opens only names, sizes and the program's text): the program compiles and defines
+  `decide`; the platform checkout is not shallow; the plan file `ngx3-12be6ea6...json` exists; the tape files of
+  UTC clock days 2023-10-01 (257,829 bytes) and 2023-10-02 (15,818,310 bytes) are on the machine at the sizes the
+  archive's manifest gives.
+- THE -0.20, READ FROM THE CRYPTO SESSION'S OWN FILES for his "Still need more info on the crypto number" (a read of
+  three old documents fetched by name from Markets `archive/crypto`, one commit deep; nothing calculated):
+  `SESSION_HANDOFF_2026-06-22_S36.md` lines 23-26 and `odcore/info_dipole.py` `divergence()` on that branch. The
+  figure is (bought minus sold) over (bought plus sold), from -1 to +1, the same formula as our lines, taken over
+  THE 30 MINUTES BEFORE AN ENTRY on 1-minute bars, times the sign of the price change over those 30 minutes. At or
+  below -0.20 the handoff counts 234 cases of 1,560, pooled, of which about 65 per cent were followed by a
+  reversal; first part of the data 70 per cent, later part 62; by market and side: Bitcoin on Bybit sells 100,
+  Bitcoin on Kraken buys 84, Bitcoin on Kraken sells 68, Bitcoin on Coinbase buys 67, Ether on Kraken 61 to 62,
+  Bitcoin on Bybit buys 50. The code's own note calls the data thin (two days, 1-minute bars) and asks for it to
+  be confirmed on more. How the cut-off -0.20 itself was chosen is not said in the three files. SO: the scale is
+  the same as ours (the first decider's doubt on that is settled), but the SPAN is not: the crypto figure is over
+  30 minutes and the first decider puts it on the 20-second line.

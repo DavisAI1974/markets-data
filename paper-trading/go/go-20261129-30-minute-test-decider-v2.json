@@ -1,0 +1,20 @@
+{
+ "go_id": "go-20261129-30-minute-test-decider-v2",
+ "given_by": "Greg",
+ "his_words": "Go",
+ "his_words_answer": "the main session's two messages before it: 'Say \"go\" for the 30 minute test and whether the first decider runs beside the second' and 'Still open from my last message: your go for the 30 minute test'",
+ "given_at": "2026-11-29",
+ "allows": {
+  "program": "paper_platform.trial",
+  "trade_day": "2023-10-02",
+  "stretch": {
+   "market": "nymex-ng",
+   "from_minute": 30.0,
+   "minutes": 30.0
+  },
+  "answers": true
+ },
+ "what_it_is_for": "ONE trial on the session's machine: 30 minutes of trade day 2023-10-02 (the 18:30 to 19:00 Eastern stretch of the stored tape) through the engine with the SECOND written decider (tools/decider/programs/decider_v2.py) answering at each signal, started only after builder run 380's five points are in and the claims' next revisions are registered and challenged. No model call, no tokens, nothing pushed to the platform, nothing written to the real graph; its journal and decisions are kept in markets-data. The limits told to him first: a few minutes of wall clock, 15 at most. It is NOT a go for the first decider beside it (he has not said), for a second run, for a paper run, a workflow run, the loop, a swarm or a token test.",
+ "runs_allowed": 1,
+ "written_by": "the main session (session_017eY1WRk7aoM3UuyCUvkuSc), on his word above; record: tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md, thirty-first session"
+}
