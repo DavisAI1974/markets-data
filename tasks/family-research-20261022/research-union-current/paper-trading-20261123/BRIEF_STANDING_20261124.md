@@ -92,3 +92,19 @@ in the same commit, naming that run. The auditor is started as soon as the last 
 or been stopped, before the main session reads the group's box. A stopped run is audited at its stop. `python3 -m
 tools.kgraph.auditor_called --data <data>` is run after each auditor's row is recorded; a group's box is looked at
 only when `--ticket NN` exits 0 for each of its tickets.
+
+## ADDED 2026-11-29, later (Greg: "If they need more to complete the jobs then give it to them. We don't want to stop just because of the limits"; "And the builders should stay on the tickets/groups until it's completed")
+
+These two replace, for every run from here on, "On reaching a limit: stop" above and "If the same check fails a second
+time ... stop" in the builder's section:
+- A LIMIT IS A FIGURE YOU REPORT AGAINST, NOT A STOP. Your plan's limits are what was told to Greg before you
+  started. If the job needs more, go on until your "done when" is met, and say in your report which limit you
+  passed, by how much and on what. Still count your tool calls by name and report the true count.
+- A BUILDER STAYS ON ITS TICKET OR GROUP UNTIL IT IS COMPLETE. Your hand-back says what is done and what is open.
+  The main session answers by message to you, the same builder, with what you asked for (a package, a decision, a
+  file) or with the next points of the same ticket or group, and you go on from where you are; you do not start
+  over and you do not re-read what you already hold. When something only the main session can give stands in your
+  way, hand back naming exactly that one thing; do not hand back for anything you can settle from the ticket, the
+  plan or the code.
+- What does not change: nothing through the engine or the tape; no made-up data; never loosen a check; the failing
+  check first; each point pushed as it stands; the true counts in your report.

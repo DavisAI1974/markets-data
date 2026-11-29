@@ -8163,3 +8163,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the invented market inputs of the platform's test_answers.py are listed open at the foot of ticket 14: replacing
   them needs real records of a kept paper run, a job of its own. Scout run 240 locates the two things run 231
   could not (the reader's apply order, the venue's cash).
+- NO STOP FOR A LIMIT; A BUILDER STAYS ON ITS TICKET OR GROUP UNTIL IT IS COMPLETE (Greg, 2026-11-29, twenty-seventh
+  session): "If they need more to complete the jobs then give it to them. We don't want to stop just because of
+  the limits"; "And the builders should stay on the tickets/groups until it's completed". DECIDED BY HIM: (1) an
+  agent that needs more than its plan's limits to finish its job is given it and goes on; a limit no longer stops
+  a run. (2) A builder is kept on its ticket or group until that is complete; it is not handed one pass and
+  replaced. HOW IT IS DONE (the main session, his to correct): a plan's limits are still written and pushed before
+  a run starts and told to him first, as the figures a run is measured against; the standing page now tells every
+  agent that a limit is reported against and not stopped at, and each run's report and its auditor's row say which
+  limit was passed and by how much. A builder that hands back with work of its ticket or group still open is
+  ANSWERED BY MESSAGE, the same builder with what it already holds, and goes on; that is the SAME RUN (the same
+  run number, plan, transcript and line; its line gets a correcting line at each further hand-back), and the
+  auditor's row for it is made when its stay on the ticket ends. This replaces, for a builder kept on its ticket,
+  his earlier "a send-back is a new run number"; a builder started fresh on other work is still a new run. THE
+  BUILDERS OUT WHEN HE SAID IT (runs 222, 223, 244) were told by message. Run 242 (the platform, ticket 14) had
+  handed back with its five points pushed; it is kept on ticket 14 and given its next points by message.
