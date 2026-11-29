@@ -167,3 +167,102 @@ WHAT THIS CHANGES IN THE PLAN, TAKEN AS, his to correct:
   stored row gives the platform's rules, the record of every tick, the pacing). The next point, planned when its
   hand-back shows the platform's seams: the platform's own paper orders and fills beside the feeder, and the door
   with the second decider at a rule's signal.
+
+## THE NEXT BUILD POINT (2026-11-29, thirty-third session): the platform itself fed from the sheet's rows. NOT RUN.
+
+Held to his words of the thirty-second session ("The difference in the new test should be us adding in the deciders ...
+And we should be using the excel sheets as the feeder") and of this one, to reviewer 382's seven points: "A" (the second
+decider runs as it stands; three of the points are counted at every signal). Stands on scout run 420's pointers
+(`../scout-20261124/SCOUT_RUN_420_TICKETS_40_41_05_THE_PLATFORMS_SEAMS_FOR_THE_NEXT_BUILD_POINT.md`); each seam below is
+its own. From here to the foot these are the plan's words. NOTHING RUNS ON THE STRETCH before his go.
+
+WHAT LAST TIME'S RUN WAS, in the platform's own code: a session (`paper_platform/session.py:195`) takes one message at a
+time from its one source, `self.stream` (`:315`, the tape's feed `HistoricalFeed.messages`, `feed.py:143`); for each
+message `step` (`:472`) gives it to the paper venue (`execution.market`, `:538`: the platform's own matching of our paper
+orders against the order book), then to the 32 rules (`engine.tick`, `:554`), and writes the journal (`write`, `:361`)
+that the page draws from. The message itself is made by `MboTape.apply` (`feed.py:44`) from the plain fields of one tape
+record; in making it the platform keeps ITS OWN order book and reads from it the order numbers at a best level the
+tick moved (`entered_levels`), which CL01 and CL02 arm on and which no stored column holds.
+
+THE TWO DIFFERENCES, AND NOTHING ELSE CHANGED:
+1. THE FEEDER IS THE TRADE DAY'S SHEET. A new source of messages, the ROW FEED, takes the place of the tape's feed at that
+   one seam. It walks the stored rows of the trade day in tape order through the rows gate, FROM THE TRADE DAY'S FIRST
+   STORED ROW (the exchange's Sunday start-up: that is how the order book is seated), with the walk already built and
+   read (`tools/decider/feed_rows.py` `walk`). From each row it takes the order message the row holds (action, side,
+   price, size, order number, flags, the exchange and received nanoseconds, the sequence number, the place on the
+   tape: every field `MboTape.apply` needs is a stored column) and hands those fields to `MboTape.apply` AS IT STANDS.
+   So the message, the platform's order book, `entered_levels`, the paper venue, the rules and the journal are the
+   platform's own code, unchanged; no tape file is opened. THE PLATFORM'S CHANGE (ticket 41) is that one seam: a session
+   can be given its source of messages. Before 18:30 Eastern the rows seat the book and warm the rules' lines and
+   nothing is asked, ordered or journaled as a trade; from the first row at or after 18:30:00 to the last before
+   19:00:00 (2,271 rows, proved before the run starts) the run is the test.
+   ROW FOR ROW (ticket 40's own done-line): after every row the platform's best bid and best offer are laid against
+   that row's stored `best_bid` and `best_ask`; the platform's two natural gas lines against the stored ones; every
+   difference is written with its place. A difference does not stop the run; it is the finding.
+2. THE DECIDERS ARE ADDED.
+   - AT EVERY TICK of the stretch the decider is handed that tick's row through the known-at table (what
+     `feed_rows.Walk` hands today: the row's at-tick columns, each column file's row, the fact rows known since the tick
+     before; nothing kept afterwards or out; nothing cut to a length) with the paper position as the platform holds
+     it. It uses the 32 rules: its answer at the tick is what the rules said on that row (nothing; open, naming the
+     rule; stay; close, naming the rule). Written for every tick: the answer, the size of what it was handed, the time
+     the whole tick took (book, venue, rules, decider), and whether that was inside the gap to the next tick's own
+     received time.
+   - AT A RULE'S OPENING SIGNAL the second decider (`tools/decider/programs/decider_v2.py`, as it stands) says take or
+     skip, at the platform's own hook (`session.py:391-395`, `_ask_decider` `:604`, the answer checked by
+     `answers.validate_decision`). What it reads is built FROM THE TICK'S ROW AND THE ROWS BEFORE IT, not from a second
+     state made by the platform: the signal's line, the two natural gas lines as stored on the row (and the earlier
+     read it asks for, from the rows before), the book's levels as the row holds them. One state, so no second hash:
+     the guard is the fingerprint of the stored row the question names. A skip places no paper order; a take lets
+     the platform place it as last time. EVERY question and answer is a journal row and a line of the test's record.
+   - HIS "A": the program is not changed. At every signal three things are counted beside its answer, from what it
+     was handed: whether the earlier read of the exhaustion line had a time of its own (its line 283); whether it
+     fell back to the book's first level with no check of level or price (line 310); whether the line's width
+     reached it as anything but the text it compares (line 292). The other four points are written beside the
+     run's record as they stand in reviewer 382's report.
+THE HOLD RULE is the give-back plan as last time's runs `ea4c1d2e` and `0f33fec4` carried it (the execution plan file
+`paper_platform/execution_plans/ngx3-12be6ea6e40347def5f574b1c2f36093bba99200-giveback20.json`; `paper_execution.py:285`); the
+builder reads from those runs' own first journal rows which plan file they named and uses that one. A rule's own close
+is journaled as a research signal, as then.
+THE PAGE is the platform's own (`views.py`, `monitor.html`), drawing from the journal; a run is seen on it only if its
+journal is published to a branch `paper-runs/<run>` of markets-data while it runs (`journal_publication.py:35`): that
+publication and the tape's pace (30 minutes of rows take 30 minutes) are part of the run's go, not of the build.
+WHAT THE INVENTORY ADDS (scout run 419; the list is put to him; what he says helps goes in) is added to the page or
+to what the decider is handed AFTER his word, as its own point; nothing known only afterwards reaches the decider.
+GROSS: the platform's paper venue carries a fill model and a maker and taker fee model of its own
+(`paper_execution.py:52-57`), as last time. No figure of the test is stated net of a fee: a trade's figure is its
+fill price in against its fill price out, each beside the row's own bid and offer; if the journal carries a fee
+it is shown apart and never subtracted.
+AFTER THE STRETCH, never handed to a decider: for every take and every skip, whether the price then went WITH or
+AGAINST it and how many steps the move it stood in still had left (`tools/decider/afterwards.py`, the stored step
+lines); and the trades laid one by one against `ea4c1d2e` and `0f33fec4` (which of those the decider took, which it
+left).
+A GO FILE as the platform reads one (`answers.py:328` `read_go`: `go_id`, `given_by`, `his_words`, `given_at`, and
+`allows` with `program`, `trade_day`, `stretch`, `answers`); without one the command refuses to pass the first 50 rows
+of the stretch.
+
+WHAT THE BUILDER'S CHECKS TOUCH (told to him before the builder starts; real stored rows at `360fdaa`, no made-up
+data, nothing kept as a result): the ROW FEED and the platform's ORDER BOOK ONLY (no rule, no order, no decider) on
+the trade day's rows before 18:30, to show row for row that the book seated from rows gives each row's stored best
+bid and offer; the whole chain (book, venue, rules, both deciders, journal to a scratch folder, no publication) on
+AT MOST THE FIRST 50 ROWS of the stretch; the second decider's packet built from the real row of one real signal of
+last time's kept journal, with no order placed. No tape file. No run of the stretch.
+
+FOR THE REVIEWER'S ONE READ (run 422), each with the line of code:
+1. Does a message made by `MboTape.apply` from a row's stored fields differ in any field from the one made from the
+   tape record (units of price, the snapshot flag and `in_session` on the start-up rows, `period`, the UTC date change
+   and `weekly_book_boundary`, `record_index` and `source_sha256`, which a row may not hold)? Name each field that a
+   row cannot give and what the session does with it.
+2. Is the trade day's first stored row the exchange's start-up, so that a book seated from it is whole at 18:30, or
+   does the book need rows from before the stored ones? What does `HistoricalFeed.messages` do at `feed.py:151-159`
+   (the vendor's restatement, `verify_queues`, the snapshot count) that a row feed would skip, and is it needed?
+3. What `decider_v2.py` reads from a packet, key by key, and whether each can be given from the tick's row and the
+   rows before it through the known-at table with nothing known afterwards and nothing left out that it asks for.
+4. Where the every-tick answer is taken from: are the rules' events of one tick (`engine.tick`'s return and the
+   journal's signal rows) enough to say nothing, open, stay or close for that tick, naming the rule?
+5. Does warming the rules from 18:00 make a trade or a journal row before 18:30, and how is the stretch's first tick
+   kept clean of it? Does anything in the session stop the run by a clock (`run_clock.py:20`) that the suspended
+   limits must lift?
+6. The paper venue's fill model and fee model (`paper_execution.py:52-57`): what they do to a fill's price, and
+   whether "gross" as written above holds.
+7. Anything here that averages, pools, caps, ranks or drops a layer, hands a decider what is known only afterwards,
+   or replaces instead of adding.
