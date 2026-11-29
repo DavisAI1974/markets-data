@@ -9512,3 +9512,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   TOUCHED, put to him: the 314 kept transcripts and `paper-rules/20261109/recovery/model_source_audit/info_dipole_pinned.py`
   (byte copies with their hashes on record). Not the number and not touched: figures of the same digits in data
   files (the tick cases, a pod's price).
+- HIS WORDS (Greg, 2026-11-29, thirty-second session), to "when the decider is asked: at every step of a move, not at the
+  32 rules' signals": "The decider should look at every tick like they would in real trading. This is part of what we're
+  trying to figure out is if this new agent setup can handle it and what gaps we have". DECIDED BY HIM: THE DECIDER IS
+  ASKED AT EVERY TICK, not only at a step and not only at a rule's signal; and THE 30 MINUTE TEST IS ALSO A TEST OF THE
+  AGENT SETUP ITSELF: whether it can keep up with every tick, and what gaps it has. So what the test writes down
+  for every tick is, beside the answer, how long the answer took and what the decider lacked. The main session's
+  lean on steps is corrected by this. WHAT THE STRETCH HOLDS, from the first trial's kept receipt: 9,699 tape
+  messages in 18:30 to 19:00 Eastern of trade day 2023-10-02 (217 of them were questions then). TAKEN AS, his to
+  correct: the same stretch, since he named no other. PUT TO HIM, the one thing the plans do not say: whether what
+  answers at each tick is the written decider program (no model, no tokens, as the first trial) or a model called
+  at every tick (about 9,700 calls in the stretch: that is a token test, which is on hold).
+  FOR THE PLAN: scout 410 locates what such a test stands on (40 tool calls, 300,000 tokens, 30 minutes), its
+  auditor 411 (12, 120,000, 15); limits in git before it starts. Scout 396, builder 398 and reviewer 399 (the hash
+  fault of the first trial) are NOT started and their plans are set aside: with one state, the stored row, there
+  is no second hash; whether the door's guard is still wanted is for the new plan.
