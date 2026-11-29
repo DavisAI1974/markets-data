@@ -1,0 +1,48 @@
+{
+ "alternatives": [
+  "The research's 'the dipole COLLAPSING toward 0.5' (CLAUDE.md@23444fd:392-393) is the DIPOLE line, which CLAUDE.md@23444fd:201 names as the 60-second line, drifting to balance over a span ('the MOVE toward balance'); the change of the 20-second EXHAUSTION line (CLAUDE.md@23444fd:199) over one trade is a different thing."
+ ],
+ "falsifiers": [
+  {
+   "observation": "At real condition-5 skips, the 60-second line has moved away from balance over the same interval.",
+   "record": "crypto-ng-tick-lean-60s-<trade day>.parquet at the signal tick and before"
+  },
+  {
+   "observation": "The S36 research's dipole read on a scale or span other than the program's.",
+   "record": "S36_NETCOST_BACKTEST_FINDINGS.md on archive/crypto (CLAUDE.md:386-387; not openable here)"
+  }
+ ],
+ "distinguishing_observation": "Which line (20 or 60 seconds) and which span the S36 'collapse' was read on.",
+ "what_was_checked": [
+  "CLAUDE.md@23444fd:392-394, 197-198 at 23444fd; CL07 TRIGGER at 28d4dbb",
+  "decider_v2.py@4522869:204-214, 275-300"
+ ],
+ "what_was_observed": [
+  "The quotes stand at the cited lines.",
+  "decider_v2.py@4522869:211 reads the signed value on the trade's side (b > 0 and 0 <= a < b), not the absolute value.",
+  "CLAUDE.md@23444fd:197-198: our figure is bought minus sold over bought plus sold (balance at 0); if the research's was a bought share (balance 0.5), 0.5 is our 0.",
+  "CLAUDE.md@23444fd:391 takes imb_level x sign with a strong level at <= -0.20, which reads as a scale centred at 0; 391 and 392 read together leave the research's scale open.",
+  "CL07's words relied on name the DIPOLE line 'as it stood just before that trade'.",
+  "The brief says the graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d..., not 393af0f0...; I measured 393af0f0... for the bytes at 23444fd, and the quoted words stand at the cited lines there. That does not change what those lines say; it leaves open whether the graph's path from this claim reaches these bytes (the node may hold another version of CLAUDE.md, with other line numbers or words)."
+ ],
+ "what_remains_open": [
+  "The research's scale and span (archive/crypto).",
+  "How the packet fills exhaustion_before.",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The claim says 'the 20-second line's absolute value falling toward zero'; decider_v2.py@4522869:211 skips only when the earlier read is on the trade's side; a line on the other side falling toward zero is not read by condition 5 (condition 4, decider_v2.py@4522869:200, takes it if still against).",
+  "CL07's 'just before that trade' is said of the dipole line; the claim uses it for the 20-second line.",
+  "The research names the dipole for the collapse (CLAUDE.md@23444fd:392); the claim reads the exhaustion line without a ground that the two are one here."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-eaf17e38d737.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL07.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)"
+ ]
+}

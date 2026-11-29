@@ -1,0 +1,37 @@
+{
+ "alternatives": [
+  "The research attaches its reversal to the strong part only ('strong divergence (<= -0.20) -> ~65% reversal', CLAUDE.md@23444fd:391-392); with the figure not carried there is no line in the grounds between 'divergent' and 'reverses', and a small negative aligned flow is, on the grounds' own words, not read at all. 'Any negative' is then a new rule of the decider, not a reading of the research."
+ ],
+ "falsifiers": [
+  {
+   "observation": "On natural gas, signals with a small negative aligned flow at the tick go on as often as signals with a positive one, while those with a large negative one do not, each signal individually, cell by cell.",
+   "record": "per-signal 20-second line at the tick with each signal's outcome, from a run with the state at the tick"
+  }
+ ],
+ "distinguishing_observation": "Whether signals with an aligned flow just below zero behave like those just above it.",
+ "what_was_checked": [
+  "CLAUDE.md@23444fd:391 and 227 at 23444fd against the quotes",
+  "decider_v2.py@4522869:191-202 (comment and test)"
+ ],
+ "what_was_observed": [
+  "Both quotes stand at the cited lines.",
+  "decider_v2.py@4522869:195-197 comment states the inference; decider_v2.py@4522869:200 'aligned < 0'.",
+  "Without the crypto figure and its 65 per cent, the claim rests on the formula (CLAUDE.md@23444fd:391 first half) and on CLAUDE.md@23444fd:227 'The crypto work gives the FORMULAS and nothing else'; 227 says what is not carried, not what stands in its place.",
+  "The brief says the graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d..., not 393af0f0...; I measured 393af0f0... for the bytes at 23444fd, and the quoted words stand at the cited lines there. That does not change what those lines say; it leaves open whether the graph's path from this claim reaches these bytes (the node may hold another version of CLAUDE.md, with other line numbers or words)."
+ ],
+ "what_remains_open": [
+  "Whether a natural-gas measure of 'strong' is to be made: a point for Greg or the main session.",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The hypothesis says any negative 'stands for the research's strong divergence'; neither CLAUDE.md@23444fd:391 nor 227 says so. The exact claim ('is treated as a divergence') says less than the hypothesis."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-4156ac062bb1.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's)"
+ ]
+}

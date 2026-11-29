@@ -1,0 +1,39 @@
+{
+ "alternatives": [
+  "CLAUDE.md@23444fd:241-242 gives 'direction + magnitude' to the three together (book imbalance + flow + exhaustion), as the architecture of a trade triggered by a catalyst; it reads the direction of a trade to make, not a ground to set aside another rule's trade, and not the book alone.",
+  "A heavier offer at level 1 is the size a with-the-move buyer is about to take (CL01's trigger is a level taken by fills): the same book reads as the move's target, not as a lean against it."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Real with-the-move buys against a heavier offer whose run took its further step, signal by signal and cell by cell, as often as those with a heavier bid.",
+   "record": "paper outcomes of a run with the state at the tick"
+  }
+ ],
+ "distinguishing_observation": "Whether the heavier level-1 offer at a buy's tick is taken (the quote steps up through it) or holds (the quote steps back), each signal individually.",
+ "what_was_checked": [
+  "CLAUDE.md@23444fd:241-242 and 396 at 23444fd against the quotes; 396-400 read whole",
+  "decider_v2.py@4522869:229-245"
+ ],
+ "what_was_observed": [
+  "Both quotes stand at the cited lines.",
+  "decider_v2.py@4522869:242 skips a buy when the offer's level-1 size is strictly larger, a sell when the bid's is.",
+  "CLAUDE.md@23444fd:396-398: 'the signed flow is NOT a direct direction predictor -- apparent directional lifts were trend/base-rate artifacts'.",
+  "The brief says the graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d..., not 393af0f0...; I measured 393af0f0... for the bytes at 23444fd, and the quoted words stand at the cited lines there. That does not change what those lines say; it leaves open whether the graph's path from this claim reaches these bytes (the node may hold another version of CLAUDE.md, with other line numbers or words)."
+ ],
+ "what_remains_open": [
+  "Whether 396's warning on the signed flow extends to the book's imbalance: the line does not say.",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The step from 'direction' (CLAUDE.md@23444fd:242) to 'a ground to set aside a trade the other way' has no words in the grounds.",
+  "CLAUDE.md@23444fd:241-242 names the three parts together; the program reads the book alone for this skip (decider_v2.py@4522869:234-245)."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-894f1853c391.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's)"
+ ]
+}

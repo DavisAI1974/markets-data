@@ -1,0 +1,58 @@
+{
+ "alternatives": [
+  "CL11's sentence describes runs at their first step, in twelve of sixteen cells, with 'no count at the second step'; the platform built CL10 and CL11 to trade both sides at the moment the dipole stands against a run, so its own texts read that moment as one to trade, not to stand aside; for the six rules, which enter at other moments, the grounds give no count."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Real signals of the six rules with the 60-second line against them whose run took its further step, signal by signal and cell by cell, as often as those with it on their side.",
+   "record": "paper outcomes of a run with the state at the tick"
+  },
+  {
+   "observation": "A real packet's state:dipole value differs from the stored 60-second line at the same nanosecond.",
+   "record": "the packet vs crypto-ng-tick-lean-60s-<trade day>.parquet / calc-research_columns dipole_60s"
+  }
+ ],
+ "distinguishing_observation": "Outcomes at the second step and later of runs with the dipole against, the moment CL11 says it has no count for.",
+ "what_was_checked": [
+  "decider_v2.py@4522869:216-227, 263-272 against the claim",
+  "CL11, CX01, CX02 (specification and confirm_all) at 28d4dbb",
+  "CLAUDE.md@23444fd:201, 401 at 23444fd"
+ ],
+ "what_was_observed": [
+  "decider_v2.py@4522869:225: eligible, rule not CL10, dip not None and dip*sgn < 0: no threshold; zero and empty (None, decider_v2.py@4522869:267) give no skip; width_s must be '60' (decider_v2.py@4522869:267).",
+  "No line of the program reads dipole_before.",
+  "decider_v2.py@4522869:227 rests_on [sig_id, dip_id], None dropped; flow_lines.dipole named in the why.",
+  "CX01 confirm_all: 'p.dipole > 0', 'p.exhaustion > 0', 'q.dipole > 0', 'q.exhaustion > 0'; CX02 the same with '< 0'; CX family, source strategy-20261123-codex.",
+  "CL11 BEHIND IT: 'no count at the second step. At the first step, runs with the dipole against them took a second step somewhat less often in twelve of sixteen cells.'",
+  "the conditions run in the order 1, 2, 3 (decider_v2.py@4522869:127-150), the cannot-read checks (decider_v2.py@4522869:154-177), 4 (decider_v2.py@4522869:198-202), 5 (decider_v2.py@4522869:209-214), 7 (decider_v2.py@4522869:222-227), 6 (decider_v2.py@4522869:234-245); the first that fires returns.",
+  "The brief says the graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d..., not 393af0f0...; I measured 393af0f0... for the bytes at 23444fd, and the quoted words stand at the cited lines there. That does not change what those lines say; it leaves open whether the graph's path from this claim reaches these bytes (the node may hold another version of CLAUDE.md, with other line numbers or words)."
+ ],
+ "what_remains_open": [
+  "Whether CL11's twelve of sixteen cells were measured on natural gas (its evidence file is not cited by the brief and was not opened).",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The claim states the skip without the order: conditions 1-5 come first (decider_v2.py@4522869:127-214).",
+  "The hypothesis says 'the platform's own rule text says such runs took a second step less often'; CL11 says it of runs at the first step, 'somewhat', in twelve of sixteen cells, and 'no count at the second step'.",
+  "CX01 and CX02 require strictly above or below zero (confirm_all); at a zero dipole they would not enter, while decider_v2.py@4522869:225 takes; the CX grounds read zero otherwise than the program.",
+  "The four cells of sixteen where CL11's sentence does not hold are skipped too (decider_v2.py@4522869:225 reads no cell)."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-5ec722f37bd7.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL01.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL03.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL06.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL11.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL13.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL15.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL16.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CX01.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CX02.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's)"
+ ]
+}

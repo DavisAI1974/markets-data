@@ -1,0 +1,53 @@
+{
+ "alternatives": [
+  "The seven SIDE lines put the trade with the quote's last step, a run, or the aggressor (CL13), but the research's sign(price_drift) (CLAUDE.md@23444fd:391) is the sign of a drift over a span the grounds do not name; for CL15 (the trade follows a one-step run back, CL15 TRIGGER) and CL03 (the first step of a run) the price over the 20 seconds the line covers can have moved the other way, so the trade's side equals the drift's sign at the step only, not over the flow's span."
+ ],
+ "falsifiers": [
+  {
+   "observation": "At a real CL15 or CL03 signal tick, the price change over the 20 seconds before the tick has the sign opposite to the signal's side.",
+   "record": "calc-quote_runs-facts / quote rows for that trade day, read against the signal line's side and tick"
+  },
+  {
+   "observation": "At real CL10 signals (whose trigger puts the 60-second line on the other side), condition 4 returns [divergence-at-tick] on the 20-second line at most of them, which is the outcome decider_v2.py@4522869:36-37 gives as the reason to leave CL10 out of condition 7.",
+   "record": "decide() output of a run with the state at the tick, CL10 signals, each individually"
+  }
+ ],
+ "distinguishing_observation": "At CL15 signal ticks: the sign of the price change from 20 seconds before the tick to the tick, against the signal's side.",
+ "what_was_checked": [
+  "SIDE lines of CL01, CL03, CL06, CL10, CL13, CL15, CL16 at 28d4dbb against the brief's quotes",
+  "CL10 TRIGGER and SIDE at 28d4dbb",
+  "decider_v2.py@4522869:35 WITH_THE_MOVE, decider_v2.py@4522869:38 NOT_READ_ON_THE_DIPOLE, decider_v2.py@4522869:180-181 (sgn, eligible), decider_v2.py@4522869:198, 209, 225, 234"
+ ],
+ "what_was_observed": [
+  "The seven SIDE lines read as quoted (rules at 28d4dbb).",
+  "decider_v2.py@4522869:35 holds the seven; decider_v2.py@4522869:181 eligible = rule in that list; conditions 4 (decider_v2.py@4522869:198), 5 (decider_v2.py@4522869:209) and 6 (decider_v2.py@4522869:234) read eligible only, so CL10 is read by them; decider_v2.py@4522869:225 leaves out NOT_READ_ON_THE_DIPOLE = ('CL10',) (decider_v2.py@4522869:38).",
+  "The program reads no price drift: the drift's sign is the signal line's side by construction (decider_v2.py@4522869:180 sgn from side).",
+  "CLAUDE.md@23444fd:197-201: the 20-second and 60-second lines are one figure over two spans."
+ ],
+ "what_remains_open": [
+  "The span of the research's price_drift.",
+  "Whether a state line at the tick includes the tick's own trade (tools/kgraph/signal_packet.py is not among what I may open).",
+  "How often condition 4 skips CL10. No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The exact claim says 'the drift's sign is the trade's side'; the grounds (SIDE lines) speak of a step, a run or an aggressor, and CLAUDE.md@23444fd:391 names no span for the drift; no ground states the equality (decider_v2.py@4522869:180 makes it by construction).",
+  "CL15 SIDE 'the ORIGINAL direction' follows a run back the other way (CL15 TRIGGER at 28d4dbb): it is with the return step, against the step just before it.",
+  "CL10's trigger puts the dipole line on the other side at every CL10 signal; decider_v2.py@4522869:36-37 leaves CL10 out of condition 7 so that it is not skipped nearly always, but condition 4 (decider_v2.py@4522869:198-202) reads the same figure over 20 seconds (CLAUDE.md@23444fd:197-201) and reads CL10; the claim does not say why the reason stops at condition 7."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-1f8ff89ec91d.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL01.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL03.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL06.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL10.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL13.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL15.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL16.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's) (for lines 197-201 and 391, cited by other briefs)"
+ ]
+}

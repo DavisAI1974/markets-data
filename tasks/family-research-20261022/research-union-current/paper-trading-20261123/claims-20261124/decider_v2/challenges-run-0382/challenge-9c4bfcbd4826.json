@@ -1,0 +1,47 @@
+{
+ "alternatives": [
+  "CL11's sentence is about runs at their first step (with 'no count at the second step'), and CX01/CX02 are another family's entry tests (CX, source strategy-20261123-codex) that need both lines on their side and a new exchange event; a rule's own entry test says when that rule opens, not that another rule's opening is set aside. CL10, the platform's own with-the-price rule at that moment, enters exactly with the dipole against."
+ ],
+ "falsifiers": [
+  {
+   "observation": "At real CL01 second-step buys with the 60-second line against, the run took its third step as often as with the line on its side, cell by cell.",
+   "record": "paper outcomes of a run with the state at the tick"
+  },
+  {
+   "observation": "In the record behind CL11, the four cells where runs with the dipole against took a second step as often or more.",
+   "record": "CL11's evidence file (EVIDENCE.md at 46199c5, named in CL11.json; not cited by the brief, not opened)"
+  }
+ ],
+ "distinguishing_observation": "Runs at the second step and later with the dipole against, the moment CL11 says it has no count for.",
+ "what_was_checked": [
+  "CL11, CX01, CX02, CL10 at 28d4dbb against the brief's quotes, and CX01/CX02 confirm_all",
+  "decider_v2.py@4522869:216-227"
+ ],
+ "what_was_observed": [
+  "The quotes stand in the rule files.",
+  "CL11: 'At the first step ... somewhat less often in twelve of sixteen cells'; 'no count at the second step'.",
+  "CX01/CX02 confirm_all name both dipole and exhaustion, strictly above (or below) zero, at p and q.",
+  "decider_v2.py@4522869:225 reads the dipole only; condition 4 reads the 20-second line."
+ ],
+ "what_remains_open": [
+  "Whether CL11's cells are a natural-gas count.",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The exact claim drops 'At the first step', 'somewhat' and 'in twelve of sixteen cells' from CL11's text.",
+  "CX01/CX02's 'Both stay positive' names both lines (confirm_all); the claim names the dipole only.",
+  "The program skips in all cells (decider_v2.py@4522869:225), including the four of sixteen where CL11's sentence does not hold."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-9c4bfcbd4826.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL10.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL11.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CX01.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CX02.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)"
+ ]
+}

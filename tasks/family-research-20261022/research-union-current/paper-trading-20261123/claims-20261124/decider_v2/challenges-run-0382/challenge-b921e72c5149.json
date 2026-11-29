@@ -1,0 +1,50 @@
+{
+ "alternatives": [
+  "The rule texts name the dipole line as their own engine reads it (CL10: calc-research_columns dipole_60s; CX01/CX02: a field 'dipole' with no width); state:dipole is the packet's own line, of the same width, but possibly read at another moment: CL07 reads 'the dipole line as it stood just before that trade', and whether the state at the tick includes the tick's own trade is not in the grounds."
+ ],
+ "falsifiers": [
+  {
+   "observation": "At a real signal's nanosecond, state:dipole's value differs from dipole_60s.",
+   "record": "the packet vs calc-research_columns / crypto-ng-tick-lean-60s-<trade day>.parquet"
+  },
+  {
+   "observation": "A CX01 opening whose q.dipole differs from state:dipole at the same tick.",
+   "record": "the platform's CX01 paper order vs the packet"
+  }
+ ],
+ "distinguishing_observation": "state:dipole against dipole_60s at the same nanosecond, at the ticks of CL10 signals.",
+ "what_was_checked": [
+  "CLAUDE.md@23444fd:197-198, 201 at 23444fd",
+  "CL10 at 28d4dbb; CL11, CX01, CX02 (confirm_all)",
+  "decider_v2.py@4522869:40, 263-272"
+ ],
+ "what_was_observed": [
+  "CLAUDE.md@23444fd:201: the DIPOLE line is the figure over the last 60 seconds; decider_v2.py@4522869:40, 267 read state:dipole only at width_s '60'.",
+  "CL10 READS calc-research_columns (dipole_60s); CL11 'READS: as CL10'.",
+  "CX01/CX02 confirm_all name 'p.dipole', 'q.dipole' with no width.",
+  "The brief says the graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d..., not 393af0f0...; I measured 393af0f0... for the bytes at 23444fd, and the quoted words stand at the cited lines there. That does not change what those lines say; it leaves open whether the graph's path from this claim reaches these bytes (the node may hold another version of CLAUDE.md, with other line numbers or words)."
+ ],
+ "what_remains_open": [
+  "Whether CX's 'dipole' (codex strategy) is the 60-second line.",
+  "Whether state:dipole includes the tick's own trade (signal_packet.py, not opened).",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "CX01 and CX02 name no width (rule files at 28d4dbb); the claim that state:dipole width 60 is the line they read goes past their words.",
+  "CLAUDE.md@23444fd:197 scopes the definition to 'the ROOT rebuild's renders and outputs'; whether the CX family's engine is in that scope is not said."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-b921e72c5149.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL10.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL11.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CX01.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CX02.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL07.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)"
+ ]
+}

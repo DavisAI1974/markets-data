@@ -1,0 +1,52 @@
+{
+ "alternatives": [
+  "The line just before the tick's trade set against the line at the tick measures the tick's own trade(s) and the trades leaving the 20-second span, not a leader collapsing. At a CL13 or CL03 buy the tick's trade is a buy, which can only raise a bought-minus-sold figure (CLAUDE.md@23444fd:197-198), so a fall toward zero there would come from trades leaving the span. (Speculation: it depends on whether the state at the tick includes the tick's trade.)"
+ ],
+ "falsifiers": [
+  {
+   "observation": "A real packet's exhaustion_before equals the 20-second line at a time earlier than the trade just before the tick.",
+   "record": "the packet's state:before line vs crypto-ng-tick-line-20s-<trade day>.parquet at the nanosecond before the tick's first trade"
+  },
+  {
+   "observation": "Condition-5 skips at real CL13 buy ticks, where the tick's own trade is a buy.",
+   "record": "decide() output of a run with the state at the tick"
+  }
+ ],
+ "distinguishing_observation": "The stored 20-second line at the nanosecond just before the tick's first trade, set against the packet's exhaustion_before.",
+ "what_was_checked": [
+  "decider_v2.py@4522869:204-214, 275-300, 163-173 against each sentence of the claim",
+  "CLAUDE.md@23444fd:389-394, 197-198 at 23444fd; CL01-CL16 SIDE lines at 28d4dbb"
+ ],
+ "what_was_observed": [
+  "decider_v2.py@4522869:211: b > 0 and 0 <= a < b on the trade's side: the claim's test.",
+  "decider_v2.py@4522869:283: an earlier read counts only with an int time not later than the tick; decider_v2.py@4522869:285-299: every width given (state:exhaustion width_s, flow_lines.exhaustion width_s by str(), state.inputs.strategy_inputs.exhaustion.width = 20e9) must be 20 seconds, and at least one given.",
+  "state:before is a 'state:' id, so decider_v2.py@4522869:163-173 has already returned a cannot-read skip unless its known_at_ns is the tick; decider_v2.py@4522869:283's 't > tick' cannot then be true, and the earlier read has no time of its own in the packet (the boundaries say this).",
+  "decider_v2.py@4522869:214 rests_on [sig_id, now_id, before_id].",
+  "the conditions run in the order 1, 2, 3 (decider_v2.py@4522869:127-150), the cannot-read checks (decider_v2.py@4522869:154-177), 4 (decider_v2.py@4522869:198-202), 5 (decider_v2.py@4522869:209-214), 7 (decider_v2.py@4522869:222-227), 6 (decider_v2.py@4522869:234-245); the first that fires returns.",
+  "The brief says the graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d..., not 393af0f0...; I measured 393af0f0... for the bytes at 23444fd, and the quoted words stand at the cited lines there. That does not change what those lines say; it leaves open whether the graph's path from this claim reaches these bytes (the node may hold another version of CLAUDE.md, with other line numbers or words)."
+ ],
+ "what_remains_open": [
+  "How the packet builder fills exhaustion_before (signal_packet.py, not opened): 'just before this tick's trade' is not read from the packet.",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The claim states the skip without the order: conditions 1-4 come first (decider_v2.py@4522869:127-202).",
+  "A flow_lines.exhaustion width written 20.0 or '20.0' makes the earlier read absent (decider_v2.py@4522869:292 str() compare); a width under another key than 'width' in strategy_inputs is not counted (decider_v2.py@4522869:296). The claim's 'every width the packet gives' is read only for these three places.",
+  "CLAUDE.md@23444fd:399-400 '(differential flows are not)' the detector, beside the research's 'MOVE toward balance' (393); the claim rests on the second without the first."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-5effbc05fb61.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL01.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL03.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL06.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL13.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL15.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL16.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)"
+ ]
+}

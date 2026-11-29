@@ -1,0 +1,43 @@
+{
+ "alternatives": [
+  "A packet that does not hold the state at the tick is a fault of the packet's making, not a moment the decider judges; counting its skip among the decisions mixes missing data with judgements. Greg's 'If we don't have a good signal we should skip' (line 173) is about the signal, and the cannot-read skip is the main session's choice on 'Do what is best', his to correct."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A packet whose signal line has a non-int known_at_ns gets the ending 'the signal line holds no tick' (decider_v2.py@4522869:170), which is not in the claim's list.",
+   "record": "decide() output on that packet"
+  },
+  {
+   "observation": "A packet with no state at the tick whose answer is take, or a cannot-read skip that does not name what was missing.",
+   "record": "decide() output"
+  }
+ ],
+ "distinguishing_observation": "Whether, in a run's decisions, the cannot-read skips are kept apart from the skips on a ground (they are told apart only by the why's opening words).",
+ "what_was_checked": [
+  "questionnaire line 173 at ccaf7e7",
+  "decider_v2.py@4522869:23, 28, 84-86, 105-116, 127-177 against each ending the claim lists"
+ ],
+ "what_was_observed": [
+  "Line 173 reads as quoted.",
+  "Endings: 'the packet holds no signal line' decider_v2.py@4522869:116; 'the packet holds no state at the signal's tick' decider_v2.py@4522869:156; 'the signal line holds no tick' decider_v2.py@4522869:170; 'the state holds no time' decider_v2.py@4522869:171; 'the state's time <t> (<id or the packet state>) is not the signal's tick <tick>' decider_v2.py@4522869:172; 'the signal line holds no buy or sell side (side=...)' decider_v2.py@4522869:177; 'the packet could not be read: <type>' decider_v2.py@4522869:109.",
+  "Conditions 1-3 (decider_v2.py@4522869:127-150) come before every state check, not only before the side check.",
+  "decider_v2.py@4522869:113 drops any line without text or source; a signal line without source gives 'no signal line'.",
+  "decider_v2.py@4522869:128: with no side on the signal, a suspend row with no side matches side None, so a side-less signal can get [suspended-additions] before the cannot-read check.",
+  "The brief says the graph's Source node for the questionnaire holds sha256 b3ce69a9..., not a4d7cf97...; I measured a4d7cf97... for the bytes at ccaf7e7 and line 173 there reads as quoted. That does not change the line's words; it leaves open which version of the file the graph's node attests."
+ ],
+ "what_remains_open": [
+  "How a run's records count cannot-read skips beside skips on a ground (the decisions file is not openable here)."
+ ],
+ "objections": [
+  "The claim's list of endings leaves out 'the signal line holds no tick' (decider_v2.py@4522869:170).",
+  "The claim's form 'the state's time <t> is not the signal's tick <tick>' leaves out the id in parentheses after each time (decider_v2.py@4522869:172)."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-cf84e8fe0ed3.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/markets-data show ccaf7e7:tasks/family-research-20261022/research-union-current/paper-trading-20261123/to-questionnaire-what-only-greg-can-say.md, line 173 (sha256 measured a4d7cf97..., the brief's)"
+ ]
+}

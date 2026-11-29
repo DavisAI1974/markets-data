@@ -1,0 +1,43 @@
+{
+ "alternatives": [
+  "CL10's 'stands on the OTHER side' and CX's strict '> 0' read the dipole by sign, so a sign read has words in the platform's texts; but the research itself calls 'the discrete crossing' 'a coin flip' (CLAUDE.md@23444fd:393, a line not among this claim's grounds), and a 60-second value just past zero against the trade is a line that has just crossed; under that reading the smallest nonzero value carries nothing."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Real signals of the six rules with the 60-second line just past zero against them go on as often as those with it just on their side, each signal individually, cell by cell.",
+   "record": "paper outcomes and the state:dipole value at each tick, from a run with the state"
+  }
+ ],
+ "distinguishing_observation": "Outcomes of signals with the 60-second line near zero on either side, signal by signal.",
+ "what_was_checked": [
+  "CL11 at 28d4dbb; CLAUDE.md@23444fd:396, 227 at 23444fd",
+  "decider_v2.py@4522869:225"
+ ],
+ "what_was_observed": [
+  "The quotes stand at their lines.",
+  "decider_v2.py@4522869:225 dip*sgn < 0: any nonzero value against; zero gives no skip.",
+  "CL11's count is 'twelve of sixteen cells', not carried; whether it is a natural-gas count is not said in the rule text (CL family, source strategy-20261123-claude).",
+  "Without any figure, the claim rests on CL11's words 'runs with the dipole against them' and CLAUDE.md@23444fd:227.",
+  "The brief says the graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d..., not 393af0f0...; I measured 393af0f0... for the bytes at 23444fd, and the quoted words stand at the cited lines there. That does not change what those lines say; it leaves open whether the graph's path from this claim reaches these bytes (the node may hold another version of CLAUDE.md, with other line numbers or words)."
+ ],
+ "what_remains_open": [
+  "Whether CL11's count is a natural-gas count (if it is, Greg's 'Don't use crypto number' does not bar it).",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "CLAUDE.md@23444fd:396 ('the signed flow is NOT a direct direction predictor'), a ground of this claim, reads against a skip on the sign alone; the claim does not say how it is met.",
+  "CLAUDE.md@23444fd:227 says what is not carried; it does not say that a sign is enough."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-f533bd52cbb7.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL11.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL10.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CX01.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)",
+  "git -C /home/user/Markets show 23444fd4d709850ba00942579e1e796f23f6d5a3:CLAUDE.md, lines 195-202, 225-229, 239-244, 386-406 (sha256 measured 393af0f0..., the brief's)"
+ ]
+}

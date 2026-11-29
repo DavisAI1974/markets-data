@@ -1,0 +1,52 @@
+{
+ "alternatives": [
+  "Greg's earlier words 'If we don't have a good signal we should skip' read as: the rule's own signal is not by itself a good signal (six of the seven rules' BEHIND IT lines say 'no count'), so with nothing for and nothing against the answer is skip. 'Do what is best' left it open and the main session chose take; the line ends 'His to correct'. Under this reading the take rests on the main session's choice, not on Greg's words."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Greg's correction recorded: skip when nothing in the packet speaks for the signal.",
+   "record": "to-questionnaire-what-only-greg-can-say.md at a later commit"
+  },
+  {
+   "observation": "A packet with the state at the tick (every time the signal's tick), a buy or sell side and no condition firing, whose answer is not take with TAKE_WHY.",
+   "record": "decide() output on that packet"
+  }
+ ],
+ "distinguishing_observation": "Greg's own answer to whether a signal with nothing for and nothing against is taken.",
+ "what_was_checked": [
+  "questionnaire line 173 at ccaf7e7 against the quote",
+  "decider_v2.py@4522869:23-27, 154-177, 179-189, 222-224, 247-248, 96-98 (_stands)",
+  "BEHIND IT lines of the seven rules at 28d4dbb"
+ ],
+ "what_was_observed": [
+  "Line 173 reads as quoted.",
+  "decider_v2.py@4522869:248 returns _stands: action STANDS_ACTION 'take' (decider_v2.py@4522869:24), why TAKE_WHY (decider_v2.py@4522869:27).",
+  "decider_v2.py@4522869:163-170: every state line's known_at_ns and the packet state's known_at_tape_ns must equal the signal line's known_at_ns.",
+  "For a rule not in WITH_THE_MOVE (e.g. CL05) no condition 4-7 reads the state, and the answer is take once the state is at the tick.",
+  "decider_v2.py@4522869:184-189, 222-224 add state:exhaustion, state:before and state:dipole to the take's rests_on for every rule, eligible or not, and add state:exhaustion when its width is not 20 and its value was not used.",
+  "The brief says the graph's Source node for the questionnaire holds sha256 b3ce69a9..., not a4d7cf97...; I measured a4d7cf97... for the bytes at ccaf7e7 and line 173 there reads as quoted. That does not change the line's words; it leaves open which version of the file the graph's node attests."
+ ],
+ "what_remains_open": [
+  "'unchanged from decider_v1': decider_v1 is not among what I may open; decider_v2.py@4522869:26 ties the words to tools/kgraph/ingest_decisions.py line 63, not opened.",
+  "No run with the state at a signal's tick has been made (brief, standing): nothing here is read on a real state."
+ ],
+ "objections": [
+  "The claim's 'unchanged from decider_v1' cannot be read from the cited grounds or the artifact."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39r2/reg-a8a7513e5206.md (read, not changed)",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/BRIEF_STANDING_20261124.md (sections 'Every agent', 'A reviewer', 'ADDED 2026-11-29, thirty-first session')",
+  "/home/user/rec/markets-data/.../paper-trading-20261123/run-plans/run-0382.json",
+  "git -C /home/user/Markets show 4522869446261e2a35c4468670d992c22f718212:tools/decider/programs/decider_v2.py (sha256 measured adf3198d..., the brief's)",
+  "git -C /home/user/markets-data show ccaf7e7:tasks/family-research-20261022/research-union-current/paper-trading-20261123/to-questionnaire-what-only-greg-can-say.md, line 173 (sha256 measured a4d7cf97..., the brief's)",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL01.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL03.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL06.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL10.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL13.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL15.json",
+  "git -C /home/user/paper-trading-platform show 28d4dbb:paper_platform/rules/CL16.json",
+  "(the eleven rule files CL01 CL03 CL06 CL07 CL10 CL11 CL13 CL15 CL16 CX01 CX02 were printed together in one call; CX01, CX02, CL11 again for their other fields)"
+ ]
+}
