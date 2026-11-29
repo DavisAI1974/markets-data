@@ -8245,3 +8245,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   decider, no answers, no phone page; it writes its own branch `paper-runs/<run id>` and the follower's branch
   `graph-follow/<run id>` in markets-data and nothing else; the phone gets the run's usual Pushover notices; about
   five minutes of tape, then up to ten minutes waiting for the follower; no model is called.
+- TICKET 46'S RULE IS NARROWED, AND THE CONSOLIDATION READ IS SENT OUT (2026-11-29, twenty-seventh session, on his "Narrow
+  the rule first, then run it"). THE RULE (builder run 244, Markets `7b667d7`): a pair is proposed when the two
+  claims share a named thing that at most 19 claims name, or share at least 2 uncommon words. MEASURED against the 32
+  links found by hand: the earlier rule 16,679 pairs reaching 22 of them; the narrowed rule 10,211 pairs reaching 23.
+  The narrowing takes out a third of the reading, not most of it: the hand-found links do not sit on rare names, so a
+  tighter rule loses them (the builder's table of 20 rules tried is in its report). What is left out is counted in
+  each brief's foot, and `brief --wide` still writes the whole list. THE READ, told to him first: the 15 narrowed
+  briefs made on the real graph hold 10,177 pairs, 5,175,652 bytes; they are split into 26 parts and given to 19
+  readers (builder on Sonnet, used as the consolidation reader, runs 256 to 274), each within 300 KB; each reader's
+  limits are 20 model calls, 16 tool calls, 180,000 tokens, 1,500 seconds, as figures reported against; together
+  about two million tokens by the harness's count. Two auditor runs (275, 276) cover them. Each reader writes only
+  JSON files in a scratch folder; the main session applies them to the real graph, one apply for each read, each
+  link its own line that can be taken back. Their briefs as sent and the assignment are in
+  `paper-trading-20261123/builder-20261124/consolidation-readers-20261129/`.
