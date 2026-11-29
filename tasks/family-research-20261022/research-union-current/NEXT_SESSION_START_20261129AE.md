@@ -196,3 +196,13 @@ DO NOT ASK HIM WHAT HE HAS ALREADY ANSWERED: the sheet's first section lists it.
   222, the whole of it.
 - ONE CHECK FAILS AT THE TIP, owner not found: `test_the_two_lines_at_earlier_signals_come_from_the_journals_own_question_rows`
   ("6001 estimated tokens, budget 6000").
+- THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0.
+  Its last line: `COUNTS runs=285 not_audited=0 record_only=106 with_own_row=126 outside_roster=26 auditor_runs=53
+  no_report=0 plan_no_line=0`. Every run of the twenty-seventh session has its auditor's row (auditor run 226
+  covers builder run 222 whole). The next run is 286.
+- From auditor run 226, for the next builder of ticket 38: a whole run of `test_decider.py` at 03:26 gave 7 failed,
+  32 passed in 953 s, before the builder's last changes; the builder then ran the failing ones in subsets. So the
+  whole file's count at the tip is NOT known. Three whole runs were killed for memory, not two.
+- WHAT THE AUDITORS FOUND IN COMMON (five reports of this close): most of a builder's time and replies went on
+  calls that only waited on a check (about 60 to 75 percent of the wall clock in runs 222 and 246). In a builder's
+  brief: start a long check ONCE in the background and be woken when it ends; never poll.
