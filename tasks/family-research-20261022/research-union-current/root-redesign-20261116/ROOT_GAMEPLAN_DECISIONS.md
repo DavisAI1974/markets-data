@@ -9952,3 +9952,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   "Markets" environment.
 - THE SEVENTEEN CHECK FILES ON THE SCRATCH COPY HAVE ENDED. The last two: `test_consolidate.py` 16 passed; `test_outcome.py` 20
   passed in 486 s. With the counts of the entry above, no failure in any that comes from the two writes.
+- THE TWO REAL WRITES ARE MADE, each committed at once and pushed (the main session, 2026-11-29, thirty-third session;
+  Markets at the branch tip `0d2ffb9`, its checkout clean). (1) TICKET 49'S REMAINDER, markets-data `214034f4`: as tried on
+  the scratch copy and read by reviewer 426: 38 files, 133 lines and 21 lines of the graph, 33 manifest entries, the
+  graph's manifest written again; the graph's check "no breach", its counts unchanged by it; a search of the real
+  record for the figure, signed or not, beside the words of the flow read: nothing left. LEFT AS THEY ARE, on his
+  word: the kept transcripts and the one pinned source copy. LEFT STANDING AND SAID, from reviewer 426's read: 45
+  fields of the graph still vouch for the old bytes of changed files (2 Artifact fingerprints, 16 brief
+  fingerprints, 24 reproducibility strings, 3 input fingerprints); no check and no command compares them. (2) TICKET
+  07'S WRITE, the commit that holds this line: the newer runs brought in as nodes; Codex's three kept reads copied
+  under `graph/reads/` and loaded (49, 114 and 88 claims written, none thrown out); `rule_ties tie --session` with
+  builder 430's rule: ALL 30 RULE VERSIONS OF THE PLATFORM ARE TIED, 591 ties (503 for the seventeen CL versions; 88
+  for the thirteen CX versions, tied through the `VERSIONS.md` beside the page they point at, each tie saying both),
+  every tie carrying "the main session" and no run; the same command again: 591 unchanged; `rule_versions check
+  --record`: THE PLATFORM'S 30 CHECKED, 23 HAVE A PATH, 7 STILL ASK (five rest on a claim its document marks as an
+  inference, two on claims whose quoted words are no longer in the document); the old runner's 30 all still ask.
+  The graph's check: "no breach". What each command printed is kept outside git (`/home/user/out/real-write-two/`).
