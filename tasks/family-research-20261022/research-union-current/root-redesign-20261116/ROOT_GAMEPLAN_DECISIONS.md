@@ -10194,3 +10194,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - THE MAIN SESSION'S FAULT, found by its own check and corrected by a line in the file: the half-hour page said a step
   line stood on the closing tick at 10 of the 14 give-back close instants; counted exactly it is ALL 14 OF 14, to the
   nanosecond.
+- HIS WORDS (Greg, 2026-11-29, thirty-fourth session), his second message: "Let's save the table so we don't keep rebuilding
+  it". DECIDED BY HIM: TICKET 48'S TABLE IS KEPT IN GIT; it is not made again each session. WHERE, the main session's
+  choice, his to correct: ITS OWN BRANCH of markets-data, `research-steps-20231002` (the table, this run's receipt and
+  log, a page that says what it is), NOT the trade day's branch `root-rows-20231002` beside `research-moves` as ticket
+  48's plan had offered. WHY NOT THERE, read in the code: the feeder of the 30 minute test
+  (`tools/decider/feed_rows.py`, `layer_files`) takes every file under the trade day's folder that carries the trade
+  day's number as a stored layer; the table would arrive as a new layer holding the afterwards columns (the steps
+  left among them) that the known-at table does not place. On its own branch nothing that feeds a decider can pick
+  it up; it is fetched by name. Of it only the lines inside the half hour are read; the rest stays held back unseen.
+  The other three trade days' tables are not made. SENT OUT at this message, when the four agent types loaded
+  (limits in git since `41af2f30`): scouts 436 and 437, side by side.
