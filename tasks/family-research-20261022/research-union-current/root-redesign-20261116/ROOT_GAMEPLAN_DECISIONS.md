@@ -10277,3 +10277,28 @@ figure. To bring back when the work reaches what moves the market and price-curv
   starts. With these the session's token limits add to 6,950,000.
 - HIS WORDS (Greg, 2026-11-29, thirty-fourth session): "Why aren't we using the excel sheet data? It should have flow and
   whatever else already on there. It feels like we're relitigating and redoing work already done".
+  ANSWERED, AND THE MAIN SESSION'S FAULT SAID AS IT IS: he is right in three places. (1) THE RULES' OWN CLOSES ARE ALREADY WRITTEN
+  AND ALREADY RECORDED. Counted in the kept journal of run `9c738b13...` (`events.jsonl.gz`, by action): 217 opening
+  signals and 217 CLOSE signals of the same rules (191 with the reason "written close condition reached"; the rest
+  the rules' other written endings and the 4 at the end of the stretch). Under the give-back plan each of those
+  closes stayed a research signal and placed no order (his word of 2026-11-24: "Do the simple exit until we do more
+  research"). The main session wrote a new rule for the hold without first laying those 217 written closes against
+  the give-back's. (2) THE FLOW IS ALREADY ON THE SHEET AND IN THE JOURNAL: 2,271 rows, one a tick of the stretch, each with
+  the sheet's dipole and exhaustion values; the rule files themselves read both lines by which side of zero they
+  stand on (CX03, CX04, CX09). So the plan's questions A (which line) and B (whether a side-of-zero read is a ground)
+  put to him what his rules already answer: BOTH ARE WITHDRAWN. (3) NO BUILD AND NO NEW RUN IS NEEDED TO SEE IT: where each
+  rule's own close fell, and what the two lines read there, is a read of the kept journal and the sheet; and the
+  platform already lets a rule's own close send an order when the plan carries no give-back (the plan file
+  `ngx3-12be6ea6e40347def5f574b1c2f36093bba99200.json` exists). DONE AT ONCE: builder 442 told by message, the same run, to
+  finish the point it is on, do the program that lays two runs' trades against each other next, and NOT start the
+  hold-call hook or the run program's part until told. PUT TO HIM, ONE THING: the go to lay, from the kept journal and
+  the sheet only (no engine, no tape, no build, no run), each of the 534 trades on its own line: where its own rule's
+  written close fell, beside where the give-back closed it or the stop found it.
+- SCOUT 443 IS BACK AND RECORDED (137,707 tokens by the harness; 27 tool calls): of the twenty other unmarked tickets,
+  thirteen wait on his go, his decision, a hold or AWS; what can move without a word of his: ticket 05's check on the
+  real trial and its after-the-fact root point, ticket 11 behind it, ticket 44's builder points, ticket 45's later
+  tickets, ticket 47's locating and planning (LAST). A CONFLICT IT FOUND: page AI says eleven things were not yet put to
+  him; the sheet already holds each. READER TWO OF TICKET 45 IS BACK AND RECORDED (reviewer 448; 71,828; 13): every commit
+  id the six tickets name exists; MARKED DONE, NOT SHOWN by its reading: 08 (its second half has no object; marked on
+  his word), 09 (no Decision node file in the real graph), 39 ("the depth" read as the book's first level only).
+  Reader one (447) and builder 442 are still out; auditor 445 is out on scouts 443 and 444.
