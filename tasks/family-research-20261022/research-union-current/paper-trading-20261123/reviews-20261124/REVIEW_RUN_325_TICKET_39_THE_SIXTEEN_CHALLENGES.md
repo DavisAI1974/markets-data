@@ -47,7 +47,7 @@ I wrote all sixteen files as /home/user/out/briefs39/challenge-<id>.json. Each o
 - I could not check "unchanged from decider_v1" (decider_v1.py is not among the grounds).
 - I could not open ingest_decisions.py:63.
 - The market on which CL11's twelve-of-sixteen count was made is not stated.
-- The research's scale (-0.20 against "toward 0.5") is not settled by these lines.
+- The research's scale ([figure deleted] against "toward 0.5") is not settled by these lines.
 - Source node sha256s differ from the quoted bytes, for both CLAUDE.md and the questionnaire. The words stand at the cited commits; the graph path points at other bytes.
 
 **What code cannot hold:** no decider_v2 run has had a real state at a signal's tick. Every outcome falsifier needs a paper run with answers on, read per signal and per cell.

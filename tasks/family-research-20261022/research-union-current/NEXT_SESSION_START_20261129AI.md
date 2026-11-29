@@ -34,7 +34,7 @@ Everything on pages AF, AG and AH stands. Added in the thirty-first session:
   Codex's files over before he had said so; said to him).
 - A STOPPED AGENT CANNOT BE SENT ON (the harness refuses): it starts again under a NEW run number with its plan written
   first; the stopped run is recorded as stopped and still needs an auditor's row.
-- THE NUMBER HAS NO STANDING. The -0.20 of the first written decider (a pooled crypto count, two days, the 30 minutes
+- THE NUMBER HAS NO STANDING. The [figure deleted] of the first written decider (a pooled crypto count, two days, the 30 minutes
   before an entry) is not used; the first decider is NOT tried in any run; no single figure on the flow line is sought
   for natural gas either. Question F of the sheet is answered.
 - WHAT EVERY READ SERVES (his words above): whether the price goes WITH the trade or AGAINST it is the first thing
@@ -89,7 +89,7 @@ Nothing is on the trunk. The repositories go private when the build is done: tha
 (1) Record what was in flight (the foot). (2) Reviewer 382's challenges applied in the third write; box 39. (3) THE 30
 MINUTE TEST (his go is given): one trial of the second decider, then read its journal first for WITH or AGAINST. (4)
 Builder 368's ties: reviewer 363, auditor 364; Codex's reads (384 to 387); the third write; boxes 07 and 08. (5) Ticket
-20's content test (365, 366); ticket 12's box. (6) The small builder point: a line beside the -0.20 in Markets
+20's content test (365, 366); ticket 12's box. (6) The small builder point: a line beside the [figure deleted] in Markets
 `CLAUDE.md` (the dipole research section) and on the first decider's page saying what it is and that it is not used,
 and the loop's control file saying the first decider is a record and is not run (his words and the date; nothing
 taken out; the session's branch only). (7) Ticket 48's new plan and its reviewer's read, then his go.

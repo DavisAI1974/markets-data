@@ -101,7 +101,7 @@ The detail is at the foot of `tickets-44-20261124/PLAN_38_EVERY_LAYER_20261124.m
 
 >
 
-### The first decider (`decider_v1`) uses the figure -0.20 for a strong divergence, which comes from the crypto research. Keep it as the starting figure, or is the figure yours to give?
+### The first decider (`decider_v1`) uses the figure [figure deleted] for a strong divergence, which comes from the crypto research. Keep it as the starting figure, or is the figure yours to give?
 
 >
 
@@ -175,10 +175,10 @@ The data at the signal reaches a question only in a run with answers on, and non
 - "don't have agents stop processes because of limits. They can go through to finish tasks": said again; at the head of every brief.
 - Tickets 07 and 08 (the reads): "D. Read". The two documents of ours the rule files name and the two sections of CLAUDE.md are read (scouts 345 to 355). STILL HIS, found while planning it: the rule files also name two documents of Codex's (`strategy-20261123-codex/VERSIONS.md` and `EVIDENCE.md`), which are on `codex/ng-blind-20261123` and not in the working branch; bring them over and read them too, or leave them.
 - Ticket 28 (the 97 unread documents): "E. Not yet". Not read; the ticket waits.
-- The first decider's -0.20: he asked "What is the number and how did we get it?"; answered to him; STILL HIS after the answer.
+- The first decider's [figure deleted]: he asked "What is the number and how did we get it?"; answered to him; STILL HIS after the answer.
 - The second decider has no real state until the 30 minute test: "G. I'm fine either way". It stands as it is.
 - Ticket 10 (the refute wave): "H-L. I agree with you": not yet; after the 30 minute test.
 - Ticket 36 (Frankie's own events as the trigger): the same words: after the test.
 - Ticket 42 (the gate for a paced or live run): the same words: not yet.
 - Ticket 28 (the 97 unread documents): "E. Only when needed": a document is read when a ticket needs it.
-STILL HIS after the thirtieth session: the first decider's -0.20 (leave it as a record and try only the second, or a natural gas figure measured on the four trade days); Codex's two strategy documents (bring over and read, or leave).
+STILL HIS after the thirtieth session: the first decider's [figure deleted] (leave it as a record and try only the second, or a natural gas figure measured on the four trade days); Codex's two strategy documents (bring over and read, or leave).

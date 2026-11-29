@@ -44,7 +44,7 @@ The `said_by` for CLAUDE.md 381-382 says the file names no speaker for those lin
 **Not grounded in a file:**
 - The page's "unresolved" end of a warning is in no rule file. It is named in condition-1's boundaries and the README.
 - No CLAUDE.md line gives a 20-second window for divergence. CLAUDE.md gives 20 seconds to the EXHAUSTION line and 60 to the DIPOLE line, and the decider reads the 20-second field. I put this in alternatives for condition-4 and inference-4a.
-- Line 383's "toward 0.5" suggests `imb_level` may be centred on 0.5, which would mean -0.20 is not on the decider's scale. I put this in inference-4b as an alternative.
+- Line 383's "toward 0.5" suggests `imb_level` may be centred on 0.5, which would mean [figure deleted] is not on the decider's scale. I put this in inference-4b as an alternative.
 - Condition 2: the page grounds the same-run skip in CL16, CL03 and CL09 only, but the program applies it to every rule. The page lists no inference for that. I wrote the gap into the boundaries and did not add an inference file, because the main session counts five inferences, not six. The reviewer or main session may want a sixth.
 - The program's reading of "newest row of that trade" is a program matter with no rule text behind it.
 

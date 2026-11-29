@@ -71,11 +71,11 @@ Headings, VERSIONS.md (37): :1 title; :28 "What holds for all fifteen"; :61 CL01
 - Query for "claims of document X, lines a to b": Claims with `source` = the Source id and the line range; source id form is the piece id's prefix. `def source_node` is not in extract.py (imported); not opened.
 
 ## Q5. First decider's divergence condition
-- `tools/decider/programs/decider_v1.py`: :20 comment `"strong divergence (<= -0.20)": Markets CLAUDE.md, "Dipole research (standing)", DIVERGENCE.`; :21 `STRONG_DIVERGENCE = -0.20`; :104-109 comment naming the ground and noting CLAUDE.md does not state the scale of imb_level (:109); :119 the `[divergence]` skip.
+- `tools/decider/programs/decider_v1.py`: :20 comment `"strong divergence ([figure deleted])": Markets CLAUDE.md, "Dipole research (standing)", DIVERGENCE.`; :21 `STRONG_DIVERGENCE = [figure deleted]`; :104-109 comment naming the ground and noting CLAUDE.md does not state the scale of imb_level (:109); :119 the `[divergence]` skip.
 - Claim files: `claims-20261124/decider_v1/` holds 31 files: 11 top level (README.md, condition-1..4.json, inference-1, -2, -3, -4a, -4b, -4c .json) and 20 under `challenges-run-0307/` (10 brief-*.md, 10 challenge-*.json).
 - The divergence claim is `condition-4.json` (claim_key "decider_v1/condition-4", line 2). Grounds keys:
   - `rests_on` :44.
-  - cited, Markets CLAUDE.md @b134dc4 lines 381-382: path :48, commit :49, line_start :50, line_end :51, quote :52 (first 120 chars: "**DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ −0.20) → ~65% reversal").
+  - cited, Markets CLAUDE.md @b134dc4 lines 381-382: path :48, commit :49, line_start :50, line_end :51, quote :52 (first 120 chars: "**DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence ([figure deleted]) → ~65% reversal").
   - cited, CLAUDE.md @b134dc4 lines 386-386: :56-62 (quote "**Discipline (load-bearing):** the signed flow is NOT a direct direction predictor").
   - rule grounds at commit 28d4dbb0: CL01 :67, CL03 :73, CL06 :79, CL10 :85, CL13 :91, CL15 :97, CL16 :103 (quotes in :69, :75, :81, :87, :93, :99, :105).
   - No `kind: "claim"` ground, so the claim names no other claim ids. The CLAUDE.md lines were not checked against the current file.

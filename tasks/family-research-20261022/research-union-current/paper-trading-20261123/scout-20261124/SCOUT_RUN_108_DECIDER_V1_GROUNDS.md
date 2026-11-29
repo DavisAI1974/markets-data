@@ -70,14 +70,14 @@ COUNT CHECK: decider_v1.md has four numbered conditions but only THREE numbered 
 
 ==== CONDITION 4 (divergence) ====
 (a) decider_v1.md:20-24:
-4. **Strong divergence on an entry with the move** (`[divergence]`). For CL01, CL03, CL06, CL10, CL13, CL15 and CL16 (their SIDE lines put the trade with the quote's step), skip when the 20-second flow carried on the newest dipole event known by then (bought minus sold over bought plus sold) runs against the trade's side at -0.20 or worse. Rests on the dipole research in CLAUDE.md: "DIVERGENCE: aligned_flow = imb_level x sign(price_drift); strong divergence (<= -0.20) -> ~65% reversal". It is the divergence read, not the flow as a direction call.
-(b) decider_v1.py:18 (WITH_THE_MOVE = ("CL01", "CL03", "CL06", "CL10", "CL13", "CL15", "CL16")), :20-21 (STRONG_DIVERGENCE = -0.20), and :104-121:
+4. **Strong divergence on an entry with the move** (`[divergence]`). For CL01, CL03, CL06, CL10, CL13, CL15 and CL16 (their SIDE lines put the trade with the quote's step), skip when the 20-second flow carried on the newest dipole event known by then (bought minus sold over bought plus sold) runs against the trade's side at [figure deleted] or worse. Rests on the dipole research in CLAUDE.md: "DIVERGENCE: aligned_flow = imb_level x sign(price_drift); strong divergence ([figure deleted]) -> ~65% reversal". It is the divergence read, not the flow as a direction call.
+(b) decider_v1.py:18 (WITH_THE_MOVE = ("CL01", "CL03", "CL06", "CL10", "CL13", "CL15", "CL16")), :20-21 (STRONG_DIVERGENCE = [figure deleted]), and :104-121:
     # CONDITION 4, strong divergence on an entry made with the move.
     # Rests on: Markets CLAUDE.md "Dipole research (standing)": DIVERGENCE, "aligned_flow = imb_level x sign(price_drift);
-    # strong divergence (<= -0.20) -> ~65% reversal"; the rule's SIDE text puts the drift's
+    # strong divergence ([figure deleted]) -> ~65% reversal"; the rule's SIDE text puts the drift's
     # sign on the trade's side for the rules in WITH_THE_MOVE. INFERENCES: that the 20-second flow carried on
     # the newest known dipole event (bought - sold over bought + sold, the 2026-11-23 formula) stands for the
-    # line now, and that -0.20 is on that scale (CLAUDE.md does not state the scale of imb_level).
+    # line now, and that [figure deleted] is on that scale (CLAUDE.md does not state the scale of imb_level).
     if rule in WITH_THE_MOVE and side in ("buy", "sell"):
         dip = [l for l in lines if l.get("section") == "dipoles"]
         if dip:
@@ -91,8 +91,8 @@ COUNT CHECK: decider_v1.md has four numbered conditions but only THREE numbered 
                                  f"newest known dipole event ({bought} bought, {sold} sold) runs against it "
                                  f"(aligned flow {aligned:.2f}).", [sig_id, newest["source"]])
 (c) Grounds:
-- CLAUDE.md = /home/user/Markets/CLAUDE.md, lines 379-382 (core read bullet); quoted line 381: "  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ −0.20) →". Line 382: "  ~65% reversal, temporally stable, consistent 6/7 cells. (2) **EXHAUSTION** — the dipole COLLAPSING".
-  Page quote "DIVERGENCE: aligned_flow = imb_level x sign(price_drift); strong divergence (<= -0.20) -> ~65% reversal" DOES NOT MATCH. Differences: page "DIVERGENCE:" vs file "**DIVERGENCE** —" (bold + em dash U+2014); page no backticks vs file backticks; page "x" ASCII vs file "×" U+00D7; page "<=" vs file "≤" U+2264; page "-0.20" hyphen-minus vs file "−0.20" U+2212 minus; page "->" vs file "→" U+2192; file wraps "~65%" to line 382.
+- CLAUDE.md = /home/user/Markets/CLAUDE.md, lines 379-382 (core read bullet); quoted line 381: "  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence ([figure deleted]) →". Line 382: "  ~65% reversal, temporally stable, consistent 6/7 cells. (2) **EXHAUSTION** — the dipole COLLAPSING".
+  Page quote "DIVERGENCE: aligned_flow = imb_level x sign(price_drift); strong divergence ([figure deleted]) -> ~65% reversal" DOES NOT MATCH. Differences: page "DIVERGENCE:" vs file "**DIVERGENCE** —" (bold + em dash U+2014); page no backticks vs file backticks; page "x" ASCII vs file "×" U+00D7; page "<=" vs file "≤" U+2264; page "[figure deleted]" hyphen-minus vs file "[figure deleted]" U+2212 minus; page "->" vs file "→" U+2192; file wraps "~65%" to line 382.
   Page's heading "Dipole research (standing)" vs file heading at CLAUDE.md:372 "## Dipole research (standing — the findings, kept live)".
 - CL01 = .../CL01.json spec line 7: "SIDE: BUY for the best offer up. SELL for the best bid down."
 - CL03 = .../CL03.json spec line 7: "SIDE: BUY for the best offer up. SELL for the best bid down."
@@ -103,12 +103,12 @@ COUNT CHECK: decider_v1.md has four numbered conditions but only THREE numbered 
 - CL16 = .../CL16.json spec line 8: "SIDE: with the step. BUY for a step up. SELL for a step down."
 - The "20-second" packet fields (our_flow_bought_20s_after, our_flow_sold_20s_after, known_at_ns) come from tools/kgraph/ packet code, NOT OPENED: origin NOT LOCATED. CLAUDE.md gives 20 seconds only for the EXHAUSTION line (CLAUDE.md:189-190); no CLAUDE.md source for a 20-second divergence window was found.
 - The "2026-11-23 formula" cites CLAUDE.md:187-188 ("ONE figure, bought minus sold" / "over bought plus sold, over the trades received..."), an ASCII paraphrase in the code.
-(d) Numbers: -0.20 (decider_v1.py:21; decider_v1.md:24; origin CLAUDE.md:381 "≤ −0.20"); ~65% (CLAUDE.md:381-382, and CLAUDE.md:349); 20 seconds (decider_v1.py:115 field name; decider_v1.md:21-23, :33; origin for the divergence window NOT LOCATED, CLAUDE.md:189-190 gives 20 s for EXHAUSTION only); bought+sold>0 (decider_v1.py:116, code guard).
+(d) Numbers: [figure deleted] (decider_v1.py:21; decider_v1.md:24; origin CLAUDE.md:381 "[figure deleted]"); ~65% (CLAUDE.md:381-382, and CLAUDE.md:349); 20 seconds (decider_v1.py:115 field name; decider_v1.md:21-23, :33; origin for the divergence window NOT LOCATED, CLAUDE.md:189-190 gives 20 s for EXHAUSTION only); bought+sold>0 (decider_v1.py:116, code guard).
 
 ==== INFERENCES (the page numbers 1, 3, 4 only) ====
 Inference 1 (a) decider_v1.md:29-30: "- 1: applying a CX13/CX14 warning to an opening signal of any rule on that side. The texts name the position they warn on, not other rules." (b) decider_v1.py:73-74 comment "Applying it to an opening signal of ANY rule on that side is an INFERENCE..." and code 70-81. (c) CX13 line 7 "Suspend additions to the upward position." (page sentence "The texts name the position they warn on" is not a file quote). (d) none.
 Inference 3 (a) decider_v1.md:31: "- 3: applying CL06's sentence to every rule. Only CL06's text says it." (b) decider_v1.py:96-98 comment, code 99-102. (c) CL06 line 7 as in Condition 3 (escape + two spaces). (d) none.
-Inference 4 (a) decider_v1.md:32-36: "- 4: that the flow on the newest known dipole event stands for the line now (the event can be minutes old, and the packet's dipole line shows the 20-second flow at its birth, not at the signal); that -0.20 is on the scale of ours (CLAUDE.md does not say the scale of `imb_level`); that this rule list is the "with the move" rules. CL10 is in the list although its own trigger is "the dipole stands on the OTHER side"; so it skips when the flow is strongly against, which is the case its trigger describes." (b) decider_v1.py:107-109 comment and :18 WITH_THE_MOVE. (c) CL10 line 7 reads "while the dipole line stands on the" + escape newline + two spaces + "OTHER side." Page omits "line" and uses one space: DIFFERS. (d) -0.20 as in Condition 4.
+Inference 4 (a) decider_v1.md:32-36: "- 4: that the flow on the newest known dipole event stands for the line now (the event can be minutes old, and the packet's dipole line shows the 20-second flow at its birth, not at the signal); that [figure deleted] is on the scale of ours (CLAUDE.md does not say the scale of `imb_level`); that this rule list is the "with the move" rules. CL10 is in the list although its own trigger is "the dipole stands on the OTHER side"; so it skips when the flow is strongly against, which is the case its trigger describes." (b) decider_v1.py:107-109 comment and :18 WITH_THE_MOVE. (c) CL10 line 7 reads "while the dipole line stands on the" + escape newline + two spaces + "OTHER side." Page omits "line" and uses one space: DIFFERS. (d) [figure deleted] as in Condition 4.
 
 ==== (e) What the author had seen of trade days or outcomes ====
 - decider_v1.md:6-7: "Nothing here has been tried on the tape, and nothing is claimed about it being good." (line 7)
@@ -120,7 +120,7 @@ Inference 4 (a) decider_v1.md:32-36: "- 4: that the flow on the newest known dip
 ==== (f) CLAUDE.md lines 379-390 (exact) ====
 379	- **The core read (S36, 2 factors, stack monotonically):** markets are follow-the-leader (a trend = a
 380	  flow) until the leader exhausts → new leader, usually opposite; the edge is detecting the changeover.
-381	  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ −0.20) →
+381	  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence ([figure deleted]) →
 382	  ~65% reversal, temporally stable, consistent 6/7 cells. (2) **EXHAUSTION** — the dipole COLLAPSING
 383	  toward 0.5 (leader weakening; the MOVE toward balance, NOT the discrete crossing, which is a coin
 384	  flip). Combined: oppose+exhaust 64% reversal > oppose+strengthen 58% > with-trend+exhaust 52% >

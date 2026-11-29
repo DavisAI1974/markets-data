@@ -30,7 +30,7 @@ I did not open any earlier reviewer's report.
 
 (4) THE STANDING RULES
 - No made-up data: the claims are real claim files in git (11fe5522, 9079b225). Nothing replaced, only added: the file says cc4c9a36 wrote lines only added (shown for ticket 02); I did not diff it.
-- Crypto-era numbers: the challenges record that the -0.20 and the 65 per cent are crypto measurements with no ground carrying them to natural gas (the file's words). It is kept on record, nothing in code is changed by it.
+- Crypto-era numbers: the challenges record that the [figure deleted] and the 65 per cent are crypto measurements with no ground carrying them to natural gas (the file's words). It is kept on record, nothing in code is changed by it.
 
 (5) EVERY PIECE OF THE DONE-LINE HAS EVIDENCE IN GIT
 

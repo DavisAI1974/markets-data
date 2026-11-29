@@ -18,7 +18,7 @@ Tool calls: 24 by name (Read x14, Glob x2, Grep x8). The figure was 35, so I did
 **2. Greg's figure**
 - 22.md line 3: "The loop has never run. Its figure is his to choose." Line 5: "Blocked by: Greg's go and Greg's figure."
 - to-questionnaire-what-only-greg-can-say.md line 58-60: "### Ticket 22: the loop's first start, and the figure it is steered by?" The answer line is empty (">"). Line 176 states "STILL HIS" on the decider figure after the thirtieth session.
-- The -0.20 figure for the first decider (decider_v1, "a strong divergence", from crypto): questionnaire lines 104-106; line 178 ("What is the number and how did we get it?"); line 184 ("STILL HIS after the thirtieth session").
+- The [figure deleted] figure for the first decider (decider_v1, "a strong divergence", from crypto): questionnaire lines 104-106; line 178 ("What is the number and how did we get it?"); line 184 ("STILL HIS after the thirtieth session").
 - Ratchet code: ready.py line 31 NO_DIRECTION text; ready.py line 33 HAND_OFF "starting the loop needs Greg's go"; loop.py line 505-506 refusal text; file_proposer.py line 206 and proposer.py line 117 texts. No Greg-set figure exists anywhere in tools/ratchet/.
 - Ticket 22 and 23 lines (22.md:3,5; 23.md:3,5,9) and the questionnaire show no answer to a figure or a threshold.
 

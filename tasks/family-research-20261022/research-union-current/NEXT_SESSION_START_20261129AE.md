@@ -173,7 +173,7 @@ on the trunk. The repositories go private when the build is done: that step is h
 
 Tickets 07 and 08, 28, 10, 16, 22, 29, 36, 42; the auditor's row by a command with no model; the program's 20
 trade columns; the trade-legs tables on the other days; the dipole_peaks polarity check; `LEAN_NS` and `LINE_NS`
-beside the two functions; real tape rows for seven platform checks; the -0.20 figure; ticket 13 (diff first, or
+beside the two functions; real tape rows for seven platform checks; the [figure deleted] figure; ticket 13 (diff first, or
 "the brief is the go"); and the four added at this close: Claude starting a workflow run on his go; the repeated
 agent-run lines; the seven refused pairs; the 15 questions. The 30 minute test of the deciders needs its own go,
 told with its limits. Ticket 47 after it. Ticket 45 at the end.

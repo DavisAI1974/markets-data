@@ -40,7 +40,7 @@ Every choice below marked MAIN SESSION is the main session's reading, his to cor
     (c) a read of the depth (`state:book:*`), where a quoted ground says what the depth means for an entry.
 [4] NO CRYPTO NUMBER IS A THRESHOLD (MAIN SESSION, from his rule of 2026-11-23, CLAUDE.md "THE NATURAL GAS DIPOLE
     AND EXHAUSTION ARE USED FOR STRATEGY. CRYPTO DATA IS NOT IN OUR ANALYSIS": "The crypto work gives the FORMULAS
-    and nothing else"). The -0.20 and the 65 per cent were measured on crypto markets; v2 carries neither. Where a
+    and nothing else"). The [figure deleted] and the 65 per cent were measured on crypto markets; v2 carries neither. Where a
     ground gives no natural gas number, the condition reads a SIGN or a DIRECTION OF MOVE (against the trade's
     side or not; toward balance or not) with no number, or it is left out and named under "left out, and why".
     No number is invented.

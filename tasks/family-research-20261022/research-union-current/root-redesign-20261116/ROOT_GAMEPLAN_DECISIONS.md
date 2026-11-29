@@ -8448,7 +8448,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   none. The briefs as given and the challenge files as returned are kept in
   `paper-trading-20261123/claims-20261124/decider_v1/challenges-run-0307/`. WHAT THE CHALLENGES SAY IS FOR HIM AND
   FOR THE NEXT STEPS (a check after a trial, ticket 05; the refute wave, ticket 10, his go): among their points,
-  that the -0.20 and the 65 per cent are crypto measurements no ground carries over to natural gas, and that the
+  that the [figure deleted] and the 65 per cent are crypto measurements no ground carries over to natural gas, and that the
   decider reads the 20-second line where the research's divergence read stands. Nothing was changed in the
   decider on them, and no claim was revised.
 - TICKET 14: five packet-file points built by builder run 298's second part, five listed as open in `14.md`; the
@@ -8568,7 +8568,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   a file is not an answer).
 - TICKET 39 HAS ITS PLAN (`tickets-44-20261124/PLAN_39_SECOND_DECIDER_20261129.md`). THE MAIN SESSION'S CHOICES IN
   IT, his to correct: the second decider is a new file beside the first, nothing of the first changed; it carries
-  NO crypto number as a threshold (the -0.20 and the 65 per cent were measured on crypto; his rule of 2026-11-23:
+  NO crypto number as a threshold (the [figure deleted] and the 65 per cent were measured on crypto; his rule of 2026-11-23:
   the crypto work gives the formulas and nothing else), so a condition without a natural gas number reads a sign
   or a direction of move, or is left out and named; take or skip on no ground stays as the first decider has it,
   in one constant, until he answers the sheet; the reviewer's one read of the ticket is the independent challenge
@@ -8795,7 +8795,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   (135,986). Their auditor is run 340. NOT LOADED YET: the three results are loaded on a scratch copy first, in
   the session's second write into the graph.
 - THE SHEET, PUT TO HIM NEXT (questions D to L of the session's messages, each with the main session's lean said
-  as a lean): tickets 07 and 08's reads; ticket 28's 97 documents; the first decider's -0.20; the second decider
+  as a lean): tickets 07 and 08's reads; ticket 28's 97 documents; the first decider's [figure deleted]; the second decider
   with no real state until the 30 minute test; ticket 10's refute wave; ticket 36; ticket 42. Not answered yet.
 - HIS ANSWERS TO D, E, F AND G (Greg, 2026-11-29, thirtieth session: "D. Read E. Not yet F. What is the number and
   how did we get it? G. I'm fine either way"):
@@ -8816,7 +8816,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
     is merged. They are not read: the reader takes a document from the working copy only, and that folder was
     made blind of Claude's (its `BLIND_FORMATION.md`), so bringing it over is his to say.
   - E, TICKET 28 (the 97 unread documents): "Not yet". DECIDED BY HIM: they are not read; ticket 28 waits.
-  - F, THE FIRST DECIDER'S -0.20: "What is the number and how did we get it?" A QUESTION OF HIS: answered to him;
+  - F, THE FIRST DECIDER'S [figure deleted]: "What is the number and how did we get it?" A QUESTION OF HIS: answered to him;
     nothing is changed until he says.
   - G, THE SECOND DECIDER HAS NO REAL STATE TO BE CHECKED ON UNTIL THE 30 MINUTE TEST: "I'm fine either way". TAKEN
     AS: it stands as it is; its first check on a real state is the 30 minute test.
@@ -8866,7 +8866,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   - D (tickets 07 and 08's reads): yes, said again; the reads are made.
   - E, TICKET 28 (the 97 unread documents): ONLY WHEN NEEDED: a document is read when a ticket needs it, told to
     him with its limits as the reads of ticket 20 were; no read of the whole pile.
-  NOT ANSWERED in that message, still his: F (the first decider's -0.20) and Codex's two strategy documents.
+  NOT ANSWERED in that message, still his: F (the first decider's [figure deleted]) and Codex's two strategy documents.
 - THE AUDITOR CHECK AT THIS POINT: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 1.
   Its last line: `COUNTS runs=351 not_audited=11 record_only=106 with_own_row=152 outside_roster=26 auditor_runs=82
   no_report=0 plan_no_line=6` (the eleven not audited are scouts 345 to 355; the six plans with no line are runs
@@ -8904,7 +8904,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   four kinds, no general agent; a limit is a figure reported against; a builder stays on its ticket or group.
   ALSO HIS, of the drop-in: at most four reading scouts in the session and none before a write; ticket 47 last,
   after the 30 minute test without the operator coefficients; still his from the thirtieth session: the first
-  decider's -0.20 and Codex's two strategy documents.
+  decider's [figure deleted] and Codex's two strategy documents.
 - SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-57e9d43c-rwvpjl` in Markets, markets-data and
   paper-trading-platform) were put on top of `ccr-6fa6aea4-gjc4jo` (Markets `080e5d3`, markets-data `a4ce566b`, the
   platform `de2d342`) and pushed. Only that one branch of Markets was fetched. In the platform checkout
@@ -8983,7 +8983,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   correct: a rule version is tied to every claim whose quote stands in a section of its document whose heading names
   the rule, at the commit the rule names (no choice among claims, none ranked or capped); the thirteen CX versions
   of the platform stay asking while Codex's document is not read (his word, still owed); the first decider's
-  divergence condition gets its claim ids by a next revision of its claim file (only the grounds added; the -0.20
+  divergence condition gets its claim ids by a next revision of its claim file (only the grounds added; the [figure deleted]
   is not touched, it is still his question F), registered under the run that first registered it because the code
   allows no other, and that revision needs its own independent challenge before it stands as defended.
 - REVIEWER 325 HANDED BACK AND IS RECORDED (ticket 39: sixteen challenge files, each with the nine keys, 1 to 3
@@ -9043,7 +9043,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   limits in git first (markets-data `2d8829c7`: each scout 35 tool calls, 250,000 tokens, 20 minutes; each auditor
   12, 120,000, 15), told to him. Nothing is run by either. PUT TO HIM with it, one word each: ticket 45's review of
   the 23 marked tickets now and not only at the end; a builder pass on reviewer 325's five points of the second
-  decider before it is tried; and what is still his from before (the -0.20; Codex's two documents).
+  decider before it is tried; and what is still his from before (the [figure deleted]; Codex's two documents).
 - "GO" (Greg, 2026-11-29, thirty-first session), his answer to the three put to him. DECIDED BY HIM, TAKEN AS a yes to
   each as it was put, his to correct:
   - TICKET 45'S REVIEW STARTS NOW on the 23 marked tickets (two readers who built none of it); at the end only the
@@ -9054,7 +9054,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
     markets-data `ad109214` on `codex/ng-blind-20261123`) are brought over into the working branch, those two files
     only, and read into claims. The reads are reading scouts: made AFTER the second write, and counted in the
     session's four.
-  NOT ANSWERED by that word, still his: the first decider's -0.20 (it is a choice between two ways, not a yes).
+  NOT ANSWERED by that word, still his: the first decider's [figure deleted] (it is a choice between two ways, not a yes).
 - SENT OUT ON HIS "GO" (limits in git at `7f6f9019`, told to him in a table): the four readers of ticket 45 (reviewers
   374 and 375 as reader one, 376 and 377 as reader two, each ticket read by two), builder 380 (the second decider's
   five points), auditors 371 and 373. Scouts 370 and 372 handed back and are recorded and audited (371, 373: no
@@ -9068,7 +9068,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   MAIN SESSION'S FAULT, said to him: it took "Go" as a yes to all three and brought the two files over (markets-data
   `7f6f9019`: `strategy-20261123-codex/EVIDENCE.md` and `VERSIONS.md`, byte for byte from `ad109214`). Nothing has
   read them; no scout was started. They stay as they are, untouched, until he says read them or take them out
-  again (taking something saved out goes to him first). The -0.20: still his; more is told to him.
+  again (taking something saved out goes to him first). The [figure deleted]: still his; more is told to him.
 - "GO" (Greg, 2026-11-29, thirty-first session), to the message whose last line was "Still open from my last message: your
   go for the 30 minute test". DECIDED BY HIM: THE 30 MINUTE TEST HAS HIS GO, with the limits told first. TAKEN AS
   THAT AND NOTHING WIDER (the main session over-read his last "Go"): ONE trial on the session's machine, trade day
@@ -9076,22 +9076,22 @@ figure. To bring back when the work reaches what moves the market and price-curv
   signal; no model call, no tokens, nothing pushed, nothing written to the real graph; 15 minutes of wall clock at
   most; started only after builder 380's five points are in and the claims' next revisions are registered and
   challenged. NOT taken as a word on: the first decider beside it (not run), Codex's two files (untouched), or the
-  -0.20. The go file: `paper-trading/go/go-20261129-30-minute-test-decider-v2.json` (allows `paper_platform.trial`,
+  [figure deleted]. The go file: `paper-trading/go/go-20261129-30-minute-test-decider-v2.json` (allows `paper_platform.trial`,
   2023-10-02, market nymex-ng, from minute 30, 30 minutes, answers on; one run). THE DRY CHECK of the trial command
   (it starts nothing; it opens only names, sizes and the program's text): the program compiles and defines
   `decide`; the platform checkout is not shallow; the plan file `ngx3-12be6ea6...json` exists; the tape files of
   UTC clock days 2023-10-01 (257,829 bytes) and 2023-10-02 (15,818,310 bytes) are on the machine at the sizes the
   archive's manifest gives.
-- THE -0.20, READ FROM THE CRYPTO SESSION'S OWN FILES for his "Still need more info on the crypto number" (a read of
+- THE [figure deleted], READ FROM THE CRYPTO SESSION'S OWN FILES for his "Still need more info on the crypto number" (a read of
   three old documents fetched by name from Markets `archive/crypto`, one commit deep; nothing calculated):
   `SESSION_HANDOFF_2026-06-22_S36.md` lines 23-26 and `odcore/info_dipole.py` `divergence()` on that branch. The
   figure is (bought minus sold) over (bought plus sold), from -1 to +1, the same formula as our lines, taken over
   THE 30 MINUTES BEFORE AN ENTRY on 1-minute bars, times the sign of the price change over those 30 minutes. At or
-  below -0.20 the handoff counts 234 cases of 1,560, pooled, of which about 65 per cent were followed by a
+  below [figure deleted] the handoff counts 234 cases of 1,560, pooled, of which about 65 per cent were followed by a
   reversal; first part of the data 70 per cent, later part 62; by market and side: Bitcoin on Bybit sells 100,
   Bitcoin on Kraken buys 84, Bitcoin on Kraken sells 68, Bitcoin on Coinbase buys 67, Ether on Kraken 61 to 62,
   Bitcoin on Bybit buys 50. The code's own note calls the data thin (two days, 1-minute bars) and asks for it to
-  be confirmed on more. How the cut-off -0.20 itself was chosen is not said in the three files. SO: the scale is
+  be confirmed on more. How the cut-off [figure deleted] itself was chosen is not said in the three files. SO: the scale is
   the same as ours (the first decider's doubt on that is settled), but the SPAN is not: the crypto figure is over
   30 minutes and the first decider puts it on the 20-second line.
 - HIS WORDS (Greg, 2026-11-29, thirty-first session): "Definitely bring over codex. Don't use crypto number". DECIDED BY
@@ -9103,7 +9103,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
     TAKEN AS, his to correct: the two documents; the rest of Codex's folder on `codex/ng-blind-20261123` (its
     access record, its blind-formation note, its open questions, its observation pages and tables, its script) is
     not brought over unless he says.
-  - THE CRYPTO NUMBER IS NOT USED. The -0.20 of the first written decider does not decide anything of ours. TAKEN
+  - THE CRYPTO NUMBER IS NOT USED. The [figure deleted] of the first written decider does not decide anything of ours. TAKEN
     AS, his to correct: the first decider is NOT tried, in the 30 minute test or in any run or loop; it stays in
     git as a record, registered and challenged, nothing of it taken out (a record is only added to); the second
     decider, which carries no number, is the one that is tried; no natural gas figure is measured in its place
@@ -9221,7 +9221,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   STEP, from the step lines already stored (his words of the same hour: all the data depth is looked at to decide;
   with or against us comes first; a trade going with us is ridden as long as it goes; all of it is to tell how long
   the run will last). (2) Builder 392's calculation is NOT made; its plan stands in git as written, marked as set
-  aside. (3) Where the -0.20 stands in a live document as if it were a rule (Markets `CLAUDE.md`, the dipole
+  aside. (3) Where the [figure deleted] stands in a live document as if it were a rule (Markets `CLAUDE.md`, the dipole
   research section; the first decider's page), a line is added beside it saying what it is (a count on crypto, two
   days, the 30 minutes before an entry, pooled; never measured on natural gas; not used: his words and the date);
   nothing is taken out. That is a small builder point, on the session's branch only, not the trunk. WHAT IS STORED,
@@ -9311,7 +9311,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   FLIGHT. OWED FIRST BY THE NEXT SESSION: the fault the 30 minute test showed (a scout, then a builder, from the kept
   files), then his go for a second trial; tickets 07 and 08's write (the main session's own runs of the two check
   files, Codex's reads, the ties, the first decider's revised claim and its challenge); ticket 20's content test and
-  ticket 12's box; the label beside the -0.20; ticket 48's new plan; the manifest entries. Start page AI holds all of
+  ticket 12's box; the label beside the [figure deleted]; ticket 48's new plan; the manifest entries. Start page AI holds all of
   it.
 
 ## Thirty-second session (2026-11-29, in a code session): the fault the 30 minute test showed, the ties, ticket 48's new plan
@@ -9322,7 +9322,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   four kinds of agent, no general agent; what needs no word of his, in his order: (1) the fault the 30 minute test
   showed (a scout, then a builder, from the kept files, no tape pass; also why the trial's four decider counts read
   0), then told to him with its limits for his go on a second trial; (2) tickets 07 and 08; (3) ticket 20's content
-  test and ticket 12's box; (4) a plain line beside the -0.20; (5) ticket 48's new plan and its reviewer's read, then
+  test and ticket 12's box; (4) a plain line beside the [figure deleted]; (5) ticket 48's new plan and its reviewer's read, then
   his go; (6) the manifest entries owed. Ticket 47 last.
 - SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-81b67877-w00f5n` in Markets, markets-data and
   paper-trading-platform) were put on top of `ccr-57e9d43c-rwvpjl` (Markets `50b42f1`, markets-data `d43d3247`, the
@@ -9353,7 +9353,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
     120,000, 15).
   - TICKET 20 (G06), plans of the thirty-first session as written: scout 365 (15, 250,000, 20) and its auditor 366
     (12, 120,000, 15).
-  - THE LINE BESIDE THE -0.20: builder 403 (20, 200,000, 30) and its auditor 404 (12, 120,000, 15). No reviewer run:
+  - THE LINE BESIDE THE [figure deleted]: builder 403 (20, 200,000, 30) and its auditor 404 (12, 120,000, 15). No reviewer run:
     it is three added lines of words, read by the main session against his words; said to him.
   - TICKET 48, THE NEW PLAN: reviewer 405, the one read of the plan (30, 400,000, 45) and its auditor 406 (12,
     120,000, 15). No builder until his go.
@@ -9422,7 +9422,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   - THE WORK ON THE 30 MINUTE RUN IS STOPPED until he and the main session have talked it through: scout 396,
     builder 398, reviewer 399 and their auditors are NOT started. TAKEN AS, his to correct: the stop is for the 30
     minute run; the groups that do not touch it (Codex's reads for tickets 07 and 08, ticket 20's content test, the
-    line beside the -0.20) go out as his standing word has it.
+    line beside the [figure deleted]) go out as his standing word has it.
   SEEN IN THE KEPT FILES for that talk, each a count of the 217 decision lines, nothing concluded: under the trial's
   `--budget 3000` each packet handed to the decider held 49 to 58 lines and left 4,817 to 34,319 lines cut; the 217
   questions came from 19 of the 32 rules (CL03 and CL06 36 each, CL09 30, CL15 22; five CX rules 8 together), 123 on
@@ -9435,13 +9435,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   pretend that they are being calculated in real time. We should use the excel sheets for the data feeds for the 30
   minute tests because it already has all of the mbo and other layers pinned together by timestamps. Look in
   markets-data repo". DECIDED BY HIM, three things:
-  - THE 0.20 IS DELETED, COMPLETELY. This replaces "a line beside it" (the thirty-first session's small builder
+  - THE [figure deleted] IS DELETED, COMPLETELY. This replaces "a line beside it" (the thirty-first session's small builder
     point). DONE AT ONCE: builder 403, which was out to add that line, was held by message (the same run) before it
     had edited, committed or pushed anything; its working copy is removed. NOT YET DELETED, because where the number
     stands was counted first (the main session's own count, by file): Markets `CLAUDE.md` 1 line (the dipole research
-    section); `tools/decider/programs/decider_v1.py` 4 lines (the constant `STRONG_DIVERGENCE = -0.20` and three
+    section); `tools/decider/programs/decider_v1.py` 4 lines (the constant `STRONG_DIVERGENCE = [figure deleted]` and three
     comments) and its page `decider_v1.md` 4 lines; `tests/agent_program/test_decider_v2.py` 5 lines and
-    `test_rule_ties.py` 1 line; `odcore/info_dipole.py` 2 lines (`DIVERGE_STRONG = -0.20`, the crypto toolkit's own);
+    `test_rule_ties.py` 1 line; `odcore/info_dipole.py` 2 lines (`DIVERGE_STRONG = [figure deleted]`, the crypto toolkit's own);
     markets-data: the first decider's claim files (`claims-20261124/decider_v1/`: `condition-4.json`, `inference-4b.json`,
     its README, the written revision 2, and the briefs and challenges of run 307) and 3 claim lines of the real graph
     read from `CLAUDE.md`; the platform: none. What is his to say is put to him: how far "completely" reaches into
@@ -9498,3 +9498,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
     now 50): builder 407 (60 tool calls, 600,000 tokens, 90 minutes), reviewer 408, the one read (30, 400,000, 45),
     auditor 409 (16, 200,000, 20); limits in git before any starts. Reviewer 401 and auditor 402 (the challenge of
     the first decider's revised claim) are NOT started: that claim is the figure's and goes with it.
+- THE NUMBER IS TAKEN OUT OF THE MARKETS-DATA RECORDS (the main session, 2026-11-29, thirty-second session; ticket 49): in 39
+  text files of the working branch, 84 lines, the figure is replaced where it stood by the words "[figure deleted]"
+  and nothing else of any line is changed (this file 23 lines; the start pages AE, AH and AI; the sheet; tickets 01,
+  14, 39 and 48 and three plans; scouts', builders' and reviewers' kept reports; the ten question texts of item 20;
+  the two short pages of item 32; run plan 403). THIS IS A CHANGE IN PLACE OF KEPT RECORDS, made on his word given
+  twice ("delete all mentions"; "It's bad data"); a kept report so changed is no longer its agent's words byte for
+  byte at those places, and says so by the bracketed words. The 34 manifest entries of the changed files are brought
+  to their new bytes and sha256. KEPT AS WRITTEN: his own words that ordered it (four lines: three here, one in
+  ticket 49's file). NOT YET DONE, each needs a scratch copy and its check files first: the first decider's claim
+  files with their sealed briefs and challenges (28 files), the run record's six lines, the kept read of `CLAUDE.md`
+  and its copy under `graph/reads/`, and the graph's own lines (Evaluation 8, AgentRun 6, Claim 5, Artifact 2). NOT
+  TOUCHED, put to him: the 314 kept transcripts and `paper-rules/20261109/recovery/model_source_audit/info_dipole_pinned.py`
+  (byte copies with their hashes on record). Not the number and not touched: figures of the same digits in data
+  files (the tick cases, a pod's price).

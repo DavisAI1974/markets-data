@@ -54,7 +54,7 @@ inference-4c was refused once (a quote spanning two raw lines), fixed, then regi
 **Deviations and open points.**
 - No real question holds a `state` (zero of 7 record branches). The tests add stand-in states to real signal rows at markets-data `55d8ab3d`, with `# change:` lines. The state values are not market data.
 - The failing check did not come first. I wrote the code, then the tests, then mutation-checked each.
-- With no state in the packet, v2 does not skip on v1's `[divergence]` because that carries -0.20. This departs from "exactly as v1".
+- With no state in the packet, v2 does not skip on v1's `[divergence]` because that carries [figure deleted]. This departs from "exactly as v1".
 - v2 holds v1's conditions 1-3 as copied code.
 - Open: whether the no-ground answer is take (Greg's); the claim files go to `claims-20261124/decider_v2/`; step [10] onward is the main session's.
 
@@ -112,7 +112,7 @@ Each printed `{"new": ..., "revised": 0, ..., "claim": ...}` with no refusal in 
 
 **Open.**
 - Whether the no-ground answer should be skip is Greg's.
-- v2 has no v1 `[divergence]` on a packet with no state, because that carries -0.20.
+- v2 has no v1 `[divergence]` on a packet with no state, because that carries [figure deleted].
 - The `imb_level` and `dipole_60s` identities are not settled by any file.
 - The states in the checks are named stand-ins added to real signal rows, because no real question holds a state.
 - Steps [10] onward belong to the main session.

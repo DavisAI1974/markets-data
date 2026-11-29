@@ -59,5 +59,5 @@ Findings, each sent to builder run 104 to fix before it goes on:
 14. The verdict-word check covered keys that are never stored, and refused ordinary words.
 15. The store check in the tests was weak; one refusal case tested the wrong thing.
 For ticket 01 it read the first decider: conditions 1 to 3 rest on rule texts; condition 4's quote of CLAUDE.md
-does not stand word for word (the page writes ASCII where the file has other characters); the -0.20 and ~65%
+does not stand word for word (the page writes ASCII where the file has other characters); the [figure deleted] and ~65%
 are crypto-era measurements, which is a point for the challenge.

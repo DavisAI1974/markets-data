@@ -113,7 +113,7 @@ write. (6) The plan and the builder for tickets 07 and 08's ties. THEN the sheet
 
 Asked in the thirtieth session and NOT answered yet: H (ticket 10's refute wave: yes or not yet), K (ticket 36:
 Frankie's events as the trigger, now or after the test), L (ticket 42: build the gate for a paced or live run).
-Asked back by him and answered, his word still owed: F (the first decider's -0.20: leave the first decider as a
+Asked back by him and answered, his word still owed: F (the first decider's [figure deleted]: leave the first decider as a
 record and try only the second, or have a natural gas figure measured on the four trade days, a calculation that
 needs his go). New, put to him once, not answered: Codex's two strategy documents (bring them over and read them,
 or leave them). Not put to him yet this session: tickets 22, 29; the auditor's row by a command with no model;
@@ -173,7 +173,7 @@ the diff and wait" is brought to his "As is". Ticket 28: "Not yet". The gos: the
 - MANIFEST ENTRIES for the files this session added to `paper-trading-20261123/` are owed if the close below does
   not name them (`python3 -m tools.kgraph.manifest_check --data <data> --range ad208ee9..HEAD` lists them).
 - ADDED AFTER THE FOOT ABOVE: his answers "H-L. I agree with you Yes for D. E. Only when needed": tickets 10 and 42
-  NOT YET, ticket 36 AFTER the test, ticket 28 a document ONLY WHEN A TICKET NEEDS IT. Still his: F (the -0.20) and
+  NOT YET, ticket 36 AFTER the test, ticket 28 a document ONLY WHEN A TICKET NEEDS IT. Still his: F (the [figure deleted]) and
   Codex's two documents. Do not ask H, K, L, D or E again.
 - THE LAST FOOT, at his word "Start new session" (Greg, 2026-11-29, thirtieth session): the session closes here.
   THE REAL WRITE WAS NOT MADE. The check suite on the scratch copy had not finished (it was in its short files'

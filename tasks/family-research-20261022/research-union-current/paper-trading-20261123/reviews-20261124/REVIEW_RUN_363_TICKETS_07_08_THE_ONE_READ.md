@@ -31,7 +31,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 `diff` against 297dc0f5 shows only the three grounds appended. The done-line says "names", and the file names the ids, so the grounding not walking the links is outside the done-line.
 
-claim:reg-3359f1f1bb0f is decider_v2's claim: "It carries no threshold: the smallest nonzero value counts". It covers a different set of rules (CL10 is not in it) and a 20-second exhaustion line. Resting v1 on it would make the −0.20 condition stand on a claim that says there is no threshold.
+claim:reg-3359f1f1bb0f is decider_v2's claim: "It carries no threshold: the smallest nonzero value counts". It covers a different set of rules (CL10 is not in it) and a 20-second exhaustion line. Resting v1 on it would make the [figure deleted] condition stand on a claim that says there is no threshold.
 
 **4. Put-backs.** Each was followed by `git checkout -- .`; the tree is clean.
 - rule_ties.py:121 `secs`→`secs[:1]`: test_07_4_each_cl_version… printed `1 failed` (AssertionError at :182). The builder said this check was not seen failing first; it notices this.

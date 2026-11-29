@@ -82,7 +82,7 @@ I did not open the earlier reviewers' reports or any other file under /home/user
 
 (4) STANDING RULES
 - No made-up data: the ticket file lists as open "Invented market inputs in the platform's `test_answers.py` (from run 231; needs real records of a kept paper run)". That is a made-up-data case the ticket file itself names, and it is not fixed.
-- No crypto-era rules: "`decider_v1` uses the crypto-era figure -0.20" is named and on the sheet, not fixed.
+- No crypto-era rules: "`decider_v1` uses the crypto-era figure [figure deleted]" is named and on the sheet, not fixed.
 - After-the-fact kept out of what a decider reads: open item 5, "Whether `settlement` in the state's tick is after-the-fact for an earlier signal of the same trade day", is undecided.
 
 (5) EVERY PIECE OF THE DONE-LINE HAS EVIDENCE IN GIT

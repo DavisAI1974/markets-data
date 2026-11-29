@@ -8,7 +8,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 All ten files are written to `/home/user/briefs-01/challenge-<id>.json`. Each one loads as JSON and has exactly the nine keys. Each has 2 alternatives of my own and 2 or 3 falsifiers. `saw_proposer_reasoning` is false in all ten.
 
-- **0a407e8e67f2**: The decider (`decider_v1.py:113-117`) uses the 20-second flow taken when an older dipole event was born, which `CLAUDE.md:189` calls the EXHAUSTION line. It puts the rule's side where the research has the price drift's sign. So the skip may be using the flow as a direction call, which `CLAUDE.md:386` warns against, rather than the S36 divergence read. The -0.20 and the 65% are crypto figures, and no ground speaks to natural gas. 4 objections.
+- **0a407e8e67f2**: The decider (`decider_v1.py:113-117`) uses the 20-second flow taken when an older dipole event was born, which `CLAUDE.md:189` calls the EXHAUSTION line. It puts the rule's side where the research has the price drift's sign. So the skip may be using the flow as a direction call, which `CLAUDE.md:386` warns against, rather than the S36 divergence read. The [figure deleted] and the 65% are crypto figures, and no ground speaks to natural gas. 4 objections.
 - **1181790d9124**: CL10's trigger already requires the dipole to stand against the run, so condition 4 vetoes the very case CL10 exists to test. Also, `decider_v1.py:16` says rules that read the dipole themselves are left out, yet CL10 (which reads `dipole_60s`) is in the list at `:18`. 2 objections.
 - **323056d84ffe**: CL06's clause is part of CL06's own trigger, so for CL06 the skip never changes anything. Also, `int()` at `:99` gives None for a decimal price such as `3.456`, and the condition then never fires. The program does not check that the signal is an opening. 2 objections.
 - **35483ba837ea**: CX13 and CX14 warn about adding to their own open position. An opening by another rule is a separate trade, not an addition. `:76` also accepts a "suspend additions" row from any rule. 1 objection.
@@ -17,7 +17,7 @@ All ten files are written to `/home/user/briefs-01/challenge-<id>.json`. Each on
 - **745ef90b26ed**: Both quotes are about CL06's own subject (the second one is CL06's title), and nothing given reaches other rules. 1 objection.
 - **7462ce3792e0**: `packet.py:81-82` record the flow at the end of the event's birth second. A 20-second figure from minutes earlier need not match the line at the signal. Also, `:113` picks the event made known last, which need not be the one born last. 1 objection.
 - **848f86d33b38**: The rules that are tied to one start or one second step per run cannot signal twice on a run, so the skip only acts where the rule texts allow a repeat (CL13, CL06, CL15). 1 objection.
-- **c10adfa966f0**: `CLAUDE.md:382-383` put the dipole's balance at 0.5, which suggests a 0-to-1 scale. If so, -0.20 on the research's scale would be -0.40 on (bought − sold)/(bought + sold), or would mean nothing on it. 1 objection.
+- **c10adfa966f0**: `CLAUDE.md:382-383` put the dipole's balance at 0.5, which suggests a 0-to-1 scale. If so, [figure deleted] on the research's scale would be -0.40 on (bought − sold)/(bought + sold), or would mean nothing on it. 1 objection.
 
 What remains open across the claims: the formula, time span and scale of `imb_level` in S36; how bid and ask are written on the signal line; the side field and row kinds of CX rows; and the rule files that no brief admits (CL04, CL05, CL07, CL08, CL12, CL14, CL17, CX*).
 

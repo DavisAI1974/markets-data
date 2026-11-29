@@ -30,9 +30,9 @@ From reading the code only, not from running it:
 Unchanged since this commit. Line numbers are the same at 74006f2 relative to the file.
 
 Crypto-era figures:
-- `STRONG_DIVERGENCE = -0.20` at decider_v1.py:21 is the live threshold. It is used at :118: `aligned = (bought - sold)/(bought + sold) * sign(side)`; skip if `<= -0.20`, for the rules CL01/03/06/10/13/15/16 (:18).
+- `STRONG_DIVERGENCE = [figure deleted]` at decider_v1.py:21 is the live threshold. It is used at :118: `aligned = (bought - sold)/(bought + sold) * sign(side)`; skip if `[figure deleted]`, for the rules CL01/03/06/10/13/15/16 (:18).
 - "~65% reversal" appears only in the comment and in decider_v1.md:41-42. No number in the code uses it.
-- The input is the dipole event's `our_flow_bought_20s_after` / `our_flow_sold_20s_after` (:115), not `imb_level`. The page itself says the scale is not established (md:50-51). CLAUDE.md's exhaustion read speaks of collapse "toward 0.5", which suggests a 0..1 scale. Under that scale -0.20 would not be comparable to a figure on a -1..1 scale.
+- The input is the dipole event's `our_flow_bought_20s_after` / `our_flow_sold_20s_after` (:115), not `imb_level`. The page itself says the scale is not established (md:50-51). CLAUDE.md's exhaustion read speaks of collapse "toward 0.5", which suggests a 0..1 scale. Under that scale [figure deleted] would not be comparable to a figure on a -1..1 scale.
 
 Leakage: the flow columns are documented as known at the end of the birth second (packet.py:80-81, :89). The newest dipole is chosen by `known_at_ns` (:113). I found no read-ahead in the program; it reads only the packet.
 

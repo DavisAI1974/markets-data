@@ -1,4 +1,4 @@
-# Builder run 403 (Sonnet): the line beside the -0.20, held on his changed word
+# Builder run 403 (Sonnet): the line beside the [figure deleted], held on his changed word
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
