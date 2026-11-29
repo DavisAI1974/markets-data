@@ -8232,3 +8232,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   that workflow. TAKEN AS: his go stands for that one run, made that way. Its limits are still told to him at the
   moment before it starts (his standing hold), and it is started then without asking again. It is still not read as
   the go for the 30 minute test of the deciders.
+- THE RUN HE ALLOWED IS READY, AND IT IS HIS OWN CLICK (2026-11-29, twenty-seventh session, said to him with its
+  limits). The platform's workflow runs its job only when the person who starts it is Greg himself (the job's own
+  condition: the actor and the triggering actor are `DavisAI1974`). That gate is the platform's and is not worked
+  round: the main session does not dispatch it. PREPARED: the workflow takes the go and starts the follower
+  (platform `4a20b3d` on `ccr-90468471-cjaqem`, builder run 252); the go file is
+  `paper-trading/go/go-20261129-ticket43-follower.json` at markets-data
+  `fc2ecada9dd903da9ed84cce8492048b22c3b3dd`, with his words; the lock's own reader takes it for trade day
+  2023-10-02, 30 minutes after the open, 5 minutes, stored tape, no answers, and refuses a 30 minute stretch on it.
+  THE LIMITS TOLD TO HIM: one run; trade day 2023-10-02; the stored tape from 18:30 to 18:35 Eastern (the same
+  start as the two earlier paced runs, a sixth of their length); the same execution plan as run 058313bb; no
+  decider, no answers, no phone page; it writes its own branch `paper-runs/<run id>` and the follower's branch
+  `graph-follow/<run id>` in markets-data and nothing else; the phone gets the run's usual Pushover notices; about
+  five minutes of tape, then up to ten minutes waiting for the follower; no model is called.

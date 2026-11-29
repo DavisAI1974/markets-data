@@ -1,8 +1,8 @@
-# Builder run 252 (Sonnet): ticket 43, the platform starts the live graph follower (two hand-backs)
+# Builder run 252 (Sonnet): ticket 43, the platform starts the live graph follower; the workflow passes the go (three hand-backs)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 252 (Sonnet): ticket 43, the platform starts the live graph follower
 
@@ -47,7 +47,7 @@ Both points are committed and pushed (0bd93fe..c0d4172 on ccr-90468471-cjaqem).
 
 **Tool calls, by name:** Bash 7, Read 2, Edit 0, Write 0, Grep 0, Glob 0. That is 9 against 35. Replies were about 8.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 252 (Sonnet), second hand-back: the follower's log outside the run's folder
 
@@ -62,3 +62,42 @@ Done and pushed as commit 6c9792b (c0d4172..6c9792b on ccr-90468471-cjaqem).
 My stay on ticket 43 ends here.
 
 Tool calls in this second pass, by name: Bash 3.
+
+## Hand-back 3 of 3
+
+# Builder run 252 (Sonnet), third hand-back: the workflow passes the go and starts the follower
+
+Both points are committed and pushed: point 4 as 0fe6057 and point 5 as 4a20b3d, on ccr-90468471-cjaqem. Nothing was started or dispatched, and no tape was opened.
+
+**Checks.** I ran `test_workflow.py` (new, 6), `test_follower.py` (6) and `test_answers.py` (67) with the brief's pytest command, and 79 passed with none skipped. The checks read the workflow file's text and open no network. They assert:
+- The file parses and names the new inputs.
+- The run step holds `--go "$GITHUB_WORKSPACE/purchased-inputs/$GO_FILE"`, `--graph-follower` and `--graph-data`.
+- The go is checked first, and checked again straight after the checkout.
+- Every "Follower:" step has `inputs.graph_follower` in its condition, so none runs when it is false.
+- Every push line in the graph step targets `refs/heads/graph-follow/$RUN_ID`, never `GRAPH_REF`, and none is forced.
+- The follower is refused for a receipt replay (`original_run`).
+
+**Inputs now taken by `purchased_mbo_paper.yml`**
+- `go_file` (required): a path under `paper-trading/` inside the markets-data checkout `purchased-inputs`.
+- `data_ref` (default 46199c5f4af03fde341535a7aff6a0396300cc73, the old pin): the ref that checkout is at. I added this input myself.
+- `graph_follower` (boolean, default false): start the follower.
+- `markets_ref`: the Markets branch whose follower code is used. It is needed when the follower is on, and the first follower step refuses an empty one.
+- `graph_ref`: the markets-data branch whose graph the follower adds to. It is needed when the follower is on, and is never pushed to.
+- `follower_wait_minutes` (default '10'): the most minutes to wait after the run for the follower to end.
+- Unchanged: `greg_go` (required), `trade_day` (required), `tape` (default purchased-archive), `original_run`, `execution_plan`, `market` (default nymex-ng), `message_budget` (required), `event_budget` (required), `stop_after_minutes`, `phone_page` (default true).
+
+**Where the go file goes.** The checkout is `purchased-inputs`, sparse on `data/nymex_mbo/ng_v0_oct2023` and `paper-trading`, taken from `data_ref`. The old pin 46199c5f cannot hold a new go file. The main session must commit the go file under `paper-trading/` and pass that commit as `data_ref`, and that commit must still hold the tape. The go's `stretch` must be market nymex-ng, `start_after_minutes` and `stop_after_minutes` as the run is given them, and `source` "stored tape". The go's `program` is `paper_platform.run`.
+
+**Smallest stretch.** `--stop-after-minutes` accepts any positive number, so `stop_after_minutes` can be 1. It counts from the first paced record and the tape is paced at its own clock, so the paced part takes about 1 minute. Checkout, pip and the final publication come on top, and the job then waits up to `follower_wait_minutes`. I have not run it, so I have no measured wall time.
+
+**What the follower steps do.** Markets is checked out shallow and single-branch, sparse on `tools/__init__.py`, `tools/exp_dag.py` and `tools/kgraph/`. `live.py` imports only the standard library plus those, so nothing is pip-installed, and a step imports `tools.kgraph.live` to prove it. After the run, even a failed one, the job waits for the follower and then stops it if it is still running at the limit. It commits what changed under `graph/` and `experiments/` and pushes it to `graph-follow/<run id>`. It uploads `<run id>.graph-follower.log` as an artifact and writes the run id, `paper-runs/<run id>` and `graph-follow/<run id>` to the job summary. When the follower was not started or wrote nothing, it says so in one line and pushes nothing.
+
+**What code cannot hold**
+- That the Actions runner lets the detached follower outlive the run step. The runner may kill orphaned processes. If it does, the log shows it and the graph branch stays empty.
+- That `MARKETS_DATA_TOKEN` can read DavisAI1974/Markets. I used it for that fetch because no other secret is named. If it cannot, the Markets step fails.
+- That the `upload-artifact` pin `ea165f8d65b6e75b540449e92b4886f43607fa02` is v4.6.2. I wrote it from memory and could not check it offline.
+- That `markets_ref`, `graph_ref` and `data_ref` hold what the run needs, or that the go names this run. Code only checks the go's fields.
+- That the follower's graph push succeeds. The step does not retry.
+- That a real dispatch works at all. Nothing was run.
+
+Tool calls by name: Bash 12, Read 1, Edit 0, Write 0, Grep 0, Glob 0. That is 13 in this pass.
