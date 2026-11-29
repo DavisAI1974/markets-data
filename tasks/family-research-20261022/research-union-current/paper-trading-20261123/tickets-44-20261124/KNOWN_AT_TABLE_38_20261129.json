@@ -429,5 +429,134 @@
    "shown_by": "Native's later-written columns go to the afterwards layer on his word (the decisions file, line 7245); which fields of a line are written at its own emitted_at_recv_ns is asked of scout run 236"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "date": "2026-11-29",
+   "layer": "crypto-ng-tick-humps",
+   "columns": "all",
+   "placed": "packet: placed by ended_received_ns, STRICTLY earlier than the signal's nanosecond (no tape position on the row for that instant); a hump with no end on the row (still under way when the tape ended): afterwards layer",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 1: root/crypto_ng_tick.py:283-300; ended is the first read on the other side; no column is later than it",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "research-humps",
+   "columns": "every column except the next_ columns",
+   "placed": "packet: placed by ended_received_ns, STRICTLY earlier than the signal's nanosecond (no tape position on the row for that instant); a row with no end: afterwards layer",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 2: root/research_threads.py:318-331, :84, :215",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "research-humps",
+   "columns": "every column whose name begins next_",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 2: root/research_threads.py:289, :333-347: no upper bound, a next_ value can come from after the hump's end",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "research-moves",
+   "columns": "all",
+   "placed": "packet: placed by end_received_ns, end_position breaking a tie, at or before the signal's own tick; a row with no end (the move has no ENDED line): afterwards layer",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 3: root/research_threads.py:229-230, :262-264: end_position and end_received_ns are the known_position and known_received_time_ns of the ENDED line of calc-move_steps-facts. The reviewer of the change checks that every level_ column is from a line at or before that tick (:273-279)",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "crypto-ng-tick-turns",
+   "columns": "the mark columns (every column except what_became_of_it and program_trade)",
+   "placed": "packet: placed by marked_received_ns, STRICTLY earlier than the signal's nanosecond (no tape position on the row for that instant)",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 4: crypto_ng/tick.py:146-155: the furthest read is strictly before the mark read. Whether a turn mark (made with the program's turn amount) is a strategy input stays his",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "leg-renders-index",
+   "columns": "every column except render, picture_first_ns and picture_last_ns",
+   "placed": "packet: placed by ended_known_received_ns, its known position breaking a tie; a leg with no end on the row: afterwards layer (its STARTED line already reaches the packet through calc-leg_peaks-facts)",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 6: root/leg_renders.py:145-151, :313-314",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "leg-renders-index",
+   "columns": "render, picture_first_ns, picture_last_ns",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 6: root/leg_renders.py:165-169: the picture runs to the next leg's last trade or the end of the stored day",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "vendor-restatements",
+   "columns": "every column except our_book_has_this_order_the_same",
+   "placed": "packet: placed by received_time_ns, STRICTLY earlier than the signal's nanosecond (no tape position on the row for that instant)",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 7: root/store.py:149-154: received_time_ns is the restating record's own receive time",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "vendor-restatements",
+   "columns": "our_book_has_this_order_the_same",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (root/rows.py:228, the body that sets it was not read)",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 7",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "book-pictures",
+   "columns": "all",
+   "placed": "packet: placed by the tick at picture_position (that tick's received time from the rows, the tape position breaking a tie)",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 8: root/store.py:84-100, :129, :134: a picture is the book at the tick picture_position; took_place_received_time_ns is each order's own placement time, at or before it",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "research-trace-first-steps",
+   "columns": "all",
+   "placed": "packet: placed by first_step_received_ns, the row's position breaking a tie",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 9: root/research_trace.py:160, :176-177; the names of its columns were not read: the builder reads NAMES and the reviewer of the change checks the by-time read is at or before the tick (docstring :8-11)",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "trade-renders-index",
+   "columns": "all",
+   "placed": "the crypto and ng program's own trades: out of the packet and out of the afterwards layer (his rule; Claude's reading, his to correct)",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 10: root/trade_renders.py:359-366: one picture for every trade of the program",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "peak-lives",
+   "columns": "all",
+   "placed": "packet: placed by the LATER of known_received_time_ns and end_received_time_ns, STRICTLY earlier than the signal's nanosecond (its positions are stored as decimals)",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 11: markets-data desktop-peak-lives-on-clock-20261117/lives.py:30-54, :66 (written by a Desktop program, not by root/): for a 20-second peak the end is later than the known time, for a no-window peak earlier",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "native-episodes",
+   "columns": "all (each line of the file is one row)",
+   "placed": "packet: a line is placed by its own emitted_at_recv_ns, STRICTLY earlier than the signal's nanosecond (no tape position on the row for that instant), with the fields as written on THAT line; nothing from a later line of the same candidate is joined onto it",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 12: root/dipole_peaks.py:169-185: emitted_at_recv_ns is the instant a line was written",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "dipoles-pinned",
+   "columns": "all",
+   "placed": "afterwards layer (unchanged): the scout could not determine a column that is at or after all the others",
+   "shown_by": "scout run 236, ../scout-20261124/SCOUT_RUN_236_TICKET_38_UNREAD_LAYERS.md, item 5: root/dipole_renders.py:112-136: the after-birth values are read one second after the birth and one column depends on the NEXT dipole",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "trade-legs-6pm-to-8pm-legs, -stretches, -trades",
+   "columns": "all",
+   "placed": "afterwards layer (unchanged; not asked of the scout: whether these tables exist for the other trade days is his)",
+   "shown_by": "the sheet, its last section",
+   "replaces": "the entry or entries of this layer above that cover these columns"
+  }
+ ]
 }
