@@ -10095,3 +10095,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   5: 161 and 243; the sixth or later: 142 and 161. Kept in git: the receipt and the counts
   (`paper-trading-20261123/item48-20261129/`). NOT IN GIT: the table itself (69 MB), until he says where it is kept; it is
   made again in three minutes. STILL HIS: where the table is kept; the go for the other three trade days.
+- THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` exited 0. Its last
+  line: `COUNTS runs=426 not_audited=0 record_only=106 with_own_row=206 outside_roster=27 auditor_runs=114 no_report=0
+  plan_no_line=9`. `--ticket` exits 0 for 49, 07, 08, 40, 41, 05, 48 and 50.
+- THE CLOSE OF THE THIRTY-THIRD SESSION (he asked "Is it time for a new chat?"; answered yes). MARKED IN THIS SESSION: 08, 49,
+  07; TWENTY-NINE of the 51 (ticket 50 added). MADE: the check owed and its cause; the number's remainder out of the
+  record and the graph; all 30 rule versions tied; the 30 minute test built, read, run once on his go with the page
+  live, its faults mended; every trade's own line; ticket 48's program built, read, passed, and run once on trade
+  day 2023-10-02; ticket 50 opened for the hold rule. NOTHING IS IN FLIGHT. The working copies and the scratch copies
+  are removed. Start page AK holds all of it and what is owed (its foot at the close).

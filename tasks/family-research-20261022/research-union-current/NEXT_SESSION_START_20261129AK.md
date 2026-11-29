@@ -122,3 +122,33 @@ AI's list not yet put to him; whether the test's Render service `ng-paper-test` 
   this line.
 - THE MANIFEST ENTRIES of this session's files are made through markets-data `05085359` (99 added, 13 brought to
   their files); files added after it are owed. Start pages are not entered, as before.
+
+## THE FOOT AT THE CLOSE (added at the close of the thirty-third session; where it differs from what stands above, this holds)
+
+- NOTHING IS IN FLIGHT. Every run of the session has handed back and is recorded with its report word for word and
+  its transcript. `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0 at the close: `COUNTS
+  runs=426 not_audited=0 record_only=106 with_own_row=206 outside_roster=27 auditor_runs=114 no_report=0 plan_no_line=9`;
+  `--ticket` exits 0 for 49, 07, 08, 40, 41, 05, 48 and 50.
+- THE LIST IS NOW 51 TICKETS (ticket 50 was opened on his word "Yes for hold rule"); TWENTY-NINE ARE MARKED. Not marked:
+  05, 10, 11, 17, 20, 22, 23, 24, 28, 29, 33, 34, 35, 36, 40, 41, 42, 44, 45, 47, 48, 50.
+- AGENT RUNS RECORDED IN THIS SESSION: 405, 406, 419 to 435 (419 three hand-backs; 423 four; 428 three; 430 two; 432
+  two). No plan in git is left unstarted from this session. THE NEXT NEW RUN IS 436.
+- HEADS at the close: Markets `ccr-3809c430-7fecp0` at `289c6ce`; the platform at `5334617`; markets-data: the commit that
+  holds this line. The test's page `ng-paper-test` still runs the platform's `5eef294` and shows the run; HE SAID IT IS
+  KEPT AND REUSED: the mended page code is deployed to it (Render tools, a manual deploy of the branch tip) when the
+  next run is prepared; its token and view password are set anew then.
+- THE 30 MINUTE TEST: run once, kept (`paper-trading-20261123/trials-20261129/30-minute-test-from-the-sheet-9c738b138d67400ab24718466c34041f/`).
+  The four faults it showed are mended in the build (Markets `38e0962`, `17fd4d5`; the platform `5334617`; auditor 435);
+  the main session's own run of `test_row_feed_run.py` on the tip: 27 passed (with `PLATFORM_DIR` set).
+- TICKET 48: THE ONE RUN ON TRADE DAY 2023-10-02 IS MADE (45,340 lines in 170.5 s; its counts and receipt in
+  `paper-trading-20261123/item48-20261129/`). The table itself (69 MB) is NOT in git and is gone with the machine: it is
+  made again in three minutes by the command in `COUNTS_20231002.md`. HIS: where the tables are kept; the go for the
+  other three trade days.
+- TICKET 50 (the hold rule), OPENED, nothing built: OWED FIRST BY THE NEXT SESSION, in order: (1) put ticket 48's counts
+  to him if he has not answered them, with the two things that are his (where the table is kept; the go for the
+  other three trade days); (2) THE PLAN FOR TICKET 50, written from what is stored (ticket 48's table of 2023-10-02
+  and the run's own per-trade sheet: look at both before planning), read once by a reviewer, then put to him; a
+  claim registered and challenged before anything is tried; a run only on his go; (3) his word on the done-lines of
+  40, 41 and 05; (4) the sheet; ticket 47 LAST.
+- THE MANIFEST ENTRIES of this session's files are made through the commit before this one (112 added in all; entries
+  brought to their files); start pages are not entered, as before.
