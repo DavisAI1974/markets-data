@@ -9094,3 +9094,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   be confirmed on more. How the cut-off -0.20 itself was chosen is not said in the three files. SO: the scale is
   the same as ours (the first decider's doubt on that is settled), but the SPAN is not: the crypto figure is over
   30 minutes and the first decider puts it on the 20-second line.
+- HIS WORDS (Greg, 2026-11-29, thirty-first session): "Definitely bring over codex. Don't use crypto number". DECIDED BY
+  HIM, both:
+  - CODEX'S DOCUMENTS ARE BROUGHT OVER AND READ. The two the rule files name (`strategy-20261123-codex/EVIDENCE.md`,
+    34 lines; `VERSIONS.md`, 171 lines) are in the working branch since markets-data `7f6f9019`, byte for byte from
+    `ad109214`; they are read into claims by scouts 384, 385 and 386 (limits told to him before; started after the
+    second write; audited by run 387), so the thirteen CX rule versions of the platform can be tied (ticket 07).
+    TAKEN AS, his to correct: the two documents; the rest of Codex's folder on `codex/ng-blind-20261123` (its
+    access record, its blind-formation note, its open questions, its observation pages and tables, its script) is
+    not brought over unless he says.
+  - THE CRYPTO NUMBER IS NOT USED. The -0.20 of the first written decider does not decide anything of ours. TAKEN
+    AS, his to correct: the first decider is NOT tried, in the 30 minute test or in any run or loop; it stays in
+    git as a record, registered and challenged, nothing of it taken out (a record is only added to); the second
+    decider, which carries no number, is the one that is tried; no natural gas figure is measured in its place
+    (that calculation was the other way put to him, and he did not take it). FOR A BUILDER, one small point, to
+    be sent on by message: the first decider's page and the loop's control file say in plain words that it is a
+    record and is not run, with his words and the date. Question F of the sheet is ANSWERED: do not ask again.
