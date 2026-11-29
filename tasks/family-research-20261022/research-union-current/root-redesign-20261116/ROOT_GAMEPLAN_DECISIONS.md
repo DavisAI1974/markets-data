@@ -8390,3 +8390,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   reply before starting it. WHAT IT IS NOT READ AS: a go for anything through the engine or the tape, a paper run,
   the 30 minute test of the deciders, a swarm, a token test, Frankie, Granite, a pod, AWS, or anything to the
   trunk. Each of those is still told to him with its limits and needs his own go.
+- THE ONE RUN RAN WHOLE AND TICKET 43 IS MARKED DONE (2026-11-29, twenty-eighth session; eleven of the 48). GitHub run
+  10 (id 46223991339) ended in success at 04:22:13 UTC, every step. Paper run `7be0085aaafd44478039048fdbc87512`:
+  trade day 2023-10-02, five minutes of the stored tape, no decider, no answers, no model. Its receipt says the
+  live graph follower was started one second after the run's first publication, by the run itself. The follower's
+  graph is kept on `graph-follow/7be0085a...` (markets-data `2b6ddcec`): the deploy key may write that branch,
+  which was the step not proven before. The evidence is at the foot of `tickets-44-20261124/43.md`. THE GO IS USED:
+  any further run needs his word. NOT DONE: the follower's graph is not brought into the real graph (his word);
+  the follower's log could not be read from the session (GitHub's artifact store is outside its network).
