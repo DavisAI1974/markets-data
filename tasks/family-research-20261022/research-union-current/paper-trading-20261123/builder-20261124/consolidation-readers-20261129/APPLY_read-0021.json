@@ -1,0 +1,117 @@
+{
+ "read": "run:0021",
+ "what_this_is": "the pairs applied to the real graph for this read on 2026-11-29 (ticket 46): only the pairs the reviewer (run 277) marked A; each pair names the reader run that judged it; `read` is the read that added the later claim (for a pair the reader flipped it is not the read whose brief printed it: `brief_read`)",
+ "applied_with": "python3 -m tools.kgraph.consolidate --data /home/user/markets-data apply --read run:0021 --pairs <this file> --run run:0277",
+ "pairs": [
+  {
+   "new": "claim:f70880370dd9",
+   "old": "claim:46c8da3b54ee",
+   "why": "The open question whether the stream carries single orders is answered: the six rules that need them cannot run on the feed.",
+   "run": "run:0262",
+   "n": 5,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "answers the open question: the six cannot run because the feed lacks single orders"
+  },
+  {
+   "new": "claim:7370369c2365",
+   "old": "claim:8d19cda2cb4d",
+   "why": "VERSIONS.md no longer holds only Claude's 15 strategies, since CL16 and CL17 are now added after CL15.",
+   "run": "run:0262",
+   "n": 6,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "VERSIONS.md goes from 15 Claude strategies to 17 (CL16, CL17 added)"
+  },
+  {
+   "new": "claim:04d7a1cf6f1c",
+   "old": "claim:74ee2044b78c",
+   "why": "The count of strategies running on the feed is no longer 9 of Claude's 15; 26 now run and six cannot.",
+   "run": "run:0262",
+   "n": 7,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "9 running becomes 26 running (9 + CX15 + CL16/17), W after ROOT 5903"
+  },
+  {
+   "new": "claim:16770eafaac7",
+   "old": "claim:770dcb60c909",
+   "why": "Codex's 15 rules are no longer not started: rules_cx.py now holds CX01 to CX15, written by the builder agent.",
+   "run": "run:0262",
+   "n": 8,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "Codex's 15 rules go from not started to written in rules_cx.py"
+  },
+  {
+   "new": "claim:3442438091f0",
+   "old": "claim:8d14e105b457",
+   "why": "CL16 and CL17 are no longer absent from the code: checks now prove they open where the raw messages say.",
+   "run": "run:0262",
+   "n": 9,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "CL16/CL17 go from not in the code to checked in the code"
+  },
+  {
+   "new": "claim:a2fcabfbd08a",
+   "old": "claim:e37797071937",
+   "why": "Handoff W puts the claude/tasty-runner tip at 0772834, so the earlier statement that the code stands at afcf107 is no longer the tip.",
+   "run": "run:0269",
+   "n": 10,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "tip afcf107 (V), then 0772834 (W)"
+  },
+  {
+   "new": "claim:a2fcabfbd08a",
+   "old": "claim:645c09fe237e",
+   "why": "Handoff W puts the claude/tasty-runner tip at 0772834, so the earlier statement that it stands at 30b1dfc is no longer the tip.",
+   "run": "run:0269",
+   "n": 11,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "tip 30b1dfc (ROOT 5900), then 0772834 (W)"
+  },
+  {
+   "new": "claim:dda396ead6ec",
+   "old": "claim:e37797071937",
+   "why": "Handoff W puts the claude/tasty-runner tip at 0772834, so the earlier statement that the code stands at afcf107 is no longer the tip.",
+   "run": "run:0269",
+   "n": 12,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "tip afcf107 (V), then 0772834 (W)"
+  },
+  {
+   "new": "claim:dda396ead6ec",
+   "old": "claim:645c09fe237e",
+   "why": "Handoff W puts the claude/tasty-runner tip at 0772834, so the earlier statement that it stands at 30b1dfc is no longer the tip.",
+   "run": "run:0269",
+   "n": 13,
+   "brief_read": "run:0021",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "tip 30b1dfc, then 0772834"
+  },
+  {
+   "new": "claim:0fa2d6f9835c",
+   "old": "claim:ed36a07ee264",
+   "why": "The later handoff W reports the measured answer that the sandbox fills at the market as it is now while its stream is 900 seconds old, so the plan to record the stream to find the fill quote is settled.",
+   "run": "run:0268",
+   "n": 36,
+   "brief_read": "run:0032",
+   "reviewer_run": "run:0277",
+   "reviewer_mark": "A",
+   "reviewer_reason": "the plan (V:119), then the measured answer (W:28). The printed later/earlier labels were swapped; the reader's flip to W is right"
+  }
+ ]
+}
