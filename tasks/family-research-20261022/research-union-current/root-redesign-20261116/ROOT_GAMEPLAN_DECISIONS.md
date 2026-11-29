@@ -9760,3 +9760,27 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - THE MAIN SESSION'S OWN RUN, started in the first turn after this line is pushed: `test_ingest_artifacts.py` whole on
   the Markets tip `3e21540`, once, the data as it stands at the markets-data commit that holds this line. Nothing is
   written into `/home/user/markets-data` while it runs.
+- `test_ingest_artifacts.py` WHOLE ON THE MARKETS TIP IS IN (the main session's own run, once, Markets `3e21540`, the data as
+  it stood at markets-data `803470a8`): 3 failed, 27 passed in 546.54 s, exit code 1 (a fresh machine: nine minutes, not
+  the thirty of the partial clone). WHICH: the second check of the file (`test_a_builders_outcome_text_names_the_author`,
+  line 93), the check of what `main` prints (line 342), the check of the current-versions block (line 430). WHY, one
+  thing: ticket 49's own change. Each of the three still states that the first decider's program
+  (`tools/decider/programs/decider_v1.py`) was last written by run 87 at `04f4378`; its last commit is now `9173ca4`, in
+  which builder run 407 deleted the condition; builder 407's pass brought the first check's pin to `9173ca4` and left
+  these three. And the record could not name the new author: none of run 407's three lines names a commit in a field,
+  and the rule that reads a builder's outcome text finds no commit claimed in their wording (read with one direct
+  call of `ingest_artifacts._claimed_tokens` on each line: empty for all three), so the ingest wrote "none: made
+  outside the agent runs". THE MAIN SESSION'S OWN FAULT in it: the wording of run 407's lines. NOT a fault of the
+  deletion itself and not of the graph. DONE AT ONCE: a correcting line for run 407 naming its ten commits in the
+  field `commits`, each id checked in git (`ea0fcde`, `513d180`, `c5f8db8`, `9173ca4`, `5d0d444`, `370a609`, `8b2f66b`,
+  `c00a448`, `576223d`, `72b3208`). OWED BEFORE ANYTHING OF TICKET 49 IS MARKED: builder 428 brings the three checks to
+  the fact, nothing loosened (40 tool calls, 350,000 tokens, 60 minutes), its auditor 429 (12, 120,000, 15); then
+  the file whole once on the tip. With these two the session's token limits add to 4,940,000.
+- TICKET 48'S PLAN IS WRITTEN AGAIN AS A READING OF STORED ROWS (a section added at the foot of
+  `paper-trading-20261123/tickets-44-20261124/PLAN_48_HOW_LONG_THE_RUN_LASTS_20261129.md`; NOTHING IS CALCULATED): a step
+  line's tick is a row of the trade day's sheet; the line of the table is that row as it stands with the row of every
+  per-tick column file beside it, split by the known-at table as the feeder of the 30 minute test splits it; the steps
+  left stand only afterwards (the move's stored steps in all minus the step's own number: the one subtraction the go
+  is asked for); a stored layer with no row for every tick is named as not laid. Looked at before planning, as he
+  said: the kept report of scout 394 (the step line's 32 columns), the known-at table's entries for the research
+  columns, the feeder's walk. NEXT: reviewer 405's one read and auditor 406; then the go is put to him.

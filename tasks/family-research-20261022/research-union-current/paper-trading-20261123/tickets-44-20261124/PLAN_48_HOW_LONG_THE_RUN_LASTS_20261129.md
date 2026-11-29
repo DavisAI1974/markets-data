@@ -125,3 +125,58 @@ for the reviewer; if it says yes, the gate is run on group B before the table is
 5. The leakage rule as written: is the assertion on every line enough, and is the `odcore` gate to be run?
 6. Anything here that averages, pools, caps, ranks, drops a layer, or puts an afterwards value where a decider at
    the instant could read it.
+
+## WRITTEN AGAIN AS A READING OF STORED ROWS (2026-11-29, thirty-third session). NOT RUN. NOTHING IS CALCULATED.
+
+Greg, 2026-11-29: "You need to find the single day excel sheets to see the different data layers. The calculation have
+already been done for each tick"; "We don't know how many steps are left in the trade. That's what we need to be figuring
+out from the data". From here to the foot these are the plan's words; where they differ from what stands above, these hold.
+
+WHAT WAS WRONG ABOVE (the main session's fault, said to him): group B laid the layers beside a step by a joining program
+(`line_at` for the two lines; "the newest row known by then" for every other layer), as if what was in play at a step
+had to be worked out. It does not. A STEP'S TICK IS A ROW OF THE TRADE DAY'S SHEET, and everything in play at that tick
+is already on that row and on the same row of the column files beside it.
+
+THE READING, which replaces groups A, B and C and "Where the code goes" above:
+- THE LINES are the stored step lines as before (`calc-move_steps-facts-<trade day>`, `fact` = step): 45,340; 48,145;
+  48,493; 46,015, each count proved against the stored table before anything is written.
+- FOR EACH STEP LINE, its `known_position` is a place on the tape, and that place is one row of the sheet (the stored
+  rows `rows-<trade day>-part*.parquet`, 408 columns, with each calculation's column files beside them in the same row
+  order, among them `calc-research_columns`: the exhaustion line, the dipole line and the information measure as they
+  stood at that tick). THE LINE OF THE TABLE IS THAT ROW AS IT STANDS: the step line's own 32 columns, the row's 408
+  columns, and the row of every per-tick column file at the same row, every column under its stored name
+  (`<layer>.<column>`), nothing changed, nothing looked up at an earlier place, nothing worked out.
+- WHAT IS KNOWN AT THE TICK AND WHAT ONLY AFTERWARDS is read from the known-at table, the same way the feeder of the 30
+  minute test reads it (`tools/kgraph/known_at.py` `split`, used at `tools/decider/feed_rows.py`): the columns it places
+  at a tick stand in the line as IN PLAY; the columns it keeps `afterwards` stand in their own group, each named
+  `after.<layer>.<column>` (the research columns write how a move or a hump ENDED on the tick where it BEGAN: those are
+  afterwards); the columns it marks `out` (the crypto and ng program's own trades) are not written.
+- THE STEPS LEFT ARE THE UNKNOWN AND STAND ONLY AFTERWARDS: `after.steps_left` = the move's stored `steps_in_all` (its
+  closing line in the same stored table, the same move, direction and `move_start_position`) minus this step line's own
+  stored `step`; `none`, never 0, for a move with no closing line. `after.next` = WITH where a step is left, AGAINST
+  where none is, `none` for a move still going. THESE TWO ARE THE ONLY VALUES NOT COPIED FROM A STORED ROW: one
+  subtraction of two stored numbers of the same move, and its reading as a word. That is what his go is asked for.
+- NOT LAID BESIDE A STEP by this plan: a stored layer that has no row for every tick (the tables of facts and the
+  other files that are not row files), except where the sheet already pins it to a tick's row. Each is named in the
+  receipt as not laid, with its count of rows: a list of what a later plan may add, not a silent drop.
+- THE COUNTS are as above (each trade day alone; a column that holds a word, a side or a sign is counted against
+  `after.steps_left`; a column along a scale gets no cut-off and no table; no rate, nothing pooled, ranked or capped).
+- THE CODE is small: a program that walks the trade day's rows through the rows gate of `root/tape.py`
+  (`rows_for_calculations`), keeps the rows whose place is a step line's `known_position`, splits each by the known-at
+  table, and writes the line and the receipt. Whether it lives beside `root/research_threads.py` or uses the walk
+  already built and read for the test (`tools/decider/feed_rows.py` `walk`) is for the reviewer to speak to.
+  `research_threads.py`, its tables and its receipts are not touched; no tape file is opened; nothing stored is made again.
+- THE LEAKAGE RULE: the IN PLAY group holds only columns of entries of the kinds `tick`, `known`, `moment` and `end`
+  of the row at the step's own place; the program asserts it for every line and stops if one column is not; the
+  afterwards group is never read into it. The run for his go, the canary (trade day 2023-10-02 alone, its rows are on
+  the machine) and the limits told at the go stand as written above.
+
+FOR THE REVIEWER'S ONE READ (run 405), in place of questions 2, 3 and 4 above; 1, 5 and 6 stand:
+2. A step line says what was in play "once that tick was done", and its `known_position` names that tick. Is the row
+   of the sheet at that place, and the row of each per-tick column file at that place, the state at the SAME moment
+   for every layer the known-at table places at a tick? Name any column file whose row at a place is written before
+   that tick's own effect, or after a later one.
+3. Where the program lives, and whether it may use `feed_rows.walk` as it stands for a whole trade day.
+4. Which stored afterwards columns already hold a move's steps in all or its steps left (the research columns of the
+   prefixes `leg__`, `bid_run__`, `ask_run__` on the tick where the move began), so that `after.steps_left` is READ
+   where it can be and subtracted only where it must be. Name the column for each kind of move.
