@@ -1,8 +1,8 @@
-# Builder run 244 (Sonnet): the standing failing checks, the reads check, the manifest command (four hand-backs)
+# Builder run 244 (Sonnet): the standing failing checks, the reads check, the manifest command, ticket 46's narrowed rule (five hand-backs)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 4
+## Hand-back 1 of 5
 
 # Builder run 244 (Sonnet): the two standing failing checks
 
@@ -43,7 +43,7 @@ You asked that the Source come from `git show` whenever the piece names a commit
 - Bash: 11
 - Total: 27 (the hand-back apart)
 
-## Hand-back 2 of 4
+## Hand-back 2 of 5
 
 # Builder run 244 (Sonnet), second hand-back: the reads check
 
@@ -71,7 +71,7 @@ Nothing. The earlier deviation is unchanged: the working copy is used when the f
 ## Limits
 Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more here, 35 in all (Grep 2, Read 1, Edit 1, Bash 4). The model-call and token figures are not counted by me.
 
-## Hand-back 3 of 4
+## Hand-back 3 of 5
 
 # Builder run 244 (Sonnet), third hand-back: the same glob in two more files
 
@@ -90,7 +90,7 @@ Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more her
 
 Before running I fast-forwarded wt-b244 to origin's tip. My stay on this group ends here.
 
-## Hand-back 4 of 4
+## Hand-back 4 of 5
 
 # Builder run 244 (Sonnet), fourth hand-back: the manifest command
 
@@ -132,3 +132,91 @@ On the scratch clone at the real HEAD, with `--source "written in the paper-trad
 
 ## Tool calls
 This point took 7 Bash calls and 0 others, so the whole stay is about 58 by my count (35 at the second hand-back, 15 for the third, 8 here), over the plan's 35.
+
+## Hand-back 5 of 5
+
+# Builder run 244 (Sonnet), fifth hand-back: ticket 46, the narrowed rule
+
+Pushed as 7b667d7. test_consolidate.py runs whole: 14 passed (12 before, 2 added), 366 s.
+
+Correction to the order you gave: I wrote the code before the two new checks, so the failing check did not come first. The old checks that state the old rule were pointed at `--wide`; none was loosened. In the old reach check, `n_pairs` now comes from a separate narrowed brief.
+
+## Step 1: measured on a scratch copy of the real graph
+The 32 hand links were set aside as the known pairs. Pairs are summed per read over the 15 reads, 2694 claims, with same-read pairs listed once.
+
+| rule | pairs | of the 32 |
+|---|---|---|
+| present: any shared named thing | 16,679 | 22 |
+| named by at most 5 claims | 1,463 | 5 |
+| at most 10 | 4,150 | 9 |
+| at most 19 | 9,712 | 22 |
+| at most 20 | 9,865 | 22 |
+| at least 2 shared things | 1,062 | 4 |
+| not the same document | 11,204 | 11 |
+| at most 5 and not same doc | 819 | 2 |
+| at most 10 and not same doc | 2,533 | 5 |
+| at most 20 and not same doc | 6,158 | 11 |
+| at most 5, or 2 shared | 2,297 | 7 |
+| at most 10, or 2 shared | 4,776 | 11 |
+| at most 20, or 2 shared | 10,032 | 22 |
+| words only: 2 shared words, each used by at most 5, 10, 20 or 40 claims | 321 / 949 / 2,726 / 6,700 | 2 / 3 / 7 / 11 |
+| words only: 1 shared word at 10, 20 or 40 | 14,559 / 44,951 / 119,866 | 6 / 14 / 22 |
+| at most 20 and 2 words at 10 | 450 | 2 |
+| at most 20 and 2 words at 40 | 1,611 | 8 |
+| at most 19, or 2 words at 10 (chosen) | 10,211 | 23 |
+| at most 19, or 2 words at 40 | 14,805 | 25 |
+
+For the no-mention claims, a rule of two uncommon words at 10 gives 103 of the 727 a candidate; at 20, 224; at 40, 405. The 10 hand links the present rule misses share no named thing at all.
+
+## The rule chosen
+A pair is proposed when **either** the two claims share a named thing that at most 19 claims of the graph name (`SPECIFIC_MAX`), **or** their texts share at least 2 uncommon words (`WORD_MIN`). An uncommon word has 4 letters or more, is not in a stop list, and is used by at most 10 claims (`WORD_MAX`).
+
+- 19 is the smallest figure that keeps all 22 links the present rule reaches. It is fitted to those 32 links; the docstring says so.
+- The word clause adds 499 pairs and reaches one more link, 23 in all.
+- Result: 10,211 pairs against 16,679, which is 6,938 left out (kept 9,741, word-rule-only 470).
+- The docstring of tools/kgraph/consolidate.py holds the rule, its figures and why. The README step 6 is updated.
+
+## Nothing dropped silently
+- The brief's foot says "the present rule proposes N pairs: K here, L left out", with the reason and the kinds.
+- `brief --wide` writes the present rule's whole list, with no foot.
+- `apply` writes `no_candidate` (the claim ids) and "no candidate" on the Task, and `status` still counts those claims as through the step.
+- The checks cover: reach by id from SUPERSEDES.jsonl (23 reached), the figures 10,211 / 16,679 / 6,938, the foot adding up to the present rule's count for each read, `--wide` matching the independent count, and the no-candidate Task.
+
+## The 15 narrowed briefs
+They are in /home/user/tmp-pytest/consol-narrow/, one file per read, written from the scratch graph with the 32 links standing. That leaves **10,177 pairs and 5,147,252 bytes (5.1 MB)**. It is still about 1.3 million tokens at 4 bytes a token (my estimate).
+
+| read | pairs | bytes |
+|---|---|---|
+| 0018 | 783 | 418,380 |
+| 0021 | 1,069 | 532,462 |
+| 0022 | 1,639 | 855,671 |
+| 0023 | 922 | 455,262 |
+| 0024 | 1,093 | 606,528 |
+| 0032 | 549 | 263,803 |
+| 0033 | 142 | 71,295 |
+| 0070 | 256 | 118,916 |
+| 0071 | 249 | 115,513 |
+| 0072 | 412 | 217,276 |
+| 0073 | 1,226 | 602,197 |
+| 0074 | 1,134 | 544,016 |
+| 0075 | 316 | 148,081 |
+| 0076 | 220 | 115,322 |
+| 0092 | 167 | 82,530 |
+
+## The 9 of the 32 not reached
+Each pair shares no named thing, and fewer than 2 uncommon words. The shared words are shown with the number of claims using each. The ids are the later claim first, then the earlier one.
+- 4846a446f550 over b135ad1c86f1: draft 24, head 11, paper 203.
+- 6e46d8c2e22a over 74ee2044b78c: no shared word.
+- 6e46d8c2e22a over 770dcb60c909: builder 101, codex 166, rules 99.
+- 7299ac8eaa9f over e79046e3d69d: claude 234, render 26.
+- 8165fcba0149 over 82040f0e45f9: greg 605.
+- cb3f640df83d over 9de07861d12c: builder 101, committed 21, pushed 33, work 55.
+- e33dc2451acd over 170a98938fbb: data 110, graph 134, markets 135.
+- e33dc2451acd over 45cfc0b14822: built 131, data 110, graph 134, markets 135, stages 32.
+- e33dc2451acd over 92968610fe89: stages 32.
+
+Reaching these means looser word rules (2 words at 40 gives 14,805 pairs for 25 of 32). I did not adopt that.
+
+## Open
+- The counts above come from the graph at its present state; yours (16,057) was taken a little earlier, which accounts for the difference from 16,647.
+- Tool calls: about 22 in this stay, 80 in all against the plan's 35; I did not count model calls or tokens.
