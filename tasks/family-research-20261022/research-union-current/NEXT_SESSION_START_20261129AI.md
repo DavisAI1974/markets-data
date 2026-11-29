@@ -154,3 +154,10 @@ The gos still to come: ticket 11's trial; the loop; the swarm; the token test.
   tip is owed, since `rule_versions.py` gained seven lines; (4) the commands for the write are at the foot of its
   report (`builder-20261124/BUILDER_RUN_368_TICKETS_07_08_THE_TIES.md`); the revised claim file is in a scratch folder
   of the machine and is made again by `rule_ties cited-claims --write-revised`.
+- ADDED LATER STILL: auditor 359 handed back and is recorded (builder 367: no limit passed, two whole-file runs only, every
+  put-back undone; the stopped runs 358 and 326 have their rows). `auditor_called` now lists two runs as not audited:
+  362 (stopped) and 368; auditor 364 gives them their rows after reviewer 363. `auditor_called --ticket 44` exits 0.
+  Builder 368 is sent on by message (the same run) to pin its checks to markets-data `94d4f788`; it keeps its working
+  copy `/home/user/wt/b368` for the reviewer's points. The branch `b358` still stands in the Markets checkout at
+  `080e5d3` from the stopped run 358: it holds nothing and may be deleted. Still in flight: builder 368 (second part),
+  reviewer 382.
