@@ -233,3 +233,6 @@ STILL HIS: the plan for the hold rule when it is put to him, and its go; the wor
 - The plan's A and B (which line is the flow; whether a side-of-zero read is a ground): WITHDRAWN by the main session; his rules already read both lines by their side of zero.
 - The plan's C (the done-line's wording): "We started with 32 initial strategies with the expectation that we would do research on everything in the excel sheets to build the rest of them." The hold rule is read from the sheet and ticket 48's table, per cell and per trade.
 STILL HIS: the go for the research read of the half hour (the 248 step lines, every in-play column against whether the move went on); whether ticket 09 stays marked; what "the depth" means in ticket 39; and the list carried above.
+
+- The go for the research read of the half hour: "Go research in the next chat". Given; made first by the next session.
+- Many options, no strategy dropped: "applies to all and not just the closing".

@@ -124,3 +124,12 @@ expectation that we would do research on everything in the excel sheets to build
   against with the flow on its side, and what the research read adds); an option not picked is recorded with its
   disposition. The plan's section 4 ("Forms NOT chosen") is withdrawn. The research read shows what each option does,
   cell by cell; it does not crown one.
+
+- HIS LAST WORDS OF THE SESSION: "Go research in the next chat. And the multi option, no strategy dropped applies to all and
+  not just the closing". SO: (1) THE GO FOR THE RESEARCH READ IS GIVEN: THE NEXT SESSION MAKES IT FIRST, without asking again,
+  exactly as worded above (the 248 step lines of the half hour from the kept table; every in-play column that holds a
+  word, a side or a sign against whether the move went on or ended; per cell; each line its own; nothing picked
+  because it scores; stored files only; the one line whose move ends after 19:00 set apart), tells him before it
+  starts what it will write, and keeps the result in `paper-trading-20261123/item48-20261129/`. The go is for that one
+  read. (2) MANY OPTIONS, NOTHING DROPPED, HOLDS FOR EVERYTHING a decider answers (openings, takes and skips, the hold, the
+  close): nothing built narrows a set of options to one; an option not picked is recorded with its disposition.

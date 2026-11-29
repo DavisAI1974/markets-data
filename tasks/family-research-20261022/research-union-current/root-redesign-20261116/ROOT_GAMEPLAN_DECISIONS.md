@@ -10377,3 +10377,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the research read of the sheet adds. What the research read is for: what each option does, cell by cell and trade by
   trade, so the decider's pick at the tick rests on the layers; not to crown one and delete the rest. A closing option
   the decider did not pick is recorded with its disposition, as a skipped signal is.
+- HIS WORDS AFTER THE CLOSE WAS WRITTEN (Greg, 2026-11-29, thirty-fourth session): "Go research in the next chat. And the multi
+  option, no strategy dropped applies to all and not just the closing". DECIDED BY HIM, two things:
+  - THE GO FOR THE RESEARCH READ IS GIVEN, TO BE MADE IN THE NEXT CHAT, as it was put to him: the half hour of trade day
+    2023-10-02 (18:30 to 19:00 Eastern) from the kept table (markets-data `research-steps-20231002`, `c373dcb`): its 248 step
+    lines, every in-play column that holds a word, a side or a sign laid against whether the move went on or ended
+    there, in each cell (kind of move, direction), each line its own, no rate as a last word, no column picked
+    because it scores; stored files only; nothing held back opened; the one line whose move ends after 19:00 set
+    apart. Nothing of it was run in this session. The go is for that one read and nothing wider.
+  - MANY OPTIONS, NO STRATEGY DROPPED, HOLDS FOR EVERYTHING, NOT ONLY THE CLOSING: the openings, the takes and skips, the hold,
+    the close and whatever else a decider answers. No one rule is picked for a thing and the others deleted; the
+    agents pick from the options at the tick; an option not picked is recorded with its disposition. Nothing built
+    from here on narrows a set of options to one.
