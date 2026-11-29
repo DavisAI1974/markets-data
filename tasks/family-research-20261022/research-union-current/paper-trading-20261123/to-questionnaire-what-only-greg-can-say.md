@@ -90,3 +90,17 @@ The detail is at the foot of `tickets-44-20261124/PLAN_38_EVERY_LAYER_20261124.m
 ### `root/dipole_peaks.py` may put a polarity Native wrote only on its later closing line onto the earlier recognized line and into the per-tick counts (read in the code; NOT checked on the data): may a reviewer check it against Native's stored record for the four trade days?
 
 >
+
+## ADDED 2026-11-29 (twenty-seventh session): three from the builders' and reviewers' work. None holds a builder.
+
+### The platform's `inputs.py` imports `LEAN_NS` and `LINE_NS` (the 60 and the 20 seconds) from `crypto_ng.tick`, beside `reads` and `line`. Your rule names only the two functions. Allow those two constants as well (they are the formulas' own spans, so the platform cannot drift from them), or not?
+
+>
+
+### Seven of the platform's unit checks still use stand-in book and message values (three book checks, two window checks, two series checks): no kept record holds a whole book or raw messages. May those checks READ a few real messages and one whole book from the stored tape of one of the four trade days (read only, nothing through the engine), or do they stay as marked stand-ins?
+
+>
+
+### The first decider (`decider_v1`) uses the figure -0.20 for a strong divergence, which comes from the crypto research. Keep it as the starting figure, or is the figure yours to give?
+
+>
