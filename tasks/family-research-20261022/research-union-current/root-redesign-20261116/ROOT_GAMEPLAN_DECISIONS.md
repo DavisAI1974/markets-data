@@ -10054,3 +10054,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   F4 were written in the same call as their code. NOT DONE, said to him: the page fixes are in git and are NOT on the
   live test page (`ng-paper-test` still runs the platform's `5eef294`, the commit the run used).
 - START PAGE AK is written and pushed (so the state is not lost); its foot is brought up to date at the close.
+- TICKET 48, BEFORE ITS ONE RUN (his go: "go 48"): builder 432's one pass on reviewer 433's six points is in (Markets
+  `724c0a3`, `8a6b7d5`, `db611e5`, `f02fa2e`, `890d676`, `5a96141`, `58e91ca`, `289c6ce`, each checked in git): the facts that still
+  stand at a step are laid for five layers by their opening line only (two layers named as not laid: no stored
+  closing key); the compare of each value's own key; native-episodes laid; the counts by each stored value; the
+  table written in parts; an option that walks the rows 40 columns at a time (2.1 GB on 200 step lines against 11.5
+  GB in one walk). AUDITOR 434 (builder 432, reviewer 433): no plan limit passed; no run above 200 step lines; only
+  the two allowed files touched; and, made exact: TWO checks and TWO small program runs of builder 432 fell beside
+  the 30 minute test between 20:22:15 and 20:25:36 UTC, the last pair inside the stretch (the run's README says which
+  ticks to read apart). THE MAIN SESSION'S OWN RUNS ON THE TIP, each file whole, once: `tests/root/test_research_steps.py`
+  33 passed in 449 s (Markets `289c6ce`); `tests/agent_program/test_row_feed_run.py` 27 passed in 70 s (Markets `17fd4d5`,
+  the platform `5334617`). `auditor_called --ticket 48` exited 0; the whole check: `not_audited=0`. THE ONE RUN STARTS
+  NOW, as it was put to him: `python3 -m root.research_steps 20231002 --rows <the stored files of root-rows-20231002
+  at 360fdaa> --out <a folder outside git> --row-columns-per-walk 40`, trade day 2023-10-02 alone, stored files
+  only, 45,340 step lines, held to 30 minutes. The gate of `odcore/leakage.py` is not run on it (the table opens no
+  trade and states no result; the plan's own rule compares every value's key on every line); said to him.
