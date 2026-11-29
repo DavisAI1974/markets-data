@@ -8741,3 +8741,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
     and 339, each 6 tool calls, 250,000 tokens, 15 minutes; their auditor 340, 14, 150,000, 15 minutes (900,000
     tokens together). The claims are loaded by the main session on a scratch copy first, in the session's second
     write into the real graph (with ticket 39's challenges), under the same rule as the first.
+- NO AGENT STOPS A PROCESS BECAUSE OF A LIMIT (Greg, 2026-11-29, thirtieth session, his next message: "And don't
+  have agents stop processes because of limits. They can go through to finish tasks"). DECIDED BY HIM, said
+  again: a limit is a figure reported against; an agent goes through to the finish of its task. HOW IT IS HELD:
+  the line is at the head of every brief of this session, word for word; a scout on Haiku that stops at its
+  tool-call figure all the same (the standing brief's finding) is sent on by message, the same run. The plan
+  files keep the line the plan tool writes ("the run stops ..."); the note beside it and the brief say what
+  holds. He did not answer questions A to G of the sheet in that message; they stand as put.
+- THE FOUR AGENT TYPES LOADED at that message. Sent then, each with the brief written for it before: reviewer 333
+  (ticket 09, the one read) and scouts 337, 338 and 339 (ticket 20's three reads, extraction mode). Their plans
+  were in git at `38d2703c` and `9dc6d0eb` before any started.
