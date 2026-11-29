@@ -1,8 +1,8 @@
-# Builder run 244 (Sonnet): the two standing failing checks
+# Builder run 244 (Sonnet): the two standing failing checks, and the reads check (three hand-backs)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 3
 
 # Builder run 244 (Sonnet): the two standing failing checks
 
@@ -42,3 +42,50 @@ You asked that the Source come from `git show` whenever the piece names a commit
 - Edit: 6
 - Bash: 11
 - Total: 27 (the hand-back apart)
+
+## Hand-back 2 of 3
+
+# Builder run 244 (Sonnet), second hand-back: the reads check
+
+Done. test_stage4b_extract.py, test_stage4c_grounding.py and test_stage7f_rule_versions.py each run whole and clean, with no skips. The commit is pushed to ccr-90468471-cjaqem.
+
+## Which side was at fault: the check's glob
+- Nothing in tools/ lists `graph/reads`. The code never globs for reads: they are passed to `load_result` by hand.
+- The only place the code names a pieces file is `extract prompt`. It writes `<out>.pieces.json` beside the brief (extract.py line 603), and `load` takes it back only as `--pieces` (line 589). So the code's own listing never hands a pieces file to `load_result`, and the pieces files are not reads.
+- The check's glob `run-*.json` also matched those lists. It now leaves out names ending `.pieces.json`.
+- Files in `graph/reads/` matching `run-*.json`: 24 before, 16 after. The 8 left out are the pieces lists of runs 70 to 76 and 92, and every one of the 16 real reads is still covered.
+- I did not touch the same glob at test_platform_scope.py:157 and test_stage4b_resolve.py:73. They are outside my files, and I did not run them.
+
+## Commit
+- 4b745fe changes only tests/agent_program/test_stage4b_extract.py: the listing line plus a comment saying why.
+- Before the checks I stashed my change and fast-forwarded wt-b244 to origin's new tip (2 commits), then restored the change. This is not a second failure.
+
+## Counts, run per file
+- test_stage4b_extract.py: 14 passed
+- test_stage4c_grounding.py: 12 passed
+- test_stage7f_rule_versions.py: 7 passed
+
+## Open
+Nothing. The earlier deviation is unchanged: the working copy is used when the file is there, and `git show` only when it is not.
+
+## Limits
+Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more here, 35 in all (Grep 2, Read 1, Edit 1, Bash 4). The model-call and token figures are not counted by me.
+
+## Hand-back 3 of 3
+
+# Builder run 244 (Sonnet), third hand-back: the same glob in two more files
+
+## test_platform_scope.py
+- Run whole with `-rf`: 1 failed, 6 passed.
+- The failure was `test_the_evaluators_real_answer_confirms_marks_and_lifts_provisional_ones`, with `AttributeError: 'list' object has no attribute 'get'`. This is the same cause as before: a pieces list handed to `load_result`.
+- Fix: the glob at line 157 now leaves out names ending `.pieces.json`, with the same comment as before. This is the only change.
+- Files before and after: 24 matched `run-*.json`, 16 are loaded. This is the same 24 and 16 as in the last hand-back; I did not count again.
+- After the fix the file runs whole: 7 passed.
+- Commit 36be9a8 is pushed to ccr-90468471-cjaqem.
+
+## test_stage4b_resolve.py
+- Run whole with `-rf`: 3 passed, 1 skipped, no failure. I left it unchanged.
+- Its loop at line 73 only loads the runs named in `READS_OF_RUN_25`, so a pieces list never reaches `load_result`.
+- I did not look up why the one test skips, because the message did not ask for it.
+
+Before running I fast-forwarded wt-b244 to origin's tip. My stay on this group ends here.
