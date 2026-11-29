@@ -104,3 +104,13 @@ The detail is at the foot of `tickets-44-20261124/PLAN_38_EVERY_LAYER_20261124.m
 ### The first decider (`decider_v1`) uses the figure -0.20 for a strong divergence, which comes from the crypto research. Keep it as the starting figure, or is the figure yours to give?
 
 >
+
+## ADDED 2026-11-29, later: two more. Neither holds a builder.
+
+### Ticket 46's last step, the consolidation run on the real graph: all 2,694 claims of 15 reads are "not yet"; the candidate pairs to be read come to 16,057 (7.9 MB, about two million tokens of reading on Sonnet); the hand pass of 2026-11-24 found 32 links. Run that read as it is, or first have a builder narrow the candidate rule (the reviewer found it reaches 22 of the 32 and floods the rest), then run it?
+
+>
+
+### Ticket 13 asks that every builder show its diff and wait for the main session's go. Every builder brief since the twenty-fifth session has said "the brief is the go", each change pushed as a commit marked PROPOSED and read by the reviewer afterwards, and today you said builders are not to stop. Keep it that way and close ticket 13 as answered by that, or go back to diff first?
+
+>
