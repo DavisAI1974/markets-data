@@ -154,3 +154,14 @@ Found by the reviewer's read of ticket 14 (run 183) and left unbuilt by builder 
 
 - The follower's graph question above (bring `graph-follow/7be0085aaafd44478039048fdbc87512` into the real graph, or leave it on its branch): "Leave". It stays on its branch as the evidence of ticket 43's one run; nothing of it is written into the real graph. He asked first what each does; what he was told is in the decisions file under "## Twenty-ninth session".
 - Ticket 16 (retiring the three `aws-*` agent files and the `aws-mcp` entry): "16 retire the 3". The three agent files are removed (builder run 321). The `aws-mcp` entry of `.mcp.json` is not covered by those words and is left as it is: STILL HIS, one word (remove it too, or leave it).
+
+## ADDED 2026-11-29 (twenty-ninth session): three more. None holds a builder.
+
+### Ticket 20 (the saving of the graph-built session start): the content test does not pass, and what it lacks is in documents not read into the graph. Give the go to read them, or say what "the content test passing" is to mean?
+A fresh scout answered ten questions, each from the graph's text for that question: six answered, three in part, one not in the text (who answers at the tick: your decision of 2026-11-24 is in the build checklist, which is not read into claims). Asked this way the ten texts are 229,767 characters; the old pile is 117,066. The record is at the foot of `tickets-44-20261124/20.md`.
+
+### Ticket 16, what is left: the `aws-mcp` entry in Markets `.mcp.json`. Remove it too, or leave it?
+You said "16 retire the 3" and the three agent files are removed. The ticket also names this entry; it was left as it is.
+
+### The second written decider (ticket 39) has no real state to be checked on until the first pass on tape. Is that as you want it?
+The data at the signal reaches a question only in a run with answers on, and none has been made. Its checks put stand-in states on real signal rows, each marked as changed; the state values in those checks are not market data. The first check on a real state is the 30 minute test (ticket 40), which is your go.

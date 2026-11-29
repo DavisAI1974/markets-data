@@ -8636,3 +8636,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   text cannot ask sixteen things. So the content test is run once more with a fresh scout given, for each
   question the pair did not carry, the graph's text for that question; the sizes are set down one by one,
   nothing added up into a mark, and whether that counts as "the content test passing" is his to say.
+- "WHEN THESE AGENTS ARE DONE START NEW SESSION" (Greg, 2026-11-29, twenty-ninth session). DECIDED BY HIM: the
+  session closes when the agents in flight have handed back. TAKEN AS: no new agent is started from here except
+  the auditors owed to the runs in flight (builder 327's is run 328; scout 331's is run 332, already out);
+  reviewer 325 (the challenge of the second decider's claims) and its auditor 326 keep their plans and are the
+  next session's; the main session's own check run on the scratch copy goes on, and what it has not finished by
+  the close is named on the start page. Then the start page, the auditor check and the drop-in.
+- TICKET 20'S CONTENT TEST DOES NOT PASS (scout run 331; its file has each question's line): six of the ten open
+  questions are answered when each is asked of the graph as its own task, three in part, one not in the text
+  (who answers at the tick: his decision of 2026-11-24 stands in a document not read into claims). The ten texts
+  are 229,767 characters against the pile's 117,066. Ticket 20 now waits on him (the reads, or what the test is
+  to mean) and goes on the sheet.
