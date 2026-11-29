@@ -9180,3 +9180,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   read against how long the move went on, not only against the very next step. No clock, no span. TAKEN AS, his to
   correct: it is a word on how staying in and getting out are judged; no rule file, exit rule or decider is changed
   on it by the main session; where the tables show something for the exits, it is put to him.
+- REVIEWER 390 HANDED BACK (ticket 48, the one read of the plan; its auditor 391 goes out). The plan is changed on its
+  five points and one more (the last stored read carried forward IS the line at a step's tick, ordered by place on
+  the tape; `gap_now` on every line; the leakage gate makes the line again from the shuffled arrays and is said not
+  to cover the after; steps left of a run still going is "none", never 0; the count proved against the stored
+  facts; steps in a marked settle stretch kept, marked and counted apart). THREE POINTS ARE HIS, put to him before
+  the go: whether this calculation may call the two line functions of `crypto_ng` exactly as they are (CLAUDE.md
+  lets nothing of that package be imported by a calculation; its one allowance names the paper runner); whether the
+  next step is the same quote's or either quote's; whether the gate tests about 1,486 ticks or every step.

@@ -85,3 +85,34 @@ trade day's last tick". The tables count, in each cell (trade day, bid or ask, u
 flow's sign), how many steps had 0 left, 1 left, 2 left and so on, each its own count; no mean of steps left, no
 rate. Like the after, the steps left are known only afterwards: they are in their own columns, named so, and are not
 part of what a decider would read at the step.
+
+## After the reviewer's read (run 390, `../reviews-20261124/REVIEW_RUN_390_TICKET_48_THE_ONE_READ_OF_THE_PLAN.md`): what is changed
+
+1. THE LINE AT A STEP'S TICK is the last stored read whose trade lies BEFORE the step on the tape, or whose leaving
+   moment is at or before the step: the stored line holds its value until its next read, and has a read of its own
+   whenever a trade leaves the span (`crypto_ng/tick.py` 77-112; `root/crypto_ng_tick.py` 103), so this IS the line at
+   the tick and no new line. Where a trade and a step share a nanosecond, the order is the place on the tape
+   (`position_on_tape`), never the nanosecond alone.
+2. EACH LINE ALSO CARRIES `gap_now` (the gap between the best bid and the best ask at the step's tick, as `quote_runs`
+   has it), so a moment when the book was crossed shows; no step is set aside for it.
+3. THE LEAKAGE GATE: `signal_at` MAKES THE LINE AGAIN from the shuffled arrays at each tested tick (a look-up in an
+   array made beforehand could never move and would test nothing). It tests the line's value at the tick. It does
+   NOT test the search for the read by its time, the after, the steps left or the tables: said here plainly. The
+   after and the steps left are held out of a decider's reach by their column names and by the rule, not by code.
+4. STEPS LEFT for a run still going at the trade day's last tick: "none (still going)", never 0; such steps are
+   counted in their own cell.
+5. THE COUNT OF LINES is checked against the run-started facts plus the further-step facts of each trade day, plus
+   the steps of the runs still going at its end (the tables in git do not say whether those are in their counts, so
+   148,585 is the figure to expect, to be proved by the build and said if it differs, with the difference named).
+6. THE SETTLE STRETCH (the reviewer's line beyond the ticket; the rule "exclude the settle window from every
+   backtest"): each line carries the stored settlement mark of its step's tick and of its run's end; a step in a
+   marked stretch is KEPT and marked, and the tables count the marked steps in their own cells, apart.
+7. WHERE THE LINES COME FROM is his word (below): a module in `root/calcs` may not open the stored line files
+   (`tests/root/test_tape.py` 120-131), and CLAUDE.md lets nothing of `crypto_ng` be imported by a calculation; its
+   one allowance names the paper runner only.
+
+STILL HIS, put to him before the go: (a) may this one calculation call the two line functions `crypto_ng.tick.reads`
+and `crypto_ng.tick.line` exactly as they are, as the paper runner may, so the lines at a step are the same formula
+and not a reinvention; (b) "the next price step" is read as the next step of the SAME quote (the best bid's run or
+the best ask's run), each quote having its own lines: or of either quote; (c) the gate at about 1,486 ticks (about
+5,944 makings of the line) or at every step (about 594,340).
