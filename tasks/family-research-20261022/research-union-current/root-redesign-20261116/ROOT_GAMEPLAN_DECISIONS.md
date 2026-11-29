@@ -8942,3 +8942,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
     session's reading scouts) and its auditor 366 (12, 120,000, 15).
   The token limits of the fourteen add to 3,810,000 (150,000 + 200,000 + 200,000 + 450,000 + 120,000 + 400,000 +
   150,000 + 250,000 + 120,000 + 700,000 + 450,000 + 200,000 + 250,000 + 120,000).
+- THE FOUR AGENT TYPES WERE REFUSED BY NAME IN THE FIRST TURN (the trap the start pages name): `frankie-performance-auditor`
+  was answered "not found" three times when runs 336, 356 and 357 were sent after the limits were pushed (markets-data
+  `e1d37ccc`) and told to him. NO RUN STARTED and no general agent was sent in a role's place. The six briefs of the
+  first group (auditors 336, 356, 357; reviewer 325; builder 358; scout 360) are written and wait in files outside
+  git; they go out at his next message.
+- PART (a) OF THE SECOND WRITE, TRIED ON A SCRATCH COPY (the main session, Markets `080e5d3`, a working copy of
+  markets-data `e1d37ccc` at `/home/user/scr/markets-data`): each of the fourteen kept reads copied under
+  `graph/reads/` (`run-03NN-<document>.json` and its `.pieces.json`) and loaded with `extract load --result --run
+  run:03NN --pieces`. All fourteen ended with exit code 0 and no refusal. Claims written and thrown out by the
+  loader's own check of each claim against its lines, each read its own figures: 337: 173 and 4; 338: 69 and 7;
+  339: 145 and 5; 345: 93 and 1; 346: 94 and 0; 347: 72 and 1; 348: 111 and 8; 349: 122 and 3; 350: 100 and 2;
+  351: 120 and 7; 352: 133 and 6; 353: 40 and 0; 354: 137 and 8; 355: 38 and 0. A thrown-out claim is kept as a
+  Task line with its reason; none is dropped. Files of `graph/` changed on the copy: the manifest, five edge files
+  and five node files. NOT MADE ON THE REAL GRAPH: part (b), the sixteen challenges, waits on reviewer 325; the
+  whole suite is run on the copy that holds both before the real write.
