@@ -8321,3 +8321,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the kept parts of run 244 after it went on; `test_stage4a_graph_store.py` against a record that gained correcting
   lines). A check on real data reads it from git at a named commit, or asserts only what stays true as the record
   is added to.
+- THE CLOSE OF THE TWENTY-SEVENTH SESSION IS HIS WORD (2026-11-29): "I don't want to run out of context"; "When
+  start new session?"; "Let's do new workflow in new chat". So: no new work went out; each builder out was told by
+  message to finish the point it was on, push and hand back; each was recorded and audited; the one run he allowed
+  for ticket 43 is left unused for the next session, with the form's values on start page AE. He asked whether he
+  can set Claude up in the platform repository to do the workflow: answered that access is there already and that
+  the workflow's own line lets only him start a run; put to him as a question on the sheet, not acted on.
+- MARKED DONE IN THE TWENTY-SEVENTH SESSION, each with its evidence in its ticket file and `auditor_called --ticket`
+  exiting 0: 15, 18, 19, 27, 37, 25, 46. With 03b, 21 and 31 that is ten of the 48.
+- THE WHOLE SUITE (ticket 44's piece), 30 check files run one at a time on fixed copies: 22 clean, 1 killed for
+  memory, 7 with failures, each named in `44.md`; five of the seven fixed the same session; kept in
+  `paper-trading-20261123/suite-20261129/`. It led to a real fault in the loader of agent runs (each load repeated
+  earlier revisions; fixed by builder run 221).
