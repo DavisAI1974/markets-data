@@ -1,0 +1,58 @@
+{
+ "alternatives": [
+  "CLAUDE.md:381 measures aligned_flow from imb_level and sign(price_drift) over the research's own window; the decider (decider_v1.py:113-118) puts the rule's SIDE in place of sign(price_drift) and the 20-second flow at the birth of the newest known dipole event in place of imb_level. Under this reading the skip is a veto of with-side trades whenever a past event's short flow ran against the side, which is the flow used as a direction call that CLAUDE.md:386 warns against, not the divergence read.",
+  "The -0.20 and ~65% are S36 crypto measurements (CLAUDE.md:379 labels the bullet 'S36'); nothing in the grounds speaks of natural gas, of the NYMEX tape, or of the horizon of the rules here, which close at the first step back of a quote (CL01, CL03, CL10 CLOSES lines). The 65% reversal may be over a horizon and a scale that do not exist in this decider's setting at all."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A packet of one of the seven rules where a dipole line carries our_flow_bought_20s_after and our_flow_sold_20s_after with (b-s)/(b+s), signed to the side, at or below -0.20, and decide() returns take or a tag other than [divergence] with no earlier condition firing.",
+   "record": "decide() output on a real packet of a paper run, set against decider_v1.py:110-121"
+  },
+  {
+   "observation": "The S36 source shows imb_level on a 0-to-1 scale with balance at 0.5 (as the EXHAUSTION wording 'COLLAPSING toward 0.5' at CLAUDE.md:382-383 suggests), so that -0.20 is not the same cut on (b-s)/(b+s).",
+   "record": "S36_NETCOST_BACKTEST_FINDINGS.md and the S36 handoffs on branch archive/crypto (named by CLAUDE.md, not admitted here)"
+  },
+  {
+   "observation": "On the NG tape, with-side entries of the seven rules taken when the event flow was at or below -0.20 reverse at the first step back no more often than the same rule's other entries, per rule and per cell.",
+   "record": "paper-run journals per trade, per rule (not opened here; not to be opened by this reviewer)"
+  }
+ ],
+ "distinguishing_observation": "Whether, on the S36 source, imb_level is (b-s)/(b+s) on the same span read at the entry instant; if it is a 0-to-1 share, or a 60-second line, or read at entry rather than at an earlier event's birth, the decider's figure is a different quantity from the one the -0.20 and ~65% were measured on.",
+ "what_was_checked": [
+  "CLAUDE.md:381-382 and :386 at b134dc4 against the brief's quotes, word for word",
+  "CLAUDE.md:187-191 at b134dc4 (the 20-second line is named EXHAUSTION, the 60-second line DIPOLE)",
+  "decider_v1.py:18, :21, :104-121 against each clause of the exact claim",
+  "the SIDE lines of the seven rules at 28d4dbb against the brief's copies",
+  "packet.py:81-82 at 537749a for what our_flow_*_20s_after measures"
+ ],
+ "what_was_observed": [
+  "decider_v1.py:110 restricts to WITH_THE_MOVE (decider_v1.py:18, the seven named rules) and side in ('buy','sell'); :111-113 takes the dipole line with the largest known_at_ns; :115-117 computes (b-s)/(b+s) times +1 for buy, -1 for sell; :118 skips when that is <= -0.20; :119-121 the tag is [divergence]. This matches the claim's mechanics.",
+  "Conditions 1-3 (decider_v1.py:70-102) return before condition 4, so the [divergence] skip happens only when none of them fires; the exact claim does not say this.",
+  "CLAUDE.md:381 'aligned_flow = imb_level x sign(price_drift); strong divergence (<= -0.20) -> ~65% reversal, temporally stable, consistent 6/7 cells'. CLAUDE.md:386 'the signed flow is NOT a direct direction predictor'; :389 (in the same bullet, read at 377-390) 'static imb_level is the detector (differential flows are not)'.",
+  "CLAUDE.md:189 names the 20-second figure the EXHAUSTION line and :191 the 60-second figure the DIPOLE line; the decider's 20-second flow is the one CLAUDE.md calls EXHAUSTION.",
+  "packet.py:81-82: the _after flow is 'our 20-second flow on the last tick received before the END of the birth second', i.e. at the event's birth, not at the signal.",
+  "The quoted lines' file sha256 at b134dc4 is 130617d4...; the brief records that the graph's Source node holds 8d85d7dc..., a different file version."
+ ],
+ "what_remains_open": [
+  "The scale, span and read instant of imb_level in S36 (CLAUDE.md does not state them; the decider's own comment at decider_v1.py:109 says so).",
+  "What 'price_drift' spans in S36 and whether a rule's SIDE has its sign at the moment the decider reads (CL15's side is the original run's direction after a one-step run back).",
+  "Whether the packet's 'side' field is written lower-case 'buy'/'sell'; if it is 'BUY', decider_v1.py:110 never fires.",
+  "Whether -0.20 / ~65% carry from crypto to NG: the grounds give no NG measurement."
+ ],
+ "objections": [
+  "decider_v1.py:115-117 versus CLAUDE.md:381: the claim says the skip 'rests on' the divergence read, but the decider's figure is the 20-second flow at a past event's birth (packet.py:81-82), which CLAUDE.md:189 names the EXHAUSTION line, not imb_level as the research read it; the claim says more than the grounds tie together.",
+  "CLAUDE.md:389 says 'static imb_level is the detector (differential flows are not)'; a 20-second flow at a past birth second is not shown to be the static level.",
+  "The exact claim says 'skips ... when' the flow is at or below -0.20; decider_v1.py:70-102 can return a different tag first, so the [divergence] tag is not given in every such case.",
+  "The claim's 'about 65% reversal' is quoted from a crypto S36 bullet (CLAUDE.md:379); its own boundary says carry-over is not shown, and no ground speaks to NG."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

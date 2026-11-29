@@ -1,0 +1,44 @@
+{
+ "alternatives": [
+  "CX13 and CX14 are management rules of one open paper position: 'Arm. An upward paper position is open ...' and 'Suspend additions to the upward position' speak of adding to that position. An opening signal of another rule opens a different trade, not an addition, so the texts give no ground for applying the warning to it.",
+  "Even read as a market warning, CX13's arm also needs 'dipole is negative' and 'exhaustion is negative'; whether those still hold when another rule signals is not checked, so the warning's reason may have lapsed though its row still stands."
+ ],
+ "falsifiers": [
+  {
+   "observation": "The platform's journal treats each rule's trade as its own position (trade_id per rule), so a new opening of another rule is not an addition to the CX13 position.",
+   "record": "paper-run journal rows: trade_id and rule of a CX13 'suspend additions' row and of later opening signals"
+  },
+  {
+   "observation": "A text of the platform says the CX warnings govern only the position they are armed on.",
+   "record": "paper_platform rule texts or the platform's 'what holds for all' rules (not admitted here)"
+  }
+ ],
+ "distinguishing_observation": "Whether, in the platform's records, an opening signal of another rule on the same side is booked as an addition to the CX13/CX14 position (same position) or as a separate trade.",
+ "what_was_checked": [
+  "CX13 and CX14 Arm/At q/Manage sentences at 28d4dbb against the brief",
+  "decider_v1.py:70-80 for how far the program carries the warning"
+ ],
+ "what_was_observed": [
+  "CX13: 'An upward paper position is open and dipole is negative.' ... 'Suspend additions to the upward position.' CX14 the mirror. The quotes match.",
+  "decider_v1.py:73-74 calls the step an INFERENCE in its own comment.",
+  "decider_v1.py:76 matches any row with action 'suspend additions' and the same side; it does not check that the row's rule is CX13 or CX14, and does not check whose position it is.",
+  "The claim itself states the inference and what it goes beyond; it names no other ground."
+ ],
+ "what_remains_open": [
+  "How the platform books an opening of another rule relative to an open CX position.",
+  "What value the 'side' field holds on a CX13 suspension row (the side of the position, 'buy', or something else); decider_v1.py:76 needs it equal to the signal's side."
+ ],
+ "objections": [
+  "decider_v1.py:76 does not limit the row to CX13 or CX14; any rule's row with action 'suspend additions' would apply, which is wider than the inference as stated."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

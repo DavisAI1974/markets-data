@@ -1,0 +1,44 @@
+{
+ "alternatives": [
+  "CLAUDE.md:382-383 say EXHAUSTION is 'the dipole COLLAPSING toward 0.5', so in S36 the dipole/imb_level sits on a 0-to-1 scale with balance at 0.5 (a buy share). If imb_level is a centred share b/(b+s)-0.5 in [-0.5, 0.5], then -0.20 on it equals -0.40 on (b-s)/(b+s), and the decider's cut is twice as loose as the research's.",
+  "If imb_level is the uncentred share b/(b+s) in [0,1], then imb_level x sign(price_drift) <= -0.20 means a share of at least 0.20 with a falling drift, which is not a divergence on (b-s)/(b+s) at all; the -0.20 would then carry no meaning on the decider's scale."
+ ],
+ "falsifiers": [
+  {
+   "observation": "The S36 code defines imb_level as anything other than (b-s)/(b+s), for example b/(b+s) or b/(b+s)-0.5.",
+   "record": "odcore/info_dipole.py (named by CLAUDE.md as the signed order-flow features) and the S36 findings on branch archive/crypto; not admitted to this reviewer"
+  },
+  {
+   "observation": "The S36 imb_level is a 60-second or other span, not 20 seconds.",
+   "record": "the same S36 sources; CLAUDE.md:191 gives 60 seconds for the DIPOLE line"
+  }
+ ],
+ "distinguishing_observation": "The formula of imb_level in the S36 code: (b-s)/(b+s) gives the claim; a share around 0.5 gives the first alternative.",
+ "what_was_checked": [
+  "CLAUDE.md:381-383 and :187-188 at b134dc4 against the brief's quotes",
+  "decider_v1.py:21 and :117-118 against the exact claim"
+ ],
+ "what_was_observed": [
+  "decider_v1.py:21 STRONG_DIVERGENCE = -0.20; :117 aligned = (b-s)/(b+s) x (+1 buy, -1 sell); :118 aligned <= -0.20. Matches the claim.",
+  "decider_v1.py:109 says 'CLAUDE.md does not state the scale of imb_level'.",
+  "CLAUDE.md:381 uses imb_level without a formula; CLAUDE.md:382-383 put balance for the dipole 'toward 0.5'; CLAUDE.md:187-188 (a 2026-11-23 bullet about the ROOT rebuild's renders) give the figure (b-s)/(b+s), whose balance is 0.",
+  "The two scales in the grounds have different balance points (0.5 at :383, 0 for (b-s)/(b+s) at :187-188); the grounds do not show that S36's imb_level is the 2026-11-23 figure."
+ ],
+ "what_remains_open": [
+  "The S36 formula and span of imb_level (not in any admitted file).",
+  "Whether -0.20 carries from crypto to NG at all."
+ ],
+ "objections": [
+  "CLAUDE.md:187-188 define the figure for 'the ROOT rebuild's renders and outputs', written 2026-11-23, not the S36 imb_level; CLAUDE.md:382-383 speak of balance at 0.5, which (b-s)/(b+s) does not have. The grounds put two different scales side by side and neither ties -0.20 to the decider's figure."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

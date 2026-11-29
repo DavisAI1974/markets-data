@@ -1,0 +1,47 @@
+{
+ "alternatives": [
+  "The program does not read 'a CX13 or CX14 row ... earlier in the run'; it reads any row of kind signal, paper order or fill with action 'suspend additions' and the same side, and ends the warning on ANY newer row of the same trade_id. So the skip follows the journal's row order, not CX13's release and exit conditions; a fill or other row of that trade after the suspension ends the warning though neither CX13 release condition held.",
+  "CX13's warning concerns additions to its own upward position (Arm line); the skip on other rules' opening signals rests on inference 1, so the condition as claimed rests on that inference, not on the CX13 text alone."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A packet with a CX13 'suspend additions' row followed by a later row of the same trade_id that is neither a release nor an exit (for example a fill or a repeated suspension with a later known_at_ns), and decide() takes.",
+   "record": "decide() output on a real packet whose rows hold that order"
+  },
+  {
+   "observation": "A row of another rule with action 'suspend additions' on the same side makes decide() skip with [suspended-additions].",
+   "record": "decide() output on a real packet; decider_v1.py:76"
+  }
+ ],
+ "distinguishing_observation": "Whether, on the journal, every row that follows a CX13/CX14 suspension in its trade_id is a release or an exit; if other row kinds follow it, the program's 'newest row is the suspension' differs from CX13's release and exit conditions.",
+ "what_was_checked": [
+  "decider_v1.py:68 and :70-80 against each clause of the exact claim",
+  "CX13 and CX14 Manage lines at 28d4dbb against the brief"
+ ],
+ "what_was_observed": [
+  "decider_v1.py:68 keeps rows of row_kind signal, paper order or fill; :76 action 'suspend additions', same side, a trade_id; :77-78 the warning stands while that row is the max by (known_at_ns, sequence) among rows of its trade_id; :79-80 tag [suspended-additions].",
+  "decider_v1.py:76 has no check on the row's rule; the claim says 'a CX13 or CX14 row'.",
+  "No line checks that the suspension row is earlier than the signal or 'of this run'; the claim says 'an earlier row of this run'.",
+  "CX13 Manage: 'Release the warning if the bid first rises above q's bid or exhaustion becomes nonnegative. If a later print first falls below q's print, issue an exit.' The program reads neither condition; it reads only which row is newest.",
+  "The 'unresolved' end named in the claim does not appear in CX13 or CX14 (as the brief's boundary says) nor in decider_v1.py:70-80."
+ ],
+ "what_remains_open": [
+  "Which row kinds the platform writes for a CX13 release or exit (signal, paper order or fill), so whether a release row is one of the kinds decider_v1.py:68 keeps.",
+  "The value of the 'side' field on a CX13 row."
+ ],
+ "objections": [
+  "The claim says 'a CX13 or CX14 row'; decider_v1.py:76 accepts any rule's row with that action.",
+  "The claim says 'an earlier row of this run'; decider_v1.py:68-78 do not check either 'earlier' or 'this run'.",
+  "The claim says a release, an 'unresolved' end or a close ends the warning; decider_v1.py:77-78 end it on any newer row of the trade_id of the three kinds kept at :68, which is wider than those three and is not CX13's release condition."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

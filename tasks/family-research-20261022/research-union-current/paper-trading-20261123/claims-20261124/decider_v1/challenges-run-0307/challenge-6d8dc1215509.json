@@ -1,0 +1,46 @@
+{
+ "alternatives": [
+  "'OPENS AGAIN: at the next run's start' (CL03, CL09) and 'at the next run's second step' (CL01, CL02, CL10, CL11) say when a rule re-enters; since each run has one start and one second step, those rules cannot signal twice on one run, and the lines are not a ground for a skip but a description of the trigger. The skip changes nothing for them and acts only on rules whose texts allow a second opening on one run.",
+  "CL13 'OPENS AGAIN: at the next such event' and CL06 'the next time the state begins' allow a second opening within one run of the quote (two sweeps, or the state beginning twice); for them the skip goes against their own text."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A CL13 signal whose journaled run and quote equal those of an earlier CL13 open in the same packet, from a second multi-level sweep, and decide() returns [same-run].",
+   "record": "decide() output on a real CL13 packet of a paper run"
+  },
+  {
+   "observation": "No CL01/CL02/CL03/CL09/CL10/CL11 signal on the tape ever repeats a journaled run and quote, so the skip only ever fires on rules the cited texts do not speak for.",
+   "record": "the 'same_rule' sections and signal conditions of real packets"
+  }
+ ],
+ "distinguishing_observation": "On which rules the [same-run] skip actually fires: on CL16 and the rules the cited texts name, or only on rules such as CL13 and CL06 whose OPENS AGAIN lines allow a repeat.",
+ "what_was_checked": [
+  "decider_v1.py:82-94 against the exact claim",
+  "OPENS AGAIN lines of CL01, CL02, CL03, CL06, CL09, CL10, CL11, CL13, CL15, CL16 at 28d4dbb"
+ ],
+ "what_was_observed": [
+  "decider_v1.py:86 reads the signal's conditions JSON; :87 needs run and quote; :88-91 match a line of section 'same_rule' with action 'open', the same rule, and equal run and quote; :92 tag [same-run]. This matches the claim's mechanics.",
+  "CL16 'OPENS AGAIN: at the next such step. The same run of the quote never opens a second trade.' CL03 and CL09 'at the next run's start.' Quotes match at 28d4dbb.",
+  "CL13 'at the next such event'; CL06 'the next time the state begins'; CL15 'at the next such return' (28d4dbb).",
+  "decider_v1.py:88-91 do not check that the earlier open is earlier in time or is still open; any journaled open of the same run counts.",
+  "CL16's own two sentences ('at the next such step' and 'never opens a second trade' on the same run) are read together by the program as the second one governing."
+ ],
+ "what_remains_open": [
+  "What 'run' and 'quote' hold in the journaled conditions for rules whose trigger reads both quotes (CL06) or a sweep (CL13).",
+  "Whether the packet's same_rule section is limited to rows known before the signal."
+ ],
+ "objections": [
+  "The claim cites CL03 and CL09 'at the next run's start' as a ground for the skip; those lines restate when the trigger can occur and do not forbid a second opening; only CL16 says so (CL16 OPENS AGAIN).",
+  "decider_v1.py:82-94 apply to every rule including CL13 and CL06, whose OPENS AGAIN lines allow a repeat within a run; the claim's scope line notes this and the grounds do not cover it."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

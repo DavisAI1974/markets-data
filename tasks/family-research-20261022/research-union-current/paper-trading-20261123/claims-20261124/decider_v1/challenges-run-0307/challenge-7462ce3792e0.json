@@ -1,0 +1,46 @@
+{
+ "alternatives": [
+  "packet.py:81-82 stamp the flow at the end of the event's birth second. A 20-second figure (CLAUDE.md:189) turns over in 20 seconds; an event born minutes before the signal carries a flow that says nothing about the line at the signal, so the skip responds to an old, unrelated window.",
+  "decider_v1.py:113 takes the newest by known_at_ns, not by birth; an event made known late can be older at birth than one known earlier, so 'newest known' is not even the most recent flow on offer."
+ ],
+ "falsifiers": [
+  {
+   "observation": "At the signal instants of the seven rules, the 20-second flow line (b-s)/(b+s) and the newest known event's our_flow_*_20s_after give different signs, or one is at or below -0.20 and the other is not.",
+   "record": "crypto-ng-tick/crypto-ng-tick-line-20s-<trade day>.parquet (named at CLAUDE.md:190) read at the signal's time, against the packet's dipole line"
+  },
+  {
+   "observation": "In a packet, the dipole line with the largest known_at_ns has an earlier native_birth_ns than another dipole line in the same packet.",
+   "record": "the dipoles section of real packets"
+  }
+ ],
+ "distinguishing_observation": "The gap between the newest known event's birth and the signal, measured per signal, together with whether the 20-second line at the signal has the same side as the event's flow.",
+ "what_was_checked": [
+  "CLAUDE.md:187-191 at b134dc4 against the brief's quotes",
+  "packet.py:81-82 at 537749a and the SHOWN entries at :83-90",
+  "decider_v1.py:111-117 against the exact claim"
+ ],
+ "what_was_observed": [
+  "CLAUDE.md:187-191: one figure, bought minus sold over bought plus sold; 20 seconds is the EXHAUSTION line, 60 seconds the DIPOLE line.",
+  "packet.py:81-82: _FLOW_END is 'our 20-second flow on the last tick received before the END of the birth second; the 'after' in the name is after the birth second, not after the event was made known'. packet.py:89 maps our_flow_bought_20s_after and our_flow_sold_20s_after to it.",
+  "decider_v1.py:113 newest = max over dipole lines by known_at_ns; :115 reads the two _after fields; nothing compares the event's time with the signal's.",
+  "decider_v1.py:105-109 name this step an INFERENCE; the claim restates it, including 'the event can be minutes old'.",
+  "The event line also carries a 'dipole' field (packet.py:84, _OWN) which the decider does not read."
+ ],
+ "what_remains_open": [
+  "How old the newest known event is at real signals (no record of a run may be opened).",
+  "Whether the packet's dipoles section holds only events known before the signal; the decider does not check it."
+ ],
+ "objections": [
+  "The grounds (packet.py:81-82, CLAUDE.md:189) show the figure is the 20-second line at the event's birth second; none of them says it stands for the line at the signal; the claim's own words concede it can be minutes old."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

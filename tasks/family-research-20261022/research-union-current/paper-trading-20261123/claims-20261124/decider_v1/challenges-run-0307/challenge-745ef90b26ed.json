@@ -1,0 +1,43 @@
+{
+ "alternatives": [
+  "CL06's sentence belongs to CL06's subject, both quotes stepping the same way (the second quote in the brief cites CL06's title); a crossed or locked state is a hazard for that trigger in particular. Rules that read one quote's run (CL01, CL03, CL10), a sweep (CL13) or a print with no side (CL16) have no such clause, and their texts may admit a signal in that state.",
+  "Applying the clause to every rule may be read as a quote-integrity guard of the platform rather than a rule text; if so its ground is a platform statement that none of the briefs admits."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A rule text other than CL06 that names a crossed or locked quote and allows a signal in it.",
+   "record": "the remaining paper_platform/rules/*.json at 28d4dbb (only those in the briefs were read)"
+  },
+  {
+   "observation": "Signals of other rules with ask <= bid whose events on the tape are ordinary trades by the rule's text.",
+   "record": "real packets of a paper run"
+  }
+ ],
+ "distinguishing_observation": "Whether any rule text besides CL06, or any platform-wide text, speaks of the crossed or locked quote at all.",
+ "what_was_checked": [
+  "CL06 TRIGGER and title at 28d4dbb against both quoted words",
+  "decider_v1.py:96-102 for the reach of condition 3"
+ ],
+ "what_was_observed": [
+  "decider_v1.py:97-98 call the reach to every rule an INFERENCE ('only CL06's text says it'); :99-102 have no rule check.",
+  "The second quote relied on is CL06's title 'Both quotes have stepped the same way', which names CL06's own subject; it does not speak of other rules.",
+  "decider_v1.py:99 int() parsing means the condition reaches no rule if bid and ask are decimal prices."
+ ],
+ "what_remains_open": [
+  "The texts of rules not admitted (CL04, CL05, CL07, CL08, CL12, CL14, CL17, CX*).",
+  "The bid/ask format on signal lines."
+ ],
+ "objections": [
+  "Neither quote (CL06 TRIGGER clause; CL06 title) speaks of any rule but CL06; the inference is stated in the claim, and no ground is given for it beyond CL06."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

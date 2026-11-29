@@ -1,0 +1,43 @@
+{
+ "alternatives": [
+  "For rules whose OPENS AGAIN line ties re-entry to one point per run (start, second step), the skip never changes a decision, since the trigger cannot repeat on one run; for CL13 ('at the next such event'), CL06 ('the next time the state begins') and CL15 ('at the next such return'), whose texts allow more than one opening per run, the skip removes openings the texts allow. So the step reaches 'any rule' only where it goes against the rule's own text.",
+  "The cited lines for CL01, CL02, CL10, CL11 come from the program's comment (decider_v1.py:84-85), not from the page; under this reading the page grounds the skip on CL16 alone."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A second CL13 signal on the same journaled run and quote (a second multi-level sweep) gets [same-run].",
+   "record": "decide() output on a real CL13 packet"
+  },
+  {
+   "observation": "CL06's state begins twice within one journaled run of the quote and the second signal gets [same-run].",
+   "record": "decide() output on a real CL06 packet"
+  }
+ ],
+ "distinguishing_observation": "Per rule, whether a second opening on the same journaled run and quote ever arises; it can only arise, and the skip can only act, on rules whose OPENS AGAIN text allows it.",
+ "what_was_checked": [
+  "decider_v1.py:82-94 against the exact claim",
+  "OPENS AGAIN of CL01, CL02, CL03, CL06, CL09, CL10, CL11, CL13, CL15, CL16 at 28d4dbb"
+ ],
+ "what_was_observed": [
+  "decider_v1.py:83-85 comment: CL16 'The same run of the quote never opens a second trade'; 'at the next run's start' (CL03, CL09); 'at the next run's second step' (CL01, CL02, CL10, CL11). All six quotes match the rule files at 28d4dbb.",
+  "decider_v1.py:88-91 have no rule list; the skip reaches every rule with journaled run and quote.",
+  "CL13 'at the next such event', CL06 'the next time the state begins', CL15 'at the next such return' (28d4dbb)."
+ ],
+ "what_remains_open": [
+  "What the journaled 'run' and 'quote' are for CL06, CL13 and CL15 signals.",
+  "The rules not admitted in any brief."
+ ],
+ "objections": [
+  "The claim's hypothesis lists CL01, CL02, CL10, CL11 among the texts the step is 'stated' for; their lines (OPENS AGAIN: at the next run's second step) say when they open, not that a second opening on one run is to be refused; only CL16 says that."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}

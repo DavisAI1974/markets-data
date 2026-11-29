@@ -1,0 +1,47 @@
+{
+ "alternatives": [
+  "CL10 is a divergence rule by construction: its trigger (CL10 TRIGGER, 'while the dipole line stands on the OTHER side') already selects the case where flow opposes the run. Putting it in WITH_THE_MOVE makes condition 4 veto CL10 on the very premise CL10 exists to test, so CL10 belongs with the rules 'that read the dipole ... themselves' that decider_v1.py:16 leaves out (CL10 READS dipole_60s).",
+  "CL15's SIDE ('the ORIGINAL direction') is with the return step but against the run back and enters after a move (CL15 WHEN 'after a move'); whether sign(price_drift) over the research window has the trade's sign there depends on the window, so CL15 may not be a with-the-move rule in the sense CLAUDE.md:381 needs."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Rule files outside the seven (for example CL12, CL14, CL17) have SIDE lines that put the trade with the step, so the list is not the set of with-the-move rules.",
+   "record": "paper_platform/rules/CL12.json, CL14.json, CL17.json at 28d4dbb (not admitted to this reviewer; not opened)"
+  },
+  {
+   "observation": "On CL10 signals, the 60-second dipole_60s on the other side and the newest event's 20-second flow at its birth have different signs or the flow is above -0.20, so the decider's skip is not 'the case its trigger describes'.",
+   "record": "the packets of CL10 signals in a paper run, dipole lines and the dipole_60s column of calc-research_columns"
+  }
+ ],
+ "distinguishing_observation": "For CL10 signals: whether the decider's [divergence] skip fires on a large share of them (it then acts as a filter on CL10's own trigger) or only on a few where the 20-second event flow and the 60-second dipole line disagree with each other.",
+ "what_was_checked": [
+  "decider_v1.py:13-18 (the list and its stated selection principle) against the SIDE and READS lines of the seven rules as printed in the brief and the SIDE lines at 28d4dbb",
+  "CL10's TRIGGER and READS lines against the claim's quote"
+ ],
+ "what_was_observed": [
+  "decider_v1.py:18 WITH_THE_MOVE = CL01, CL03, CL06, CL10, CL13, CL15, CL16, as the claim says.",
+  "decider_v1.py:16 says rules 'that read the dipole or exhaustion themselves (CL05, CL07, CL08)' are left out; CL10's READS line names calc-research_columns (dipole_60s), and CL10 is kept.",
+  "CL10 TRIGGER reads 'while the dipole line stands on the OTHER side'; the claim's page quote 'the dipole stands on the OTHER side' drops 'line', as the brief's boundary notes.",
+  "CL10's trigger figure is the 60-second dipole line (READS dipole_60s; CLAUDE.md:191 the DIPOLE line is 60 seconds); condition 4 reads the 20-second flow at a past event's birth (decider_v1.py:115; packet.py:81-82).",
+  "CL01/CL03 'BUY for the best offer up', CL06 'BUY when both stepped up', CL13 'BUY when a buyer paid up', CL16 'with the step', CL10 '(With the price.)' put the side with the latest step; CL15 'the ORIGINAL direction' does so after a one-step run back.",
+  "CL02, CL09 and CL11 SIDE lines read 'Against the run', 'Against the step', 'Against the price' (28d4dbb), consistent with their exclusion at decider_v1.py:17."
+ ],
+ "what_remains_open": [
+  "The SIDE lines of CL04, CL05, CL07, CL08, CL12, CL14, CL17 and the CX rules, which no brief admits, so whether the seven are all and only the with-the-move rules.",
+  "The window of 'price_drift' in S36, which decides whether CL15's side has the drift's sign."
+ ],
+ "objections": [
+  "The claim's 'so it skips when the flow is strongly against, which is the case its trigger describes': CL10's trigger is the 60-second dipole line at the second step (CL10 TRIGGER and READS), condition 4 is the 20-second flow at the newest event's birth (decider_v1.py:113-117, packet.py:81-82); they are different figures, so the claim says more than the texts show.",
+  "decider_v1.py:16 states rules that read the dipole themselves are left out, yet CL10 (READS dipole_60s) is in the list at decider_v1.py:18; the program's own principle and its list differ."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "markets-data paper-trading-20261123/BRIEF_STANDING_20261124.md, sections 'Every agent', 'A reviewer' and the 2026-11-29 twenty-eighth-session section",
+  "markets-data paper-trading-20261123/run-plans/run-0307.json",
+  "all ten /home/user/briefs-01/brief-*.md (read together in one reading; each brief's program block was read once, the other nine were checked by commit and sha256 lines only)",
+  "Markets tools/decider/programs/decider_v1.py at 04f437861201ba5b8be0b411346a91eafdc531c6 (git show; sha256 a36aaf9c...0afbc0 measured, equal to the brief; the brief's printed copy differs from it only by one blank line before its closing fence)",
+  "Markets CLAUDE.md at b134dc45539d4c0b1b7641f1745a6025907e679b, lines 183-195 and 377-390 (git show; sha256 130617d4...0cc42cda measured, equal to the brief)",
+  "Markets tools/kgraph/packet.py at 537749a5a12b274856ee6d37e44c8e099ea2d878, lines 75-90 (git show; sha256 1ca091e0...e4b9 measured, equal to the brief)",
+  "paper-trading-platform paper_platform/rules/{CL01,CL02,CL03,CL06,CL09,CL10,CL11,CL13,CL15,CL16,CX13,CX14}.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef, read only for their SIDE, OPENS AGAIN, 'Not while' and 'Suspend additions' sentences (one command for all twelve, for every claim)"
+ ]
+}
