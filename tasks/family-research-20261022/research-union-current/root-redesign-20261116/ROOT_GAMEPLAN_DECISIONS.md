@@ -9527,3 +9527,22 @@ figure. To bring back when the work reaches what moves the market and price-curv
   auditor 411 (12, 120,000, 15); limits in git before it starts. Scout 396, builder 398 and reviewer 399 (the hash
   fault of the first trial) are NOT started and their plans are set aside: with one state, the stored row, there
   is no second hash; whether the door's guard is still wanted is for the new plan.
+- SCOUT 410 IS BACK, RECORDED AND AUDITED (run 411: no limit passed; seven pointers each hold). WHAT IT FOUND that the
+  plan stands on: the stored rows of a trade day are read in tape order through the gate `rows_for_calculations`
+  (`root/tape.py:229`); `root/sheet.py` writes a stretch of rows into a workbook; the stored rows of trade day
+  2023-10-02 are on this machine (`/home/user/planes.git`, `root-rows-20231002` at `360fdaa`); the packet builder
+  serves a rule's signal only and cuts to a budget; the trial command is fed by the engine only; the platform has no
+  feed from stored rows; the second decider answers one question (take or skip a rule's signal) and reads a rule in
+  every packet.
+- THE PLAN FOR THE TEST AS HE HAS SET IT IS WRITTEN (`paper-trading-20261123/tickets-44-20261124/PLAN_40_THE_30_MINUTE_TEST_FROM_THE_DAILY_SHEET_20261129.md`);
+  NOT RUN. A feeder walks the stored rows of the stretch in tape order and at every tick hands the door one question:
+  the tick's whole row, every per-tick column file's row, the facts known by then, the paper position; nothing of a
+  later row, nothing the known-at table keeps afterwards, no budget cut. The decider answers at every tick (nothing,
+  open buy, open sell, stay, close); a trade is a record with the row's bid and offer beside it, no fill model. For
+  every tick: the answer, how long it took, what was lacking, whether it came before the next tick's own time. The
+  afterwards record (with or against; steps left) is written only when the stretch has ended. THE MAIN SESSION'S
+  CHOICES in it, his to correct: the same stretch as the first trial (about 9,700 ticks); a new program for the
+  first every-tick decider (the second decider's reading behind the tick question), its claims registered and
+  challenged before it is tried. A GAP FOUND WHILE PLANNING, said to him: the decider that exists has nothing to say
+  at a tick where no rule fired, and no words for stay or get out. NEXT: reviewer 412's one read (30 tool calls,
+  400,000 tokens, 45 minutes), its auditor 413 (12, 120,000, 15); then the go is put to him with its limits.
