@@ -8333,3 +8333,32 @@ figure. To bring back when the work reaches what moves the market and price-curv
   memory, 7 with failures, each named in `44.md`; five of the seven fixed the same session; kept in
   `paper-trading-20261123/suite-20261129/`. It led to a real fault in the loader of agent runs (each load repeated
   earlier revisions; fixed by builder run 221).
+
+## Twenty-eighth session (2026-11-29, in a code session): the one run for ticket 43, started by Claude on his word
+
+- THE TWENTY-EIGHTH SESSION STARTS (2026-11-29, session_017eY1WQL3CYTxcUTcHPohq9). Greg sent the close of the
+  twenty-seventh session with its drop-in and, above it: "Go for you doing workflow". SET UP AS THE DROP-IN ASKS: the
+  session's branches (`ccr-c5bddb47-56g29o` in Markets, markets-data and paper-trading-platform) were put on top of
+  `ccr-90468471-cjaqem` (Markets `64b07f5` and markets-data `82bb4832` by fast-forward; the platform's branch was not
+  on GitHub yet and was made at `de2d342`, the working copy on that branch tip, not detached) and pushed. Only that
+  one branch of each repository was fetched; Markets and markets-data hold its whole history. Read in full, each
+  whole: the eight files of `frankie_handoff_20261123_2/`, the verifier plan, start page AE, the read-first page,
+  this file from "## Twenty-seventh session" to its end, and the standing brief. THE SESSION HAS NO MEMORY FOLDER of
+  its own (said to him): the folder in git stays where the eight files are kept.
+  THE POCOCK SKILLS in this session's list, under `mattpocock-skills:`: `diagnosing-bugs`, `tdd`, `prototype`,
+  `research`, `domain-modeling`, `codebase-design`, `code-review`, `resolving-merge-conflicts`, `wizard`,
+  `grilling`, `writing-for-agents` (the same eleven as the twenty-seventh session). paper-trading-platform HAS PUSH
+  ACCESS: the session's branch was pushed to it.
+  THE SET-UP SCRIPT, checked: the platform is cloned, pyarrow is installed, `/home/user/planes.git` is there
+  (`root-rows-20231002`, `360fdaa`), six `paper-runs/*` branches of markets-data are fetched. networkx was NOT
+  installed by it and was installed by hand again.
+- "GO FOR YOU DOING WORKFLOW" (Greg, 2026-11-29, twenty-eighth session). This answers the first question added to
+  the sheet at the last close (whether Claude may start a workflow run itself on his go). DECIDED BY HIM: Claude
+  starts the workflow run. TAKEN AS, his to correct: it covers the ONE run he allowed for ticket 43, with the limits
+  told to him on 2026-11-29 and told again in the message before it is started, started by a dispatch of the
+  platform's workflow `purchased_mbo_paper.yml` with the form's values of start page AE. It is not read as a standing
+  leave for any later run: each later run is told to him with its limits and needs his go, and then Claude starts
+  it. It is not the go for the 30 minute test of the deciders. WHAT IS NOT CHANGED: the workflow's own line that
+  runs the job only when the one who starts it is `DavisAI1974`. Claude's dispatch goes through the GitHub
+  connection of this session; whether GitHub counts that as him is seen at the run. If the job is skipped for that
+  reason, no tape is opened, the go stays unused, and changing that line is put to him, not done.
