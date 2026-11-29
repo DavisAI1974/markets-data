@@ -8544,3 +8544,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   (G07: ticket 39, pointers for a plan of the second decider), auditor 318. The token limits of the nine add to
   2,010,000. Nothing in the group goes through the engine or the tape, and nothing writes into the real graph.
   NOT STARTED, each for its reason: 26 (after 06 is read); 11 (after 05); 30 (after 44); 12 (the reads are his go).
+- CORRECTION to the entry above (the main session's own sum was wrong): the token limits of the nine runs add to
+  1,860,000, not 2,010,000 (500,000 + 150,000 + 150,000 + 400,000 + 120,000 + 150,000 + 120,000 + 150,000 +
+  120,000, read from the nine plan files).
+- THE FOUR AGENT TYPES WERE REFUSED BY NAME IN THE TURN THE BRANCH WAS MOVED (the trap start page AF names):
+  `reviewer`, `builder` and `scout` were each answered "not found" when runs 310, 313, 311, 315 and 317 were sent.
+  NO RUN STARTED and no general agent was sent in a role's place. The plans stand as written; the five go out
+  with the same briefs at his next message, when the types are loaded.
