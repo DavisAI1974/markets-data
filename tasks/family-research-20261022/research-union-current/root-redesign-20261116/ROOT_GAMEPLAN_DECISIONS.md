@@ -9784,3 +9784,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   is asked for); a stored layer with no row for every tick is named as not laid. Looked at before planning, as he
   said: the kept report of scout 394 (the step line's 32 columns), the known-at table's entries for the research
   columns, the feeder's walk. NEXT: reviewer 405's one read and auditor 406; then the go is put to him.
+- HIS WORD (Greg, 2026-11-29, thirty-third session), to reviewer 382's seven points on the second decider, put to him as A
+  or B in the first message: "A". DECIDED BY HIM: THE SECOND DECIDER RUNS IN THE 30 MINUTE TEST AS IT STANDS (Markets
+  `tools/decider/programs/decider_v2.py`, unchanged since `4522869`); no builder mends it first, no new claim, no new
+  challenge round. The seven points are written beside the run as known gaps, and three of them are COUNTED AT EVERY
+  SIGNAL so the run shows how often each bites: the earlier read of the exhaustion line that has no time of its own
+  (line 283), the fallback that takes the book's first level with no check of level or price (line 310), the line's
+  width compared as text (line 292). NOT a go for the run: that is put to him when the build is in.
+- SENT OUT at his second message, when the four agent types loaded (limits in git before: markets-data `803470a8` and
+  `7f6bab33`): scouts 419, 420 and 425, builder 428 and reviewer 405, side by side. Builder 428's checks read a fixed
+  copy of markets-data at the commit that holds this line (`/home/user/scr/md-428`, outside the checkout), so the main
+  session's records of the other runs do not move under its whole-file run.
