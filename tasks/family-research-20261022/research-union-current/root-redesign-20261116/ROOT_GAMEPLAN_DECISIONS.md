@@ -8079,3 +8079,35 @@ figure. To bring back when the work reaches what moves the market and price-curv
   kept and their cause is shown for that one only. Stopped run 213 also saw 2 failing in three check files run
   together, names not kept. Each is written exactly at the foot of `04.md` and `46.md` and on start page AD. The
   kept transcripts of all 15 runs that owe an auditor's row are in git.
+
+## Twenty-seventh session (2026-11-29, in a code session): job 1, the auditor
+
+- THE TWENTY-SEVENTH SESSION STARTS (2026-11-29, session_017eY1WPiATLz5UVegZX8E8S). Greg sent the close of the
+  twenty-sixth session with its drop-in and: "#run mattpocock-skills to stay focused and finish quickly". SET UP AS
+  THE DROP-IN ASKS: the session's branches (`ccr-90468471-cjaqem` in Markets, markets-data and
+  paper-trading-platform) were put on top of `ccr-144315dd-pta2ze` by fast-forward (Markets `793c5af`, markets-data
+  `aa30a25`) and pushed. Only that one branch of Markets was fetched, with its whole history; markets-data holds its
+  whole history. The eight files of `frankie_handoff_20261123_2/` were read in full, each whole, with the verifier
+  plan, the start page AD, the read-first page, this file from the twenty-sixth session to its end, the standing
+  page and the groups page. THE SESSION HAS NO MEMORY FOLDER of its own (said to him): the folder in git stays where
+  the eight files are kept.
+  THE POCOCK SKILLS, as this session's list holds them, under the prefix `mattpocock-skills:`: IN THE LIST: `tdd`,
+  `code-review`, `writing-for-agents`, `diagnosing-bugs`, `prototype`, `research`, `domain-modeling`,
+  `codebase-design`, `resolving-merge-conflicts`, `wizard`, `grilling`. NOT IN THE LIST: `ask-matt`,
+  `implement-spec`, `retro`, `to-questionnaire`. THE SKILL RUN FIRST, by name: `mattpocock-skills:writing-for-agents`,
+  for every brief of this session (point at the file and lines; one checkable and exhaustive "done when"; say what
+  to do; each thing once).
+  paper-trading-platform WAS SELECTED WITH PUSH ACCESS: the session's branch `ccr-90468471-cjaqem` was pushed to it
+  (at `c79b7ea`, the tip of main, nothing changed). The working copy is detached at `28d4dbb` for the checks.
+  pyarrow 26.0.1 and numpy 2.5.3 were installed for the session (the setup script still does not install them).
+  THE CHECK AT THE START: at markets-data `aa30a25`, from Markets `793c5af`, `python3 -m tools.kgraph.auditor_called`
+  exited 1: `COUNTS runs=214 not_audited=15 record_only=106 with_own_row=71 outside_roster=26 auditor_runs=22
+  no_report=0 plan_no_line=0`. The 15: 191, 194, 196, 202, 203, 204, 206 to 214. The next run is 215.
+- JOB 1, THE AUDITOR (his word of 2026-11-24, on the start page). (1) THE ROWS OWED: six auditor runs, 215 to 220,
+  one for each group (G03: 191, 210. G05: 196, 211, 214. G07: 203, 204, 207, 208, 212. G08: 194. G11: 202, 209, 213.
+  Scout 206 by itself), each audited run its own block, read from the kept transcripts of the twenty-sixth session.
+  Their limits are in `paper-trading-20261123/run-plans/run-0215.json` to `run-0220.json`, in git before they start
+  and told to him first. (2) THE WAY THE AUDITOR IS CALLED, the main session's way of holding his rule, his to
+  correct: a group's auditor plan is written in the same commit as the plans of the runs it names, and the auditor
+  is started as soon as the last of them has handed back or been stopped, before the group's box is looked at
+  (`paper-trading-20261123/BRIEF_STANDING_20261124.md`, the section added 2026-11-29).

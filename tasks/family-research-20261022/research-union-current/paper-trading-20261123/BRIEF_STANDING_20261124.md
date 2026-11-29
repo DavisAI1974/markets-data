@@ -74,3 +74,21 @@ the kept copies are in `PAPER/transcripts/`).
   cache-read per reply; tool calls per reply and by kind; the largest tool result (tool, target, characters); for a
   stopped run, what its last reply was doing; for a builder, whether the checks ran in a call before the call that
   committed, and how many commits it made.
+
+## ADDED 2026-11-29, twenty-seventh session (session_017eY1WPiATLz5UVegZX8E8S): what is different in this session
+
+Everything above holds, with these four things read in place of what the head and the builder's section name:
+- SUB, for a run of THIS session: `/root/.claude/projects/-home-user/817e7d07-c01c-591f-88d1-fe3dfacc7632/subagents`.
+- A run of an EARLIER session (run 214 and below) has no file in SUB. Its transcript is the kept copy
+  `PAPER/transcripts/run-NNNN.jsonl.gz` (the file byte for byte, gzipped; read it with `zcat <file> | jq -s ...`, never
+  print it); `PAPER/transcripts/run-NNNN.json` beside it names its agent id, bytes, lines and sha256.
+- A builder pushes to `ccr-90468471-cjaqem` (`git push origin <your branch>:ccr-90468471-cjaqem`; if refused,
+  `git fetch origin ccr-90468471-cjaqem && git merge --no-edit FETCH_HEAD`, push again).
+- `/home/user/paper-trading-platform` is detached at `28d4dbb` for the checks; nothing is written into it by an agent.
+
+THE AUDITOR GOES OUT WITH ITS SUITE (Greg, 2026-11-24: "Make fixing him.jon 1 in next chst"; the main session's way
+of holding it): when a group's scout, builder or reviewer run is given its plan, the group's auditor plan is written
+in the same commit, naming that run. The auditor is started as soon as the last of the runs it names has handed back
+or been stopped, before the main session reads the group's box. A stopped run is audited at its stop. `python3 -m
+tools.kgraph.auditor_called --data <data>` is run after each auditor's row is recorded; a group's box is looked at
+only when `--ticket NN` exits 0 for each of its tickets.
