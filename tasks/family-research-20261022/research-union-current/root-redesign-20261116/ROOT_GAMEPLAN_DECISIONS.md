@@ -9811,3 +9811,48 @@ figure. To bring back when the work reaches what moves the market and price-curv
   own placing key; the afterwards columns are read on their own. AGAINST holds for every ended move and the one
   subtraction holds. AUDITOR 406: no plan limit passed by reviewer 405 (20 replies, 21 tool calls, 99,263 tokens, 202
   s); its hand-back ran 687 words against 500; it opened footers only. THE GO FOR TICKET 48 IS PUT TO HIM.
+- AUDITOR 421 IS BACK AND RECORDED (runs 419 and 420): scout 419 passed its tool-call figure (55 against 40; the 15 over
+  went on the two parts it was sent on for) and no other; scout 420 passed none; each plan in git before its run;
+  both scouts' own tallies of their tool calls were off; their hand-backs ran over 900 words; scout 419 never read
+  the standing brief. Neither wrote or ran anything.
+- REVIEWER 422'S ONE READ OF THE NEXT BUILD POINT IS IN AND TAKEN INTO THE PLAN (a section at its foot). Eight points for the
+  builder, the two that change the build most: a row's fields must be made into the tape's own form before the
+  platform's message maker takes them, and THE BOOK MUST BE FED EVERY STORED ROW FROM THE FIRST (the gate and the
+  feeder's walk leave the Sunday start-up rows out, so a book seated through them would lack every order entered
+  before 18:00). THE MAIN SESSION'S WORD on the reviewer's question whether that clashes with the gate: no; seating
+  the order book is the one use his standing rule allows for rows outside the trade day; the rules and both
+  deciders are given only the ticks the gate passes. A GAP THE TEST WILL SHOW, found by the read: a rule's signal
+  fired by a timer between two rows has no row at its own moment, so the sheet cannot say what the two lines were
+  then; the second decider as it stands will answer that it cannot read it; that is counted, not worked around.
+  CHECKED BY THE MAIN SESSION, because the reviewer could not reconcile the counts: last time's run `ea4c1d2e`, from
+  its own kept journal fetched by name, has its first tape time at 18:30:00 Eastern and its last at 19:00:00
+  Eastern (4,033 journal rows: 449 signals, 1,710 paper orders, 1,684 fills): THE SAME HALF HOUR as the test; the
+  9,699 and 9,707 are places counted from the start of the first tape file, and the half hour holds 2,271 rows.
+  Its start record names the plain give-back plan, the instrument and fees of 0.
+- BUILDER 423 IS OUT on the next build point (limits told: 150 tool calls, 1,500,000 tokens, 300 minutes). WHAT ITS
+  CHECKS TOUCH, told to him: real stored rows only; the row feed and the platform's order book alone (no rule, no
+  order, no decider) on the rows before 18:30, to show row for row that a book seated from rows gives each row's
+  stored best bid and offer; the whole chain on at most the first 50 rows of the stretch, nothing kept; one real
+  signal row of last time's kept journal for the second decider's question, no order placed. No tape file. No run
+  of the stretch.
+- THE TWO WRITES ARE MADE ON THE SCRATCH COPY ONLY (`/home/user/scr/markets-data`, two local commits never pushed; the
+  real graph is not touched). (1) TICKET 49'S REMAINDER: the figure replaced by "[figure deleted]" in 38 files, 133
+  lines (the first decider's claim files, briefs and challenges; TEN FILES OF THE SECOND DECIDER'S challenge briefs
+  and challenges, which the thirty-second session's count did not hold; six lines of the run record; the kept read
+  of `CLAUDE.md` and its copy; the kept read of this file under `graph/reads/` (run 92), where it stood without its
+  sign; one line each of auditor 361's and builder 407's reports, in search patterns they quote) and in 21 lines of
+  the graph (Evaluation 8, AgentRun 6, Claim 5, Artifact 2), each such line's own fingerprint brought to its
+  content; 33 manifest entries brought to their files; the graph's manifest written again. The graph's check on
+  the scratch copy: "no breach", the counts of nodes and links unchanged by it. A search of the scratch copy's
+  records for the figure, signed or not, beside the words of the flow read: nothing left. (2) TICKET 07'S WRITE on
+  top of it: the newer runs brought in as nodes, then Codex's three kept reads copied under `graph/reads/` and
+  loaded (49, 114 and 88 claims written, none thrown out), `rule_ties tie` (run twice: 503 ties new, then 503
+  unchanged), `rule_versions check --record`. WHAT IT PRINTED: of the 30 rule versions of the platform, 17 are tied
+  (the CL versions, to the claims of their own sections) and 13 are NOT (the CX versions: "no heading of the
+  document names the rule"); the grounding check on record: the platform's 30 checked, 10 have a path, 20 still
+  ask; the old runner's 30 all still ask. WHY THE THIRTEEN: each CX rule file points at Codex's `EVIDENCE.md`, a page
+  of three headings none of which names a rule; each rule's own words are in Codex's `VERSIONS.md` (read: 202
+  claims, a heading for each of CX01 to CX15) and on the four case pages (not read). The fixed code ties by the
+  document a rule points at and makes no choice. PUT TO HIM. The seventeen check files that read what the two
+  writes change or add are running on the scratch copy, one at a time; then reviewer 426's one read; then the
+  real writes.
