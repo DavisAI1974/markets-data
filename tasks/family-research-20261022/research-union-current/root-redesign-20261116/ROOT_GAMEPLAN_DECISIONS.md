@@ -10302,3 +10302,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   id the six tickets name exists; MARKED DONE, NOT SHOWN by its reading: 08 (its second half has no object; marked on
   his word), 09 (no Decision node file in the real graph), 39 ("the depth" read as the book's first level only).
   Reader one (447) and builder 442 are still out; auditor 445 is out on scouts 443 and 444.
+- HIS WORDS (Greg, 2026-11-29, thirty-fourth session), to the main session's answer on the sheet's data and its one thing put
+  to him (the go to lay each rule's own written close beside each trade, from the kept journal and the sheet only):
+  "That's supposed to be our feed for the 30 minutes test because it already has everything we need in it". DECIDED BY
+  HIM, said again: THE TRADE DAY'S SHEET IS THE FEED OF THE 30 MINUTE TEST; EVERYTHING NEEDED IS ALREADY IN IT. Nothing is
+  worked out anew that the sheet or the run's own kept files already hold. TAKEN AS, his to correct: the laying put to
+  him is made, because it is a reading of the kept files of the run he gave his go for (as the sheet of every trade
+  was made from them in the thirty-third session): no engine, no tape, no build, no new run, nothing held back.
