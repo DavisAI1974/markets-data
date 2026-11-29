@@ -1,7 +1,7 @@
 {
  "alternatives": [
-  "CLAUDE.md:382-383 say EXHAUSTION is 'the dipole COLLAPSING toward 0.5', so in S36 the dipole/imb_level sits on a 0-to-1 scale with balance at 0.5 (a buy share). If imb_level is a centred share b/(b+s)-0.5 in [-0.5, 0.5], then -0.20 on it equals -0.40 on (b-s)/(b+s), and the decider's cut is twice as loose as the research's.",
-  "If imb_level is the uncentred share b/(b+s) in [0,1], then imb_level x sign(price_drift) <= -0.20 means a share of at least 0.20 with a falling drift, which is not a divergence on (b-s)/(b+s) at all; the -0.20 would then carry no meaning on the decider's scale."
+  "CLAUDE.md:382-383 say EXHAUSTION is 'the dipole COLLAPSING toward 0.5', so in S36 the dipole/imb_level sits on a 0-to-1 scale with balance at 0.5 (a buy share). If imb_level is a centred share b/(b+s)-0.5 in [-0.5, 0.5], then [figure deleted] on it equals -0.40 on (b-s)/(b+s), and the decider's cut is twice as loose as the research's.",
+  "If imb_level is the uncentred share b/(b+s) in [0,1], then imb_level x sign(price_drift) <= [figure deleted] means a share of at least [figure deleted] with a falling drift, which is not a divergence on (b-s)/(b+s) at all; the [figure deleted] would then carry no meaning on the decider's scale."
  ],
  "falsifiers": [
   {
@@ -19,17 +19,17 @@
   "decider_v1.py:21 and :117-118 against the exact claim"
  ],
  "what_was_observed": [
-  "decider_v1.py:21 STRONG_DIVERGENCE = -0.20; :117 aligned = (b-s)/(b+s) x (+1 buy, -1 sell); :118 aligned <= -0.20. Matches the claim.",
+  "decider_v1.py:21 STRONG_DIVERGENCE = [figure deleted]; :117 aligned = (b-s)/(b+s) x (+1 buy, -1 sell); :118 aligned <= [figure deleted]. Matches the claim.",
   "decider_v1.py:109 says 'CLAUDE.md does not state the scale of imb_level'.",
   "CLAUDE.md:381 uses imb_level without a formula; CLAUDE.md:382-383 put balance for the dipole 'toward 0.5'; CLAUDE.md:187-188 (a 2026-11-23 bullet about the ROOT rebuild's renders) give the figure (b-s)/(b+s), whose balance is 0.",
   "The two scales in the grounds have different balance points (0.5 at :383, 0 for (b-s)/(b+s) at :187-188); the grounds do not show that S36's imb_level is the 2026-11-23 figure."
  ],
  "what_remains_open": [
   "The S36 formula and span of imb_level (not in any admitted file).",
-  "Whether -0.20 carries from crypto to NG at all."
+  "Whether [figure deleted] carries from crypto to NG at all."
  ],
  "objections": [
-  "CLAUDE.md:187-188 define the figure for 'the ROOT rebuild's renders and outputs', written 2026-11-23, not the S36 imb_level; CLAUDE.md:382-383 speak of balance at 0.5, which (b-s)/(b+s) does not have. The grounds put two different scales side by side and neither ties -0.20 to the decider's figure."
+  "CLAUDE.md:187-188 define the figure for 'the ROOT rebuild's renders and outputs', written 2026-11-23, not the S36 imb_level; CLAUDE.md:382-383 speak of balance at 0.5, which (b-s)/(b+s) does not have. The grounds put two different scales side by side and neither ties [figure deleted] to the decider's figure."
  ],
  "saw_proposer_reasoning": false,
  "what_i_opened": [

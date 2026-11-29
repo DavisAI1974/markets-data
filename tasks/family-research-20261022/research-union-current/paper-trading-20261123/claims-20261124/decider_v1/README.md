@@ -15,7 +15,7 @@ quote check before the file was written. Each file was tried on a scratch copy o
 | inference-2.json | (none: the page lists no inference for condition 2) | the inference the program makes: the same-run skip applied to any rule; written as a tenth file by the coordinator's word |
 | inference-3.json | 31 | CL06's sentence applied to every rule |
 | inference-4a.json | 32-36 (item 4) | the flow on the newest known dipole event stands for the line now |
-| inference-4b.json | 32-36 (item 4) | -0.20 is on the scale of ours |
+| inference-4b.json | 32-36 (item 4) | [figure deleted] is on the scale of ours |
 | inference-4c.json | 32-36 (item 4) | the rule list is the "with the move" rules (with the CL10 sentence) |
 
 (The page line numbers are for the page as read; the page's inference list starts at the line after "Inferences (for Greg)".)

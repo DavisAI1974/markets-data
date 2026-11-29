@@ -56,7 +56,7 @@ Scout, claude-haiku-5-5, handed back. Every count below came from jq over the tr
   19. Grep `rule|version|evidence|Claim|Source|edge|EDGE|NODE` in `ingest_platform.py`: 2,781
   20. Read `grounding.py` lines 215 to 444: 13,990
   21. Grep `^#` with glob `{EVIDENCE.md,VERSIONS.md}` over `strategy-20261123-claude`: 8,674
-  22. Grep `-0\.20|divergence|0\.20` in `decider_v1.py`: 536
+  22. Grep `[figure deleted]|divergence|[figure deleted]` in `decider_v1.py`: 536
   23. Glob `**/*` in `claims-20261124/decider_v1`: 4,306
   24. Read `condition-4.json`: 7,248
   25. Read `defend.py` lines 1 to 70: 6,370

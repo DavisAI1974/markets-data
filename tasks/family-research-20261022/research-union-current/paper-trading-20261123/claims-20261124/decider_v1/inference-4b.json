@@ -17,14 +17,14 @@
   "tasks/family-research-20261022/research-union-current/paper-trading-20261123/tickets-44-20261124/01.md"
  ],
  "inference": true,
- "hypothesis": "The -0.20 of CLAUDE.md's divergence line is on the same scale as the decider's figure, bought minus sold over bought plus sold.",
- "exact_claim": "The page (inference 4, second statement): 'that -0.20 is on the scale of ours (CLAUDE.md does not say the scale of `imb_level`)'. The decider compares (bought minus sold) over (bought plus sold), signed to the trade's side, with -0.20.",
- "scope": "Condition 4 (decider_v1/condition-4): the threshold STRONG_DIVERGENCE = -0.20 in the program. The page names no trade days and no dates; it says only that the decider was written with 'these trade days' already studied.",
- "boundaries": "The -0.20 is a crypto-era figure. Says nothing about whether the span (20 seconds) matches the research's span, or about outcomes.",
- "inference_reason": "Inferred from CLAUDE.md's divergence line, which gives -0.20 for aligned_flow = imb_level x sign(price_drift) without saying how imb_level is measured, and from lines 187-188, which give the 2026-11-23 formula for the flow figures.",
- "mechanism": "If imb_level in the research is the same ratio, the figure runs between -1 and 1 and -0.20 sits one fifth of the way from balance on the adverse side.",
+ "hypothesis": "The [figure deleted] of CLAUDE.md's divergence line is on the same scale as the decider's figure, bought minus sold over bought plus sold.",
+ "exact_claim": "The page (inference 4, second statement): 'that [figure deleted] is on the scale of ours (CLAUDE.md does not say the scale of `imb_level`)'. The decider compares (bought minus sold) over (bought plus sold), signed to the trade's side, with [figure deleted].",
+ "scope": "Condition 4 (decider_v1/condition-4): the threshold STRONG_DIVERGENCE = [figure deleted] in the program. The page names no trade days and no dates; it says only that the decider was written with 'these trade days' already studied.",
+ "boundaries": "The [figure deleted] is a crypto-era figure. Says nothing about whether the span (20 seconds) matches the research's span, or about outcomes.",
+ "inference_reason": "Inferred from CLAUDE.md's divergence line, which gives [figure deleted] for aligned_flow = imb_level x sign(price_drift) without saying how imb_level is measured, and from lines 187-188, which give the 2026-11-23 formula for the flow figures.",
+ "mechanism": "If imb_level in the research is the same ratio, the figure runs between -1 and 1 and [figure deleted] sits one fifth of the way from balance on the adverse side.",
  "alternatives": [
-  "Line 383 describes the dipole 'collapsing toward 0.5', which reads as a figure centred on 0.5; if imb_level is on that scale, a value of -0.20 cannot be reached and the threshold would be a different one.",
+  "Line 383 describes the dipole 'collapsing toward 0.5', which reads as a figure centred on 0.5; if imb_level is on that scale, a value of [figure deleted] cannot be reached and the threshold would be a different one.",
   "The research may have computed imb_level over a different span or on a differently weighted count."
  ],
  "falsifiers": [
@@ -45,7 +45,7 @@
    "commit": "b134dc4",
    "line_start": 381,
    "line_end": 382,
-   "quote": "**DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ −0.20) → ~65% reversal",
+   "quote": "**DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ [figure deleted]) → ~65% reversal",
    "said_by": "Markets CLAUDE.md as committed; line 379 labels the bullet 'The core read (S36, 2 factors, stack monotonically)'; the file names no speaker for these lines"
   },
   {

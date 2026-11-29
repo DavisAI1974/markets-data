@@ -38,7 +38,7 @@ All five points are pushed to ccr-81b67877-w00f5n (tip 5d0d444, verified equal t
 - test_rule_ties.py:434: the figure's half removed, the falsifiers half kept, comment now "the falsifiers stay". tools/kgraph/rule_ties.py does not name the figure.
 - Whole file: 24 passed, 1 failed, 0 skipped. The failure is `test_08_3_grounding_node_shows_a_path_...` at :490 (`'revise' is None`). I stashed my change and ran it alone on the base 50b42f1: same failure. It reads the real graph, where the claim now carries a decision. It is not from my change and I did not touch it.
 
-**Last search** (`git grep -nE '(-|−|–)0?\.20?\b|STRONG_DIVERGENCE|DIVERGE_STRONG' -- '*.py' '*.md'`). None of these is the cut-off:
+**Last search** (`git grep -nE '[figure deleted]|STRONG_DIVERGENCE|DIVERGE_STRONG' -- '*.py' '*.md'`). None of these is the cut-off:
 - PREVOL_FINDINGS_S86.md:34: a table value.
 - test_adaptive_locality_coupling.py:39 (2 copies): a coefficient.
 - compare_trading_episode_375_391.py:71: a time offset.

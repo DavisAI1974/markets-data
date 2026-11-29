@@ -352,7 +352,7 @@ Do NOT run `defend show` on this claim before your challenge is written.
 
 ### 1. Quoted lines, Markets:CLAUDE.md lines 391-391 (commit 23444fd4d709850ba00942579e1e796f23f6d5a3, sha256 393af0f0d6f5f404942170eb55f76de3c6234c3037734991c8aea6c457c4e022); said by Markets CLAUDE.md as committed; the file names no speaker for these lines as the proposer states; code does not check who said it. The said_by name appears in the cited lines: false
 
-  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ −0.20) →
+  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ [figure deleted]) →
 
 The graph's Source node src:Markets:CLAUDE.md holds sha256 dd5d5e3d375914fefebfa280c5b310d6b9e46d8d040285232da3a774be7ce48b, which differs from the sha256 393af0f0d6f5f404942170eb55f76de3c6234c3037734991c8aea6c457c4e022 of the file bytes (commit 23444fd4d709850ba00942579e1e796f23f6d5a3) the quote was checked against.
 

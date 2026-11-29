@@ -4,16 +4,16 @@ You are the independent reviewer. You were not given the proposer's mechanism, a
 
 ## The hypothesis, in plain words
 
-The -0.20 of CLAUDE.md's divergence line is on the same scale as the decider's figure, bought minus sold over bought plus sold.
+The [figure deleted] of CLAUDE.md's divergence line is on the same scale as the decider's figure, bought minus sold over bought plus sold.
 
 ## The exact claim
 
-The page (inference 4, second statement): 'that -0.20 is on the scale of ours (CLAUDE.md does not say the scale of `imb_level`)'. The decider compares (bought minus sold) over (bought plus sold), signed to the trade's side, with -0.20.
+The page (inference 4, second statement): 'that [figure deleted] is on the scale of ours (CLAUDE.md does not say the scale of `imb_level`)'. The decider compares (bought minus sold) over (bought plus sold), signed to the trade's side, with [figure deleted].
 
 ## Scope and boundaries
 
-Scope: Condition 4 (decider_v1/condition-4): the threshold STRONG_DIVERGENCE = -0.20 in the program. The page names no trade days and no dates; it says only that the decider was written with 'these trade days' already studied.
-Boundaries: The -0.20 is a crypto-era figure. Says nothing about whether the span (20 seconds) matches the research's span, or about outcomes.
+Scope: Condition 4 (decider_v1/condition-4): the threshold STRONG_DIVERGENCE = [figure deleted] in the program. The page names no trade days and no dates; it says only that the decider was written with 'these trade days' already studied.
+Boundaries: The [figure deleted] is a crypto-era figure. Says nothing about whether the span (20 seconds) matches the research's span, or about outcomes.
 
 The proposer states that an outcome had been seen before registration; the reviewer is not given what was seen.
 
@@ -46,8 +46,8 @@ TAKE_WHY = "no ground in the packet to skip; the rule's own signal stands"
 # rules that enter before a move or against it (CL02, CL04, CL09, CL11, CL12, CL14, CL17, CX*) are left out.
 WITH_THE_MOVE = ("CL01", "CL03", "CL06", "CL10", "CL13", "CL15", "CL16")
 
-# "strong divergence (<= -0.20)": Markets CLAUDE.md, "Dipole research (standing)", DIVERGENCE.
-STRONG_DIVERGENCE = -0.20
+# "strong divergence (<= [figure deleted])": Markets CLAUDE.md, "Dipole research (standing)", DIVERGENCE.
+STRONG_DIVERGENCE = [figure deleted]
 
 _FIELD = re.compile(r"(?:^|; )(\w+)=")
 
@@ -132,10 +132,10 @@ def _decide(packet):
 
     # CONDITION 4, strong divergence on an entry made with the move.
     # Rests on: Markets CLAUDE.md "Dipole research (standing)": DIVERGENCE, "aligned_flow = imb_level x
-    # sign(price_drift); strong divergence (<= -0.20) -> ~65% reversal"; the rule's SIDE text puts the drift's
+    # sign(price_drift); strong divergence (<= [figure deleted]) -> ~65% reversal"; the rule's SIDE text puts the drift's
     # sign on the trade's side for the rules in WITH_THE_MOVE. INFERENCES: that the 20-second flow carried on
     # the newest known dipole event (bought - sold over bought + sold, the 2026-11-23 formula) stands for the
-    # line now, and that -0.20 is on that scale (CLAUDE.md does not state the scale of imb_level).
+    # line now, and that [figure deleted] is on that scale (CLAUDE.md does not state the scale of imb_level).
     if rule in WITH_THE_MOVE and side in ("buy", "sell"):
         dip = [l for l in lines if l.get("section") == "dipoles"]
         if dip:
@@ -184,7 +184,7 @@ Do NOT run `defend show` on this claim before your challenge is written.
 
 ### 1. Quoted lines, Markets:CLAUDE.md lines 381-382 (commit b134dc45539d4c0b1b7641f1745a6025907e679b, sha256 130617d4cb21dbd32e22b2fcbabc600306bef91f3cdefe9095aac8ef0cc42cda); said by Markets CLAUDE.md as committed; line 379 labels the bullet 'The core read (S36, 2 factors, stack monotonically)'; the file names no speaker for these lines as the proposer states; code does not check who said it. The said_by name appears in the cited lines: false
 
-  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ −0.20) →
+  (1) **DIVERGENCE** — `aligned_flow = imb_level × sign(price_drift)`; strong divergence (≤ [figure deleted]) →
   ~65% reversal, temporally stable, consistent 6/7 cells. (2) **EXHAUSTION** — the dipole COLLAPSING
 
 The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc239247451d11e46290ea2921b921295a945838f92700f4e400f0fc6a, which differs from the sha256 130617d4cb21dbd32e22b2fcbabc600306bef91f3cdefe9095aac8ef0cc42cda of the file bytes (commit b134dc45539d4c0b1b7641f1745a6025907e679b) the quote was checked against.
