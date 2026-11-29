@@ -1,0 +1,64 @@
+...F...F....................F                                            [100%]
+=================================== FAILURES ===================================
+__________ test_platform_rule_files_were_made_outside_the_agent_runs ___________
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f76c6e96ad0>, 'root': PosixPath('/home/user/md-suite'), 'dirs': ...47fa1c52f5916c7fd8c44a819e554f39344a3597', 'branch': 'origin/codex/strategy-trades-and-mbo-capture', ...}}], ...}, ...}
+
+    def test_platform_rule_files_were_made_outside_the_agent_runs(world):
+        rules = sorted(os.listdir(PLATFORM / "paper_platform/rules"))
+        assert len(rules) == 32 and rules[0].startswith("CL01") and rules[-1].startswith("CX15")
+        for f in rules:
+            n = _node(world, "paper-trading-platform", f"paper_platform/rules/{f}")
+            a = n["attrs"]
+>           assert a["authoring_run"] == OUTSIDE, f
+E           AssertionError: CL01.json
+E           assert 'run:0229' == 'none: made o...he agent runs'
+E             
+E             - none: made outside the agent runs
+E             + run:0229
+
+tests/agent_program/test_ingest_artifacts.py:112: AssertionError
+_ test_working_branch_artifact_holds_the_branch_and_head_git_gives[markets-data-where2] _
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f76c6e96ad0>, 'root': PosixPath('/home/user/md-suite'), 'dirs': ...47fa1c52f5916c7fd8c44a819e554f39344a3597', 'branch': 'origin/codex/strategy-trades-and-mbo-capture', ...}}], ...}, ...}
+repo = 'markets-data', where = PosixPath('/home/user/markets-data')
+
+    @pytest.mark.parametrize("repo,where", [("Markets", MARKETS), ("paper-trading-platform", PLATFORM),
+                                            ("markets-data", Path("/home/user/markets-data"))])
+    def test_working_branch_artifact_holds_the_branch_and_head_git_gives(world, repo, where):
+        a = world["store"].node(f"artifact:{repo}:working-branch")["attrs"]
+        before, after = world["git"][0][repo], world["git"][1][repo]
+        # git, called by this test before and after the snapshot: the stored head is one of the two
+        assert a["branch"] in (before[0], after[0]) and a["head"] in (before[1], after[1]) and a["version"] == a["head"]
+        assert a["head_subject"] in (before[2], after[2])
+>       assert a["read_from"] == where.name and a["first_read_at"] and "as_read_at" not in a
+E       AssertionError: assert ('md-suite' == 'markets-data'
+E         
+E         - markets-data
+E         + md-suite)
+
+tests/agent_program/test_ingest_artifacts.py:144: AssertionError
+_______________ test_case_a_builders_task_text_is_not_authorship _______________
+
+tmp_path = PosixPath('/home/user/tmp-pytest/suite-test_ingest_artifacts/test_case_a_builders_task_text0')
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f76c6e96ad0>, 'root': PosixPath('/home/user/md-suite'), 'dirs': ...47fa1c52f5916c7fd8c44a819e554f39344a3597', 'branch': 'origin/codex/strategy-trades-and-mbo-capture', ...}}], ...}, ...}
+
+    def test_case_a_builders_task_text_is_not_authorship(tmp_path, world):
+        # change: run 119's real line (a builder) re-appended with " 1757145" added to its task text; 1757145 is a real
+        # platform commit that no line names in a field or an outcome
+        full = git(PLATFORM, "rev-parse", "1757145")
+        assert full
+        runs = _scratch_record(tmp_path, world, (119, {"task": str(world["snap"]["runs"][119][1].get("task")) + " 1757145"}))
+        got = ingest_artifacts.authorship("paper-trading-platform", full, runs, {}, world["snap"]["sessions"])
+>       assert got["authoring_run"] == OUTSIDE
+E       AssertionError: assert 'run:0229' == 'none: made o...he agent runs'
+E         
+E         - none: made outside the agent runs
+E         + run:0229
+
+tests/agent_program/test_ingest_artifacts.py:456: AssertionError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_ingest_artifacts.py::test_platform_rule_files_were_made_outside_the_agent_runs
+FAILED tests/agent_program/test_ingest_artifacts.py::test_working_branch_artifact_holds_the_branch_and_head_git_gives[markets-data-where2]
+FAILED tests/agent_program/test_ingest_artifacts.py::test_case_a_builders_task_text_is_not_authorship
+3 failed, 26 passed in 555.72s (0:09:15)

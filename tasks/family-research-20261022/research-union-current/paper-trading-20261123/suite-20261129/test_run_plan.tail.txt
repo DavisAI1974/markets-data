@@ -1,0 +1,23 @@
+..................F...................                                   [100%]
+=================================== FAILURES ===================================
+_______ test_git_order_without_start_time_and_without_transcript_says_so _______
+
+tmp_path = PosixPath('/home/user/tmp-pytest/suite-test_run_plan/test_git_order_without_start_t0')
+capsys = <_pytest.capture.CaptureFixture object at 0x7f73f9a16af0>
+
+    def test_git_order_without_start_time_and_without_transcript_says_so(tmp_path, capsys):
+        d = _repo(tmp_path, transcript=False)
+        (d / PAPER / "agent-runs.jsonl").write_text(json.dumps(_line_117({})) + "\n")
+        _git(d, "add", "-A")
+        _git(d, "commit", "-q", "-m", "early", when="2026-11-24T13:08:54+00:00")
+        rc = run_plan.main(["check", "--data", str(d), "--run", "117"])
+>       assert "not measured: the run's line holds no start time and no transcript is kept" in capsys.readouterr().out
+E       assert "not measured: the run's line holds no start time and no transcript is kept" in "reading: /home/user/tmp-pytest/suite-test_run_plan/test_git_order_without_start_t0/g\nfigures: the run's own newest l...17b7f9e818b10)\ngit order: committed 2026-11-24T13:08:54+00:00 before the run began 2026-11-24T13:10:23.610000+00:00\n"
+E        +  where "reading: /home/user/tmp-pytest/suite-test_run_plan/test_git_order_without_start_t0/g\nfigures: the run's own newest l...17b7f9e818b10)\ngit order: committed 2026-11-24T13:08:54+00:00 before the run began 2026-11-24T13:10:23.610000+00:00\n" = CaptureResult(out="reading: /home/user/tmp-pytest/suite-test_run_plan/test_git_order_without_start_t0/g\nfigures: the ...8b10)\ngit order: committed 2026-11-24T13:08:54+00:00 before the run began 2026-11-24T13:10:23.610000+00:00\n", err='').out
+E        +    where CaptureResult(out="reading: /home/user/tmp-pytest/suite-test_run_plan/test_git_order_without_start_t0/g\nfigures: the ...8b10)\ngit order: committed 2026-11-24T13:08:54+00:00 before the run began 2026-11-24T13:10:23.610000+00:00\n", err='') = readouterr()
+E        +      where readouterr = <_pytest.capture.CaptureFixture object at 0x7f73f9a16af0>.readouterr
+
+tests/agent_program/test_run_plan.py:336: AssertionError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_run_plan.py::test_git_order_without_start_time_and_without_transcript_says_so
+1 failed, 37 passed in 123.46s (0:02:03)

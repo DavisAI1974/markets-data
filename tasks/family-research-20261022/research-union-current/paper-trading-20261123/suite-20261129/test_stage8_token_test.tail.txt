@@ -1,0 +1,57 @@
+..ssss.s.ssFssssss..sFs                                                  [100%]
+=================================== FAILURES ===================================
+__________ test_plan_on_empty_folder_says_no_call_and_makes_no_client __________
+
+tmp_path = PosixPath('/home/user/tmp-pytest/suite-test_stage8_token_test/test_plan_on_empty_folder_says0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f335da39e00>
+
+    def test_plan_on_empty_folder_says_no_call_and_makes_no_client(tmp_path, monkeypatch):
+>       _no_client(monkeypatch)
+
+tests/agent_program/test_stage8_token_test.py:243: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f335da39e00>
+
+    def _no_client(monkeypatch):
+>       import anthropic
+E       ModuleNotFoundError: No module named 'anthropic'
+
+tests/agent_program/test_stage8_token_test.py:235: ModuleNotFoundError
+___________ test_report_raises_and_writes_nothing_when_counts_differ ___________
+
+tmp_path = PosixPath('/home/user/tmp-pytest/suite-test_stage8_token_test/test_report_raises_and_writes_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f335da3a780>
+
+    def test_report_raises_and_writes_nothing_when_counts_differ(tmp_path, monkeypatch):
+        real = report._figures
+    
+        def short(rows):
+            figs, plotted = real(rows)
+            plotted["per_call"] = {a: n - 1 for a, n in plotted["per_call"].items()}
+            return figs, plotted
+        monkeypatch.setattr(report, "_figures", short)
+        with pytest.raises(report.ReportMismatch):
+>           report.report([{"arm": "x", "call_id": "k", "input_tokens": 1, "output_tokens": 1}], tmp_path / "r")
+
+tests/agent_program/test_stage8_token_test.py:422: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/token_test/report.py:130: in report
+    figs, plotted = _figures(rows)
+                    ^^^^^^^^^^^^^^
+tests/agent_program/test_stage8_token_test.py:417: in short
+    figs, plotted = real(rows)
+                    ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+rows = [{'arm': 'x', 'granite_position': 1, 'position': 1, 'call_id': 'k', ...}]
+
+    def _figures(rows):
+>       import matplotlib
+E       ModuleNotFoundError: No module named 'matplotlib'
+
+tools/token_test/report.py:105: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_stage8_token_test.py::test_plan_on_empty_folder_says_no_call_and_makes_no_client
+FAILED tests/agent_program/test_stage8_token_test.py::test_report_raises_and_writes_nothing_when_counts_differ
+2 failed, 6 passed, 15 skipped in 0.15s

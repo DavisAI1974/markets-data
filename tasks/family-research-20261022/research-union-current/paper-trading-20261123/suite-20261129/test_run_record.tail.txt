@@ -1,0 +1,37 @@
+..s....sss......s...ssss...s..sss.ss........F.                           [100%]
+=================================== FAILURES ===================================
+_______ test_keep_takes_a_run_that_went_on_and_retains_the_earlier_part ________
+
+scratch = PosixPath('/home/user/tmp-pytest/suite-test_run_record/test_keep_takes_a_run_that_wen0/data')
+paper = PosixPath('/home/user/md-suite/tasks/family-research-20261022/research-union-current/paper-trading-20261123')
+capsys = <_pytest.capture.CaptureFixture object at 0x7f068cf2b9d0>
+
+    def test_keep_takes_a_run_that_went_on_and_retains_the_earlier_part(scratch, paper, capsys):
+        if not LIVE_244.exists():
+            pytest.skip(f"live transcript {LIVE_244} is not on this machine")
+        _kept_244(scratch, paper)
+        d = scratch / PAPER / "transcripts"
+        earlier = gzip.decompress((d / "run-0244.jsonl.gz").read_bytes())
+        whole = LIVE_244.read_bytes()
+        if not (len(whole) > len(earlier) and whole.startswith(earlier)):
+            pytest.skip("the live transcript of run 244 is no longer a continuation of the kept one")
+        assert _keep(scratch, 244, LIVE_244) == 0
+        assert gzip.decompress((d / "run-0244.jsonl.gz").read_bytes()) == whole
+        part = d / "run-0244.part1.jsonl.gz"
+        assert gzip.decompress(part.read_bytes()) == earlier
+        side = json.loads((d / "run-0244.json").read_text())
+        assert side["bytes"] == len(whole) and side["sha256"] == hashlib.sha256(whole).hexdigest()
+>       assert side["earlier_parts"] == [{"file": "run-0244.part1.jsonl.gz", "bytes": len(earlier), "lines": len(earlier.splitlines()),
+                                          "sha256": hashlib.sha256(earlier).hexdigest(), "is_a_byte_prefix_of_the_whole": True}]
+E       AssertionError: assert [{'file': 'ru...1d6d92', ...}] == [{'file': 'ru...1d6d92', ...}]
+E         
+E         At index 0 diff: {'file': 'run-0244.part1.jsonl.gz', 'bytes': 434735, 'lines': 90, 'sha256': '216e8ff426d49e29ccc340a7236dc5cae089bb59e2bbbaacac309f65a7cb1440', 'is_a_byte_prefix_of_the_whole': True} != {'file': 'run-0244.part1.jsonl.gz', 'bytes': 515337, 'lines': 124, 'sha256': '3794314e775d5b7a022946e5fc1f8351b8d885dc226bc75f6ede4d2f451d6d92', 'is_a_byte_prefix_of_the_whole': True}
+E         Left contains one more item: {'file': 'run-0244.part1.jsonl.gz', 'bytes': 515337, 'lines': 124, 'sha256': '3794314e775d5b7a022946e5fc1f8351b8d885dc226bc75f6ede4d2f451d6d92', ...}
+E         Use -v to get more diff
+
+tests/agent_program/test_run_record.py:848: AssertionError
+----------------------------- Captured stdout call -----------------------------
+run 244 went on: the earlier 515337 bytes kept as run-0244.part1.jsonl.gz; the whole (951603 bytes) kept as run-0244.jsonl.gz
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_run_record.py::test_keep_takes_a_run_that_went_on_and_retains_the_earlier_part
+1 failed, 30 passed, 15 skipped in 7.27s

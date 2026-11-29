@@ -1,0 +1,42 @@
+F.....F........                                                          [100%]
+=================================== FAILURES ===================================
+_____________ test_one_agent_run_node_for_each_line_of_the_record ______________
+
+store = <tools.kgraph.store.GraphStore object at 0x7ff48e4c7e00>
+
+    def test_one_agent_run_node_for_each_line_of_the_record(store):
+        result = ingest_agent_runs.agent_runs(store)
+        with (store.data_root / PAPER / "agent-runs.jsonl").open() as f:
+            real = [json.loads(x) for x in f if x.strip()]
+        runs = store.nodes("AgentRun")
+>       assert len(runs) == len(real) and result["new"] == 2 * len(real) + 1
+E       assert (240 == 320)
+E        +  where 240 = len([{'id': 'run:0001', 'type': 'AgentRun', 'attrs': {'run': 1, 'role': 'scout', 'model': 'haiku', 'task': "read tastytrad...ttrs': {'run': 6, 'role': 'builder', 'model': 'sonnet', 'task': 'fix the 4 gaps and 4 more', ...}, 'rev': 1, ...}, ...])
+E        +  and   320 = len([{'run': 1, 'session': 'session_017eY1WSL31bnUa7TwBcJ54S', 'stage': '7e', 'role': 'scout', ...}, {'run': 2, 'session':...reviewer', ...}, {'run': 6, 'session': 'session_017eY1WSL31bnUa7TwBcJ54S', 'stage': '7e', 'role': 'builder', ...}, ...])
+
+tests/agent_program/test_stage4a_graph_store.py:63: AssertionError
+______________________________ test_networkx_view ______________________________
+
+store = <tools.kgraph.store.GraphStore object at 0x7ff48e1c16a0>
+
+    def test_networkx_view(store):
+        ingest_agent_runs.agent_runs(store)
+>       g = store.to_networkx()
+            ^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_stage4a_graph_store.py:152: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tools.kgraph.store.GraphStore object at 0x7ff48e1c16a0>
+withdrawn = False
+
+    def to_networkx(self, *, withdrawn: bool = False):
+        """The graph as it stands now: the latest line of every node and every link not taken back."""
+>       import networkx as nx
+E       ModuleNotFoundError: No module named 'networkx'
+
+tools/kgraph/store.py:141: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_stage4a_graph_store.py::test_one_agent_run_node_for_each_line_of_the_record
+FAILED tests/agent_program/test_stage4a_graph_store.py::test_networkx_view - ...
+2 failed, 13 passed in 12.79s

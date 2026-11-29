@@ -1,0 +1,46 @@
+...........s..s..s..F.                                                   [100%]
+=================================== FAILURES ===================================
+_________ test_a_run_over_files_holds_its_budget_and_records_each_call _________
+
+real = <tools.kgraph.store.GraphStore object at 0x7fb0b48f3e00>
+root = PosixPath('/home/user/md-suite')
+worker_read = {'event': 'dipole:dip-19632-1696206142', 'claims': [{'k': 1, 'cells': [1, 10], 'text': 'dipole:dip-19632-1696206142 st...2 stores seconds_since_dipole_before=106 and seconds_to_dipole_after=45.', 'statement_kind': 'measurement', ...}, ...]}
+refute_read = {'checks': [{'claim': 'claim:43edb08540c8', 'contradicted': False, 'cells': [1, 10], 'why': 'Compared the claim with t...they store seconds_since_dipole_before=106 and seconds_to_dipole_after=45, the same pairs the sentence writes.'}, ...]}
+tmp_path = PosixPath('/home/user/tmp-pytest/suite-test_stage6_swarm/test_a_run_over_files_holds_it0')
+
+    def test_a_run_over_files_holds_its_budget_and_records_each_call(real, root, worker_read, refute_read, tmp_path):
+        """The `go` machinery with the FileCaller and the two real reads put where it waits. No model is called,
+        no API key is read. This is the only check that runs the fan-out code; the command `go` itself is
+        exercised only for its refusals."""
+        sc = scratch(real, root, tmp_path, name="run")
+        # what the run will ask: the worker's brief, and (from the claims the worker's answer writes) the refuter's
+        probe = _loaded(real, root, worker_read, tmp_path, name="probe")
+        ids = R.review_set(probe, [EVENT], 0.7)
+        ws, wu = L.build_brief_parts(L.event_layers(sc, EVENT))
+        rs, ru = F.build_refute_brief_parts(probe, ids)
+        folder = tmp_path / "files"
+        folder.mkdir()
+        (folder / (M.FileCaller.call_id(M.WORKER_MODEL, ws, wu) + ".result.json")).write_text(json.dumps(worker_read))
+        (folder / (M.FileCaller.call_id(M.REFUTE_MODEL, rs, ru) + ".result.json")).write_text(json.dumps(refute_read))
+        budget = {"max_model_calls": 2, "max_sub_agents": 2, "max_concurrent_workers": 1, "max_tool_calls": 0,
+                  "max_tokens": 200000, "max_wall_clock_s": 300, "max_retries": 0, "max_graph_writes": 1000}
+        plan = P.make_plan(sc, name="check-run", workload="one real event, from files", events=[EVENT], cutoff=0.7, budget=budget)
+        plan.greg_go = "the check's own words, not Greg's: nothing is dispatched"
+        res = RUN.run_plan(plan, M.FileCaller(folder, poll_s=0.01, timeout_s=2), sc)
+        assert res["completed_events"] == [EVENT] and res["unresolved"] == {} and res["stopped_because"] is None
+        assert res["refute_wave_events"] == [EVENT] and len(sc.nodes("Evaluation")) == len(refute_read["checks"])
+        runs = [n for n in sc.nodes("AgentRun") if n["attrs"].get("plan")]      # the real runs of the record carry no plan
+>       assert {r["attrs"]["role"] for r in runs} == {"swarm worker", "swarm refuter"} and len(runs) == 2
+E       AssertionError: assert ({'builder', '...swarm worker'} == {'swarm refut...swarm worker'}
+E         
+E         Extra items in the left set:
+E         'scout'
+E         'reviewer'
+E         'builder'
+E         'frankie-performance-auditor'
+E         Use -v to get more diff)
+
+tests/agent_program/test_stage6_swarm.py:646: AssertionError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_stage6_swarm.py::test_a_run_over_files_holds_its_budget_and_records_each_call
+1 failed, 18 passed, 3 skipped in 38.94s
