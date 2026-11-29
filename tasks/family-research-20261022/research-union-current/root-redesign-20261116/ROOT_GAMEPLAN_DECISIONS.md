@@ -8833,3 +8833,28 @@ figure. To bring back when the work reaches what moves the market and price-curv
   decider has SIXTEEN claims. SENT ON BY MESSAGE, the same run: the other fourteen claim files still name the
   program at `1459049`; as proposer it brings each to the program as it is now (`344ca08`) and proves all sixteen
   register on a scratch graph.
+- THE ELEVEN READS OF TICKETS 07 AND 08 ARE BACK (scouts 345 to 355, each one tool call, JSON only, each recorded
+  with its line, report and kept transcript): 94, 94, 73, 119, 125, 102, 127, 139, 40, 145 and 38 claims. Every
+  read of the session is kept as a file in `paper-trading-20261123/reads-20261129/`. NOT LOADED: the second write.
+  Their auditors (356, 357) have plans and were NOT started. THE MAIN SESSION'S FAULT: each scout's whole JSON came
+  back into the main session's own context, eleven of them, and the session ran short before the first write was
+  made; the rule against it is on start page AH (at most four reading scouts in a session, none before a write).
+- THE FIRST WRITE, TRIED A THIRD TIME ON A SCRATCH COPY (markets-data `72506b2c`, Markets `d6b9fbd`): twenty-one
+  commands (ticket 30's three, `ingest_agent_runs`, `ingest_artifacts`, `defend register` for the sixteen claim
+  files: `--run run:0343` for inference-8 and inference-9, `--run run:0319` for the fourteen), each exit code 0,
+  no refusal. `extract coverage`: `"read": 10, "changed_since_read": 1, "not_read": 110, "lines_read": 1311,
+  "lines_not_read": 25148`; `extract recheck`: `"claims": 2698, "no_lines_to_read": 6, "unreadable": [],
+  "marks_written": 60, "already_marked": 29`; `ingest_agent_runs`: `agent runs: {'new': 64, 'revised': 101,
+  'unchanged': 2}`. THE SIXTEEN CLAIM IDS, in the files' name order: condition-4 `claim:reg-3359f1f1bb0f`,
+  condition-5 `reg-5effbc05fb61`, condition-6 `reg-378ed45c50a7`, condition-7 `reg-5ec722f37bd7`, inference-4a
+  `reg-eb5b1cc6dcd8`, 4b `reg-4156ac062bb1`, 4c `reg-1f8ff89ec91d`, 5a `reg-eaf17e38d737`, 5b `reg-30214eb1a57d`,
+  6a `reg-e5ac2760ae7f`, 6b `reg-894f1853c391`, 7a `reg-b921e72c5149`, 7b `reg-9c4bfcbd4826`, 7c
+  `reg-f533bd52cbb7`, 8 `reg-a8a7513e5206`, 9 `reg-cf84e8fe0ed3`. The sixteen sealed briefs were made once from
+  a copy of that scratch graph (19,030 to 28,221 characters each) and are not kept: they are made again after
+  the real write. THE CHECK SUITE on that copy was started and its state is at the foot of start page AH. THE
+  REAL WRITE WAS NOT MADE in this session unless a later entry says so.
+- BUILDER RUN 343 IS AUDITED (run 344: no limit passed; its own tally 8 short; [A] seen failing first; [C] and
+  [D] had no check written). BUILDER RUN 335 (ticket 09's one pass) was still working when the page was written:
+  five of its six points are pushed (Markets `96ded7b`, `e683693`, `6cccef8`, `01b1c18`, `55812f7`, read from git).
+- "TELL ME WHEN IT IS TIME FOR A NEW CHAT" (his standing word): told to him at this point of the session. Start
+  page AH is written with its foot; the next session starts from it.
