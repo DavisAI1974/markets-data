@@ -146,3 +146,6 @@ It is a five minute run made to see the follower start, with no decider. In the 
 
 ### Two columns of the crypto and ng sheet, `onset_read_20s` and `exhaustion_20s_at_start`, are values of the 20-second line (a strategy input by your rule), but they sit among the program's own 20 trade columns, which go to neither the packet nor the afterwards layer. Give those two to the decider, or leave them with the program's own?
 Found by the reviewer's one read of ticket 38 (run 286). The 20-second line itself already goes to the decider at every tick; these two are that line read at a trade of the program's.
+
+### When a packet gives a decider no ground either way, is the answer SKIP or TAKE? Two texts of ours say opposite things: the door's brief to a live decider says "Say skip when the packet gives no ground to take"; the rules given to the agent that writes a decider program say the answer is take.
+Found by the reviewer's read of ticket 14 (run 183) and left unbuilt by builder run 298 because it is a decision about how a decider behaves at the tick. Neither text was changed.
