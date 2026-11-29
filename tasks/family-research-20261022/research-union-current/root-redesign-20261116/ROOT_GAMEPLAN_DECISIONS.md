@@ -10040,3 +10040,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - TICKET 48: builder 432's program and check file are in (Markets `91f2325`, `7ad07b6`, `f60bbf6`); reviewer 433's one read
   gave six points, the first that a fact placed earlier which still stands at a step is not yet laid; the builder is
   on its one pass, the failing check first this time. The run on trade day 2023-10-02 waits on it and on auditor 434.
+- THE FOUR FAULTS THE RUN SHOWED ARE MENDED IN THE BUILD (builder 423, its fourth hand-back, the same run; each id checked
+  in git; auditor 435: no limit passed, nothing run past 50 rows, nothing posted off the machine): Markets `38e0962` (F1,
+  THE PRICE LINE: the cause found by a check that fails on the old code: the page's posting call was handed the whole
+  backlog and does not return while rows keep arriving; with a row written at every tick the journal never emptied,
+  so the prints after it were never sent; now 128 rows at a time with the prints after each; F2: at the tape's pace
+  the journal's writer pushes the newest state only, as last time's runner did), Markets `17fd4d5` (F4, the run's side:
+  a row a tick for each trade that holds a contract, its open P/L and its highest open profit from that tick's own
+  stored quote), the platform `5334617` (F3: a skipped signal's card shows prices; F4: an open trade's card shows its
+  open P/L and highest open profit). THE MAIN SESSION'S FAULT, found by auditor 435: it wrote the two Markets ids into
+  run 423's line the wrong way round, copied from the builder's hand-back without reading each commit's subject;
+  corrected by a line. Also from the auditor: the check of F1 was written first and seen failing; those of F2, F3 and
+  F4 were written in the same call as their code. NOT DONE, said to him: the page fixes are in git and are NOT on the
+  live test page (`ng-paper-test` still runs the platform's `5eef294`, the commit the run used).
+- START PAGE AK is written and pushed (so the state is not lost); its foot is brought up to date at the close.
