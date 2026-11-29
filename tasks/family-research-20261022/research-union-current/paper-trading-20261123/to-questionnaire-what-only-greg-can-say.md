@@ -182,3 +182,25 @@ The data at the signal reaches a question only in a run with answers on, and non
 - Ticket 42 (the gate for a paced or live run): the same words: not yet.
 - Ticket 28 (the 97 unread documents): "E. Only when needed": a document is read when a ticket needs it.
 STILL HIS after the thirtieth session: the first decider's [figure deleted] (leave it as a record and try only the second, or a natural gas figure measured on the four trade days); Codex's two strategy documents (bring over and read, or leave).
+
+## ANSWERED BY HIM, 2026-11-29 (thirty-third session): not asked again
+
+- Reviewer 382's seven points on the second decider (run it as it stands and count three of them at every signal, or mend three first): "A". It runs as it stands; the earlier exhaustion read with no time of its own, the fallback to the book's first level, and the line's width compared as text are counted at every signal.
+- The inventory of what is new since the paper runs of 2026-11-24, and ticket 07's thirteen CX rule versions: "Do your leans". INTO THE TEST: the page's final price graph and the gross figure on each trade's card; the dipole line and the exhaustion line drawn on the page; the second decider's take or skip on each trade's card and a skipped signal shown; the every-tick record as a file; with or against after each take and skip, afterwards only. OUT: the give-back rule for a trade never in profit. TICKET 07: D1, one fixed rule: where the page a rule version points at names no rule in a heading, the `VERSIONS.md` beside it at the same commit is used.
+
+## STILL HIS after the thirty-third session (each put to him with its own word)
+
+### The go for the 30 minute test's run ("go test"), and how the page is reached: P1 or P2
+The build is in and nothing has been run on the stretch. P1: live on his phone page as last time; he enters the page's token in a secure form and approves one network setting; the journal is pushed as it runs to a new branch `paper-runs/<run>`. P2: no token; the page is drawn on the session's machine and screenshots are sent; the journal is pushed at the end and the restore workflow can fill his phone page on a separate go. The main session's lean: P1.
+
+### Ticket 08's second half: "mark" or "reword"
+Its done-line says the first decider's divergence condition names the claim ids; that condition was deleted with the number, so the second half has no object. The main session's lean: mark it on its first half.
+
+### Ticket 48: "go 48"
+The plan is written again as a reading of stored rows and read once (reviewer 405). A go starts a builder, one reviewer read, their auditor, then one run on trade day 2023-10-02 alone (45,340 lines, stored files only, 30 minutes at most); its counts come to him before the other three trade days. The one thing worked out: a move's stored steps in all minus the step's own number, kept afterwards only. Whether the gate of `odcore/leakage.py` is also to be run on a table that opens no trade is his to say with the go.
+
+### What "with or against" means after a decider's answer
+Builder 423's choice, used in the test's afterwards record until he says: the first change of the one price that side depends on (a buy reads the offer, a sell the bid; a move in the trade's favour is WITH). The plan had named a function that does not exist.
+
+### Carried from start page AJ, not answered
+The crypto and ng program's 20 trade columns (held back completely, or kept afterwards for learning) and the two columns of the 20-second line among them; the wording of the done-lines of 40, 41 and 05 ("first pass on tape"); ticket 20's "passing"; ticket 22's figure; the eleven of page AI's list not yet put to him.
