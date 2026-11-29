@@ -179,3 +179,20 @@ agent-run lines; the seven refused pairs; the 15 questions. The 30 minute test o
 told with its limits. Ticket 47 after it. Ticket 45 at the end.
 
 DO NOT ASK HIM WHAT HE HAS ALREADY ANSWERED: the sheet's first section lists it.
+
+## THE FOOT: what came in after this page was first written (the same close)
+
+- G03, TICKET 04: THE ONE REVIEWER READ IS IN (run 279) AND THE DONE-LINE IS NOT MET. Two things: the afterwards
+  brief gives the after-the-fact record to a reviewer with no challenge of its own on record (`afterwards.py:336`);
+  and three checks of `test_outcome.py` fail at the tip because of Markets `4f37c17` (ticket 14's point 5), which
+  goes against ticket 04's rule. FIRST STEP for this ticket: the main session RULES on that conflict from the
+  plans' words (`04.md` names where), then the ONE builder pass on the reviewer's three points. No second read.
+- G07, TICKET 38: PARTS A, B AND E ARE BUILT AND PUSHED (builder run 222, tip `64b07f5`): every column of every
+  layer goes to the decider by the known-at table; 425 of the sheets' 458 columns to the packet, 13 to the
+  afterwards layer, 20 the program's own. THE CHECK FILES DID NOT FINISH (`test_decider.py` killed for memory
+  twice). A first question's folder is 263 MB. Next: the checks to a count, then the one reviewer read (`38.md`).
+- Markets head at the close: `64b07f5`. The platform's: `de2d342`.
+- Auditor runs 280 (reviewer 279) and 283 (scout 282) are in; neither is owed. Auditor run 226 covers builder run
+  222, the whole of it.
+- ONE CHECK FAILS AT THE TIP, owner not found: `test_the_two_lines_at_earlier_signals_come_from_the_journals_own_question_rows`
+  ("6001 estimated tokens, budget 6000").
