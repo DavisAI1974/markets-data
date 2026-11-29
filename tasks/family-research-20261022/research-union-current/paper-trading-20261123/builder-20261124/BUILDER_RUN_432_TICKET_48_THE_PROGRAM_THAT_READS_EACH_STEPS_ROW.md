@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 432 (Sonnet): ticket 48, root/research_steps.py and its check file
 
@@ -53,3 +53,58 @@ Commits (from git log): P1 91f2325, P2 7ad07b6, P3 f60bbf6.
 `cd /home/user/wt/b432 && python3 -m root.research_steps 20231002 --rows <folder of the stored files of 20231002, every part> --out <folder>`
 
 Tool calls: Read 11, Bash 15, Write 2, Edit 0.
+
+## Hand-back 2 of 2
+
+# Builder run 432, pass on reviewer 433: R1 to R6 pushed to ccr-3809c430-7fecp0
+
+Working copy kept: /home/user/wt/b432. Scratch kept for the main session's run: /home/user/tmp-pytest/432-cache (all part files of 2023-10-02 at 360fdaa, outside git; delete after).
+
+**Commits (from git log), each pushed**
+- R0 724c0a3: check-file points; found a bug, see below.
+- R4 8a6b7d5
+- R5 db611e5
+- R3 f02fa2e
+- R2 890d676
+- R1 5a96141
+- R6 58e91ca
+- R6 memory option 289c6ce
+
+**Red then green.** I wrote all of R2, R3, R4 and R5's checks in one file before any code. R4's commit therefore carries tests that were still red, and each later commit turned its own checks green.
+- R4, R5, R2, R3: red `7 failed, 17 deselected`.
+- R1: red `5 failed, 24 deselected`.
+- R6: red `3 failed, 29 deselected`.
+- R0: its first tightened run failed on `AssertionError: crypto-ng-tick-line-20s`. That was a real bug: fact rows with no place on the tape, such as trades leaving the span, were being dropped, not placed by time. Fixed in 724c0a3.
+- Final full run: `32 passed in 394.37s` (R6 memory option checked after that: `4 passed`). The pytest run before the final R6 commit had `1 failed`: the R2 sum check, fixed in the test.
+
+**R1 standing items, laid as `standing.<layer>.<column>`.** The layers are `calc-move_steps-facts`, `calc-leg_peaks-facts`, `calc-quote_runs-facts`, `calc-chain_peaks-facts` and `peak-lives`.
+- Each item is laid as a list by its opening line only, in stored order. Each item's stored opening place (`known_position` and received time) is among its columns.
+- An item stands at a step when its opening key is at or before the step's key and it has no closing key, or its closing key is later.
+- The first three use the whole opening line (move step 1, "leg started", "run started"). The closing line is `ended`, `leg ended` and `first step back`.
+- The two layers whose row is written at its closing line carry only the columns that name what opened. For `calc-chain_peaks-facts` those are the peak high and known places and times, plus `side`. For `peak-lives` they are `kind`, `side`, the begin, high and known places and times, and `begin_to_high_ns`, `high_to_known_ns` and the three `*_et` times.
+- Not laid: `calc-turn_peaks-facts` and `calc-resting-facts`. Both are named in the receipt as "standing not laid: no stored closing key". For the turn peaks, three different moves end at three ticks. For the resting layer, no column says when a reading stopped standing.
+- The stored columns do not say which other columns of a closing-keyed row were known at its opening. I left those out rather than guess.
+
+**R3.** `native-episodes` is laid, strict on `emitted_at_recv_ns`. None of the first 200 steps falls after an episode, so its laid values are all empty there. The check places the first real episode directly.
+
+**Leakage count** (200 lines, `values_checked`): 2 × 200 for `step_line` and `rows`, plus 34,870 for the per-tick layers, plus 2,149 for standing = 37,419.
+
+**Memory high-water mark on 200 lines** (all four part files taken):
+- Before R6, gate walked about 12 times: 2,047 MB, 54.4 s.
+- After R6, gate walked once with all 408 columns: **11,468 MB**, 40.1 s. The gate holds a whole stored part of every column asked for.
+- With `--row-columns-per-walk 40`: 2,122 MB, 51.2 s.
+- A whole trade day with the default may come close to the 15 GB limit. I added the option rather than change `root/tape.py`. The main session chooses.
+
+**Layers not laid, and what the receipt names**
+- 7 `*-open-at-the-end` layers, `dipoles-pinned`, the trade-legs legs and stretches, and the program trades, all with no row place.
+- The documents.
+- The `out` columns are not written.
+
+The receipt for 200 lines is about 2.8 MB, so a whole trade day will be larger.
+
+**THE EXACT COMMAND for the whole trade day**
+`cd /home/user/wt/b432 && python3 -m root.research_steps 20231002 --rows <folder with every part file of 20231002> --out <folder> --row-columns-per-walk 40`
+
+Without the last flag the gate is walked once, as the reviewer asked, at the higher memory.
+
+Tool calls (this pass): Bash 26, Write 0, Edit 0, Read 0.
