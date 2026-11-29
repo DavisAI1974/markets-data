@@ -9269,3 +9269,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   id checked in git; the whole file 30 passed on its tip `7be4a93` by its own run). Scout 394 handed back (what the
   stored step lines hold; ticket 48 as written again). Both recorded; their auditors (359, with the stopped runs 358
   and 326; 395) go out.
+- THE THIRD WRITE INTO THE REAL GRAPH IS MADE (2026-11-29, thirty-first session; Markets `4522869`, on markets-data
+  `c4bb6eda`): `ingest_agent_runs` and reviewer 382's sixteen challenges of revision 2 (`defend challenge --run run:0382`,
+  each with its sealed brief), every command exit code 0; committed at once as markets-data `b88b31c1` and pushed.
+  Tried first on a scratch copy; on it the three check files that read what it adds: `test_stage4a_graph_store.py` 15,
+  `test_stage4c_grounding.py` 12, `test_decider_v2.py` 19, none failing. `defend undefended` lists none. Reviewer 382 is
+  audited by run 383 (the seal held).
+- TICKET 39 IS MARKED (`auditor_called --ticket 39` exited 0). TWENTY-FIVE of the 49. The box does not say it has been
+  tried: the 30 minute test is next, on his go already given. Reviewer 382's seven further points in the program get
+  no second builder pass (one read, one pass); they are put to him.
+- REVIEWER 363 HANDED BACK (tickets 07 and 08, the one read): two points for the builder (the edge leaves out
+  `also_in_sections`; one check reads the working-tree VERSIONS.md, not a named commit), sent to builder 368 by
+  message, the same run. THE MAIN SESSION'S ANSWERS to its two questions, his to correct: a heading that names the
+  rule ties its section as the plan says, also where the heading speaks of the first proposal of that rule ("v1's
+  CL09": 41 of CL09's 66 ties), each tie carrying its heading so it shows; the first decider's revised claim does
+  NOT rest on the second decider's claim (that claim says there is no threshold).
