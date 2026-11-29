@@ -9165,3 +9165,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   120,000, 15); then the go is put to him with the plan's limits; the builder (run 392: 70, 700,000, 120 minutes;
   its auditor 393: 14, 150,000, 15) starts only on that go. Builder 380 is audited (run 381: no limit passed; each
   of the five checks seen failing first; its own tally 13 short).
+- HIS REASON FOR "A" (Greg, 2026-11-29, thirty-first session): "Because when we do a trade tracking whether it goes with
+  or against us is the most important thing". DECIDED BY HIM, a standing word: WHETHER THE PRICE GOES WITH THE TRADE OR
+  AGAINST IT is the first thing tracked for any trade. HOW IT IS HELD in ticket 48's plan: the after of every step is
+  written as WITH or AGAINST, from the side of a trade taken with the step (a rule that trades against the step reads
+  the same line from the other side; nothing is recomputed for it); it is the first column after the flow on every
+  line and the two counts of every table. TAKEN AS, his to correct: the same two words are what the 30 minute test's
+  journal and the after-the-fact record of each decision are read for first (after-the-fact stays out of what a
+  decider reads at the instant).

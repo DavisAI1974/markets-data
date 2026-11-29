@@ -67,3 +67,11 @@ makes 148,585 lines and the tables above. The leakage gate runs first. Sixty min
 process. It writes only into a markets-data checkout (its part files, its receipt, a manifest entry); nothing into
 the real graph, nothing to the platform, nothing to the trunk. The builder that writes the module runs it (a new
 calculation is checked on the real tape), so the builder starts only on his go.
+
+## Added on his word, 2026-11-29: why the after is "with or against"
+
+Greg: "Because when we do a trade tracking whether it goes with or against us is the most important thing". The after of
+every step is written from the side of a trade taken WITH the step: WITH (the price took another step our way) or
+AGAINST (the run ended: the next move is against us). It is the first column after the flow on every line, and the
+two counts in every cell of every table. A rule that trades against the step reads the same line from the other
+side; nothing is recomputed for it.
