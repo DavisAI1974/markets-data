@@ -152,3 +152,16 @@ AI's list not yet put to him; whether the test's Render service `ng-paper-test` 
   40, 41 and 05; (4) the sheet; ticket 47 LAST.
 - THE MANIFEST ENTRIES of this session's files are made through the commit before this one (112 added in all; entries
   brought to their files); start pages are not entered, as before.
+
+## ADDED AFTER THE CLOSE, ON HIS WORDS (Greg, 2026-11-29): this holds over everything above it
+
+"Let's stick with the same 30 minutes and really refine things without tuning specifically before moving on to different
+days. This is the same philosophy that AlphaFold uses to get its outputs. You don't refine things by dumping new data on
+it. Once we are nailing the 30 minutes we'll see how it does with different data."
+- THE WORK STAYS ON THE SAME 30 MINUTES (trade day 2023-10-02, 18:30 to 19:00 Eastern) until it is nailed.
+- REFINE, DO NOT TUNE: no figure is chosen because it scores well on this half hour; a rule rests on its mechanism and
+  its claims, is registered and challenged, then tried here.
+- DIFFERENT DATA ONLY AFTERWARDS, as the test of what was refined.
+- SO: ticket 48's other three trade days are NOT run now; of the table of 2023-10-02 only the lines inside the half
+  hour are read for the hold rule; the rest of that trade day and the other three trade days are HELD BACK UNSEEN;
+  ticket 50's plan and every run of it stay on the half hour, laid trade by trade against run `9c738b13...`.

@@ -211,3 +211,4 @@ The crypto and ng program's 20 trade columns (held back completely, or kept afte
 - The test's Render page `ng-paper-test`: "As long as we have the results from the test page, we can reuse the render page". Kept and reused; the results are in git.
 - The go for the 30 minute test's run: given ("go test P1") and used: one run, `9c738b138d67400ab24718466c34041f`. Ticket 08: "mark". Ticket 48: "go 48".
 STILL HIS: the wording of the done-lines of 40, 41 and 05; what "with or against" means; the rest of the list above this section.
+- The go for ticket 48's other three trade days: NOT NOW. "Let's stick with the same 30 minutes and really refine things without tuning specifically before moving on to different days." Different data comes afterwards, as the test.

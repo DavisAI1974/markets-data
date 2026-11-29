@@ -10104,3 +10104,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   live, its faults mended; every trade's own line; ticket 48's program built, read, passed, and run once on trade
   day 2023-10-02; ticket 50 opened for the hold rule. NOTHING IS IN FLIGHT. The working copies and the scratch copies
   are removed. Start page AK holds all of it and what is owed (its foot at the close).
+- HIS WORDS AFTER THE CLOSE WAS WRITTEN (Greg, 2026-11-29, thirty-third session): "Let's stick with the same 30 minutes and
+  really refine things without tuning specifically before moving on to different days. This is the same philosophy that
+  AlphaFold uses to get its outputs. You don't refine things by dumping new data on it. Once we are nailing the 30
+  minutes we'll see how it does with different data." DECIDED BY HIM:
+  - THE WORK STAYS ON THE SAME 30 MINUTES (trade day 2023-10-02, 18:30 to 19:00 Eastern) UNTIL IT IS NAILED. No other
+    half hour, no other trade day, is brought in to refine anything.
+  - REFINE, DO NOT TUNE: nothing is fitted to this half hour to make it look good. No figure is chosen because it
+    scores well on these 2,271 ticks; a rule rests on its mechanism and its claims, is registered and challenged,
+    and is then tried here.
+  - DIFFERENT DATA COMES ONLY AFTERWARDS, AS THE TEST OF WHAT WAS REFINED ("we'll see how it does with different data").
+  WHAT THIS ANSWERS AND CHANGES, TAKEN AS, his to correct: TICKET 48'S OTHER THREE TRADE DAYS ARE NOT RUN NOW (the go put
+  to him is answered: not yet); the table of 2023-10-02 already made covers the whole trade day: for the hold rule
+  (ticket 50) only its lines inside the half hour are read, and the rest of that trade day and the other three
+  trade days are HELD BACK UNSEEN, to be the different data he names; ticket 50's plan and every run of it stay on
+  the half hour and are laid trade by trade against run `9c738b138d67400ab24718466c34041f`. Where ticket 48's tables
+  are kept is still his.
