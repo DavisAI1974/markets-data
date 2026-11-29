@@ -8281,3 +8281,43 @@ figure. To bring back when the work reaches what moves the market and price-curv
   claim settles only some of them, is NOT (superseding it would hide what is still open). Only the 56 are applied;
   the 22 are kept in the record as held, each with the reviewer's reason. `consolidate apply` now makes each link
   by the run that judged its pair (builder run 244, Markets `ee1c5f1`).
+- A RE-RUN OF THE WORKFLOW IS SKIPPED BY DESIGN (2026-11-29, twenty-seventh session). He pressed "Re-run" on GitHub
+  run 9; its second attempt ended "skipped" at once: the job's own condition asks for `github.run_attempt == 1`, and
+  a re-run would have used the old workflow file (`4a20b3d`) anyway. Told to him: start a NEW run from "Run
+  workflow" on branch `ccr-90468471-cjaqem` (it takes the fixed file, platform `de2d342`). No tape was opened by
+  either attempt; the go is still unused.
+- TICKET 46: THE CONSOLIDATION STEP RUN ON THE REAL GRAPH (2026-11-29). The agent runs recorded since run 250 were
+  loaded first (markets-data `5cecf2d3`), then one apply for each of the 15 reads (`05f329a9`), each pair naming the
+  reader run that judged it, the applying run named as reviewer run 277 (the run whose marks decided what was
+  applied; the main session ran the command and has no run number). 49 links written (SUPERSEDES 32 to 81); 7 of
+  the 56 marked A REFUSED by the graph's own order rule (two lines of 2026-11-24 in two different files, where the
+  rule reads the order the other way from the reviewer, who read it from the words): pairs 3, 7, 8, 9, 11, 13, 34;
+  kept with the refusal's words on their read's Task and NOT forced. 22 held, in
+  `consolidation-readers-20261129/HELD_PAIRS_NOT_APPLIED.json`. The graph's count: 2,694 claims through the step, 0
+  not yet. THEN FOUND: nine checks of `test_consolidate.py` stood on the real graph as it was before the apply and
+  fail now ("has already been through the step"); builder run 244 is put back on it by message to make them stand
+  on the graph at a named markets-data commit (`469919a3`, the last before the apply). The box waits on that and
+  on the auditor's row for the later parts of run 244.
+- CLAUDE'S READINGS GIVEN TO BUILDER RUN 223 FOR TICKET 02'S THREE SMALL POINTS, his to correct: (1) when a claim
+  file is registered again with the same content and other bytes, the other bytes' sha256 is STORED on the graph,
+  not only said (under "a record is only added to"); (2) a verdict label written small and joined
+  ("supported_within_scope", "needs-more-evidence") inside a sentence is REFUSED as the label it is, while the
+  plain lower-case words with spaces in an ordinary sentence stay accepted (the plans settle upper case and whole
+  values; this joined lower-case form was covered by no check either way).
+- TICKETS 37 AND 25 ON THE REAL DATA (2026-11-29). `rule_versions load` (markets-data `f9c4212a`): the experiment
+  record holds seven rule versions (`rule-version:<commit>`: the old runner's five and the own platform's two), 30
+  own-platform rule entities tied. `ingest_artifacts` (`a83fd9bc`, again at `4c03e5eb` with the platform checkout
+  on its branch tip): 226 Artifact nodes in seven sets (control files 4, decider programs 5, rule files 32,
+  execution plans 7, run plans 167, plan files 7, agent files 4) and 4 branch artifacts, each with its authoring
+  basis (field 1, a builder's outcome text 13, the main session's commits 122, outside the agent runs 94); Metric
+  nodes for 1,543 figures. The session text (`tools.kgraph.context`) now opens with CURRENT VERSIONS: each
+  repository's branch and head and each decider and loop program's version and authoring run. THE RULE BUILT FIRST
+  (builder run 234, Markets `5a7c3dd`): a builder's outcome text is credited with a commit only when it CLAIMS the
+  commit as its own work, never when it merely names it and never when it says no commit was made; the 32 platform
+  rule files went from "run 229" to "made outside the agent runs", which is what git says. Both boxes wait on the
+  auditor's row for the later parts of run 234 (auditor run 281).
+- CHECKS THAT STAND ON A REAL RECORD MUST NAME THE COMMIT THEY READ IT AT (2026-11-29, a rule for builders from now,
+  found three times today: `test_consolidate.py` against the graph after the apply; `test_run_record.py` against
+  the kept parts of run 244 after it went on; `test_stage4a_graph_store.py` against a record that gained correcting
+  lines). A check on real data reads it from git at a named commit, or asserts only what stays true as the record
+  is added to.
