@@ -10275,3 +10275,5 @@ figure. To bring back when the work reaches what moves the market and price-curv
   tool calls, 500,000 tokens, 60 minutes); reviewer 448, reader two, the spec (the same); their auditor 449 (16,
   250,000, 25). Neither built any of it; neither opens the other's findings. Limits and briefs in git before either
   starts. With these the session's token limits add to 6,950,000.
+- HIS WORDS (Greg, 2026-11-29, thirty-fourth session): "Why aren't we using the excel sheet data? It should have flow and
+  whatever else already on there. It feels like we're relitigating and redoing work already done".
