@@ -9228,3 +9228,44 @@ figure. To bring back when the work reaches what moves the market and price-curv
   looked up by the main session: the step lines of `move_steps` and the two lines are in the stored rows of the
   trade day 2023-10-02 on this machine (`root-rows-20231002`: `calc-move_steps-facts-20231002-part000.parquet`); the
   other three trade days' branches are on the remote and are fetched by name when the work has his go.
+- THE SECOND WRITE INTO THE REAL GRAPH IS MADE (the main session, 2026-11-29, thirty-first session; Markets `4522869`, on
+  markets-data `c326c2e6`): committed at once as markets-data `94d4f788` and pushed. Forty-seven commands, each exit
+  code 0, no refusal: fourteen `extract load` (each kept read copied under `graph/reads/` first), `ingest_agent_runs`,
+  sixteen `defend challenge --run run:0325` (each with the sealed brief the reviewer was given: no brief was refused
+  for its bytes), sixteen `defend register` of the next revisions (`--run run:0319`; `run:0343` for inference-8 and
+  inference-9). TRIED FIRST ON A SCRATCH COPY that held all of it, and on that copy, under his rule, the ten check
+  files that read what the write adds, each its own count (Markets `4522869`): `test_stage4a_graph_store.py` 15,
+  `test_stage4b_extract.py` 14, `test_stage4b_resolve.py` 3 and 1 skipped, `test_stage4c_grounding.py` 12,
+  `test_platform_scope.py` 7, `test_decider_v2.py` 19, `test_stage6_swarm.py` 19 and 3 skipped,
+  `test_manifest_check.py` 27, `test_stage5a_context.py` 18 and 2 expected failures, `test_consolidate.py` 16; no
+  failure in any. The other check files were not run again (the entry above names them and the counts they stand
+  on). WHAT EACH PRINTED on the real graph:
+  - load run:0337 exit=0 claims_written 173 thrown_out 4 entities 35 marks 0
+  - load run:0338 exit=0 claims_written 69 thrown_out 7 entities 44 marks 1
+  - load run:0339 exit=0 claims_written 145 thrown_out 5 entities 130 marks 2
+  - load run:0345 exit=0 claims_written 93 thrown_out 1 entities 12 marks 48
+  - load run:0346 exit=0 claims_written 94 thrown_out 0 entities 13 marks 72
+  - load run:0347 exit=0 claims_written 72 thrown_out 1 entities 4 marks 60
+  - load run:0348 exit=0 claims_written 111 thrown_out 8 entities 8 marks 62
+  - load run:0349 exit=0 claims_written 122 thrown_out 3 entities 9 marks 96
+  - load run:0350 exit=0 claims_written 100 thrown_out 2 entities 28 marks 28
+  - load run:0351 exit=0 claims_written 120 thrown_out 7 entities 18 marks 6
+  - load run:0352 exit=0 claims_written 133 thrown_out 6 entities 10 marks 80
+  - load run:0353 exit=0 claims_written 40 thrown_out 0 entities 22 marks 1
+  - load run:0354 exit=0 claims_written 137 thrown_out 8 entities 33 marks 12
+  - load run:0355 exit=0 claims_written 38 thrown_out 0 entities 13 marks 0
+  - ingest_agent_runs exit=0 graph: {'nodes': {'AgentRun': 378, 'Artifact': 337, 'CalcOutput': 68, 'Claim': 4167, 'Commit': 143, 'DipoleEvent': 3178, 'Entity': 1490, 'Evaluation': 620, 'Fill': 8375, '
+  - undefended after the challenges: 0
+  - undefended after the next revisions: 16
+  Each challenge printed `{"new": 3, "revised": 0, "unchanged": 0}`; each registration `{"new": 4, "revised": 1, ...}`.
+  NOTHING OF THE GRAPH WAS TAKEN OUT: of its 43 changed files only `graph/MANIFEST.json` has lines replaced (the sizes
+  and hashes of the files that grew); the sixteen claim files of the second decider were written again in place and
+  their first revisions are kept beside them in `claims-20261124/decider_v2/revision-1-registered-20261129/`; the
+  sixteen sealed briefs and challenges are kept in `claims-20261124/decider_v2/challenges-run-0325/`. WHERE TICKET 39
+  STANDS: revision 1 of each of the sixteen claims is registered and challenged; revision 2 (after the five fixed
+  points) is registered and NOT YET CHALLENGED (`defend undefended` lists sixteen): reviewer 382 challenges them from
+  sealed briefs; its challenges are applied in the next write; then the box.
+- BUILDER 367 HANDED BACK (the checks of `test_ingest_artifacts.py`; Markets `21d8ac4`, `9b02f80`, `db3bdc9`, `5e4d290`, each
+  id checked in git; the whole file 30 passed on its tip `7be4a93` by its own run). Scout 394 handed back (what the
+  stored step lines hold; ticket 48 as written again). Both recorded; their auditors (359, with the stopped runs 358
+  and 326; 395) go out.
