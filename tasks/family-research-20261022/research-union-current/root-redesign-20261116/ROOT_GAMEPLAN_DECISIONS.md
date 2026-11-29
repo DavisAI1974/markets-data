@@ -9592,3 +9592,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   natural gas lines itself as ticks pass (with the crypto and ng `line`), where the stored row already carries them
   (the two are laid side by side at every tick and any difference listed); CL16 and CL17 were not located in
   `claude_rules.py` (the auditor is asked where they stand).
+- HIS WORDS (Greg, 2026-11-29, thirty-second session): "And for your A, B and C question do your plan". DECIDED BY HIM: on the
+  question of how far the deletion of the number reaches (put to him as A, B and C), the main session's plan goes.
+  TAKEN AS, his to correct: the plan as it has been carried since his "delete all mentions": the figure out of the
+  code, the live documents and the records (done), then out of the first decider's claim files and the graph's own
+  lines (a scratch copy and the check files that read them first); the 314 kept transcripts and the one pinned
+  source copy are LEFT AS THEY ARE (byte copies with their hashes on record; the main session's lean, now his word).
+  The three questions of the sheet put to him in the same hour (the program's 20 trade columns; the two columns of
+  the 20-second line among them; the wording of the done-lines of 40, 41 and 05) are NOT taken as answered by this:
+  the feeder follows the known-at table as it stands, which holds those 20 columns back, and no box is marked on a
+  reworded done-line without his word.
+- REVIEWER 408'S ONE READ OF THE DELETION IS IN AND RECORDED; builder 407 is sent on by message, the same run, for its one
+  pass on the four points (the pinned fingerprint of `odcore/info_dipole.py` in `root/info_measure.py`, which now
+  refuses to run: brought to the file's new fingerprint only if the functions the measure calls are unchanged, with
+  a sentence saying why; the one check of the deleted condition deleted with it and named; the page's sentence put
+  right; the check that pins the first decider's old version). Auditor 415 handed back the one word "placeholder" and
+  is sent on by message for its report.
+- THE FEEDER'S BUILD GOES OUT (limits in git first): builder 416 (90 tool calls, 900,000 tokens, 180 minutes), reviewer
+  417, the one read (40, 450,000, 60), auditor 418 (16, 200,000, 20). The builder runs NO pass of the stretch: its
+  checks use at most the first 50 rows of the stretch and keep no decision or trade as a result. THE RUN OF THE
+  WHOLE STRETCH IS PUT TO HIM for his go, without limits as he said.
