@@ -3,8 +3,8 @@
 Greg, 2026-11-29, his words of the twenty-eighth session: "Go for you doing workflow"; "Go for 43"; "And go for any
 other agents". How each was taken is in the decisions file under "## Twenty-eighth session".
 
-FIFTEEN OF THE 48 TICKETS ARE MARKED DONE: 03b, 21, 31, 15, 18, 19, 27, 37, 25, 46 (before); 43, 32, 02, 01, 03 (the
-twenty-eighth session). Ticket 04 was marked and TAKEN BACK the same day (below). The last line of
+EIGHTEEN OF THE 48 TICKETS ARE MARKED DONE: 03b, 21, 31, 15, 18, 19, 27, 37, 25, 46 (before); 43, 32, 02, 01, 03, 38,
+14, 04 (the twenty-eighth session). Ticket 04 was marked, TAKEN BACK and marked again the same day (below). The last line of
 `python3 -m tools.kgraph.auditor_called --data <data>` at the close is at the foot of this page.
 
 ## READ FIRST, EVERY SESSION (his word)
@@ -97,13 +97,13 @@ Each worked ticket's own file ends with its state.
 | Group | Where it stands | Next |
 |---|---|---|
 | G01 (01, 02, 03, 11) | 01, 02, 03 DONE: the ten claims of the first written decider are registered on the real graph under the proposer's run 119 and each has an independent challenge on record (reviewer run 307). | 11 waits on 05. What the ten challenges raise is at the foot of `01.md`: for the check after a trial (05) and the refute wave (10, his go). |
-| G03 (04) | Built, read once, one builder pass, the box marked and TAKEN BACK: seven checks of `test_outcome.py` stood on the real graph as it stands. Builder run 287 has the fix (Markets `23444fd`: the checks read the graph at a named commit). | The main session runs `test_outcome.py`, `test_defend.py`, `test_decider_loop.py` whole on the data as it stands; then the box. See the foot. |
-| G04 (05, 06, 09) | 05 and 06: builder run 287 was building them as `PLAN_03b_04_05_06_v2.md` says. See the foot. | ONE reviewer read of 05 and 06, then one builder pass. 09 has no plan yet: a scout first. |
+| G03 (04) | DONE. Marked, taken back (seven checks of `test_outcome.py` stood on the real graph as it stands), fixed by builder run 287 (Markets `23444fd`: the checks read the graph at a named commit), and marked again on the main session's own run on the data as it stands: `test_defend.py` 88, `test_outcome.py` 20, `test_decider_loop.py` 30. | |
+| G04 (05, 06, 09) | 05 and 06 BUILT, NOT READ: builder run 287, point by point as `PLAN_03b_04_05_06_v2.md` says (Markets `3f77478` to `2a9d590`, `tools/kgraph/verify.py`, `test_verify.py` 42 passed by its own count). The real commit ids and what the builder says of its own work are at the foot of `05.md` and `06.md`. | ONE reviewer read of 05 and 06 together (against their done-lines and the plan's bracketed points [9] to [21]), then one builder pass. 09 has no plan yet: a scout first. |
 | G05 (25, 26, 37) | 25 and 37 DONE. | 26 waits on 06 (its section is 06's OPEN CONFLICTS). |
 | G06 (20, 32) | 32 DONE. 20 NOT: the two sizes are on record (the pair 44,154 characters, the pile 117,066) but the content test does not pass (six of sixteen not in the pair, four in part). | 20: what would carry the six (the runs not scored; a checkout's whole history; the phone page; the one file a trial changes; run 47; a shallow checkout) is a question of what the graph's text takes for a session's task. A scout, then a plan. |
-| G07 (38, 39) | 38: the one read (run 286) and the one builder pass (run 298) are in and audited; the known-at table has its five changes (markets-data `f17a096a`). The main session's own run on the builder's tip, data as it stands: `test_decider.py` 50 checks clean in eight slices, `test_known_at.py` 9. | `test_live_platform.py` by the main session (queued at the close: see the foot); then box 38. 39 waits on 38. |
+| G07 (38, 39) | 38 DONE, both boxes: the one read (run 286), the one builder pass (run 298), the known-at table's five changes (markets-data `f17a096a`); the main session's own run on Markets `b266cd9`: `test_decider.py` 50 checks clean in eight slices, `test_known_at.py` 9, `test_live_platform.py` 9. | 39 is unblocked (it waited on 38, 02 and 03): read `39.md`. |
 | G08 (18, 19) | DONE. | |
-| G09 (12, 13, 14, 15, 03b, 16) | 15, 03b DONE. 14: every finding fixed with its commit or listed as open in `14.md` (five packet-file points built by run 298, five listed). | 14's box with 38's check run. 12: its done-line asks for a scout's read written into the graph by the main session; the reads are his go (tickets 07, 08). 13 and 16: his (the sheet). |
+| G09 (12, 13, 14, 15, 03b, 16) | 14, 15, 03b DONE. 14: every finding fixed with its commit or listed as open in `14.md` (five listed). | 12: its done-line asks for a scout's read written into the graph by the main session; the reads are his go (tickets 07, 08). 13 and 16: his (the sheet). |
 | G11 (27, 30, 31, 21, 44, 46) | 21, 27, 31, 46 DONE. 44: the swarm check fixed (run 289). `test_stage3_proposer.py` whole on the tip: 22 passed, 1 skipped. `test_ingest_artifacts.py`: 28 passed, 2 failed (one from the platform branch not fetched, fixed in the set-up above; one, `test_session_text_without_artifacts_says_none_on_record`, stands on the real graph, which holds artifacts now). | 44: a builder for that one check (a named commit); run the file again; the token test's two modules are his. 30 waits on 44. |
 | G12 (40, 41, 43) | 43 DONE: the one run he allowed ran whole (GitHub run 10); the follower started by itself. | 40, 41: the 30 minute test, his go, told with its limits. |
 | G02, G10, G13, G14, held | Not started: each needs his go or his decision. | The sheet. |
@@ -130,3 +130,25 @@ DO NOT ASK HIM WHAT HE HAS ALREADY ANSWERED: the sheet's "ANSWERED" sections lis
   seen); another sat behind a guard until its time limit and never ran (`test_ingest_artifacts.py`, second run).
 - THE GRAPH'S AGENT-RUN FILE STILL HOLDS REPEATED LINES from before the loader's fix (his to say; the sheet).
 - `paper-trading-20261123/MANIFEST.json`: `python3 -m tools.kgraph.manifest_check write` for the folder again.
+
+## THE FOOT: the state at the close
+
+- NO AGENT WAS IN FLIGHT at the close. Agent runs are recorded through 309; every part of every run of the session
+  (286 to 309) has its auditor's row. THE NEXT RUN IS 310.
+- Markets head at the close: `23444fd`. The platform's: `de2d342` (unchanged). markets-data: the commit that holds
+  this page. All three on `ccr-c5bddb47-56g29o`, pushed. Every working copy under `/home/user/wt/` was removed after
+  checking nothing in it was unpushed.
+- THE NEXT WORK, in order of what is ready: (1) G04: ONE reviewer read of tickets 05 and 06, its auditor with it;
+  then one builder pass. (2) Ticket 44: a builder for `test_session_text_without_artifacts_says_none_on_record`
+  (it stands on the real graph), then `test_ingest_artifacts.py` whole. (3) Ticket 39 (unblocked). (4) Ticket 09: a
+  scout, then a plan. (5) Ticket 20: a scout on what the graph's text would need to carry the six. (6) Ticket 26
+  after 06 is read. Then what is his: the sheet.
+- CHECKS ON THE TIP AT THE CLOSE, the main session's own runs unless said: `test_defend.py` 88, `test_outcome.py` 20,
+  `test_decider_loop.py` 30 (Markets `23444fd`, data as it stands); `test_decider.py` 50 in eight slices,
+  `test_known_at.py` 9, `test_live_platform.py` 9 (Markets `b266cd9`); `test_short_page.py` 20;
+  `test_stage3_proposer.py` 22 and 1 skipped; `test_stage6_swarm.py` 19 and 3 skipped (builder's);
+  `test_verify.py` 42 (builder's). FAILING: `test_ingest_artifacts.py`, 2 of 30 when last run (one of them the
+  missing platform branch, fetched since; not run again). NOT RUN this session: the rest of the suite of ticket 44.
+- THE AUDITORS' COMMON FINDING, again: a builder's wall clock is mostly waiting on long check files (half to
+  nine tenths), and every builder's own tally of its tool calls was wrong (low by 4 to 33); the transcript's count
+  is the figure. A builder also reported commit ids that do not exist: check each with `git cat-file -e`.
