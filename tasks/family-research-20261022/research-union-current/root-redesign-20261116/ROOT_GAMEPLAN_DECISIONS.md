@@ -8434,3 +8434,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   boxes wait on the main session's own run of their check files and on their auditors' rows. Both builders are
   kept on their chains by message: 287 on tickets 05 and 06 as `PLAN_03b_04_05_06_v2.md` says; 298 on ticket 14's
   packet-file points. THE KNOWN-AT TABLE has five changes added from ticket 38's read (markets-data `f17a096a`).
+- TICKETS 02 AND 04 ARE MARKED DONE (2026-11-29, twenty-eighth session; fourteen of the 48), each with its evidence in
+  its file. THE TEN CLAIMS OF THE FIRST WRITTEN DECIDER ARE ON THE REAL GRAPH: registered by the main session under
+  the proposer's run 119 (markets-data `cc4c9a36`), scratch copy first, with the code of Markets `10d2185` (the
+  tip the main session ran `test_outcome.py` 20 and `test_defend.py` 88 on), not the moving tip. Each claim says
+  of itself that it was registered after an outcome had been seen (the decider's page says it was written with
+  the trade days already studied); the tool keeps that and does not refuse it.
+- EACH OF THE TEN HAS AN INDEPENDENT CHALLENGE ON RECORD (ticket 01, step 4): reviewer run 307 (Opus), given only
+  the ten sealed briefs the code made (`defend challenge-brief`) and the files a brief cites, wrote ten challenge
+  files; the main session applied them (`defend challenge`, markets-data `5cf761e2`, scratch first): ten
+  Evaluation nodes, rubric "independent challenge v1", each holding the sha256 of the brief the reviewer was
+  given. The code checked that run 307 is a reviewer and registered none of the claims. `defend undefended` lists
+  none. The briefs as given and the challenge files as returned are kept in
+  `paper-trading-20261123/claims-20261124/decider_v1/challenges-run-0307/`. WHAT THE CHALLENGES SAY IS FOR HIM AND
+  FOR THE NEXT STEPS (a check after a trial, ticket 05; the refute wave, ticket 10, his go): among their points,
+  that the -0.20 and the 65 per cent are crypto measurements no ground carries over to natural gas, and that the
+  decider reads the 20-second line where the research's divergence read stands. Nothing was changed in the
+  decider on them, and no claim was revised.
+- TICKET 14: five packet-file points built by builder run 298's second part, five listed as open in `14.md`; the
+  one of them that is how a decider behaves at the tick (skip or take when the packet gives no ground) is on the
+  sheet. Not changed by anyone.
