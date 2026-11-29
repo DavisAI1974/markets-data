@@ -9196,3 +9196,21 @@ figure. To bring back when the work reaches what moves the market and price-curv
   his to correct: ticket 48 reads the two flow lines only, as he asked for the natural gas number; what else is in
   play at a step (the book's depth, the peaks, the other layers `move_steps` already lists at every step) is not
   added to this run by the main session, and is put to him as the next thing to set beside the steps left.
+- HIS QUESTION (Greg, 2026-11-29, thirty-first session): "We should be looking at all of the data depth that we have to
+  make decisions. That's what is confusing me about this number. What is it used for?" A QUESTION OF HIS, with a word
+  in it (all the data depth is looked at to decide). ANSWERED TO HIM: a number on the flow line is used for ONE thing
+  only, the cut-off of one condition in a written decider (skip a trade made with the move when the flow against it
+  is at least so much); the second decider carries none. FOUND WHILE ANSWERING, THE MAIN SESSION'S FAULT, said to him:
+  the plan for ticket 48 would have counted again a good part of what is already in git. The calculation `move_steps`
+  (2026-11-17) already writes, at every step of the best bid's run, the best ask's run and the trade leg, what was
+  in play once that tick was done (the 20-second flow bought and sold, the run of trades on one side, the best bid
+  and ask with the size and the number of orders at each, each side's total size, the peaks in play) and, on the
+  move's closing line, how many steps it made in all; and `strategy-20261123-claude/EVIDENCE_COUNTS.md` already
+  holds, per trade day and per move, the counts "the exhaustion_20s line at the first step" and "the dipole_60s line
+  at the first step" (the line against the move, on its side, at zero, empty: one step only or took a second step)
+  and "how much of a move was left at its first step". Neither the scout's pointers nor the reviewer's read named
+  those tables against the plan; the main session did not look before it planned. WHAT IS NOT YET IN GIT: the line's
+  VALUE along its scale (only its sign is counted), the steps after the first, and the steps left set beside ALL
+  that was in play at the step. BUILDER 392 IS HELD (it had not started). PUT TO HIM: ticket 48 written again as
+  "how long the run lasts, set beside everything in play at the step, from the stored step lines" (no new pass of
+  the tape), the two lines being two layers among the rest; or left as the search for one figure.
