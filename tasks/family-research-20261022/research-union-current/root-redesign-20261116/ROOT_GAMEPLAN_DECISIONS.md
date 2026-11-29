@@ -9139,3 +9139,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   remote branch only (as he said: it stays there); ticket 46 names run 209 where its state names 202, and 22 held
   pairs where the review gave 21 and 1 not shown; the evidence windows of tickets 15, 19 and 31 end before today.
   These are put on the list for the close; none is acted on without its ticket.
+- TICKET 09 IS MARKED (2026-11-29, thirty-first session): the main session's own whole-file runs on Markets `080e5d3`, the
+  data as it stands: `test_verify.py` 50 passed in 1229.53 s, `test_ingest_decisions.py` 24 passed in 387.74 s;
+  `auditor_called --ticket 09` exited 0. TWENTY-FOUR of the 49 (ticket 48 was added today).
+- BUILDER 380 HANDED BACK (the second decider's five points; Markets `2b33a31`, `f73e78c`, `e026adc`, `9a2e1b2`, `4522869`,
+  each id checked in git; `test_decider_v2.py` 19 passed on `4522869` by its own run; the sixteen claim files brought
+  to the program at `4522869`, each registered as its next revision on a scratch graph without a refusal). THE MAIN
+  SESSION'S ANSWER to its one open point, his to correct: [P4] keeps "not later than the tick" (a strictly earlier
+  time would end the leader-weakening condition on every real packet, because the earlier read's line carries the
+  tick's own time). Scout 388 is audited (run 389: no limit passed; eight pointers checked each hold). The four
+  readers of ticket 45 are audited (runs 378 and 379: no limit passed; neither reader of a pair opened the other's
+  file; no reader ran a check file; reader 376's `auditor_called` call was refused by the permission classifier, so
+  its "exited 0" stands on the ticket files).
