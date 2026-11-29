@@ -10249,3 +10249,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   plan for ticket 50 (A, B, C and its leans are still his). THE MAIN SESSION'S FAULT, said as it is: this session sent
   out ticket 50's group alone and left the other unmarked tickets standing, though the drop-in's one job is the
   tickets by group, groups at the same time.
+- THE GROUPS SENT OUT SIDE BY SIDE ON HIS WORD (limits in `paper-trading-20261123/run-plans/`, briefs as sent in
+  `run-plans/briefs-s34-20261129/`, in git before any starts, told to him; each figure reported against, not a stop: tool
+  calls, tokens, minutes). (1) TICKET 50: builder 442, THE PARTS OF THE BUILD THAT DO NOT DEPEND ON THE RULE'S FORM (the
+  plan's new kind of exit; the hold call asked inside the step; the run program's hand-over and record of the call;
+  the program that lays two runs' trades against each other) (150, 1,500,000, 300); its auditor 446 (20, 300,000,
+  30). SAID AS WHAT IT IS: the main session had told him builder 440 does not start before his word on the plan; that
+  still holds for the RULE (builder 440, the hold call's grounds, the claim's registration and challenge). Builder 442
+  builds NO rule: only the seams any hold call needs, on his "Yes for hold rule". His to stop. (2) THE UNMARKED TICKETS
+  (05, 10, 11, 17, 20, 22, 23, 24, 28, 29, 33, 34, 35, 36, 40, 41, 42, 44, 45, 47): scout 443, A READING SCOUT, the
+  second of at most four: what each still asks, what waits on him and for what figure, what can move without a word
+  of his, and the eleven of page AI's list (40, 400,000, 30); scout 444, locating what exists today for tickets 45,
+  44 and 11 (35, 300,000, 30); their auditor 445 (16, 200,000, 20). Builders for what the two scouts show can move
+  follow at once, each with its plan in git first. The token limits of the five plans add to 2,700,000; with the six
+  of the first group, 5,700,000.
