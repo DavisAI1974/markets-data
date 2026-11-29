@@ -9360,3 +9360,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   The token limits of the seventeen add to 4,250,000 (the eleven new: 2,930,000; the six written before: 1,320,000).
   THE READING SCOUTS of the session are four and no more: 384, 385, 386 and 365. Scout 396 locates and reads nothing
   into claims.
+- THE FOUR AGENT TYPES WERE REFUSED BY NAME IN THE FIRST TURN (the trap the start pages name): `scout` and `builder` were
+  answered "not found" when runs 396, 403, 384, 385 and 386 were sent after the limits were pushed (markets-data
+  `ab0a425b`) and told to him. NO RUN STARTED and no general agent was sent in a role's place. Their briefs are
+  written and wait in files outside git (`/home/user/out/briefs/`); they go out at his next message.
+- THE MAIN SESSION'S OWN RUNS ON THE TIP ARE IN (Markets `50b42f1`, markets-data `d43d3247`, each file whole, once):
+  `test_rule_ties.py` 25 passed in 211.25 s, exit code 0; `test_stage7f_rule_versions.py` 7 passed in 11.20 s, exit
+  code 0. For tickets 07 and 08.
+- TICKET 12 IS MARKED (2026-11-29, thirty-second session): its done-line read against the second write (`94d4f788`): the
+  fourteen reads were made by scouts and written into the graph by the main session; the first such run on record is
+  run 337 (173 claim lines name `run:0337`); `auditor_called --ticket 12` exited 0. TWENTY-SIX of the 49.
+- THE MANIFEST ENTRIES OWED ARE MADE (`python3 -m tools.kgraph.manifest_check --data <data> --range ad208ee9..HEAD` listed
+  421 files with no entry): 419 entries added to `paper-trading-20261123/MANIFEST.json`, each with the file's bytes and
+  sha256 read from the file (388 files of that folder; and, entered there because no other manifest holds them and
+  said so in each entry's source: 28 of `graph/reads/`, Codex's two documents, the go file of the 30 minute test).
+  Lines added only. NOT ENTERED: start pages AH and AI (no start page has had an entry). The graph's own manifest is
+  not touched. The files this session adds are owed again at its close.
+- THE KEPT FILES OF THE 30 MINUTE TEST are unpacked outside git at `/home/user/out/trial30-kept/` for the scout and the
+  builder (217 question folders, 334 MB). Seen while writing the scout's brief, nothing concluded: question q-1's
+  journal row carries `state_sha256` `b85d5cea...` and the door's line for it `44b2127c...`; the question's state has a
+  key `hash_excludes` (a list of two).
