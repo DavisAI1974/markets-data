@@ -1,0 +1,44 @@
+# Builder run 244 (Sonnet): the two standing failing checks
+
+Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
+
+## Hand-back 1 of 1
+
+# Builder run 244 (Sonnet): the two standing failing checks
+
+Both named checks run clean, neither edited. Pushed to ccr-90468471-cjaqem. One check in test_stage4b_extract.py fails, and it failed before my change (see Open).
+
+## Point 1: test_a_sentence_is_looked_up_by_its_own_numbers_and_names
+- The clone holds the commit: `git cat-file -t e077b2e462` gives `commit`, and `git show e077b2e462:tasty/RUNNING_LIST.md | wc -l` gives 212.
+- New check, written first: `test_a_reads_source_is_the_file_at_the_commit_its_piece_names` in test_stage4b_extract.py, inserted before the coverage test. It loads the real run-0023 read and checks the Source's commit, bytes, lines and sha256 against `git show <cut>:<path>`. It also checks that a piece with a commit not in the clone is refused with the repo, the path and the commit. It passes.
+- tools/kgraph/sources.py: new `source_node_at(repo, repo_dir, rel, commit)`. It takes bytes, sha256 and line count from `git show`, and the node carries the full named commit. A missing commit or path raises a sentence naming the clone, the path and the commit.
+- tools/kgraph/extract.py: `_prepare_piece` uses `source_node_at` when the file is not in the checkout's working copy, and turns its error into `schema.Refused`. The import line is changed to match.
+- Commit 6b68985.
+- Same-id, same-sha256 check on a scratch call (nothing written) for run-0018 (handoff X, markets-data), with `source_node` against `source_node_at`:
+  - ids equal: True
+  - commits equal: True
+  - sha256 from `source_node`: `2f105c750996842ed351e76feb2e32681ae2ce2ceb13ea9cae6d60a389187a28`
+  - sha256 from `source_node_at`: `2f105c750996842ed351e76feb2e32681ae2ce2ceb13ea9cae6d60a389187a28`
+
+## Point 2: test_the_rules_loop_has_its_control_file_...
+- tools/ratchet/programs/paper_rules.md: `protected` gains `"docs/**"`, `"previews/**"` and `"*.md"`, added after `"README.md"`, each on its own line with a three-word comment. Nothing was removed and `mutable` is untouched.
+- It passed on the first run, so there was no next file to report.
+- Commit 643bdd7.
+
+## Deviation to check
+You asked that the Source come from `git show` whenever the piece names a commit. I used the working copy whenever the file is there, and `git show` only when it is not. The reason is `test_a_read_of_a_file_that_has_since_grown...`, line 129 of the check file before my edit. It asserts that the Source's commit is the file's current last-change commit, even when the read was cut earlier. Always using `git show` would break that check, and I could not loosen it. For a file that has not changed since the cut, as in run-0018, the two routes give the same result, as shown above. If you want `git show` for every piece, that check's assertion needs your decision.
+
+## Counts, three files together, last run after merging the branch tip
+- test_stage4c_grounding.py, test_stage7f_rule_versions.py and test_stage4b_extract.py: 32 passed, 1 failed (33 tests).
+- A split by file was not run.
+
+## Open
+- `test_stage4b_extract.py::test_a_figure_not_on_the_claims_entry_and_a_greg_not_named_on_his_lines_are_marked_not_dropped` fails with `AttributeError: 'list' object has no attribute 'get'` at extract.py:421, in `load_result`. I stashed my changes and it fails the same way. Its glob `graph/reads/run-*.json` also matches 8 `*.pieces.json` files in markets-data (runs 70 to 76 and 92), and those hold a list of pieces, not a read. I did not touch it.
+- Before I merged, the first runs failed with `AgentRun run:0179: missing model`. The loader fix (commit 2c7c453) was on origin/ccr-90468471-cjaqem but not at e12d2d1. A `git merge --no-edit FETCH_HEAD` fast-forwarded wt-b244 to 6ab7cb4, and I committed on that. The markets-data tree had no uncommitted changes, and I did not wait the 60 seconds.
+
+## Tool calls
+- Read: 7 (brief, sources.py, extract.py x2, test file x3, paper_rules.md)
+- Grep: 3
+- Edit: 6
+- Bash: 11
+- Total: 27 (the hand-back apart)
