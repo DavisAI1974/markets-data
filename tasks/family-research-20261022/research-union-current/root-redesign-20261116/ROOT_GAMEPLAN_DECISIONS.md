@@ -8986,3 +8986,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   divergence condition gets its claim ids by a next revision of its claim file (only the grounds added; the -0.20
   is not touched, it is still his question F), registered under the run that first registered it because the code
   allows no other, and that revision needs its own independent challenge before it stands as defended.
+- REVIEWER 325 HANDED BACK AND IS RECORDED (ticket 39: sixteen challenge files, each with the nine keys, 1 to 3
+  objections each, `saw_proposer_reasoning` false in all sixteen; five points left for a builder in
+  `decider_v2.py`). NOT APPLIED to the real graph. Its auditor (326) was started and was stopped by him with the
+  rest (next entry): run 325 is NOT audited.
+- HE STOPPED THE WORK AND SAID (Greg, 2026-11-29, thirty-first session): "Why are we running multiple context checks?
+  And didn't we save a bunch of files for this session? We should only be testing new changes or additions. We
+  shouldn't be rerun things if they haven't changed." DECIDED BY HIM: ONLY WHAT IS NEW OR CHANGED IS TESTED; a check
+  whose code and whose input have not changed since its last recorded run is NOT run again: its saved count stands.
+  This replaces "the whole suite on the scratch copy" for a write into the real graph: on the scratch copy, only the
+  check files that take what the write adds or changes as their input are run; the others stand on their last
+  saved counts, named with the commit they were run on. STOPPED BY HIM at that message: builder 358, builder 362 and
+  auditor 326 (none had committed anything; their working copies stand at `080e5d3`, clean), and the main session's
+  call that was applying the sixteen challenges on the SCRATCH copy (two of the sixteen were applied there; nothing
+  was written to the real graph). Not restarted without his word.
