@@ -8370,3 +8370,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   on record"), the verifier plan's phase 1 point 3 (outcome-bearing records blinded until the challenge is
   registered), and the reviewer's read of ticket 14 (run 183). The words and what the one builder pass does with
   them are at the foot of `paper-trading-20261123/tickets-44-20261124/04.md`.
+- THE ONE RUN FOR TICKET 43 IS STARTED, BY CLAUDE, AND THE TAPE IS OPEN: THE GO IS USED (2026-11-29, twenty-eighth
+  session). Its limits were told to him again in the message before the start. Dispatched at 04:15:27 UTC through
+  the session's GitHub connection: workflow `purchased_mbo_paper.yml` on platform branch `ccr-90468471-cjaqem`
+  (`de2d342`), the form's values of start page AE, `markets_ref` and `graph_ref` both `ccr-90468471-cjaqem`. It is
+  GitHub run 10 (id 46223991339). GitHub recorded the actor and the triggering actor as `DavisAI1974`, so the
+  workflow's own line let the job run; that line was not changed. The step that failed in run 9 ("Follower: check
+  out Markets") ended in success; "Replay the selected stored tape" began at 04:16:48 UTC.
+  Greg, after being told it was running: "Go for 43". TAKEN AS: carry ticket 43 through from this run (read it,
+  record it, its box). No second run is started on those words.
+- THE FIRST GROUP OF AGENTS OF THE SESSION (runs 286 to 293; limits in `paper-trading-20261123/run-plans/`, in git
+  at `c2a24c8f` before any started, told to him in the first message): reviewer 286 (ticket 38, the one read),
+  builder 287 (ticket 04, the one pass, kept on the chain for G04), scout 288 (ticket 32, the topics of the 15
+  questions), builder 289 (ticket 44, the swarm check), auditors 290 to 293, one for each. Runs 287, 288 and 289
+  went out after his reply; 286 waits for the whole count of `test_decider.py`.
