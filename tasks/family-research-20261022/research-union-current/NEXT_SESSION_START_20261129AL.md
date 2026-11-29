@@ -1,0 +1,86 @@
+# Start page AL, 2026-11-29 (written in the thirty-fourth session). The page before this one: `NEXT_SESSION_START_20261129AK.md`.
+
+Greg, 2026-11-29, his words of the thirty-fourth session, each recorded in the decisions file under "## Thirty-fourth
+session" as he said it: "Let's save the table so we don't keep rebuilding it"; "Go for agent"; "We need to get group of
+agents working in parallel on the tickets not just one thing at a time"; "Why aren't we using the excel sheet data? It
+should have flow and whatever else already on there. It feels like we're relitigating and redoing work already done";
+"That's supposed to be our feed for the 30 minutes test because it already has everything we need in it".
+
+TWENTY-NINE OF THE 51 TICKETS ARE MARKED (none marked in this session). Not marked: 05, 10, 11, 17, 20, 22, 23, 24, 28, 29,
+33, 34, 35, 36, 40, 41, 42, 44, 45, 47, 48, 50.
+
+## READ FIRST, EVERY SESSION (his word)
+
+As page AK's section of the same name (the eight files of `frankie_handoff_20261123_2/` whole, the verifier plan, the
+read-first page); then the decisions file (`root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`) from "## Thirty-fourth
+session" to its end, and `paper-trading-20261123/BRIEF_STANDING_20261124.md` whole (add the next session's section: its SUB
+folder, its branch). ALSO READ WHOLE: the README of run `9c738b13...` (its last section is this session's laying),
+`paper-trading-20261123/item48-20261129/HALF_HOUR_20231002_1830_1900.md`, ticket 50's file, and the sheet from "## ANSWERED BY
+HIM, 2026-11-29 (thirty-fourth session)". FOUR KINDS OF AGENT, no general agents. SAY IN YOUR FIRST MESSAGE the Pocock
+skills in your list (the same eleven, eight sessions running) and whether `paper-trading-platform` has push access (it
+did). THE AGENT TYPES TRAP held again: the four types load only at his next message after the Markets branch is moved.
+
+## What he settled in the thirty-fourth session (do not ask again)
+
+Everything on pages AF to AK stands. Added:
+- THE TRADE DAY'S SHEET IS THE FEED OF THE 30 MINUTE TEST AND EVERYTHING NEEDED IS ALREADY IN IT. LOOK AT WHAT IS STORED (the sheet,
+  the run's kept journal, the rule files) BEFORE WRITING ANYTHING NEW. Do not put to him what the rules or the sheet
+  already answer (the rule files read the dipole and exhaustion lines by which side of zero they stand on: that is
+  not a question for him).
+- GROUPS OF AGENTS WORK ON THE TICKETS AT THE SAME TIME, from the first turn they can: not one ticket's agents and a wait.
+- TICKET 48'S TABLE IS KEPT IN GIT: markets-data, its own branch `research-steps-20231002` (`c373dcb`); fetch it by name; it is
+  NOT made again. Only its lines inside the half hour are read (filter on `step_line.known_received_time_ns` as the file
+  is opened). It is on its own branch because the paper test's feeder takes every file of the trade day's branch as a
+  stored layer and the table holds afterwards columns.
+
+## Set up before anything else
+
+As page AK's section of the same name, with the branch named at the foot. The helpers were scratch files under
+`/home/user/h/` and are gone with the machine; write them again (`env.sh`, `rec.sh`, `recaud.sh`, `handback.sh`,
+`manifest_close.py`: this session's worked as written; the hand-back of a transcript is the `tool_use` named
+`SubagentHandback`). THE BRIEFS OF THIS SESSION ARE IN GIT AS SENT (`paper-trading-20261123/run-plans/briefs-s34-20261129/`):
+copy the common head and adapt. TRAPS OF THIS SESSION, each cost time: (1) `/usr/bin/time` is not on the machine. (2) A
+harness token total for a run arrives with the run's task notification, sometimes after its hand-back message: record
+with no figure and correct by a line, or wait for the notification. (3) A builder told mid-run to "push what stands"
+pushed a point with one check failing: say "do not push a point whose check fails; hand back the diff". (4) The main
+session wrote a count from rounded output ("10 of 14") that an exact count made 14 of 14: count exactly before
+writing. (5) The first plan for ticket 50 was written before the run's own journal was read for what it already
+holds (the rules' 217 close signals): read the kept files of the run first.
+
+## Where things are (check each with git before trusting it)
+
+| Repository | Branch | Head |
+| --- | --- | --- |
+| Markets (code) | `ccr-df71820c-op1hut` | `a783cb2` |
+| markets-data (records, graph, tickets) | `ccr-df71820c-op1hut` | the commit that holds this page, or a later one named at the foot |
+| paper-trading-platform | `ccr-df71820c-op1hut` | `3714776` (ONE CHECK OF ITS OWN FAILS at this commit: see the table below) |
+| ticket 48's table of trade day 2023-10-02 | markets-data `research-steps-20231002` | `c373dcb` |
+| the stored rows of trade day 2023-10-02 | markets-data `root-rows-20231002` (the machine's `/home/user/planes.git`) | `360fdaa` |
+| the 30 minute test's journal | markets-data `paper-runs/9c738b138d67400ab24718466c34041f` | pushed by the run |
+
+## Where the work stopped, group by group
+
+| Group | Where it stands | Next |
+|---|---|---|
+| TICKET 50, THE HOLD RULE | The plan is written and read once (`tickets-44-20261124/PLAN_50_THE_HOLD_RULE_20261129.md`, section 9 over the rest; reviewer 439). THEN, ON HIS WORDS, what is stored was used: each rule's own written close laid beside each of the 534 trades (the run's README, last section): the rules' own closes come SOONER than the give-back's (within 10 seconds for 335 trades) and leave 490 of 527 below zero by about the spread; they do let go of the losers the give-back never closed. NEITHER EXISTING EXIT RIDES A RUN. The plan's questions A and B are withdrawn. Built by builder 442, NOT READ BY A REVIEWER: the platform `9673556` (a third kind of exit in the plan, `exit.decider_call`), the platform `3714776` (the hold call asked inside the step; ONE CHECK FAILS in its own set-up: the close order's row is right, no fill follows; one fix tried), Markets `a783cb2` (`tools/decider/lay_against.py`). Builder 440 (the rule itself) NOT STARTED. | HIS: what the hold call is to be, now that both existing exits are laid out and neither rides a run. Before anything new is written: read what the sheet and the journal already hold at the ticks in question. Then the claim registered and challenged, the build finished (the failing check of `3714776` first), the go for ONE run on the same half hour put to him. |
+| TICKET 48 | The table of 2023-10-02 is kept in git (above); 248 lines inside the half hour read. | The other three trade days wait (his words after the thirty-third session). The box waits on them. |
+| TICKET 45 | Both readers have now read all 29 marked tickets (runs 374 to 377, 447, 448). Marked done, not shown by both: 08 (his word "mark") and 09 (no decision is yet a node of the real graph); by reader two: 39 ("the depth" as the book's first level only). Reader one's points against the house rules are in the decisions file. | The 22 unmarked read as they stand at the close of the build. Put 09 and 39 to him. A builder for reader one's two builder points (`test_rule_ties.py` reads an unpushed scratch commit; the check deleted at Markets `8b2f66b`). |
+| TICKETS 05 AND 11 | No check after the trial exists for run `9c738b13...`; `tools/kgraph/verify.py` writes one (three plain fields) and nothing in the run program calls it (scout 444). | CAN MOVE WITHOUT HIS WORD: the checks of the second decider's registered falsifiers on the kept files of the run, scratch copy first; then 11's done-line is met. The done-line wording of 05, 40, 41 is his. |
+| TICKET 44 | Its failing checks are mended; open: the token test's plan command (on hold), the two-reader review of Markets and the handoff at the close. | With ticket 45 at the close. |
+| THE REST (10, 17, 20, 22, 23, 24, 28, 29, 33, 34, 35, 36, 42) | Each waits on his go, his decision, a hold or AWS: scout 443's kept report has each ticket's block with what it waits on, word for word. | The sheet. Ticket 47 LAST. |
+
+Nothing is on the trunk. The repositories go private when the build is done: that step is his; remind him.
+
+## Still his (the sheet has each)
+
+What the hold call is to be; the wording of the done-lines of 40, 41 and 05; what "with or against" means; whether 09
+stays marked and what "the depth" means in 39; ticket 20's "passing"; the crypto and ng program's 20 trade columns;
+ticket 22's figure; the go for ticket 48's other three trade days (not now).
+
+## THE FOOT: the state when this page was written
+
+- IN FLIGHT when this page was written: auditor 446 (builder 442). Everything else has handed back and is recorded.
+- AGENT RUNS RECORDED IN THIS SESSION: 436 to 439, 441 to 445, 447 to 449 (and 446 when it is back). PLAN IN GIT, RUN NOT
+  STARTED: 440 (the build of the rule itself). THE NEXT NEW RUN IS 450.
+- THE MANIFEST ENTRIES of this session's files are made through markets-data `f9b87dbd`; files added after it are owed.
+  Start pages are not entered, as before.
