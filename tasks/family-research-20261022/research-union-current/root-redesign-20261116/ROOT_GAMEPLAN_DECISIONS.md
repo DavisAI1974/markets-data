@@ -9703,3 +9703,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   thousands of single look-ups; no object reachable from a ref is missing (counted for every ref: 0). A pack index
   over all packs is written (`git multi-pack-index write`); a fresh machine does not have the fault. WHICH CHECK FAILS
   (the second of the file) AND WHY is not read yet: it is the next session's, before ticket 49's box.
+- THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` exited 0. Its last
+  line: `COUNTS runs=407 not_audited=0 record_only=106 with_own_row=195 outside_roster=27 auditor_runs=106 no_report=0
+  plan_no_line=11`. `--ticket` exits 0 for 49, 40, 41, 05, 07, 08, 20 and 48.
+- THE CLOSE OF THE THIRTY-SECOND SESSION (told to him: it is time for a new chat; he asked for the start page and the
+  drop-in). MARKED IN THIS SESSION: 12; TWENTY-SIX of the 50 (ticket 49 added). MADE: the number taken out of Markets
+  on the session's branch and out of 39 records of markets-data; Codex's two documents read into claims (kept, not
+  loaded); ticket 20's content test once more; the plan for the test as he set it again, and its feeder built, read
+  and passed once, nothing run on the stretch. NOTHING IS IN FLIGHT. Start page AJ holds all of it and what is owed.
