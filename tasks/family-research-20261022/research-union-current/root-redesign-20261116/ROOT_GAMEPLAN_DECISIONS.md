@@ -9557,3 +9557,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   stand as code and what each reads (35 tool calls, 300,000 tokens, 30 minutes), its auditor 415 (12, 120,000, 15).
   STILL HIS, not answered and not asked again here: whether the 314 kept transcripts are rewritten to take the
   number out (they are left as they are until he says).
+- REVIEWER 412'S ONE READ OF THE TEST'S PLAN IS IN (to be recorded when its added part is back: the main session's
+  message on item 5 reached it after its hand-back). WHAT IT FOUND, each with its line of code in its report: a
+  whole-row feed would hand a decider what is known only afterwards (the research columns write how a move or a hump
+  ended on the tick where it began; three more per-tick layers hold such columns): the feed goes through the
+  known-at table; the door refuses a bare tick today; the entries of the kind `end` are placed strictly before; the
+  first question would carry everything since 18:00. PUT TO HIM with the main session's lean on each: the wording
+  of the done-lines of 40, 41 and 05 ("first pass on tape"); the guard kept as the stored row's fingerprint; no new
+  challenge round for the 32 rules.
+- HIS WORDS (Greg, 2026-11-29, thirty-second session): "And we are going to have to suspend the limits for the 30 minute
+  test because I don't know how much it's going to take. Go with your 2nd decider plan". DECIDED BY HIM, two things:
+  - THE LIMITS OF THE 30 MINUTE TEST ARE SUSPENDED: no wall clock or other figure is a stop for that run; what it
+    takes is written down. TAKEN AS THAT AND NOTHING WIDER: the agents' own limits stay as figures told and reported
+    against; the run itself is still put to him once the feeder is built and checked (it has not been put to him
+    yet), without limits.
+  - THE SECOND DECIDER'S PLAN GOES. TAKEN AS, his to correct, together with his word that the decider uses the 32
+    initial rules at every tick: the 32 rules are read on every row as it passes; at a rule's signal the second
+    decider as it stands (the two lines and the depth, no number, already registered and challenged) says take or
+    skip; an open trade is stayed in or closed as its rule says; "nothing" is the answer where no rule speaks. No
+    new decider program of the main session's making, no new claim, no new challenge round. The plan carries both
+    in a second section added at its foot.

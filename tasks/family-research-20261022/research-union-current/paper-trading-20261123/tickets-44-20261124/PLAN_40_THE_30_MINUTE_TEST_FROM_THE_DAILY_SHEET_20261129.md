@@ -109,3 +109,28 @@ to do. A works for me".
 - Question 5 for the reviewer is replaced by: does using the 32 rules as the decider's whole ground at every tick
   keep his rules (all the data depth looked at; nothing dropped), given that the rules read the prints, the quotes
   and the two lines only? What of the row do the rules not read? That list is one of the gaps the test is to show.
+
+## CHANGED AGAIN ON HIS WORDS (Greg, 2026-11-29, thirty-second session): the limits are suspended; the second decider's plan goes
+
+"And we are going to have to suspend the limits for the 30 minute test because I don't know how much it's going to take.
+Go with your 2nd decider plan".
+- THE LIMITS OF THE 30 MINUTE TEST ARE SUSPENDED. The line above "30 minutes of wall clock at most" does not hold. The
+  run goes until the stretch is done; what it took (time for each tick, time in all, memory, the size of the
+  questions) is written down as figures, none of them a stop. What still holds for the run: stored files only, the
+  engine not started, no model, no tokens, nothing pushed to the platform, nothing written to the graph, one run.
+- THE SECOND DECIDER'S PLAN GOES. TAKEN AS, his to correct, with his word of the same hour ("the decider reads every tick
+  as it passes and uses the 32 initial rules to decide what to do"): at every tick the 32 rules are read on the row
+  as it passes; where a rule gives a signal, THE SECOND DECIDER (`tools/decider/programs/decider_v2.py`, the two natural
+  gas lines and the depth, no number; its sixteen claims registered and challenged, ticket 39) says take or skip, as
+  it was built to; a trade that is open is stayed in or closed as its rule says on the rows after; at a tick where
+  no rule speaks the answer is "nothing", written down like every other. The second decider's program is used as it
+  stands, so no new claim is made and no new challenge round is owed.
+- AFTER THE REVIEWER'S READ (run 412), these are the plan's words from here: a column file's row is handed only
+  through the known-at table (`known_at.split`): what it keeps `afterwards` or `out` is never handed (the research
+  columns write how a move or a hump ENDED on the tick where it began: handed whole they would give away the steps
+  left); "strictly before" for the entries of the kind `end` that say so; the stretch is bounded by the row's
+  received nanosecond and the gate's own test of the trade day stays on the exchange time; the first question of
+  the stretch says what it carries of 18:00 to 18:30; nothing of a row's text is cut to a length; a stored layer
+  that is not a row file is named as not handed, a gap on the list; the door is changed to take a tick's question
+  (today it takes only a question tied to a journal's signal row), and its guard is kept as the fingerprint of the
+  stored row each question names.
