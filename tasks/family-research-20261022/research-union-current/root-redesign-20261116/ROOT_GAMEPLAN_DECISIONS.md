@@ -9214,3 +9214,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   that was in play at the step. BUILDER 392 IS HELD (it had not started). PUT TO HIM: ticket 48 written again as
   "how long the run lasts, set beside everything in play at the step, from the stored step lines" (no new pass of
   the tape), the two lines being two layers among the rest; or left as the search for one figure.
+- HIS WORD ON THE NUMBER (Greg, 2026-11-29, thirty-first session): "I feel that the number was arbitrarily put in there
+  and is now holding some significance it shouldn't". DECIDED BY HIM: THE NUMBER HAS NO STANDING. TAKEN AS, his to
+  correct: (1) no single figure on the flow line is sought, for crypto or for natural gas; ticket 48 is NOT a search
+  for one figure. It is written again as: HOW LONG THE RUN LASTS AFTER A STEP, SET BESIDE EVERYTHING IN PLAY AT THAT
+  STEP, from the step lines already stored (his words of the same hour: all the data depth is looked at to decide;
+  with or against us comes first; a trade going with us is ridden as long as it goes; all of it is to tell how long
+  the run will last). (2) Builder 392's calculation is NOT made; its plan stands in git as written, marked as set
+  aside. (3) Where the -0.20 stands in a live document as if it were a rule (Markets `CLAUDE.md`, the dipole
+  research section; the first decider's page), a line is added beside it saying what it is (a count on crypto, two
+  days, the 30 minutes before an entry, pooled; never measured on natural gas; not used: his words and the date);
+  nothing is taken out. That is a small builder point, on the session's branch only, not the trunk. WHAT IS STORED,
+  looked up by the main session: the step lines of `move_steps` and the two lines are in the stored rows of the
+  trade day 2023-10-02 on this machine (`root-rows-20231002`: `calc-move_steps-facts-20231002-part000.parquet`); the
+  other three trade days' branches are on the remote and are fetched by name when the work has his go.
