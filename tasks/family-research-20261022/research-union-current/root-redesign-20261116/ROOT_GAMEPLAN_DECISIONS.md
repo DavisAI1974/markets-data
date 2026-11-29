@@ -8520,3 +8520,27 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - SET-UP DONE SO FAR IN THIS SESSION: this session's markets-data branch `ccr-588c1e7c-mzmdb6` was put on top of
   `ccr-c5bddb47-56g29o` (`c31cd39f`). Markets and the platform are fetched and not yet moved. The files of the
   start have not been read whole, and no agent has been sent.
+- THE TWENTY-NINTH SESSION'S WORK STARTS ON HIS WORD (Greg, 2026-11-29, session_017eY1WNqn4qjiWrebH9RLQd: "Let's get
+  groups of agents going to finish what is left"). SET UP AS THE DROP-IN ASKS: the session's branches
+  (`ccr-588c1e7c-mzmdb6` in Markets, markets-data and paper-trading-platform) were put on top of
+  `ccr-c5bddb47-56g29o` (Markets `23444fd`, the platform `de2d342`; markets-data `c31cd39f`, then the answer above)
+  and pushed. Only that one branch of Markets was fetched; no checkout is shallow. In the platform checkout
+  `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` were fetched by name, and the checkout is on
+  its branch tip. The platform's session branch had been cut from its `main` (`c79b7ea`), which is not inside the
+  working branch; it was put at `de2d342`, and `main` is unchanged. The link
+  `/home/user/wt/paper-trading-platform` is in place. networkx 3.7 IS on the machine from the set-up script (the
+  first fresh session to prove it). Read in full, each whole: the eight files of `frankie_handoff_20261123_2/`,
+  the verifier plan, start page AF, the read-first page, this file from "## Twenty-eighth session", and the
+  standing brief. THE SESSION HAS NO MEMORY FOLDER of its own: the folder in git stays where the eight are kept.
+  THE POCOCK SKILLS in this session's list, under `mattpocock-skills:`: `diagnosing-bugs`, `tdd`, `prototype`,
+  `research`, `domain-modeling`, `codebase-design`, `code-review`, `resolving-merge-conflicts`, `wizard`,
+  `grilling`, `writing-for-agents` (the same eleven). paper-trading-platform HAS PUSH ACCESS: the session's branch
+  was pushed to it.
+- THE FIRST GROUP OF AGENTS OF THE SESSION (runs 310 to 318; limits in `paper-trading-20261123/run-plans/`, in git
+  before any started, told to him in the same message): reviewer 310 (G04: the ONE read of tickets 05 and 06
+  together), scout 311 (G04: ticket 09, pointers for a plan), auditor 312 (runs 310 and 311); builder 313 (G11:
+  ticket 44, the one check of `test_ingest_artifacts.py` that stands on the real graph as it stands, then the file
+  whole), auditor 314; scout 315 (G06: ticket 20, where the six facts are on record), auditor 316; scout 317
+  (G07: ticket 39, pointers for a plan of the second decider), auditor 318. The token limits of the nine add to
+  2,010,000. Nothing in the group goes through the engine or the tape, and nothing writes into the real graph.
+  NOT STARTED, each for its reason: 26 (after 06 is read); 11 (after 05); 30 (after 44); 12 (the reads are his go).

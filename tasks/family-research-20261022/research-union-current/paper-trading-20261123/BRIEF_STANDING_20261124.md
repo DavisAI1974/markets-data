@@ -126,3 +126,12 @@ Everything above holds, with these read in place of what earlier sections name:
 - MEMORY: the machine has 15 GB. ONE heavy check file at a time over the WHOLE machine, other agents included: before a heavy file, `pgrep -af pytest`; if another is running, do other work first.
 - THE DISK (found 2026-11-29, twenty-eighth session: the machine ran out of room with nine working copies): ONE working copy of Markets is 4.7 GB. A builder or reviewer removes its own working copy when its last point is pushed and its `git status --short` is empty (`git -C /home/user/Markets worktree remove /home/user/wt/<name>`), and deletes its scratch folder under `/home/user/tmp-pytest`. The main session removes a finished agent's copy after checking nothing in it is unpushed. Before a new working copy: `df -h /home/user`; under 8 GB free, say so and do not add one.
 - A COMMIT ID IN A REPORT IS READ FROM GIT, NEVER WRITTEN FROM MEMORY (found 2026-11-29, twenty-eighth session: a builder's hand-back named seven commit ids that do not exist). Before the hand-back: `git log --oneline --no-merges <where you started>..HEAD`, and copy the ids from its output. The main session checks every id of a hand-back with `git cat-file -e <id>` before it writes one into a ticket file.
+
+## ADDED 2026-11-29, twenty-ninth session (session_017eY1WNqn4qjiWrebH9RLQd): what is different in this session
+
+Everything above holds, with these read in place of what earlier sections name:
+- SUB, for a run of THIS session: `/root/.claude/projects/-home-user/38bf5851-8c58-5f97-a025-1fb659dd18eb/subagents`. A run of an earlier session (run 309 and below) has only its kept copy `PAPER/transcripts/run-NNNN.jsonl.gz`.
+- A builder pushes to `ccr-588c1e7c-mzmdb6` (`git push origin <your branch>:ccr-588c1e7c-mzmdb6`; if refused, `git fetch origin ccr-588c1e7c-mzmdb6 && git merge --no-edit FETCH_HEAD`, push again).
+- `/home/user/paper-trading-platform` is on its branch tip (`ccr-588c1e7c-mzmdb6`, `de2d342`); nothing is written into it by an agent. Its branches `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` are fetched by name.
+- A builder or a reviewer works in its OWN working copy, made by itself: `git -C /home/user/Markets worktree add --detach /home/user/wt/<name> <the commit its brief names>` after `df -h /home/user` (a builder then `git switch -c <name>` in it). Nothing is edited in `/home/user/Markets` itself.
+- The follower's graph of ticket 43's run stays on its branch (Greg, 2026-11-29: "Leave"); it is not in the real graph and no agent brings it in.
