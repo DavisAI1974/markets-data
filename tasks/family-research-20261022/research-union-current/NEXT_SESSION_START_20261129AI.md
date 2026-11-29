@@ -165,3 +165,15 @@ The gos still to come: ticket 11's trial; the loop; the swarm; the token test.
   graph from git at markets-data `94d4f788`; the whole file 23 passed by its own run; no count differs). Markets' head on
   `ccr-57e9d43c-rwvpjl`: `ee8548a`. REVIEWER 363 (the one read of its work) IS OUT; its working copy `/home/user/wt/b368`
   is kept for the reviewer's points. In flight: reviewer 363, reviewer 382. Owed after them: auditors 364 and 383.
+- ADDED, THE LAST STRETCH OF THE SESSION: THE THIRD WRITE IS MADE (markets-data `b88b31c1`: reviewer 382's sixteen challenges
+  of revision 2; `defend undefended` lists none; reviewer 382 audited by 383). TICKET 39 IS MARKED: TWENTY-FIVE of the 49
+  (add 39 to the list at the top; G07's row above is DONE). THE 30 MINUTE TEST WAS RUN ONCE on his go and THE GO IS
+  USED: the trial ran clean (exit code 0, 217 questions) but THE DECIDER NEVER DECIDED: the door's guard skipped all
+  217 because each question's state is not the state its journal row's hash names. Kept with a README in
+  `paper-trading-20261123/trials-20261129/`. So G12's row above reads now: find the fault from the kept files (a scout,
+  then a builder: which side of the state's hash is wrong; and why the trial's four decider counts read 0), then HIS
+  GO for a second trial. Reviewer 363 handed back (two points for builder 368, sent on by message; the main session's
+  two answers are in the decisions file). STILL IN FLIGHT: builder 368 (its pass on the two points). OWED AFTER IT:
+  auditor 364 (runs 362, 368, 363), the main session's own run of `test_stage7f_rule_versions.py` and of
+  `test_rule_ties.py` on the tip, Codex's reads, the write of the ties. PUT TO HIM, not answered: reviewer 382's seven
+  further points in the second decider's program (no second builder pass is made on them).

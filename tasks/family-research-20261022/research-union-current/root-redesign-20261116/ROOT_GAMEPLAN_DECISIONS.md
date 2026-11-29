@@ -9284,3 +9284,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   rule ties its section as the plan says, also where the heading speaks of the first proposal of that rule ("v1's
   CL09": 41 of CL09's 66 ties), each tie carrying its heading so it shows; the first decider's revised claim does
   NOT rest on the second decider's claim (that claim says there is no threshold).
+- THE 30 MINUTE TEST WAS RUN, ONCE, ON HIS GO (2026-11-29, thirty-first session; after ticket 39 was marked): the second
+  decider, trade day 2023-10-02, minutes 30 to 60 of the stored tape (18:30 to 19:00 Eastern), on the session's
+  machine; Markets `4522869`, the platform `de2d342`, markets-data `b88b31c1`; 16:11:49Z to 16:14:30Z, exit code 0; no
+  model called; nothing pushed; nothing written to the graph. Run `89be2dcca36f406aa4490669cadbcdaf`: 9,699 messages,
+  885 journal rows, 217 opening signals, 217 questions put to the door, 0 orders, 0 fills, 0 trades. WHAT IT SHOWED:
+  THE DECIDER PROGRAM NEVER DECIDED. All 217 answers are skips by the door's own guard with one reason: "the packet
+  failed its own leak check: the question's state is not the state its journal row's state_sha256 names". On real
+  tape the state in a question's folder and the hash on its journal row do not agree, for every question: ticket
+  40's "one question's state beside the journal" does not hold. Which side is wrong is not known. Also: the trial's
+  own four counts of the decider read 0 beside 217 lines in `decisions.jsonl`. No trade was opened, so nothing can be
+  read for with or against. KEPT: `paper-trading-20261123/trials-20261129/30-minute-test-decider-v2-89be2dcc.../` (the
+  journal, the decisions, the receipt, and every question's folder packed). THE GO IS USED (one run): a second trial
+  needs his go again, after the fault is found and fixed by a scout and a builder working from the kept files.
