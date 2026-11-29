@@ -140,3 +140,17 @@ The gos still to come: ticket 11's trial; the loop; the swarm; the token test.
   platform's: `de2d342`. markets-data: the commit that holds this page.
 - ADDED AFTER THE FOOT ABOVE: auditor 395 handed back and is recorded (scout 394: no limit passed; six spot checks hold).
   Still in flight: builder 368, reviewer 382, auditor 359.
+- ADDED LATER: BUILDER 368 HANDED BACK ITS FIRST PART AND IS RECORDED (nine commits, Markets `6cd92f1` to `81a4375`, each id
+  checked in git; `test_rule_ties.py` 23 passed on `81a4375` by its own run against its scratch graph). It is sent on
+  by message with the write's commit (`94d4f788`) to pin its checks to. WHAT IT FOUND that the next session must carry:
+  (1) on the scratch graph 17 CL rule versions get 503 ties, the 13 CX get none until Codex's document is read; of
+  the platform's 30, 10 then have a path and 20 still ask (13 CX; CL01, CL02, CL06, CL13, CL14 because a tied claim
+  is an inference; CL16, CL17 because a tied claim's words are gone from the current document): ticket 07's
+  done-line asks for the two counts on record, not for 30 of 30; (2) the grounding check does NOT follow the first
+  decider's new ties to the three read claims of `CLAUDE.md` (`claim:846735cb6005`, `claim:ad245738bc92`,
+  `claim:a7602c88940d`): ticket 08's done-line says "names their claim ids", which the revised claim file does; whether
+  grounding is changed to follow them is a point for reviewer 363; (3) `test_stage7f_rule_versions.py` was NOT run by
+  it (the permission classifier refused the call three times): the main session's own run of that one file on the
+  tip is owed, since `rule_versions.py` gained seven lines; (4) the commands for the write are at the foot of its
+  report (`builder-20261124/BUILDER_RUN_368_TICKETS_07_08_THE_TIES.md`); the revised claim file is in a scratch folder
+  of the machine and is made again by `rule_ties cited-claims --write-revised`.
