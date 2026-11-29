@@ -115,3 +115,12 @@ time ... stop" in the builder's section:
 - A WORKING COPY UNDER `/home/user/wt/` finds the platform through the link `/home/user/wt/paper-trading-platform` (it is in place). Without it 63 checks of `test_defend.py` fail for a reason that is not the code's.
 - THE LONG CHECK FILES, measured today, each run alone: `test_outcome.py` about 11 minutes; `test_stage3_proposer.py` 10 to 20 minutes; `test_ingest_artifacts.py` 6 to 9 minutes; `test_decider_loop.py` 3 to 6 minutes; `test_consolidate.py` about 4.5 minutes. Start such a file ONCE, in the background, with its output to a file and a time limit above its run time; do not start a second heavy file beside it (runs side by side have been killed for memory, exit 137).
 - A WORKFLOW CHANGE NAMES NO SECRET YOU HAVE NOT SEEN IN USE on the default branch's copy of that workflow. (GitHub run 9 failed on a token that is empty in the repository.)
+
+## ADDED 2026-11-29, twenty-eighth session (session_017eY1WQL3CYTxcUTcHPohq9): what is different in this session
+
+Everything above holds, with these read in place of what earlier sections name:
+- SUB, for a run of THIS session: `/root/.claude/projects/-home-user/12f2ef02-27d9-5b3b-b967-cc8576ca5dd8/subagents`. A run of an earlier session (run 285 and below) has only its kept copy `PAPER/transcripts/run-NNNN.jsonl.gz`.
+- A builder pushes to `ccr-c5bddb47-56g29o` (`git push origin <your branch>:ccr-c5bddb47-56g29o`; if refused, `git fetch origin ccr-c5bddb47-56g29o && git merge --no-edit FETCH_HEAD`, push again).
+- `/home/user/paper-trading-platform` is on its branch tip (`ccr-c5bddb47-56g29o`, `de2d342`); nothing is written into it by an agent.
+- A LONG CHECK IS STARTED ONCE AND WAITED FOR, NEVER POLLED (five auditors' reports of 2026-11-29: 60 to 75 percent of a builder's wall clock went on calls that only waited). Start it in the background with its output to a file, and go on with other work of your brief or end the reply; you are woken when it ends. `test_decider.py` whole has been killed for memory three times: run it in slices of seven checks, one slice at a time (the main session's slices of this session are in the brief that needs them).
+- MEMORY: the machine has 15 GB. ONE heavy check file at a time over the WHOLE machine, other agents included: before a heavy file, `pgrep -af pytest`; if another is running, do other work first.
