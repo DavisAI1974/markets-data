@@ -8384,3 +8384,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   builder 287 (ticket 04, the one pass, kept on the chain for G04), scout 288 (ticket 32, the topics of the 15
   questions), builder 289 (ticket 44, the swarm check), auditors 290 to 293, one for each. Runs 287, 288 and 289
   went out after his reply; 286 waits for the whole count of `test_decider.py`.
+- "AND GO FOR ANY OTHER AGENTS" (Greg, 2026-11-29, twenty-eighth session), after the first group's limits were told
+  to him. DECIDED BY HIM: the agents go out. TAKEN AS, his to correct: an agent of the four kinds is started as soon
+  as its limits are written and pushed and told to him in the same message; the main session does not wait for a
+  reply before starting it. WHAT IT IS NOT READ AS: a go for anything through the engine or the tape, a paper run,
+  the 30 minute test of the deciders, a swarm, a token test, Frankie, Granite, a pod, AWS, or anything to the
+  trunk. Each of those is still told to him with its limits and needs his own go.
