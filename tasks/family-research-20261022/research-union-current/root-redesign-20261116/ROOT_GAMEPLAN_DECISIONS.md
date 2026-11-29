@@ -8665,3 +8665,48 @@ figure. To bring back when the work reaches what moves the market and price-curv
   other pieces at the end). WAITING ON HIM: 20, and everything on the sheet. NOT MADE: the write into the real
   graph (ticket 30's three commands, the agent runs, the current versions, the fifteen claims of the second
   decider): tried whole on a scratch copy, the short check files run on it, the four long ones not.
+
+## Thirtieth session (2026-11-29, in a code session): the write into the real graph, tickets 30, 39 and 09, then the sheet
+
+- HIS WORDS AT THE START (Greg, 2026-11-29, session_017eY1WPt9EC5hj5UsmEc2Jg): "Let's do the questions while
+  everything is running. Launch enough agent groups to do the remaining tickets that don't need me. While those
+  and your 23 minutes check are going we can do the list". DECIDED BY HIM: the sheet is gone through with him
+  while the agents and the checks run, not after them. TAKEN AS, his to correct: what he answers is recorded here
+  as he answers it; an answer that is a go for the engine, the tape, a paper run, the 30 minute test, a swarm or
+  a token test is still told back to him with its limits before anything starts.
+- SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-6fa6aea4-gjc4jo` in Markets, markets-data and
+  paper-trading-platform) were put on top of `ccr-588c1e7c-mzmdb6` (Markets `b7c86be`, markets-data `ad208ee9`, the
+  platform `de2d342`) and pushed. Only that one branch of Markets was fetched. In the platform checkout
+  `codex/strategy-trades-and-mbo-capture` (`47fa1c5`) and `claude/tasty-runner` (`bd5e51b`) were fetched by name
+  and the checkout is on its branch tip; its session branch had been cut from `main` (`c79b7ea`), which is not
+  inside the working branch, and was put at `de2d342`; `main` is unchanged. The link
+  `/home/user/wt/paper-trading-platform` is in place. networkx 3.7 is on the machine. Read in full, each whole:
+  the eight files of `frankie_handoff_20261123_2/`, the verifier plan, start page AG, the read-first page, this
+  file from "## Twenty-ninth session", the standing brief and the sheet. THE SESSION HAS NO MEMORY FOLDER of its
+  own: the folder in git stays where the eight are kept. THE POCOCK SKILLS in this session's list, under
+  `mattpocock-skills:`: `diagnosing-bugs`, `tdd`, `prototype`, `research`, `domain-modeling`, `codebase-design`,
+  `code-review`, `resolving-merge-conflicts`, `wizard`, `grilling`, `writing-for-agents` (the same eleven).
+  paper-trading-platform HAS PUSH ACCESS: the session's branch was pushed to it.
+- THE MAIN SESSION'S OWN RUN OF `test_verify.py` WHOLE was started in the first turn, in the background: Markets
+  `b7c86be`, the data as it stands (`/home/user/markets-data` at `ad208ee9`, not written to while the run reads
+  it: the session's records are written in a second working copy and pushed from there). Tickets 06 and 26 are
+  marked on it.
+- THE ONE WRITE, TRIED AGAIN ON A SCRATCH COPY (a working copy of markets-data `ad208ee9`, Markets `b7c86be`): the
+  twenty commands (ticket 30's three, `ingest_agent_runs`, `ingest_artifacts`, `defend register --run run:0319`
+  for each of the fifteen claim files) each ended with exit code 0 and no refusal. `extract coverage` printed
+  `"read": 10, "changed_since_read": 1, "not_read": 110, "lines_read": 1311, "lines_not_read": 24958`; `extract
+  recheck` `"claims": 2698, "no_lines_to_read": 6, "unreadable": [], "marks_written": 60, "already_marked": 29`;
+  `platform_scope mark` `"marked_now": 712`, new 0; `ingest_agent_runs` `agent runs: {'new': 46, 'revised': 81,
+  'unchanged': 2}`. The check files start page AG names are run on that copy by the main session, the sixteen
+  short ones beside the whole-file run, the four long ones after it, one at a time.
+- THE FIRST GROUP OF AGENTS OF THE SESSION (limits in `paper-trading-20261123/run-plans/`, in git before any
+  starts, told to him in the first message; no general agent): reviewer 333 (G04, ticket 09: the ONE read; 40
+  tool calls, 450,000 tokens, 60 minutes) and its auditor 334 (14, 150,000, 15 minutes); builder 335 (ticket 09:
+  the ONE pass on what 333 leaves, started after 333 hands back; 60, 600,000, 90 minutes) and its auditor 336
+  (14, 150,000, 15 minutes); reviewer 325 (G07, ticket 39: the independent challenge of each of the FIFTEEN
+  claims from its sealed brief; its plan of the twenty-ninth session stands as written and says eleven, the
+  count before condition 7: 45, 450,000, 60 minutes) and its auditor 326 (12, 120,000, 15 minutes), started only
+  after the fifteen claims are registered on the real graph. The token limits of the six add to 1,920,000
+  (450,000 + 150,000 + 600,000 + 150,000 + 450,000 + 120,000). Nothing in the group goes through the engine or
+  the tape; no agent writes into the real graph. The four agent types load at his next message (the trap start
+  page AG names); the agents go out then.
