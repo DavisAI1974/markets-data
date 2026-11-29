@@ -8484,3 +8484,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `test_defend.py` read the graph from git at markets-data `a0609d36` (Markets `23444fd`), which is the fix for
   the seven checks behind ticket 04's box. Its run passed its tool-call limit by its own tally (about 130 against
   60) and ran about three hours, mostly waiting on long check files: reported, not stopped, as he said.
+- TICKET 04 IS MARKED AGAIN (2026-11-29, twenty-eighth session; EIGHTEEN of the 48), on the main session's own run on
+  the data AS IT STANDS (markets-data `b277642d`, the ten claims and their challenges on the real graph), Markets
+  `23444fd`: `test_defend.py` 88, `test_outcome.py` 20, `test_decider_loop.py` 30, each file alone, all clean.
+  The checks that copy the real graph now read it at a named commit.
+- SEVEN COMMIT IDS OF A BUILDER'S HAND-BACK DID NOT EXIST (builder run 287's second hand-back; found by auditor run
+  309). The main session had copied them into the files of tickets 05 and 06; the real ids are added under each,
+  and every other id written into a ticket file this session was checked against git (all exist). The rule is in
+  the standing brief.
+- THE CLOSE OF THE TWENTY-EIGHTH SESSION is the main session's call, told to him: the context is long. No agent is
+  in flight at the close; every part of every run (286 to 309) has its auditor's row. MARKED IN THIS SESSION: 43,
+  32, 02, 01, 03, 38, 14, 04. With the ten before, eighteen of the 48. Built and not read: 05 and 06.
