@@ -9055,3 +9055,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
     only, and read into claims. The reads are reading scouts: made AFTER the second write, and counted in the
     session's four.
   NOT ANSWERED by that word, still his: the first decider's -0.20 (it is a choice between two ways, not a yes).
+- SENT OUT ON HIS "GO" (limits in git at `7f6f9019`, told to him in a table): the four readers of ticket 45 (reviewers
+  374 and 375 as reader one, 376 and 377 as reader two, each ticket read by two), builder 380 (the second decider's
+  five points), auditors 371 and 373. Scouts 370 and 372 handed back and are recorded and audited (371, 373: no
+  limit passed; six spot checks of each hold). WHAT SCOUT 370 FOUND that bears on the 30 minute test: the GitHub
+  workflow has no input for a decider's answers, so the test of the deciders is the trial command run on the
+  session's machine (`tools.decider.trial_with_decider`, one program a run, a go file needed); no setting for
+  operator coefficients exists in a run. The go for the test was put to him with its limits; NOT ANSWERED YET.
+- HIS NEXT WORDS (Greg, 2026-11-29, thirty-first session): "1 and 2 are yes. What codex files? Still need more info on the
+  crypto number". DECIDED BY HIM: ticket 45's review now: yes; the second decider's five points fixed now: yes
+  (both already under way on his "Go"). A QUESTION OF HIS on Codex's files: so his "Go" was NOT a yes to them. THE
+  MAIN SESSION'S FAULT, said to him: it took "Go" as a yes to all three and brought the two files over (markets-data
+  `7f6f9019`: `strategy-20261123-codex/EVIDENCE.md` and `VERSIONS.md`, byte for byte from `ad109214`). Nothing has
+  read them; no scout was started. They stay as they are, untouched, until he says read them or take them out
+  again (taking something saved out goes to him first). The -0.20: still his; more is told to him.
