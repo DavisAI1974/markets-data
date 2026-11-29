@@ -10086,3 +10086,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
     the run, on the platform's `5eef294`); the mended page code (`5334617`) is deployed to it when the next run is
     prepared, which clears what the page shows.
   NOT ANSWERED, still his: the wording of the done-lines of 40, 41 and 05.
+- TICKET 48'S ONE RUN IS MADE (trade day 2023-10-02 alone, stored files only; Markets `289c6ce`; exit code 0 in 170.5
+  seconds against the 30 minutes told; memory high-water mark 3.7 GB): 45,340 lines, the count the plan said; 1,733
+  columns; THE LEAKAGE RULE HELD on 13,713,336 values (none later than its step). THE COUNTS, put to him before the other
+  three trade days: 33,128 moves ended, 3 still going; STEPS LEFT AFTER A STEP: 0: 33,128; 1: 7,830; 2: 2,715; 3: 957; 4:
+  404; 5: 161; 6: 74; 7: 38; 8: 13; 9: 7; 10: 4; more: 6 (the most 14). BY WHICH STEP OF ITS MOVE A LINE IS, went on
+  and ended there: step 1: 7,830 and 25,298; step 2: 2,715 and 5,115; step 3: 957 and 1,758; step 4: 404 and 553; step
+  5: 161 and 243; the sixth or later: 142 and 161. Kept in git: the receipt and the counts
+  (`paper-trading-20261123/item48-20261129/`). NOT IN GIT: the table itself (69 MB), until he says where it is kept; it is
+  made again in three minutes. STILL HIS: where the table is kept; the go for the other three trade days.
