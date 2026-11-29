@@ -8957,3 +8957,32 @@ figure. To bring back when the work reaches what moves the market and price-curv
   Task line with its reason; none is dropped. Files of `graph/` changed on the copy: the manifest, five edge files
   and five node files. NOT MADE ON THE REAL GRAPH: part (b), the sixteen challenges, waits on reviewer 325; the
   whole suite is run on the copy that holds both before the real write.
+- "GO FOR AGENTS" (Greg, 2026-11-29, thirty-first session). The four agent types loaded at that message. Sent then,
+  each with the brief written before: auditors 336, 356 and 357, reviewer 325 (ticket 39, the sixteen challenges),
+  builder 358 (the checks of `test_ingest_artifacts.py`), scout 360 (tickets 07 and 08, locating).
+- AUDITORS 336, 356 AND 357 HANDED BACK AND ARE RECORDED, each report word for word in `audits-20261124/`: no limit of
+  builder 335 passed (55 tool calls of 60; 132,692 tokens of 600,000; 1,800 s of its 3,130 s went on three calls
+  that waited on the main session's heavy checks; [R1] comments only, no check before its commit; [R5] seen failing
+  with the code held away, not before the code was written; [R6] trips when a leak is put in); no limit of any of
+  the eleven scouts passed, except that the six and the five were started side by side against a plan figure of 1
+  concurrent worker each (the main session's doing, said here); each kept read is its hand-back plus one newline
+  byte; each line's `tokens_note` is stale beside a filled figure. The lines of each piece with no claim on them
+  are listed in the two reports (blank lines, headings, separators; three wrapped lines of run 354).
+- SCOUT 360 HANDED BACK (33 tool calls of 35) AND IS AUDITED BY RUN 361 (six spot checks of its pointers and two counts
+  each hold what it says). WHAT IT FOUND that the plan stands on: the 32 rule files name three documents (CL01 to
+  CL15 our EVIDENCE.md at `46199c5f`; CL16 and CL17 our VERSIONS.md at `af2a0efa`; every CX Codex's EVIDENCE.md at
+  `ad109214`, not in the working branch and not read); a rule version is tied to a link, never to a Claim, and the
+  grounding check counts only a tie to a Claim; the first decider's divergence condition cites CLAUDE.md lines and
+  names no claim id.
+- THE AUDITOR CHECK AFTER THESE FOUR ROWS: `python3 -m tools.kgraph.auditor_called --data /home/user/rec/markets-data`
+  EXITED 0. Its last line: `COUNTS runs=357 not_audited=0 record_only=106 with_own_row=165 outside_roster=26
+  auditor_runs=86 no_report=0 plan_no_line=9`.
+- THE PLAN FOR TICKETS 07 AND 08 IS WRITTEN (`paper-trading-20261123/tickets-44-20261124/PLAN_07_08_THE_TIES_20261129.md`)
+  AND BUILDER 362 IS OUT ON IT, on a scratch graph that holds the reads (it does not wait for the second write; its
+  checks are brought to the write's commit by message afterwards). THE MAIN SESSION'S CHOICES in the plan, his to
+  correct: a rule version is tied to every claim whose quote stands in a section of its document whose heading names
+  the rule, at the commit the rule names (no choice among claims, none ranked or capped); the thirteen CX versions
+  of the platform stay asking while Codex's document is not read (his word, still owed); the first decider's
+  divergence condition gets its claim ids by a next revision of its claim file (only the grounds added; the -0.20
+  is not touched, it is still his question F), registered under the run that first registered it because the code
+  allows no other, and that revision needs its own independent challenge before it stands as defended.
