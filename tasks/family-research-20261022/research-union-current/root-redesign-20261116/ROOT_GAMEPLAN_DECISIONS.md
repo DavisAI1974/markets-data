@@ -9044,3 +9044,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   12, 120,000, 15), told to him. Nothing is run by either. PUT TO HIM with it, one word each: ticket 45's review of
   the 23 marked tickets now and not only at the end; a builder pass on reviewer 325's five points of the second
   decider before it is tried; and what is still his from before (the -0.20; Codex's two documents).
+- "GO" (Greg, 2026-11-29, thirty-first session), his answer to the three put to him. DECIDED BY HIM, TAKEN AS a yes to
+  each as it was put, his to correct:
+  - TICKET 45'S REVIEW STARTS NOW on the 23 marked tickets (two readers who built none of it); at the end only the
+    tickets marked after this are read. Its limits are told to him before a reader starts.
+  - THE SECOND DECIDER'S FIVE CODE POINTS of reviewer 325 are fixed now, before it is tried: one builder pass, then
+    the claims it touches registered as their next revision and challenged afresh from sealed briefs.
+  - CODEX'S TWO STRATEGY DOCUMENTS (`strategy-20261123-codex/EVIDENCE.md`, 34 lines, and `VERSIONS.md`, 171 lines, at
+    markets-data `ad109214` on `codex/ng-blind-20261123`) are brought over into the working branch, those two files
+    only, and read into claims. The reads are reading scouts: made AFTER the second write, and counted in the
+    session's four.
+  NOT ANSWERED by that word, still his: the first decider's -0.20 (it is a choice between two ways, not a yes).

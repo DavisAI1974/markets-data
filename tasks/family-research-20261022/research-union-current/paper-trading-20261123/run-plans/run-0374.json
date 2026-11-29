@@ -1,0 +1,23 @@
+{
+ "run": 374,
+ "session": "session_017eY1WRk7aoM3UuyCUvkuSc",
+ "agent": "reviewer",
+ "model": "claude-opus-5-5",
+ "task": "ticket 45, reader one: for each of the marked tickets 01, 02, 03, 04, 06, 26, 32, 38, 43, 25, 37, what it asked for, what is in git, and where the two differ",
+ "written_before_the_run_started": true,
+ "max_model_calls": 70,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 70,
+ "max_tokens": 600000,
+ "max_wall_clock_s": 5400,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "read-only; no check file is run; one findings file written outside git, kept by the main session word for word; it built none of the tickets and does not open the other reader's file; the limits are figures it reports against, not a stop; nothing unchanged is run again (Greg, 2026-11-29)",
+ "tickets": [
+  "45"
+ ]
+}
