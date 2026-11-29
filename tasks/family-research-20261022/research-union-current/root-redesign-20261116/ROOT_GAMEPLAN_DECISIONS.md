@@ -8178,3 +8178,21 @@ figure. To bring back when the work reaches what moves the market and price-curv
   his earlier "a send-back is a new run number"; a builder started fresh on other work is still a new run. THE
   BUILDERS OUT WHEN HE SAID IT (runs 222, 223, 244) were told by message. Run 242 (the platform, ticket 14) had
   handed back with its five points pushed; it is kept on ticket 14 and given its next points by message.
+- OTHER TICKETS WHILE THE LONG ONE WORKS (Greg, 2026-11-29, twenty-seventh session): "Ok. Let's keep on other tickets
+  too while the long one is working". DONE ON IT, each with its limits in git first and told to him: the whole
+  check suite run file by file on fixed copies of the code and the data (ticket 44; the main session, no agent);
+  builder run 248 as the names resolver (ticket 27: the brief of every name not merged yet is 981 lines, 135 KB,
+  made with `python3 -m tools.kgraph.resolve candidates`; it returns merges, the main session applies them to the
+  real graph, each its own line that can be taken back); scout run 250 for ticket 43 (the live graph follower);
+  builder run 244 kept on G11 for the command that writes the manifest entries of the paper-trading folder.
+  MARKED SINCE: tickets 18 and 19 (six in all: 03b, 15, 18, 19, 21, 31).
+- MEASURED, READ ONLY, AND PUT TO HIM BEFORE IT IS STARTED: ticket 46's last step, the consolidation run on the real
+  graph. `python3 -m tools.kgraph.consolidate status` at markets-data `178e051b`: `COUNTS claims=2694
+  through_the_step=0 not_yet=2694 reads=15 reads_not_yet=15`. The briefs of candidate pairs for the 15 reads,
+  written to a scratch folder only: 16,057 pairs, 7,924,842 bytes, about two million tokens of reading for a reader
+  to say which pairs stand. The hand pass of 2026-11-24 found 32 links. So it is a large read for a small yield
+  with the candidate rule as it is; it is put to him as one yes or no, with that figure.
+- WHAT STAYING ON A TICKET COSTS, MEASURED (auditor run 245, on builder run 244): a message to a builder already on
+  its ticket cost 2,396 and 1,150 newly written tokens at its start; a new builder wrote 17,416 at its first reply
+  and 24,046 more at its third, before it had read the group's files. Each reply of the builder that stayed
+  re-read its whole context from cache (75,826 and 82,740 tokens).
