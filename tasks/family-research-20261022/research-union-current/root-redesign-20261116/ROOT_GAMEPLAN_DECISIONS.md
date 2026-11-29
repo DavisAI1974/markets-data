@@ -8111,3 +8111,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   correct: a group's auditor plan is written in the same commit as the plans of the runs it names, and the auditor
   is started as soon as the last of them has handed back or been stopped, before the group's box is looked at
   (`paper-trading-20261123/BRIEF_STANDING_20261124.md`, the section added 2026-11-29).
+- GROUPS OF AGENTS AT THE SAME TIME (Greg, 2026-11-29, twenty-seventh session): "Let's get groups of agents working at
+  the same time so we can get this done soon". DECIDED BY HIM: more than one group's suite is out at once. HOW IT IS
+  DONE: the four agent types were not found by name until his second message (the trap the read-first page names;
+  no general agent was started in their place); then the six auditors of the rows owed (runs 215 to 220) were
+  started together, and four builders on four groups whose files do not meet, each in its own working copy: run
+  221 (G08, ticket 19, the recorder), run 222 (G07, ticket 38, points 6 and 7 of parts C and D), run 223 (G03,
+  ticket 04, the failing checks), run 224 (G11, ticket 46, point 4). Each builder's auditor plan (runs 225 to 228)
+  is written in the same commit as the builder's own. The limits are in `paper-trading-20261123/run-plans/`
+  before any of them starts and were told to him first. G01 waits on G03 (the same chain of files); G05's ticket 25
+  waits on run 221 (the recorder clears its failing check). The stored planes of trade day 2023-10-02 for the
+  packet's checks are in a bare git folder outside every repository (`/home/user/planes.git`, branch
+  `root-rows-20231002`, `360fdaa`).

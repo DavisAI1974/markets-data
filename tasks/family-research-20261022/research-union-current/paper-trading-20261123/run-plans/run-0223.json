@@ -1,0 +1,23 @@
+{
+ "run": 223,
+ "session": "session_017eY1WPiATLz5UVegZX8E8S",
+ "agent": "builder",
+ "model": "claude-sonnet-5-5",
+ "task": "G03, ticket 04: test_defend.py run whole, the failing checks its point 1 left cleared, the six check files run whole",
+ "written_before_the_run_started": true,
+ "max_model_calls": 50,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 40,
+ "max_tokens": 350000,
+ "max_wall_clock_s": 3000,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "its own working copy; scratch copies of the graph only; nothing through the engine or the tape; a send-back or a start again is a new run",
+ "tickets": [
+  "04"
+ ]
+}
