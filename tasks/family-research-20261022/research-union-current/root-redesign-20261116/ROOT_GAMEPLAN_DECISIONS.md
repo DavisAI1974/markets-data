@@ -8414,3 +8414,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   is 14,818 characters, the graph's text for the session's task 23,928). Scout run 296 is the fresh agent of step 3.
 - THE SET-UP SCRIPT of the environment "Markets" now installs networkx (he approved the change in the session);
   unproven until a fresh session starts on it.
+- TICKET 32 IS MARKED DONE (2026-11-29, twenty-eighth session; twelve of the 48), with its evidence at the foot of
+  `tickets-44-20261124/32.md`. The whole suite worked on it: scout (the topics; then the test twice, each a fresh
+  scout), builder (the command; then two more parts on its ticket), reviewer (the one read), and an auditor's row
+  for every part. THE MAIN SESSION'S CHOICES IN IT, his to correct: the words of the 16 questions; the page gives
+  each rule's lead and first sentence, not the whole rule; the page names a checkout's uncommitted files; the six
+  facts the pair does not hold are named and NOT written into the page to fit the questions. Ticket 20 is NOT
+  marked: its line asks for the content test passing, and six of the sixteen are not in the pair. The two sizes:
+  the pair 44,154 characters, the pile this session read at its start 117,066.
+- THE REAL GRAPH WAS ADDED TO BY THE MAIN SESSION (markets-data `e4b93df5`, scratch first, committed at once):
+  `ingest_agent_runs` (the runs through 305: 60 new, 91 revised) and `ingest_artifacts` (the versions as the
+  checkouts stand). Lines were only added (the manifest's 21 entries rewritten). The platform's branches
+  `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` were fetched by name first: the session's
+  checkout held only its own branch, and two things read those by name.
+- THE DISK FILLED (same session; the main session's fault, said to him): nine working copies of Markets at 4.7 GB
+  each. The main session's own check run could not start. Five finished copies, each checked to hold nothing
+  unpushed, were removed; the rule is in the standing brief. No builder's output shows the error.
+- TICKET 04'S ONE BUILDER PASS (run 287) AND TICKET 38'S (run 298) ARE IN, both pushed, both marked PROPOSED; their
+  boxes wait on the main session's own run of their check files and on their auditors' rows. Both builders are
+  kept on their chains by message: 287 on tickets 05 and 06 as `PLAN_03b_04_05_06_v2.md` says; 298 on ticket 14's
+  packet-file points. THE KNOWN-AT TABLE has five changes added from ticket 38's read (markets-data `f17a096a`).
