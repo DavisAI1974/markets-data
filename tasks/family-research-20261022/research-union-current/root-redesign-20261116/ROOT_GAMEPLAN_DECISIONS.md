@@ -10181,3 +10181,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the lines inside the half hour are read. THE MAIN SESSION'S FAULT with its start, the same kind as last time: the
   first start command (23:09:56Z) called a timing program this machine does not have and ended in the same second
   (exit code 127; no stored file read, nothing written). Started again properly at 23:11:11Z: that is the run.
+- LOOKED AT FIRST, AS HE SAID, BEFORE ANY PLAN FOR TICKET 50 (the main session; stored files only; nothing through the engine
+  or the tape; kept in `paper-trading-20261123/item48-20261129/HALF_HOUR_20231002_1830_1900.md`): (1) TICKET 48'S TABLE MADE
+  AGAIN IS THE SAME TABLE BYTE FOR BYTE (69,476,238 bytes, the same sha256; 244.7 s), kept outside git; ONLY ITS 248 STEP
+  LINES INSIDE THE HALF HOUR WERE READ (156 moves; 155 lines were a move's last step, 93 went on); the filter is
+  applied as the file is opened, so no other line was loaded. (2) THE RUN'S OWN SHEET OF EVERY TRADE: the give-back
+  rule's 192 closes fell at 14 instants; at 13 of the 14 the price later went those trades' way past the quote they
+  were closed at, at 9 of them by 3 ticks or more; the 342 trades it never closed all stood below zero at the stop
+  (1 to 16 ticks, not one at zero or above). (3) A DIFFERENCE IN THE RECORD: `COUNTS_20231002.md` says the table has
+  1,733 columns; its own footer and both runs' logs say 1,656. THE PLAN FOR TICKET 50 IS WRITTEN WHEN SCOUTS 436 AND 437
+  ARE BACK (they can start only at his next message: the four agent types are not loaded in the first turn).
