@@ -8454,3 +8454,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - TICKET 14: five packet-file points built by builder run 298's second part, five listed as open in `14.md`; the
   one of them that is how a decider behaves at the tick (skip or take when the packet gives no ground) is on the
   sheet. Not changed by anyone.
+- TICKET 04'S BOX WAS MARKED AND IS TAKEN BACK THE SAME DAY (2026-11-29, twenty-eighth session; the main session's own
+  fault). It was marked on `test_outcome.py` 20 passed on the graph as it was before the main session registered
+  the ten real claims on it. Seven checks of that file register the same claim files on a copy of the real graph
+  as it stands, under another run, and are refused now ("only run:0119 may revise it"):
+  `test_a_held_trials_folder_is_tied_by_its_trial_id_not_by_order`,
+  `test_the_loop_writes_the_trial_id_into_the_folder_so_a_held_trial_stays_held`,
+  `test_afterwards_brief_goes_through_the_rule`,
+  `test_neither_or_both_of_claim_and_rests_on_none_is_refused_and_kept`,
+  `test_a_new_revision_needs_a_new_challenge`,
+  `test_a_challenge_records_whether_an_outcome_was_on_record_before_it`,
+  `test_a_release_lists_the_challenges_of_the_released_revision_only`. HOW IT WAS SEEN: a queued run of the main
+  session's had been started in the wrong folder (its working copy could not be made when the disk was full) and
+  ran on the moving tip with the data as it stands: 7 failed, 13 passed. THE RULE BROKEN is the standing brief's
+  own (a check on a real record names the commit it reads it at); the main session wrote to the real graph without
+  first asking which checks read it as it stands. FIFTEEN of the 48 are marked. Builder run 287 has the fix by
+  message; the box is looked at again after the main session's own run on the graph as it stands.
