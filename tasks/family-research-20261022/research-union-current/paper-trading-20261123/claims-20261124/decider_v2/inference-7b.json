@@ -1,0 +1,61 @@
+{
+ "claim_key": "decider_v2/inference-7b",
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/programs/decider_v2.py",
+ "code_commit": "1459049c3f9e685f5c8d23e1c804572160dd47a0",
+ "artifact_sha256": "d64e24cbe983d6b2829a74e19cd81bc3d0daef78046bd87135b076d3f90a03ac",
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
+ },
+ "data_manifest_hashes": {
+  "none": "no data file bears on this claim yet: it is about what rule texts and CLAUDE.md say and what the program does with them; nothing was run on the tape or the engine"
+ },
+ "reasoning_files": [
+  "tools/decider/programs/decider_v2.md",
+  "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
+ ],
+ "inference": true,
+ "inference_reason": "CL11's sentence is a count of cells for a run's first step (a different moment and rule); CX01 and CX02 are other rules' entry conditions; no sentence applies either to CL01, CL03, CL06, CL13, CL15 or CL16.",
+ "hypothesis": "CL11's sentence about a run's first step, and CX01/CX02's entries, carry to the entry of the six rules.",
+ "exact_claim": "The page (inference 7b): runs 'with the dipole against them' took a second step less often (CL11), and CX01/CX02 enter only with the dipole on the trade's side, so a with-the-move entry with the dipole against it is set aside.",
+ "scope": "Opening signals of CL01, CL03, CL06, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
+ "boundaries": "Says nothing of the other inferences of the same condition.",
+ "mechanism": "For a with-the-move rule the trade's side is the run's side, so 'the dipole against the run' is 'the dipole against the trade'.",
+ "alternatives": [
+  "The sentence says 'somewhat less often in twelve of sixteen cells': four cells did not, and 'less often' is not 'not at all'.",
+  "CL10 is built to enter exactly when the dipole is against, and its text notes no count."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A cell of CL11's record in which runs with the dipole against them took a second step as often or more often.",
+   "record": "the paper's finding behind CL11 (not read by the proposer)"
+  }
+ ],
+ "rests_on": [
+  {
+   "kind": "rule",
+   "rule_id": "CL11",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "runs with the dipole against them took a second step"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CX01",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "Both stay positive, the print and the bid rise"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CX02",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "Both stay negative. A reported seller prints below p"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL10",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "takes its second step while the dipole line stands on the"
+  }
+ ]
+}

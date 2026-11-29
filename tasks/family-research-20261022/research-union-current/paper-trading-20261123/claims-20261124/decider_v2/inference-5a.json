@@ -2,8 +2,8 @@
  "claim_key": "decider_v2/inference-5a",
  "artifact_repo": "Markets",
  "artifact_path": "tools/decider/programs/decider_v2.py",
- "code_commit": "2527a9ac3bae17ef6ec61cbdf01a0ec336f73d4c",
- "artifact_sha256": "62846d8e18629903f883ecc24d3d844ae27ce584b1f6d17fe236ab3e7b79d5a3",
+ "code_commit": "1459049c3f9e685f5c8d23e1c804572160dd47a0",
+ "artifact_sha256": "d64e24cbe983d6b2829a74e19cd81bc3d0daef78046bd87135b076d3f90a03ac",
  "outcome_visibility": {
   "outcome_seen": true,
   "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
@@ -23,7 +23,7 @@
  "boundaries": "Says nothing of the other inferences of the same condition.",
  "mechanism": "Both lines are bought minus sold over bought plus sold, so balance is zero; the earlier read is the nearest one the packet carries.",
  "alternatives": [
-  "The research's 0.5 is on a 0-to-1 buy share, whose balance is 0.5 and maps to 0, but the research's 'collapse' may be over a longer span than one trade.",
+  "The research's 0.5 may be on a 0-to-1 buy share, whose balance maps to 0, but its 'collapse' may be over a longer span than one trade.",
   "exhaustion_prior_read may be the better earlier read."
  ],
  "falsifiers": [
