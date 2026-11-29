@@ -9000,3 +9000,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   auditor 326 (none had committed anything; their working copies stand at `080e5d3`, clean), and the main session's
   call that was applying the sixteen challenges on the SCRATCH copy (two of the sixteen were applied there; nothing
   was written to the real graph). Not restarted without his word.
+- "RESTART AGENTS I NEEDED TO SAY THAT FIRST" (Greg, 2026-11-29, thirty-first session). DECIDED BY HIM: the three stopped
+  runs go on. TAKEN AS: each is sent on by message, THE SAME RUN (builder 358, builder 362, auditor 326), with his
+  rule put to it: it runs the checks of what it changes and no other check file. The rule is added to the standing
+  brief's section of this session.
