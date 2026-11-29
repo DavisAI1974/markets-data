@@ -1,8 +1,8 @@
-# Builder run 221 (Sonnet): ticket 19, the correcting line and the loader
+# Builder run 221 (Sonnet): ticket 19, the correcting line and the loader; keeping a run that went on (two hand-backs)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 221 (Sonnet): ticket 19, the correcting line and the loader
 
@@ -38,3 +38,35 @@ cd /home/user/wt/b221 && python3 -m tools.kgraph.run_record append --data /home/
 ```
 
 Before the 179 command, put run 179's first line back as written (model ""). Run 179 has a plan, so the recorder takes its model from the plan and the session from the earlier line. For run 119, run the first command only after the main session decides whether its stage/task/outcome words are right; I filled them as stand-ins, since the options are required and I do not hold the real words. Use run 119's real code commit and tickets in place of mine.
+
+## Hand-back 2 of 2
+
+# Builder run 221 (Sonnet), second hand-back: keeping a run that went on
+
+Commit 6547c0e, pushed to ccr-90468471-cjaqem (after merging the branch head first).
+
+**Check first.** `test_keep_takes_a_run_that_went_on_and_retains_the_earlier_part` ran against the unchanged run_record.py and failed. It printed run 244's refusal: "already has a kept transcript with another sha256 (216e8ff4...); nothing rewritten". It reads the kept gz and sidecar of run 244 from the real record's folder into a scratch copy. It then offers the live agent-a482eda5e7a484c41.jsonl. It skips if that file is gone or no longer extends the kept one.
+
+**Code (run_record.py, `cmd_keep`).**
+- When the kept bytes are a strict byte prefix of the offered bytes, the old gz is renamed to `run-NNNN.partN.jsonl.gz`. N is the next free number, so a third growth gives part2.
+- The whole transcript is written as `run-NNNN.jsonl.gz`.
+- The sidecar gets `earlier_parts`: a list of file, bytes, lines, sha256 and `is_a_byte_prefix_of_the_whole: true` for each earlier part. Its top-level bytes, lines and sha256 are the whole's.
+- Keeping the same whole again says "nothing new".
+- A transcript that is not a continuation is refused as before, with nothing rewritten. The second check, `test_keep_still_refuses_a_transcript_that_is_not_a_continuation_of_the_kept_one`, offers the kept file cut by 3 lines. It confirms the gz and sidecar are byte-identical afterwards and no part file exists. That check passed even before the change; it pins the refusal, which is unchanged.
+- `missing` and the line comparisons read the kept gz, which is now the whole. I did not run `missing` against the real record, since keep has not yet been run there.
+
+**Counts.** `pytest tests/agent_program/test_run_record.py -rf` gives 31 passed, 15 skipped, 0 failed. The 15 skips are live transcripts of an earlier machine.
+
+**One change to my own earlier check.** `test_a_correcting_line_carries_the_fields_it_does_not_restate_and_names_them` asserted that run 119's newest line lacks `data_commits`. That stopped being true when the main session added the correcting line. It now reads record line 261 by number (the line of markets-data 090116cc) and asserts that line lacks `data_commits`. The assertions on carrying are unchanged.
+
+**What the code cannot hold.** The live transcript of run 244 keeps growing until the run ends. Run the keep after its last hand-back. If the file has changed since, the same command still works. A file that is no longer an extension of the kept one is refused.
+
+**The command for the main session:**
+
+```
+cd /home/user/wt/b221 && python3 -m tools.kgraph.run_record keep --data /home/user/markets-data --run 244 --transcript /root/.claude/projects/-home-user/817e7d07-c01c-591f-88d1-fe3dfacc7632/subagents/agent-a482eda5e7a484c41.jsonl --agent-id a482eda5e7a484c41
+```
+
+After it, the real record's folder holds `run-0244.part1.jsonl.gz`, the new `run-0244.jsonl.gz` and the updated sidecar. Those are new and changed files for the MANIFEST.json entry (path, bytes, sha256, source).
+
+Tool calls this hand-back: 4 Bash.
