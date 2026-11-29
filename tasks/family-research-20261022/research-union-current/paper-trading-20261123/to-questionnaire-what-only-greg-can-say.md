@@ -132,3 +132,14 @@ The detail is at the foot of `tickets-44-20261124/PLAN_38_EVERY_LAYER_20261124.m
 ### Ticket 32's test asks a fresh agent "the 15 questions". They were never written down: only their topics are on record, and the two earlier tests' transcripts were not kept. The next session writes them into git from the topics on record. If fewer than 15 can be recovered, do you want to name the missing ones, or is the recovered list the test?
 
 >
+
+## ANSWERED BY HIM, 2026-11-29 (twenty-eighth session): not asked again
+
+- The workflow question above (whether Claude may start a workflow run): "Go for you doing workflow". Claude started the one run for ticket 43 (GitHub run 10); GitHub counted the start as his, so the workflow's own line was not changed. Taken as that one run; each later run is told to him with its limits and needs his go, and then Claude starts it.
+- "And go for any other agents": an agent of the four kinds is started once its limits are written, pushed and told to him; no reply is waited for. Not a go for the engine, the tape, a paper run, the 30 minute test, a swarm or a token test.
+- The 15 questions above: written from the topics on record (`tickets-44-20261124/QUESTIONS_32_SESSION_START_20261129.md`; 16 topics found against 15). The words of each question are the main session's: his to correct, not a question that waits.
+
+## ADDED 2026-11-29 (twenty-eighth session): one more. It holds no builder.
+
+### The graph the follower wrote at the one run for ticket 43 is kept on its own branch (`graph-follow/7be0085aaafd44478039048fdbc87512`: 923 orders, 902 fills, their links, one trial line). Bring it into the real graph, or leave it on its branch as the run's evidence?
+It is a five minute run made to see the follower start, with no decider. In the real graph its orders and fills would sit beside those of the earlier paper runs. Left on its branch it stays readable and changes nothing.
