@@ -1,0 +1,157 @@
+# Session context, built from the knowledge graph
+Built 2026-11-29T13:12:46Z by code:tools.kgraph.context@b9773f38b8 from 2704 claims read out of 16 documents (this text is built from those 16 documents and no others).
+Manual of the agent program: Markets tools/README_AGENT_PROGRAM.md.
+Scope: no named thing was found in the task; claims carrying at least half of its words. Task: Where are the keys named, and is he asked for one?
+Budget 6000 tokens, estimated at 4 characters a token (no tokenizer was called).
+A line reads: what is claimed [c:<claim id> | file:line | who | when]. A claim can be followed back to its file, and `python3 -m tools.kgraph.grounding claim claim:<id>` checks it.
+CURRENT VERSIONS (as last read into the graph):
+- Markets (code): branch ccr-c5bddb47-56g29o, head 1b7365e (2026-11-29), first read at 2026-11-29T05:17:24Z
+- markets-data (records, graph, tickets): branch ccr-c5bddb47-56g29o, head e0c3f57 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform (the platform; OUR change is on this branch): branch ccr-c5bddb47-56g29o, head de2d342 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform, Codex's branch (his; our change is NOT on it): branch origin/codex/strategy-trades-and-mbo-capture, head 47fa1c5 (2026-11-24), first read at 2026-11-29T03:50:42Z
+- tools/decider/programs/README.md: version 9c5f88e, authored by none: made outside the agent runs [outside the agent runs]
+- tools/decider/programs/decider_v1.md: version 073f43d, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/decider_v1.py: version 04f4378, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/loop_decider.py: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/decider/programs/skip_all.py: version 1d0a6dc, authored by run:0085 [outcome text of a builder]
+- tools/ratchet/programs/packet_graph_v1.md: version 92a0cf4, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/paper_rules.md: version 643bdd7, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/platform_decider.md: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/ratchet/programs/platform_exit.md: version 35d1537, authored by run:0069 [outcome text of a builder]
+- 32 rule files, 7 execution plans, 192 run plans, 7 plan files, 4 agent files
+These are the versions as last read into the graph; check each with git before trusting it.
+
+OPEN CONFLICTS:
+- No open conflict is on record.
+
+REGISTERED CLAIMS (where each stands in the process, a plain statement, no grade):
+- claim:reg-0a407e8e67f2 revision 1: decider_v1 skips, with the reason tag [divergence], an opening signal of CL01, CL03, CL06, CL10, CL1: challenged and not yet checked after a trial
+- claim:reg-1181790d9124 revision 1: The page (inference 4, third statement): 'that this rule list is the "with the move" rules. CL10 is : challenged and not yet checked after a trial
+- claim:reg-323056d84ffe revision 1: decider_v1 skips an opening signal, with the reason tag [crossed-quote], when the best offer is at o: challenged and not yet checked after a trial
+- claim:reg-35483ba837ea revision 1: The page (inference 1): 'applying a CX13/CX14 warning to an opening signal of any rule on that side.: challenged and not yet checked after a trial
+- claim:reg-6d8dc1215509 revision 1: decider_v1 skips an opening signal, with the reason tag [same-run], when the same rule already opene: challenged and not yet checked after a trial
+- claim:reg-70bed7b1dcb9 revision 1: decider_v1 skips an opening signal, with the reason tag [suspended-additions], when an earlier row o: challenged and not yet checked after a trial
+- claim:reg-745ef90b26ed revision 1: The page (inference 3): 'applying CL06's sentence to every rule. Only CL06's text says it.' This is : challenged and not yet checked after a trial
+- claim:reg-7462ce3792e0 revision 1: The page (inference 4, first statement): 'that the flow on the newest known dipole event stands for : challenged and not yet checked after a trial
+- claim:reg-848f86d33b38 revision 1: The page lists no inference for condition 2. The program applies the same-run skip ([same-run]) to t: challenged and not yet checked after a trial
+- claim:reg-c10adfa966f0 revision 1: The page (inference 4, second statement): 'that -0.20 is on the scale of ours (CLAUDE.md does not sa: challenged and not yet checked after a trial
+
+## WHAT GREG DECIDED (newest first)
+- Greg asked Claude to look back in the last sessions for the keys he had put somewhere. [c:7e00e4e27562 | ROOT_GAMEPLAN_DECISIONS.md:6538 | Greg | 2026-11-24]
+- (given as Greg's; his name is not on its lines) Greg decided no production or broker key is needed, and keys are never asked of him. [c:f98d5cb5773c | NEXT_SESSION_HANDOFF_20261124AA.md:97 | Greg | 2026-11-24]
+- Greg said cloud is fine for the sandbox keys, anywhere he is not posting them. [c:b597ceaebe45 | NEXT_SESSION_HANDOFF_20261123U.md:64 | Greg | doc 2026-11-23]
+- A key table is added to paper-trading-20261123/KEYS_WHERE_THEY_ARE.md so no session lists them wrongly again. [c:a781fcb4de69 | ROOT_GAMEPLAN_DECISIONS.md:6681 | Claude | doc 2026-11-24]
+- (by words) Every file in every working copy was committed as it stood, the unfinished ones named unfinished, and pushed. [c:86f08d6d4974 | ROOT_GAMEPLAN_DECISIONS.md:7105 | Claude | doc 2026-11-24]
+- (by words) Greg asked for a list marked off as steps are accomplished, showing how to fully implement the build plan. [c:0344d1914809 | ROOT_GAMEPLAN_DECISIONS.md:7066 | Greg | 2026-11-24]
+- (by words) Greg asked for a step by step list before any coding. [c:436d549ff9c9 | ROOT_GAMEPLAN_DECISIONS.md:7065 | Greg | 2026-11-24]
+- (by words) Greg said here are the zip and pdf again and asked for them to be read slowly and applied. [c:b6ac17f71fbd | ROOT_GAMEPLAN_DECISIONS.md:7016 | Greg | 2026-11-24]
+- (by words) Greg asked for the mattpocock-skills skill to help with agent wiring and build. [c:d80fd641fda8 | ROOT_GAMEPLAN_DECISIONS.md:7011 | Greg | 2026-11-24]
+- (by words) Greg asked that time sit on the bottom x axis line, with price on the y axis line. [c:91681e153a03 | ROOT_GAMEPLAN_DECISIONS.md:6874 | Greg | 2026-11-24]
+- (by words) Greg asked to remove triangles from the graph and legend. [c:baf05bc96333 | ROOT_GAMEPLAN_DECISIONS.md:6873 | Greg | 2026-11-24]
+- (by words) Greg asked to set up the phone page on Render. [c:5f1a9effc925 | ROOT_GAMEPLAN_DECISIONS.md:6716 | Greg | 2026-11-24]
+- (by words) Greg asked for the parse-only pass. [c:2e505e337ef8 | ROOT_GAMEPLAN_DECISIONS.md:6666 | Greg | 2026-11-24]
+- (by words) Greg asked to start a new chat, saying the session was getting extremely slow. [c:d2d895cc1e9b | ROOT_GAMEPLAN_DECISIONS.md:6642 | Greg | 2026-11-24]
+- (by words) Greg asked for everything to be updated, committed and pushed after the handoff. [c:a5f683bc5d2b | ROOT_GAMEPLAN_DECISIONS.md:6641 | Greg | 2026-11-24]
+- (by words) Greg asked for the key locations to be written into something so he does not have to keep finding them. [c:9c4f363457e4 | ROOT_GAMEPLAN_DECISIONS.md:6633 | Greg | 2026-11-24]
+- (by words) Greg asked for the storage decision, the gaps and the queue position to be explained. [c:9c48743166b9 | ROOT_GAMEPLAN_DECISIONS.md:6600 | Greg | 2026-11-24]
+- (by words) Greg asked whether the books need retaining and to figure out a way to do that. [c:cfe145b6bff9 | ROOT_GAMEPLAN_DECISIONS.md:6599 | Greg | 2026-11-24]
+- (by words) Greg asked Claude to do what it can to finish what Codex did not get done. [c:b6a80c544c9e | ROOT_GAMEPLAN_DECISIONS.md:6548 | Greg | 2026-11-24]
+- (by words) Greg said the keys can go in the cloud environment, and to do whatever is easiest to retrieve. [c:57ae076d1975 | ROOT_GAMEPLAN_DECISIONS.md:6511 | Greg | 2026-11-24]
+- (by words) Greg first asked for separate builder groups on w3 and 26 to do the numbers in parallel. [c:bf8c0c28dd44 | ROOT_GAMEPLAN_DECISIONS.md:6479 | Greg | 2026-11-24]
+- (a reading, not a measurement) (by words) Claude took Greg's words as leaving item 17 where it stands and taking up item 2 next. [c:3ed54c26e866 | ROOT_GAMEPLAN_DECISIONS.md:6427 | Claude | doc 2026-11-24]
+- (by words) Greg asked Claude to go to a different number while he gets item 17 straight with Codex. [c:8b9c2eadf40d | ROOT_GAMEPLAN_DECISIONS.md:6366 | Greg | 2026-11-24]
+- (by words) Greg asked to be told when to start a new session. [c:64f02c95977c | ROOT_GAMEPLAN_DECISIONS.md:6353 | Greg | 2026-11-24]
+
+## RULES THAT STAND
+- The keys file must be read, and Greg is not to be asked for a key. [c:ae10765149cc | NEXT_SESSION_HANDOFF_20261124Z.md:25 | - | doc 2026-11-24]
+- (by words) The decider takes every signal unless one of four named grounds says skip. [c:9c70a2221c6f | ROOT_GAMEPLAN_DECISIONS.md:7156 | builder agent | doc 2026-11-24]
+- (by words) At each opening signal the decider is asked, with the graph's packet for that moment. [c:99b74aac82c2 | ROOT_GAMEPLAN_DECISIONS.md:7092 | Claude | doc 2026-11-24]
+- (by words) Greg asked to be asked before anything puts the tape through the engine. [c:5401dfe26ded | ROOT_GAMEPLAN_DECISIONS.md:7004 | Greg | 2026-11-24]
+- (by words) A change was made only where the finding is certain from the code and alters no order sent and no journal field's meaning. [c:d8e46ee22128 | ROOT_GAMEPLAN_DECISIONS.md:6497 | Claude | doc 2026-11-24]
+- (by words) Nothing Greg said is ever marked, and a standing rule is marked only where the running list itself parks its line. [c:8fe243d8c71c | ROOT_GAMEPLAN_DECISIONS.md:6286 | Claude | doc 2026-11-24]
+- (by words) The grounding check reports any such link, and the session context leaves marked claims out unless asked for. [c:c516647951b9 | ROOT_GAMEPLAN_DECISIONS.md:6224 | Claude | doc 2026-11-24]
+- (by words) Where a manifest gives a file's sha256 the link says whether it is the file's. [c:69b81d9a2ae0 | ROOT_GAMEPLAN_DECISIONS.md:6146 | - | 2026-11-24]
+- (by words) Standing rules restated: no mid price, no trade cost, no averaging, pooling, ranking or labels, no made-up numbers, only add to what exists, nothing run without telling Greg first, AWS off limits, nothing decided asked again, plain words, decisions recorded in git. [c:27f0d6f605d4 | ROOT_GAMEPLAN_DECISIONS.md:6088 | Greg | 2026-11-24]
+- (by words) Standing rules restated again at the twenty-first kickoff: a trade day is 6 pm Eastern the evening before to 5 pm Eastern on the named date. [c:e68184a70635 | ROOT_GAMEPLAN_DECISIONS.md:6087 | Greg | 2026-11-24]
+- (by words) Where a print with no side shows the step or leg end that closes one of the fifteen's trades, it is closed at the next print that has a side and the ledger line names both prints, each with its bid and offer, and says late. [c:befef6a68c0f | ROOT_GAMEPLAN_DECISIONS.md:5939 | Claude | 2026-11-24]
+- (by words) Standing rule restated: nothing Greg has decided is asked again; plain words, the answer in the first lines. [c:0af5949affa8 | ROOT_GAMEPLAN_DECISIONS.md:5869 | Greg | 2026-11-24]
+- (by words) Standing rule restated: a trade day is 6 pm Eastern the evening before to 5 pm Eastern on the named date. [c:01eb99356ed7 | ROOT_GAMEPLAN_DECISIONS.md:5867 | Greg | 2026-11-24]
+- (by words) Production keys are not needed until live trading. [c:15bbe3dcaaa8 | ROOT_GAMEPLAN_DECISIONS.md:5863 | Greg | 2026-11-24]
+- (by words) The sandbox keys are to be kept out of every other file and commit. [c:ffdf50600d4a | ROOT_GAMEPLAN_DECISIONS.md:5862 | Greg | 2026-11-24]
+- (by words) A trade day is 6 pm Eastern the evening before to 5 pm Eastern on the named date. [c:a5869b95c98d | NEXT_SESSION_HANDOFF_20261124Y.md:87 | - | doc 2026-11-24]
+- (by words) Where two things show at one print, the verdict is written undecided, both happened at one print (CL06, CL07, CL08). [c:aecd2d9f78b2 | NEXT_SESSION_HANDOFF_20261124V.md:102 | - | doc 2026-11-24]
+- (by words) The live store and the phone notice are outside services that must be named to Greg before anything is set up. [c:d2141158d151 | NEXT_SESSION_HANDOFF_20261123U.md:88 | - | doc 2026-11-23]
+- (by words) Integration rule: where the two tasks and the adoption plan touch each other, they run as one system, not two. [c:a3ed83daba07 | CODEX_PROMPT_AMENDMENTS_20261123.md:15 | Greg | 2026-11-23]
+
+## WHERE THINGS STAND
+- The text does not include what a trade day is or where the keys are named. [c:ddcca93293cb | ROOT_GAMEPLAN_DECISIONS.md:7121 | Claude | doc 2026-11-24]
+- The keys are written as names and places only in paper-trading-20261123/KEYS_WHERE_THEY_ARE.md. [c:4fe669f664dc | ROOT_GAMEPLAN_DECISIONS.md:6634 | Claude | doc 2026-11-24]
+- KEYS_WHERE_THEY_ARE.md lists keys, names and places, and now also what a stored-tape run reads. [c:989d1139f7b9 | NEXT_SESSION_HANDOFF_20261124AA.md:70 | - | doc 2026-11-24]
+- (by words) The question a decider is asked carries the dipole (60 s) and exhaustion (20 s) values the engine holds at the signal's own tick. [c:0da7ba52a3ce | ROOT_GAMEPLAN_DECISIONS.md:7166 | builder agent | doc 2026-11-24]
+- (by words) Run 82 found, with nothing plugged in, no path where a row, order, fill, timer or budget differs, only the one new receipt key. [c:bb82e81e2b13 | ROOT_GAMEPLAN_DECISIONS.md:7145 | reviewer agent | doc 2026-11-24]
+- (by words) The idea does help with the deciders at the tick, where a live agent costs seconds and tokens at each of about 217 opening signals in a half hour. [c:57e4d43ec3db | ROOT_GAMEPLAN_DECISIONS.md:7134 | Claude | doc 2026-11-24]
+- (by words) The README says a model that answered hard mazes badly in text was asked instead to write a small looped program once. [c:7160645b5deb | ROOT_GAMEPLAN_DECISIONS.md:7131 | - | doc 2026-11-24]
+- (by words) The text does not say that Greg is not asked for a key. [c:0d9270df1944 | ROOT_GAMEPLAN_DECISIONS.md:7121 | Claude | doc 2026-11-24]
+- (by words) Old-runner files that the rule-version checks look for are a named cause. [c:897cabb730ee | ROOT_GAMEPLAN_DECISIONS.md:6955 | builder agent | 2026-11-24]
+- (by words) No service named for the paper page existed among his ten Render services. [c:8c589c436d8c | ROOT_GAMEPLAN_DECISIONS.md:6718 | Claude | 2026-11-24]
+- (by words) The two Pushover values are already in GitHub Actions, where the run reads them. [c:557df45b2966 | ROOT_GAMEPLAN_DECISIONS.md:6690 | Claude | doc 2026-11-24]
+- (by words) Greg says the prod keys are not needed because the work is in their own paper trade system. [c:9ed2e019c2f3 | ROOT_GAMEPLAN_DECISIONS.md:6676 | Greg | 2026-11-24]
+- (by words) Greg says there are now more keys, all of a sudden, for some reason. [c:7481d2ee7d00 | ROOT_GAMEPLAN_DECISIONS.md:6675 | Greg | 2026-11-24]
+- (by words) Greg says the key issue is really starting to bother him, and that the keys are there to use. [c:16c15e33f57a | ROOT_GAMEPLAN_DECISIONS.md:6675 | Greg | 2026-11-24]
+- (by words) The Pushover application is named 'Paper trade alert'. [c:ce5e26a51c42 | ROOT_GAMEPLAN_DECISIONS.md:6623 | - | doc 2026-11-24]
+- (by words) Greg gave the Pushover keys in this chat as two screenshots: the application's API token and his user key. [c:619cf4fec3d4 | ROOT_GAMEPLAN_DECISIONS.md:6622 | Greg | 2026-11-24]
+- (by words) As built, the stored tape covers about 6 pm to 11:45 pm Eastern of the named trade day. [c:9605d8820761 | ROOT_GAMEPLAN_DECISIONS.md:6604 | Claude | doc 2026-11-24]
+- (names the tastytrade platform: nothing new may rest on it) (by words) The keys pasted in those chats are the tastytrade sandbox keys. [c:8c269f011eea | ROOT_GAMEPLAN_DECISIONS.md:6594 | Claude | doc 2026-11-24]
+- (by words) Greg said the Pushover keys are in the chats and that he pasted them there for Claude. [c:e96a5ca87a50 | ROOT_GAMEPLAN_DECISIONS.md:6591 | Greg | 2026-11-24]
+- (by words) As the code stands (read, not run), a session is given one named trade day. [c:fcea0038d1f6 | ROOT_GAMEPLAN_DECISIONS.md:6564 | Claude | doc 2026-11-24]
+- (names the tastytrade platform: nothing new may rest on it) (by words) The three sandbox keys are TASTY_SANDBOX_CLIENT_ID, TASTY_SANDBOX_CLIENT_SECRET and TASTY_SANDBOX_REFRESH_TOKEN. [c:c422120a8a22 | ROOT_GAMEPLAN_DECISIONS.md:6540 | Claude | doc 2026-11-24]
+- (names the tastytrade platform: nothing new may rest on it) (by words) The look-back, by name only, found that the keys earlier sessions stored are the three tastytrade sandbox test keys. [c:66e4f45f4797 | ROOT_GAMEPLAN_DECISIONS.md:6539 | Claude | doc 2026-11-24]
+- (by words) Pushover takes its two keys inside the message itself, not in a header, so the environment's network secrets cannot carry them. [c:d2d39610f16a | ROOT_GAMEPLAN_DECISIONS.md:6518 | Claude | doc 2026-11-24]
+- (by words) Claude cannot fetch the Pushover keys: they are GitHub Actions secrets, which GitHub never gives back. [c:741c1453cceb | ROOT_GAMEPLAN_DECISIONS.md:6517 | Claude | doc 2026-11-24]
+- (by words) A dead checkpoint publisher is named in the record-only workflow. [c:6a535c97458d | ROOT_GAMEPLAN_DECISIONS.md:6467 | Claude | doc 2026-11-24]
+- (by words) The mattpocock/skills copy was read because Greg asked for those skills, and it holds nothing of ours. [c:ec019a3f5bbe | ROOT_GAMEPLAN_DECISIONS.md:6420 | Claude | doc 2026-11-24]
+- (by words) Claude said this to Greg each time the hook asked. [c:d3a52791bd23 | ROOT_GAMEPLAN_DECISIONS.md:6384 | Claude | 2026-11-24]
+- (a later claim says otherwise: c:cb3f640df83d) (by words) The builder writes files and has no git, so its work was real and in the working folder, but not yet committed or pushed when Greg asked. [c:9de07861d12c | ROOT_GAMEPLAN_DECISIONS.md:6362 | Claude | 2026-11-24]
+
+## PLANNED, NOT DONE
+- The other way left is a notice workflow in GitHub, where the keys already are, which sends the notice. [c:172afac783a0 | ROOT_GAMEPLAN_DECISIONS.md:6546 | Claude | doc 2026-11-24]
+- (by words) Part H also lists a place where an answer is applied to the strategy, built with nothing plugged in. [c:47c103acf875 | ROOT_GAMEPLAN_DECISIONS.md:7077 | Claude | doc 2026-11-24]
+- (given as Greg's; his name is not on its lines) (by words) Greg asked for a note in the md list file in the paper repo. [c:127df757f00c | ROOT_GAMEPLAN_DECISIONS.md:6877 | Greg | 2026-11-24]
+- (by words) The test would be where the market stood after each entry, trade by trade, read from the runs' own records when they end. [c:0871ba77e0d4 | ROOT_GAMEPLAN_DECISIONS.md:6856 | Claude | doc 2026-11-24]
+- (by words) The planned check reads where the market stood 1 second, 10 seconds, 1 minute and 5 minutes after each trade opened. [c:c075648e915e | ROOT_GAMEPLAN_DECISIONS.md:6805 | Claude | doc 2026-11-24]
+- (by words) Greg asked that trade price graphs be smooth and not straight lines. [c:08525e59d831 | ROOT_GAMEPLAN_DECISIONS.md:6781 | Greg | 2026-11-24]
+- (by words) Greg asked for a second trade line to show how our trades are matching up. [c:78b303859622 | ROOT_GAMEPLAN_DECISIONS.md:6780 | Greg | 2026-11-24]
+- (by words) Greg asked for the next 30 minutes as run 2. [c:5742320ceba8 | ROOT_GAMEPLAN_DECISIONS.md:6767 | Greg | 2026-11-24]
+- (a later claim says otherwise: c:7299ac8eaa9f) (by words) Greg is asked to sign the Render connector in to his account, then Claude creates the service ng-paper-viewer from the branch. [c:02638ad2523d | ROOT_GAMEPLAN_DECISIONS.md:6712 | Claude | 2026-11-24]
+- (by words) Greg asked to test 30 minutes of one of the 4 days just to make sure. [c:ddb2c41f6ff1 | ROOT_GAMEPLAN_DECISIONS.md:6697 | Greg | 2026-11-24]
+- (by words) The written live-feed way keeps the orders named again with their place and times, adds the unknown, and takes out the unnamed. [c:59da672f6c5f | ROOT_GAMEPLAN_DECISIONS.md:6611 | Claude | doc 2026-11-24]
+- (by words) The environment variables are to be named PUSHOVER_APP_TOKEN and PUSHOVER_USER_KEY, the names the hook and the launcher read. [c:285d525b90fa | ROOT_GAMEPLAN_DECISIONS.md:6520 | Claude | doc 2026-11-24]
+
+## OPEN, NOT ANSWERED
+- (by words) Greg sent the LoopedWSP repository and asked whether it would help with the issue. [c:3fe3d46862e2 | ROOT_GAMEPLAN_DECISIONS.md:7129 | Greg | 2026-11-24]
+- (a later claim says otherwise: c:e381befd151f) (by words) Greg asked whether root is running its part in real time. [c:6c0b6129f869 | ROOT_GAMEPLAN_DECISIONS.md:7073 | Greg | 2026-11-24]
+- (by words) Greg asked whether we have been doing the graphing part, for the biggest savings. [c:25972e3a2812 | ROOT_GAMEPLAN_DECISIONS.md:7061 | Greg | 2026-11-24]
+- (by words) Claude asked whether the scout may read handoffs Y, Z and AA and the decisions file after line 6152 into claims. [c:5183b59fc0d8 | ROOT_GAMEPLAN_DECISIONS.md:7055 | Claude | 2026-11-24]
+- (by words) Greg asked whether we are applying the agent graphing to the handoffs. [c:432d4a768ce3 | ROOT_GAMEPLAN_DECISIONS.md:7020 | Greg | 2026-11-24]
+- (by words) Greg asked whether the agents are scoring these runs like the plan says. [c:2d444d137ad2 | ROOT_GAMEPLAN_DECISIONS.md:6879 | Greg | 2026-11-24]
+- (given as Greg's; his name is not on its lines) (by words) Greg asked whether the platform is doing nano tick time and not full seconds. [c:5e2158dce433 | ROOT_GAMEPLAN_DECISIONS.md:6861 | Greg | 2026-11-24]
+- (by words) Claude asked Greg what else looked wrong, since his words name nothing. [c:520e7455e5f0 | ROOT_GAMEPLAN_DECISIONS.md:6811 | Claude | 2026-11-24]
+- (by words) Which API Greg means is asked of him; nothing is built on it. [c:121e15354aa4 | ROOT_GAMEPLAN_DECISIONS.md:6639 | Claude | doc 2026-11-24]
+- (by words) Greg asked whether an API function was included in the list of changes for the paper trade platform. [c:b3ec329d8347 | ROOT_GAMEPLAN_DECISIONS.md:6637 | Greg | 2026-11-24]
+- (by words) Asked of Greg: the new budget figures, and by which measure they are to be set. [c:472d0a4c47d0 | ROOT_GAMEPLAN_DECISIONS.md:6515 | Claude | doc 2026-11-24]
+
+## SLIPS, SO THEY ARE NOT MADE AGAIN
+- (by words) The text wrongly named claude/tasty-runner as the branch of the platform work. [c:a6b71b61998c | ROOT_GAMEPLAN_DECISIONS.md:7123 | Claude | doc 2026-11-24]
+- (by words) In the session's shallow copies, 62 of the 67 Source lines added named the oldest commit the copy holds. [c:2721c739f4a6 | ROOT_GAMEPLAN_DECISIONS.md:7028 | Claude | 2026-11-24]
+- (by words) A slip: the list given to him named MARKETS_DATA_TOKEN as needed, and it is not. [c:2535a80629dd | ROOT_GAMEPLAN_DECISIONS.md:6678 | Claude | 2026-11-24]
+
+## NOT IN THIS TEXT
+- 0 claims are not shown for want of budget. A larger budget or a task brings them.
+- 88 claims are shown only because their own text holds the task's words (marked "by words"); the named things do not reach them.
+- 2607 claims are about things the task does not name (not reached in 1 hop(s)).
+- 238 claims have something against them (61 with a later claim that says otherwise, 181 parked as tastytrade platform issues). Nothing is removed: each is marked and called last, so it is the first to fall under the budget; a larger budget shows it. 531 more only name the tastytrade platform and are marked.
+- 0 claims are folded into a line that carries the same words from another file (cited there).
+- 97 documents (14301 lines) have not been read into claims; 1 were read at an earlier wording and have changed since. `python3 -m tools.kgraph.extract coverage` lists them.
+  - ROOT_GAMEPLAN_DECISIONS.md: read to line 6152 of 6234; the lines after are not in this text
+- 30 claims a reader returned were not believed as they are; they are kept as Task lines. By reason: 13 the quote is not on those lines word for word (whole words, in a row); 9 the quote is not on those lines word for word; 6 no quote, or a quote of fewer than 4 words; 2 no quote, or a quote of fewer than 6 words.
+- 92 checks on record; 53 of them ask for evidence (decision "revise"). By decision: 39 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).

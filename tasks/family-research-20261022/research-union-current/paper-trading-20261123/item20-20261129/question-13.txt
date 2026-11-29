@@ -1,0 +1,159 @@
+# Session context, built from the knowledge graph
+Built 2026-11-29T13:06:05Z by code:tools.kgraph.context@9ac0ea58bb from 2704 claims read out of 16 documents (this text is built from those 16 documents and no others).
+Manual of the agent program: Markets tools/README_AGENT_PROGRAM.md.
+Scope: the things the task names. Task: How were the two lines of agent run 47 settled?
+Budget 6000 tokens, estimated at 4 characters a token (no tokenizer was called).
+A line reads: what is claimed [c:<claim id> | file:line | who | when]. A claim can be followed back to its file, and `python3 -m tools.kgraph.grounding claim claim:<id>` checks it.
+CURRENT VERSIONS (as last read into the graph):
+- Markets (code): branch ccr-c5bddb47-56g29o, head 1b7365e (2026-11-29), first read at 2026-11-29T05:17:24Z
+- markets-data (records, graph, tickets): branch ccr-c5bddb47-56g29o, head e0c3f57 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform (the platform; OUR change is on this branch): branch ccr-c5bddb47-56g29o, head de2d342 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform, Codex's branch (his; our change is NOT on it): branch origin/codex/strategy-trades-and-mbo-capture, head 47fa1c5 (2026-11-24), first read at 2026-11-29T03:50:42Z
+- tools/decider/programs/README.md: version 9c5f88e, authored by none: made outside the agent runs [outside the agent runs]
+- tools/decider/programs/decider_v1.md: version 073f43d, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/decider_v1.py: version 04f4378, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/loop_decider.py: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/decider/programs/skip_all.py: version 1d0a6dc, authored by run:0085 [outcome text of a builder]
+- tools/ratchet/programs/packet_graph_v1.md: version 92a0cf4, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/paper_rules.md: version 643bdd7, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/platform_decider.md: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/ratchet/programs/platform_exit.md: version 35d1537, authored by run:0069 [outcome text of a builder]
+- 32 rule files, 7 execution plans, 192 run plans, 7 plan files, 4 agent files
+These are the versions as last read into the graph; check each with git before trusting it.
+
+OPEN CONFLICTS:
+- No open conflict is on record.
+
+REGISTERED CLAIMS (where each stands in the process, a plain statement, no grade):
+- claim:reg-0a407e8e67f2 revision 1: decider_v1 skips, with the reason tag [divergence], an opening signal of CL01, CL03, CL06, CL10, CL1: challenged and not yet checked after a trial
+- claim:reg-1181790d9124 revision 1: The page (inference 4, third statement): 'that this rule list is the "with the move" rules. CL10 is : challenged and not yet checked after a trial
+- claim:reg-323056d84ffe revision 1: decider_v1 skips an opening signal, with the reason tag [crossed-quote], when the best offer is at o: challenged and not yet checked after a trial
+- claim:reg-35483ba837ea revision 1: The page (inference 1): 'applying a CX13/CX14 warning to an opening signal of any rule on that side.: challenged and not yet checked after a trial
+- claim:reg-6d8dc1215509 revision 1: decider_v1 skips an opening signal, with the reason tag [same-run], when the same rule already opene: challenged and not yet checked after a trial
+- claim:reg-70bed7b1dcb9 revision 1: decider_v1 skips an opening signal, with the reason tag [suspended-additions], when an earlier row o: challenged and not yet checked after a trial
+- claim:reg-745ef90b26ed revision 1: The page (inference 3): 'applying CL06's sentence to every rule. Only CL06's text says it.' This is : challenged and not yet checked after a trial
+- claim:reg-7462ce3792e0 revision 1: The page (inference 4, first statement): 'that the flow on the newest known dipole event stands for : challenged and not yet checked after a trial
+- claim:reg-848f86d33b38 revision 1: The page lists no inference for condition 2. The program applies the same-run skip ([same-run]) to t: challenged and not yet checked after a trial
+- claim:reg-c10adfa966f0 revision 1: The page (inference 4, second statement): 'that -0.20 is on the scale of ours (CLAUDE.md does not sa: challenged and not yet checked after a trial
+
+## WHAT GREG DECIDED (newest first)
+- (a reading, not a measurement) (by words) Taken as Greg's go to build the loop on the decider program and to have an agent write its first version. [c:3e742ef4d7e6 | ROOT_GAMEPLAN_DECISIONS.md:7152 | Claude | doc 2026-11-24]
+- (by words) Greg decided a decider may be a program the agents wrote, beside an agent answering live. [c:3dc098377d8f | ROOT_GAMEPLAN_DECISIONS.md:7138 | Greg | doc 2026-11-24]
+- (by words) The platform commits were held off Codex's branch until the reviewer has read them, Claude's choice said to Greg. [c:06b23dc7fbd6 | ROOT_GAMEPLAN_DECISIONS.md:7108 | Claude | doc 2026-11-24]
+- (by words) Markets commit 26f4110 and markets-data commit 7877d9b were pushed on branch ccr-0ac78691-8zapbb. [c:1de6c2016fce | ROOT_GAMEPLAN_DECISIONS.md:7107 | Claude | doc 2026-11-24]
+- (a reading, not a measurement) (by words) Both lines of run 47 stay in the file. [c:dd296d7a795d | ROOT_GAMEPLAN_DECISIONS.md:7058 | Claude | 2026-11-24]
+- (by words) Greg asked for the mattpocock-skills skill to help with agent wiring and build. [c:d80fd641fda8 | ROOT_GAMEPLAN_DECISIONS.md:7011 | Greg | 2026-11-24]
+- (by words) Decided by Greg: the connection of the agent program to the platform is for later, not tonight. [c:2c9600832e8f | ROOT_GAMEPLAN_DECISIONS.md:6898 | Greg | 2026-11-24]
+- (by words) Greg stopped the builder about three minutes in, saying nothing from the agent plan is running tonight. [c:83e71c66b392 | ROOT_GAMEPLAN_DECISIONS.md:6896 | Greg | 2026-11-24]
+- (by words) Claude brought the agent program onto the session's Markets branch, fast-forwarded to 537749a. [c:e6755b3b9abe | ROOT_GAMEPLAN_DECISIONS.md:6895 | Claude | 2026-11-24]
+- (by words) Claude took Greg's word as the go to build the connection of the agent program. [c:12225f6a541c | ROOT_GAMEPLAN_DECISIONS.md:6894 | Claude | 2026-11-24]
+- (by words) The graph frame, built on platform dc7717c, has four lines with prices down the left side at whole ticks. [c:e721f8b3312a | ROOT_GAMEPLAN_DECISIONS.md:6875 | Claude | 2026-11-24]
+- (by words) A wind-down before the stop and the 20% on both sides were not chosen by Greg. [c:7895b39d2abb | ROOT_GAMEPLAN_DECISIONS.md:6868 | Greg | 2026-11-24]
+- (by words) The graph was built as two smooth lines, the market's traded price and this run's paper fills, and was not yet seen drawn. [c:713fa94fb702 | ROOT_GAMEPLAN_DECISIONS.md:6782 | Claude | 2026-11-24]
+- (by words) The first graph design drew the best ask and the best bid as two lines. [c:ec4f1e0e30ba | ROOT_GAMEPLAN_DECISIONS.md:6754 | Claude | doc 2026-11-24]
+
+## RULES THAT STAND
+- An agent run's tokens are read from the notice the harness sends when it returns and are written to paper-trading-20261123/agent-runs.jsonl until stage 2 gives them a home. [c:afb5d695c08b | NEXT_SESSION_HANDOFF_20261124X.md:87 | - | doc 2026-11-24]
+- (by words) Every agent pushes each piece as it stands, and no agent is briefed to hold a commit. [c:ed2e7633292c | ROOT_GAMEPLAN_DECISIONS.md:7110 | Claude | doc 2026-11-24]
+- (by words) The tokens are written by the main session from the harness's own report, never by the agent. [c:87c3ad1776e7 | ROOT_GAMEPLAN_DECISIONS.md:7052 | Claude | doc 2026-11-24]
+- (by words) The stop button is how Greg's message gets through; it is not a judgement on the agent's work. [c:67ec96752559 | ROOT_GAMEPLAN_DECISIONS.md:6910 | Greg | 2026-11-24]
+- (by words) STANDING RULE, HIS: an agent stopped by his stop button is started again without asking, unless he says otherwise. [c:fdf10d851876 | ROOT_GAMEPLAN_DECISIONS.md:6909 | Greg | 2026-11-24]
+- (by words) The graph has no bid or ask line and no mid line; its lines are the market's last trades and this run's paper fill prices. [c:e74f63416017 | ROOT_GAMEPLAN_DECISIONS.md:6783 | Claude | doc 2026-11-24]
+- (by words) From that point every file the session or an agent writes is committed and pushed as it lands. [c:a1f49402d560 | ROOT_GAMEPLAN_DECISIONS.md:6421 | Claude | doc 2026-11-24]
+- (a reading, not a measurement) (by words) Claude's reading: nothing the agent program makes from here on may rest on the parked sandbox and thin-feed issues. [c:8e2301ab4793 | ROOT_GAMEPLAN_DECISIONS.md:6221 | Claude | doc 2026-11-24]
+- (by words) From here the graph is only added to, and .gitattributes now keeps both writers' lines when two sessions add to one graph file. [c:01bf69899b10 | ROOT_GAMEPLAN_DECISIONS.md:6143 | Claude | 2026-11-24]
+- (by words) Markets ccr-532eaea6-vgz20z (65f71a9) is brought in first on the session's own branch; the agent program's code goes on the session's own branch; nothing goes to the trunk without Greg's word. [c:982004f29e91 | ROOT_GAMEPLAN_DECISIONS.md:6079 | Greg | 2026-11-24]
+- (by words) Standing rule restated: nothing Greg has decided is asked again; plain words, the answer in the first lines. [c:0af5949affa8 | ROOT_GAMEPLAN_DECISIONS.md:5869 | Greg | 2026-11-24]
+- (by words) If an agent budget is hit, stop and tell Greg at once. [c:01c4d93b0c3f | ROOT_GAMEPLAN_DECISIONS.md:5866 | Greg | 2026-11-24]
+- (by words) Do not lean on the graph: two lines of one shape show the platform reads the tape rightly. [c:3dfee8db2aa4 | NEXT_SESSION_HANDOFF_20261124AA.md:160 | - | doc 2026-11-24]
+- (by words) A stopped agent is started again without asking. [c:1e6c977c5f15 | NEXT_SESSION_HANDOFF_20261124AA.md:158 | - | doc 2026-11-24]
+- (by words) Each agent writes a line of notes after each step and commits and pushes each piece as it stands. [c:b1d3f654dc93 | NEXT_SESSION_HANDOFF_20261124AA.md:158 | - | doc 2026-11-24]
+- (by words) Greg's stop button kills agents, so every agent is to be briefed to read the notes and the state of git first. [c:6e666c6c72b1 | NEXT_SESSION_HANDOFF_20261124AA.md:157 | - | doc 2026-11-24]
+- (by words) A stopped agent is always started again unless Greg says otherwise. [c:7fd30c6a899f | NEXT_SESSION_HANDOFF_20261124AA.md:105 | Greg | 2026-11-24]
+- (by words) The agent_run.yml workflow starts the agent run only on Greg's go. [c:c09bd322efd9 | NEXT_SESSION_HANDOFF_20261124Y.md:63 | - | doc 2026-11-24]
+- (by words) Reports to Greg are in plain words with the answer in the first lines. [c:e8242e5a90e5 | NEXT_SESSION_HANDOFF_20261124X.md:81 | Greg | doc 2026-11-24]
+- (by words) Outputs of the agent program go to markets-data only: graph/ and experiments/, each with a MANIFEST.json entry. [c:feb6d9d84f3c | NEXT_SESSION_HANDOFF_20261124X.md:68 | - | doc 2026-11-24]
+- (by words) The code of the agent program goes to Markets, on the session's own branch; the plan names tools/exp_dag.py. [c:6c857c33456d | NEXT_SESSION_HANDOFF_20261124X.md:66 | - | doc 2026-11-24]
+- (by words) Deleting any file already saved still needs Greg's go, the aws-* agent files of stage 1 included. [c:c320b96733fd | NEXT_SESSION_HANDOFF_20261124X.md:61 | Greg | doc 2026-11-24]
+- (by words) No paper run is made until all the steps of the agent program are finished. [c:3b7c98c48d57 | NEXT_SESSION_HANDOFF_20261124X.md:9 | Greg | 2026-11-24]
+- (by words) Another line is not rewritten; a settled line gets DONE or DROPPED, the date and one sentence under it. [c:d7c264d4bf7b | RUNNING_LIST.md:10 | - | doc 2026-11-24]
+- (by words) New lines are added at the end of their section with the next number, the date and who (Greg, Claude, Codex). [c:2975445aa8fa | RUNNING_LIST.md:9 | - | doc 2026-11-24]
+- (by words) Greg reads on a phone, so the answer belongs in the first lines, not in long answers. [c:5cd12130ab32 | NEXT_SESSION_HANDOFF_20261123U.md:132 | Greg | doc 2026-11-23]
+- (by words) The budget rule holds for agent runs too. [c:48b26c668689 | NEXT_SESSION_HANDOFF_20261123U.md:84 | Greg | doc 2026-11-23]
+- (by words) Every agent run gets a declared budget first. [c:c82c46cb6c8e | NEXT_SESSION_HANDOFF_20261123U.md:36 | - | doc 2026-11-23]
+- (by words) Every agent run is recorded as an AgentRun entry in the graph with model, input tokens, output tokens, wall clock and outcome. [c:8a4854a2a9fa | CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md:47 | Claude | doc 2026-11-23]
+- (by words) The verifier's Phase 3 independent reviewer is reviewer.md, not a new agent. [c:fe7e337e2f38 | CODEX_PROMPT_AMENDMENTS_20261123.md:24 | Greg | 2026-11-23]
+
+## WHERE THINGS STAND
+- The text carries only in part the one file a trial changes, how run 47 was settled, and what comes next. [c:8f693d258a46 | ROOT_GAMEPLAN_DECISIONS.md:7123 | Claude | doc 2026-11-24]
+- (a reading, not a measurement) (by words) The dipole and exhaustion lines are 2 very important pieces of it, said as Claude's reading and his to correct. [c:99b5596444ce | ROOT_GAMEPLAN_DECISIONS.md:7188 | Claude | doc 2026-11-24]
+- (by words) The lines at the signal now reach the decider. [c:85263092d6bb | ROOT_GAMEPLAN_DECISIONS.md:7165 | builder agent | doc 2026-11-24]
+- (by words) The packet did not carry the dipole and exhaustion lines as they stand at the signal. [c:8392395dc38c | ROOT_GAMEPLAN_DECISIONS.md:7164 | - | doc 2026-11-24]
+- (by words) The idea does help with the deciders at the tick, where a live agent costs seconds and tokens at each of about 217 opening signals in a half hour. [c:57e4d43ec3db | ROOT_GAMEPLAN_DECISIONS.md:7134 | Claude | doc 2026-11-24]
+- (by words) The test gave a fresh agent only that text and 15 things a new session must know. [c:6189e9c8f74d | ROOT_GAMEPLAN_DECISIONS.md:7117 | Claude | doc 2026-11-24]
+- (by words) All seven reads were made, from handoffs Y, Z, AA and the decisions file to line 7070, giving 2,563 claims. [c:eb513a6842d5 | ROOT_GAMEPLAN_DECISIONS.md:7114 | Claude | doc 2026-11-24]
+- (by words) The lines are computed on the tape's nanosecond times, and the run's receipt lists them with their hashes. [c:b460685b8454 | ROOT_GAMEPLAN_DECISIONS.md:7080 | Claude | doc 2026-11-24]
+- (by words) Every run works out root/calcs/quote_runs.py, root/calcs/leg_peaks.py, root/book.py and the dipole and exhaustion lines at every tape message. [c:7b8f04e12322 | ROOT_GAMEPLAN_DECISIONS.md:7079 | Claude | doc 2026-11-24]
+- (by words) Nothing in a run reads the graph, writes it or calls an agent. [c:ca11ca09df99 | ROOT_GAMEPLAN_DECISIONS.md:7074 | Claude | doc 2026-11-24]
+- (by words) The builder, agent run 68, was stopped by Greg's message. [c:41c6681105d7 | ROOT_GAMEPLAN_DECISIONS.md:7059 | Claude | 2026-11-24]
+- (by words) Greg gave no pick between the two lines of run 47. [c:ef6c0617d61c | ROOT_GAMEPLAN_DECISIONS.md:7057 | Claude | 2026-11-24]
+- (by words) The loop's code cannot call a session's agent. [c:f52f1e3b6492 | ROOT_GAMEPLAN_DECISIONS.md:7052 | builder agent | doc 2026-11-24]
+- (by words) The builder built, in Markets, a proposer that hands each trial's history and the graph's context to an agent. [c:e6d1b1476449 | ROOT_GAMEPLAN_DECISIONS.md:7050 | builder agent | doc 2026-11-24]
+- (by words) The builder started as agent run 68 on Sonnet, with a budget of 600,000 tokens by the harness's total. [c:ae6fd3e8484f | ROOT_GAMEPLAN_DECISIONS.md:7049 | - | doc 2026-11-24]
+- (by words) 60 rule versions were checked, and 60 ask for evidence. [c:139a29978deb | ROOT_GAMEPLAN_DECISIONS.md:7046 | Claude | doc 2026-11-24]
+- (by words) Only those two files were pushed to Codex's branch, after his head was fetched first. [c:f622738389a7 | ROOT_GAMEPLAN_DECISIONS.md:7035 | Claude | 2026-11-24]
+- (by words) The two files pushed in step 2 were not run. [c:4526bb47e704 | ROOT_GAMEPLAN_DECISIONS.md:7035 | Claude | 2026-11-24]
+- (by words) Nothing was committed, and the added lines were discarded. [c:a4a22b7cf5e5 | ROOT_GAMEPLAN_DECISIONS.md:7029 | Claude | 2026-11-24]
+- (by words) The twenty-first session's later part and all of the twenty-second and twenty-third sessions were not read into claims. [c:4ad4603a5793 | ROOT_GAMEPLAN_DECISIONS.md:7024 | Claude | 2026-11-24]
+- (by words) Handoffs Y, Z and AA were not read into claims. [c:b95508620ad9 | ROOT_GAMEPLAN_DECISIONS.md:7023 | Claude | 2026-11-24]
+- (by words) Seven documents of 967 lines were read into claims, with the platform's running list. [c:3eebb159012b | ROOT_GAMEPLAN_DECISIONS.md:7022 | Claude | 2026-11-24]
+- (by words) Handoffs U, V, W and X and the three plan files were read into claims. [c:cef68761665e | ROOT_GAMEPLAN_DECISIONS.md:7022 | Claude | 2026-11-24]
+- (by words) The zip holds eight files: the plan, the handoff note, the Codex amendments, the CLAUDE.md patch, and the four agent files. [c:02e120dbbe9d | ROOT_GAMEPLAN_DECISIONS.md:7018 | Claude | 2026-11-24]
+- (by words) The paper's 11 pages and the zip were read in full before anything was built. [c:129f98e4a397 | ROOT_GAMEPLAN_DECISIONS.md:7017 | Claude | 2026-11-24]
+- (by words) Two lines having one shape show the platform fills at the market's own prices at the right instants. [c:273521804ce0 | ROOT_GAMEPLAN_DECISIONS.md:6962 | Claude | 2026-11-24]
+- (by words) The builder made one edit outside its brief: two lines in tools/kgraph/platform_scope.py. [c:f52073bd2d12 | ROOT_GAMEPLAN_DECISIONS.md:6956 | builder agent | 2026-11-24]
+- (by words) The reader of agent-runs.jsonl refuses those lines, and that alone makes the 52 errors. [c:296b58c40f41 | ROOT_GAMEPLAN_DECISIONS.md:6954 | builder agent | 2026-11-24]
+- (by words) The file agent-runs.jsonl has two lines that both say run 47. [c:9a49015511ca | ROOT_GAMEPLAN_DECISIONS.md:6953 | builder agent | 2026-11-24]
+- (by words) One of the two run 47 lines is a correcting line of the last session. [c:4e65a48baad8 | ROOT_GAMEPLAN_DECISIONS.md:6953 | builder agent | 2026-11-24]
+- (by words) The agent program's suite shows 30 failed, 62 passed and 21 skipped. [c:ae8d0c56913c | ROOT_GAMEPLAN_DECISIONS.md:6951 | builder agent | 2026-11-24]
+- (by words) The agent program's whole suite no longer passes on the data as it stands. [c:23baedc17d72 | ROOT_GAMEPLAN_DECISIONS.md:6951 | builder agent | 2026-11-24]
+- (by words) The stop's own closes were left off the line. [c:7a83c4468ed8 | ROOT_GAMEPLAN_DECISIONS.md:6937 | - | 2026-11-24]
+- (by words) The connection of the agent program to the platform is being built now. [c:61a299d0940a | ROOT_GAMEPLAN_DECISIONS.md:6916 | Claude | 2026-11-24]
+- (by words) Run 66 could not be resumed with its context, because the harness refuses a stopped agent. [c:e411c16efe9b | ROOT_GAMEPLAN_DECISIONS.md:6911 | Claude | 2026-11-24]
+- (by words) An agent starting from a live event is stage 8d. [c:95432bbb13df | ROOT_GAMEPLAN_DECISIONS.md:6892 | - | doc 2026-11-24]
+- (by words) The scout, builder and reviewer agents were not loaded in the session. [c:a52848e05b3f | ROOT_GAMEPLAN_DECISIONS.md:6888 | Claude | 2026-11-24]
+- (by words) No agent proposes the changes: the harness replays commits and there is no model key in GitHub. [c:828fd7c66bdb | ROOT_GAMEPLAN_DECISIONS.md:6887 | Claude | 2026-11-24]
+- (by words) Nothing calls an agent during a run, and nothing scores a run. [c:0b8098a89dfa | ROOT_GAMEPLAN_DECISIONS.md:6881 | Claude | 2026-11-24]
+- (by words) Under CL06, 13 of 20 trades were under one second, the shortest 0.0005 s. [c:1d8a8943edc2 | ROOT_GAMEPLAN_DECISIONS.md:6797 | Claude | 2026-11-24]
+- (by words) 264 of the 437 trades were held under one second and 4 over a minute. [c:36e1fd478ae3 | ROOT_GAMEPLAN_DECISIONS.md:6796 | Claude | 2026-11-24]
+- (by words) The graph and P/L were built and pushed, not run, and the graph was not yet seen drawn. [c:014024d4239b | ROOT_GAMEPLAN_DECISIONS.md:6754 | Claude | 2026-11-24]
+- (by words) Opens, closes, fills, cancels and not-scored marks were all written and all in markets-data. [c:8f587e6551b7 | ROOT_GAMEPLAN_DECISIONS.md:6729 | Claude | 2026-11-24]
+
+## PLANNED, NOT DONE
+- Step 0: say to Greg which steps the session will build and in what order, and declare the budget for each agent run before it starts. [c:6c1ebae38afe | NEXT_SESSION_HANDOFF_20261124X.md:44 | - | doc 2026-11-24]
+- (by words) The packet passes all of the data through, whole for a written decider and as text within the token budget for a live agent, the two lines first. [c:8ec19ecdb29e | ROOT_GAMEPLAN_DECISIONS.md:7192 | Claude | doc 2026-11-24]
+- (by words) A first version of the decider is to be written by an agent, each line naming the claim it rests on, and shown only the packet's layout from a different stretch of tape. [c:a60bbe581630 | ROOT_GAMEPLAN_DECISIONS.md:7141 | Claude | doc 2026-11-24]
+- (by words) An agent can write the decision procedure once between runs, and the program then answers at every signal with no model call. [c:253fe6f5b6bd | ROOT_GAMEPLAN_DECISIONS.md:7136 | Claude | doc 2026-11-24]
+- (by words) The same 15 questions are put to a fresh agent again after the fix. [c:b55822d7db6e | ROOT_GAMEPLAN_DECISIONS.md:7128 | Claude | doc 2026-11-24]
+- (by words) The context builder is being fixed (agent run 80) to give each section a share of the budget. [c:7a3523bbf3ec | ROOT_GAMEPLAN_DECISIONS.md:7126 | Claude | doc 2026-11-24]
+- (by words) The agents' part includes an agent that proposes each change. [c:d23968590333 | ROOT_GAMEPLAN_DECISIONS.md:6987 | Claude | 2026-11-24]
+- (by words) Greg asked that trade price graphs be smooth and not straight lines. [c:08525e59d831 | ROOT_GAMEPLAN_DECISIONS.md:6781 | Greg | 2026-11-24]
+
+## OPEN, NOT ANSWERED
+- (by words) Greg asked whether we are applying the agent graphing to the handoffs. [c:432d4a768ce3 | ROOT_GAMEPLAN_DECISIONS.md:7020 | Greg | 2026-11-24]
+
+## SLIPS, SO THEY ARE NOT MADE AGAIN
+- (by words) Claude slipped: two builders were briefed to commit and not push, and the main session wrote 'committed locally'. [c:a9125b63bbfa | ROOT_GAMEPLAN_DECISIONS.md:7104 | Claude | doc 2026-11-24]
+- (by words) In the session's shallow copies, 62 of the 67 Source lines added named the oldest commit the copy holds. [c:2721c739f4a6 | ROOT_GAMEPLAN_DECISIONS.md:7028 | Claude | 2026-11-24]
+- (by words) Claude's correction: the lines above said seven runs, but the runs with a record are six. [c:ba3ce6bed2cd | ROOT_GAMEPLAN_DECISIONS.md:6980 | Claude | 2026-11-24]
+
+## NOT IN THIS TEXT
+- 0 claims are not shown for want of budget. A larger budget or a task brings them.
+- 96 claims are shown only because their own text holds the task's words (marked "by words"); the named things do not reach them.
+- 2605 claims are about things the task does not name (not reached in 1 hop(s)).
+- 238 claims have something against them (61 with a later claim that says otherwise, 181 parked as tastytrade platform issues). Nothing is removed: each is marked and called last, so it is the first to fall under the budget; a larger budget shows it. 531 more only name the tastytrade platform and are marked.
+- 0 claims are folded into a line that carries the same words from another file (cited there).
+- 97 documents (14301 lines) have not been read into claims; 1 were read at an earlier wording and have changed since. `python3 -m tools.kgraph.extract coverage` lists them.
+  - ROOT_GAMEPLAN_DECISIONS.md: read to line 6152 of 6234; the lines after are not in this text
+- 30 claims a reader returned were not believed as they are; they are kept as Task lines. By reason: 13 the quote is not on those lines word for word (whole words, in a row); 9 the quote is not on those lines word for word; 6 no quote, or a quote of fewer than 4 words; 2 no quote, or a quote of fewer than 6 words.
+- 92 checks on record; 53 of them ask for evidence (decision "revise"). By decision: 39 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).

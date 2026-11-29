@@ -1,0 +1,154 @@
+# Session context, built from the knowledge graph
+Built 2026-11-29T13:08:21Z by code:tools.kgraph.context@9ac0ea58bb from 2704 claims read out of 16 documents (this text is built from those 16 documents and no others).
+Manual of the agent program: Markets tools/README_AGENT_PROGRAM.md.
+Scope: no named thing was found in the task; claims carrying at least half of its words. Task: Which one file does a trial of the decider loop change?
+Budget 6000 tokens, estimated at 4 characters a token (no tokenizer was called).
+A line reads: what is claimed [c:<claim id> | file:line | who | when]. A claim can be followed back to its file, and `python3 -m tools.kgraph.grounding claim claim:<id>` checks it.
+CURRENT VERSIONS (as last read into the graph):
+- Markets (code): branch ccr-c5bddb47-56g29o, head 1b7365e (2026-11-29), first read at 2026-11-29T05:17:24Z
+- markets-data (records, graph, tickets): branch ccr-c5bddb47-56g29o, head e0c3f57 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform (the platform; OUR change is on this branch): branch ccr-c5bddb47-56g29o, head de2d342 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform, Codex's branch (his; our change is NOT on it): branch origin/codex/strategy-trades-and-mbo-capture, head 47fa1c5 (2026-11-24), first read at 2026-11-29T03:50:42Z
+- tools/decider/programs/README.md: version 9c5f88e, authored by none: made outside the agent runs [outside the agent runs]
+- tools/decider/programs/decider_v1.md: version 073f43d, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/decider_v1.py: version 04f4378, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/loop_decider.py: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/decider/programs/skip_all.py: version 1d0a6dc, authored by run:0085 [outcome text of a builder]
+- tools/ratchet/programs/packet_graph_v1.md: version 92a0cf4, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/paper_rules.md: version 643bdd7, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/platform_decider.md: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/ratchet/programs/platform_exit.md: version 35d1537, authored by run:0069 [outcome text of a builder]
+- 32 rule files, 7 execution plans, 192 run plans, 7 plan files, 4 agent files
+These are the versions as last read into the graph; check each with git before trusting it.
+
+OPEN CONFLICTS:
+- No open conflict is on record.
+
+REGISTERED CLAIMS (where each stands in the process, a plain statement, no grade):
+- claim:reg-0a407e8e67f2 revision 1: decider_v1 skips, with the reason tag [divergence], an opening signal of CL01, CL03, CL06, CL10, CL1: challenged and not yet checked after a trial
+- claim:reg-1181790d9124 revision 1: The page (inference 4, third statement): 'that this rule list is the "with the move" rules. CL10 is : challenged and not yet checked after a trial
+- claim:reg-323056d84ffe revision 1: decider_v1 skips an opening signal, with the reason tag [crossed-quote], when the best offer is at o: challenged and not yet checked after a trial
+- claim:reg-35483ba837ea revision 1: The page (inference 1): 'applying a CX13/CX14 warning to an opening signal of any rule on that side.: challenged and not yet checked after a trial
+- claim:reg-6d8dc1215509 revision 1: decider_v1 skips an opening signal, with the reason tag [same-run], when the same rule already opene: challenged and not yet checked after a trial
+- claim:reg-70bed7b1dcb9 revision 1: decider_v1 skips an opening signal, with the reason tag [suspended-additions], when an earlier row o: challenged and not yet checked after a trial
+- claim:reg-745ef90b26ed revision 1: The page (inference 3): 'applying CL06's sentence to every rule. Only CL06's text says it.' This is : challenged and not yet checked after a trial
+- claim:reg-7462ce3792e0 revision 1: The page (inference 4, first statement): 'that the flow on the newest known dipole event stands for : challenged and not yet checked after a trial
+- claim:reg-848f86d33b38 revision 1: The page lists no inference for condition 2. The program applies the same-run skip ([same-run]) to t: challenged and not yet checked after a trial
+- claim:reg-c10adfa966f0 revision 1: The page (inference 4, second statement): 'that -0.20 is on the scale of ours (CLAUDE.md does not sa: challenged and not yet checked after a trial
+
+## WHAT GREG DECIDED (newest first)
+- (a reading, not a measurement) (by words) Taken as: the decider is given the full depth of the data the engine holds at the signal, not a thin summary. [c:3cc6020678f4 | ROOT_GAMEPLAN_DECISIONS.md:7187 | Claude | doc 2026-11-24]
+- (by words) The platform change stays off Codex's branch until one pass of the tape shows a run with nothing plugged in is the same row for row. [c:f1af1a70e20a | ROOT_GAMEPLAN_DECISIONS.md:7173 | Claude | doc 2026-11-24]
+- (by words) It was not taken as a go for a trial, because no trial had been put to Greg with its budget. [c:47b35dcea135 | ROOT_GAMEPLAN_DECISIONS.md:7153 | Claude | doc 2026-11-24]
+- (a reading, not a measurement) (by words) Taken as Greg's go to build the loop on the decider program and to have an agent write its first version. [c:3e742ef4d7e6 | ROOT_GAMEPLAN_DECISIONS.md:7152 | Claude | doc 2026-11-24]
+- (by words) Both kinds of decider go through one door, with the same checks and the same record, one line a decision. [c:4135f96cf504 | ROOT_GAMEPLAN_DECISIONS.md:7138 | Greg | doc 2026-11-24]
+
+## RULES THAT STAND
+- (by words) Nothing changes when no decider is plugged in. [c:0fdbecd86e98 | ROOT_GAMEPLAN_DECISIONS.md:7195 | Claude | doc 2026-11-24]
+- (by words) The decider takes every signal unless one of four named grounds says skip. [c:9c70a2221c6f | ROOT_GAMEPLAN_DECISIONS.md:7156 | builder agent | doc 2026-11-24]
+- (by words) The decider is shown to Greg before anything is tried, and no trial runs without his go. [c:dfe51bfaeb01 | ROOT_GAMEPLAN_DECISIONS.md:7142 | Claude | doc 2026-11-24]
+- (by words) The control file's budget now declares 45 model calls, 3 agents and 300,000 tokens. [c:d15cf004cacf | ROOT_GAMEPLAN_DECISIONS.md:7099 | Claude | doc 2026-11-24]
+- (by words) At each opening signal the decider is asked, with the graph's packet for that moment. [c:99b74aac82c2 | ROOT_GAMEPLAN_DECISIONS.md:7092 | Claude | doc 2026-11-24]
+- (by words) No graph command that names a file's commit is run from a shallow copy. [c:3f9d5efaeef4 | ROOT_GAMEPLAN_DECISIONS.md:7030 | Claude | 2026-11-24]
+- (by words) No paper run of the GitHub workflow, the trial runner or the loop. [c:90f703ba2a8d | ROOT_GAMEPLAN_DECISIONS.md:7003 | Greg | 2026-11-24]
+- (by words) The no-paper-run rule covers the stored-tape workflow and the trial runner. [c:e6a2e4c179b6 | ROOT_GAMEPLAN_DECISIONS.md:6992 | Greg | 2026-11-24]
+- (by words) A trial must be run in a checkout with the whole history. [c:f779dd4908c8 | ROOT_GAMEPLAN_DECISIONS.md:6928 | Claude | 2026-11-24]
+- (by words) The trial runner runs a stretch of stored tape through the same session and matcher as a paper run, without pacing, page or pushes. [c:45c5da0ce945 | ROOT_GAMEPLAN_DECISIONS.md:6919 | Claude | doc 2026-11-24]
+- (by words) The give-back exit stands beside the rules' own closes, which stay in the journal as research signals. [c:6e90540473fc | ROOT_GAMEPLAN_DECISIONS.md:6828 | Claude | 2026-11-24]
+- (by words) Each trade gets its own line in that check, which is a pointer and not a result. [c:ca8139496c4b | ROOT_GAMEPLAN_DECISIONS.md:6806 | Claude | doc 2026-11-24]
+- (by words) A change to the page is deployed by hand. [c:7f7acdd7db4f | ROOT_GAMEPLAN_DECISIONS.md:6723 | Claude | doc 2026-11-24]
+- (by words) Item 32 is Greg's own rule: no key in a file or commit, and both repositories are public. [c:05e250580c52 | ROOT_GAMEPLAN_DECISIONS.md:6635 | Greg | doc 2026-11-24]
+- (by words) From here every change to the decision engine is read against the checks before it is pushed. [c:b627322c041e | ROOT_GAMEPLAN_DECISIONS.md:6586 | Claude | doc 2026-11-24]
+- (by words) A change was made only where the finding is certain from the code and alters no order sent and no journal field's meaning. [c:d8e46ee22128 | ROOT_GAMEPLAN_DECISIONS.md:6497 | Claude | doc 2026-11-24]
+- (by words) The figure used for the flatten timing is written beside the code and under item 20, and is Greg's to change. [c:3bcc8969f6fd | ROOT_GAMEPLAN_DECISIONS.md:6491 | - | doc 2026-11-24]
+- (by words) Claude does not start the item 17 deciders. [c:ac43e4d5f6ba | ROOT_GAMEPLAN_DECISIONS.md:6432 | - | doc 2026-11-24]
+- (by words) From that point every file the session or an agent writes is committed and pushed as it lands. [c:a1f49402d560 | ROOT_GAMEPLAN_DECISIONS.md:6421 | Claude | doc 2026-11-24]
+- (by words) The new file .github/workflows/run_end_notice.yml sends a phone notice when any of the four manual workflows ends other than in success. [c:45e94a92eac6 | ROOT_GAMEPLAN_DECISIONS.md:6388 | Claude | 2026-11-24]
+- (by words) The code refuses a source file with uncommitted changes, as it is built to; the file was committed and the run made again. [c:33fbb35a1518 | ROOT_GAMEPLAN_DECISIONS.md:6352 | - | doc 2026-11-24]
+- (by words) A mark is lifted only on Greg's own words, which are kept on the line. [c:0db3bd656c58 | ROOT_GAMEPLAN_DECISIONS.md:6285 | Claude | doc 2026-11-24]
+- (by words) A read is now checked against the file as it stood at the commit it was cut from, and each claim says which wording it was read from. [c:329d258dc5c3 | ROOT_GAMEPLAN_DECISIONS.md:6254 | Claude | doc 2026-11-24]
+- (by words) The store refuses a link by which a new claim or rule version would rest on any of the 191 tied claims. [c:653c9ea65f07 | ROOT_GAMEPLAN_DECISIONS.md:6246 | - | doc 2026-11-24]
+- (by words) With no figure chosen the harness records and neither keeps nor reverts, so it does not wait on Greg's choice. [c:195e2ad36bd1 | ROOT_GAMEPLAN_DECISIONS.md:6192 | - | doc 2026-11-24]
+- (by words) A reverted trial's commit stays reachable. [c:bf698f4fd2ee | ROOT_GAMEPLAN_DECISIONS.md:6190 | - | doc 2026-11-24]
+- (by words) The grounding check looks for a claim's supporting path and reads its quoted words again in the file. [c:3c991d473698 | ROOT_GAMEPLAN_DECISIONS.md:6177 | - | doc 2026-11-24]
+- (by words) Each claim's quote was checked against its file by code before the claim was written. [c:aabd6f575eaa | ROOT_GAMEPLAN_DECISIONS.md:6166 | - | doc 2026-11-24]
+- (by words) Where a manifest gives a file's sha256 the link says whether it is the file's. [c:69b81d9a2ae0 | ROOT_GAMEPLAN_DECISIONS.md:6146 | - | 2026-11-24]
+- (by words) From here the graph is only added to, and .gitattributes now keeps both writers' lines when two sessions add to one graph file. [c:01bf69899b10 | ROOT_GAMEPLAN_DECISIONS.md:6143 | Claude | 2026-11-24]
+- (by words) Also needing Greg's go: switching Frankie's input; a run of the swarm or of the token test; any paper run; deleting a saved file. [c:e76463e9749c | ROOT_GAMEPLAN_DECISIONS.md:6076 | Greg | 2026-11-24]
+- (by words) The sandbox keys are to be kept out of every other file and commit. [c:ffdf50600d4a | ROOT_GAMEPLAN_DECISIONS.md:5862 | Greg | 2026-11-24]
+- (by words) Switching Frankie's input, launching Frankie, Granite or a pod, and deleting a saved file each need Greg's go first. [c:356689b8d753 | NEXT_SESSION_HANDOFF_20261124AA.md:155 | - | doc 2026-11-24]
+- (by words) Tell Greg before anything runs, including a paper run, a loop, a swarm or a token test. [c:206a62f63a09 | NEXT_SESSION_HANDOFF_20261124AA.md:154 | - | doc 2026-11-24]
+- (by words) A trial must run in a checkout with the repository's whole history, since a shallow copy names every rule's commit wrongly. [c:3ffeaf6c760e | NEXT_SESSION_HANDOFF_20261124AA.md:114 | - | doc 2026-11-24]
+- (by words) The decisions file section Twenty-third session is to be read before anything else; it is long because much was decided. [c:a19fa454699a | NEXT_SESSION_HANDOFF_20261124AA.md:66 | - | doc 2026-11-24]
+- (by words) The loop is to be put to Greg with its budget, and it waits for his go. [c:65df508a40c0 | NEXT_SESSION_HANDOFF_20261124AA.md:40 | - | doc 2026-11-24]
+- (by words) The loop allows one change per trial, and every trial is recorded. [c:41e6dba822c2 | NEXT_SESSION_HANDOFF_20261124AA.md:38 | - | doc 2026-11-24]
+- (by words) The give-back plan used to start the trial file carries the hold rule, which is in force. [c:e8dc56fe5f00 | NEXT_SESSION_HANDOFF_20261124AA.md:35 | - | doc 2026-11-24]
+- (by words) The next session runs no paper run of any kind: not the stored-tape workflow, nor the trial runner or the loop. [c:93a6b101417f | NEXT_SESSION_HANDOFF_20261124AA.md:28 | - | doc 2026-11-24]
+- (by words) The go given is not a go for Frankie, Granite, a pod, the swarm or the token test, which stay on HOLD. [c:81d9a7464fb1 | NEXT_SESSION_HANDOFF_20261124AA.md:24 | - | doc 2026-11-24]
+- (by words) Never type a key value into a file, a command or a reply. [c:bd1391f3bd56 | NEXT_SESSION_HANDOFF_20261124Z.md:92 | - | doc 2026-11-24]
+- (by words) Read the tests against every engine or matcher change before pushing. [c:9964387bfe5e | NEXT_SESSION_HANDOFF_20261124Z.md:91 | - | doc 2026-11-24]
+- (by words) An interrupt kills background agents, so each must be told to write findings to a file as it goes. [c:e121bc6c58cd | NEXT_SESSION_HANDOFF_20261124Z.md:90 | - | doc 2026-11-24]
+- (by words) Read paper_platform/test_*.py against every change before pushing. [c:ccd222bb7dba | NEXT_SESSION_HANDOFF_20261124Z.md:51 | - | doc 2026-11-24]
+- (by words) A speed change is journaled as its own kind `playback speed` under s.lock, never as status. [c:9c4d10930315 | NEXT_SESSION_HANDOFF_20261124Z.md:44 | - | doc 2026-11-24]
+- (by words) The keys file must be read, and Greg is not to be asked for a key. [c:ae10765149cc | NEXT_SESSION_HANDOFF_20261124Z.md:25 | - | doc 2026-11-24]
+- (by words) Item 17 and its two decider agents belong to Codex, and must not be started. [c:297f238275ad | NEXT_SESSION_HANDOFF_20261124Z.md:20 | - | doc 2026-11-24]
+- (by words) Nothing is replaced; what does not hold up is marked and called last. [c:31f076cea504 | NEXT_SESSION_HANDOFF_20261124Y.md:88 | - | doc 2026-11-24]
+- (by words) The store refuses writes into the real graph from uncommitted code and refuses a source file with uncommitted changes. [c:42fd3d7f739a | NEXT_SESSION_HANDOFF_20261124Y.md:30 | - | doc 2026-11-24]
+- (by words) Greg's "no predetermined windows" rule does not allow predetermined windows for our own work. [c:5765858ba6af | NEXT_SESSION_HANDOFF_20261124X.md:118 | Greg | doc 2026-11-24]
+- (by words) When a plan has filed stages, say at the start of a session which are built and which are not. [c:e54fe01377a9 | NEXT_SESSION_HANDOFF_20261124X.md:112 | - | doc 2026-11-24]
+- (by words) A reverted or cut item stays written down with its status: the plan's overrule allows the loop's reverts and the reducer's cutoffs but does not allow losing them. [c:fc47cd7f7ee8 | NEXT_SESSION_HANDOFF_20261124X.md:78 | Greg | doc 2026-11-24]
+- (by words) No averaging, pooling, ranking or labels: each trial, claim and trade is its own line. [c:d8448620faf3 | NEXT_SESSION_HANDOFF_20261124X.md:77 | Greg | doc 2026-11-24]
+- (by words) Deleting any file already saved still needs Greg's go, the aws-* agent files of stage 1 included. [c:c320b96733fd | NEXT_SESSION_HANDOFF_20261124X.md:61 | Greg | doc 2026-11-24]
+- (by words) Dispatching a keep-if-better loop on the GitHub runner or a pod (3) still needs Greg's go. [c:715f5d5d1129 | NEXT_SESSION_HANDOFF_20261124X.md:59 | Greg | doc 2026-11-24]
+- (by words) Greg's no predetermined windows rule does not allow such windows for our own work. [c:2ed6c2d48a81 | NEXT_SESSION_HANDOFF_20261124W.md:170 | Greg | doc 2026-11-24]
+- (by words) Read an answer back in one line before recording it as decided when it does not match an option offered. [c:5606afd019f2 | NEXT_SESSION_HANDOFF_20261124W.md:153 | - | doc 2026-11-24]
+- (by words) A brief to the builder has to say which of those rules are lifted and why. [c:8de8d563c518 | NEXT_SESSION_HANDOFF_20261124W.md:135 | - | doc 2026-11-24]
+- (by words) A print with no side is never shown to a rule; what it does reaches the rule at the next print that has a side. [c:1b1044b0fba2 | NEXT_SESSION_HANDOFF_20261124V.md:104 | - | doc 2026-11-24]
+- (by words) A new grant replaces the line in the sandbox key file. [c:1d79f7e07faa | NEXT_SESSION_HANDOFF_20261124V.md:57 | - | doc 2026-11-24]
+- (by words) Loading the key file sets all three sandbox values, so nothing has to be pasted. [c:e6e72d324244 | NEXT_SESSION_HANDOFF_20261124V.md:55 | - | doc 2026-11-24]
+- (by words) Claude does not touch Codex's files or main before Greg says Codex is done. [c:0616ca7230ce | NEXT_SESSION_HANDOFF_20261124V.md:34 | - | doc 2026-11-24]
+- (by words) The 'no predetermined windows' rule does not allow Native's predetermined windows for our own work. [c:82982a5435e0 | NEXT_SESSION_HANDOFF_20261123U.md:137 | Greg | doc 2026-11-23]
+- (by words) If one of the four names is missing, tell Greg which one. [c:4b83f12bd3e1 | NEXT_SESSION_HANDOFF_20261123U.md:70 | - | doc 2026-11-23]
+- (by words) Production credentials are never to be put in any file in git. [c:801a8b4a8ff2 | NEXT_SESSION_HANDOFF_20261123U.md:66 | - | doc 2026-11-23]
+- (by words) When Greg gives the refresh token, add it to the last line of the sandbox env file. [c:de06554af5e4 | NEXT_SESSION_HANDOFF_20261123U.md:63 | - | doc 2026-11-23]
+- (by words) A receipt is always written, and output goes only to a markets-data folder, which refuses Markets. [c:eeccd0530dfc | NEXT_SESSION_HANDOFF_20261123U.md:55 | - | doc 2026-11-23]
+- (by words) Orders go ONLY to the sandbox, and Frankie does not change. [c:cd7fb8a27791 | NEXT_SESSION_HANDOFF_20261123U.md:25 | - | doc 2026-11-23]
+- (by words) Read the decisions file from the Eighteenth session section to the end. [c:8c42ee21b985 | NEXT_SESSION_HANDOFF_20261123U.md:12 | - | doc 2026-11-23]
+- (by words) The updated auditor file has no AWS anywhere in it and is committed over b0e5546's version. [c:b6f8283226e7 | CODEX_PROMPT_AMENDMENTS_20261123.md:47 | Greg | 2026-11-23]
+- (by words) The main session sends locating and inventory work (file:line, SHAs, receipts, PR contents, markets-data manifests) to the scout (Haiku) and passes its pointers on. [c:c83045bea9c9 | CODEX_PROMPT_AMENDMENTS_20261123.md:20 | Greg | 2026-11-23]
+
+## WHERE THINGS STAND
+- The loop's one changeable file is the decider program, starting from 'take every signal', which is the rules alone as they run today. [c:710ebbda91e4 | ROOT_GAMEPLAN_DECISIONS.md:7140 | Claude | doc 2026-11-24]
+- The proposer takes one change back to loop-trial.json. [c:5910a707f076 | ROOT_GAMEPLAN_DECISIONS.md:7051 | builder agent | doc 2026-11-24]
+- The control file's one changeable file is paper_platform/execution_plans/loop-trial.json. [c:01528b9b89ad | ROOT_GAMEPLAN_DECISIONS.md:6949 | builder agent | 2026-11-24]
+- One file may be changed by a trial, loop-trial.json, which does not exist yet. [c:c7de4a34545c | NEXT_SESSION_HANDOFF_20261124AA.md:118 | - | doc 2026-11-24]
+- (by words) The packet built for the decider carried only the signal's own row and the run's earlier rows. [c:63ef146a30ca | ROOT_GAMEPLAN_DECISIONS.md:7190 | Claude | doc 2026-11-24]
+- (by words) Its answers would come with no file and line, which the graph's own rule requires. [c:4518a193a2cb | ROOT_GAMEPLAN_DECISIONS.md:7180 | Claude | doc 2026-11-24]
+- (by words) Training a memory model would need a GPU run for each corpus with pods on HOLD, retraining at every change of the record. [c:7e98bb048bcb | ROOT_GAMEPLAN_DECISIONS.md:7179 | Claude | doc 2026-11-24]
+- (by words) The question a decider is asked carries the dipole (60 s) and exhaustion (20 s) values the engine holds at the signal's own tick. [c:0da7ba52a3ce | ROOT_GAMEPLAN_DECISIONS.md:7166 | builder agent | doc 2026-11-24]
+- (by words) The lines at the signal now reach the decider. [c:85263092d6bb | ROOT_GAMEPLAN_DECISIONS.md:7165 | builder agent | doc 2026-11-24]
+- (by words) On those signals the decider would take 69 and skip 4. [c:97f900768cef | ROOT_GAMEPLAN_DECISIONS.md:7163 | builder agent | doc 2026-11-24]
+- (by words) The decider was shown no trade outcome of the half hour it will be tried on. [c:c45f86d32805 | ROOT_GAMEPLAN_DECISIONS.md:7163 | builder agent | doc 2026-11-24]
+- (by words) The first decider check is a count only, not a result, on the 73 real opening signals of the first seconds after 6 pm. [c:463b252c509e | ROOT_GAMEPLAN_DECISIONS.md:7162 | builder agent | doc 2026-11-24]
+- (a reading, not a measurement) (by words) Five of the decider's steps are inferences, listed in its page. [c:38a9cdf06d26 | ROOT_GAMEPLAN_DECISIONS.md:7160 | builder agent | doc 2026-11-24]
+- (by words) The first decider is tools/decider/programs/decider_v1.py with its page decider_v1.md, committed as 04f4378 and 073f43d. [c:e2d5e313475d | ROOT_GAMEPLAN_DECISIONS.md:7156 | builder agent | doc 2026-11-24]
+- (by words) The first written decider is for Greg to read before anything is tried. [c:309ca6650d01 | ROOT_GAMEPLAN_DECISIONS.md:7155 | builder agent | doc 2026-11-24]
+- (by words) The matcher's file is again byte for byte Codex's. [c:6198bfd0d782 | ROOT_GAMEPLAN_DECISIONS.md:7150 | builder agent | doc 2026-11-24]
+- (by words) The reviewer found that the wait for a decider counted against the run's clock. [c:fea654b54ffa | ROOT_GAMEPLAN_DECISIONS.md:7147 | reviewer agent | doc 2026-11-24]
+- (by words) With answers or a decider on it, the reviewer found that a malformed answer could stop a run. [c:37a712061ff6 | ROOT_GAMEPLAN_DECISIONS.md:7146 | reviewer agent | doc 2026-11-24]
+- (by words) Plain code does for us what their hand-set weights do. [c:b737b23acc88 | ROOT_GAMEPLAN_DECISIONS.md:7137 | Claude | doc 2026-11-24]
+
+## PLANNED, NOT DONE
+- (by words) The packet passes all of the data through, whole for a written decider and as text within the token budget for a live agent, the two lines first. [c:8ec19ecdb29e | ROOT_GAMEPLAN_DECISIONS.md:7192 | Claude | doc 2026-11-24]
+- (by words) A first version of the decider is to be written by an agent, each line naming the claim it rests on, and shown only the packet's layout from a different stretch of tape. [c:a60bbe581630 | ROOT_GAMEPLAN_DECISIONS.md:7141 | Claude | doc 2026-11-24]
+
+## NOT IN THIS TEXT
+- 0 claims are not shown for want of budget. A larger budget or a task brings them.
+- 94 claims are shown only because their own text holds the task's words (marked "by words"); the named things do not reach them.
+- 2606 claims are about things the task does not name (not reached in 1 hop(s)).
+- 238 claims have something against them (61 with a later claim that says otherwise, 181 parked as tastytrade platform issues). Nothing is removed: each is marked and called last, so it is the first to fall under the budget; a larger budget shows it. 531 more only name the tastytrade platform and are marked.
+- 0 claims are folded into a line that carries the same words from another file (cited there).
+- 97 documents (14301 lines) have not been read into claims; 1 were read at an earlier wording and have changed since. `python3 -m tools.kgraph.extract coverage` lists them.
+  - ROOT_GAMEPLAN_DECISIONS.md: read to line 6152 of 6234; the lines after are not in this text
+- 30 claims a reader returned were not believed as they are; they are kept as Task lines. By reason: 13 the quote is not on those lines word for word (whole words, in a row); 9 the quote is not on those lines word for word; 6 no quote, or a quote of fewer than 4 words; 2 no quote, or a quote of fewer than 6 words.
+- 92 checks on record; 53 of them ask for evidence (decision "revise"). By decision: 39 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).

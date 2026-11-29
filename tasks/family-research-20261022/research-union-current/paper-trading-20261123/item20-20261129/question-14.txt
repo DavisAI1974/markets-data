@@ -1,0 +1,158 @@
+# Session context, built from the knowledge graph
+Built 2026-11-29T13:14:35Z by code:tools.kgraph.context@b9773f38b8 from 2704 claims read out of 16 documents (this text is built from those 16 documents and no others).
+Manual of the agent program: Markets tools/README_AGENT_PROGRAM.md.
+Scope: the things the task names. Task: What is the next piece of work?
+Budget 6000 tokens, estimated at 4 characters a token (no tokenizer was called).
+A line reads: what is claimed [c:<claim id> | file:line | who | when]. A claim can be followed back to its file, and `python3 -m tools.kgraph.grounding claim claim:<id>` checks it.
+CURRENT VERSIONS (as last read into the graph):
+- Markets (code): branch ccr-c5bddb47-56g29o, head 1b7365e (2026-11-29), first read at 2026-11-29T05:17:24Z
+- markets-data (records, graph, tickets): branch ccr-c5bddb47-56g29o, head e0c3f57 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform (the platform; OUR change is on this branch): branch ccr-c5bddb47-56g29o, head de2d342 (2026-11-29), first read at 2026-11-29T05:17:24Z
+- paper-trading-platform, Codex's branch (his; our change is NOT on it): branch origin/codex/strategy-trades-and-mbo-capture, head 47fa1c5 (2026-11-24), first read at 2026-11-29T03:50:42Z
+- tools/decider/programs/README.md: version 9c5f88e, authored by none: made outside the agent runs [outside the agent runs]
+- tools/decider/programs/decider_v1.md: version 073f43d, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/decider_v1.py: version 04f4378, authored by run:0087 [outcome text of a builder]
+- tools/decider/programs/loop_decider.py: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/decider/programs/skip_all.py: version 1d0a6dc, authored by run:0085 [outcome text of a builder]
+- tools/ratchet/programs/packet_graph_v1.md: version 92a0cf4, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/paper_rules.md: version 643bdd7, authored by none: made outside the agent runs [outside the agent runs]
+- tools/ratchet/programs/platform_decider.md: version 131a9dc, authored by run:0088 [outcome text of a builder]
+- tools/ratchet/programs/platform_exit.md: version 35d1537, authored by run:0069 [outcome text of a builder]
+- 32 rule files, 7 execution plans, 192 run plans, 7 plan files, 4 agent files
+These are the versions as last read into the graph; check each with git before trusting it.
+
+OPEN CONFLICTS:
+- No open conflict is on record.
+
+REGISTERED CLAIMS (where each stands in the process, a plain statement, no grade):
+- claim:reg-0a407e8e67f2 revision 1: decider_v1 skips, with the reason tag [divergence], an opening signal of CL01, CL03, CL06, CL10, CL1: challenged and not yet checked after a trial
+- claim:reg-1181790d9124 revision 1: The page (inference 4, third statement): 'that this rule list is the "with the move" rules. CL10 is : challenged and not yet checked after a trial
+- claim:reg-323056d84ffe revision 1: decider_v1 skips an opening signal, with the reason tag [crossed-quote], when the best offer is at o: challenged and not yet checked after a trial
+- claim:reg-35483ba837ea revision 1: The page (inference 1): 'applying a CX13/CX14 warning to an opening signal of any rule on that side.: challenged and not yet checked after a trial
+- claim:reg-6d8dc1215509 revision 1: decider_v1 skips an opening signal, with the reason tag [same-run], when the same rule already opene: challenged and not yet checked after a trial
+- claim:reg-70bed7b1dcb9 revision 1: decider_v1 skips an opening signal, with the reason tag [suspended-additions], when an earlier row o: challenged and not yet checked after a trial
+- claim:reg-745ef90b26ed revision 1: The page (inference 3): 'applying CL06's sentence to every rule. Only CL06's text says it.' This is : challenged and not yet checked after a trial
+- claim:reg-7462ce3792e0 revision 1: The page (inference 4, first statement): 'that the flow on the newest known dipole event stands for : challenged and not yet checked after a trial
+- claim:reg-848f86d33b38 revision 1: The page lists no inference for condition 2. The program applies the same-run skip ([same-run]) to t: challenged and not yet checked after a trial
+- claim:reg-c10adfa966f0 revision 1: The page (inference 4, second statement): 'that -0.20 is on the scale of ours (CLAUDE.md does not sa: challenged and not yet checked after a trial
+
+## WHAT GREG DECIDED (newest first)
+- (by words) Ask in turns: the next session asks the graph by task as it goes, under a short page of standing rules. [c:d76187b05bfc | ROOT_GAMEPLAN_DECISIONS.md:7183 | Claude | doc 2026-11-24]
+- (by words) Greg said "Go" on 2026-11-24, after being told what would be built next. [c:854dfdd7ec28 | ROOT_GAMEPLAN_DECISIONS.md:7152 | Greg | 2026-11-24]
+- (by words) The routing of chief-of-staff sends the work to agents, and the main session routes. [c:df2e5adef0bc | ROOT_GAMEPLAN_DECISIONS.md:7015 | Claude | 2026-11-24]
+- (by words) The handoff's order of work is changed to say so. [c:608c2c4e1334 | ROOT_GAMEPLAN_DECISIONS.md:6994 | Claude | 2026-11-24]
+- (by words) Greg's go for the agents' work is a go to build it. [c:cdb93e78e0db | ROOT_GAMEPLAN_DECISIONS.md:6991 | Greg | 2026-11-24]
+- (by words) This session does no more of that work, so two sessions do not work the same files. [c:39ffcc0a34bd | ROOT_GAMEPLAN_DECISIONS.md:6989 | Claude | 2026-11-24]
+- (by words) Greg said he would start a new window and that the agents' work can start in the platform. [c:99662188ad2b | ROOT_GAMEPLAN_DECISIONS.md:6985 | Greg | 2026-11-24]
+- (by words) Greg gave his go for the agents' work in a new window. [c:977bd1f0b626 | ROOT_GAMEPLAN_DECISIONS.md:6984 | Greg | 2026-11-24]
+- (given as Greg's; his name is not on its lines) (by words) Greg said it does not matter how much work it is, and to just let the test time run. [c:102f44a7a08b | ROOT_GAMEPLAN_DECISIONS.md:6893 | Greg | 2026-11-24]
+- (by words) Each graph line stays level at its last price until the next trade, with corners rounded (platform 1c6933d). [c:51e833f2e5b2 | ROOT_GAMEPLAN_DECISIONS.md:6809 | Claude | 2026-11-24]
+- (a reading, not a measurement) (by words) Claude's reading of 'next' was said to Greg, and the run was built with a start point (platform 40861f7, item 12). [c:dedc1c54ed42 | ROOT_GAMEPLAN_DECISIONS.md:6771 | Claude | 2026-11-24]
+- (given as Greg's; his name is not on its lines) (by words) The next run covers 6:30 pm to 7:00 pm Eastern of trade day 2023-10-02, not the first 30 minutes again. [c:f37633e1cf9f | ROOT_GAMEPLAN_DECISIONS.md:6770 | Greg | 2026-11-24]
+- (by words) Greg said to work from handoff Z on paper-trading-platform, Codex's branch, draft PR 5. [c:50ad1037d27d | ROOT_GAMEPLAN_DECISIONS.md:6647 | Greg | 2026-11-24]
+- (by words) Greg's reason: the run can continue on the next trade day, and the system's handling of that needs to be seen with market data across it. [c:c39010ecd629 | ROOT_GAMEPLAN_DECISIONS.md:6559 | Greg | 2026-11-24]
+- (by words) Greg asked Claude to do what it can to finish what Codex did not get done. [c:b6a80c544c9e | ROOT_GAMEPLAN_DECISIONS.md:6548 | Greg | 2026-11-24]
+- (a reading, not a measurement) (by words) Claude took Greg's words as leaving item 17 where it stands and taking up item 2 next. [c:3ed54c26e866 | ROOT_GAMEPLAN_DECISIONS.md:6427 | Claude | doc 2026-11-24]
+- (by words) Greg said the session will be working in the paper trade repo for Codex's work. [c:469589fb62ec | ROOT_GAMEPLAN_DECISIONS.md:6410 | Greg | 2026-11-24]
+
+## RULES THAT STAND
+- (by words) Reading is from what already exists: nothing computed anew, no mid price, nothing from after the signal. [c:00fde97b6c0a | ROOT_GAMEPLAN_DECISIONS.md:7194 | - | doc 2026-11-24]
+- (by words) Every agent pushes each piece as it stands, and no agent is briefed to hold a commit. [c:ed2e7633292c | ROOT_GAMEPLAN_DECISIONS.md:7110 | Claude | doc 2026-11-24]
+- (by words) The word for work not yet pushed is 'not yet on GitHub'. [c:27a5397c7ffc | ROOT_GAMEPLAN_DECISIONS.md:7110 | Claude | doc 2026-11-24]
+- (by words) A line marked corrects is that run's next revision. [c:22d26e618ada | ROOT_GAMEPLAN_DECISIONS.md:7058 | Claude | 2026-11-24]
+- (by words) The next session runs no paper run of any kind. [c:f440397186e4 | ROOT_GAMEPLAN_DECISIONS.md:6992 | Greg | 2026-11-24]
+- (by words) Run 67 writes a line of notes after each step and commits and pushes each piece as it stands. [c:238f108fd1a8 | ROOT_GAMEPLAN_DECISIONS.md:6913 | Claude | 2026-11-24]
+- (by words) The stop button is how Greg's message gets through; it is not a judgement on the agent's work. [c:67ec96752559 | ROOT_GAMEPLAN_DECISIONS.md:6910 | Greg | 2026-11-24]
+- (by words) The page is not deployed while a run's results are on it, because the next deploy empties the page. [c:0b16fe0e28ec | ROOT_GAMEPLAN_DECISIONS.md:6905 | Claude | 2026-11-24]
+- (by words) What is still open at the very end of that run is flattened. [c:1b46d803391a | ROOT_GAMEPLAN_DECISIONS.md:6868 | Claude | 2026-11-24]
+- (by words) A run whose 5.75 hours land after 6 pm runs on across the hour into the next trade day's session, recording market data. [c:41775fbb0184 | ROOT_GAMEPLAN_DECISIONS.md:6562 | Claude | doc 2026-11-24]
+- (by words) What needs a run or a merge still needs Greg's go. [c:a7c739be1c78 | ROOT_GAMEPLAN_DECISIONS.md:6551 | Claude | doc 2026-11-24]
+- (by words) What can be done without a run is a review by reading and the fixes it calls for, as on items 20 to 35. [c:44e114890879 | ROOT_GAMEPLAN_DECISIONS.md:6550 | Claude | doc 2026-11-24]
+- (by words) A claim with a later claim set over it, or one that belongs to the tastytrade platform, is marked with what stands against it. [c:c5acaf0ce274 | ROOT_GAMEPLAN_DECISIONS.md:6277 | Claude | doc 2026-11-24]
+- (a reading, not a measurement) (by words) The wide tie keeps anything doubtful out of what new claims may rest on. [c:cbd7c481bb8a | ROOT_GAMEPLAN_DECISIONS.md:6251 | Claude | doc 2026-11-24]
+- (by words) A new claim or rule version may not be linked to a marked claim as what it rests on; the store refuses the link. [c:a6ad1dd3c0e0 | ROOT_GAMEPLAN_DECISIONS.md:6223 | Claude | doc 2026-11-24]
+- (a reading, not a measurement) (by words) Claude's reading: 19 dipole sheet columns known at that moment are shown; the six that describe what came after, and the picture, are hidden. [c:6456942af102 | ROOT_GAMEPLAN_DECISIONS.md:6211 | Claude | doc 2026-11-24]
+- (by words) No verdict word is used; a result says what was checked, what was observed, and what remains open. [c:11474759fa75 | ROOT_GAMEPLAN_DECISIONS.md:6180 | - | doc 2026-11-24]
+- (by words) Standing rules restated: no mid price, no trade cost, no averaging, pooling, ranking or labels, no made-up numbers, only add to what exists, nothing run without telling Greg first, AWS off limits, nothing decided asked again, plain words, decisions recorded in git. [c:27f0d6f605d4 | ROOT_GAMEPLAN_DECISIONS.md:6088 | Greg | 2026-11-24]
+- (by words) The open points on rule wording do not hold the work up; each stays as built, written down, for the rewrite. [c:79cbd08b30c7 | ROOT_GAMEPLAN_DECISIONS.md:5973 | Claude | 2026-11-24]
+- (by words) Where a print with no side shows the step or leg end that closes one of the fifteen's trades, it is closed at the next print that has a side and the ledger line names both prints, each with its bid and offer, and says late. [c:befef6a68c0f | ROOT_GAMEPLAN_DECISIONS.md:5939 | Claude | 2026-11-24]
+- (by words) Standing rule restated: no averaging, pooling, ranking or labels; no made-up numbers; only add to what exists. [c:9dcb1b836362 | ROOT_GAMEPLAN_DECISIONS.md:5868 | Greg | 2026-11-24]
+- (by words) Each agent writes a line of notes after each step and commits and pushes each piece as it stands. [c:b1d3f654dc93 | NEXT_SESSION_HANDOFF_20261124AA.md:158 | - | doc 2026-11-24]
+- (by words) The next session runs no paper run of any kind: not the stored-tape workflow, nor the trial runner or the loop. [c:93a6b101417f | NEXT_SESSION_HANDOFF_20261124AA.md:28 | - | doc 2026-11-24]
+- (by words) Nothing is replaced; what does not hold up is marked and called last. [c:31f076cea504 | NEXT_SESSION_HANDOFF_20261124Y.md:88 | - | doc 2026-11-24]
+- (by words) Greg's "no predetermined windows" rule does not allow predetermined windows for our own work. [c:5765858ba6af | NEXT_SESSION_HANDOFF_20261124X.md:118 | Greg | doc 2026-11-24]
+- (by words) New lines are added at the end of their section with the next number, the date and who (Greg, Claude, Codex). [c:2975445aa8fa | RUNNING_LIST.md:9 | - | doc 2026-11-24]
+- (by words) Greg's no predetermined windows rule does not allow such windows for our own work. [c:2ed6c2d48a81 | NEXT_SESSION_HANDOFF_20261124W.md:170 | Greg | doc 2026-11-24]
+- (by words) Say what a stop ends before the run starts. [c:773ae390478b | NEXT_SESSION_HANDOFF_20261124W.md:161 | - | doc 2026-11-24]
+- (by words) Ask what the page's label says, once. [c:d7698eec6455 | NEXT_SESSION_HANDOFF_20261124V.md:152 | - | doc 2026-11-24]
+- (by words) Measure the delay before saying what a feed lacks. [c:26b2f24b0375 | NEXT_SESSION_HANDOFF_20261124V.md:147 | - | doc 2026-11-24]
+- (by words) A print with no side is never shown to a rule; what it does reaches the rule at the next print that has a side. [c:1b1044b0fba2 | NEXT_SESSION_HANDOFF_20261124V.md:104 | - | doc 2026-11-24]
+- (by words) Rule 3 of what holds for all fifteen is the settlement window, 2:28 to 2:30 pm Eastern. [c:7ad02d7dcfc7 | NEXT_SESSION_HANDOFF_20261124V.md:100 | - | doc 2026-11-24]
+- (by words) Greg's rule is no mid price: a sandbox fill price is recorded as what the sandbox said. [c:f7a581463b47 | NEXT_SESSION_HANDOFF_20261124V.md:71 | Greg | doc 2026-11-24]
+- (parked: a tastytrade platform issue) (by words) tastytrade's page says the simulator fills at the middle of its quote; a sandbox fill price is written down as what the sandbox said and is never a result. [c:1987e59cb175 | RUNNING_LIST.md:78 | Claude | 2026-11-23]
+- (by words) The 'no predetermined windows' rule does not allow Native's predetermined windows for our own work. [c:82982a5435e0 | NEXT_SESSION_HANDOFF_20261123U.md:137 | Greg | doc 2026-11-23]
+- (by words) Greg must be able to see what is created, produced and learned at any moment. [c:65e6986e18e3 | NEXT_SESSION_HANDOFF_20261123U.md:86 | Greg | doc 2026-11-23]
+- (by words) Per call record input, cached-input and output tokens, model, wall clock, cost, and the output itself next to Granite's output for the same call. [c:0c42ede75af1 | CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md:210 | Claude | doc 2026-11-23]
+- (by words) On budget exhaustion the run returns completed work, unresolved items and the reason it stopped. [c:cf69d3ee57c9 | CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md:45 | Claude | doc 2026-11-23]
+- (by words) The main session sends locating and inventory work (file:line, SHAs, receipts, PR contents, markets-data manifests) to the scout (Haiku) and passes its pointers on. [c:c83045bea9c9 | CODEX_PROMPT_AMENDMENTS_20261123.md:20 | Greg | 2026-11-23]
+
+## WHERE THINGS STAND
+- (given as Greg's; his name is not on its lines) Greg said he is nervous that none of the work has been done correctly, or that some of it has been lost. [c:84836e7716d9 | ROOT_GAMEPLAN_DECISIONS.md:6356 | Greg | 2026-11-24]
+- (by words) The same run closed what the reviewer's second read found. [c:09b7e3ea54c0 | ROOT_GAMEPLAN_DECISIONS.md:7168 | builder agent | doc 2026-11-24]
+- (by words) Plain code does for us what their hand-set weights do. [c:b737b23acc88 | ROOT_GAMEPLAN_DECISIONS.md:7137 | Claude | doc 2026-11-24]
+- (by words) What does not carry over: their tasks have an exact known answer, and ours has none. [c:56e55ff49ff2 | ROOT_GAMEPLAN_DECISIONS.md:7136 | Claude | doc 2026-11-24]
+- (by words) The text carries only in part the one file a trial changes, how run 47 was settled, and what comes next. [c:8f693d258a46 | ROOT_GAMEPLAN_DECISIONS.md:7123 | Claude | doc 2026-11-24]
+- (by words) The text does not include what a trade day is or where the keys are named. [c:ddcca93293cb | ROOT_GAMEPLAN_DECISIONS.md:7121 | Claude | doc 2026-11-24]
+- (by words) What came back was each question on its own line, with none added up. [c:548ac01a0ea1 | ROOT_GAMEPLAN_DECISIONS.md:7118 | Claude | doc 2026-11-24]
+- (by words) Work did sit outside GitHub. [c:66a6dfb9c973 | ROOT_GAMEPLAN_DECISIONS.md:7104 | Claude | doc 2026-11-24]
+- (by words) ROOT is yes for what the rules read. [c:e381befd151f | ROOT_GAMEPLAN_DECISIONS.md:7078 | Claude | doc 2026-11-24]
+- (by words) A paragraph in the plans' README says what loop-trial.json is. [c:be1492343ea3 | ROOT_GAMEPLAN_DECISIONS.md:7034 | Claude | 2026-11-24]
+- (by words) The order of work is in handoff AA, under the heading What the next session does first. [c:95dde1fc1571 | ROOT_GAMEPLAN_DECISIONS.md:6990 | Claude | 2026-11-24]
+- (by words) Greg said applying the strategies with logic is the main piece of the work the team put much effort into. [c:ad230af19c0b | ROOT_GAMEPLAN_DECISIONS.md:6972 | Greg | 2026-11-24]
+- (by words) The loop is what makes that run. [c:7e8088e87a8a | ROOT_GAMEPLAN_DECISIONS.md:6970 | Claude | 2026-11-24]
+- (by words) The trial runner's last printed line holds counts of what was written and no result figure. [c:8e818c913400 | ROOT_GAMEPLAN_DECISIONS.md:6920 | Claude | doc 2026-11-24]
+- (by words) The page was deployed again by hand with that change, which emptied what it showed. [c:99f9fb12811a | ROOT_GAMEPLAN_DECISIONS.md:6751 | Claude | doc 2026-11-24]
+- (by words) GitHub gives a job's log only when the job ends, so the record branch was what was read. [c:24019d7c495d | ROOT_GAMEPLAN_DECISIONS.md:6731 | Claude | doc 2026-11-24]
+- (by words) Greg says the prod keys are not needed because the work is in their own paper trade system. [c:9ed2e019c2f3 | ROOT_GAMEPLAN_DECISIONS.md:6676 | Greg | 2026-11-24]
+- (by words) Greg's directive stands for the next build. [c:dffff8536638 | ROOT_GAMEPLAN_DECISIONS.md:6654 | Claude | doc 2026-11-24]
+- (by words) What exists is the platform's own read routes (api.py and the phone relay). [c:63e2efb303af | ROOT_GAMEPLAN_DECISIONS.md:6638 | Claude | doc 2026-11-24]
+- (by words) As the code stands, at 5 pm the CX trades are interrupted, and the engine decides nothing in the next trade day. [c:ee4b80e21845 | ROOT_GAMEPLAN_DECISIONS.md:6565 | Claude | doc 2026-11-24]
+- (by words) The six reviewers' reports are kept word for word, with a table of what was done about every finding. [c:39de4c5ba43c | ROOT_GAMEPLAN_DECISIONS.md:6496 | Claude | doc 2026-11-24]
+- (by words) This session fetches before every push and built only what was not already there. [c:a115491af8e1 | ROOT_GAMEPLAN_DECISIONS.md:6447 | Claude | doc 2026-11-24]
+- (by words) What the two readers found is fixed on Codex's branch under the number it belongs to. [c:ccd131fda2b9 | ROOT_GAMEPLAN_DECISIONS.md:6442 | Claude | doc 2026-11-24]
+- (by words) Greg's next message stopped all four runs before any wrote a word. [c:7c08e062726f | ROOT_GAMEPLAN_DECISIONS.md:6434 | - | doc 2026-11-24]
+- (by words) The Markets work was pushed to the branch ccr-39e0401c-g5omlm. [c:3f409ca91645 | ROOT_GAMEPLAN_DECISIONS.md:6417 | Claude | doc 2026-11-24]
+- (by words) The Markets work of the last session (head 537749a) was on the session's machine only as a fast-forward of the session's branch. [c:415afe481c5f | ROOT_GAMEPLAN_DECISIONS.md:6416 | Claude | doc 2026-11-24]
+- (by words) What Claude's work gave Codex was the instrument ID and the NGX3 contract record. [c:85af37c35555 | ROOT_GAMEPLAN_DECISIONS.md:6398 | Claude | doc 2026-11-24]
+- (by words) The new workflow covers what the runner cannot report: a step failing before the runner starts, a cancelled or timed-out job, and a lost runner. [c:820c7a81a6a3 | ROOT_GAMEPLAN_DECISIONS.md:6391 | Claude | doc 2026-11-24]
+- (by words) Handoff Y is written and the next session starts from it. [c:7967b1624595 | ROOT_GAMEPLAN_DECISIONS.md:6364 | Claude | 2026-11-24]
+- (by words) The builder's work is committed and pushed now as 537749a. [c:cb3f640df83d | ROOT_GAMEPLAN_DECISIONS.md:6363 | Claude | 2026-11-24]
+- (by words) Both decider runs were stopped by Greg's next message before either wrote an answer. [c:a960d5580894 | ROOT_GAMEPLAN_DECISIONS.md:6347 | Greg | doc 2026-11-24]
+
+## PLANNED, NOT DONE
+- (by words) The builder's work includes the manual. [c:cd69de3e3e2f | ROOT_GAMEPLAN_DECISIONS.md:7054 | builder agent | doc 2026-11-24]
+- (a reading, not a measurement) (by words) Claude takes Greg's words as: the next session builds and starts the agents' part in the platform as the plan has it. [c:bbda1c008b98 | ROOT_GAMEPLAN_DECISIONS.md:6986 | Claude | 2026-11-24]
+- (by words) Claude told Greg what else would make agents outlast the button, a separate cloud session for long builds, with its cost. [c:7bad4fe16972 | ROOT_GAMEPLAN_DECISIONS.md:6914 | Claude | 2026-11-24]
+- (given as Greg's; his name is not on its lines) (by words) Greg said he would work later today on strategies to hold trades longer. [c:1ea9dc752d30 | ROOT_GAMEPLAN_DECISIONS.md:6876 | Greg | 2026-11-24]
+- (by words) Greg asked for the next 30 minutes as run 2. [c:5742320ceba8 | ROOT_GAMEPLAN_DECISIONS.md:6767 | Greg | 2026-11-24]
+- (by words) For a true live feed, the written way holds the three books at a mid-week clear and reads what follows as a restatement. [c:5b718a8cee25 | ROOT_GAMEPLAN_DECISIONS.md:6610 | Claude | doc 2026-11-24]
+- (given as Greg's; his name is not on its lines) (by words) Greg said he would post what Codex ended with and finish the couple of things. [c:997c6837c128 | ROOT_GAMEPLAN_DECISIONS.md:6512 | Greg | 2026-11-24]
+
+## OPEN, NOT ANSWERED
+- (by words) Claude asked Greg what else looked wrong, since his words name nothing. [c:520e7455e5f0 | ROOT_GAMEPLAN_DECISIONS.md:6811 | Claude | 2026-11-24]
+- (by words) What the system does there is to be seen on a run. [c:1be3a11df012 | ROOT_GAMEPLAN_DECISIONS.md:6563 | Claude | doc 2026-11-24]
+
+## SLIPS, SO THEY ARE NOT MADE AGAIN
+- (by words) The text wrongly named claude/tasty-runner as the branch of the platform work. [c:a6b71b61998c | ROOT_GAMEPLAN_DECISIONS.md:7123 | Claude | doc 2026-11-24]
+- (by words) Claude went to the agent program instead, and three read-only runs (47 to 49) were also stopped by Greg's next message. [c:77cad767eff3 | ROOT_GAMEPLAN_DECISIONS.md:6436 | Claude | doc 2026-11-24]
+
+## NOT IN THIS TEXT
+- 0 claims are not shown for want of budget. A larger budget or a task brings them.
+- 97 claims are shown only because their own text holds the task's words (marked "by words"); the named things do not reach them.
+- 2606 claims are about things the task does not name (not reached in 1 hop(s)).
+- 238 claims have something against them (61 with a later claim that says otherwise, 181 parked as tastytrade platform issues). Nothing is removed: each is marked and called last, so it is the first to fall under the budget; a larger budget shows it. 531 more only name the tastytrade platform and are marked.
+- 0 claims are folded into a line that carries the same words from another file (cited there).
+- 97 documents (14301 lines) have not been read into claims; 1 were read at an earlier wording and have changed since. `python3 -m tools.kgraph.extract coverage` lists them.
+  - ROOT_GAMEPLAN_DECISIONS.md: read to line 6152 of 6234; the lines after are not in this text
+- 30 claims a reader returned were not believed as they are; they are kept as Task lines. By reason: 13 the quote is not on those lines word for word (whole words, in a row); 9 the quote is not on those lines word for word; 6 no quote, or a quote of fewer than 4 words; 2 no quote, or a quote of fewer than 6 words.
+- 92 checks on record; 53 of them ask for evidence (decision "revise"). By decision: 39 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).
