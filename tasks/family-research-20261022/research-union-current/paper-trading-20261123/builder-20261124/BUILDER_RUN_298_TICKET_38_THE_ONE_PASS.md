@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 298 (Sonnet): ticket 38, the one builder pass
 
@@ -58,3 +58,66 @@ Slices of `test_decider.py` were run one at a time on tip 6e20f90, 44 checks in 
 - Not placed: `research_threads.py` b against z, and `rows.py` sections D and E.
 
 Tool calls: Bash 38, Read 1 (the brief files), Write 0, Edit 0 (edits were done through Bash scripts), Monitor 1 (not available). Two plain-text replies ended while I waited on background runs. I passed no plan limit.
+
+## Hand-back 2 of 2
+
+# Builder run 298 (Sonnet): ticket 14's packet-file points, and the known-at table's commit
+
+Branch b298 in /home/user/wt/b298, pushed to ccr-c5bddb47-56g29o (my last commit b266cd9, already on the branch; other builders have pushed since). Working copy left for you to remove. My scratch folders `/home/user/tmp-pytest/b298*` are removed.
+
+## A. The known-at table's commit
+- `SOURCE_COMMIT` in `tools/kgraph/known_at.py` now points at markets-data `f17a096a`. One commit.
+- `test_known_at.py`: 9 passed, including the check that failed before.
+
+## B. Ticket 14's packet-file points
+**Built, each with its check failing first.** The three `signal_packet.py` points share one commit, not one each, because the checks and code overlap in the same function.
+
+1. `signal_packet.py:307` (run 183), state `known_at` asserted, not derived.
+   - The lines of the state (`data_at_signal` and the `state_layers` heads) now take the state's own `known_at_tape_ns` (`state_known_at`, basis "the state's own known_at_tape_ns"). They no longer take the moment build passed in.
+   - A state of another tick now shows on every one of its lines.
+   - Check: `test_a_line_of_the_state_is_known_at_the_states_own_time_not_the_moment_given_to_it`.
+2. `leakage_check`, `signal_packet.py` :1308-1320 and :1206/:1326 (run 233), state not recomputed.
+   - The check now reads `pk["state"]` again. It recomputes `state_sha256`, compares `known_at_tape_ns` with the copy `build` made, and recounts the leaves of every state layer against `pk["layers"]`. This covers the leaves not shown in the text.
+   - Check: `test_the_leak_check_recomputes_the_digest_and_the_counts_of_the_state_it_is_handed`.
+3. `signal_packet.py` :1328 and :1361-1363 (run 233), earlier question line with no journal row.
+   - With `journal_rows` given, a `q:` line whose sequence no question row has is now a breach.
+   - Check: `test_an_earlier_question_line_with_no_question_row_in_the_journal_is_a_breach`.
+4. `serve.py:261`/`:347` (run 183), questions and decisions with no record. This got its own commit, b266cd9, together with the next point.
+   - An unreadable or not-a-question `question.json`, or an unreadable `decision.json`, is recorded as one line in `<mailbox>/unreadable.jsonl` for each state of the file (size and mtime).
+   - No answer is made for it, because it may be half written.
+   - Check: `test_a_question_or_a_decision_that_is_not_readable_is_recorded_once_for_each_state_of_the_file`.
+5. `serve.py` `by_program` (run 183), rejected program output not kept.
+   - It now writes `decision.rejected.json` with the reason, the decision if it parsed, and the program's stdout and stderr. `run_program` takes an optional `raw` dict for this.
+   - Check: `test_a_rejected_program_answer_is_kept_beside_the_question_as_the_decider_files_are` (2 cases).
+
+**Not built, needs a named decision.**
+- `serve.py` BRIEF, "Say skip when the packet gives no ground to take", against `file_proposer.py` RULES, "the answer is take". The decision for the main session or Greg: which default stands when the packet gives no ground, skip or take. I did not touch either text.
+- Giving up on a `decision.json` that is permanently not JSON, so the platform stops waiting. Today it stays unanswered and is now recorded. The decision: after how long, if at all, an unreadable decision is answered skip.
+- `leakage_check` called without `journal_rows`. It still compares no `earlier_q` line, because without the rows there is nothing to compare against. To change that, the decision is whether a call without rows should be a breach when `earlier_q` lines exist. The callers' contract would change.
+
+**Not held by code (speculation, labelled).**
+- Whether `settlement` in the state tick is after-the-fact for an earlier signal on the same trade day. It cannot be read from the packet or the code. The state now carries its own time, but `settlement`'s meaning is the platform's.
+
+## Counts (on my tip, which holds all the points)
+`test_decider.py`: 50 checks in 8 slices, one at a time, each run once. All passed.
+
+| Slice | Count |
+|---|---|
+| 0-7 | 7 passed |
+| 7-14 | 7 passed |
+| 14-21 | 7 passed |
+| 21-28 | 7 passed |
+| 28-35 | 7 passed |
+| 35-42 | 7 passed |
+| 42-49 | 7 passed |
+| 49-56 | 1 passed |
+
+Whole files:
+- `test_known_at.py`: 9 passed.
+- `test_live_platform.py`: 9 passed (115 s).
+- `test_decider_loop.py`: 30 passed (838 s).
+
+No failures.
+
+## Tool calls
+This continuation was Bash 14, Read 0, with the final hand-back apart. For the whole run, Bash was about 55. I did not count the Read I used on the brief at the start.
