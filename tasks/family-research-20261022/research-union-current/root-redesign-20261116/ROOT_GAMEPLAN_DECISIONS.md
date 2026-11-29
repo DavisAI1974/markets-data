@@ -9642,3 +9642,64 @@ figure. To bring back when the work reaches what moves the market and price-curv
   SESSION'S OWN LEAN OF AN HOUR BEFORE IS WITHDRAWN: "a trade is a mark at the bid and offer, no fill" was wrong for a
   run meant to be set beside those. CHECKED while reading: the deletion of the crypto cut-off touched no line of the
   give-back rule (its own figure, 20% of the highest open profit, is his and stands).
+- HIS WORDS AFTER THE SCREENSHOTS, each as he said it (Greg, 2026-11-29, thirty-second session): "I just sent the
+  screenshots for context so you would know what we did last time"; then, to "what is a trade in the new test: a
+  paper fill as last time, or a record only": "The difference in the new test should be us adding in the deciders. We
+  didn't have that before. And we should be using the excel sheets as the feeder. Don't know if we did that last
+  time"; then: "And any new graphs or anything like that should be included too. If we came up with new strategies or
+  observations that will help make trades include those un the new test"; then: "Tell me when the start page is ready
+  and print drop in box when ready". DECIDED BY HIM:
+  - THE SCREENSHOTS AND THE FIRST PAPER RUNS ARE CONTEXT, NOT A SPEC. The main session had taken them as a spec; the
+    two things it added to the feeder on that reading are options and change nothing unless switched on (the pace
+    of the tape; the journal's keys on a rule's event).
+  - THE NEW TEST IS LAST TIME'S RUN WITH TWO DIFFERENCES: THE DECIDERS ARE ADDED, AND THE TRADE DAY'S SHEET IS THE
+    FEEDER. ANSWERED TO HIM on "don't know if we did that last time": no; the runs of 2026-11-24 fed the platform from
+    the raw stored tape files. TAKEN AS, his to correct: everything else is as last time (the 32 rules, the half
+    hour, the tape's pace, the platform's own paper orders and fills, the phone page, the give-back plan as the hold
+    rule); the platform's order book stays in the run, fed from the sheet's rows, so CL01 and CL02 get the order
+    numbers the rows alone do not hold; the test is laid trade by trade against `ea4c1d2e` and `0f33fec4`.
+  - NEW GRAPHS, STRATEGIES AND OBSERVATIONS THAT HELP MAKE TRADES GO INTO THE NEW TEST. HOW IT IS HELD: an inventory by
+    a scout of everything made since 2026-11-24 that bears on making a trade or on what the page shows; the list put
+    to him, each item with whether it is ready or needs building; what helps goes in; what is known only afterwards
+    never reaches the decider. It is the next session's first job, ahead of the next build point.
+  - A START PAGE AND A DROP-IN: written at the close; he is told when it is ready.
+- BUILDER 416'S FEEDER IS BUILT, READ ONCE AND PASSED ONCE (tickets 40, 41, 05; Markets `07fa21c`, `c4fadb8`, `83e134c`,
+  `3e21540`, each id checked in git; its own check file `test_feed_rows.py` 27 passed on the first 50 rows of the
+  stretch; NOTHING RUN ON THE STRETCH; the platform not edited). WHAT IT FOUND: the half hour holds 2,271 rows (the
+  9,699 of the first trial's receipt is the feed's cursor, counted from the file's start with the seating of the
+  book: reviewer 417 read it at `paper_platform/trial.py:376`); THE MAIN SESSION HAD TOLD HIM "about 9,700 ticks":
+  corrected to him; no stored column holds the order numbers at a best level a tick moved (`entered_levels`, read at
+  `claude_rules.py:138` only), so CL01 and CL02 cannot arm from stored rows alone; the platform's own two natural gas
+  lines and the stored ones agree at all 204 ticks compared; on the first 50 rows with 52 warm-up ticks, 28 ticks
+  took longer than the gap to the next (measured then on the rules' part only; the pass now times the whole tick).
+  REVIEWER 417'S ONE READ gave eleven points; the builder's one pass took all eleven in one commit (against a brief
+  of one a point): the rows file through the known-at table; every withheld column and every fact row with no time
+  named; the carried-in count on the first tick of the stretch with its span; the warm-up from the trade day's
+  first row with a go and refused above 60 seconds without one; a go file read as the platform reads one and
+  refused for another trade day or stretch; the whole tick timed; the header naming that CL01 and CL02 cannot arm.
+  AUDITOR 418: no plan limit passed by either run by the harness's totals (416: 48 replies, 51 tool calls, 227,842
+  tokens, 1,074 s; 417: 8 replies, 11 tool calls, 92,066 tokens, 118 s); the builder's own tallies of its tool calls
+  were off; no command went beyond the first 50 rows; one of its checks writes a go file of its own to show the
+  command accepts one (3 rows, a 60 second warm-up); its hand-backs and the reviewer's ran over 500 words; the
+  reviewer wrote two copies of committed files into the session's scratch folder.
+- TICKET 49, THE MARKETS SIDE: builder 407's ten commits (`ea0fcde` to `72b3208`), reviewer 408's one read, the builder's
+  one pass, auditor 409 (no limit passed). THE MAIN SESSION'S OWN RUNS ON THE TIP `72b3208`, each file once:
+  `tests/odcore/test_info_dipole_no_cutoff.py` 3 passed; `test_decider_v1.py` 3 passed; `test_decider_v2.py` 19 passed;
+  `test_rule_ties.py` 24 passed in 211.20 s; `test_ingest_decisions.py` 24 passed in 286.66 s; `test_ingest_artifacts.py`:
+  the line below. WHAT THE DELETION CHANGED in the Kalshi research code, read by the reviewer: one stored and printed
+  label of `divergence()` (a flow past the old cut-off that is not also exhausting reads "flip_risk" where it read
+  "reversal"); nothing computes on it. The pin of `odcore/info_dipole.py` in `root/info_measure.py` is brought to the
+  file's new fingerprint (the two functions the measure calls are byte for byte unchanged).
+- THE MAIN SESSION'S OWN FAULT WITH ITS CHECK RUN, found and undone: to list the files of the trade-day branches it had
+  fetched them into `/home/user/markets-data` with `--filter=blob:none`; that set `remote.origin.promisor` and made the
+  checkout a partial clone, so every look-up of an object that is not there went to the network. Its first run of
+  `test_ingest_artifacts.py` on the tip stood at 11 of 30 checks after 33 minutes (one of them failing) and was
+  stopped by the main session as a run in a wrong setting, not for a limit. The setting is taken off, the six
+  listing-only refs are removed, and the file is run again once; the count is the line below.
+- `test_ingest_artifacts.py` ON THE TIP IS OWED TO THE NEXT SESSION, said to him. Run a second time with the setting taken
+  off, it again stood at 11 of 30 checks after 12 minutes, the second check failing both times, and was stopped by
+  the main session at his "How much longer?" so the session could close. WHY IT IS SLOW NOW: the partial-clone hour
+  left `/home/user/markets-data` with 4,399 pack files (every object fetched on demand made one), and the check makes
+  thousands of single look-ups; no object reachable from a ref is missing (counted for every ref: 0). A pack index
+  over all packs is written (`git multi-pack-index write`); a fresh machine does not have the fault. WHICH CHECK FAILS
+  (the second of the file) AND WHY is not read yet: it is the next session's, before ticket 49's box.
