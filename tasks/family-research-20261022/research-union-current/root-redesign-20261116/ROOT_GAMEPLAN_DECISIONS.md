@@ -8603,3 +8603,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   (which check files read the real graph as it stands, asked BEFORE the claims are written into it) and its
   auditor 324; reviewer 325 (the independent challenge of each of the eleven claims, started only after they
   are registered) and its auditor 326. Token limits: 150,000; 150,000 and 120,000; 450,000 and 120,000.
+- TICKETS 05 AND 06 HAVE THEIR ONE READ (reviewer run 310, 2026-11-29, twenty-ninth session;
+  `reviews-20261124/REVIEW_RUN_310_TICKETS_05_06_THE_ONE_READ.md`). TWO POINTS FOR THE BUILDER: no check fails when
+  the refusal at `verify.py:151` (a check needs a challenge of the claim's revision on record) is taken out; and
+  `verify.py:64-71` compares an input with the release only when the input names itself an outcome record, where
+  the plan's point [9] asks that each input that IS an outcome record be named in a release. Seven lines are
+  "beyond the ticket" and are not the builder's. THE ONE BUILDER PASS is run 327 (its auditor 328), which then
+  goes on, the same builder on the same chain of files, to ticket 09 as its plan says
+  (`tickets-44-20261124/PLAN_09_DECISIONS_IN_THE_GRAPH_20261129.md`; the main session's choices in it, his to
+  correct: a decision and its after-the-fact record are two kinds of node; the after-the-fact node is loaded
+  only once the outcome is released for the claim, by ticket 04's one rule). Limits, in git before it started:
+  builder 100 tool calls, 900,000 tokens, 150 minutes; auditor 14, 150,000, 15 minutes. Auditor 312 (reviewer 310
+  and scout 311) goes out now.

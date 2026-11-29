@@ -1,0 +1,25 @@
+{
+ "run": 327,
+ "session": "session_017eY1WNqn4qjiWrebH9RLQd",
+ "agent": "builder",
+ "model": "claude-sonnet-5-5",
+ "task": "G04: the ONE builder pass on the two points of reviewer run 310 (tickets 05 and 06); then ticket 09 as PLAN_09_DECISIONS_IN_THE_GRAPH_20261129.md says, points [1] to [7]",
+ "written_before_the_run_started": true,
+ "max_model_calls": 100,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 100,
+ "max_tokens": 900000,
+ "max_wall_clock_s": 9000,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "its own working copy under /home/user/wt; no engine, no tape, no trial; test_verify.py takes 20 minutes whole: named checks with -k while working, the whole file once at the end; test_decider.py never whole; the limits are figures it reports against, not a stop",
+ "tickets": [
+  "05",
+  "06",
+  "09"
+ ]
+}
