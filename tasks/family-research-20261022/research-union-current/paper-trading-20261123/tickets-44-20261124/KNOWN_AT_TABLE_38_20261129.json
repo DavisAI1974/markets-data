@@ -1,0 +1,433 @@
+{
+ "what": "Ticket 38, part B: for each group of columns of each of the 63 stored layers of a trade day's branch (root-rows-20231002 named here), where it goes and what shows it. Written by the main session from the plan's foot and the reports of reviewer run 203 and scout runs 207 and 208; nothing was calculated and no row was read to make it.",
+ "rules": [
+  "A row of the packet is handed to a decider only if it is of one of the four trade days, from 18:00 Eastern the evening before to the moment; rows of the 17:00 to 18:00 stretch and of the Sunday start-up are named, never handed over.",
+  "No entry is a guess: an entry marked UNTIL ITS CODE IS READ stays in the afterwards layer, so nothing is dropped and nothing leaks; it moves to the packet only by a later line of this file that names the code.",
+  "Every column of every layer is in exactly one entry; the check of part E asserts it against the stored footers, and a column no entry names fails the check.",
+  "This file is only added to: a changed entry is a new line in `changes`, with its date, its reason and the run that showed it."
+ ],
+ "layers_counted": 63,
+ "entries": [
+  {
+   "layer": "rows",
+   "columns": "all 408 (sections A to E and G)",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "root/rows.py:56, :66, :74, :81; root/DECLARED_CONSTANTS.md:177-190 and root/outside.py:111 (an outside figure is the latest known at or before the row's received time); root/pin.py:146-161 (the three x06 expiry columns are known from the open of the row's trade day). Sections D and E were read by name only (reviewer run 203, item 2): the reviewer of the change reads them"
+  },
+  {
+   "layer": "calc-book_totals",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-chain_peaks",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-flow_peak",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-leg_peaks",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-move_steps",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-open_stories",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-outside_changes",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-peak_links",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-peak_story",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-quote_peaks",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-quote_runs",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-refills",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-resting",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-sweeps",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-together",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-turn_peaks",
+   "columns": "all",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick"
+  },
+  {
+   "layer": "calc-research_columns",
+   "columns": "position_on_tape, dipole_60s, exhaustion_20s, every info_ column and the division flag (the 12 that are not block columns)",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "root/research_columns.py:104-114 with root/research_threads.py:157-169 (the last read at or before the tick, the tape position breaking a tie)"
+  },
+  {
+   "layer": "calc-research_columns",
+   "columns": "the 316 block columns: every column whose name begins leg__, bid_run__, ask_run__, hump__ or hump_between_ticks__",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "root/research_columns.py:135-174: how a move or a hump ENDED is written on the tick where it BEGAN (reviewer run 203)"
+  },
+  {
+   "layer": "dipole-peaks",
+   "columns": "position_on_tape, dipole_peak_facts_known",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "scout run 207, ../scout-20261124/SCOUT_RUN_207_TICKET_38_PER_TICK_LAYERS.md (each writer quoted): no per-tick column is filled at a later tick, item 17"
+  },
+  {
+   "layer": "dipole-peaks",
+   "columns": "native_dipoles_known_plus, native_dipoles_known_minus, native_dipoles_known_no_polarity",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "root/dipole_peaks.py:165-185, :223-233: the counts are keyed by a polarity taken from the final value of a shared record, which Native may have written only on its closing line. NOT CHECKED ON THE DATA; they move to the packet if the data shows the recognized line already carries the polarity (his question on the sheet)"
+  },
+  {
+   "layer": "dipole-peaks-facts",
+   "columns": "every column except the four below and the three polarity counts",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 16 (line() at root/dipole_peaks.py:198-215)"
+  },
+  {
+   "layer": "dipole-peaks-facts",
+   "columns": "native_polarity, native_magnitude, native_terminal_phase, native_stage_count, dipoles_known_plus, dipoles_known_minus, dipoles_known_no_polarity",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "root/dipole_peaks.py:170-181, :204, :211-212, :223-233 (the same shared record; the phase and stage count come only from Native's closing line)"
+  },
+  {
+   "layer": "calc-chain_peaks-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 1: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-chain_peaks-before",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 2: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-leg_peaks-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 3: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-move_steps-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 4: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-outside_changes-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 5: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-peak_links-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 6: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-peak_story-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 7: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-quote_peaks-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 8: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-quote_runs-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 9: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-refills-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 10: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-resting-ahead",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 11: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-resting-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 12: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-sweeps-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 13: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-together-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 14: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-turn_peaks-facts",
+   "columns": "all",
+   "placed": "packet: placed by known_received_time_ns, known_position breaking a tie, at or before the signal's own tick",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section A item 15: ROW WRITTEN AT ITS KNOWN TICK"
+  },
+  {
+   "layer": "calc-chain_peaks-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "calc-leg_peaks-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "calc-peak_links-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "calc-peak_story-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "calc-quote_runs-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "calc-sweeps-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "calc-together-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "calc-turn_peaks-open-at-the-end",
+   "columns": "all",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section B: written after the last tick from what is still open"
+  },
+  {
+   "layer": "crypto-ng-tick-lean-60s",
+   "columns": "all",
+   "placed": "packet: placed by moment_received_ns, position_on_tape breaking a tie, at or before the signal's own tick",
+   "shown_by": "crypto_ng/tick.py:77-122 (scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section C)"
+  },
+  {
+   "layer": "crypto-ng-tick-line-20s",
+   "columns": "all",
+   "placed": "packet: placed by moment_received_ns, position_on_tape breaking a tie, at or before the signal's own tick",
+   "shown_by": "crypto_ng/tick.py:77-122 (scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section C)"
+  },
+  {
+   "layer": "info-measure",
+   "columns": "all",
+   "placed": "packet: placed by moment_received_ns, position_on_tape breaking a tie, at or before the signal's own tick",
+   "shown_by": "root/info_measure.py:130-190 (scout run 208, ../scout-20261124/SCOUT_RUN_208_TICKET_38_FACTS_AND_OTHER_TABLES.md, section C)"
+  },
+  {
+   "layer": "crypto-ng-tick-humps",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/crypto_ng_tick.py:273-305: began = moment[k], ended = moment[j+1]; whether the ended read is the read at which the end became known is asked of scout run 236; if so: packet: placed by ended_received_ns, STRICTLY earlier than the signal's nanosecond (the row carries no tape position for its end)"
+  },
+  {
+   "layer": "research-humps",
+   "columns": "every column except the next_ columns",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/research_threads.py:295-361; the same question as for crypto-ng-tick-humps; if so: packet: placed by ended_received_ns, STRICTLY earlier than the signal's nanosecond (the row carries no tape position for its end)"
+  },
+  {
+   "layer": "research-humps",
+   "columns": "every column whose name begins next_",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "root/research_threads.py:337-359: the nearest step or trade AFTER the hump's start, which can be after its end"
+  },
+  {
+   "layer": "research-moves",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/research_threads.py:219-283: the end columns are set at :262-268; whether end_received_ns is the tick the end became KNOWN is asked of scout run 236. A move's steps and its end already reach the packet at their known ticks through calc-move_steps-facts"
+  },
+  {
+   "layer": "crypto-ng-tick-turns",
+   "columns": "the mark columns (marked_received_ns, marked_at, lean_at_mark, furthest_received_ns, lean_at_furthest and the row's other columns at the mark)",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "crypto_ng/tick.py:136-157; reviewer run 203 read 'furthest' as after the mark, scout run 208 as at the mark read: asked of scout run 236. The turn is made with the program's turn amount: whether a turn mark is a strategy input is his"
+  },
+  {
+   "layer": "crypto-ng-tick-turns",
+   "columns": "what_became_of_it",
+   "placed": "afterwards layer: kept, joined to every decision, out of the packet a decider reads at the instant",
+   "shown_by": "root/crypto_ng_tick.py:439 with crypto_ng/tick.py:187-223: set from what came later"
+  },
+  {
+   "layer": "crypto-ng-tick-turns",
+   "columns": "program_trade",
+   "placed": "the crypto and ng program's own trades: out of the packet and out of the afterwards layer (his rule, observation and verification only; Claude's reading, his to correct)",
+   "shown_by": "root/crypto_ng_tick.py:434, :439"
+  },
+  {
+   "layer": "crypto-ng-tick-program-trades",
+   "columns": "all",
+   "placed": "the crypto and ng program's own trades: out of the packet and out of the afterwards layer (his rule, observation and verification only; Claude's reading, his to correct)",
+   "shown_by": "root/crypto_ng_tick.py:447-458"
+  },
+  {
+   "layer": "crypto-ng-tick-tape-trades",
+   "columns": "position_on_tape, received_time_ns and the flow columns at the trade's own read",
+   "placed": "packet: placed by the row's own tick (its received time first, its position on the tape breaking a tie, at or before the signal's own tick)",
+   "shown_by": "root/crypto_ng_tick.py:476-486"
+  },
+  {
+   "layer": "crypto-ng-tick-tape-trades",
+   "columns": "program_trade_under_way, starts_program_trade, ends_program_trade",
+   "placed": "the crypto and ng program's own trades: out of the packet and out of the afterwards layer (his rule, observation and verification only; Claude's reading, his to correct)",
+   "shown_by": "root/crypto_ng_tick.py:463-474, :490"
+  },
+  {
+   "layer": "trade-renders-index",
+   "columns": "all",
+   "placed": "the crypto and ng program's own trades: out of the packet and out of the afterwards layer (his rule, observation and verification only; Claude's reading, his to correct)",
+   "shown_by": "the pictures of the program's own trades (reviewer run 203); its writer is asked of scout run 236"
+  },
+  {
+   "layer": "dipoles-pinned",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/dipole_renders.py:81-94, :112-136: Native's fields are from the LAST Native line that carries them; the writer at about :300-340 is not read"
+  },
+  {
+   "layer": "leg-renders-index",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/leg_renders.py:88-107, :136-172, :312-316: the end columns and the picture run to the leg's end; which columns are whole at known_received_ns is not read. A leg's facts already reach the packet through calc-leg_peaks-facts"
+  },
+  {
+   "layer": "peak-lives",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "no writer under Markets root/ (the layer sits in a folder named desktop); the record of its making is asked of scout run 236"
+  },
+  {
+   "layer": "research-trace-first-steps",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/research_trace.py: not reached by either scout"
+  },
+  {
+   "layer": "vendor-restatements",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/store.py:41-42, :145-158: whether received_time_ns is the restatement's own is not read"
+  },
+  {
+   "layer": "book-pictures",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/store.py:34-37, :115-132: took_place_received_time_ns is not traced. The book at each tick already reaches the packet through section D of the rows"
+  },
+  {
+   "layer": "trade-legs-6pm-to-8pm-legs",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/trade_legs.py:90-181, read in part; these tables are on the 10-02 and 10-17 daily branches only (his question on the sheet)"
+  },
+  {
+   "layer": "trade-legs-6pm-to-8pm-stretches",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/trade_legs.py:90-181, read in part; these tables are on the 10-02 and 10-17 daily branches only (his question on the sheet)"
+  },
+  {
+   "layer": "trade-legs-6pm-to-8pm-trades",
+   "columns": "all",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "root/trade_legs.py:90-181, read in part; these tables are on the 10-02 and 10-17 daily branches only (his question on the sheet)"
+  },
+  {
+   "layer": "native-episodes",
+   "columns": "all (a jsonl file: Native's own lines)",
+   "placed": "afterwards layer UNTIL ITS CODE IS READ (scout run 236): no column goes to the packet on a guess",
+   "shown_by": "Native's later-written columns go to the afterwards layer on his word (the decisions file, line 7245); which fields of a line are written at its own emitted_at_recv_ns is asked of scout run 236"
+  }
+ ],
+ "changes": []
+}
