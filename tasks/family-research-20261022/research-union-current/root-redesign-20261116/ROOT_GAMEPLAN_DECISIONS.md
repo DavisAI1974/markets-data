@@ -9119,3 +9119,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   locates what is stored and built for it (its auditor 389; limits in git first: 35 tool calls, 250,000 tokens, 20
   minutes; 12, 120,000, 15), then the main session's plan, then the reviewer's read of the plan (it touches
   `root/calcs` and the tape), then his go. PUT TO HIM: what counts as "after".
+- TICKET 45, THE 23 MARKED TICKETS: ALL FOUR READERS ARE BACK AND RECORDED (runs 374 to 377; each one's findings file kept
+  as it wrote it under `paper-trading-20261123/reviews-20261124/ticket-45-readers-20261129/`; their auditors 378 and
+  379 are out). No reader ran a check file. WHAT THE TWO READERS OF EACH TICKET SAY, each its own word:
+  - EVERY PIECE OF THE DONE-LINE HAS EVIDENCE IN GIT, by both readers: 03b, 03, 04, 15, 16, 21, 25, 26, 27, 30, 31, 32,
+    37, 38, 43, 46.
+  - THE TICKET FILE ITSELF SAYS A PIECE IS NOT DONE, by both readers: 02 (each of the ten claims is registered as after
+    an outcome was seen), 13 (closed on his word "As is"), 18 (stopping at a limit, replaced by his word).
+  - THE TWO READERS DIFFER: 01 (reader two: no later proposal yet; reader one: every piece has evidence), 06 (reader
+    one: the real graph holds no CONTRADICTS link, as the file says; reader two: every piece has evidence, with the
+    same fact noted), 14 (reader one: no commits named for builder runs 238, 242 and 246; reader two: every piece
+    has evidence, the platform ids not named), 19 (reader one: runs 1 to 106 have no exact figures, as the file
+    says; reader two: every piece has evidence).
+  NO READER NAMED A MARKED TICKET WHOSE DONE-LINE HAS A PIECE WITH NO EVIDENCE that the ticket file does not itself
+  say; ticket 14's commit ids are owed to its file by the main session. FOR A BUILDER, beyond any done-line, each
+  from a reader: `tools/ratchet/file_proposer.py:122` calls `may_see_outcome` without the run (both readers of that
+  half); `tools/kgraph/verify.py:55` knows an after-the-fact root by its name only; the 22 held pairs of ticket 46
+  are only in a file and on no Task line. FOR THE MAIN SESSION: ticket 43's markets-data id `2b6ddcec` is on its
+  remote branch only (as he said: it stays there); ticket 46 names run 209 where its state names 202, and 22 held
+  pairs where the review gave 21 and 1 not shown; the evidence windows of tickets 15, 19 and 31 end before today.
+  These are put on the list for the close; none is acted on without its ticket.
