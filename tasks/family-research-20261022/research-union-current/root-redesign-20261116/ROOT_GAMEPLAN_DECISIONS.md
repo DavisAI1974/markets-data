@@ -10243,3 +10243,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   close goes at the tick's own book as the give-back's did. LEFT TO HIM by the plan: which line is the flow (the
   60-second dipole, the lean, or the 20-second line); whether a side-of-zero read is a ground; which wording of the
   done-line holds; and the plan's own leans.
+- HIS WORDS (Greg, 2026-11-29, thirty-fourth session), after the plan for ticket 50 was put to him: "We need to get group of
+  agents working in parallel on the tickets not just one thing at a time". DECIDED BY HIM, said again: GROUPS OF AGENTS
+  WORK ON THE TICKETS AT THE SAME TIME; the session is not to run one ticket's agents and wait. NOT an answer to the
+  plan for ticket 50 (A, B, C and its leans are still his). THE MAIN SESSION'S FAULT, said as it is: this session sent
+  out ticket 50's group alone and left the other unmarked tickets standing, though the drop-in's one job is the
+  tickets by group, groups at the same time.
