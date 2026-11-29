@@ -1,0 +1,281 @@
+{
+ "what": "Each trade of run 9c738b138d67400ab24718466c34041f with its own rule's written close signal laid beside it, read from the run's kept journal and its sheet of every trade. Counts of trades; no rate, no average, no total. A result 'at the quote' is one contract closed at the best bid (a buy) or best offer (a sell) of the close signal's own row: gross, no fee, no walking of the book. PROVISIONAL.",
+ "trades": 534,
+ "rules_own_close_is_the_end_of_the_stretch": 7,
+ "trades_the_give_back_closed": {
+  "n": 192,
+  "rules_own_close_fell": {
+   "after the close in the run": 4,
+   "before the close in the run": 184,
+   "the same tick the close in the run": 4
+  },
+  "result_in_the_run_ticks": {
+   "-9": 3,
+   "-8": 3,
+   "-7": 15,
+   "-6": 15,
+   "-5": 3,
+   "-4": 6,
+   "-2": 8,
+   "-1": 57,
+   "0": 52,
+   "1": 22,
+   "2": 8
+  },
+  "result_at_the_rules_own_close_ticks": {
+   "-8": 3,
+   "-7": 4,
+   "-6": 6,
+   "-5": 12,
+   "-4": 23,
+   "-3": 29,
+   "-2": 41,
+   "-1": 56,
+   "0": 1,
+   "1": 17
+  },
+  "each_trade_against_itself": {
+   "lower at the rule's own close": 119,
+   "the same": 22,
+   "higher at the rule's own close": 51
+  }
+ },
+ "trades_the_give_back_never_closed": {
+  "n": 335,
+  "note": "in the run these stood open to the stop, which is not trade data",
+  "stood_at_the_stop_ticks": {
+   "-16": 6,
+   "-15": 12,
+   "-14": 9,
+   "-13": 24,
+   "-12": 30,
+   "-11": 33,
+   "-10": 53,
+   "-9": 23,
+   "-8": 37,
+   "-7": 33,
+   "-6": 15,
+   "-5": 1,
+   "-4": 13,
+   "-3": 20,
+   "-2": 22,
+   "-1": 4
+  },
+  "result_at_the_rules_own_close_ticks": {
+   "-6": 3,
+   "-5": 10,
+   "-4": 41,
+   "-3": 66,
+   "-2": 116,
+   "-1": 80,
+   "0": 11,
+   "1": 6,
+   "2": 1,
+   "4": 1
+  },
+  "each_trade_against_itself": {
+   "higher at the rule's own close": 317,
+   "lower at the rule's own close": 6,
+   "the same": 12
+  }
+ },
+ "by_side": {
+  "buy": {
+   "n": 309,
+   "result_at_the_rules_own_close_ticks": {
+    "-8": 3,
+    "-7": 4,
+    "-6": 9,
+    "-5": 15,
+    "-4": 41,
+    "-3": 49,
+    "-2": 94,
+    "-1": 76,
+    "0": 9,
+    "1": 9
+   }
+  },
+  "sell": {
+   "n": 218,
+   "result_at_the_rules_own_close_ticks": {
+    "-5": 7,
+    "-4": 23,
+    "-3": 46,
+    "-2": 63,
+    "-1": 60,
+    "0": 3,
+    "1": 14,
+    "2": 1,
+    "4": 1
+   }
+  }
+ },
+ "held_seconds_to_rules_own_close": {
+  "under_10": 335,
+  "from_10_to_60": 144,
+  "from_60_to_300": 40,
+  "over_300": 8
+ },
+ "by_signal_rule": {
+  "CL01": {
+   "trades": 8,
+   "result_at_the_rules_own_close_ticks": {
+    "-2": 8
+   }
+  },
+  "CL02": {
+   "trades": 44,
+   "result_at_the_rules_own_close_ticks": {
+    "-7": 3,
+    "-4": 3,
+    "-3": 12,
+    "-2": 12,
+    "-1": 9,
+    "1": 5
+   }
+  },
+  "CL03": {
+   "trades": 65,
+   "result_at_the_rules_own_close_ticks": {
+    "-8": 3,
+    "-7": 1,
+    "-5": 4,
+    "-3": 15,
+    "-2": 40,
+    "-1": 2
+   }
+  },
+  "CL04": {
+   "trades": 8,
+   "result_at_the_rules_own_close_ticks": {
+    "-2": 4,
+    "-1": 4
+   }
+  },
+  "CL05": {
+   "trades": 32,
+   "result_at_the_rules_own_close_ticks": {
+    "-4": 7,
+    "-3": 5,
+    "-2": 8,
+    "-1": 8,
+    "0": 4
+   }
+  },
+  "CL06": {
+   "trades": 36,
+   "result_at_the_rules_own_close_ticks": {
+    "-6": 3,
+    "-5": 1,
+    "-4": 4,
+    "-3": 7,
+    "-2": 15,
+    "-1": 6
+   }
+  },
+  "CL07": {
+   "trades": 40,
+   "result_at_the_rules_own_close_ticks": {
+    "-5": 3,
+    "-4": 1,
+    "-2": 16,
+    "-1": 16,
+    "0": 4
+   }
+  },
+  "CL08": {
+   "trades": 19,
+   "result_at_the_rules_own_close_ticks": {
+    "-3": 6,
+    "-2": 5,
+    "-1": 8
+   }
+  },
+  "CL09": {
+   "trades": 107,
+   "result_at_the_rules_own_close_ticks": {
+    "-6": 3,
+    "-5": 9,
+    "-4": 12,
+    "-3": 18,
+    "-2": 12,
+    "-1": 38,
+    "0": 3,
+    "1": 10,
+    "2": 1,
+    "4": 1
+   }
+  },
+  "CL10": {
+   "trades": 16,
+   "result_at_the_rules_own_close_ticks": {
+    "-4": 4,
+    "-2": 4,
+    "-1": 4,
+    "1": 4
+   }
+  },
+  "CL11": {
+   "trades": 68,
+   "result_at_the_rules_own_close_ticks": {
+    "-5": 4,
+    "-4": 22,
+    "-3": 18,
+    "-2": 4,
+    "-1": 20
+   }
+  },
+  "CL13": {
+   "trades": 4,
+   "result_at_the_rules_own_close_ticks": {
+    "-3": 3,
+    "-2": 1
+   }
+  },
+  "CL14": {
+   "trades": 24,
+   "result_at_the_rules_own_close_ticks": {
+    "-2": 11,
+    "-1": 13
+   }
+  },
+  "CL15": {
+   "trades": 28,
+   "result_at_the_rules_own_close_ticks": {
+    "-6": 3,
+    "-5": 1,
+    "-4": 4,
+    "-3": 10,
+    "-2": 6,
+    "1": 4
+   }
+  },
+  "CX03": {
+   "trades": 12,
+   "result_at_the_rules_own_close_ticks": {
+    "-4": 3,
+    "-3": 1,
+    "-1": 8
+   }
+  },
+  "CX04": {
+   "trades": 8,
+   "result_at_the_rules_own_close_ticks": {
+    "-2": 8
+   }
+  },
+  "CX07": {
+   "trades": 4,
+   "result_at_the_rules_own_close_ticks": {
+    "-4": 4
+   }
+  },
+  "CX10": {
+   "trades": 4,
+   "result_at_the_rules_own_close_ticks": {
+    "-2": 3,
+    "0": 1
+   }
+  }
+ }
+}
