@@ -1,8 +1,8 @@
-# Builder run 368 (Sonnet): tickets 07 and 08, the ties (both hand-backs)
+# Builder run 368 (Sonnet): tickets 07 and 08, the ties (all three hand-backs)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 368 (Sonnet): tickets 07 and 08, the ties
 
@@ -107,7 +107,7 @@ Run from a committed working copy, because the store refuses uncommitted code on
 - One TaskStop attempt failed because the tool is not available.
 - Read, Edit, Write, Grep and Glob: 0.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 Builder run 368, second hand-back: the checks now read the graph at 94d4f788.
 
@@ -127,3 +127,20 @@ I ran no other check file and did not run test_stage7f.
 **Tool calls (this stretch):** 5 Bash (one was the python edit, two were the background run and its waits), 0 other tools.
 
 The working copy /home/user/wt/b368 and /home/user/tmp-claims/368 are kept for the reviewer's points.
+
+## Hand-back 3 of 3
+
+Builder run 368, third hand-back: V1 and V2 are done and pushed, and the working copy and scratch folders are removed.
+
+**V1, `d1e11cc`.** The edge of a tie now carries `also_in_sections`, a list of {line, heading text} for every other section the claim stands in. In the real record that is one claim of CL09 (sections 103 and 206). A new check asserts it on that edge and asserts an empty list on a CL01 edge. The store took the attribute. Put-back: I removed the attribute from the edge, and the check failed with `KeyError: 'also_in_sections'`.
+
+**V2, `50b42f1`.** I chose to bring the check to the named commit. A new fixture `dirs_at` archives the two documents at 94d4f788 into a scratch folder, and the grounding-count check reads those instead of the working tree.
+- A new check shows the asks follow the document as it stands. In a copy at 94d4f788, one word of the quote of CL15's first tied claim becomes XQZ.
+- CL15 then asks, and every version that newly asks has a tied claim on the changed line.
+- Put-back: I removed the substitution, and the check failed with `assert (20 == 20 and ('rulever:platform:CL15@1757145fa7') in set())`.
+
+**Whole file, once, on tip `50b42f1`:** `25 passed in 226.17s (0:03:46)`, with `MARKETS_DATA=/home/user/markets-data` and no RULE_TIES_GRAPH.
+
+**Push and cleanup:** both commits are on the remote, and `git status --short` was empty. I removed /home/user/wt/b368, /home/user/tmp-pytest/368* and /home/user/tmp-graph/362, and kept /home/user/tmp-claims/368.
+
+**Tool calls this stretch:** 11 Bash, 0 other tools; 3 of them ran in the background.
