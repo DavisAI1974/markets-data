@@ -9004,3 +9004,33 @@ figure. To bring back when the work reaches what moves the market and price-curv
   runs go on. TAKEN AS: each is sent on by message, THE SAME RUN (builder 358, builder 362, auditor 326), with his
   rule put to it: it runs the checks of what it changes and no other check file. The rule is added to the standing
   brief's section of this session.
+- THE THREE STOPPED RUNS COULD NOT BE SENT ON (the harness answers "was stopped and won't be resumed"). Each started
+  again under a new number with the same limits, its plan in git first (markets-data `101f1a23`), told to him: builder
+  367 (for 358), builder 368 (for 362), auditor 369 (for 326), each brief with his rule at its foot. The stopped runs
+  358, 362 and 326 are recorded as stopped by him, each with its kept transcript and no report (358: 5 replies, 6
+  tool calls, 420 s; 362: 11 and 11, 103 s; 326: 4 and 5, 23 s); 326 is said in its newest line as what it was (an
+  auditor's run stopped before any report) so it does not stand as an auditor that owes one; all three are named in
+  their tickets' lists and wait for an auditor's row (run 359 for 358 and 326, run 364 for 362).
+- AUDITOR 369 HANDED BACK AND IS RECORDED (reviewer 325: no limit passed; THE SEAL HELD: nothing outside the brief's
+  may-list was opened or searched; all sixteen files valid with the nine keys and no judgement word; it wrote
+  scratchpad copies of the files it compared, which its brief did not allow).
+- THE MAIN SESSION'S OWN RUN OF `test_verify.py` WHOLE ON THE TIP IS IN: Markets `080e5d3`, the data as it stands
+  (`/home/user/markets-data` at `a4ce566b`, not written to during the run): `50 passed in 1229.53s (0:20:29)`, exit
+  code 0. For ticket 09.
+- PART (b) OF THE SECOND WRITE, TRIED ON THE SCRATCH COPY that holds part (a): the copy's records brought to markets-data
+  `f55fccef`; `ingest_agent_runs`; then `defend challenge --claim <id> --file <challenge> --brief <its sealed brief>
+  --run run:0325` for each of the sixteen: every one exit code 0, each `{"new": 3, "revised": 0, "unchanged": 0}`
+  (an Evaluation and its two links); no brief was refused for its bytes, with the reads already loaded; `defend
+  undefended` then lists none.
+- THE CHECKS BEFORE THE SECOND WRITE, UNDER HIS RULE (only what is new or changed is tested): on the scratch copy that
+  holds the write, ONLY the ten check files that take what the write adds as their input (claims read from
+  documents, their sources, marks and tasks, the challenges, the graph's manifest): `test_stage4a_graph_store.py`,
+  `test_stage4b_extract.py`, `test_stage4b_resolve.py`, `test_stage4c_grounding.py`, `test_platform_scope.py`,
+  `test_decider_v2.py`, `test_stage6_swarm.py`, `test_manifest_check.py`, `test_stage5a_context.py`,
+  `test_consolidate.py`. NOT RUN AGAIN, their counts standing from the thirtieth session's run on the scratch copy
+  that held the first write (Markets `d6b9fbd`; `tickets-44-20261124/30.md`): `test_decider.py` 50,
+  `test_decider_v1.py` 4, `test_decider_afterwards.py` 13, `test_stage3_proposer.py` 23, `test_live_platform.py` 9,
+  `test_stage7d_paper.py` 9, `test_stage7d_platform.py` 5 and 1 skipped, `test_stage4b_det.py` 6 and 2 skipped,
+  `test_stage8_token_test.py` its two known failures; `test_ingest_artifacts.py` is builder 367's. THE MAIN SESSION'S
+  READING of which file reads what, his to correct: made from each file's own text (what it reads of claims,
+  evaluations, sources, reads and manifests), not from a run.
