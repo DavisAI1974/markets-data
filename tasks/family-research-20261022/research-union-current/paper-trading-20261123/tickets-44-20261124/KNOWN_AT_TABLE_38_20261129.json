@@ -557,6 +557,46 @@
    "placed": "afterwards layer (unchanged; not asked of the scout: whether these tables exist for the other trade days is his)",
    "shown_by": "the sheet, its last section",
    "replaces": "the entry or entries of this layer above that cover these columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "research-trace-first-steps",
+   "columns": "all",
+   "placed": "packet: placed by first_step_received_ns, STRICTLY earlier than the signal's nanosecond (the row's by-time read is the last read made at that nanosecond, so a row at the signal's own nanosecond can stand on a trade that comes after the signal within it)",
+   "shown_by": "root/research_trace.py:8-11, :162-177; reviewer run 286 (the one read of ticket 38), built by builder run 298; written by the main session, 2026-11-29, twenty-eighth session (its finding F1; Markets known_at.py, the entry made strict)",
+   "replaces": "the change of this layer above (placed, not strict)"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "vendor-restatements",
+   "columns": "our_book_has_this_order_the_same",
+   "placed": "packet: with the layer's other packet columns, placed by received_time_ns, STRICTLY earlier than the signal's nanosecond (the column compares the book carried to the previous file's last tick, before any tick of the new file)",
+   "shown_by": "root/rows.py:225-228; root/book.py:198-209; root/store.py:149-154; reviewer run 286 (the one read of ticket 38), built by builder run 298; written by the main session, 2026-11-29, twenty-eighth session (its finding F2)",
+   "replaces": "the change of this layer above that left this column in the afterwards layer until its code is read"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "trade-legs-6pm-to-8pm-trades",
+   "columns": "all but stretch_ordinal_from_6pm and overlapping_leg_ordinals_from_6pm",
+   "placed": "packet: placed by available_ns, the position event_end_position breaking a tie (a trade's row is known at the end of the trade's exchange event)",
+   "shown_by": "root/trade_legs.py:101-103, :173-175; reviewer run 286 (the one read of ticket 38), built by builder run 298; written by the main session, 2026-11-29, twenty-eighth session (its finding F2)",
+   "replaces": "the change above for the trade-legs tables, for this table's columns named here"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "trade-legs-6pm-to-8pm-trades",
+   "columns": "stretch_ordinal_from_6pm, overlapping_leg_ordinals_from_6pm",
+   "placed": "afterwards layer: both come from rule functions run over the whole trade day (the rule file, Markets 0408df44, was not read by the one read)",
+   "shown_by": "root/trade_legs.py:119-120; reviewer run 286 (the one read of ticket 38), built by builder run 298; written by the main session, 2026-11-29, twenty-eighth session",
+   "replaces": "the change above for the trade-legs tables, for these two columns"
+  },
+  {
+   "date": "2026-11-29",
+   "layer": "trade-legs-6pm-to-8pm-legs, -stretches",
+   "columns": "all",
+   "placed": "afterwards layer, for a reason now read and no longer 'until its code is read': each row holds the outgoing step, right_boundary (computed from the whole trade day) and crosses_8pm, and no column says when the row became known",
+   "shown_by": "root/trade_legs.py:158-166 (legs), :167-172 (stretches); reviewer run 286 (the one read of ticket 38), built by builder run 298; written by the main session, 2026-11-29, twenty-eighth session",
+   "replaces": "the change above for the trade-legs tables, for these two tables"
   }
  ]
 }
