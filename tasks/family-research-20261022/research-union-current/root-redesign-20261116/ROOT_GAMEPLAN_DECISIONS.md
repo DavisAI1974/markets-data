@@ -10263,3 +10263,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   44 and 11 (35, 300,000, 30); their auditor 445 (16, 200,000, 20). Builders for what the two scouts show can move
   follow at once, each with its plan in git first. The token limits of the five plans add to 2,700,000; with the six
   of the first group, 5,700,000.
+- SCOUT 444 IS BACK AND RECORDED (84,508 tokens by the harness; 37 tool calls against 35). WHAT IT LOCATED: (1) TICKET 45: the
+  two readers (runs 374 to 377) compared the 23 tickets marked by the thirty-first session; SIX HAVE BEEN MARKED SINCE AND
+  HAVE NOT BEEN READ BY THEM: 07, 08, 09, 12, 39, 49 (the main session's count: the 29 marked less the 23 read). (2)
+  TICKET 44: `test_manifest_check.py` reads a named commit and stands at 27 passed in the later sessions' records; what
+  keeps its box open is the token test's plan command (on hold) and the two-reader review and handoff at the close.
+  (3) TICKETS 05 AND 11: the check after a trial is written by `tools/kgraph/verify.py` (`check`, line 146; the three
+  plain fields at 226-231); nothing in the run program calls it; NO CHECK AFTER THE TRIAL EXISTS FOR RUN `9c738b13...`.
+- A THIRD GROUP SENT OUT BESIDE THE OTHERS, needing no word of his (ticket 45 is his own ask; its file: tickets are read as
+  they stand): TICKET 45'S TWO READERS ON THE SIX TICKETS MARKED SINCE: reviewer 447, reader one, the house rules (50
+  tool calls, 500,000 tokens, 60 minutes); reviewer 448, reader two, the spec (the same); their auditor 449 (16,
+  250,000, 25). Neither built any of it; neither opens the other's findings. Limits and briefs in git before either
+  starts. With these the session's token limits add to 6,950,000.
