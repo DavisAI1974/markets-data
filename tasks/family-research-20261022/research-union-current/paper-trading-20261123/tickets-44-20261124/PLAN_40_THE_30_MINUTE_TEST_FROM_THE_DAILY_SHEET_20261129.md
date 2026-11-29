@@ -266,3 +266,51 @@ FOR THE REVIEWER'S ONE READ (run 422), each with the line of code:
    whether "gross" as written above holds.
 7. Anything here that averages, pools, caps, ranks or drops a layer, hands a decider what is known only afterwards,
    or replaces instead of adding.
+
+## AFTER THE REVIEWER'S ONE READ OF THE NEXT BUILD POINT (run 422, 2026-11-29, thirty-third session). NOT RUN.
+
+Its report: `../reviews-20261124/REVIEW_RUN_422_TICKETS_40_41_05_THE_ONE_READ_OF_THE_NEXT_BUILD_POINT.md`. These are the plan's
+words from here; where they differ from the section above, these hold.
+CHECKED BY THE MAIN SESSION, because the reviewer could not reconcile it: LAST TIME'S RUN AND THE TEST ARE THE SAME HALF
+HOUR. The kept journal of `ea4c1d2e` (branch `paper-runs/ea4c1d2e7e0c43168c150c8b2aef3960`, fetched by name; 4,033 rows:
+449 signals, 1,710 paper orders, 1,684 fills) has its first tape time at 18:30:00 Eastern and its last at 19:00:00
+Eastern of 2023-10-01, the evening that opens trade day 2023-10-02. The 9,699 and 9,707 are places counted from the
+start of the first tape file; the half hour itself holds 2,271 rows. Its own start record names the plan it ran on
+(`give_back_fraction` 0.2, the plain give-back plan), the instrument (`databento_instrument_id` 150611, NGX3) and a
+maker and taker fee of 0.
+THE EIGHT POINTS FOR THE BUILDER, each the reviewer's:
+1. A row's `action` and `side` are text; `MboTape.apply` wants bytes (`feed.py:40,90-91`): the row feed encodes them. No
+   column holds the instrument id: it is taken from the execution plan's `databento_instrument_id`, the same source
+   last time's run used, and named in the run's header.
+2. THE BOOK IS FED EVERY STORED ROW FROM PLACE 0 (the first stored row is the exchange's Sunday start-up, 07:05
+   Eastern; the places run without a gap to 820,669). The rows gate and the feeder's walk leave the start-up rows
+   out, so a book seated through the walk would lack every order entered before 18:00. THE MAIN SESSION'S WORD on the
+   reviewer's question: this is the one use his standing rule allows for rows outside the trade day (seating the
+   order book). So the row feed reads the stored row files in place order for the BOOK; the rules and both deciders
+   are given only the ticks the rows gate passes, and the run proves that (the places handed to them are the
+   gate's places, none more).
+3. What the second decider reads (`state:exhaustion`, `state:dipole`, `state:before`, `state:book:bid:1`,
+   `state:book:ask:1`, the signal's own line, the journal rows of the same rule and of a suspend-additions warning)
+   is made from the stored row and the rows before it, each line with the row's OWN known time; no line's text is
+   cut and no budget is applied (`signal_packet.py:896, :1121` are not used for this question).
+   A SIGNAL FIRED BY A TIMER BETWEEN TWO ROWS has no row at its own moment: the sheet cannot say what the two lines
+   were then. It is handed the last row before it, marked as such; the second decider as it stands answers that it
+   cannot read it, and that is COUNTED as a gap of the setup, signal by signal, not worked around.
+4. The paper position handed to the decider is the venue's own (`paper_execution.py:62, 92-95`), not the rules' list.
+5. EVERY difference of the row-for-row check is kept (`feed_rows.py:549` keeps twenty today).
+6. The session's clock stop (`session.py:232`, `run_clock.py:10`) and its budgets (`session.py:440-443, 539-541`) are
+   lifted for this run through the session's own settings; where no setting exists, by the smallest change that
+   leaves last time's behaviour as the default.
+7. The every-tick answer is read from the journal rows written since the tick before (a timer's signal comes out
+   before the rules see the tick; a trade's real close is the give-back exit; a rule's own close places no order).
+8. The platform's change is one argument where the session makes its feed (`session.py:312-316`); what else reads the
+   feed (`check_prefix`, `:314`; `trial.py:334-342`) is found and named by the builder.
+FOR THE AFTERWARDS RECORD: `tools/decider/afterwards.py` reads quotes and prints only. WITH or AGAINST after each take
+and skip is written from it; THE STEPS LEFT are laid beside it from ticket 48's table when that has his go, by the
+tick's place (it is the same reading of the same stored step lines), and until then the column is named and empty.
+GROSS, as the reviewer read it: a fill's price is the venue's last price, no fee is in a fill row and the plan's fees
+are 0; the fill itself rests on the venue's own fill model (its place in the queue), as last time. Each trade's figure
+stands beside the row's own bid and offer.
+USED AS BUILT: the walk (the known-at handing, the carried-in count, the count of rows), the size of a question, the
+timing of a tick and whether it kept up, the go file's reader, the two lines' comparison; the feeder's own second
+copy of the rules stays only as a cross-check.
