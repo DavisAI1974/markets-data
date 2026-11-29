@@ -9612,3 +9612,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   417, the one read (40, 450,000, 60), auditor 418 (16, 200,000, 20). The builder runs NO pass of the stretch: its
   checks use at most the first 50 rows of the stretch and keep no decision or trade as a result. THE RUN OF THE
   WHOLE STRETCH IS PUT TO HIM for his go, without limits as he said.
+- HE SENT SIX SCREENSHOTS (Greg, 2026-11-29, thirty-second session: "Here's some sample screenshots"), kept in git as he
+  sent them (`paper-trading-20261123/screenshots-20261129/greg-sample-1...6`): the phone page of the earlier paper run
+  `ea4c1d2e7e0c43168c150c8b2aef3960` (trade day 2023-10-02; "stopped 30 minutes after the first paced record, as set at
+  the start"; last processed tape position 9706): the price drawn as the tape goes by (the market's traded price and
+  our paper fills), and under it each trade listed by its rule and side with its time in to the nanosecond, the bid
+  and ask, the rule's reason, and its time out. NO DECISION IN HIS WORDS. TAKEN AS, put to him to confirm: this is what
+  a 30 minute run looks like to him, and the test fed from the sheet is to be seen the same way: paced at the
+  tape's own time and drawn on that page, each trade under its rule. WHAT THE MAIN SESSION DID AT ONCE: builder 416's
+  brief got two added points before it started (a rule's event in the tick record carries the same keys as the
+  platform's journal signal row, so the page's own reader can draw a run of the feeder later; an option to release
+  each tick at its own received time, so 30 minutes of tape take 30 minutes). WHAT IS HIS, put to him: on that page
+  "our paper fills" were made by the platform's matching engine; the test fed from the sheet has no matching
+  engine, so a trade there is a mark at the row's own bid and offer, not a fill; and drawing a run on the page
+  means its journal is published to a branch of markets-data while it runs, which is part of the run's go.
+- BUILDER 416 IS OUT (the feeder; limits told: 90 tool calls, 900,000 tokens, 180 minutes). Auditor 415 is recorded.
