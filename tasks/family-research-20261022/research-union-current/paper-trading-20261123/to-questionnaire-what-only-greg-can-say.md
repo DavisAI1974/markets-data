@@ -109,8 +109,26 @@ The detail is at the foot of `tickets-44-20261124/PLAN_38_EVERY_LAYER_20261124.m
 
 ### Ticket 46's last step, the consolidation run on the real graph: all 2,694 claims of 15 reads are "not yet"; the candidate pairs to be read come to 16,057 (7.9 MB, about two million tokens of reading on Sonnet); the hand pass of 2026-11-24 found 32 links. Run that read as it is, or first have a builder narrow the candidate rule (the reviewer found it reaches 22 of the 32 and floods the rest), then run it?
 
->
+> ANSWERED by him 2026-11-29: "Narrow the rule first, then run it". Done: ticket 46 is marked.
 
 ### Ticket 13 asks that every builder show its diff and wait for the main session's go. Every builder brief since the twenty-fifth session has said "the brief is the go", each change pushed as a commit marked PROPOSED and read by the reviewer afterwards, and today you said builders are not to stop. Keep it that way and close ticket 13 as answered by that, or go back to diff first?
+
+>
+
+## ADDED 2026-11-29, at the close of the twenty-seventh session: four more. None holds a builder.
+
+### The platform's workflow runs its job only when YOU press the button (its line asks that the person who started it is DavisAI1974, on a first attempt). You asked whether you can set things up so Claude does the workflow. Claude has a tool that can try to start a workflow and has not used it, because that line is your rule. May Claude try to start a run itself when you have given a go for that run (a go file in git, as now)? If GitHub does not count Claude's start as yours the job is skipped and nothing runs; making it count would mean changing that line, which is also yours to say.
+
+>
+
+### The graph's file of agent runs (`graph/nodes/AgentRun.jsonl`) holds repeated lines: until today's fix, every load wrote every earlier revision of a run again. Nothing it says is wrong; it is longer than it should be. Take the repeated lines out (a deletion, so it is yours to say), or leave them?
+
+>
+
+### Seven pairs the reviewer judged true (a later line standing over an earlier one) were refused by the graph's own order rule: both lines are of 2026-11-24, in two different files, and the rule reads their order the other way. Leave them refused, or may a link be made by hand for each with the reviewer's reason written on it?
+
+>
+
+### Ticket 32's test asks a fresh agent "the 15 questions". They were never written down: only their topics are on record, and the two earlier tests' transcripts were not kept. The next session writes them into git from the topics on record. If fewer than 15 can be recovered, do you want to name the missing ones, or is the recovered list the test?
 
 >
