@@ -165,3 +165,11 @@ You said "16 retire the 3" and the three agent files are removed. The ticket als
 
 ### The second written decider (ticket 39) has no real state to be checked on until the first pass on tape. Is that as you want it?
 The data at the signal reaches a question only in a run with answers on, and none has been made. Its checks put stand-in states on real signal rows, each marked as changed; the state values in those checks are not market data. The first check on a real state is the 30 minute test (ticket 40), which is your go.
+
+## ANSWERED BY HIM, 2026-11-29 (thirtieth session): not asked again
+
+- Ticket 13 (keep "the brief is the go" and close it, or back to diff first): "As is". The brief stays the go; ticket 13 is closed as answered by that.
+- The `aws-mcp` entry of Markets `.mcp.json`: "Remove it". Removed by a builder (run 341).
+- Skip or take when a packet gives no ground: "Do what is best" (and before it: "If we don't have a good signal we should skip"). Left to the main session; its choice and the reason are in the decisions file under "## Thirtieth session": the rule's signal is the ground to take; a decider skips when the packet speaks against it, and skips when the packet does not hold what it needs to read at the signal's tick; with the state there and nothing against, it takes. His to correct.
+- Ticket 20 (the documents that hold the missing answers): "Go: read them". Taken as the three documents ticket 20's file names (the build checklist, ticket 44's file, the newest start page); not the 97 of ticket 28 and not the reads of tickets 07 and 08.
+- "don't have agents stop processes because of limits. They can go through to finish tasks": said again; at the head of every brief.

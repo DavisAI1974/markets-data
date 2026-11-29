@@ -8751,3 +8751,33 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - THE FOUR AGENT TYPES LOADED at that message. Sent then, each with the brief written for it before: reviewer 333
   (ticket 09, the one read) and scouts 337, 338 and 339 (ticket 20's three reads, extraction mode). Their plans
   were in git at `38d2703c` and `9dc6d0eb` before any started.
+- HIS ANSWERS TO THE FIRST THREE (Greg, 2026-11-29, thirtieth session: "1. As is 2. Remove it 3. Do what is best
+  And go for start agents"):
+  - TICKET 13: "As is". DECIDED BY HIM: the brief stays the go; a builder does not show its diff and wait; each
+    change is a commit marked PROPOSED that a reviewer reads afterwards. Ticket 13 is closed as answered by that.
+  - THE `aws-mcp` ENTRY of Markets `.mcp.json`: "Remove it". DECIDED BY HIM. By a builder (run 341; its auditor
+    342), one commit marked PROPOSED on the session's branch; the entry stays in git's history; the bucket, its
+    data, the S3 code paths and `deploy/aws/` are not touched. Limits, in git before it starts: 15 tool calls,
+    150,000 tokens, 15 minutes; the auditor 12, 120,000, 15 minutes.
+  - SKIP OR TAKE ON NO GROUND: "Do what is best" (his earlier words to the same question: "If we don't have a good
+    signal we should skip"). LEFT TO THE MAIN SESSION BY HIM. THE MAIN SESSION'S CHOICE, his to correct, with its
+    reason: the two texts use "no ground" for two different things. A written program's conditions are all
+    grounds to SKIP, and "no ground" there means "nothing speaks against the rule's signal"; set to skip, the
+    second decider would skip every signal and a trial of it would show nothing. So ONE RULE, said the same way
+    in both texts and held by the second decider: (1) the rule's own signal is the ground to take; (2) a decider
+    skips when something in the packet speaks against the signal, and says what; (3) a decider SKIPS when the
+    packet does not hold what it needs to read at the signal's tick (no state at the tick, no signal line): it
+    cannot read, so it does not trade ("if we don't have a good signal we should skip"); (4) with the state there
+    and nothing against, the signal stands and the answer is take. What changes: the second decider's answer for
+    case (3), from take to skip; the door's line to a live decider (`tools/decider/serve.py` line 173) and the
+    rules given to the agent that writes a program (`tools/ratchet/file_proposer.py` line 56), brought to these
+    words; the second decider's claim that states the no-ground answer, written again by the builder as proposer
+    BEFORE the fifteen are registered on the real graph. What does not change: the first decider (registered and
+    challenged; nothing replaced), which is named as taking in case (3). By a builder (run 343; its auditor 344).
+    Limits, in git before it starts: 50 tool calls, 500,000 tokens, 60 minutes; the auditor 14, 150,000, 15
+    minutes. THE WRITE INTO THE REAL GRAPH WAITS FOR RUN 343: the scratch copy is made again with its commits and
+    its claim files, and every check file is run on that.
+  - "AND GO FOR START AGENTS": taken as his standing word said again (an agent of the four kinds starts once its
+    limits are written, pushed and told to him; no reply is waited for). Not a go for the engine, the tape, a
+    paper run, the 30 minute test, a swarm or a token test.
+- SCOUT RUN 338 HANDED BACK (ticket 44's file read into claims, JSON only, one tool call).
