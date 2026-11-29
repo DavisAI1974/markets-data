@@ -190,3 +190,17 @@ the diff and wait" is brought to his "As is". Ticket 28: "Not yet". The gos: the
   files are all in on the scratch copy (fifteen clean; `test_stage8_token_test.py` its two known failures;
   `test_stage5a_context.py` 18 and 2 expected failures, `test_live_platform.py` 9). The four long files were
   running. A line below this one says whether the real write was then made; if there is none, it was not.
+- THE REAL WRITE WAS THEN MADE (2026-11-29, thirtieth session, the session kept going on his word): THE FIRST WRITE
+  IS ON THE REAL GRAPH, markets-data `9ca710bc`, all twenty-one commands exit code 0; the sixteen claims of the
+  second decider are registered; TICKET 30 IS MARKED (TWENTY-THREE of the 48: add 30 to the list at the top). So
+  the section "THE RULE FOR A WRITE ... where the first write stands" above is DONE: do NOT make the first write
+  again. What ticket 30's commands printed and the suite's counts are at the foot of `tickets-44-20261124/30.md`.
+  BUILDER RUN 335 HANDED BACK AND IS RECORDED (six commits, Markets `96ded7b` to `080e5d3`, each checked in git;
+  its auditor 336 is owed). Markets' head: `080e5d3`. THE NEXT SESSION'S ORDER: (1) auditors 336, 356, 357; (2) a
+  builder for the four checks of `test_ingest_artifacts.py` that stand on a record that grew (30.md names them);
+  (3) the main session's own runs on the tip for ticket 09 (`test_ingest_decisions.py` whole, `test_verify.py`
+  whole) and its box; (4) the sixteen sealed briefs (`defend challenge-brief`), reviewer 325, auditor 326; (5) THE
+  SECOND WRITE (the fourteen reads and the sixteen challenges), scratch copy and suite first; box 39. The branch
+  `graph-scratch/first-write-20261129` (`4ccbc448`) is the scratch copy's graph of before the real write: kept,
+  not used. [R5] of builder 335: a decision line holds only the program's file name, so the builder finds the
+  whole path by the line's sha256 in the commit's tree: its reading, the main session's and his to correct.

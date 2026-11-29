@@ -8877,3 +8877,21 @@ figure. To bring back when the work reaches what moves the market and price-curv
   close). IN FLIGHT AND NOT RECORDED: builder run 335 (ticket 09's one pass; Markets' head on the session's branch
   at the close: `55812f7`). OWED FIRST BY THE NEXT SESSION: the record of run 335 and its auditor 336; auditors 356 and
   357 for the eleven reads; then the first write with its whole suite; box 30. Start page AH holds all of it.
+- "CAN WE SAVE ANY OF THE GRAPH FILES? IF WE NEED TO KEEP THIS SESSION GOING TO DO SO THEN DO IT" (Greg, 2026-11-29,
+  thirtieth session, after the close above). DONE ON HIS WORDS: the scratch copy's graph was saved at once on its
+  own branch (`graph-scratch/first-write-20261129`, `4ccbc448`); the session was kept going; the suite on the
+  scratch copy finished (fifteen short files clean, `test_stage8_token_test.py` its two known failures,
+  `test_consolidate.py` 16, `test_stage3_proposer.py` 23, `test_decider.py` 50 in slices, `test_ingest_artifacts.py`
+  4 failed); the four were compared with the same file on the data as it stood (3 of them fail there too; the
+  fourth fails after any real `ingest_artifacts` by its own premise; `tickets-44-20261124/30.md` has each).
+- THE FIRST WRITE INTO THE REAL GRAPH IS MADE (the main session, Markets `d6b9fbd`, on markets-data `f2530c86`):
+  twenty-one commands, each exit code 0, committed at once as markets-data `9ca710bc`. `ingest_agent_runs` printed
+  `agent runs: {'new': 90, 'revised': 127, 'unchanged': 2}` (more than on the scratch copy: the runs recorded
+  since). The sixteen claims of the second decider are registered; `defend undefended` lists them. THE MAIN
+  SESSION'S CALL, his to correct: it made the write with four checks of `test_ingest_artifacts.py` failing,
+  because none of the four shows a fault in what is written; they go to a builder. TICKET 30 IS MARKED
+  (`auditor_called --ticket 30` exited 0). TWENTY-THREE OF THE 48.
+- BUILDER RUN 335 HANDED BACK (ticket 09's one pass; six commits, Markets `96ded7b`, `e683693`, `6cccef8`, `01b1c18`,
+  `55812f7`, `080e5d3`, each checked in git; the harness's total 132,692 tokens, 55 tool uses, 3,131 s, most of it
+  waiting on the main session's heavy checks). Its auditor (336) is owed. Ticket 09's box waits on that and on
+  the main session's own runs on the tip.
