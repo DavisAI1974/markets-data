@@ -8615,3 +8615,24 @@ figure. To bring back when the work reaches what moves the market and price-curv
   only once the outcome is released for the claim, by ticket 04's one rule). Limits, in git before it started:
   builder 100 tool calls, 900,000 tokens, 150 minutes; auditor 14, 150,000, 15 minutes. Auditor 312 (reviewer 310
   and scout 311) goes out now.
+- "KEEP BUILDING OTHER TICKETS WHILE THAT RUNS" (Greg, 2026-11-29, twenty-ninth session). Done on those words, each
+  with no go of his needed: builder 319 sent on by message for the dipole line its decider did not read (the
+  ticket's line and the plan's point [2] name it; the rule files CL11, CX01 and CX02 gave a quoted ground);
+  builder 313 sent on for a second failing check of the suite (`test_manifest_check.py`); ticket 30's three
+  commands tried on a scratch copy (its file has what each printed); ticket 20 measured at the session's own
+  budget (below). THE FOURTH GROUP (limits in `run-plans/`, in git before any started): auditors 329 and 330 (the
+  later parts of builders 319 and 313), 120,000 tokens each; scout 331 (ticket 20's content test, a fresh scout)
+  250,000 and its auditor 332, 120,000.
+- THE SECOND DECIDER NOW READS BOTH LINES AND THE DEPTH (builder run 319's second part, Markets `1459049` and
+  `d66c259`, checked in git): condition 7 skips a with-the-move entry when the 60-second dipole line at the tick
+  stands against it, by its sign, no number. Fifteen claim files (four conditions, eleven inferences) are in
+  `claims-20261124/decider_v2/`; the first eleven are kept in their own folder there and were never registered.
+- TICKET 20 AT THE SESSION'S OWN BUDGET (the main session, `context --budget 6000 --task "<the question>"`, Markets
+  `9ac0ea5`, each its own line): asked as its own task, the graph's text holds the answer for the whole history
+  (`c:f779dd4908c8`), the phone page (`c:931e6c72c604`), run 47 (`c:dd296d7a795d`) and one of the two recorded
+  answers for the file a trial changes (`c:01528b9b89ad`); for the shallow checkout it holds the rule
+  (`c:3ffeaf6c760e`) and not the counts. Each such text is about 24,000 characters. THE MAIN SESSION'S READING,
+  his to correct: the six facts are in the graph and come back when asked; what the pair lacks is that one task
+  text cannot ask sixteen things. So the content test is run once more with a fresh scout given, for each
+  question the pair did not carry, the graph's text for that question; the sizes are set down one by one,
+  nothing added up into a mark, and whether that counts as "the content test passing" is his to say.
