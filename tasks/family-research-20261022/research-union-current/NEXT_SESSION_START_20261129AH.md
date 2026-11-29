@@ -182,3 +182,11 @@ the diff and wait" is brought to his "As is". Ticket 28: "Not yet". The gos: the
   (read from the remote): take what is pushed as its pass so far, as the foot above says. No box was marked after
   13, 06 and 26. `auditor_called` exits 1 (the line is in the decisions file). markets-data's head is the commit
   that holds this line.
+- ADDED AFTER THE LAST FOOT (he asked "Can we save any of the graph files? If we need to keep this session going to
+  do so then do it", Greg, 2026-11-29): (1) THE SCRATCH COPY'S GRAPH IS SAVED on its own branch of markets-data,
+  `graph-scratch/first-write-20261129`, one commit `4ccbc448` on top of `72506b2c`: the fourteen files of `graph/`
+  as the twenty-one commands left them (903 lines added). It is NOT the real graph and nothing reads it; it is
+  there so the write is not lost with the machine. (2) THE SESSION WAS KEPT GOING for the suite: the sixteen short
+  files are all in on the scratch copy (fifteen clean; `test_stage8_token_test.py` its two known failures;
+  `test_stage5a_context.py` 18 and 2 expected failures, `test_live_platform.py` 9). The four long files were
+  running. A line below this one says whether the real write was then made; if there is none, it was not.
