@@ -8476,3 +8476,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   again and again ("every data layer has to be available to agents"): all 63 stored layers go through the
   known-at table, 50 placed in the packet by the time each row became known, the rest named with their reason.
   What each box does not say is written under its evidence.
+- TICKETS 05 AND 06 ARE BUILT, NOT READ (2026-11-29, twenty-eighth session): builder run 287, kept on the chain of
+  files after ticket 04's pass, built them point by point as `PLAN_03b_04_05_06_v2.md` says (Markets `3f77478` to
+  `2a9d590`; `tools/kgraph/verify.py`, `test_verify.py` 42 passed by its own count), with the plan's confidence
+  section: no agent states a confidence; a disposition is his own words quoted from git. Each is marked PROPOSED.
+  The one reviewer read of both is the next session's. The same builder made the checks of `test_outcome.py` and
+  `test_defend.py` read the graph from git at markets-data `a0609d36` (Markets `23444fd`), which is the fix for
+  the seven checks behind ticket 04's box. Its run passed its tool-call limit by its own tally (about 130 against
+  60) and ran about three hours, mostly waiting on long check files: reported, not stopped, as he said.
