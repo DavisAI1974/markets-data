@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 430 (Sonnet): ticket 07, the page beside the document, --session, checks on the scratch graph
 
@@ -62,3 +62,25 @@ On a graph with no ties yet, this writes 591 ties. All 591 would carry `made_by`
 - `check` and `rule_versions` would then show 30 of 30 with a path. I did not run the grounding check.
 
 Tool calls (by name): Read 4, Bash 17, Write 0, Edit 0, Grep 0, Glob 0 (including this hand-back is not counted).
+
+## Hand-back 2 of 2
+
+# Builder run 430 (Sonnet): ticket 07, last point (checks on the real record at 7a076b93)
+
+Commit `618ca52` is pushed to ccr-3809c430-7fecp0. It is carried by merge `76088c6`, because the first push was refused. I removed `/home/user/wt/b430`, `/home/user/tmp-pytest/430`, my symlink `/home/user/wt/paper-trading-platform` and a temporary merge worktree.
+
+**Added to `tests/agent_program/test_rule_ties.py`:** 3 checks on the graph of markets-data `7a076b93`, read from git into the check's own scratch folder. If the commit is not in the checkout they SKIP, saying "SKIPPED, NOT PASSED". I read the counts from that real graph, not from memory.
+- 30 of 30 rule versions tie, 591 ties in all. The 17 CL versions give 503: CL01 57, CL02 57, CL03 26, CL04 26, CL05 43, CL06 12, CL07 41, CL08 41, CL09 66, CL10 24, CL11 24, CL12 12, CL13 6, CL14 22, CL15 17, CL16 19, CL17 10.
+- The 13 CX versions give 88, the same as the scratch run: CX01 7, CX02 6, CX03 7, CX04 6, CX05 8, CX06 7, CX07 8, CX08 7, CX10 6, CX11 7, CX12 7, CX13 6, CX14 6.
+- Every one of the 591 ties has `made_by` = "the main session, session_017eY1WQLVjVycxk3Y7SBxSZ", no `run`, and revision 1. Each was written by the code's stamp `code:tools.kgraph.rule_ties@0d2ffb9c49`.
+- Each of the 88 CX ties has `points_at` = the EVIDENCE.md source and `tied_through` = the VERSIONS.md source. No CL tie carries either field.
+- The pins on `94d4f788` (17, 13, 503) are unchanged.
+
+**`test_stage7f_rule_versions.py`:** I changed nothing. Its fixture builds its own empty graph from the ingests (`ingest_agent_runs`, `ingest_paper`, `ingest_platform`, `rule_versions.load`). It never reads markets-data's graph, so its 60 and 60 stand on that fresh graph and do not move to 37.
+
+**Counts:**
+- `test_rule_ties.py`, whole, once on my commit: 34 passed in 215 s, 0 skipped.
+- `test_stage7f_rule_versions.py`: 7 passed in 7 s.
+- The 3 new checks with `-k real_7a076b93`: 3 passed in 1.8 s.
+
+**Tool calls for this part (by name):** Bash 9, no other tool.
