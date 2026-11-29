@@ -84,3 +84,18 @@ ticket 22's figure; the go for ticket 48's other three trade days (not now).
   STARTED: 440 (the build of the rule itself). THE NEXT NEW RUN IS 450.
 - THE MANIFEST ENTRIES of this session's files are made through markets-data `f9b87dbd`; files added after it are owed.
   Start pages are not entered, as before.
+
+## THE FOOT AT THE CLOSE (added at the close of the thirty-fourth session; where it differs from what stands above, this holds)
+
+- NOTHING IS IN FLIGHT. Auditor 446 is back and recorded: no plan limit passed by builder 442; P2's code was written
+  before its checks and P4's last small edit came after its last check run, so the next session runs
+  `paper_platform/test_decider_call_exit.py` (the platform `3714776`: 17 of 18 pass by the builder's run) and
+  `tests/agent_program/test_lay_against.py` (Markets `a783cb2`) on the tips, once, before anything stands on them.
+- `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0 at the close (`not_audited=0`); `--ticket`
+  exits 0 for 50, 45, 48, 05, 11 and 44.
+- AGENT RUNS RECORDED IN THIS SESSION: 436 to 439 and 441 to 449. PLAN IN GIT, RUN NOT STARTED: 440. THE NEXT NEW RUN IS 450.
+- HEADS at the close: Markets `a783cb2`; the platform `3714776`; markets-data: the commit that holds this line. The
+  Render page `ng-paper-test` was not touched this session (it still runs the platform's `5eef294`; the connection is
+  up, one workspace, "My Workspace"); the mended page code is deployed and its token and view password set anew when
+  the next run is prepared.
+- THE MANIFEST ENTRIES of this session's files are made through the commit before this one; start pages are not entered.

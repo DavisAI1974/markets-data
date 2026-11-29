@@ -10336,3 +10336,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   opposing and not exhausting; a whole check was deleted at Markets `8b2f66b`; graph lines and kept reads were rewritten
   in place at markets-data `214034f4` where the manual says lines are only added to; BOTH READERS: 08 and 09 are marked
   with a part of the done-line not shown (09: no decision is yet a node of the real graph).
+- AUDITOR 446 IS BACK AND RECORDED (builder 442): no plan limit passed; P1 and P4 had their failing check first, P2'S CODE WAS
+  WRITTEN BEFORE ITS CHECKS; P4's last small edit came after its last check run; nothing of the rule was built; no row of
+  the stretch read. So Markets `a783cb2` and the platform `3714776` are each to have their own check files run on the
+  tip by the next session before anything stands on them. THE AUDITOR CHECK AT THE CLOSE: `python3 -m
+  tools.kgraph.auditor_called --data /home/user/markets-data` exited 0 (`not_audited=0`); `--ticket` exits 0 for 50, 45,
+  48, 05, 11 and 44.
+- THE CLOSE OF THE THIRTY-FOURTH SESSION (the main session told him a new chat is due). MARKED IN THIS SESSION: none; twenty-nine
+  of the 51. MADE: ticket 48's table kept in git on its own branch; the half hour's 248 lines read; the plan for
+  ticket 50 written and read once; on his words, what is stored used first: each rule's own written close laid beside
+  each of the 534 trades (neither existing exit rides a run); the seams of a hold call built in part (one check of the
+  platform's tip failing in its own set-up); ticket 45's two readers on the six tickets marked since; the twenty other
+  unmarked tickets read for what each waits on. NOTHING IS IN FLIGHT. The working copies are removed. Start page AL
+  holds all of it and what is owed.
