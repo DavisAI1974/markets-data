@@ -217,3 +217,12 @@ STILL HIS: the wording of the done-lines of 40, 41 and 05; what "with or against
 
 - Where ticket 48's table is kept: "Let's save the table so we don't keep rebuilding it". Saved in git on its own branch of markets-data, `research-steps-20231002` (`c373dcb`); the place is the main session's choice, his to correct (not the trade day's branch: the paper test's feeder would take it as a stored layer). The other three trade days' tables are not made now.
 STILL HIS: the plan for the hold rule when it is put to him, and its go; the wording of the done-lines of 40, 41 and 05; what "with or against" means; ticket 20's "passing"; the crypto and ng program's 20 trade columns; ticket 22's figure; the eleven of page AI's list not yet put to him.
+
+## STILL HIS after the plan for ticket 50 was put to him (thirty-fourth session)
+
+### The plan for the hold rule: "go plan", or his changes
+`tickets-44-20261124/PLAN_50_THE_HOLD_RULE_20261129.md`. The rule: at every tick of an open trade, CLOSE when the price the trade would be closed at has stepped against it AND the flow line stands on that step's side of zero; STAY otherwise. No figure; the steps left never handed to it. His word starts: the claim's registration and challenge, the build (builder 440), then the go for ONE run on the same half hour is put to him.
+- A. Which line is the flow: the 60-second dipole (the main session's lean) or the 20-second line.
+- B. Whether reading which side of zero a line stands on is a ground (the main session's reading: zero is the line's own balance, not a chosen figure).
+- C. The done-line's wording: the plan follows "refine, do not tune" (form from the mechanism, the table for laying afterwards), not "read from ticket 48's table".
+- The plan's own leans, his to change: a rule's own close signal stays a research signal in the trial; a trade the call never closes is held to the end of the stretch and counted (no loss stop: a stop needs a figure); with or against for a held trade is read on the side it is closed at; the same rule may open again while its trade is held, as last time.

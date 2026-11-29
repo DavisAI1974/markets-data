@@ -179,3 +179,76 @@ The claim registered on a scratch copy, the check files that read it, then the r
 440 on the build (limits in git: 150 tool calls, 1,500,000 tokens, 300 minutes). ONE reviewer run that challenges the
 registered claim and reads the builder's diff (its plan and its auditor's are written then). Auditors on every run.
 The main session's own run of the changed check files on the tip. THEN THE GO FOR THE ONE RUN IS PUT TO HIM.
+
+## 9. ADDED AFTER REVIEWER 439'S ONE READ (2026-11-29, thirty-fourth session). Where it differs from what stands above, this holds.
+
+The read: `reviews-20261124/REVIEW_RUN_439_TICKET_50_THE_ONE_READ_OF_THE_PLAN_FOR_THE_HOLD_RULE.md` (auditor 441: no limit passed,
+nothing edited, nothing of the held-back opened). Its pointers into the code match. Its points, each taken in:
+
+FOR THE MAIN SESSION, CHANGED HERE:
+1. THE MECHANISM, SAID EXACTLY (the reviewer: the research calls the discrete crossing a coin flip, and H1 reads a sign).
+   H1 does not act on a crossing. It is the research's DIVERGENCE read made on the step against the trade:
+   `aligned_flow = imb_level x sign(price_drift)`, "the DIVERGENCE/FLIP read is the robust edge; static imb_level is the
+   detector". The drift is the step against the trade. Where the flow line stands on the SAME side as that step
+   (aligned above zero: the flow goes with the price against us), the move against is the leader's and the call is
+   CLOSE. Where the flow line stands on the trade's side (aligned below zero: flow opposes the step, the divergence
+   the research says most often reverses), or at zero, the call is STAY. It reads which side the line stands on at
+   the tick (its level's sign), not the moment it crossed.
+2. THE CLAIM REWORDED so that what it says is what the falsifiers read (the reviewer: "ends the run" was tested only by
+   the next quote change): "On the natural gas tape at the tick, after a step of the exit-side quote against an open
+   trade the price goes on against the trade when the flow line stands on that step's side of zero at that tick, and
+   comes back the trade's way when the flow line stands on the trade's side or at zero."
+3. F5 WAS WRITTEN THE WRONG WAY ROUND. Corrected: T's step is a step of the move AGAINST the trade. A CLOSE on a step whose
+   own move had NO step left (the move against ended there) is counted against the claim; a CLOSE where it had steps
+   left agrees with it. A STAY on a step whose move had steps left (the move against went on) is counted against the
+   claim; a STAY where it had none agrees with it.
+4. F1 AND F2 CARRY NO MAJORITY (the reviewer: "as many as or more than" is a threshold the plan chose, and one instant
+   carried 121 trades). Withdrawn. In its place: every call that contradicts the claim is listed, and every call that
+   agrees, BY INSTANT (the calls made at one tick on one side are one event; the trades it carries are named beside
+   it), in each cell (rule, side). A cell with contradicting instants and no agreeing one: the claim does not hold
+   there. A cell with both is laid out whole, each instant with the layers beside it, and no count decides it.
+5. THE AFTERWARDS COLUMNS ARE BOUNDED AT 19:00. `after.steps_left` of a step line counts the later steps of its move
+   wherever they fall. Counted now, on the half hour's lines only: ONE of the 248 lines belongs to a move with no last
+   step inside the half hour (known at 18:57:50.777, 1 step left: that step lies in the held-back). That line's steps
+   left is not used, here or in the half-hour page's counts read as a whole. The trial's own afterwards columns
+   (`after_first_change` and the rest) come from the run's own series, which stops at the stretch's end: a call with no
+   later change inside the stretch is "no change in the series" and counts neither way.
+6. A TRADE WITH NO COUNTERPART: the two runs' trades are matched by signal rule, rule, side and opening tape nanosecond.
+   A trade opened in only one of the two runs is listed apart, each its own line, and enters no falsifier's list.
+7. THE COUNT BEFORE THE RUN: a 50-row check cannot give it. What is said before the run: the 217 opening signals are the
+   same (the rules read the market's rows, not our trades: the tape-fed run with 868 opening orders and the sheet-fed
+   run with 556 journaled the same signals); the second decider's answer can differ from last time only on its
+   same-run ground (1 of the 78 skips last time), because that ground reads which trades are open; so 534 trades,
+   more or fewer only by such answers, each named afterwards.
+8. THE CALL IS PUT IN THE STEP, NOT THROUGH THE ANSWER FILE (the reviewer: an answer from the file is taken at the start of
+   the NEXT step, `paper_platform/README.md:81`, so a close by answer would fill one tick later than the give-back
+   did: a second difference). Section 6's point 1 is changed: under `exit.decider_call` the platform asks the hold
+   call inside the step, where the give-back is evaluated today (`paper_execution.py` `market()` 282-283), through the
+   same kind of hook the opening question uses (`session.py` `_ask_decider`, 619-660), on that message's own book, and
+   a CLOSE sends the same crossing order at that message's time. A close answer from the file stays refused
+   (`CLOSE_NOT_BUILT`), for every plan, as today. The builder is told both places that must learn the new exit:
+   `paper_execution.py:197-201` (which refuses every `exit` key but the give-back's) and `:321` (which keeps a rule's
+   own close a research signal only while the give-back is on).
+9. WHERE THE TIMING IS READ FROM, located: the known-at table places the move-steps facts at the tick they are known
+   (`tools/kgraph/known_at.py:79`: layer `calc-move_steps-facts`, kind `known`, time `known_received_time_ns`, position
+   `known_position`). The call reads the fact rows of that layer the feeder hands at the tick, and no other.
+10. THE WORD "stay" is already a kind in the every-tick record (`row_deciders.py:306-309`). The call's own field is named
+    `hold_call` so the two are not confused.
+11. WHAT WAS SEEN BEFORE THE CLAIM WAS WRITTEN, listed whole so a reader knows what could have shaped it (the reviewer's
+    point; he had said to look at what is stored first): the counts of the half-hour page (the 14 close instants and
+    what the price did after each; the 342 trades below zero; the 248 step lines by kind, direction, step and steps
+    left) and the whole trade day's counts already put to him in the thirty-third session. NOT seen: either line's value
+    at any close or at any tick of an open trade; what any form would have done.
+
+FOR GREG, each put to him with the plan:
+A. WHICH LINE IS THE FLOW in the call: the 60-second dipole line (the main session's lean: the research names the dipole
+   as the filter of which turns are real) or the 20-second line (the one the second decider's divergence ground reads
+   at an opening). Chosen by him on the mechanism, before either is seen on the half hour.
+B. WHETHER READING WHICH SIDE OF ZERO A LINE STANDS ON is allowed as a ground. The main session's reading: zero is not a
+   chosen figure, it is the line's own balance (bought equals sold), the same zero his humps are cut on; it is not a
+   cut-off of the kind he deleted.
+C. WHICH WORDING HOLDS for the done-line: "read from ticket 48's table per cell and per trade" (the rule's form learned
+   from the table) or his later "refine, do not tune" (the form from the mechanism; the table is where every call is
+   laid afterwards and what the next revision is learned from). The plan follows the later words.
+WHAT CODE CANNOT HOLD: whether the line's side of zero is "who leads" on natural gas. That is the claim itself; the
+trial lays it open, trade by trade.

@@ -10216,3 +10216,30 @@ figure. To bring back when the work reaches what moves the market and price-curv
   TAKEN AS, his to correct: the agents go as told (a go of his is for the one thing last put to him: the agent runs
   of ticket 50's group as listed with their limits). NOT TAKEN AS a go for builder 440 (it waits on his word on the
   plan and on the claim's registration and challenge), nor for any run, calculation or paper run.
+- THE RUNS OF TICKET 50'S GROUP ARE BACK AND RECORDED, each report word for word and each transcript kept (every figure by the
+  harness): scout 436 (the seams; 171,703 tokens, 40 tool calls), scout 437 (his words and the claims; 206,051; 40),
+  auditor 438 (no plan limit passed by either scout; both hand-backs over 900 words; neither opened a stored row file,
+  the table or a count), reviewer 439 (the one read of the plan; 94,641; 13), auditor 441 (no plan limit passed;
+  nothing edited; nothing of the held-back opened; the reviewer's own count of its tool calls one short). Builder 440
+  is NOT STARTED. `auditor_called` exited 0 (`COUNTS runs=431 not_audited=0`), and `--ticket 50` exited 0.
+- FOUND BY SCOUT 437, a correction to ticket 50's file: switching off "closing a held trade by answer" on 2026-11-24 is
+  recorded in this file (lines 7093 and 7170) as the main session's choice, not his decision. FOUND BY SCOUT 436: the
+  second decider's grounds are comparisons with zero and carry no figure; the platform refuses a close by answer for
+  every plan (`session.py:192`); the give-back is on whenever the plan carries its fraction, and a rule's own close
+  sends an order again when it does not.
+- THE PLAN FOR TICKET 50 IS WRITTEN, READ ONCE AND PUT TO HIM (`paper-trading-20261123/tickets-44-20261124/PLAN_50_THE_HOLD_RULE_20261129.md`;
+  nothing built, registered or run). THE RULE IT PROPOSES: at every tick of an open trade the decider says STAY or
+  CLOSE; CLOSE when the price the trade would be closed at has stepped against it at this tick (the stored move-steps
+  fact known at the tick) AND the flow line stands on that step's side of zero (the research's divergence read made on
+  the step against us); STAY otherwise. No figure is in it; the steps left are never handed to it; the trade's profit
+  is not a ground. Its form was fixed from the mechanism; neither line's value at any close of the run was looked at.
+  THE MAIN SESSION CHANGED ITS OWN LEAN of the first message (ask the opening question again at every tick) when it had
+  the code before it: two of that question's four grounds are entry grounds the research calls no ending. REVIEWER
+  439'S POINTS, each taken into the plan's last section: falsifier F5 was written the wrong way round (corrected); the
+  per-cell majority withdrawn (calls are listed by instant, no count decides a cell); the afterwards columns bounded at
+  19:00 (ONE of the half hour's 248 step lines has its move's last step in the held-back: its steps left is not used);
+  trades with no counterpart listed apart; the count before the run said as it can be known (217 opening signals the
+  same; 534 trades but for the same-run ground); the call is put inside the step, not through the answer file, so a
+  close goes at the tick's own book as the give-back's did. LEFT TO HIM by the plan: which line is the flow (the
+  60-second dipole, the lean, or the 20-second line); whether a side-of-zero read is a ground; which wording of the
+  done-line holds; and the plan's own leans.
