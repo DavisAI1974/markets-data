@@ -177,3 +177,14 @@ The gos still to come: ticket 11's trial; the loop; the swarm; the token test.
   auditor 364 (runs 362, 368, 363), the main session's own run of `test_stage7f_rule_versions.py` and of
   `test_rule_ties.py` on the tip, Codex's reads, the write of the ties. PUT TO HIM, not answered: reviewer 382's seven
   further points in the second decider's program (no second builder pass is made on them).
+- ADDED: BUILDER 368 HANDED BACK A THIRD TIME, ITS ONE PASS ON THE REVIEWER'S TWO POINTS, AND IS RECORDED (Markets `d1e11cc`,
+  `50b42f1`, each id checked in git; `test_rule_ties.py` 25 passed on `50b42f1` by its own run; its working copy and
+  scratch graph are removed). Markets' head on `ccr-57e9d43c-rwvpjl`: `50b42f1`. AUDITOR 364 (runs 368, 363 and the
+  stopped 362) IS OUT: when it is recorded `auditor_called` should list none. The revised claim file of the first
+  decider's divergence condition and what `tie` printed on the scratch graph are kept in git:
+  `paper-trading-20261123/claims-20261124/decider_v1/revision-2-written-not-registered-20261129/`. STILL OWED for tickets
+  07 and 08, in order: the main session's own runs on the tip of `test_rule_ties.py` and `test_stage7f_rule_versions.py`
+  (the two files this work changed or whose module it changed); Codex's reads (scouts 384 to 386, auditor 387) so the
+  thirteen CX versions can be tied; then the write on a scratch copy first (the reads loaded, `rule_ties tie` twice,
+  `rule_versions check --record`, the revised condition-4 registered under `run:0119`), the check files that read it,
+  the real write; the independent challenge of that revision by a new reviewer run; the boxes.
