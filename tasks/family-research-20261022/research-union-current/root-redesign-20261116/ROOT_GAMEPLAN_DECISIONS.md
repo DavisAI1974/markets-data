@@ -8362,3 +8362,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   runs the job only when the one who starts it is `DavisAI1974`. Claude's dispatch goes through the GitHub
   connection of this session; whether GitHub counts that as him is seen at the run. If the job is skipped for that
   reason, no tape is opened, the go stays unused, and changing that line is put to him, not done.
+- TICKET 04'S RULING (2026-11-29, twenty-eighth session, the main session's, from the plans' words; his to correct):
+  Markets `4f37c17` (ticket 14's point 5) STANDS against the reading "a rest that is not a registered claim: no rule
+  applies". A trial that rests on no registered claim (inference alone, or only claims that are not registered)
+  shows the proposer neither its folder nor its figures; it is named as held with the reason, and each rest that
+  is not a registered claim is still named as that. Rests on: ticket 04's own done-line ("only once the challenge is
+  on record"), the verifier plan's phase 1 point 3 (outcome-bearing records blinded until the challenge is
+  registered), and the reviewer's read of ticket 14 (run 183). The words and what the one builder pass does with
+  them are at the foot of `paper-trading-20261123/tickets-44-20261124/04.md`.
