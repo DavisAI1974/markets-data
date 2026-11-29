@@ -1,8 +1,8 @@
-# Builder run 368 (Sonnet): tickets 07 and 08, the ties
+# Builder run 368 (Sonnet): tickets 07 and 08, the ties (both hand-backs)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 368 (Sonnet): tickets 07 and 08, the ties
 
@@ -106,3 +106,24 @@ Run from a committed working copy, because the store refuses uncommitted code on
 - 6 of those Bash calls were denied by the permission classifier, and 2 foreground runs were killed by my own timeouts.
 - One TaskStop attempt failed because the tool is not available.
 - Read, Edit, Write, Grep and Glob: 0.
+
+## Hand-back 2 of 2
+
+Builder run 368, second hand-back: the checks now read the graph at 94d4f788.
+
+**Commit:** `01b5e17`, pushed to ccr-57e9d43c-rwvpjl. The first push was refused; I merged FETCH_HEAD and pushed again, and the branch is level with the remote.
+
+**What changed:** the `dirs` fixture runs `git archive 94d4f788 graph` from /home/user/markets-data into its own scratch folder. It SKIPs, naming the commit, if that commit is not in the checkout. RULE_TIES_GRAPH is kept only as an override and is said so in the file. The cond4 check still reads condition-4.json at 297dc0f5.
+
+**Whole file, once, on the committed tip (the merge came after the run):** `23 passed in 130.50s (0:02:10)`, run with `MARKETS_DATA=/home/user/markets-data` and no RULE_TIES_GRAPH, against 94d4f788.
+
+**Counts:** none differ from the scratch graph. The checks hard-code the figures you named, and all 23 pass:
+- 503 ties, 17 versions with ties, 13 without, 10 set aside.
+- cited-claims ids `claim:846735cb6005`, `claim:ad245738bc92`, `claim:a7602c88940d`.
+- Grounding: 20 ask, 10 have a path.
+
+I ran no other check file and did not run test_stage7f.
+
+**Tool calls (this stretch):** 5 Bash (one was the python edit, two were the background run and its waits), 0 other tools.
+
+The working copy /home/user/wt/b368 and /home/user/tmp-claims/368 are kept for the reviewer's points.
