@@ -134,3 +134,36 @@ Go with your 2nd decider plan".
   that is not a row file is named as not handed, a gap on the list; the door is changed to take a tick's question
   (today it takes only a question tied to a journal's signal row), and its guard is kept as the fingerprint of the
   stored row each question names.
+
+## THE CONTEXT HE POINTED TO (Greg, 2026-11-29, thirty-second session): the first paper runs, the 32 rules with no decider
+
+"Look at the initial paper trade runs for context. We already ran some without any deciders but used the 32 initial
+rules". READ, from the decisions file (twenty-third session, 2026-11-24), each run's own line:
+- The platform fed the stored tape of trade day 2023-10-02 like live, on a GitHub runner, at the tape's own pace, the
+  32 rules in force, NO DECIDER; signals, paper orders and paper fills (the platform's own matching of our orders
+  against the order book) were journaled and pushed to a branch `paper-runs/<run>` of markets-data as they happened,
+  and drawn on the phone page. Seven such branches stand: `036ed575`, `06ce6b90`, `064df1c2`, `058313bb`, `ea4c1d2e`,
+  `0f33fec4`, and ticket 43's `7be0085a`.
+- THE SAME HALF HOUR AS THE TEST (18:30 to 19:00 Eastern) was run twice to its end with no decider: `058313bb` (the
+  rules' own closes) and `ea4c1d2e` with `0f33fec4` (the give-back plan: 9,707 messages, 4,033 journal rows each).
+- WHAT HE SAW AND SAID then: on the rules' own closes, "We have lost on every trade and they are all .004 or .005 loss"
+  (437 trades closed by the rules on the third run, each its own figure in the record); on the give-back run,
+  "Except for latest trade this was really good"; and of the two lines on the page: "we are using the right signals.
+  Just the timing is off. Like we're always late". DECIDED BY HIM then, standing: a paper trade is held until it gives
+  back 20% of its highest open profit ("that is our hold strategy"), until research finds a better one; the rules'
+  own closes stay in the journal as research signals.
+WHAT THIS CHANGES IN THE PLAN, TAKEN AS, his to correct:
+- THE TEST IS THE SAME KIND OF RUN AS THOSE, with two things added: the decider reads every tick as it passes, and
+  what it reads at a tick is that tick's row of the trade day's sheet. So it is paced at the tape's own time, its
+  trades are PAPER FILLS made the way those runs made them (not marks at the bid and offer: this replaces "a trade is
+  a record, not a fill" above, which was the main session's and was wrong for a run meant to be laid beside those),
+  and it is drawn on the same page.
+- THE HOLD RULE of the test is the give-back plan, as he decided it stands; the rules' own closes are written as
+  research signals.
+- WHAT THE TEST IS LAID AGAINST, trade by trade, already stored and not run again: `ea4c1d2e` and `0f33fec4` (the same
+  half hour, the same rules, the same hold rule, no decider). The difference a decider makes is read there: which
+  of those trades it took, which it left, and for each whether the price then went with it or against it.
+- FOR THE BUILD: what builder 416 is making stays as briefed (the walk through the known-at table, the message a
+  stored row gives the platform's rules, the record of every tick, the pacing). The next point, planned when its
+  hand-back shows the platform's seams: the platform's own paper orders and fills beside the feeder, and the door
+  with the second decider at a rule's signal.

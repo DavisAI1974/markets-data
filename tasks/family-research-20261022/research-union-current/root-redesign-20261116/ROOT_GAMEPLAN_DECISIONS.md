@@ -9627,3 +9627,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   engine, so a trade there is a mark at the row's own bid and offer, not a fill; and drawing a run on the page
   means its journal is published to a branch of markets-data while it runs, which is part of the run's go.
 - BUILDER 416 IS OUT (the feeder; limits told: 90 tool calls, 900,000 tokens, 180 minutes). Auditor 415 is recorded.
+- HIS WORDS (Greg, 2026-11-29, thirty-second session), to the two things put to him on the screenshots: "Look at the
+  initial paper trade runs for context. We already ran some without any deciders but used the 32 initial rules". READ
+  by the main session, this file's entries of 2026-11-24 on the paper runs (`036ed575`, `06ce6b90`, `064df1c2`,
+  `058313bb`, `ea4c1d2e`, `0f33fec4`): the platform fed the stored tape of trade day 2023-10-02 like live at the
+  tape's pace, the 32 rules in force and no decider, with its own paper orders and fills, each run pushed to its
+  branch and drawn on the phone page; the half hour 18:30 to 19:00 Eastern was run to its end with the rules' own
+  closes (`058313bb`) and with the give-back plan (`ea4c1d2e`, `0f33fec4`: 9,707 messages, 4,033 journal rows each);
+  his words then ("We have lost on every trade"; "we are using the right signals. Just the timing is off"; the
+  give-back is "our hold strategy" until research finds a better one). TAKEN AS, his to correct, and written into
+  the plan as a section at its foot: the test is THE SAME KIND OF RUN as those (paced, the platform's own paper
+  fills, the page), with the decider reading every tick from the sheet's row added; its hold rule is the give-back
+  plan; it is laid trade by trade against `ea4c1d2e` and `0f33fec4`, which are stored and are not run again. THE MAIN
+  SESSION'S OWN LEAN OF AN HOUR BEFORE IS WITHDRAWN: "a trade is a mark at the bid and offer, no fill" was wrong for a
+  run meant to be set beside those. CHECKED while reading: the deletion of the crypto cut-off touched no line of the
+  give-back rule (its own figure, 20% of the highest open profit, is his and stands).
