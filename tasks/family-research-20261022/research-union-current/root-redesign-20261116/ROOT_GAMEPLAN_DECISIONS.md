@@ -9427,3 +9427,39 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `--budget 3000` each packet handed to the decider held 49 to 58 lines and left 4,817 to 34,319 lines cut; the 217
   questions came from 19 of the 32 rules (CL03 and CL06 36 each, CL09 30, CL15 22; five CX rules 8 together), 123 on
   the buy side and 94 on the sell side; the journal has 217 opening and 217 closing signals.
+- SENT OUT at his second message of the session, when the four agent types loaded (limits in git before, markets-data
+  `ab0a425b`): builder 403, scout 365, scouts 384, 385 and 386, side by side. NOT SENT: scout 396 (the 30 minute run:
+  stopped by him) and reviewer 405 (ticket 48's plan: to be written again first).
+- HIS WORDS (Greg, 2026-11-29, thirty-second session): "The .2 number should be completely deleted. It should have never
+  been in this. And the calcs should be exposed 1 tick at a time as the time moves for our 30 minute test. We will
+  pretend that they are being calculated in real time. We should use the excel sheets for the data feeds for the 30
+  minute tests because it already has all of the mbo and other layers pinned together by timestamps. Look in
+  markets-data repo". DECIDED BY HIM, three things:
+  - THE 0.20 IS DELETED, COMPLETELY. This replaces "a line beside it" (the thirty-first session's small builder
+    point). DONE AT ONCE: builder 403, which was out to add that line, was held by message (the same run) before it
+    had edited, committed or pushed anything; its working copy is removed. NOT YET DELETED, because where the number
+    stands was counted first (the main session's own count, by file): Markets `CLAUDE.md` 1 line (the dipole research
+    section); `tools/decider/programs/decider_v1.py` 4 lines (the constant `STRONG_DIVERGENCE = -0.20` and three
+    comments) and its page `decider_v1.md` 4 lines; `tests/agent_program/test_decider_v2.py` 5 lines and
+    `test_rule_ties.py` 1 line; `odcore/info_dipole.py` 2 lines (`DIVERGE_STRONG = -0.20`, the crypto toolkit's own);
+    markets-data: the first decider's claim files (`claims-20261124/decider_v1/`: `condition-4.json`, `inference-4b.json`,
+    its README, the written revision 2, and the briefs and challenges of run 307) and 3 claim lines of the real graph
+    read from `CLAUDE.md`; the platform: none. What is his to say is put to him: how far "completely" reaches into
+    the records (this file, the start pages, the registered claims and their challenges: a record is only added to)
+    and into `odcore` (the crypto toolkit he has kept whole).
+  - THE 30 MINUTE TEST IS FED FROM THE SINGLE TRADE DAY SHEETS, ONE TICK AT A TIME AS THE TIME MOVES, as if each tick's
+    calculations were being made in real time. Not the raw tape through the engine with the state built again at
+    each question, which is how the first trial ran.
+  - WHERE THE SHEETS ARE, looked for in markets-data as he said: two workbooks are in git under
+    `root-redesign-20261116/`: `ROOT_short_stretch_20231002_0900.xlsx` (37 MB; sheets READ ME FIRST, COLUMNS and
+    `2023-10-02`: the every-tick sheet of a measured short stretch) and `ROOT_dipoles_pinned.xlsx` (for each of the
+    four trade days a `dipoles` sheet of 25 columns, a `peaks` sheet of 5 and a `crypto and ng` sheet of 20). The
+    branches `root-rows-20231002` and `-20231003` hold no `.xlsx`; `trade-day-book-20231002` holds the book's records as
+    `.jsonl.gz`; `main` holds no `.xlsx`. The every-tick record of a whole trade day is the stored rows of each
+    `root-rows-<trade day>` branch with each calculation's columns beside them (this file, 2026-11-23: "what he calls
+    the daily sheets"); the Excel workbook in parts was planned and not written.
+- THE FIVE RUNS ARE BACK AND RECORDED, each report word for word and each transcript kept: scouts 384, 385 and 386
+  (Codex's `EVIDENCE.md` lines 1 to 34: 49 claims; `VERSIONS.md` lines 1 to 87: 114 claims; lines 88 to 171: 88 claims;
+  each JSON only, one tool call, kept under `paper-trading-20261123/reads-20261129/`; NOT YET LOADED); scout 365 (ticket
+  20: the ten questions answered from their own texts, 11 reads); builder 403 (held, nothing changed). THE HARNESS'S
+  TOKEN TOTALS: 47,854; 55,982; 59,210; 142,887; 45,136. Their auditors go out next: 387, 366, 404.
