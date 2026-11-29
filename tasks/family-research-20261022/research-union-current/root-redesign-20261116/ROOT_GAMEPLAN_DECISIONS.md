@@ -8710,3 +8710,34 @@ figure. To bring back when the work reaches what moves the market and price-curv
   (450,000 + 150,000 + 600,000 + 150,000 + 450,000 + 120,000). Nothing in the group goes through the engine or
   the tape; no agent writes into the real graph. The four agent types load at his next message (the trap start
   page AG names); the agents go out then.
+- THE CHECK RUN ON THE SCRATCH COPY THAT HOLDS THE WRITE, THE SIXTEEN SHORT FILES (the main session's own, Markets
+  `b7c86be`, the scratch copy of markets-data `ad208ee9` with the twenty commands applied): `test_decider_v2.py` 13,
+  `test_decider_v1.py` 4, `test_decider_afterwards.py` 13, `test_stage4a_graph_store.py` 15,
+  `test_stage4b_extract.py` 14, `test_stage4b_resolve.py` 3 and 1 skipped, `test_stage4b_det.py` 6 and 2 skipped,
+  `test_stage4c_grounding.py` 12, `test_stage6_swarm.py` 19 and 3 skipped, `test_stage7d_paper.py` 9,
+  `test_stage7d_platform.py` 5 and 1 skipped, `test_manifest_check.py` 27, `test_platform_scope.py` 7,
+  `test_stage5a_context.py` 18 and 2 expected failures, `test_live_platform.py` 9. FAILING:
+  `test_stage8_token_test.py`, 2 of 23 (the two modules not on the machine; the same two as on the data as it
+  stands). The four long files follow the whole-file run of `test_verify.py`, one at a time.
+- THE FOUR AGENT TYPES WERE REFUSED BY NAME IN THE FIRST TURN (the trap start page AG names): `reviewer` was
+  answered "not found" when run 333 was sent after his answers to the first four questions. NO RUN STARTED and
+  no general agent was sent in a role's place. The plan and the brief stand as written; it goes out at his next
+  message.
+- THE SHEET, THE FIRST FOUR QUESTIONS PUT TO HIM (2026-11-29, thirtieth session), his words to each:
+  - Ticket 13 (keep "the brief is the go" and close it, or back to diff first): "If the right thing is to go back
+    to diff first we should do that right? What do we lose if we don't?" A QUESTION OF HIS, not a decision:
+    answered to him, and the ticket waits on his word after the answer.
+  - The `aws-mcp` entry of Markets `.mcp.json` (remove it too, or leave it): "Does it matter either way?" A
+    QUESTION OF HIS: answered to him; the entry is left as it is until he says.
+  - Skip or take when a packet gives no ground: "Do we have to hard code something or can it decide? If we don't
+    have a good signal we should skip but do we have to write it?" A QUESTION OF HIS, with his leaning in it
+    (skip on no good signal): answered to him; no text and no constant is changed until he says the one word.
+  - Ticket 20 (the documents that hold the missing answers): "Go: read them". DECIDED BY HIM: the documents that
+    hold what the content test lacks are read into claims. TAKEN AS, his to correct: the three documents ticket
+    20's file names (the build checklist `paper-trading-20261123/AGENT_BUILD_CHECKLIST_20261124.md`, 201 lines;
+    ticket 44's file, 51 lines; the newest start page, `NEXT_SESSION_START_20261129AG.md`, 184 lines), each read
+    by a scout in extraction mode from the brief `extract prompt` makes; NOT the 97 documents of ticket 28 and
+    not the reads of tickets 07 and 08, which are still his. Limits, in git before any starts: scouts 337, 338
+    and 339, each 6 tool calls, 250,000 tokens, 15 minutes; their auditor 340, 14, 150,000, 15 minutes (900,000
+    tokens together). The claims are loaded by the main session on a scratch copy first, in the session's second
+    write into the real graph (with ticket 39's challenges), under the same rule as the first.
