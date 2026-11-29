@@ -212,3 +212,8 @@ The crypto and ng program's 20 trade columns (held back completely, or kept afte
 - The go for the 30 minute test's run: given ("go test P1") and used: one run, `9c738b138d67400ab24718466c34041f`. Ticket 08: "mark". Ticket 48: "go 48".
 STILL HIS: the wording of the done-lines of 40, 41 and 05; what "with or against" means; the rest of the list above this section.
 - The go for ticket 48's other three trade days: NOT NOW. "Let's stick with the same 30 minutes and really refine things without tuning specifically before moving on to different days." Different data comes afterwards, as the test.
+
+## ANSWERED BY HIM, 2026-11-29 (thirty-fourth session): not asked again
+
+- Where ticket 48's table is kept: "Let's save the table so we don't keep rebuilding it". Saved in git on its own branch of markets-data, `research-steps-20231002` (`c373dcb`); the place is the main session's choice, his to correct (not the trade day's branch: the paper test's feeder would take it as a stored layer). The other three trade days' tables are not made now.
+STILL HIS: the plan for the hold rule when it is put to him, and its go; the wording of the done-lines of 40, 41 and 05; what "with or against" means; ticket 20's "passing"; the crypto and ng program's 20 trade columns; ticket 22's figure; the eleven of page AI's list not yet put to him.

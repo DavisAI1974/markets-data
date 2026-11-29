@@ -10205,3 +10205,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   it up; it is fetched by name. Of it only the lines inside the half hour are read; the rest stays held back unseen.
   The other three trade days' tables are not made. SENT OUT at this message, when the four agent types loaded
   (limits in git since `41af2f30`): scouts 436 and 437, side by side.
+- TICKET 48'S TABLE IS SAVED (on his word; the main session, 2026-11-29, thirty-fourth session): markets-data, its own branch
+  `research-steps-20231002`, commit `c373dcb` (checked in git): `research-steps-20231002.parquet` (69,476,238 bytes, sha256
+  `6909dfd2...9440`), the second run's receipt and log, and a page that says what it is and the two things that hold
+  for anyone who opens it (the `after.` columns are afterwards only; only the half hour's lines are read). FETCHED
+  BACK from GitHub and compared: the same fingerprint. A later session gets it with `git fetch origin
+  research-steps-20231002`; it is not made again. The session branch does not carry the 69 MB.
