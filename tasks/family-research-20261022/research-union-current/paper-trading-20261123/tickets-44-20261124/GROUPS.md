@@ -77,3 +77,22 @@ CHANGED AT THE VERY CLOSE (the three builders were stopped on his word): G03's n
 failing checks ticket 04's point 1 left in test_defend.py (`04.md`), before any reviewer read. G11's next step is
 ticket 46's point 4 from the kept patch (`46.md`). G07's is points 6 and 7 of parts C and D, point 6 from the kept
 patch (`38.md`), then parts A, B and E.
+
+## Where each group stood at the close of the twenty-seventh session (2026-11-29)
+
+Ten of the 48 are marked: 03b, 21, 31, and in this session 15, 18, 19, 27, 37, 25, 46. Each worked ticket's own
+file ends with its state at this close; the table for the next session is on start page AE
+(`../../NEXT_SESSION_START_20261129AE.md`, "Where the work stopped, group by group", and its foot).
+
+| Group | Where it stands | Next |
+|---|---|---|
+| G01 (01, 02, 03, 11) | 02, 03: the three small points built; the ten claim files register on a scratch graph. | `test_outcome.py` whole; boxes 02 and 03; then ticket 01's four steps on the real graph. |
+| G03 (04) | The one reviewer read (run 279): done-line NOT met (two things). | The main session rules on the conflict with ticket 14's point 5; the one builder pass; then G04. |
+| G05 (25, 26, 37) | 25, 37 DONE. | 26 waits on 06. |
+| G06 (20, 32) | Unblocked; located (scout 282): the 15 questions are written nowhere; no short page. | The four steps in `32.md`. |
+| G07 (38, 39) | 38: parts A, B, E built and pushed; its check files not finished. | The checks to a count; the one reviewer read with the planes; one builder pass. |
+| G08 (18, 19) | DONE. | |
+| G09 (12, 13, 14, 15, 03b, 16) | 15, 03b DONE. 14: both builder passes done but for two packet-file points. | Those two points (after 38's read); box 14. 12: a write-up. 13, 16: his. |
+| G11 (27, 30, 31, 21, 44, 46) | 21, 27, 31, 46 DONE. 44: the whole suite run, every failure named. | 44's two open failures and the files to run again. |
+| G12 (40, 41, 43) | 43: built; waits on the one run he allowed (he starts it). | The run; box 43. Then the 30 minute test, his go. |
+| G02, G10, G13, G14, held, G15, 45 | As before: his go or decision; 47 last; 45 at the end. | The sheet. |
