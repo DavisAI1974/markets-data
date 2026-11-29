@@ -116,3 +116,12 @@ and `crypto_ng.tick.line` exactly as they are, as the paper runner may, so the l
 and not a reinvention; (b) "the next price step" is read as the next step of the SAME quote (the best bid's run or
 the best ask's run), each quote having its own lines: or of either quote; (c) the gate at about 1,486 ticks (about
 5,944 makings of the line) or at every step (about 594,340).
+
+## Added on his word, 2026-11-29: what it is for
+
+Greg: "That's what all of our dipole research and everything else is for to figure out how long that run will last after
+we make the trade". So the FIRST table of every cell is THE STEPS LEFT against the line's reading at the step: for each
+trade day, bid or ask, up or down, step number and line, and for the flow below zero, at zero, above zero and empty,
+how many steps had 0 left, 1 left, 2 left and so on (each its own count; a run still going counted apart). With or
+against at the very next move is its first column (0 left is AGAINST, 1 or more is WITH). The listing of every value
+the flow took comes after it, each value with its counts by steps left. Nothing else changes.

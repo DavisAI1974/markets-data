@@ -9188,3 +9188,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the go: whether this calculation may call the two line functions of `crypto_ng` exactly as they are (CLAUDE.md
   lets nothing of that package be imported by a calculation; its one allowance names the paper runner); whether the
   next step is the same quote's or either quote's; whether the gate tests about 1,486 ticks or every step.
+- HIS WORD ON WHAT IT IS ALL FOR (Greg, 2026-11-29, thirty-first session): "That's what all of our dipole research and
+  everything else is for to figure out how long that run will last after we make the trade". DECIDED BY HIM, a standing
+  word: THE QUESTION EVERY READ SERVES IS HOW LONG THE RUN WILL LAST AFTER THE TRADE IS MADE. HOW IT IS HELD in ticket
+  48's plan: the steps left in the run after each step is the FIRST thing its tables set out against each line's
+  reading at the step (with or against at the very next move comes with it, as the first of those steps). TAKEN AS,
+  his to correct: ticket 48 reads the two flow lines only, as he asked for the natural gas number; what else is in
+  play at a step (the book's depth, the peaks, the other layers `move_steps` already lists at every step) is not
+  added to this run by the main session, and is put to him as the next thing to set beside the steps left.
