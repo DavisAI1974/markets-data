@@ -8551,3 +8551,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `reviewer`, `builder` and `scout` were each answered "not found" when runs 310, 313, 311, 315 and 317 were sent.
   NO RUN STARTED and no general agent was sent in a role's place. The plans stand as written; the five go out
   with the same briefs at his next message, when the types are loaded.
+- THE SHEET'S QUESTIONS WAIT UNTIL THEY STAND IN THE WAY (Greg, 2026-11-29, twenty-ninth session: "When we get to the
+  point where the list of questions has to be answered to do anything more we'll go over them"). DECIDED BY HIM:
+  the questions of the sheet are not put to him one by one while other work can go on. TAKEN AS, his to correct:
+  the main session works every ticket that needs no answer of his; a ticket that waits on a question is left and
+  named; when nothing more can be done without his answers, he is told so and the sheet is gone through with him
+  then. What needs his go (the engine, the tape, a paper run, the 30 minute test, a swarm, a token test, a write
+  to the trunk) is still told to him with its limits when its turn comes.
+- THE FOUR AGENT TYPES LOADED at his next message, as the start page says. Runs 310 (reviewer), 311, 315, 317
+  (scouts) and 313 (builder) were sent then, each with the brief written for it before; their plans were in git
+  at `53fb5e65` before any started.
