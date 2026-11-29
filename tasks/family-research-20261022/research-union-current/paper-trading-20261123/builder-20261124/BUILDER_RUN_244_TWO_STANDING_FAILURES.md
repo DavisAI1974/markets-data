@@ -1,8 +1,8 @@
-# Builder run 244 (Sonnet): the standing failing checks, the manifest command, ticket 46's narrowed rule, apply takes each pair's own run
+# Builder run 244 (Sonnet): the standing failing checks, the manifest command, ticket 46's narrowed rule, apply takes each pair's own run, the checks stand on a named commit
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 6
+## Hand-back 1 of 7
 
 # Builder run 244 (Sonnet): the two standing failing checks
 
@@ -43,7 +43,7 @@ You asked that the Source come from `git show` whenever the piece names a commit
 - Bash: 11
 - Total: 27 (the hand-back apart)
 
-## Hand-back 2 of 6
+## Hand-back 2 of 7
 
 # Builder run 244 (Sonnet), second hand-back: the reads check
 
@@ -71,7 +71,7 @@ Nothing. The earlier deviation is unchanged: the working copy is used when the f
 ## Limits
 Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more here, 35 in all (Grep 2, Read 1, Edit 1, Bash 4). The model-call and token figures are not counted by me.
 
-## Hand-back 3 of 6
+## Hand-back 3 of 7
 
 # Builder run 244 (Sonnet), third hand-back: the same glob in two more files
 
@@ -90,7 +90,7 @@ Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more her
 
 Before running I fast-forwarded wt-b244 to origin's tip. My stay on this group ends here.
 
-## Hand-back 4 of 6
+## Hand-back 4 of 7
 
 # Builder run 244 (Sonnet), fourth hand-back: the manifest command
 
@@ -133,7 +133,7 @@ On the scratch clone at the real HEAD, with `--source "written in the paper-trad
 ## Tool calls
 This point took 7 Bash calls and 0 others, so the whole stay is about 58 by my count (35 at the second hand-back, 15 for the third, 8 here), over the plan's 35.
 
-## Hand-back 5 of 6
+## Hand-back 5 of 7
 
 # Builder run 244 (Sonnet), fifth hand-back: ticket 46, the narrowed rule
 
@@ -221,7 +221,7 @@ Reaching these means looser word rules (2 words at 40 gives 14,805 pairs for 25 
 - The counts above come from the graph at its present state; yours (16,057) was taken a little earlier, which accounts for the difference from 16,647.
 - Tool calls: about 22 in this stay, 80 in all against the plan's 35; I did not count model calls or tokens.
 
-## Hand-back 6 of 6
+## Hand-back 6 of 7
 
 # Builder run 244 (Sonnet), sixth hand-back: apply takes each pair's own run
 
@@ -256,3 +256,26 @@ python3 -m tools.kgraph.consolidate --data /home/user/markets-data apply --read 
 
 ## Tool calls
 This point took 6 calls (Bash 5, one Read of none), about 86 in all against the plan's 35. I did not count model calls or tokens.
+
+## Hand-back 7 of 7
+
+Builder run 244, ticket 46: test_consolidate.py now stands on the graph at a named markets-data commit.
+
+**Commit and tip.** The commit is 141af10 and it is pushed. The branch had nothing new to merge, so 141af10 is the pushed tip on ccr-90468471-cjaqem.
+
+**Count.**
+- Before: 9 failed, 5 passed, 1 skipped (15 checks).
+- After: 16 passed, 0 failed, 0 skipped, in 440 s, from one pytest process.
+- Before the last edit, I ran the whole file once. After it I ran only the new real-graph check, which passed (1 passed, 15 deselected). The last edit only replaced a tautological assertion in that check.
+
+**Named commit.** `GRAPH_COMMIT = "469919a3"`, with a one-line comment where the constant is. It is the last markets-data commit before the consolidation was applied (05f329a9) and its runs were loaded (5cecf2d3). At it every read is "not yet" and the 32 links of the hand pass are the only SUPERSEDES links.
+
+**How the graph is read.** The scratch graph comes from `git archive 469919a3 graph` into a scratch folder, in the same way as test_decider_loop (f7b801f). It is one helper, `graph_at`, not a second invention. If the commit is not in the checkout, the checks skip and name the commit and the checkout. They never pass in that case.
+
+**Skip.** The one skip before was my own check of the narrowed rule, which skips unless SUPERSEDES.jsonl holds exactly 32 links. The real graph has more links now, so it skipped. That check now reads SUPERSEDES.jsonl at 469919a3, so it runs. That is why the after count has no skip. If the commit were missing it would skip with the commit named.
+
+**New check.** `test_the_real_graph_counts_add_up_and_every_consolidation_task_names_its_read_and_its_counts` reads the real graph as it stands in the working copy and skips if `graph/` is absent. It checks that through_the_step plus not_yet equals claims, which equals the number of Claim nodes. It also checks that each `task:consolidated:` Task names its read, its claim list and counts, with its read in its text.
+
+**Left for the next builder.** Nothing. Nothing was written into markets-data or the real graph. The checks that read `graph/reads/run-0096-consolidate-pairs.json` still read it from the working copy. That file is unchanged and the checks pass.
+
+**Figures.** In this part, 4 Bash calls and 2 pytest processes (the whole-file run, then the single new check). Over the whole stay, about 91 tool calls against the plan's 35.
