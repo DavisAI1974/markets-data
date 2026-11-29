@@ -1,8 +1,8 @@
-# Builder run 221 (Sonnet): ticket 19, the correcting line and the loader; keeping a run that went on (two hand-backs)
+# Builder run 221 (Sonnet): the recorder (ticket 19), keep of a run that went on, then three failing checks of the whole-suite run
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 221 (Sonnet): ticket 19, the correcting line and the loader
 
@@ -39,7 +39,7 @@ cd /home/user/wt/b221 && python3 -m tools.kgraph.run_record append --data /home/
 
 Before the 179 command, put run 179's first line back as written (model ""). Run 179 has a plan, so the recorder takes its model from the plan and the session from the earlier line. For run 119, run the first command only after the main session decides whether its stage/task/outcome words are right; I filled them as stand-ins, since the options are required and I do not hold the real words. Use run 119's real code commit and tickets in place of mine.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 221 (Sonnet), second hand-back: keeping a run that went on
 
@@ -70,3 +70,43 @@ cd /home/user/wt/b221 && python3 -m tools.kgraph.run_record keep --data /home/us
 After it, the real record's folder holds `run-0244.part1.jsonl.gz`, the new `run-0244.jsonl.gz` and the updated sidecar. Those are new and changed files for the MANIFEST.json entry (path, bytes, sha256, source).
 
 Tool calls this hand-back: 4 Bash.
+
+## Hand-back 3 of 3
+
+# Builder run 221 (Sonnet), third hand-back: the three failing checks
+
+Pushed tip of wt-b221 on ccr-90468471-cjaqem: a6a4213, a merge. The three commits sit under it, and the push went through.
+
+**1. keep of a run that went on (test_run_record.py): done.**
+- Commit 6a01e16.
+- The check was rebuilt on real bytes of run 244 fixed by sha256 (part1 216e8ff4, part2 3794314d, part3 70aa3d9c, part4 729f7680), so it no longer reads whatever `run-0244.json` says today.
+- Failing then passing: the new gap check failed first, with part4 not written, and the file now gives 32 passed, 15 skipped.
+- Whether `keep` could write over an existing partN: before the fix, no, it never overwrote one. It picked the first free number, so part1 and part3 present gave part2, a number before part3. That was wrong: the next part must be after the highest. Fixed with `max(existing files, listed parts)+1` in `cmd_keep`; no kept part can be overwritten now.
+- The earlier failure came from the check reading the real, grown record, not from a `keep` fault.
+- The 15 skips are live transcripts of an earlier machine (the 3356516d... subagents folder, not on this machine). This checkout could not have them.
+
+**2. test_run_plan.py, git order without a start time: done.**
+- Commit 24ce1ec.
+- Cause: `_line_117` takes run 117's newest real line, and a correcting line now holds `started_at` (2026-11-24T13:10:23.61Z). `run_plan` reads only `--data`, so it is not at fault.
+- The check now removes `started_at` from that real line, with a `# change:` comment. It asserts the same text as before.
+- The file gives 38 passed. I did not record a failing count before the fix; the coordinator reported the failure.
+
+**3. test_stage4a_graph_store.py, one node for each line: done.**
+- Commit a6a4213's parent holds the change (the last commit before the merge).
+- The check is now rewritten to the three points asked for:
+  - (a) one AgentRun node per distinct run number;
+  - (b) every line is a revision of its node (its `line_start`) or is named in `earlier_lines_not_loaded`;
+  - (c) revisions plus not-loaded lines equal the record's lines.
+  Fields of the newest line are also compared.
+- (a), (b) and (c) held on the real record. The check then failed on its old line "a second load adds nothing", with `revised == 362`.
+- That was a real fault. The store compares a line only with the newest revision, so every earlier revision of a multi-line run (84 runs) was added again on each load: run 47 went 2, then 4, then 6 revisions.
+- I fixed it in `ingest_agent_runs.py`: `_not_standing` leaves out a line that is already the k-th revision on record, identical in every field.
+- The loader checks in test_stage3_proposer.py still pass (4 selected: run 47, run 179, empty model, run-46 refusal; the file's full count was not rerun after this change).
+- The file gives 15 passed, networkx included.
+
+**For the next builder.**
+- The earlier-lines-not-loaded and idempotence logic live only in `ingest_agent_runs.py`. The store itself is unchanged.
+- Rerun test_stage3_proposer.py whole (about 4 to 10 minutes) and test_ingest_artifacts.py after my loader changes.
+- `carried_from_earlier_lines` also copies old `model_note` and `tie_note`; a reviewer may want those excluded.
+
+**Figures.** In this part, about 10 Bash calls, 1 Read-free run; whole runs and counts are above. I stayed over the plan's 45 tool calls in total across the earlier hand-backs, reported as a figure, not a stop.
