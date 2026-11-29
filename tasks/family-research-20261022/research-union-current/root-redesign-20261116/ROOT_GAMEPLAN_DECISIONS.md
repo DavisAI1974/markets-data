@@ -8647,3 +8647,21 @@ figure. To bring back when the work reaches what moves the market and price-curv
   (who answers at the tick: his decision of 2026-11-24 stands in a document not read into claims). The ten texts
   are 229,767 characters against the pile's 117,066. Ticket 20 now waits on him (the reads, or what the test is
   to mean) and goes on the sheet.
+- TICKETS 05 AND 06 HAVE THEIR ONE BUILDER PASS AND TICKET 09 IS BUILT (builder run 327, audited by run 328; nine
+  commits, Markets `d51857c` to `b7c86be`, each id checked in git, each marked PROPOSED). THE AUDITOR'S FINDING: the
+  builder's whole-file run of `test_verify.py` read a working copy it went on editing, so its count of 50 stands
+  on no commit; the rule is in the standing brief. The main session's own runs on the tip: `test_ingest_decisions.py`
+  16, `test_stage4a_graph_store.py` 15.
+- "CAN THIS CARRY INTO THE NEXT SESSION? I'D RATHER HAVE OTHER THINGS GOING IN PARALLEL WHILE I WAIT" (Greg,
+  2026-11-29, twenty-ninth session), of the main session's own 23-minute run of `test_verify.py`. SAID TO HIM: a
+  running check does not outlast the session's machine; it is run again at the start of the next session, in the
+  background, while that session's agents are briefed. DONE ON HIS WORDS: the run was stopped, no box was marked on
+  it, and the session closes now. Start page AG's foot names it as the next session's first background job, with
+  the two boxes that stand on it (06 and 26).
+- THE CLOSE OF THE TWENTY-NINTH SESSION (2026-11-29). No agent is in flight; every run that ran (310 to 324, 327 to
+  332) has its auditor's row; `auditor_called` exits 0. MARKED IN THIS SESSION: 16. Nineteen of the 48. BUILT AND
+  WAITING ON A READ OR A WRITE: 05 and 06 (the pass done; the main session's whole-file run owed), 09 (built, not
+  read), 39 (written, not registered, not challenged), 30 (tried on a scratch copy), 44 (two checks fixed; its
+  other pieces at the end). WAITING ON HIM: 20, and everything on the sheet. NOT MADE: the write into the real
+  graph (ticket 30's three commands, the agent runs, the current versions, the fifteen claims of the second
+  decider): tried whole on a scratch copy, the short check files run on it, the four long ones not.

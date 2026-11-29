@@ -145,3 +145,40 @@ DO NOT ASK HIM WHAT HE HAS ALREADY ANSWERED: the sheet's "ANSWERED" sections lis
   most of a long run's wall clock is waiting on check files (2,253 of 2,505 s for reviewer 310; 2,686 of 2,847 s
   for builder 313); a builder ran a whole-file check in a working copy it went on editing (run 327). Each is in
   the standing brief's last section.
+
+## THE FOOT: the state at the close
+
+- NO AGENT WAS IN FLIGHT at the close. Agent runs are recorded through 332; every run of the session that ran (310 to
+  324 and 327 to 332) has its auditor's row. Runs 325 (reviewer) and 326 (its auditor) have plans and were NOT
+  started: they are ticket 39's challenge, after the write into the real graph. THE NEXT NEW RUN IS 333.
+- Markets head at the close: `b7c86be`. The platform's: `de2d342` (unchanged). markets-data: the commit that holds
+  this page. All three on `ccr-588c1e7c-mzmdb6`, pushed. No working copy is left under `/home/user/wt/`, and no
+  scratch copy of markets-data.
+- NO BOX WAS MARKED AT THE VERY CLOSE. Nineteen of the 48 stand marked.
+- THE MAIN SESSION'S OWN RUN OF `test_verify.py` WHOLE ON THE TIP WAS STARTED AND NOT FINISHED (he asked that it
+  carry into the next session so other work goes on beside it; a running check does not outlast the machine, so
+  it is run again). THE NEXT SESSION'S FIRST BACKGROUND JOB, started in its first turn, the data as it stands,
+  Markets `b7c86be`: `test_verify.py` whole (20 to 23 minutes; the builder's own count was 50 passed, on a working
+  copy it went on editing, so that count stands on no commit). On it: ticket 06's box (its line: "evidence against
+  a claim is a CONTRADICTS link in the graph, both standing; the session text shows open conflicts"; what the box
+  does not say: the real graph holds no CONTRADICTS link yet, because no check has been made on a real trial) and
+  ticket 26's box (first add the runs that worked on it to its list in `TICKET_RUNS.json`: 287, 309, 310, 312, 327,
+  328; `auditor_called --ticket 26` exits 1 until then).
+- CHECKS ON THE TIP AT THE CLOSE, the main session's own runs, the data as it stands, Markets `b7c86be`:
+  `test_stage4a_graph_store.py` 15; `test_ingest_decisions.py` 16. On Markets `b9773f3`, on a scratch copy that held
+  the write: `test_decider_v2.py` 13, `test_decider_v1.py` 4, `test_decider_afterwards.py` 13,
+  `test_stage4a_graph_store.py` 15, `test_stage4b_extract.py` 14, `test_stage4b_resolve.py` 3 and 1 skipped,
+  `test_stage4b_det.py` 6 and 2 skipped, `test_stage4c_grounding.py` 12, `test_stage6_swarm.py` 19 and 3 skipped,
+  `test_stage7d_paper.py` 9, `test_stage7d_platform.py` 5 and 1 skipped, `test_manifest_check.py` 27,
+  `test_platform_scope.py` 7, `test_stage5a_context.py` 18 and 2 expected failures, `test_live_platform.py` 9.
+  FAILING: `test_stage8_token_test.py`, 2 of 23 (the two modules not on the machine). BUILDERS' OWN COUNTS, not the
+  main session's: `test_ingest_artifacts.py` 30 (run 313, Markets `24d4802`); `test_verify.py` 50 (run 327, see
+  above). NOT RUN this session by anyone: `test_outcome.py`, `test_defend.py`, `test_decider_loop.py`,
+  `test_stage3_proposer.py`, `test_consolidate.py`, `test_decider.py`; builder 327 changed `verify.py` and
+  `schema.py`, so they are run on the tip before the build is called clean.
+- THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0. Its
+  last line: `COUNTS runs=330 not_audited=0 record_only=106 with_own_row=146 outside_roster=26 auditor_runs=78
+  no_report=0 plan_no_line=2` (the two plans with no line are runs 325 and 326, not started).
+- THE FIRST GROUP OF THE NEXT SESSION, ready to be told to him with limits in its first message: reviewer for
+  ticket 09's one read with its auditor; then, after the write into the real graph, reviewer 325 and auditor 326
+  for ticket 39 (their plans are in git: 45 tool calls, 450,000 tokens, 60 minutes; 12, 120,000, 15 minutes).
