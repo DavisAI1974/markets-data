@@ -8871,3 +8871,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   Its last line: `COUNTS runs=351 not_audited=11 record_only=106 with_own_row=152 outside_roster=26 auditor_runs=82
   no_report=0 plan_no_line=6` (the eleven not audited are scouts 345 to 355; the six plans with no line are runs
   325, 326, 335, 336, 356, 357).
+- THE CLOSE OF THE THIRTIETH SESSION, on his word "Start new session" (Greg, 2026-11-29). MARKED IN THIS SESSION:
+  13, 06, 26; ticket 16's last piece closed. Twenty-two of the 48. NOT MADE: the write into the real graph (tried
+  on a scratch copy three times, no refusal; the check suite on the copy that holds it did not finish before the
+  close). IN FLIGHT AND NOT RECORDED: builder run 335 (ticket 09's one pass; Markets' head on the session's branch
+  at the close: `55812f7`). OWED FIRST BY THE NEXT SESSION: the record of run 335 and its auditor 336; auditors 356 and
+  357 for the eleven reads; then the first write with its whole suite; box 30. Start page AH holds all of it.

@@ -175,3 +175,10 @@ the diff and wait" is brought to his "As is". Ticket 28: "Not yet". The gos: the
 - ADDED AFTER THE FOOT ABOVE: his answers "H-L. I agree with you Yes for D. E. Only when needed": tickets 10 and 42
   NOT YET, ticket 36 AFTER the test, ticket 28 a document ONLY WHEN A TICKET NEEDS IT. Still his: F (the -0.20) and
   Codex's two documents. Do not ask H, K, L, D or E again.
+- THE LAST FOOT, at his word "Start new session" (Greg, 2026-11-29, thirtieth session): the session closes here.
+  THE REAL WRITE WAS NOT MADE. The check suite on the scratch copy had not finished (it was in its short files'
+  last three; none of the four long files had started) and is lost with the machine: run it whole again. BUILDER
+  RUN 335 HAD NOT HANDED BACK and is not recorded; Markets' head on `ccr-6fa6aea4-gjc4jo` at this moment is `55812f7`
+  (read from the remote): take what is pushed as its pass so far, as the foot above says. No box was marked after
+  13, 06 and 26. `auditor_called` exits 1 (the line is in the decisions file). markets-data's head is the commit
+  that holds this line.
