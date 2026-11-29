@@ -87,3 +87,25 @@ feeds the test another way, in which there is one state (the stored row), no sec
 3. Does the tick question keep his rules: no fill model, nothing averaged, pooled, capped or ranked, no layer dropped?
 4. Is the door's guard on the state's hash still wanted when the question is the stored row itself?
 5. Item 5: may a third decider be tried in the test before its claims are challenged, or is ticket 39's order kept?
+
+## CHANGED ON HIS WORDS (Greg, 2026-11-29, thirty-second session, after this plan was written): three things settled
+
+"The same 30 minutes is fine. And the decider reads every tick as it passes amd uses the 32 initial rules to decide what
+to do. A works for me".
+- THE STRETCH IS SETTLED: trade day 2023-10-02, 18:30 to 19:00 Eastern.
+- WHO ANSWERS IS SETTLED: A, the written program; no model, no tokens.
+- ITEM 5 ABOVE IS REPLACED. No third decider of the main session's making. THE DECIDER READS EVERY TICK AS IT PASSES AND
+  USES THE 32 INITIAL RULES TO DECIDE WHAT TO DO (the seventeen CL and the fifteen CX rule versions the platform
+  carries). So at every tick the program holds each rule's own state as the rows pass (a rule arms on a print, is
+  confirmed or expires on the next, manages an open paper idea on every row after), and its answer at a tick is what
+  the rules say there: nothing, open, stay, close, each naming the rule. What a rule reads is on the row: the print,
+  the best bid and the best offer, the reported side, the exchange event, and the two natural gas lines.
+- STILL TO LOCATE before a builder starts (scout 414): where the 32 rules stand as code today (the platform's rule
+  programs and the execution plan `ngx3-...json`), what each reads from the engine, and whether that code can be
+  handed rows instead of the engine's events as it is, so the rules are the same rules and are not written again.
+  The first trial's journal is the cross-check that is already paid for: on the same stretch the engine's rules
+  fired 217 opening and 217 closing signals; the rules fed from rows should fire at the same ticks, and every
+  difference is listed.
+- Question 5 for the reviewer is replaced by: does using the 32 rules as the decider's whole ground at every tick
+  keep his rules (all the data depth looked at; nothing dropped), given that the rules read the prints, the quotes
+  and the two lines only? What of the row do the rules not read? That list is one of the gaps the test is to show.

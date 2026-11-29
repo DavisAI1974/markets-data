@@ -9546,3 +9546,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   challenged before it is tried. A GAP FOUND WHILE PLANNING, said to him: the decider that exists has nothing to say
   at a tick where no rule fired, and no words for stay or get out. NEXT: reviewer 412's one read (30 tool calls,
   400,000 tokens, 45 minutes), its auditor 413 (12, 120,000, 15); then the go is put to him with its limits.
+- HIS WORDS (Greg, 2026-11-29, thirty-second session), to the two things put to him on the test: "The same 30 minutes is
+  fine. And the decider reads every tick as it passes amd uses the 32 initial rules to decide what to do. A works for
+  me". DECIDED BY HIM, three things: THE STRETCH is trade day 2023-10-02, 18:30 to 19:00 Eastern, the same as the
+  first trial. WHAT ANSWERS AT EACH TICK is the written program: no model, no tokens. THE DECIDER READS EVERY TICK AS
+  IT PASSES AND USES THE 32 INITIAL RULES TO DECIDE WHAT TO DO. This corrects the main session's choice of an hour
+  before (a new program made from the second decider's reading): the plan's item 5 is replaced, in a section added
+  at the plan's foot; reviewer 412, already reading, is told by message. NOT a go for the run: that is put to him
+  with its limits when the plan is read and the feeder is built. FOR THE PLAN: scout 414 locates where the 32 rules
+  stand as code and what each reads (35 tool calls, 300,000 tokens, 30 minutes), its auditor 415 (12, 120,000, 15).
+  STILL HIS, not answered and not asked again here: whether the 314 kept transcripts are rewritten to take the
+  number out (they are left as they are until he says).
