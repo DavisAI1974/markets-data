@@ -133,3 +133,12 @@ expectation that we would do research on everything in the excel sheets to build
   starts what it will write, and keeps the result in `paper-trading-20261123/item48-20261129/`. The go is for that one
   read. (2) MANY OPTIONS, NOTHING DROPPED, HOLDS FOR EVERYTHING a decider answers (openings, takes and skips, the hold, the
   close): nothing built narrows a set of options to one; an option not picked is recorded with its disposition.
+
+- THE DROP-IN FOR THE THIRTY-FIFTH SESSION is kept beside this page: `DROP_IN_THIRTY_FIFTH_SESSION_20261129.md` (he pastes it; if
+  what he pastes differs, his pasted words hold). HE IS DROPPING IN THE AGENT BUILD PLAN ZIP AGAIN (`frankie_handoff_20261123_2.zip`,
+  8 files; sha256 of the zip sent in the twenty-fifth session: `3da59107ddad6b71b4ff7f58212fa46dd1e447d1c2a02f37af192f6317f539bd`)
+  "to refresh your memory about what our intent is": READ ALL EIGHT FROM THE ZIP IN FULL, compare them with the folder
+  `frankie_handoff_20261123_2/` in git (say if a byte differs), and SAY BACK TO HIM IN THE FIRST MESSAGE, in plain words,
+  what the build is for: many options the agents pick from at the tick, nothing dropped, every decision recorded, the
+  sheet's research used to build the rest beyond the 32 starting strategies. If the session has a memory folder of
+  its own, copy the eight into it and say so; if it has none, say that plainly.

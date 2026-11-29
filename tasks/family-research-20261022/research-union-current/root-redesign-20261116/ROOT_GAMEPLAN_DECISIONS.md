@@ -10389,3 +10389,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
     the close and whatever else a decider answers. No one rule is picked for a thing and the others deleted; the
     agents pick from the options at the tick; an option not picked is recorded with its disposition. Nothing built
     from here on narrows a set of options to one.
+- HIS WORDS AFTER THE CLOSE WAS WRITTEN (Greg, 2026-11-29, thirty-fourth session): "Write the drop-in for the next chat and tell
+  next session that I'm dropping in the agent build plan zip again to refresh your memory about what our intent is".
+  DONE: the drop-in is written and kept in git beside the start pages (`DROP_IN_THIRTY_FIFTH_SESSION_20261129.md`) and
+  given to him in the chat. TOLD TO THE NEXT SESSION, in the drop-in and on start page AL: HE DROPS IN THE AGENT BUILD PLAN
+  ZIP AGAIN (`frankie_handoff_20261123_2.zip`, 8 files) TO REFRESH ITS MEMORY OF THE INTENT; it reads all eight from the zip
+  in full, checks them against the folder in git, and says back to him in its first message, in plain words, what
+  the build is for: many options the agents pick from at the tick, nothing dropped, every decision recorded, the
+  sheet's research used to build the rest beyond the 32 starting strategies.
