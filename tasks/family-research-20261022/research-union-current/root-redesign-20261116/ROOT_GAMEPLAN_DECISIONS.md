@@ -8142,3 +8142,24 @@ figure. To bring back when the work reaches what moves the market and price-curv
   232, for ticket 14. The two reviewer runs are the two unread halves of ticket 14's ONE read, not a second read.
   The reviewers run no platform program and no platform check (his hold on the engine and the tape). The builder of
   ticket 14's nine points and of the lock on paper runs waits for run 222: it changes the same files.
+- TICKET 14'S READ IS WHOLE; THE PLATFORM BRANCH; THE LOCK (2026-11-29, twenty-seventh session, the main session's
+  decisions, his to correct). (1) Reviewer runs 231 (the platform change as it stands) and 233 (the rest of piece
+  6) handed back; with runs 182 and 183 every piece of ticket 14 has been read once. Their auditors (230 for run
+  229, 232 for 231 and 233) are recorded; `auditor_called` exits 0 at markets-data `8aeae79`. (2) BUILDER RUN 229
+  (ticket 37) handed back blocked before any commit: at `28d4dbb` the platform's history holds none of the old
+  runner's five rule commits (they are only on the platform's branch `claude/tasty-runner`), so
+  test_stage7f_rule_versions.py errors on unchanged code. SETTLED: the old walk reads that branch by name, never
+  every branch; the five trials stay as they are. Sent back as run 234. (3) THE SESSION'S PLATFORM BRANCH
+  `ccr-90468471-cjaqem` held only the tip of main (`c79b7ea`), nothing of this session's. It was moved to `28d4dbb`
+  (our change of the twenty-fourth session) with a guarded forced push, so that a builder's commits sit on top of
+  the change they fix. No commit of anyone's was lost: `c79b7ea` is still the tip of main. (4) THE LOCK IN CODE
+  (start page AD, item 8; his rule, the decisions file line 7004): every entry of the platform that reads a tape
+  or a feed into a session takes a go file and refuses before opening the tape without one; the go file names his
+  words, the date, and what it allows (the program, the trade day, the stretch of tape, whether answers are taken);
+  the program refuses when its arguments are not what the go allows and writes the go's id and sha256 into its
+  receipt. A go file is written by the main session only on his word and kept in markets-data. WHAT CODE CANNOT
+  HOLD: that the words in a go file are his. Builder run 238 builds it with the findings of run 231 that are a
+  builder's (three silent drops in answers.py, the applied count, the key clash, the `crypto_ng.tick.NS` use);
+  the invented market inputs of the platform's test_answers.py are listed open at the foot of ticket 14: replacing
+  them needs real records of a kept paper run, a job of its own. Scout run 240 locates the two things run 231
+  could not (the reader's apply order, the venue's cash).
