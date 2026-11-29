@@ -8584,3 +8584,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   of Markets `CLAUDE.md` that name the three files say they were retired on his word. The files stay in git's
   history. Nothing goes to the trunk. Limits, in git before the builder started: builder 15 tool calls, 150,000
   tokens, 15 minutes; auditor 12, 120,000, 15 minutes.
+- TICKET 16 IS MARKED DONE (2026-11-29, twenty-ninth session; NINETEEN of the 48), with its evidence at the foot of
+  `tickets-44-20261124/16.md`: his word on record, the three files removed in Markets `9add5dd`, the run audited
+  (322). The `aws-mcp` entry of `.mcp.json` is left as it is and is still his to say.
+- TICKET 20, MEASURED BY THE MAIN SESSION (its file, the state of this session): the real graph holds claims on
+  all six facts the pair does not carry; asked each as its own task the graph's text returns the answer for two,
+  a related claim for two and nothing for two. The builder for it waits on the pass of tickets 05 and 06 (the
+  same file, `context.py`).
