@@ -9463,3 +9463,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   each JSON only, one tool call, kept under `paper-trading-20261123/reads-20261129/`; NOT YET LOADED); scout 365 (ticket
   20: the ten questions answered from their own texts, 11 reads); builder 403 (held, nothing changed). THE HARNESS'S
   TOKEN TOTALS: 47,854; 55,982; 59,210; 142,887; 45,136. Their auditors go out next: 387, 366, 404.
+- THE THREE AUDITORS ARE BACK AND RECORDED (runs 366, 404, 387; each report word for word in `audits-20261124/`): no plan
+  limit passed by scouts 365, 384, 385, 386 or builder 403; each plan was in git before its run; each reading scout
+  opened only its brief and its kept read is its hand-back byte for byte plus a newline; builder 403 edited,
+  committed and pushed nothing. SAID AS WHAT IT IS: the three reading scouts were started at the same moment by the
+  main session against a plan figure of 1 concurrent worker each (his word is groups at the same time; the plan
+  tool's figure is for a run's own workers); scout 365's hand-back was 939 words against 900 and it did not read the
+  standing brief (its brief said two things: the main session's wording). `python3 -m tools.kgraph.auditor_called
+  --data /home/user/markets-data` EXITED 0: `COUNTS runs=395 not_audited=0 ... auditor_runs=101 no_report=0`.
+- TICKET 20, THE CONTENT TEST ONCE MORE: eight of the ten questions are answered from their own texts (11 and 13 are
+  now answered: the reads of the second write brought them in), two are still in part (14 what comes next, 16 a
+  shallow checkout). The box is NOT marked; it waits on his word on what "passing" is to mean (`tickets-44-20261124/20.md`).
+- THE EVERY-TICK SHEET IN GIT, opened read-only: `ROOT_short_stretch_20231002_0900.xlsx`, sheet `2023-10-02`: 20,000 rows
+  of trade day 2023-10-02 and a header, 408 columns, the order message first (exchange and received nanoseconds,
+  action, side, price, size, order number, ...). Its READ ME says it is a short stretch written to measure the
+  workbook's size, not the full trade day.
