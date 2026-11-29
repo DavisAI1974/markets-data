@@ -161,3 +161,7 @@ The gos still to come: ticket 11's trial; the loop; the swarm; the token test.
   copy `/home/user/wt/b368` for the reviewer's points. The branch `b358` still stands in the Markets checkout at
   `080e5d3` from the stopped run 358: it holds nothing and may be deleted. Still in flight: builder 368 (second part),
   reviewer 382.
+- ADDED: BUILDER 368 HANDED BACK A SECOND TIME AND IS RECORDED (Markets `01b5e17`, checked in git: its 23 checks read the
+  graph from git at markets-data `94d4f788`; the whole file 23 passed by its own run; no count differs). Markets' head on
+  `ccr-57e9d43c-rwvpjl`: `ee8548a`. REVIEWER 363 (the one read of its work) IS OUT; its working copy `/home/user/wt/b368`
+  is kept for the reviewer's points. In flight: reviewer 363, reviewer 382. Owed after them: auditors 364 and 383.
