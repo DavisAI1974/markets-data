@@ -8591,3 +8591,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   all six facts the pair does not carry; asked each as its own task the graph's text returns the answer for two,
   a related claim for two and nothing for two. The builder for it waits on the pass of tickets 05 and 06 (the
   same file, `context.py`).
+- THE SECOND DECIDER IS WRITTEN, NOT REGISTERED, NOT TRIED (2026-11-29, twenty-ninth session): builder run 319, as
+  proposer (Markets `2527a9a` the program and its check file, `b719c6e` its page, `904506f` the control file's
+  line; each id checked in git; each marked PROPOSED). Its eleven claim files are copied by the main session to
+  `paper-trading-20261123/claims-20261124/decider_v2/` as the builder wrote them. WHAT THE BUILDER SAYS OF ITS OWN
+  WORK, for him: NO REAL QUESTION HOLDS A STATE (the data at the signal reaches a question only in a run with
+  answers on, and none has been made), so the program's checks put stand-in states on real signal rows, each
+  marked; the state values in those checks are not market data. The first check of the program on a real state
+  is the first pass on tape, which is his go (ticket 40). It also wrote the code before its checks.
+- THE THIRD GROUP (limits in `run-plans/`, in git before any started): auditor 320 (builder 319); scout 323
+  (which check files read the real graph as it stands, asked BEFORE the claims are written into it) and its
+  auditor 324; reviewer 325 (the independent challenge of each of the eleven claims, started only after they
+  are registered) and its auditor 326. Token limits: 150,000; 150,000 and 120,000; 450,000 and 120,000.
