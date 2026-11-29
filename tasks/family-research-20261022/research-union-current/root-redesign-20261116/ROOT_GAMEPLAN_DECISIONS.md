@@ -9034,3 +9034,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `test_stage8_token_test.py` its two known failures; `test_ingest_artifacts.py` is builder 367's. THE MAIN SESSION'S
   READING of which file reads what, his to correct: made from each file's own text (what it reads of claims,
   evaluations, sources, reads and manifests), not from a run.
+- "LET'S GET MORE GROUPS GOING" (Greg, 2026-11-29, thirty-first session). WHAT WAS SO: of the 25 tickets not marked, the
+  ones a builder may work without his word are all in flight (09, 39, 07, 08, 44's kind, 20 and 12 after the second
+  write); every other group waits on a go or a decision of his (`tickets-44-20261124/GROUPS.md`: "a group that waits
+  on his go or his decision gets a scout at most, and no build"). TAKEN AS, his to correct: the groups that wait on
+  him get their locating scout now, so each go can be put to him with its limits: scout 370 (G12, tickets 40 and 41,
+  the 30 minute test) and scout 372 (G13, tickets 22 and 23, the loop's first start), their auditors 371 and 373;
+  limits in git first (markets-data `2d8829c7`: each scout 35 tool calls, 250,000 tokens, 20 minutes; each auditor
+  12, 120,000, 15), told to him. Nothing is run by either. PUT TO HIM with it, one word each: ticket 45's review of
+  the 23 marked tickets now and not only at the end; a builder pass on reviewer 325's five points of the second
+  decider before it is tried; and what is still his from before (the -0.20; Codex's two documents).
