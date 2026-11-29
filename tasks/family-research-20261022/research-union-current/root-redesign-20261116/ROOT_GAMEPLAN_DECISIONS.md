@@ -8561,3 +8561,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - THE FOUR AGENT TYPES LOADED at his next message, as the start page says. Runs 310 (reviewer), 311, 315, 317
   (scouts) and 313 (builder) were sent then, each with the brief written for it before; their plans were in git
   at `53fb5e65` before any started.
+- THE SCOUTS OF THE FIRST GROUP ARE IN AND AUDITED (2026-11-29, twenty-ninth session): 317 (ticket 39; auditor 318),
+  315 (ticket 20; auditor 316), 311 (ticket 09, two hand-backs: it stopped at its tool-call limit and was sent on
+  by message; its audit is run 312, with reviewer 310's). Each passed its tool-call limit (31, 31 and 37 against
+  14): reported, not stopped. Two lessons are in the standing brief (no folder is named PAPER; a search saved to
+  a file is not an answer).
+- TICKET 39 HAS ITS PLAN (`tickets-44-20261124/PLAN_39_SECOND_DECIDER_20261129.md`). THE MAIN SESSION'S CHOICES IN
+  IT, his to correct: the second decider is a new file beside the first, nothing of the first changed; it carries
+  NO crypto number as a threshold (the -0.20 and the 65 per cent were measured on crypto; his rule of 2026-11-23:
+  the crypto work gives the formulas and nothing else), so a condition without a natural gas number reads a sign
+  or a direction of move, or is left out and named; take or skip on no ground stays as the first decider has it,
+  in one constant, until he answers the sheet; the reviewer's one read of the ticket is the independent challenge
+  of each claim. Nothing in the plan is a trial. SECOND GROUP: builder run 319 (as proposer) and its auditor 320;
+  limits in `run-plans/`, in git before the builder started: 70 tool calls, 700,000 tokens, 90 minutes; the
+  auditor 14, 150,000, 15 minutes.
