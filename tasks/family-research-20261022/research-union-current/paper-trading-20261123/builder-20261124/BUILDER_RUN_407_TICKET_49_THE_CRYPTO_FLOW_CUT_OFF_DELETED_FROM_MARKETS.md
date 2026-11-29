@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 407 (Sonnet): ticket 49, the crypto flow cut-off deleted from Markets
 
@@ -55,3 +55,35 @@ All five points are pushed to ccr-81b67877-w00f5n (tip 5d0d444, verified equal t
 **Limits** (plan: 60 tool calls)
 - Tool calls: 19 in all, by name: Bash 13, Read 6 (Read, 3 in the first call and 1 each in 3 later ones; counting by call: Read 1, then Read x2 with it in the same reply, so Read 3 and Bash 1 in the second reply). Plainly counted: Read 3, Bash 13, SubagentHandback excluded. Total 16, within the 60 limit.
 - I did not track tokens or minutes precisely; no limit was passed that I know of.
+
+## Hand-back 2 of 2
+
+# Builder run 407 (Sonnet): ticket 49, the one pass on the reviewer's points
+
+All pushed to ccr-81b67877-w00f5n, tip 72b3208, equal to the remote. `git status --short` was empty. The working copy and scratch are removed. I did not open reviewer 408's report file; I worked from the four points in your message.
+
+**[R1] 370a609** root/info_measure.py and root/DECLARED_CONSTANTS.md
+- The measure calls only `info_dipole.signed_flow_features` (info_measure.py:162) and `info_dipole.mutual_info` (:178).
+- By AST, both are byte for byte identical between 50b42f1 and 5d0d444: `signed_flow_features` lines 82-114 and `mutual_info` lines 69-79 in both. The diff hunks (114, 131, 159) sit outside those ranges.
+- Pin moved from 6a62f4d7... to 8f79a296070487e5c8429227d0a301026bb64516, which is `git rev-parse HEAD:odcore/info_dipole.py`. `OPERATOR_BLOB` now equals the file's blob (checked True).
+- The sentence you asked for is appended to the DECLARED_CONSTANTS.md row (line 348), and a comment of the same sense sits beside the pin in info_measure.py. The doc row held no blob id, so only the code carried the old pin.
+- No check under tests names `OPERATOR_BLOB` or `info_measure`, so none was run.
+
+**[R2] 8b2f66b** test_rule_ties.py: deleted `test_08_3_grounding_node_shows_a_path_and_each_read_claim_it_names_has_one_too`. Whole file: 24 passed, 0 skipped.
+
+**[R3] c00a448** decider_v1.md line 1 now reads "...not run in any trial or loop (Greg, 2026-11-29); its checks still run it on kept packets." The second sentence is unchanged.
+
+**[R4] 576223d** test_ingest_artifacts.py:82
+- The check asserts the Artifact node's `version` equals decider_v1.py's last commit as git gives it. The fixture builds the snapshot from the checkout the test file sits in, so it reads the working copy's git.
+- The asserted id is now 9173ca4078c342fad84059da944e831733aea963, with a "# change:" comment, and the fact comment above it is updated.
+- `-k test_decider_v1_has`: 1 passed, 29 deselected. The whole file is yours to run.
+
+**Also**
+- **R5 72b3208:** yes, the odcore check can assert the same without the old name. It now asserts `[n for n in dir(info_dipole) if "strong" in n.lower()] == []`. `tests/odcore/test_info_dipole_no_cutoff.py`: 3 passed.
+- The dead branch at test_decider_v2.py:102 stays, untouched.
+
+**Open**
+- test_ingest_decisions.py still has the possible `[divergence]`-skip-turned-take effect I flagged earlier. It is not run and not changed.
+- WITH_THE_MOVE is unused in decider_v1.py; left as is.
+
+**Tool calls this pass:** Bash 7, no Read, no Edit or Write. The first-pass hand-back garbled its own count. Its true count was Read 3 and Bash 13, 16 in all.
