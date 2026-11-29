@@ -10191,3 +10191,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
   (1 to 16 ticks, not one at zero or above). (3) A DIFFERENCE IN THE RECORD: `COUNTS_20231002.md` says the table has
   1,733 columns; its own footer and both runs' logs say 1,656. THE PLAN FOR TICKET 50 IS WRITTEN WHEN SCOUTS 436 AND 437
   ARE BACK (they can start only at his next message: the four agent types are not loaded in the first turn).
+- THE MAIN SESSION'S FAULT, found by its own check and corrected by a line in the file: the half-hour page said a step
+  line stood on the closing tick at 10 of the 14 give-back close instants; counted exactly it is ALL 14 OF 14, to the
+  nanosecond.
