@@ -9711,3 +9711,52 @@ figure. To bring back when the work reaches what moves the market and price-curv
   on the session's branch and out of 39 records of markets-data; Codex's two documents read into claims (kept, not
   loaded); ticket 20's content test once more; the plan for the test as he set it again, and its feeder built, read
   and passed once, nothing run on the stretch. NOTHING IS IN FLIGHT. Start page AJ holds all of it and what is owed.
+
+## Thirty-third session (2026-11-29, in a code session): the check owed, the inventory, the next build point of the 30 minute test
+
+- HIS WORDS AT THE START (Greg, 2026-11-29, session_017eY1WQLVjVycxk3Y7SBxSZ): "Only test what has changed or added and keep
+  agents on the ticket until it's completed". DECIDED BY HIM, said again: only what is new or changed is tested; an
+  agent stays on its ticket until it is done. THE ONE JOB of the drop-in: the 50 tickets by group, groups of agents at
+  the same time, the four kinds of agent, no general agent; what needs no word of his, in his order: (1)
+  `test_ingest_artifacts.py` whole on the Markets tip, once: which check failed and why, before anything of ticket
+  49 is marked; (2) the inventory for the 30 minute test, put to him; (3) the next build point of the test (a scout
+  of the platform's seams, the plan's next section, one reviewer read, a builder), reviewer 382's seven points put
+  to him before the run, then the run told to him for his go; (4) ticket 49's remainder, scratch copy first; (5)
+  ticket 07's write with Codex's three reads, and ticket 08's second half put to him; (6) ticket 48's plan written
+  again as a reading of stored rows, then reviewer 405, then his go; (7) the manifest entries and the sheet. Ticket
+  47 last. HIS HOLDS, as written in the drop-in: nothing is calculated and nothing goes through the engine or the
+  tape without his go; the 30 minute test's run has no go yet; no other paper runs; no Frankie, Granite, pod, swarm
+  or token test; AWS is off limits; nothing to the trunk; at most four reading scouts.
+- SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-3809c430-7fecp0` in Markets, markets-data and
+  paper-trading-platform) were put on top of `ccr-81b67877-w00f5n` (Markets `3e21540`, markets-data `db7cd1e4`, the
+  platform `de2d342`) and pushed. Only that one branch of each was fetched; nothing was fetched into markets-data
+  with a filter (`remote.origin.promisor` is not set). In the platform checkout `codex/strategy-trades-and-mbo-capture`
+  and `claude/tasty-runner` were fetched by name and the checkout is on its branch tip (the session's branch had
+  been cut from `main`, `c79b7ea`; `main` is unchanged). In markets-data `codex/ng-blind-20261123` was fetched by
+  name; nothing of it is merged. The stored rows of trade day 2023-10-02 are on the machine (`/home/user/planes.git`,
+  `root-rows-20231002`). networkx 3.7 is on the machine. Read in full, each whole: the eight files of
+  `frankie_handoff_20261123_2/`, the verifier plan, start page AJ with every line of its foot (NOTHING IS IN FLIGHT),
+  the read-first page, this file from "## Thirty-second session", the standing brief, and the plan of the 30 minute
+  test with the sections at its foot. THE SESSION HAS NO MEMORY FOLDER of its own: the folder in git stays where
+  the eight are kept. THE POCOCK SKILLS in this session's list, under `mattpocock-skills:`: `diagnosing-bugs`, `tdd`,
+  `prototype`, `research`, `domain-modeling`, `codebase-design`, `code-review`, `resolving-merge-conflicts`, `wizard`,
+  `grilling`, `writing-for-agents` (the same eleven). paper-trading-platform HAS PUSH ACCESS: the session's branch
+  was pushed to it. The GitHub connection of the session failed to connect (the proxy refused it); plain git works.
+- THE GROUPS OF AGENTS OF THE SESSION, limits in `paper-trading-20261123/run-plans/`, in git before any starts, told to
+  him in the first message; no general agent; nothing goes through the engine or the tape; no agent writes into the
+  real graph; each figure is one the run reports against, not a stop (tool calls, tokens, minutes):
+  - THE 30 MINUTE TEST (G12; tickets 40, 41, 05): scout 419, THE INVENTORY, a reading scout, the first of at most
+    four (40, 350,000, 30); scout 420, the platform's seams, locating (40, 300,000, 30); their auditor 421 (16,
+    200,000, 20); reviewer 422, the one read of the plan's next section (40, 450,000, 60); builder 423, the next
+    build point (150, 1,500,000, 300); their auditor 424 (16, 250,000, 25).
+  - TICKETS 49 AND 07 (with 08; G02): scout 425, locating: which check files read what the two writes change or add
+    (35, 300,000, 30); reviewer 426, the one read of the two writes on the scratch copy before either is made on
+    the real graph (30, 400,000, 45); their auditor 427 (16, 200,000, 20). NO BUILDER, said as what it is: the two
+    writes change no code; a write into markets-data and the graph is the main session's alone.
+  - TICKET 48: reviewer 405 and its auditor 406, plans of the thirty-second session as written (30, 400,000, 45; 12,
+    120,000, 15), after the plan is written again as a reading of stored rows. No scout: the kept reports of scouts
+    394 and 410 are what it stands on. No builder until his go.
+  The token limits of the nine new plans add to 3,950,000; with 405 and 406, 4,470,000.
+- THE MAIN SESSION'S OWN RUN, started in the first turn after this line is pushed: `test_ingest_artifacts.py` whole on
+  the Markets tip `3e21540`, once, the data as it stands at the markets-data commit that holds this line. Nothing is
+  written into `/home/user/markets-data` while it runs.

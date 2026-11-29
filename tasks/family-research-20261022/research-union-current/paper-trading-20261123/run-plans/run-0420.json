@@ -1,0 +1,25 @@
+{
+ "run": 420,
+ "session": "session_017eY1WQLVjVycxk3Y7SBxSZ",
+ "agent": "scout",
+ "model": "claude-haiku-5-5",
+ "task": "tickets 40, 41, 05: the platform's seams for the next build point of the 30 minute test: where the platform takes its feed, seats its order book, makes its own paper orders and fills, asks a decider and writes its journal and page (paper_platform/feed.py, session.py, nautilus_book.py, paper_execution.py, trial.py, answers.py), and where rows of the trade day's sheet can be handed in place of the tape",
+ "written_before_the_run_started": true,
+ "max_model_calls": 40,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 40,
+ "max_tokens": 300000,
+ "max_wall_clock_s": 1800,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "read-only; a locating scout, not a reading scout; pointers only; nothing is run; the limits are figures it reports against, not a stop; no agent stops a process because of a limit; it runs only the checks of what it changes (Greg, 2026-11-29)",
+ "tickets": [
+  "40",
+  "41",
+  "05"
+ ]
+}
