@@ -86,3 +86,27 @@ The first check (65 s) and the first program run (17 s) ended by 20:23:45, durin
 pair (a check of 63 s and a program run of about 17 s, from 20:24:15) fell INSIDE the stretch at the tape's pace, about
 tape time 18:30:12 to 18:31:35. THE TICKS TO READ APART are those before tape 18:31:40 (the `first_tape_minute` count of
 `KEEP_UP.json` covers the ticks before 18:31:00: 322 ticks, 114 kept up).
+
+## ADDED 2026-11-29, thirty-fourth session: EACH RULE'S OWN WRITTEN CLOSE LAID BESIDE EACH TRADE (from this run's kept journal; nothing run again)
+
+Greg: "Why aren't we using the excel sheet data? ... It feels like we're relitigating and redoing work already done";
+"That's supposed to be our feed for the 30 minutes test because it already has everything we need in it."
+Read from `events.jsonl.gz` and `TRADES_EACH_ITS_OWN_LINE.csv` only. Files: `RULES_OWN_CLOSE_BESIDE_EACH_TRADE.csv` (534 lines, one a
+trade), `RULES_OWN_CLOSE_COUNTS.json`. PROVISIONAL AND GROSS. A result "at the quote" is one contract closed at the best
+bid (a buy) or the best offer (a sell) of the close signal's own row: no fee, no walking of the book.
+
+- THE JOURNAL HOLDS 217 CLOSE SIGNALS, one for each of the 217 opening signals, each from the rule that opened (191 say
+  "written close condition reached"). Under the give-back plan none placed an order. Every one of the 534 trades maps
+  to its signal's close; for 7 trades that close is the end of the stretch (not trade data), leaving 527.
+- THE RULES' OWN CLOSES COME SOONER THAN THE GIVE-BACK'S, NOT LATER. From the opening to the rule's own close: under 10 seconds
+  for 335 trades; 10 to 60 seconds for 144; 1 to 5 minutes for 40; over 5 minutes for 8. Of the 192 trades the
+  give-back closed, the rule's own close fell before the give-back's for 184, on the same tick for 4, after it for 4.
+- WHERE EACH TRADE STOOD AT ITS RULE'S OWN CLOSE, in ticks: of the 527, 25 stood above zero, 12 at zero, 490 below zero. The
+  192 the give-back closed: -8: 3, -7: 4, -6: 6, -5: 12, -4: 23, -3: 29, -2: 41, -1: 56, 0: 1, +1: 17 (each against
+  its own result in the run: lower for 119, the same for 22, higher for 51). The 335 the give-back never closed: -6:
+  3, -5: 10, -4: 41, -3: 66, -2: 116, -1: 80, 0: 11, +1: 6, +2: 1, +4: 1 (each against where the stop found it: higher
+  for 317, the same for 12, lower for 6).
+- READ AS IT STANDS: the rules' own closes let go of the losing trades the give-back never closed, and they let go of
+  nearly everything within seconds, most of it one to four ticks down, which is about what it costs to get in at one
+  side of the quote and out at the other (the spread at the opening was 1 to 7 ticks; 2 ticks for 198 trades). Neither
+  exit that exists rides a run.

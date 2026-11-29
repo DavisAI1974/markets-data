@@ -10309,3 +10309,30 @@ figure. To bring back when the work reaches what moves the market and price-curv
   worked out anew that the sheet or the run's own kept files already hold. TAKEN AS, his to correct: the laying put to
   him is made, because it is a reading of the kept files of the run he gave his go for (as the sheet of every trade
   was made from them in the thirty-third session): no engine, no tape, no build, no new run, nothing held back.
+- THE LAYING IS MADE, from the kept journal and the sheet of every trade of run `9c738b13...` only (kept in the run's
+  folder: `RULES_OWN_CLOSE_BESIDE_EACH_TRADE.csv`, `RULES_OWN_CLOSE_COUNTS.json`, a section of its README; PROVISIONAL AND GROSS;
+  each trade its own line; one contract at the quote of the close signal's own row). WHAT IT SHOWS: each of the 217
+  opening signals has one close signal of its own rule; all 534 trades map to one (527 inside the stretch). THE RULES'
+  OWN CLOSES COME SOONER THAN THE GIVE-BACK'S: within 10 seconds of the opening for 335 trades, 10 to 60 seconds for 144,
+  longer for 48; before the give-back's close for 184 of the 192 trades it closed. AT ITS RULE'S OWN CLOSE a trade stood
+  above zero in 25 cases, at zero in 12, below zero in 490 (mostly one to four ticks, about the spread paid in and
+  out). THE 335 TRADES THE GIVE-BACK NEVER CLOSED stood higher at their rule's own close than where the stop found them in
+  317 cases. READ AS IT STANDS: the rules' own closes cut the losers the give-back never let go of, and they let go
+  of everything within seconds; NEITHER EXISTING EXIT RIDES A RUN. So the stay-or-close call is work that is missing,
+  not work done before; but it was found from what is stored, in minutes, with no build and no run.
+- ALL THE AGENT RUNS SENT OUT ARE BACK AND RECORDED but one auditor: reviewer 447 (ticket 45, reader one; 95,201 tokens by
+  the harness; 24 tool calls), auditor 445 (scouts 443 and 444: 443 passed no limit, its hand-back 1,977 words against
+  1,400; 444 passed its tool-call figure by 2), auditor 449 (both readers: no limit passed; neither opened the other's
+  findings; neither ran, edited or opened anything held back), builder 442 (124,305; 43). BUILDER 442, each id checked
+  in git and each subject read: the platform `9673556` (P1: a third kind of exit in the plan, `exit.decider_call`, and
+  its plan file; 11 checks passed by its own run), the platform `3714776` (P2: the hold call asked inside the step;
+  PUSHED WITH ONE CHECK FAILING on the main session's message to push what stood: the close order's row is right but
+  no fill follows in the check's own set-up; one fix tried, stopped at the second failure, nothing loosened), Markets
+  `a783cb2` (P4: `tools/decider/lay_against.py`, two kept runs' trades laid against each other; 6 checks passed; 532
+  pairs, 2 only in this run, 310 only in last time's); P3 not started. Its working copies are removed (clean, nothing
+  unpushed). Auditor 446 is out on it. READER ONE'S POINTS (ticket 45, the house rules), for a later builder or for him:
+  two checks of `test_rule_ties.py` read a scratch commit that was never pushed; ticket 49's change to
+  `odcore/info_dipole.py` `divergence()` changes what a kept measurement tool returns for a read that is strongly
+  opposing and not exhausting; a whole check was deleted at Markets `8b2f66b`; graph lines and kept reads were rewritten
+  in place at markets-data `214034f4` where the manual says lines are only added to; BOTH READERS: 08 and 09 are marked
+  with a part of the done-line not shown (09: no decision is yet a node of the real graph).
