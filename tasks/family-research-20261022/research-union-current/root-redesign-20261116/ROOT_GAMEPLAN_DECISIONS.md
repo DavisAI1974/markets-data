@@ -8214,3 +8214,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   writes into the graph, made in a separate working copy so the checks of the builders are not disturbed), that no
   decider and no answers are taken, and how long it takes. The go file the platform's lock now asks for is written
   by the main session with his words above. Scout run 254 is reading exactly how the run is started.
+- HIS GO FOR A RUN CANNOT BE USED FROM A SESSION AS THE PLATFORM STANDS (2026-11-29, twenty-seventh session; found by
+  scout run 254 and the main session's read of the platform's workflows, said to him). (1) The run program refuses
+  to start without three keys in its environment: the two Pushover keys and, for pushing the run's branch, the
+  markets-data token. They are GitHub secrets of the platform; a cloud session holds none of them. Every run so far
+  was started by the platform's workflow `purchased_mbo_paper.yml`, which holds them. (2) That workflow does not
+  pass the go file the lock now asks for (so, as built today, every run it starts is refused until it does; that is
+  the lock working) and does not pass the follower's two options. (3) On a GitHub runner the follower would write
+  its graph into a checkout that is thrown away when the job ends. SO, BEFORE THE RUN: builder run 252 is kept on
+  ticket 43 to make the workflow take a go file, start the follower, and push what the follower wrote to its own
+  branch of markets-data (`graph-follow/<run id>`), which the main session then brings into the graph (one writer
+  into the real graph). THEN the run is told to him with its limits and started by a dispatch of that workflow.
+  Nothing has been started.
