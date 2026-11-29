@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Builder run 423 (Sonnet): tickets 40, 41, 05, the row feed, the run program, the deciders, after the stretch
 
@@ -56,7 +56,7 @@ The three counts, as `decider_v2.py` stands:
 
 Tool calls: about 65 (Bash about 60, Read 5, Edit 0, Write 0), counted from memory.
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Builder run 423 (Sonnet): P6 and P7, the page's two lines and the second decider's answers
 
@@ -96,7 +96,7 @@ Both points are pushed to `ccr-3809c430-7fecp0`. Ids are from git's own log. My 
 
 **Cost of the two points:** about 25 tool calls (Bash about 21, Read 0, Edit 0, Write 0, counted from memory). Together with the first report that is about 90 in all, against the limit of 150.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Builder run 423 (Sonnet): P8, P9 and the report
 
@@ -154,3 +154,41 @@ Both points are pushed to `ccr-3809c430-7fecp0`. Ids are from git's own log. My 
 The go file is unchanged: program `"tools.decider.paper_from_rows"`, `trade_day` `"2023-10-02"`, the stretch, `answers` true.
 
 My working copies and scratch folder are removed.
+
+## Hand-back 4 of 4
+
+# Builder run 423 (Sonnet): F1 to F4
+
+Both repositories are pushed to `ccr-3809c430-7fecp0`. My working copies and scratch folder are removed.
+
+**Commits** (from git log)
+- Markets: `17fd4d5` (F1 and F2, one commit), `38e0962` (F4, run side).
+- Platform: `5334617` (F3 and F4, page side).
+- Each pair shares files, so the points are not one commit each.
+
+**F1 cause, in two sentences.** `PagePosts.feed` called the platform's `Publication.deliver_pending` with the whole backlog. That call loops until its rows are all sent and does not return while rows keep arriving, and I had added a flow-line row for every tick, so the journal never emptied and `send_prints` after it never ran. It was the first hypothesis; `sample()` was still being reached, since 373 prints were queued and sent at the close.
+
+- **Check:** `test_the_prints_reach_the_page_while_the_journal_never_empties` in `tests/agent_program/test_row_feed_run.py`.
+  - The page stand-in is the platform's relay through its test client. It makes 130 new journal rows arrive with every post it takes.
+  - On the old code, 0 of 5 prints reached the page in 5 s while 1,546 journal rows waited. That is the failure.
+- **Mend:** `deliver_pending` is given 128 rows at a time. The prints are sent after each chunk. The close drains the rest.
+
+**F2.** With `--pace tape` the journal writer is made with `newest_only=True`, as last time's runner did. Without it, `False`.
+- The check records the writer's arguments; no push is made.
+- Pushes are then spaced at most one every 10 s, with the newest state held at once. At its end the run waits only for `GitJournal.finish()`: one final push plus the worker's last queued push, not one per row.
+- The checks for F1 and F2 were written after the code, not before.
+
+**F3.** The skipped signal's card shows bid and ask as prices, for example "bid 2.918 · ask 2.919 USD/MMBtu". The check also asserts that the tape's whole units are absent.
+
+**F4.**
+- The journal carried an open trade's figures only on a give-back closing order.
+- So the run program now writes an `open trade` row for each trade that holds a contract, each tick of the stretch. It has rule, trade_id, held, quote_side and quote (a long reads the bid, a short the offer), `open_profit` and `highest_open_profit`. All use the tick's stored quote, so nothing known afterwards is in it.
+- The check recomputes every row from the journal's fills.
+- The page shows an open trade's card with "open P/L, paper, no trade cost" and "highest open profit" in dollars and USD/MMBtu. The figure updates as the rows arrive; the check feeds the journal in two steps and sees it change. Once the trade is flat, the closed figure stands.
+- These rows are not cards in the events list. The live stream refreshes the trade card from them without adding a card.
+- Ordinary page loads read the newest open row once for each trade, which is one extra grouped query per render.
+
+**Counts of check files, whole on the last commits**
+- Markets `test_row_feed_run.py`: 28 passed.
+- `test_feed_rows.py`: the 11 skips are its own pin check, not mine. It says the platform at `/home/user/wt/paper-trading-platform` is at `5eef294` and the checks stand on `de2d342`.
+- Platform `test_page_lines.py`, `test_answers.py` and `test_session_source.py`: 79 passed, with `PAGE_JOURNAL` set to the scratch journal of a first-50-rows chain.
