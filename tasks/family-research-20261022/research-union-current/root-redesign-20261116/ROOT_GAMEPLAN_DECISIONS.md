@@ -8259,3 +8259,25 @@ figure. To bring back when the work reaches what moves the market and price-curv
   JSON files in a scratch folder; the main session applies them to the real graph, one apply for each read, each
   link its own line that can be taken back. Their briefs as sent and the assignment are in
   `paper-trading-20261123/builder-20261124/consolidation-readers-20261129/`.
+- THE RUN HE STARTED STOPPED ITSELF BEFORE THE TAPE WAS OPENED; THE GO IS NOT USED (2026-11-29, twenty-seventh
+  session). He started the workflow from his phone on branch `ccr-90468471-cjaqem` and wrote "Queued". GitHub run
+  9 of `purchased_mbo_paper.yml` (id 46220990678, platform `4a20b3d`) ran from 03:34:36 to 03:34:49 UTC and failed
+  at the step "Follower: check out Markets (follower code only)": `fatal: could not read Username for
+  'https://github.com'`. THE CAUSE: builder run 252's workflow change fetched the follower's code, and pushed the
+  follower's graph, with `secrets.MARKETS_DATA_TOKEN`, which is EMPTY in the platform's repository; the workflow's
+  real credential for markets-data is the deploy key held in an ssh agent (`.github/actions/markets-data`). WHAT
+  DID AND DID NOT HAPPEN, read from the job's steps and log: both go-file checks passed; "Replay the selected
+  stored tape" was SKIPPED; no tape was opened, nothing went through the engine, no branch was pushed. So the one
+  run his go allows has not been made. THE FIX (builder run 252, put back on ticket 43 by message, platform
+  `de2d342`, marked PROPOSED): Markets is public and is fetched with no credential; the graph branch is pushed over
+  the job's ssh agent; a job with no agent says so and ends 1; three checks on the workflow's text, two of them
+  failing before the change. Checked by the main session: the diff is those lines only; the pinned
+  `actions/upload-artifact` commit is the action's own tag v4.6.2. NOT PROVEN until a run: that the deploy key may
+  write a branch named `graph-follow/...` (it writes `paper-runs/...` today). If the run opens the tape and a later
+  step fails, the go is used and a further run needs his word again: told to him with the form's values.
+- THE REVIEWER'S ONE READ OF THE 78 RETURNED PAIRS (reviewer run 277, ticket 46): A (apply) 56, B (hold) 21, C (not
+  shown) 1. Its two rules, taken as the main session's rule for the apply: a claim of a moment ("not built when
+  handoff X was written") against a later "built" IS overtaken; one claim about several things, where the later
+  claim settles only some of them, is NOT (superseding it would hide what is still open). Only the 56 are applied;
+  the 22 are kept in the record as held, each with the reviewer's reason. `consolidate apply` now makes each link
+  by the run that judged its pair (builder run 244, Markets `ee1c5f1`).

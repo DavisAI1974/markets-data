@@ -1,8 +1,8 @@
-# Builder run 252 (Sonnet): ticket 43, the platform starts the live graph follower; the workflow passes the go (three hand-backs)
+# Builder run 252 (Sonnet): ticket 43, the platform starts the live graph follower; the workflow that starts a run
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Builder run 252 (Sonnet): ticket 43, the platform starts the live graph follower
 
@@ -47,7 +47,7 @@ Both points are committed and pushed (0bd93fe..c0d4172 on ccr-90468471-cjaqem).
 
 **Tool calls, by name:** Bash 7, Read 2, Edit 0, Write 0, Grep 0, Glob 0. That is 9 against 35. Replies were about 8.
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Builder run 252 (Sonnet), second hand-back: the follower's log outside the run's folder
 
@@ -63,7 +63,7 @@ My stay on ticket 43 ends here.
 
 Tool calls in this second pass, by name: Bash 3.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Builder run 252 (Sonnet), third hand-back: the workflow passes the go and starts the follower
 
@@ -101,3 +101,36 @@ Both points are committed and pushed: point 4 as 0fe6057 and point 5 as 4a20b3d,
 - That a real dispatch works at all. Nothing was run.
 
 Tool calls by name: Bash 12, Read 1, Edit 0, Write 0, Grep 0, Glob 0. That is 13 in this pass.
+
+## Hand-back 4 of 4
+
+# Builder run 252 (Sonnet), fourth hand-back: the follower steps use no token
+
+**Commit and tip.** The commit is de2d342. The pushed tip of ccr-90468471-cjaqem is de2d342 (4a20b3d..de2d342, no merge needed). I did not dispatch or run anything.
+
+**Check, failing then passing.** I added three checks to `/home/user/wt/p252/paper_platform/test_workflow.py` before the change. They read the workflow's yaml text only.
+- Before the change, on 4a20b3d's workflow, 2 failed and 7 passed:
+  - `test_the_follower_steps_use_no_token_and_no_extraheader` failed.
+  - `test_the_graph_push_goes_over_ssh_with_the_jobs_agent_and_a_missing_agent_is_seen` failed.
+  - `test_the_markets_fetch_is_a_plain_https_fetch` passed already. It checks the URL, depth 1, no tags and the import line, and the old text had those too. The token and header were the only problem, and the first check covers them.
+- After the change, each file run on its own:
+  - `test_workflow.py`: 9 passed.
+  - `test_follower.py`: 6 passed.
+  - `test_answers.py`: 67 passed.
+
+**Changes in `purchased_mbo_paper.yml`**
+- "Follower: check out Markets" now fetches `https://github.com/DavisAI1974/Markets.git` anonymously. The token, `auth=` and extraheader are gone. The sparse paths, depth 1, single branch and `python -c "import tools.kgraph.live"` stay.
+- "Follower: wait, keep what it wrote" no longer has `MARKETS_DATA_TOKEN` in its env.
+- Its push is now `git push git@github.com:DavisAI1974/markets-data.git "HEAD:refs/heads/graph-follow/$RUN_ID"`, over the agent the job already holds.
+- Before the commit and push, an empty `SSH_AUTH_SOCK` writes one plain line to the step summary and exits 1. This guard sits after the "wrote nothing" exit, so a run where the follower wrote nothing still ends 0, as before.
+- Line 223, the replay step's `MARKETS_DATA_TOKEN`, is untouched.
+
+**Point 4, credentials I assumed in 0fe6057 and 4a20b3d.**
+- `secrets.MARKETS_DATA_TOKEN` was the only one: it was in the Markets fetch and in the graph push, and both uses are removed. After this change the follower steps use no secret.
+- Everything left in the workflow was there before me: the deploy key, `PAPER_CAPTURE_KEY`, `MARKETS_DATA_TOKEN` in the replay step, and the relay and Pushover secrets. I compared them against `origin/main`'s workflow.
+- Unverified, but not a credential: the `actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02` pin, written from memory. If that SHA is wrong, the upload step fails after the run, so check it.
+- Two assumptions I cannot see work from here:
+  - The graph-data checkout (`graph_ref`) is fetched anonymously by the composite action, so `markets-data` must be readable that way, as that action's own description says.
+  - The deploy key must have write access to refs under `graph-follow/`.
+
+Tool calls in this pass, by name: Bash 4. Nothing else.

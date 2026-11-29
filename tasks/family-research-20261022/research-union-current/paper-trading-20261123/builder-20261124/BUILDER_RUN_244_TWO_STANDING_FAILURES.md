@@ -1,8 +1,8 @@
-# Builder run 244 (Sonnet): the standing failing checks, the reads check, the manifest command, ticket 46's narrowed rule (five hand-backs)
+# Builder run 244 (Sonnet): the standing failing checks, the manifest command, ticket 46's narrowed rule, apply takes each pair's own run
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 5
+## Hand-back 1 of 6
 
 # Builder run 244 (Sonnet): the two standing failing checks
 
@@ -43,7 +43,7 @@ You asked that the Source come from `git show` whenever the piece names a commit
 - Bash: 11
 - Total: 27 (the hand-back apart)
 
-## Hand-back 2 of 5
+## Hand-back 2 of 6
 
 # Builder run 244 (Sonnet), second hand-back: the reads check
 
@@ -71,7 +71,7 @@ Nothing. The earlier deviation is unchanged: the working copy is used when the f
 ## Limits
 Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more here, 35 in all (Grep 2, Read 1, Edit 1, Bash 4). The model-call and token figures are not counted by me.
 
-## Hand-back 3 of 5
+## Hand-back 3 of 6
 
 # Builder run 244 (Sonnet), third hand-back: the same glob in two more files
 
@@ -90,7 +90,7 @@ Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more her
 
 Before running I fast-forwarded wt-b244 to origin's tip. My stay on this group ends here.
 
-## Hand-back 4 of 5
+## Hand-back 4 of 6
 
 # Builder run 244 (Sonnet), fourth hand-back: the manifest command
 
@@ -133,7 +133,7 @@ On the scratch clone at the real HEAD, with `--source "written in the paper-trad
 ## Tool calls
 This point took 7 Bash calls and 0 others, so the whole stay is about 58 by my count (35 at the second hand-back, 15 for the third, 8 here), over the plan's 35.
 
-## Hand-back 5 of 5
+## Hand-back 5 of 6
 
 # Builder run 244 (Sonnet), fifth hand-back: ticket 46, the narrowed rule
 
@@ -220,3 +220,39 @@ Reaching these means looser word rules (2 words at 40 gives 14,805 pairs for 25 
 ## Open
 - The counts above come from the graph at its present state; yours (16,057) was taken a little earlier, which accounts for the difference from 16,647.
 - Tool calls: about 22 in this stay, 80 in all against the plan's 35; I did not count model calls or tokens.
+
+## Hand-back 6 of 6
+
+# Builder run 244 (Sonnet), sixth hand-back: apply takes each pair's own run
+
+Done. The commit was ee1c5f1. The first push was refused, so I merged origin's tip (4 files from others) and pushed; the pushed tip is 9cd3f92. test_consolidate.py ran whole before the merge: 15 passed (14 before, 1 added), 265 s. I did not rerun it after the merge.
+
+## What changed (tools/kgraph/consolidate.py, `apply`)
+- A pair may carry `"run": "run:0NNN"`. Its link is made by that run, so `made_by` and `written_by` are that run. A pair with no `run` uses `--run`, and `--run` is still the run named as applying (`applied_by`).
+- A pair whose run is not an AgentRun of the graph (or is not a string) refuses the whole file before anything is written. The sentence names the pair, the run, and says "nothing of the file was applied".
+- The read's Task carries `runs`: for each run that judged pairs, `{returned, applied, refused, already_standing}`. Its text lists them too. The Task is also PRODUCED by each of those runs.
+- Unchanged:
+  - Only the read's own later claims are taken.
+  - A refused pair is printed and counted, and each refused entry now also names its `run`.
+  - A second apply for the read is refused.
+  - A pair that the same direction already stands for is now counted as `already_standing` and not written again. Before, it was written a second time. That is the one behaviour change beyond the brief.
+
+## The check (`test_each_pairs_own_run_makes_its_link_and_the_task_names_every_run_with_its_counts`)
+- It runs on a scratch copy of the real graph, with the real 9 pairs of run 96's answer for run:0022 (their links taken back first).
+- It gives the pairs a `run` key: 4 under run:0092 and 5 under run:0033, both real AgentRuns. There is a `# change:` comment in the file.
+- Each link's `made_by` is its own pair's run.
+- The Task's `runs` equals `{run:0092: 4/4/0/0, run:0033: 5/5/0/0}`.
+- A first pair naming run:9999 raises `Refused`; no link was written and no Task exists afterwards.
+- A second apply is refused with "already been through the step".
+- `check_all` is empty.
+
+## The apply command for one read
+```
+python3 -m tools.kgraph.consolidate --data /home/user/markets-data apply --read run:0022 --pairs graph/reads/<the merged answer file>.json --run run:00MM
+```
+- Add `--markets` and `--platform` checkout paths if the readers' pairs sit on the same date and need commit times.
+- The pairs file is `{"pairs": [{"new": "claim:...", "old": "claim:...", "why": "...", "run": "run:0NNN"}, ...]}`, with one `run` per pair for the reader that judged it.
+- Per the standing rule, run it on a scratch copy of the graph first. The main session writes to the real graph.
+
+## Tool calls
+This point took 6 calls (Bash 5, one Read of none), about 86 in all against the plan's 35. I did not count model calls or tokens.
