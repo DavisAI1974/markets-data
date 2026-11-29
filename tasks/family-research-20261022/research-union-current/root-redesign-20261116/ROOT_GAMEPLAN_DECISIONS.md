@@ -7157,8 +7157,8 @@ figure. To bring back when the work reaches what moves the market and price-curv
   unless one of four named grounds says skip: a CX13 or CX14 "suspend additions" warning on that side (the rule
   texts); the same rule already open on the same run of the quote (CL16's text); the offer at or below the bid
   (CL06's text); and, for seven rules that trade with the quote's step, the flow at the newest dipole event
-  against the trade by 0.20 or more (the standing dipole research). FIVE OF ITS STEPS ARE INFERENCES, listed in
-  its page; the largest: that the research's 0.20 is on the scale of our flow figure, and that a dipole event
+  against the trade by [figure deleted] or more (the standing dipole research). FIVE OF ITS STEPS ARE INFERENCES, listed in
+  its page; the largest: that the research's [figure deleted] is on the scale of our flow figure, and that a dipole event
   minutes old stands for the line now. A count only, not a result: on the 73 real opening signals of the first
   seconds after 6 pm it would take 69 and skip 4. It was shown no trade outcome of the half hour it will be tried
   on. WHAT IT FOUND: the packet did not carry the dipole and exhaustion lines as they stand at the signal.
@@ -9795,3 +9795,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `7f6bab33`): scouts 419, 420 and 425, builder 428 and reviewer 405, side by side. Builder 428's checks read a fixed
   copy of markets-data at the commit that holds this line (`/home/user/scr/md-428`, outside the checkout), so the main
   session's records of the other runs do not move under its whole-file run.
+- THE FIRST RUNS ARE BACK AND RECORDED, each report word for word and each transcript kept: scout 420 (the platform's
+  seams; 134,888 tokens by the harness), scout 425 (the check files of the two writes; 144,501), reviewer 405 (ticket
+  48's plan; 99,263), scout 419 (THE INVENTORY; three hand-backs, sent on twice by message, the same run; 270,133).
+  FOUND BY THE WAY, and done at once: scout 419's third hand-back copied the number from this file's own lines 7160
+  and 7161, where it still stood WITHOUT ITS SIGN (the thirty-second session's replacement looked for the signed form
+  only). Those two lines and the scout's kept report now read "[figure deleted]". A search of the records for the
+  unsigned form beside the words of the flow read finds twelve more places, all for ticket 49's remainder on the
+  scratch copy: 3 claim lines and 2 evaluation lines of the graph, 3 lines of the kept read of this file under
+  `graph/reads/` (run 92), one challenge file of the first decider, two lines of auditor 361's report and one of
+  builder 407's (search patterns they quote).
+- REVIEWER 405'S ONE READ OF TICKET 48'S PLAN, taken into the plan as its last section: the plan's rule that a layer with
+  no row for every tick is not laid BREAKS "no data layer dropped" and is withdrawn (each layer of facts is laid by
+  its own stored column); per-tick files are joined by place on the tape; the leakage rule compares each value's
+  own placing key; the afterwards columns are read on their own. AGAINST holds for every ended move and the one
+  subtraction holds. AUDITOR 406: no plan limit passed by reviewer 405 (20 replies, 21 tool calls, 99,263 tokens, 202
+  s); its hand-back ran 687 words against 500; it opened footers only. THE GO FOR TICKET 48 IS PUT TO HIM.
