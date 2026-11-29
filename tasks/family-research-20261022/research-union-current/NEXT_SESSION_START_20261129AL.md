@@ -99,3 +99,20 @@ ticket 22's figure; the go for ticket 48's other three trade days (not now).
   up, one workspace, "My Workspace"); the mended page code is deployed and its token and view password set anew when
   the next run is prepared.
 - THE MANIFEST ENTRIES of this session's files are made through the commit before this one; start pages are not entered.
+
+## ADDED AFTER THE CLOSE, ON HIS WORDS (Greg, 2026-11-29): this holds over everything above it
+
+"Go lay"; "We've done all of those calcs and work to do this very job. We started with 32 initial strategies with the
+expectation that we would do research on everything in the excel sheets to build the rest of them."
+- THE GO FOR THE LAYING IS GIVEN: it is the laying already made (the run's README, last section).
+- THE 32 RULES ARE THE INITIAL STRATEGIES; THE REST, THE HOLD AMONG THEM, ARE BUILT BY RESEARCH ON EVERYTHING IN THE SHEETS. The plan's
+  question C is answered for the done-line as written: the hold rule is read from the sheet and ticket 48's table, per
+  cell and per trade, on the same half hour; refined, not tuned. The plan's form H1 is not settled and not built.
+- OWED FIRST BY THE NEXT SESSION, put to him as one thing if he has not already answered it: THE RESEARCH READ OF THE HALF HOUR
+  from the kept table (`git fetch origin research-steps-20231002`): the 248 step lines, every in-play column that holds
+  a word, a side or a sign laid against whether the move went on or ended there, in each cell (kind of move,
+  direction), each line its own; no column picked because it scores; stored files only. THEN the hold rule's plan
+  written again from what that read shows, with the mechanism named for every column it uses; one reviewer read; the
+  claim registered and challenged; the build finished; the go for ONE run put to him. Groups of agents side by side
+  from the first turn they load: tickets 05 and 11 (the checks after the trial on the run's kept files) and reader
+  one's two builder points can go out beside it.

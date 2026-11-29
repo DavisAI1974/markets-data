@@ -226,3 +226,10 @@ STILL HIS: the plan for the hold rule when it is put to him, and its go; the wor
 - B. Whether reading which side of zero a line stands on is a ground (the main session's reading: zero is the line's own balance, not a chosen figure).
 - C. The done-line's wording: the plan follows "refine, do not tune" (form from the mechanism, the table for laying afterwards), not "read from ticket 48's table".
 - The plan's own leans, his to change: a rule's own close signal stays a research signal in the trial; a trade the call never closes is held to the end of the stretch and counted (no loss stop: a stop needs a figure); with or against for a held trade is read on the side it is closed at; the same rule may open again while its trade is held, as last time.
+
+## ANSWERED BY HIM later in the thirty-fourth session: not asked again
+
+- The laying of each rule's own written close beside each trade: "Go lay". Made from the run's kept journal and sheet.
+- The plan's A and B (which line is the flow; whether a side-of-zero read is a ground): WITHDRAWN by the main session; his rules already read both lines by their side of zero.
+- The plan's C (the done-line's wording): "We started with 32 initial strategies with the expectation that we would do research on everything in the excel sheets to build the rest of them." The hold rule is read from the sheet and ticket 48's table, per cell and per trade.
+STILL HIS: the go for the research read of the half hour (the 248 step lines, every in-play column against whether the move went on); whether ticket 09 stays marked; what "the depth" means in ticket 39; and the list carried above.

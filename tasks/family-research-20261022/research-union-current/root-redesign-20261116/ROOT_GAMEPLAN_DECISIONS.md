@@ -10349,3 +10349,20 @@ figure. To bring back when the work reaches what moves the market and price-curv
   platform's tip failing in its own set-up); ticket 45's two readers on the six tickets marked since; the twenty other
   unmarked tickets read for what each waits on. NOTHING IS IN FLIGHT. The working copies are removed. Start page AL
   holds all of it and what is owed.
+- HIS WORDS AFTER THE CLOSE WAS WRITTEN (Greg, 2026-11-29, thirty-fourth session): "Go lay"; and: "We've done all of those calcs
+  and work to do this very job. We started with 32 initial strategies with the expectation that we would do research
+  on everything in the excel sheets to build the rest of them". DECIDED BY HIM:
+  - THE GO FOR THE LAYING IS GIVEN. It is the laying already made and shown to him (each rule's own written close beside
+    each of the 534 trades, from the run's kept journal and sheet); nothing more was run on this word.
+  - THE 32 RULES ARE THE INITIAL STRATEGIES. THE REST, the hold among them, ARE BUILT BY RESEARCH ON EVERYTHING IN THE SHEETS: the
+    calculations on the trade day's sheet were made for this very job. A rule is not written from a sentence of the
+    standing research when the sheet's own columns have not been read for it first.
+  WHAT THIS ANSWERS, TAKEN AS, his to correct: the plan's question C is answered for the done-line as it is written: the
+  hold rule is READ FROM THE SHEET AND TICKET 48'S TABLE, per cell and per trade (what stands in play at a step beside
+  whether the move went on), on the same half hour, refined and not tuned: every column laid out, none picked because
+  it scores, a column used only with its mechanism named, the claim registered and challenged, different data
+  afterwards as the test. The form H1 of the plan is NOT settled by this and is not built: it was written from the
+  research's sentence before the sheet was read for it. NEXT, PUT TO HIM AS ONE THING (not run: a go of his is for the
+  one thing last put to him): the research read of the half hour from the kept table: the 248 step lines, every
+  in-play column that holds a word, a side or a sign laid against whether the move went on or ended there, in each
+  cell (kind of move, direction), each line its own, no rate as a last word; stored files only, minutes.
