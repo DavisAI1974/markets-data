@@ -8781,3 +8781,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
     limits are written, pushed and told to him; no reply is waited for). Not a go for the engine, the tape, a
     paper run, the 30 minute test, a swarm or a token test.
 - SCOUT RUN 338 HANDED BACK (ticket 44's file read into claims, JSON only, one tool call).
+- THE MAIN SESSION'S OWN RUN OF `test_verify.py` WHOLE ON THE TIP IS IN (2026-11-29, thirtieth session): Markets
+  `b7c86be`, the data as it stands (`/home/user/markets-data` at `ad208ee9`, not written to during the run), 13:37:35
+  to 13:55:41 UTC: `50 passed in 1086.33s`, exit code 0. MARKED ON IT: ticket 06 and ticket 26 (ticket 26's runs
+  were first added to its list in `TICKET_RUNS.json`; `auditor_called --ticket 06` and `--ticket 26` each exited
+  0). Ticket 05's box is not marked on it: its line ends "shown on a real trial at the first pass on tape".
+- TICKET 13 IS MARKED, closed on his word "As is" (its file says the done-line as written is not what is done).
+  TICKET 16'S LAST PIECE IS CLOSED: the `aws-mcp` entry is out of Markets `.mcp.json` (builder run 341, Markets
+  `21b358f`, checked in git; audited by run 342, no limit passed; `auditor_called --ticket 16` exited 0).
+  TWENTY-TWO OF THE 48 STAND MARKED (the nineteen, and 13, 06, 26).
+- TICKET 20'S THREE READS ARE BACK (scouts 337, 338, 339, each one tool call, JSON only): 177 claims from the
+  build checklist (the harness's total 126,313 tokens), 76 from ticket 44's file (64,713), 150 from start page AG
+  (135,986). Their auditor is run 340. NOT LOADED YET: the three results are loaded on a scratch copy first, in
+  the session's second write into the graph.
+- THE SHEET, PUT TO HIM NEXT (questions D to L of the session's messages, each with the main session's lean said
+  as a lean): tickets 07 and 08's reads; ticket 28's 97 documents; the first decider's -0.20; the second decider
+  with no real state until the 30 minute test; ticket 10's refute wave; ticket 36; ticket 42. Not answered yet.
