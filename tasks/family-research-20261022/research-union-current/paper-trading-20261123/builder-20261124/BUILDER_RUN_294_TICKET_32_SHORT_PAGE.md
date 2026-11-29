@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 294 (Sonnet): ticket 32, the short page's command
 
@@ -57,7 +57,7 @@ Each point has its failing check first (see "Open" for one exception), a put-bac
 
 Step 3, the scout's 16 questions, is not started: it is the main session's to launch.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 294 (Sonnet): ticket 32, section 2 gives the sentence after each lead
 
@@ -83,3 +83,24 @@ Whole-file count on tip af8a8de: **16 passed, 0 skipped**. Put-back: with the `a
 **The page, made fresh from my worktree.** Command: `python3 -m tools.kgraph.short_page --data /home/user/markets-data --markets /home/user/wt/b294 --platform /home/user/paper-trading-platform --out /home/user/short-page-32/SHORT_PAGE.md`. The file is `/home/user/short-page-32/SHORT_PAGE.md`, **20,204 characters** (`wc -c`). The page's foot gives 20,042 characters above it, **5,011 estimated tokens**. You will want to remake it from `--markets /home/user/Markets` once that is at the tip.
 
 **Tool calls this part, by name:** Bash 5, SubagentHandback 1 (not counted by the run's line). No limit passed.
+
+## Hand-back 3 of 3
+
+# Builder run 294 (Sonnet): ticket 32, the one pass after the reviewer's read
+
+All three points are pushed to `ccr-c5bddb47-56g29o`; the remote tip is fbe40a38 (my tip fbe40a3). One push was refused and settled by fetch and merge. The whole-file count of `/home/user/wt/b294/tests/agent_program/test_short_page.py` on my tip is **20 passed, 0 skipped**.
+
+1. **The cap is now seen.** The new check `test_section2_the_longest_sentences_are_whole_not_capped` holds the whole first sentence of lines 53, 170 and 302 as CLAUDE.md at 64b07f5 has them. I wrote the sentences out in the check apart from `first_sentence`. With `[:200]` put in at `short_page.py:137` the check failed: 1 failed, 16 passed. With it taken out: 17 passed. Commit: "the check holds the whole first sentence of the three longest rules (a cap is seen)".
+2. **The opening words of section 2** now say that it gives each lead with its line number and under it the first sentence that follows, both word for word, and that the rest of each bullet is in the file at the line named. The check `test_section2_opening_words_say_what_it_gives` failed with the old words and passes with the new (18 passed). Commit: "the page's opening words for section 2 say it gives the lead and the first sentence".
+3. **Uncommitted changes.**
+   - Under each repository's line the page now has `  uncommitted changes: <files from git status --porcelain>`, or `  (no uncommitted changes)`.
+   - Untracked files are named too, because porcelain lists them.
+   - To make the scratch clones clean, `clone_at` in the test file now uses a sparse checkout. Before, the partly checked-out clones showed the whole tree as deleted.
+   - The check `test_section1_each_checkout_says_it_has_no_uncommitted_changes_when_clean` covers the three clones.
+   - The separated check `test_a_checkout_with_a_changed_tracked_file_names_the_file` uses a fresh clone of Markets at 64b07f5 with one appended line in CLAUDE.md (the `# change:` comment says so). It gets `  uncommitted changes: CLAUDE.md`.
+   - Put-backs that fail: the changed-file branch switched off fails the separated check; the clean line reworded fails the clean check. Same state, same bytes still holds (the existing check passes).
+   - Commit: "the page says, under each repository, what it has uncommitted".
+
+I did not remake the page in this pass; it was not asked. The page in `/home/user/short-page-32/SHORT_PAGE.md` is from before these three commits.
+
+**Tool calls this part, by name:** Bash 7. SubagentHandback 1 (not counted by the run's line). No other tools.
