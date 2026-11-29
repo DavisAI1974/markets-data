@@ -138,3 +138,5 @@ The gos still to come: ticket 11's trial; the loop; the swarm; the token test.
   `graph/reads/` are OWED (`python3 -m tools.kgraph.manifest_check --data <data> --range ad208ee9..HEAD` lists them).
 - Markets head when this was written: `7be4a93` on `ccr-57e9d43c-rwvpjl` (the main checkout stands at `4522869`). The
   platform's: `de2d342`. markets-data: the commit that holds this page.
+- ADDED AFTER THE FOOT ABOVE: auditor 395 handed back and is recorded (scout 394: no limit passed; six spot checks hold).
+  Still in flight: builder 368, reviewer 382, auditor 359.
