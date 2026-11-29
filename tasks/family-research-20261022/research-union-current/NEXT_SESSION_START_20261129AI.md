@@ -188,3 +188,10 @@ The gos still to come: ticket 11's trial; the loop; the swarm; the token test.
   thirteen CX versions can be tied; then the write on a scratch copy first (the reads loaded, `rule_ties tie` twice,
   `rule_versions check --record`, the revised condition-4 registered under `run:0119`), the check files that read it,
   the real write; the independent challenge of that revision by a new reviewer run; the boxes.
+- THE LAST FOOT (2026-11-29, thirty-first session): AUDITOR 364 IS RECORDED (builder 368 passed two of its limits: 98 replies
+  and 99 tool calls against 70 each; reviewer 363 passed none; the stopped run 362 has its row). NOTHING IS IN FLIGHT.
+  `auditor_called` exited 0 at the close; its last line is in the decisions file. Runs recorded in this session: 325,
+  326, 336, 356 to 364, 367 to 383, 388 to 391, 394, 395 (392 and 393 were never started; 365, 366, 384 to 387 have
+  plans and were not started). THE NEXT NEW RUN IS 396. Markets' head on `ccr-57e9d43c-rwvpjl`: `50b42f1` (the main
+  checkout stands at `4522869`: fast-forward it before any run on the tip). The platform's: `de2d342`. markets-data:
+  the commit that holds this line.

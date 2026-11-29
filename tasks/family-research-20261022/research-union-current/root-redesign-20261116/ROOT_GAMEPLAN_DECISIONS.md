@@ -9297,3 +9297,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   read for with or against. KEPT: `paper-trading-20261123/trials-20261129/30-minute-test-decider-v2-89be2dcc.../` (the
   journal, the decisions, the receipt, and every question's folder packed). THE GO IS USED (one run): a second trial
   needs his go again, after the fault is found and fixed by a scout and a builder working from the kept files.
+- BUILDER 368'S WORK IS WHOLE AND AUDITED (2026-11-29, thirty-first session): three hand-backs, twelve commits, Markets
+  `6cd92f1` to `50b42f1`, each id checked in git; `test_rule_ties.py` 25 passed on `50b42f1` by its own run; reviewer
+  363's one read and its one pass on the two points done. AUDITOR 364: builder 368 PASSED TWO LIMITS, said here as
+  figures reported against: 98 model replies and 99 tool calls against 70 each (its tokens, 192,616 of 700,000, and
+  its wall clock, 4,297 s of 7,200, were within); five of its calls were refused by the permission classifier;
+  no writing command ran without a scratch graph. Reviewer 363 passed no limit. The stopped run 362 has its row.
+- THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/rec/markets-data` exited 0.
+  Its last line: `COUNTS runs=387 not_audited=0 record_only=106 with_own_row=183 outside_roster=27 auditor_runs=98 no_report=0 plan_no_line=8`.
+- THE CLOSE OF THE THIRTY-FIRST SESSION (told to him: it is time for a new chat). MARKED IN THIS SESSION: 09 and 39;
+  TWENTY-FIVE of the 49. MADE: the second write (`94d4f788`) and the third (`b88b31c1`) into the real graph; the 30
+  minute test, once, on his go (the decider never decided: the door's guard skipped all 217 questions). NOTHING IS IN
+  FLIGHT. OWED FIRST BY THE NEXT SESSION: the fault the 30 minute test showed (a scout, then a builder, from the kept
+  files), then his go for a second trial; tickets 07 and 08's write (the main session's own runs of the two check
+  files, Codex's reads, the ties, the first decider's revised claim and its challenge); ticket 20's content test and
+  ticket 12's box; the label beside the -0.20; ticket 48's new plan; the manifest entries. Start page AI holds all of
+  it.
