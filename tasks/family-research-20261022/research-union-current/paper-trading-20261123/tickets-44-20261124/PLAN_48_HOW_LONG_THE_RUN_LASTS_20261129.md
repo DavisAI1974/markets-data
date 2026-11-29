@@ -180,3 +180,35 @@ FOR THE REVIEWER'S ONE READ (run 405), in place of questions 2, 3 and 4 above; 1
 4. Which stored afterwards columns already hold a move's steps in all or its steps left (the research columns of the
    prefixes `leg__`, `bid_run__`, `ask_run__` on the tick where the move began), so that `after.steps_left` is READ
    where it can be and subtracted only where it must be. Name the column for each kind of move.
+
+## AFTER THE REVIEWER'S ONE READ (run 405, 2026-11-29, thirty-third session). NOT RUN. NOTHING IS CALCULATED.
+
+Its report: `../reviews-20261124/REVIEW_RUN_405_TICKET_48_THE_ONE_READ_OF_THE_PLAN_AS_A_READING_OF_STORED_ROWS.md`. What it
+read holds the plan in two things and changes it in four. These are the plan's words from here.
+HOLDS: a stored move ends only when the price goes the other way (`quote_runs.py:140-142`, `leg_peaks.py:118-127`), so
+AGAINST is right for every ended move and `none` for one still going; the one subtraction (the move's stored steps in
+all minus the step's own number) is right for every kind of move when keyed on the move and its `move_start_position`.
+The research columns hold a move's steps in all on its first step's row only, so from the second step on the
+subtraction is needed.
+CHANGED, each the reviewer's point:
+1. NO LAYER IS LEFT OUT. "A stored layer with no row for every tick is not laid" breaks "everything in play at the step"
+   and is withdrawn. Every layer the known-at table places at a tick is laid beside the step: the per-tick layers by
+   the row at the step's place; each layer of facts by ITS OWN STORED COLUMN that ties it to a tick (the seventeen
+   `known` layers by `known_position`; and the others as the reviewer's report names them, layer by layer, with the
+   layers tied by a received time only placed as the feeder's walk already places them, `feed_rows.py:216-224`).
+   That is a reading of stored rows by their stored place; nothing is worked out. What the table keeps afterwards or
+   out stays as written above.
+2. A per-tick column file is joined to a step BY ITS PLACE ON THE TAPE (`position_on_tape`), never by row number: the
+   gate leaves rows out (`tape.py:243-248`).
+3. THE LEAKAGE RULE compares, for every value laid in play, that value's OWN placing key (its place and received
+   nanosecond) with the step's, and stops if one is later; it does not rest on the column's kind alone.
+4. The afterwards columns are read on their own, not through the feeder's walk (which never gives them); and the
+   program reads only the rows at the steps' places, column by column, so a whole trade day is never held in memory
+   as rows.
+THE GATE OF `odcore/leakage.py`: it stands before a backtest. This table opens no trade, closes none and states no
+result; the rule that holds here is point 3, proved on every line. Said to him at the go; if he wants the gate run
+as well, it is run on the in-play group before the table is written.
+THE GO PUT TO HIM (nothing is built or calculated before it): a builder writes the program and its check file (the
+failing check first, on real stored lines of 2023-10-02 at `360fdaa`), one reviewer read of the diff, their auditor;
+then the program is run ONCE on trade day 2023-10-02 alone, from stored files only (45,340 lines), and its counts are
+put to him before the other three trade days (48,145; 48,493; 46,015) are fetched and run. Limits told with the go.
