@@ -1,8 +1,8 @@
-# Builder run 244 (Sonnet): the two standing failing checks, and the reads check (three hand-backs)
+# Builder run 244 (Sonnet): the standing failing checks, the reads check, the manifest command (four hand-backs)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Builder run 244 (Sonnet): the two standing failing checks
 
@@ -43,7 +43,7 @@ You asked that the Source come from `git show` whenever the piece names a commit
 - Bash: 11
 - Total: 27 (the hand-back apart)
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Builder run 244 (Sonnet), second hand-back: the reads check
 
@@ -71,7 +71,7 @@ Nothing. The earlier deviation is unchanged: the working copy is used when the f
 ## Limits
 Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more here, 35 in all (Grep 2, Read 1, Edit 1, Bash 4). The model-call and token figures are not counted by me.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Builder run 244 (Sonnet), third hand-back: the same glob in two more files
 
@@ -89,3 +89,46 @@ Against the plan's 35 tool calls I used 27 in the first hand-back and 8 more her
 - I did not look up why the one test skips, because the message did not ask for it.
 
 Before running I fast-forwarded wt-b244 to origin's tip. My stay on this group ends here.
+
+## Hand-back 4 of 4
+
+# Builder run 244 (Sonnet), fourth hand-back: the manifest command
+
+Done. The `write` verb is built and pushed to ccr-90468471-cjaqem as 4f91af3. Before starting I fetched and merged the branch; the merge brought in nothing. test_manifest_check.py runs whole: 27 passed. Before my two new checks it held 25.
+
+## Changed
+- tools/kgraph/manifest_check.py now has `write`, and `list` is the old range listing. The old call (`--data ... --range A..B` with no verb) still works, because `main` sends anything that is not `write` to the old code.
+- `write` adds one entry for each file committed at HEAD under the folder that has none.
+  - Each entry is `{path, bytes, sha256, source}`.
+  - The path is from the repository root, the same as the other task manifests.
+  - Bytes and sha256 come from `git show HEAD:<path>`, never the working copy.
+  - Existing entries are never touched, and the manifest's own file is not listed in itself.
+  - Any non-untracked git status in the folder, other than the MANIFEST.json itself, refuses by name, exit 2, nothing written. That includes staged new files and deletions.
+  - The manifest is only written when something is added.
+  - If the folder has no MANIFEST.json, it creates one: `{"what": "the files of <folder>", "files": [...]}`. `what` is a stand-in; edit it if you want a better sentence.
+  - If a manifest already exists, its list is whatever `_entries` reads (`files` or `entries`).
+  - An entry already there counts as an entry for the file when its path matches as written or joined to the manifest's folder.
+- The two new checks in test_manifest_check.py run on a `git clone --shared --no-checkout` of the real checkout under /home/user/tmp-pytest, with only the paper-trading folder and the desktop-peak-lives folder checked out.
+  - The first check covers `write` on the paper-trading folder:
+    - After `write`, the entries equal the committed files.
+    - For BRIEF_STANDING_20261124.md, KEYS_WHERE_THEY_ARE.md and MISSING_PIECES_20261124.md, bytes and sha256 equal `git cat-file -s` and `sha256sum`.
+    - A second `write` leaves the file byte for byte identical.
+    - After committing the manifest, `list` over the folder's files names none without an entry.
+  - The second check covers the real desktop-peak-lives manifest:
+    - The old entries come out equal as data, and every old line is still in the new text.
+    - With one file edited and uncommitted, `write` exits 2, names the file, and leaves the manifest unchanged.
+    - That edit has a `# change:` comment in the check.
+
+## Command for the real paper-trading folder
+The paper-trading folder has no MANIFEST.json yet, so `write` creates it.
+```
+python3 -m tools.kgraph.manifest_check write --data /home/user/markets-data --folder tasks/family-research-20261022/research-union-current/paper-trading-20261123 --source "<where these files come from>"
+```
+On the scratch clone at the real HEAD, with `--source "written in the paper-trading sessions of markets-data (2026-11-23 to 2026-11-29), by Claude agents and the main session"` (use your own wording), it printed:
+- First run: `wrote .../paper-trading-20261123/MANIFEST.json: added=720 already_there=0`
+- Second run: `nothing to write: every committed file of ... already has an entry (added=0 already_there=720)`
+
+720 is what is committed at HEAD now, not the 142 your listing named. The 142 came from a range, and `write` covers the whole folder. The count moves as the main session commits more, and files not yet committed are skipped. Uncommitted edits to tracked files in the folder, apart from the MANIFEST.json itself, refuse the run. The real checkout was not touched.
+
+## Tool calls
+This point took 7 Bash calls and 0 others, so the whole stay is about 58 by my count (35 at the second hand-back, 15 for the third, 8 here), over the plan's 35.
