@@ -1,0 +1,981 @@
+You are the RESOLVER of DavisAI Markets (stage 4b of the graph adoption plan). Below is every name the
+readers lifted from the documents that is not merged yet, one a line: `<id> | <name as written> | <how many
+claims name it> | <one claim that names it>`. Some of these names mean the same thing (a file written with
+and without its folder, a component under two spellings, a plural, a nickname the documents use for one
+fixed thing). Find those. Do NOT merge two things that are only related (a stage and the code that builds
+it; a plan and the program it plans; a rule and the strategy family it belongs to), and do not merge a
+general word into a specific thing unless every claim that uses the word means that thing.
+
+Return JSON only: {"merges": [{"from": "<id of the surface form>", "to": "<id of the entry it means>",
+"evidence": "<why, in one sentence, citing what the claims say>", "confidence": <0 to 1>}]}
+`to` is the id whose name is the clearest, fullest form. A name is merged into ONE entry. Leave a name out
+when you are not sure: an unmerged name does no harm, a wrong merge does.
+
+entity:#17 | #17 | 1 | Codex's handoff says Greg transferred item 17 and its two family decision agents to Codex.
+entity:#2 | #2 | 1 | Codex's handoff says Ccode retains items 2, 23, 26 and 35.
+entity:#23 | #23 | 1 | Codex's handoff says Ccode retains items 2, 23, 26 and 35.
+entity:#26 | #26 | 1 | Codex's handoff says Ccode retains items 2, 23, 26 and 35.
+entity:#35 | #35 | 1 | Codex's handoff says Ccode retains items 2, 23, 26 and 35.
+entity:keep-tape-pace | --keep-tape-pace | 2 | A fix was built and pushed, not run (platform 52c9a1e, item 24).
+entity:orders | --orders | 4 | The runner without --orders reads the live feed, runs all 32 strategies and writes every paper trade with both quotes at each end; nothing is sent.
+entity:streamer-symbol | --streamer-symbol | 1 | prod-stream gets the natural gas streamer symbols, then records everything the DXLink stream sends when given --streamer-symbol.
+entity:submit | --submit | 1 | sandbox-order dry-runs one natural gas order, and places it only with --submit.
+entity:...-giveback20-both.json | ...-giveback20-both.json | 1 | A third plan, the same with the 20% on both sides, is BUILT but NEVER RUN.
+entity:.claude/agents/ | .claude/agents/ | 1 | The agent files are in .claude/agents/ on the Markets trunk (beb3836) and on the session branch.
+entity:.claude/agents/aws--.md | .claude/agents/aws-*.md | 2 | Stage 1 (the four agents) is built; one item is not done: retiring .claude/agents/aws-*.md and the aws-mcp entry in .mcp.json, both still there.
+entity:.gitattributes | .gitattributes | 1 | From here the graph is only added to, and .gitattributes now keeps both writers' lines when two sessions add to one graph file.
+entity:.github/workflows/agent_run.yml | .github/workflows/agent_run.yml | 1 | The agent_run.yml workflow starts the agent run only on Greg's go.
+entity:.github/workflows/run_end_notice.yml | .github/workflows/run_end_notice.yml | 2 | run_end_notice.yml sends a phone notice when a manual workflow ends other than in success.
+entity:.mcp.json | .mcp.json | 2 | Stage 1 (the four agents) is built; one item is not done: retiring .claude/agents/aws-*.md and the aws-mcp entry in .mcp.json, both still there.
+entity:/ngf27-xnym | /NGF27:XNYM | 2 | The ledger-only run command is python3 -m tasty.paper.runner with --out a new folder under live-runs/, --account 5WY79188, --symbol /NGF7, --streamer-symbol /NG
+entity:/ngf7 | /NGF7 | 8 | The sandbox account 5WY79188 is short 13 lots of /NGF7 and is left as it is.
+entity:/opt/frankie-box/receipts/ | /opt/frankie-box/receipts/ | 1 | Not reachable: Granite's per-call receipts, none in either repository; the runbook puts them on the Linux box under /opt/frankie-box/receipts/, which is AWS, so
+entity:036ed5 | 036ed5 | 1 | Run 036ed5 has 579 orders and 574 fills.
+entity:036ed575 | 036ed575 | 1 | The runs with a record are six: 036ed575, 06ce6b90, 064df1c2, 058313bb, ea4c1d2e and 0f33fec4.
+entity:036ed57524584afdaeb0bc60be6aaa71 | 036ed57524584afdaeb0bc60be6aaa71 | 1 | The first test's 30-minute stop fired, and its closes carry the stated reason, marked not trade data.
+entity:04f4378 | 04f4378 | 1 | The first decider is tools/decider/programs/decider_v1.py with its page decider_v1.md, committed as 04f4378 and 073f43d.
+entity:058313 | 058313 | 1 | Run 058313 has 1,690 orders and 1,644 fills.
+entity:058313bb | 058313bb | 1 | The runs with a record are six: 036ed575, 06ce6b90, 064df1c2, 058313bb, ea4c1d2e and 0f33fec4.
+entity:058313bbf2304bb0bb14aaed3315ab0e | 058313bbf2304bb0bb14aaed3315ab0e | 1 | The trial stretch took 4 seconds, while the paced run of the same stretch took 30 minutes.
+entity:064df1 | 064df1 | 1 | Run 064df1 has 923 orders and 902 fills.
+entity:064df1c2 | 064df1c2 | 1 | The runs with a record are six: 036ed575, 06ce6b90, 064df1c2, 058313bb, ea4c1d2e and 0f33fec4.
+entity:064df1c2b58f46999f0276304c10d49e | 064df1c2b58f46999f0276304c10d49e | 2 | The third test started at the tape's 6:30:00.005 pm Eastern with nothing journaled before it.
+entity:06ce6b | 06ce6b | 1 | Run 06ce6b has 1,905 orders and 1,874 fills.
+entity:06ce6b90 | 06ce6b90 | 1 | The runs with a record are six: 036ed575, 06ce6b90, 064df1c2, 058313bb, ea4c1d2e and 0f33fec4.
+entity:06ced22 | 06ced22 | 1 | On Markets, tools/kgraph/ingest_platform.py is at commit 06ced22.
+entity:073f43d | 073f43d | 1 | The first decider is tools/decider/programs/decider_v1.py with its page decider_v1.md, committed as 04f4378 and 073f43d.
+entity:0f33fec4 | 0f33fec4 | 3 | The runs with a record are six: 036ed575, 06ce6b90, 064df1c2, 058313bb, ea4c1d2e and 0f33fec4.
+entity:0f33fec49f8c4905b6c212912077d439 | 0f33fec49f8c4905b6c212912077d439 | 5 | Step 6 loads run 0f33fec49f8c4905b6c212912077d439, the last run of the night, with tools.kgraph.ingest_platform.
+entity:10-minute-recording | 10-minute recording | 1 | Exactly one ledger line changes on the 10-minute recording, CL07-0004.
+entity:150611 | 150611 | 1 | On Codex's branch, the tape's instrument ID is 150611 in every record of all seven tape files.
+entity:166ab37 | 166ab37 | 1 | A change was built so a test does not wait on the phone page (platform 166ab37, item 24).
+entity:1757145fa7 | 1757145fa7 | 1 | The rule commit 1757145fa7 now carries its subject and date as a second revision; the first line stays.
+entity:189671b | 189671b | 6 | Paper run 0f33fec49f8c4905b6c212912077d439 is Actions run 45369951846 on platform 189671b, with the give-back plan.
+entity:1c6933d | 1c6933d | 1 | Each graph line stays level at its last price until the next trade, with corners rounded (platform 1c6933d).
+entity:2023-10-02 | 2023-10-02 | 1 | The next run covers 6:30 pm to 7:00 pm Eastern of trade day 2023-10-02, not the first 30 minutes again.
+entity:2026-09-14-ruling | 2026-09-14 ruling | 1 | The graph-built context allowance reverses the 2026-09-14 ruling of no active-recall layer in the native path.
+entity:20dddb1 | 20dddb1 | 1 | The markets-data graph changes are at commit 20dddb1.
+entity:2207792 | 2207792 | 1 | Sandbox orders 2207792 and 2207911 each traded 1 lot of /NGF7, both at 3.534.
+entity:2207911 | 2207911 | 15 | A close-out by hand (tasty/paper/close_out.py) asked the sandbox to cancel its six unfinished sell orders: five of the run's sells whose status stayed Live afte
+entity:2208125 | 2208125 | 1 | An order's status still reads Live after its fill is recorded, seen again on orders 2208125 and 2208127.
+entity:2208127 | 2208127 | 1 | An order's status still reads Live after its fill is recorded, seen again on orders 2208125 and 2208127.
+entity:25-minute-recording | 25-minute recording | 4 | Step 2: the replay and the checks were rerun on the 25-minute recording, which has 440 prints, 141 with no side.
+entity:26f4110 | 26f4110 | 1 | Markets commit 26f4110 and markets-data commit 7877d9b were pushed on branch ccr-0ac78691-8zapbb.
+entity:2752cd9 | 2752cd9 | 1 | The repository was read as a read-only copy at commit 2752cd9.
+entity:297f8a4 | 297f8a4 | 4 | Item 23 is built in draft and nothing has run; it is at commit 297f8a4, fixed in bf1d039.
+entity:2de679a | 2de679a | 3 | Item 6 had two changes, in commit 2de679a.
+entity:2f7cbde | 2f7cbde | 1 | The give-back run uses the plan ngx3-12be6ea6e40347def5f574b1c2f36093bba99200-giveback20.json on platform 2f7cbde.
+entity:3-178-dipoles | 3,178 dipoles | 1 | Every dipole of the four trade days is made known 6 to 50 seconds after its birth, counted on all 3,178.
+entity:30-rules | 30 rules | 2 | Greg: there should be 30 rules, 15 from Claude and 15 from Codex.
+entity:31-strategy | 31 strategy | 1 | Greg: a 31st trade strategy can be made if needed; the 30 is a jumping off point, not the limit.
+entity:3104192 | 3104192 | 1 | The fault was fixed in Markets commit 3104192.
+entity:31687e5 | 31687e5 | 1 | The context command with a budget of 6000 builds a session start from the graph.
+entity:32-rules | 32 rules | 1 | The checks prove that nothing sees a later message (cut equals whole, all 32 rules).
+entity:3275e24 | 3275e24 | 1 | The session start now drops no claim (Markets commit 3275e24).
+entity:32b25c3 | 32b25c3 | 1 | Claude took back the change 2de679a under item 6 (platform commit 32b25c3), which had sent a raised order to the back of the matcher's line.
+entity:34797ef | 34797ef | 1 | Item 7 had two changes, in commit 34797ef.
+entity:35-items | 35 items | 1 | Which API function Greg means for the list is still open, since the 35 items have none.
+entity:35-item-checklist | 35-item checklist | 1 | Greg's pasted instruction: update the existing marked 35-item checklist as work lands.
+entity:35d1537 | 35d1537 | 1 | The control file was corrected in place in Markets commit 35d1537, by builder run 69.
+entity:37c5e91 | 37c5e91 | 1 | Item 25's first commit was measured and changed in platform commit 37c5e91.
+entity:3952da7 | 3952da7 | 2 | Platform commit 3952da7 added a section 'TO ADD LATER (not among the 35)' at the foot of the checklist.
+entity:3c47bda | 3c47bda | 1 | Item 18 had three changes, in commit 3c47bda.
+entity:3fcac27 | 3fcac27 | 1 | The platform rule was reworked from the reviewer's eight findings (run 34's notes; commits 3fcac27 and ab29e50).
+entity:40861f7 | 40861f7 | 1 | Claude's reading of 'next' was said to Greg, and the run was built with a start point (platform 40861f7, item 12).
+entity:41ec052 | 41ec052 | 3 | The markets-data handoff branch ccr-349e2ffe-07p8od, up to Codex's 41ec052, was merged into the session's branch ccr-39e0401c-g5omlm and pushed.
+entity:45369951846 | 45369951846 | 2 | Paper run 0f33fec49f8c4905b6c212912077d439 is Actions run 45369951846 on platform 189671b, with the give-back plan.
+entity:469ab84 | 469ab84 | 1 | Item 17 had one change, in the plan folder's README, in commit 469ab84.
+entity:47fa1c5 | 47fa1c5 | 1 | Step 2 is done at platform commit 47fa1c5.
+entity:4839a75 | 4839a75 | 1 | Stage 3 was built by the builder at Markets 4839a75 as one control file for a loop; each trial is a commit on the loop's own branch.
+entity:4-44-pm-stop | 4:44 pm stop | 1 | The checks do not prove the settlement window, the 4:44 pm stop and the halt hour, because no recording crosses them.
+entity:4a | 4a | 4 | Greg's build order: stage 2 and 4a together, then 4b, then 4c, then 3, then 5a, then 5b and 6, then 7d and 7f, then stage 8.
+entity:4a8c0b1 | 4a8c0b1 | 1 | A box stop_after_minutes makes the runner stop itself that many minutes after the first paced record.
+entity:4b78e40 | 4b78e40 | 2 | Item 2 had one change kept and one taken back, in commits a357451 and 4b78e40.
+entity:4bf9a66 | 4bf9a66 | 1 | The lines at the signal now reach the decider.
+entity:4c | 4c | 3 | Greg's build order: stage 2 and 4a together, then 4b, then 4c, then 3, then 5a, then 5b and 6, then 7d and 7f, then stage 8.
+entity:52c9a1e | 52c9a1e | 1 | A fix was built and pushed, not run (platform 52c9a1e, item 24).
+entity:537749a | 537749a | 7 | The suite was run with python3 -m pytest tests/agent_program -q on Markets commit 537749a.
+entity:547-prints | 547 prints | 1 | A sequence number stepping by anything but 1 or 2 was never seen on the 547 prints of the two recordings.
+entity:55e54fd | 55e54fd | 1 | Item 31 has two changes, in commit 55e54fd.
+entity:5810cdd | 5810cdd | 1 | At the start paper-trading-platform was attached with push access and Codex's main (5810cdd) was fetched.
+entity:5a | 5a | 1 | Greg's order puts 4c before 3, while the plan's own text has 3 before 5a and does not place 4c; his order is followed.
+entity:5c74649 | 5c74649 | 1 | Item 24 has three changes on the page, in commit 5c74649.
+entity:5fb648d | 5fb648d | 4 | Item 26's remaining wiring is built in draft and nothing has run, at commit 5fb648d.
+entity:5wy79188 | 5WY79188 | 7 | The sandbox account 5WY79188 is short 13 lots of /NGF7 and is left as it is.
+entity:6f7c54f | 6f7c54f | 1 | The platform's five commits sit on a branch of that name in paper-trading-platform, at 6f7c54f.
+entity:7252561 | 7252561 | 1 | The last verification of Codex's branch failed one phone-page check of 27, a 404 where a 401 was expected.
+entity:72798d9 | 72798d9 | 1 | A trial runner for the loop (platform 72798d9, item 12) was built by Claude and NOT RUN.
+entity:7459241 | 7459241 | 1 | Item 28 has one change in the receipt, in commit 7459241.
+entity:74b1f22 | 74b1f22 | 1 | That run's receipt.json says 74b1f22, and the graph uses the receipt.
+entity:7877d9b | 7877d9b | 1 | Markets commit 26f4110 and markets-data commit 7877d9b were pushed on branch ccr-0ac78691-8zapbb.
+entity:78ade83 | 78ade83 | 1 | The fixes are in Markets commits 7bf9fa5 (token test), 78ade83 (swarm), dc8fe0a (session context, grounding check, loop) and 537749a (graph store, reader, loade
+entity:79517f6 | 79517f6 | 4 | Codex's FRANKIE_INDEPENDENT_SCIENTIFIC_VERIFIER_PLAN.md (commit 79517f6) defines claim, check, verdict and adverse-evidence contracts.
+entity:7a | 7a | 1 | Stage 7's runner (7a, 7b, 7c, 7e) is built.
+entity:7b | 7b | 1 | Stage 7's runner (7a, 7b, 7c, 7e) is built.
+entity:7bf9fa5 | 7bf9fa5 | 1 | The fixes are in Markets commits 7bf9fa5 (token test), 78ade83 (swarm), dc8fe0a (session context, grounding check, loop) and 537749a (graph store, reader, loade
+entity:7c | 7c | 1 | Stage 7's runner (7a, 7b, 7c, 7e) is built.
+entity:7cab0e4 | 7cab0e4 | 1 | Item 9 had no change; one matter was put to Greg, in commit 7cab0e4.
+entity:7e | 7e | 1 | Stage 7's runner (7a, 7b, 7c, 7e) is built.
+entity:7e-program | 7e program | 2 | Claude deleted the 7e program's file while a 25-minute recording was still running.
+entity:7e/sandbox-stream-20261123t233543 | 7e/sandbox-stream-20261123T233543* | 2 | Rerun the replay and the checks on the 25-minute recording.
+entity:7f071b1 | 7f071b1 | 2 | A slip: the commit message of Markets 7f071b1 lost one word, because a backquoted word in the shell ran a program that only printed its help.
+entity:8019fca | 8019fca | 1 | Item 20 has four changes and then Greg's 5 pm decision, in commits 8019fca and 8df8027.
+entity:825-874 | 825,874 | 1 | The 30-minute test used the same plan, with message budget 825,874 and event budget 825,874 so neither cuts the run early.
+entity:86ecd21 | 86ecd21 | 1 | Run 84 fixed all eight findings on the platform, at commits 86ecd21 and f856f46.
+entity:890c18e | 890c18e | 1 | The loop's control file is tools/ratchet/programs/platform_exit.md at commit 890c18e.
+entity:8a | 8a | 1 | Not reachable: Granite's per-call receipts, none in either repository; the runbook puts them on the Linux box under /opt/frankie-box/receipts/, which is AWS, so
+entity:8ac675b | 8ac675b | 1 | Commits 8ac675b and ad12472 added paper_platform/agent_budget_hook.py, a hook Claude Code calls before each tool call.
+entity:8ddd12c | 8ddd12c | 2 | The Markets branch ccr-98b49128-u7vawo is at head 8ddd12c.
+entity:8df8027 | 8df8027 | 1 | Item 20 has four changes and then Greg's 5 pm decision, in commits 8019fca and 8df8027.
+entity:92a0cf4 | 92a0cf4 | 1 | Stage 5b was built beside, not switched in: a packet for one dipole event built from the graph, at Markets commit 92a0cf4.
+entity:95400eb | 95400eb | 1 | Codex then carried CL16 and CL17 into the plan in commit 95400eb, giving 32 strategies.
+entity:95e2de3 | 95e2de3 | 1 | Item 1 had seven changes, in commit 95e2de3.
+entity:96ba822 | 96ba822 | 1 | The graph and P/L were built and pushed, not run, and the graph was not yet seen drawn.
+entity:970af86 | 970af86 | 1 | The phone now says 'paper run' for a stored-tape run and 'paper replay' only for a receipt replay (commit 970af86).
+entity:9af214a | 9af214a | 3 | Item 2 is next and only begun, at commit 9af214a.
+entity:_base_client.py | _base_client.py | 1 | The model library reports any ordinary exception raised inside a request as a connection failure.
+entity:a1 | A1 | 4 | CL01 to CL15 are never shown a print with no side (their rule 5).
+entity:a10 | A10 | 2 | Codex's exit indications (CX05, CX06, CX11 to CX14) are built so that an exit indication closes the position another of his rules opened, with one switch EXIT_I
+entity:a11 | A11 | 3 | A reading made in Codex's rules: a management rule may arm at the same print its position was opened.
+entity:a12 | A12 | 2 | CL16 and CL17 were added for the print with no side; Greg said the 30 is a jumping off point, not the limit.
+entity:a13 | A13 | 1 | The rules will be rewritten later, with the agent program highlighting what to look at.
+entity:a2 | A2 | 2 | On the 25-minute recording CL14 (60), CL17 (60), CL05 (42), CL06 (37) and CL16 (36) made 235 of the 327 trades.
+entity:a3 | A3 | 2 | CL14 now opens on the first sell or buy since the step, which on this feed is very often the same print that shows the step.
+entity:a357451 | a357451 | 3 | Item 2 had one change kept and one taken back, in commits a357451 and 4b78e40.
+entity:a4 | A4 | 2 | Where a rule says one thing must come first and both show at one print, the line names both and claims no first (CL06, CL07, CL08).
+entity:a5 | A5 | 2 | The start rule (G3): the first 60 and 20 seconds are counted from the first print of any side.
+entity:a5818fc | a5818fc | 1 | Item 26 additions in commit a5818fc were made from run 51's findings, with nothing run and no notice sent.
+entity:a58ef5b | a58ef5b | 2 | Codex built the item 17 plan from his two deciders' answers (a58ef5b).
+entity:a6 | A6 | 1 | A trade still open when a run ends stays open on the ledger (closed: null).
+entity:a7 | A7 | 3 | CL13 reads one exchange event as prints of one side sharing one feed time at more than one price.
+entity:a773869 | a773869 | 1 | The graph's market line now draws every trade (platform a773869, not run).
+entity:a7a3cc5 | a7a3cc5 | 1 | Codex works on main in paper-trading-platform, at a7a3cc5 when last fetched.
+entity:a8 | A8 | 3 | CL01, CL02, CL03, CL04, CL09 and CL12 cannot run on this feed because they need single orders.
+entity:a9 | A9 | 5 | Codex's wording not carried yet includes what ending the observation as interrupted and reset does to a trade that is open.
+entity:ab29e50 | ab29e50 | 1 | The platform rule was reworked from the reviewer's eight findings (run 34's notes; commits 3fcac27 and ab29e50).
+entity:abeeaf9 | abeeaf9 | 2 | mattpocock-skills is not installed in the session, but the public repository mattpocock/skills could be cloned (abeeaf9).
+entity:account_positions_left_not_flattened | account_positions_left_not_flattened | 1 | receipt.json of the first run has no final positions or live orders in it, and its account_positions_left_not_flattened reads empty, which lists other symbols o
+entity:actions-run-45356283296 | Actions run 45356283296 | 2 | Actions run 45356283296 started 2026-11-24 08:27:32 UTC.
+entity:actions-run-45356808551 | Actions run 45356808551 | 1 | The 30-minute test is running, with 36 journal rows and 9 strategies in its first minute.
+entity:actions-run-45359530482 | Actions run 45359530482 | 1 | The second test kept the tape's pace: 56.75 seconds of tape in 57.9 seconds on the runner.
+entity:actions-run-45361797316 | Actions run 45361797316 | 1 | The third test kept pace: 52.7 seconds of tape in 53.7 seconds on the runner.
+entity:ad10921 | ad10921 | 1 | Codex's strategies are on markets-data branch codex/ng-blind-20261123 at ad10921, in strategy-20261123-codex/.
+entity:ad12472 | ad12472 | 1 | Commits 8ac675b and ad12472 added paper_platform/agent_budget_hook.py, a hook Claude Code calls before each tool call.
+entity:agent-budget | agent budget | 2 | The new agent budget figures and the measure are still open for Greg to give.
+entity:agent-launcher | agent launcher | 2 | The branch had no agent launcher before item 23.
+entity:agent-program | agent program | 10 | Greg decided that everything for the agents is finished being built before any more paper trading is done.
+entity:agent-rules | agent rules | 1 | Greg asked whether the agent rules already have that covered.
+entity:agent-run | agent run | 2 | Step 0: say to Greg which steps the session will build and in what order, and declare the budget for each agent run before it starts.
+entity:agent-run-13 | agent run 13 | 1 | Reviewer (agent run 13, Opus), capped by Claude at 100,000 of the 250,000, spent 62,449.
+entity:agent-run-80 | agent run 80 | 1 | The context builder is being fixed (agent run 80) to give each section a share of the budget.
+entity:agent-run-83 | agent run 83 | 2 | All seven reads were made, from handoffs Y, Z, AA and the decisions file to line 7070, giving 2,563 claims.
+entity:agent-run-87 | agent run 87 | 1 | The first written decider is for Greg to read before anything is tried.
+entity:agent-run-89 | agent run 89 | 1 | The lines at the signal now reach the decider.
+entity:agent-run-90 | agent run 90 | 1 | The question also carries the order book's depth on both sides level by level.
+entity:agent-run-budget | agent run budget | 1 | The budget for an agent run is missing: no figure is on record.
+entity:agent-runs/-run | agent-runs/<run> | 1 | A budget stop, a run stop, a failure and a completed run each publish a record on an agent-runs/<run> branch of markets-data.
+entity:agent-skills | agent-skills | 3 | Slip: in the kickoff, #run mattpocock-skills had no skill or plugin of that name installed; only Superpowers loaded again and the agent-skills plugin did not.
+entity:agent_launcher.py | agent_launcher.py | 6 | The three new files are paper_platform/agent_launcher.py, paper_platform/requirements-agents.txt and .github/workflows/agent_run.yml.
+entity:agent_run.yml | agent_run.yml | 1 | The three new files are paper_platform/agent_launcher.py, paper_platform/requirements-agents.txt and .github/workflows/agent_run.yml.
+entity:agenthub | AgentHub | 3 | Every experiment is a node holding parent, agent run, hypothesis, diff (commit id), metric values, runtime, environment, status (kept, reverted, crash) and link
+entity:agentrun | AgentRun | 4 | Every agent run is recorded as an AgentRun entry in the graph with model, input tokens, output tokens, wall clock and outcome.
+entity:agents-on-both-jobs | agents on both jobs | 1 | Claude is to help Codex, with agents on both jobs.
+entity:agents.md | AGENTS.md | 2 | In the code repository, read tasty/paper/ (the runner) and AGENTS.md.
+entity:also_before_profit | also_before_profit | 1 | A third plan file adds also_before_profit true, so the fifth is taken off a trade's best open result whatever its sign.
+entity:anthropic_api_key | ANTHROPIC_API_KEY | 2 | The ANTHROPIC_API_KEY Actions secret is still missing for item 23.
+entity:api-key | API key | 1 | No model API key is set in the session.
+entity:api.cert.tastyworks.com | api.cert.tastyworks.com | 3 | Stage 7 target is the tastytrade sandbox at https://api.cert.tastyworks.com; production is https://api.tastyworks.com.
+entity:api.pushover.net | api.pushover.net | 1 | Claude added api.pushover.net to the Markets environment's allowed hosts, on Greg's approval prompt.
+entity:api.py | api.py | 1 | What exists is the platform's own read routes (api.py and the phone relay).
+entity:api.tastyworks.com | api.tastyworks.com | 2 | Stage 7 target is the tastytrade sandbox at https://api.cert.tastyworks.com; production is https://api.tastyworks.com.
+entity:arm-a | arm A | 1 | Arm A: Sonnet with the current packet.
+entity:arm-b | arm B | 1 | Arm B: Haiku for extraction and reading calls, Sonnet for reasoning calls, current packet.
+entity:arm-c | arm C | 1 | Arm C: arm B with graph-built context (stage 5) in place of the full packet.
+entity:arm-d | arm D | 1 | Arm D: arm C with prompt caching on the shared prefix of each conversation.
+entity:arm-e | arm E | 1 | Arm E: arm C or D sent as non-urgent batch requests, for calls that do not need an answer inside the trading session.
+entity:artifact | Artifact | 1 | Write invariant: every artifact has an authoring run and version.
+entity:artifact-plane | artifact plane | 1 | The paper says the artifact plane stores everything as immutable versions, and every superseded object remains addressable.
+entity:arxiv.org | arxiv.org | 1 | arxiv.org was blocked from the session and was added to the Markets environment's allowed hosts on Greg's approval.
+entity:averaging | averaging | 2 | No averaging, pooling, ranking or labels: each trial, claim and trade is its own line.
+entity:aws | AWS | 10 | If something a stage needs is not reachable without AWS, it is said at once; AWS is off limits.
+entity:aws--agent-files | aws-* agent files | 1 | Deleting any file already saved still needs Greg's go, the aws-* agent files of stage 1 included.
+entity:aws-mcp | aws-mcp | 4 | Stage 1 (the four agents) is built; one item is not done: retiring .claude/agents/aws-*.md and the aws-mcp entry in .mcp.json, both still there.
+entity:b0e5546 | b0e5546 | 3 | frankie-performance-auditor.md is updated by Greg's direction 2026-11-23 to Sonnet with no AWS, and goes over Codex's b0e5546 version; commit now.
+entity:b1 | B1 | 4 | The sandbox stream is exactly 900 seconds behind the market.
+entity:b2 | B2 | 7 | A third of the prints have no side: 9 of 107, then 141 of 440.
+entity:b2-shadow-critic | B2 shadow-critic | 1 | Open item for Greg: whether Granite's B2 shadow-critic role takes on the grounding check for Frankie's own claims.
+entity:b3 | B3 | 1 | The rules read the quote from the prints' own bid and offer only, so a step of the quote is seen only when a trade prints.
+entity:b4 | B4 | 3 | The feed's day volume runs ahead of the prints by 21 lots in 10 minutes and 81 in 25.
+entity:b49e929 | b49e929 | 2 | The stored-tape workflow uses the page's address when the variable PAPER_RELAY_URL is unset (platform b49e929, item 26).
+entity:basic_equations | Basic_equations | 2 | Carried from handoff V, unchanged: handoff U's list (the delete list, the live store and the phone notice, the open items of the plan, root/research_excel.py, t
+entity:bd5e51b | bd5e51b | 1 | The running list tasty/RUNNING_LIST.md was added to at paper-trading-platform commit bd5e51b.
+entity:be4d244 | be4d244 | 3 | Draft PR #5 has head be4d244, and everything in it is DRAFT: never run, never parsed, no check, no test, no paper run.
+entity:bf1d039 | bf1d039 | 5 | Item 23 is built in draft and nothing has run; it is at commit 297f8a4, fixed in bf1d039.
+entity:boss_granite_structured_output_plan_v1 | BOSS_GRANITE_STRUCTURED_OUTPUT_PLAN_V1 | 1 | Candidate ratchet loop: the Granite structured-output plan (BOSS_GRANITE_STRUCTURED_OUTPUT_PLAN_V1).
+entity:both-tasks | Both tasks | 4 | Both tasks: replace the raw tick tape belongs in S3 line with: the S3 bucket is undecided (Greg, 2026-11-23).
+entity:boto3 | boto3 | 1 | Direction 4: AWS is not available; nothing new uses S3, EC2, SSM, Bedrock, SageMaker or boto3.
+entity:brief | brief | 1 | A brief to the builder has to say which of those rules are lifted and why.
+entity:budget | budget | 2 | Step 0: say to Greg which steps the session will build and in what order, and declare the budget for each agent run before it starts.
+entity:build | build | 1 | Claude's reading is that a read of a document into claims is part of the build, for Greg to strike.
+entity:build-agent | build agent | 1 | Greg asked for the build agent to be restarted to help.
+entity:build-plan-workbook | build plan workbook | 1 | First user of the experiment DAG: the Experiment Arms sheet of the build plan workbook, with its arms backfilled as nodes.
+entity:build-process | build process | 2 | Greg said there are no limits for the build process.
+entity:build-review | build review | 1 | Greg said there is no cap for the build review.
+entity:build-run | build run | 1 | No figure of a build run is a ceiling, and each run's tokens are still written down.
+entity:build-only-instructions | build-only instructions | 1 | Codex said the build-only and paper-session instructions still apply.
+entity:builder | builder | 22 | Step 0: bring Markets ccr-532eaea6-vgz20z (65f71a9) onto the session's own branch first, which is what makes the agent types scout, builder and reviewer availab
+entity:builder-agent | builder agent | 4 | Greg, in later interrupting messages: then you build yourself; and bump up the limit; no limit for the build.
+entity:builder-budget | builder budget | 1 | The builder made the reads because the scout's budget was not lifted and the builder's was.
+entity:builder-reads | builder reads | 1 | Claude expected about 75,000 tokens a read, from what the builder's reads had cost (68,474 to 112,121).
+entity:builder-run-b | builder run B | 4 | Builder run B waits for Greg's answers on points b, c and d.
+entity:builder-run-b1 | builder run B1 | 1 | Builder run B1 (agent run 11, Sonnet) had a budget of 150,000 tokens and spent 89,470.
+entity:builder-run-b2 | builder run B2 | 5 | Builder run B2 (agent run 12, Sonnet, budget 150,000) started 2026-11-24: the order path, the live stream reader and the runner loop, with offline checks only.
+entity:builder-runs-37-to-40 | builder runs 37 to 40 | 2 | Four builder runs (37 to 40) are fixing the findings, each to a written list of decisions; Claude fixes the packet.
+entity:buy-to-close | Buy to Close | 1 | A dry run of Buy to Close was refused too.
+entity:c1 | C1 | 2 | 327 trades in 25 minutes is about 26 orders a minute, faster than the order path can follow.
+entity:c10 | C10 | 3 | The sandbox throws HTTP 500 server errors often: in the first four minutes 14 on dry runs, 6 on the live-orders read, 3 on order reads and 5 on submits.
+entity:c11 | C11 | 2 | An order's status still reads Live after its fill is recorded, seen again on orders 2208125 and 2208127.
+entity:c12 | C12 | 6 | Not fixed yet in the order path: a second Ctrl-C during the flatten can lose the flatten's record and the receipt.
+entity:c13 | C13 | 2 | The sandbox's live orders list also holds the day's filled and cancelled orders.
+entity:c14 | C14 | 13 | After the first run with orders the account is stuck short 13 lots of /NGF7.
+entity:c15 | C15 | 3 | No trade was ever closed by an order in the first run with orders.
+entity:c16 | C16 | 5 | From the signal to the order going out took 1 to 61 seconds over the 19 submits.
+entity:c17 | C17 | 6 | The order budget ended the run after seven minutes, so the feed was not recorded past the fills.
+entity:c18 | C18 | 3 | 6 of the 19 submits were answered with a server error (HTTP 500).
+entity:c19 | C19 | 7 | C9 measured: the sandbox fills at the market as it is now, not at the feed it gives us.
+entity:c2 | C2 | 5 | The two lines are worked out again from all the trades at every print, in two copies.
+entity:c20 | C20 | 7 | The start check let the run begin with order 2207911 standing.
+entity:c21 | C21 | 4 | The run's receipt does not show what was left in the account.
+entity:c22 | C22 | 6 | Greg parked the sandbox-only issues: they won't be a problem soon so no time is spent on them.
+entity:c23 | C23 | 3 | From now runs are ledger-only: Greg said we can just observe on ledger.
+entity:c24 | C24 | 6 | The paper runner makes no pictures and no graph links (running list C24).
+entity:c25 | C25 | 7 | Greg asked whether the new agent program was supposed to convert the handoffs into graphs; it is supposed to, and that part is not built.
+entity:c26 | C26 | 3 | No more paper trading until the agent program is built; Greg said everything for the agents is finished before any more paper trading.
+entity:c27 | C27 | 1 | Running list item C27 records that the list and the receipt disagree on the first run's code.
+entity:c28 | C28 | 1 | Running list items say no new claim is tied to a tasty platform issue, nothing gets replaced, and no rule of the 32 is tied to a finding.
+entity:c29 | C29 | 1 | Running list items say no new claim is tied to a tasty platform issue, nothing gets replaced, and no rule of the 32 is tied to a finding.
+entity:c2f9b2d | c2f9b2d | 1 | Five checks on real records are at commit c2f9b2d.
+entity:c3 | C3 | 5 | Not yet seen on real data, so not proven: the settlement window (2:28 to 2:30 pm Eastern), the 4:44 pm stop, the halt hour, a gap, a dropped stream.
+entity:c30 | C30 | 1 | Running list items say no new claim is tied to a tasty platform issue, nothing gets replaced, and no rule of the 32 is tied to a finding.
+entity:c4 | C4 | 4 | The hump code in tasty/paper/lines.py is the builder's own.
+entity:c5 | C5 | 4 | The sandbox says its accounts are not approved for futures and fills them anyway.
+entity:c6 | C6 | 2 | Each ledger line carries its rule's own right or wrong.
+entity:c7 | C7 | 6 | Greg said richer data is coming, so there is no need to make a system around thin data.
+entity:c8 | C8 | 9 | The sandbox refuses every buy while the account is short.
+entity:c9 | C9 | 4 | Six sells filled at 3.547 and 3.548 while the print that triggered each showed a bid of 3.536 to 3.542.
+entity:calc-research_columns--day-.log | CALC-research_columns-<day>.log | 1 | Also left out of stage 4b: the four CALC-research_columns-<day>.log files, which are not JSON.
+entity:calcoutput | CalcOutput | 2 | Further Frankie entity subtypes: Peak (pinned to timestamp), Family, Chain, CalcOutput, Render.
+entity:canary | canary | 4 | The exit indication question is to be settled before the canary.
+entity:cancel-requested | Cancel Requested | 1 | Six sell orders in the sandbox account read Cancel Requested.
+entity:carry-forward/20261109/ | carry-forward/20261109/ | 1 | The delete list includes paper-rules/20261109/ with 128 files and carry-forward/20261109/ with 27, and their index lines.
+entity:ccode | Ccode | 3 | Codex found the blocker: Ccode's saved briefs point to a deleted scratch folder.
+entity:ccode-owned-agent-runs | Ccode-owned agent runs | 1 | Item 23 asks Claude to finish budget enforcement and stop notices for Ccode-owned agent runs.
+entity:ccr-075001b3-wcxrxy | ccr-075001b3-wcxrxy | 3 | Step 0: Markets ccr-532eaea6-vgz20z (65f71a9) was fast-forwarded onto the session's branch ccr-075001b3-wcxrxy; paper-trading-platform was cloned at claude/tast
+entity:ccr-0ac78691-8zapbb | ccr-0ac78691-8zapbb | 2 | Markets commit 26f4110 and markets-data commit 7877d9b were pushed on branch ccr-0ac78691-8zapbb.
+entity:ccr-349e2ffe-07p8od | ccr-349e2ffe-07p8od | 12 | Desktop and Codex also write to markets-data branch ccr-349e2ffe-07p8od, so fetch before every push.
+entity:ccr-39e0401c-g5omlm | ccr-39e0401c-g5omlm | 4 | The markets-data branch ccr-98b49128-u7vawo holds the earlier handoff branch ccr-39e0401c-g5omlm.
+entity:ccr-532eaea6-vgz20z | ccr-532eaea6-vgz20z | 8 | Step 0: bring Markets ccr-532eaea6-vgz20z (65f71a9) onto the session's own branch first, which is what makes the agent types scout, builder and reviewer availab
+entity:ccr-98b49128-u7vawo | ccr-98b49128-u7vawo | 3 | The markets-data branch ccr-98b49128-u7vawo holds the earlier handoff branch ccr-39e0401c-g5omlm.
+entity:ccr-d2f8f826-iefeah-frankie | ccr-d2f8f826-iefeah-frankie | 1 | The code of Frankie's current packet is on branch ccr-d2f8f826-iefeah-frankie, beside granite_context_stacked.py.
+entity:ccr-d613618f-v7t9jy | ccr-d613618f-v7t9jy | 2 | Markets branch ccr-532eaea6-vgz20z is at 65f71a9, and this session's own branch ccr-d613618f-v7t9jy is the same commit.
+entity:ccr-fffbc766-a1gxpl | ccr-fffbc766-a1gxpl | 4 | Carried from handoff V: the copy of the 7e check on Markets branch ccr-fffbc766-a1gxpl, deleted only on Greg's word for that branch by name.
+entity:cd18d96 | cd18d96 | 1 | The stored-tape run is purchased_mbo_paper.yml on Codex's branch at cd18d96.
+entity:chain | Chain | 1 | Further Frankie entity subtypes: Peak (pinned to timestamp), Family, Chain, CalcOutput, Render.
+entity:check | check | 1 | The real graph has not been run through the fixed code.
+entity:checks | checks | 2 | All four checks pass on both recordings.
+entity:checks-run | checks run | 1 | A slip: the first full run of the checks after the fixes failed on 48 checks.
+entity:chief-of-staff | chief-of-staff | 1 | The routing of chief-of-staff sends the work to agents, and the main session routes.
+entity:children | children | 1 | Further exp_dag verbs are children <id>, leaves, lineage <id> and diff <a> <b>.
+entity:cl01 | CL01 | 16 | CL01 to CL15 are never shown a print with no side (their rule 5).
+entity:cl02 | CL02 | 6 | CL01, CL02, CL03, CL04, CL09 and CL12 cannot run on this feed because they need single orders.
+entity:cl03 | CL03 | 6 | CL01, CL02, CL03, CL04, CL09 and CL12 cannot run on this feed because they need single orders.
+entity:cl04 | CL04 | 5 | CL01, CL02, CL03, CL04, CL09 and CL12 cannot run on this feed because they need single orders.
+entity:cl05 | CL05 | 5 | On the 25-minute recording the fifteen passed over triggers a no-side print showed: CL05 70 (opened 42), CL10 and CL11 15 each (opened 12), CL06 11 (opened 37),
+entity:cl06 | CL06 | 10 | On the 25-minute recording the fifteen passed over triggers a no-side print showed: CL05 70 (opened 42), CL10 and CL11 15 each (opened 12), CL06 11 (opened 37),
+entity:cl06-0002 | CL06-0002 | 1 | The prints the rules acted on were up to 12 ticks away from the fills (CL06-0002: filled at 3.548, the bid it acted on 3.536).
+entity:cl07 | CL07 | 4 | Where a rule says one thing must come first and both show at one print, the line names both and claims no first (CL06, CL07, CL08).
+entity:cl07-0004 | CL07-0004 | 3 | Exactly one ledger line changes on the 10-minute recording, CL07-0004.
+entity:cl08 | CL08 | 5 | Where a rule says one thing must come first and both show at one print, the line names both and claims no first (CL06, CL07, CL08).
+entity:cl09 | CL09 | 6 | CL01, CL02, CL03, CL04, CL09 and CL12 cannot run on this feed because they need single orders.
+entity:cl10 | CL10 | 4 | On the 25-minute recording the fifteen passed over triggers a no-side print showed: CL05 70 (opened 42), CL10 and CL11 15 each (opened 12), CL06 11 (opened 37),
+entity:cl11 | CL11 | 4 | On the 25-minute recording the fifteen passed over triggers a no-side print showed: CL05 70 (opened 42), CL10 and CL11 15 each (opened 12), CL06 11 (opened 37),
+entity:cl12 | CL12 | 5 | 26 strategies run on the tastytrade feed; six cannot.
+entity:cl13 | CL13 | 5 | CL13 reads one exchange event as prints of one side sharing one feed time at more than one price.
+entity:cl13-0001 | CL13-0001 | 1 | CL13-0001 sold at 3.547 with the market at 3.547 bid, 3.548 offered, while the print it acted on showed 3.538 and 3.539.
+entity:cl14 | CL14 | 13 | On the 25-minute recording CL14 (60), CL17 (60), CL05 (42), CL06 (37) and CL16 (36) made 235 of the 327 trades.
+entity:cl15 | CL15 | 11 | CL01 to CL15 are never shown a print with no side (their rule 5).
+entity:cl16 | CL16 | 16 | On the 25-minute recording CL14 (60), CL17 (60), CL05 (42), CL06 (37) and CL16 (36) made 235 of the 327 trades.
+entity:cl17 | CL17 | 20 | On the 25-minute recording CL14 (60), CL17 (60), CL05 (42), CL06 (37) and CL16 (36) made 235 of the 327 trades.
+entity:claim | claim | 7 | Every claim has a source or is marked as an inference.
+entity:claude | Claude | 1 | Slip: Claude wrote handoff W as prose and closed the session without saying that the handoff-to-graph step of the agent program had never been built; Greg had t
+entity:claude-code-session | Claude Code session | 1 | An agent started inside a Claude Code session does not pass through the launcher, and its token count is reported only when it ends.
+entity:claude-code-cases/ | claude-code-cases/ | 1 | The delete list also includes claude-code-cases/ (70), replay-artifacts/ (22) and claude-code-pins/ (11).
+entity:claude-code-pins/ | claude-code-pins/ | 1 | The delete list also includes claude-code-cases/ (70), replay-artifacts/ (22) and claude-code-pins/ (11).
+entity:claude-independent-research-20261113/ | claude-independent-research-20261113/ | 1 | claude-independent-research-20261113/ (246) holds the earlier trade-leg record of 8 files Greg kept on 2026-11-17.
+entity:claude-opus-5-5 | claude-opus-5-5 | 1 | The harness reported 845,876 tokens in all for the six reviewers (runs 54 to 59, claude-opus-5-5).
+entity:claude.md.patch | CLAUDE.md.patch | 3 | Direction 2: commit stage 1 now (the four agent files and the CLAUDE.md patch), then run Codex's read-only auditor and verifier tasks with them.
+entity:claude/kalshi-s79-kickoff-ij8t9o | claude/kalshi-s79-kickoff-ij8t9o | 1 | The Markets trunk claude/kalshi-s79-kickoff-ij8t9o holds the stage 1 set at beb3836.
+entity:claude/tasty-runner | claude/tasty-runner | 19 | The paper runner's code is in DavisAI1974/paper-trading-platform on branch claude/tasty-runner at e077b2e.
+entity:close | close | 1 | The checks prove a close names the print that showed it.
+entity:close-out | close-out | 1 | Said to Greg before it was done: a close-out by hand, a cancel of each unfinished order and then one buy of 13.
+entity:closed-null | closed: null | 2 | Still Greg's to strike: a trade still open when a recording ends stays open on the ledger (closed: null).
+entity:closeout-20261124t011335z/ | closeout-20261124T011335Z/ | 3 | Run 2, closeout-20261124T011335Z, was the close-out by hand: six cancels sent, five accepted.
+entity:closes | closes | 1 | Of the 101 intended orders not sent, 34 closes were held back because their open had not filled.
+entity:cloud-environment | cloud environment | 2 | Keys go in the cloud environment by Greg's hand, and a note of names and places is kept.
+entity:codex | Codex | 32 | Each stage lands on a branch for Codex's review, and nothing is merged without Greg.
+entity:codex-check-register | Codex check register | 1 | Each check is kept as an Evaluation line with the fields of Codex's check register.
+entity:codex-commits | Codex commits | 2 | The session's stop hook listed five of Codex's commits on his branch as unverified and told Claude to re-author them and push.
+entity:codex-handoff | Codex handoff | 1 | Codex's handoff says that pass is build only, with no checks, validation or tests on that branch.
+entity:codex-review | Codex review | 3 | Codex review remains in force.
+entity:codex-runner | Codex runner | 1 | Codex's runner already sends the phone notice for a budget stop, a run stop and a failure it can see.
+entity:codex-s-15-rules | Codex's 15 rules | 1 | Runner part B is not started; it covers Codex's 15 rules and the order path.
+entity:codex-s-branch | Codex's branch | 1 | The last verification of Codex's branch was run 11, on 2026-11-23.
+entity:codex/ | codex/ | 1 | The 13 codex/ branches and old paper files on Markets branches are not in the delete list, each named.
+entity:codex/ng-blind-20261123 | codex/ng-blind-20261123 | 1 | Codex's strategies are on markets-data branch codex/ng-blind-20261123 at ad10921, in strategy-20261123-codex/.
+entity:codex/strategy-trades-and-mbo-capture | codex/strategy-trades-and-mbo-capture | 10 | Codex's draft PR 5 is on paper-trading-platform, branch codex/strategy-trades-and-mbo-capture.
+entity:context-builder | context builder | 3 | When handoff X was written, stage 5a (a session starts from the graph: a context builder in place of the pile of handoffs) was not built.
+entity:context.build | context.build | 1 | The seams are each stage's own command or function: tools/exp_dag.py verbs, GraphStore.write, each ingest_*, extract load, grounding.check, the loop's run, cont
+entity:contradicts | CONTRADICTS | 2 | Edge types: MENTIONS, SUPPORTS, CONTRADICTS, DERIVED_FROM, PRODUCED, EVALUATES, REVISES.
+entity:coverage | coverage | 2 | The graph's coverage command was run as a read.
+entity:create-grant | Create grant | 1 | Create grant on the sandbox tool page gives a new token.
+entity:crypto-and-ng | crypto and ng | 1 | Left out of stage 4b: the four crypto and ng sheets, the program's own trades, for observation only.
+entity:crypto_ng.tick.line | crypto_ng.tick.line | 2 | Whether the platform's Flow windows, which call crypto_ng.tick.line and not reads, stand as the crypto formula is still open.
+entity:crypto_ng.tick.reads | crypto_ng.tick.reads | 2 | lines.py holds the two lines, made by calling crypto_ng.tick.reads and tick.line as they are.
+entity:crypto_ng/tick.py | crypto_ng/tick.py | 3 | crypto_ng/tick.py, root/calcs/quote_runs.py and root/calcs/leg_peaks.py are byte-identical on Codex's main, on our branch and on Markets.
+entity:cx01 | CX01 | 10 | CX03 opened once in the 10-minute recording and not in the 25-minute one; CX01 and CX15 the other way round.
+entity:cx03 | CX03 | 1 | CX03 opened once in the 10-minute recording and not in the 25-minute one; CX01 and CX15 the other way round.
+entity:cx05 | CX05 | 3 | Codex's exit indications (CX05, CX06, CX11 to CX14) are built so that an exit indication closes the position another of his rules opened, with one switch EXIT_I
+entity:cx06 | CX06 | 3 | Codex's exit indications (CX05, CX06, CX11 to CX14) are built so that an exit indication closes the position another of his rules opened, with one switch EXIT_I
+entity:cx07 | CX07 | 3 | CX07's wording that a later higher bid is a distinct observation to log is not carried yet.
+entity:cx08 | CX08 | 1 | The first run put 62 paper trades on the ledger from 13 strategies (CL14 17, CL06 12, CL15 7, CL13 5, CX07 4, CL05 3, CL07 3, CX01 3, CL10 2, CL11 2, CX03 2, CX
+entity:cx09 | CX09 | 2 | CX09 and CX10 never opened on either recording.
+entity:cx10 | CX10 | 2 | CX09 and CX10 never opened on either recording.
+entity:cx11 | CX11 | 3 | Codex's exit indications (CX05, CX06, CX11 to CX14) are built so that an exit indication closes the position another of his rules opened, with one switch EXIT_I
+entity:cx13 | CX13 | 3 | What the record of a release is (CX13, CX14) is not carried yet.
+entity:cx14 | CX14 | 5 | What the record of a release is (CX13, CX14) is not carried yet.
+entity:cx15 | CX15 | 6 | CX03 opened once in the 10-minute recording and not in the 25-minute one; CX01 and CX15 the other way round.
+entity:d | D | 1 | Each live run is added to section D when made with its date, length, order count, record location and the gaps it showed, each also getting its own line in sect
+entity:d0-d5 | D0-D5 | 1 | Further first users: the experiment orchestrator's series and survivors steps, and the dipole teacher arms D0-D5.
+entity:d1 | D1 | 11 | The first run with orders ran 8:05 pm to 8:12 pm Eastern on 2026-11-23 evening, on Greg's go: live sandbox feed, all 32 strategies, 1 lot a trade, at most 20 or
+entity:d2 | D2 | 3 | The second run, 2026-11-23 evening 8:14 pm to 8:31 pm Eastern, was a feed-only recording with no orders, to catch the feed as it reached the moments the first r
+entity:d3531c4 | d3531c4 | 1 | Item 12 had five changes, in commit d3531c4.
+entity:d7bfdff | d7bfdff | 1 | The lines at the signal now reach the decider.
+entity:data | DATA | 1 | The document is a list, not a record; the records are in DavisAI1974/markets-data, branch ccr-349e2ffe-07p8od, under tasks/family-research-20261022/research-uni
+entity:davisai1974/basic_equations | DavisAI1974/Basic_equations | 1 | DavisAI1974/Basic_equations is not attached.
+entity:davisai1974/markets-data | DavisAI1974/markets-data | 4 | The document is a list, not a record; the records are in DavisAI1974/markets-data, branch ccr-349e2ffe-07p8od, under tasks/family-research-20261022/research-uni
+entity:davisai1974/paper-trading-platform | DavisAI1974/paper-trading-platform | 6 | tasty/RUNNING_LIST.md on branch claude/tasty-runner is the list of gaps and misses to take care of.
+entity:day-volume-shortfall | day-volume shortfall | 1 | The day-volume shortfall (21 lots on the 10-minute recording, 81 on the 25-minute one) is written on the receipt as a number and resets nothing.
+entity:dc7717c | dc7717c | 2 | The graph frame, built on platform dc7717c, has four lines with prices down the left side at whole ticks.
+entity:dc8fe0a | dc8fe0a | 1 | The fixes are in Markets commits 7bf9fa5 (token test), 78ade83 (swarm), dc8fe0a (session context, grounding check, loop) and 537749a (graph store, reader, loade
+entity:de048e0 | de048e0 | 1 | Item 27 has four changes on the page, in commit de048e0.
+entity:decider_v1.md | decider_v1.md | 1 | The first decider is tools/decider/programs/decider_v1.py with its page decider_v1.md, committed as 04f4378 and 073f43d.
+entity:decider_v1.py | decider_v1.py | 1 | The decider takes every signal unless one of four named grounds says skip.
+entity:deciders | deciders | 2 | Item 17 and its deciders are left alone until Greg says.
+entity:decisions-file | decisions file | 7 | One of those answers had been sent unfinished and belonged to the other question.
+entity:derived_from | DERIVED_FROM | 1 | The rule version (Commit) links by DERIVED_FROM to Claim(s) and on to DipoleEvent / Peak / Family.
+entity:desktop | Desktop | 1 | The reason: Desktop and Codex push to this branch and a binary changed in place cannot be merged.
+entity:developer.tastytrade.com | developer.tastytrade.com | 2 | Three network hosts, including the sandbox stream, are allowed on environment Markets, as approved by Greg this session.
+entity:diff | diff | 1 | Further exp_dag verbs are children <id>, leaves, lineage <id> and diff <a> <b>.
+entity:dipole | dipole | 5 | Native's record is built on predetermined windows: a 20-second roll, a level set from 85 in 100 seconds, 60-second horizons, a 45-second spacing and a 50-second
+entity:dipole-event | dipole event | 1 | When handoff X was written, stage 6 (the swarm: one Haiku worker for each dipole event, a reducer, a refute wave) was not built.
+entity:dipole-packet | dipole packet | 1 | Claude's reading, for Greg to strike: a packet is anchored on one dipole event at the moment it is made known.
+entity:dipole-sheet | dipole sheet | 2 | Claude's reading: 19 dipole sheet columns known at that moment are shown; the six that describe what came after, and the picture, are hidden.
+entity:dipoleevent | DipoleEvent | 3 | Frankie entity subtypes include TradeDay and DipoleEvent, the latter keyed by its timestamp and run id (e.g. #147).
+entity:docs/platform/handoff.md | docs/platform/HANDOFF.md | 1 | Codex's handoff says this pass is build only, with no checks, validation or tests on that branch.
+entity:docs/platform/own_platform_wishlist_20261123.md | docs/platform/OWN_PLATFORM_WISHLIST_20261123.md | 5 | The checklist text under each number is updated in the same commit.
+entity:documents-in-scope | documents in scope | 1 | 99 of the 106 documents in scope are not read yet.
+entity:draft-pr-#5 | draft PR #5 | 1 | Draft PR #5 has head be4d244, and everything in it is DRAFT: never run, never parsed, no check, no test, no paper run.
+entity:dry-run | dry run | 2 | The buy of 13 was not sent because its dry run was refused again.
+entity:dxlink-websocket | DXLink WebSocket | 1 | Market feed for signals is tastytrade's production quote stream (API quote token, DXLink WebSocket), on a production credential; Greg: "Tasty's for now".
+entity:e0da2fa | e0da2fa | 6 | Commit e0da2fa makes the launcher send the phone notice before the record.
+entity:e7e5eca | e7e5eca | 1 | Stage 4c was built and run on the real graph at Markets commit e7e5eca.
+entity:ea4c1d | ea4c1d | 1 | Run ea4c1d has 1,710 orders and 1,684 fills.
+entity:ea4c1d2e | ea4c1d2e | 4 | The run has the same number of journal rows as the earlier run of the same plan and stretch, ea4c1d2e.
+entity:ea4c1d2e7e0c43168c150c8b2aef3960 | ea4c1d2e7e0c43168c150c8b2aef3960 | 1 | The give-back run ended at its own stop, paper run ea4c1d2e7e0c43168c150c8b2aef3960.
+entity:effort-setting | effort setting | 2 | Greg's first of four interrupting messages: put it on extra when you start building.
+entity:engine | engine | 1 | Built: how a management rule of Codex's sees a position (INDICATION signals); whether an exit indication also closes the position is one switch in the engine.
+entity:engine.py | engine.py | 1 | Reading the matcher path is not done yet.
+entity:entity | Entity | 1 | Stage 4a node types from the paper: Entity, Claim, Source, Artifact, AgentRun, Evaluation, Task, Commit, Metric.
+entity:entity-resolution | entity resolution | 1 | Model-based entity resolution (merging surface forms into canonical entries) is allowed.
+entity:evaluation | Evaluation | 4 | Stage 4a node types from the paper: Entity, Claim, Source, Artifact, AgentRun, Evaluation, Task, Commit, Metric.
+entity:evaluation-line | Evaluation line | 2 | Each check is kept as an Evaluation line with the fields of Codex's check register.
+entity:event-packet | event packet | 1 | On the real events, the packet of an event is the same text when everything made known at or after its moment is taken out of the graph.
+entity:events.jsonl | events.jsonl | 1 | The runner writes files of lines only (ledger.jsonl, events.jsonl, feed.jsonl, orders.jsonl, receipt.json) and draws no picture of a trade or of a run.
+entity:exit-indication | exit indication | 1 | Codex's rules gave 3 and 20 indications, and 1 and 6 trades were closed by an exit indication.
+entity:exit_indication_closes | EXIT_INDICATION_CLOSES | 1 | Codex's exit indications (CX05, CX06, CX11 to CX14) are built so that an exit indication closes the position another of his rules opened, with one switch EXIT_I
+entity:exp-2633f97cb6b9 | exp-2633f97cb6b9 | 1 | The run is one trial of the experiment record, exp-2633f97cb6b9.
+entity:experiment-arms-sheet | Experiment Arms sheet | 1 | First user of the experiment DAG: the Experiment Arms sheet of the build plan workbook, with its arms backfilled as nodes.
+entity:experiment-dag | experiment DAG | 1 | Every experiment is a node holding parent, agent run, hypothesis, diff (commit id), metric values, runtime, environment, status (kept, reverted, crash) and link
+entity:experiment-orchestrator | experiment orchestrator | 1 | Further first users: the experiment orchestrator's series and survivors steps, and the dipole teacher arms D0-D5.
+entity:experiment-record | experiment record | 2 | Kept, reverted and crashed trials are all in the experiment record.
+entity:experiments/ | experiments/ | 3 | When handoff X was written, stage 2 (the experiment record: every trial a line with its parent, run, change, figures and status; tools/exp_dag.py; one SQLite fi
+entity:extract-recheck | extract recheck | 1 | The real graph has not been run through the fixed code.
+entity:eyj | eyJ | 1 | The long token starting eyJ is shown once in the yellow box.
+entity:f30f6a8 | f30f6a8 | 1 | The graph was built as two smooth lines, the market's traded price and this run's paper fills, and was not yet seen drawn.
+entity:f45ea79 | f45ea79 | 1 | Every change is in draft on Codex's branch, up to f45ea79, and nothing was run or parsed.
+entity:f475465 | f475465 | 1 | The push, merged as f475465, went up under Greg's word to work on that branch.
+entity:f68ce2a | f68ce2a | 1 | The item 17 status lists what is missing by rule ID, in commit f68ce2a.
+entity:f7.1 | F7.1 | 1 | No pass writes the link between a stale claim and the claim that says otherwise (review F7.1).
+entity:f7.2 | F7.2 | 1 | CLAUDE.md is not in the reader's scope.
+entity:f856f46 | f856f46 | 1 | Run 84 fixed all eight findings on the platform, at commits 86ecd21 and f856f46.
+entity:f93f91b | f93f91b | 1 | Changes to the nine numbers are in draft on Codex's branch, up to f93f91b and one correction after it; nothing was run or parsed.
+entity:family | Family | 2 | Further Frankie entity subtypes: Peak (pinned to timestamp), Family, Chain, CalcOutput, Render.
+entity:fastapi | fastapi | 1 | The phone-page program imports only fastapi, uvicorn and Python's own library.
+entity:fc26934 | fc26934 | 3 | Of the 1,147 claims in the graph, 191 are tied to a tastytrade platform issue.
+entity:fee5336 | fee5336 | 1 | Item 32 has seven changes, in commit fee5336.
+entity:feed-reader | feed reader | 2 | A trade print that is not NEW or not a valid tick stops the reader; none seen yet.
+entity:feed-s-day-volume | feed's day volume | 1 | A gap is counted when the feed's day volume grows by more than the prints seen; that definition is the builder's.
+entity:feed-only-recording | feed-only recording | 2 | A feed-only recording with no orders was started at 8:14 pm Eastern, said to Greg first, to catch the 15-minute-old feed as it reaches the moments the orders fi
+entity:feed-only-20261124t011440z/ | feed-only-20261124T011440Z/ | 2 | Run 3, feed-only-20261124T011440Z, ran 16 minutes with no orders and made 183 paper trades.
+entity:feed.jsonl | feed.jsonl | 1 | The runner writes files of lines only (ledger.jsonl, events.jsonl, feed.jsonl, orders.jsonl, receipt.json) and draws no picture of a trade or of a run.
+entity:feedback | feedback | 2 | Decided: not perfection now, but feedback on how it works.
+entity:fetch | fetch | 1 | Stage 2 code is tools/exp_dag.py in Markets with the AgentHub verbs push, fetch <id> and log.
+entity:fill | Fill | 2 | Stage 7d: each Order and Fill becomes a node: Fill -FILLS-> Order -PLACED_BY-> rule version (Commit).
+entity:fills | FILLS | 5 | Stage 7d: each Order and Fill becomes a node: Fill -FILLS-> Order -PLACED_BY-> rule version (Commit).
+entity:first-run-with-orders | first run with orders | 1 | The first run with orders ran 8:05 to 8:12 pm Eastern on 2026-11-23, trade day Tue Nov 24, 2026.
+entity:flatten | flatten | 1 | Of the 101 intended orders not sent, 23 were cut off by the budget stop and the flatten itself was refused.
+entity:for_calculations | for_calculations() | 2 | The four trade days through for_calculations() remain in force.
+entity:four-agents | four agents | 1 | Greg: use the four agents, each with a declared budget, each run's model and tokens recorded.
+entity:four-trade-days | four trade days | 3 | Stage 6 first workload: one Haiku worker per dipole event on the four trade days.
+entity:frankie | Frankie | 24 | When handoff X was written, stage 5b (Frankie's packet from the graph: a new input path beside stacked_v1, run side by side) was not built.
+entity:frankie-choices | Frankie choices | 1 | Frankie's choices are missing for all 30 rules, and that is on HOLD.
+entity:frankie-graph-packet | Frankie graph packet | 2 | Frankie's graph packet shows five of Native's values (polarity, magnitude, threshold, baseline, prominence), which Native's record carries only on the dipole's 
+entity:frankie-packet | Frankie packet | 10 | Token-budgeted, graph-built context is allowed for engineering sessions and for Frankie's packet.
+entity:frankie-performance-auditor | frankie-performance-auditor | 3 | Bringing the Markets branch in first makes the four agents (scout, builder, reviewer, frankie-performance-auditor) available to the session.
+entity:frankie_boss_build_plan_r4_20260921.xlsx | Frankie_BOSS_Build_Plan_R4_20260921.xlsx | 1 | Not reachable: the build plan workbook with the Experiment Arms sheet (Frankie_BOSS_Build_Plan_R4_20260921.xlsx, named by the runbook; its folder is not on the 
+entity:fresh-run-family-step | fresh-run family step | 3 | Open with Greg, from the plan: where the agent program sits beside the fresh-run family step.
+entity:friday-halt-window | Friday halt window | 2 | Friday 5 pm to 6 pm Eastern is placed as belonging to no trade day, not as the daily halt.
+entity:futures-options | futures options | 1 | Stage 7e first test, before any strategy work: confirm the sandbox lists and accepts orders for the instruments the rules use (NG futures and futures options).
+entity:g1 | G1 | 2 | Stand-in S3 in the rules file is superseded by G1 of the plan.
+entity:g3 | G3 | 5 | The start rule (G3): the first 60 and 20 seconds are counted from the first print of any side.
+entity:gap | gap | 3 | Decided: a gap is only a real break (the stream dropping, a sequence step other than 1 or 2, a print out of order).
+entity:git | git | 2 | Greg's decisions are recorded in git as they are made.
+entity:github | GitHub | 11 | The other way left is a notice workflow in GitHub, where the keys already are, which sends the notice.
+entity:github-actions | GitHub Actions | 11 | Later, on Greg's word: GitHub Actions for the runner, where a run stops itself at 5.75 hours.
+entity:github-runner | GitHub runner | 1 | Dispatching a keep-if-better loop on the GitHub runner or a pod (3) still needs Greg's go.
+entity:github-secrets | GitHub secrets | 2 | Credentials live in GitHub secrets only; dispatch is under HOLD and needs Greg's go to start.
+entity:godaddy | GoDaddy | 1 | The session's GoDaddy connection only checks and suggests names.
+entity:granite | Granite | 21 | When handoff X was written, stage 8 (the token test: can Claude agents carry Granite's daily load, every Granite call of one trade day replayed through five arm
+entity:granite-call-load | Granite call load | 1 | Task 1 item 4: add a section Granite call load listing every Granite call for one completed trade day (purpose, input tokens, output tokens, wall clock).
+entity:granite-receipts | Granite receipts | 4 | Step 0: have the scout locate what stage 4b and stage 6 read: the calc outputs and manifests, the handoff and kickoff files, the dipole events' stored layers, a
+entity:granite_context_stacked.py | granite_context_stacked.py | 1 | The code of Frankie's current packet is on branch ccr-d2f8f826-iefeah-frankie, beside granite_context_stacked.py.
+entity:grant-id | grant id | 1 | Claude asked Greg three times for a refresh token when the page showed a grant id.
+entity:grant-s-id | grant's id | 1 | The short code starting G is the grant's id and does not sign in.
+entity:graph | graph | 6 | Greg asked after the close whether it is creating graphs for the ledger, and thought the new agent program was to convert the handoffs into graphs so there is n
+entity:graph-adoption-plan | graph adoption plan | 7 | The next session builds all the steps of the agent program that are not built yet, in the plan's order, and does not stop after one of them.
+entity:graph-engineering-paper | Graph Engineering paper | 6 | The source is an independent synthesis paper, July 2026, 11 pages, uploaded by Greg; owner direction from Greg on 2026-11-23 is to adopt what we can for Frankie
+entity:graph/ | graph/ | 4 | When handoff X was written, stage 4a (the knowledge graph's layout) was not built and markets-data had no graph/ folder.
+entity:graph/edges/-.jsonl | graph/edges/*.jsonl | 1 | Graph storage is versioned JSONL in markets-data (graph/nodes/*.jsonl, graph/edges/*.jsonl) with MANIFEST.json entries.
+entity:graph/nodes/-.jsonl | graph/nodes/*.jsonl | 1 | Graph storage is versioned JSONL in markets-data (graph/nodes/*.jsonl, graph/edges/*.jsonl) with MANIFEST.json entries.
+entity:graph/reads/ | graph/reads/ | 1 | What each reader returned is kept as it came back.
+entity:graph/reviews/review-notes-20261124.md | graph/reviews/review-notes-20261124.md | 1 | The reviewer's notes are complete through the twelfth and last point and are kept as graph/reviews/review-notes-20261124.md.
+entity:graph_v1 | graph_v1 | 1 | Stage 5b was built beside, not switched in: a packet for one dipole event built from the graph, at Markets commit 92a0cf4.
+entity:graphstore.write | GraphStore.write | 1 | The seams are each stage's own command or function: tools/exp_dag.py verbs, GraphStore.write, each ingest_*, extract load, grounding.check, the loop's run, cont
+entity:greg | Greg | 8 | Removing files goes to Greg first.
+entity:grounding-check | grounding check | 5 | Stage 4c grounding check: the reviewer (and any evaluator) checks a claim against graph edges and returns structured feedback when a supporting path is missing.
+entity:grounding.check | grounding.check | 1 | The seams are each stage's own command or function: tools/exp_dag.py verbs, GraphStore.write, each ingest_*, extract load, grounding.check, the loop's run, cont
+entity:haiku | Haiku | 9 | Token usage is a real constraint, handled by routing work to Sonnet and Haiku; AWS is not available.
+entity:halt-hour | halt hour | 1 | The checks do not prove the settlement window, the 4:44 pm stop and the halt hour, because no recording crosses them.
+entity:handoff | handoff | 5 | Greg: the "to revisit" item on Native's predetermined windows is carried into every handoff until it is done.
+entity:handoff-aa | handoff AA | 1 | Step 1 of handoff AA is done: the platform checkout holds its whole history.
+entity:handoff-y | handoff Y | 2 | Job 1 of handoff Y, the agent program in Markets, was NOT touched and waits on Greg's word.
+entity:handoff-z | handoff Z | 4 | The held items of handoff Z stay held, including cancels at the stop journaled as trade data (20).
+entity:handoffs | handoffs | 1 | Greg asked that the handoffs be converted into graphs so there is not so much to read; stage 5a is what he asked about.
+entity:harness | harness | 2 | A run's tokens are read from the notice the harness sends when it returns.
+entity:hold | HOLD | 1 | Anything that launches or changes Frankie, Granite or a pod still needs Greg's go, said to him first with its budget; launch is HOLD.
+entity:http-502 | HTTP 502 | 1 | The sandbox's own quotes are not used: sandbox REST quote snapshots return HTTP 502 and its quotes are not claimed to match the market.
+entity:https-//arxiv.org/pdf/2605.15156 | https://arxiv.org/pdf/2605.15156 | 1 | Greg sent a paper under the heading Memory as a model on 2026-11-24.
+entity:https-//github.com/mbzuai-oryx/loopedwsp | https://github.com/mbzuai-oryx/LoopedWSP | 1 | Greg sent the LoopedWSP repository and asked whether it would help with the issue.
+entity:implement | implement | 6 | Used from the clone, not installed: the implement skill (build from the spec, tests at agreed seams, the whole suite once at the end, a code review, commit to t
+entity:indication | INDICATION | 1 | Built: how a management rule of Codex's sees a position (INDICATION signals); whether an exit indication also closes the position is one switch in the engine.
+entity:instrument-id | instrument ID | 1 | What Claude's work gave Codex was the instrument ID and the NGX3 contract record.
+entity:integration-rule | Integration rule | 1 | Integration rule: where the two tasks and the adoption plan touch each other, they run as one system, not two.
+entity:item-1 | item 1 | 6 | One reviewer covers the live run path (items 1 and 9).
+entity:item-12 | item 12 | 10 | The speed bar is left to build in the order given, each step under item 12.
+entity:item-16 | item 16 | 4 | Items 16 and 18 are built in draft, awaiting merge.
+entity:item-17 | item 17 | 25 | Codex has item 17 of the split, which Greg moved to Codex during the session.
+entity:item-17-folder | item 17 folder | 2 | Codex was added to the item 17 folder (markets-data 41ec052) with both authors' rule text and open questions.
+entity:item-17-plan | item 17 plan | 2 | Item 2 waits on the item 17 plan.
+entity:item-17-plan-file | item 17 plan file | 1 | The item 17 plan file is not done, and two decider runs (41 and 42) were briefed.
+entity:item-18 | item 18 | 4 | Items 16 and 18 are built in draft, awaiting merge.
+entity:item-2 | item 2 | 13 | Item 2 is next and only begun, at commit 9af214a.
+entity:item-20 | item 20 | 16 | The rule that flattens a live run before 5 pm (item 20) is built.
+entity:item-23 | item 23 | 16 | Greg must still say the budget figures for an agent run.
+entity:item-24 | item 24 | 4 | Item 24 (the real-time phone view) is one of the nine numbers assigned to Claude.
+entity:item-25 | item 25 | 14 | Held item 25 is timer orders not pushed before the next tick in live.
+entity:item-26 | item 26 | 23 | Item 26's remaining wiring is built in draft and nothing has run, at commit 5fb648d.
+entity:item-27 | item 27 | 3 | Item 27 (per-strategy trade details) is one of the nine numbers assigned to Claude.
+entity:item-28 | item 28 | 6 | Held item 28 is journal rows with no source message and the code commit on rows.
+entity:item-30 | item 30 | 3 | Held item 30 is the flatten order with no signal link.
+entity:item-31 | item 31 | 2 | Item 31 (duplicate order tags) is one of the nine numbers assigned to Claude.
+entity:item-32 | item 32 | 3 | Item 32 (credential handling) is one of the nine numbers assigned to Claude.
+entity:item-35 | item 35 | 6 | Item 35, Claude's independent review, waits.
+entity:item-6 | item 6 | 15 | For a live feed the way to retain the books is written under item 6 but not built.
+entity:item-7 | item 7 | 6 | The storage decision is where a LIVE recording is kept so it outlives the loss of the GitHub runner.
+entity:item-9 | item 9 | 4 | One reviewer covers the live run path (items 1 and 9).
+entity:items-2-23-26-35 | items 2, 23, 26, 35 | 1 | Claude has items 2, 23, 26 and 35.
+entity:items-20-to-32 | items 20 to 32 | 1 | The findings left 'for Codex' under items 20 to 32 are Claude's own to finish.
+entity:job-1 | job 1 | 2 | The agent program (job 1) is not done.
+entity:keep-if-better-loop | keep-if-better loop | 3 | When handoff X was written, stage 3 (the keep-if-better loop: a control file for each loop, every trial pushed to stage 2, the reverted and the crashed too) was
+entity:keys_where_they_are.md | KEYS_WHERE_THEY_ARE.md | 1 | The note of names and places is kept.
+entity:kgraph-check | kgraph check | 2 | The kgraph check on the real graph found no breach.
+entity:kickoff | KICKOFF | 1 | Haiku extraction takes the 30-plus SESSION_HANDOFF, KICKOFF and HANDOFF files, the research notes and the build plan workbook.
+entity:launch-hold | launch HOLD | 6 | Launch HOLD and step-by-step go, and merge authority with Greg, are still in force.
+entity:leakage-gate | leakage gate | 3 | Gross only, zero synthetic data and the leakage gate before backtests remain in force.
+entity:leaves | leaves | 1 | Further exp_dag verbs are children <id>, leaves, lineage <id> and diff <a> <b>.
+entity:ledger | ledger | 9 | Greg decided that paper runs are ledger-only when they resume: "We can just observe on ledger".
+entity:ledger-only | ledger-only | 2 | From now, runs are ledger-only, on Greg's word that we can just observe on ledger.
+entity:ledger-only-run | ledger-only run | 1 | Each ledger-only run still needs Greg's go.
+entity:ledger.jsonl | ledger.jsonl | 1 | The runner writes files of lines only (ledger.jsonl, events.jsonl, feed.jsonl, orders.jsonl, receipt.json) and draws no picture of a trade or of a run.
+entity:lineage | lineage | 1 | Further exp_dag verbs are children <id>, leaves, lineage <id> and diff <a> <b>.
+entity:live-page | live page | 1 | Later, on Greg's word: the live page and the phone notice.
+entity:live-runs/ | live-runs/ | 2 | The first things to load into stages 2 and 4 are paper-trading-20261123/agent-runs.jsonl, the three run folders in paper-trading-20261123/live-runs/, the NEXT_S
+entity:load---pieces | load --pieces | 1 | The manual does not yet name the tools.kgraph.extract recheck and load --pieces commands that the fixes added.
+entity:loader.rs | loader.rs | 1 | NautilusTrader's loader opens every file as zstd, as read in its loader.rs.
+entity:local-machine | local machine | 1 | Greg said nothing goes on the local machine; git only.
+entity:local.machine | local.machine | 1 | Greg said anything on the local machine needs to be migrated.
+entity:locate-run | locate run | 1 | With the locate run of 125,570, the scout has spent 458,390 tokens, plus what the stopped canary used.
+entity:log | log | 1 | Stage 2 code is tools/exp_dag.py in Markets with the AgentHub verbs push, fetch <id> and log.
+entity:loop-trial.json | loop-trial.json | 4 | The loop allows one change per trial, and every trial is recorded.
+entity:made-up-data | made-up data | 1 | No made-up data is used, not even to check code: a check reads real records or is skipped.
+entity:main | main | 7 | Codex's main branch of paper-trading-platform is not touched until Greg says Codex is done.
+entity:main-session | main session | 3 | Subagents cannot call each other, so the main session does the routing.
+entity:management-rule | management rule | 2 | Reading made, his to strike: a management rule may arm at the same print its position was opened.
+entity:manifest | manifest | 1 | Where a manifest gives a file's sha256 the link says whether it is the file's.
+entity:manifest.json | MANIFEST.json | 7 | Outputs of the agent program go to markets-data only: graph/ and experiments/, each with a MANIFEST.json entry.
+entity:manifests | manifests | 2 | A tape file listed by two manifests became two nodes.
+entity:manual | manual | 1 | The manual does not yet name what the fixes added.
+entity:marked-claims | marked claims | 1 | The marked claims are kept, not removed.
+entity:market_data_index.md | MARKET_DATA_INDEX.md | 1 | The delete list includes paper-rules/20261109/ with 128 files and carry-forward/20261109/ with 27, and their index lines.
+entity:markets | Markets | 9 | The code of the agent program goes to Markets, on the session's own branch; the plan names tools/exp_dag.py.
+entity:markets-branch | Markets branch | 2 | The agent types appeared after the Markets branch was brought in.
+entity:markets-cloud-environment | Markets cloud environment | 1 | The way left is for Greg to enter the two values himself in the Markets cloud environment's settings.
+entity:markets-environment | Markets environment | 1 | Two ways are left: Greg enters the two values once in the Markets environment's settings.
+entity:markets-trunk | Markets trunk | 4 | Anything onto the Markets trunk still needs Greg's go.
+entity:markets-data | markets-data | 38 | Desktop and Codex also write to markets-data branch ccr-349e2ffe-07p8od, so fetch before every push.
+entity:markets_data_token | MARKETS_DATA_TOKEN | 2 | Claude listed MARKETS_DATA_TOKEN as a key the run needs, which it does not.
+entity:matcher-path | matcher path | 1 | The reading of the matcher path for each rule and manager against the plan is not done.
+entity:matt-skills | matt skills | 1 | The kickoff lines #run matt skills and #run using-agent-skills: neither is installed in this session; a search of the account's skills and of the disk found non
+entity:mattpocock-skills | mattpocock-skills | 5 | Slip: in the kickoff, #run mattpocock-skills had no skill or plugin of that name installed; only Superpowers loaded again and the agent-skills plugin did not.
+entity:mattpocock/skills | mattpocock/skills | 10 | mattpocock-skills is not installed in the session, but the public repository mattpocock/skills could be cloned (abeeaf9).
+entity:member_of | MEMBER_OF | 1 | More edge types: SUPERSEDES, DEPENDS_ON, PARENT_OF, RESOLVED_TO, plus PINNED_AT and MEMBER_OF.
+entity:memo | MeMo | 2 | MeMo (14 May 2026) trains a small separate memory model on a corpus, and the main model asks it short questions in turns.
+entity:mentions | MENTIONS | 1 | Edge types: MENTIONS, SUPPORTS, CONTRADICTS, DERIVED_FROM, PRODUCED, EVALUATES, REVISES.
+entity:merge-authority | merge authority | 1 | Each stage lands on its own branch for Codex review; nothing is merged without Greg.
+entity:merges | merges | 1 | Every merge keeps its evidence and can be undone by one command.
+entity:message-budget | message budget | 1 | The message budget needs sizing again for a faster run.
+entity:metric | Metric | 1 | Measured spend and tokens are AgentRun and Metric entries.
+entity:mid-price | mid price | 2 | No mid price and no trade cost are used, and AWS is off limits.
+entity:mmbtu | MMBtu | 1 | A contract is 10,000 MMBtu, from the exchange definition kept with the plan.
+entity:monitor.html | monitor.html | 1 | A failed ask keeps the speed, and the bar itself goes in views.py and monitor.html.
+entity:native | Native | 18 | Greg: the "to revisit" item on Native's predetermined windows is carried into every handoff until it is done.
+entity:native-matcher | native matcher | 1 | Greg's item 17 paste says the native matcher is built in draft and that Claude owns the agents.
+entity:nautilustrader | NautilusTrader | 5 | NautilusTrader is Claude's candidate; it reads Databento order-by-order data and has a paper sandbox.
+entity:networkx | NetworkX | 1 | tools/kgraph/ holds the node and link types, the four write rules, lines only ever added to, and a NetworkX view.
+entity:networkx-multidigraph | NetworkX MultiDiGraph | 1 | The JSONL is loaded into a NetworkX MultiDiGraph for queries.
+entity:new-session | new session | 3 | Greg asked to be told when to start a new session.
+entity:next_session_handoff_20261124aa.md | NEXT_SESSION_HANDOFF_20261124AA.md | 2 | The handoff is Handoff AA, dated 2026-11-24, written at the end of the twenty-third session.
+entity:next_session_handoff_20261124y.md | NEXT_SESSION_HANDOFF_20261124Y.md | 1 | This is the handoff for the end of the twenty-first session, dated 2026-11-24.
+entity:next_session_handoff_20261124z.md | NEXT_SESSION_HANDOFF_20261124Z.md | 1 | Handoff Z is dated 2026-11-24 and closes the twenty-second session.
+entity:ng | NG | 1 | In the same test, record which event types and fields the production stream delivers for NG (quotes, trades, any book depth) and at what timestamp resolution.
+entity:ng-futures | NG futures | 2 | Stage 7e first test, before any strategy work: confirm the sandbox lists and accepts orders for the instruments the rules use (NG futures and futures options).
+entity:ng-mbo-pull | NG MBO pull | 1 | Open item 4: the S3 bucket (raw tick tape, the 5-year NG MBO pull) is undecided; Greg has not decided yet.
+entity:ng-paper-viewer | ng-paper-viewer | 11 | The phone page is at https://ng-paper-viewer.onrender.com, a Render web service on the free plan.
+entity:ng-paper-viewer.onrender.com | ng-paper-viewer.onrender.com | 1 | The page address is https://ng-paper-viewer.onrender.com and automatic deploys are OFF.
+entity:ng_oct2023_contract.md | NG_OCT2023_CONTRACT.md | 1 | The contract conversion is kept as paper_platform/execution_plans/NG_OCT2023_CONTRACT.md.
+entity:ngx3 | NGX3 | 3 | Claude gave Codex the tape's instrument ID (150611) and the NGX3 contract record.
+entity:ngx3-12be6ea...json | ngx3-12be6ea...json | 3 | Three plans exist; the first is the agents' plan, whose closes are the rules' own.
+entity:ngx3-12be6ea6e40347def5f574b1c2f36093bba99200.json | ngx3-12be6ea6e40347def5f574b1c2f36093bba99200.json | 1 | The first paper run's market is nymex-ng, with a message budget of 825,874, the full count of the two stored files.
+entity:ngx3-599eb8c0d48926292bbb4ef83fd518d5d2753daf.json | ngx3-599eb8c0d48926292bbb4ef83fd518d5d2753daf.json | 1 | He ran both family deciders himself and committed the plan for all 30 rules.
+entity:ninjatrader | NinjaTrader | 1 | After the sandbox, the other platforms are NinjaTrader, CME practice and Tradovate.
+entity:no-mid-price | NO MID PRICE | 1 | Greg's rule is no mid price: a sandbox fill price is recorded as what the sandbox said.
+entity:no-predetermined-windows | no predetermined windows | 2 | Greg's "no predetermined windows" rule does not allow predetermined windows for our own work.
+entity:no-caps-ruling | no-caps ruling | 1 | The graph-built context allowance also reverses the no-caps ruling, for the context path only.
+entity:nothing-is-replaced | nothing is replaced | 1 | Claude's view: Greg is right that nothing is replaced, and what is used is chosen by the checks on it.
+entity:notice-sender | notice sender | 1 | Each of those sends the phone notice through Codex's own notice sender.
+entity:number-being-worked-on | number being worked on | 1 | Greg said to amend, correct and fix whatever needs it in whatever number is being worked on.
+entity:nymex-ng | nymex-ng | 1 | The first paper run's market is nymex-ng, with a message budget of 825,874, the full count of the two stored files.
+entity:one-number | one number | 1 | Greg's pasted instruction: stay on one number until it is complete or a specific blocker requires moving on.
+entity:opus | Opus | 2 | Model routing: Opus takes plans touching core Frankie paths, repeated failures, final review, and refute waves on high-stakes findings only.
+entity:order | Order | 1 | Stage 7d: each Order and Fill becomes a node: Fill -FILLS-> Order -PLACED_BY-> rule version (Commit).
+entity:order-2207792 | order 2207792 | 1 | The BUY fill fits the stream's quote 30 seconds later, and the SELL was not compared with a quote.
+entity:order-2207911 | order 2207911 | 2 | The BUY fill fits the stream's quote 30 seconds later, and the SELL was not compared with a quote.
+entity:order-budget | order budget | 2 | Slip: the order budget stopped the whole run after seven minutes, so the feed was not recorded past the fills.
+entity:order-path | order path | 3 | Claude's call, his to strike: the reviewer is aimed at the order path only.
+entity:order-records | order records | 1 | The checks prove the fill and position readers read the real order records.
+entity:order-by-order-live-feed | order-by-order live feed | 1 | Where an order-by-order live feed for our own platform comes from is an open question.
+entity:orders-20261124t010517z/ | orders-20261124T010517Z/ | 7 | One run with orders was made, from 8:05 to 8:12 pm Eastern.
+entity:orders.jsonl | orders.jsonl | 2 | The final pull is in orders.jsonl only; someone reading the receipt alone would think the run ended flat.
+entity:original_run | original_run | 1 | The speed is passed only when original_run is empty, since a receipt replay runs the earlier commit's code.
+entity:p-l | p=l | 1 | Greg said the trades must be paired so that both sides are present to get p=l.
+entity:pace_to_record | pace_to_record | 1 | pace_to_record waits by the pace and must keep its positional arguments, since test_ledger.py passes base as a number.
+entity:paper-fill | paper fill | 1 | How a paper fill is priced is open, to be decided on his word; until then both quotes at each end and no result figure.
+entity:paper-platform-clone | paper platform clone | 1 | The paper platform clone had no change of the session's.
+entity:paper-run | paper run | 3 | No paper run is made until all the steps of the agent program are finished.
+entity:paper-runner | paper runner | 7 | Handoff W stays as the record of the paper runner; only its "next" list is withdrawn and replaced by handoff X.
+entity:paper-runner-rule-files | paper runner rule files | 1 | Five commits that changed the paper runner's rule files are trials of the experiment record.
+entity:paper-trade-repo | paper trade repo | 1 | Greg said the session will be working in the paper trade repo for Codex's work.
+entity:paper-trading | paper trading | 3 | Greg decided that everything for the agents is finished being built before any more paper trading is done.
+entity:paper-workflow | paper workflow | 1 | The paper workflow is on the trunk and has never been run.
+entity:paper-rules/20261109/ | paper-rules/20261109/ | 1 | The delete list includes paper-rules/20261109/ with 128 files and carry-forward/20261109/ with 27, and their index lines.
+entity:paper-runs/-run-id | paper-runs/<run id> | 2 | markets-data has one parentless branch per paper run, named paper-runs/<run id>.
+entity:paper-runs/-run | paper-runs/<run> | 1 | The runs stay as their own records on their paper-runs/<run> branches, unscored and not loaded as trials.
+entity:paper-trading-20261123/ | paper-trading-20261123/ | 1 | The branch also holds ACCESS_RECORD, BLIND_FORMATION, OPEN_QUESTIONS, and paper-trading-20261123/ with README and agent-runs.jsonl.
+entity:paper-trading-20261123/7e/ | paper-trading-20261123/7e/ | 3 | The sandbox stream is exactly 900 seconds behind the market.
+entity:paper-trading-20261123/agent-runs.jsonl | paper-trading-20261123/agent-runs.jsonl | 5 | Declared to Greg: scout 150,000 and reviewer on the plan 200,000.
+entity:paper-trading-20261123/agent_build_checklist_20261124.md | paper-trading-20261123/AGENT_BUILD_CHECKLIST_20261124.md | 1 | The checklist, written before any code, is paper-trading-20261123/AGENT_BUILD_CHECKLIST_20261124.md.
+entity:paper-trading-20261123/keys_where_they_are.md | paper-trading-20261123/KEYS_WHERE_THEY_ARE.md | 4 | The keys file must be read, and Greg is not to be asked for a key.
+entity:paper-trading-20261123/review-20261124/ | paper-trading-20261123/review-20261124/ | 1 | The six reviewers' reports are kept word for word, with a table of what was done about every finding.
+entity:paper-trading-20261123/rules_on_tasty_feed_20261123.md | paper-trading-20261123/RULES_ON_TASTY_FEED_20261123.md | 1 | The rules file holds the 30 rules against the feed.
+entity:paper-trading-20261123/runner_plan_20261123.md | paper-trading-20261123/RUNNER_PLAN_20261123.md | 2 | The last section of RUNNER_PLAN_20261123.md, CHANGES OF 2026-11-24, says what the rules are given now.
+entity:paper-trading-20261123/step0-20261124/ | paper-trading-20261123/step0-20261124/ | 1 | The replay output is in paper-trading-20261123/step0-20261124/ and is not scored.
+entity:paper-trading-20261123/step0-20261124/step0_trace_20261124.md | paper-trading-20261123/step0-20261124/STEP0_TRACE_20261124.md | 1 | One ledger line of each rule that opened was traced by hand, recorded in STEP0_TRACE_20261124.md.
+entity:paper-trading-20261123/tasty-sandbox.env | paper-trading-20261123/tasty-sandbox.env | 7 | The three sandbox key values are in paper-trading-20261123/tasty-sandbox.env, unchanged from handoff V.
+entity:paper-trading-platform | paper-trading-platform | 16 | The paper runner's code is in DavisAI1974/paper-trading-platform on branch claude/tasty-runner at e077b2e.
+entity:paper_platform | paper_platform | 1 | The loop's control file points at the old tastytrade runner and lists paper_platform as never to be touched.
+entity:paper_platform/ | paper_platform/ | 1 | Codex is doing the first build of our own platform in the same repository, main and paper_platform/.
+entity:paper_platform/agent_budget_hook.py | paper_platform/agent_budget_hook.py | 7 | Greg's word is still needed to switch on the agent budget hook, which is registered nowhere.
+entity:paper_platform/agent_launcher.py | paper_platform/agent_launcher.py | 1 | paper_platform/agent_launcher.py stops an agent run at its token or clock budget and sends the reason to the phone.
+entity:paper_platform/engine.py | paper_platform/engine.py | 1 | The engine drops a manager's state when its parent's trade closes, so a manager set to hold could never exit by itself.
+entity:paper_platform/execution_plans/loop-trial.json | paper_platform/execution_plans/loop-trial.json | 4 | The plan a trial changes is paper_platform/execution_plans/loop-trial.json, started as a copy of the give-back plan.
+entity:paper_platform/paper_execution.py | paper_platform/paper_execution.py | 1 | Reading the matcher path is not done yet.
+entity:paper_platform/playback.py | paper_platform/playback.py | 3 | paper_platform/playback.py holds the steps and the pace arithmetic, and nothing calls it.
+entity:paper_platform/relay.py | paper_platform/relay.py | 1 | The phone side gets a table and two routes on paper_platform/relay.py.
+entity:paper_platform/render.yaml | paper_platform/render.yaml | 1 | The Render service uses the build and start commands of paper_platform/render.yaml.
+entity:paper_platform/requirements.txt | paper_platform/requirements.txt | 2 | The platform's libraries are to be installed from paper_platform/requirements.txt.
+entity:paper_platform/run.py | paper_platform/run.py | 1 | The runner gets a --speed option on paper_platform/run.py and a speed box on purchased_mbo_paper.yml.
+entity:paper_platform/test_-.py | paper_platform/test_*.py | 1 | Read paper_platform/test_*.py against every change before pushing.
+entity:paper_platform/trial.py | paper_platform/trial.py | 4 | paper_platform/trial.py runs a stretch of the stored tape through the same session and matcher.
+entity:paper_relay_token | PAPER_RELAY_TOKEN | 6 | The GitHub secret PAPER_RELAY_TOKEN is in, placed by Greg's hand.
+entity:paper_relay_url | PAPER_RELAY_URL | 4 | The log shows PAPER_RELAY_URL and PAPER_RELAY_TOKEN empty in GitHub Actions, with both Pushover secrets set.
+entity:paper_view_password | PAPER_VIEW_PASSWORD | 2 | The page settings PAPER_VIEW_PASSWORD and PAPER_RELAY_TOKEN hold fresh random values Claude made and passed to Render.
+entity:part-h | part H | 3 | Part H, steps 34 to 39, was added to the list, covering the graph written while a run goes.
+entity:path | path | 1 | A path is copied from output, never typed from memory.
+entity:pdf | pdf | 1 | Greg said the replacement idea was in the pdf and he would reattach it so Claude could reread it.
+entity:peak | Peak | 4 | Further Frankie entity subtypes: Peak (pinned to timestamp), Family, Chain, CalcOutput, Render.
+entity:phase-3 | Phase 3 | 1 | The verifier's Phase 3 independent reviewer is reviewer.md, not a new agent.
+entity:phone-notice | phone notice | 1 | Later, on Greg's word: the live page and the phone notice.
+entity:phone_page | phone_page | 2 | A phone_page box on the stored-tape workflow is checked by default.
+entity:pinned_at | PINNED_AT | 1 | More edge types: SUPERSEDES, DEPENDS_ON, PARENT_OF, RESOLVED_TO, plus PINNED_AT and MEMBER_OF.
+entity:placed_by | PLACED_BY | 1 | Stage 7d: each Order and Fill becomes a node: Fill -FILLS-> Order -PLACED_BY-> rule version (Commit).
+entity:plan | plan | 1 | When a plan has filed stages, say at the start of a session which are built and which are not.
+entity:plan-json | plan JSON | 1 | Each run has a declared budget (paper section VIII.B) written in the run's plan JSON before it starts.
+entity:platform | platform | 1 | Being built: the question carries everything the engine's inputs hold at that tick, each by its own name.
+entity:platform-decisions | platform decisions | 2 | Greg's own decisions about the platform stay shown.
+entity:platform-rule | platform rule | 11 | Of the 1,147 claims in the graph, 191 are tied to a tastytrade platform issue.
+entity:platform-tie-words | platform tie words | 2 | Claude's reading: the words that tie a claim are deliberately wide, so a claim that only mentions the sandbox in passing is tied too.
+entity:platform_exit.md | platform_exit.md | 5 | The control file was corrected in place in Markets commit 35d1537, by builder run 69.
+entity:platform_scope | platform_scope | 1 | Every claim that names the tastytrade platform, its sandbox or its thin feed is marked as tied to a platform issue.
+entity:platform_scope-mark | platform_scope mark | 1 | The real graph has not been run through the fixed code.
+entity:playback-speed | playback speed | 1 | A speed change is journaled as its own kind `playback speed` under s.lock, never as status.
+entity:pod | pod | 5 | Anything that launches or changes Frankie, Granite or a pod still needs Greg's go, said to him first with its budget; launch is HOLD.
+entity:point-a | point a | 1 | Claude's call on point a of handoff V: rules 3 and 4 of what holds for all fifteen go into the runner in part B, with the settlement window bounded as ROOT alre
+entity:point-b | point b | 6 | Put to Greg once: point b, two things the rule orders showing at one print.
+entity:point-c | point c | 12 | Put to Greg once: point c, what a print with no side may do; step 0 found the ledger writes such closes at the wrong print with no mark.
+entity:point-d | point d | 3 | Put to Greg once: point d, what counts as a gap; step 0 measured that the builder's count mostly counts the order messages arrive in.
+entity:polarity | polarity | 1 | The packet now holds the five back, with the one column made from the polarity, until Greg says which reading governs.
+entity:pooling | pooling | 2 | No averaging, pooling, ranking or labels: each trial, claim and trade is its own line.
+entity:pr-#5 | PR #5 | 3 | Codex said it worked through items 1 to 19 and pushed the changes to draft PR 5.
+entity:pr-5 | PR 5 | 1 | Greg said to work from handoff Z on paper-trading-platform, Codex's branch, draft PR 5.
+entity:print | print | 2 | Decided: two things at one print are both written, each as its own event, and no first is claimed.
+entity:print-with-no-side | print with no side | 8 | Open with Greg, carried from handoff W: whether Codex writes a strategy for the print with no side.
+entity:prod-stream | prod-stream | 4 | Production keys are not needed until live trading, and prod-stream has never been run.
+entity:production-keys | production keys | 2 | Production keys are not set and not needed.
+entity:production-quote-stream | production quote stream | 3 | Market feed for signals is tastytrade's production quote stream (API quote token, DXLink WebSocket), on a production credential; Greg: "Tasty's for now".
+entity:program.md | program.md | 2 | Each ratchet loop has a program.md holding mutable files, protected files, the metric and its direction.
+entity:proposed_no_side_print_strategies_20261124.md | PROPOSED_NO_SIDE_PRINT_STRATEGIES_20261124.md | 1 | Claude's drafts for the print with no side were not adopted, awaiting Greg's word, in strategy-20261123-claude/PROPOSED_NO_SIDE_PRINT_STRATEGIES_20261124.md.
+entity:publication.packet | Publication.packet | 1 | The speed goes in the receipt constants and in the status packet.
+entity:purchased-archive | purchased-archive | 3 | The paper runs use the stored tape fed like live, via workflow purchased_mbo_paper.yml and tape purchased-archive.
+entity:purchased_mbo_paper.yml | purchased_mbo_paper.yml | 7 | The paper runs use the stored tape fed like live, via workflow purchased_mbo_paper.yml and tape purchased-archive.
+entity:push | push | 2 | Stage 2 code is tools/exp_dag.py in Markets with the AgentHub verbs push, fetch <id> and log.
+entity:pushover | Pushover | 18 | The Pushover names entered in the Markets environment and the GitHub Actions secrets are still open with Greg.
+entity:pushover_app_token | PUSHOVER_APP_TOKEN | 2 | The environment variables are to be named PUSHOVER_APP_TOKEN and PUSHOVER_USER_KEY, the names the hook and the launcher read.
+entity:pushover_user_key | PUSHOVER_USER_KEY | 2 | The environment variables are to be named PUSHOVER_APP_TOKEN and PUSHOVER_USER_KEY, the names the hook and the launcher read.
+entity:quote | quote | 1 | The quote a print carries stood before its trade, measured on both recordings.
+entity:quote-message | Quote message | 1 | The checks prove a rule's quote never comes from a Quote message.
+entity:quote-messages | Quote messages | 1 | Quote messages come in about half-second steps and carry no time.
+entity:ratchet-loop | ratchet loop | 1 | The ratchet loop (keep the change if the metric improves, revert otherwise) is adopted.
+entity:reader | reader | 1 | Under the reader's new rules, 37 of the 1,142 claims the seven reads returned would not be taken today.
+entity:reading-run | reading run | 1 | Reading all the unread documents is a run at scale, to be put to Greg with its figure, and it is not started.
+entity:real-graph | real graph | 1 | The real graph has not been run through the fixed code.
+entity:receipt | receipt | 1 | The lines are computed on the tape's nanosecond times, and the run's receipt lists them with their hashes.
+entity:receipt.json | receipt.json | 4 | The run's receipt does not show what was left in the account.
+entity:reducer | reducer | 2 | A reverted or cut item stays written down with its status: the plan's overrule allows the loop's reverts and the reducer's cutoffs but does not allow losing the
+entity:reducers | reducers | 1 | Confidence cutoffs in fan-out reducers are allowed.
+entity:refute-wave | refute wave | 1 | An Opus or Sonnet refute wave runs on what passes, followed by synthesis with cited edges.
+entity:refuted_with_evidence | REFUTED_WITH_EVIDENCE | 1 | Flag where SUPPORTED_WITHIN_SCOPE / REFUTED_WITH_EVIDENCE style labels appear and propose descriptive status fields (what was checked, what was observed, what r
+entity:render | Render | 13 | Further Frankie entity subtypes: Peak (pinned to timestamp), Family, Chain, CalcOutput, Render.
+entity:render.com | render.com | 2 | The Render blueprint's place and Python version are not done, because render.com is not reachable from this session (run 53).
+entity:replace | replace | 1 | The word "replace" is not used for it again.
+entity:replace-command | replace command | 1 | Claude had just added a command it described to Greg as a later claim taking the place of an earlier one.
+entity:replacement-rule | replacement rule | 1 | Greg's rule: nothing gets replaced; what does not work is scored so it is not called.
+entity:replay-artifacts/ | replay-artifacts/ | 1 | The delete list also includes claude-code-cases/ (70), replay-artifacts/ (22) and claude-code-pins/ (11).
+entity:requirements-agents.txt | requirements-agents.txt | 1 | The three new files are paper_platform/agent_launcher.py, paper_platform/requirements-agents.txt and .github/workflows/agent_run.yml.
+entity:requirements-viewer.txt | requirements-viewer.txt | 1 | requirements-viewer.txt is enough for the phone-page program.
+entity:resolved_to | RESOLVED_TO | 1 | Sonnet resolution merges surface forms (component names, file renames, family names across runs) into canonical nodes.
+entity:resolver | resolver | 2 | 11 names were merged by the resolver at 0.9 or above.
+entity:restart-all-agents | restart all agents | 1 | Greg said to keep some agents on their build while also having some on this, and to restart all agents.
+entity:reuse/gap-matrix | Reuse/gap matrix | 3 | The adoption plan is Greg's adopted direction (2026-11-23).
+entity:review | review | 1 | The review produced about seventy findings.
+entity:review-20261124/item6-clear-records-counted.md | review-20261124/item6-clear-records-counted.md | 1 | On the stored tape the only clear records are each file's first record.
+entity:reviewer | reviewer | 27 | When handoff X was written, stage 4c (the grounding check: the reviewer checks a claim against the graph and says what evidence is missing) was not built; the r
+entity:reviewer-run-34 | reviewer run 34 | 1 | The reviewer runs 34 and 35, on Opus, were both stopped by a message before their last reply.
+entity:reviewer-run-35 | reviewer run 35 | 1 | The reviewer runs 34 and 35, on Opus, were both stopped by a message before their last reply.
+entity:revises | REVISES | 1 | A claim revision is a REVISES edge and a refutation a CONTRADICTS edge.
+entity:rewrite-of-the-rules | rewrite of the rules | 1 | Greg said he is not shooting for perfection right now, just feedback on how it is working so far.
+entity:richer-feed | richer feed | 1 | When the richer feed arrives, the rules and the engine carry over, since a rule takes plain events and knows nothing of tastytrade.
+entity:root | ROOT | 12 | The humps traced by hand begin and end where ROOT's definition says; no check compares the two over a whole recording.
+entity:root-redesign-20261116/root_gameplan_decisions.md | root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md | 7 | Every decision of this session, with Greg's words, is in the decisions file ROOT_GAMEPLAN_DECISIONS.md, section Twentieth session.
+entity:root-rows--trade-day | root-rows-<trade day> | 2 | ROOT's stored rows and calc receipts are on the branches root-rows-<trade day>, so stages 4b and 6 can read them without AWS.
+entity:root/book.py | root/book.py | 1 | Every run works out root/calcs/quote_runs.py, root/calcs/leg_peaks.py, root/book.py and the dipole and exhaustion lines at every tape message.
+entity:root/calcs/leg_peaks.py | root/calcs/leg_peaks.py | 4 | crypto_ng/tick.py, root/calcs/quote_runs.py and root/calcs/leg_peaks.py are byte-identical on Codex's main, on our branch and on Markets.
+entity:root/calcs/quote_runs.py | root/calcs/quote_runs.py | 4 | crypto_ng/tick.py, root/calcs/quote_runs.py and root/calcs/leg_peaks.py are byte-identical on Codex's main, on our branch and on Markets.
+entity:rule-3 | rule 3 | 1 | Rule 3 (the settlement window) was built in c0c8b32, not yet provable on real data.
+entity:rule-5 | rule 5 | 1 | For CL01 to CL15 a print with no side opens and closes nothing (their rule 5).
+entity:rule-version | rule version | 1 | Each order is tied to its rule version, and each rule version to the run's commit.
+entity:rule-versions | rule versions | 1 | No rule of the paper runner is tied to any finding, across all 30 rule versions.
+entity:rule-wording | rule wording | 1 | The open points on rule wording do not hold the work up; each stays as built, written down, for the rewrite.
+entity:rule_commit | rule_commit | 2 | The first 3,981 rows are the same in every field but rule_commit, once the run ID, trade IDs and journal clock are set aside.
+entity:rules | rules | 3 | The checks do not prove that every rule matches its text.
+entity:rules-loop | rules loop | 1 | The rules loop has its control file, with no figure chosen, and it was never run.
+entity:run-1 | run 1 | 1 | Plan said to Greg: run 1 on the live sandbox feed for 30 minutes with all 32 strategies and no orders, once builder run B2's code is checked.
+entity:run-11 | run 11 | 2 | The last verification of Codex's branch was run 11, on 2026-11-23.
+entity:run-14 | run 14 | 2 | The agent types did not load at the start; the scout's locate run (run 14) was made as a general agent on Haiku with .claude/agents/scout.md as its brief.
+entity:run-15 | run 15 | 2 | The three agent runs in flight stopped with the interrupt and are not restarted: run 15 (builder, the no-model part of 4b), run 16 (reviewer, stages 2 and 4a), 
+entity:run-16 | run 16 | 2 | The three agent runs in flight stopped with the interrupt and are not restarted: run 15 (builder, the no-model part of 4b), run 16 (reviewer, stages 2 and 4a), 
+entity:run-17 | run 17 | 4 | The three agent runs in flight stopped with the interrupt and are not restarted: run 15 (builder, the no-model part of 4b), run 16 (reviewer, stages 2 and 4a), 
+entity:run-18 | run 18 | 1 | Handoff X was read by the main session in run 18, giving 78 claims.
+entity:run-2 | run 2 | 3 | Greg: just do run 2 with trades.
+entity:run-20 | run 20 | 1 | Stage 7d was run 20 and used 139,046 tokens.
+entity:run-21 | run 21 | 1 | Handoff W was read in run 21 at 70,763 tokens, giving 158 claims.
+entity:run-22 | run 22 | 1 | The decisions file's twentieth and twenty-first sessions were read in run 22 at 112,121 tokens, giving 256 claims.
+entity:run-23 | run 23 | 1 | The running list was read in run 23 at 68,474 tokens, giving 150 claims.
+entity:run-24 | run 24 | 1 | The plan and its two companions were read in run 24 at 96,663 tokens, giving 239 claims.
+entity:run-25 | run 25 | 1 | The merging of names was run 25 at 66,036 tokens.
+entity:run-26 | run 26 | 3 | The builder wrote the code of stages 6 and 8, in runs 26 and 27.
+entity:run-27 | run 27 | 3 | The builder wrote the code of stages 6 and 8, in runs 26 and 27.
+entity:run-28 | run 28 | 2 | Greg's interrupt stopped three runs: run 26, run 27 and run 28.
+entity:run-34 | run 34 | 1 | The reviewer was restarted as run 35 from the notes run 34 left.
+entity:run-35 | run 35 | 1 | The reviewer was restarted as run 35 from the notes run 34 left.
+entity:run-36 | run 36 | 4 | The evaluator's read was run 36 on Sonnet at 87,223 tokens.
+entity:run-37 | run 37 | 1 | The harness reported run 37 at 138,304 tokens, run 38 at 135,981, run 39 at 186,503 and run 40 at 172,028.
+entity:run-38 | run 38 | 1 | The harness reported run 37 at 138,304 tokens, run 38 at 135,981, run 39 at 186,503 and run 40 at 172,028.
+entity:run-39 | run 39 | 2 | The harness reported run 37 at 138,304 tokens, run 38 at 135,981, run 39 at 186,503 and run 40 at 172,028.
+entity:run-40 | run 40 | 1 | The harness reported run 37 at 138,304 tokens, run 38 at 135,981, run 39 at 186,503 and run 40 at 172,028.
+entity:run-41 | run 41 | 3 | The item 17 plan file is not done, and two decider runs (41 and 42) were briefed.
+entity:run-42 | run 42 | 3 | The item 17 plan file is not done, and two decider runs (41 and 42) were briefed.
+entity:run-47 | run 47 | 1 | The text carries only in part the one file a trial changes, how run 47 was settled, and what comes next.
+entity:run-50 | run 50 | 3 | The launcher compares the API's usage with the budget after the call (run 50's findings).
+entity:run-51 | run 51 | 3 | Run 51 reported 226,255 tokens and used 1,775,341 over nine calls.
+entity:run-52 | run 52 | 1 | Run 52 reported 114,843 tokens and used 661,943 over seven calls.
+entity:run-53 | run 53 | 2 | Run 53 reported 11,673 tokens and used 18,664 over two calls.
+entity:run-64 | run 64 | 5 | Run 64 read every message Greg typed in the four most recent sessions and one short one.
+entity:run-67 | run 67 | 2 | Run 67 was started fresh with a brief to read the notes of the run before it and the state of git first.
+entity:run-82 | run 82 | 4 | Run 82 found, with nothing plugged in, no path where a row, order, fill, timer or budget differs, only the one new receipt key.
+entity:run-86 | run 86 | 3 | The builder said the close path was never run, and run 86 reads the fixes.
+entity:run-b | run B | 1 | Before run B builds on the same interface, the rules must be checked.
+entity:run-0036-tastytrade-platform.json | run-0036-tastytrade-platform.json | 1 | The evaluator's read was run 36 on Sonnet at 87,223 tokens.
+entity:run.py | run.py | 1 | A thread in run.py asks every two seconds.
+entity:run_end_notice.yml | run_end_notice.yml | 5 | The new file .github/workflows/run_end_notice.yml sends a phone notice when any of the four manual workflows ends other than in success.
+entity:runner | runner | 3 | Only Claude's 15 are in the runner's code so far; 9 run on this feed and 6 cannot because they need single orders.
+entity:running-list | running list | 4 | The running list was read in run 23 at 68,474 tokens, giving 150 claims.
+entity:runpod | Runpod | 2 | Runpod has no pod; the balance was $31.30 at the start of the session.
+entity:runpod-pod | RunPod Pod | 2 | Loops run on the GitHub 16-CPU runner or the RunPod Pod per the dual-compute design; dispatch is under HOLD.
+entity:runs-26-to-28 | runs 26 to 28 | 1 | The harness reports no tokens for a stopped run, so what runs 26 to 28 spent is not known.
+entity:runs-29 | runs 29 | 1 | The stopped runs were started again as runs 29, 30 and 31, each from what the stopped run left on disk.
+entity:runs-30 | runs 30 | 1 | The stopped runs were started again as runs 29, 30 and 31, each from what the stopped run left on disk.
+entity:runs-31 | runs 31 | 1 | The stopped runs were started again as runs 29, 30 and 31, each from what the stopped run left on disk.
+entity:runs-32-and-33 | runs 32 and 33 | 1 | So no budget can stop such a run part-way, and runs 32 and 33 overran that way.
+entity:runs-34-and-35 | runs 34 and 35 | 1 | The review (runs 34 and 35) found about seventy things.
+entity:runs-37-to-40 | runs 37 to 40 | 1 | Four builder runs (37 to 40) and Claude (the Frankie packet) fixed the review findings.
+entity:runs-43 | runs 43 | 2 | Claude's first slip: it started the two deciders (runs 43 and 44) on 'Run the agents'.
+entity:runs-43-to-49 | runs 43 to 49 | 1 | No decider wrote an answer file, and nothing of the seven runs is on the machine or in git except these lines.
+entity:runs-44 | runs 44 | 1 | Claude's first slip: it started the two deciders (runs 43 and 44) on 'Run the agents'.
+entity:runs-46 | runs 46 | 1 | Greg's next message stopped all four runs before any wrote a word.
+entity:runs-47-to-49 | runs 47 to 49 | 1 | Claude went to the agent program instead, and three read-only runs (47 to 49) were also stopped by Greg's next message.
+entity:runs-50 | runs 50 | 1 | Items 23 and 26 were taken up in runs 50 and 51, reading only, with nothing run on the branch.
+entity:runs-51 | runs 51 | 1 | Items 23 and 26 were taken up in runs 50 and 51, reading only, with nothing run on the branch.
+entity:runs-54-to-59 | runs 54 to 59 | 6 | Six independent reviewers were started in parallel as runs 54 to 59.
+entity:runs-60-to-63 | runs 60 to 63 | 4 | Four reviewers were started in parallel as runs 60 to 63.
+entity:runs-69-77-and-79 | runs 69, 77 and 79 | 1 | Greg's stop ended three agents, runs 69, 77 and 79, and each is started again.
+entity:runs-80-81-82 | runs 80, 81, 82 | 1 | Greg's stop ended three agents, runs 69, 77 and 79, and each is started again.
+entity:s.lock | s.lock | 1 | A speed change is journaled as its own kind `playback speed` under s.lock, never as status.
+entity:s1 | S1 | 2 | What exists only because the feed is thin is to be dropped or redone when the richer feed arrives: the stand-ins S1 to S7, the gap read from the sequence number
+entity:s3-bucket | S3 bucket | 8 | Open item 4: the S3 bucket (raw tick tape, the 5-year NG MBO pull) is undecided; Greg has not decided yet.
+entity:s3-code-paths | S3 code paths | 1 | Until Greg decides, leave the S3 bucket, its data and the existing S3 code paths exactly as they are.
+entity:s6 | S6 | 2 | The close at the end of the trade day stays as stand-in S6, with the flatten at the stop taking its place; already adopted in the plan.
+entity:s7 | S7 | 2 | What exists only because the feed is thin is to be dropped or redone when the richer feed arrives: the stand-ins S1 to S7, the gap read from the sequence number
+entity:sandbox | sandbox | 15 | No order goes to the sandbox from now on.
+entity:sandbox-account | sandbox account | 2 | Ways out, Greg's to choose: try the buy again after the trade day ends (the unfinished sell orders are Day orders), or reset the sandbox account on tastytrade's
+entity:sandbox-feed | sandbox feed | 1 | Claude told Greg the sandbox feed had no trades and no sides, after looking at it during the halt hour through a 15-minute delay.
+entity:sandbox-fill-price | sandbox fill price | 1 | A sandbox fill price is recorded beside both quotes and is never a result.
+entity:sandbox-fill-quote | sandbox fill quote | 1 | Whether the sandbox fill quote is the same market as the stream is not proven, from two fills only.
+entity:sandbox-page | sandbox page | 1 | Use a DAY order, because the sandbox page says an immediate-or-cancel order with no stock leg is cancelled.
+entity:sandbox-price | sandbox price | 1 | Each fill carries the sandbox's price and, beside it, the bid and offer of the feed's own print just before and just after.
+entity:sandbox-runs | sandbox runs | 1 | The 511 records of the sandbox runs are marked, and nothing was removed.
+entity:sandbox-stream | sandbox stream | 4 | The sandbox's own stream is exactly 900 seconds behind the market.
+entity:sandbox-lookup | sandbox-lookup | 1 | sandbox-lookup signs in to the sandbox, lists the account, natural gas futures and the option chain.
+entity:sandbox-order | sandbox-order | 2 | sandbox-order dry-runs one natural gas order, and places it only with --submit.
+entity:scope-of-the-overrule | Scope of the overrule | 4 | Greg overruled the conflicts with existing rules that Claude listed, for this adoption.
+entity:scoring-rule | scoring rule | 1 | Greg said stuff that doesn't work just gets scored so it doesn't get called.
+entity:scout | scout | 18 | When handoff X was written, stage 4b (filling the graph: calc outputs and manifests with no model, the scout turning the handoffs, kickoffs and research notes i
+entity:scout-budget | scout budget | 1 | The builder made the reads because the scout's budget was not lifted and the builder's was.
+entity:scout-reads | scout reads | 1 | The two scout reads took 167,042 and 165,778 tokens.
+entity:scratch-graphs | scratch graphs | 1 | The fixes were checked on scratch graphs only.
+entity:second-root | second ROOT | 1 | Later, on Greg's word: checking Codex's platform when Greg says he is done, and the second ROOT.
+entity:section-a | section A | 3 | Section A of the running list is the input to the rule rewrite.
+entity:section-d | section D | 1 | Commit the run's folder when it ends and add the run to section D of the list.
+entity:sent-false | sent: false | 1 | The run without --orders signs in, reads the stream and sends nothing; each intended order is written sent: false.
+entity:session-context | session context | 1 | The grounding check reports any such link, and the session context leaves marked claims out unless asked for.
+entity:session-effort-setting | session effort setting | 1 | The session's effort setting reads extra high from here.
+entity:session-start | session start | 15 | The session start shows what Greg decided, newest first, plus the rules and where things stand.
+entity:session.py | session.py | 1 | Reading the matcher path is not done yet.
+entity:session_017ey1wpxaddwbfuzskpm5hd | session_017eY1WPXaDdwBFUzSkPm5Hd | 1 | The session of handoff Y kept working after this session started, on the same numbers and branch.
+entity:session_handoff | SESSION_HANDOFF | 1 | Haiku extraction takes the 30-plus SESSION_HANDOFF, KICKOFF and HANDOFF files, the research notes and the build plan workbook.
+entity:settlement-window | settlement window | 3 | Claude's call, his to strike: the settlement window is bounded as ROOT marks it.
+entity:seven-stored-files | seven stored files | 1 | The retained-book count was made on the seven stored files, read record by record, with no platform code.
+entity:sha256 | sha256 | 1 | Where a manifest gives a file's sha256 the link says whether it is the file's.
+entity:sonnet | Sonnet | 7 | Token usage is a real constraint, handled by routing work to Sonnet and Haiku; AWS is not available.
+entity:source | source | 2 | Every claim has a source or is marked as an inference.
+entity:speed-bar | speed bar | 1 | The speed bar is what lets one run cover the whole trade day; 4x fits 23 hours in 5.75.
+entity:sqlite | SQLite | 1 | Add a SQLite index if queries get slow.
+entity:srv-dc2kqjec6qcc73fbc48g | srv-dc2kqjec6qcc73fbc48g | 2 | The phone page is at https://ng-paper-viewer.onrender.com, a Render web service on the free plan.
+entity:stacked_v1 | stacked_v1 | 7 | When handoff X was written, stage 5b (Frankie's packet from the graph: a new input path beside stacked_v1, run side by side) was not built.
+entity:stage-1 | stage 1 | 21 | Stage 1 (the four agents) is built; one item is not done: retiring .claude/agents/aws-*.md and the aws-mcp entry in .mcp.json, both still there.
+entity:stage-2 | stage 2 | 33 | When handoff X was written, stage 2 (the experiment record: every trial a line with its parent, run, change, figures and status; tools/exp_dag.py; one SQLite fi
+entity:stage-3 | stage 3 | 26 | When handoff X was written, stage 3 (the keep-if-better loop: a control file for each loop, every trial pushed to stage 2, the reverted and the crashed too) was
+entity:stage-3-harness | stage 3 harness | 2 | With no figure chosen the harness records and neither keeps nor reverts, so it does not wait on Greg's choice.
+entity:stage-4 | stage 4 | 16 | In the graph adoption plan, turning the handoffs into the knowledge graph is stage 4 (4b: the scout on Haiku extracts each handoff into claims tied to their sou
+entity:stage-4a | stage 4a | 16 | When handoff X was written, stage 4a (the knowledge graph's layout) was not built and markets-data had no graph/ folder.
+entity:stage-4a-bis | stage 4a-bis | 8 | Stage 4a-bis: one register, not two.
+entity:stage-4b | stage 4b | 23 | When handoff X was written, stage 4b (filling the graph: calc outputs and manifests with no model, the scout turning the handoffs, kickoffs and research notes i
+entity:stage-4b-name-merging | stage 4b name merging | 2 | 64 names were merged by exact rule.
+entity:stage-4c | stage 4c | 15 | When handoff X was written, stage 4c (the grounding check: the reviewer checks a claim against the graph and says what evidence is missing) was not built; the r
+entity:stage-5 | stage 5 | 12 | In the graph adoption plan, turning the handoffs into the knowledge graph is stage 4 (4b: the scout on Haiku extracts each handoff into claims tied to their sou
+entity:stage-5a | stage 5a | 9 | When handoff X was written, stage 5a (a session starts from the graph: a context builder in place of the pile of handoffs) was not built.
+entity:stage-5b | stage 5b | 9 | When handoff X was written, stage 5b (Frankie's packet from the graph: a new input path beside stacked_v1, run side by side) was not built.
+entity:stage-6 | stage 6 | 16 | When handoff X was written, stage 6 (the swarm: one Haiku worker for each dipole event, a reducer, a refute wave) was not built.
+entity:stage-7 | stage 7 | 21 | Stage 7 (paper trading: the runner on the tastytrade sandbox) is built and has been run (handoff W) and is on hold.
+entity:stage-7a | stage 7a | 4 | Stage 7a: each strategy is a rule file in Markets, strategies/<name>.yaml, validated against strategies/schema.json.
+entity:stage-7b | stage 7b | 11 | Stage 7b runner strategies/runner.py runs on GitHub Actions (no AWS) and loads the rule files at a pinned commit.
+entity:stage-7c | stage 7c | 4 | The sandbox clears trades, transactions and positions every 24 hours.
+entity:stage-7d | stage 7d | 13 | When handoff X was written, 7d (each order and fill linked in the graph) and 7f (the loop and the grounding check on rule versions) were not built; they waited 
+entity:stage-7e | stage 7e | 12 | Stage 7e first test, before any strategy work: confirm the sandbox lists and accepts orders for the instruments the rules use (NG futures and futures options).
+entity:stage-7f | stage 7f | 9 | When handoff X was written, 7d (each order and fill linked in the graph) and 7f (the loop and the grounding check on rule versions) were not built; they waited 
+entity:stage-8 | stage 8 | 21 | When handoff X was written, stage 8 (the token test: can Claude agents carry Granite's daily load, every Granite call of one trade day replayed through five arm
+entity:stage-8a | stage 8a | 3 | Stage 8a baseline: from the retained Granite receipts of a completed cycle, list every Granite call of one trade day individually.
+entity:stage-8b | stage 8b | 7 | Stage 8b: replay the same calls, same day, through each arm, every call recorded individually.
+entity:stage-8c | stage 8c | 3 | Stage 8c output first: one table with every call by every arm, plus charts of tokens per call and cumulative tokens through the trade day for each arm.
+entity:stage-8d | stage 8d | 7 | Stage 8d: whatever replaces Granite needs something to start each conversation.
+entity:stages | stages | 1 | Greg: do not stop after one stage, finish them all.
+entity:stages-2-to-6-and-8 | stages 2 to 6 and 8 | 1 | Nothing in the filed stages is built or switched on until Greg says so; Frankie is unchanged.
+entity:standing-rules | standing rules | 2 | Standing rule restated: nothing Greg has decided is asked again; plain words, the answer in the first lines.
+entity:start-check | start check | 1 | Slip: Claude changed the start check before the run so that an order already filled did not count.
+entity:start-of-a-run | start of a run | 1 | Claude's call, his to strike: the start of a run is counted from the first print of any side.
+entity:start-this-paper-session | Start this paper session | 1 | The job runs only when the box Start this paper session is checked.
+entity:status-vocabulary | status vocabulary | 1 | Task 2 item 4: Greg does not want verdict or pass/fail framing unless he asks for it.
+entity:step-0 | step 0 | 5 | Greg ordered step 0 of the handoff first (check each rule that opened against its own text), then the next steps in order.
+entity:step-2 | step 2 | 1 | Step 2: the replay and the checks were rerun on the 25-minute recording, which has 440 prints, 141 with no side.
+entity:step0-20261124/ | step0-20261124/ | 1 | Checked at the end of the session by exact match: none of the three sandbox values is in any file of live-runs/ or step0-20261124/.
+entity:stop | stop | 1 | Say what a stop ends before the run starts.
+entity:stop-hook | stop hook | 2 | The session's stop hook listed five of Codex's commits on his branch as unverified and told Claude to re-author them and push.
+entity:stop_after_minutes | stop_after_minutes | 5 | stop_after_minutes of 30 runs 30 minutes; 30+30 begins 30 minutes into the trade day and runs 30.
+entity:store | store | 1 | The store refuses a link by which a new claim or rule version would rest on any of the 191 tied claims.
+entity:store-link-refusal | store link refusal | 1 | A new claim or rule version may not be linked to a marked claim as what it rests on; the store refuses the link.
+entity:stored-tape-workflow | stored-tape workflow | 1 | The next session runs no paper run of any kind: not the stored-tape workflow, nor the trial runner or the loop.
+entity:strategies/ | strategies/ | 1 | ROOT and strategies/ are not on the trunk.
+entity:strategies/-name-.yaml | strategies/<name>.yaml | 1 | Stage 7a: each strategy is a rule file in Markets, strategies/<name>.yaml, validated against strategies/schema.json.
+entity:strategies/runner.py | strategies/runner.py | 2 | Stage 7b runner strategies/runner.py runs on GitHub Actions (no AWS) and loads the rule files at a pinned commit.
+entity:strategies/schema.json | strategies/schema.json | 2 | Stage 7a: each strategy is a rule file in Markets, strategies/<name>.yaml, validated against strategies/schema.json.
+entity:strategies/tasty_7e_check.py | strategies/tasty_7e_check.py | 2 | The 7e check program is strategies/tasty_7e_check.py on the session branch, with a docstring and --help.
+entity:strategy | strategy | 2 | Greg meant a trading strategy of its own.
+entity:strategy-20261123-claude/ | strategy-20261123-claude/ | 1 | The markets-data branch holds strategy-20261123-claude/ with VERSIONS, EVIDENCE and EVIDENCE_COUNTS.
+entity:strategy-20261123-claude/versions.md | strategy-20261123-claude/VERSIONS.md | 3 | In VERSIONS.md, CL16 and CL17 are new, after CL15.
+entity:strategy-20261123-codex/ | strategy-20261123-codex/ | 1 | Codex's strategies are on markets-data branch codex/ng-blind-20261123 at ad10921, in strategy-20261123-codex/.
+entity:stream_rows | stream_rows | 1 | The new kind must be let through the strategy filter in stream_rows.
+entity:string.template | string.Template | 1 | The template is a string.Template, so a $ in script must be doubled or kept out.
+entity:superpowers | Superpowers | 3 | Slip: in the kickoff, #run mattpocock-skills had no skill or plugin of that name installed; only Superpowers loaded again and the agent-skills plugin did not.
+entity:supersedes | SUPERSEDES | 2 | More edge types: SUPERSEDES, DEPENDS_ON, PARENT_OF, RESOLVED_TO, plus PINNED_AT and MEMBER_OF.
+entity:supported_within_scope | SUPPORTED_WITHIN_SCOPE | 1 | Flag where SUPPORTED_WITHIN_SCOPE / REFUTED_WITH_EVIDENCE style labels appear and propose descriptive status fields (what was checked, what was observed, what r
+entity:supports | SUPPORTS | 2 | Edge types: MENTIONS, SUPPORTS, CONTRADICTS, DERIVED_FROM, PRODUCED, EVALUATES, REVISES.
+entity:swarm | swarm | 4 | When handoff X was written, stage 6 (the swarm: one Haiku worker for each dipole event, a reducer, a refute wave) was not built.
+entity:swarm-check | swarm check | 2 | The swarm's check of a worker's figures could be passed by swapping two figures between columns.
+entity:tape-files | tape files | 1 | On Codex's branch, the tape's instrument ID is 150611 in every record of all seven tape files.
+entity:task-1 | Task 1 | 9 | Both tasks in the prompt are read-only audit and planning, so they can run whenever Greg chooses.
+entity:task-2 | Task 2 | 9 | Both tasks in the prompt are read-only audit and planning, so they can run whenever Greg chooses.
+entity:task-line | Task line | 1 | 14,599 of 21,632 lines are not read yet; each has a Task line that says so.
+entity:task-lines | Task lines | 2 | The 15 unbelieved claims are kept as Task lines, not as claims.
+entity:tasty-demo-dxlink-md-ws.dxfeed.com | tasty-demo-dxlink-md-ws.dxfeed.com | 1 | Three network hosts, including the sandbox stream, are allowed on environment Markets, as approved by Greg this session.
+entity:tasty.paper.runner | tasty.paper.runner | 2 | The runner without --orders reads the live feed, runs all 32 strategies and writes every paper trade with both quotes at each end; nothing is sent.
+entity:tasty/ | tasty/ | 6 | The paper runner is built and has run live.
+entity:tasty/checks/ | tasty/checks/ | 1 | tasty/checks/ holds six small readers of the raw messages that import nothing of the runner.
+entity:tasty/paper/ | tasty/paper/ | 3 | In the code repository, read tasty/paper/ (the runner) and AGENTS.md.
+entity:tasty_7e_recordings | TASTY_7E_RECORDINGS | 2 | The checks need the data branch checked out; TASTY_7E_RECORDINGS names the folder of recordings if it is elsewhere.
+entity:tasty_prod_ | TASTY_PROD_* | 1 | The three production variables TASTY_PROD_* are not set and not needed yet.
+entity:tasty_prod_client_id | TASTY_PROD_CLIENT_ID | 1 | The production variables are TASTY_PROD_CLIENT_ID, TASTY_PROD_CLIENT_SECRET and TASTY_PROD_REFRESH_TOKEN.
+entity:tasty_prod_client_secret | TASTY_PROD_CLIENT_SECRET | 1 | The production variables are TASTY_PROD_CLIENT_ID, TASTY_PROD_CLIENT_SECRET and TASTY_PROD_REFRESH_TOKEN.
+entity:tasty_prod_refresh_token | TASTY_PROD_REFRESH_TOKEN | 1 | The production variables are TASTY_PROD_CLIENT_ID, TASTY_PROD_CLIENT_SECRET and TASTY_PROD_REFRESH_TOKEN.
+entity:tasty_sandbox_ | TASTY_SANDBOX_* | 1 | Checked by name only at the start: the three TASTY_SANDBOX_* names are set after loading the file and no production name is set.
+entity:tasty_sandbox_client_id | TASTY_SANDBOX_CLIENT_ID | 1 | The three sandbox keys are TASTY_SANDBOX_CLIENT_ID, TASTY_SANDBOX_CLIENT_SECRET and TASTY_SANDBOX_REFRESH_TOKEN.
+entity:tasty_sandbox_client_secret | TASTY_SANDBOX_CLIENT_SECRET | 1 | The three sandbox keys are TASTY_SANDBOX_CLIENT_ID, TASTY_SANDBOX_CLIENT_SECRET and TASTY_SANDBOX_REFRESH_TOKEN.
+entity:tasty_sandbox_refresh_token | TASTY_SANDBOX_REFRESH_TOKEN | 4 | The sandbox refresh token is kept in the sandbox key file as TASTY_SANDBOX_REFRESH_TOKEN.
+entity:tastytrade | tastytrade | 2 | tastytrade's own page says the simulator fills at the middle of its quote, rounded to the tick.
+entity:tastytrade-feed | tastytrade feed | 2 | Richer data is coming, so nothing more is built around the thin tastytrade feed.
+entity:tastytrade-mcp-server | tastytrade MCP server | 2 | Not done of 7f: the tastytrade MCP server for agent read access.
+entity:tastytrade-platform | tastytrade platform | 2 | Greg said to make sure any new claims are not tied to tasty platform issues.
+entity:tastytrade-sandbox | tastytrade sandbox | 16 | Stage 7 (paper trading: the runner on the tastytrade sandbox) is built and has been run (handoff W) and is on hold.
+entity:tastytrade-mcp | tastytrade-mcp | 1 | The official tastytrade MCP server (dry-run-first order flow, github.com/tastytrade/tastytrade-mcp) can be added for agent read access.
+entity:tdd | tdd | 1 | Also used from the clone: the tdd skill (a failing check first; checks at the public seam; an expected value never worked out the way the code works it out).
+entity:test_indeterminate_assessments_never_issue_a_strategy_close_or_reopen | test_indeterminate_assessments_never_issue_a_strategy_close_or_reopen | 1 | Codex's check requires that such a rule neither closes nor opens again.
+entity:test_ledger.py | test_ledger.py | 1 | pace_to_record waits by the pace and must keep its positional arguments, since test_ledger.py passes base as a number.
+entity:tests/agent_program | tests/agent_program | 2 | The whole suite gave 153 passed, 7 skipped and none failed.
+entity:tests/tasty_runner/ | tests/tasty_runner/ | 2 | paper-trading-platform branch claude/tasty-runner (0772834) holds our code in tasty/ and tests/tasty_runner/.
+entity:the-30-on-this-feed | THE 30 ON THIS FEED | 3 | Greg's stance: the strategies get no bad mark if they do not sell on thin data, but maybe they will.
+entity:the-fifteen | the fifteen | 3 | Open with Greg, carried from handoff W: whether the fifteen (CL01 to CL15) read the quote a no-side print carries.
+entity:the-graph | the graph | 1 | Nothing in a run reads the graph, writes it or calls an agent.
+entity:the-graphs | the graphs | 1 | Greg said there was supposed to have been code reading and building the graphs pretty much in real time.
+entity:the-runner | THE RUNNER | 1 | Runner part A is built and its plumbing is checked, but its rules are not yet read against their text.
+entity:thin-data | thin data | 3 | Richer data is coming; Greg said we do not need to make a system around thin data.
+entity:thin-feed | thin feed | 2 | Claude's reading: what the sandbox does and what its thin feed lacks are parked.
+entity:three-folders | three folders | 1 | 485 orders (120, 1 and 364 in the three folders) are in the graph.
+entity:tick.line | tick.line | 1 | lines.py holds the two lines, made by calling crypto_ng.tick.reads and tick.line as they are.
+entity:tick.reads | tick.reads | 1 | The checks prove the lines equal one pass of tick.reads, at sided prints and at prints with no side.
+entity:tif.futures_session_not_active | tif.futures_session_not_active | 1 | The sandbox refuses futures orders in the daily halt hour, 5 to 6 pm Eastern, with HTTP 422.
+entity:token-plan | Token plan | 12 | Exit criteria, evaluation gates and per-run budgets from the paper are adopted.
+entity:token-test | token test | 7 | When handoff X was written, stage 8 (the token test: can Claude agents carry Granite's daily load, every Granite call of one trade day replayed through five arm
+entity:tokens_reported | tokens_reported | 1 | Every tokens_reported in agent-runs.jsonl is the first kind of figure, the reported total.
+entity:tools.kgraph-check | tools.kgraph check | 1 | Running python3 -m tools.kgraph check lists every breach.
+entity:tools.kgraph.context | tools.kgraph.context | 1 | The context command with a budget of 6000 builds a session start from the graph.
+entity:tools.kgraph.extract-coverage | tools.kgraph.extract coverage | 1 | 97 documents are not read at all.
+entity:tools.kgraph.extract-recheck | tools.kgraph.extract recheck | 2 | The extract recheck step writes two checks for each of the 1,147 claims.
+entity:tools.kgraph.ingest_platform | tools.kgraph.ingest_platform | 2 | Step 6 loads run 0f33fec49f8c4905b6c212912077d439, the last run of the night, with tools.kgraph.ingest_platform.
+entity:tools.kgraph.platform_scope | tools.kgraph.platform_scope | 1 | A tie made by mistake is taken back with tools.kgraph.platform_scope untie, and its reason is kept.
+entity:tools.kgraph.platform_scope-mark | tools.kgraph.platform_scope mark | 1 | After the platform_scope mark step, run check again.
+entity:tools.kgraph.rule_versions-check | tools.kgraph.rule_versions check | 2 | Step 5 is a grounding check on the rule versions with tools.kgraph.rule_versions check.
+entity:tools.swarm.run-plan | tools.swarm.run plan | 2 | A run of the swarm was counted at 3.2 to 3.7 million input tokens a trade day before the fix changed the briefs.
+entity:tools.token_test.replay | tools.token_test.replay | 1 | The manual does not yet name the tools.token_test.replay count command or the two budget flags.
+entity:tools/decider/programs/decider_v1.py | tools/decider/programs/decider_v1.py | 1 | The first decider is tools/decider/programs/decider_v1.py with its page decider_v1.md, committed as 04f4378 and 073f43d.
+entity:tools/kgraph/ | tools/kgraph/ | 1 | tools/kgraph/ holds the node and link types, the four write rules, lines only ever added to, and a NetworkX view.
+entity:tools/kgraph/ingest_platform.py | tools/kgraph/ingest_platform.py | 2 | tools/kgraph/ingest_platform.py loads each run's orders, fills and rule versions into the graph.
+entity:tools/kgraph/platform_scope.py | tools/kgraph/platform_scope.py | 2 | The builder made one edit outside its brief: two lines in tools/kgraph/platform_scope.py.
+entity:tools/ratchet/loop.py | tools/ratchet/loop.py | 2 | The harness tools/ratchet/loop.py only replays commits that someone made.
+entity:tools/ratchet/programs/platform_exit.md | tools/ratchet/programs/platform_exit.md | 3 | The loop is to be made ready on the control file tools/ratchet/programs/platform_exit.md, and not run.
+entity:tools/readme_agent_program.md | tools/README_AGENT_PROGRAM.md | 1 | The manual is tools/README_AGENT_PROGRAM.md in the Markets repository.
+entity:trade-cost | trade cost | 2 | No mid price and no trade cost are used, and AWS is off limits.
+entity:trade-day | trade day | 5 | A trade day is 6 pm Eastern the evening before to 5 pm Eastern on the named date.
+entity:tradeday | TradeDay | 1 | Frankie entity subtypes include TradeDay and DipoleEvent, the latter keyed by its timestamp and run id (e.g. #147).
+entity:tradovate | Tradovate | 1 | After the sandbox, the other platforms are NinjaTrader, CME practice and Tradovate.
+entity:trial-runner | trial runner | 1 | The next session runs no paper run of any kind: not the stored-tape workflow, nor the trial runner or the loop.
+entity:trials | trials | 1 | First load: the 14 agent runs as AgentRun nodes and the three paper run folders as trials, each figure of each receipt on its own line, status recorded: not sco
+entity:trunk | trunk | 2 | Nothing goes to the Markets trunk without Greg's word.
+entity:twentieth-session | twentieth session | 4 | The agent types scout, builder and reviewer were not available at the start of the twentieth session.
+entity:usd/mmbtu | USD/MMBtu | 2 | Of 437 trades closed by the rules themselves, each trade's own P/L is in USD/MMBtu.
+entity:using-agent-skills | using-agent-skills | 2 | The kickoff lines #run matt skills and #run using-agent-skills: neither is installed in this session; a search of the account's skills and of the disk found non
+entity:uvicorn | uvicorn | 1 | The phone-page program imports only fastapi, uvicorn and Python's own library.
+entity:verify_paper_platform.yml | verify_paper_platform.yml | 2 | The platform branch's own checks have not run since 2026-11-23.
+entity:views.py | views.py | 1 | A failed ask keeps the speed, and the bar itself goes in views.py and monitor.html.
+entity:w3 | w3 | 1 | Greg first asked for separate builder groups on w3 and 26 to do the numbers in parallel.
+entity:websockets-15.0.1 | websockets==15.0.1 | 1 | The stream library is websockets==15.0.1, installed with tasty/requirements-7e.txt; a new container does not have it.
+entity:what-holds-for-all-fifteen | what holds for all fifteen | 3 | Rule 3 of what holds for all fifteen is the settlement window, 2:28 to 2:30 pm Eastern.
+entity:work | work | 1 | Greg said he is nervous that none of the work has been done correctly, or that some of it has been lost.
+entity:working-run | working run | 1 | The aim now is a working run and a plain account of how it behaves.
