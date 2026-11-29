@@ -8226,3 +8226,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   branch of markets-data (`graph-follow/<run id>`), which the main session then brings into the graph (one writer
   into the real graph). THEN the run is told to him with its limits and started by a dispatch of that workflow.
   Nothing has been started.
+- "GO" (Greg, 2026-11-29, twenty-seventh session), after being told the run he allowed cannot be started from a
+  session, that builder run 252 is changing the platform's workflow so it takes a go file, starts the follower and
+  keeps what the follower wrote, and that the run is then told to him with its limits and started by a dispatch of
+  that workflow. TAKEN AS: his go stands for that one run, made that way. Its limits are still told to him at the
+  moment before it starts (his standing hold), and it is started then without asking again. It is still not read as
+  the go for the 30 minute test of the deciders.
