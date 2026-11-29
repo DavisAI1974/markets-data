@@ -9400,3 +9400,30 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - THE TEN TEXTS OF TICKET 20'S CONTENT TEST are made (`python3 -m tools.kgraph.context --budget 6000 --task "<the
   question>"` for questions 2, 4, 6, 9, 10, 11, 12, 13, 14 and 16, on markets-data `dd2a6fb4`; outside git): about
   24,000 characters each. Scout 365 is given them at his next message.
+- HIS WORDS (Greg, 2026-11-29, thirty-second session), to the first message: "You need to find the single day excel
+  sheets to see the different data layers. The calculation have already been done for each tick. And let's stop and
+  talk about the 30 minutes run". DECIDED BY HIM, three things:
+  - THE DATA LAYERS ARE READ FROM THE SINGLE TRADE DAY SHEETS. FOUND, from this file (the entries of 2026-11-23 "ONE ROW
+    PER TICK, ONE SHEET PER TRADE DAY" and "THE RESEARCH COLUMNS ADDED BESIDE THE EVERY-TICK ROWS", and of 2026-11-24
+    "THE PACKET AGAINST THE EXCEL DAILY SHEETS"): the daily sheets are the stored rows of each branch
+    `root-rows-<trade day>`, one row for every tick (819,783; 878,671; 845,246; 770,579 ticks; 408 columns), with each
+    calculation's columns stored as their own files beside the rows in the same row order, among them
+    `calc-research_columns-<trade day>-partNNN.parquet` (327 columns: on EVERY tick the exhaustion line, the dipole
+    line and the information measure as they stood at that tick; each move on the tick of its first step; each
+    hump). The two Excel files in git (`root-redesign-20261116/ROOT_dipoles_pinned.xlsx`,
+    `ROOT_short_stretch_20231002_0900.xlsx`) carry the READ ME and COLUMNS sheets; no `.xlsx` is on a daily branch (the
+    workbook in parts waits for his word).
+  - THE CALCULATIONS ARE ALREADY DONE FOR EACH TICK. THE MAIN SESSION'S FAULT, said to him: ticket 48's new plan
+    (written an hour before) lays the layers beside each step by a joining program and the known-at rule, as if what
+    was in play at a step had to be worked out. It does not: a step's tick IS a row of the daily sheet, and
+    everything in play at it is already on that row and its column files. The main session did not look at the
+    daily sheets before it planned, the same fault as with the first plan. The plan is to be written again as a
+    reading of stored rows; REVIEWER 405 IS HELD until it is.
+  - THE WORK ON THE 30 MINUTE RUN IS STOPPED until he and the main session have talked it through: scout 396,
+    builder 398, reviewer 399 and their auditors are NOT started. TAKEN AS, his to correct: the stop is for the 30
+    minute run; the groups that do not touch it (Codex's reads for tickets 07 and 08, ticket 20's content test, the
+    line beside the -0.20) go out as his standing word has it.
+  SEEN IN THE KEPT FILES for that talk, each a count of the 217 decision lines, nothing concluded: under the trial's
+  `--budget 3000` each packet handed to the decider held 49 to 58 lines and left 4,817 to 34,319 lines cut; the 217
+  questions came from 19 of the 32 rules (CL03 and CL06 36 each, CL09 30, CL15 22; five CX rules 8 together), 123 on
+  the buy side and 94 on the sell side; the journal has 217 opening and 217 closing signals.
