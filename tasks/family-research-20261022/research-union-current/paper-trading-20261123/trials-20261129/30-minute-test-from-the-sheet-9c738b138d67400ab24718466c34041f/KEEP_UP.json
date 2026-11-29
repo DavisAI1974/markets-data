@@ -1,0 +1,95 @@
+{
+ "what": "the every-tick record of the stretch (ticks.jsonl, in_stretch true): a tick kept up when its whole processing (book, rows, venue, rules, decider) ended before the next tick's own received time",
+ "ticks_in_the_stretch": 2271,
+ "kept_up": {
+  "no": 1227,
+  "yes": 1043,
+  "no next tick": 1
+ },
+ "by_gap_to_the_next_tick": {
+  "under 0.1 ms": {
+   "kept up": 0,
+   "not kept up": 671
+  },
+  "0.1 to 1 ms": {
+   "kept up": 91,
+   "not kept up": 488
+  },
+  "1 to 10 ms": {
+   "kept up": 449,
+   "not kept up": 64
+  },
+  "10 to 100 ms": {
+   "kept up": 226,
+   "not kept up": 4
+  },
+  "0.1 to 1 s": {
+   "kept up": 78,
+   "not kept up": 0
+  },
+  "1 s or more": {
+   "kept up": 199,
+   "not kept up": 0
+  },
+  "no next tick (the last)": {
+   "kept up": 0,
+   "not kept up": 1
+  }
+ },
+ "whole_tick_ns": {
+  "fastest": 260752,
+  "half_under": 870855,
+  "nine_in_ten_under": 2441265,
+  "ninety_nine_in_a_hundred_under": 80963741,
+  "slowest": 248056753
+ },
+ "ticks_slower_than_100_ms": 18,
+ "ticks_slower_than_1_s": 0,
+ "ticks_where_the_second_decider_was_asked": 151,
+ "second_decider_ns": {
+  "fastest": 343163,
+  "slowest": 88603593
+ },
+ "not_kept_up_with_a_gap_of_10_ms_or_more": [
+  {
+   "position": 7975,
+   "said": "open",
+   "wall_ns": 26186384,
+   "gap_ns": 11989389,
+   "decider_ns": 7438588
+  },
+  {
+   "position": 9319,
+   "said": "open",
+   "wall_ns": 61584791,
+   "gap_ns": 13557086,
+   "decider_ns": 23342744
+  },
+  {
+   "position": 9549,
+   "said": "open",
+   "wall_ns": 144410137,
+   "gap_ns": 14923056,
+   "decider_ns": 55382965
+  },
+  {
+   "position": 9661,
+   "said": "open",
+   "wall_ns": 217159555,
+   "gap_ns": 10482447,
+   "decider_ns": 87339096
+  }
+ ],
+ "said": {
+  "nothing": 10,
+  "open": 149,
+  "stay": 1974,
+  "close": 136,
+  "close+open": 2
+ },
+ "note_on_the_first_minutes": "builder run 432 ran one check and one timing run of its own beside the run for about two minutes from 20:23 UTC (the seating and the first tape minute); the ticks before tape 18:31:00 are to be read apart",
+ "first_tape_minute": {
+  "ticks": 322,
+  "kept_up": 114
+ }
+}

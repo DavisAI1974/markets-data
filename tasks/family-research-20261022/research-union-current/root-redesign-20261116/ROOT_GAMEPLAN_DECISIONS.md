@@ -9985,3 +9985,58 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - BUILDER 430'S LAST POINT IS IN (`618ca52`, checked in git): three checks of `test_rule_ties.py` on the real record at
   `7a076b93` (all 30 tied, 591 ties, each CX version's own count, every tie made by the main session); by its own
   run the file whole: 34 passed in 215 s; `test_stage7f_rule_versions.py` 7 passed, unchanged (it builds its own graph).
+- THE 30 MINUTE TEST WAS RUN, ONCE, ON HIS GO (run `9c738b138d67400ab24718466c34041f`; started 2026-11-29T20:23:23Z; the
+  stretch at the tape's pace from about 20:24 to 20:54 UTC; exit code 0 at 21:20:35Z). Kept in git with its README:
+  `paper-trading-20261123/trials-20261129/30-minute-test-from-the-sheet-9c738b138d67400ab24718466c34041f/`; its journal on
+  the branch `paper-runs/9c738b138d67400ab24718466c34041f`; its page `https://ng-paper-test.onrender.com`. PROVISIONAL AND
+  GROSS. WHAT IT SHOWED, each a count from its own files:
+  - THE SHEET FEEDS THE PLATFORM AS THE TAPE DID: 9,699 stored rows from place 0; the platform's best bid and offer
+    against each row's stored ones: 0 differences; its two lines against the stored ones: 18,460 compared, 0 differ;
+    the rules saw only the ticks the gate passes. Last time's run (`ea4c1d2e`, fed from the tape) and this run each
+    journaled 449 signals: 445 the same rule, action, side and tape nanosecond; the other 4 are the closes at the
+    stretch's end.
+  - THE SECOND DECIDER ANSWERED ALL 217 OPENING SIGNALS: 139 take, 78 skip (the 20-second line against the trade at the
+    tick 32; the book against it 28; the dipole against it 17; the same rule already open on that run 1); every
+    answer applied; 556 opening orders against last time's 868, all 556 among last time's.
+  - EACH TRADE ITS OWN FIGURE (534 trades; `TRADES_EACH_ITS_OWN_LINE.csv`): 192 closed by the give-back rule, in ticks:
+    -9: 3, -8: 3, -7: 15, -6: 15, -5: 3, -4: 6, -2: 8, -1: 57, 0: 52, +1: 22, +2: 8; 342 still open at 19:00, closed by
+    the run's own stop (not trade data).
+  - THE GIVE-BACK RULE AT THIS TICK SIZE IS "OUT ON THE FIRST TICK BACK": all 192 of its closes had a highest open profit
+    of 1, 2 or 3 ticks and closed one tick back from it; 20% of a profit under 6 ticks is less than a tick. AND A
+    TRADE NEVER IN PROFIT IS NEVER CLOSED BY IT: 342 of 534 stood open to the end.
+  - THE DEEP CLOSES ARE OUR OWN LOTS WALKING DOWN THE BOOK: at 18:43:22 one tick closed 121 trades; three manager rules
+    held 30 lots each and their closes filled one after another down each rule's paper book.
+  - THE SETUP KEPT UP WHERE A TICK LEFT IT ROOM: of 2,271 ticks 1,043 were done before the next tick's own time; of the
+    1,227 not, 1,159 had the next tick under a millisecond behind, 64 had 1 to 10 ms, 4 had 10 ms or more (each a tick
+    where the second decider was asked). A whole tick: under 0.9 ms for half, under 2.5 ms for nine in ten, 248 ms
+    the slowest. The second decider: 0.3 to 89 ms; its largest question 1.03 MB. Memory high-water mark 3.4 GB.
+  - HIS "A", THE THREE COUNTS at all 217 signals: the earlier exhaustion read never had a time of its own (217); the
+    fallback to the book's first level was never taken (0); the widths arrived as line text (217). No timer signal
+    arose (0). The guard named no problem.
+  - WITH OR AGAINST after each answer (the builder's reading, his to correct): takes: WITH 64, AGAINST 70, no change 5;
+    skips: AGAINST 45, WITH 31, no change 2.
+  FAULTS OF THE RUN, each said to him or in the README: the market's price line on the page stopped at 18:35:05 tape
+  time (the program stopped posting prints; the main session fed them from the stored trade rows from 20:32 UTC, each
+  after the run had passed it); the journal's branch took 27 minutes after the stretch to catch up (a push for every
+  row); builder 432 ran a check beside the run for its first two minutes against the marker file (said by itself).
+- HIS WORDS WHILE THE RUN WENT (Greg, 2026-11-29, thirty-third session), each as he said it: "The market price line isn't
+  working correctly" (found and fed, above; then: "It's good now"); "We need a p/l calc for each trade" (the page
+  shows it on a trade's card once the trade is flat; the sheet of every trade is in the run's folder; an open
+  trade's open figure on its card is a builder point); "We can probably stop. Everything seems to be working
+  correctly" (the main session said what stopping would lose; he: "Keep going then"); "We actually had some positive
+  trades. Most were-.001 & -.007 for some reason" (answered from the journal: the spread, and the exit batch); "We
+  aren't using the deciders currently are we?" (answered: yes, at every opening; not for the hold); "Ok. So we aren't
+  using the full logic then. It feels like we have a problem of selling too quickly when things are in our favor so
+  it makes sense that the decider isn't making that call. On a positive note, we're doing well with direction and our
+  shape is similar". DECIDED BY HIM, nothing new to build on his word alone; RECORDED AS HIS OBSERVATIONS: THE FULL LOGIC
+  IS NOT YET IN USE (the decider makes no stay-or-close call); WE SELL TOO QUICKLY WHEN IT GOES OUR WAY; DIRECTION AND
+  SHAPE ARE GOOD. STILL HIS: a hold rule for the decider to try in place of the 20% give-back (to be registered,
+  challenged, and run only on his go); the wording of the done-lines of 40, 41 and 05; what "with or against" means.
+- TICKETS 49 AND 07 ARE MARKED (2026-11-29, thirty-third session); TWENTY-NINE of the 50. The main session's own runs on
+  the tip (Markets `fe06303`, the data as it stood at markets-data `fb54aeaa`), each file whole, once:
+  `test_ingest_artifacts.py` 30 passed in 477 s; `test_run_plan.py` 39 passed; `test_rule_ties.py` 34 passed;
+  `test_stage7f_rule_versions.py` 7 passed. `auditor_called --ticket` exited 0 for 49 and for 07 before each box. Each
+  ticket's file says what its mark stands on. Auditor 431 (builder 430): no plan limit passed.
+- TICKET 48: builder 432's program and check file are in (Markets `91f2325`, `7ad07b6`, `f60bbf6`); reviewer 433's one read
+  gave six points, the first that a fact placed earlier which still stands at a step is not yet laid; the builder is
+  on its one pass, the failing check first this time. The run on trade day 2023-10-02 waits on it and on auditor 434.
