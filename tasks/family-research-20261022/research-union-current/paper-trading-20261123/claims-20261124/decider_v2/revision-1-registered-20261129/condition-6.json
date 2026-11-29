@@ -1,0 +1,93 @@
+{
+ "claim_key": "decider_v2/condition-6",
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/programs/decider_v2.py",
+ "code_commit": "344ca080e392d9f9a30482603a8f00f6119c32fe",
+ "artifact_sha256": "d9f44fae822071b4c50cf3f2862a3bd005c931896ab2bb77fbe43cf3322a2dc4",
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
+ },
+ "data_manifest_hashes": {
+  "none": "no data file bears on this claim yet: it is about what rule texts and CLAUDE.md say and what the program does with them; nothing was run on the tape or the engine"
+ },
+ "reasoning_files": [
+  "tools/decider/programs/decider_v2.md",
+  "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
+ ],
+ "inference": false,
+ "hypothesis": "For the same six rules, a trade made while the first level of the book rests more size on the side the trade would lift than on the side it would join (a buy with more at the offer than at the bid, a sell with more at the bid than at the offer) is entering against the book's direction, so the decider should skip it.",
+ "exact_claim": "decider_v2 skips, with the reason tag [book-against], an opening signal of CL01, CL03, CL06, CL13, CL15 and CL16 when the size at level 1 of the offer (state:book:ask:1) is strictly greater than at level 1 of the bid (state:book:bid:1) for a buy, or the bid's strictly greater than the offer's for a sell. A missing level or equal sizes is no ground.",
+ "scope": "Opening signals of CL01, CL03, CL06, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
+ "boundaries": "First level only; sizes only (not orders or queue). The weakest-grounded of the conditions: the quoted sentence names no level and no entry rule. Depends on inferences 6a and 6b.",
+ "mechanism": "CLAUDE.md's merged signal architecture says book imbalance with flow and exhaustion gives direction and magnitude. Read as the first level's size on each side, a heavier offer leans down and a heavier bid leans up; a trade the other way goes against it.",
+ "alternatives": [
+  "A heavier offer at level 1 may be the resting liquidity that a with-the-move buyer is about to eat (CL01's own trigger: the level eaten), so the lean may mark the trade the rule wants.",
+  "The sentence says imbalance gives direction together with flow and exhaustion, not alone.",
+  "Level 1 size is one number of ten levels the packet carries."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A skip tagged [book-against] whose cited state:book lines give sizes that are equal, or leaning the same way as the trade.",
+   "record": "the decision's skip reason, the cited state:book:bid:1 and state:book:ask:1 lines"
+  },
+  {
+   "observation": "A line of CLAUDE.md that defines the book imbalance as something other than a comparison of the sides' resting size.",
+   "record": "CLAUDE.md and the platform's rule files"
+  }
+ ],
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 241,
+   "line_end": 242,
+   "quote": "book imbalance + flow + exhaustion = direction + magnitude",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL01",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "every order that stood at its first level"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL01",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY for the best offer up. SELL for the best bid down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL03",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY for the best offer up. SELL for the best bid down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL06",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY when both stepped up. SELL when both stepped down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL13",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY when a buyer paid up. SELL when a seller did."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL15",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: the ORIGINAL direction: BUY when the first run was up, SELL when it was down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL16",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: with the step. BUY for a step up. SELL for a step down."
+  }
+ ]
+}

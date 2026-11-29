@@ -1,0 +1,35 @@
+{
+ "alternatives": [
+  "Without the crypto figure, the grounds give no level at all (CLAUDE.md:227); 'any value below zero' is one choice, and the research's own ranking (CLAUDE.md:394-395) puts with-trend states near half, so a value just below zero may sit in the band the research did not call a divergence; another reading is that with no figure the condition has no natural-gas ground and should not be a skip until one is measured on natural gas."
+ ],
+ "falsifiers": [
+  {
+   "observation": "On real states, openings with aligned flow just below zero and those just above zero are followed by the trade's way first as often, per rule and cell, while openings far below zero are not.",
+   "record": "a paper run with answers on, signal by signal with the state:exhaustion value"
+  }
+ ],
+ "distinguishing_observation": "Signal by signal, whether what follows a with-the-move opening changes at zero of the aligned value or only further below it.",
+ "what_was_checked": [
+  "CLAUDE.md:391 and :227 at 23444fd against the quotes.",
+  "decider_v2.py:161-172 (aligned < 0) and its comment 'any aligned flow below zero is a divergence here' (165-166)."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:170: the cut is at zero, strict.",
+  "CLAUDE.md:391: 'strong divergence (<= -0.20)'; the research names 'strong' with a figure; it names no reading for values between zero and that figure.",
+  "CLAUDE.md:227: 'The crypto work gives the FORMULAS and nothing else.'",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "Whether -0.20 is on the same scale as our line (CLAUDE.md:392-393 speaks of 'toward 0.5', a 0-to-1 scale, while :391 uses a negative figure): the research's scale is not settled by these lines.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The exact claim says any aligned flow below zero 'is treated as a divergence'; CLAUDE.md:391 names only a strong divergence with a figure, so 'any negative' is a choice made where the line gives nothing, not a reading of the line; the code comment at decider_v2.py:165-167 calls it an inference, the claim's hypothesis says it 'stands for' the research's strong divergence."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-4156ac062bb1.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "alternatives": [
+  "The research says 'the dipole COLLAPSING toward 0.5' (CLAUDE.md:392-393), and CLAUDE.md:201 names the DIPOLE line as the 60-second one; read with those lines the collapse is of the 60-second line, not the 20-second line condition 5 reads.",
+  "A move from one value to the next across one trade (the boundary admits it) is a single trade's effect on a 20-second ratio, not a collapse; the research's word names a move toward balance, which one trade may not show."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A packet whose state:before line carries exhaustion_before from a span other than 20 seconds, or from a time other than just before the tick's trade, and the decider skips on it.",
+   "record": "real packets at signals (the state:before line's fields), read beside decider_v2.py:245-249"
+  },
+  {
+   "observation": "Skipped [leader-weakening] openings take the trade's way first as often as taken ones, per rule and cell.",
+   "record": "a paper run with answers on"
+  }
+ ],
+ "distinguishing_observation": "On real states, the 60-second line's move and the 20-second line's move between the read before the tick's trade and the tick, set beside each other for each opening.",
+ "what_was_checked": [
+  "decider_v2.py:157, 174-184, 245-249 against the exact claim.",
+  "CLAUDE.md:389-390, 392-394, 197-198 at 23444fd; the six rule quotes at 28d4dbb."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:181 'if b > 0 and 0 <= a < b': matches the exact claim (before above zero, now at or above zero and below before).",
+  "decider_v2.py:248: exhaustion_before is read from the state:before line with no width check and no time check; the 20-second width is checked only for the line now (225).",
+  "decider_v2.py:245-249 has no packet-structure fallback, unlike the line now (226-229).",
+  "Condition 5 runs only if condition 4 did not skip (170 before 181), so a crossed line is tagged [divergence-at-tick], as the boundary says.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "What the packet builder writes as exhaustion_before and at which time (not openable).",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The exact claim says 'the 20-second line just before this tick's trade'; decider_v2.py:248 reads whatever number exhaustion_before carries, without checking its width or its time.",
+  "CLAUDE.md:392-393 names the dipole collapsing; CLAUDE.md:201 names the DIPOLE line as 60 seconds; the claim reads the 20-second line."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-5effbc05fb61.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL03.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL06.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL13.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL15.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL16.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

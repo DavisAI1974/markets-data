@@ -1,0 +1,37 @@
+{
+ "alternatives": [
+  "'book imbalance' in CLAUDE.md:241 may mean the imbalance over several levels of depth, or over resting orders and their counts, or the trade-flow imbalance the dipole research calls imb_level (:399); level-1 size is one reading of several and the line names none."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A record of the merged signal architecture (release_book_signal, named in CLAUDE.md's dipole section as where the read is live) computing book imbalance over more than level 1.",
+   "record": "Markets research/kalshi/release_book_signal.py at the commit of 23444fd (not among my grounds)"
+  }
+ ],
+ "distinguishing_observation": "The definition of book imbalance in the code the CLAUDE.md line describes: level 1 only, or more levels.",
+ "what_was_checked": [
+  "CLAUDE.md:241-242 at 23444fd; CL01.json at 28d4dbb ('every order that stood at its first level').",
+  "decider_v2.py:199-215, 252-263."
+ ],
+ "what_was_observed": [
+  "CLAUDE.md:241-242 names 'book imbalance' with no level and no measure.",
+  "CL01's 'its first level' is the first price level of the run (TRIGGER: 'a run of the best offer UP takes its second step, and every order that stood at its first level left by being FILLED'), not level 1 of the book's depth.",
+  "decider_v2.py:253 reads 'state:book:<side>:1' only, and its size; 257-262 the first entry of packet['state']['book'][side].",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "How the research measured book imbalance; whether a deeper-level read is in the packet.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "Evidence 2 (CL01, 'every order that stood at its first level') is about the run's first price level, so it does not ground 'level 1 of the bid against level 1 of the offer'.",
+  "CLAUDE.md:241-242 names no level; the claim's reading is the program's choice (decider_v2.py:202-203 calls it an inference)."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-e5ac2760ae7f.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "alternatives": [
+  "The SIDE lines put each trade on the side of a quote step or an aggressor, not on the sign of a price drift over a span: the formula's sign(price_drift) can differ from the last step (CL03 trades the first step up of a run that may come after a fall over the last 20 or 60 seconds; CL15 trades the return step after a one-step run back), so 'the drift's sign is the trade's side' is a further reading, not what the SIDE words say.",
+  "CL10's SIDE also puts the trade with the price ('BUY for a run up ... (With the price.)'); by the hypothesis's own words CL10 is a with-the-move rule, and it is left out for what one condition (the 60-second line, condition 7) would do to it, not because its trade is not with the move."
+ ],
+ "falsifiers": [
+  {
+   "observation": "At a real opening signal of CL03 or CL15 the price drift over the span the 20-second line covers has the opposite sign to the trade's side.",
+   "record": "the packet of that signal (its state lines and the quote rows of the 20 seconds before the tick) in a paper run with answers on"
+  },
+  {
+   "observation": "CL10's SIDE text read as 'with the move' in the same sense as the six.",
+   "record": "paper_platform/rules/CL10.json at 28d4dbb, SIDE line"
+  }
+ ],
+ "distinguishing_observation": "For each opening signal of the six rules, the sign of the quote's drift over the 20-second (and 60-second) span ending at the signal's tick set beside the trade's side, signal by signal.",
+ "what_was_checked": [
+  "Each 'words relied on' against the specification of its rule at 28d4dbb (all eleven quotes found verbatim).",
+  "decider_v2.py lines 30-35 (WITH_THE_MOVE and its comment) and line 151 (eligible) against the exact claim.",
+  "Which line each condition reads: conditions 4 and 5 read the 20-second line (lines 154-184), condition 7 the 60-second line (lines 192-197), condition 6 the book (lines 204-215)."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:35 lists exactly CL01, CL03, CL06, CL13, CL15, CL16.",
+  "decider_v2.py:32-34 gives the reason for leaving CL10 out as 'a skip on the line against the trade would skip nearly all of it'; CL10's trigger (CL10.json at 28d4dbb) names only the dipole line, which is condition 7's (line 195); conditions 4, 5 (20-second line) and 6 (book) do not read the dipole line, yet CL10 is out of all four because one list gates all four (line 151).",
+  "CL10.json SIDE: 'BUY for a run up. SELL for a run down. (With the price.)'.",
+  "No SIDE text of the six names a drift or a span; CL13's SIDE names the aggressor ('when a buyer paid up'), not a quote step."
+ ],
+ "what_remains_open": [
+  "Whether the other rules of the platform (CL02, CL04, CL05, CL07, CL08, CL09, CL12, CL14, CL17, CX rules) have SIDE texts with the move: only CL07, CL10 and CL11 of them are in my grounds.",
+  "The span of 'price_drift' in the research formula (CLAUDE.md:391 names no span).",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "decider_v2.py:32-34 and :151: the exclusion of CL10 is argued from the dipole line alone but takes CL10 out of conditions 4, 5 and 6 too, which read other lines; the claim's 'because its own trigger is the dipole on the other side' covers condition 7 only.",
+  "The hypothesis 'the rules whose trade is with the move' does not match CL10.json SIDE '(With the price.)' at 28d4dbb: CL10 is with the move and is not in the list.",
+  "'the drift's sign is the trade's side' (exact claim) says more than the SIDE lines, which name a step or an aggressor at one event (CL01/CL03/CL06/CL13/CL15/CL16 SIDE lines at 28d4dbb)."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-1f8ff89ec91d.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "paper-trading-platform paper_platform/rules/CL01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL03.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL06.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL13.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL15.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL16.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL10.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

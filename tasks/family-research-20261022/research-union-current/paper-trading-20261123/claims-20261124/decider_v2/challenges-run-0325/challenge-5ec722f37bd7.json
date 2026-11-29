@@ -1,0 +1,55 @@
+{
+ "alternatives": [
+  "CL11's sentence is about a run's first step and a count in twelve of sixteen cells: in four cells it did not hold; by the per-cell rule it works on those twelve cells, not on the four, and it says nothing of the second step, a sweep or a print with no side, where the six rules enter.",
+  "CX01 and CX02 need the dipole on their own side to enter their own setups; a rule's entry condition is not a ground against another rule's entry, so the texts do not say a with-the-move entry with the dipole against it should be set aside."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Real with-the-move openings of the six rules with the 60-second line against them are followed by the trade's way first as often as those with it on their side, rule by rule and cell by cell.",
+   "record": "a paper run with answers on, signal by signal with the state:dipole line"
+  },
+  {
+   "observation": "The cells of CL11's count, read cell by cell, show the four cells where runs with the dipole against them did not step less often include the setups of the six rules.",
+   "record": "the EVIDENCE.md CL11.json names (markets-data 46199c5, strategy-20261123-claude), not openable here"
+  }
+ ],
+ "distinguishing_observation": "Per cell, the share of first steps with the dipole against them that took a second step set beside the cells the six rules open in.",
+ "what_was_checked": [
+  "decider_v2.py:186-197, 233-242 against the exact claim (tag, width 60, empty, zero, no dipole_before).",
+  "CL11, CX01, CX02 at 28d4dbb: quotes verbatim; CX01/CX02 'confirm_all' fields.",
+  "CLAUDE.md:201 and :401 at 23444fd."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:195 'dip * sgn < 0': strict; zero no skip; 237: width must be the string '60'.",
+  "No 'dipole_before' appears in decider_v2.py (whole file read): the claim's 'dipole_before is not read' holds of the code.",
+  "decider_v2.py:238-241: a value from packet['flow_lines']['dipole'] is reported as 'state:dipole' with no such line.",
+  "CL11.json: 'At the first step, runs with the dipole against them took a second step somewhat less often in twelve of sixteen cells.'",
+  "CX01.json confirm_all: 'p.dipole > 0', 'q.dipole > 0' (and exhaustion > 0); CX02 the negative.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "Whether CL11's count was made on natural gas or on a crypto market: CL11.json names an EVIDENCE.md I may not open.",
+  "Whether CX01/CX02's 'dipole' is 60 seconds wide: their files do not say.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "CL11.json at 28d4dbb: the sentence is about the first step in twelve of sixteen cells; carrying it to all cells and to the six rules' entries pools across the four cells where it did not hold.",
+  "decider_v2.py:241 and :197: rests_on names 'state:dipole' when the value came from packet['flow_lines'].",
+  "CLAUDE.md:401 'DIPOLE = the FILTER (which turns are real)' is about turns; it is cited for an entry with the move."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-5ec722f37bd7.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL11.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CX01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CX02.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL03.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL06.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL13.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL15.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL16.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

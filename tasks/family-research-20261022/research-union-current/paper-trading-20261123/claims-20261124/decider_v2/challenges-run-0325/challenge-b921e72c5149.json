@@ -1,0 +1,40 @@
+{
+ "alternatives": [
+  "CLAUDE.md:197 scopes the 60-second DIPOLE definition to 'the ROOT rebuild's renders and outputs'; the platform's rule texts may name a dipole line made another way (CL10 reads 'calc-research_columns (dipole_60s)', CX01/CX02 read a field 'dipole' with no width); the packet's state:dipole may be another computation with the same name."
+ ],
+ "falsifiers": [
+  {
+   "observation": "The packet's state:dipole value at a tick differs from calc-research_columns dipole_60s at the same tick.",
+   "record": "a real packet beside the calc-research_columns record of the same trade day (not openable here)"
+  }
+ ],
+ "distinguishing_observation": "At the same tick, state:dipole in the packet set beside dipole_60s in calc-research_columns and beside CX01's 'dipole' field as the platform computes it.",
+ "what_was_checked": [
+  "CLAUDE.md:197-198 and :201 at 23444fd; CL10.json at 28d4dbb; CX01/CX02 fields.",
+  "decider_v2.py:37, 233-242."
+ ],
+ "what_was_observed": [
+  "CLAUDE.md:201: 'the DIPOLE line is that figure over the last 60 seconds'; :197: 'Scope: the ROOT rebuild's renders and outputs'.",
+  "CL10.json READS: 'calc-research_columns (dipole_60s)'.",
+  "CX01.json/CX02.json name 'dipole' and 'exhaustion' fields, no width; CL11 'READS: as CL10'.",
+  "decider_v2.py:237 checks width_s == '60' as a string.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "Which computation writes state:dipole into a packet, and whether CX01/CX02's 'dipole' is 60 seconds wide.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The exact claim names CX01 and CX02 as reading this line; their files at 28d4dbb name a 'dipole' field with no width and no source; only CL10 (and CL11 by 'as CL10') names dipole_60s."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-b921e72c5149.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL10.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CX01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CX02.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL11.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

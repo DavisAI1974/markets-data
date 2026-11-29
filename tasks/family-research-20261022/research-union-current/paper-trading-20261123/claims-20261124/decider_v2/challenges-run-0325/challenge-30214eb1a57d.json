@@ -1,0 +1,39 @@
+{
+ "alternatives": [
+  "CLAUDE.md:389-390 says the edge is detecting the changeover to a new leader 'usually opposite', and :389 says the two factors 'stack monotonically'; by :394-395 a with-trend exhaust state reads 52% reversal against 49% with-trend strengthen, both near half, while the large figures are with opposition (64%, 58%). Read that way the research's ground to act is exhaustion stacked on divergence, and exhaustion alone on a with-trend entry is close to an even state, not a ground to set the trade aside.",
+  "Those percentages are crypto measurements (CLAUDE.md:227 'The crypto work gives the FORMULAS and nothing else'); without them the direction 'with-trend exhaust is worse than with-trend strengthen' is itself crypto data, so the inference has no natural-gas ground for its direction."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Real with-the-move openings of the six rules skipped as [leader-weakening] take their next step the trade's way as often, rule by rule and cell by cell, as those taken with the line strengthening.",
+   "record": "a paper run with answers on: the per-signal decisions with their state lines and each trade's close, per rule and cell, never pooled"
+  }
+ ],
+ "distinguishing_observation": "Per rule and per cell, whether a with-the-move entry on a 20-second line moving toward zero (not crossed) is followed by the step back first more often than one on a line moving away from zero, read signal by signal on natural-gas states.",
+ "what_was_checked": [
+  "CLAUDE.md lines 389-390, 392-394 and 396 at 23444fd against the brief's quotes (verbatim).",
+  "Lines 395 and 397-400 at 23444fd, adjacent to the quoted ones, to read the sentence each quote is cut from.",
+  "decider_v2.py:174-184 (condition 5) against 'a trade that follows the leader is set aside'."
+ ],
+ "what_was_observed": [
+  "CLAUDE.md:394-395 at 23444fd: 'with-trend+exhaust 52% > with-trend+strengthen 49% (healthiest trend)'; the quote at 392-394 stops before '49%'.",
+  "CLAUDE.md:396-400: the signed flow 'is NOT a direct direction predictor'; 'The DIVERGENCE/FLIP read is the robust edge'.",
+  "decider_v2.py:181 skips on b > 0 and 0 <= a < b with no opposition required.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "Whether 'the changeover' the research means is the exhaustion alone or the flip that follows it.",
+  "Whether any natural-gas measurement orders with-trend exhaust against with-trend strengthen: none is in my grounds.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The exact claim says 'the research reads the leader's weakening as the changeover to look for'; CLAUDE.md:389-390 says the edge is detecting the changeover, and :392-395 ranks with-trend exhaust at 52% reversal, which the lines do not call a changeover; the quote at 392-394 is cut before the 49% it is ranked against.",
+  "The direction of the inference rests on the crypto ranking at CLAUDE.md:394-395, which :227 says gives nothing but formulas."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-30214eb1a57d.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)"
+ ]
+}

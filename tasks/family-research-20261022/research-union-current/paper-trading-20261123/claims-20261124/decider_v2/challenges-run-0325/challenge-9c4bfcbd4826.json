@@ -1,0 +1,39 @@
+{
+ "alternatives": [
+  "CL11's count is at a run's first step and over sixteen cells with four not showing it; the six rules enter at a second step (CL01), a first step made by a fill (CL03), both quotes stepped (CL06), a sweep (CL13), a return (CL15), a print with no side (CL16): the sentence's place in a run differs, so it may not carry.",
+  "CX01/CX02 need both lines on the trade's side to open their own setups; that shows the rules' authors required it there, not that the lack of it speaks against other setups."
+ ],
+ "falsifiers": [
+  {
+   "observation": "At the second step and at the six rules' entries, runs with the dipole against them step on as often as runs with it on their side, per cell.",
+   "record": "a count on natural-gas quote runs per cell at the entries of CL01, CL03, CL06, CL13, CL15, CL16 (none in my grounds)"
+  }
+ ],
+ "distinguishing_observation": "Per cell, the share of runs taking a further step with the dipole against them at the entry moment of each of the six rules, not at the first step.",
+ "what_was_checked": [
+  "CL11, CX01, CX02, CL10 at 28d4dbb: quotes verbatim; CX01/CX02 confirm_all.",
+  "decider_v2.py:186-197 comment and code."
+ ],
+ "what_was_observed": [
+  "CL11.json: 'no count at the second step. At the first step, ... somewhat less often in twelve of sixteen cells.'",
+  "CX01.json confirm_all requires p.dipole > 0 and q.dipole > 0 and both exhaustion > 0; CX02 the negatives.",
+  "CL10.json: 'BEHIND IT: one case by eye. No count at the second step.'",
+  "decider_v2.py:188-191 names this carry-over as an inference."
+ ],
+ "what_remains_open": [
+  "On which market CL11's twelve-of-sixteen was counted (its EVIDENCE.md is not in my grounds).",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The exact claim says runs with the dipole against them 'took a second step less often (CL11)'; CL11.json says 'somewhat less often in twelve of sixteen cells' and 'no count at the second step': the claim drops the cell count and the word 'somewhat', which is pooling the cells into one statement."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-9c4bfcbd4826.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "paper-trading-platform paper_platform/rules/CL11.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CX01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CX02.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL10.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

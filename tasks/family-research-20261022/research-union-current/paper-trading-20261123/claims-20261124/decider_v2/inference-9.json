@@ -2,8 +2,8 @@
  "claim_key": "decider_v2/inference-9",
  "artifact_repo": "Markets",
  "artifact_path": "tools/decider/programs/decider_v2.py",
- "code_commit": "344ca080e392d9f9a30482603a8f00f6119c32fe",
- "artifact_sha256": "d9f44fae822071b4c50cf3f2862a3bd005c931896ab2bb77fbe43cf3322a2dc4",
+ "code_commit": "4522869446261e2a35c4468670d992c22f718212",
+ "artifact_sha256": "adf3198d354ed3a57aeaf8f43dd51f3ac2b81f05c772c385c61aa85cee449fc4",
  "outcome_visibility": {
   "outcome_seen": true,
   "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
@@ -17,9 +17,9 @@
  ],
  "inference": true,
  "inference_reason": "Greg's words ('If we don't have a good signal we should skip') do not name the packet that lacks a signal line or the state at the tick. The main session's choice on them: a decider that cannot read does not trade. His to correct.",
- "hypothesis": "When the packet does not hold what the decider needs to read at the signal's tick (no signal line, no state at the tick), the answer is skip, saying what was missing.",
- "exact_claim": "The page (inference 8, second part): decider_v2 returns action skip (CANNOT_READ_ACTION) with a why that begins 'the packet does not hold what is needed to read at the signal's tick; the rule's own signal is not taken' and ends with what was missing ('the packet holds no signal line', 'the packet holds no state at the signal's tick', or 'the packet could not be read: <error type>'), when the packet holds no signal line, holds no state line or state at the signal's tick (after the three state-free conditions have had their say), or raises on reading.",
- "scope": "Every packet that holds no signal line, or holds a signal line and no state at its tick and is not skipped by one of the three state-free conditions, or cannot be read.",
+ "hypothesis": "When the packet does not hold what the decider needs to read at the signal's tick (no signal line, no state at the tick, a state whose time is not the tick, a signal with no buy or sell side), the answer is skip, saying what was missing.",
+ "exact_claim": "The page (inference 8, second part): decider_v2 returns action skip (CANNOT_READ_ACTION) with a why that begins 'the packet does not hold what is needed to read at the signal's tick; the rule's own signal is not taken' and ends with what was missing ('the packet holds no signal line', 'the packet holds no state at the signal's tick', 'the state's time <t> is not the signal's tick <tick>' (or 'the state holds no time'), 'the signal line holds no buy or sell side', or 'the packet could not be read: <error type>'), when the packet holds no signal line, holds no state line or state at the signal's tick, holds a state whose time (a state line's known_at_ns, or the packet state's known_at_tape_ns) is not the signal line's tick, or whose signal line names no buy or sell side (after the three state-free conditions have had their say), or raises on reading.",
+ "scope": "Every packet that holds no signal line, or holds a signal line and no state at its tick, or a state whose time is not its tick, or a signal line with no buy or sell side, and is not skipped by one of the three state-free conditions, or cannot be read.",
  "boundaries": "Says nothing of a packet with the state, whose answer is inference 8. The three state-free conditions come first and keep their own tags.",
  "mechanism": "Without the data at the tick the decider cannot tell whether anything speaks against the signal, so it does not trade.",
  "alternatives": [
@@ -34,6 +34,10 @@
   {
    "observation": "A packet with no signal line or no state at the tick answered take by decider_v2.",
    "record": "the decision's action and why"
+  },
+  {
+   "observation": "A packet whose state time is not the signal's tick, or whose signal names no buy or sell side, answered take by decider_v2.",
+   "record": "the decision's action and why, the state lines' known_at_ns and the signal line"
   }
  ],
  "rests_on": [

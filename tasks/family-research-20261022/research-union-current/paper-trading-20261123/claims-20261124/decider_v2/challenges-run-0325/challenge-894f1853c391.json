@@ -1,0 +1,36 @@
+{
+ "alternatives": [
+  "CLAUDE.md:241-242 gives book imbalance a role in 'direction + magnitude' together with flow and exhaustion, under a catalyst trigger; it does not say a book leaning one way is a ground to set aside a trade the other way, and :396 says the signed flow is not a direct direction predictor, which reads against using a one-quantity direction as a veto."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Real with-the-move openings with a heavier level 1 against them are followed by the trade's way first as often as those with a heavier level 1 with them, per rule and cell.",
+   "record": "a paper run with answers on, signal by signal with the state:book lines"
+  }
+ ],
+ "distinguishing_observation": "Per rule and cell, what follows openings with level 1 leaning against the trade set beside openings with it leaning with the trade, signal by signal.",
+ "what_was_checked": [
+  "CLAUDE.md:241-242 and :396 at 23444fd against the quotes, and :397-400 beside them.",
+  "decider_v2.py:199-215."
+ ],
+ "what_was_observed": [
+  "CLAUDE.md:241-242: 'book imbalance + flow + exhaustion = direction + magnitude' inside 'The merged signal architecture' whose trigger is 'catalyst (release/news)'.",
+  "CLAUDE.md:396-400 speaks of the signed flow and of imb_level, not of the book.",
+  "decider_v2.py:212 skips on the book alone.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "Whether CLAUDE.md:241's architecture was meant for release windows only (the line names a catalyst trigger; the six rules' triggers are quote steps, not releases).",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The exact claim's 'a buy against a heavier offer ... is skipped' turns a joint item of three quantities for direction and magnitude (CLAUDE.md:241-242) into a veto by one; the line does not say the veto.",
+  "Evidence 2 (CLAUDE.md:396) is about the signed flow; it says nothing of the book, so it does not bear on this inference as cited."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-894f1853c391.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)"
+ ]
+}

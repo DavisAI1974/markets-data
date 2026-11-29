@@ -2,8 +2,8 @@
  "claim_key": "decider_v2/inference-4c",
  "artifact_repo": "Markets",
  "artifact_path": "tools/decider/programs/decider_v2.py",
- "code_commit": "344ca080e392d9f9a30482603a8f00f6119c32fe",
- "artifact_sha256": "d9f44fae822071b4c50cf3f2862a3bd005c931896ab2bb77fbe43cf3322a2dc4",
+ "code_commit": "4522869446261e2a35c4468670d992c22f718212",
+ "artifact_sha256": "adf3198d354ed3a57aeaf8f43dd51f3ac2b81f05c772c385c61aa85cee449fc4",
  "outcome_visibility": {
   "outcome_seen": true,
   "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
@@ -16,19 +16,19 @@
   "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
  ],
  "inference": true,
- "inference_reason": "Only some SIDE lines say 'with' the step or price in their own words (CL16, CL10); for the others it is read from 'BUY for the best offer up' and the like; CL10 is excluded on its trigger, not on its SIDE line.",
- "hypothesis": "The six rules (v1's seven without CL10) are the rules whose trade is with the move.",
- "exact_claim": "The page (inference 4c): CL01, CL03, CL06, CL13, CL15 and CL16 put the trade with the quote's step, so the drift's sign is the trade's side; CL10 is left out because its own trigger is the dipole on the other side.",
- "scope": "Opening signals of CL01, CL03, CL06, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
+ "inference_reason": "Only some SIDE lines say 'with' the step or price in their own words (CL16, CL10); for the others it is read from 'BUY for the best offer up' and the like. CL10 is in the list for conditions 4, 5 and 6 on its SIDE line and out of condition 7 on its trigger.",
+ "hypothesis": "The seven rules (v1's list, CL10 included) are the rules whose trade is with the move.",
+ "exact_claim": "The page (inference 4c): CL01, CL03, CL06, CL10, CL13, CL15 and CL16 put the trade with the quote's step or the price, so the drift's sign is the trade's side; CL10's own SIDE line reads 'BUY for a run up. SELL for a run down. (With the price.)'. Conditions 4, 5 and 6 read all seven; condition 7 leaves CL10 out because its own trigger is the dipole line on the other side.",
+ "scope": "Opening signals of CL01, CL03, CL06, CL10, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
  "boundaries": "Says nothing of the other inferences of the same condition.",
  "mechanism": "The formula needs the drift's sign; a rule that buys when the offer rises has the drift's sign on its side.",
  "alternatives": [
   "A rule that buys when 'a buyer paid up' (CL13) may be reading a trade's price, not a quote's drift.",
-  "CL10 left out removes the one rule whose design is a divergence."
+  "CL10 enters when the dipole is on the other side of the run; conditions 4, 5 and 6 read the 20-second line and the book against its trade, which may skip much of what CL10 means to find."
  ],
  "falsifiers": [
   {
-   "observation": "A SIDE line of one of the six that puts the trade against the step or the price.",
+   "observation": "A SIDE line of one of the seven that puts the trade against the step or the price.",
    "record": "paper_platform/rules specification lines, SIDE"
   }
  ],

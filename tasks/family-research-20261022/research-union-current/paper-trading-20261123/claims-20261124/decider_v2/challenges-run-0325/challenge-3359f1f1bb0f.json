@@ -1,0 +1,49 @@
+{
+ "alternatives": [
+  "The research's divergence is aligned_flow at or below a strong figure (CLAUDE.md:391); between zero and that figure the research gives no reading, and :396-400 says the signed flow is not a direct direction predictor; so a small negative aligned value may carry no more against the trade than a small positive one, and the skip fires on a wide band where the grounds say nothing.",
+  "The flow in the formula may be the 60-second DIPOLE line (CLAUDE.md:201, the section is 'Dipole research'), not the 20-second line the condition reads."
+ ],
+ "falsifiers": [
+  {
+   "observation": "On real states, with-the-move openings skipped as [divergence-at-tick] with an aligned value just below zero are followed by the trade's way first as often as taken openings with a value just above zero, per rule and cell.",
+   "record": "a paper run with answers on, its per-signal decisions with the state:exhaustion line and each trade's close"
+  },
+  {
+   "observation": "A packet's state:exhaustion line with width_s written '20.0' or a number other than the string '20'.",
+   "record": "the packet builder's real output at a signal's tick (not openable here)"
+  }
+ ],
+ "distinguishing_observation": "Signal by signal on natural-gas states: the 20-second and the 60-second lines at the tick set beside each other and beside what followed, to see which line's sign against the trade goes with the step back.",
+ "what_was_checked": [
+  "decider_v2.py:150-151, 154-155, 161-172 and 221-230 against the exact claim (tag, rules, width 20, empty, zero).",
+  "CLAUDE.md 389-391 and 396 at 23444fd against the quotes; rules CL01, CL03, CL06, CL13, CL15, CL16 at 28d4dbb against their 'words relied on'."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:170 'if aligned < 0' with aligned = now * sgn (169): zero does not skip, the smallest negative does.",
+  "decider_v2.py:225: the line's value is read only when width_s equals the string '20'; else None and no skip; an empty or word value gives None through _num (68-74).",
+  "decider_v2.py:226-229: the value may also come from packet['flow_lines']['exhaustion'] with no state:exhaustion line, and rests_on then still names 'state:exhaustion' (229, 172), a line id not in the packet.",
+  "decider_v2.py:145: a packet with flow_lines but no 'state:' line and no packet['state'] is skipped as cannot-read before flow_lines is read.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "What the packet's state:exhaustion line is computed from (not openable).",
+  "Whether the line at the tick includes the signal's own trade (a causality point: the 20-second line read at the tick could include the trade that made the signal).",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "decider_v2.py:229 and :172: when the value comes from packet['flow_lines'], the skip's rests_on names 'state:exhaustion', which is not a line of the packet; the record would point at a line that does not exist.",
+  "The exact claim names the source as 'state:exhaustion'; the code also reads a second source (decider_v2.py:226-229) the claim does not name."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-3359f1f1bb0f.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL03.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL06.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL13.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL15.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL16.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "alternatives": [
+  "CLAUDE.md:399-400 calls 'static imb_level' the detector inside the 'Dipole research' section, and :201 names the DIPOLE line as 60 seconds; the flow the formula means may be the 60-second line, with the 20-second line the exhaustion read.",
+  "The research's imb_level may be on a 0-to-1 scale (:393 'toward 0.5'), in which case imb_level x sign(price_drift) below zero needs a centring the line does not give, and our centred line is not the same quantity without one."
+ ],
+ "falsifiers": [
+  {
+   "observation": "The research's divergence code reads imb_level over a 60-second window, or over a span other than 20 seconds.",
+   "record": "Markets research/shape_s71/regroup2.py at 75b15fa or the crypto odcore/info_dipole.py at the commit CLAUDE.md names (not among my grounds)"
+  }
+ ],
+ "distinguishing_observation": "The window width of imb_level in the research's divergence code.",
+ "what_was_checked": [
+  "CLAUDE.md:391, 197-198, 199 at 23444fd, and 201, 396-400 beside them.",
+  "decider_v2.py:154-155, 161-172, 221-230."
+ ],
+ "what_was_observed": [
+  "CLAUDE.md:199: 'the EXHAUSTION line is that figure over the last 20 seconds'; :201: 'the DIPOLE line is that figure over the last 60 seconds'.",
+  "CLAUDE.md:391 names imb_level and no width.",
+  "decider_v2.py:169 multiplies the 20-second value by the side's sign.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "The width of the research's imb_level; whether it was centred.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "CLAUDE.md:199 names the 20-second line the EXHAUSTION line; the formula at :391 is DIVERGENCE with imb_level; nothing in the cited lines ties imb_level to the 20-second line rather than the 60-second one."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-eb5b1cc6dcd8.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)"
+ ]
+}

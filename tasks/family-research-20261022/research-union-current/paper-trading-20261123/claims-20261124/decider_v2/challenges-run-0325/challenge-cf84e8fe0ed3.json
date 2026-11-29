@@ -1,0 +1,41 @@
+{
+ "alternatives": [
+  "The cannot-read set in the code is narrower than the hypothesis: a packet missing what conditions 4 to 7 read (the 20-second, 60-second, book lines), or a signal with no buy/sell side, is not a cannot-read in the code but a take (decider_v2.py:145, 150-151, 217-218); so 'when the packet does not hold what the decider needs to read, the answer is skip' holds only for the three named absences."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A packet holding a signal line of CL01 with side missing and a state:before line returns take, not the cannot-read skip.",
+   "record": "the decision record of decider_v2 on such a packet (a real packet; none run yet)"
+  },
+  {
+   "observation": "A packet with a signal line and no state, skipped by none of conditions 1-3, whose why does not end with '(the packet holds no state at the signal's tick)'.",
+   "record": "decider_v2 decision records"
+  }
+ ],
+ "distinguishing_observation": "Whether a packet with a state line but none of the lines conditions 4 to 7 read is answered skip (cannot read) or take.",
+ "what_was_checked": [
+  "decider_v2.py:23, 28, 81-83, 95-99, 103-106, 117-147 against the exact claim.",
+  "markets-data to-questionnaire-what-only-greg-can-say.md at ccaf7e71a3ebdddba9087191c7e5966f6a00e984 (sha256 a4d7cf97...8445), line 173: the quote verbatim."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:28 SKIP_WHY_CANNOT_READ is the claimed opening; :83 appends '(<missing>)'; :106, :146 and :99 give the three endings the claim names.",
+  "Conditions 1-3 (117-140) run before the state test (145), as the boundary says.",
+  "decider_v2.py:103: a signal line without 'text' or 'source' is dropped, so it counts as no signal line.",
+  "decider_v2.py:99: rests_on is [] on an exception; :147 rests_on is the signal and the first rule line.",
+  "The graph's Source node for the questionnaire holds sha256 b3ce69a9...eae4; the bytes at ccaf7e7 hash to a4d7cf97...8445 (measured). Line 173 at ccaf7e7 holds the quoted words; whether the node's version holds them is not seen from what I may open. The words themselves are unchanged by it."
+ ],
+ "what_remains_open": [
+  "Whether a real packet ever lacks a side on its signal line.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The hypothesis ('When the packet does not hold what the decider needs to read ... the answer is skip') is wider than decider_v2.py:145 and :150-151, which take a packet that holds a state line but no line the conditions read, or a signal without a buy/sell side.",
+  "decider_v2.py:145 tests presence of a state line, not that it is at the signal's tick; 'no state at the signal's tick' in the why says more than the test."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-cf84e8fe0ed3.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "markets-data to-questionnaire-what-only-greg-can-say.md at ccaf7e71a3ebdddba9087191c7e5966f6a00e984 (sha256 a4d7cf97...8445), line 173"
+ ]
+}

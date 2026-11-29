@@ -1,0 +1,36 @@
+{
+ "alternatives": [
+  "A 60-second value of one contract's imbalance against the trade (the smallest nonzero value) may carry nothing: CL11's sentence is 'somewhat less often' with no split by size, and CLAUDE.md:396 says the signed flow is not a direct direction predictor; read that way a sign alone is not a ground, and the grounds give no size at which one begins."
+ ],
+ "falsifiers": [
+  {
+   "observation": "Openings skipped as [dipole-against] with a 60-second value just past zero are followed by the trade's way first as often as taken openings with a value just past zero on their side, per rule and cell.",
+   "record": "a paper run with answers on, signal by signal with the state:dipole value"
+  }
+ ],
+ "distinguishing_observation": "Signal by signal, whether what follows changes at zero of the 60-second value or only further from it.",
+ "what_was_checked": [
+  "CL11.json at 28d4dbb; CLAUDE.md:396 and :227 at 23444fd.",
+  "decider_v2.py:195 against 'the smallest nonzero 60-second value against the trade skips it'."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:195 'dip * sgn < 0': any nonzero value against skips; zero does not.",
+  "CL11.json: 'somewhat less often in twelve of sixteen cells', no split by the dipole's size.",
+  "CLAUDE.md:227: formulas only from crypto.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "On which market CL11's count was made.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The grounds give a sign-split count (CL11) with no size split; that a sign is enough is not said in them, it is where they are silent; and CLAUDE.md:396 cited here reads against using the signed flow's direction alone."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-f533bd52cbb7.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL11.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

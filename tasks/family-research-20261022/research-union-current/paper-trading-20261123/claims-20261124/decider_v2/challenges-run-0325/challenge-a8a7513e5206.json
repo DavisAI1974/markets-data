@@ -1,0 +1,44 @@
+{
+ "alternatives": [
+  "Greg's earlier words on line 173, 'If we don't have a good signal we should skip', can be read as: a signal with nothing read for it is not a good signal; then the take at the end should need that something was read, not only that nothing was against.",
+  "In the code 'the state at the signal's tick in the packet' is any line whose id starts with 'state:' or any truthy packet['state'] (decider_v2.py:145); a packet with only one unrelated state line, or a rule outside the six, or a signal without a buy/sell side, reaches the take having read nothing: the take then rests on the absence of reading, not on a read with nothing against."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A real packet with a signal line of one of the six rules, a state:before line only (or packet['state'] with no book), returning take with rests_on of only the signal and rule lines.",
+   "record": "the decision record of that packet in a run of decider_v2 (none made yet)"
+  },
+  {
+   "observation": "TAKE_WHY's words differ from decider_v1's.",
+   "record": "Markets tools/decider/programs/decider_v1.py at its commit (not among my grounds)"
+  }
+ ],
+ "distinguishing_observation": "For each take, which lines it read (its rests_on): a take with the 20-second, 60-second and book lines read, set apart from a take with none of them read.",
+ "what_was_checked": [
+  "decider_v2.py:23-28, 103-110, 144-151, 217-218 against the exact claim.",
+  "markets-data to-questionnaire-what-only-greg-can-say.md at ccaf7e71a3ebdddba9087191c7e5966f6a00e984 (sha256 a4d7cf97...8445), line 173: the quote verbatim."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:24 STANDS_ACTION = 'take'; :27 TAKE_WHY = 'no ground in the packet to skip; the rule's own signal stands'; :218 returns them.",
+  "decider_v2.py:145: the state test is presence of any 'state:' id or truthy packet['state']; no tick time is compared with the signal's.",
+  "decider_v2.py:150-151: a side other than 'buy'/'sell' makes eligible False, and conditions 4 to 7 all go unread before the take.",
+  "Rules outside WITH_THE_MOVE with any state line always reach the take (151, 168, 179, 195, 204).",
+  "The graph's Source node for the questionnaire holds sha256 b3ce69a9...eae4; the bytes at ccaf7e7 hash to a4d7cf97...8445 (measured). Line 173 at ccaf7e7 holds the quoted words; whether the node's version holds them is not seen from what I may open. The words themselves are unchanged by it."
+ ],
+ "what_remains_open": [
+  "'unchanged from decider_v1': decider_v1.py is not among the files I may open; not checked.",
+  "decider_v2.py:26 says ingest_decisions.py line 63 ties a take to a claim by these words: not openable here.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "decider_v2.py:145 does not check that a state line is at the signal's tick (no known_at_ns comparison): 'the state at the signal's tick' in the exact claim is more than the code tests; a state line from another time would be taken as the state.",
+  "decider_v2.py:150-151: a signal of the six rules with no side reaches take though nothing could be read; by the line-173 choice ('skips when the packet does not hold what it needs to read') this case is a cannot-read, and the code takes it.",
+  "The quoted line 173 says the choice is the main session's ('Left to the main session ... His to correct'); Greg's own words there are 'Do what is best' and 'If we don't have a good signal we should skip'; the take on nothing against is not in his words."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-a8a7513e5206.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "markets-data to-questionnaire-what-only-greg-can-say.md at ccaf7e71a3ebdddba9087191c7e5966f6a00e984 (sha256 a4d7cf97...8445), line 173"
+ ]
+}

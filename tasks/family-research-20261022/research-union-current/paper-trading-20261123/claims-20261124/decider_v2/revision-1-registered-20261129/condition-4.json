@@ -1,0 +1,111 @@
+{
+ "claim_key": "decider_v2/condition-4",
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/programs/decider_v2.py",
+ "code_commit": "344ca080e392d9f9a30482603a8f00f6119c32fe",
+ "artifact_sha256": "d9f44fae822071b4c50cf3f2862a3bd005c931896ab2bb77fbe43cf3322a2dc4",
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "The page says: \"It was written with these trade days already studied, as the rule texts were.\" (decider_v2.md, 'What it cannot know'). The proposer (builder run 319) read the rule texts, the real journal of run 036ed575's list of open signals by rule and side (counts, and the first signal row) and the packet's own lines; it saw no trade's outcome and no fill. Nothing was tried on the tape and nothing was scored."
+ },
+ "data_manifest_hashes": {
+  "none": "no data file bears on this claim yet: it is about what rule texts and CLAUDE.md say and what the program does with them; nothing was run on the tape or the engine"
+ },
+ "reasoning_files": [
+  "tools/decider/programs/decider_v2.md",
+  "tasks/family-research-20261022/research-union-current/paper-trading-20261123/claims-20261124/decider_v2/README.md"
+ ],
+ "inference": false,
+ "hypothesis": "For the six rules whose SIDE lines put the trade with the quote's step, a trade made while the 20-second line AT THE SIGNAL'S OWN TICK is on the other side of zero is entering against the flow, which the dipole research reads as a divergence, so the decider should skip it. No number of the research is carried.",
+ "exact_claim": "decider_v2 skips, with the reason tag [divergence-at-tick], an opening signal of CL01, CL03, CL06, CL13, CL15 and CL16 when the 20-second line (state:exhaustion, width_s 20, value not empty) is below zero for a buy or above zero for a sell. It carries no threshold: the smallest nonzero value counts, zero and an empty line do not.",
+ "scope": "Opening signals of CL01, CL03, CL06, CL13, CL15 and CL16 when the packet carries the state at the signal's own tick. No trade days or dates are named: the decider was written with 'these trade days' already studied.",
+ "boundaries": "The research's figure for 'strong' and its reversal share were measured on crypto markets and are not carried; so the skip fires on a wider set than the research's. Does not apply to other rules, to a packet with no state, or when the line is empty or not 20 seconds wide. Depends on inferences 4a, 4b, 4c. Nothing about outcomes is claimed.",
+ "mechanism": "CLAUDE.md states the divergence read as aligned flow = imb_level x sign(price_drift); for a rule that trades with the step the drift's sign is the trade's side, so a negative aligned flow is the flow opposing the trade. The program reads the 20-second line from the packet's state line at the signal's own tick.",
+ "alternatives": [
+  "Skipping on any negative value is wider than the research's 'strong divergence'; most of what it skips may be noise.",
+  "The 20-second line is the EXHAUSTION line of CLAUDE.md; the research's imb_level may be the 60-second line or another quantity.",
+  "CLAUDE.md's 'Discipline' bullet says the signed flow is not a direct direction predictor; a skip on the line's sign may act as a direction call."
+ ],
+ "falsifiers": [
+  {
+   "observation": "A skip tagged [divergence-at-tick] whose cited state:exhaustion line gives a value that is empty, zero, or on the trade's own side, or whose rule is not one of the six.",
+   "record": "the decision's skip reason, the cited state:exhaustion line of the packet, and WITH_THE_MOVE in decider_v2.py"
+  },
+  {
+   "observation": "A SIDE line of one of the six rules that puts the trade against the quote's step.",
+   "record": "paper_platform/rules specification lines, SIDE, at the platform commit"
+  },
+  {
+   "observation": "A number in decider_v2.py other than 0 and 1.",
+   "record": "decider_v2.py at the code commit (the check file test_decider_v2.py reads its syntax tree for numbers)"
+  }
+ ],
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 391,
+   "line_end": 391,
+   "quote": "**DIVERGENCE** \u2014 `aligned_flow = imb_level \u00d7 sign(price_drift)`",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 389,
+   "line_end": 390,
+   "quote": "markets are follow-the-leader (a trend = a flow) until the leader exhausts \u2192 new leader, usually opposite",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "cited",
+   "repo": "Markets",
+   "path": "CLAUDE.md",
+   "commit": "23444fd4d709850ba00942579e1e796f23f6d5a3",
+   "line_start": 396,
+   "line_end": 396,
+   "quote": "the signed flow is NOT a direct direction predictor",
+   "said_by": "Markets CLAUDE.md as committed; the file names no speaker for these lines"
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL01",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY for the best offer up. SELL for the best bid down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL03",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY for the best offer up. SELL for the best bid down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL06",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY when both stepped up. SELL when both stepped down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL13",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: BUY when a buyer paid up. SELL when a seller did."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL15",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: the ORIGINAL direction: BUY when the first run was up, SELL when it was down."
+  },
+  {
+   "kind": "rule",
+   "rule_id": "CL16",
+   "commit": "28d4dbb080ff462e1318bd825f0fd858838b91ef",
+   "quote": "SIDE: with the step. BUY for a step up. SELL for a step down."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "alternatives": [
+  "At the end of the exchange event that made an up step of the offer (CL01, CL03, CL13), the new level 1 of the offer is a level that was resting behind the eaten one; its size set against the bid's may come from the step itself, so a heavier offer at that tick can be how a step looks, not a lean against the trade.",
+  "CLAUDE.md:241-242 puts book imbalance, flow and exhaustion together as one item for direction and magnitude, inside an architecture whose trigger is a catalyst (release/news); read as a whole, the book alone, outside a catalyst, is not given a direction there."
+ ],
+ "falsifiers": [
+  {
+   "observation": "On real states, at the end of the event of a CL01 or CL03 up step, the offer's level 1 is heavier than the bid's at most signals regardless of what followed, so the skip fires on the step's own shape.",
+   "record": "the state:book:bid:1 and state:book:ask:1 lines of real packets at those signals, signal by signal"
+  },
+  {
+   "observation": "Skipped [book-against] openings take the trade's way first as often as taken ones, per rule and cell.",
+   "record": "a paper run with answers on"
+  }
+ ],
+ "distinguishing_observation": "For each CL01/CL03/CL13 opening, the level-1 sizes just before the event and at its end, set beside each other and beside what followed.",
+ "what_was_checked": [
+  "decider_v2.py:199-215 and 252-263 against the exact claim (strictly greater, missing level, equal sizes).",
+  "CLAUDE.md:241-242 at 23444fd against the quote; the eight rule quotes against their files at 28d4dbb."
+ ],
+ "what_was_observed": [
+  "decider_v2.py:212 'against = asz > bsz if side == \"buy\" else bsz > asz': strict, equal sizes do not skip; 211: a missing level gives None and no skip.",
+  "decider_v2.py:257-262: a size may come from packet['state']['book'] with no state:book line, and rests_on still names 'state:book:<side>:1' (262, 215).",
+  "decider_v2.py:212 runs after condition 7 (195): a packet with the dipole against the trade is tagged [dipole-against] and never reaches the book.",
+  "CL01's 'every order that stood at its first level' (CL01.json at 28d4dbb) is about the run's first price level being filled, not about level 1 of the book's depth at the signal.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "Whether the book state is read at the end of the signal's exchange event or before it (the packet builder is not openable).",
+  "Whether 'book imbalance' in CLAUDE.md:241 was ever a level-1 size measure.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "Evidence 2 (CL01, 'every order that stood at its first level') names the run's first price level, not book level 1; it does not ground reading level-1 size.",
+  "decider_v2.py:262 and :215: rests_on names 'state:book:bid:1'/'state:book:ask:1' when the sizes came from packet['state']['book'], a line id not in the packet.",
+  "CLAUDE.md:241-242 names book imbalance, flow and exhaustion together, and gives no entry rule and no level; the boundary says so; the claim uses one of the three alone."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-378ed45c50a7.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL01.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL03.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL06.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL13.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL15.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef",
+  "paper-trading-platform paper_platform/rules/CL16.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}

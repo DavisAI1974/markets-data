@@ -1,0 +1,38 @@
+{
+ "alternatives": [
+  "CLAUDE.md:392-393 names 'the dipole' collapsing and :201 names the DIPOLE line as 60 seconds, so the collapse may be of the 60-second line, not of the 20-second line the inference reads.",
+  "CL07 reads the dipole line 'as it stood just before that trade' for its own trigger; that names a read before a trade for the dipole line in CL07's hump setup, not that the 20-second line's value before the tick's trade is the earlier read of a collapse; a collapse may need a span longer than one trade."
+ ],
+ "falsifiers": [
+  {
+   "observation": "The research's own exhaustion measure, in its code, compares the line over a span (several seconds or windows), not across one trade.",
+   "record": "Markets research/shape_s71/regroup2.py at 75b15fa (named in CLAUDE.md:199, not among my grounds)"
+  }
+ ],
+ "distinguishing_observation": "The span over which the research's exhaustion compares the line, set beside the one-trade span exhaustion_before gives.",
+ "what_was_checked": [
+  "CLAUDE.md:392-394 and 197-198 at 23444fd; CL07.json at 28d4dbb.",
+  "decider_v2.py:174-184 (the claim says 'absolute value falling toward zero'), 245-249."
+ ],
+ "what_was_observed": [
+  "CLAUDE.md:197-198 makes our line bought minus sold over bought plus sold, so balance is zero; the research's 'toward 0.5' fits a buy share, so 0.5 to 0 is a scale map the lines allow.",
+  "decider_v2.py:181 tests b > 0 and 0 <= a < b on sgn-signed values: only a fall on the trade's own side, not a fall of the absolute value on either side; a line on the other side moving toward zero is not this condition's.",
+  "CL07.json: 'the dipole line as it stood just before that trade'.",
+  "The graph's Source node src:Markets:CLAUDE.md holds sha256 8d85d7dc...fc6a; the bytes at 23444fd hash to 393af0f0...e022 (measured: sha256sum of git show). The quoted words stand at the cited lines of 23444fd; the difference means the graph path from the claim reaches a Source node that records other bytes, so the graph does not by itself show that those words are in the version it points at. It does not change what the quoted lines say."
+ ],
+ "what_remains_open": [
+  "The research's scale: CLAUDE.md:391 uses a negative figure (-0.20) for imb_level while :393 says 'toward 0.5'; the lines do not settle whether the research's imb_level is centred.",
+  "No run with answers on has been made: no real packet with a state at a signal's tick has been read by this decider, so what the code does on real lines (their widths, their fields, their timestamps) is not seen."
+ ],
+ "objections": [
+  "The exact claim says 'the 20-second line's absolute value falling toward zero'; decider_v2.py:181 reads a signed fall on the trade's own side only (b > 0), not the absolute value.",
+  "CLAUDE.md:392-393 says 'the dipole', the 60-second line by :201; the claim reads the 20-second line."
+ ],
+ "saw_proposer_reasoning": false,
+ "what_i_opened": [
+  "/home/user/out/briefs39/reg-eaf17e38d737.md (lines 1-25 and the evidence section to the end; the artifact block read whole in reg-1f8ff89ec91d.md)",
+  "Markets tools/decider/programs/decider_v2.py at 344ca080e392d9f9a30482603a8f00f6119c32fe (git show; sha256 d9f44fae...2dc4, the same as the brief; lines 30-292 of each brief are byte-identical to the file; program line N = brief line N+29)",
+  "Markets CLAUDE.md at 23444fd4d709850ba00942579e1e796f23f6d5a3 (git show; sha256 393af0f0...e022)",
+  "paper-trading-platform paper_platform/rules/CL07.json at 28d4dbb080ff462e1318bd825f0fd858838b91ef"
+ ]
+}
