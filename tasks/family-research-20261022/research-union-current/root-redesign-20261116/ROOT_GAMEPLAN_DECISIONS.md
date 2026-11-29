@@ -9380,3 +9380,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   builder (217 question folders, 334 MB). Seen while writing the scout's brief, nothing concluded: question q-1's
   journal row carries `state_sha256` `b85d5cea...` and the door's line for it `44b2127c...`; the question's state has a
   key `hash_excludes` (a list of two).
+- TICKET 48'S NEW PLAN IS WRITTEN (`paper-trading-20261123/tickets-44-20261124/PLAN_48_HOW_LONG_THE_RUN_LASTS_20261129.md`);
+  NOTHING IS CALCULATED. One line for each stored step line of `move_steps`: 45,340; 48,145; 48,493; 46,015 for the four
+  trade days, COUNTED FROM TABLES ALREADY IN GIT (the six tables "how much of a move was left at its first step" of
+  `strategy-20261123-claude/EVIDENCE_COUNTS.md` give 45,337; 48,140; 48,489; 46,010 step lines of ended moves, and the
+  stored facts lines 78,468; 84,596; 82,827; 78,277 are 3, 5, 4 and 5 more than those with their closing lines: the
+  steps of moves still going at the last tick). Each line: the step; everything known at its tick (the step line's
+  own columns, the two stored natural gas lines' values read by place, and every other stored layer the known-at
+  table of ticket 38 places at a tick: 50 of its 72 entries); and, in their own afterwards columns, WITH or AGAINST
+  at the very next step and the steps left in the move. THE MAIN SESSION'S CHOICES in it, his to correct: a new
+  program `root/research_steps.py` beside `root/research_threads.py` (that one, its tables and its receipts are not
+  touched, so no stored count changes); a column along a scale gets no cut-off and no table, its values stand on the
+  lines; the canary is trade day 2023-10-02 alone. NEXT: reviewer 405's one read (it cannot start in this turn: the
+  agent types); then the go is put to him with the limits and these counts.
+- OWED FROM TICKET 45'S READERS, DONE: ticket 14's file now names the commits of builder runs 238 (the platform
+  `28d4dbb`), 242 (the platform `0bd93fe`) and 246 (Markets `14e0191`), each checked in git. Ticket 46: its file names
+  run 202 as the reviewer's read and run 209 as the builder's pass on it; both are named for what they were, so
+  nothing is changed there.
+- THE TEN TEXTS OF TICKET 20'S CONTENT TEST are made (`python3 -m tools.kgraph.context --budget 6000 --task "<the
+  question>"` for questions 2, 4, 6, 9, 10, 11, 12, 13, 14 and 16, on markets-data `dd2a6fb4`; outside git): about
+  24,000 characters each. Scout 365 is given them at his next message.
