@@ -8398,3 +8398,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   which was the step not proven before. The evidence is at the foot of `tickets-44-20261124/43.md`. THE GO IS USED:
   any further run needs his word. NOT DONE: the follower's graph is not brought into the real graph (his word);
   the follower's log could not be read from the session (GitHub's artifact store is outside its network).
+- TICKET 38'S ONE READ AND THE RULING ON THE AFTERWARDS FILES (2026-11-29, twenty-eighth session). The check files have
+  their counts (the main session, in slices so the machine's memory holds): `test_decider.py` 42 checks, 40 clean,
+  2 failing; `test_known_at.py` 8; `test_live_platform.py` 9. Reviewer run 286, the ONE read: the 6001-token
+  failure is the code's (the foot is sized before its counts are known; older than this ticket's builder), the
+  other failure is the check's; a row of one layer can be handed over at the signal's own nanosecond while its
+  read can stand on a later trade of that nanosecond; two entries belong in the packet and not afterwards.
+  THE MAIN SESSION'S RULING, from the standing rule "after-the-fact kept out of what a decider reads", his to
+  correct: each question's afterwards file is written under a root of its own, outside the mailbox a decider is
+  handed and reached by no path written into that mailbox (today it sits beside the question folders in the same
+  mailbox). Builder run 298 has the one pass: the reviewer's five points and this one.
+- TICKET 32, STEPS 1 AND 2 (same session): the questions are written from the topics on record
+  (`tickets-44-20261124/QUESTIONS_32_SESSION_START_20261129.md`; scout run 288 found 16 topics against 15). The
+  short page's command is built (builder run 294, Markets `d4dd3b4`: `python3 -m tools.kgraph.short_page`; the page
+  is 14,818 characters, the graph's text for the session's task 23,928). Scout run 296 is the fresh agent of step 3.
+- THE SET-UP SCRIPT of the environment "Markets" now installs networkx (he approved the change in the session);
+  unproven until a fresh session starts on it.

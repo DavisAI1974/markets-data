@@ -143,3 +143,6 @@ The detail is at the foot of `tickets-44-20261124/PLAN_38_EVERY_LAYER_20261124.m
 
 ### The graph the follower wrote at the one run for ticket 43 is kept on its own branch (`graph-follow/7be0085aaafd44478039048fdbc87512`: 923 orders, 902 fills, their links, one trial line). Bring it into the real graph, or leave it on its branch as the run's evidence?
 It is a five minute run made to see the follower start, with no decider. In the real graph its orders and fills would sit beside those of the earlier paper runs. Left on its branch it stays readable and changes nothing.
+
+### Two columns of the crypto and ng sheet, `onset_read_20s` and `exhaustion_20s_at_start`, are values of the 20-second line (a strategy input by your rule), but they sit among the program's own 20 trade columns, which go to neither the packet nor the afterwards layer. Give those two to the decider, or leave them with the program's own?
+Found by the reviewer's one read of ticket 38 (run 286). The 20-second line itself already goes to the decider at every tick; these two are that line read at a trade of the program's.
