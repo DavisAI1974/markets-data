@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 294 (Sonnet): ticket 32, the short page's command
 
@@ -56,3 +56,30 @@ Each point has its failing check first (see "Open" for one exception), a put-bac
 - The 40-bullet count and the 21-heading count change as CLAUDE.md and the sheet grow. The page will be remade then, and the checks name their commits so they do not break.
 
 Step 3, the scout's 16 questions, is not started: it is the main session's to launch.
+
+## Hand-back 2 of 2
+
+# Builder run 294 (Sonnet): ticket 32, section 2 gives the sentence after each lead
+
+Commit **af8a8de**, pushed (remote `ccr-c5bddb47-56g29o` is at af8a8def). Files: `/home/user/wt/b294/tools/kgraph/short_page.py` and `/home/user/wt/b294/tests/agent_program/test_short_page.py`.
+
+**The change.** Under each rule line the page now has a second line, `  after the lead: <first sentence after the lead>`. The existing `- line N: <lead>` lines are unchanged, so the earlier checks still hold. For the trade day bullet (line 118) the page holds "A TRADE DAY runs from 18:00 ET the evening before to 17:00 ET on the named date, so trade day Wednesday is 18:00 ET Tuesday to 17:00 ET Wednesday." Line 66 (the HOLD bullet) has no second line, because its lead is its whole text.
+
+**How I cut it.** The text after the closing `**` of the lead is taken with wrapped lines joined by one space. The sentence ends at the first "." that is followed by a space or the end of the bullet, and is not inside backticks, double quotes or parentheses. If there is no such full stop, the rest of the bullet is taken. Apostrophes are not tracked as quotes. The same function is `first_sentence` in `short_page.py`.
+
+**Where the cut is not a clean sentence.** There are 39 sentence lines. Every one ends at a full stop, so no cut falls mid-sentence. Three bullets are cut at the end of the bullet and not at a ". ": line 219 ("Scope: the ROOT rebuild."), line 252 ("Ever.") and line 53, whose sentence is long (317 characters). The cut is not a clean sentence *start* where the bold lead is only the opening words of a sentence, so the "sentence" begins mid-sentence. These are the bullets:
+- Lines 7, 10, 12 and 15 begin " - ..." after the role name.
+- Lines 44, 53, 62 and 65 begin with ": ...".
+- Lines 241, 249, 250, 256, 257, 273, 310, 316, 319 and 321 begin with a lowercase word, a parenthesis or a dash.
+- Line 59 is "(its own comment says so)." and nothing else.
+
+**Checks.** Three new checks in `test_short_page.py`:
+- The trade day line holds the sentence, and line 263 holds "Every claim needs a falsifiable test."
+- Line 66 has no second line.
+- For all 40 bullets, each sentence is the start of what follows its lead, and at least 38 bullets have one.
+
+Whole-file count on tip af8a8de: **16 passed, 0 skipped**. Put-back: with the `after the lead` lines switched off, 2 of the new checks fail (the sentence check and the all-40 check). I wrote the code and the checks in the same step this time, so the failing run was the put-back, not a run before the code.
+
+**The page, made fresh from my worktree.** Command: `python3 -m tools.kgraph.short_page --data /home/user/markets-data --markets /home/user/wt/b294 --platform /home/user/paper-trading-platform --out /home/user/short-page-32/SHORT_PAGE.md`. The file is `/home/user/short-page-32/SHORT_PAGE.md`, **20,204 characters** (`wc -c`). The page's foot gives 20,042 characters above it, **5,011 estimated tokens**. You will want to remake it from `--markets /home/user/Markets` once that is at the tip.
+
+**Tool calls this part, by name:** Bash 5, SubagentHandback 1 (not counted by the run's line). No limit passed.
