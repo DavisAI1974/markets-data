@@ -10069,3 +10069,20 @@ figure. To bring back when the work reaches what moves the market and price-curv
   at 360fdaa> --out <a folder outside git> --row-columns-per-walk 40`, trade day 2023-10-02 alone, stored files
   only, 45,340 step lines, held to 30 minutes. The gate of `odcore/leakage.py` is not run on it (the table opens no
   trade and states no result; the plan's own rule compares every value's key on every line); said to him.
+- THE MAIN SESSION'S FAULT WITH TICKET 48'S START, said to him: its first start command (22:48:12Z) put the change of folder
+  into the background with the memory watch, so the program was started from the wrong folder and ended in the same
+  second ("No module named 'root'"; no stored file read, nothing written). Started again properly at 22:48:31Z: that
+  is the one run.
+- HIS WORDS (Greg, 2026-11-29, thirty-third session), to the three things left with him: "Yes for hold rule. As long as we
+  have the results from the test page, we can reuse the render page". DECIDED BY HIM, two things:
+  - A HOLD RULE FOR THE DECIDER IS TO BE TRIED IN PLACE OF THE 20% GIVE-BACK. Held as it was put to him: registered as a
+    claim, challenged by a reviewer, and run only on his go. OPENED AS TICKET 50
+    (`paper-trading-20261123/tickets-44-20261124/50.md`; the list is now 51): the decider's stay-or-close call at every
+    tick of an open trade, learned from ticket 48's table per cell and per trade; the steps left never handed to it.
+    Nothing is built; its plan follows ticket 48's counts.
+  - THE RENDER PAGE OF THE TEST IS KEPT AND REUSED (`ng-paper-test`): it is not removed. The results of the run do not
+    rest on the page: its journal is on the branch `paper-runs/9c738b138d67400ab24718466c34041f` and its files with
+    every trade's own line are in git. TAKEN AS, his to correct: the service stays as it is tonight (it still shows
+    the run, on the platform's `5eef294`); the mended page code (`5334617`) is deployed to it when the next run is
+    prepared, which clears what the page shows.
+  NOT ANSWERED, still his: the wording of the done-lines of 40, 41 and 05.
