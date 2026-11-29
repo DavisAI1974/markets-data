@@ -9875,3 +9875,45 @@ figure. To bring back when the work reaches what moves the market and price-curv
   NOT TAKEN AS ANSWERED, because the main session had stated no lean and a go of his is for the one thing last put to
   him: B (ticket 08's second half: mark, or reword) and C (the go for ticket 48). Both are put to him again, each
   by its own word.
+- THE BUILD OF THE 30 MINUTE TEST IS IN (builder 423, three hand-backs, the same run; every id checked in git): the
+  platform `4ba7426` (a session can be given its source of messages), `594853d` (the page draws the dipole and the
+  exhaustion line), `5eef294` (the second decider's take or skip on each card; a skipped signal its own card);
+  Markets `2647bd1` (the row feed), `30bd4da` (the run program `tools.decider.paper_from_rows`), `f10d5fe` (the
+  deciders), `5888d12` (after the stretch), `c38bd52`, `92ffcb9` (the journal rows the page reads), `fce2643` (the
+  market's traded prices and the journal rows posted to the page, only when publishing is switched on). NOTHING WAS
+  RUN ON THE STRETCH; nothing was published. WHAT ITS CHECKS SHOWED on real stored rows: ROW FOR ROW, the book seated
+  from the 7,428 stored rows before 18:30 gives each row's stored best bid and best offer, 0 differences; on the
+  first 50 rows of the stretch the second decider was asked 4 times (two takes, one skip that placed no order, one
+  refused by the guard); that 50-row check peaked at about 3.1 GB and its first tick took 6.2 s. THE PAGE WAS SEEN
+  DRAWN on this machine only (screenshots outside git, two sent to him): the price with our fills, the two lines
+  under it on the same clock with their names, a trade's card saying "second decider: take", a skipped signal's
+  card with its reason word for word. SEEN ON THE SCREENSHOTS by the main session, for a later pass: a skipped
+  signal's card shows its bid and ask in the tape's whole units, not as a price; the price line also draws the
+  market's prints of the minutes before 18:30. THE BUILDER'S OWN CHOICE, his to correct: "with or against" after an
+  answer is read as the first change of the one price that side depends on (the plan named a function that does
+  not exist). HOW LAST TIME'S RUN REACHED THE PAGE (its report, names only): the workflow `purchased_mbo_paper.yml` on a
+  GitHub runner; the page is the relay service on Render, its address in `PAPER_RELAY_URL`, written to with
+  `PAPER_RELAY_TOKEN`; the journal pushed to `paper-runs/<run>` of markets-data. None of those names is set on this
+  machine. AUDITOR 424 (runs 422 and 423) is out.
+- TICKET 49, THE CHECKS THE DELETION LEFT BEHIND (builder 428, three hand-backs, the same run; `eb3352e`, `dbf16e7`,
+  `e76eae5`, each checked in git): the three checks of the artifacts file brought to the fact; its change comments
+  name the ticket (the main session's brief had misled it: "the number of ticket 49" was read as the ticket's own
+  number); and A SECOND CHECK THE DELETION HAD BROKEN, found by the scratch runs: `test_run_plan.py` holds every plan to
+  "unchanged since it was added", and the thirty-second session's replacement changed run 403's plan in place; the
+  check now holds every other plan as before and run 403's to exactly that one change. AUDITOR 429 is out.
+- TICKET 07, D1 BUILT (builder 430; `e07e2a1`, `68342ce`, `7466f9b`, each checked in git) AND REHEARSED on a second scratch
+  copy by the main session from the first write up: the runs ingested, the three reads loaded (49, 114, 88; none
+  thrown out), `rule_ties tie --session` (591 ties new: ALL 30 RULE VERSIONS TIE, the 17 CL versions with 503 as
+  before and the 13 CX versions with 88 through the `VERSIONS.md` beside the page they point at; each such tie says
+  both; every tie carries "the main session" and no run), the same again (591 unchanged), `rule_versions check
+  --record`: the platform's 30 checked, 23 HAVE A PATH, 7 STILL ASK (five rest on a claim the document marks as an
+  inference, two on claims whose quoted words are no longer in the document); "no breach".
+- THE CHECK FILES ON THE SCRATCH COPY, so far, each its own count: `test_stage4a_graph_store.py` 15; `test_stage4b_extract.py`
+  14; `test_stage4b_resolve.py` 3 and 1 skipped; `test_stage4c_grounding.py` 12; `test_platform_scope.py` 7;
+  `test_stage6_swarm.py` 19 and 3 skipped; `test_manifest_check.py` 27; `test_stage5a_context.py` 18 and 2 expected
+  failures; `test_run_record.py` 32 and 15 skipped; `test_rule_ties.py` 24. NOT COUNTS OF THE WRITES: `test_run_plan.py` 1
+  failed (run 403's plan, above: so on the real record, now mended); `test_auditor_called.py` 1 failed (the first
+  line of auditor 293's old report, a file neither write touches); `test_short_page.py` could not start (it needs a
+  Markets branch this machine had not fetched; fetched by name since); `test_stage7f_rule_versions.py` and
+  `test_ingest_decisions.py` skipped (the scratch clone has no `paper-runs/` branches). Each of the five is run
+  again where it can stand. `test_consolidate.py` and `test_outcome.py` are still to come.
