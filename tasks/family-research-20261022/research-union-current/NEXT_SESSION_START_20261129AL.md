@@ -116,3 +116,11 @@ expectation that we would do research on everything in the excel sheets to build
   claim registered and challenged; the build finished; the go for ONE run put to him. Groups of agents side by side
   from the first turn they load: tickets 05 and 11 (the checks after the trial on the run's kept files) and reader
   one's two builder points can go out beside it.
+
+- ALSO HIS, after the close: "one of the big advantages of oir new agent build was that we don't have to only pick one rule
+  to use for things. There are a bunch of different options that the agents pick from and nothing is dropped." FOR TICKET
+  50: no one hold rule is chosen and the others dropped. Every way of closing stays as an option the decider picks from
+  at each tick of an open trade (the rule's own written close, the give-back, the opening question asked again, a step
+  against with the flow on its side, and what the research read adds); an option not picked is recorded with its
+  disposition. The plan's section 4 ("Forms NOT chosen") is withdrawn. The research read shows what each option does,
+  cell by cell; it does not crown one.

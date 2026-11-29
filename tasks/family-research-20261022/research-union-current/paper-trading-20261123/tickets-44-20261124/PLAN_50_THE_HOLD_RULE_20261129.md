@@ -252,3 +252,21 @@ C. WHICH WORDING HOLDS for the done-line: "read from ticket 48's table per cell 
    laid afterwards and what the next revision is learned from). The plan follows the later words.
 WHAT CODE CANNOT HOLD: whether the line's side of zero is "who leads" on natural gas. That is the claim itself; the
 trial lays it open, trade by trade.
+
+## 10. ADDED ON HIS WORDS after the close of the thirty-fourth session (2026-11-29). This holds over everything above it.
+
+"We started with 32 initial strategies with the expectation that we would do research on everything in the excel sheets to
+build the rest of them"; "we don't have to only pick one rule to use for things. There are a bunch of different options
+that the agents pick from and nothing is dropped."
+- SECTION 4 ("Forms NOT chosen") IS WITHDRAWN, and so is section 3's standing as THE rule. No one form is chosen and the
+  others dropped. Each way of closing is an OPTION the decider picks from at each tick of an open trade, every one kept:
+  the rule's own written close (a signal in the journal for every opening already); the give-back; the opening
+  question asked again (H2); a step against alone (H3); a step against with the flow on its side (H1); and what the
+  research read of the sheet adds. An option not picked at a tick is recorded with its disposition.
+- THE OPTIONS ARE BUILT FROM RESEARCH ON THE SHEET, not from a sentence: the research read of the half hour's lines of
+  ticket 48's table comes first (his go, put to him), and this plan is written again from what it shows, with the
+  mechanism named for every column an option reads. Questions A and B are withdrawn; C is answered (the done-line as
+  written holds).
+- WHAT STAYS from the sections above: nothing known only afterwards is handed to a decider; the falsifiers are read by
+  instant and per cell with no majority; the afterwards columns are bounded at 19:00; the call is asked inside the
+  step; one run on the same half hour only on his go.

@@ -10366,3 +10366,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   one thing last put to him): the research read of the half hour from the kept table: the 248 step lines, every
   in-play column that holds a word, a side or a sign laid against whether the move went on or ended there, in each
   cell (kind of move, direction), each line its own, no rate as a last word; stored files only, minutes.
+- HIS WORDS AFTER THE CLOSE WAS WRITTEN (Greg, 2026-11-29, thirty-fourth session): "And one of the big advantages of oir new agent
+  build was that we don't have to only pick one rule to use for things. There are a bunch of different options that the
+  agents pick from and nothing is dropped". DECIDED BY HIM, said again: NO ONE RULE IS PICKED AND THE OTHERS DROPPED. THE AGENTS
+  (the deciders) PICK FROM A SET OF OPTIONS AT THE TICK, AND EVERY OPTION STAYS. WHAT THIS CHANGES FOR TICKET 50, TAKEN AS, his to
+  correct: the plan's section 4 ("Forms NOT chosen") is WITHDRAWN: the hold is not one form chosen by the main session.
+  Every way of closing that exists or is written stays as an option the decider picks from at each tick of an open
+  trade, each named with what it reads: the rule's own written close (already a signal in the journal for every
+  opening); the give-back; the opening question asked again; a step against with the flow on its side; and whatever
+  the research read of the sheet adds. What the research read is for: what each option does, cell by cell and trade by
+  trade, so the decider's pick at the tick rests on the layers; not to crown one and delete the rest. A closing option
+  the decider did not pick is recorded with its disposition, as a skipped signal is.
