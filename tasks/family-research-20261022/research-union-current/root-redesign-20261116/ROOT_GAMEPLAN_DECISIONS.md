@@ -9478,3 +9478,23 @@ figure. To bring back when the work reaches what moves the market and price-curv
   of trade day 2023-10-02 and a header, 408 columns, the order message first (exchange and received nanoseconds,
   action, side, price, size, order number, ...). Its READ ME says it is a short stretch written to measure the
   workbook's size, not the full trade day.
+- HIS WORDS (Greg, 2026-11-29, thirty-second session): "We don't know how many steps are left in the trade. That's what we
+  need to be figuring out from the data. Don't stop everything, just stop so we can talk. Again, delete all mentions of
+  that -.2 number. It's bad data". DECIDED BY HIM, three things:
+  - HOW MANY STEPS ARE LEFT IN A TRADE IS THE UNKNOWN. It is never an input and never given to a decider; it is what
+    the data at the tick is read to figure out. In ticket 48 and in the 30 minute test it stands only in the
+    afterwards columns, to lay a call against once the move has ended.
+  - THE STOP IS FOR TALKING, NOT FOR THE WORK: the other tickets go on. What stays held is only what the talk is
+    about (the 30 minute run: scout 396, builder 398, reviewer 399) and ticket 48's plan until it is written again.
+  - EVERY MENTION OF THE NUMBER IS DELETED; IT IS BAD DATA. Said twice, so it is not asked again. TAKEN AS, his to
+    correct: the figure is taken out of the code, the live documents, the tickets, the plans, the claim files, the
+    reports, this file's own lines and the graph, on the session's branches; an unrelated figure that happens to be
+    the same digits (a value in a data table, a test's flow value) is not the number and is not touched; the first
+    decider loses the constant and the one condition that used it; `odcore/info_dipole.py` loses its constant and
+    what was made from it. KEPT, ONE PLACE ONLY, so that it is not brought back: his own words that ordered it
+    deleted, as he wrote them. NOT REACHED BY A DELETION ON A BRANCH, said to him: git's history, and the trunk's
+    copy of `CLAUDE.md` until he says merge. PUT TO HIM, one yes or no: the 314 kept transcripts (byte copies, each
+    with its sha256 on record). OPENED AS TICKET 49 (`paper-trading-20261123/tickets-44-20261124/49.md`; the list is
+    now 50): builder 407 (60 tool calls, 600,000 tokens, 90 minutes), reviewer 408, the one read (30, 400,000, 45),
+    auditor 409 (16, 200,000, 20); limits in git before any starts. Reviewer 401 and auditor 402 (the challenge of
+    the first decider's revised claim) are NOT started: that claim is the figure's and goes with it.
