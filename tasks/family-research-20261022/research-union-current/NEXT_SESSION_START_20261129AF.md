@@ -152,3 +152,6 @@ DO NOT ASK HIM WHAT HE HAS ALREADY ANSWERED: the sheet's "ANSWERED" sections lis
 - THE AUDITORS' COMMON FINDING, again: a builder's wall clock is mostly waiting on long check files (half to
   nine tenths), and every builder's own tally of its tool calls was wrong (low by 4 to 33); the transcript's count
   is the figure. A builder also reported commit ids that do not exist: check each with `git cat-file -e`.
+- THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0. Its
+  last line: `COUNTS runs=309 not_audited=0 record_only=106 with_own_row=136 outside_roster=26 auditor_runs=67
+  no_report=0 plan_no_line=0`.
