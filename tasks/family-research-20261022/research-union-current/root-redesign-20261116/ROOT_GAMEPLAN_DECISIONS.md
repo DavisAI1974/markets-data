@@ -8196,3 +8196,21 @@ figure. To bring back when the work reaches what moves the market and price-curv
   its ticket cost 2,396 and 1,150 newly written tokens at its start; a new builder wrote 17,416 at its first reply
   and 24,046 more at its third, before it had read the group's files. Each reply of the builder that stayed
   re-read its whole context from cache (75,826 and 82,740 tokens).
+- TICKET 46: NARROW THE RULE FIRST, THEN RUN IT; AND HIS GO FOR A RUN, TO SEE TICKET 43 (Greg, 2026-11-29, twenty-seventh
+  session): "Narrow the rule first, then run it. Ticket 43 is built, not marked. The platform starts the live graph
+  follower by itself at a run's first publication. It has not been seen at a real run, because a run needs your go;
+  you have my go". He also asked: "And let me know when it's time to start new chat" (answered: when the builders
+  now out have handed back and are recorded, since a builder cannot be carried into a new chat) and "What is the
+  consolidation run for 46?" (answered in plain words: the step that sets a read's claims against earlier claims
+  naming the same things has never been run on the real graph; all 2,694 claims of 15 reads are "not yet").
+  DECIDED BY HIM: (1) ticket 46's candidate rule is narrowed by a builder first; the consolidation run on the real
+  graph follows, with its reading told to him at its new size. (2) A GO FOR A RUN. CLAUDE'S READING OF WHAT THE GO
+  COVERS, his to correct: ONE run of the platform's own run program on the stored tape of one of the four trade
+  days, the shortest that publishes its branch, made to see the live graph follower start by itself (ticket 43's
+  done-line). It is NOT read as the go for the 30 minute test of the deciders (G12, tickets 40 and 41, questions put
+  to agents): that test is told to him with its own limits when the build list reaches it. BEFORE THE RUN STARTS it
+  is told to him with its limits, as his standing hold asks: the trade day and the stretch of tape, the program and
+  its options, what it writes and where (its branch `paper-runs/<run id>` in markets-data on GitHub; the follower's
+  writes into the graph, made in a separate working copy so the checks of the builders are not disturbed), that no
+  decider and no answers are taken, and how long it takes. The go file the platform's lock now asks for is written
+  by the main session with his words above. Scout run 254 is reading exactly how the run is started.
