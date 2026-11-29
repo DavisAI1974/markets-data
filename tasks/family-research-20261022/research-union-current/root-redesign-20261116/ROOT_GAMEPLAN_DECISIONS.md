@@ -9110,3 +9110,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
     (that calculation was the other way put to him, and he did not take it). FOR A BUILDER, one small point, to
     be sent on by message: the first decider's page and the loop's control file say in plain words that it is a
     record and is not run, with his words and the date. Question F of the sheet is ANSWERED: do not ask again.
+- HIS CORRECTION (Greg, 2026-11-29, thirty-first session): "We need to find ng number, not crypto". DECIDED BY HIM: a
+  NATURAL GAS figure is to be found. This corrects the main session's "no natural gas figure is measured in its
+  place" of the entry above: that was its own reading of "Don't use crypto number" and was wrong. What stands of
+  that entry: the crypto number is not used and the first decider is not tried. OPENED AS TICKET 48
+  (`paper-trading-20261123/tickets-44-20261124/48.md`; the list is now 49). It is a calculation on the tape: nothing
+  is calculated until he has been told its limits and how many lines it makes, and has given his go. Now: scout 388
+  locates what is stored and built for it (its auditor 389; limits in git first: 35 tool calls, 250,000 tokens, 20
+  minutes; 12, 120,000, 15), then the main session's plan, then the reviewer's read of the plan (it touches
+  `root/calcs` and the tape), then his go. PUT TO HIM: what counts as "after".
