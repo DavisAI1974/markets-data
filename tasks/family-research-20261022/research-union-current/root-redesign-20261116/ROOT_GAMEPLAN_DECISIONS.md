@@ -9917,3 +9917,25 @@ figure. To bring back when the work reaches what moves the market and price-curv
   Markets branch this machine had not fetched; fetched by name since); `test_stage7f_rule_versions.py` and
   `test_ingest_decisions.py` skipped (the scratch clone has no `paper-runs/` branches). Each of the five is run
   again where it can stand. `test_consolidate.py` and `test_outcome.py` are still to come.
+- AUDITORS 424 AND 429 ARE BACK AND RECORDED. 424 (reviewer 422, builder 423): no plan limit passed; NO COMMAND OF THE
+  BUILDER PASSED 50 ROWS OF THE STRETCH; no tape file; nothing posted off the machine; no go file written; the second
+  decider's program untouched; four of its commits ran the check and the commit in one call (the counts are taken
+  from the main session's own run on the tip); it wrote its screenshots into the main session's folder outside
+  git. 429 (builder 428): no plan limit passed; one check file a commit; nothing loosened.
+- HIS WORDS (Greg, 2026-11-29, thirty-third session), to the three things put to him each by its own word: "go test P1,
+  mark, go 48". DECIDED BY HIM, three things:
+  - THE GO FOR THE 30 MINUTE TEST'S RUN, WITH THE PAGE LIVE ON HIS PHONE (P1). What the go is for, as it was put to
+    him: ONE run of `tools.decider.paper_from_rows` on the session's machine; the stored rows of trade day 2023-10-02
+    only, no tape file, no model, no tokens; the 7,428 rows before 18:30 seat the platform's order book and warm the
+    rules' lines; the 2,271 ticks of 18:30 to 19:00 Eastern are the test: the decider handed every tick's row, the
+    32 rules, the second decider as it stands at each opening signal, the platform's own paper orders and fills
+    (its order book and matching engine run, fed from the sheet), the give-back plan; the tape's own pace; no
+    limit is a stop, what it takes is written down. P1: he enters the page's token in a secure form (never in
+    chat), the journal is pushed as it runs to a new branch `paper-runs/<run>` of markets-data, and the run posts to
+    his phone page. The main session runs the build's own check file on the tip first, once.
+  - TICKET 08: "mark". Marked on its first half (its file says what the mark stands on); `auditor_called --ticket 08`
+    exited 0 first. TWENTY-SEVEN of the 50.
+  - TICKET 48: "go 48". The build goes out: builder 432 (100 tool calls, 900,000 tokens, 180 minutes), reviewer 433,
+    the one read of its diff (30, 400,000, 45), their auditor 434 (16, 200,000, 20); limits in git before any
+    starts. Then ONE run on trade day 2023-10-02 alone, from stored files only (45,340 lines, 30 minutes at most),
+    its counts put to him before the other three trade days are fetched.
