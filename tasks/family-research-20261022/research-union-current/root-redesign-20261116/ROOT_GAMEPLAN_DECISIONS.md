@@ -8123,3 +8123,22 @@ figure. To bring back when the work reaches what moves the market and price-curv
   waits on run 221 (the recorder clears its failing check). The stored planes of trade day 2023-10-02 for the
   packet's checks are in a bare git folder outside every repository (`/home/user/planes.git`, branch
   `root-rows-20231002`, `360fdaa`).
+- JOB 1, THE ROWS OWED: DONE (2026-11-29, twenty-seventh session). Auditor runs 215 to 220 handed back, each audited
+  run its own block; their reports are kept word for word in `paper-trading-20261123/audits-20261124/AUDIT_RUN_215.md`
+  to `AUDIT_RUN_220.md`, their lines and kept transcripts with them (markets-data `11325ce`, `e8f083c`). At
+  `e8f083c`, from Markets `793c5af`, `python3 -m tools.kgraph.auditor_called` exited 0: `COUNTS runs=220
+  not_audited=0 record_only=106 with_own_row=86 outside_roster=26 auditor_runs=28 no_report=0 plan_no_line=8` (the
+  eight plans with no line are runs 221 to 228, in flight or waiting). WHAT THE SIX REPORTS SHOW THAT THE RECORD DID
+  NOT: the outcome texts "46 replies made" (run 191), "43" (196) and "45" (204) count transcript lines, not replies;
+  the replies are 24, 22 and 22, as the lines' own fields say; run 209's "19 replies made" is 9 by the transcript.
+  The names of the two failing checks run 213 saw are NOT in its transcript (it kept eight lines of output); builder
+  run 224 is finding them. Scouts 206, 207 and 208 each went on past their token limit and handed back; nothing
+  stops a run at a limit. TICKET 15 IS MARKED DONE with its evidence (`tickets-44-20261124/15.md`): four marked now,
+  03b, 15, 21, 31.
+- THE SECOND WAVE (same session, on his word "groups of agents working at the same time"): builder run 229 (G05,
+  ticket 37, the own platform's rule versions in the experiment record) with its auditor 230; reviewer runs 231
+  (the platform change as it stands: the 19 commits that are only on `ccr-0ac78691-8zapbb`, `d2403b1` to `28d4dbb`,
+  8 files, 2,151 lines added) and 233 (the rest of piece 6 that reviewer run 183 did not reach) with their auditor
+  232, for ticket 14. The two reviewer runs are the two unread halves of ticket 14's ONE read, not a second read.
+  The reviewers run no platform program and no platform check (his hold on the engine and the tape). The builder of
+  ticket 14's nine points and of the lock on paper runs waits for run 222: it changes the same files.
