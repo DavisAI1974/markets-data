@@ -11048,3 +11048,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
   strategies and serve several kinds of instance; it is kept once, with every combination it serves. Sent to builder 463 by message, the same run (a kept list of every
   term the 32 rules read with the stored reading that is the same thing, each rule's whole opening condition laid where the platform's own function can work it out from
   one tick, the second pieces given with the 32 list's first, a table of pieces with every base each served); written into the brief of its next point before that is sent.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "That goes for all of our findings if applicable. Some may only describe one instance though". HELD: EVERY FINDING, earlier ones included, is kept as a piece that may
+  serve several strategies; where it serves is what the counts show, piece by piece. A FINDING THAT DESCRIBES ONLY ONE KIND OF INSTANCE IS KEPT AS THAT, said so, and is not stretched to others; a piece
+  that works in one place only is not a failed piece.
