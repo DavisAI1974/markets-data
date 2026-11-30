@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Performance auditor run 472
 
@@ -146,3 +146,231 @@ Reviewer, claude-opus-5-5, agent aef037e1ce55465d5. Two hand-backs, the last at 
 - Builder 470's work after 08:16:13Z, which includes the combine2 folder and a third commit.
 - Whether 470 is stopped yet.
 - No account is taken of the main session's long run.
+
+## Hand-back 2 of 2
+
+## Run 472, added sections (sent on by message): runs 526 to 547
+
+Scope of every section below. All 22 are scouts (claude-haiku-5-5) on ticket 28 (and 46): the consolidation step of the reads of decisions-file lines 6153 to 10400. The sources are the plan P/run-plans/run-NNNN.json, the kept transcript P/transcripts/run-NNNN*.jsonl.gz, and the line or lines in P/agent-runs.jsonl. P is /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123.
+- Figures: transcript figures come from `python3 -m tools.kgraph.run_record figures --transcript <file>`. Tool calls are counted by name over every assistant line, and SubagentHandback is not counted.
+- Plan limits: all 22 plans carry the same eight limits. max_model_calls 14, max_tool_calls 14, max_tokens 600,000 (the harness total), max_wall_clock_s 2400, max_sub_agents 0, max_concurrent_workers 1, max_retries 0, max_graph_writes 0.
+- Plan in git: all 22 plans were added in markets-data commit 8b509b9e at 2026-11-30T09:27:59+00:00. The earliest first timestamp of any of the 22 is 09:29:08Z, so each plan was in git first.
+- Tools and dispatch: in every transcript the only tool names are Read and SubagentHandback. Nothing else was called, so there is no dispatch, no Bash and no graph write (max_graph_writes 0, none made). No sub-agent call in any run (0 against max 0).
+- Trade day 2023-10-18: no tool input in any of the 22 transcripts or parts contains "20231018" or "2023-10-18" (0 hits each).
+- Retries: none seen. No tool call carries an error result that was repeated; max_retries is 0.
+- Parts: for runs 526, 539 and 545, `run-NNNN.jsonl.gz` is the whole run and `run-NNNN.part1.jsonl.gz` is its first stretch up to the first hand-back. The full file's figures equal the run's second line in agent-runs.jsonl, so the full file is the sum of the parts. The second part is the difference between the two.
+- Wall clock and harness total come from the line where there is one. The transcript sum of tokens is fresh + cache-written + cache-read + output.
+- Spend to no use is given only where a figure measures it. No per-read cost is measured, so a repeated read is given as a count and nothing more.
+
+## Run 526
+Two parts, two lines. Full file against part 1 and the second part:
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 5 replies; part 1 had 4, part 2 had 1 |
+| tool calls | 14 | 8 (Read 8), all in part 1; hand-backs 2 |
+| tokens (harness total) | 600,000 | 182,111 (line 2); part 1 was 178,708 (line 1) |
+| wall clock | 2400 s | 458.3 s (09:29:08–09:36:46); part 1 was 222.9 s |
+| sub-agents | 0 | 0 |
+| concurrent workers | 1 | 1 |
+| retries | 0 | none seen |
+| graph writes | 0 | none |
+
+- Transcript sums, full file: fresh 10, cache-written 301,018, cache-read 99,918, output 51,748 (input 400,946).
+- Part 1: fresh 8, cache-written 126,371, cache-read 95,480, output 48,724. The part 1 figures equal line 1 exactly; the full-file figures equal line 2 exactly.
+- Part 2 is the difference: 1 reply, 0 tool calls, cache-written +174,647, cache-read +4,438, output +3,024. Cache-written in part 2 is larger than in part 1.
+- Repeated reads: 0 (no Read target is repeated).
+
+## Run 527
+- Model calls 14: 4 replies.
+- Tool calls 14: 8 (Read 8), hand-back 1.
+- Tokens 600,000: harness 170,445 on the line. Transcript: fresh 8, cache-written 127,211, cache-read 95,539, output 39,568 (input 222,758). The line matches.
+- Wall 2400 s: 174.7 s (09:29:08–09:32:02).
+- Sub-agents 0 (0), concurrent 1, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 528
+- Model calls: 4 replies.
+- Tool calls: 5 (Read 5), hand-back 1.
+- Tokens: harness 87,534. Transcript: fresh 8, cache-written 64,615, cache-read 95,362, output 19,034 (input 159,985).
+- Wall: 86.6 s (09:29:08–09:30:34).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 529
+- Model calls: 4 replies.
+- Tool calls: 9 (Read 9), hand-back 1.
+- Tokens: harness 176,232. Transcript: fresh 8, cache-written 127,416, cache-read 96,953, output 45,351 (input 224,377).
+- Wall: 213.1 s (09:29:08–09:32:41).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 530
+- Model calls: 8 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 162,446. Transcript: fresh 16, cache-written 153,641, cache-read 473,352, output 31,436 (input 627,009).
+- Wall: 140.6 s (09:29:08–09:31:28).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+- The cache-read of 473,352 is about five times that of the 4-reply runs (about 95,500). It comes with 8 replies instead of 4.
+
+## Run 531
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 160,360. Transcript: fresh 8, cache-written 124,866, cache-read 95,704, output 31,918 (input 220,578).
+- Wall: 139.2 s (09:29:38–09:31:57).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 532
+- Model calls: 4 replies.
+- Tool calls: 4 (Read 4), hand-back 1.
+- Tokens: harness 61,322. Transcript: fresh 8, cache-written 43,054, cache-read 95,584, output 14,395 (input 138,646).
+- Wall: 61.1 s (09:30:41–09:31:42).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 533
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 160,544. Transcript: fresh 8, cache-written 126,521, cache-read 96,296, output 30,687.
+- Wall: 146.0 s (09:30:41–09:33:07).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 534
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 171,427. Transcript: fresh 8, cache-written 125,684, cache-read 96,191, output 42,124.
+- Wall: 191.0 s (09:30:59–09:34:10).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 535
+- Model calls: 8 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 151,785. Transcript: fresh 16, cache-written 142,496, cache-read 456,483, output 24,159.
+- Wall: 110.2 s (09:31:06–09:32:56).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 536
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 151,437. Transcript: fresh 8, cache-written 119,570, cache-read 96,155, output 28,401.
+- Wall: 123.7 s (09:31:16–09:33:20).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 537
+- Model calls: 3 replies.
+- Tool calls: 4 (Read 4), hand-back 1.
+- Tokens: harness 46,290. Transcript: fresh 6, cache-written 36,705, cache-read 62,706, output 5,841.
+- Wall: 24.8 s (09:31:31–09:31:56).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 538
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 170,866. Transcript: fresh 8, cache-written 124,123, cache-read 95,563, output 43,237.
+- Wall: 200.0 s (09:31:40–09:35:00).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 539
+Two parts, two lines. Full file against part 1 and the second part:
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 7 replies; part 1 had 4, part 2 had 3 |
+| tool calls | 14 | 10 (Read 10); part 1 had 8, part 2 had 2; hand-backs 2 |
+| tokens (harness total) | 600,000 | 167,330 (line 2); part 1 was 161,542 (line 1) |
+| wall clock | 2400 s | 299.4 s (09:31:46–09:36:46); part 1 was 164.7 s |
+| sub-agents | 0 | 0 |
+| concurrent workers | 1 | 1 |
+| retries | 0 | none seen |
+| graph writes | 0 | none |
+
+- Transcript sums, full file: fresh 14, cache-written 161,293, cache-read 549,036, output 37,939.
+- Part 1: fresh 8, cache-written 122,086, cache-read 95,507, output 35,723. Both parts match their lines exactly.
+- Part 2 is the difference: 3 replies, 2 Read, cache-written +39,207, cache-read +453,529, output +2,216.
+- Repeated reads: 0 in either file.
+
+## Run 540
+- Model calls: 5 replies.
+- Tool calls: 5 (Read 5), hand-back 1.
+- Tokens: harness 55,608. Transcript: fresh 10, cache-written 50,537, cache-read 142,675, output 8,417.
+- Wall: 37.3 s (09:31:51–09:32:28).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 1 target read twice, /home/user/out/cons4/reader-run-0540.json, at 09:31:53 and 09:32:25. No per-read cost is measured.
+
+## Run 541
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 176,209. Transcript: fresh 8, cache-written 125,283, cache-read 95,494, output 47,518.
+- Wall: 215.1 s (09:31:57–09:35:32).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 542
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 181,023. Transcript: fresh 8, cache-written 124,455, cache-read 96,285, output 53,020.
+- Wall: 230.4 s (09:32:02–09:35:52).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 543
+- Model calls: 4 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 166,292. Transcript: fresh 8, cache-written 120,833, cache-read 95,507, output 41,736.
+- Wall: 182.2 s (09:32:06–09:35:08).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 544
+- Model calls: 5 replies.
+- Tool calls: 5 (Read 5), hand-back 1.
+- Tokens: harness 44,189. Transcript: fresh 10, cache-written 39,450, cache-read 135,089, output 5,106.
+- Wall: 23.2 s (09:32:10–09:32:33).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 545
+Two parts, two lines. Full file against part 1 and the second part:
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 10 replies; part 1 had 8, part 2 had 2 |
+| tool calls | 14 | 9 (Read 9); part 1 had 8, part 2 had 1; hand-backs 2 |
+| tokens (harness total) | 600,000 | 194,275 (line 2); part 1 was 167,663 (line 1) |
+| wall clock | 2400 s | 286.8 s (09:32:16–09:37:03); part 1 was 177.3 s |
+| sub-agents | 0 | 0 |
+| concurrent workers | 1 | 1 |
+| retries | 0 | none seen |
+| graph writes | 0 | none |
+
+- Transcript sums, full file: fresh 20, cache-written 185,305, cache-read 808,836, output 47,935.
+- Part 1: fresh 16, cache-written 155,697, cache-read 480,703, output 40,789. Both parts match their lines.
+- Part 2 is the difference: 2 replies, 1 Read, cache-written +29,608, cache-read +328,133, output +7,146.
+- Repeated reads: 1 target read twice, /home/user/out/cons4/run-0502.part-001-of-005.txt. The first read is at 09:32:20 in part 1. The second is at 09:36:45, in part 2 after the first hand-back, and it is the only tool call of part 2. No per-read cost is measured.
+
+## Run 546
+- Model calls: 8 replies.
+- Tool calls: 8 (Read 8), hand-back 1.
+- Tokens: harness 166,271. Transcript: fresh 16, cache-written 154,800, cache-read 478,376, output 38,856.
+- Wall: 170.4 s (09:32:16–09:35:06).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## Run 547
+- Model calls: 4 replies.
+- Tool calls: 7 (Read 7), hand-back 1.
+- Tokens: harness 105,325. Transcript: fresh 8, cache-written 80,820, cache-read 96,608, output 20,859.
+- Wall: 82.8 s (09:32:20–09:33:43).
+- Sub-agents 0, retries none, graph writes none.
+- Repeated reads: 0.
+
+## My own tool calls for this part
+Bash 5, SubagentHandback 1. Every command was an inspection command (`grep`, `sed`, `ls`, `jq`, `zcat`, `git log`, and `run_record figures` over the kept transcripts), read-only, one at a time. Nothing was written or changed.
