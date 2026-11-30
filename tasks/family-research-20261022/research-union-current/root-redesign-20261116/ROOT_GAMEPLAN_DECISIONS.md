@@ -10981,3 +10981,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   round from the first reading of the extremes. TO BE SEPARATED BEFORE IT IS LEANED ON: a slow tape makes a trade long in seconds AND makes the line jump further (the ten reads took
   from under a second to over 400 seconds; the middle about 6): length is to be counted also in tape trades, and the tape's speed laid as a piece of its own. Sent to
   builder 463 by message, the same run, into its P13.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Lol. You just made another huge observation while trying to explain to be careful about another observation. You just stated that long
+  duration has 7x longer tails". LOOKED AT AS AN OBSERVATION, AND SAID STRAIGHT: the tail of a picture runs to the trade's end, so a long trade has a long tail by the way the picture is cut; that
+  part is not a finding. THE PARTS THAT ARE NOT CIRCULAR WERE COUNTED ON EVERY TRADE (the main session; a scratch read; the humps table; three equal groups by place against length in three equal
+  groups; each direction and trade day its own): (1) the length of the hump BEFORE the trade's start (known at the start): no lean (ups 94 | 91 | 99, 91 | 105 | 89, 99 | 89 | 96 on
+  2023-10-02, and alike on the others); (2) how long the hump under way had already run at the start (known at the start): no lean; (3) WHETHER THE TRADE ENDS INSIDE THE HUMP IT
+  BEGAN IN: of the shortest third, inside the same hump / in a later hump: ups 204 / 80, 201 / 101, 189 / 78; downs 189 / 104, 207 / 101, 187 / 83; of the longest third:
+  ups 12 / 272, 25 / 277, 19 / 248; downs 16 / 277, 22 / 286, 17 / 253. THE LONG TRADES ARE THE ONES STILL OPEN WHEN THE LINE CROSSES ZERO; the short ones end before it does. Said beside it: a hump
+  seldom runs much past 20 seconds after a start (three quarters end by 20.0 to 20.2 seconds: the line is a 20-second line), so a trade longer than that nearly has to
+  outlast its hump. THE QUESTION IT LEAVES, for the combining work: among the trades begun against the flow, what stands at the start for those still open when the flow turns
+  their way, against those ended before it turns.
