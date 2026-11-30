@@ -1,8 +1,8 @@
-# Reviewer run 471 (Opus): tickets 48 and 50, the one read of the seat, then of builder 470's points
+# Reviewer run 471 (Opus): tickets 48 and 50, the one read of the seat, then of builder 470
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Reviewer run 471 (Opus): tickets 48 and 50, R1 (builder 469's seat, `0ba3470` and `eb76706`)
 
@@ -51,7 +51,7 @@ Working copy: /home/user/wt/r471 at `eb76706`. `test_row_feed_seat.py` gave 12 p
 
 Tool calls: Read 5, Grep 1, Bash 10 (16).
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Reviewer run 471 (Opus): tickets 48 and 50, R2 and R3 (builder 470, P1 to P4, tip `881032c`)
 
@@ -101,7 +101,7 @@ I am keeping the working copy at /home/user/wt/r471 because points are left for 
 
 **Tool calls:** Read 5, Grep 1, Bash 17, SubagentHandback 2 (25 for the run).
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Reviewer run 471 (Opus): tickets 48 and 50, the read of builder 470's P5 to P9
 
@@ -159,3 +159,59 @@ I read the code with `git -C /home/user/Markets show`, and /home/user/wt/r471 wa
 - What code cannot hold: a moment that shares the start's nanosecond has no order except tape position.
 
 **Tool calls:** Read 5, Grep 1, Bash 22, SubagentHandback 3 (31 for the run).
+
+## Hand-back 4 of 4
+
+# Reviewer run 471 (Opus): ticket 48, the read of builder 470's R1 to R5 and P10 to P12
+
+I read at `a770720` and ran nothing over a trade day. The measures below come from light reads of /home/user/out/run470/.
+
+**Answer first:** R1 holds for the line reads and the quote-run and leg ticks, with the check covering every trade. It does not hold for "amount placed among the day's trades", which ranks each trade against the whole trade day, later trades included. In P10, the 60 six-pair "yes" readings cannot be read as evidence: a reading unrelated to length takes on the base's lean in every cell, and moment-4 dipole side repeats the base on 1,601 of 1,794 trades.
+
+**1. R1 to R5**
+- **R1, strictly before the start:**
+  - Line reads use `research_prebirth.py:94-96`, `at_before`, which takes the earlier of the moment's read and the start's read. The quote-run and leg ticks are capped at the tick before the start (:170).
+  - The check (test_research_prebirth.py:108-121) asserts this for every trade of 2023-10-02, for all four moments.
+  - The rule pieces in the stretch (:234) end at the tick before the start. No check asserts it.
+  - The day-ranked amount word is placed among every trade of the trade day (:229-237), not read before the start. It is still laid as a reading (:280).
+  - On gap-0 trades, moment 4 now equals moment 1. Measured on 2023-10-02: the dipole side at moment 4 equals the base on 1,601 of 1,794 trades.
+- **R2:** met (:217-218).
+- **R3:** the word is renamed and "among the trades before this one" is added. Two of P10's 60 qualifying readings are the day-ranked version ("20s flow bought/sold | end of the trade before").
+- **R4:** "too few to say" applies only when a day has fewer trades than the reading has values (:327-329). Two trades for two values can still say "yes".
+- **R5:** I did not read the receipt text.
+
+**2. P10**
+- The stretch runs from the trade before's stored end to this trade's stored start (research_prebirth.py:234), both set by the program. On the 1,329 trades with no gap it is empty, so a stretch reading mostly says whether the trade began the moment the trade before ended.
+- `research_combine.py:114-119` `sources` returns a reading's own name, so only the BASE itself is left out (research_prebirth_combine.py:113-114). The dipole at the other moments, and its change and amounts, are laid as second pieces: the same fact twice, as `cannot` was.
+- **Count by number alone:**
+  - With an independent coin per leaning cell, I reckon 4.3 of 940 would qualify.
+  - That is the wrong null. The base was picked because it leans the same way on all three days, and the six-pair file holds 3,309 "same way" cells against 425 "other way".
+  - So a large-celled reading with few values qualifies with no information of its own. 18 of the 60 have 3 leaning cells, which is the base's values alone.
+  - The READ-FIRST says neither.
+
+**3. P11**
+- "No historic trade open" uses the pieces reading: start tick to stored end tick, both counted (READ-FIRST :31-33).
+- A buy+sell fire gets one line per side (:53-54), so it adds one "with" and one "against" to the same rule. When a next trade exists, one of its two "followed" lines is "yes".
+- "Followed" means the next historic trade, whenever it starts (:51, :73). That stretch is not fixed before it is read, and READ-FIRST :35 says so.
+
+**4. P12**
+- The marks use ticks after the start, so they can be read at the tick. Only the parts file is by construction, and it says so.
+- The circle (the program ends trades on turns of this same line) is said only in the docstring (:20). There is no READ-FIRST file, and the receipt holds only `hold_parts_note`.
+- The states, exit and quote files count by thirds of the trade's own length, with no note that those parts are known only afterwards.
+
+**5. Checks**
+- The rewritten six-pairs check (03f5663, test :63-87) recounts the "here" counts independently. It takes the "found" counts from the file unchecked.
+- It does not check the reading-level "yes" in second-pieces.csv (`qualifies`, :160-162).
+- The old version was empty (`and False`), so nothing was tested before.
+
+**Beyond the ticket:** fd0775d, 03f5663 and 5fae96e lack the "PROPOSED, NOT YET READ BY THE REVIEWER" subject and `[skip ci]`. 03f5663, labelled P10, also holds P11 and P12.
+
+## Open after this read (for the builder)
+- `research_prebirth_combine.py:113-114`: leave out every dipole reading at the start-shared moments. Say whether the stretch readings are the gap.
+- `research_prebirth_combine.py:205`: write the base-inheritance caution into the READ-FIRST, and check `qualifies` against the six-pair file.
+- `research_prebirth.py:280`: the day-ranked amount is still laid.
+- `research_prebirth.py:327-329`: the "too few to say" floor.
+- `research_exhaustion_hold.py:20`: put the circle into the receipt or a READ-FIRST, and mark the part counts as known only afterwards.
+- test_research_prebirth.py: assert the stretch bound.
+
+**Tool calls:** Read 5, Grep 1, Bash 30, SubagentHandback 4 (40 for the run).

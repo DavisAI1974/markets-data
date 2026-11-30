@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 Builder 470, ticket 48, second start: R1 to R5, P10, P11 and P12 are all coded, checked on real rows and pushed to ccr-e06e2ba0-esr681. The last push is a770720. One thing is not done: the outputs of this start are not in a markets-data checkout with MANIFEST entries (see "Outputs" below).
 
@@ -105,3 +105,78 @@ NEW CODE
 NEXT
 - The ticket's box can be marked once the auditor's rows for this start exist.
 - Open: your word on where the four output folders go, and whether the quote "with" lean needs a base rate before any of P11 is read as a finding.
+
+## Hand-back 2 of 2
+
+Builder 470, P13 is pushed and its check is clean. The last push is 1dfe7ec on ccr-e06e2ba0-esr681, carrying commit c1534fa (found with `git log --no-merges`). The prebirth-old scratch folder is deleted. `pgrep` showed only the many-columns run (drive.py) and research_sheet; I ran one command at a time.
+
+TOOL CALLS in this part: 6 (Bash 5, plus this hand-back). Since the last hand-back that makes about 61 for the run (earlier part about 55).
+
+CHECK
+- The check first failed (the base file did not exist), then passed.
+- test_research_uncovered_fires.py: 6 passed in 19 s.
+- The base-(a) check recounts, for each trade day and each side, the quote's next change up / down / none over every table tick with no historic trade open. It makes the count directly from the stored rules-say positions, the program-trades start and end, and the stored `after.` columns. It asserts the base file equals that count. It also asserts that the "with" and "against" columns follow from up and down.
+- A second check recomputes the lean-against-base word from its four written counts.
+
+FILES in /home/user/out/run470/uncovered/ (all three trade days)
+- research-uncovered-fires-base.csv
+  - (a) every tick with no historic trade open, up / down / none, buy reading (best bid, with = up) and sell reading (best ask, with = down), each apart.
+  - (b) the same over the ticks with no trade open at which any rule fired on that side.
+  - (c) each rule's own fires with a historic trade open, with and against.
+- research-uncovered-fires-lean-against-base.csv
+  - Per rule, side and trade day it writes the four counts (rule with / against / base with / base against) and says above the base, below it, or the same share.
+  - The word comes from cross-multiplying those counts. No band is chosen, so "the same share" means exactly equal.
+  - It shows "too few to say" where the rule's or the base's cell holds fewer than two.
+  - "The same side of the base on all three trade days" is yes only where all three trade days stand on the same side of their own base. That is given for base (a) and, in another column, base (b).
+  - Base (c) is laid beside each rule as `inside_a_trade_with_against_<day>`.
+- research-uncovered-fires-READ-FIRST.txt says what the base is, and that "most rules lean with" is not a finding until it is read against the base.
+- The older lean file and the other P11 files are unchanged.
+
+BASE (a) AND (b), up / down / none, 2023-10-02 / 2023-10-03 / 2023-10-17
+- (a) buy reading (best bid): 81,276 / 72,089 / 0; 82,264 / 70,335 / 0; 85,496 / 88,260 / 196.
+- (a) sell reading (best ask): 69,687 / 83,678 / 0; 70,604 / 81,995 / 0; 75,126 / 98,719 / 107.
+- (b) buy: 2,370 / 1,312 / 0; 2,121 / 1,197 / 0; 2,290 / 1,563 / 3.
+- (b) sell: 1,198 / 2,249 / 0; 1,203 / 2,221 / 0; 1,430 / 2,523 / 1.
+- The base is not even. In (a) the "with" share is 53 percent for a buy reading and 55 percent for a sell reading on 2023-10-02, near 54 and 54 on 2023-10-03, and 49 and 44 on 2023-10-17. So a lean "with" has to beat that, not 50 percent.
+
+WHERE EACH RULE STANDS AGAINST BASE (a)
+Counts are rule with / against, then the base's with / against, then the word, each trade day side by side in the order 2023-10-02 / 2023-10-03 / 2023-10-17. They are all in the lean-against-base file. The rule counts per side are:
+
+The sixteen "with" rules, per side (buy, sell), rule with / against:
+- CL01: buy 34/6, 23/3, 62/10; sell 28/5, 27/6, 43/9
+- CL02: buy 50/14, 47/6, 49/14; sell 80/20, 42/4, 39/9
+- CL03: buy 706/163, 573/146, 571/190; sell 545/155, 691/153, 593/161
+- CL04: buy 86/25, 54/25, 66/22; sell 55/19, 70/21, 83/31
+- CL05: buy 118/33, 134/25, 141/49; sell 126/32, 115/32, 107/23
+- CL07: buy 133/44, 141/41, 108/55; sell 105/28, 141/51, 124/32
+- CL08: buy 77/16, 95/15, 84/27; sell 94/24, 85/19, 82/25
+- CL09: buy 384/76, 347/42, 487/95; sell 432/61, 352/67, 482/61
+- CL10: buy 88/72, 99/76, 77/70; sell 116/88, 80/62, 167/121
+- CL11: buy 116/88, 76/66, 147/140; sell 103/56, 116/58, 97/50
+- CL13: buy 37/3, 45/4, 52/8; sell 41/3, 29/4, 38/3
+- CL14: buy 298/134, 281/122, 247/162; sell 256/129, 290/123, 248/119
+- CL17: buy 71/18, 56/20, 139/39; sell 91/33, 87/27, 115/43
+- CX07: buy 31/1, 17/2, 8/1; sell 0/0 on every trade day
+- CX13: buy 56/16, 52/15, 28/8; sell 0/0 on every trade day
+- CX14: sell 44/17, 41/19, 78/13; buy 0/0 on every trade day
+
+The four "against" rules, per side, rule with / against:
+- CL06: buy 327/538, 312/497, 337/564; sell 375/482, 289/521, 410/585
+- CL16: buy 17/35, 13/30, 32/60; sell 22/28, 17/18, 31/68
+- CX11: buy 2/33, 5/35, 3/45; sell 0/0 on every trade day
+- CX12: sell 1/32, 4/36, 3/29; buy 0/0 on every trade day
+
+Against base (a):
+- Above the base on both sides and on all three trade days: CL01, CL02, CL03, CL04, CL05, CL07, CL08, CL09, CL10, CL13, CL14, CL17. CX07 buy, CX13 buy and CX14 sell also stand above on all three.
+- CL11: the sell side stands above on all three days. The buy side stands above on 2023-10-02 and 2023-10-17 but BELOW on 2023-10-03 (76/66 against a base of 82,264/70,335), so the buy side is "no".
+- CX07, CX13, CX14 on the side they never fire on, and CX11 sell and CX12 buy, have zero fires, so they show "too few to say".
+- Below the base on all three trade days, both sides: CL06 and CL16, so "against" holds against the base. CX11 buy and CX12 sell also stand below on all three, but the counts are small (CX11 buy 2/33, 5/35, 3/45; CX12 sell 1/32, 4/36, 3/29).
+- Base (b) gives the same words, with one difference: CL11 buy is "yes" there (above on all three) while CL11 sell is "no" there. The two bases disagree on CL11, so CL11 is the one rule whose lean depends on which base is used.
+- So the "with" lean of the sixteen and the "against" lean of the four stand against the base. The base's own 44 to 55 percent "with" share is not what carries them. The two cases that do not stand on one side in every cell are CL11 buy (a) and CL11 sell (b).
+
+CAVEAT
+- The three trade days' (a) bases move: the sell reading's "with" share is 55, 54 and 44 percent. A rule "above the base" is above its own trade day's base each time.
+- The with/against counts are the next change of one quote from the tick, in the stored `after.` columns, so they are known only afterwards and are for research only.
+- The dispositions for P11's lines are unchanged: no line is left out and buy+sell fires keep one line for each side.
+
+Code: /home/user/wt/b470/tools/decider/research_uncovered_fires.py and /home/user/wt/b470/tests/agent_program/test_research_uncovered_fires.py.
