@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 450 (Sonnet): tickets 05 and 11, the checks after the trial
 
@@ -51,3 +51,42 @@ Everything below this line is the agent's own report, word for word; nothing bel
 **Limits** (run-0450.json): tool calls 120. I made about 40 by my count, and a few ran in the background. No limit was passed.
 
 **Tool calls by name:** Read 4, Bash about 30, Write 1, Edit 0, Monitor 1 (refused: not available). The working copy is removed and `git status --short` was empty first.
+
+## Hand-back 2 of 2
+
+# Builder run 450 (Sonnet): tickets 05 and 11, the pass on reviewer 454's read
+
+**Commit 1f725b6** (pushed to ccr-0fa81926-0jqgdu). It touches tools/decider/falsifier_checks.py and tests/agent_program/test_falsifier_checks.py. test_falsifier_checks.py: 7 passed in 43 s (it had 4). I added the new checks after the code, so I did not see them fail first. Working copy removed; `git status --short` was empty first.
+
+**R1.**
+- A seen instant, or a `_leader` reading of None, no longer stops the run. It is named in what_was_observed ("PRESENT at sequence N ..."), with the line number in signals.jsonl.gz, the file's sha256, and the line as it reads unpacked.
+- `write_claim` first tries the structured seen=true line. verify.check refuses it, because the quote is read against the gzip bytes, and keeps the refusal as a Task of verb `check`. It then writes the same lines with the instant named in the plain fields, and the instant's flag stays false with its event line saying why.
+- The test's separated section changes one real instant: the first divergence-at-tick skip gets its 20s line set to 0, with a `# change:` comment. It checks the PRESENT line, the sha256, the unpacked line, the instant's event line, and that the refusal is kept.
+
+**R2.**
+- `--reviewer-run` and `--made-by` are both required, with no default. The help text no longer says 0382 is required.
+- verify.check has ONE run field, which becomes `reviewer` and the PRODUCED edge. The releases are handed to that same run, because `_check` finds them by `run`. The maker has no field, so it is written in each line's `method` text ("made by ...").
+- **This blocks `--reviewer-run 0454`.** On a fresh scratch copy (`second/markets-data`), run:0454 is first not an AgentRun in the graph. I ingested it there with `python3 -m tools.kgraph.ingest_agent_runs --data <copy>`. The first release then refused: "claim:reg-1f8ff89ec91d revision 2: the outcome is held back from run:0454 until its own independent challenge of revision 2 is on record; none is".
+- That is the `may_see_outcome` rule in outcome.py, not verify.py:198. I did not change it, so no 0454 lines were written.
+- Whether a reviewer without its own challenge may be released to or may check is Greg's rule and the main session's call. Alternatives: run 0382 as reviewer, or a challenge by 0454 first.
+
+**R3.** Releases and `outcome_record` now follow the new `OUTCOME` table:
+- afterwards.jsonl.gz: true, as the after-the-fact file.
+- events.jsonl.gz: true. It is the journal with the fills, orders and closes that came after each signal.
+- signals.jsonl.gz: false. It holds what was handed and answered at the tick. It is not released, which is consistent with P4.
+
+**R4.** Claims and falsifiers are read from the graph extracted at 532abd56 (`graph_at`). If a claim's revision in the graph written to differs from the one at the commit, the run refuses.
+
+**Counts, second scratch copy** (/home/user/scr/b450/second, with `--reviewer-run 0382` and `--made-by` set to a builder-trial string):
+- 16 releases at revision 2, handed to run:0382 (records: afterwards and events).
+- 23 Evaluation lines written (23 `eval:` ids returned).
+- 16 check files, plus 16 strict versions in scratch/work2/check-files.
+- Evaluation.jsonl held 765 lines in all. The graph had never carried a run 0454 AgentRun, so that copy also holds the ingest of 54 new and 51 revised runs and one kept refusal Task from my 0454 attempt.
+- No seen instant in the real kept files, as before.
+
+**Command for the real write:**
+`python3 -m tools.decider.falsifier_checks --data /home/user/markets-data --commit 532abd56 --reviewer-run <run with its own challenge of revision 2, e.g. 0382> --made-by "<who runs it>" --scratch <new dir outside every repo> --handover <new dir outside every repo> --write`
+- The Markets tip must be committed. The writer refuses uncommitted code in the real graph, as it did in my first 0454 try.
+- The run named must be an AgentRun in the graph.
+
+**Tool calls by name** (this pass): Bash 11, Read 0, Write 0, Edit 0. The earlier pass was reported in the first hand-back.
