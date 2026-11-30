@@ -10941,3 +10941,22 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the 25; in their short groups in 1 to 10; no lead-in and no trade ended by the other side ends with nothing traded in the last 20
   seconds, while 13 to 23 of each 25 ended by the wait do; the star (the furthest read) often sits at a tie of plus or minus one and
   says little by itself. Two pictures opened by the main session read cleanly.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Your table that showed instances one thing or a different result brings me to my other research idea. We are coming up with these
+  singular strategies that work most of the time but not others. We need to start combining strategies together to make more complete
+  and stronger strategies. Just as a made up example, if we combine the exhaustion finding with one of the dipole findings from our
+  initial 32 list that helps explain why it works sometimes and not others is the key. We need to find out why most times bjt not all
+  and combine it with this part to explain all.the time. Does that make sense? Instead of 2 separate strategies, we combine the 2
+  related pieces into one full one. That's what we've been missing". DECIDED BY HIM, THE WAY THE RESEARCH WORKS FROM HERE: A FINDING THAT HOLDS MOST TIMES IS NOT LEFT AS ITS OWN STRATEGY. The times
+  it does not hold are taken out, the other findings and the readings of the 32 starting rules are laid on them to find what explains
+  them, and the two related pieces are joined into ONE fuller strategy; then again on what is still unexplained. ANSWERED: yes; and HIS MADE-UP
+  EXAMPLE WAS TRIED AT ONCE ON THE STORED DATA (a scratch read by the main session; every historic trade's start tick; the 20-second line and the 60-second
+  dipole each said relative to the trade; the trades of each direction in three equal groups by place by length, shortest | middle |
+  longest): BOTH AGAINST THE TRADE: ups 82 | 103 | 121, 73 | 102 | 146, 58 | 75 | 119 (2023-10-02, -03, -17); downs 85 | 98 | 140, 86 | 105 | 147,
+  82 | 100 | 158. THE 20-SECOND LINE AGAINST BUT THE DIPOLE WITH THE TRADE: ups 26 | 26 | 24, 31 | 33 | 15, 36 | 29 | 15; downs 24 | 41 | 19, 43 | 35 | 17, 32 | 23 | 10.
+  THE LINE WITH BUT THE DIPOLE AGAINST: ups 27 | 34 | 45, 34 | 48 | 51, 19 | 32 | 43; downs 35 | 49 | 45, 27 | 43 | 44, 34 | 57 | 39. BOTH WITH THE TRADE: ups 142 | 121 | 88, 158 | 117 | 83,
+  156 | 126 | 78; downs 143 | 95 | 90, 148 | 121 | 91, 121 | 88 | 57. READ AS IT STANDS: the dipole explains a part of the times the exhaustion finding does not hold (the
+  line against the trade goes with a trade that lasts, except where the dipole is with the trade), the same way on the three trade
+  days; it does not explain all of them. To be said beside it: the program's own rule for where a trade starts reads the 60-second
+  lean, so the dipole's side at a start is partly set by that rule. Builder 463 has the kept program by message, the same run, its
+  brief in git as sent (`run-plans/briefs-s36-20261130/run-0463-P13.md`): the pieces at every trade's start, a base finding and its exceptions each on
+  its own line, every second piece, the same on the other trade days, and a third piece.
