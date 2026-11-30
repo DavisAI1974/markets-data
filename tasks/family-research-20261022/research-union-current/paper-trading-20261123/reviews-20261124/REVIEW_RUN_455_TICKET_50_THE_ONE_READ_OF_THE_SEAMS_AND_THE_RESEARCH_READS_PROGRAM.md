@@ -1,8 +1,8 @@
-# Reviewer run 455 (Opus): ticket 50, the one read (the seams and the research read's program; then the plan of closing options)
+# Reviewer run 455 (Opus): ticket 50, the one read (the seams and the research read's program; the plan of closing options; the columns added to the sheet)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Reviewer run 455 (Opus): ticket 50, the one read of the seams and the research read's program
 
@@ -36,7 +36,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 Tool calls: Read 5, Grep 1, Bash 10 (1 refused).
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Reviewer run 455 (Opus): ticket 50, the one read, second part: the plan of closing options
 
@@ -84,3 +84,49 @@ Registering claims before step 2 does not separate the data. The claims are writ
 - **What code cannot hold:** which move's end O6c reads at a step line (research_steps.py placement, not located).
 
 Tool calls: Read 5, Grep 1, Bash 16 (1 refused), SubagentHandback 2.
+
+## Hand-back 3 of 3
+
+# Reviewer run 455 (Opus): ticket 50, the one read, third part: the columns added to the sheet
+
+The check file (b867567) gave 7 passed in 2.62s. No `after.` value comes from its own tick or earlier, and every column name begins `after.`. Three gaps remain: the feeder does not refuse `after-ticks-` files, the receipt does not say what "ticks between" counts, and the cache fixture reads whatever is on disk.
+
+## 1. The afterwards wall
+- **Quote changes come only from later ticks.** root/research_after.py:55-57 marks a change at index i+1 and takes the smallest one at or after it. The direction (61) compares the value at that change with the value at the tick itself.
+- **Run lines come only from later ticks.** Line 105 uses `searchsorted(..., 'right')`, so a line placed at the tick itself is skipped.
+- **Column names.** Line 198 refuses any column that does not begin `after.`.
+- **The feeder can still pick up the output.** Line 144 refuses an output folder inside `--rows` only. feed_rows.py:54-61 searches every file under whatever folder it is given, skips only a top folder named `_stretch`, and admits any file carrying the day tag. `after-ticks-20231002-part000.parquet` carries it. Case: `--rows X/rows`, `--out X/after`, and the feeder given `X` takes it as a stored layer. The feeder has no exclusion for `after-ticks-`.
+
+## 2. The gate
+- **Rows go through the gate.** The stored rows are read through `tape.rows_for_calculations` (154), for one trade day only (117, 151, 154).
+- **The move-steps facts do not.** They are read straight from parquet by `read_steps` (151). Facts with no received time are dropped with no count (73).
+- **"none inside the table" is honest.** The walk stops at `to_ns` (155). Lines known at or after the bound are placed at index n (91), and `placing_tick` (research_steps.py:159-171) returns n for those.
+
+## 3. Ticks between
+Line 189 computes `x - (a+i) - 1`, which is strictly between, and it counts only the ticks the gate passes, not sheet rows. The docstring (line 11) says "strictly between". The receipt (209-212) says neither "strictly" nor "ticks the gate passes".
+
+## 4. A run with no later line
+It gets the "none" word (107). A run whose next line is its end gets `ended`. The two are told apart.
+
+## 5. The seven checks
+- **The two second passes are independent.** Tests 101-110 and 113-144 use no function of `ra`.
+- **The cache fixture reads whatever is there now.** test_research_after.py:39 uses `/home/user/tmp-pytest/462-cache` if it exists, with no check of commit or bytes.
+- **Gaps in coverage:**
+  - `_naive_change` (94-98) does not model a change to or from no quote.
+  - Test 165-171 replaces `run` with a stub, so the whole-trade-day "none inside the table" output is never produced.
+  - Only part000 is read (76).
+- **My run left a folder.** It created `/home/user/tmp-pytest/462-cache` (00:42:29 UTC). I did not delete it; my own scratch folder is removed.
+
+## Open after this read
+- **Builder:**
+  - feed_rows.py:54-61: refuse `after-ticks-` and `after.`.
+  - research_after.py:209-212: write "strictly between, ticks the gate passes" in the receipt.
+  - research_after.py:73: count the dropped facts.
+  - test_research_after.py:39: pin the cache to commit 360fdaa by hash.
+  - test_research_after.py:94-98: cover the no-quote case.
+  - test_research_after.py:165-171: run the trade day whole once, not a stub.
+- **Main session:**
+  - delete `/home/user/tmp-pytest/462-cache`;
+  - decide whether the move-steps facts must also pass through the gate.
+
+Tool calls: Read 5, Grep 1, Bash 19 (1 refused), SubagentHandback 3.
