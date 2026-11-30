@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 470 (Sonnet): ticket 48, the outside columns, the rule readings, the kept reads
 
@@ -91,7 +91,7 @@ Branch b470 (from 36d7675), pushed to ccr-e06e2ba0-esr681; tip 881032c (a merge)
 
 I stay on this ticket for messages.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 470 (Sonnet): ticket 48, P5 and P6 (the pieces map, the tick-pair wording, the table reading at the start)
 
@@ -168,3 +168,79 @@ Commits on b470, pushed to ccr-e06e2ba0-esr681 (tip a5e074b): 4b77cfb (P5 and P6
 **Tool calls**: I did not keep a running count and have no exact figure to give against the 120 limit.
 
 I stay on this ticket for messages.
+
+## Hand-back 3 of 3
+
+# Builder run 470 (Sonnet): ticket 48, P7 to P9 (the combine re-run script, the pieces joined, the pre-birth of a trade)
+
+All three are pushed to ccr-e06e2ba0-esr681 (b470, tip ce6deb7, a merge). Commits: P7 code 0edd2d2 (merge; the change is the commit before it), P8 d3921b3, P9 9867ec9. I ran no whole trade day. P8 and P9 on the three trade days took 15 to 50 s each from stored files.
+
+**Checks**
+- P8: test_research_pieces_joined.py 4 passed, 44 s.
+- P9: test_research_prebirth.py, test_research_tail_reads.py and test_research_rules_pieces.py together 19 passed, 77 s. The tail and pieces files were re-run because P9 added `hump_frame_hump_before` to the tail columns and moved a helper out of the pieces program.
+- P7: 1 test, passed after failing first.
+- P8 and P9: each test file failed first because the module did not exist. P6a's test came after its code (reported earlier).
+- I did not re-run the combine test file this turn, so it is unchanged since 53 passed in the last hand-back. The `--rules-say` change to research_combine.py is covered only by the stubbed test.
+- Tool calls: I did not keep a running count and have no exact figure against the 120 limit.
+
+**P7** (`/home/user/out/combine2/run_all.sh`, outside git, not run; `bash -n` is clean)
+- It has 61 `step` lines, each one run. Each line appends `exit=<code> seconds=<n>` to `/home/user/out/combine2/chain.log`, and its own log goes in `combine2/logs/`.
+- Phase 1: each of the three trade days, each of the nine bases, then the marks run (`--marks 50,100,200,400,800`, depth 6 default). The base words are the stored receipts' `base_parts`, quoted, and all nine tags were checked against `parse_base` and `tag_of`.
+- Phase 2: the same runs again, with `--lay-order` set to the other two trade days' output folders. Phase 2 needs phase 1 of the other two days, so check chain.log before it. The script does not stop when a run fails.
+- Then a `view/<day>/afterwards/combine` link tree, then `research_read32 --rows-root combine2/view --out combine2/read32 --p2-moves`.
+- `TREE` defaults to /home/user/wt/b470; set it to your frozen copy if that is where you run from.
+- `--rules-say` was missing from the combine's command line, so I added it. Without it a run would only have found the table by the default path. Every run is given `--rules-say $R/<day>/afterwards/rules-say`.
+- Each day's runs write into the same `combine2/<day>/`, so the shared files (pieces, dispositions) are rewritten identically on each base.
+
+**P8** (`research_pieces_joined.py`, +190; command `--pieces-root <folder holding <day>/research-pieces-trades-<day>.csv> --out <folder>`)
+- Outputs: research-pieces-joined.csv (377 combinations), research-pieces-joined-trades.csv (5,715 lines), research-pieces-gaps.csv and research-pieces-first-exit.csv.
+- A piece speaks on the trade's side as follows. An entry piece counts at the tick before the start or at the start tick. A hold piece counts in any open part. An exit piece counts in any open part or at the end tick. This is a wider rule for exit than the "last part or end tick" of my P5 counts.
+- Combinations: 190 entry + exit, 131 entry + hold + exit, 42 hold + exit and 14 entry + hold. 107 of the 377 occur on all three trade days.
+- Whether the larger third is the same on all three days, over those 107:
+  - by ticks: 46 yes, 61 no
+  - by tape trades: 41 yes, 66 no
+  - by seconds: 38 yes, 69 no
+- The pairs with the most trades on all three days are hold + exit pieces. Examples: CX11 hold with CL06 close, 74, 72 and 93 trades; CX12 hold with CL06 close, 76, 90 and 69.
+  - By ticks the larger third is the longest on each day and the same on all three days.
+  - Examples: CX11 + CL06 close is 3|12|59, 6|9|57 and 7|13|73 (shortest, middle, longest); CX12 + CL06 close is 5|7|64, 2|23|65 and 7|15|47.
+- The gaps match your figures. The entry gap is 1,742, 1,820 and 1,624 trades, and the check counts it from the plain read of the stored table.
+  - Dipole at the start, within the entry gap, own / other / none: 841 / 872 / 29, 893 / 890 / 37 and 776 / 820 / 28. The totals for all trades are 869 / 896 / 29, 921 / 936 / 38 and 795 / 849 / 28.
+  - So the gap trades are nearly all trades, as the counts say.
+- The first exit piece on its side, after the start tick, falls in the trade's own parts as follows (2023-10-02 / 2023-10-03 / 2023-10-17):
+
+| Part | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---|---|---|
+| First | 1,375 | 1,427 | 1,319 |
+| Middle | 202 | 237 | 165 |
+| Last | 85 | 92 | 53 |
+| End tick | 4 | 4 | 3 |
+| None | 128 | 135 | 132 |
+
+  - The same lean on all three days: it is mostly in the first part.
+  - A trade went on for more than its own last third after it in 1,577, 1,664 and 1,484 trades, and in all three trade days this is the larger number in every third by ticks. For 2023-10-02 it is 440 shortest, 550 middle and 587 longest, and the other two days show the same order.
+
+**P9** (`research_prebirth.py`, +285)
+- Command: `--rows-root /home/user/out/rows --out <folder>`. It writes one trades table per day (the pre-birth line, for `afterwards/`), research-prebirth-laid.csv (19,493 lines) and research-prebirth-lean.csv (2,829 lines, the three trade days side by side).
+- Moments: the tick before the start; the start of the hump the trade began in; the start of the hump before that; the end of the trade before.
+- Momentum, named from the code's comments:
+  - the quote runs' `*_run_direction`, `*_run_distance` ("how far that run has gone so far") and `*_run_moves` ("how many moves that run has made so far"), for the bid and the ask
+  - the leg under way from `leg_direction` and `leg_steps` ("how many steps that leg has made so far")
+- The line is in four parts: (b) the trade before and its tail (the program's `tail_move`), (c) the pieces in the stretch, (d) the trade's own result fields.
+- Plain second reads match: the humps against the arcs, the tick-before-the-start dipole and exhaustion, the gap (1,329 of 1,794 at gap 0 on 2023-10-02), and the rules-say pieces in the stretch.
+- What leans the same way on all three trade days. In the lean file, a "yes" means the larger against-value is the same on every day. Counts for 2023-10-02 / 2023-10-03 / 2023-10-17, with "other" being against the trade's side:
+  - The dipole against the trade (`other`) at the tick before the start leans to the longest third by ticks: 324 / 285 / 247 (longest / middle / shortest), 344 / 286 / 259, 311 / 269 / 230. With the trade (`own`) it leans to the shortest: 333 against 270 longest, 353 against 280, 319 against 234.
+  - Kind of ending: at the tick before the start, both dipole sides lean to lead-in on all three days. With the dipole `other`, lead-in is 582, 604 and 551, other-side 214, 214 and 184, wait-out 60, 71 and 75. With `own`, lead-in is 726, 780 and 639, other-side 144, 150 and 144, wait-out 38, 39 and 50. So the share of other-side and wait-out endings is higher when the dipole is against the trade, and that is the same on all three days.
+  - The exhaustion line at the start leans the same way, with a smaller gap.
+  - When the trade before was on the other side, "dipole own" does not lean the same way on all three days by third (lean file: "no"). The same-side split shows the same lean as all trades, on fewer trades.
+- What is not a finding:
+  - A high 20-second flow sum, sold or bought before the start leans to lead-in endings at 0.85 to 0.89 on all three days. That is the busy-tape effect already known, so a high flow amount and a short trade go together.
+  - A 20-second "bought rose" or "sold rose" at the tick before the start leans to the trade's direction at 0.96 to 0.98. That is close to the program's own start rule.
+- Same on all three days: the readings with a "yes" are 155 of 272 against direction, 183 of 272 against third by ticks, and 245 of 272 against kind of ending, in "all trades". The remaining rows are a different lean on at least one day, or a tie.
+- I say nothing from a cell of fewer than every trade. The splits "the same side" and "the other side" are larger-count tables only; I read them as counts.
+- Quote-run direction at the tick before the start leans to lead-in endings on all three days. The leg under way leans to lead-in too. Neither leans the same way by third.
+
+**Open**
+- The main session's re-run per run_all.sh, then P3's read of the new orders.
+- A combine run would show the P6 listing's new `listed_without_a_place_because` column in the order CSV.
+
+I stay on the ticket for messages.
