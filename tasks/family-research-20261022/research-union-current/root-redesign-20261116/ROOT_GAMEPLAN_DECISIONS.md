@@ -11149,3 +11149,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   sent on by message, the same run, to ticket 50's open point on the platform's side (the question carries every offered entry's reading, not only two). LOOKED AT BEFORE CHOOSING, the tickets themselves: 20 waits on his
   word on what "passing" means; 40, 41 and 05 on his word on their done-lines; 45 and the rest of 44 are the close of the build; so of the tickets with no word needed, 44's two checks and 50's seam are what can
   be built this hour. The rest of the building starts with the next session.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Start agent groups and stay with tickets until completion". DONE AND HELD: builder 467 (ticket 44) and builder 464 (ticket 50, its last open point on the platform's side) were already out; started on these
+  words: builder 468 (tickets 24 and 36: a workflow file that starts a loop on a runner, built and NOT dispatched; a trigger from Frankie's own events that posts a task with its subgraph and budget, built
+  SWITCHED OFF; limits 90 tool calls, 900,000 tokens, 120 minutes; plan and brief in git before it starts; its reviewer and auditor are runs 465 and 466 by message). TAKEN AS, his to correct: both tickets
+  say "his word; then ... built and not dispatched / built switched off", and his words to start the groups and keep building are taken as that word FOR THE BUILDING ONLY; nothing built is dispatched,
+  scheduled or switched on, and his hold on runs stands. ALSO TAKEN AS HIS GO, to be started as the first act of the next session with a full budget and not in this one's last stretch: ticket 10 (a refuter
+  with a different brief, a finding for each ground of the decider and each of the 32 links; the reviewer, 60 tool calls and 800,000 tokens, as told to him before). NOT TAKEN FROM THESE WORDS, because each needs something only he can
+  say: 29 (WHO makes the gold set), 42 (it needs a paced run, which his hold stops), 20's "passing", the done-lines of 40, 41 and 05. EVERY RUN STAYS ON ITS TICKET UNTIL IT IS COMPLETE: the session is not closed while a run is out.

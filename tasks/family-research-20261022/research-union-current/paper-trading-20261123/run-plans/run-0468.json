@@ -1,0 +1,21 @@
+{
+ "run": 468,
+ "session": "session_017eY1WNkRMdj2EX6oigChRK",
+ "agent": "builder",
+ "model": "claude-sonnet-5-5",
+ "task": "tickets 24 and 36: a workflow file that starts a loop on a runner, built and not dispatched; a trigger from Frankie's own events that posts a task with its subgraph and budget, built switched off",
+ "written_before_the_run_started": true,
+ "max_model_calls": 90,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 90,
+ "max_tokens": 900000,
+ "max_wall_clock_s": 7200,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "the limits are figures it reports against, not a stop; it stays on its ticket and is sent on by message; only what is new or changed is tested; one check file at a time while the main session's chain is on the machine; never loosen a check; nothing it builds is dispatched, scheduled or switched on; its reviewer is run 465 and its auditor run 466, the runs of this session, sent on by message (Greg, 2026-11-30: no new plan, run or audit for a follow-up)",
+ "tickets": ["24", "36"]
+}
