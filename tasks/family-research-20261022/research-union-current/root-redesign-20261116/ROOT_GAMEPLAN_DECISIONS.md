@@ -10829,3 +10829,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the program's own trades); that this brings back the short or long split he had left out of the crypto work (`CLAUDE.md`), with
   winner and loser and the average line still out; his guess of which piece goes with which, to be written down BEFORE any picture is
   looked at; how many of each extreme.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "I tried to do this research a while ago but it got derailed". LOOKED BACK IN THIS FILE, WHERE IT STOPPED: (1) 2026-07-07, the
+  crypto picture "Kraken onset->exhaustion arcs REGROUPED BY TYPE" (`research/shape_s71/regroup2.py`, Markets `75b15fa`): the 20-second line
+  turned to the trade's own side, from before the trade's start (its onset) to after it, drawn as the mean of the trades of each kind
+  (short or long by the middle length, winner or loser); his words of that day: "look at the SHAPE of things ... MAP THE CURVE of it". (2)
+  2026-11-18, thirteenth session: brought to natural gas as the crypto and ng program; his words: "We will want to do our trades
+  individually and see how they seperate organically"; "Each trade should have its own exhaustion graph"; every trade's arc was to be
+  stored (`crypto-ng-arcs-<trade day>.parquet`). (3) THE FIRST RUN WAS WRONG DATA (made on a time grid) AND WAS DELETED with its 239 pages; the run made again
+  at the tick stored the line, its humps, the turns and the program's trades (`crypto-ng-tick/`), and he said of it "Don't apply that data
+  to the excel sheets until we discuss those first". (4) After that only 10 trade leg pictures and 40 program trade pictures a trade
+  day were drawn, and from 2026-11-23 the agent build took the sessions. SO: THE LINE IS STORED AT THE TICK FOR EVERY TRADE; THE PER-TRADE ARCS FILE NO LONGER EXISTS AND THE SHAPES
+  WERE NEVER LOOKED AT ON THE GOOD DATA. Held now as the next research, on ticket 48, so it is not set aside again. The "trade" of his July
+  picture is a trade of the program (its start to its end, up or down by its side, short or long by its length).
