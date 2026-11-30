@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 5
+## Hand-back 1 of 6
 
 P6 is pushed with its checks clean. Tool calls: Bash 9, Read 4, plus this hand-back. No model called, nothing written into markets-data or the real graph; checks used scratch clones at named commits.
 
@@ -51,7 +51,7 @@ python3 -m tools.kgraph.consolidate apply --read run:00NN --run run:00MM --cut b
 python3 -m tools.kgraph.consolidate status    (the read is finished when it shows "through the step")
 ```
 
-## Hand-back 2 of 5
+## Hand-back 2 of 6
 
 T1 to T8 are pushed to ccr-e06e2ba0-esr681 and their checks are clean. Both working copies, b484b and the old b484, are removed. The branch tip is 69d3a5d. No model was called and nothing was written into markets-data or the real graph.
 
@@ -118,7 +118,7 @@ python3 -m tools.kgraph.consolidate status
 
 **Tool calls in this stretch:** Bash 38, Read 8, Edit 0, Write 0, Grep 0, Glob 0, SubagentHandback 1.
 
-## Hand-back 3 of 5
+## Hand-back 3 of 6
 
 T9 is pushed to ccr-e06e2ba0-esr681 with its checks clean, and the working copy is removed. No model was called and nothing was written into markets-data or the real graph.
 
@@ -145,7 +145,7 @@ T9 is pushed to ccr-e06e2ba0-esr681 with its checks clean, and the working copy 
 
 **Tool calls for this message:** Bash 8, SubagentHandback 1. The earlier stretch's counts stand as in my last hand-back.
 
-## Hand-back 4 of 5
+## Hand-back 4 of 6
 
 C1 is pushed to ccr-e06e2ba0-esr681 and its checks are clean. The C1 commit is cb25c2c, and the pushed tip is the merge 9ce8713. The working copy is removed. No model was called, and nothing was written into markets-data or the real graph.
 
@@ -195,7 +195,7 @@ Before `apply-all`, runs 504 to 513 must be recorded as AgentRuns in the graph. 
 
 **Tool calls for this message:** Bash 15, Read 2, Write 2, SubagentHandback 1.
 
-## Hand-back 5 of 5
+## Hand-back 5 of 6
 
 C2 is pushed to ccr-e06e2ba0-esr681 and its checks are clean. The commit is 34bade5, and the tip is the same commit, since no merge was needed. The working copy is removed. No model was called and nothing was written into markets-data or the real graph.
 
@@ -231,3 +231,30 @@ C2 is pushed to ccr-e06e2ba0-esr681 and its checks are clean. The commit is 34ba
 Run take-all again on the same transcripts into `graph/reads`. The 28 parts already taken report "not overwriting" and are left alone. The other 16 should now be taken. I did not run this against the kept transcripts of runs 504 to 513.
 
 **Tool calls for this message:** Bash 12, Edit 0, Write 0, Read 0, SubagentHandback 1.
+
+## Hand-back 6 of 6
+
+Held. I pushed no more after your HOLD, and what ranks nothing is not committed either.
+
+**Pushed (both before the hold; both involve a ranking, so you may want them reverted)**
+- 60a563c (D3): a "lower line" section for same-file, same-date pairs in the brief.
+- 92cdfad (D2): `supersede(kind="state"|"correction")` lifts the date refusal for "correction". The edge records the kind.
+
+**Uncommitted in /home/user/wt/b484d** (nothing run on it; tests not yet adapted)
+- `consolidate.py`, `resolve.py`, `consolidate_driver.py` and `test_consolidate_driver.py` hold a half-built version of the new rule. Candidate pairs are A/B in claim-id order and no date is read. The kinds are correction, withdrawal and answer.
+- D4 (`--newest-for NNNN:K`) and `--allow-no-kind` for the second wave are in that same uncommitted `consolidate_driver.py`.
+- The commit step can be split to keep D4 and drop the rest.
+
+**Counts** (the listing half, which I have not built)
+- Applied SUPERSEDES links: 177, on a copy of markets-data's current graph.
+- Taken second-wave pairs not applied (readers 514 to 547, at 87b3647b): 425, from 185 files.
+- Estimate: 392 KB of blocks, so about 11 parts of 40,000 bytes.
+
+**Where order or choice between claims is made in `tools/kgraph/` (outside context.py)**
+- resolve.py:275-293, `_when`: a claim's date from `said_on` or the file name.
+- resolve.py:317-331, `supersede`: refuses a link whose new claim is dated earlier.
+- Old `candidates`, still in HEAD: it skips a claim dated later than the read's claim and sorts by date.
+- grounding.py:213-215, 286, 325: a claim with a SUPERSEDES link into it is marked "a later claim says otherwise" and not taken as evidence.
+- store.py:389-391: `check` reports the superseded claim as no longer addressable.
+- Not claims: signal_packet.py:230 (known-at by `knowledge_time` or `said_on`; the tick guard, untouched), extract.py:451 and :520 (newest hand-back statement and newest answer message), auditor_called.py:98 and :116 (newest line of a run), store.py:140 (latest revision).
+- Not scanned: verify.py, defend.py and outcome.py beyond a grep.
