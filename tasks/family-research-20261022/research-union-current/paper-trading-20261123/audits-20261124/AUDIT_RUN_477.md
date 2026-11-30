@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Performance auditor run 477
 
@@ -305,3 +305,200 @@ Scout, haiku-5-5, agent aea41a12fb6e72b7b.
 
 ## Open points
 - Two readers were given the same piece, L11028-L11110: 478 (its second) and 482 (its first).
+
+## Hand-back 2 of 2
+
+Added sections for the report of auditor run 477. The rows already written stand. No tool input of any of the eight transcripts below names 20231018 or 2023-10-18 in a path or command. Builder 475's first start touched only `/home/user/out/rows/20231002` and `MARKETS_PLANES_GIT=/home/user/planes.git` in its commands (27 commands). Reviewer 476 named `planes.git` in 1. The other six transcripts touched neither. No command in any of them is a `gh`, workflow-dispatch, curl or RunPod call. A text match for "gh" in builder 475's first start is a heredoc fragment, not a command. All figures come from `zcat … | jq -s` over `$P/transcripts/*.jsonl.gz`, from `$P/later-starts.jsonl`, and from the newest line of each run in `agent-runs.jsonl`. Replies are counted once per message.id. "Calls" excludes SubagentHandback. The plans of 475, 476 and 478 to 482 were in git before the first timestamps (c2f426da at 07:35:32 for 475 and 476, 9f97d0e4 at 07:44:10 for 478 to 482).
+
+## Run 475 (later parts: its third hand-back and its second start, audited as one run)
+
+The recorder holds the second start apart from the first, in `$P/later-starts.jsonl` with the transcript `run-0475.later-start-a3d8575ded3c34ba2.jsonl.gz`. The two starts used the same plan file, run-0475.json. Its report is `builder-20261124/BUILDER_RUN_475_SECOND_START_TICKET_42_THE_PASS_ON_REVIEWER_476S_SECOND_READ.md`.
+
+**Limits of run-0475.json, each against the sum of the two starts:**
+
+| Limit | Plan | First start, whole (agent aec5a3ef725f86f7f) | Second start (a3d8575ded3c34ba2) | Sum |
+|---|---|---|---|---|
+| model calls | 110 | 88 | 26 | 114, over by 4 |
+| tool calls | 110 | 88 (Bash 84, Read 3, one lowercase `bash` that failed) | 27 (Bash 24, Read 3) | 115, over by 5 |
+| tokens | 1,100,000 | harness 202,262 | harness 81,962 | 284,224 |
+| wall clock | 9,000 s | 3,351 s (07:43:21 to 08:39:13) | 264 s (08:44:05 to 08:48:28) | 3,615 s |
+| sub-agents | 0 | 0 | 0 | 0 |
+| workers | 1 | 1 | 1 | 1 |
+| retries | 0 | 0 | 0 | 0 |
+| graph writes | 0 | none shown | none shown | none shown |
+
+- **Transcript token figures (first start / second start / sum):**
+
+| Figure | First start | Second start | Sum |
+|---|---|---|---|
+| fresh | 180 | 52 | 232 |
+| cache-write | 310,840 | 73,305 | 384,145 |
+| cache-read | 10,749,633 | 1,543,591 | 12,293,224 |
+| output | 87,109 | 22,273 | 109,382 |
+
+- **Two limits passed:** the model-call and tool-call limits were passed by 4 and 5, counted over both starts. Each start alone is inside them.
+- **Lines against transcripts:** both lines match (88 replies and 88 calls with 3 hand-backs; 26 replies and 27 calls with 1 hand-back; the second start's wall clock is 263,560 ms in its line).
+- **Hand-backs:** the first start's third hand-back is at 08:39:12. The first start's two earlier hand-backs, 07:49:03 and 07:53:45, are in the earlier row.
+- **Third hand-back:** it lists commits 1f09eba (platform), 21d4f3e, ebccd77, 156e26f and da41749 (Markets). It reports 72 passed in 25 s on five check files.
+- **Second start's hand-back:** it reports R1 to R6 pushed (Markets 39bc0fa, platform 2a287d7), four check files 62 passed and 3 skipped, and nothing dispatched.
+- **Counts:** the transcript's counts for the first start are 38 calls with pytest, 8 with `git commit` and 10 with `git push`. For the second start they are 12 with pytest, 1 with `git commit` and 2 with `git push`.
+- **Spend:**
+  - First start: cache-read share 97.2%, 122,155 per reply, 1.0 calls per reply.
+  - Second start: cache-read share 95.5%, 59,369 per reply, 1.04 calls per reply.
+  - Largest results: first start 18,244 characters (Bash `sed` over trial.py and run.py, unchanged); second start 17,097 characters (Bash `grep` over `paper_platform/answers.py`).
+- **Spent to no use, by measured figure:**
+  - The first start's 45 calls after its second hand-back took 45.5 minutes (07:53:45 to 08:39:12).
+  - One `bash` call failed on the tool's name.
+  - The second start ran `test_row_feed_run.py` once by mistake. By its own hand-back it has one failure (`httpx` not installed) that is also there on the stashed tree.
+  - The second start could not identify the brief's fifth check file.
+  - What would have saved it: only the check-file name in the brief is shown by the transcripts. No saving is measured beyond that.
+- **Nothing dispatched or switched on:** no workflow, runner or model call appears in either transcript.
+
+## Run 476 (later part: its second hand-back)
+
+The transcript is `run-0476.jsonl.gz`, whole.
+
+**Limits of run-0476.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 50 | 24 |
+| tool calls | 50 | 25 (Bash 19, Read 5, Grep 1) |
+| tokens | 700,000 | harness 96,438 |
+| wall clock | 5,400 s | 3,120 s (07:49:41 to 08:41:41) |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 48, cache-write 158,348, cache-read 1,337,835, output 18,978.
+- **Line against transcript:** the line matches (24 replies, 25 calls, 2 hand-backs).
+- **Count stated against the transcript:**
+  - The second hand-back states "Bash 8" for this read, which matches.
+  - It states a total of 22 against the limit of 50, built on the first read's stated 14. The transcript's total is 25 (17 for the first read plus 8).
+  - This is the carry-over of the count error in the earlier row.
+- **What it ran:** two pytest calls in all, no commit and no push. The second read ran `test_paced_mailbox_workflow.py` (16 passed) and one put-back, reset with `git checkout -- .`.
+- **Spend:** cache-read share 89.4%, 55,743 per reply, 1.04 calls per reply. The largest result is 17,502 characters, unchanged.
+- **Spent to no use:** nothing found by a measured figure.
+
+## Run 478 (later pieces)
+
+The transcript is `run-0478.jsonl.gz`, 8 replies and 3 hand-backs.
+
+**Limits of run-0478.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 8 |
+| tool calls | 12 | 6 (Read) |
+| tokens | 500,000 | harness 240,707 |
+| wall clock | 2,400 s | 2,037 s (07:44:22 to 08:18:19) |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | 0 |
+
+- **Transcript tokens:** fresh 18, cache-write 325,532, cache-read 511,926, output 188,083. Cache-read share 61.1%, 63,991 per reply.
+- **Third piece:** L10401-10527 has 147 claims in its JSON message against 149 stated.
+- **Spent to no use:**
+  - Two of its replies on the first piece ended in a re-read of the same piece file and carried 18,423 and 22,778 output tokens (41,201 together) before any JSON.
+  - Its second piece (L11028-11110, 161 claims, 47,424 output tokens) is the piece run 482 had left unwritten.
+  - After the idle gap from 07:52 to 08:15 the first reply's cache-write was 182,716 against a cache-read of 4,438. The context was written again.
+
+## Run 479 (later pieces)
+
+The transcript is `run-0479.jsonl.gz`, 7 replies and 3 hand-backs.
+
+**Limits of run-0479.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 7 |
+| tool calls | 12 | 5 (Read) |
+| tokens | 500,000 | harness 225,806 |
+| wall clock | 2,400 s | 2,049 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | 0 |
+
+- **Transcript tokens:** fresh 16, cache-write 288,367, cache-read 434,259, output 179,934. Cache-read share 60.1%, 62,037 per reply.
+- **Third piece:** L10528-10626 has 123 claims in its JSON message and 123 stated.
+- **Spent to no use:**
+  - One reply of 57,333 output tokens ended in a Read of another run's plan, run-0478.json.
+  - After the idle gap the first reply's cache-write was 166,620 against a cache-read of 4,438.
+
+## Run 480 (later pieces)
+
+The transcript is `run-0480.jsonl.gz`, 6 replies and 3 hand-backs.
+
+**Limits of run-0480.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 6 |
+| tool calls | 12 | 4 (Read) |
+| tokens | 500,000 | harness 236,291 |
+| wall clock | 2,400 s | 2,051 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | 0 |
+
+- **Transcript tokens:** fresh 14, cache-write 332,982, cache-read 334,086, output 190,746. Cache-read share 50.1%, 55,681 per reply.
+- **Third piece:** NEXT_SESSION_START_20261130AN.md L1-95 has 168 claims in its JSON message against 149 stated. Its note says lines 66 and 93-94 were inferred.
+- **Spent to no use:** after the idle gap the first reply's cache-write was 175,326 against a cache-read of 4,438. No other measured waste.
+
+## Run 481 (later pieces)
+
+The transcript is `run-0481.jsonl.gz`, 6 replies and 3 hand-backs.
+
+**Limits of run-0481.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 6 |
+| tool calls | 12 | 4 (Read) |
+| tokens | 500,000 | harness 199,354 |
+| wall clock | 2,400 s | 1,962 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | 0 |
+
+- **Transcript tokens:** fresh 14, cache-write 288,801, cache-read 342,826, output 156,073. Cache-read share 54.3%, 57,138 per reply.
+- **Third piece:** NEXT_SESSION_START_20261130AN.md L96-122 has 60 claims in its JSON message against 59 stated.
+- **Corrections:** its third hand-back corrects the L11111-11185 count to 174 (the transcript has 174) and the L10944-11027 count to 143 (the transcript has 143).
+- **Spent to no use:** after the idle gap the first reply's cache-write was 170,035 against a cache-read of 4,438.
+
+## Run 482 (later pieces)
+
+The transcript is `run-0482.jsonl.gz`, 7 replies and 4 hand-backs.
+
+**Limits of run-0482.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 7 |
+| tool calls | 12 | 4 (Read) |
+| tokens | 500,000 | harness 222,327 |
+| wall clock | 2,400 s | 1,962 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | 0 |
+
+- **Transcript tokens:** fresh 18, cache-write 398,970, cache-read 474,292, output 179,098. Cache-read share 54.3%, 67,756 per reply.
+- **Fourth piece:** FURTHER_RESEARCH_LIST.md L1-68 has 72 claims in its JSON message and 72 stated.
+- **Spent to no use:**
+  - Its first piece (L11028-11110) was composed in its thinking and none of it was written. The reply at 07:49:24 has 85,473 output tokens, and its only blocks are an empty thinking block and a SubagentHandback call of 301 characters. That is 47.7% of the run's 179,098 output tokens. Scout 478 read the same piece again at 47,424 output tokens.
+  - After the idle gap the first reply's cache-write was 193,255 against a cache-read of 4,438.
+- **What would have saved it:** the only measured fact is that the reply holds no text block. The coordinator's correction ("write the JSON as the visible text") came after that reply.
+
+## Note on all five scouts (478 to 482)
+
+The wall clock of each is mostly the 23 minutes between 07:52 and 08:15 or 08:16, while it waited for its next message. The hand-backs state tool calls that match each transcript's Read count.
+
+## My own tool calls
+
+Read 2 and Bash 19 so far, 21 of 30. The count includes the earlier part of this run.
