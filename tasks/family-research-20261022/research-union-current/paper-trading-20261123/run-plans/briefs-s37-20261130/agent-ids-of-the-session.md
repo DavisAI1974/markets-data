@@ -21,7 +21,7 @@
 | 489 | builder | 50 (every research piece an entry of the register) | ad20f01cb69dc7f77 | |
 | 490 | reviewer | 50 | adc05f9badc923ec3 | |
 | 491 | builder | 20 | a867d25c5a3f37336 | |
-| 492 | reviewer | 20 | NOT STARTED | |
+| 492 | reviewer | 20 | a08e261c247461af2 | |
 | 493 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0493.json) | a58bee0e45abfff2d | |
 | 494 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0494.json) | ae33c161f1a7e0ba1 | |
 | 495 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0495.json) | aace617c83cc8a26c | |
@@ -43,3 +43,38 @@
 | 511 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0511.json) | a9313bada83615e2b | |
 | 512 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0512.json) | aeb24600a1fcc1ff2 | |
 | 513 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0513.json) | a42a5b56a73b9bbd6 | |
+| 514 to 547 | consolidation readers | 28, 46 (reads 493 to 503, 143 parts) | /home/user/h/cons4-ids.txt, copied below | |
+| 514 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0514.json) | a6d14c6e78c4c5176 | |
+| 515 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0515.json) | aeeb16447b85190d6 | |
+| 516 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0516.json) | a0d6f390bb4574b7d | |
+| 517 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0517.json) | a38f34e47582612e0 | |
+| 518 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0518.json) | a95cdc06d8150764d | |
+| 519 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0519.json) | a48e0e0ebd7800cbe | |
+| 520 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0520.json) | a4de7f28df06bf70e | |
+| 521 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0521.json) | ad7f219525decf682 | |
+| 522 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0522.json) | a3788050980896183 | |
+| 523 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0523.json) | abb9ab4278efe02f1 | |
+| 524 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0524.json) | a3a710ae6d515db4f | |
+| 525 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0525.json) | a9b2eb498d8fd077d | |
+| 526 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0526.json) | a0be24ba48c2ad1e0 | |
+| 527 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0527.json) | a881d4ac3cd2b1a25 | |
+| 528 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0528.json) | ae15f6e056cacd022 | |
+| 529 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0529.json) | a2c00ccafbee6d55e | |
+| 530 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0530.json) | a67456dbb472bcb36 | |
+| 531 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0531.json) | a10affca71a3f3f4a | |
+| 532 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0532.json) | ab042bee5e7378098 | |
+| 533 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0533.json) | a8ac9714adac1bae8 | |
+| 534 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0534.json) | a7b3f99431368c843 | |
+| 535 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0535.json) | ac2164222a34d2faa | |
+| 536 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0536.json) | a8515999980ec8cf7 | |
+| 537 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0537.json) | aff12d0bd623e122c | |
+| 538 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0538.json) | ad1f25d77226669ae | |
+| 539 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0539.json) | ac4353edd07a0a75c | |
+| 540 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0540.json) | a621d0f2b55e94669 | |
+| 541 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0541.json) | a08ca7996b29c7675 | |
+| 542 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0542.json) | aacaf990949c044bb | |
+| 543 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0543.json) | abd996b2e1ca811b1 | |
+| 544 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0544.json) | aac896f0a19e20c79 | |
+| 545 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0545.json) | accb0ef9e921382e3 | |
+| 546 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0546.json) | a789cd45affe9fe92 | |
+| 547 | consolidation reader | 28, 46 (its parts: cons4-deal/reader-run-0547.json) | a703f1f3fbe13262c | |
