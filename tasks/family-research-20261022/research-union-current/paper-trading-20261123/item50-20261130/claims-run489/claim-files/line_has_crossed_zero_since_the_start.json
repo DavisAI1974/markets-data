@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:entry:line_has_crossed_zero_since_the_start",
+ "hypothesis": "The entry line_has_crossed_zero_since_the_start (piece 21 (hold), kind hold) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry line_has_crossed_zero_since_the_start reads calc-research_columns.exhaustion_20s, run.opening_tick, run.line_signs_since_the_opening_tick at the tick, and says: stay where the 20-second line has had the other sign at any tick since the trade's opening tick (read from the signs it has had since, not from its sign now against its sign then), no reading otherwise; the line at the start and now in the reading. a trade still open after the line has crossed zero is held longer than one that ended before it.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "the long trades are the ones still open when the line crosses zero; the short ones end before it does: shortest third inside the same hump / later 204/80, 201/101, 189/78 (ups), longest 12/272, 25/277, 19/248. A hump seldom runs past 20 seconds, so a trade longer than that nearly has to outlast its hump",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "no difference in how long trades last after the line has crossed zero, on another trade day",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 10990,
+   "line_end": 10990,
+   "quote": "THE LONG TRADES ARE THE ONES STILL OPEN WHEN THE LINE CROSSES ZERO",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}

@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:entry:quote_run_goes_on_with_the_larger_size",
+ "hypothesis": "The entry quote_run_goes_on_with_the_larger_size (piece 13, kind entry) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry quote_run_goes_on_with_the_larger_size reads rows.best_bid_size, rows.best_ask_size, calc-quote_runs.bid_run_direction, calc-quote_runs.ask_run_direction at the tick, and says: up where the best bid's run is going up with the bid's size larger, down where the best ask's run is going down with the ask's size larger, no reading otherwise; both sizes and both run directions in the reading. a run going the way of its own larger size goes on to another step more often than it ends.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "a quote run in progress goes on rather than ends when the size at its own quote is the larger: best bid run up, bid larger went on at 66,538 and ended at 34,675, ask larger 81,173 and 162,570; best ask run down, ask larger 72,059 and 32,738, bid larger 86,342 and 169,977 (trade day 2023-10-02). The runs that open the spread mostly mark the step's own tick and are not read here",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "such runs end as often as they go on, or they end more often on another trade day",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 10850,
+   "line_end": 10850,
+   "quote": "WHETHER A RUN IN PROGRESS GOES ON: best bid, run up: bid's size larger, went on at",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}

@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 489 (Sonnet): ticket 50, every research piece an entry of the options register
 
@@ -53,7 +53,7 @@ Pushed to `ccr-e06e2ba0-esr681`; tip is merge `5562c1f`. Two commits of mine: `1
 
 Tool calls by name: Bash 33, Read 12, Write 1, Edit 0, Grep 0, Glob 0; about 46 in all, counted by hand, so approximate (limit 130).
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 489 (Sonnet), second pass: reviewer 490's U1 to U8, ticket 50
 
@@ -84,3 +84,39 @@ Open points:
 Working copy `/home/user/wt/b489` and my scratch folders are removed. The `/home/user/wt/paper-trading-platform` link was already there, so I left it.
 
 Tool calls by name: Bash 22, Read 1, Edit 0, Write 0.
+
+## Hand-back 3 of 3
+
+# Builder run 489 (Sonnet): W1, the registration of the 76 claims as one kept command
+
+Pushed to `ccr-e06e2ba0-esr681`. My commits are `3185b77` (the command and its check) and `b41a31b` (the manual's paragraph in `tools/README_AGENT_PROGRAM.md`). The merged tip is `8e43eff`, which contains both. The working copy is removed.
+
+## The command
+`python3 -m tools.decider.closing_pieces register-claims --data <markets-data> [--graph-dir <scratch graph>] --run run:0489 --platform <platform> --out <folder>`
+- **Code:** it is `register_claims()` plus `main()` in `tools/decider/closing_pieces.py`. Registration is `tools/kgraph/defend.register`, with no copy of it.
+- **Refusals:** it exits 2, writes nothing and prints the reason in two cases.
+  - The checkout has uncommitted changes to `closing_pieces.py` or `closing_options.py`.
+  - The run is not an AgentRun of that graph. It never writes a run node itself.
+- **Stamp:** it prints the code commit, the file's sha256 and the platform commit it stamps.
+- **Output:** it writes the claims file `claims-ticket50-run489.json`, `claim-files/` and `register-output.jsonl` (one line a claim) into `--out`. It prints `registered N revised N unchanged N refused N` and exits 1 if any claim is refused.
+- **Graph written:** with no `--graph-dir` it writes the real graph.
+
+## The check
+`tests/agent_program/test_closing_pieces_register_claims.py` runs on a scratch copy of the graph taken from markets-data commit `c4495d2a` with `git archive`. It uses the real markets-data and platform checkouts. The failing check first: the command did not exist, and 3 of 3 failed. Once it did, 3 passed in 39 s.
+- A run not in the graph (`run:9999`) is refused, and the graph's digest is unchanged with no `--out` folder made.
+- 76 registered, 0 refused. The claims file, the claim files and the output lines are all 76, and each claim's `code_commit` is the checkout's HEAD.
+- A second run prints `unchanged 76, registered 0` and the graph's digest is unchanged.
+- A checkout with an uncommitted change to either file is refused. This one runs against a small temporary git repo holding copies of the two files, one of them edited.
+- **Scratch run node:** at `c4495d2a`, `run:0489` did NOT stand in the graph. The check ran the graph's own `agent_runs` ingest on the scratch copy first (a `# change:` in the check). The ingest wrote `run:0489` from `agent-runs.jsonl`; the check wrote no node itself.
+
+## Exact line for the real graph
+First load run 489 into the real graph:
+`python3 -m tools.kgraph.ingest_agent_runs --data /home/user/markets-data`
+Then, from a Markets checkout with `closing_pieces.py` and `closing_options.py` committed at the tip:
+`python3 -m tools.decider.closing_pieces register-claims --data /home/user/markets-data --run run:0489 --platform /home/user/paper-trading-platform --out <a folder in markets-data>`
+
+## Open
+- The command stamps the HEAD of the checkout it runs from. The graph's own cited-line and rule checks read markets-data and the platform as they stand then; the earlier scratch registration used the platform at `2a287d7`.
+- I did not rerun the old 11 checks of `test_closing_options.py`; nothing under them changed.
+
+Tool calls by name: Bash 8, Read 0, Edit 0, Write 0.

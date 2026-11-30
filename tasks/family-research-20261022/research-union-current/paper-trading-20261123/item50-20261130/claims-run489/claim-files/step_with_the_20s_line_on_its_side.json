@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:entry:step_with_the_20s_line_on_its_side",
+ "hypothesis": "The entry step_with_the_20s_line_on_its_side (piece 15 (basis of the lead O6a), kind entry, exit) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry step_with_the_20s_line_on_its_side reads calc-move_steps-facts.move, calc-move_steps-facts.fact, calc-move_steps-facts.direction, calc-research_columns.exhaustion_20s at the tick, and says: entry form: up or down where steps of a quote's run first known at this tick agree on one side and the 20-second line is on that side; exit form (a trade open): close where a quote's run steps against the trade with the line on the step's side, stay otherwise. the move goes on from a step more often where the line is on the step's side than where it is not.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "at a step of a quote's run the 20-second line on the step's side goes with the move going on: the same way in all twelve cell-days; the 60-second dipole in eleven of twelve, less strongly. No stored column parts the two results at the step's own tick",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "the move goes on as often with the line off the step's side as with it on, on another trade day or in a cell",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 10604,
+   "line_end": 10604,
+   "quote": "with the line on the step's side the move went on at more of the lines",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}

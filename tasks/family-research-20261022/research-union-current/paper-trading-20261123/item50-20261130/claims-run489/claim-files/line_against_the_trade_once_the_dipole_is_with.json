@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:entry:line_against_the_trade_once_the_dipole_is_with",
+ "hypothesis": "The entry line_against_the_trade_once_the_dipole_is_with (piece 16 (exit), kind exit) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry line_against_the_trade_once_the_dipole_is_with reads calc-research_columns.exhaustion_20s, calc-research_columns.dipole_60s at the tick, and says: close where the 20-second line is against the trade and the 60-second dipole is with it, stay where it is not, no reading with an empty line; both lines in the reading. a trade in this state ends soon after, and the quote's next change goes against the trade.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "the line back against the trade once the dipole is with it is the sign it is over: at 200 ticks, ended / still open 19/9, 26/12, 18/8 (ups; the downs alike); at 400 ticks 12/2, 10/0, 16/1. The stored program ends its trades on turns of the same line, so the reading is also laid against what the quote did next",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "trades in this state go on as long as the others, or the quote goes on the trade's way after it",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 11013,
+   "line_end": 11013,
+   "quote": "THE LINE AGAINST THE TRADE WHILE THE DIPOLE IS WITH IT is where trades end",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}

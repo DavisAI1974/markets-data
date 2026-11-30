@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:entry:bid_run_direction_word",
+ "hypothesis": "The entry bid_run_direction_word (piece 14 (bid), kind entry) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry bid_run_direction_word reads calc-quote_runs.bid_run_direction at the tick, and says: up where the run of the best bid is going up, down where it is going down (the down is a widening beyond the record, kept as an option to test), no reading with no direction; no exhaustion-line base is read. a price move up follows a best bid run going up where the 20-second line agrees (the record's ups under that base); the down is tested beside it, with no record that it moves anything.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "the direction of the run of the best bid is a second piece under the exhaustion-line base: for the ups it moves 174 of 277, 49 of 133 and 51 of 114 on the three research trade days. THE RECORD (decisions 11307): the two quote-run direction words STAND FOR THE UPS UNDER THE EXHAUSTION-LINE BASE ONLY; for the downs by ticks they move nothing. This entry reads no exhaustion-line base and says so: it says the word at every tick, up or down, and is offered as an option to be tested (Greg, 2026-11-30)",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "the run's word moves no more of the trades than the base alone on another trade day, or it moves them the other way; or the down moves nothing, as the record says by ticks",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 11307,
+   "line_end": 11307,
+   "quote": "THE TWO QUOTE-RUN DIRECTION WORDS STAND FOR THE UPS UNDER THE EXHAUSTION-LINE BASE ONLY",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}

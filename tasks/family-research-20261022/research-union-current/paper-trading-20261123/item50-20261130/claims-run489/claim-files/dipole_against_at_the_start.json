@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:entry:dipole_against_at_the_start",
+ "hypothesis": "The entry dipole_against_at_the_start (piece 22 (hold), kind hold) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry dipole_against_at_the_start reads calc-research_columns.exhaustion_20s, calc-research_columns.dipole_60s, run.opening_tick at the tick, and says: stay where the 60-second dipole at the trade's opening tick was against the trade, no reading otherwise; the line's value at the start is in the reading, not in the saying. a trade begun with the dipole against it is held more ticks than one begun with the dipole on its side.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "length in ticks with the line and the dipole (both against the trade at its start: shortest | middle | longest 91|95|120, 91|105|125, 79|70|103, ups): the dipole's side holds in ticks and the line adds little once the tape's speed is taken out. This is the reading of O3c (the dipole against the trade, read NOW at an open trade, entry and hold) told by length and read AT THE TRADE'S OPENING TICK: the same dipole, read at the start; the line's side at the start is carried in the reading",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "the dipole's side at the start tells nothing of the ticks held on another trade day",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 11004,
+   "line_end": 11004,
+   "quote": "what stays is THE DIPOLE'S SIDE: against the trade goes with more ticks before the end",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}

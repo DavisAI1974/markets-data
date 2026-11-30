@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:entry:ticks_held_since_the_start",
+ "hypothesis": "The entry ticks_held_since_the_start (piece 17 (a measure), kind hold) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry ticks_held_since_the_start reads run.ticks_held_since_the_opening_tick at the tick, and says: no reading, always: the ticks held since the opening tick are carried in the reading (a measure, not a saying); no count of ticks is a rule. the count of ticks held, read with the other pieces, tells a decider something of how long the trade goes on; it says nothing alone.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "there is no number of ticks after which a trade is safe: half the trades end by 211 to 231 ticks; of those open at 50 ticks about five in six reach 100; at 800 about one in four reach 1,600. So no count is made a rule and the entry is a MEASURE handed to the deciders, not a saying",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "the ticks held add nothing to the other pieces in telling how many more ticks the trade is held, on another trade day",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 11009,
+   "line_end": 11009,
+   "quote": "SAFE: half the trades end by 211 to 231 ticks; of those open at 50 ticks about five in six reach 100",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}

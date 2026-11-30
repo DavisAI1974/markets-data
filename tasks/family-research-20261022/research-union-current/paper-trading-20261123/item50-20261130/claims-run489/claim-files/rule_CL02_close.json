@@ -1,0 +1,51 @@
+{
+ "claim_key": "ticket50:entry:rule_CL02_close",
+ "hypothesis": "The entry rule_CL02_close (CL02 close, kind exit) gives, at a tick, the saying its columns call for.",
+ "exact_claim": "The entry rule_CL02_close reads journal.signal.rule, journal.signal.action, journal.signal.trade_id at the tick, and says: close where the journal holds the rule's close for the open trade of this rule at this tick, stay where it does not, no reading for a trade of another rule. the entry says what CL02's own file says: its opening or its close, read from the journal's signal row at the tick.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+ "mechanism": "CL02's own written close, kind exit by its rule file's own words (CLOSES WHEN RIGHT: at the run's first step back. | CLOSES WHEN WRONG: at the run's third step.); built from paper_platform/rules/CL02.json by tools/decider/research_rules_pieces.py:66-93 RECORD BESIDE THE ENTRY (not a gate): THE 32 RULES FIRE 44,220 TIMES on trade day 2023-10-02, 35,615 of them while a historic trade is open (decisions 11264-11272)",
+ "alternatives": [
+  "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+  "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+ ],
+ "falsifiers": [
+  {
+   "observation": "the journal holds a signal row of CL02 at a tick where the entry says no reading or stay, or the entry says up, down or close with no such row",
+   "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+  },
+  {
+   "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+   "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/closing_pieces.py",
+ "code_commit": "8e43eff5f66b7894b78a4ecccc68cf1353aec529",
+ "artifact_sha256": "445482cd366ec3987ae6c81ef79791be388cdda5459a8fd67205d4c52bddb4cd",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "the research counted the rules' firings on the three research trade days (cited lines; for CX03, CX04, CX11, CX12, CX13 and CX14 the counts and their status are in the entry's mechanism, as record and not as a gate); no paper outcome of this entry has been seen, none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "rule",
+   "rule_id": "CL02",
+   "commit": "2a287d778e7f5ca9db6c8d80261972669a126dd5",
+   "quote": "WHEN: the same moment as CL01."
+  },
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 11264,
+   "line_end": 11264,
+   "quote": "THE 32 RULES FIRE 44,220 TIMES in the trade day",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "builder run 489"
+}
