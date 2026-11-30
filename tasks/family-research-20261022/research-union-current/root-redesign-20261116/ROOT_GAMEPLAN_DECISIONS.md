@@ -10960,3 +10960,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   lean, so the dipole's side at a start is partly set by that rule. Builder 463 has the kept program by message, the same run, its
   brief in git as sent (`run-plans/briefs-s36-20261130/run-0463-P13.md`): the pieces at every trade's start, a base finding and its exceptions each on
   its own line, every second piece, the same on the other trade days, and a third piece.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), having looked at two of the pictures: "I don't know if it will hold up but I already see what I thought i would with your 2 renders. See the
+  tails? The short duration has very little lchange on the y axis as opposed to the long". COUNTED AT ONCE ON EVERY PICTURED TRADE (the main session; a scratch read of the arcs tables; how far the line
+  moves after the trade's start to the picture's end, highest read minus lowest, the scale running 0 to 2): THE LINE MOVES 1.0 OR MORE IN THE TAIL in 22 and 23 of the 25
+  longest lead-ins (downs, ups; 2023-10-02), 20 and 21 (2023-10-03), 20 and 19 (2023-10-17), against 2 and 4, 3 and 6, 10 and 10 of the 25 shortest
+  lead-ins; in 25 and 25, 24 and 23, 25 and 24 of the longest trades ended by the other side, against 6 and 5, 6 and 10, 6 and 4 of their
+  shortest. (The trades ended by the wait are none of them short: 15 to 21 of their "shortest" 22 to 25 also move 1.0 or more.) SO WHAT HE SAW HOLDS on the three trade days.
+  SAID BESIDE IT: the long tails are four to seven times longer in seconds (the middle tail 72 to 92 seconds against 10 to 20), and more time is
+  more movement. On an equal footing, THE FIRST TEN READS AFTER THE START, the long ones move LESS (the middle of the 25: lead-ins long 0.18, 0.20; 0.16, 0.22; 0.12, 0.18
+  against lead-ins short 0.31, 0.35; 0.28, 0.31; 0.35, 0.32): just after its start a trade that lasts has a line that holds, and swings
+  later; a trade that ends at once has a line already moving. A lead, to be laid properly as a piece that can be read as time moves.
