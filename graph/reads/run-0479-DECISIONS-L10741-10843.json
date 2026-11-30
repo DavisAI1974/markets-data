@@ -1,0 +1,1968 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@dec328955c#L10741-L10843",
+   "claims": [
+    {
+     "line_start": 10741,
+     "line_end": 10741,
+     "quote": "Just make sure that the workbook doesn't have anything that your files don't",
+     "text": "Greg said: make sure the workbook does not have anything that the daily files do not.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "ROOT_dipoles_pinned.xlsx"
+     ]
+    },
+    {
+     "line_start": 10741,
+     "line_end": 10742,
+     "quote": "every cell of `ROOT_dipoles_pinned.xlsx` for the three research trade days against the daily files",
+     "text": "Every cell of ROOT_dipoles_pinned.xlsx was checked, read-only, for the three research trade days against the daily files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ROOT_dipoles_pinned.xlsx"
+     ]
+    },
+    {
+     "line_start": 10743,
+     "line_end": 10743,
+     "quote": "THE WORKBOOK HOLDS NOTHING THE DAILY FILES DO NOT.",
+     "text": "The check found the workbook holds nothing the daily files do not.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ROOT_dipoles_pinned.xlsx"
+     ]
+    },
+    {
+     "line_start": 10742,
+     "line_end": 10743,
+     "quote": "the sheets of 2023-10-18 NOT opened: the test trade",
+     "text": "The sheets of the test trade day 2023-10-18 were not opened, so that fourth of the workbook is not checked.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ROOT_dipoles_pinned.xlsx",
+      "2023-10-18"
+     ]
+    },
+    {
+     "line_start": 10743,
+     "line_end": 10744,
+     "quote": "741 / 833 / 741 lines, each of the 25",
+     "text": "The dipoles sheet has 741 / 833 / 741 lines across the three research trade days, each of the 25 columns.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dipoles"
+     ]
+    },
+    {
+     "line_start": 10744,
+     "line_end": 10744,
+     "quote": "columns the same on every line as `renders/dipoles-pinned-<day>.parquet`",
+     "text": "Each of the 25 dipoles columns is the same on every line as renders/dipoles-pinned-<day>.parquet.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "renders/dipoles-pinned-<day>.parquet"
+     ]
+    },
+    {
+     "line_start": 10744,
+     "line_end": 10745,
+     "quote": "the Eastern clock time of the stored",
+     "text": "The born_eastern column is the Eastern clock time of the stored native_birth_ns.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "born_eastern",
+      "native_birth_ns"
+     ]
+    },
+    {
+     "line_start": 10745,
+     "line_end": 10745,
+     "quote": "9,525 / 10,577 / 8,619 lines, every peak a row of the daily files",
+     "text": "The peaks sheet has 9,525 / 10,577 / 8,619 lines, and every peak is a row of the daily files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "peaks"
+     ]
+    },
+    {
+     "line_start": 10745,
+     "line_end": 10745,
+     "quote": "every peak a row of the daily files; `high_eastern` is that row's received",
+     "text": "The high_eastern column is the received time of that row.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "high_eastern"
+     ]
+    },
+    {
+     "line_start": 10746,
+     "line_end": 10746,
+     "quote": "`bought_minus_sold_at_high` is `flow_bought_20s` minus `flow_sold_20s` of `calc-flow_peak` on that row, as a size",
+     "text": "The bought_minus_sold_at_high value is flow_bought_20s minus flow_sold_20s of calc-flow_peak on that row, as a size.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "bought_minus_sold_at_high",
+      "calc-flow_peak"
+     ]
+    },
+    {
+     "line_start": 10746,
+     "line_end": 10747,
+     "quote": "`story_ended_by` are `side` and `ended_by` of `calc-peak_links-facts`: the same on every line.",
+     "text": "The peak_side and story_ended_by columns are the side and ended_by of calc-peak_links-facts, the same on every line.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "calc-peak_links-facts"
+     ]
+    },
+    {
+     "line_start": 10747,
+     "line_end": 10748,
+     "quote": "written from was deleted on 2026-11-18; every value in them is still in the daily files.",
+     "text": "The index the peaks sheets were first written from was deleted on 2026-11-18, and every value in them is still in the daily files.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-18",
+     "mentions": [
+      "peaks"
+     ]
+    },
+    {
+     "line_start": 10748,
+     "line_end": 10748,
+     "quote": "`crypto and ng`: 1,794 / 1,895 / 1,672",
+     "text": "The crypto and ng sheet has 1,794 / 1,895 / 1,672 lines across the three research trade days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "crypto and ng"
+     ]
+    },
+    {
+     "line_start": 10749,
+     "line_end": 10749,
+     "quote": "each of the 20 columns the same on every line",
+     "text": "Each of the 20 crypto and ng columns is the same on every line.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "crypto and ng"
+     ]
+    },
+    {
+     "line_start": 10749,
+     "line_end": 10749,
+     "quote": "the same on every line: 15 from `crypto-ng-tick-program-trades`,",
+     "text": "Fifteen of the crypto and ng columns come from crypto-ng-tick-program-trades.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "crypto-ng-tick-program-trades"
+     ]
+    },
+    {
+     "line_start": 10749,
+     "line_end": 10750,
+     "quote": "20-second line at the read `onset_read_20s`,",
+     "text": "The exhaustion_20s_at_start column comes from the stored 20-second line at the read onset_read_20s.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s_at_start",
+      "onset_read_20s"
+     ]
+    },
+    {
+     "line_start": 10750,
+     "line_end": 10750,
+     "quote": "`bought_price` and `sold_price` the price of the tape trade at the start or the end,",
+     "text": "The bought_price and sold_price columns are the price of the tape trade at the start or the end.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "bought_price",
+      "sold_price"
+     ]
+    },
+    {
+     "line_start": 10751,
+     "line_end": 10751,
+     "quote": "`picture` a file stored in `trade-renders/`",
+     "text": "The picture column is a file stored in trade-renders/.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "trade-renders/"
+     ]
+    },
+    {
+     "line_start": 10751,
+     "line_end": 10751,
+     "quote": "`start_eastern` the clock time of the stored onset",
+     "text": "The start_eastern column is the clock time of the stored onset.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "start_eastern"
+     ]
+    },
+    {
+     "line_start": 10751,
+     "line_end": 10752,
+     "quote": "A decimal was taken as the same to the",
+     "text": "A decimal was taken as the same to the 15 digits Excel keeps.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10752,
+     "line_end": 10752,
+     "quote": "`ROOT_short_stretch_20231002_0900.xlsx`: its 408 column names are the daily rows' 408,",
+     "text": "The short stretch workbook has 408 column names, the same as the daily rows' 408, none more and none fewer.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ROOT_short_stretch_20231002_0900.xlsx"
+     ]
+    },
+    {
+     "line_start": 10753,
+     "line_end": 10753,
+     "quote": "its 20,000 rows' values were proved equal when it was written, 2026-11-17, and were not read again now",
+     "text": "The short stretch's 20,000 rows' values were proved equal when it was written on 2026-11-17 and were not read again now.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-17",
+     "mentions": [
+      "ROOT_short_stretch_20231002_0900.xlsx"
+     ]
+    },
+    {
+     "line_start": 10754,
+     "line_end": 10754,
+     "quote": "check's two scratch programs are not kept: they made nothing.",
+     "text": "The check's two scratch programs are not kept, because they made nothing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10755,
+     "line_end": 10755,
+     "quote": "`afterwards/` IS ON THE DAILY FILES OF THE THREE RESEARCH TRADE DAYS",
+     "text": "The afterwards/ folder is on the daily files of the three research trade days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "afterwards/"
+     ]
+    },
+    {
+     "line_start": 10756,
+     "line_end": 10756,
+     "quote": "placed once builder 464's first point had made the test's feed leave that folder unread",
+     "text": "The afterwards/ folder was placed once builder 464's first point had made the test's feed leave that folder unread.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "afterwards/",
+      "afbe310"
+     ]
+    },
+    {
+     "line_start": 10757,
+     "line_end": 10757,
+     "quote": "on each branch a folder `afterwards/` with `research-after/` (this session's added columns)",
+     "text": "On each branch there is a folder afterwards/ with research-after/, which holds this session's added columns.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "afterwards/",
+      "research-after/"
+     ]
+    },
+    {
+     "line_start": 10757,
+     "line_end": 10757,
+     "quote": "(this session's added columns), `research-steps/` (ticket 48's table) and",
+     "text": "The afterwards/ folder on each branch also holds research-steps/, which is ticket 48's table.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "research-steps/"
+     ]
+    },
+    {
+     "line_start": 10758,
+     "line_end": 10758,
+     "quote": "`research-read/` (the whole-trade-day read), 18 files,",
+     "text": "The afterwards/ folder on each branch also holds research-read/, the whole-trade-day read, and the folder set is 18 files.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "research-read/"
+     ]
+    },
+    {
+     "line_start": 10758,
+     "line_end": 10758,
+     "quote": "each subfolder proved the same tree as its own branch,",
+     "text": "Each subfolder was proved to be the same tree as its own branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10758,
+     "line_end": 10759,
+     "quote": "file with its bytes and sha256;",
+     "text": "The FILES.md file lists every file with its bytes and sha256.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "FILES.md"
+     ]
+    },
+    {
+     "line_start": 10759,
+     "line_end": 10759,
+     "quote": "nothing else on the branches changed.",
+     "text": "Nothing else on the branches changed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10759,
+     "line_end": 10759,
+     "quote": "branches changed. `root-rows-20231002` `729a449`, `root-rows-20231003` `9e92719`,",
+     "text": "Branch root-rows-20231002 is at commit 729a449 and branch root-rows-20231003 is at commit 9e92719.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "root-rows-20231002",
+      "root-rows-20231003",
+      "729a449",
+      "9e92719"
+     ]
+    },
+    {
+     "line_start": 10760,
+     "line_end": 10760,
+     "quote": "`root-rows-20231017` `acd426c`. THE MAIN SESSION'S FAULT, said as it is:",
+     "text": "Branch root-rows-20231017 is at commit acd426c.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "root-rows-20231017",
+      "acd426c"
+     ]
+    },
+    {
+     "line_start": 10760,
+     "line_end": 10761,
+     "quote": "THE MAIN SESSION'S FAULT, said as it is: the first commit on each branch (`6b9d4d0`, `103ac2e`, `0fa2563`) was pushed with",
+     "text": "The main session's fault: the first commit on each branch (6b9d4d0, 103ac2e, 0fa2563) was pushed with only the folder's README.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "6b9d4d0",
+      "103ac2e",
+      "0fa2563"
+     ]
+    },
+    {
+     "line_start": 10761,
+     "line_end": 10761,
+     "quote": "only the folder's README in it, because a command failed and the push was not stopped;",
+     "text": "The first commit was pushed with only the README because a command failed and the push was not stopped.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10761,
+     "line_end": 10762,
+     "quote": "the commit after it on each branch completes",
+     "text": "The commit after the first one on each branch completes it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10762,
+     "line_end": 10762,
+     "quote": "it, and its file list says so. Nothing was rewritten or forced.",
+     "text": "The completing commit's file list says so, and nothing was rewritten or forced.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10762,
+     "line_end": 10762,
+     "quote": "The daily files of trade day 2023-10-18 were not touched or opened.",
+     "text": "The daily files of trade day 2023-10-18 were not touched or opened.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "2023-10-18"
+     ]
+    },
+    {
+     "line_start": 10763,
+     "line_end": 10763,
+     "quote": "branches `research-after-`, `research-steps-` and `research-read-<day>` stay as they are until he says.",
+     "text": "The branches research-after-, research-steps- and research-read-<day> stay as they are until Greg says.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "research-after-",
+      "research-steps-",
+      "research-read-<day>"
+     ]
+    },
+    {
+     "line_start": 10764,
+     "line_end": 10764,
+     "quote": "the three older research programs: 13 checks passed; the slid results",
+     "text": "Reviewer 465's first read of the three older research programs found 13 checks passed.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "reviewer 465"
+     ]
+    },
+    {
+     "line_start": 10764,
+     "line_end": 10765,
+     "quote": "have no check that breaks when they are not slid; a slide breaks the one-ended-line-per-move pattern",
+     "text": "The slid results have no check that breaks when they are not slid, and a slide breaks the one-ended-line-per-move pattern.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "reviewer 465"
+     ]
+    },
+    {
+     "line_start": 10765,
+     "line_end": 10766,
+     "quote": "real results are harder to part than the slid ones",
+     "text": "The page's point that the real results are harder to part than the slid ones is partly built in.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "reviewer 465"
+     ]
+    },
+    {
+     "line_start": 10766,
+     "line_end": 10766,
+     "quote": "readings left out by a cap without their names",
+     "text": "Readings were left out by a cap without their names.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "reviewer 465"
+     ]
+    },
+    {
+     "line_start": 10766,
+     "line_end": 10767,
+     "quote": "points, sent to builder 463 as its last point with what bears on its own guard);",
+     "text": "Four builder points were sent to builder 463 as its last point, with what bears on its own guard.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "builder 463"
+     ]
+    },
+    {
+     "line_start": 10767,
+     "line_end": 10768,
+     "quote": "19 passed and 11 skipped in `test_feed_rows.py`",
+     "text": "Builder 464's first point, Markets afbe310, had 19 passed and 11 skipped in test_feed_rows.py.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "test_feed_rows.py",
+      "afbe310"
+     ]
+    },
+    {
+     "line_start": 10768,
+     "line_end": 10768,
+     "quote": "its four findings on the plan, each answered by message",
+     "text": "Builder 464 made four findings on the plan, each answered by message.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder 464"
+     ]
+    },
+    {
+     "line_start": 10768,
+     "line_end": 10769,
+     "quote": "written close, its `directional_close`; only CX05 and CX06 have none;",
+     "text": "CX15 has a written close, its directional_close; only CX05 and CX06 have none.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "CX15",
+      "CX05",
+      "CX06",
+      "directional_close"
+     ]
+    },
+    {
+     "line_start": 10769,
+     "line_end": 10769,
+     "quote": "the 17 CL rules' close lives in the engine",
+     "text": "The close of the 17 CL rules lives in the engine.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "CL rules"
+     ]
+    },
+    {
+     "line_start": 10770,
+     "line_end": 10770,
+     "quote": "can't we just ise the daily file to build the table on and just add",
+     "text": "Greg asked whether they can just use the daily file to build the table on and just add columns.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "daily file"
+     ]
+    },
+    {
+     "line_start": 10771,
+     "line_end": 10771,
+     "quote": "And we can show whatever we find in our research after the fact tick by tick as the time moves.",
+     "text": "Greg said whatever is found in the research can be shown after the fact, tick by tick, as the time moves.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10771,
+     "line_end": 10772,
+     "quote": "timestamp but just because we foind it later, we can use it in real time.",
+     "text": "Greg said a value cannot be seen before its timestamp, but finding it later means it can be used in real time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10772,
+     "line_end": 10773,
+     "quote": "The calculations will be something that we have to do in",
+     "text": "Greg said the calculations will be something done in real time when the work reaches that point.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10773,
+     "line_end": 10773,
+     "quote": "THE DAILY FILE IS THE TABLE: no table of its own is built for the research;",
+     "text": "Decided by Greg: the daily file is the table, and no table of its own is built for the research.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "daily file"
+     ]
+    },
+    {
+     "line_start": 10773,
+     "line_end": 10774,
+     "quote": "makes is columns added to the daily files.",
+     "text": "What the research makes is columns added to the daily files.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "daily files"
+     ]
+    },
+    {
+     "line_start": 10774,
+     "line_end": 10774,
+     "quote": "WHAT DECIDES WHERE A COLUMN LIVES IS WHEN ITS VALUE IS KNOWN, NOT WHEN THE FINDING WAS MADE.",
+     "text": "Decided by Greg: what decides where a column lives is when its value is known, not when the finding was made.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10774,
+     "line_end": 10775,
+     "quote": "at its own tick or earlier is a column of the daily files like any other, shown tick by tick as time moves and usable by a",
+     "text": "A value made only from what stands at its own tick or earlier is a column of the daily files like any other, shown tick by tick and usable by a decider.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "daily files"
+     ]
+    },
+    {
+     "line_start": 10776,
+     "line_end": 10776,
+     "quote": "even though the finding behind it came from looking afterwards.",
+     "text": "Such a column stays in the daily files even though the finding behind it came from looking afterwards.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10776,
+     "line_end": 10777,
+     "quote": "Only a value that needs something later than its tick",
+     "text": "Only a value that needs something later than its tick is known only afterwards.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10777,
+     "line_end": 10777,
+     "quote": "(what the quote did next, how the move ended) is known only afterwards and stays in `afterwards/`.",
+     "text": "A value that needs later data, such as what the quote did next or how the move ended, stays in afterwards/.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "afterwards/"
+     ]
+    },
+    {
+     "line_start": 10777,
+     "line_end": 10778,
+     "quote": "EACH FINDING BECOMES A CALCULATION MADE AT THE TICK",
+     "text": "Decided by Greg: each finding becomes a calculation made at the tick when the work goes live.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10778,
+     "line_end": 10778,
+     "quote": "the main session had sent builder 463's joint readings to `afterwards/` together with their",
+     "text": "The main session had sent builder 463's joint readings to afterwards/ together with their results, which is corrected.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 463",
+      "afterwards/"
+     ]
+    },
+    {
+     "line_start": 10779,
+     "line_end": 10779,
+     "quote": "the joint reading at the tick beside the rows (`calc-research_together-<day>`)",
+     "text": "The joint reading at the tick is kept beside the rows as calc-research_together-<day>.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "calc-research_together-<day>"
+     ]
+    },
+    {
+     "line_start": 10780,
+     "line_end": 10780,
+     "quote": "THE GATE FOR A COLUMN BESIDE THE ROWS: its value at a tick is the same bytes when every row after that tick is cut",
+     "text": "The gate for a column beside the rows: its value at a tick must be the same bytes when every row after that tick is cut off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10781,
+     "line_end": 10781,
+     "quote": "which columns are taken together is found from a trade day's own results, so whether a",
+     "text": "Which columns are taken together is found from a trade day's own results.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10782,
+     "line_end": 10782,
+     "quote": "finding holds is read on another trade day and, last, on the unseen one.",
+     "text": "Whether a finding holds is read on another trade day and, last, on the unseen one.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10783,
+     "line_end": 10783,
+     "quote": "You have the right distinction with your afterwards separation",
+     "text": "Greg confirmed the split, saying the main session has the right distinction with the afterwards separation.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "afterwards/"
+     ]
+    },
+    {
+     "line_start": 10784,
+     "line_end": 10784,
+     "quote": "beside the rows, what is known at its tick; in `afterwards/`, only what needs something later than its tick.",
+     "text": "Beside the rows goes what is known at its tick; in afterwards/ goes only what needs something later than its tick.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "afterwards/"
+     ]
+    },
+    {
+     "line_start": 10785,
+     "line_end": 10785,
+     "quote": "And we'll want to compare if things found on one day's research works on another. The hope is that it does",
+     "text": "Greg said they will want to compare whether things found on one day's research work on another, and the hope is that it does.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10786,
+     "line_end": 10786,
+     "quote": "what is found on one research trade day is counted on each of the other two, each pair its own, nothing added up,",
+     "text": "A finding from one research trade day is counted on each of the other two, each pair its own, nothing added up.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10787,
+     "line_end": 10787,
+     "quote": "found on 2023-10-02, counted on 2023-10-03 and 2023-10-17;",
+     "text": "One comparison: a finding found on 2023-10-02 is counted on 2023-10-03 and on 2023-10-17.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "2023-10-02",
+      "2023-10-03",
+      "2023-10-17"
+     ]
+    },
+    {
+     "line_start": 10787,
+     "line_end": 10787,
+     "quote": "found on 2023-10-03, counted on the other two;",
+     "text": "One comparison: a finding found on 2023-10-03 is counted on the other two trade days.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "2023-10-03"
+     ]
+    },
+    {
+     "line_start": 10788,
+     "line_end": 10788,
+     "quote": "2023-10-17, counted on the other two): six comparisons.",
+     "text": "There are six comparisons in all: findings from each of the three research trade days are counted on the other two, both ways round.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "2023-10-17"
+     ]
+    },
+    {
+     "line_start": 10788,
+     "line_end": 10789,
+     "quote": "For each joint reading: its counts where it was found, its counts where it",
+     "text": "For each joint reading the counts where it was found, where it is laid, and whether the larger side is the same are taken.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10789,
+     "line_end": 10789,
+     "quote": "Trade day 2023-10-18 stays unseen for the last test, on his word.",
+     "text": "Trade day 2023-10-18 stays unseen for the last test, on Greg's word.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "2023-10-18"
+     ]
+    },
+    {
+     "line_start": 10790,
+     "line_end": 10790,
+     "quote": "the point by message, the same run (several groups files at once; a run that only lays another trade day's findings).",
+     "text": "Builder 463 was given the point by message in the same run, covering several group files at once and a run that only lays another trade day's findings.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 463"
+     ]
+    },
+    {
+     "line_start": 10791,
+     "line_end": 10791,
+     "quote": "builder 463 (Markets `f165e0d`, `be05969`, `1ed9183`)",
+     "text": "Builder 463's hand-backs are recorded on Markets at f165e0d, be05969 and 1ed9183.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "f165e0d",
+      "be05969",
+      "1ed9183"
+     ]
+    },
+    {
+     "line_start": 10791,
+     "line_end": 10791,
+     "quote": "builder 464's second hand-back (Markets `b491d48`, merge `4be4b88`);",
+     "text": "Builder 464's second hand-back is on Markets at b491d48, merged as 4be4b88.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "b491d48",
+      "4be4b88"
+     ]
+    },
+    {
+     "line_start": 10791,
+     "line_end": 10792,
+     "quote": "both sent to reviewer 465 by message for its reads R2 and R3;",
+     "text": "Both builder hand-backs were sent to reviewer 465 by message for its reads R2 and R3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "reviewer 465"
+     ]
+    },
+    {
+     "line_start": 10792,
+     "line_end": 10792,
+     "quote": "auditor 466 started on the two builders.",
+     "text": "Auditor 466 started on the two builders.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "auditor 466"
+     ]
+    },
+    {
+     "line_start": 10792,
+     "line_end": 10793,
+     "quote": "`tools.decider.research_sheet` is going (trade day 2023-10-02, 819,783 ticks,",
+     "text": "The first whole-trade-day run of tools.decider.research_sheet is going on trade day 2023-10-02, 819,783 ticks.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "tools.decider.research_sheet",
+      "29485b5"
+     ]
+    },
+    {
+     "line_start": 10794,
+     "line_end": 10794,
+     "quote": "That's the refine not tune comes in",
+     "text": "Greg said that the refine-not-tune rule comes in, in reply to the six comparisons.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10794,
+     "line_end": 10795,
+     "quote": "HELD: REFINE, DO NOT TUNE means a finding is kept",
+     "text": "Refine, do not tune means a finding is kept on its mechanism and on its holding on a trade day it was not found on.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10795,
+     "line_end": 10795,
+     "quote": "nothing is adjusted to make it read better on the trade day",
+     "text": "Nothing is adjusted to make a finding read better on the trade day it came from.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10796,
+     "line_end": 10796,
+     "quote": "a finding that holds on some cells and trade days and not others is said so, cell by cell.",
+     "text": "A finding that holds on some cells and trade days and not others is said so, cell by cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10797,
+     "line_end": 10797,
+     "quote": "REVIEWER 465'S READS OF THE TWO BUILDERS ARE BACK, AND ONE POINT BEARS ON HIS RULE",
+     "text": "Reviewer 465's reads of the two builders are back, and one point bears on Greg's rule.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "reviewer 465"
+     ]
+    },
+    {
+     "line_start": 10797,
+     "line_end": 10798,
+     "quote": "are known at the tick, but WHICH columns' words it holds was chosen from that same trade day's own results, later ticks included.",
+     "text": "The file builder 463's program wrote beside the rows holds words known at the tick, but which columns' words it holds was chosen from that same trade day's own results, later ticks included.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 463"
+     ]
+    },
+    {
+     "line_start": 10798,
+     "line_end": 10799,
+     "quote": "THE VALUE IS KNOWN AT THE TICK; THE CHOICE IS NOT, ON THE TRADE DAY IT WAS MADE FROM.",
+     "text": "Held by the main session, for Greg to correct: the value is known at the tick; the choice is not, on the trade day it was made from.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10800,
+     "line_end": 10800,
+     "quote": "holds the columns chosen on ANOTHER trade day, laid on A;",
+     "text": "The file beside trade day A's rows holds the columns chosen on another trade day, laid on A.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10801,
+     "line_end": 10801,
+     "quote": "the file made from A's own choice goes to A's `afterwards/`.",
+     "text": "The file made from trade day A's own choice goes to A's afterwards/.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "afterwards/"
+     ]
+    },
+    {
+     "line_start": 10802,
+     "line_end": 10802,
+     "quote": "a gate check that notices a read of the next row: the reviewer's put-back went unnoticed;",
+     "text": "Reviewer point to builder 463: a gate check must notice a read of the next row, since the reviewer's put-back went unnoticed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 463"
+     ]
+    },
+    {
+     "line_start": 10802,
+     "line_end": 10803,
+     "quote": "a word list that does not depend",
+     "text": "Reviewer point to builder 463: a word list that does not depend on later rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 463"
+     ]
+    },
+    {
+     "line_start": 10803,
+     "line_end": 10803,
+     "quote": "two guard checks that still do not break",
+     "text": "Reviewer point to builder 463: two guard checks still do not break.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 463"
+     ]
+    },
+    {
+     "line_start": 10803,
+     "line_end": 10803,
+     "quote": "Sent to builder 464 by message: a check whose last assert cannot fail;",
+     "text": "Reviewer point to builder 464 by message: a check whose last assert cannot fail.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 464"
+     ]
+    },
+    {
+     "line_start": 10804,
+     "line_end": 10804,
+     "quote": "a stand-in question built whole where a real hold call's question must be taken and only named fields changed;",
+     "text": "Reviewer point to builder 464: a stand-in question built whole where a real hold call's question must be taken, with only named fields changed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 464"
+     ]
+    },
+    {
+     "line_start": 10804,
+     "line_end": 10805,
+     "quote": "each entry's reading written into the journal line.",
+     "text": "Reviewer point to builder 464: each entry's reading is to be written into the journal line.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "builder 464"
+     ]
+    },
+    {
+     "line_start": 10805,
+     "line_end": 10805,
+     "quote": "The reviewer ran four short check runs beside the whole-trade-day run and said so;",
+     "text": "The reviewer ran four short check runs beside the whole-trade-day run and said so; the run went on.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "reviewer 465"
+     ]
+    },
+    {
+     "line_start": 10806,
+     "line_end": 10806,
+     "quote": "AUDITOR 466'S SECOND REPORT IS RECORDED",
+     "text": "Auditor 466's second report is recorded.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-30",
+     "mentions": [
+      "auditor 466"
+     ]
+    },
+    {
+     "line_start": 10806,
+     "line_end": 10806,
+     "quote": "no figure of a plan passed, nothing of 2023-10-18 opened",
+     "text": "The auditor's second report found no figure of a plan passed and nothing of 2023-10-18 opened.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-30",
+     "mentions": [
+      "auditor 466",
+      "2023-10-18"
+     ]
+    },
+    {
+     "line_start": 10806,
+     "line_end": 10807,
+     "quote": "`COUNTS runs=454 not_audited=0 ... no_report=0`",
+     "text": "python3 -m tools.kgraph.auditor_called gave COUNTS runs=454 not_audited=0 ... no_report=0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-30",
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 10807,
+     "line_end": 10807,
+     "quote": "and `--ticket` exits 0 for 48 and 50.",
+     "text": "The --ticket option of tools.kgraph.auditor_called exits 0 for tickets 48 and 50.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-30",
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 10808,
+     "line_end": 10808,
+     "quote": "(Markets `674133b`, merge `c03c77c`): the main session's own run on that tip,",
+     "text": "Builder 464's third hand-back is on Markets at 674133b, merged as c03c77c.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "674133b",
+      "c03c77c"
+     ]
+    },
+    {
+     "line_start": 10808,
+     "line_end": 10809,
+     "quote": "`test_closing_options.py` 10 passed, `test_feed_rows.py` 19 passed and 11",
+     "text": "On that tip the main session's own run had test_closing_options.py 10 passed and test_feed_rows.py 19 passed and 11 skipped.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "test_closing_options.py",
+      "test_feed_rows.py"
+     ]
+    },
+    {
+     "line_start": 10809,
+     "line_end": 10809,
+     "quote": "Builder 463's second (Markets `4792232`, `9cf1878`):",
+     "text": "Builder 463's second hand-back is on Markets at 4792232 and 9cf1878.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "4792232",
+      "9cf1878"
+     ]
+    },
+    {
+     "line_start": 10809,
+     "line_end": 10809,
+     "quote": "`test_research_sheet.py` 14 passed on the tip.",
+     "text": "test_research_sheet.py had 14 passed on the tip.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "test_research_sheet.py"
+     ]
+    },
+    {
+     "line_start": 10809,
+     "line_end": 10809,
+     "quote": "THE CHAIN OF WHOLE-TRADE-DAY RUNS (`/home/user/h/chain.sh`,",
+     "text": "The chain of whole-trade-day runs is /home/user/h/chain.sh.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "/home/user/h/chain.sh"
+     ]
+    },
+    {
+     "line_start": 10810,
+     "line_end": 10810,
+     "quote": "was started at 01:55:58 UTC after the six-minute-old first run on the superseded code was stopped",
+     "text": "The chain was started at 01:55:58 UTC, after the six-minute-old first run on the superseded code was stopped.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "9cf1878"
+     ]
+    },
+    {
+     "line_start": 10810,
+     "line_end": 10811,
+     "quote": "own; 2023-10-03 own with 2023-10-02's laid on it; 2023-10-17 own with both laid;",
+     "text": "The chain runs trade day 2023-10-02 own, then 2023-10-03 own with 2023-10-02's laid on it, then 2023-10-17 own with both laid.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "2023-10-02",
+      "2023-10-03",
+      "2023-10-17"
+     ]
+    },
+    {
+     "line_start": 10811,
+     "line_end": 10812,
+     "quote": "then the other two laid on 2023-10-02 and 2023-10-17's on",
+     "text": "Then the other two are laid: 2023-10-02 and 2023-10-17's on 2023-10-03, giving the six comparisons.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10812,
+     "line_end": 10812,
+     "quote": "Its first step had run 52 minutes with no file written when he asked what the research had found.",
+     "text": "The chain's first step had run 52 minutes with no file written when Greg asked what the research had found.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10813,
+     "line_end": 10813,
+     "quote": "after he was told what the reads of the three trade days found and that the many-columns run was not in yet",
+     "text": "Greg was told what the reads of the three trade days found and that the many-columns run was not in yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10814,
+     "line_end": 10814,
+     "quote": "would start with exhaustion. I believe we have already calced it for every trade.",
+     "text": "Greg said he would start with exhaustion and believes it was already calced for every trade.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10814,
+     "line_end": 10815,
+     "quote": "This is the or one of the crypto equations that",
+     "text": "Greg said the exhaustion line is the or one of the crypto equations that we are using for ng.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "ng"
+     ]
+    },
+    {
+     "line_start": 10815,
+     "line_end": 10815,
+     "quote": "Earlier research showed distinct shapes for certain trades.",
+     "text": "Greg said earlier research showed distinct shapes for certain trades.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10815,
+     "line_end": 10815,
+     "quote": "We ran it on bad data first so i think it got",
+     "text": "Greg thinks the exhaustion line was run on bad data first, so it got pushed aside.",
+     "statement_kind": "slip",
+     "inference": true,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10816,
+     "line_end": 10816,
+     "quote": "pushed aside but we need to take a serious look at it.",
+     "text": "Greg said the exhaustion line needs a serious look.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10816,
+     "line_end": 10817,
+     "quote": "I would group trades in one if 4 categories up-short (duration), up-long,",
+     "text": "Greg would group trades into four categories: up-short (duration), up-long, down-short and down-long.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10817,
+     "line_end": 10817,
+     "quote": "There is absolutely 4 distinct exhaustion graph shapes for each just like there was in the crypto renders",
+     "text": "Greg said there are 4 distinct exhaustion graph shapes, one for each category, as in the crypto renders.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "crypto renders"
+     ]
+    },
+    {
+     "line_start": 10818,
+     "line_end": 10818,
+     "quote": "I don't know where you draw the line between short on and but I would take the extreme of each and look at",
+     "text": "Greg does not know where to draw the line between short and long, and would take the extreme of each and look at the shape.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10819,
+     "line_end": 10819,
+     "quote": "There's also probably a similar shape for part of the exhaustion graph for the ups and down and the shorts and longs.",
+     "text": "Greg thinks there is probably a similar shape for part of the exhaustion graph for the ups and downs and the shorts and longs.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10820,
+     "line_end": 10820,
+     "quote": "if you broke the exhaustion into two pieces, the same directions would match and the same durations would match.",
+     "text": "Greg proposes that if the exhaustion is broken into two pieces, the same directions and the same durations would match, probably.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10821,
+     "line_end": 10821,
+     "quote": "don't know which part goes with which bjt I have a guess",
+     "text": "Greg does not know which part goes with which and has a guess.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10821,
+     "line_end": 10821,
+     "quote": "THE NEXT RESEARCH STARTS WITH THE EXHAUSTION LINE'S SHAPE",
+     "text": "Taken as Greg's to correct, the next research starts with the exhaustion line's shape.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "crypto-ng-tick-line-20s"
+     ]
+    },
+    {
+     "line_start": 10822,
+     "line_end": 10822,
+     "quote": "trade by trade, in four groups: up and short, up and long, down and short, down and long;",
+     "text": "The research is trade by trade, in four groups: up and short, up and long, down and short, and down and long.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10822,
+     "line_end": 10823,
+     "quote": "NO LINE IS DRAWN BETWEEN SHORT AND LONG: the extremes of each are taken",
+     "text": "No line is drawn between short and long; the extremes of each are taken.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10823,
+     "line_end": 10823,
+     "quote": "each trade its own line, no average; then the line in two",
+     "text": "Each trade gets its own line, with no average.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10823,
+     "line_end": 10824,
+     "quote": "pieces, to see whether one piece goes with the direction and the other with the duration.",
+     "text": "The line is then taken in two pieces, to see whether one piece goes with the direction and the other with the duration.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10824,
+     "line_end": 10824,
+     "quote": "LOOKED AT WHAT IS STORED FIRST (trade day 2023-10-02): the",
+     "text": "The stored data was looked at first for trade day 2023-10-02.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "2023-10-02"
+     ]
+    },
+    {
+     "line_start": 10825,
+     "line_end": 10825,
+     "quote": "20-second line at every read (`crypto-ng-tick-line-20s`, 71,220 reads)",
+     "text": "The 20-second line is stored at every read: crypto-ng-tick-line-20s, 71,220 reads.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "crypto-ng-tick-line-20s"
+     ]
+    },
+    {
+     "line_start": 10825,
+     "line_end": 10825,
+     "quote": "and at every trade on the tape (`crypto-ng-tick-tape-trades`, 38,127);",
+     "text": "The 20-second line is stored at every trade on the tape: crypto-ng-tick-tape-trades, 38,127 trades.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "crypto-ng-tick-tape-trades"
+     ]
+    },
+    {
+     "line_start": 10826,
+     "line_end": 10826,
+     "quote": "its humps (4,459); every trade leg with its direction, its steps and its first and last trade",
+     "text": "There are 4,459 humps, and every trade leg is stored with its direction, its steps and its first and last trade.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "crypto-ng-tick-line-20s"
+     ]
+    },
+    {
+     "line_start": 10826,
+     "line_end": 10827,
+     "quote": "`leg-renders-index`, 6,119 legs; only 10 pictures were ever drawn, by `root/leg_renders.py`);",
+     "text": "leg-renders-index has 6,119 legs, and only 10 pictures were ever drawn, by root/leg_renders.py.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "leg-renders-index",
+      "root/leg_renders.py"
+     ]
+    },
+    {
+     "line_start": 10827,
+     "line_end": 10827,
+     "quote": "the crypto and ng program's own 1,794 trades with side and length",
+     "text": "The crypto and ng program has its own 1,794 trades with side and length.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "crypto and ng"
+     ]
+    },
+    {
+     "line_start": 10828,
+     "line_end": 10828,
+     "quote": "only by his rule of 2026-11-18).",
+     "text": "Observation only, by Greg's rule of 2026-11-18.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-18",
+     "mentions": []
+    },
+    {
+     "line_start": 10828,
+     "line_end": 10829,
+     "quote": "PUT TO HIM before anything is built: which",
+     "text": "Before anything is built, Greg is to be asked which trade he means: the trade legs, the main session's lean, or the program's own trades.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10829,
+     "line_end": 10829,
+     "quote": "that this brings back the short or long split he had left out of the crypto work",
+     "text": "This brings back the short or long split Greg had left out of the crypto work, with winner and loser and the average line still out.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 10830,
+     "line_end": 10830,
+     "quote": "winner and loser and the average line still out;",
+     "text": "Winner and loser and the average line are still out.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10830,
+     "line_end": 10830,
+     "quote": "to be written down BEFORE any picture is",
+     "text": "Greg's guess of which piece goes with which is to be written down before any picture is looked at.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10831,
+     "line_end": 10831,
+     "quote": "looked at; how many of each extreme.",
+     "text": "Open: how many of each extreme.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10832,
+     "line_end": 10832,
+     "quote": "I tried to do this research a while ago but it got derailed",
+     "text": "Greg said he tried to do this research a while ago but it got derailed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10832,
+     "line_end": 10833,
+     "quote": "Kraken onset->exhaustion arcs REGROUPED BY TYPE",
+     "text": "On 2026-07-07 the crypto picture Kraken onset->exhaustion arcs REGROUPED BY TYPE was made by research/shape_s71/regroup2.py at Markets 75b15fa.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-07",
+     "mentions": [
+      "research/shape_s71/regroup2.py",
+      "75b15fa"
+     ]
+    },
+    {
+     "line_start": 10833,
+     "line_end": 10834,
+     "quote": "turned to the trade's own side, from before the trade's start (its onset) to after it, drawn as the mean of the trades of each kind",
+     "text": "That picture turned the 20-second line to the trade's own side, from before its start to after it, drawn as the mean of the trades of each kind.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-07",
+     "mentions": [
+      "regroup2.py"
+     ]
+    },
+    {
+     "line_start": 10835,
+     "line_end": 10835,
+     "quote": "(short or long by the middle length, winner or loser);",
+     "text": "Trades were classed short or long by the middle length, and winner or loser.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-07",
+     "mentions": []
+    },
+    {
+     "line_start": 10835,
+     "line_end": 10835,
+     "quote": "look at the SHAPE of things ... MAP THE CURVE of it",
+     "text": "Greg's words of that day: look at the shape of things and map the curve of it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-07",
+     "mentions": []
+    },
+    {
+     "line_start": 10836,
+     "line_end": 10836,
+     "quote": "brought to natural gas as the crypto and ng program;",
+     "text": "On 2026-11-18, the program was brought to natural gas as the crypto and ng program.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-18",
+     "mentions": [
+      "crypto and ng"
+     ]
+    },
+    {
+     "line_start": 10836,
+     "line_end": 10837,
+     "quote": "We will want to do our trades individually and see how they seperate organically",
+     "text": "Greg said: we will want to do our trades individually and see how they separate organically.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-18",
+     "mentions": []
+    },
+    {
+     "line_start": 10837,
+     "line_end": 10837,
+     "quote": "Each trade should have its own exhaustion graph",
+     "text": "Greg said each trade should have its own exhaustion graph.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-18",
+     "mentions": []
+    },
+    {
+     "line_start": 10837,
+     "line_end": 10838,
+     "quote": "every trade's arc was to be stored (`crypto-ng-arcs-<trade day>.parquet`).",
+     "text": "Every trade's arc was to be stored as crypto-ng-arcs-<trade day>.parquet.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-18",
+     "mentions": [
+      "crypto-ng-arcs-<trade day>.parquet"
+     ]
+    },
+    {
+     "line_start": 10838,
+     "line_end": 10838,
+     "quote": "THE FIRST RUN WAS WRONG DATA (made on a time grid) AND WAS DELETED with its 239 pages;",
+     "text": "The first run was wrong data, made on a time grid, and was deleted with its 239 pages.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10838,
+     "line_end": 10839,
+     "quote": "at the tick stored the line, its humps, the turns and the program's trades (`crypto-ng-tick/`),",
+     "text": "The run made again at the tick stored the line, its humps, the turns and the program's trades in crypto-ng-tick/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto-ng-tick/"
+     ]
+    },
+    {
+     "line_start": 10839,
+     "line_end": 10840,
+     "quote": "Don't apply that data to the excel sheets until we discuss those first",
+     "text": "Greg said of the run: don't apply that data to the excel sheets until we discuss those first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10840,
+     "line_end": 10840,
+     "quote": "After that only 10 trade leg pictures and 40 program trade pictures a trade",
+     "text": "After that only 10 trade leg pictures and 40 program trade pictures a trade day were drawn.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10841,
+     "line_end": 10841,
+     "quote": "and from 2026-11-23 the agent build took the sessions.",
+     "text": "From 2026-11-23 the agent build took the sessions.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-23",
+     "mentions": []
+    },
+    {
+     "line_start": 10841,
+     "line_end": 10841,
+     "quote": "THE LINE IS STORED AT THE TICK FOR EVERY TRADE;",
+     "text": "The line is stored at the tick for every trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "crypto-ng-tick/"
+     ]
+    },
+    {
+     "line_start": 10841,
+     "line_end": 10841,
+     "quote": "THE PER-TRADE ARCS FILE NO LONGER EXISTS",
+     "text": "The per-trade arcs file no longer exists.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "crypto-ng-arcs-<trade day>.parquet"
+     ]
+    },
+    {
+     "line_start": 10841,
+     "line_end": 10842,
+     "quote": "THE SHAPES WERE NEVER LOOKED AT ON THE GOOD DATA",
+     "text": "The shapes were never looked at on the good data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    },
+    {
+     "line_start": 10842,
+     "line_end": 10842,
+     "quote": "Held now as the next research, on ticket 48, so it is not set aside again.",
+     "text": "Held now as the next research, on ticket 48, so it is not set aside again.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10842,
+     "line_end": 10843,
+     "quote": "picture is a trade of the program (its start to its end, up or down by its side, short or long by its length).",
+     "text": "The trade of Greg's July picture is a trade of the program: its start to its end, up or down by its side, short or long by its length.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-30",
+     "mentions": []
+    }
+   ]
+  }
+ ]
+}
