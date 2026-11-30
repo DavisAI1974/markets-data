@@ -6,7 +6,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 # Performance auditor run 459
 
-My own run: 24 tool calls allowed. I used 23 tool calls (all read-only) before this hand-back. Sub-agents 0, graph writes 0, retries 0. Every run below was checked against its transcript in SUB (/root/.claude/projects/-home-user/1eebdbe6-1ceb-5de4-9580-eb8b228e764e/subagents), unless a line says otherwise. Token note for all four: `tokens_reported` is the harness total. The transcript sums in agent-runs.jsonl are far larger, because they count cached reads (e.g. 2.45M input for run 452), so the two are not comparable.
+My own run: 24 tool calls allowed. I used 23 tool calls (all read-only) before this hand-back. Sub-agents 0, graph writes 0, retries 0. Token note for all four: `tokens_reported` is the harness total. The transcript sums in agent-runs.jsonl are far larger, because they count cached reads (e.g. 2.45M input for run 452), so the two are not comparable.
 
 ## Run 452
 Builder, claude-sonnet-5-5, agent a34d1198fc37b8b6a. Two hand-backs in one run. The run ended at 00:16:20.

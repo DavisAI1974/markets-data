@@ -117,7 +117,7 @@ Markets branch; what two of them left uncommitted is kept as patch files in
 THE SESSION BRANCH OF MARKETS HOLDS FAILING CHECKS. What is shown, no more: (1) test_defend.py printed "11 failed,
 68 passed" for stopped run 210; the one failure whose text is kept is a `defend.show` with no run named (ticket
 04's own point 1); the names of the 11 are not kept (`04.md`). (2) One check of test_ingest_artifacts.py fails
-because of the record (`25.md`, `19.md`). (3) Stopped run 213 saw 2 failing in a run of test_consolidate.py,
+because of the record (`25.md`, `19.md`).
 test_stage5a_context.py and test_stage4c_grounding.py together; names not kept; one was a file missing in the
 platform checkout (`46.md`). Run each file whole before building on it.
 

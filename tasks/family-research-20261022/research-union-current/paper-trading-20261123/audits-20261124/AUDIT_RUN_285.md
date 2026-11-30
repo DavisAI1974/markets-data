@@ -18,7 +18,7 @@ Source for every figure: the whole transcript `transcripts/run-0NNN.jsonl.gz`, t
      - Wall clock: 4,019.99 s against 1,800 s, over by 2,220 s.
 2. Tool calls took 1,203.3 s of the 2,608.5 s. Fifteen later calls contain pytest and took 1,116.8 s. The largest single cost is one call of 373.6 s (line 216), and the call at line 181 took 369.4 s. Of the waiting, one `until`/sleep poll took 65.2 s.
 3. Newest line against whole transcript: replies 64, tool calls 72 (79 tool_use blocks less 7 hand-backs), output 64,886, cache written 975,390, cache read 5,951,701 and fresh 138 all equal. Hand-backs 5, 6 and 7 are in the report in git (last commit 79b20e3d) word for word. They run 1,018, 479 and 398 words against the 500-word limit in its prompt.
-4. Improvement: three calls ran whole `test_consolidate.py` for 373.6, 369.4 and 266.2 s, which is 1,009 s of the 1,116.8 s pytest total. Running only the changed checks inside the loop, and the whole file once at the end, would remove most of that. Two of the three seconds figures rest on the `Bash` timings at lines 181, 201 and 216.
+4. Running only the changed checks inside the loop, and the whole file once at the end, would remove most of that. Two of the three seconds figures rest on the `Bash` timings at lines 181, 201 and 216.
 
 ## Run 252
 1. Later lines: 51 to 111 (after `part1`, 51 lines).

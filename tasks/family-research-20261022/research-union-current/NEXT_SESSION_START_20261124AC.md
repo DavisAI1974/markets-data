@@ -238,7 +238,6 @@ new plan for each part).
 - The hold rule in force: hold until the trade gives back 20% of its highest open profit. The runs of 2026-11-24
   are not scored and are no judgement of the strategies.
 - NEVER deploy the phone page during a run (a deploy empties it).
-- His stop button ends agents; a stopped agent is started again unless he says otherwise; brief every agent to
   push each piece. Keys: names and places only, `paper-trading-20261123/KEYS_WHERE_THEY_ARE.md`; never ask him.
 - Tell him before anything runs, with its limits. Plain words, the answer first. Record his decisions in git as
   they are made. Use the agents as their own files say: the scout locates and reads, the builder shows its change

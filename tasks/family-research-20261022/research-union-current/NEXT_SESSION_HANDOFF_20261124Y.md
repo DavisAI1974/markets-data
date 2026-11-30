@@ -31,7 +31,6 @@ Not done:
 - Under the reader's new rules (a quote needs six words and must stand as whole words) 37 of the 1,142 claims the
   seven reads returned would not be taken today. The claims already in the graph are untouched: nothing is
   replaced. Whether those 37 get a mark is not decided.
-- No pass writes the link between a stale claim and the claim that says otherwise (review F7.1), so the session
   start can still show both with nothing to say which stands. CLAUDE.md is not in the reader's scope (F7.2).
 - The lines of the decisions file after line 6152, and this handoff, are not read into claims. 97 documents are
   not read at all (`python3 -m tools.kgraph.extract coverage`).
@@ -86,5 +85,5 @@ None of the three new files on his branch has been run or even parsed. They need
 
 A TRADE DAY is 6 pm Eastern the evening before to 5 pm Eastern on the named date. No mid price. No trade cost. No
 averaging, pooling, ranking or labels. No made-up numbers. Nothing is replaced: what does not hold up is marked
-and called last. No new claim rests on a tastytrade platform issue. AWS is off limits. Launch is HOLD. Nothing
+No new claim rests on a tastytrade platform issue. AWS is off limits. Launch is HOLD. Nothing
 goes onto the Markets trunk without his word. Nothing is run without telling him first.

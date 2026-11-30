@@ -70,7 +70,7 @@ Imports:
 ## 2. Trunk operator tools (/home/user/Markets/odcore)
 
 symbolic.py
-- Docstring lines 1-6 (quoted): "odcore/symbolic.py — PySR (Julia backend) symbolic regression: DISCOVER the" / "dipole / coupling / MI-vs-H equation from raw crypto operator data." / "" / "RECONSTRUCTED-FROM-CLAUDE.md (the per-session research workflow; would-be port of" / "s12_consolidate_per_domain.py). Cites:" / "  - PySR (Brunton/Cao/Liu/Tegmark/Cranmer family) with the extended operator set"
+- Docstring lines 1-6 (quoted): "odcore/symbolic.py — PySR (Julia backend) symbolic regression: Cites:" / "  - PySR (Brunton/Cao/Liu/Tegmark/Cranmer family) with the extended operator set"
 - Defs/classes: symbolic.py:30 def pysr_available() -> bool; :39 class DiscoveredEquation (dataclass); :49 def _regressor(niterations, maxsize, seed) (private); :68-69 def discover(M: np.ndarray, target: str, features: list[str], niterations: int = 40, maxsize: int = 12, seed: int = 0) -> DiscoveredEquation
 - Input (symbolic.py:71-73): M = np.asarray(M, dtype=float); y = M[:, COL[target]]; X = np.column_stack([M[:, COL[f]] for f in features]). COL comes from operators.py (symbolic.py:24).
 - Requirement and fallback: docstring lines 14-15 "Fallback: when Julia/PySR is unavailable (l.2057), callers fall back to the reconstructed numpy forms (dipole_predictor.fit_algebraic_dipole)." Lazy import of pysr at symbolic.py:32 (in pysr_available) and symbolic.py:50 (in _regressor). Only availability check is pysr_available() (symbolic.py:30-35). No Julia check in the file. No fallback code in symbolic.py; discover() raises if pysr is missing. I did not verify dipole_predictor.py or that function exists.

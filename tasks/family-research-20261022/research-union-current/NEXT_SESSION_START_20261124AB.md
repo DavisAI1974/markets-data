@@ -50,7 +50,6 @@ DO FIRST, in this order:
    is open.
 2. Ticket 01: every claim of the first written decider registered and independently challenged (its ticket file
    says what it needs). Batches after that: consecutive numbers, two or three at a time. Ticket 46 (stop the
-   consolidation drift) and ticket 45 (the independent review at the end) are added to the 44.
 3. Ticket 38 is OPEN and matters to him: "all of the data depth" is not met. Of the 458 columns of the Excel
    daily sheets for 2023-10-02, 27 reach the packet, 13 the after-the-fact file, and 418 are not given to a
    decider (398 are ROOT's per-tick columns, left out for size). Its ticket file has the five open points.
@@ -87,7 +86,6 @@ DO FIRST, in this order:
 - The hold rule in force: hold until the trade gives back 20% of its highest open profit. The runs of 2026-11-24
   are not scored and are no judgement of the strategies.
 - NEVER deploy the phone page during a run (a deploy empties it).
-- His stop button ends agents; a stopped agent is started again unless he says otherwise; brief every agent to
   push each piece. Keys: names and places only, `paper-trading-20261123/KEYS_WHERE_THEY_ARE.md`; never ask him.
 - Tell him before anything runs, with its limits. Plain words, the answer first. Record his decisions in git as
   they are made. Use the agents as their own files say: the scout locates and reads, the builder shows its change

@@ -30,7 +30,7 @@ Abbreviations: PAPER = /home/user/markets-data/tasks/family-research-20261022/re
 
 11. Who decides at the tick. (a) DEC:7122. (b) run 83 missed (DEC:7122; CHK:60); run 98 answered (DEC:7255). (c) PAPER/AGENT_BUILD_CHECKLIST_20261124.md:158 ("WHO ANSWERS AT THE TICK: DECIDED BY GREG, 2026-11-24"); CHK:125 ([HIS] 30); CHK:136. Related, not the answer: DEC:150.
 
-12. The one file a trial changes. (a) DEC:7123. (b) run 83 in part (DEC:7123; CHK:58); run 98 not in text (DEC:7257; CHK:64). (c) CHK:24 (`paper_platform/execution_plans/loop-trial.json`); CHK:177 (`loop_decider.py`, "one file an agent changes"). The two name different files. PAPER/reviews-20261124/RETURNED_PAIRS_TICKET_46_20261129.md:666 quotes NEXT_SESSION_HANDOFF_20261124AA.md:118 ("loop-trial.json, which does not exist yet"); PAPER/consolidation-readers-20261129/READER_RUN_270.md:54 (the two lines conflict).
+12. The one file a trial changes. (a) DEC:7123. (b) run 83 in part (DEC:7123; CHK:58); run 98 not in text (DEC:7257; CHK:64). (c) CHK:24 (`paper_platform/execution_plans/loop-trial.json`); CHK:177 (`loop_decider.py`, "one file an agent changes"). The two name different files. PAPER/reviews-20261124/RETURNED_PAIRS_TICKET_46_20261129.md:666 quotes NEXT_SESSION_HANDOFF_20261124AA.md:118 ("loop-trial.json, which does not exist yet");
 
 13. How run 47 was settled. (a) DEC:7123. (b) run 83 in part (CHK:58); run 98 not in text (CHK:64). (c) CHK:41-44 (item 6 [x]: markets-data d6b42ea, 7877d9b); PAPER/audits-20261124/AUDIT_RUN_111.md:11 (agent-runs.jsonl line 50 `corrects` run 47).
 

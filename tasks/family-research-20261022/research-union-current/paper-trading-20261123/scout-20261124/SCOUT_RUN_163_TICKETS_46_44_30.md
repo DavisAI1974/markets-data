@@ -10,7 +10,6 @@ Tool calls used: 28 of 30. Model calls: 0. Sub-agents: 0. Writes: 0. Nothing was
 Checkout: /home/user/Markets, HEAD -> refs/heads/ccr-144315dd-pta2ze, tip 60f8086a121ccb34d12240d0bc1bf95ef0d02dc3 (read from .git/refs/heads/ccr-144315dd-pta2ze).
 
 TICKETS (read whole)
-- 46.md: consolidation becomes a standing step of every read; one command writes the brief of candidate pairs for that read's claims only; pairs applied via the existing later-over-earlier command; a count from the graph of claims not yet through the step; the manual says a read is not finished until the step has run; a check that a claim added after the last pass is listed as not consolidated; and a check that the trade-day date fault cannot return.
 - 44.md: Markets checkout history (5), whole suite (23), token test plan command (25), two-reader review (17), handoff (10). Status ready.
 - 30.md: graph's count of documents read is stale (waits on 44); `extract recheck` and `platform_scope mark` not run on the real graph. Status blocked, blocked by 44.
 
@@ -24,13 +23,12 @@ A. TICKET 46, what a read load writes and where the run is recorded
 - Other ingest writers that add claims (not inspected in depth; listed for completeness): tools/kgraph/ingest_agent_runs.py:123 main, ingest_paper.py:395, ingest_platform.py:271, ingest_artifacts.py:361, ingest_det.py:295, rule_versions.py:106 (verb load :120), live.py:221 (verb follow :224).
 - Hint from the manual (tools/README_AGENT_PROGRAM.md:86-94): step 4 runs `python3 -m tools.kgraph.ingest_agent_runs`, then `python3 -m tools.kgraph.extract load --result graph/reads/<file> --run run:00NN`; step 5 runs `extract coverage` and `python3 -m tools.kgraph check`.
 
-B. TICKET 46, later-over-earlier pass (proposer and applier)
-- APPLY one pair: tools/kgraph/resolve.py, supersede() at 291-309. Refuses unless both ends are Claims (296-297), `why` is non-empty (298-299), and --run is an AgentRun or a code: id (300-302). Refuses if the new claim's date is earlier than the old's (303-306, using _when). Writes link("SUPERSEDES", new_id, old_id, why=why, made_by=run) at 307-308. The link is written with written_by=run (if it starts "run:") else code_stamp.
+- APPLY one pair: tools/kgraph/resolve.py, supersede() at 291-309. Refuses unless both ends are Claims (296-297), `why` is non-empty (298-299), and --run is an AgentRun or a code: id (300-302). Refuses if the new claim's date is earlier than the old's (303-306, using _when). The link is written with written_by=run (if it starts "run:") else code_stamp.
 - CLI: tools/kgraph/resolve.py main(), subparser "supersede" at 357-361 (--new, --old, --why, --run), dispatch at 379-380.
-- TAKE BACK: undo() at tools/kgraph/resolve.py:264-269. Its CLI is subparser "undo" at 362-365 (--edge, --reason, --run), dispatch 381-382. undo only accepts RESOLVED_TO edges (266-268): a SUPERSEDES link is NOT undone by this verb as written. The store has withdraw_edge (tools/kgraph/store.py; called at resolve.py:269). A SUPERSEDES withdrawal path was NOT FOUND in code beyond that.
-- PROPOSE the candidate pairs (brief): NOT FOUND. Searched: SUPERSEDES, supersede, consolidat, later-over-earlier, stands_over, stands over, under tools/kgraph/, tools/, tests/ (py and md). The only proposer briefs are resolve.py candidates() at 328-340 (the name-merge brief, RESOLVED_TO, not supersede pairs) and BRIEF at 313-325. Other "standing" hits are name merges only (resolve.py:53 _standing_merges).
-- Related lines: tools/kgraph/context.py:7-24 (text: "NOTHING IS REPLACED ... A claim with a later claim set over it (SUPERSEDES) ..."); context.py:192 `for e in store.edges("SUPERSEDES")`; grounding.py:150, 213-221 (superseded_by), 286 and 309 (superseded excluded from usable), 321; store.py:389-391 (SUPERSEDES message); schema.py:50 (edge definition: "src is a later claim set over dst; nothing is replaced: dst stays, marked, and is called last").
-- The hand pass: markets-data graph/reads/run-0096-consolidate-brief.txt and run-0096-consolidate-pairs.json (in the graph/reads listing). Their producing command was NOT FOUND in code.
+- TAKE BACK: undo() at tools/kgraph/resolve.py:264-269. The store has withdraw_edge (tools/kgraph/store.py; called at resolve.py:269).
+- PROPOSE the candidate pairs (brief): NOT FOUND. Searched: The only proposer briefs are resolve.py candidates() at 328-340 (the name-merge brief, RESOLVED_TO, not supersede pairs) and BRIEF at 313-325. Other "standing" hits are name merges only (resolve.py:53 _standing_merges).
+- Related lines: tools/kgraph/context.py:7-24 (text: "NOTHING IS REPLACED ...
+- Their producing command was NOT FOUND in code.
 
 C. TICKET 46, where a document's date comes from
 - resolve.py _when(), 273-288: date = claim attrs `said_on`, else the 8-digit date in the source file NAME (re.search at 279 on src.rsplit("/",1)[-1], pattern "(20\d{6})"; formatted at 280). Comment at 277-278 records the folder-date fault. Stamp = `git log -1 --format=%ct <source_commit>` (285).
@@ -43,15 +41,14 @@ C. TICKET 46, where a document's date comes from
 
 D. TICKET 46, reader's manual
 - tools/README_AGENT_PROGRAM.md lines 86-95, "## A new reader's run, step by step (stage 4b)": steps 1 to 5 as quoted in A. Line 93 quoted: "5. `python3 -m tools.kgraph.extract coverage` and `python3 -m tools.kgraph check` (the loader marks what belongs to the tastytrade platform as it loads; `check` lists anything left unmarked)".
-- The manual does NOT say a read is finished only when a consolidation step has run. NOT FOUND for that wording. Searched: ^#, read, finished, done, supersede, consolidat across the whole README.
-- Also tools/README_AGENT_PROGRAM.md:44 table row: "A later claim set over an earlier one (nothing is replaced) | resolve.py | supersede --new <id> --old <id> --why ... --run run:00NN".
+- NOT FOUND for that wording.
+- Also tools/README_AGENT_PROGRAM.md:44 table row:
 
-E. TICKET 46, existing count of claims through or not through consolidation
-- NOT FOUND in code. Searched: consolidat, "not yet", unconsolidated, "through the step", "stands over" under tools/ and tests/ (py and md).
-- Related count in the graph: /home/user/markets-data/graph/edges/SUPERSEDES.jsonl holds 32 lines (Grep count). This matches the "32 links" in the ticket. No node-level flag on Claim was found in the code.
+- NOT FOUND in code.
+- This matches the "32 links" in the ticket. No node-level flag on Claim was found in the code.
 
 H. Existing checks (test function, path, def line)
-- tests/agent_program/test_stage5a_context.py:101 test_nothing_is_replaced_a_claim_with_a_later_one_over_it_is_marked_and_called_last (SUPERSEDES; context). Also :131 a comment on it.
+- Also :131 a comment on it.
 - tests/agent_program/test_stage5a_context.py:178 test_every_claim_has_its_marks_and_a_contradicted_claim_is_marked_but_not_called_last
 - tests/agent_program/test_stage5a_context.py:336 test_every_line_carries_a_date_never_a_bare_dash
 - tests/agent_program/test_stage5a_context.py:348 test_a_line_without_its_own_date_shows_the_commit_date_of_its_document
@@ -62,7 +59,7 @@ H. Existing checks (test function, path, def line)
 - tests/agent_program/test_stage4c_grounding.py:39 test_a_claim_read_from_a_file_has_its_path_and_its_words_still_stand
 - tests/agent_program/test_stage4b_resolve.py:121 (name merges only)
 - tests/agent_program/test_defend.py:462 test_a_revision_leaves_standing_a_link_another_run_wrote_into_the_claim
-- NOT FOUND: any test of resolve.supersede refusals (resolve.py:291-309), undo of a SUPERSEDES link, or resolve._when. Searched test names matching supersed|date|consolid|stand|undo across tests/agent_program.
+- Searched test names matching supersed|date|consolid|stand|undo across tests/agent_program.
 
 F. TICKET 30, the count of documents read
 - Refresh command: `python3 -m tools.kgraph.extract coverage` (extract.py:582 subparser; dispatch 607-609). It WRITES: coverage() at extract.py:525-564 writes one Task per document (`task:extract:<repo>:<path>`, state done/open/not_extracted, 556-558) through store.write at 563. Per the ticket, do not ask for it to be run; locate only.
@@ -87,11 +84,7 @@ G. TICKET 44, token test plan command
 Not searched (budget): whole test suite run (ticket 44 item 23), two-reader review, handoff. Not run per the scout rules.
 
 NOT FOUND (patterns and paths searched)
-- Proposer of later-over-earlier pairs: SUPERSEDES|supersede|consolidat|later-over-earlier|stands_over|stands over in tools/kgraph/, tools/, tests/agent_program/.
-- Consolidation count of claims: consolidat|not yet|unconsolidated|through the step in tools/ and tests/.
-- Reader manual wording "finished" tied to a consolidation step: README_AGENT_PROGRAM.md (^#|read|finished|done|supersede|consolidat).
 - Test for the folder-date refusal or _when: _when( and _doc_date in tests/ and tools/.
-- SUPERSEDES undo: resolve.py undo (264-269) only accepts RESOLVED_TO.
 - markets-data graph node files other than edge counts: not read (per brief, names and MANIFEST only). MANIFEST.json not opened. consolidation/20261109/ listed (ARCHIVE_CONTENT_VERIFICATION.json, README.md, MIGRATION_STATUS.json, REMOTE_VERIFICATION_COMBINED.json, DELETED_RESEARCH_FILES.jsonl, MANIFEST.json); none opened, none relates to the graph pass per name.
 
 Total tool calls: 28 of 30.

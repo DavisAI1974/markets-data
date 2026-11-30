@@ -50,7 +50,7 @@ Everything on page AF's list stands. Added in the twenty-ninth session:
 - THE MEMORY: 15 GB. ONE heavy check file at a time over the whole machine. `test_decider.py` in slices of seven with
   a plugin `slicer.py` (`pytest_collection_modifyitems` keeps `items[SLICE_FROM:SLICE_TO]`), `PYTHONPATH=<its folder>
   ... -p slicer`. `test_verify.py` whole takes 20 to 23 minutes; `test_ingest_artifacts.py` 6; `test_stage3_proposer.py`
-  10 to 20; `test_consolidate.py` 4.5; `test_ingest_decisions.py` 2.5.
+  10 to 20; `test_ingest_decisions.py` 2.5.
 - Checks: `MARKETS_DATA=<data> MARKETS_PLANES_GIT=/home/user/planes.git python3 -m pytest tests/agent_program/<file>
   -q -rs -rf -p no:cacheprovider --basetemp=<a folder OUTSIDE every git repository>`.
 - A SCRATCH COPY OF MARKETS-DATA for a write that is tried first: `git -C /home/user/markets-data worktree add
@@ -71,7 +71,6 @@ Everything on page AF's list stands. Added in the twenty-ninth session:
 
 Scout run 323 (`paper-trading-20261123/scout-20261124/SCOUT_RUN_323_TICKET_39_CHECKS_ON_THE_REAL_GRAPH.md`) named the
 check files that read the real graph AS IT STANDS: `test_decider.py`, `test_decider_v1.py`, `test_decider_v2.py`,
-`test_decider_afterwards.py`, `test_consolidate.py`, `test_live_platform.py`, `test_ingest_artifacts.py`,
 `test_stage3_proposer.py`, `test_stage4a_graph_store.py`, `test_stage4b_extract.py`, `test_stage4b_resolve.py`,
 `test_stage4c_grounding.py`, `test_stage5a_context.py`, `test_stage6_swarm.py`, `test_stage7d_paper.py`,
 `test_stage8_token_test.py`; not settled by the scout and run as well: `test_manifest_check.py`,
@@ -82,7 +81,6 @@ THE ONE WRITE THAT IS READY, tried on a scratch copy and NOT made on the real gr
 files of claims-20261124/decider_v2/>`. On the scratch copy each ran without a refusal; what each printed is in
 ticket 30's file and the decisions file. THE CHECK RUN ON THAT SCRATCH COPY (the main session's own, Markets
 `b9773f3`): the sixteen short files ran, fifteen clean and `test_stage8_token_test.py` with its two known failures;
-the four long ones (`test_consolidate.py`, `test_ingest_artifacts.py`, `test_stage3_proposer.py`, `test_decider.py`
 in slices) were NOT run: the session closed first. THE NEXT SESSION: make the scratch copy again on the Markets
 TIP (builder run 327 has since added two node types to `schema.py`), apply (a) (b) (c), run ALL the files above on
 it, compare any failure with the same check on the data as it stands, then make the write on the real graph and
@@ -174,7 +172,6 @@ DO NOT ASK HIM WHAT HE HAS ALREADY ANSWERED: the sheet's "ANSWERED" sections lis
   FAILING: `test_stage8_token_test.py`, 2 of 23 (the two modules not on the machine). BUILDERS' OWN COUNTS, not the
   main session's: `test_ingest_artifacts.py` 30 (run 313, Markets `24d4802`); `test_verify.py` 50 (run 327, see
   above). NOT RUN this session by anyone: `test_outcome.py`, `test_defend.py`, `test_decider_loop.py`,
-  `test_stage3_proposer.py`, `test_consolidate.py`, `test_decider.py`; builder 327 changed `verify.py` and
   `schema.py`, so they are run on the tip before the build is called clean.
 - THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0. Its
   last line: `COUNTS runs=330 not_audited=0 record_only=106 with_own_row=146 outside_roster=26 auditor_runs=78

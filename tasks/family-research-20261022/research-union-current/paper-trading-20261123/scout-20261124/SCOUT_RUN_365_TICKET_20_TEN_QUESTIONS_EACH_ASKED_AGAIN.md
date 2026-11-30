@@ -49,7 +49,7 @@ Each answer comes from its own file only. Places are the claim id as printed, wi
 - c:5910a707f076 (ROOT_GAMEPLAN_DECISIONS.md:7051): the proposer takes one change back to loop-trial.json.
 - c:710ebbda91e4 (ROOT_GAMEPLAN_DECISIONS.md:7140, Claude, 2026-11-29): the loop's one changeable file is the decider program, starting from "take every signal."
 - c:24551d80e360 (AGENT_BUILD_CHECKLIST_20261124.md:177): one file an agent changes, loop_decider.py.
-- Marked: c:cc69e1d1dfbc (:6943) gives the control file as tools/ratchet/programs/platform_exit.md at commit 890c18e. A later claim, c:27c737c22a4a, says otherwise.
+- Marked: c:cc69e1d1dfbc (:6943) gives the control file as tools/ratchet/programs/platform_exit.md at commit 890c18e.
 
 **13. How were the two lines of agent run 47 settled?** Both lines stay. A line marked "corrects" is the run's next revision.
 - c:263fe31a1be2 (AGENT_BUILD_CHECKLIST_20261124.md:41, earlier): the two lines are settled so the agent-run record reads again.

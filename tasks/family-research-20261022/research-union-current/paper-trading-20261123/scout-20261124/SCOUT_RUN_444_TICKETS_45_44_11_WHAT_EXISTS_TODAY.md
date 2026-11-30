@@ -19,7 +19,7 @@ Reader folder `paper-trading-20261123/reviews-20261124/ticket-45-readers-2026112
 
 `paper-trading-20261123/reviews-20261124/REVIEW_RUN_375_TICKET_45_READER_one.md` also exists (line 1 "# Reviewer run 375 (Opus): ticket 45, reader one").
 
-`reviews-20261124/consolidation-readers-20261129/` does NOT exist (Glob error). The folder the agent-runs rows name is `paper-trading-20261123/builder-20261124/consolidation-readers-20261129/`. It holds `READER_RUN_256.md` to `READER_RUN_274.md` (19 files), `BRIEF_RUN_*_AS_SENT.md`, `RUN_*_pairs-*.json`, `APPLY_read-*.json`, `ASSIGNMENT.json` and `HELD_PAIRS_NOT_APPLIED.json`. I did not check which ticket it belongs to.
+It holds `READER_RUN_256.md` to `READER_RUN_274.md` (19 files), `BRIEF_RUN_*_AS_SENT.md`, `RUN_*_pairs-*.json`, `APPLY_read-*.json`, `ASSIGNMENT.json` and `HELD_PAIRS_NOT_APPLIED.json`. I did not check which ticket it belongs to.
 
 `paper-trading-20261123/agent-runs.jsonl` rows naming ticket 45 (short context only, not read whole):
 - lines 583-584 and 589-590: stage "ticket 45: the independent review, reader one", role reviewer
@@ -27,7 +27,6 @@ Reader folder `paper-trading-20261123/reviews-20261124/ticket-45-readers-2026112
 - lines 594-596: stage "the audit of reviewer runs 374 and 376 (ticket 45)", role frankie-performance-auditor
 - lines 597-598: stage "the audit of reviewer runs 375 and 377 (ticket 45)", role frankie-performance-auditor
 - The run number of each row is not extracted. Matching by reader name only.
-- The consolidation folder is named at agent-runs.jsonl lines 340-361.
 
 `root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md` entries naming ticket 45 (what was run, found, left):
 - 7329, 7400 (24th session, "ticket 45: the Pocock..." skill comparison) and 7814, 7880 (26th session): earlier plans, not results.

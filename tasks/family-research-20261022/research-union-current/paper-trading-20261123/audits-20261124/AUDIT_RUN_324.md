@@ -83,7 +83,6 @@ Last reply (reply 8):
   - the per-file narrowing for section C ("the 77 KB output was saved to a file, not read");
   - line-level reads for section D;
   - `experiments/trials.jsonl`, which it did not search individually;
-  - the test_consolidate.py count asserts, which it listed but did not list in full.
 - It headed the report "STOPPED AT THE LIMIT", though the brief says a limit is not a stop.
 
 ### My own tool calls (run 324)

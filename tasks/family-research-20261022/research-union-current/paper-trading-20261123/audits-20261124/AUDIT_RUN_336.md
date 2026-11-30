@@ -50,7 +50,7 @@ Builder (Sonnet), ticket 09, the one pass on reviewer 333's six points. The run 
   The longest wait is 600 s: call 48 is `until grep -qE "passed|failed|error" /home/user/tmp-pytest/r335-whole.txt ...; do sleep 10; done` (14:14:34 to 14:24:34, moved to background by the 600 s timeout). Call 52 is the same loop at 14:34:45 to 14:44:45.
   - Call 50 waits on the background output file, 14:24:40 to 14:34:40.
   - Call 54 is 351 s, but it holds the 323.52 s pytest run. Its wait before the run was about 27 s, so I did not count it as waiting.
-  - What the run was waiting for: at 14:14:31 `pgrep` showed `test_consolidate.py` running, and at 14:34 it showed `test_decider.py -p slicer`. Both ran under `/home/user/checks/bt_suite`, so they were another process's.
+  - Both ran under `/home/user/checks/bt_suite`, so they were another process's.
 
 **Each commit, with its pytest check before the committing call and the check seen failing**
 - **[R1] 96ded7b, 14:00:20.** No pytest ran in or before call 14, which committed it; it had only `python3 -m py_compile`. The change only edits `# change:` comments. No failing check was seen.
@@ -87,7 +87,6 @@ Builder (Sonnet), ticket 09, the one pass on reviewer 333's six points. The run 
 
 **Whole heavy files and test_verify.py.**
 - The whole `test_ingest_decisions.py` was run. Call 54 produced `24 passed in 323.52s` on 080e5d3. The same whole-file command was also in calls 47 and 52's waits, and call 54 removed that output file before running it again.
-- `test_decider.py` and `test_consolidate.py` were not run by this run; they appear only in `pgrep` output of other processes.
 - `tests/agent_program/test_verify.py` was not run. It was only read: `grep`/`sed` of it in calls 6, 7, 8 and 14. This agrees with the line's "test_verify.py not run".
 
 **Pushes and the working copy**

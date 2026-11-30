@@ -21,14 +21,13 @@ CURRENT VERSIONS (as last read into the graph):
 - 32 rule files, 7 execution plans, 189 run plans, 7 plan files, 4 agent files
 These are the versions as last read into the graph; check each with git before trusting it.
 
-## WHAT GREG DECIDED (newest first)
 - The reviewer runs with no cap. [c:589864d76b42 | ROOT_GAMEPLAN_DECISIONS.md:6228 | Greg | 2026-11-24]
 - Budgets for the twenty-first session: scout 300,000 tokens, builder 600,000, reviewer 250,000. [c:3808c3d678f0 | ROOT_GAMEPLAN_DECISIONS.md:6084 | Greg | 2026-11-24]
 - Greg: start the run as soon as the reviewer is done. [c:6478900ec05d | ROOT_GAMEPLAN_DECISIONS.md:6004 | Greg | 2026-11-24]
 - Greg declared for this session a builder budget of 300,000 and a reviewer budget of 250,000. [c:3343b7313a0f | NEXT_SESSION_HANDOFF_20261124W.md:130 | Greg | doc 2026-11-24]
 - Claude's call: the reviewer's run is aimed at the order path (can it send twice, send anywhere but the sandbox, leave a position), not at rule wording that will be rewritten. [c:88ae908702f3 | ROOT_GAMEPLAN_DECISIONS.md:5976 | Claude | 2026-11-24]
 - (a reading, not a measurement) Claude's call, his to strike: the reviewer is aimed at the order path only. [c:8eb3f15e96eb | NEXT_SESSION_HANDOFF_20261124W.md:70 | Claude | doc 2026-11-24]
-- (a later claim says otherwise: c:483762ddd98b) The main session builds, not the builder agent, and the build has no token limit. [c:7e8fbd346aaf | ROOT_GAMEPLAN_DECISIONS.md:6121 | Claude | 2026-11-24]
+- [c:7e8fbd346aaf | ROOT_GAMEPLAN_DECISIONS.md:6121 | Claude | 2026-11-24]
 - (a reading, not a measurement) (by words) Taken as Greg's go to build the loop on the decider program and to have an agent write its first version. [c:3e742ef4d7e6 | ROOT_GAMEPLAN_DECISIONS.md:7152 | Claude | doc 2026-11-24]
 - (by words) Both kinds of decider go through one door, with the same checks and the same record, one line a decision. [c:4135f96cf504 | ROOT_GAMEPLAN_DECISIONS.md:7138 | Greg | doc 2026-11-24]
 - (by words) Greg decided a decider may be a program the agents wrote, beside an agent answering live. [c:3dc098377d8f | ROOT_GAMEPLAN_DECISIONS.md:7138 | Greg | doc 2026-11-24]
@@ -45,7 +44,7 @@ These are the versions as last read into the graph; check each with git before t
 - (by words) The builder was briefed to start nothing that puts the tape through the engine. [c:6b8bdeba057e | ROOT_GAMEPLAN_DECISIONS.md:7054 | Claude | doc 2026-11-24]
 - (by words) The tokens are written by the main session from the harness's own report, never by the agent. [c:87c3ad1776e7 | ROOT_GAMEPLAN_DECISIONS.md:7052 | Claude | doc 2026-11-24]
 - (by words) The stop button is how Greg's message gets through; it is not a judgement on the agent's work. [c:67ec96752559 | ROOT_GAMEPLAN_DECISIONS.md:6910 | Greg | 2026-11-24]
-- (by words) STANDING RULE, HIS: an agent stopped by his stop button is started again without asking, unless he says otherwise. [c:fdf10d851876 | ROOT_GAMEPLAN_DECISIONS.md:6909 | Greg | 2026-11-24]
+- [c:fdf10d851876 | ROOT_GAMEPLAN_DECISIONS.md:6909 | Greg | 2026-11-24]
 - (by words) On Codex's branch the implement build is build only, with no checks or tests. [c:d5c92d4ad31b | ROOT_GAMEPLAN_DECISIONS.md:6655 | - | doc 2026-11-24]
 - (by words) From that point every file the session or an agent writes is committed and pushed as it lands. [c:a1f49402d560 | ROOT_GAMEPLAN_DECISIONS.md:6421 | Claude | doc 2026-11-24]
 - (by words) The new file .github/workflows/run_end_notice.yml sends a phone notice when any of the four manual workflows ends other than in success. [c:45e94a92eac6 | ROOT_GAMEPLAN_DECISIONS.md:6388 | Claude | 2026-11-24]
@@ -58,7 +57,7 @@ These are the versions as last read into the graph; check each with git before t
 - (by words) Each agent writes a line of notes after each step and commits and pushes each piece as it stands. [c:b1d3f654dc93 | NEXT_SESSION_HANDOFF_20261124AA.md:158 | - | doc 2026-11-24]
 - (by words) A stopped agent is started again without asking. [c:1e6c977c5f15 | NEXT_SESSION_HANDOFF_20261124AA.md:158 | - | doc 2026-11-24]
 - (by words) Greg's stop button kills agents, so every agent is to be briefed to read the notes and the state of git first. [c:6e666c6c72b1 | NEXT_SESSION_HANDOFF_20261124AA.md:157 | - | doc 2026-11-24]
-- (by words) A stopped agent is always started again unless Greg says otherwise. [c:7fd30c6a899f | NEXT_SESSION_HANDOFF_20261124AA.md:105 | Greg | 2026-11-24]
+- [c:7fd30c6a899f | NEXT_SESSION_HANDOFF_20261124AA.md:105 | Greg | 2026-11-24]
 - (by words) The agent_run.yml workflow starts the agent run only on Greg's go. [c:c09bd322efd9 | NEXT_SESSION_HANDOFF_20261124Y.md:63 | - | doc 2026-11-24]
 - (by words) Codex's handoff says this pass is build only, with no checks, validation or tests on that branch. [c:5887fee4889f | NEXT_SESSION_HANDOFF_20261124Y.md:45 | Codex | doc 2026-11-24]
 - (by words) An agent run's tokens are read from the notice the harness sends when it returns and are written to paper-trading-20261123/agent-runs.jsonl until stage 2 gives them a home. [c:afb5d695c08b | NEXT_SESSION_HANDOFF_20261124X.md:87 | - | doc 2026-11-24]
@@ -108,7 +107,7 @@ These are the versions as last read into the graph; check each with git before t
 - Left: builder 102,225 and reviewer 187,551. [c:86c751ee3877 | NEXT_SESSION_HANDOFF_20261124W.md:131 | - | doc 2026-11-24]
 - The reviewer on the code is declared at 250,000, and the total declared is 1,200,000 in all. [c:39cc464fc1c6 | NEXT_SESSION_HANDOFF_20261124V.md:130 | - | doc 2026-11-24]
 - The builder budget of 600,000 was split by Claude into two runs of 300,000. [c:284627e272b3 | NEXT_SESSION_HANDOFF_20261124V.md:129 | - | doc 2026-11-24]
-- (a later claim says otherwise: c:16d38cf66dd7, c:a6c5bd84d03c) When handoff X was written, stage 4c (the grounding check: the reviewer checks a claim against the graph and says what evidence is missing) was not built; the reviewer's definition already names it. [c:6efbbd110e2d | NEXT_SESSION_HANDOFF_20261124X.md:31 | - | 2026-11-24]
+- [c:6efbbd110e2d | NEXT_SESSION_HANDOFF_20261124X.md:31 | - | 2026-11-24]
 - (by words) The same run closed what the reviewer's second read found. [c:09b7e3ea54c0 | ROOT_GAMEPLAN_DECISIONS.md:7168 | builder agent | doc 2026-11-24]
 - (by words) The builder said the close path was never run, and run 86 reads the fixes. [c:ddf920c6f0e4 | ROOT_GAMEPLAN_DECISIONS.md:7151 | builder agent | doc 2026-11-24]
 - (by words) The reviewer found that the wait for a decider counted against the run's clock. [c:fea654b54ffa | ROOT_GAMEPLAN_DECISIONS.md:7147 | reviewer agent | doc 2026-11-24]
@@ -145,7 +144,7 @@ These are the versions as last read into the graph; check each with git before t
 - 0 claims are not shown for want of budget. A larger budget or a task brings them.
 - 59 claims are shown only because their own text holds the task's words (marked "by words"); the named things do not reach them.
 - 2587 claims are about things the task does not name (not reached in 1 hop(s)).
-- 238 claims have something against them (61 with a later claim that says otherwise, 181 parked as tastytrade platform issues). Nothing is removed: each is marked and called last, so it is the first to fall under the budget; a larger budget shows it. 531 more only name the tastytrade platform and are marked.
+- 531 more only name the tastytrade platform and are marked.
 - 1 claims are folded into a line that carries the same words from another file (cited there).
 - 97 documents (14301 lines) have not been read into claims; 1 were read at an earlier wording and have changed since. `python3 -m tools.kgraph.extract coverage` lists them.
   - ROOT_GAMEPLAN_DECISIONS.md: read to line 6152 of 6234; the lines after are not in this text

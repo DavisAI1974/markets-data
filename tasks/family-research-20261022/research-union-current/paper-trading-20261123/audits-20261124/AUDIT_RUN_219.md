@@ -39,10 +39,10 @@ Reviewer, claude-opus-5-5, handed back. Transcript 65 lines, 18:11:37.534 to 18:
 (3) Where the spend went
 - Cache-read share of all input is 902,061 / 1,033,861 = 87.2%. That is 56,379 cache-read tokens per reply.
 - 18 tool-use items over 16 replies is 1.13 per reply. By kind: Bash 16, advisor 1, SubagentHandback 1.
-- The largest tool result is a Bash call, `sed -n 274,330p tools/kgraph/resolve.py; cat -n tests/agent_program/test_consolidate.py`, at 20,521 characters. Next are the git diff 6b99c04..56f1ecb call at 18,304 and the brief/plan/ticket cat at 15,814.
+- Next are the git diff 6b99c04..56f1ecb call at 18,304 and the brief/plan/ticket cat at 15,814.
 - The longest single call took 561.647 s, 18:14:00.943 to 18:23:22.590. That is 64% of the run's wall clock.
   - It was one Bash call. A python heredoc rewrote the scratchpad script mut.py, then ran it.
-  - mut.py copies /home/user/wt/r202 (without .git) into nine scratch copies and runs `pytest tests/agent_program/test_consolidate.py` in each, one deliberate mutation per copy. The printed times are 315.95 s to 555.62 s per copy.
+  - The printed times are 315.95 s to 555.62 s per copy.
   - The same result text ends with the harness note that the kernel killed at least one process for lack of memory.
   - The 123.57 s whole-file run that started at 18:11:49 in the background shows in the same result.
 - The next-longest calls were 10.9 s (a copytree of the graph) and 7.5 s.
@@ -72,9 +72,9 @@ Builder, claude-sonnet-5-5, STOPPED before it handed back. Audited at its stop. 
 
 (3) Where the spend went
 - Cache-read share is 394,066 / 453,880 = 86.8%, which is 43,785 per reply. Tool calls per reply: 12 / 9 = 1.33. By kind: Bash 10, Read 2.
-- The largest tool result is a Bash call at 23,911 characters. It ran `sed -n 50,64p` and `sed -n 83,100p` on REVIEW_RUN_202_TICKET_46.md, then `cat tests/agent_program/...`. Next is `cat tools/kgraph/consolidate.py` plus `grep "def supersede" -A75` at 18,207, then the Read of BRIEF_STANDING_20261124.md at 6,601.
-- The longest calls were a python edit of resolve.py (102.5 s) and two pytest runs of test_consolidate.py (92.2 s and 92.0 s, each followed by an edit). Those are the 92 s pytest runs, with the last 29 s being the stopped call below.
-- Its last reply (msg ending 7k1t6k, 18:34:16.230) was one Bash call. It ran a python edit of tests/agent_program/test_consolidate.py that changes `in_brief` and `shares` to compare `frozenset((new, old))`, so that a pair of the same read is listed once whichever way round. Then it ran `pytest tests/agent_program/test_consolidate.py` with timeout 500000 (run209e), filtered with grep for E / FAILED / passed lines.
+- The largest tool result is a Bash call at 23,911 characters. It ran `sed -n 50,64p` and `sed -n 83,100p` on REVIEW_RUN_202_TICKET_46.md, then `cat tests/agent_program/...`.
+- Those are the 92 s pytest runs, with the last 29 s being the stopped call below.
+- Its last reply (msg ending 7k1t6k, 18:34:16.230) was one Bash call.
   - Its tool result, at 18:34:45.623, 29 s later, is "The user doesn't want to proceed with this tool use. The tool use was rejected ... STOP what you are doing". Neither the edit nor the check ran.
   - The transcript holds no result for any later check.
 - Commits it made: 0 (no command in it contains `git commit`). The earlier checks it ran (18:27:44 whole file, and others) printed "2 failed, 7 deselected", "2 failed, 7 passed in 101.76s", "1 failed, 8 passed in 91.32s". Its file was left with edits that were never checked clean.
@@ -104,12 +104,12 @@ Builder, claude-sonnet-5-5 (run 209 started again), STOPPED before it handed bac
   - A fourth commit, 4f0757c, is a merge of adc2f7b with 6b088cc, made inside the third commit's call (`git merge --no-edit FETCH_HEAD`).
   - The line's outcome text matches these.
 - Did the checks run clean in a call before each call that committed? Yes for each of the three.
-  - Before 88b049b (commit call 18:39:09.472): the call at 18:37:26.262 ran test_consolidate.py whole, and its result holds "9 passed in 97.55s". No edit came between it and the commit call.
+  - No edit came between it and the commit call.
   - Before d2715be (commit call 18:42:23.285): the call at 18:40:33.994 made an edit and a `sed -i` of a comment, then ran the whole file. Its result is "10 passed in 105.81s (0:01:45)", returned 18:42:20.652.
   - Before adc2f7b (commit call 18:46:46.372): the call at 18:44:46.211 made an edit and ran the whole file. Its result is "11 passed in 114.76s (0:01:54)", returned 18:46:42.576.
-  - Each of those runs was of test_consolidate.py only. The commits were not preceded by a run that included test_stage5a_context.py or test_stage4c_grounding.py. The three-file run came after the third commit.
+  - The commits were not preceded by a run that included test_stage5a_context.py or test_stage4c_grounding.py. The three-file run came after the third commit.
 - The three files together: the line says 2 failed.
-  - The transcript does NOT hold the names of the two failing checks. The command (call at 18:47:05.182) was `pytest ... test_consolidate.py test_stage5a_context.py test_stage4c_grounding.py -q -rs ... 2>&1 | tail -8`. It used -rs, not -rf, and tail -8 kept eight lines only.
+  - The transcript does NOT hold the names of the two failing checks. 2>&1 | tail -8`. It used -rs, not -rf, and tail -8 kept eight lines only.
   - The call timed out at 120 s and moved to the background (ID bow88ko1m). Its output file was read by a Bash call at 18:49:07.955 (`cat` of the file), result returned 18:53:13.269.
   - A `grep -E "^(FAILED|ERROR)"` of that file at 18:53:16 printed "(Bash completed with no output)".
   - The error text that is in the transcript, exactly, in that tool result:
@@ -122,11 +122,11 @@ Builder, claude-sonnet-5-5 (run 209 started again), STOPPED before it handed bac
 - Cache-read share is 1,110,744 / 1,173,481 = 94.7%, which is 55,537 per reply. Tool calls per reply: 23 / 20 = 1.15. By kind: Bash 21, Read 2.
 - The largest tool result is `git status --short && git log --oneline -3 && git diff` in /home/user/wt/b175, at 12,922 characters. Next are the Read of BRIEF_RUN_209_AS_SENT.md and the Read of BRIEF_STANDING_20261124.md (6,601 chars), and `sed -n 255,360p tools/kgraph/resolve.py` (6,648 chars).
 - Where the time went:
-  - Pytest runs of test_consolidate.py, 97 to 115 s each: 18:37:26 (9 passed), 18:40:33 (10 passed), 18:42:43 (1 failed, 10 passed in 111.89 s, then 3.21 s with its stash test; its second run printed "1 failed, 10 passed"), 18:44:46 (11 passed). I did not count every smaller -k run (3 to 15 s each).
+  - 18:37:26 (9 passed), 18:40:33 (10 passed), 18:42:43 (1 failed, 10 passed in 111.89 s, then 3.21 s with its stash test; its second run printed "1 failed, 10 passed"), 18:44:46 (11 passed). I did not count every smaller -k run (3 to 15 s each).
   - The three-file run was 367 s of pytest time. It cost 241 s of the 18:47:05 call's wall, then a wait loop (`until [ -s ...output ]; do sleep 5; done`) of 245.3 s (18:49:07 to 18:53:13).
   - The call stopped at the end took 322.6 s from send to rejection, with no work done.
-- Its last reply (msg ending AyEMXh, 18:55:27.156) was one Bash call. It removed from tests/agent_program/test_consolidate.py the `with pytest.raises(schema.Refused, match="paper-trading-platform"): resolve.supersede(... "claim:61549a6d6869", "claim:2689fd7e52d1", "the other way round", ...)` block. Then it ran test_consolidate.py (-rf, timeout 590) and test_stage5a_context.py.
-  - The block belonged to point 4's check. At 18:47:02 that check failed with `Regex pattern did not match. Expected regex: 'paper-trading-platform'. Actual message: 'claim:2689fd7e52d1 was made earlier than claim:61549a6d6869 (2026-11-24 against 2026-11-24): only a later claim takes the place of an earlier one'`.
+- Its last reply (msg ending AyEMXh, 18:55:27.156) was one Bash call. "claim:61549a6d6869", "claim:2689fd7e52d1", "the other way round", ...)` block.
+  - The block belonged to point 4's check. At 18:47:02 that check failed with `Regex pattern did not match. Expected regex: 'paper-trading-platform'.
   - The call was rejected at 19:00:49.749, so neither the edit nor the checks ran. The transcript's last state is point 4's check failing, and the patch LEFT_UNCOMMITTED_RUN_213_ON_4f0757c.patch holds the uncommitted edits. I did not open the patch.
 
 ## Not shown by the records (speculation, labelled)

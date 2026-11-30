@@ -151,7 +151,6 @@ the diff and wait" is brought to his "As is". Ticket 28: "Not yet". The gos: the
     `test_stage7d_platform.py` 5 and 1 skipped, `test_manifest_check.py` 27, `test_platform_scope.py` 7 (the first
     three counts are read from the suite's own file; no failure in any of the thirteen). NOT YET RUN when this was
     written: `test_stage5a_context.py`, `test_live_platform.py`, `test_stage8_token_test.py`, and the four long
-    ones (`test_consolidate.py`, `test_ingest_artifacts.py`, `test_stage3_proposer.py`, `test_decider.py` in
     slices). A running check does not outlast the machine: THE WRITE IS NOT MADE on a suite that did not finish.
 - AGENT RUNS ARE RECORDED THROUGH 355 except 335 (above), 336 (its auditor, not started), 325 and 326 (plans of the
   twenty-ninth session, not started), 356 and 357 (plans, not started: the audits of the eleven reads of tickets

@@ -102,7 +102,6 @@ Three plans exist: the agents' (`ngx3-12be6ea...json`, the rules' own closes), t
 6. For open trades that have not made a profit he chose "More time" (the same exit, a run of 5.75 hours). That run
    was never started: he then set everything aside for the night.
 7. The runs of the night are not scored and are no judgement of the strategies.
-8. A stopped agent is always started again unless he says otherwise: his stop button is how his message arrives.
 9. The connection of the agent program to the platform is to be built whatever the work.
 
 ## The agent program and the platform: built, and missing

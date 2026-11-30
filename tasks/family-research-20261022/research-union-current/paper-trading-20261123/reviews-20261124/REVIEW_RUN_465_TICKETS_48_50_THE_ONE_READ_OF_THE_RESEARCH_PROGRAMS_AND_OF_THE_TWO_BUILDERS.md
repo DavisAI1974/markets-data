@@ -101,7 +101,7 @@ Working copy /home/user/wt/r465, detached at 29485b5. I broke the one-heavy-thin
    - The platform's question carries rule, trade_id, side, contracts, received, the best bid and offer, `rule_close` and `give_back` (from the AtTick note at closing_options.py:62 and the stand-in; I did not read the platform side).
    - Every other entry is computed on the Markets side from the tick and the journal lines.
    - The answer's `options` holds every entry with its reading and disposition (row_deciders.py:322-325, closing_options.py:338).
-   - `holds.jsonl` holds only `name` and `says`, not the reading (row_deciders.py `record entries=[dict(name, says)]`). The hand-back says otherwise.
+   - `holds.jsonl` holds only `name` and `says`, not the reading (row_deciders.py `record entries=[dict(name, says)]`).
    - The picking (closing_options.py:369) reads the give-back's saying alone.
 4. P0 (feed_rows.py): the top `afterwards/` is skipped and its file count goes into `not_handed`. Anywhere else, the refusal stands. A `calc-research_together-*` file from R2 placed beside the rows would be handed to a decider.
 

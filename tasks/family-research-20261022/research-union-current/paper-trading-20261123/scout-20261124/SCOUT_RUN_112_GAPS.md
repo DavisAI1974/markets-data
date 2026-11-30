@@ -121,7 +121,6 @@ ITEM 2: /home/user/Markets/tools/kgraph/grounding.py, check_claim lines 127-223
 147	            if state == "gone":
 148	                reason = said + "; the claim rests on a wording that is no longer there"
 149	                required.append(f"the current wording of {store.node(own_source)['attrs']['path']} that states it, "
-150	                                "or a later claim that takes this one's place (a SUPERSEDES link)")
 151	            elif state == "not read":
 152	                open_.append(said)
 153	                unread.append(said)
@@ -184,10 +183,8 @@ ITEM 2: /home/user/Markets/tools/kgraph/grounding.py, check_claim lines 127-223
 210	    if adverse:
 211	        checked.append("CONTRADICTS links")
 212	        open_.append(f"{len(adverse)} claim(s) contradict this one; both stand until someone decides")
-213	    superseded = [e["src"] for e in into if e["type"] == "SUPERSEDES"]
 214	    if superseded:
-215	        observed.append("a later claim says otherwise: " + ", ".join(superseded) + " (nothing is replaced: this one stays, "
-216	                        "marked, and is called last)")
+" + ", ".join(superseded) + " (nothing is replaced: this one stays, "
 217	    decision = None
 218	    if not required and unread:
 219	        decision = "unread"
@@ -203,7 +200,7 @@ ITEM 3: /home/user/Markets/tools/kgraph/schema.py
 
 Functions: check_node at line 99 (lines 99-136), check_edge at line 139 (lines 139-149). Grep found def lines at 89 (class Refused), 93 (_need), 99, 139.
 
-Rule tables (no node-type constraint on edges): EDGE_TYPES lines 42-58 are descriptive strings only (e.g. line 43 `"MENTIONS": "src names dst"`, line 50 `"SUPERSEDES": "src is a later claim set over dst; nothing is replaced: dst stays, marked, and is called last"`). They are not enforced as node-type pairs.
+Rule tables (no node-type constraint on edges): EDGE_TYPES lines 42-58 are descriptive strings only (e.g. line 43 `"MENTIONS": They are not enforced as node-type pairs.
 
 Node required attrs, NODE_TYPES lines 19-40:
 24	    "AgentRun": (("role", "model", "task", "outcome"), "one run of an agent, with its model and tokens"),
@@ -254,7 +251,6 @@ Lines 56-84 (SECTIONS and SECTION_SHARES):
 56	
 57	# section title and the statement kinds in it
 58	SECTIONS = (
-59	    ("WHAT GREG DECIDED (newest first)", ("decision",)),
 60	    ("RULES THAT STAND", ("rule",)),
 61	    ("WHERE THINGS STAND", ("state", "measurement")),
 62	    ("PLANNED, NOT DONE", ("plan",)),
@@ -271,7 +267,7 @@ Lines 56-84 (SECTIONS and SECTION_SHARES):
 73	SECTION_SHARES = {
 74	    "RULES THAT STAND": 0.40,
 75	    "WHERE THINGS STAND": 0.20,
-76	    "WHAT GREG DECIDED (newest first)": 0.15,
+0.15,
 77	    "PLANNED, NOT DONE": 0.08,
 78	    "OPEN, NOT ANSWERED": 0.07,
 79	    "SLIPS, SO THEY ARE NOT MADE AGAIN": 0.05,
@@ -281,15 +277,11 @@ Lines 56-84 (SECTIONS and SECTION_SHARES):
 83	_ws = re.compile(r"\s+")
 84	_word = re.compile(r"[A-Za-z][A-Za-z0-9_/.\-]{3,}")
 
-Lines 184-210 (SUPERSEDES and CONTRADICTS loops in build):
 184	def build(store: GraphStore, task: str | None, budget_tokens: int, hops: int = 1, dirs: dict | None = None) -> dict:
 185	    clock = _Clock(store, dirs)
 186	    claims = {c["id"]: c for c in store.nodes("Claim")}
 187	    live = claims
 188	    # NOTHING IS REPLACED (Greg, 2026-11-24). A claim that has something against it is marked with what
-189	    # stands against it and is called last; it is never left out because of a link.
-190	    over = {}                                    # claim -> the later claim(s) set over it
-191	    for e in store.edges("SUPERSEDES"):
 192	        if e["dst"] in claims:
 193	            over.setdefault(e["dst"], []).append(e["src"])
 194	    against = {}                                 # claim -> the claims that contradict it
@@ -301,8 +293,6 @@ Lines 184-210 (SUPERSEDES and CONTRADICTS loops in build):
 200	    called_last = sorted(set(over) | parked)
 201	
 202	    def standing(cid: str) -> int:
-203	        # called last: a later claim set over it, or firmly marked as the tastytrade platform's.
-204	        # A contradicted claim is marked, not called last (both stand).
 205	        return 1 if (cid in over or cid in parked) else 0
 206	
 207	    entities, hop_of, how = [], {}, "every claim of the graph (a session start)"
@@ -319,7 +309,7 @@ Lines 290-305 (where the mark text is written). Lines 290-304 read in the first 
 297	        if c["attrs"]["inference"]:
 298	            m.append("a reading, not a measurement")
 299	        if cid in over:
-300	            m.append("a later claim says otherwise: " + ", ".join("c:" + o.split(":", 1)[1] for o in over[cid]))
+" + ", ".join("c:" + o.split(":", 1)[1] for o in over[cid]))
 301	        for o in against.get(cid, []):
 302	            said = _ws.sub(" ", claims[o]["attrs"]["text"]).strip()[:100] if o in claims else "(not a claim of this graph)"
 303	            m.append(f"contradicted by c:{o.split(':', 1)[1]}: \"{said}\"; both stand")
@@ -333,7 +323,7 @@ Lines 290-305 (where the mark text is written). Lines 290-304 read in the first 
 311	                m.append(f"its text carries a figure that is not on its lines: {_figures(ev)}")
 312	            elif rub.startswith("said by v1"):
 
-The mark text is appended to the list `m` and the list is stored in `marks[cid]` at the code after line 312 (not read; the read stopped at 312). Lines 300, 303, 305 are the SUPERSEDES, CONTRADICTS and parked marks. Lines 288-292 `_figures` builds the figure list used at 311. Full text to line 312 is copied above; the storing line is beyond what I read.
+The mark text is appended to the list `m` and the list is stored in `marks[cid]` at the code after line 312 (not read; the read stopped at 312). Lines 288-292 `_figures` builds the figure list used at 311. Full text to line 312 is copied above; the storing line is beyond what I read.
 
 ---------------------------------------------------------------
 ITEM 5: /home/user/Markets/tools/swarm/refute.py, function _one_check (lines 115-196; the enclosing function)

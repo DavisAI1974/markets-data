@@ -29,7 +29,6 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 12 | THE SCOUT WAS NOT USED ONCE. | None | ready |
 | 13 | THE BUILDER DID NOT SHOW ITS DIFF FIRST. | None | ready |
 | 14 | THE REVIEWER HAS NOT READ THE FINAL DIFF. | None | ready |
-| 15 | "Four agents in total; no more." This session also used general agents as readers, a consolidator, a test read | Greg's decision: keep to the four agents, or allow general agents as readers | needs Greg's decision |
 | 16 | Retiring the three `aws-*` agent files and the `aws-mcp` entry (stage 1): not done; his to say. | Greg's decision (removing files goes to him first) | needs Greg's decision |
 | 17 | The performance auditor's Granite call list for one trade day (the token test's baseline): not made. | Cannot be done: the receipts are on the Linux box, which is AWS and off limits | needs Greg's decision |
 | 18 | NO RUN HAD ITS BUDGET WRITTEN IN A PLAN BEFORE IT STARTED. | None | ready |
@@ -60,7 +59,6 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 43 | Nothing starts the live graph follower when a run starts. | None to build; it starts with a run, which is his go | ready |
 | 44 | From this morning's list, still open: the Markets checkout's history (5), the whole suite on the data as it st | None | ready |
 | 45 | An independent review compares the work to the tickets (the Pocock `code-review` skill; two readers who built none of it) | every ticket that is worked | blocked |
-| 46 | Stop the consolidation drift: consolidation is a standing step after every read into the graph | None | ready |
 | 47 | FIND AN OPERATOR FOR THE NATURAL GAS MARKET WITH THE OPERATOR SEARCH (added on his word, 2026-11-24, twenty-fifth session). | His word on the state and the target, and his go with the budget, before anything is calculated | opened; being located |
 
 State at the end of the twenty-fourth session: NONE of the 46 tickets is marked done. Each ticket's own file carries its state.

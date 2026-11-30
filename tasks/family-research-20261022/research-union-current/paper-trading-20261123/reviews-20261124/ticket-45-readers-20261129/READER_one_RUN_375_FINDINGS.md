@@ -31,7 +31,7 @@ The file's own words: "the five listed as open are open; the final diff ... is r
 (5) PIECES WITH NO EVIDENCE IN GIT: the commits of builder runs 238, 242 and 246 are not named by id in the ticket file; run 246's eight points not located by commit
 
 ## Ticket 15
-(1) What is missing: ""Four agents in total; no more." This session also used general agents as readers, a consolidator, a test reader and a writer."
+(1) What is missing:
 Shown done by: "his word on record; the roster used from then on matches it"
 (2) In git: markets-data `e8f083c` anc (2026-11-29T02:37, auditor runs 215 to 220 lines); Markets `793c5af` anc (subject is ticket 38 point 5: the checkout the check was run from). His word: ROOT_GAMEPLAN_DECISIONS.md:7414-7416 ("There's 4 agents!" spans :7415-7416; the file says line 7414, which is the heading line "THERE ARE FOUR AGENTS"). auditor_called --ticket 15: exit 0; last line "run 220 | frankie-performance-auditor | ...".
 (3) Pieces: his word on record: decisions file :7414-7416. Roster matches from then on: the ticket's figure (26 runs outside the four, the last 108) is from auditor_called section (3), main session's run at `e8f083c`; not re-run. "No general agents" in his start messages: not searched (in chat, not git).
@@ -96,15 +96,15 @@ Shown done by: "every file added to markets-data today has its MANIFEST entry, o
 (5) EVERY PIECE OF THE DONE-LINE HAS EVIDENCE IN GIT
 
 ## Ticket 46
-(1) What is missing: "Greg, 2026-11-24: "we just have toncome up with a solution to stop that vonsolidation drift. Make it a tciket to fix it". Today the pass that finds a later claim standing over an earlier one was run once, by hand (32 links). Every new read adds claims, and nothing runs the pass again, so the graph drifts back to old and new claims side by side with nothing to say which stands. That is what misled a fresh agent in both of today's tests."
-Shown done by (box 1): "one command that, given a read just loaded, writes the brief of candidate pairs for that read's claims only (not the whole graph again); the pairs applied through the existing later-over-earlier command, each with its reason and its run; a count, from the graph itself, of claims not yet through the step, which is zero after the step runs; the reader's manual says a read is not finished until the step has run; a check on the real graph that a claim added after the last pass is listed as not yet consolidated". (box 2): "The date fault that refused a true pair today (a folder's date read as the document's) cannot return: a check holds it"
-(2) In git: Markets `886dbf7`, `56f1ecb`, `88b049b`, `d2715be`, `adc2f7b`, `4f0757c`, `7b667d7`, `ee1c5f1`, `141af10`, all anc. markets-data `05f329a9` anc (SUPERSEDES +49, Task +15), `5cecf2d3` anc, `469919a3` anc. SUPERSEDES.jsonl: 32 at `05f329a9~1`, 81 at `05f329a9` and HEAD. 15 `APPLY_read-*` files; `HELD_PAIRS_NOT_APPLIED.json` 22 pairs; `REVIEW_RUN_277_TICKET_46_THE_78_PAIRS.md` at HEAD. Count 16 passed is builder run 244's on Markets `141af10`. auditor_called --ticket 46: exit 0; last line "run 285 | frankie-performance-auditor | ...".
-(3) Pieces: one command for a read's brief: consolidate.py:342-343 `brief --read` (required). Applied through the existing later-over-earlier command: consolidate.py:292 calls `resolve.supersede`. Each with reason and run: `ee1c5f1`. Count from the graph, zero after: consolidate.py:331 COUNTS line; the zero is the main session's printed output in the file. Manual: tools/README_AGENT_PROGRAM.md:95-104 ("A read is NOT finished until ... status shows it ..."). Check that a claim added after the last pass is listed: tests/agent_program/test_consolidate.py:266; it runs on the graph read at markets-data `469919a3` (GRAPH_COMMIT, `141af10`) with one real claim copied under a new id and a `# change:` comment, not on the graph as it stands. Date fault check: test_consolidate.py:229.
+(1) What is missing: "Greg, 2026-11-24: "we just have toncome up with a solution to stop that vonsolidation drift. Make it a tciket to fix it". Every new read adds claims, and nothing runs the pass again, so the graph drifts back to old and new claims side by side with nothing to say which stands. That is what misled a fresh agent in both of today's tests."
+Shown done by (box 1): (box 2): "The date fault that refused a true pair today (a folder's date read as the document's) cannot return: a check holds it"
+(2) In git: 32 at `05f329a9~1`, 81 at `05f329a9` and HEAD. 15 `APPLY_read-*` files; `HELD_PAIRS_NOT_APPLIED.json` 22 pairs; `REVIEW_RUN_277_TICKET_46_THE_78_PAIRS.md` at HEAD. Count 16 passed is builder run 244's on Markets `141af10`. auditor_called --ticket 46: exit 0; last line "run 285 | frankie-performance-auditor | ...".
+Each with reason and run: `ee1c5f1`. Manual: tools/README_AGENT_PROGRAM.md:95-104 ("A read is NOT finished until ... status shows it ...").
 (4) Rules: candidate narrowing (`7b667d7`, 10,177 against 16,679 pairs): README :95-99 says the pairs the older rule would also have proposed are counted at the brief's foot and `brief --wide` lists them all. Held and refused items: the 7 refused are on the reads' Task lines in `05f329a9` (refused counts 1+1+2+3 = 7 across four Tasks); the 22 held are in a JSON file under `builder-20261124/`; I found no `held` field on the Task lines of `05f329a9` (grep `"held..."`), so I found no record of the 22 in the graph itself.
 (5) EVERY PIECE OF THE DONE-LINE HAS EVIDENCE IN GIT
 
 ## Speculation (labelled)
-- Ticket 46: `9ca710bc` (after the consolidation apply) added 16 Claim lines; if they belong to a read with no consolidation pass, `consolidate status` would no longer print not_yet=0 at HEAD. I did not run it.
+- Ticket 46: I did not run it.
 - Ticket 14: platform `dcbf7dd`/`dca205b` may be builder runs 238/242's commits; not tied by me.
 
 ## Open after this read

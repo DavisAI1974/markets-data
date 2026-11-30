@@ -6,7 +6,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 # Builder run 194 (Sonnet): tickets 18 and 19, the points of the read of run 187
 
-Branch wt-b194, based on Markets 6b99c04. Pushed to ccr-144315dd-pta2ze. One push was refused, so I did `git fetch` and `git merge --no-edit FETCH_HEAD` (merge commit 8715471) and pushed again. No force, no rebase. I changed only the four named files. The merge brought in other agents' changes to tools/kgraph (consolidate.py and others).
+Branch wt-b194, based on Markets 6b99c04. Pushed to ccr-144315dd-pta2ze. One push was refused, so I did `git fetch` and `git merge --no-edit FETCH_HEAD` (merge commit 8715471) and pushed again. No force, no rebase. I changed only the four named files.
 
 ## Counts of the two check files
 | | before my first change | after my last change |

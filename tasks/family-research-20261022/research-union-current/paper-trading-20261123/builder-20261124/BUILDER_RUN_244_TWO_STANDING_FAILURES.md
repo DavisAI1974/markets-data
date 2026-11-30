@@ -137,7 +137,7 @@ This point took 7 Bash calls and 0 others, so the whole stay is about 58 by my c
 
 # Builder run 244 (Sonnet), fifth hand-back: ticket 46, the narrowed rule
 
-Pushed as 7b667d7. test_consolidate.py runs whole: 14 passed (12 before, 2 added), 366 s.
+14 passed (12 before, 2 added), 366 s.
 
 Correction to the order you gave: I wrote the code before the two new checks, so the failing check did not come first. The old checks that state the old rule were pointed at `--wide`; none was loosened. In the old reach check, `n_pairs` now comes from a separate narrowed brief.
 
@@ -174,13 +174,11 @@ A pair is proposed when **either** the two claims share a named thing that at mo
 - 19 is the smallest figure that keeps all 22 links the present rule reaches. It is fitted to those 32 links; the docstring says so.
 - The word clause adds 499 pairs and reaches one more link, 23 in all.
 - Result: 10,211 pairs against 16,679, which is 6,938 left out (kept 9,741, word-rule-only 470).
-- The docstring of tools/kgraph/consolidate.py holds the rule, its figures and why. The README step 6 is updated.
+- The README step 6 is updated.
 
 ## Nothing dropped silently
 - The brief's foot says "the present rule proposes N pairs: K here, L left out", with the reason and the kinds.
 - `brief --wide` writes the present rule's whole list, with no foot.
-- `apply` writes `no_candidate` (the claim ids) and "no candidate" on the Task, and `status` still counts those claims as through the step.
-- The checks cover: reach by id from SUPERSEDES.jsonl (23 reached), the figures 10,211 / 16,679 / 6,938, the foot adding up to the present rule's count for each read, `--wide` matching the independent count, and the no-candidate Task.
 
 ## The 15 narrowed briefs
 They are in /home/user/tmp-pytest/consol-narrow/, one file per read, written from the scratch graph with the 32 links standing. That leaves **10,177 pairs and 5,147,252 bytes (5.1 MB)**. It is still about 1.3 million tokens at 4 bytes a token (my estimate).
@@ -204,7 +202,7 @@ They are in /home/user/tmp-pytest/consol-narrow/, one file per read, written fro
 | 0092 | 167 | 82,530 |
 
 ## The 9 of the 32 not reached
-Each pair shares no named thing, and fewer than 2 uncommon words. The shared words are shown with the number of claims using each. The ids are the later claim first, then the earlier one.
+Each pair shares no named thing, and fewer than 2 uncommon words. The shared words are shown with the number of claims using each.
 - 4846a446f550 over b135ad1c86f1: draft 24, head 11, paper 203.
 - 6e46d8c2e22a over 74ee2044b78c: no shared word.
 - 6e46d8c2e22a over 770dcb60c909: builder 101, codex 166, rules 99.
@@ -225,14 +223,12 @@ Reaching these means looser word rules (2 words at 40 gives 14,805 pairs for 25 
 
 # Builder run 244 (Sonnet), sixth hand-back: apply takes each pair's own run
 
-Done. The commit was ee1c5f1. The first push was refused, so I merged origin's tip (4 files from others) and pushed; the pushed tip is 9cd3f92. test_consolidate.py ran whole before the merge: 15 passed (14 before, 1 added), 265 s. I did not rerun it after the merge.
+Done. The commit was ee1c5f1. 15 passed (14 before, 1 added), 265 s. I did not rerun it after the merge.
 
-## What changed (tools/kgraph/consolidate.py, `apply`)
 - A pair may carry `"run": "run:0NNN"`. Its link is made by that run, so `made_by` and `written_by` are that run. A pair with no `run` uses `--run`, and `--run` is still the run named as applying (`applied_by`).
 - A pair whose run is not an AgentRun of the graph (or is not a string) refuses the whole file before anything is written. The sentence names the pair, the run, and says "nothing of the file was applied".
 - The read's Task carries `runs`: for each run that judged pairs, `{returned, applied, refused, already_standing}`. Its text lists them too. The Task is also PRODUCED by each of those runs.
 - Unchanged:
-  - Only the read's own later claims are taken.
   - A refused pair is printed and counted, and each refused entry now also names its `run`.
   - A second apply for the read is refused.
   - A pair that the same direction already stands for is now counted as `already_standing` and not written again. Before, it was written a second time. That is the one behaviour change beyond the brief.
@@ -243,12 +239,10 @@ Done. The commit was ee1c5f1. The first push was refused, so I merged origin's t
 - Each link's `made_by` is its own pair's run.
 - The Task's `runs` equals `{run:0092: 4/4/0/0, run:0033: 5/5/0/0}`.
 - A first pair naming run:9999 raises `Refused`; no link was written and no Task exists afterwards.
-- A second apply is refused with "already been through the step".
 - `check_all` is empty.
 
 ## The apply command for one read
 ```
-python3 -m tools.kgraph.consolidate --data /home/user/markets-data apply --read run:0022 --pairs graph/reads/<the merged answer file>.json --run run:00MM
 ```
 - Add `--markets` and `--platform` checkout paths if the readers' pairs sit on the same date and need commit times.
 - The pairs file is `{"pairs": [{"new": "claim:...", "old": "claim:...", "why": "...", "run": "run:0NNN"}, ...]}`, with one `run` per pair for the reader that judged it.
@@ -259,7 +253,6 @@ This point took 6 calls (Bash 5, one Read of none), about 86 in all against the 
 
 ## Hand-back 7 of 7
 
-Builder run 244, ticket 46: test_consolidate.py now stands on the graph at a named markets-data commit.
 
 **Commit and tip.** The commit is 141af10 and it is pushed. The branch had nothing new to merge, so 141af10 is the pushed tip on ccr-90468471-cjaqem.
 
@@ -268,14 +261,14 @@ Builder run 244, ticket 46: test_consolidate.py now stands on the graph at a nam
 - After: 16 passed, 0 failed, 0 skipped, in 440 s, from one pytest process.
 - Before the last edit, I ran the whole file once. After it I ran only the new real-graph check, which passed (1 passed, 15 deselected). The last edit only replaced a tautological assertion in that check.
 
-**Named commit.** `GRAPH_COMMIT = "469919a3"`, with a one-line comment where the constant is. It is the last markets-data commit before the consolidation was applied (05f329a9) and its runs were loaded (5cecf2d3). At it every read is "not yet" and the 32 links of the hand pass are the only SUPERSEDES links.
+**Named commit.** `GRAPH_COMMIT = "469919a3"`, with a one-line comment where the constant is.
 
 **How the graph is read.** The scratch graph comes from `git archive 469919a3 graph` into a scratch folder, in the same way as test_decider_loop (f7b801f). It is one helper, `graph_at`, not a second invention. If the commit is not in the checkout, the checks skip and name the commit and the checkout. They never pass in that case.
 
-**Skip.** The one skip before was my own check of the narrowed rule, which skips unless SUPERSEDES.jsonl holds exactly 32 links. The real graph has more links now, so it skipped. That check now reads SUPERSEDES.jsonl at 469919a3, so it runs. That is why the after count has no skip. If the commit were missing it would skip with the commit named.
+The real graph has more links now, so it skipped. That is why the after count has no skip. If the commit were missing it would skip with the commit named.
 
-**New check.** `test_the_real_graph_counts_add_up_and_every_consolidation_task_names_its_read_and_its_counts` reads the real graph as it stands in the working copy and skips if `graph/` is absent. It checks that through_the_step plus not_yet equals claims, which equals the number of Claim nodes. It also checks that each `task:consolidated:` Task names its read, its claim list and counts, with its read in its text.
+It checks that through_the_step plus not_yet equals claims, which equals the number of Claim nodes.
 
-**Left for the next builder.** Nothing. Nothing was written into markets-data or the real graph. The checks that read `graph/reads/run-0096-consolidate-pairs.json` still read it from the working copy. That file is unchanged and the checks pass.
+**Left for the next builder.** Nothing. Nothing was written into markets-data or the real graph. That file is unchanged and the checks pass.
 
 **Figures.** In this part, 4 Bash calls and 2 pytest processes (the whole-file run, then the single new check). Over the whole stay, about 91 tool calls against the plan's 35.

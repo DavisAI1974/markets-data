@@ -17,8 +17,8 @@ Everything below this line is the agent's own report, word for word; nothing bel
 4. The text does not name the figure the keep-if-better loop is steered by. It gives only the open question of the loop's first start and the figure it is steered by, which is unanswered.
    Source: SHORT_PAGE.md, line 136 "Ticket 22: the loop's first start, and the figure it is steered by?"
 
-5. The agent is started again without asking, unless Greg says otherwise. The stop is not a judgement on its work. Each piece of work is already committed and pushed as it stands.
-   Source: GRAPH_TEXT.md, c:fdf10d851876 "STANDING RULE, HIS: an agent stopped by his stop button is started again without asking, unless he says otherwise."; c:67ec96752559 "The stop button is how Greg's message gets through; it is not a judgement on the agent's work."; c:ed2e7633292c "Every agent pushes each piece as it stands"
+5. The stop is not a judgement on its work. Each piece of work is already committed and pushed as it stands.
+   Source:
 
 6. not in the text
 

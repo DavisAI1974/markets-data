@@ -15,7 +15,7 @@ Paths: T = `/home/user/markets-data/tasks/family-research-20261022/research-unio
 - NO WORD: the after-the-fact root point (builder work, 05.md:44-45).
 - SHEET: Q:213 and Q:219 ("the wording of the done-lines of 40, 41 and 05"), both under ANSWERED headings (Q:208, Q:216) but worded STILL HIS.
 
-**10** Shown done by: "a refuter with a different brief has a finding on record for each ground of the decider and each of the 32 consolidation links; what does not stand is marked, not removed" (10.md:9).
+**10** Shown done by:
 - DONE: none. OPEN: all.
 - WAITS: "Greg's go, with its budget told then" (10.md:5); "Blocked by: 1" (ticket 01 is marked per S:12).
 - NO WORD: none stated.

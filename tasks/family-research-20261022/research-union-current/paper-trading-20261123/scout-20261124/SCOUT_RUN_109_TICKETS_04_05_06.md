@@ -112,7 +112,7 @@ research/kalshi/FRANKIE_INDEPENDENT_SCIENTIFIC_VERIFIER_PLAN.md
 - :19-40 NODE_TYPES (16 node types, in order): Source :21; Claim :22; Artifact :23; AgentRun :24; Evaluation :25-26; Task :27; Commit :28; Metric :29; Entity :30; TradeDay :31; DipoleEvent :32; Peak :33; Family :34; Chain :35; CalcOutput :36; Render :37; Order :38; Fill :39.
   Evaluation, verbatim (:25-26): `"Evaluation": (("rubric", "what_was_checked", "what_was_observed", "what_remains_open"),` / `"one check of a claim or artifact; no verdict word"),` . No verdict field (header :7-8 Greg 2026-11-23).
   NOTE: the node-type dict holds 18 keys by count of lines 20-39 (Source, Claim, Artifact, AgentRun, Evaluation, Task, Commit, Metric, Entity, TradeDay, DipoleEvent, Peak, Family, Chain, CalcOutput, Render, Order, Fill = 18).
-- :42-58 EDGE_TYPES (14): MENTIONS :43; SUPPORTS :44; CONTRADICTS :45 ("src is evidence against dst; both stay"); DERIVED_FROM :46; PRODUCED :47; EVALUATES :48; REVISES :49 ("src is a later wording of dst"); SUPERSEDES :50 ("src is a later claim set over dst; nothing is replaced: dst stays, marked, and is called last"); DEPENDS_ON :51; PARENT_OF :52; RESOLVED_TO :53; PINNED_AT :54; MEMBER_OF :55; FILLS :56; PLACED_BY :57. (Count = 15 lines; list is :43-57, closed at :58.)
+- :42-58 EDGE_TYPES (14): MENTIONS :43; SUPPORTS :44; CONTRADICTS :45 ("src is evidence against dst; both stay"); DERIVED_FROM :46; PRODUCED :47; EVALUATES :48; REVISES :49 ("src is a later wording of dst"); DEPENDS_ON :51; PARENT_OF :52; RESOLVED_TO :53; PINNED_AT :54; MEMBER_OF :55; FILLS :56; PLACED_BY :57. (Count = 15 lines; list is :43-57, closed at :58.)
 - Claim fields that hold falsifiers: :74-78 CLAIM_CONTRACT_FIELDS = ("proposer", "hypothesis", "exact_claim", "scope", "boundaries", "mechanism", "alternatives", "code_commit", "data_manifest_hashes", "source_event_ids", "event_time", "knowledge_time", "outcome_visibility", "falsifiers") ; line 77 contains "outcome_visibility", "falsifiers". Node Claim required attrs: :22 ("text", "statement_kind", "inference"); check at :110-120.
 - Evaluation contract fields :81-84 EVALUATION_CONTRACT_FIELDS = ("check_type", "method", "method_version", "claim_revision", "input_hash", "location", "scope", "expected_observation", "reproducibility", "exceptions", "reviewer", "required_evidence").
 - Line 6-8 docstring: "the Claim and Evaluation fields below carry the claim and check contracts of Codex's ... section 5" ; "an Evaluation says what was checked, what was observed and what remains open; it carries no verdict field."
@@ -152,31 +152,19 @@ Any file the platform's paper_platform.trial writes: NOT read (other checkout).
 - Challenge side: :533 attr "falsifiers": fals on the Evaluation (also :534 "distinguishing_observation").
 - Node write: :394 nodes.append({"id": cid, "type": "Claim", "attrs": attrs}) ; ways in to graph store.write at store.py:151.
 
-=== (h) CONTRADICTS, REVISES, SUPERSEDES, REFUTES in tools/ and tests/ ===
 REFUTES: zero hits in tools/ and tests/.
 tools/ (all hits):
-- tools/kgraph/context.py:10 "stands against it. A claim with a later claim set over it (SUPERSEDES) and a claim firmly marked as"
+- tools/kgraph/context.py:10 "stands against it.
 - tools/kgraph/context.py:12 "larger budget shows them. A claim that a claim contradicts (CONTRADICTS) is marked, with the first 100"
-- tools/kgraph/context.py:24 "  3. marks a claim that has something against it: a later claim says otherwise (a SUPERSEDES link), a"
-- tools/kgraph/context.py:191 `for e in store.edges("SUPERSEDES"):`
 - tools/kgraph/context.py:195 `for e in store.edges("CONTRADICTS"):`
-- tools/kgraph/context.py:203-204 comments: "called last: a later claim set over it..." / "A contradicted claim is marked, not called last (both stand)."
+- tools/kgraph/context.py:203-204 comments:
 - tools/kgraph/defend.py:62 "Not settled here: a REVISES edge on a revision, a CONTRADICTS edge from an objection (plan 4a-bis; goes to Greg)."
-- tools/kgraph/grounding.py:150 "or a later claim that takes this one's place (a SUPERSEDES link)"
 - tools/kgraph/grounding.py:209 `adverse = [e["id"] for e in into + out if e["type"] == "CONTRADICTS"]`
 - tools/kgraph/grounding.py:211 `checked.append("CONTRADICTS links")`
-- tools/kgraph/grounding.py:213 `superseded = [e["src"] for e in into if e["type"] == "SUPERSEDES"]`
-- tools/kgraph/grounding.py:286 `superseded = {e["dst"] for e in store.edges("SUPERSEDES")}`
-- tools/kgraph/resolve.py:292 docstring "Set a later claim over an earlier one (a SUPERSEDES link). NOTHING IS REPLACED..."
-- tools/kgraph/resolve.py:297 raise "both ends of a SUPERSEDES link are claims of the graph"
-- tools/kgraph/resolve.py:299 raise "a SUPERSEDES link says why the later claim stands over the earlier one"
-- tools/kgraph/resolve.py:307 `e = link("SUPERSEDES", new_id, old_id, why=why, made_by=run)`
+- NOTHING IS REPLACED..."
 - tools/kgraph/schema.py:45 `"CONTRADICTS": "src is evidence against dst; both stay",`
 - tools/kgraph/schema.py:49 `"REVISES": "src is a later wording of dst",`
-- tools/kgraph/schema.py:50 `"SUPERSEDES": "src is a later claim set over dst; nothing is replaced: dst stays, marked, and is called last",`
 - tools/kgraph/store.py:258 `if edge["type"] in ("DERIVED_FROM", "DEPENDS_ON", "REVISES"):`
-- tools/kgraph/store.py:389 `for e in self.edges("SUPERSEDES"):`
-- tools/kgraph/store.py:391 `out.append(f"SUPERSEDES {e['id']}: the superseded {e['dst']} is no longer addressable")`
 - tools/swarm/reduce.py:360 docstring "...A claim with a CONTRADICTS link is listed"
 - tools/swarm/reduce.py:364 `if e["type"] in ("SUPPORTS", "DERIVED_FROM", "EVALUATES", "CONTRADICTS"):`
 - tools/swarm/reduce.py:389 `if e["type"] == "CONTRADICTS" and e["src"] in counters:`
@@ -193,12 +181,10 @@ tests/ (all hits):
 - tests/agent_program/test_stage6_swarm.py:535 `cx = sc.edges("CONTRADICTS")`
 (Note: no test in tests/ calls the swarm refute with a live CONTRADICTS write beyond the above; CONTRADICTS written in tests only by test_stage5a_context.py:188 and in tests of swarm via refute.)
 
-=== (i) the later-over-earlier command (SUPERSEDES) and taking it back ===
 - File: /home/user/Markets/tools/kgraph/resolve.py
-- Function: supersede(store, new_id, old_id, why, run, dirs=None) at :291-309. Docstring :292-294: "Set a later claim over an earlier one (a SUPERSEDES link). NOTHING IS REPLACED ... The link can be taken back like any other."
+- Function: supersede(store, new_id, old_id, why, run, dirs=None) at :291-309. Docstring :292-294: NOTHING IS REPLACED ... The link can be taken back like any other."
 - CLI: resolve.py module docstring :21 `python3 -m tools.kgraph.resolve supersede --new claim:... --old claim:... --why "..." --run run:0025`; argparse subparser :357-361 (`p = sub.add_parser("supersede")`, --new, --old, --why, --run required); dispatch :379-380 `elif a.verb == "supersede": print(supersede(store, a.new, a.old, a.why, a.run, dirs))`.
 - Refusals: :297 both ends must be Claims; :299 why required; :301-302 run must be AgentRun or code:; :304-306 new claim must be made no earlier than old.
-- Write: :307 `e = link("SUPERSEDES", new_id, old_id, why=why, made_by=run)`; :308 store.write([], [e], written_by=...).
 - Taking back: resolve.py undo subparser :362-365 (`p = sub.add_parser("undo")`, --edge, --reason, --run); dispatch undo at resolve.py ~:381 (not read); function at resolve.py :269 `return store.withdraw_edge(edge, reason=f"{reason} (undone by {run})", written_by=code_stamp("tools.kgraph.resolve"))` (the enclosing def line is between :255-268, not read; the module docstring :6 says "`undo` takes the link back by adding a withdrawn line").
 - store.py:274-283 GraphStore.withdraw_edge(edge_id_, *, reason, written_by): writes a new line of the same edge with attrs withdrawn=True, withdrawn_reason=reason (:281-283).
 - Grep "later|earlier|withdraw|take back|retract" in tools/kgraph: relevant hits only at resolve.py:6, :21, :269, :292-294, :297-307, :343-365, :379-380; store.py:274-283; store.py:123 `def edges(..., *, withdrawn: bool = False)`; context.py:9-24 (text).
@@ -208,7 +194,6 @@ tests/ (all hits):
 
 === (j) context.py sections ===
 tools/kgraph/context.py SECTIONS (:58-66), in order, title and statement kinds:
-- :59 "WHAT GREG DECIDED (newest first)" = ("decision",)
 - :60 "RULES THAT STAND" = ("rule",)
 - :61 "WHERE THINGS STAND" = ("state", "measurement")
 - :62 "PLANNED, NOT DONE" = ("plan",)
@@ -216,7 +201,6 @@ tools/kgraph/context.py SECTIONS (:58-66), in order, title and statement kinds:
 - :64 "SLIPS, SO THEY ARE NOT MADE AGAIN" = ("slip",)
 - :65 "WORDS AND WHAT THEY MEAN" = ("definition",)
 Share table SECTION_SHARES at :73-81 (not read in full). COMMON_SHARE :82. 
-Adverse marks are not a section: build() at :184; over dict at :190 (`over = {}  # claim -> the later claim(s) set over it`); marks written at :195 (CONTRADICTS loop) and :191 (SUPERSEDES loop); mark text at :300 ("a later claim says otherwise: ").
 Where a new section would be listed: the SECTIONS tuple at :58-66 (and a matching entry in SECTION_SHARES at :73-81, whose shares must cover the sections; render order follows SECTIONS).
 
 === (k) store.py writers and the refusal ===
@@ -227,7 +211,6 @@ tools/kgraph/store.py
 - :251 is_real_graph(self) (body not read).
 - :274-283 withdraw_edge (takes a link back, writes a withdrawn line).
 - :109 node(node_id); :114 history(any_id); :119 nodes(ntype); :123 edges(etype, *, withdrawn=False); :128 counts; :139 to_networkx.
-- :285 write_manifest; :310 _pending_and_manifest_breaches; :357 check_all (the four write rules); :389-391 SUPERSEDES listing in the check.
 - :80 class GraphStore; :81 __init__ (graph_dir scratch note at :83).
 - :32 markets_data_root(explicit=None); :40 canonical; :44 sha; :48 edge_id; :52 now; :56 PENDING = ".pending-write.json"; :59 _read.
 
@@ -238,7 +221,6 @@ research/kalshi/FRANKIE_INDEPENDENT_SCIENTIFIC_VERIFIER_PLAN.md
 - :56 "...preregistered falsifiers."; :98 "...sealed admissible evidence..."; :99 "2. Require at least one competing explanation, at least one falsifier, and the exact observation that would distinguish them."
 - :106 "3. Compare the new checker's findings with existing review. Record **incremental defects found, false alarms, avoided redundant checking, reviewer effort, and added cost/latency**. ..."
 (Plan's literal "adverse" words: :78 "adverse cases"; :104 "adverse" (cases). No sentence uses the word "CONTRADICTS".)
-Graph rule that stands beside: schema.py:45 "src is evidence against dst; both stay"; schema.py:50 "nothing is replaced: dst stays, marked, and is called last".
 
 === (m) how the checks run; test_defend.py header and fixtures ===
 tests/agent_program/test_defend.py
@@ -274,7 +256,7 @@ Files read by grep only (not opened): see patterns below.
 
 Patterns searched (rg; hit counts; output_mode content):
 P1 `afterwards|after_the_fact|after-the-fact` over /home/user/Markets: about 110 lines in ~30 files (exact count not tallied; every file listed in (a)); 2 lines omitted by tool (agent-pass CLAIMS.csv).
-P2 `CONTRADICTS|REVISES|SUPERSEDES|REFUTES` in tools/: 30 lines (context.py 6, defend.py 1, grounding.py 6, resolve.py 4, schema.py 3, store.py 3, swarm/reduce.py 3, swarm/refute.py 2 — grouped in (h); plus 1 BUILD_NOTES hit shown below in (h)? No: the grep returned tools/kgraph/context.py:10,12,24,191,195; defend.py:62; grounding.py:150,209,211,213,286; resolve.py:292,297,299,307; schema.py:45,49,50; store.py:258,389,391; swarm/reduce.py:360,364,389; swarm/refute.py:7,165 = 31 lines).
+30 lines (context.py 6, defend.py 1, grounding.py 6, resolve.py 4, schema.py 3, store.py 3, swarm/reduce.py 3, swarm/refute.py 2 — grouped in (h); plus 1 BUILD_NOTES hit shown below in (h)? No: the grep returned tools/kgraph/context.py:10,12,24,191,195; defend.py:62; grounding.py:150,209,211,213,286; resolve.py:292,297,299,307; schema.py:45,49,50; store.py:258,389,391; swarm/reduce.py:360,364,389; swarm/refute.py:7,165 = 31 lines).
 P3 same in tests/: 7 lines (test_platform_scope.py 131,142; test_stage5a_context.py 188; test_stage6_swarm.py 512,514,531,535).
 P4 `^\s*(def |class )` in tools/decider: 73 lines (incl. afterwards.py 15 defs, serve.py 24, decider programs, replay_questions.py 4, trial_with_decider.py 4, answer.py 1, next.py 2).
 P5 Glob for loop_decider.py, platform_decider.md, trial_with_decider.py, replay_questions.py, *proposer*, *receipt*, *journal*: 10 files (listed in (a)/(f)).

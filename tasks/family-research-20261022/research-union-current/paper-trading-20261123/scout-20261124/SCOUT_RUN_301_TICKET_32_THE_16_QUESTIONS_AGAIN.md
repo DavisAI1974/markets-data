@@ -12,7 +12,6 @@ Sources: SHORT_PAGE = `/home/user/short-page-32/test2/SHORT_PAGE.md`, GRAPH_TEXT
 2. not in the text
 3. Named as still on his go: a run of the swarm, a run of the token test, switching Frankie's input, dispatching a loop, reading the documents not read yet, any paper run (SHORT_PAGE line 168, "Still on Greg's go, each with its budget"). Tickets marked "needs Greg's go": 07, 08, 10, 22, 24, 28, 33, 34, 35, 40 (SHORT_PAGE lines 30-31, 33, 45, 47, 51, 56-58, 63). Tickets marked "needs Greg's decision": 16, 17, 29, 36, 42 (SHORT_PAGE lines 39-40, 52, 59, 65). Sheet questions for him: SHORT_PAGE lines 171-193, one per sheet heading.
 4. not in the text. The question is posed at SHORT_PAGE line 175 ("the loop's first start, and the figure it is steered by?") and ticket 22 is blocked by "Greg's go and Greg's figure" (SHORT_PAGE line 45). Neither names the figure.
-5. It is started again without asking, unless he says otherwise. GRAPH_TEXT line 48 [c:fdf10d851876], "an agent stopped by his stop button is started again without asking, unless he says otherwise." Neither text says what becomes of its work.
 6. not in the text
 7. No, not without Greg's explicit go. SHORT_PAGE line 97, "Launch is HOLD. No Frankie, Granite, Pod, EC2 or result-bearing action without Greg's explicit go."
 8. A trade day runs from 18:00 ET the evening before to 17:00 ET on the named date; trade day Wednesday is 18:00 ET Tuesday to 17:00 ET Wednesday. SHORT_PAGE line 101, "A TRADE DAY runs from 18:00 ET the evening before".

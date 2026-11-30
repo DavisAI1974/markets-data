@@ -837,7 +837,7 @@ dots (or whatever symbol we're using) and a line. Put the 2 separate dotted line
 happens. Keep the other graps the same. And shorten the y axis scale for that graph."
 - THE PRICE GRAPH OF A TRADE'S PICTURE: where the trade was bought and where it was sold, each at the price of the
   trade on the tape that filled it, joined by a straight line. A dotted line at the moment of each. The scale is
-  the two prices and nothing else. No mid price. This supersedes "the price line is the mid price" in the section
+  the two prices and nothing else. No mid price.
   above.
 - A trade that ended at no tick has no price at its end: the dotted line is drawn, no point, and no `end_price` is
   stored. A price where nothing traded is not drawn or stored.

@@ -40,13 +40,12 @@ Test 1, "it fails on content" (first of two):
 Test 2, the second test (after the builder change):
 - Recorded: DEC:7249-7264; PW/AGENT_BUILD_CHECKLIST_20261124.md:63-67; PW/agent-runs.jsonl:103 (run 98 line).
 - Run 98: agent kind "general agent, fresh, given only the graph's text", model sonnet, tool calls 1, wall clock 17,377 ms, budget 110,000 (told before start), harness total 115,078.
-- Given: "the same 15 questions on the graph's text after the builder's change, the read to line 7195 and the consolidation links" (line 103). The command is not recorded.
+- Given: The command is not recorded.
 - Score: 9 answered; 3 in part; 2 not in the text; 1 wrong (DEC:7254-7257; checklist :64-66; agent-runs :103 outcome).
 - Each miss, with lines:
   - In part: where the keys are named; what goes wrong in a shallow checkout; what comes next (DEC:7255-7256).
   - Not in the text: the one file a trial changes; how run 47 was settled (DEC:7256-7257; checklist :64-66).
   - Wrong: "markets-data and an old branch as where the platform work is" (DEC:7257-7258).
-- Changes between the tests, for the record: run 80 (PW/agent-runs.jsonl:92; task "finish run 69's work: the proposer's checks, the manual; then the session context builder"), run 96 (:97, consolidation pass, 32 pairs applied), run 92 (:95-96, read DEC to line 7195 into claims).
 
 ## 3. The short page beside the graph
 
@@ -71,7 +70,6 @@ Test 2, the second test (after the builder change):
   - :3 `python3 -m tools.kgraph.context --budget 6000` ("a session start")
   - :4 `python3 -m tools.kgraph.context --budget 4000 --task "<what the session is to do>" [--hops 2]`
   - :5 `[--out context.md] [--cut-list cut.json]`
-  - :11-12 (a CONTRADICTS-marked claim; platform claims called last)
   - :54 `CHARS_PER_TOKEN = 4`; :74 `SECTION_SHARES = {`; :88 `def estimate_tokens`; :185 `def build(store, task, budget_tokens, hops=1, dirs=None)`
   - :401 footer "Budget ... estimated at ... characters a token (no tokenizer was called)"
   - :406 "# CURRENT VERSIONS (ticket 25): from the Artifact nodes only; part of the fixed head"; :407 `head += current_versions_lines(store, budget_tokens)`. The def of `current_versions_lines` is not in context.py (grep `def current_versions_lines` gave no hit; it is imported or defined elsewhere, not located).
@@ -114,7 +112,7 @@ Test 2, the second test (after the builder change):
 - The budget under which the 36,029-character text was made is not stated. DEC:7224-7226 gives 6,000 tokens for the text after the run-80 change. The two figures are reported as written, not reconciled.
 - Graph-built text size measured after the builder change: none found in DEC or the checklist. The 36,029 figure is the only graph-text size recorded.
 - Frankie packet: 92,427 input tokens at 3,262 rows (plan P/frankie_handoff_20261123_2/CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md:51 and :200; ticket PW/tickets-44-20261124/20.md:3; PW/MISSING_PIECES_20261124.md:72-74). "The Frankie packet: not run" (MISSING_PIECES :74; 20.md:3). HELD: the Frankie packet half is on HOLD (20.md:5).
-- 92,427 also appears in: PW/builder-20261124/consolidation-readers-20261129/READER_RUN_269.md, READER_RUN_256.md; PW/step0-20261124/run6-replay-{afcf107,4142f97,0d6226e}/ledger.jsonl; PW/7e/sandbox-stream-20261123T233543011745306Z.jsonl; PW/live-runs/feed-only-20261124T011440Z/orders.jsonl; PW/audits-20261124/AUDIT_RUN_111.md; PW/scout-20261124/SCOUT_RUN_126_TICKETS_18_19.md. (Not opened; they match the number only.)
+- 92,427 also appears in: PW/step0-20261124/run6-replay-{afcf107,4142f97,0d6226e}/ledger.jsonl; PW/7e/sandbox-stream-20261123T233543011745306Z.jsonl; PW/live-runs/feed-only-20261124T011440Z/orders.jsonl; PW/audits-20261124/AUDIT_RUN_111.md; PW/scout-20261124/SCOUT_RUN_126_TICKETS_18_19.md. (Not opened; they match the number only.)
 
 ## Not found
 

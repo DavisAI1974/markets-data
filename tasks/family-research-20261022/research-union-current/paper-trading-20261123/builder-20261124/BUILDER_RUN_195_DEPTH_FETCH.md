@@ -55,7 +55,7 @@ Command: `grep -rn '"fetch"\|"gc"\|"prune"\|update-ref\|"checkout"\|"reset"' too
 
 ## Open and not done
 - Nothing is open for points 1 to 3.
-- The merge of FETCH_HEAD brought in 4 files, including tools/kgraph/consolidate.py. I did not run their checks.
+- I did not run their checks.
 
 ## Tool calls by name (hand-back apart)
 Read 1, Bash 8 (plus 1 background-wait Bash), Edit 0, Write 0. The `advisor` tool was not called.

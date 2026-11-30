@@ -98,7 +98,6 @@ Note: sources.py has no function that reads a branch or a head into an Artifact;
     381        ids.sort(key=lambda c: hop_of.get(c, 1))            # what the task names first, then the second hop
     382        if kinds == ("decision",):
     383            ids.sort(key=lambda c: live[c]["attrs"].get("said_by") != "Greg")     # his own decisions first
-    384        ids.sort(key=standing)                               # a claim with something against it is called last
     385        by_section.append([title, share, ids, []])
     386
     387    not_read = [t["attrs"] for t in store.nodes("Task") if t["attrs"]["state"] == "not_extracted"]
@@ -135,9 +134,7 @@ Note: sources.py has no function that reads a branch or a head into an Artifact;
     418        if unseen:
     419            out.append(f"- {len(unseen)} claims are about things the task does not name (not reached in {hops} hop(s)).")
     420        if called_last or ties:
-    421            out.append(f"- {len(called_last)} claims have something against them ({len(over)} with a later claim that says "
     422                       f"otherwise, {len(parked)} parked as tastytrade platform issues). Nothing is removed: each is marked "
-    423                       "and called last, so it is the first to fall under the budget; a larger budget shows it. "
     424                       f"{len([c for c in ties if c not in parked])} more only name the tastytrade platform and are marked.")
     425        out.append(f"- {len(folded)} claims are folded into a line that carries the same words from another file (cited there).")
     426        if not_read or changed:

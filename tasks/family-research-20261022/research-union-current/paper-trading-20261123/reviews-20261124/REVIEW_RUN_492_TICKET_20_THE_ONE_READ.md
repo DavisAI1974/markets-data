@@ -11,7 +11,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 **2. Recency, the cut list and the called-last claims**
 - In the sections, date now orders only claims that hold the same number of task words (:383, then :389). In the rule section, closeness also outranks the restated-in count (:388). That is the mend as stated.
 - Within decisions, his own decisions still come first (:392), and they outrank closeness. Hop outranks closeness too (:390).
-- `ids.sort(key=standing)` is still the last sort (:393). So in the sections, a claim with a later claim set over it, or a claim marked as the tastytrade platform's, is called last whatever words it holds.
+- `ids.sort(key=standing)` is still the last sort (:393).
 - **The by-words fill differs.** `by_words_order` (:240-242) has no `standing` key, before the change or after it. Word count is now its first key. Concrete case: a superseded rule holding 2 task words fills before a standing rule holding 1. `fill(by_words_order, False)` at :560 then spends the budget in that order. So in the fill, word count outranks called-last. Not read: where `render()` places `sec[3]` lines.
 - The cut list: only order changed. The pool, `cut`, `not_reached` and `shown_extra` are made as before (:237-239, :561-570), so the cut list still names everything that is cut.
 
@@ -20,7 +20,6 @@ Everything below this line is the agent's own report, word for word; nothing bel
 **4. Weighting each word by how few claims hold it**
 - It is a rule in the same sense: computed from the graph, no question in it.
 - What it breaks:
-  - Real-valued weights rarely tie, so "prioritize recent" at :383 would almost never act.
   - One rare word in a task outweighs the rest, e.g. a misspelling or an id-like token.
   - The order moves with every ingest, because document frequency (df) and the 10% line change: 634 claims at 6,346, 970 at 9,709.
 - Its check must:
@@ -38,9 +37,8 @@ Everything below this line is the agent's own report, word for word; nothing bel
   - it ignores hop (:390), which outranks closeness;
   - it covers decisions only, and nothing in the by-words fill.
 
-**6. Graph 0e4f0009 vs the current graph.** At the current graph (9,709 claims, after consolidation), what must be asked again:
+**6.
 - which task words are `usable`;
-- where each answer claim now is, since it may now be folded, superseded or renamed;
 - whether each of the ten questions, plus Q16, holds its answer in the rebuilt text and cut list.
 
 Those runs are heavy, so they are the main session's. Until then, the checks pinned to 0e4f0009 say nothing about the current graph.

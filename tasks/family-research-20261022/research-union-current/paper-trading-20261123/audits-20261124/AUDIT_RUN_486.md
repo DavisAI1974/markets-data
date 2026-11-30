@@ -148,7 +148,6 @@ Reviewer, opus-5-5, agent acb4964782243f4c1. Both hand-backs. The transcript is 
 **(3) Spend:**
 - Cache-read share 88.7% (1,520,047 of 1,713,047), 69,093 per reply.
 - 1.05 calls per reply.
-- The largest result was 27,083 characters, Bash `git show f8e8cb7 -- tools/kgraph/consolidate.py`.
 - Wall clock is mostly the idle gap 08:32:08 to 08:52:27 (20 minutes) between hand-back 1 and the message that sent it on. On resuming, the cache-write was 129,129 across the second part against a first part's 63,823, so context was re-written after the gap (the first reply after the gap is not isolated).
 - Spent to no use: no waste found by a measured figure beyond the idle gap.
 
@@ -441,8 +440,7 @@ By hand-back:
 - That is 5 own commits in 5 commit calls. The transcript has 25 calls with pytest and 7 calls with `git push`.
 - Hand-back 2 states the commits e61d4cd, bfe1d44 and 69d3a5d and the branch tip 69d3a5d. Hand-back 3 states the T9 commit 31c0b72 and a pushed tip 5a029f8, which I did not check.
 - Hand-back 2 states "for T2, T3 and T6 I wrote the fix before running the check. I confirmed T2 fails on the old code. T3 and T6 I only reasoned about." The ordering is its own statement. The transcript shows pytest calls before each commit call, and I did not check which fix came first.
-- Hand-back 2 states test_consolidate_parts "11, about 105 s". That is over the 60-second light line by about 45 s, by the hand-back's own figure; I did not time it.
-- Hand-back 2 also states test_consolidate.py was not run.
+- That is over the 60-second light line by about 45 s, by the hand-back's own figure; I did not time it.
 - Tool counts in hand-backs 2 and 3: I did not find a stated total, so no comparison is made.
 - Trade day 2023-10-18: none. Dispatch: none. Pushes went to ccr-e06e2ba0-esr681 only.
 

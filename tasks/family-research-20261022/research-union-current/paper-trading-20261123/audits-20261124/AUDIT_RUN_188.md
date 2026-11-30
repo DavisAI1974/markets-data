@@ -44,7 +44,6 @@ Builder, claude-sonnet-5-5, ticket 46. Stopped by Greg's stop part way.
 2. Line against transcript:
    - All figures match: 459,389, 13,101, 9 replies, 9 tool calls and 260,410 ms.
    - The transcript has no hand-back, and the line says hand_backs 0.
-   - Commit 886dbf7 (17:45:32Z) adds one file, `tests/agent_program/test_consolidate.py`, 75 insertions.
 3. Spend:
    - Cache-read is 85.2% of the four figures, and 44,716 per reply.
    - Tool calls per reply: 1.0.

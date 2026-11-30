@@ -111,7 +111,6 @@ At the tip:
 - `defend.py:85`: an objection writes no link.
 - Check names in tests/agent_program/test_verify.py at :438, :478, :553, :562, :588.
 - Count as the file gives it: 50 passed in 1086.33s, the main session's run on Markets b7c86be with markets-data ad208ee9.
-- Real graph at HEAD: no `CONTRADICTS.jsonl` in graph/edges (the edge files listed are DEPENDS_ON, DERIVED_FROM, EVALUATES, FILLS, MEMBER_OF, MENTIONS, PINNED_AT, PLACED_BY, PRODUCED, RESOLVED_TO, SUPERSEDES, SUPPORTS).
 (3) Pieces:
 - "CONTRADICTS link, both standing": verify.py:253 plus the check at test_verify.py:438. On the real graph, none exists. The file's own words: "the REAL graph holds no CONTRADICTS link yet ... his go, ticket 40". The check's seen case is a real line with the named thing changed.
 - "session text shows open conflicts": context.py:409 and verify.py:339-354.

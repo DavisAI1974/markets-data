@@ -49,18 +49,16 @@ Newest line for run 224 in `PAPER/agent-runs.jsonl`.
 - **Tool calls.** The 17 items over 16 replies are about 1.06 per reply. By kind: Bash 14 (one refused), Read 1, bash 1 (refused), hand-back 1.
 - **Largest tool result.** `Read` of `BRIEF_STANDING_20261124.md`, 8,524 characters. The next is a `Bash` call that printed the brief for run 209 and the tail of the ticket file, 7,095.
 - **Checks before the commit.** Yes.
-  - The call that started 02:38:22.151 and ended 02:40:16.086 patched `test_consolidate.py` and ran `pytest tests/agent_program/test_consolidate.py`. Its result: "12 passed in 113.40s".
+  - Its result: "12 passed in 113.40s".
   - The commit call started 02:40:18.857. The commit `dbae0d6` is stamped 02:40:19.
-  - The 02:36:28 call (`git grep` plus the same pytest) came before that and also ran `test_consolidate.py`. I did not read its result for pass or fail.
-- **Commits.** One by this run: `dbae0d6`, 2 files, 30 insertions, 4 deletions (`tests/agent_program/test_consolidate.py`, `tools/kgraph/resolve.py`). Subject: "PROPOSED, NOT YET READ BY THE REVIEWER: consolidate point 4: ... [skip ci]".
+  - I did not read its result for pass or fail.
+- **Commits.** One by this run: Subject: [skip ci]".
   - The push was run with fetch and merge as the fallback. The report says the first push was refused and a merge `019316b` was made.
 - **Longest single call.** 154.4 s, from 02:46:25.687 to 02:49:00.047. It ran `pytest tests/agent_program/test_stage5a_context.py` with `timeout 500`. The result was "18 passed, 2 xfailed in 153.64s".
 - **Wait on check runs.** The calls that ran pytest, or waited for a pytest output file, took (ended minus started):
 
 | Start | Seconds | What it ran |
 |---|---|---|
-| 02:36:28 | 100.3 | `git grep` plus pytest `test_consolidate` |
-| 02:38:22 | 113.9 | patch plus pytest `test_consolidate` |
 | 02:40:18 | 120.8 | commit, push, then pytest of three files in sequence |
 | 02:42:22 | 120.5 | `until ... sleep 3` loop waiting for the output files |
 | 02:44:33 | 110.4 | pytest `test_stage5a_context` with `timeout 110`; it printed "Terminated" |

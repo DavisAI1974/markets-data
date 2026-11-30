@@ -1,6 +1,6 @@
 # 01: One claim defended, end to end (the tracer bullet)
 
-**What to build:** One claim of the first written decider (its divergence condition) goes through the whole of the independent verifier's path, short of a trial: it is registered before any outcome is seen, an independent reviewer challenges it without seeing the proposer's reasoning, and both are on record in the graph where one command shows them. It proves the shape every later claim will take.
+**What to build:** One claim of the first written decider (its divergence condition) goes through the whole of the independent verifier's path, short of a trial: it is registered before any outcome is seen, an independent reviewer challenges it without seeing the proposer's reasoning, and both are on record in the graph where one command shows them.
 
 **Blocked by:** None (can start immediately)
 

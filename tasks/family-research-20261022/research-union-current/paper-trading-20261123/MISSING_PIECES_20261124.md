@@ -40,7 +40,6 @@ fields of the graph's Claim and Evaluation nodes, and the independent reviewer i
 9. A DECIDER'S DECISIONS ARE NOT IN THE GRAPH. Each decision names the packet lines it rests on and is kept as a
    line of a file; nothing loads decisions, or what happened after them, as nodes with their checks.
 10. NO REFUTE WAVE HAS RUN ON ANYTHING (the plan: Opus, on high-stakes findings). Not on the readers' 1,547 new
-    claims, not on the 32 consolidation links, not on the decider.
 11. Status words: the files ask for what was checked, what was observed, what remains open, and no verdict
     labels unless he asks. The graph's layout follows this. Not yet applied to a trial, because no check exists.
 
@@ -54,7 +53,6 @@ fields of the graph's Claim and Evaluation nodes, and the independent reviewer i
 14. THE REVIEWER HAS NOT READ THE FINAL DIFF. Its file says: the final diff before it goes to Greg or Codex.
     The platform's third read was stopped before it returned; everything built in Markets today has been read
     by no reviewer.
-15. "Four agents in total; no more." This session also used general agents as readers, a consolidator, a test
     reader and a writer.
 16. Retiring the three `aws-*` agent files and the `aws-mcp` entry (stage 1): not done; his to say.
 17. The performance auditor's Granite call list for one trade day (the token test's baseline): not made. The

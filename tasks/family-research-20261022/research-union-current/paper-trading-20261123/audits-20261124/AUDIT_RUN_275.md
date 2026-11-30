@@ -1,4 +1,3 @@
-# Performance auditor run 275 (Sonnet): the consolidation readers, runs 256 to 265, each its own block
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
@@ -6,7 +5,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 # Performance auditor run 275
 
-Sources. Transcripts: SUB/agent-<id>.jsonl, with SUB = /root/.claude/projects/-home-user/817e7d07-c01c-591f-88d1-fe3dfacc7632/subagents. Lines: the newest line for each run in PAPER/agent-runs.jsonl. Plans: PAPER/run-plans/run-0256.json to run-0265.json. Reports: PAPER/builder-20261124/consolidation-readers-20261129/READER_RUN_NNN.md. Outputs: /home/user/tmp-pytest/consol-run/out/. Everything below is from `jq`, `wc -l`, `awk`, `find` and `ls` only.
+Sources. Transcripts: SUB/agent-<id>.jsonl, with SUB = /root/.claude/projects/-home-user/817e7d07-c01c-591f-88d1-fe3dfacc7632/subagents. Lines: the newest line for each run in PAPER/agent-runs.jsonl. Plans: PAPER/run-plans/run-0256.json to run-0265.json. Reports: Outputs: /home/user/tmp-pytest/consol-run/out/. Everything below is from `jq`, `wc -l`, `awk`, `find` and `ls` only.
 
 Facts that hold for all ten runs:
 - All ten plans are in one commit, `b63b106d`, dated 2026-11-29T03:27:29Z. The first transcript timestamps are 03:28:01.58 to 03:28:01.85, so every plan was in git about 32 s before its run began.

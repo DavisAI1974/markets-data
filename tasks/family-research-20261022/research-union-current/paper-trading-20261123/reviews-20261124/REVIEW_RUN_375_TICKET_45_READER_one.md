@@ -22,13 +22,13 @@ All the commit ids the ticket files give exist and are ancestors of their tips. 
 
 Open after this read:
 - For a builder:
-  - Ticket 46: the 22 held pairs are only in `builder-20261124/consolidation-readers-20261129/HELD_PAIRS_NOT_APPLIED.json`. I found no held field on the Task lines of markets-data `05f329a9` `graph/nodes/Task.jsonl`.
+  - I found no held field on the Task lines of markets-data `05f329a9` `graph/nodes/Task.jsonl`.
   - Ticket 13: `.claude/agents/builder.md:14` still says diff first. Changing it is his to say.
 - For the main session:
   - Ticket 14's file still lists open item 1 as unbuilt, but Markets `20ffb81` (subject "ticket 14 [D]") covers it.
   - Ticket 14's file should name the commit ids for builder runs 238, 242 and 246.
   - Ticket 15 cites decisions-file line 7414, but the quote is at lines 7415-7416.
-  - (Speculation) `9ca710bc` added 16 Claims after the consolidation step, so `consolidate status` may no longer print not_yet=0. I did not run it.
+  - I did not run it.
 - What code cannot hold: the figures for runs 1 to 106 (ticket 19); stopping a run at its limit (ticket 18).
 
 Breach of my brief: I wrote 12 temporary output files (`ac_NN.txt`) in my scratchpad during the auditor_called loop. I removed them in the next call.

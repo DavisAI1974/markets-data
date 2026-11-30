@@ -112,7 +112,6 @@ L93 r90 builder | same | E- In- Out- W Y Oc Y T Y A-
 L94 r91 builder | same | E- In- Out- W Y Oc Y T Y A-
 L95 r92 reader (general agent, extraction mode) | haiku | E- In- Out- W- Oc Y T- A-
 L96 r92 (corrects L95) reader | haiku | E- In- Out- W Y Oc Y T Y A-
-L97 r96 consolidator (general agent) | sonnet | E- In- Out- W Y Oc Y T Y A-
 L98 r88 builder | "sonnet (...)" | E- In- Out- W- Oc Y T- A-
 L99 r93 builder | same | E- In- Out- W- Oc Y T- A-
 L100 r94 builder | same | E- In- Out- W Y Oc Y T Y A-

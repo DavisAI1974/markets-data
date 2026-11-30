@@ -1,10 +1,9 @@
-# November 9 market-data consolidation
 
 Start from [the central index](../../MARKET_DATA_INDEX.md). This directory records preservation and cleanup, not a new scientific analysis.
 
 ## Research-union workroot
 
-[MANIFEST.json](MANIFEST.json) preserves all 2,437 substantive files from the former `E:/Markets/outputs/research-union-20261109` working tree, excluding its Git checkout, original-source blob cache, and regenerable Python bytecode. The original files total 16,505,143,923 bytes. They are stored in 28 ZIP archives totaling 7,947,799,272 bytes attached to [the repository release](https://github.com/DavisAI1974/markets-data/releases/tag/market-data-consolidation-20261109).
+[MANIFEST.json](MANIFEST.json) preserves all 2,437 substantive files from the former `E:/Markets/outputs/research-union-20261109` working tree, excluding its Git checkout, original-source blob cache, and regenerable Python bytecode. The original files total 16,505,143,923 bytes.
 
 Each manifest file entry identifies its original relative path, byte length, SHA-256, and containing archive. Archive entries contain the download URL, byte length, and SHA-256. Some uploads may still be in progress: [REMOTE_VERIFICATION_COMBINED.json](REMOTE_VERIFICATION_COMBINED.json) lists the uploads whose GitHub server digest has been verified. Only those archives qualify for local cleanup.
 

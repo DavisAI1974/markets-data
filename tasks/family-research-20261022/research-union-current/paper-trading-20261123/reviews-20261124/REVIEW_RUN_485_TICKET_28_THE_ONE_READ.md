@@ -19,11 +19,10 @@ Read at 1e6f6f1 using `git show`. I ran no checks, so I made no worktree, put no
 - **Observed:** every line from first to last falls in exactly one piece. An entry over N stands alone in its own piece (:146 `if size and ...`).
 - **Observed, files overwritten:** names use only the path's stem (:200) and the folder is opened with `exist_ok=True` (:715). Two `--doc` with the same stem and line range, or an earlier run's files, are overwritten without notice.
 
-**(3) the parts** (tools/kgraph/consolidate.py)
 - **One answer applied twice:** blocked across calls (:432).
 - **Answer dropped, same call:** in `main`, `--part 1:a --part 1:b` builds a dict at :541, so a.json is dropped without notice.
 - **Pair in no part:** refused and counted (:344).
-- **Through the step with a part unanswered:** the cut is recomputed on every call from the live graph (:427), not read from the brief files. If another read is loaded or another SUPERSEDES link lands between calls, k or the part membership shifts. If k shrinks, `len(have) >= k` at :449 marks the read through the step even though pairs were never shown to any reader. Stored `parts` (:442) is never compared with the new k. The checks apply only empty answers or one refused pair, so no check recuts after a real applied link.
+- Stored `parts` (:442) is never compared with the new k. The checks apply only empty answers or one refused pair, so no check recuts after a real applied link.
 - **Whole-brief answer still applies:** yes. `apply` (:386-398) checks only the read's Task (:394), not the part Tasks. Case: parts 1-2 of 5 are answered, then `apply --pairs whole.json` runs. The Task is written with a smaller `candidate_pairs`. Claims whose only pair a part linked are recorded as "no candidate ... nothing to read", which is false.
 
 **(4) what a reader is shown**
@@ -38,9 +37,6 @@ For the builder:
 - extract.py:422 and :460: give a cut-off message its own refusal.
 - README_AGENT_PROGRAM.md:95-97: drop the claim that `take` refuses a wrong stated count, or make `take` compare against the hand-back.
 - extract.py:200 and :715: refuse to overwrite an existing file.
-- consolidate.py:541: refuse a repeated part number.
-- consolidate.py:427 and :449: compare the recut k and part membership with the stored `parts`, and refuse on a mismatch.
-- consolidate.py:394: refuse a whole-brief `apply` when part Tasks exist.
 
 For the main session: test_stage4b_extract.py is still failing on the live markets-data working copy (as reported by builder 484).
 
@@ -61,7 +57,7 @@ I ran `test_read_driver.py` and `test_extract_take.py` once together: 12 passed 
 - **R2 (met):** a cut-off message is refused (`extract.py:499`). Side effect: a cut-off LAST answer also blocks the reader's EARLIER whole answers for other pieces, and the test asserts that on purpose. With 11 readers, one cut-off answer sends all of that reader's pieces back to be read again.
 - **R3 (met for display):** the stated count is printed beside the JSON's. The search at `extract.py:453` reads the first "N claims" after the line range. Case: a hand-back saying "L11028-L11110 and L11300-L11345: 80 and 70 claims" gives L11028 the count 70. It only prints, so nothing wrong is written.
 - **R4 (met):** names carry a hash of the path, and nothing is overwritten.
-- **R5 (met):** parts are answered against a stored cut. Still open: the cut's `claims` list is not inside `cut_sha` (`consolidate.py:417`), so editing it goes unnoticed. That list decides which later claims are accepted and which are marked "no candidate".
+- **R5 (met):** parts are answered against a stored cut.
 - **R6 (met, except):** the repeat check compares the part numbers as text (`:553`) but stores them as numbers (`:560`). So `--part 1:a --part 01:b` still drops a.json without saying so.
 - **R7 (met).**
 
@@ -80,8 +76,6 @@ I ran `test_read_driver.py` and `test_extract_take.py` once together: 12 passed 
 
 **Open after this read**
 - For the builder:
-  - `consolidate.py:417`: put `claims` inside `cut_sha`.
-  - `consolidate.py:553`: compare part numbers as numbers.
   - `read_driver.py:34-55`: count the lines each claim actually holds, not one range a run, or print the lines it leaves out.
   - `read_driver.py:160-162`: list a piece that fails with any error as not loaded, and go on.
   - `extract.py:499`: refuse only when the cut-off message is for the pieces asked for.

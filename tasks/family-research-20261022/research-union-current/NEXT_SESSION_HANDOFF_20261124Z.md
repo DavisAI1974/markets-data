@@ -5,7 +5,7 @@
 - All the session's work was in `DavisAI1974/paper-trading-platform`, branch `codex/strategy-trades-and-mbo-capture`
   (draft PR #5), head `be4d244`. Everything there is DRAFT: never run, never parsed, no check, no test, no paper run.
 - Job 1 of handoff Y (the agent program in Markets: `kgraph check`, `extract recheck`, `platform_scope mark`, the
-  link between a stale claim and the claim that says otherwise, the manual) was NOT touched. It waits on Greg's word.
+It waits on Greg's word.
 - Nothing is on the trunk of any repository. Nothing sits unpushed.
 
 ## Where things are

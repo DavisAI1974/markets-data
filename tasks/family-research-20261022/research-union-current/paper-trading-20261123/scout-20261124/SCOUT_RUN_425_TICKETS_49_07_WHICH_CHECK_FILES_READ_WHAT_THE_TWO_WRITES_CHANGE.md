@@ -51,7 +51,7 @@ No check asserts a fixed line count of agent-runs.jsonl. Searched: `len(...jsonl
 - Working: `/home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/reads-20261129/read-0355.json` (sidecar `read-0355.txt.pieces.json`).
 - Graph copy: `/home/user/markets-data/graph/reads/run-0355-Markets-CLAUDE_MD-L382-413.json` (sidecar `...pieces.json`).
 - No check names `read-0355` or `run-0355`. (Grep of `Markets/tests` for `read-0355|run:0355|0355-`: no matches.)
-- Checks that glob all of `graph/reads/run-*.json` (as it stands; they would read the changed copy): `test_platform_scope.py:160`; `test_stage4b_extract.py:352`; `test_stage4b_resolve.py:73`. `test_consolidate.py:32, :54` skips `reads` in a copytree.
+- Checks that glob all of `graph/reads/run-*.json` (as it stands; they would read the changed copy): `test_platform_scope.py:160`; `test_stage4b_extract.py:352`; `test_stage4b_resolve.py:73`.
 - No read sha256 or byte count is inside either read file (no `"sha256"` or `"bytes"` key).
 
 ## (d) graph nodes (Evaluation 8, AgentRun 6, Claim 5, Artifact 2 lines)

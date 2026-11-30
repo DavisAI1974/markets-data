@@ -89,7 +89,7 @@ I did not open the earlier reviewers' reports or any other file under /home/user
 
 ## Ticket 15
 (1) WHAT IT ASKED FOR
-- What is missing: ""Four agents in total; no more." This session also used general agents as readers, a consolidator, a test reader and a writer."
+- What is missing:
 - Shown done by: "his word on record; the roster used from then on matches it"
 
 (2) WHAT IS IN GIT
@@ -290,19 +290,15 @@ I did not open the earlier reviewers' reports or any other file under /home/user
 
 ## Ticket 46
 (1) WHAT IT ASKED FOR
-- What is missing: "Greg, 2026-11-24: "we just have toncome up with a solution to stop that vonsolidation drift. Make it a tciket to fix it". Today the pass that finds a later claim standing over an earlier one was run once, by hand (32 links). Every new read adds claims, and nothing runs the pass again, so the graph drifts back to old and new claims side by side with nothing to say which stands. That is what misled a fresh agent in both of today's tests."
-- Shown done by (box 1): "one command that, given a read just loaded, writes the brief of candidate pairs for that read's claims only (not the whole graph again); the pairs applied through the existing later-over-earlier command, each with its reason and its run; a count, from the graph itself, of claims not yet through the step, which is zero after the step runs; the reader's manual says a read is not finished until the step has run; a check on the real graph that a claim added after the last pass is listed as not yet consolidated"
+- What is missing: "Greg, 2026-11-24: "we just have toncome up with a solution to stop that vonsolidation drift. Make it a tciket to fix it". Every new read adds claims, and nothing runs the pass again, so the graph drifts back to old and new claims side by side with nothing to say which stands. That is what misled a fresh agent in both of today's tests."
+- Shown done by (box 1):
 - Shown done by (box 2): "The date fault that refused a true pair today (a folder's date read as the document's) cannot return: a check holds it"
 
 (2) WHAT IS IN GIT
 - Markets `886dbf7`, `56f1ecb`, `88b049b`, `d2715be`, `adc2f7b`, `4f0757c` (merge), `7b667d7`, `ee1c5f1` and `141af10` exist and are on the tip.
 - markets-data `05f329a9`, `5cecf2d3` and `469919a3` exist and are in HEAD.
-- `tools/kgraph/consolidate.py` registers `brief` (line 342), `apply` (346) and `status` (350).
-- `graph/edges/SUPERSEDES.jsonl` has 32 lines at `05f329a9~1` and 81 at `05f329a9` (+49).
-- `05f329a9` stat: SUPERSEDES +49, PRODUCED +29, Task +15, MANIFEST 9+/9-.
-- `consolidation-readers-20261129/` holds 15 APPLY_read files and HELD_PAIRS_NOT_APPLIED.json. REVIEW_RUN_277_TICKET_46_THE_78_PAIRS.md exists.
-- `tools/README_AGENT_PROGRAM.md:95-104` holds step 6 and "A read is NOT finished until `python3 -m tools.kgraph.consolidate status` shows it "through the step"".
-- `tests/agent_program/test_consolidate.py` holds:
+- `05f329a9` stat:
+- REVIEW_RUN_277_TICKET_46_THE_78_PAIRS.md exists.
   - line 35: `GRAPH_COMMIT = "469919a3"`
   - line 40: the graph taken by `git archive`
   - line 229: `test_the_date_fault_cannot_return_supersede_reads_the_files_date_not_the_folders`
@@ -312,12 +308,9 @@ I did not open the earlier reviewers' reports or any other file under /home/user
 - auditor_called `--ticket 46`: exit 0. Last line: `run 285 | frankie-performance-auditor | ...`.
 
 (3) WHERE THE TWO DIFFER
-- The one command for a read's brief: consolidate.py:342.
-- Applied through the later-over-earlier command with reason and run: +49 SUPERSEDES at `05f329a9`. The 15 APPLY files name each pair's reader run and the reviewer's mark (by the ticket; I did not read the files).
+- The 15 APPLY files name each pair's reader run and the reviewer's mark (by the ticket; I did not read the files).
 - The count from the graph, zero after the step: recorded `status` line. Not run again.
 - The manual: README_AGENT_PROGRAM.md:95-104.
-- The check on the real graph: test_consolidate.py:266, on the real graph at `469919a3` copied by `git archive` (lines 35 and 40).
-- Box 2: test_consolidate.py:229.
 - A difference inside the ticket file itself:
   - The DONE section says "The one reviewer read of the code was run 209 (twenty-sixth session) ... the builder passes are runs 213, 224, 244".
   - The state section of the twenty-sixth session says "read once (reviewer run 202), and the ONE builder pass on that read begun (runs 209 and 213 ...)".

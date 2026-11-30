@@ -235,7 +235,7 @@ Tool calls: 25 of 30 (Grep 8, Read 17). No writes, no runs.
 - DEC:7862-7865 (Greg) "One suite per ticket group. We need to get all of that done first and stay focused. Run the matt skill for that"; "It's a directive". DECIDED BY HIM.
 - NS/NEXT_SESSION_START_20261124AC.md:249 "its own row (ticket 03b). No general agents."
 - NS/NEXT_SESSION_START_20261124AC.md:250 "MORE BUILDERS AT ONCE, ... and a full suite of the four kinds on each ticket group."
-- TK/15.md:3 "'Four agents in total; no more.' This session also used general agents as readers, a consolidator, a test reader and a writer." TK/15.md:5 "Blocked by: Greg's decision: keep to the four agents, or allow general agents as readers." TK/15.md:7 "needs Greg's decision." NOT ANSWERED.
+- Greg's decision: keep to the four agents, or allow general agents as readers." TK/15.md:7 "needs Greg's decision." NOT ANSWERED.
 - TK/README.md:32 "15 | 'Four agents in total; no more.' ... | Greg's decision: keep to the four agents, or allow general agents as readers | needs Greg's decision." NOT ANSWERED.
 - PT/MISSING_PIECES_20261124.md:57-58 (Claude's list) "'Four agents in total; no more.' This session also used general agents ..."
 - TK/GROUPS.md:8 "A suite is the four kinds: scout, builder, reviewer, performance auditor."

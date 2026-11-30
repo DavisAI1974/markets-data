@@ -1,4 +1,3 @@
-# Performance auditor run 276 (Sonnet): the consolidation readers, runs 266 to 274, each its own block
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 

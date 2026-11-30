@@ -165,7 +165,7 @@ Item wording, from docs/platform/OWN_PLATFORM_WISHLIST_20261123.md:
 **Q5, one row per trade.**
 - The key is (rule, trade_id) (trades.py:89). The strategy filter adds only `rule=?`, so filtered rows equal the full-run rows for that rule.
 - Parent lookups ignore the filter, and parent rows are referenced, not merged.
-- Order: by the sequence of each row's first event, newest first (trades.py:136). The stream inserts new rows at the top and replaces updated rows in place (monitor.html:56-66), so the order is the same.
+- The stream inserts new rows at the top and replaces updated rows in place (monitor.html:56-66), so the order is the same.
 - No sums, counts, rankings or summary figures in trade_rows, trade_card or monitor.html. The only `len()` calls are pagination limits (relay.py:249, :313).
 
 **Q6, signals that never became orders.**

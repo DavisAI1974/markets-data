@@ -33,11 +33,10 @@ Canonical research branch: `codex/research-union-four-days-20261109`. Completed 
 
 Every defined strategy is included for platform paper testing. The JSON is a specification; no platform runner is connected and this work has recorded no platform paper fills. Old observation-only labels are superseded.
 
-## E-drive consolidation â€” paused by user
 
 Requested November 9, 2026. The inventory found 64,571 non-dependency files, approximately 54.8 GB, across 18 Markets/research folders. These totals include duplicates and already-published files, not just missing research.
 
-[Preservation archives](https://github.com/DavisAI1974/markets-data/releases/tag/market-data-consolidation-20261109), the [complete research-workroot manifest](consolidation/20261109/MANIFEST.json), and [restore instructions and verification receipts](consolidation/20261109/README.md) are available. Upload and wider-folder reconciliation are paused at the user's request. Existing preservation receipts remain valid; do not resume transfer or deletion jobs without a later instruction to resume. File manifests include original paths, byte sizes, and SHA-256 checksums. GitHub server digests verify uploaded archives. Preservation does not certify unfinished scientific work as complete.
+Upload and wider-folder reconciliation are paused at the user's request. Existing preservation receipts remain valid; do not resume transfer or deletion jobs without a later instruction to resume. File manifests include original paths, byte sizes, and SHA-256 checksums. GitHub server digests verify uploaded archives. Preservation does not certify unfinished scientific work as complete.
 
 Local deletion requires verified remote preservation. Migration is not complete. Credentials, machine configuration, and private agent histories are excluded from public publication and must not be silently deleted. Remaining exceptions will be recorded here.
 
