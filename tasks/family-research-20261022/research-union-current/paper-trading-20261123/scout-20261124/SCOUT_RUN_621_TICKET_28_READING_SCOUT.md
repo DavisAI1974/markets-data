@@ -2,22 +2,17 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 Run 0621 (scout, extraction mode, ticket 28). Limits read from run-plans/run-0621.json: 14 tool calls, 14 model calls, 0 sub-agents, 0 graph writes; I used 6 tool calls and no sub-agents. Pieces and claim counts: ROOT_GAMEPLAN_DECISIONS.a5a99f-L9316-9324: 4 claims; ROOT_GAMEPLAN_DECISIONS.a5a99f-L9329-9345: 4 claims; ROOT_GAMEPLAN_DECISIONS.a5a99f-L9349-9375: 11 claims. Tool calls by name: Read (x6). The JSON for each piece is in my visible reply text above, one block per piece.
+
+## Hand-back 2 of 2
+
+Run 0621 redo: L9329-L9345 JSON (4 claims) and L9349-L9375 JSON (11 claims) each written as its own visible message, one piece each. Tool calls: Read (x6) plus this handback.
 
 ## The message its last hand-back points at
 
 The last hand-back is under 600 characters; the agent's last text message before it follows, nothing above is dropped.
-
-```json
-{"pieces": [{"piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L9316-L9324", "claims": [
-{"line_start": 9316, "line_end": 9317, "quote": "fourteen reads were made by scouts and written into the graph by the main session", "text": "The fourteen reads of ticket 12 were made by scouts and written into the graph by the main session.", "statement_kind": "state", "inference": false, "said_by": "scout agent", "said_on": "2026-11-29", "mentions": ["ticket 12", "graph"]},
-{"line_start": 9317, "line_end": 9318, "quote": "the first such run on record is", "text": "The first such run on record is run 337, with 173 claim lines naming run:0337.", "statement_kind": "state", "inference": false, "said_by": null, "said_on": null, "mentions": ["run 337"]},
-{"line_start": 9319, "line_end": 9319, "quote": "THE MANIFEST ENTRIES OWED ARE MADE", "text": "The manifest entries owed are made.", "statement_kind": "state", "inference": false, "said_by": null, "said_on": null, "mentions": ["manifest entries"]},
-{"line_start": 9319, "line_end": 9319, "quote": "`python3 -m tools.kgraph.manifest_check --data <data> --range ad208ee9..HEAD` listed", "text": "The manifest_check run over the range ad208ee9..HEAD listed 421 files with no entry.", "statement_kind": "measurement", "inference": false, "said_by": null, "said_on": null, "mentions": ["tools.kgraph.manifest_check", "ad208ee9..HEAD"]}
-]}]}
-```
 
 ```json
 {"pieces": [{"piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L9329-L9345", "claims": [
