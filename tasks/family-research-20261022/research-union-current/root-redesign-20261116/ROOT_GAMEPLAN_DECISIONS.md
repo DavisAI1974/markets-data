@@ -10887,3 +10887,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   from reading them itself; and it had spoken of "afterwards" as if it limited the research. It does not: `afterwards/` is where files
   sit so that the test's FEED never hands them over; the research reads all of it freely. WHAT STAYS, by his own earlier words: trade day
   2023-10-18 unseen until he says (it is the test); a finding is read on another trade day before it is leaned on (refine, do not tune).
+- THE EXHAUSTION ARCS READ BY THE MAIN SESSION, on his rule that research looks at everything (stored files only; the arcs table of each trade day; a scratch read, no program kept; PROVISIONAL AND GROSS;
+  each trade day its own): (1) WHERE THE LINE STANDS AT A TRADE'S START GOES WITH HOW LONG THE TRADE LASTS. Of the 25 longest ups (buys) the line was BELOW zero at the start (the last 20
+  seconds were selling) in 21, 17 and 17 (2023-10-02, -03, -17); of the 25 longest downs (sells) it was ABOVE zero in 19, 19 and 24. Of the 25
+  shortest ups it was below in 12, 9 and 11 and above in 11, 15 and 13; of the 25 shortest downs, below in 18, 13 and 12 and above in 7,
+  11 and 11. (2) OVER EVERY TRADE, in ten equal groups by place by length, each direction: in the shortest tenth the line at the start is more often on
+  the trade's OWN side (other side / own side: ups 32/52, 26/66, 27/54; downs 24/66, 38/52, 38/42); in the longest tenth more often on the OTHER
+  side (ups 49/36, 59/32, 52/30; downs 56/33, 65/29, 68/15); the tenths between are mixed. The same lean on each of the three trade days and
+  in both directions; it does not sort the trades. Mechanism to be named and challenged: a trade begun against the last 20 seconds'
+  flow is begun into flow that is running out (the crypto divergence read); a trade begun with the flow joins it late. (3) THE RUN ITSELF: the shortest are ended at
+  once by the next fill and the line moves against them in the run (fell in 21, 18, 18 of the 25 shortest ups; rose in 21, 21, 20 of the
+  25 shortest downs): that follows from how they end. The longest often end with NOTHING TRADED in the last 20 seconds (12, 8, 12 of the 25
+  longest ups; 10, 18, 12 of the longest downs): they last because the tape goes quiet. (4) HIS GUESS (first half direction, second half length), kept without weight: among the
+  longest trades the line's side at the start does go with the direction; the length shows both at the start and in the run. (5) THE PICTURES AS FIRST DRAWN CANNOT
+  BE READ FOR SHAPE: the lead-in runs back up to 5,300 seconds and the run is a sliver; builder 463 has the redraw by message, the same run, the
+  frame set by the line's own humps (the hump before, the hump the trade began in, the run), and is to look at what it draws.
