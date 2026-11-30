@@ -1,0 +1,50 @@
+started 2026-11-30T00:29:56Z Markets 6391084
+{
+ "step_lines": 45340,
+ "lines_in_the_cells": 45337,
+ "by_cell": {
+  "run of the best ask, down": {
+   "went on": 2157,
+   "ended there": 6840
+  },
+  "run of the best ask, up": {
+   "went on": 2155,
+   "ended there": 6839
+  },
+  "run of the best bid, down": {
+   "went on": 2179,
+   "ended there": 6666
+  },
+  "run of the best bid, up": {
+   "went on": 1992,
+   "ended there": 6665
+  },
+  "trade leg, down": {
+   "went on": 1940,
+   "ended there": 3059
+  },
+  "trade leg, up": {
+   "went on": 1786,
+   "ended there": 3059
+  }
+ },
+ "columns_of_the_table": 1656,
+ "columns_by_disposition": {
+  "a number never below zero on any line of the stretch: it holds no sign": 970,
+  "an afterwards column: never in play at the tick": 350,
+  "laid as a side (true or false)": 25,
+  "laid as a sign": 60,
+  "laid as a word": 225,
+  "no value on any line of the stretch": 13,
+  "not a word, a side or a sign (its type is list<element: null>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<availability_note: string, available_second: int64, baseline: double, candidate_id: string, continuity_segment: int64, detection_lag_seconds: int64, direction_note: string, event_second: int64, magnitude: double, observations_behind_threshold: int64, polarity: int64, prominence: double, searched_span_seconds: int64, selection_rule: string, threshold: double, threshold_rule: string, window_truncated: bool>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<birth_recv_ns: int64, candidate_id: string, clock: string, continuity_segment: int64, detected: bool, failed_state_count: int64, failed_states: list<element: null>, family_id: string, lead_ns: int64, outcome: string, precursor_recv_ns: null, recognition_label: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>, recognized_recv_ns: int64, recognized_recv_ns_basis: string, session_phase: string, side: string, source_day: string, source_role: string, superseded_attempts: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<group_index: int64, input_cursor: int64, instrument_id: int64, phase: string, schema: string, ts_recv_ns: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<inflection_recv_ns: int64, orientation: string, persisted: bool, price_coupling_raw: int64, runway_id: string, sign_reversal_count: int64, sign_reversals: list<element: struct<from_direction: string, recv_ns: int64, stage_index: int64, to_direction: string>>, stage_count: int64, stages: list<element: struct<ask_depth: int64, ask_level_count: int64, ask_order_count: int64, bid_depth: int64, bid_level_count: int64, bid_order_count: int64, clock: string, direction: string, magnitude: int64, normalized_imbalance: double, orientation: string, price_raw: int64, recv_ns: int64, runway_id: string, signed_flow: int64, stage_bin: string, stage_bin_first_index: int64, stage_bin_last_index: int64, stage_bin_rule: string, stage_index: int64>>>>)": 1,
+  "not a word, a side or a sign (its type is list<element: timestamp[ns]>)": 7
+ },
+ "rows_of_the_laid_file": 79133
+}
+set apart: [(45336, 1696280396652811278, 'trade leg', 'down'), (45337, 1696280396652819337, 'run of the best ask', 'up'), (45340, 1696280398005129268, 'run of the best bid', 'up')]
+exit code 0 ended 2026-11-30T00:31:07Z
