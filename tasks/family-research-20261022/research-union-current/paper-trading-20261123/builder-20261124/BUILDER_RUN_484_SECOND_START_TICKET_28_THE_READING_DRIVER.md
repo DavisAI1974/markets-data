@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 P6 is pushed with its checks clean. Tool calls: Bash 9, Read 4, plus this hand-back. No model called, nothing written into markets-data or the real graph; checks used scratch clones at named commits.
 
@@ -51,7 +51,7 @@ python3 -m tools.kgraph.consolidate apply --read run:00NN --run run:00MM --cut b
 python3 -m tools.kgraph.consolidate status    (the read is finished when it shows "through the step")
 ```
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 T1 to T8 are pushed to ccr-e06e2ba0-esr681 and their checks are clean. Both working copies, b484b and the old b484, are removed. The branch tip is 69d3a5d. No model was called and nothing was written into markets-data or the real graph.
 
@@ -118,7 +118,7 @@ python3 -m tools.kgraph.consolidate status
 
 **Tool calls in this stretch:** Bash 38, Read 8, Edit 0, Write 0, Grep 0, Glob 0, SubagentHandback 1.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 T9 is pushed to ccr-e06e2ba0-esr681 with its checks clean, and the working copy is removed. No model was called and nothing was written into markets-data or the real graph.
 
@@ -144,3 +144,53 @@ T9 is pushed to ccr-e06e2ba0-esr681 with its checks clean, and the working copy 
 - I did not re-run take-all on the scratch folder of the eleven scouts' transcripts. Your 2 refusals were both run 503's. Run it again and the two should now be taken.
 
 **Tool calls for this message:** Bash 8, SubagentHandback 1. The earlier stretch's counts stand as in my last hand-back.
+
+## Hand-back 4 of 4
+
+C1 is pushed to ccr-e06e2ba0-esr681 and its checks are clean. The C1 commit is cb25c2c, and the pushed tip is the merge 9ce8713. The working copy is removed. No model was called, and nothing was written into markets-data or the real graph.
+
+**What is built**
+- **`tools/kgraph/consolidate_driver.py`** has `plan`, `take-all` and `apply-all`. It calls consolidate's own `brief_parts`, `make_cut` and `apply_parts`, with no copy of them.
+- **`tools/kgraph/CONSOLIDATION_READER_BRIEF.md`** is the brief to hand a scout. It covers reading the list, reading each part's brief whole, and writing `{"part": K, "pairs": [...]}` as visible text with the key first. It also says to read the next part in the same reply, and to hand back parts and pair counts in 80 words.
+- **The manual** has a new section after "A whole document in three commands": "The consolidation of many reads in three commands".
+
+**How each command behaves**
+- **plan.** It writes `<read>.part-KKK-of-NNN.txt` and `<read>.cut.json` per read. A reader's parts are all of one read, at most N each, one `reader-run-NNNN.json` per reader. It refuses before writing if any file exists, and it prints the deal and the count of readers.
+- **take-all.** One line per part, taken or refused.
+  - A message is tied to its part by the `part` key. Without the key it is tied by order, and only when the reader's pairs messages are as many as the parts dealt.
+  - Pairs not in that part of the stored cut give "wrong part", naming the part they are in.
+  - A cut-off message refuses its own part only. A part with no answer is refused. An existing file is never written over.
+  - A message naming a part not dealt to that reader is listed refused.
+  - If a part has several whole messages, the newest is taken and the count of older ones is printed.
+- **apply-all.**
+  - It applies each taken part against the stored cut under `run:NNNN`.
+  - It goes on past any error and prints its words.
+  - It prints `STILL UNANSWERED`, then each read's `status` line.
+  - A second run adds nothing ("already applied").
+
+**Checks** (test_consolidate_driver.py: 7 passed, 31 s; test_manual_reading_steps: 6 passed)
+- **Real record.** They run on a scratch copy of the graph at markets-data fa540c53. run:0482 gives 4 parts at 40,000 bytes, and its stored cut is exactly the brief's own pairs, each in one part. Readers 0478 and 0479 get parts 1-3 and 4. A run with two reads never mixes them in one reader.
+- **Failing first.** The check file was run before the module existed and failed on the missing module for all three commands. I did not split that into one failure per command.
+- **What the real record does not hold.** No real transcript answers parts of a stored cut. The 2026-11-29 readers answered whole briefs. So the separated section builds reader transcripts from the real claim ids of the real parts of run:0482's cut. The `why` is a plain sentence of mine, and the pairs are applied to the scratch graph only. It covers:
+  - keyed messages out of order, one in a code fence;
+  - a cut-off message;
+  - a keyless message tied by order, and keyless messages refused when the counts differ;
+  - a part keyed 1 holding part 2's pairs;
+  - an empty list taken as an answer;
+  - a take-all rerun refusing to overwrite;
+  - a taken file cut short;
+  - the read going through the step once the last part is answered.
+- **Reader runs.** The test uses runs 478 and 479 as reader runs, because they are AgentRuns in that graph.
+
+**Command lines for reads 478 to 482, 5 parts a reader, first run 504**
+
+A dry run into scratch gives 10 readers (0504 to 0513) and 44 parts. run:0478 has 10 parts, 0479 has 13, 0480 has 9, 0481 has 8 and 0482 has 4.
+```
+export MARKETS_DATA=/home/user/markets-data
+python3 -m tools.kgraph.consolidate_driver plan --reads run:0478,run:0479,run:0480,run:0481,run:0482 --max-bytes 40000 --parts-per-reader 5 --out <dir> --first-run 504
+python3 -m tools.kgraph.consolidate_driver take-all --dir <dir> --transcripts <folder of run-NNNN.jsonl[.gz] | NNNN=<file> ...> --out graph/reads
+python3 -m tools.kgraph.consolidate_driver apply-all --dir <dir> --reads graph/reads
+```
+Before `apply-all`, runs 504 to 513 must be recorded as AgentRuns in the graph. `apply-all` applies under `run:NNNN` and reports "is not an AgentRun of the graph" per part otherwise. Do not run `consolidate apply --pairs` for any of these reads once parts are answered.
+
+**Tool calls for this message:** Bash 15, Read 2, Write 2, SubagentHandback 1.

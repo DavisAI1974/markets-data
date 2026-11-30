@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Performance auditor run 486
 
@@ -234,7 +234,7 @@ Scout, haiku-5-5. Ticket 50. Its two starts are audited as one run, each at its 
 ## My own tool calls
 Read 3, Bash 9, and this hand-back, 12 of 30 calls plus the hand-back. Nothing written outside my scratchpad (one jq filter, /tmp/claude-0/-home-user/ed640c13-b3ad-59a9-91ce-31bce18cbcdc/scratchpad/a.jq).
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 ## Run 486, added sections (second part of the run, sent on by message)
 
@@ -455,3 +455,300 @@ By hand-back:
 ## My own tool calls (second part)
 
 Read 3 and Bash 18 so far, 21 of 30. The count includes the earlier part of this run (Read 3, Bash 9). Plus this hand-back and the first. Nothing was written except one jq filter file in my scratchpad.
+
+## Hand-back 3 of 3
+
+## Run 486, added sections, third part: the eleven reading scouts each under its own heading, and run 490
+
+Everything below is the agent's own report, word for word. Sections 493 to 503 are the combined section "Run 493 to 503" split by run, from the figures already measured, with no new measuring. The combined section stands as the comparison. Run 490 was measured now.
+
+Common to runs 493 to 503 (haiku-5-5, scouts of ticket 28, decisions file lines 6153 to 10400, 31 pieces):
+- Limits of each plan: 12 model calls, 12 tool calls, 500,000 tokens, 2,400 s, 0 sub-agents, 1 worker, 0 retries, 0 graph writes.
+- The plans were in git at ee692055, 08:53:07, before every first timestamp (08:53:25.8 to 08:53:26.1).
+- Every line matches its transcript on replies, calls, hand-backs and wall clock.
+- Every transcript holds one SubagentHandback call. All other calls are Read. No Bash, no sub-agent, no retry, no graph write.
+- Trade day 2023-10-18 is not named in any tool input of any of them. Nothing dispatched.
+- Claims are counted by `"line_start"` occurrences in each visible JSON message. The eleven runs sum to 3,579, the main session's take.
+- Share is cache-read over fresh plus cache-write plus cache-read.
+- For comparison, runs 478 to 482 (whole, output / cache-write / cache-read): 188,083 / 325,532 / 511,926; 179,934 / 288,367 / 434,259; 190,746 / 332,982 / 334,086; 156,073 / 288,801 / 342,826; 179,098 / 398,970 / 474,292, each about 2,000 s with 3 or 4 hand-backs.
+
+## Run 493
+Reading scout, haiku-5-5. Pieces L6153-6297, L7679-7817, L9217-9362.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 5 |
+| tool calls | 12 | 5 (Read 5) |
+| tokens | 500,000 | harness 132,177 |
+| wall clock | 2,400 s | 255 s (08:53:25 to 08:57:41) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 10, output 76,728, cache-write 117,325, cache-read 196,454.
+- Share 62.6%, 39,291 cache-read per reply, largest result 19,592 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 138, 82 and 90 claims (45,821; 29,344; 33,853 characters), 310 in all.
+- Its hand-back states 58, about 80 and about 105 claims (243) and lists six Reads. The transcript has 310 claims and 5 Reads.
+
+**(3) Spend:** no reply composed in thinking with no text. No measured waste.
+
+## Run 494
+Reading scout, haiku-5-5. Pieces L6298-6442, L7818-7951, L9363-9500.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 7 |
+| tool calls | 12 | 7 (Read 7) |
+| tokens | 500,000 | harness 219,170 |
+| wall clock | 2,400 s | 538 s (08:53:25 to 09:02:23) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 14, output 159,905, cache-write 163,985, cache-read 364,653.
+- Share 69.0%, 52,093 per reply, largest result 19,692 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 124, 107 and 147 claims (41,907; 36,871; 49,694 characters), 378 in all.
+- Its hand-back states 89, 99 and 124 claims (312). The transcript has 378. I did not compare its stated tool count.
+
+**(3) Spent to no use, by measured figure:**
+- Reply 3 (27,680 output tokens) and reply 4 (11,246) hold only thinking and a Read, no text: 38,926 output tokens together, 24.3% of the run's 159,905.
+- Reply 5 (23,302 output) then wrote the first piece's JSON.
+- The first piece's file (L6298-6442) was read three times.
+- I did not measure whether the JSON used what was composed in thinking.
+
+## Run 495
+Reading scout, haiku-5-5. Pieces L6443-6586, L7952-8084, L9501-9629.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 5 |
+| tool calls | 12 | 5 (Read 5) |
+| tokens | 500,000 | harness 125,314 |
+| wall clock | 2,400 s | 245 s (08:53:25 to 08:57:31) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 10, output 71,027, cache-write 100,937, cache-read 172,681.
+- Share 63.1%, 34,536 per reply, largest result 19,828 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 59, 68 and 77 claims (20,535; 24,405; 28,325 characters), 204 in all. Its hand-back's stated counts were not compared in this audit.
+
+**(3) Spend:** no reply composed in thinking with no text. No measured waste.
+
+## Run 496
+Reading scout, haiku-5-5. Pieces L6587-6733, L8085-8216, L9630-9762.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 6 |
+| tool calls | 12 | 5 (Read 5) |
+| tokens | 500,000 | harness 179,519 |
+| wall clock | 2,400 s | 418 s (08:53:25 to 09:00:23) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 14, output 124,518, cache-write 178,766, cache-read 326,801.
+- Share 64.6%, 54,467 per reply, largest result 19,525 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 99, 104 and 117 claims (34,205; 37,666; 41,362 characters), 320 in all.
+
+**The two hand-backs:**
+- Its third JSON (reply 5, 40,909 output) was a final text with no tool call.
+- At 09:00:18.771 the harness sent "[handback-send-enforce] Your report has not been delivered. Call SubagentHandback ... now".
+- The reply at 09:00:23 (749 output) is its one SubagentHandback call, as the line says (1 hand-back).
+- That hand-back says "My earlier hand-back gave claim counts (69, 91, 96) and a tool count (6 Reads) that I did not verify". The kept transcript has no text block with those counts, so what it stated is not seen. The transcript has 99, 104 and 117 claims and 5 Reads, which the hand-back itself gives as 5.
+
+**(3) Spend:** the 749-output reply was the enforced hand-back. No reply composed in thinking with no text. No other measured waste.
+
+## Run 497
+Reading scout, haiku-5-5. Pieces L6734-6872, L8217-8354, L9763-9903.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 6 |
+| tool calls | 12 | 6 (Read 6) |
+| tokens | 500,000 | harness 198,464 |
+| wall clock | 2,400 s | 460 s (08:53:25 to 09:01:05) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 12, output 135,574, cache-write 177,090, cache-read 326,191.
+- Share 64.8%, 54,365 per reply, largest result 19,774 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 141, 128 and 146 claims (46,711; 43,662; 49,030 characters), 415 in all, and a fourth text of 57 characters with no claim.
+- Its hand-back states 143, 111 and 113 claims (367). The transcript has 415. It states Read x6, which matches.
+
+**(3) Spent to no use, by measured figure:**
+- Reply 4 (21,181 output tokens, 15.6% of the run's 135,574) wrote only the 57-character text and then a Read.
+- Reply 5 (41,177 output) then wrote the second piece's JSON.
+- Its third piece's file (L9763-9903) was read twice.
+- I did not measure whether the JSON used what was composed in thinking.
+
+## Run 498
+Reading scout, haiku-5-5. Pieces L6873-7015, L8355-8500, L9904-10042.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 5 |
+| tool calls | 12 | 5 (Read 5) |
+| tokens | 500,000 | harness 213,572 |
+| wall clock | 2,400 s | 529 s (08:53:25 to 09:02:15) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 10, output 157,878, cache-write 157,404, cache-read 202,216.
+- Share 56.2%, 40,443 per reply, largest result 19,663 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 149, 154 and 149 claims (48,961; 53,443; 52,157 characters), 452 in all. Its hand-back's stated counts were not compared in this audit.
+
+**(3) Spend:** no reply composed in thinking with no text. No measured waste.
+
+## Run 499
+Reading scout, haiku-5-5. Pieces L7016-7154, L8501-8649, L10043-10183.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 7 |
+| tool calls | 12 | 6 (Read 6) |
+| tokens | 500,000 | harness 241,595 |
+| wall clock | 2,400 s | 619 s (08:53:25 to 09:03:45) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 16, output 185,589, cache-write 241,264, cache-read 483,075.
+- Share 66.7%, 69,011 per reply, largest result 19,873 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 152, 156 and 158 claims (54,860; 57,825; 57,998 characters), 466 in all.
+- Its hand-back states 152, 156 and "about 150" (not recounted), 458 in all. The transcript has 466. It states Read x6, which matches. It names the pieces file L7016-7154.txt.pieces.json as outside the brief's list.
+
+**(3) Spent to no use, by measured figure:**
+- Reply 3 (45,615 output tokens, 24.6% of the run's 185,589) holds only thinking and a Read of that pieces file, no text.
+- Reply 4 (22,272 output) then wrote the first piece's JSON.
+- The first piece's file was read twice (once as the piece, once as the pieces file read).
+- I did not measure whether the JSON used what was composed in thinking.
+
+## Run 500
+Reading scout, haiku-5-5. Pieces L7155-7293, L8650-8799, L10184-10311.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 5 |
+| tool calls | 12 | 5 (Read 5) |
+| tokens | 500,000 | harness 147,171 |
+| wall clock | 2,400 s | 306 s (08:53:25 to 08:58:31) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 10, output 92,052, cache-write 102,931, cache-read 182,498.
+- Share 63.9%, 36,500 per reply, largest result 19,841 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 111, 73 and 128 claims (37,377; 27,051; 44,656 characters), 312 in all. Its hand-back's stated counts were not compared in this audit.
+
+**(3) Spend:** no reply composed in thinking with no text. No measured waste.
+
+## Run 501
+Reading scout, haiku-5-5. Pieces L7294-7430, L8800-8949, L10312-10400.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 5 |
+| tool calls | 12 | 5 (Read 5) |
+| tokens | 500,000 | harness 173,915 |
+| wall clock | 2,400 s | 414 s (08:53:26 to 09:00:19) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 10, output 120,389, cache-write 143,053, cache-read 193,567.
+- Share 57.5%, 38,713 per reply, largest result 19,716 characters (Read).
+
+**(2) Pieces and claims:** 3 JSON messages, 137, 144 and 95 claims (46,544; 51,083; 34,251 characters), 376 in all. Its hand-back's stated counts were not compared in this audit.
+
+**(3) Spend:** no reply composed in thinking with no text. No measured waste.
+
+## Run 502
+Reading scout, haiku-5-5. Pieces L7431-7568 and L8950-9084.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 4 |
+| tool calls | 12 | 4 (Read 4) |
+| tokens | 500,000 | harness 109,683 |
+| wall clock | 2,400 s | 221 s (08:53:26 to 08:57:07) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 8, output 62,874, cache-write 79,466, cache-read 98,261.
+- Share 55.3%, 24,565 per reply, largest result 18,988 characters (Read).
+
+**(2) Pieces and claims:** 2 JSON messages, 71 and 88 claims (23,595; 30,420 characters), 159 in all. Its hand-back's stated counts were not compared in this audit.
+
+**(3) Spend:** no reply composed in thinking with no text. No measured waste.
+
+## Run 503
+Reading scout, haiku-5-5. Pieces L7569-7678 and L9085-9216.
+
+**(1) Limits:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 12 | 3 |
+| tool calls | 12 | 4 (Read 4) |
+| tokens | 500,000 | harness 134,262 |
+| wall clock | 2,400 s | 305 s (08:53:26 to 08:58:31) |
+| sub-agents, workers, retries, graph writes | 0, 1, 0, 0 | 0, 1, 0, 0 |
+
+- Transcript tokens: fresh 6, output 88,441, cache-write 46,152, cache-read 58,847.
+- Share 56.0%, 19,616 per reply, largest result 18,713 characters (Read).
+
+**(2) Pieces and claims:** 1 JSON message holding both pieces, 187 claims in 71,908 characters. Its hand-back's stated counts were not compared in this audit.
+
+**(3) Spend:**
+- Its third reply wrote both pieces in one message, 88,108 output tokens, 99.6% of the run's output.
+- Its second reply (185 output) read the second piece, and no JSON of the first was written before it, so the first piece's reading had not been written when the second was read.
+- The run is the shortest of the eleven in wall clock after 502, and its cache-write is the smallest (46,152). No waste is measured. The cost of two pieces in one message is not measured against two messages.
+
+## Run 490
+Reviewer, opus-5-5, agent not named in the line I read; its transcript is run-0490.jsonl.gz. Ticket 50, the one read of builder 489's entries. Its report is reviews-20261124/REVIEW_RUN_490_TICKET_50_THE_ONE_READ.md, which I did not read; I read the hand-back in the transcript.
+
+**(1) Limits of run-0490.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 50 | 14 |
+| tool calls | 50 | 18 (Bash 9, Read 8, Grep 1) |
+| tokens | 700,000 | harness 100,630 |
+| wall clock | 5,400 s | 132 s (09:08:45 to 09:10:57) |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- Transcript tokens: fresh 28, cache-write 97,295, cache-read 828,070, output 12,921.
+- The plan was in git at c2e37ba9, 08:40:54, before the first timestamp.
+
+**(2) Line against transcript and statements:**
+- The line matches the transcript: 14 replies, 18 calls, 1 hand-back, wall clock 131,788 ms, and the four token figures above.
+- Its hand-back states "Tool calls: Read 6, Bash 7, Grep 1" (14). The transcript has Read 8, Bash 9, Grep 1 (18). Each of Read and Bash is 2 short.
+- It states it read at Markets 1838d8b and 6fc6e95 (builder 489's two commits, as git shows them), ran no checks, put no lines back and changed nothing. No Bash command in the transcript contains pytest, git checkout, git stash or git apply. It made 0 commits and 0 pushes.
+- Trade day 2023-10-18: not named in any tool input. Nothing dispatched.
+
+**(3) Spend:**
+- Cache-read share 89.5%, 59,148 per reply.
+- 1.29 calls per reply.
+- The largest result was 48,348 characters, a Read.
+- Its output is 12,921 tokens in 14 replies. Four replies hold 3,200, 2,043, 3,333 and 1,524 of them, the rest are 116 to 497 each. The 3,333 is the reply carrying the hand-back.
+- Spent to no use: nothing found by a measured figure.
+
+## My own tool calls (third part)
+
+Read 3 and Bash 19 so far, 22 of 30. The count includes the earlier parts of this run. Plus this hand-back and the two before. Nothing was written except one jq filter file in my scratchpad.
