@@ -272,3 +272,12 @@ STILL HIS: the go for the research read of the half hour (the 248 step lines, ev
 - The quarter of `ROOT_dipoles_pinned.xlsx` that is trade day 2023-10-18 was not checked against the daily files (unseen): checked when he opens that trade day.
 - ADDED LATER THE SAME SESSION, STILL HIS, each for AFTER the research is completed and not before: THE SKIP CRITERIA (when a trade is skipped: "We will have to figure out skip criteria once research is completed"); the loop's measure of "better" beyond what he said (the decision made right on the trade it came from, then whether it carries to other trades of its type and other trade days); which paused tickets are built, from what the research leaves uncovered (10, 22's run, 23, 29; he expects some built tickets will not be used); where the places a CL rule's words and code differ are settled. HELD BY HIM, not asked again until he raises it: ticket 29.
 - AT THE CLOSE OF THE THIRTY-SIXTH SESSION, put to him: THE MARKING OF TICKETS 24 AND 36 (both built, read once by the reviewer, passed once, audited; the workflow not dispatched, the trigger switched off; their done-lines begin "his word", which the main session took from "Start agent groups" for the building only).
+
+## ANSWERED BY HIM, 2026-11-30 (thirty-seventh session): not asked again
+
+- THE MARKING OF TICKETS 24 AND 36: "Tickets 2t and 36 are done" (the "2t" read as 24: the two tickets whose marking was put to him at the close of the thirty-sixth session; his to correct). Both boxes are marked with their evidence in their files; 32 of the 51 stand marked. Nothing built is dispatched or switched on by the marking.
+- "Only test what has changed or added and keep agents on the ticket until it's completed" (said again).
+
+## STILL HIS after the start of the thirty-seventh session
+
+- Everything under "STILL HIS after the thirty-sixth session" above except the marking of 24 and 36.

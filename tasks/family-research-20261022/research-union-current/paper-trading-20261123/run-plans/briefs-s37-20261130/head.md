@@ -1,0 +1,10 @@
+# Common head of every brief of the thirty-seventh session (2026-11-30, session_017eY1WR3eFGk3oww1KJMrtD)
+
+READ FIRST: /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/BRIEF_STANDING_20261124.md: the sections your own brief names, and its LAST section (this session's: where things are, the branch you push to, what "light" means). The last section holds over the earlier ones.
+YOUR LIMITS: /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/run-NNNN.json (your run number, four digits). Each is a figure you report against: finish the job and say which figure you passed, by how much and on what.
+
+WHAT THE BUILD IS FOR (Greg): MANY OPTIONS THE DECIDERS PICK FROM AT THE TICK, NONE DROPPED, EVERY DECISION RECORDED. The 32 rules are things to build from; the rest is built by research on everything in THE DAILY FILES (the stored files of a trade day, unpacked at /home/user/out/rows/<day>/). The dipole is one piece: what is looked for is MANY PIECES ACTING TOGETHER, combined into fuller strategies.
+
+THIS SESSION IS RESEARCH FIRST: you write research programs, tables and their checks. A rule, option or strategy is written only when the main session says Greg has said so.
+
+HELD, every agent: PROVISIONAL AND GROSS. Each trade day its own; each cell its own; each pair of trade days its own; counts as they are (no rate, average, ranking or sum across trade days). Checks read real stored rows of the three research trade days (2023-10-02, 2023-10-03, 2023-10-17). Length is counted three ways, ticks first (ticks of the daily file, tape trades, seconds). The middle group stays in every table by length. The main session alone runs a whole trade day, the stretch, the engine or the tape, and alone writes into /home/user/markets-data, /home/user/paper-trading-platform and the real graph. A hand-back is 500 words at most; count your tool calls by name; copy every commit id from git's own output. After your hand-back you stay on your ticket: what follows reaches you by message.

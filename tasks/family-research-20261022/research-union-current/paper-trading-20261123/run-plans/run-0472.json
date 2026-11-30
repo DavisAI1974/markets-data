@@ -1,0 +1,24 @@
+{
+ "run": 472,
+ "session": "session_017eY1WR3eFGk3oww1KJMrtD",
+ "agent": "frankie-performance-auditor",
+ "model": "claude-sonnet-5-5",
+ "task": "the audit of runs 469, 470 and 471 (tickets 48 and 50's group of the thirty-seventh session), each its own block, sent on by message",
+ "written_before_the_run_started": true,
+ "max_model_calls": 30,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 30,
+ "max_tokens": 400000,
+ "max_wall_clock_s": 3600,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "the limits are figures it reports against, not a stop; it stays on its ticket and is sent on by message; only what is new or changed is tested; one heavy thing at a time over the whole machine; never loosen a check; inspection commands only",
+ "tickets": [
+  "48",
+  "50"
+ ]
+}

@@ -38,7 +38,7 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 21 | The record's first users (the build plan workbook's Experiment Arms sheet, the experiment orchestrator's steps | None | DONE: marked 2026-11-24 with its evidence in its file (reviewer run 164; the check exits 0 at markets-data `4233bd2`) |
 | 22 | The loop has never run. | Greg's go and Greg's figure | needs Greg's go |
 | 23 | The plan's own candidate loops have no control file: the extraction prompt itself (the paper's "graph autorese | 29 for the extraction loop; Granite is on HOLD for the other | blocked |
-| 24 | Nothing runs a loop on a GitHub runner or a pod; there is no workflow file (dispatch is on HOLD). | HOLD: dispatch is his | needs Greg's go |
+| 24 | Nothing runs a loop on a GitHub runner or a pod; there is no workflow file (dispatch is on HOLD). | HOLD: dispatch is his | DONE: marked 2026-11-30 on his word, with its evidence in its file (the workflow built and not dispatched; the check exits 0 at markets-data `698e479b`) |
 | 25 | NO ARTIFACT NODES AND NO METRIC NODES. | None | ready |
 | 26 | NO OPEN CONFLICTS in the session context (the plan asks for them): there is no CONTRADICTS link to show. | 6 | blocked |
 | 27 | Merging names (Sonnet resolution) was not run on today's 1,547 new claims. | None; a model run, its budget told first | ready |
@@ -50,7 +50,7 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 33 | Frankie's packet from the graph: built beside the old path, never run side by side (HOLD). | HOLD | needs Greg's go |
 | 34 | The swarm: built, never run (needs his go and a model key; none exists). | Greg's go and a model key; none exists | needs Greg's go |
 | 35 | The token test: built to plan, never run; its baseline cannot be made from git. | Greg's go, a model key, and receipts that are on AWS | needs Greg's go |
-| 36 | Stage 8d: the trigger is to be Frankie's own state (events, births, peaks, exhaustion) "posting a task with it | Greg's decision | needs Greg's decision |
+| 36 | Stage 8d: the trigger is to be Frankie's own state (events, births, peaks, exhaustion) "posting a task with it | Greg's decision | DONE: marked 2026-11-30 on his word, with its evidence in its file (the trigger built switched off; the check exits 0 at markets-data `698e479b`) |
 | 37 | Rule versions are not nodes of the experiment record for the own platform (the plan: each rule edit a commit,  | None | ready |
 | 38 | The packet with every data layer (ROOT's stored planes, the whole state beside the brief, the after-the-fact f | None: half done, being finished first | partly built; OPEN (418 of 458 columns not given to a decider) |
 | 39 | The first decider was written before the dipole and exhaustion lines and the depth reached the packet; it does | 38, and 2 and 3 (it goes through the defended-claim door) | blocked |
