@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Performance auditor run 477
 
@@ -306,7 +306,7 @@ Scout, haiku-5-5, agent aea41a12fb6e72b7b.
 ## Open points
 - Two readers were given the same piece, L11028-L11110: 478 (its second) and 482 (its first).
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 Added sections for the report of auditor run 477. The rows already written stand. No tool input of any of the eight transcripts below names 20231018 or 2023-10-18 in a path or command. Builder 475's first start touched only `/home/user/out/rows/20231002` and `MARKETS_PLANES_GIT=/home/user/planes.git` in its commands (27 commands). Reviewer 476 named `planes.git` in 1. The other six transcripts touched neither. No command in any of them is a `gh`, workflow-dispatch, curl or RunPod call. A text match for "gh" in builder 475's first start is a heredoc fragment, not a command. All figures come from `zcat … | jq -s` over `$P/transcripts/*.jsonl.gz`, from `$P/later-starts.jsonl`, and from the newest line of each run in `agent-runs.jsonl`. Replies are counted once per message.id. "Calls" excludes SubagentHandback. The plans of 475, 476 and 478 to 482 were in git before the first timestamps (c2f426da at 07:35:32 for 475 and 476, 9f97d0e4 at 07:44:10 for 478 to 482).
 
@@ -502,3 +502,309 @@ The wall clock of each is mostly the 23 minutes between 07:52 and 08:15 or 08:16
 ## My own tool calls
 
 Read 2 and Bash 19 so far, 21 of 30. The count includes the earlier part of this run.
+
+## Hand-back 3 of 3
+
+## Run 477, added sections (sent on by message): runs 548 to 559
+
+Common to all twelve runs. P is /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123.
+- **Sources.** All figures come from `zcat P/transcripts/run-0NNN.jsonl.gz | jq -s`, the plan P/run-plans/run-0NNN.json, the newest line of the run in P/agent-runs.jsonl, and `git log` on the plan. Replies are counted once per message.id. "Calls" excludes SubagentHandback. The hand-back is the first (and only) one in each transcript.
+- **Plan limits, same for all twelve** (tickets 50 for 548 to 558; 28 and 50 for 559):
+
+| Limit | Plan |
+|---|---|
+| model calls | 60 |
+| tool calls | 60 |
+| tokens | 900,000 (the harness's total) |
+| wall clock | 3,600 s |
+| sub-agents | 0 |
+| workers | 1 |
+| retries | 0 |
+| graph writes | 0 |
+
+- **Plan in git:**
+  - 548 to 558: commit b23ae8f6 at 09:55:55, before their first timestamps (09:56:14.80 to 09:56:15.15).
+  - 559: commit 6a292a8f at 10:07:10, before its first timestamp 10:07:16.
+- **Concurrency.** Runs 548 to 558 all started within 0.35 s of each other (09:56:14.800 to 09:56:15.150). Eleven were therefore running together against a plan figure of 1 worker.
+- **Trade day 2023-10-18 and dispatch.**
+  - No tool input of any of the twelve transcripts names 20231018 or 2023-10-18.
+  - No command in any of them contains `gh workflow`, `gh run`, `workflow run`, `curl`, `runpod` or `git push`.
+  - Run 554's hand-back says it opened nothing of trade day 2023-10-18, and the transcript agrees.
+- **Lines against transcripts.**
+  - For every one of the twelve, the newest line equals the transcript on fresh, cache-write, cache-read and output tokens, on model replies, on tool calls, on hand-backs (1) and on wall clock (first to last timestamp).
+  - No difference was found except run 559's `tokens_reported`, treated in its section.
+- **The tool-call count each hand-back states against the transcript:**
+  - 548 (14), 549 (14), 550 (13), 551 (13), 552 (17), 553 (16), 554 (14), 555 (17), 556 (19), 557 (15) and 558 (30) match the transcript exactly.
+  - Run 559 does not match; see its section.
+- **Spend figures, per run.**
+  - "Cache-read share" is cache-read over fresh + cache-write + cache-read.
+  - "Counter" is the last in-transcript reminder `<total_tokens>N tokens left` read against a start of 15,000,000. It is read only where stated.
+
+## Run 548
+Scout, haiku-5-5. Lines 1 to 943 of ROOT_GAMEPLAN_DECISIONS.md. Report: SCOUT_RUN_548_TICKET_50_THE_RESEARCH_PIECES_OF_ITS_PART_OF_THE_WHOLE_RECORD.md.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 6 |
+| tool calls | 60 | 14 (Read 12, Grep 2) |
+| tokens | 900,000 | harness 154,811 |
+| wall clock | 3,600 s | 269 s (09:56:14.8 to 10:00:43.8) |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together (see the common part) |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 12, cache-write 111,170, cache-read 274,830, output 62,392. Counter 102,827 at the last of 12 readings.
+- **Stated against transcript:** "14 in all" matches.
+- **Spend:**
+  - Cache-read share 71.2%, 45,805 per reply, 2.3 calls per reply.
+  - Largest result 49,252 characters, a Read of BRIEF_STANDING_20261124.md whole.
+  - Two replies carry most of the output. 16,364 output tokens ended in two Greps. 43,639 output tokens held only a hand-back of 48,137 characters.
+- **Spent to no use:** the whole-file read of the standing brief, 49,252 characters, which the brief already points to by section.
+
+## Run 549
+Scout, haiku-5-5. Lines 944 to 1755.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 9 |
+| tool calls | 60 | 14 (Read 13, Grep 1) |
+| tokens | 900,000 | harness 125,163 |
+| wall clock | 3,600 s | 247 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 18, cache-write 69,341, cache-read 382,014, output 58,621.
+- **Stated against transcript:** "14 in all" matches. Its report file is 68,796 characters against a hand-back of 68,575.
+- **Spend:**
+  - Cache-read share 84.6%, 42,446 per reply, 1.6 calls per reply.
+  - Largest result 12,032 characters, a Read of the decisions file.
+  - It read the standing brief in parts, not whole.
+- **Spent to no use:** nothing found by a measured figure.
+
+## Run 550
+Scout, haiku-5-5. Lines 1756 to 2763.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 4 |
+| tool calls | 60 | 13 (all Read) |
+| tokens | 900,000 | harness 168,066 |
+| wall clock | 3,600 s | 316 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 8, cache-write 93,292, cache-read 118,950, output 77,019.
+- **Stated against transcript:** "Read x13" matches.
+- **Spend:**
+  - Cache-read share 56.0%, 29,738 per reply, 3.25 calls per reply.
+  - Largest result 49,252 characters, a Read of the standing brief whole.
+- **Spent to no use:** the whole-file read of the standing brief, 49,252 characters.
+
+## Run 551
+Scout, haiku-5-5. Lines 2764 to 3495.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 8 |
+| tool calls | 60 | 13 (Read 12, Grep 1) |
+| tokens | 900,000 | harness 157,708 |
+| wall clock | 3,600 s | 375 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 16, cache-write 72,841, cache-read 320,479, output 94,179.
+- **Stated against transcript:** "tool calls 13 of 60" and "model turns about 8" match.
+- **Spend:**
+  - Cache-read share 81.5%, 40,060 per reply, 1.6 calls per reply.
+  - Largest result 12,085 characters, a Read of the decisions file.
+- **Spent to no use:** nothing found by a measured figure.
+
+## Run 552
+Scout, haiku-5-5. Lines 3496 to 4706.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 5 |
+| tool calls | 60 | 17 (Read 16, Grep 1) |
+| tokens | 900,000 | harness 135,587 |
+| wall clock | 3,600 s | 214 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 12, cache-write 134,654, cache-read 231,687, output 52,109.
+- **Stated against transcript:** "17 of 60 (Read 16, Grep 1)" matches. Its "about 85,000 visible in this transcript" matches the counter's 85,466 at the last of 8 readings.
+- **Where the output went, as the transcript shows it:**
+  - The reply at 09:57:42 has 47,829 output tokens and one visible text message of 80,315 characters. It holds the 80 items (P01 to P50, R01 to R05, Q01 to Q30).
+  - The hand-back is 2,163 characters. The kept report file is 2,384 characters.
+  - The 80,315-character inventory is therefore in the transcript only, not in the report file.
+- **Spend:** cache-read share 63.2%, 46,337 per reply, 3.4 calls per reply. Largest result 12,354 characters.
+
+## Run 553
+Scout, haiku-5-5. Lines 4707 to 5852.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 8 |
+| tool calls | 60 | 16 (Read 15, Grep 1) |
+| tokens | 900,000 | harness 144,392 |
+| wall clock | 3,600 s | 261 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 16, cache-write 85,244, cache-read 370,227, output 62,217.
+- **Stated against transcript:** "16 in total" matches. The report file is 50,886 characters against a hand-back of 51,016.
+- **Spend:** cache-read share 81.3%, 46,278 per reply, 2.0 calls per reply. Largest result 12,436 characters.
+- **Spent to no use:** nothing found by a measured figure.
+
+## Run 554
+Scout, haiku-5-5. Lines 5853 to 6644.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 8 |
+| tool calls | 60 | 14 (Read 12, Glob 1, Grep 1) |
+| tokens | 900,000 | harness 126,896 |
+| wall clock | 3,600 s | 225 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 16, cache-write 73,914, cache-read 289,727, output 56,539.
+- **Stated against transcript:** "14 of 60 (Read x12, Glob x1, Grep x1)" matches.
+- **Where the output went:**
+  - The last reply has 52,980 output tokens, a visible text message of 40,048 characters and a hand-back of 21,052 characters.
+  - The kept report file is 17,923 characters. The text message is longer than the hand-back and the file.
+- **Spend:** cache-read share 79.7%, 36,216 per reply, 1.75 calls per reply. Largest result 13,513 characters.
+
+## Run 555
+Scout, haiku-5-5. Lines 6645 to 7796.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 9 |
+| tool calls | 60 | 17 (Read 15, Grep 2) |
+| tokens | 900,000 | harness 141,754 |
+| wall clock | 3,600 s | 241 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 20, cache-write 132,452, cache-read 499,737, output 55,333.
+- **Stated against transcript:** "Tool calls by name (17): Read x15 … Grep x2" matches.
+- **Spend:**
+  - Cache-read share 79.0%, 55,526 per reply, 1.9 calls per reply.
+  - Largest result 13,473 characters.
+  - By its own hand-back, one Grep was a whole-file keyword search whose 212 KB output went to a saved file. I did not measure that output.
+
+## Run 556
+Scout, haiku-5-5. Lines 7797 to 8898.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 10 |
+| tool calls | 60 | 19 (Read 16, Grep 3) |
+| tokens | 900,000 | harness 158,634 |
+| wall clock | 3,600 s | 237 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 20, cache-write 114,718, cache-read 553,285, output 53,404.
+- **Stated against transcript:** "19 in all" matches.
+- **Spend:**
+  - Cache-read share 82.8%, 55,329 per reply, 1.9 calls per reply.
+  - Largest result 42,513 characters: a Read of a saved tool-result file under /root/.claude/projects/…/tool-results.
+- **Spent to no use:** a saved output read back whole (42,513 characters) is the largest item. Which Grep made it was not traced.
+
+## Run 557
+Scout, haiku-5-5. Lines 8899 to 10123.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 8 |
+| tool calls | 60 | 15 (all Read) |
+| tokens | 900,000 | harness 180,201 |
+| wall clock | 3,600 s | 282 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 16, cache-write 114,681, cache-read 479,425, output 69,136.
+- **Stated against transcript:** "Read 15 times" matches.
+- **Spend:**
+  - Cache-read share 80.7%, 59,928 per reply, 1.9 calls per reply.
+  - Largest result 49,252 characters, the standing brief read whole.
+- **Spent to no use:** the whole-file read of the standing brief, 49,252 characters.
+
+## Run 558
+Scout, haiku-5-5. RESEARCH_PAPER, STRATEGY_HANDOFF_FOR_CODEX and the strategy-20261123-claude files (seven files).
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 16 |
+| tool calls | 60 | 30 (Read 25, Grep 3, Glob 2) |
+| tokens | 900,000 | harness 229,396 |
+| wall clock | 3,600 s | 447 s |
+| sub-agents | 0 | 0 |
+| workers | 1 | 11 running together |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript tokens:** fresh 34, cache-write 199,661, cache-read 1,195,847, output 118,040. Counter 127,242 at the last of 30 readings.
+- **Stated against transcript:** "30 (Glob 2, Grep 3, Read 25)" matches. The report file is 69,706 characters against a hand-back of 69,809.
+- **Spend:** cache-read share 85.7%, 74,740 per reply, 1.9 calls per reply. Largest result 17,173 characters, a Read of a strategy-20261123 file.
+- **Spent to no use:** nothing found by a measured figure.
+
+## Run 559
+Scout, haiku-5-5. The tastytrade sandbox's results located. Report: SCOUT_RUN_559_THE_TASTYTRADE_SANDBOXS_RESULTS_AND_THE_STRATEGIES_OUTSIDE_THE_THREE_SOURCES_LOCATED.md.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 60 | 28 |
+| tool calls | 60 | 62 (Grep 39, Read 19, Glob 4), over by 2 |
+| tokens | 900,000 | not in the transcript; see below |
+| wall clock | 3,600 s | 345 s (10:07:16 to 10:13:01) |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 (it started 10:07:16, after 548 to 558 had ended at 10:03:42) |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- **Transcript's own sums.** `python3 -m tools.kgraph.run_record figures --transcript P/transcripts/run-0559.jsonl.gz` gives the same:
+  - fresh 56, cache-write 265,235, cache-read 3,956,557, output 73,420.
+  - Input in all 4,221,848; input plus output 4,295,268; fresh + cache-write + output 338,711.
+  - 28 replies, 62 calls, 1 hand-back.
+- **The token figure.**
+  - The line I read has `tokens_reported` 0. The figure 307,082 is not in agent-runs.jsonl, and it is not in the transcript either (the string 307082 and 307,082 do not occur).
+  - The transcript carries no harness total. It carries `<total_tokens>N tokens left</total_tokens>` reminders against a start of 15,000,000. The last of 56 readings is 14,739,114, i.e. 260,886 used. That reading comes before its last calls.
+  - On runs where both exist the counter does not give the harness total at a fixed ratio: 548 counter 102,827 against harness 154,811 (0.664), 552 85,466 against 135,587 (0.630), 558 127,242 against 229,396 (0.555). 307,082 is therefore neither shown nor contradicted by the transcript. The line cannot be put right from the transcript's own sums. The harness's own total has to come from the main session.
+- **Stated against transcript:**
+  - Its hand-back says "My limit was 60 tool calls. I passed it by about one (61 by my count)". The transcript has 62, over by 2. Its by-name list is cut off in what I read; the sum of the Read and Grep entries visible does not exceed the transcript's.
+  - Its hand-back is 63,174 characters and the report file 63,421.
+  - It states it opened no 2023-10-18 data and dispatched nothing, which the transcript shows.
+- **What it opened.** By its task it read graph nodes of the sandbox runs: Order.jsonl lines 1 to 2, 13 and 14. Its hand-back says two calls were refused for size (Fill.jsonl read, and a non-hex runs Grep).
+- **Spend:**
+  - Cache-read share 93.7%, 141,306 per reply, 2.2 calls per reply.
+  - Largest result 49,211 characters, a Read of the standing brief whole.
+- **Spent to no use, by figure:**
+  - The whole-file read of the standing brief, 49,211 characters.
+  - Five Grep patterns were used 2, 2, 2, 3 and 4 times (13 calls). The target paths of these were not compared.
+  - Two calls refused for size, by its own statement.
+
+## Tool calls of this audit (run 477) for this part
+
+Bash 8 by name (the standing brief's last section and the plans; plans, line and transcript sums; run 559's line and `run_record figures`; the token counters; hand-back counts and largest results; report files and repeated reads; one failed call with a wrong path; the 552 and 554 report files). No Read, Grep or Glob in this part. Over the whole run 477 so far: Read 2, Bash 27, 29 calls against the plan's 30.
