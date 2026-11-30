@@ -10495,3 +10495,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   thirteen (10, 17, 20, 22, 23, 24, 28, 29, 33, 34, 35, 36, 42) and the boxes of 40 and 41 each wait on a word of
   his, a hold, a key or AWS (scout 443's kept report, ticket by ticket). PUT TO HIM, each with the main session's lean,
   the words that would start a group or mark a box at once.
+- HIS WORDS (Greg, 2026-11-30, thirty-fifth session), after the research read and the plan of options were told to him: "So when we
+  have multiple results for similar data, this is when we do further research to see why it does one thing sometimes and
+  something else a different time. We have all of these layers of data to use. The answers are in there somewhere. Those
+  aren't random occasions. There's something different that makes a different result". DECIDED BY HIM, a standing rule of the
+  research: A READING THAT HAS BOTH RESULTS IS NOT LEFT AS A COUNT AND NOT CALLED RANDOM. The lines that share the reading are laid
+  against every other layer to find what differs between those where the move went on and those where it ended. TAKEN
+  AS, his to correct: the go for that further read of the SAME 248 lines of the kept table (stored files only, the
+  same half hour, nothing held back opened), amounts included this time ("all of these layers"), told to him before it
+  started: every group with both results in each cell; every other in-play column laid on its lines; each column that
+  parts the two results completely named with its lines, in the table's own order, nothing ranked; and beside each
+  group how many columns part the lines when the outcomes are slid along in time (each slide its own count), so that
+  a clean split found among many columns is not taken for the answer without its mechanism. NOT TAKEN AS an answer to
+  the seven things put to him just before (they stay his), except that the amounts are now read in this further read.
