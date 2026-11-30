@@ -10752,3 +10752,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   15 digits Excel keeps. The short stretch `ROOT_short_stretch_20231002_0900.xlsx`: its 408 column names are the daily rows' 408, none
   more and none fewer (its 20,000 rows' values were proved equal when it was written, 2026-11-17, and were not read again now). The
   check's two scratch programs are not kept: they made nothing.
+- `afterwards/` IS ON THE DAILY FILES OF THE THREE RESEARCH TRADE DAYS (the main session, on his words "afterwards subfolder" and "make sure that everything we've done is
+  captured and that nothing is lost"; placed once builder 464's first point had made the test's feed leave that folder unread, Markets
+  `afbe310`): on each branch a folder `afterwards/` with `research-after/` (this session's added columns), `research-steps/` (ticket 48's table) and
+  `research-read/` (the whole-trade-day read), 18 files, each subfolder proved the same tree as its own branch, `FILES.md` listing every
+  file with its bytes and sha256; nothing else on the branches changed. `root-rows-20231002` `729a449`, `root-rows-20231003` `9e92719`,
+  `root-rows-20231017` `acd426c`. THE MAIN SESSION'S FAULT, said as it is: the first commit on each branch (`6b9d4d0`, `103ac2e`, `0fa2563`) was pushed with
+  only the folder's README in it, because a command failed and the push was not stopped; the commit after it on each branch completes
+  it, and its file list says so. Nothing was rewritten or forced. The daily files of trade day 2023-10-18 were not touched or opened. The
+  branches `research-after-`, `research-steps-` and `research-read-<day>` stay as they are until he says.
+- BACK AND SENT ON BY MESSAGE, the same runs: reviewer 465's first read (the three older research programs: 13 checks passed; the slid results
+  have no check that breaks when they are not slid; a slide breaks the one-ended-line-per-move pattern, so the page's point that "the
+  real results are harder to part than the slid ones" is partly built in; readings left out by a cap without their names; four builder
+  points, sent to builder 463 as its last point with what bears on its own guard); builder 464's first point (the feed and `afterwards/`,
+  Markets `afbe310`, 19 passed and 11 skipped in `test_feed_rows.py`) and its four findings on the plan, each answered by message (CX15 has a
+  written close, its `directional_close`; only CX05 and CX06 have none; the 17 CL rules' close lives in the engine).
