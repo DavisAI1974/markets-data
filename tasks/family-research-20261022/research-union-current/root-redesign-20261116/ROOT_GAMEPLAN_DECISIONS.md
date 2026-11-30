@@ -11142,3 +11142,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   for 335 of 534 trades and leave 490 of 527 below zero by about the spread; that the give-back closed 192 trades at 14 instants on the first tick back. NOTHING OF ITS TRADING RESULT IS BEYOND THE RESEARCH. The one thing only a
   run gives is how the pieces behave acting together in order through the engine (the timing of calls and fills, what is open when the next thing fires): wanted again when the strategies and the engine
   are new, not before. So his hold costs the research nothing.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "But we won't know how the new things behave together by running the old ones."; "Correct. But we have a lot of ticket building and research to do first before another run.
+  Continue with the ticket building while we continue woth research." DECIDED BY HIM: THE TICKET BUILDING GOES ON BESIDE THE RESEARCH, NOW; the next run is of the new strategies on the updated engine, and a lot of building and research comes before it.
+  DONE AT ONCE, against the main session's own call of a few minutes before to leave the build groups to the next session: (1) builder 467 (ticket 44: the two check files recorded as failing on the data as
+  it stands, root cause first; limits 60 tool calls, 600,000 tokens, 90 minutes; plan and brief in git before it starts; its reviewer and auditor are runs 465 and 466, sent on by message); (2) builder 464
+  sent on by message, the same run, to ticket 50's open point on the platform's side (the question carries every offered entry's reading, not only two). LOOKED AT BEFORE CHOOSING, the tickets themselves: 20 waits on his
+  word on what "passing" means; 40, 41 and 05 on his word on their done-lines; 45 and the rest of 44 are the close of the build; so of the tickets with no word needed, 44's two checks and 50's seam are what can
+  be built this hour. The rest of the building starts with the next session.
