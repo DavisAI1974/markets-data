@@ -10682,3 +10682,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   files beside the rows of the daily sheets. PUT TO HIM: that research columns are added beside the rows on each daily sheet's own
   branch, and where the columns known only afterwards go (the test's feed stops when a file beginning `after-ticks-` is in the trade
   day's folder, Markets `tools/decider/feed_rows.py:60`).
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Look back on previous handoffs to see there the daily and workbook excel sheet are". LOOKED BACK (the
+  handoffs and start pages of `research-union-current/`, this file, `MARKET_DATA_INDEX.md`, the Markets documents; every `.xlsx` name they
+  hold; the branch names of markets-data by name only; no Excel file opened). TOLD TO HIM, four things under one name: (1) THE DAILY
+  SHEETS: the four `root-rows-<trade day>` branches, one row a tick with every calculation's columns as files beside the rows (this file,
+  2026-11-17 and 2026-11-23); (2) THE WORKBOOK THAT EXISTS: `root-redesign-20261116/ROOT_dipoles_pinned.xlsx`, one Excel file with, for each
+  of the four trade days, a `dipoles` sheet, a `peaks` sheet and a `crypto and ng` sheet (this file, sixteenth session: "THE SHEETS HE
+  MEANS ARE THE TRADE DAY SHEETS OF `ROOT_dipoles_pinned.xlsx`"); (3) THE EVERY-TICK EXCEL SHEET: only the measured short stretch,
+  `ROOT_short_stretch_20231002_0900.xlsx` (20,000 rows of trade day 2023-10-02, 408 columns); the whole trade days as Excel, in parts,
+  were planned for "a slow time" and never written (`root/sheet.py` writes them; `WORKBOOK_README_PAGE.md`); (4) THE OLD EXCEL FILES
+  (`Frankie_four_day_research_current.xlsx`, `trade-layers/<trade day>-all-trade-layer-values-NN.xlsx`, `research-pins/`) on three older
+  `codex/` branches: old data cut on the wrong clock, removed from the working branch on his word of 2026-11-16, nothing carried.
