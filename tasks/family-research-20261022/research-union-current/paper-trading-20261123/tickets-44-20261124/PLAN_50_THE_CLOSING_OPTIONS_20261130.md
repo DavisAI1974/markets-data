@@ -86,3 +86,29 @@ inside the step; a trade with no counterpart listed apart; no figure chosen beca
   cells. A second read of the same 248 lines; his go.
 - HOW THE DECIDER PICKS (step 4), after step 2.
 - THE GO FOR THE RUN (step 5).
+
+## 6. ADDED AFTER REVIEWER 455'S READ OF THIS PLAN AND AFTER THE FURTHER READS (2026-11-30). Where it differs from what stands above, this holds.
+
+The read: `reviews-20261124/REVIEW_RUN_455_TICKET_50_THE_ONE_READ_OF_THE_SEAMS_AND_THE_RESEARCH_READS_PROGRAM.md`, its second hand-back.
+Every count this plan quotes matches the laid file. Its points, each taken in:
+1. ADDED TO THE SET, each an option with its disposition recorded: THE STOP at the end of the stretch (what closes a trade no
+   option closed; not trade data); THE GIVE-BACK'S OTHER FORM that also acts before a trade is in profit
+   (`paper_execution.py`, `also_before_profit`); THE SECOND DECIDER'S GROUNDS 1 TO 3 (additions suspended; the same run; a
+   crossed quote, `decider_v2.py:127-150`). O1 does not exist for CX05, CX06 and CX15 (their written close list is
+   empty) and the rule files' keys `release_any` and `directional_close` are not yet read: read before O1 is laid.
+2. STEP 4 AS WRITTEN IS WITHDRAWN (the reviewer: "where a claim has stood" can leave one option or none standing in a cell,
+   and "stood" would rest on the same half hour that suggested the claim). How the decider picks stays HIS; nothing
+   is proposed for it until the reads below are in.
+3. O6a, O6b AND O6c ARE NOT OPTIONS YET. O6a turns over between the bid and the ask; O6b's "run" can be minutes old (it
+   would need the run's age, `run_since_start_ns`); which earlier move O6c reads at a step line is not settled. Each
+   stays in the laid file as a lead, and the half hour's counts are where it came from, never its evidence.
+4. STEP 2 IS NOT A READING OF THE RUN'S KEPT FILES ALONE (the every-tick file keeps counts of what was handed, not the values):
+   laying each option beside each trade needs the half hour's stored rows of the trade day's sheet. Still his go.
+5. THE FURTHER READS (his word: a reading with both results is researched further, never called random):
+   `item48-20261129/RESEARCH_SPLIT_20231002_1830_1900.md`. At the step's own tick nothing stored on the step line parts a
+   step the move went on from and a step it ended at. SO NO OPTION THAT DECIDES AT THE STEP'S TICK FROM THE STEP LINE ALONE (O4,
+   O5 and what was added to them) IS SHOWN TO KNOW WHETHER THE MOVE GOES ON. Each stays in the set with that said beside it.
+   The call is made at every tick of an open trade; the next read is of the ticks AFTER a step, up to the quote's
+   next change. The options are written from what that shows.
+WHAT IS BUILT AND STANDS WHATEVER THE OPTIONS TURN OUT TO BE: the seam (the platform `15f58c0`, builder 452): the question
+carries each offered option's reading, the answer every option with its disposition, every call is journaled.
