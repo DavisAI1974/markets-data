@@ -2,26 +2,21 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 Run 0621 (scout, extraction mode, ticket 28). Limits read from run-plans/run-0621.json: 14 tool calls, 14 model calls, 0 sub-agents, 0 graph writes; I used 6 tool calls and no sub-agents. Pieces and claim counts: ROOT_GAMEPLAN_DECISIONS.a5a99f-L9316-9324: 4 claims; ROOT_GAMEPLAN_DECISIONS.a5a99f-L9329-9345: 4 claims; ROOT_GAMEPLAN_DECISIONS.a5a99f-L9349-9375: 11 claims. Tool calls by name: Read (x6). The JSON for each piece is in my visible reply text above, one block per piece.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 Run 0621 redo: L9329-L9345 JSON (4 claims) and L9349-L9375 JSON (11 claims) each written as its own visible message, one piece each. Tool calls: Read (x6) plus this handback.
+
+## Hand-back 3 of 3
+
+Run 0621: L9349-L9375 JSON (11 claims) is in its own reply, one JSON only. Tool calls: Read (x6), SubagentHandback (x3).
 
 ## The message its last hand-back points at
 
 The last hand-back is under 600 characters; the agent's last text message before it follows, nothing above is dropped.
-
-```json
-{"pieces": [{"piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L9329-L9345", "claims": [
-{"line_start": 9333, "line_end": 9333, "quote": "stored facts lines 78,468; 84,596; 82,827; 78,277 are 3, 5, 4 and 5 more than those with their closing lines", "text": "The stored facts lines (78,468; 84,596; 82,827; 78,277) are 3, 5, 4 and 5 more than those with their closing lines.", "statement_kind": "measurement", "inference": false, "said_by": null, "said_on": null, "mentions": ["stored facts lines"]},
-{"line_start": 9336, "line_end": 9337, "quote": "at the very next step and the steps left in the move", "text": "Each line carries, in its own afterwards columns, WITH or AGAINST at the very next step and the steps left in the move.", "statement_kind": "plan", "inference": false, "said_by": null, "said_on": "2026-11-29", "mentions": ["root/research_steps.py"]},
-{"line_start": 9337, "line_end": 9338, "quote": "THE MAIN SESSION'S CHOICES in it, his to correct: a new", "text": "The main session's choices in this plan are his to correct.", "statement_kind": "decision", "inference": true, "said_by": "Claude", "said_on": "2026-11-29", "mentions": ["main session"]},
-{"line_start": 9344, "line_end": 9345, "quote": "both are named for what they were, so nothing is changed there.", "text": "Ticket 46's file is not changed: runs 202 and 209 are both named for what they were.", "statement_kind": "decision", "inference": false, "said_by": null, "said_on": null, "mentions": ["ticket 46", "run 202", "run 209"]}
-]}]}
-```
 
 ```json
 {"pieces": [{"piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L9349-L9375", "claims": [
