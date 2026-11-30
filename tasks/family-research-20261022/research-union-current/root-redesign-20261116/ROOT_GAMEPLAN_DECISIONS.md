@@ -11064,3 +11064,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the kept journal of run `9c738b13`, signal by signal, no order, fill, trade or paper run; (2) what each of the 32 rules says at every tick of the three research trade days
   (819,783, 878,671 and 845,246 ticks), stored files only, as columns lined up with the daily rows. Both are the main session's, made when builder 464 has handed back P5 with its
   checks clean, one at a time on the machine. The go covers these two runs and nothing else: no run of the stretch with deciders, no paper run, nothing of 2023-10-18.
+- THE FIRST COMPARISON ACROSS TRADE DAYS IS IN (the chain's second step, 3,613 s: trade day 2023-10-03's own run with 2023-10-02's findings counted on it; the third step, 2023-10-17, started 03:54 UTC). WHAT WAS
+  FOUND ON 2023-10-02 HOLDS ON 2023-10-03 AT THE FIRST AND SECOND DEPTH: (1) the size at the best bid against the size at the best ask, and the best bid's next change up / down: bid larger, found 261,164 /
+  131,849, on 2023-10-03 289,326 / 142,850; ask larger, found 146,996 / 235,354, there 156,994 / 245,999; equal, 23,418 / 20,890 and 23,220 / 20,210. The best ask's next change: bid larger 240,293 /
+  152,682 and 267,431 / 164,745; ask larger 126,952 / 255,393 and 131,446 / 271,553. Every group of the first depth has its larger side the same on both trade days, but one (the best
+  bid's up run with the sizes equal, 10,368 / 10,321 and 9,450 / 9,632). (2) WITH A SECOND PIECE (which quote's run has gone further), 10 of the 12 joint readings of each "quote whole" cell lean the
+  same way on both trade days, and the two that do not hold 2 to 8 ticks; for instance the bid larger AND the ask's run the longer: best bid up / down 78,717 / 21,728 found, 84,999 /
+  25,339 on 2023-10-03. (3) FROM THE THIRD DEPTH NOTHING CAN BE COMPARED: every joint reading there has "no ticks on this trade day", because the column taken second or third on 2023-10-02 was
+  `rows.x10_oldest_temperature_reading`, an outside value that names that trade day's weather and never recurs. OWED AS A BUILDER'S POINT (the next session's, with the runs made again from that depth): a
+  column whose values do not recur on another trade day is not taken as a piece as it stands (laid by its change or set aside by name), so the deeper depths can be compared.
