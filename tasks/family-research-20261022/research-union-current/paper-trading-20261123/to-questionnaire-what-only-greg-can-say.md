@@ -281,3 +281,5 @@ STILL HIS: the go for the research read of the half hour (the 248 step lines, ev
 ## STILL HIS after the start of the thirty-seventh session
 
 - Everything under "STILL HIS after the thirty-sixth session" above except the marking of 24 and 36.
+- ALSO ANSWERED BY HIM IN THE THIRTY-SEVENTH SESSION: the done-lines of 05, 40 and 41 ("Yes daily files"; "Leave it" for Codex's branch): all three marked. "Go for gate" (ticket 42 is built on his word). Granite: "Leave granite alone for right now. May not use it" and "Not sure about granite. Don't do anything with that yet". Frankie: "Pause the frankie part too". The 32: "We wanted some trade entry pieces, some exit pieces and some hold pieces". ALL RESEARCH PIECES ARE VALID AND ALL GET TESTED IN PAPER TRADING.
+- STILL HIS after these: whether a piece also acts on its own beside a fuller strategy that uses it (the main session reads his newest word as yes, each recorded apart); whether the Granite half stays in ticket 23's done-line; ticket 42's one real paced run and the token decision for a runner; ticket 34's go and model key; how the decider picks; the skip criteria; when the test on 2023-10-18 is made.
