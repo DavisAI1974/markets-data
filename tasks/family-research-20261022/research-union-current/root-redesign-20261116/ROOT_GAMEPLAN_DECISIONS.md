@@ -10782,3 +10782,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   finding holds is read on another trade day and, last, on the unseen one.
 - HIS WORD (Greg, 2026-11-30, thirty-sixth session), to the split as said back to him: "You have the right distinction with your afterwards separation". CONFIRMED BY
   HIM: beside the rows, what is known at its tick; in `afterwards/`, only what needs something later than its tick.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "And we'll want to compare if things found on one day's research works on another. The hope is that it does".
+  HELD AS THE WAY THE RESEARCH IS READ: what is found on one research trade day is counted on each of the other two, each pair its own, nothing added up,
+  both ways round (found on 2023-10-02, counted on 2023-10-03 and 2023-10-17; found on 2023-10-03, counted on the other two; found on
+  2023-10-17, counted on the other two): six comparisons. For each joint reading: its counts where it was found, its counts where it
+  is laid, and whether the larger side is the same. Trade day 2023-10-18 stays unseen for the last test, on his word. Builder 463 has
+  the point by message, the same run (several groups files at once; a run that only lays another trade day's findings).
+- BACK AND RECORDED: builder 463 (Markets `f165e0d`, `be05969`, `1ed9183`) and builder 464's second hand-back (Markets `b491d48`, merge `4be4b88`);
+  both sent to reviewer 465 by message for its reads R2 and R3; auditor 466 started on the two builders. THE FIRST WHOLE-TRADE-DAY RUN of
+  `tools.decider.research_sheet` is going (trade day 2023-10-02, 819,783 ticks, told to him before it started; Markets `29485b5`).
