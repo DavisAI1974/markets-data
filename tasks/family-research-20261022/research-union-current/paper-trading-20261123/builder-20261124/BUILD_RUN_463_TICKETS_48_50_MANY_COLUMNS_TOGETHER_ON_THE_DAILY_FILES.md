@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 463 (Sonnet): tickets 48 and 50, many columns together laid on the daily files
 
@@ -67,3 +67,48 @@ At 3,000 ticks there are 1,636 readings and 1,005 laid, across 19 lined-up table
 My working copy `/home/user/wt/b463` is removed. Scratch outputs are removed too.
 
 **Tool calls:** about 35 in total. Bash 22, Write 2, Read 7, Grep 0, Edit 0, SubagentHandback 1.
+
+## Hand-back 2 of 2
+
+# Builder run 463 (Sonnet): tickets 48 and 50, P9 and P10 on the many-columns-together program
+
+P9 is commit `4792232` and P10 is commit `9cf1878`. Both are pushed to `ccr-62a68894-8lp7y6`; the merge was "already up to date". The working copy `/home/user/wt/b463` is removed. Checks ran at `--first-ticks 3000`, one file at a time.
+
+Check files run, all clean:
+
+| Check file | Passed |
+|---|---|
+| `test_research_sheet.py` | 14 |
+| `test_research_changes.py` | 7 |
+| `test_research_together.py` | 6 |
+| `test_research_split.py` | 8 |
+
+**P9**
+- `--lay-groups` takes several groups files. Each is laid in its own file, `research-daily-laid-from-<found day>-on-<day>.csv.gz`, with nothing added across files. The found day is read from the file name.
+- `--lay-only` makes this day's readings and lays the files, with no taking and no slides.
+- Each laid row gives both days' four counts side by side. It also gives one word: "the same side", "the other side", or "no ticks with this joint reading on this trade day". I added a fourth word, "equal counts on a side: no larger side", for ties. The larger side is compared on ticks, and the column says so.
+- Red before the code: `TypeError: run() got an unexpected keyword argument 'lay_only'`.
+- Command:
+```
+python3 -m tools.decider.research_sheet 20231002 --rows /home/user/out/rows/20231002 --after /home/user/out/after/20231002 --out <A's output folder> --lay-only --lay-groups <B>/research-daily-together-20231003.csv.gz <C>/research-daily-together-20231017.csv.gz
+```
+- Add `--first-ticks 3000` for a short run. It writes a receipt `research-daily-laid-RECEIPT-from-<days>-on-<day>.json` and replaces none of A's own files.
+- Check: on the 3,000 ticks the own groups file gives back its own counts, and two groups files give two blocks.
+
+**P10**
+- **The own-choice file.** The file made from a trade day's own taking is now `after-ticks-research-own-choice-<day>-partNNN.parquet`. Its columns begin `after.research.own_choice.`, and its receipt entry says `to_be_placed: afterwards/` with the reason.
+- **The file beside the rows.** That file is `calc-research_together-found-on-<B>-<A>-partNNN.parquet`, made from another trade day's taking laid on this one. Its receipt entry names B, says nothing of this day's results enters it, and lists columns of B's taking that this day does not have.
+- **Numbering.** Joint readings are numbered in the order they first appear.
+- **Red before the code:** 3 checks failed, on the missing own-choice file and the missing found-on file (the cut-off gate failed for lack of the same file).
+- **The cut-off gate.** It compares the stored indices and the word list's start between a 3,000-tick run and a run cut at 2,000 ticks. I put back `np.roll(codes, -1)` in the file's code and the gate failed ("diff: 3 != 0" at index 1999). I also put back a sort over the whole part instead of first-appearance numbering and it failed ("21 != 10").
+- **P8 guards.** One new check in `test_research_changes.py` and one in `test_research_together.py`, each recomputing the slide's counts from the slid results. Under the `research_changes.py:132` put-back (counting against `labels`) the changes check failed, and the whole file went 1 failed, 6 passed. Under the `research_together.py` put-back (`_take(codes, labels)`) the together check failed, 1 failed, 5 passed. The code is back in place in both.
+
+**Changed existing checks**
+- I replaced the earlier cut-off check on the file beside the rows with the stored-values gate above.
+- In the P9 test I changed the last assertion. Before, it said no `together` file is written. Now it says only laid files, found-on files and the receipt are new, and no own taking, one-column or `after-ticks` file is written.
+
+**Open**
+- The rows are unchanged since my last report, but I did not re-measure time or memory after P9 and P10.
+- The whole-day found-on file's size is unmeasured.
+
+Tool calls: about 24. Bash 17, Edit 0, Write 0, Read 0, Grep 0, SubagentHandback 1 (the rest were waits on background runs).
