@@ -10991,3 +10991,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   seldom runs much past 20 seconds after a start (three quarters end by 20.0 to 20.2 seconds: the line is a 20-second line), so a trade longer than that nearly has to
   outlast its hump. THE QUESTION IT LEAVES, for the combining work: among the trades begun against the flow, what stands at the start for those still open when the flow turns
   their way, against those ended before it turns.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Why don't you measure number of ticks on tails for long and short. No graph issues there". DONE AT ONCE, ON EVERY TRADE (the main session; a scratch read; the
+  ticks of the daily file and the tape trades between each trade's start and its end; each direction and trade day its own). (1) HOW MANY TICKS: the middle trade of the shortest third by
+  seconds has 121 to 141 ticks between start and end; of the middle third 233 to 264; of the longest third 365 to 388. The longest third lasts about twelve times
+  longer in seconds (the middle 35 to 39 seconds against 3) but holds about three times the ticks: THE LONG TRADES RUN ON A SLOWER TAPE (ticks a second, the middle trade: 52
+  to 66 in the shortest third, 15 to 18 in the middle, 10 to 12 in the longest). Seconds and ticks put a trade in the same third for about half the trades (435 of
+  888, 444 of 906, 461 of 946, 467 of 949, 395 of 835, 424 of 837). (2) THE TWO PIECES AGAINST LENGTH COUNTED IN TICKS, shortest | middle | longest (ups then downs; 2023-10-02, -03, -17): LINE AND
+  DIPOLE AGAINST THE TRADE: 91 | 95 | 120, 104 | 93 | 126; 91 | 105 | 125, 112 | 112 | 114; 79 | 70 | 103, 101 | 112 | 127 (it leans to the long, less than by seconds, and not at all on
+  2023-10-03's downs). LINE AGAINST, DIPOLE WITH: 32 | 21 | 23, 29 | 38 | 17; 39 | 23 | 17, 42 | 30 | 23; 34 | 27 | 19, 37 | 16 | 12 (it leans to the short and holds). LINE WITH, DIPOLE AGAINST:
+  29 | 37 | 40, 31 | 57 | 41; 35 | 46 | 52, 24 | 33 | 57; 21 | 40 | 33, 27 | 50 | 53 (to the middle and long, holds). LINE AND DIPOLE WITH: 121 | 120 | 110, 116 | 99 | 113; 115 | 133 | 110,
+  116 | 128 | 116; 120 | 127 | 113, 97 | 92 | 77 (nearly even: its lean to the short by seconds, 142 | 121 | 88 and alike, was mostly the tape's speed). READ AS IT STANDS: counted in ticks,
+  what stays is THE DIPOLE'S SIDE: against the trade goes with more ticks before the end, with the trade (the line against) goes with fewer; the 20-second line's own side
+  adds little once the tape's speed is taken out. Builder 463's program counts length three ways (seconds, tape trades, ticks) from here on.
