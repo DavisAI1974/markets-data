@@ -10841,3 +10841,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   day were drawn, and from 2026-11-23 the agent build took the sessions. SO: THE LINE IS STORED AT THE TICK FOR EVERY TRADE; THE PER-TRADE ARCS FILE NO LONGER EXISTS AND THE SHAPES
   WERE NEVER LOOKED AT ON THE GOOD DATA. Held now as the next research, on ticket 48, so it is not set aside again. The "trade" of his July
   picture is a trade of the program (its start to its end, up or down by its side, short or long by its length).
+- THE FIRST WHOLE-TRADE-DAY RUN IS IN (trade day 2023-10-02; `tools.decider.research_sheet` on Markets `9cf1878`; 819,783 ticks; 1,636 readings, 1,006 laid; 3,478 s; peak
+  5,504 MB; outputs under `/home/user/out/together/20231002/`, not yet placed; the chain went on to 2023-10-03). READ AS IT STANDS, the trade day's own results only, the other
+  trade days still to come: (A) THE DIRECTION OF A QUOTE'S NEXT CHANGE: with the size at the best bid larger than the size at the best ask, the best bid's next
+  change was up at 261,164 ticks and down at 131,849; with the ask's size larger, up at 146,996 and down at 235,354; equal, 23,418 and
+  20,890. The best ask's next change: bid larger, up 240,293 and down 152,682; ask larger, up 126,952 and down 255,393; equal, 20,210 and
+  24,098. That one column leaves 299,735 ticks on the smaller side for the bid (388,093 with no column) and under each of the 20 slides
+  387,856 to 396,013 are left: the slid results do not part by it at all. (B) WHETHER A RUN IN PROGRESS GOES ON: best bid, run up: bid's size larger, went on at
+  66,538 ticks and ended at 34,675; ask's larger, 81,173 and 162,570. Best ask, run down: ask's larger, 72,059 and 32,738; bid's larger,
+  86,342 and 169,977. For the runs that open the spread (best bid down, best ask up) the first column taken is the change of the front
+  order's time at that quote, a reading that mostly marks the step's own tick: not read as a finding until its mechanism is looked
+  at. (C) SET ASIDE AS NAMING THE TIME, NOT A MECHANISM, until one is named: `rows.x10_oldest_temperature_reading` (an outside column that changes slowly) was taken
+  second or third in every cell. (D) In the run cells the slid results part more easily than the real ones, as reviewer 465 said they
+  must (a slide breaks the one-end-per-run pattern): the slides say nothing there; the other trade days are the comparison.
