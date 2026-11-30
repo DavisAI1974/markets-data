@@ -11226,3 +11226,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   to make) and that the platform's loops need the platform checked out beside Markets on a runner. TICKET 36: `tools/token_test/trigger.py`: from one of Frankie's own stored events (an event, a birth, a peak, an exhaustion row) it builds the task: the
   event, a subgraph within a token budget whose links exist in the graph, the eight budget figures; the only poster writes a file; with posting switched on it refuses. SWITCHED OFF. Its reviewer's read and the auditor's pass are
   sent by message to runs 465 and 466.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), how the loop goes: "First fix wrong decision for the negative trade and see if it carries to other trades and other days. Same with indecisions. These might be 1 out of 200 trades but they
+  answer the questions for those trades. I'm just using those numbers as examples". DECIDED BY HIM, THE LOOP'S OWN ORDER: (1) START FROM THE ONE TRADE: take the negative trade, find the decision that was wrong on it and what it rested on, and FIX THAT DECISION
+  for that trade. (2) THEN SEE WHETHER THE FIX CARRIES: to other trades (of its type), and to other trade days. (3) THE SAME FOR A TRADE LEFT UNDECIDED: find what would have decided it, then see whether that carries. (4) A FIX THAT ANSWERS FOR FEW
+  TRADES IS STILL AN ANSWER: it may speak to one trade in two hundred (his example figures, not a measure) and it is kept for those trades. HELD WITH IT: this answers part of what was still his: "better" begins as the
+  decision made right on the trade it came from, and the judging is whether that carries to other trades of its type and to other trade days; a fix is not dropped for being rare. It is the combining seen from the
+  other end (a finding's exceptions, taken one by one). Written on ticket 22's page. Nothing loops until the strategies and the engine are updated.
