@@ -1,0 +1,88 @@
+# Builder run 464 (Sonnet): ticket 50, the hand-over that carries the set of closing options
+
+Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
+
+## Hand-back 1 of 2
+
+# Builder run 464 (Sonnet): ticket 50, P0 pushed (the `afterwards/` subfolder); P1 to P3 not yet written
+
+P0 is pushed. I have no message tool to "main", so this hand-back is the one-line message you were waiting on. I stopped here so you can place files. Send me on by message to P1 to P3.
+
+**P0 commit: `afbe310`**, on `b464`, pushed to `ccr-62a68894-8lp7y6` (df89b8d..afbe310). Its id is copied from `git log`.
+
+**Lines changed:**
+- `/home/user/wt/b464/tools/decider/feed_rows.py`: new `AFTERWARDS` and `unread_afterwards()`. `layer_files` skips every path whose first segment is `afterwards`. `Walk._plan` sets `left_unread` and adds `not_handed["afterwards/"]`: "the subfolder `afterwards/` of the daily files holds N file(s) known only afterwards: left unread, never opened".
+- `/home/user/wt/b464/tests/agent_program/test_feed_rows.py`: two checks, `test_p0_*`, written red first. Both failed before the change.
+  - With the real part `/home/user/out/after/20231002/after-ticks-20231002-part000.parquet` copied into `afterwards/`, the feed hands the same position, received time, row, per-tick layers and facts as without it. The receipt reads `left_unread == {folder: "afterwards/", files: 1}`.
+  - The same file at the top of the folder, in `other/`, in `other/afterwards/`, or under a name that is not `after-ticks-` in `later/`, still raises `CheckFailed`.
+  - Scratch folders were under `/home/user/tmp-pytest/464/`.
+- Anything under the top `afterwards/` is left unread at any depth. A file at `afterwards/deeper/` is therefore not refused. My check asserts this, and the spec does not say either way.
+
+**Counts:** `test_feed_rows.py` gave 19 passed, 11 skipped. The skips are the platform-pin check ("platform at a9a3587, the checks stand on de2d342"), which skips the same way at `df89b8d`. Run with `MARKETS_DATA`, `MARKETS_PLANES_GIT=/home/user/planes.git` and `PLATFORM_DIR=/home/user/wt/b464-platform`.
+
+**Read so far for P1 to P3** (nothing written yet; the diff goes to you before I write it, if you want that):
+- `row_deciders.py` hands no hold hook to the session today. `paper_from_rows.py:106-110` builds the Session with no `hold_call`, and the default plan `PLAN` (`paper_from_rows.py:39`) is the give-back plan.
+- The seam's hook is `Session(hold_call=...)`. It needs a plan whose exit is `{"decider_call": true}`: `ngx3-12be...-decidercall.json`, passed with `--plan`.
+- `OFFERED` is `("rule_close", "give_back")` (`paper_execution.py:302`). The answer must have an entry for each offered option. Extra entries are allowed.
+
+**What the code does not hold, against the plan and brief:**
+1. **CX15 does have a written close.** Its `close_any` is empty, but it carries `directional_close` (buy: `t.exhaustion <= 0`, `t.bid < q.bid`; sell: the mirror). The code that reads it is `rulebook.py:76`. Only CX05 and CX06 have an empty list and no `directional_close`, so only those two get "no reading: the rule has no written close". CX13 and CX14 carry `release_any` (`rulebook.py:78`). That releases a warning and is not a close. Their close is `close_any` `t.price < q.price`.
+2. **The 17 CL rules have no close key in their rule file.** CL01 has only `id/family/role/source/evidence/specification`. Their written close lives in the engine, not the rule file. O1 for them can read only the platform's `rule_close.signalled`.
+3. **O3a to O3d and the second decider's grounds 1 to 3 are inline in `decider_v2._decide`** (conditions 1 to 7, lines about 100-250 of `tools/decider/programs/decider_v2.py`). They are not callable one by one, and the program must not change. My plan is to call `decider_v2.decide` once per entry on a packet holding only the lines that ground reads. The opening signal line is re-stamped to the current tick, since `decide` demands the state's time equal the signal's tick. The ground's tag in `why` (for example `[divergence-at-tick]`) then gives close. A missing value gives no reading. Say so if you want it done differently.
+4. **The give-back's `also_before_profit` form** is not in the question, which carries `also_before_profit` as False. I would call the platform's `_give_back_state(..., True)` from the driver's venue.
+
+**Tool calls (by name, hand-back apart):** Read 5, Bash 20, Edit 0, Write 0, Grep 0, Glob 0. That includes the two worktree-setup calls and one rejected `sleep`.
+
+**Working copies:** `/home/user/wt/b464` and `/home/user/wt/b464-platform` are kept for P1 to P3. I will remove both and `/home/user/tmp-pytest/464` when the last point is pushed.
+
+## Hand-back 2 of 2
+
+# Builder run 464 (Sonnet): ticket 50, the hand-over that carries the set of closing options
+
+P0 to P3 are pushed to `ccr-62a68894-8lp7y6`. My working copies and `/home/user/tmp-pytest/464` are removed, with `git status` clean first.
+
+**Commits** (copied from `git log`):
+- P0 `afbe310`: the feed never reads the top `afterwards/` and says so in its receipt.
+- P1 to P3 `b491d48`: one commit, not three, because they share `closing_options.py`, `row_deciders.py` and one check file.
+- Merge `4be4b88`: my first push was refused, so I merged FETCH_HEAD (builder commits `f165e0d` and `be05969`) and pushed again. No force, no rebase.
+
+**Lines changed:**
+- New `tools/decider/closing_options.py`: `Option`, `register` (refuses a name given twice, no reads, or any read beginning `after.` or containing `.after.`), `REGISTER`, `read_all`, `compare_with_whole`, `picking_as_run_9c738b13`.
+- `tools/decider/row_deciders.py`: `Driver.hold` is the platform's hold hook. It reads every entry at each tick, answers with every entry and its disposition, and writes `holds.jsonl`.
+- `tools/decider/paper_from_rows.py`: passes `hold_call=driver.hold` only when the plan's exit is `decider_call`. The default give-back plan is untouched.
+- New `tests/agent_program/test_closing_options.py`, 7 checks, red first (ImportError).
+
+**Entries and the code each calls** (platform files are in `paper_platform/`):
+- `rule_close` (O1): `paper_execution.py:446-456` (signal kept at 454), made by `rulebook.py:73-85`. It reads the rule file's `close_any` and `directional_close`.
+- `give_back` (O2): `paper_execution.py:304-310` (`_give_back_state`), read at `:384-386`.
+- `give_back_also_before_profit`: `_give_back_state(..., True)`, as `paper_execution.py:431` uses it.
+- Ground 1, suspended additions: `decider_v2.py:125-132`.
+- Ground 2, same run: `decider_v2.py:134-144`.
+- Ground 3, crossed quote: `decider_v2.py:146-150`.
+- O3a: `decider_v2.py:198-202`.
+- O3b: `decider_v2.py:209-214`.
+- O3c: `decider_v2.py:222-227`.
+- O3d: `decider_v2.py:234-245`.
+- All seven are asked through `decider_v2.decide`, once per entry, on the lines that ground reads. The `decider_v2.py` ground pointers are from the plan's O3a to O3d lines and from my own reading for grounds 1 to 3. I did not re-count the lines after the last edit.
+- O4: the move-steps facts at the tick (`known_at.py:79`), a step of the quote the trade closes at, against the trade.
+- O5: O4 plus `dipole_60s` (`research_columns.py:44-51`).
+- Stop: `engine.py:226-236`, read against the run's stretch end. Inside the stretch it always says stay.
+
+**Plan correction, one line:** CX15's written close is its `directional_close` (`rulebook.py:76`), so only CX05 and CX06 say "no reading: the rule has no written close". `release_any` (CX13, CX14) releases a warning and is not a close, and the 17 CL rules have no close key in their rule file, so their O1 reads the platform's `rule_close.signalled`.
+
+**What the code does not hold:**
+1. The platform's question carries only `rule_close` and `give_back`. Every other entry's reading is in the answer entry's `reading` and in `holds.jsonl`, not in the question. Putting them in the question needs a platform change.
+2. A manager's trade (id `<parent>/<manager>`) has no opening signal line of its own. Its entries from the second decider and O3 say "no reading". 228 of the 232 calls were of this kind (CX05, CX11, CX13 followers) and are listed as `compared: false`.
+3. The default plan does not run the hook. A run needs `--plan ...decidercall.json`.
+
+**Checks**, run with `MARKETS_PLANES_GIT`, `PLATFORM_DIR=/home/user/wt/b464-platform` and `MARKETS_DATA`:
+- `test_closing_options.py`: 7 passed.
+- `test_row_feed_run.py`: 22 passed, 4 failed, 1 skipped, both before and after my change. The 4 failures are the `httpx` missing from the page checks. I counted before and after, not the names. The skip is the kept record `paper-run-ea4c1d2e`, which is not on this machine.
+- `test_feed_rows.py` (at P0): 19 passed, 11 skipped. The skips are the platform-pin check, which skips the same way at `df89b8d`.
+- The first 50 rows gave 232 hold calls: 232 stays, no refusal and no close. The give-back said close 0 times and the also-before-profit form 105 times, so this is the picking in force: run 9c738b13 gets no order from it. The stay was journaled each time.
+- The entries against `decide`'s whole packet, on the 4 calls of CL11's own trade: 0 of 4 differ.
+- A second check laid the entries on 84 real ticks after the real opening signals of CX01, CL09, CL10 and CL11, with one stand-in named in the check file (a blank-readings question). It gave 0 of 84 differ, with real closes: O3a 5 (CL10), O3d 3 (CL10), ground 3 once (CX01).
+
+**Tool calls:** Read 6, Bash 33, Grep 0, Glob 0, Edit 0, Write 0.
+
+I went over the 110-call plan limit. The model-call and token figures are not counted here.
