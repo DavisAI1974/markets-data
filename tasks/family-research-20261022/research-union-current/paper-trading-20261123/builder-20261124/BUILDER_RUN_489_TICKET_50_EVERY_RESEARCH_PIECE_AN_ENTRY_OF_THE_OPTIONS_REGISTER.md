@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 489 (Sonnet): ticket 50, every research piece an entry of the options register
 
@@ -52,3 +52,35 @@ Pushed to `ccr-e06e2ba0-esr681`; tip is merge `5562c1f`. Two commits of mine: `1
 4. Piece 23's code reading (pre-birth moments 2 to 4, reviewer 471) was not re-checked.
 
 Tool calls by name: Bash 33, Read 12, Write 1, Edit 0, Grep 0, Glob 0; about 46 in all, counted by hand, so approximate (limit 130).
+
+## Hand-back 2 of 2
+
+# Builder run 489 (Sonnet), second pass: reviewer 490's U1 to U8, ticket 50
+
+All eight points are done and pushed to `ccr-e06e2ba0-esr681`. My commit is `5b0c762`, merged as `c70ba38`, which is the tip and an ancestor of the remote head. The new and changed checks pass. I did not rerun the old 11 with the 63 s fixture; only `AtTick` gained fields, the 13 entries and `read_all` are unchanged, and p9 and p11 laid real hold-call questions through them cleanly.
+
+- **U1 (piece 21):** `AtTick.line_signs_since_opening` is a new field: the signs the 20-second line has had at any tick from the opening tick to this one. Piece 21 now says "stay" when the other sign is in that set. Real case: trade 36, a sell starting at position 18481. The line is 0.733 at the start, -0.333 at offsets 32 to 42 and 1.000 at offset 43. The old code said "no reading" at 43; the new code says "stay". The new reads-since check was run against the new code, not first against the old (its first run failed on the missing field). It is added to the list of what the run program must carry.
+- **U2:** `AtTick.__post_init__` refuses an `opened_tick` or `opened_before_tick` later than `tick`, and an `opened_before_tick` later than `opened_tick`. The opening tick equal to the tick is allowed. The check is `test_p8_an_opening_tick_later_than_the_tick_is_refused`. It passed on its first run, because I added the refusal to `closing_options.py` before writing the tests, so the failing-first order was not kept for U2.
+- **U3 (piece 14):** both sides stay entered. The mechanism, saying and claim now carry the record at 11307: the counts stand for the ups under the exhaustion-line base only, and for the downs they move nothing by ticks. The entry reads no exhaustion-line base and says so.
+- **U4 (piece 22):** renamed `dipole_against_at_the_start`. It says "stay" on the dipole's side at the opening tick. The line's value is carried in `reading`. The mechanism says it is O3c's dipole read at the opening tick instead of now.
+- **U5 (piece 17):** it now says "no reading" always, with `ticks_held` in `reading`: a measure, not a saying. Its claim and table line say so.
+- **U6:** all 76 claims now declare the outcome seen, as record and not as a gate.
+  - Every rule claim cites decisions line 11264, the whole-list counts.
+  - CX03 and CX04 cite 11309 and 11310. CX03's mechanism carries "DOES NOT STAND AS TOLD" and its counts: 20 of 136, none on 10-03, and 15 of 139.
+  - CX11 and CX12 cite 11386.
+  - CX13 and CX14 cite 11313 ("the dipole's side counted a second time") and 11358, where the "not pieces" statement was itself withdrawn. Their mechanisms carry both.
+- **U7:** piece 23's table line and mechanism carry the second lead (24|29|45, 19|26|52, 19|34|45) as a lead the entry does not read. It needs the rule's `not` or `cannot` word at the start, which no stored column holds at its tick.
+- **U8, checks:**
+  - **p8:** the copy of the module's logic is gone. 26 hand-worked sayings (`HAND`) are laid on named real ticks, with the stored values printed beside them. The ticks are trade 36 and trade 1071 of the record, walked from `/home/user/out/rows/20231002`; trade 36's start, its previous tick and its later ticks supply the opening fields. 17 of the 26 are `no reading` sayings, 22 of them are checked with a stored figure in the reading, and every piece has at least one saying checked. The hand-worked check is about 20 s per window set.
+  - **p11:** one case is added in a separated section. A new entry's saying is changed to "close" on a real hold call whose give-back says "stay". The picking stays "stay" and writes "not picked" on that entry.
+  - **p10:** renamed for what it checks.
+  - **p12:** new test for the record beside the entries.
+- **Claims:** registered again on a fresh scratch copy at `/home/user/tmp-pytest/b489-graph`: 76 registered, 0 refused. The tool's output is `/home/user/out/b489/register-output.jsonl` and the claim files are in `/home/user/out/b489/`. The claims point at `closing_pieces.py` sha256 `336eaccb069365429b9e0cccd9a2b8fe62ed3bba68f685ef4662203eedde22b0` at code commit `c70ba38`, with the platform at `2a287d7`.
+
+Open points:
+- The two run direction words (piece 14) say up or down at every real tick of these windows, so no real tick was found where they say nothing. The same holds for the "no reading" case of `line_against_the_trade_once_the_dipole_is_with`, which says "stay" where it does not close. The p8 check names these three exceptions in its code and says why, and it asserts exactly those.
+- Trade 36 and trade 1071 are trades of the program's own record. They are used only for where each starts and its side, for the check.
+
+Working copy `/home/user/wt/b489` and my scratch folders are removed. The `/home/user/wt/paper-trading-platform` link was already there, so I left it.
+
+Tool calls by name: Bash 22, Read 1, Edit 0, Write 0.
