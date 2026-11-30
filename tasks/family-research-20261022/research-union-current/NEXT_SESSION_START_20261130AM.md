@@ -60,3 +60,47 @@ added options had to go back to leads: read the whole trade day before writing f
 | THE REST | As page AL. Seven words were put to him this session with the main session's lean on each (the decisions file and the sheet): the done-lines of 40, 41 and 05; ticket 10's go (the 30 minute test has run); ticket 28 ("only when needed" as his word to leave them); ticket 17 (left while AWS is off limits); ticket 20's "passing"; and two of ticket 50 that the later reads overtook. NOT ANSWERED. | The sheet. Ticket 47 LAST. |
 
 Nothing is on the trunk. The repositories go private when the build is done: that step is his; remind him.
+
+## Where things are (check each with git before trusting it)
+
+| Repository | Branch | Head |
+| --- | --- | --- |
+| Markets (code) | `ccr-0fa81926-0jqgdu` | `df89b8d` |
+| markets-data (records, graph, tickets) | `ccr-0fa81926-0jqgdu` | the commit that holds this page, or a later one named at the foot |
+| paper-trading-platform | `ccr-0fa81926-0jqgdu` | `a9a3587` |
+| the step tables of the three research trade days | markets-data `research-steps-20231002` (`c373dcb`), `research-steps-20231003` (`0b3cca86`), `research-steps-20231017` (`579ee421`) | fetch each by name; none is made again |
+| the whole-trade-day reads (their large files) | markets-data `research-read-20231002` (`62427194`), `research-read-20231003` (`196a3f8b`), `research-read-20231017` (`b51894ba`) | |
+| the stored rows (the trade day's sheet) | markets-data `root-rows-20231002` (`360fdaa`), `root-rows-20231003` (`c8a0b75`), `root-rows-20231017` (`733442a`) | fetch by name into a bare copy as before. NEVER `root-rows-20231018` |
+| the 30 minute test's journal | markets-data `paper-runs/9c738b138d67400ab24718466c34041f` | |
+
+## THE FOOT AT THE CLOSE (the thirty-fifth session; where it differs from what stands above, this holds)
+
+- NOTHING IS IN FLIGHT. Every run has handed back and is recorded with its report word for word and its transcript. `python3 -m
+  tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0 at the close: `COUNTS runs=450 not_audited=0 record_only=106
+  with_own_row=222 outside_roster=27 auditor_runs=122 no_report=0 plan_no_line=12`; `--ticket` exits 0 for 05, 11, 45, 48 and 50.
+- THIRTY OF THE 51 TICKETS ARE MARKED (ticket 11 in this session). Not marked: 05, 10, 17, 20, 22, 23, 24, 28, 29, 33, 34, 35, 36,
+  40, 41, 42, 44, 45, 47, 48, 50.
+- AGENT RUNS OF THIS SESSION, TEN, each kept on its ticket and sent on by message: builders 450 (05 and 11; two hand-backs),
+  451 (45; two), 452 (50; three), 462 (48 and 50; two); scouts 453 and 461 (reading scouts one and two of at most four);
+  reviewers 454 (05 and 11) and 455 (50; three hand-backs); auditors 457 (450, 454), 458 (451; two hand-backs), 459 (452,
+  453, 461, 455, 462; two hand-backs). PLANS IN GIT NEVER STARTED, on his word against a new run for a follow-up: 456 and
+  460. THE NEXT NEW RUN IS 463.
+- THE MAIN SESSION'S OWN PROGRAMS, in Markets, each with its check file on the real table, NOT YET READ BY A REVIEWER except the
+  first: `tools/decider/research_read.py` (read by reviewer 455), `research_split.py`, `research_changes.py`, `research_together.py`.
+  They were written for 248 lines: `research_read.py` runs on a whole trade day in about a minute; the other three slide
+  the results once for every line of a group and are NOT fit for thousands of lines as they stand (a fixed number of
+  slides, each still its own count, is the mend; a builder's point).
+- OWED FIRST BY THE NEXT SESSION, none needing a word of his: (1) `python3 -m root.research_after <trade day> --rows <the stored
+  files> --out <a folder OUTSIDE the stored files>` for 2023-10-02, 2023-10-03 and 2023-10-17, ONE AT A TIME, ALONE ON THE
+  MACHINE (builder 462's probe reached 6.5 GB); the count told to him before each (819,783 ticks for 2023-10-02 by the
+  stored count); each kept on its own branch, never in a trade day's folder; (2) many columns together laid ON THE SHEET
+  ITSELF (every tick: the sheet's 408 columns and the 18 stored tables lined up with it, 328 research columns among
+  them, with the added columns as the result), per cell and per trade day, nothing added up across trade days, the
+  guard against chance beside it; (3) the options of ticket 50 from what that shows, each column's mechanism named;
+  the claims registered and challenged; (4) the one reviewer read of the three research programs.
+- STILL HIS (the sheet has each): the seven words put to him this session, not answered; how the decider picks; whether
+  the move-steps facts must also pass through the gate; when the test on trade day 2023-10-18 is made; the go for any
+  run of the half hour.
+- THE MANIFEST ENTRIES of this session's files are made through the commit before this one; start pages and drop-ins are
+  not entered. The working copies and scratch folders are removed; nothing is unpushed in any of the three checkouts.
+- THE DROP-IN FOR THE THIRTY-SIXTH SESSION is kept beside this page: `DROP_IN_THIRTY_SIXTH_SESSION_20261130.md`.

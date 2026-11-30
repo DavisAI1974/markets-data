@@ -10614,3 +10614,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the platform at `de2d342`). LEFT FOR HIM OR A LATER READ: whether the move-steps facts must also pass through the gate
   (`research_steps.py` reads them the same way today). THE WHOLE-TRADE-DAY RUN of `root.research_after` IS NOT MADE: it is the
   first thing the next session runs, one trade day at a time, alone on the machine.
+- THE CLOSE OF THE THIRTY-FIFTH SESSION (on his word "Start new chat when agents are done"). MARKED IN THIS SESSION: ticket 11; thirty of
+  the 51. MADE: the research read of the half hour and the further reads on it; on his words the research opened to
+  three whole trade days (2023-10-02, 2023-10-03, 2023-10-17), their tables and reads kept, 2023-10-18 kept unseen as the
+  test; the checks after the trial written into the real graph on his word; the seam that carries a set of options;
+  the columns added to the sheet and the feeder's refusal of anything known only afterwards; reader one's two builder
+  points. Auditor 459's second hand-back is recorded (builder 462: no limit passed, each commit's check seen failing
+  first, nothing of 2023-10-18 opened). `auditor_called` exited 0 (`not_audited=0`), and `--ticket` exits 0 for 05, 11, 45,
+  48 and 50. NOTHING IS IN FLIGHT. The working copies and scratch folders are removed. Start page AM and the drop-in for
+  the thirty-sixth session hold all of it and what is owed.
