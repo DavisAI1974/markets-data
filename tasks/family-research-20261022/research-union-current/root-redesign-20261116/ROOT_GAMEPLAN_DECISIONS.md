@@ -10902,3 +10902,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   longest trades the line's side at the start does go with the direction; the length shows both at the start and in the run. (5) THE PICTURES AS FIRST DRAWN CANNOT
   BE READ FOR SHAPE: the lead-in runs back up to 5,300 seconds and the run is a sliver; builder 463 has the redraw by message, the same run, the
   frame set by the line's own humps (the hump before, the hump the trade began in, the run), and is to look at what it draws.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), to the note that the 25 shortest of each direction last 0.002 to 0.028 seconds and are ended at once by the next fill: "And maybe create new
+  categories of the lead in trade. Find short trades that aren't lead ins separately". TAKEN AS, his to correct: THE TRADES ARE SET IN CATEGORIES BY HOW EACH ENDED, from the stored words, and the
+  short and the long are taken INSIDE each: (A) THE LEAD-IN TRADE: "the next turn was filled: that fill ended this trade and started the next" (1,329, 1,404 and 1,213
+  of the three trade days' trades; 0.003 to about 89 seconds; 48, 49 and 49 of the 50 shortest first pictured were of this kind); (B) "a trade on
+  the other side came within the 30-second wait" (366, 375, 330; its shortest last 0.006 to about 9 seconds: THE SHORT TRADES THAT ARE NOT LEAD-INS); (C) "the wait
+  ran out: 30 seconds after the turn, at no tick" (99, 116, 129; none shorter than 22.8 seconds). Sent to builder 463 by message, the same run:
+  twelve groups (kind by direction by shortest and longest). SAID TO HIM: kinds B and C and every length of C rest on the program's 30-second wait, a
+  setting carried from the crypto work. READ BY THE MAIN SESSION ON THE NEW CATEGORIES (the line at the start on the other side from the trade / on its own side): the 25 longest of each kind
+  and direction lean to the other side on every trade day (A: 16/8 and 14/10; 15/9 and 16/9; 19/6 and 21/4. B: 18/6 and 19/6; 15/8 and 19/6;
+  14/11 and 22/3. C: 12/8 and 18/6; 16/7 and 20/4; 14/10 and 21/3; ups then downs, 2023-10-02, -03, -17); the shortest of each kind are mixed. So
+  the lean of the long trades is not made by mixing the kinds.
