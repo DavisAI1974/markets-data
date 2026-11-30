@@ -19,7 +19,7 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 03 | NO COMPETING EXPLANATION, NO FALSIFIER, NO DISTINGUISHING OBSERVATION is asked of anyone. | 2 | built, read once, fixed; the fix not re-read |
 | 03b | THE PERFORMANCE AUDITOR IS NOT CALLED ON THE OTHER THREE AGENTS' RUNS (added on his word, 2026-11-24, twenty-fifth session). | None | DONE: marked 2026-11-24 with its evidence in its file (the check exits 0 at markets-data `9a8f404`) |
 | 04 | NOTHING KEEPS THE OUTCOME FROM THE CHALLENGER until the challenge is on record. | 3 | blocked |
-| 05 | NO CHECK IS WRITTEN AFTER A TRIAL. | 3; shown on tape only with Greg's go | blocked |
+| 05 | NO CHECK IS WRITTEN AFTER A TRIAL. | 3; shown on tape only with Greg's go | DONE: marked 2026-11-30 on his word ("Yes daily files"), with its evidence in its file (the check lines shown on the trial fed from the daily files; the check exits 0 at markets-data `f72c0bf4`) |
 | 06 | NO ADVERSE EVIDENCE IS ON RECORD. | 5 | blocked |
 | 07 | NO RULE IS TIED TO A CLAIM. | The reads need Greg's go (3 documents, about 1.2 million tokens on Haiku) | needs Greg's go |
 | 08 | THE FIRST DECIDER'S MAIN GROUND IS NOT A CLAIM OF THE GRAPH. | The read needs Greg's go (1 document, about 200,000 tokens on Haiku) | needs Greg's go |
@@ -54,7 +54,7 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 37 | Rule versions are not nodes of the experiment record for the own platform (the plan: each rule edit a commit,  | None | ready |
 | 38 | The packet with every data layer (ROOT's stored planes, the whole state beside the brief, the after-the-fact f | None: half done, being finished first | partly built; OPEN (418 of 458 columns not given to a decider) |
 | 39 | The first decider was written before the dipole and exhaustion lines and the depth reached the packet; it does | 38, and 2 and 3 (it goes through the defended-claim door) | blocked |
-| 40 | The gate, the question's whole state, the MBO window, the book and the market series have never met the tape. | Greg's go, told with its budget | needs Greg's go |
+| 40 | The gate, the question's whole state, the MBO window, the book and the market series have never met the tape. | Greg's go, told with its budget | DONE: marked 2026-11-30 on his word ("Yes daily files"), with its evidence in its file (the pass fed from the daily files: 0 differences row for row; the check exits 0 at markets-data `f72c0bf4`) |
 | 41 | The platform change is on its own branch, not on Codex's. | 40 | blocked |
 | 42 | The gate exists in a trial only. | Greg's decision to build it | needs Greg's decision |
 | 43 | Nothing starts the live graph follower when a run starts. | None to build; it starts with a run, which is his go | ready |
