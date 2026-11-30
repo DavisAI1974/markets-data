@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Performance auditor run 459
 
@@ -190,4 +190,90 @@ No limit was passed.
 - P2 `15f58c0` has no failing-first record. P1 and P3 do.
 - The reports of 452 (second), 453, 461 and 455 (both) run over the word caps.
 - Not checked by me: whether the contents quoted in 453 and 461 are right.
+
+
+## Hand-back 2 of 2
+
+# Performance auditor run 459
+
+Follow-up audit, same run. Only what came after my first report. No transcript printed. Tool calls for the follow-up: 4 bundled Bash calls.
+
+## Run 462
+Builder, claude-sonnet-5-5, agent a705fdf97279f68c0. Both hand-backs covered.
+
+**Limits (run-0462.json) against the figures reached:**
+
+| Limit | Allowed | Reached |
+|---|---|---|
+| model calls | 120 | 42 |
+| tool calls | 120 | 44 (46 lines in the transcript, counting the 2 hand-backs) |
+| tokens | 1,200,000 | 191,488 |
+| wall clock | 14,400 s | 1,193 s |
+| sub-agents | 0 | 0 |
+| concurrent workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | none seen |
+
+No limit was passed. Hand-back 1 is about 786 words and hand-back 2 about 463. The cap is 500, so hand-back 1 is over.
+
+**What the first brief had written, and that none of it was pushed.**
+- It had edited `root/research_steps.py` and written `tests/root/test_research_ticks.py` (a whole-trade-day table).
+- At the change of brief it ran `git checkout root/research_steps.py` and removed the check file.
+- `git log 6391084..df89b8d -- root/research_steps.py` shows nothing.
+- The new work is a separate file, `root/research_after.py`.
+
+**Commits.** All four ids exist (`git cat-file -e`), and their subjects match the report.
+
+| Commit | Subject (short) | Seen failing before its code? | Checks clean in a call before the committing call? |
+|---|---|---|---|
+| `b867567` (merged `a299156`) | research_after.py | A collection error first (the module did not exist), then "1 failed, 6 passed", then a small fix. | 7 passed in its own call, then the commit in the next. |
+| `6b43407` | R1, feeder refuses after-ticks files | Yes: "DID NOT RAISE CheckFailed". | 6 passed in a separate call, then the commit. |
+| `df89b8d` | R2, R3, R4 | Yes: "KeyError ticks_between_counts". | 9 passed, then the commit. |
+
+**Reading beyond the first 50 ticks.**
+- No `first=` above 50.
+- It did walk the tape from the start of the trade day to 18:30, which it must do for the book. One memory probe reached a 6.5 GB peak.
+- An earlier test run was killed by the memory limit and rewritten into per-process parts.
+- It fetched the whole stored 2023-10-02 rows commit (360fdaa) into scratch, four parquet parts of about 820k rows, and read their row counts. That is the held-back remainder of the same trade day.
+- It ran no whole run of a trade day or of the half hour.
+
+**Trade day 2023-10-18.** The string 20231018 appears once, in a tool result: a constant dictionary `COUNTS_IN_THE_PLAN` in code it read. Nothing of 2023-10-18 was opened, and `root-rows-20231018` does not occur.
+
+**Scratch and working copy.**
+- `/home/user/wt/b462` is gone. `/home/user/scr462` and `/home/user/scr462fetch.*` are gone. `/home/user/tmp-pytest/b462` is gone.
+- Its last command also removed `/home/user/tmp-pytest/462-rows-at-*`. That folder exists now, at `/home/user/tmp-pytest/462-rows-at-360fdaa2ba692e22d4c68c5a583ca89496533289`. I did not find who recreated it, so I cannot say it is the run's.
+- Nothing is unpushed.
+
+## Run 452
+Builder, third hand-back only. It ended at 00:23:59, with 41 model replies and 49 tool calls in the record.
+
+**Calls after the second hand-back.**
+- Call 50 added the case `dict(good, options=[... reason="" ...])` to the list of bad answers.
+- That same call ran the check file: 24 passed.
+- Call 51 was the commit and push, `15f58c0..a9a3587`.
+- The commit is `a9a3587`, one file (`test_decider_call_exit.py`), 1 line inserted. Its subject matches the report.
+- The case was not seen failing, because the code already refused it. The report says so and no code changed. The assertion is not loosened: it is the dropped case, put back in the new answer shape.
+- The third hand-back is about 135 words.
+
+**Working copies.**
+- `/home/user/wt/b452-platform` and `/home/user/wt/b452` are both clean and contained in the origin branch.
+- Both are still in place, as it said.
+
+## Run 455
+Reviewer, third hand-back only, covering the read of `b867567`. It ended at 00:43:51, with 26 model replies and 25 tool calls in the record.
+
+**Calls after the second hand-back.**
+- Call 25 read the commit and `root/research_after.py`.
+- Call 26 read the feeder lines and the test, then ran `test_research_after.py` with `--basetemp=/home/user/tmp-pytest/run-0455` and removed that folder.
+- Call 27 checked the age of `/home/user/tmp-pytest/462-cache`.
+- That is 3 new calls, with no edit, no `sed -i` and no `git checkout`.
+
+**Nothing edited or left changed.**
+- Confirmed. `/home/user/Markets`, the platform and markets-data show no changes.
+- The report says "(1 refused)". That is the earlier refused call from hand-back 1 (the `sed -i`), counted again. There is no new refusal.
+- Its report says its run left `/home/user/tmp-pytest/462-cache`, created 00:42:29, which it did not delete. The main session has since removed it. It is not in the folder listing now.
+
+**Trade day 2023-10-18.** The string 20231018 does not occur in its transcript.
+
+**Hand-back size.** About 564 words, over the 500 limit.
 
