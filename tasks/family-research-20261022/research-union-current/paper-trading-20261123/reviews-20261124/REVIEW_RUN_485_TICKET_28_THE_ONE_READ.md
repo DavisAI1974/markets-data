@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Reviewer run 485 (Opus): ticket 28, the one read
 
@@ -47,3 +47,46 @@ For the main session: test_stage4b_extract.py is still failing on the live marke
 What code cannot hold: whether a reader's JSON MEANS its piece.
 
 Beyond the ticket: a part answered with an empty list counts as answered, the same as the whole brief.
+
+## Hand-back 2 of 2
+
+# Reviewer run 485 (Opus): ticket 28, read of aaa6bfd, 6064681, ddf1b60, 73e1751
+
+**Answer first:** R1, R2, R4, R5 and R7 are met. R3 is met for display, with a case where it shows the wrong count. R6 is met except one input form. P6 writes nothing the hand steps would refuse, but `--only-unread` can leave unread lines out without saying so.
+
+I ran `test_read_driver.py` and `test_extract_take.py` once together: 12 passed in 6.23 s. I put no lines back and wrote nothing.
+
+**1. R1 to R7**
+- **R1 (met):** a newer JSON that is passed over is named on screen.
+- **R2 (met):** a cut-off message is refused (`extract.py:499`). Side effect: a cut-off LAST answer also blocks the reader's EARLIER whole answers for other pieces, and the test asserts that on purpose. With 11 readers, one cut-off answer sends all of that reader's pieces back to be read again.
+- **R3 (met for display):** the stated count is printed beside the JSON's. The search at `extract.py:453` reads the first "N claims" after the line range. Case: a hand-back saying "L11028-L11110 and L11300-L11345: 80 and 70 claims" gives L11028 the count 70. It only prints, so nothing wrong is written.
+- **R4 (met):** names carry a hash of the path, and nothing is overwritten.
+- **R5 (met):** parts are answered against a stored cut. Still open: the cut's `claims` list is not inside `cut_sha` (`consolidate.py:417`), so editing it goes unnoticed. That list decides which later claims are accepted and which are marked "no candidate".
+- **R6 (met, except):** the repeat check compares the part numbers as text (`:553`) but stores them as numbers (`:560`). So `--part 1:a --part 01:b` still drops a.json without saying so.
+- **R7 (met).**
+
+**2. P6, before the real read**
+- **Nothing the hand steps refuse gets written.** `load_all` calls the same `load_result`, which refuses a run not yet recorded. A wrong run is caught by `take`'s piece-id check, because each reader is dealt different pieces.
+- **It does not run `coverage` or `check`.** The main session still has to run both after `load-all`.
+- **It goes on past a refused piece and lists what was not loaded.** Exception: only a refusal is caught (`read_driver.py:162`). A malformed reads file stops the run after the earlier pieces were written, and no "still not loaded" line is printed (`read_driver.py:160`).
+- **Loading twice under the same run** adds nothing (tested).
+- **Loading under a different run** (not measured): `load_result` reuses the id of an identical claim and writes it with the new `extracted_by`. Whether the store replaces it or refuses, I did not read.
+- **`--only-unread` can leave out unread lines without saying so** (`read_driver.py:34-55`). It treats a run's lines as read from that run's first claim to its last. With the round-robin deal, reader 1's range runs through every other reader's pieces in between, so a refused piece inside it counts as read. Not needed for lines 6153-10400 unless that flag is used.
+- **What `--max-bytes` bounds:** the piece's document text only, each line's bytes plus one (`extract.py:138-150`). The brief adds its head on top, and the 18,000 to 19,300 bytes plan-read prints are the whole brief. An entry larger than N stays whole, in a piece of its own.
+
+**3. Checks that do not test what their name says**
+- `test_only_unread_..._at_the_documents_current_commit` (`test_read_driver.py:88`): its "other commit" half runs without the flag, so no other commit is tested. Nothing tests the gap left inside a reader's range.
+- `test_r2_..._an_older_answer_is_not_taken_in_its_place`: run 480 holds no older answer for the same piece. What it shows is the refusal of another piece's answer.
+
+**Open after this read**
+- For the builder:
+  - `consolidate.py:417`: put `claims` inside `cut_sha`.
+  - `consolidate.py:553`: compare part numbers as numbers.
+  - `read_driver.py:34-55`: count the lines each claim actually holds, not one range a run, or print the lines it leaves out.
+  - `read_driver.py:160-162`: list a piece that fails with any error as not loaded, and go on.
+  - `extract.py:499`: refuse only when the cut-off message is for the pieces asked for.
+  - `extract.py:453`: show the count found against each line range.
+- For the main session: run `extract coverage` and `tools.kgraph check` after `load-all`. Don't use `--only-unread` until the gap is fixed.
+- What code cannot hold: whether a reader's claims mean their piece.
+
+Tool calls, this message: Bash 8. Earlier: Read 6, Grep 1, Bash 5, SubagentHandback 1.
