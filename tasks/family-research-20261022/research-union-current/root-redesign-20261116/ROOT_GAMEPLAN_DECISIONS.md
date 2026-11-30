@@ -11200,3 +11200,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   trigger from Frankie's own events, built switched off), 44 and 45 (the close of the build), 50's plumbing as built (the set carried through the seam; no rule or option added), and what he has not yet spoken to: 20, 28, 33,
   34, 35, 42, 17 (each on its own hold or word as before). DONE AT ONCE: builder 468 told by message, the same run, that its point on ticket 24 is held (not started, or left exactly as it stands if already pushed, and
   said plainly which) and that ticket 36 goes on.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "We'll start with the data and rules and strategies we already have and take it as far as we can and then see what is left after we do to dictate the paused ticket builds."
+  DECIDED BY HIM, THE ORDER OF THE WORK FROM HERE: (1) THE RESEARCH FIRST, ON WHAT WE ALREADY HAVE: the daily files, the 32 starting rules and the named facts pulled out of their code, the strategies and findings on record; taken as far as it
+  goes (the combining, the map of what the initial list covers, the pre-birth, the deeper depths). (2) THEN WHAT IS LEFT UNDONE AFTER THAT DECIDES WHICH PAUSED TICKETS ARE BUILT, and how. A paused ticket is not picked up, asked about or planned before
+  then; when the research has run its course the main session lays what it left uncovered beside the paused tickets (10, 22, 23, 24, 29 and those on his other holds) and puts that to him.

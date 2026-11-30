@@ -38,6 +38,14 @@ Everything on pages AF to AM stands except where these change it:
 - RUNS: one run stays on its ticket and is sent on by message (a stopped run is resumed by message with what it holds); groups work side by side with the research; the
   auditor is sent on by message. He leaves it to the main session to say when a new session starts.
 
+## THE ORDER OF THE WORK FROM HERE (his words at the end of the thirty-sixth session)
+
+"We'll start with the data and rules and strategies we already have and take it as far as we can and then see what is left after we do to dictate the paused ticket
+builds." FIRST the research on what we already have (the daily files, the 32 starting rules and the named facts pulled out of their code, the findings on record): the combining with
+the reviewer's five points taken in, the map of what the initial list covers against the group already studied, the pre-birth of a trade, the deeper depths of the
+whole-trade-day tables. THEN what the research leaves uncovered is laid beside the paused tickets (10, 22, 23, 24, 29 and those on his other holds) and put to him. A paused ticket is
+not picked up, asked about or planned before then. No run of the old strategies; nothing coded from a finding until he says.
+
 ## Set up before anything else
 
 As page AM's section of the same name, with the branch named at the foot. Fetch by name into `/home/user/planes.git` the three daily branches `root-rows-20231002`, `-20231003`,
