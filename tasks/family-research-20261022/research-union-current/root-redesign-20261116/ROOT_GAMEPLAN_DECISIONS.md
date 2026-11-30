@@ -10931,3 +10931,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Don't bring in July. I was just using the graph as context". DECIDED BY HIM: THE JULY PICTURE IS NOT BROUGHT IN: no mean line of a group, no span of
   45 and 60 seconds, nothing of its layout. It was named by him as context for how a line graph looks. Not offered again. What stands: each
   trade its own picture, one unbroken curved line through its reads.
+- THE EXHAUSTION PICTURES ARE DRAWN AGAIN AND PLACED (builder 463's P12, the same run; Markets `394605f`, `9e8a3e8`; the main session's own run of its check file on that tip: 11 passed): the frame set by the
+  line's humps (the hump before, the hump the trade began in, the run; no number of seconds in the code); twelve groups (lead-in,
+  ended by the other side, ended by the wait running out; up or down; the shortest and the longest of each); each trade one unbroken
+  curved line through its reads. 295, 300 and 300 pictures. Placed in `afterwards/exhaustion-shapes/` of each daily branch, the first 100 pictures
+  replaced in the same change, nothing else on the branch touched but `FILES.md`: `root-rows-20231002` `aadaa24`, `root-rows-20231003` `434266a`,
+  `root-rows-20231017` `6435397`. (A first try at the placing was stopped by its own guard before any push: a git command does not work in the
+  bare copy.) THE BUILDER LOOKED, AS HIS RULE ALLOWS: in the long groups of the lead-ins and of the trades ended by the other side the line crosses zero INSIDE the run in 22 to 25 of
+  the 25; in their short groups in 1 to 10; no lead-in and no trade ended by the other side ends with nothing traded in the last 20
+  seconds, while 13 to 23 of each 25 ended by the wait do; the star (the furthest read) often sits at a tie of plus or minus one and
+  says little by itself. Two pictures opened by the main session read cleanly.

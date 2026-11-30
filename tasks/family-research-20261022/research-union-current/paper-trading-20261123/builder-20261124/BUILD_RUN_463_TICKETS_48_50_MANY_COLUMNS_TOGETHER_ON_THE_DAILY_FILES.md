@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Builder run 463 (Sonnet): tickets 48 and 50, many columns together laid on the daily files
 
@@ -68,7 +68,7 @@ My working copy `/home/user/wt/b463` is removed. Scratch outputs are removed too
 
 **Tool calls:** about 35 in total. Bash 22, Write 2, Read 7, Grep 0, Edit 0, SubagentHandback 1.
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Builder run 463 (Sonnet): tickets 48 and 50, P9 and P10 on the many-columns-together program
 
@@ -113,7 +113,7 @@ python3 -m tools.decider.research_sheet 20231002 --rows /home/user/out/rows/2023
 
 Tool calls: about 24. Bash 17, Edit 0, Write 0, Read 0, Grep 0, SubagentHandback 1 (the rest were waits on background runs).
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Builder run 463 (Sonnet): ticket 48, P11 exhaustion line shapes in four groups
 
@@ -167,3 +167,41 @@ The receipt records trades that ended at no tick and so have no end price: 99, 1
 **Open:** none beyond Greg's look at the pictures.
 
 Tool calls: about 14. Bash 8, Write 2, Read 2, Edit 0, SubagentHandback 1 (plus background-wait checks).
+
+## Hand-back 4 of 4
+
+# Builder run 463 (Sonnet): ticket 48, P12 (hump frame, twelve groups, curved pictures)
+
+P12 is pushed as two commits on `ccr-62a68894-8lp7y6`. `394605f` holds the hump frame and the twelve groups; `9e8a3e8` holds the curve drawing. The working copy is removed. `test_exhaustion_shapes.py` has 11 checks, all passing. The three trade days are redrawn into `/home/user/out/exhaustion-shapes/<day>/`: 295, 300 and 300 pictures (2023-10-02 has 295 because wait-out-up holds only 45 trades, split 22 and 23).
+
+**Red seen before code**
+- Hump frame: `KeyError: 'hump_frame_first_ns'`, `KeyError: 'trades_with_no_hump_before'` and `KeyError: 'x_limits_seconds'` (3 failed).
+- Twelve groups: `KeyError: 'kind_of_ending'` and `KeyError: 'group_by_ending'` (2 failed).
+- Curve: `AttributeError: module 'root.exhaustion_shapes' has no attribute 'curve_pieces'`.
+- With the curve's slopes multiplied by 6, the curve check failed.
+
+**What was built**
+- The frame is set by the humps. No seconds are written in the code, and trades with no hump before are counted in the receipt (0 on 2023-10-02).
+- The old `arc_*` columns are unchanged: 24 of 24 equal the earlier table.
+- `kind_of_ending` and `group_by_ending` are added; `group` is kept. The receipt carries the 30-second line and the groups made by halves.
+- Each picture is one unbroken curved line through every read, with no dots. It breaks where nothing was read, with a grey bar on the zero line, plus the note line under it. `scipy` is not on the machine, so I wrote the monotone cubic by hand.
+- A single read with no neighbour is drawn as a small mark. Those are the only dots.
+
+**Looking (counts of 25)**
+I looked at the counts, and at three pictures myself (2023-10-02 trades 13, 249 and 21). Every group on every day is in `research-exhaustion-looking-<day>.csv`. It has the counts of the start hump's side, the line at start and end, crossings, the furthest read's place, a "usual shape" with its count, the two usual pictures and the one unusual picture.
+
+- **Long groups.** The line crosses zero inside the run in 22 to 25 of 25 in all lead-in and other-side long groups, and in 15 to 23 of 25 in wait-out long. At the trade's start the line is on the other side from the trade in 14 to 22 of 25 in most long groups. The exceptions are lead-in-up-long and other-side-up-long on 2023-10-17 (19 and 14), and lead-in-down-long on 2023-10-02 (14 of 25).
+- **Short groups, lead-in and other-side.** Crossing zero inside the run is rare: 1 to 10 of 25. The start side is split about half and half; for example, lead-in-down-short on 2023-10-02 has 19 of 25 on the trade's own side.
+- **Short groups, wait-out.** These cross in 11 to 20 of 25. They are not short in the same sense: lengths run from 22.8 to 49.8 seconds.
+- **No trade in the last 20 seconds at the end.** It holds in 0 of 25 for every lead-in and other-side group. For wait-out it holds in 13 to 23 of 25.
+- **Furthest read from zero.** It lies before the trade's start in 13 to 23 of 25 in every group, and in the run in 0 to 12. The line often stands at exactly ±1, so ties put the star at the first such read, often at the frame's left edge. The star is not informative on its own.
+- **Pictures.**
+  - 249: the line sits at −1 before the start, rises across zero inside the run to about +0.6, and falls back through −1 at the end.
+  - 21: it runs from +1 at the start, down through zero at about 9 s to −1 at 20 s, then has a stretch with no reads, then returns to +1.
+  - 13: the line is at +1 before the start and at −0.4 to −1.0 through the run.
+
+**Usual and unusual pictures.** "Usual" is the most common combination of start side, crossing and furthest-read place. That combination covers only 5 to 18 of 25, so call it the commonest, not the shape. Example for 2023-10-02: lead-in-down-short usual trades 13 and 104, unusual 210. All 36 group-days are in the csv.
+
+**Open:** the picture lists and counts rest on my own combination rule, and I have not looked at every picture.
+
+Tool calls: about 20.
