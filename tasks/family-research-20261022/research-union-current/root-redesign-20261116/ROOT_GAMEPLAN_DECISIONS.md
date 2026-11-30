@@ -10472,3 +10472,26 @@ figure. To bring back when the work reaches what moves the market and price-curv
   plan's steps is reopened. At that message the four types loaded and THE SIX RUNS WENT OUT SIDE BY SIDE, as told to him
   with their limits before they started: scouts 453 and 461 (reading scouts one and two of at most four), builders
   450, 451 and 452, reviewer 455.
+- HIS WORDS (Greg, 2026-11-30, thirty-fifth session): "And while we're doing the research we should also have other agent groups
+  working on other tickets. We need to get more focused and efficient and get this done. We are doing things very
+  inefficently with our agent runs. We are rerunning things and repeatedly starting over on tickets which is creating more
+  plans and runs instead of sticking to them until completing amd sending messages to update instead of rerunning plans
+  and audits". DECIDED BY HIM, a standing rule from here on:
+  - ONE RUN STAYS ON ITS TICKET OR GROUP UNTIL IT IS COMPLETE. What follows for a ticket (a reviewer's points, a next point, a
+    correction, a later part) GOES BY MESSAGE TO THE RUN THAT IS ALREADY ON IT: the same builder, the same reviewer, the
+    same auditor. No new plan, no new run number and no new audit for a follow-up of the same ticket or group.
+  - NOTHING IS RUN AGAIN THAT HAS NOT CHANGED: not a check, not a read, not an audit.
+  - OTHER GROUPS WORK ON OTHER TICKETS WHILE THE RESEARCH GOES ON.
+  THE MAIN SESSION'S FAULT, said as it is: the earlier sessions (and this one's first plans) wrote a new plan and a new
+  run for each stage of a ticket (twelve plans for three groups this session), and an auditor plan for each stage.
+  DONE AT ONCE: (1) plans 456 (a second reviewer for ticket 50's plan) and 460 (its auditor) ARE NOT STARTED AND WILL NOT BE:
+  reviewer 455, who is on ticket 50 now, is sent the plan of options BY MESSAGE for its read, and auditor 459 is sent on
+  BY MESSAGE for it; the two plan files stay in git as written (a record is only added to). Ten runs, not twelve; the
+  token limits then add to 5,200,000. (2) ticket 05's own open builder point (an after-the-fact root given another
+  name is not caught, `05.md` lines 44-45) was sent BY MESSAGE to builder 450, who is on tickets 05 and 11, as its P4.
+  (3) each group's auditor audits the group once, when its runs have handed back, and is sent on by message if the
+  group works on. WHAT STANDS IN THE WAY OF MORE GROUPS, said plainly: of the 22 unmarked tickets, four are being worked
+  now (05, 11, 45, 50); 44 and the rest of 45 are the close; 47 is last; 48 waits on the half hour; the other
+  thirteen (10, 17, 20, 22, 23, 24, 28, 29, 33, 34, 35, 36, 42) and the boxes of 40 and 41 each wait on a word of
+  his, a hold, a key or AWS (scout 443's kept report, ticket by ticket). PUT TO HIM, each with the main session's lean,
+  the words that would start a group or mark a box at once.
