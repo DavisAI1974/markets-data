@@ -236,3 +236,22 @@ STILL HIS: the go for the research read of the half hour (the 248 step lines, ev
 
 - The go for the research read of the half hour: "Go research in the next chat". Given; made first by the next session.
 - Many options, no strategy dropped: "applies to all and not just the closing".
+
+## ANSWERED BY HIM, 2026-11-30 (thirty-fifth session): not asked again
+
+- What the agent build plan is read for: "Just read the overall description"; "don't focus on the actual build steps, but read the intent and advantages".
+- How the agent runs are kept: one run stays on its ticket until complete and is updated by message; no new plan, run or audit for a follow-up; other groups work on other tickets meanwhile.
+- A reading with both results: researched further across all the layers; "Those aren't random occasions".
+- The dipole: "just a piece of the puzzle"; "it's probably a multitude of columns on the excel sheet happening at the same time".
+- The bound of the research: "We should be looking at the whole day to do the research and probably all 4 days and not just the 30 minutes. The 30 minutes is just to run the test"; then, of three ways put to him: "Do 1": research on trade days 2023-10-02, 2023-10-03 and 2023-10-17; trade day 2023-10-18 kept unseen as the test.
+- Ticket 05's check lines in the real graph, naming run 0382 as the challenger they answer: "Write".
+
+## STILL HIS after the thirty-fifth session (each was put to him with the main session's lean; none answered)
+
+- The done-lines of 40, 41 and 05 ("first pass on tape"; the lean: the 30 minute test fed from the trade day's sheet is that pass).
+- Ticket 10's go (a refuter's finding on each ground of the decider and each of the 32 links; he had said "not yet; after the 30 minute test", which has run; the lean: go, one reviewer run, 60 tool calls and 800,000 tokens).
+- Ticket 28 (the lean: his "only when needed" is his word to leave the documents, and the box is marked).
+- Ticket 17 (the lean: left while AWS is off limits, the box marked on his word).
+- Ticket 20's "passing" (the lean: all ten questions answered from the graph-built text; needs the newest start page read into the graph each session).
+- How the decider picks among the options (after the reads of the three research trade days are in).
+- Carried: whether ticket 09 stays marked; "the depth" in ticket 39; "with or against"; the crypto and ng program's 20 trade columns; ticket 22's figure; when the test on trade day 2023-10-18 is made.
