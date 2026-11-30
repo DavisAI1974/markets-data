@@ -1,8 +1,8 @@
-# Builder run 470, started a third time (Sonnet): ticket 48, the pre-birth mended and combined, the fires with no historic trade open, the exhaustion line as a hold piece and an exit piece
+# Builder run 470, third start, ticket 48: the pre-birth mended and combined, the uncovered fires, the exhaustion as hold and exit
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 Builder 470, ticket 48, second start: R1 to R5, P10, P11 and P12 are all coded, checked on real rows and pushed to ccr-e06e2ba0-esr681. The last push is a770720. One thing is not done: the outputs of this start are not in a markets-data checkout with MANIFEST entries (see "Outputs" below).
 
@@ -106,7 +106,7 @@ NEXT
 - The ticket's box can be marked once the auditor's rows for this start exist.
 - Open: your word on where the four output folders go, and whether the quote "with" lean needs a base rate before any of P11 is read as a finding.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 Builder 470, P13 is pushed and its check is clean. The last push is 1dfe7ec on ccr-e06e2ba0-esr681, carrying commit c1534fa (found with `git log --no-merges`). The prebirth-old scratch folder is deleted. `pgrep` showed only the many-columns run (drive.py) and research_sheet; I ran one command at a time.
 
@@ -180,3 +180,76 @@ CAVEAT
 - The dispositions for P11's lines are unchanged: no line is left out and buy+sell fires keep one line for each side.
 
 Code: /home/user/wt/b470/tools/decider/research_uncovered_fires.py and /home/user/wt/b470/tests/agent_program/test_research_uncovered_fires.py.
+
+## Hand-back 3 of 3
+
+Builder 470: P13 and V1 to V8 are done, checked and pushed to ccr-e06e2ba0-esr681. The last of my commits is 3743df4, and the working copy /home/user/wt/b470 is clean. The three trade days' outputs are re-made in /home/user/out/run470/ in the folders prebirth, prebirth-combine, uncovered and exhaustion. The scratch folder prebirth-old is deleted.
+
+Commits, one point each, each subject carrying "PROPOSED, NOT YET READ BY THE REVIEWER" and "[skip ci]":
+- P13: c1534fa. Its subject lacks both markers, because I wrote it before your V8 word and did not rewrite history.
+- V4: c564d0a
+- V3: 06c41e8
+- V6, the stretch bound: c015414
+- V7: fe7b9f2
+- V5: 2805bd1
+- V1, V2 and the V6 six-pair recount: a87717d and 3743df4. They share one function, so I did not split them.
+- V8 is a rule I followed from here on, with no code.
+
+Checks (all clean, run one file at a time):
+- test_research_prebirth_combine: 8 passed, 927 s.
+- test_research_prebirth: 11 passed.
+- test_research_pieces_joined: 6 passed.
+- test_research_uncovered_fires: 7 passed.
+- test_research_exhaustion_hold: 6 passed.
+- The combine check twice failed on my own test or code bug before it passed:
+  - The first time, the recount of "found" counts failed. I had zeroed the base counts when the reading was absent on the day laid on, instead of checking each day separately.
+  - The second time, a base count was wrong. I fixed it once, as the rule says.
+- For V3 and V5, and for part of V1, V2 and V7, I wrote the code and the check in the same step, so the check was not seen failing first. Its failure at the end was always on my own bug, not on loosened tests.
+
+What changed:
+- P13: the base is beside every rule's with and against count. This was handed back earlier and now stands with V7 applied.
+- V1:
+  - Every dipole side, change and amount whose read is the base's own read for that trade is "cannot (the base's own fact)". The test is by read moment and read position, per trade. At moment 1 the change and amount are always the base's own fact.
+  - "The trade began at the tick after the trade before ended, or after a gap" is its own reading.
+  - Every stretch reading is "not laid: no gap" on the no-gap trades. Those cells are not cells of the reading, and the base alone is counted only over the trades the reading is laid on.
+- V2:
+  - Each cell is written beside the counts the base alone gives for the same trades, and beside its lean word.
+  - The word says whether the cell moves the base's split toward the shortest or the longest, by cross-multiplied counts, or does not move it.
+  - The same-way-on-all-six-pairs word is said of that movement. The READ-FIRST says a reading with no information of its own takes on the base's lean, and that 18 of the earlier 60 were the base's own values.
+  - The check recounts the found, here and base-alone counts for every cell from the stored pieces, recomputes the word, and holds the reading-level word `qualifies` to the six-pairs file.
+- V3: "amount placed among the day's trades, known only afterwards" is left out of the before-the-start readings and out of P10. Only "amount placed among the trades before this one" is used.
+- V4: the floor of five trades for each value is written as our choice, not Greg's. A cell of two values needs ten trades, of three values fifteen. It applies to the P7, P9, P11, P12 and P13 lean files. I read "for any of its values" as "for each of its values"; say if you meant only the smallest value.
+- V5:
+  - The P12 READ-FIRST and the receipt carry the circle, and say the parts of a trade are known only afterwards. The states, exit and quote files carry a `parts_are_known_only_afterwards` field.
+  - New file `research-exhaustion-quote-by-mark.csv` holds the state at the mark against the quote's next change at 50, 100, 200, 400 and 800 ticks. It is a separate file, not rows in the quote file, because its shape differs. A check recounts the 100-tick counts from the stored files.
+- V6:
+  - The stretch before a start carries its first and last tick index. A check asserts for every trade of 2023-10-02 that the last is the tick before the start, by index and by tape position.
+  - The six-pair recount is under V2.
+- V7: a buy+sell fire has one line with side "buy+sell". It is counted in its own column (`fires_on_both_sides_<day>`). It is in no with / against cell and no base. 2023-10-03 has one.
+
+HOW MANY SECOND PIECES MOVE THE BASE'S SPLIT THE SAME WAY ON ALL SIX PAIRS
+- 891 second pieces were laid. 109 move the base's split the same way on all six pairs. This replaces the earlier 60 (then 378 before the movement word was made against the base alone).
+- By measure and direction:
+
+| Measure | Up | Down |
+|---|---|---|
+| ticks | 14 | 17 |
+| tape trades | 25 | 15 |
+| seconds | 21 | 17 |
+
+- The 109 are mostly stretch readings inside the gap trades: CL01 to CL17 entry and close readings, CX06, CX07, CX11 to CX14, and the entry, exit and hold stretch groups.
+- The rest are a few 20-second flow readings of the trade before (the flow sum and the flow sold, "amount placed among the trades before this one") and, for tape trades up, the kind of ending and the gap-or-not reading.
+- None of the dipole's own readings, the 20-second exhaustion line or the momentum readings is among them.
+- Exceptions left unexplained by ticks, counting those that no all-six-pairs piece moves. Each trade day's exceptions are unexplained / explained: 2023-10-02 208 / 309, 2023-10-03 230 / 309, 2023-10-17 115 / 349. The trades and seconds measures are in the unexplained file.
+
+PIECES THAT HOLD ON ONE TRADE DAY AND NOT ON ANOTHER (nothing is dropped for it)
+- `research-prebirth-combine-cells-by-trade-day.csv` is new, in /home/user/out/run470/prebirth-combine/. It lists every cell's movement on each of the three trade days (toward the shortest, toward the longest, no move, too few to say, or not laid) with the counts beside it. It has 5,515 cells.
+- Of the 4,483 cells laid on all three trade days, 1,091 (501 readings) hold at least fifteen trades on each day and move the split differently on at least one day. Examples:
+  - seconds down, "20s flow bought | end of the trade before | change = same", reading value "own": toward the shortest on 2023-10-02 and 2023-10-03, toward the longest on 2023-10-17. Counts: 134 / 103 / 80, 147 / 118 / 84, 113 / 95 / 53, each against base alone 178 / 146 / 114, 205 / 168 / 121, 162 / 120 / 75.
+  - seconds down, the same reading with value "fell": toward the longest on 2023-10-02, toward the shortest on the other two.
+- The next research step, what differs between these trade days, can start from that file.
+- Rule readings from P13 and P12:
+  - CL11 buy stands above the base (a) on 2023-10-02 and 2023-10-17 but below it on 2023-10-03 (116 / 88, 76 / 66, 147 / 140). CL11 sell stands above base (a) on all three days but not on base (b).
+  - P12 "line with, dipole against" at 800 ticks: fewer open than the rest on 2023-10-02 (22 / 8), more on 2023-10-03 (19 / 9) and 2023-10-17 (19 / 16). At 800 ticks the cells are small.
+
+Light commands throughout: the combine check and run are the only long ones, each run alone.
