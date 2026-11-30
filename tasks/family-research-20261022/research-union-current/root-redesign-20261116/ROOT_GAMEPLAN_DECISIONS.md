@@ -11242,3 +11242,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
   builder); the events are real stored records. LEFT TO THE MAIN SESSION AND TO HIM, written here so they are not lost: (1) a "peak" task holds values known only once the high is confirmed and the graph holds no moment at which a peak
   became known; (2) nothing says whether a task for a LIVE decider may carry graph claims drawn from the same trade day's results (the code cannot tell which those are): by his rule the guard holds where a real environment is
   run, so this is to be settled before posting is ever switched on; (3) whether the loop in replay opens the network on a runner was not read. The two builder points were sent to builder 468 by message, the same run.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "We will have to figure out skip criteria once research is completed". DECIDED BY HIM: WHEN A TRADE IS SKIPPED (what counts as not confident enough, as undecided) is worked out AFTER the research is completed, with him; it
+  is not set now, not by a figure of today's and not by the old second decider's skips. Until then nothing writes a skip rule. Carried on the sheet under what is still his, and on ticket 22's page (the loop sorts skips by kind and
+  needs these criteria).
