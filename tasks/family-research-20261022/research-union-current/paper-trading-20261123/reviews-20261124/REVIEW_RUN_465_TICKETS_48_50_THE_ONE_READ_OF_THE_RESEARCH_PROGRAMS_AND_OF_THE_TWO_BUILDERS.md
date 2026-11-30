@@ -1,8 +1,8 @@
-# Reviewer run 465 (Opus): tickets 48 and 50, the one read of the research programs, then of what the two builders push
+# Reviewer run 465 (Opus): tickets 48 and 50, the one read of the research programs, then of what the builders push
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Reviewer run 465 (Opus): tickets 48 and 50, read R1 (research_split / research_changes / research_together)
 
@@ -54,7 +54,7 @@ For the main session (what code cannot hold):
 **Tool calls by name:** Read 3, Bash 8.
 **Files:** a scratch copy of the table is at /tmp/claude-0/-home-user/3ce861fd-1c18-51cb-8a2d-0185676d5840/scratchpad/r465/steps.parquet. The working copy is kept for R2 and R3.
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Reviewer run 465 (Opus): tickets 48 and 50, reads R2 (builder 463) and R3 (builder 464)
 
@@ -115,7 +115,7 @@ Working copy /home/user/wt/r465, detached at 29485b5. I broke the one-heavy-thin
 **Limits** (run-0465.json): 21 tool calls of 60 so far. 0 graph writes, 0 sub-agents.
 **Tool calls by name:** Read 3, Bash 17, SubagentHandback 1 (earlier).
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Reviewer run 465 (Opus): tickets 48 and 50, read R4
 
@@ -189,3 +189,55 @@ Main session:
 **Limits** (run-0465.json): 38 tool calls of 60 for the session, all reads. 0 graph writes, 0 sub-agents.
 
 **Tool calls by name:** Read 3, Bash 32, SubagentHandback 3.
+
+## Hand-back 4 of 4
+
+# Reviewer run 465 (Opus): tickets 24 and 36, read R5 (builder 468, at 0e30928)
+
+**What was checked**
+- (A) The workflow file and by_name.py, read whole. test_stage3_workflow.py run clean, then with three put-backs; `git checkout -- .` after each.
+- (B) trigger.py and its check file, read whole. The graph's stored links and Peak node for the two named events.
+- Not run: the 5-minute (B) check. `pgrep` showed your research_sheet 20231017 (pid 2598) and research_combine 20231002 (pid 26967) running.
+
+**What was observed**
+
+(A) Ticket 24
+- Starting it: the only trigger is `workflow_dispatch` (:18-28). Both inputs are required and neither has a default. The job runs only in DavisAI1974/Markets (:33).
+- Secrets: none is named (:13-17).
+- Writing anywhere: permission is `contents: read`, and checkout keeps no credentials (`persist-credentials: false`). The steps write only to `$RUNNER_TEMP` and one artifact. No push, post or AWS.
+- Data: markets-data is cloned anonymously (:47) and the step stops with an error when that is refused.
+- I did not read tools/ratchet/loop.py, so whether the loop itself opens the network in replay is not checked.
+- Put-backs, run clean first (10 passed):
+
+| put-back | check that failed |
+|---|---|
+| a schedule | test_no_trigger_but_a_hand_dispatch |
+| a default for the loop name | test_the_loops_name_is_an_input_with_no_default |
+| `contents: write` plus a push step | test_the_job_is_guarded... |
+
+- With `contents: read` kept, a push step alone is checked by no test.
+- `$COMMITS` is word-split unquoted (:66), so a `*` in it would expand to file names.
+
+(B) Ticket 36
+- The switch: `posting` is read only from the call (:181) and is off by default. When on, it refuses before `build_task` (:184-185).
+- That ordering is not checked. test_switch_on (test_stage8_trigger.py:135-141) checks only that the folder does not exist. `build_task` writes nothing, so moving the refusal after it would still pass (read, not run).
+- Writing and network with the switch off: `FilePoster` writes only directly inside the named folder (:173-175). The check spies on `open` and on `socket.connect`.
+- The events are real stored records: `dipole:dip-19632-1696206142`, `peak:2023-10-02:535` (`PINNED_AT` to `tradeday:2023-10-02`), and a real calc-flow_peak row. There is no made-up event.
+- Things known only afterwards, outside `held_back`:
+  - The peak record (:93) holds `peak_side`, `high_eastern` and `bought_minus_sold_at_high`. These are known only once the high is confirmed. `held_back` names the missing moment the peak became known, but the task has no moment of its own.
+  - The CONTEXT text is the claims `context.build` picks (:131). Nothing checks whether a claim was drawn from the same trade day's results.
+
+**Open after this read**
+
+Builder 468:
+- test_stage8_trigger.py:135-141: break when `build_task` is entered with `posting=True`, e.g. by spying on `T.build_task`.
+- .github/workflows/ratchet_loop_dispatch.yml:66: refuse anything in `$COMMITS` that is not a commit id.
+
+Main session:
+- Whether a task for a LIVE decider may carry graph claims drawn from the same trade day's results. The code cannot tell which claims those are.
+- Which moment a "peak" task stands at.
+- Whether tools/ratchet/loop.py in replay mode opens the network on a runner (not read here).
+
+**Limits** (run-0465.json): 46 tool calls of 60 for the session. 0 graph writes, 0 sub-agents.
+
+**Tool calls by name:** Read 3, Bash 39, SubagentHandback 4.
