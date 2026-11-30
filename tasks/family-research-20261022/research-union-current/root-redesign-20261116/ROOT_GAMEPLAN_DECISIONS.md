@@ -10876,3 +10876,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   `FILES.md` listing each file: `root-rows-20231002` `3ee90fa`, `root-rows-20231003` `8d8eafc`, `root-rows-20231017` `90b3342`. TOLD TO HIM BEFORE HE LOOKS: THE 25 SHORTEST OF EACH
   DIRECTION LAST 0.002 TO 0.028 SECONDS (trades ended at once by the next fill), so their pictures are almost all lead-in; the 25 longest last 69 to 142
   seconds. Whether "short" should be taken somewhere other than the very shortest is his.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Need to clarify something, when we are doing research there's no knowing later issues. This is research. We absolutely
+  should be looking at how future events are made. We shluld be reverse engineering trades, running things back, etc. The only time
+  looking forward matters is knowing an event conclusion or beginning or whatever in advance without our data telling us, is when we
+  are doing real time runs or tests or running a trade day in paper trading or anything where we are simulating real trade
+  environments". DECIDED BY HIM, A STANDING RULE: IN RESEARCH NOTHING IS OFF LIMITS FOR BEING KNOWN LATER. Research reads how an event ended, works back from the result to what stood
+  before it, runs a trade backwards, and looks at every picture and table it makes. THE GUARD AGAINST KNOWING AHEAD APPLIES IN ONE PLACE ONLY: where a real trading
+  environment is simulated or run (a real-time run, a test, a paper run of a trade day, the deciders' feed): there nothing reaches a
+  decider before its timestamp. WHAT THIS CORRECTS, the main session's fault: it had told builder 463 not to read the shapes it drew and had held back
+  from reading them itself; and it had spoken of "afterwards" as if it limited the research. It does not: `afterwards/` is where files
+  sit so that the test's FEED never hands them over; the research reads all of it freely. WHAT STAYS, by his own earlier words: trade day
+  2023-10-18 unseen until he says (it is the test); a finding is read on another trade day before it is leaned on (refine, do not tune).
