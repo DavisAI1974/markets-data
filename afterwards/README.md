@@ -1,0 +1,12 @@
+# `afterwards/`: what is known only afterwards, kept with the daily files of trade day 2023-10-02 (placed 2026-11-30, thirty-sixth session)
+
+Greg, 2026-11-30: "afterwards subfolder"; "I just want to make sure that everything we've done is captured and that nothing is lost".
+
+Everything in this folder holds values that were NOT known at the tick they are lined up with (what a quote did next, how a move ended).
+The test's feed never reads this folder (Markets `tools/decider/feed_rows.py`, commit `afbe310`) and stops on such a file anywhere else.
+Nothing here is ever handed to a decider. PROVISIONAL AND GROSS.
+
+- `research-after/`: the columns added to the daily rows, one line a tick (`root.research_after`; the same files as branch `research-after-20231002`).
+- `research-steps/`: ticket 48's table, one line for each stored step line with everything in play at its tick and its afterwards columns (the same files as branch `research-steps-20231002`).
+- `research-read/`: the read of that table for the whole trade day (the same files as branch `research-read-20231002`).
+Each subfolder's own README says how it was made and from which commit.
