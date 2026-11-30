@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Builder run 489 (Sonnet): ticket 50, every research piece an entry of the options register
 
@@ -53,7 +53,7 @@ Pushed to `ccr-e06e2ba0-esr681`; tip is merge `5562c1f`. Two commits of mine: `1
 
 Tool calls by name: Bash 33, Read 12, Write 1, Edit 0, Grep 0, Glob 0; about 46 in all, counted by hand, so approximate (limit 130).
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Builder run 489 (Sonnet), second pass: reviewer 490's U1 to U8, ticket 50
 
@@ -85,7 +85,7 @@ Working copy `/home/user/wt/b489` and my scratch folders are removed. The `/home
 
 Tool calls by name: Bash 22, Read 1, Edit 0, Write 0.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Builder run 489 (Sonnet): W1, the registration of the 76 claims as one kept command
 
@@ -120,3 +120,51 @@ Then, from a Markets checkout with `closing_pieces.py` and `closing_options.py` 
 - I did not rerun the old 11 checks of `test_closing_options.py`; nothing under them changed.
 
 Tool calls by name: Bash 8, Read 0, Edit 0, Write 0.
+
+## Hand-back 4 of 4
+
+Builder run 489, held on the whole-record job. I have written nothing from the eleven inventories. Nothing is uncommitted and nothing is pushed.
+
+## What I had begun
+- **Worktree:** I made `/home/user/wt/b489` (branch `b489`) at `8bd9b21`, the branch tip. `git status --short` gives 0 lines. I left it in place because I stay on ticket 50.
+- **Reading:**
+  - Inventory 548 is read whole, lines 1 to 390, last line 390.
+  - Inventory 549 is read to line 431 of 548; the Read tool cut it off there.
+  - Inventories 550 to 558 are unread.
+  - Scout 488's inventory was read in the first pass.
+- **Not made:** no entry, no table line, no check and no code change from any of them.
+- **Plan so far:** a table keyed by run and label, and measure-style entries for the stored-column pieces. This is only my thinking, not a file.
+- **Earlier work:** the first pass and its follow-ups, `1838d8b`, `6fc6e95`, `5b0c762` and the W1 command commits `3185b77` and `b41a31b`, are pushed and already in the register and the real graph. The audit below covers them.
+
+## The 89 entries against the three sources (list of 32, agent building, what was found on 2026-11-30)
+I found nothing of the tastytrade sandbox in the 76 claims. `grep -c -i "tasty|sandbox|10-minute|25-minute|feed record|first run"` on `/home/user/out/b489/claims-ticket50-run489.json` gives 0. Nothing in `closing_options.py` or `closing_pieces.py` names the sandbox, a feed recording, "the first run with orders" or fills beside the market. These are the things that rest on something else or that you should look at:
+
+**A. The 64 rule entries (the list of 32): no outside source.**
+- They are made from the rule files by `closing_pieces.py:476-` (`register_rules`) and from `research_rules_pieces.pieces_table`.
+- The records beside them (`closing_pieces.py:453-474`, `RULE_ALL` and `RULE_RECORD`) cite decisions lines 11264, 11309-11310, 11313, 11358 and 11386. These are the 36th and 37th sessions, 2026-11-30.
+- Unread: each CL rule file's `source` and `evidence` fields link to `strategy-20261123-claude/VERSIONS.md` and `EVIDENCE.md`. The claims quote only the rule file's own specification lines (`_rule_quote`, `closing_pieces.py:~620`).
+
+**B. The 12 piece entries (found on 2026-11-30): sessions 35 to 37, with one dependence.**
+- Cited lines are 10604, 10847, 10850, 10895, 10990, 11004, 11009, 11013, 11016, 11307, 11390; all are the 35th, 36th or 37th session.
+- The counts beside pieces 16, 17, 19, 21, 22 and 23 are counts on the crypto-and-ng program's own trades. CLAUDE.md keeps those as observation only. The 36th and 37th sessions found them, so they fall under source (3), but name them as a dependence. They sit in the mechanisms at `closing_pieces.py:~255-345`.
+- The p8 checks use the program's own trades 36 and 1071 only for where a trade starts and its side (`test_closing_options.py:346-350`, `:401`).
+- The piece formulas come from `crypto_ng/tick.py` via `MADE` (`closing_pieces.py:56-57`). That is the formulas-only exception, not data.
+
+**C. The 13 (agent building and ticket 50's plan): three things to look at.**
+- **Run 9c738b13.** `picking_as_run_9c738b13` and `PICKING_IN_FORCE` name it (`closing_options.py:9-10, 29, 410-412`). I do not know whether that run was a tasty-sandbox run. The picking is Greg's and unchanged; the 20 percent give-back fraction it uses is the platform's own default, which I have not traced to a run.
+- **O2 give-back.** The O2 entries (`closing_options.py:339-344`, code `paper_execution.py:304-310`, `:431`) read `give_back.open_profit` and `highest_open_profit`. Those come from the paper venue's position and simulated fills, which is an execution assumption in the data.
+- **O4 and O5.** Their mechanism text (`closing_options.py:359-364`) reads "the research's TIMING (the fine price reversal)" and "the research's divergence read". This is the crypto-era dipole architecture split. They carry no counts; the counts, from the 34th session (decisions 10450-10453), are in the scout inventory only.
+- **decider_v2.** Its comments mention the research's "strong divergence" number and a crypto figure (`decider_v2.py:9, 194, 207`). That figure is not carried.
+
+**D. Checks.**
+- The existing `run` fixture (`test_closing_options.py:54-84`) runs the run program on the paper platform over 50 stored rows. It uses the decider-call plan named at `:22`.
+- The hold-call questions the checks read contain give-back readings from the paper venue's simulated position. This is not the tastytrade sandbox, but it is paper-engine output.
+- It is read by p2 to p6 (`:87-270`), by the p11 picking checks (`~:613-658`, 232 real hold calls) and by the separated close-versus-stay case.
+- Other new checks read stored rows and the stored rules-say table only.
+
+**E. The table (`closing_pieces.py:~565-610`) is not entries.**
+- Its FRL 1, 11 and 17 lines mention the crypto operator, the crypto divergence read and the crypto-and-ng program's own trades (`:594-599`).
+- Its line for piece 27 mentions the 30-second wait carried from the crypto work (`:586-587`).
+- The FRL items come from the further-research list, whose dates I did not check.
+
+Nothing is changed. Tool calls since the last hand-back: Bash 8, Read 2.
