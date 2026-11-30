@@ -10928,3 +10928,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
   of the smoothed price curve of 2026-11-23 is not repeated); a stretch with no value breaks the line; the reads themselves stay in the
   table. The drawing only: nothing stored changes. Sent to builder 463 by message, the same run. NOT ANSWERED BY HIM, so not done: the picture of the July kind (the
   mean of a group's trades).
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Don't bring in July. I was just using the graph as context". DECIDED BY HIM: THE JULY PICTURE IS NOT BROUGHT IN: no mean line of a group, no span of
+  45 and 60 seconds, nothing of its layout. It was named by him as context for how a line graph looks. Not offered again. What stands: each
+  trade its own picture, one unbroken curved line through its reads.
