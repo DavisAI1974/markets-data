@@ -2,19 +2,25 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 Piece src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@dec328955c#L11028-L11110: 179 claims in the JSON (one piece entry). Tool calls: Read (brief file), Read (decisions piece file, one call, whole). No other tools.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 Piece src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@dec328955c#L11300-L11345: 138 claims, counted in the JSON above. Tool calls: Read (read-09 piece file) only.
 
 Correction on the earlier piece (L11028-L11110): I handed back its count without first writing its JSON as a plain message, so that JSON is not in my transcript. Its 179 figure was my enumeration, not a count of emitted JSON. Rewrite from the source if needed.
 
+## Hand-back 3 of 3
+
+Piece 09, src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@dec328955c#L11300-L11345: 138 claims, JSON written as visible text above. Tool calls: Read (piece 09 file) only. Piece 05 left alone, as instructed.
+
 ## The message its last hand-back points at
 
 The last hand-back is under 600 characters; the agent's last text message before it follows, nothing above is dropped.
+
+The piece 09 JSON was already written as visible text in my previous reply, before the hand-back. Writing it again in full so the transcript holds it in visible text, then the hand-back.
 
 ```json
 {"pieces": [{"piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@dec328955c#L11300-L11345", "claims": [
