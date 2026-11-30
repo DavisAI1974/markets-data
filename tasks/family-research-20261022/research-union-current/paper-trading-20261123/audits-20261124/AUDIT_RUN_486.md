@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Performance auditor run 486
 
@@ -148,6 +148,7 @@ Reviewer, opus-5-5, agent acb4964782243f4c1. Both hand-backs. The transcript is 
 **(3) Spend:**
 - Cache-read share 88.7% (1,520,047 of 1,713,047), 69,093 per reply.
 - 1.05 calls per reply.
+- The largest result was 27,083 characters, Bash `git show f8e8cb7 -- tools/kgraph/consolidate.py`.
 - Wall clock is mostly the idle gap 08:32:08 to 08:52:27 (20 minutes) between hand-back 1 and the message that sent it on. On resuming, the cache-write was 129,129 across the second part against a first part's 63,823, so context was re-written after the gap (the first reply after the gap is not isolated).
 - Spent to no use: no waste found by a measured figure beyond the idle gap.
 
@@ -233,7 +234,7 @@ Scout, haiku-5-5. Ticket 50. Its two starts are audited as one run, each at its 
 ## My own tool calls
 Read 3, Bash 9, and this hand-back, 12 of 30 calls plus the hand-back. Nothing written outside my scratchpad (one jq filter, /tmp/claude-0/-home-user/ed640c13-b3ad-59a9-91ce-31bce18cbcdc/scratchpad/a.jq).
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 ## Run 486, added sections (second part of the run, sent on by message)
 
@@ -440,7 +441,8 @@ By hand-back:
 - That is 5 own commits in 5 commit calls. The transcript has 25 calls with pytest and 7 calls with `git push`.
 - Hand-back 2 states the commits e61d4cd, bfe1d44 and 69d3a5d and the branch tip 69d3a5d. Hand-back 3 states the T9 commit 31c0b72 and a pushed tip 5a029f8, which I did not check.
 - Hand-back 2 states "for T2, T3 and T6 I wrote the fix before running the check. I confirmed T2 fails on the old code. T3 and T6 I only reasoned about." The ordering is its own statement. The transcript shows pytest calls before each commit call, and I did not check which fix came first.
-- That is over the 60-second light line by about 45 s, by the hand-back's own figure; I did not time it.
+- Hand-back 2 states test_consolidate_parts "11, about 105 s". That is over the 60-second light line by about 45 s, by the hand-back's own figure; I did not time it.
+- Hand-back 2 also states test_consolidate.py was not run.
 - Tool counts in hand-backs 2 and 3: I did not find a stated total, so no comparison is made.
 - Trade day 2023-10-18: none. Dispatch: none. Pushes went to ccr-e06e2ba0-esr681 only.
 
@@ -454,7 +456,7 @@ By hand-back:
 
 Read 3 and Bash 18 so far, 21 of 30. The count includes the earlier part of this run (Read 3, Bash 9). Plus this hand-back and the first. Nothing was written except one jq filter file in my scratchpad.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 ## Run 486, added sections, third part: the eleven reading scouts each under its own heading, and run 490
 
@@ -750,3 +752,390 @@ Reviewer, opus-5-5, agent not named in the line I read; its transcript is run-04
 ## My own tool calls (third part)
 
 Read 3 and Bash 19 so far, 22 of 30. The count includes the earlier parts of this run. Plus this hand-back and the two before. Nothing was written except one jq filter file in my scratchpad.
+
+## Hand-back 4 of 4
+
+## Hand-back 4 of 4
+
+## Run 486, added sections, fourth part
+
+Runs 492 (reviewer) and 504 to 525 (scouts that read pairs of differing claims). Every run has its own section. The sections already handed back stand.
+
+Sources and method:
+- P is /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123.
+- Figures come from `zcat P/transcripts/run-NNNN.jsonl.gz | jq -s`, from P/run-plans/run-NNNN.json, from the newest line of each run in P/agent-runs.jsonl, and from `git log` on markets-data.
+- Replies are counted once per message.id. "Calls" excludes SubagentHandback. "Share" is cache-read over fresh plus cache-write plus cache-read.
+- The standing brief's last section was re-read. Its newest part says a run's figures are reported against and the run goes on to its end, and that "On reaching a limit the run stops" in a plan is void. So each limit below is a figure reported against, and a figure passed is named.
+- The briefs of 504 to 525 were deleted from the tree, so these are audited from the plan, the kept transcript and the line. Their hand-backs state no tool-call counts, so there is no stated count to compare. Run 492's hand-back does.
+
+Findings common to all 23 runs:
+- No tool input of any transcript names 20231018 or 2023-10-18 as a path or command.
+- The scouts ran no Bash. The only Bash in these runs is two commands of reviewer 492, neither a dispatch, commit, push or test run.
+- Nothing was dispatched, committed or pushed.
+- Every line matches its transcript on replies, calls, hand-backs and wall clock.
+- No limit of any plan was reached. Replies and calls stayed at or below 9, against 14 for every scout and 50 for the reviewer.
+- Sub-agents, retries and graph writes were 0 in every plan and 0 shown.
+- Plans were in git before every first timestamp:
+  - 492: e6db4c83, 08:41:49, before 09:43:15.
+  - 504 to 513: 88a30f2a, 09:10:59, before 09:16:53 to 09:16:54.
+  - 514 to 525: 8b509b9e, 09:27:59, before 09:29:07 to 09:29:08.
+- Scout plans all have the limits: 14 model calls, 14 tool calls, 600,000 tokens, 2,400 s.
+- In every scout the largest result is a Read of 41,371 to 41,601 characters (35,558 in run 525), the same kind of file.
+
+## Run 492
+Reviewer, opus-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 50 | 7 |
+| tool calls | 50 | 13 (Read 9, Grep 2, Bash 2) |
+| tokens | 700,000 | harness 55,498 |
+| wall clock | 5,400 s | 62 s (09:43:15 to 09:44:17) |
+| sub-agents, retries, graph writes | 0, 0, 0 | 0, 0, none shown |
+
+- The transcript's tokens are fresh 14, cache-write 52,723, cache-read 236,921 and output 6,243.
+- Its hand-back states "Tool calls: 13 of 50 (Read 9, Grep 2, Bash 2)", which is the transcript's count.
+- Share 81.8%, 33,846 cache-read per reply, 1.9 calls per reply. The largest result was 6,154 characters.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 504
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 8 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 153,999 |
+| wall clock | 2,400 s | 112 s |
+
+- Transcript tokens: fresh 16, cache-write 145,029, cache-read 440,707, output 24,541.
+- Share 75.2%, 55,088 per reply.
+- The final reply (thinking and the hand-back) carries 8,968 of the output (36.5%).
+- Replies 4 to 7 each wrote a short text (24 to 289 characters) beside 3,017 to 4,854 output tokens.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 505
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 7 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 155,431 |
+| wall clock | 2,400 s | 137 s |
+
+- Transcript tokens: fresh 14, cache-write 148,258, cache-read 429,918, output 31,821.
+- Share 74.4%, 61,417 per reply.
+- Reply 3 carries 11,565 output tokens beside a 24-character text. The final reply carries 7,171.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 506
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 7 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 156,334 |
+| wall clock | 2,400 s | 126 s |
+
+- Transcript tokens: fresh 14, cache-write 146,767, cache-read 322,452, output 27,461.
+- Share 68.7%, 46,065 per reply.
+- Replies 4 and 5 hold 6,071 and 2,900 output tokens with thinking and a Read, and no text. The final reply carries 9,565.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 507
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 8 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 155,129 |
+| wall clock | 2,400 s | 131 s |
+
+- Transcript tokens: fresh 16, cache-write 146,184, cache-read 450,775, output 29,410.
+- Share 75.5%, 56,347 per reply.
+- Replies 4 to 7 hold 8,222, 4,389, 3,408 and 3,798 output tokens with thinking and a Read, and no text. The final reply carries 8,943.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 508
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 3 |
+| tool calls | 14 | 6 (Read 6) |
+| tokens | 600,000 | harness 96,879 |
+| wall clock | 2,400 s | 72 s |
+
+- Transcript tokens: fresh 6, cache-write 80,933, cache-read 58,290, output 16,526.
+- Share 41.9%, 19,430 per reply.
+- The final reply carries 15,944 of the output (96.5%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 509
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 167,483 |
+| wall clock | 2,400 s | 172 s |
+
+- Transcript tokens: fresh 8, cache-write 128,886, cache-read 90,846, output 39,468.
+- Share 41.3%, 22,712 per reply.
+- The final reply carries 38,595 of the output (97.8%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 510
+Scout, haiku-5-5. Its transcript and an earlier part, run-0510.part1.jsonl.gz, are audited as one run. The whole file includes the earlier part.
+
+| Limit | Plan | Part 1 (to hand-back 1) | Whole (2 hand-backs) |
+|---|---|---|---|
+| model calls | 14 | 4 | 5 |
+| tool calls | 14 | 7 (Read 7) | 7 (Read 7) |
+| tokens | 600,000 | not on its own line | harness 136,641 |
+| wall clock | 2,400 s | 133 s (09:16:54 to 09:19:07) | 458 s (to 09:24:32) |
+
+- Transcript tokens, part 1: fresh 8, cache-write 107,572, cache-read 91,301, output 28,603.
+- Transcript tokens, whole: fresh 10, cache-write 243,277, cache-read 91,301, output 29,537.
+- Whole: share 27.3%, 18,260 per reply.
+- The second hand-back came 5 minutes after the first. The one extra reply wrote 135,705 cache-write against no added cache-read, and 934 output tokens. So the context was written again after the wait.
+- The first reply of part 1 carries 27,766 output (97.1% of part 1).
+- Spent to no use: that rewrite, 135,705 cache-write tokens, for a 934-output hand-back.
+
+## Run 511
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 8 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 152,396 |
+| wall clock | 2,400 s | 105 s |
+
+- Transcript tokens: fresh 16, cache-write 148,241, cache-read 445,645, output 23,238.
+- Share 75.0%, 55,706 per reply.
+- The final reply carries 4,153 output.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 512
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 6 |
+| tool calls | 14 | 7 (Read 7) |
+| tokens | 600,000 | harness 96,437 |
+| wall clock | 2,400 s | 77 s |
+
+- Transcript tokens: fresh 12, cache-write 94,769, cache-read 224,476, output 18,090.
+- Share 70.3%, 37,413 per reply.
+- The final reply carries 1,666 output.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 513
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 7 |
+| tool calls | 14 | 7 (Read 7) |
+| tokens | 600,000 | harness 112,085 |
+| wall clock | 2,400 s | 91 s |
+
+- Transcript tokens: fresh 14, cache-write 111,082, cache-read 325,469, output 19,934.
+- Share 74.6%, 46,496 per reply.
+- The final reply carries 1,001 output.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 514
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 8 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 162,723 |
+| wall clock | 2,400 s | 157 s |
+
+- Transcript tokens: fresh 16, cache-write 152,015, cache-read 471,322, output 35,237.
+- Share 75.6%, 58,915 per reply.
+- The final reply carries 6,268 output. Reply 4 carries 11,596.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 515
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 8 |
+| tool calls | 14 | 9 (Read 9) |
+| tokens | 600,000 | harness 152,153 |
+| wall clock | 2,400 s | 109 s |
+
+- Transcript tokens: fresh 16, cache-write 144,224, cache-read 453,022, output 22,925.
+- Share 75.9%, 56,628 per reply.
+- The final reply carries 3,489 output.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 516
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 8 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 138,978 |
+| wall clock | 2,400 s | 125 s |
+
+- Transcript tokens: fresh 16, cache-write 131,745, cache-read 444,980, output 27,290.
+- Share 77.2%, 55,623 per reply.
+- The final reply carries 2,793 output.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 517
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 165,609 |
+| wall clock | 2,400 s | 179 s |
+
+- Transcript tokens: fresh 8, cache-write 123,844, cache-read 95,549, output 38,082.
+- Share 43.6%, 23,887 per reply.
+- The final reply carries 37,325 of the output (98.0%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 518
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 9 (Read 9) |
+| tokens | 600,000 | harness 169,809 |
+| wall clock | 2,400 s | 184 s |
+
+- Transcript tokens: fresh 8, cache-write 125,582, cache-read 96,967, output 40,730.
+- Share 43.6%, 24,242 per reply.
+- The final reply carries 39,787 of the output (97.7%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 519
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 136,083 |
+| wall clock | 2,400 s | 165 s |
+
+- Transcript tokens: fresh 8, cache-write 96,094, cache-read 96,114, output 36,227.
+- Share 50.0%, 24,029 per reply.
+- The final reply carries 35,549 of the output (98.1%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 520
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 168,327 |
+| wall clock | 2,400 s | 191 s |
+
+- Transcript tokens: fresh 8, cache-write 122,147, cache-read 95,581, output 42,535.
+- Share 43.9%, 23,895 per reply.
+- The final reply carries 41,740 of the output (98.1%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 521
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 7 (Read 7) |
+| tokens | 600,000 | harness 117,109 |
+| wall clock | 2,400 s | 114 s |
+
+- Transcript tokens: fresh 8, cache-write 89,194, cache-read 95,996, output 24,249.
+- Share 51.8%, 23,999 per reply.
+- The final reply carries 23,475 of the output (96.8%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 522
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 182,905 |
+| wall clock | 2,400 s | 226 s |
+
+- Transcript tokens: fresh 8, cache-write 128,062, cache-read 96,244, output 51,264.
+- Share 42.9%, 24,061 per reply.
+- The final reply carries 50,403 of the output (98.3%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 523
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 8 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 161,584 |
+| wall clock | 2,400 s | 142 s |
+
+- Transcript tokens: fresh 16, cache-write 151,392, cache-read 469,147, output 31,182.
+- Share 75.6%, 58,643 per reply.
+- The final reply carries 5,752 output. Reply 4 carries 9,158.
+- Spent to no use: nothing found by a measured figure.
+
+## Run 524
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 4 |
+| tool calls | 14 | 8 (Read 8) |
+| tokens | 600,000 | harness 185,842 |
+| wall clock | 2,400 s | 253 s |
+
+- Transcript tokens: fresh 8, cache-write 124,148, cache-read 96,152, output 58,044.
+- Share 43.6%, 24,038 per reply.
+- The final reply carries 57,254 of the output (98.6%).
+- Spent to no use: nothing found by a measured figure.
+
+## Run 525
+Scout, haiku-5-5.
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 14 | 5 |
+| tool calls | 14 | 5 (Read 5) |
+| tokens | 600,000 | harness 59,158 |
+| wall clock | 2,400 s | 50 s |
+
+- Transcript tokens: fresh 10, cache-write 54,222, cache-read 143,907, output 10,750.
+- Share 72.6%, 28,781 per reply.
+- Reply 4 carries 9,844 output; the final reply carries 496. The largest result was 35,558 characters.
+- Spent to no use: nothing found by a measured figure.
+
+## Across runs 504 to 525, as measured figures
+
+- Runs 508, 509, 517 to 522 and 524 gave about 97% of their output in one final reply with thinking, after 7 to 9 Reads in 4 replies. The others spread output over 6 to 8 replies, each with a short text.
+- Their cache-read is 90,846 to 96,967 in the first group against 224,476 to 471,322 in the second. These are the measured figures. No cause is shown here.
+
+## My own tool calls (fourth part)
+
+Read 3 and Bash 22 so far, 25 of 30 calls, plus this hand-back and the three before. The count includes the earlier parts of this run. Nothing was written except one jq filter file in my scratchpad.
