@@ -11025,3 +11025,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   seconds, ticks, tape trades), and each piece of a combined strategy is read in the measure that suits it. A finding that holds in one measure and not in another is said
   so, measure by measure, the way it is said cell by cell. Today's case behind it: length in seconds gave the 20-second line's side the credit that length in ticks
   gave to the dipole's side and to the tape's speed.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "And we can use both time measurements if they add accuracy being used together". TRIED AT ONCE (the main session; a scratch read; every trade; at 100, 200 and 400
+  ticks after its start, the trades still open put in three equal groups by HOW MANY SECONDS those ticks took: fast, middle, slow tape; ended before twice the mark / still open):
+  THE TWO TOGETHER DO ADD. At 200 ticks: FAST 58 / 97, 47 / 120, 48 / 100 (ups; 2023-10-02, -03, -17) and 52 / 113, 58 / 116, 46 / 107 (downs): about two in three go on. SLOW 104 / 51, 105 / 62, 93 / 55 and
+  114 / 51, 121 / 53, 109 / 44: about two in three end. At 400 ticks: fast 31 / 47, 49 / 40, 32 / 48 and 50 / 36, 35 / 56, 30 / 49; slow 63 / 15, 74 / 15, 62 / 18 and 73 / 13, 70 / 21, 63 / 16. WITH THE LINE'S
+  SIDE AT THE MARK AS WELL, at 200 ticks: line with the trade on a fast tape 32 / 62, 23 / 78, 27 / 59 and 24 / 74, 32 / 69, 16 / 57; line against the trade on a slow tape 41 / 17, 51 / 25, 33 / 11 and
+  61 / 14, 66 / 19, 58 / 15. So ticks, seconds and the line together move the count from about even to about seven in ten either way, on the three trade days and both
+  directions. THE CAUTION SAID WITH IT: the stored program ends a trade by a wait counted in SECONDS (30), so on a slow tape its trades end after fewer ticks by its own rule; the
+  reading that is not circular is against what the quote did. OWED AS A BUILDER'S POINT on ticket 48 (not yet sent): the readings made WHILE a trade is open, at tick marks after its
+  start (the line's and the dipole's side at the mark, the seconds the ticks took), as kept pieces with checks, laid against the quote's own result as well.
