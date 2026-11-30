@@ -11092,3 +11092,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   a gap in the quote, which the words do not say. (The builder read these and did not measure them.) Also said: the 17 rule files changed, so a new run's record of rule
   versions will differ from run `9c738b13`'s. THE SECOND RUN OF HIS GO (what each of the 32 rules says at every tick of the three research trade days) is queued to start the moment the whole-trade-day
   chain ends (`/home/user/h/rules_say_chain.sh`), one trade day at a time.
+- BUILDER 463'S COMBINING PROGRAM IS BACK (P13a to P13f; Markets `3083702`, `68e74fd`, `c037782`, merge `c1853fd`; `tools/decider/research_combine.py`, `research_rules32.py`; 14 checks by its count, the main session's own run of
+  them owed when the machine is free; the main session's scratch figures came out the same from the kept program, with two things it had to match: a third holds n//3 trades at each end, and the
+  early movement is over the read standing at the start plus the ten after it). The three trade days run for nine bases each, each with the other two trade days' order laid; outputs under
+  `/home/user/out/combine/<day>/`, for `afterwards/combine/`. WHAT IT SAW, AND IT CORRECTS THE MAIN SESSION'S EARLIER READINGS, by ticks first: (1) "THE 20-SECOND LINE AGAINST THE TRADE GOES WITH LASTING" HOLDS IN SECONDS AND NOT IN
+  TICKS: in seconds on all three trade days and both directions; in ticks the ups hold only on 2023-10-02 and the downs on none; in tape trades the ups hold only on 2023-10-17 (2023-10-02, ups, by ticks,
+  shortest | middle | longest: line against 127 | 119 | 143, line with 151 | 162 | 150). (2) THE EARLY MOVEMENT TURNS OVER WITH THE MEASURE: inside "line and dipole both against", by seconds moving goes with the
+  longest (17 | 29 | 47), by ticks CALM goes with the longest (calm 21 | 28 | 73, moving 46 | 28 | 19); inside the tape-speed groups the tick and tape-trade effects do not stand (0 or 1 of 3):
+  the early movement behaves as the tape's speed. (3) THE DIPOLE'S SIDE HOLDS on the exceptions (the line against yet the trade short: dipole against 82, with 26; the line with yet the trade long: dipole
+  against 45, with 88; 2023-10-02, ups, seconds; the other trade days alike). (4) THE 32 LIST FIRST: a list of every term the 32 rules read (246 lines; the 15 CX rules from their conditions, the 17 CL rules from
+  their words, most of those "no stored reading"; the CX rules' whole opening condition worked by the platform's own function on a tick pair). BY TICKS, THE PIECES IN THE FIRST FIVE ON ALL THREE TRADE DAYS: the two
+  quote-run direction words (which way each best quote's run is going) for the ups; with CX03 (the re-entry upward after a pullback: dipole above zero, the exhaustion line from zero or below to
+  above, a buyer at the offer) for the downs, moving 176 of 292 exceptions on 2023-10-02; for the pair base also CX04 (its mirror). By seconds: the dipole's side, with CX14 (ups) and CX13 (downs).
+  (5) STILL UNEXPLAINED after the best second piece, by ticks: ups 55, 53 and 20 of 277, 297 and 264 exceptions; downs 63 and 24 of 292 and 271 (2023-10-03's downs show none left only because
+  the base has no lean there: an artefact, said so). (6) Columns that name the time of day rank high and are clock stand-ins. P14 WAS SENT TO IT BY MESSAGE AT ONCE, the same run, with three things from
+  this looking: time-naming columns set aside by name; a constant reading not counted as moving all; the bases to push on are the dipole's side, with the quote-run direction words, with CX03 and
+  CX04, each laid against the QUOTE'S own result.

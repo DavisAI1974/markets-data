@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 4
+## Hand-back 1 of 5
 
 # Builder run 463 (Sonnet): tickets 48 and 50, many columns together laid on the daily files
 
@@ -68,7 +68,7 @@ My working copy `/home/user/wt/b463` is removed. Scratch outputs are removed too
 
 **Tool calls:** about 35 in total. Bash 22, Write 2, Read 7, Grep 0, Edit 0, SubagentHandback 1.
 
-## Hand-back 2 of 4
+## Hand-back 2 of 5
 
 # Builder run 463 (Sonnet): tickets 48 and 50, P9 and P10 on the many-columns-together program
 
@@ -113,7 +113,7 @@ python3 -m tools.decider.research_sheet 20231002 --rows /home/user/out/rows/2023
 
 Tool calls: about 24. Bash 17, Edit 0, Write 0, Read 0, Grep 0, SubagentHandback 1 (the rest were waits on background runs).
 
-## Hand-back 3 of 4
+## Hand-back 3 of 5
 
 # Builder run 463 (Sonnet): ticket 48, P11 exhaustion line shapes in four groups
 
@@ -168,7 +168,7 @@ The receipt records trades that ended at no tick and so have no end price: 99, 1
 
 Tool calls: about 14. Bash 8, Write 2, Read 2, Edit 0, SubagentHandback 1 (plus background-wait checks).
 
-## Hand-back 4 of 4
+## Hand-back 4 of 5
 
 # Builder run 463 (Sonnet): ticket 48, P12 (hump frame, twelve groups, curved pictures)
 
@@ -205,3 +205,52 @@ I looked at the counts, and at three pictures myself (2023-10-02 trades 13, 249 
 **Open:** the picture lists and counts rest on my own combination rule, and I have not looked at every picture.
 
 Tool calls: about 20.
+
+## Hand-back 5 of 5
+
+# Builder run 463 (Sonnet): ticket 48, P13 combining findings (a to f)
+
+Working copy removed. Pushed to `ccr-62a68894-8lp7y6`: `3083702` (P13a to P13e), `68e74fd` (early movement, tape speed, length counted three ways), and the P13f commit (merged into `c1853fd`). Files are `tools/decider/research_combine.py` and `research_rules32.py`, plus `research_sheet.py` (one added option, `positions=`) and `tests/agent_program/test_research_combine.py`. 14 checks pass in 40 s. The three trade days are run for 9 bases each, with `--lay-order` from the other two, into `/home/user/out/combine/<day>/`. One run takes about 9 s and 2.4 GB.
+
+**Red seen first**
+- P13: `ImportError: cannot import name 'research_combine'`. P13a to P13c came out the same on the first run.
+- Third rule: the first third rule gave 157|125|78 where 156|126|78 was quoted. The shortest and longest hold n//3 each, and the middle takes the rest.
+- Early movement, tape speed, tape trades: `AttributeError: no attribute 'early_name'` and `KeyError: 'length_tape_trades'`.
+- The early movement matched the scratch figures only with K+1 reads, meaning the read standing at the start plus the K after it.
+- Ticks: red on `KeyError`, then green. The scratch figures come out the same: 91|95|120 ticks, 91|94|121 tape trades, 82|103|121 seconds, and 121|120|110 ticks with 142|121|88 seconds.
+- P13f: its checks were written after the code, so not red first. Instead I broke the list's best-bid mapping and the ten-tick check failed (`('CX02', 'q.bid < p.bid')`). The first version passed even under that break, so I rebuilt it on ticks where the quotes moved.
+
+**What P13f is.** The list `the-32-list-readings.csv` has all 32 rules and 246 term lines. The 15 CX rules are listed from their JSON conditions. The 17 CL rules are listed from their specification text, and most of their terms say "no stored reading" with the reason. The platform's `rulebook.confirmation` is called for the 15 CX rules on each trade-start tick and the tick before it. This is a tick pair, not the platform's print pair, and the list says so. The CL rules need the engine's state and get no reading. `pieces-<day>.csv` and the two-block order output are written.
+
+**Looking, by ticks first**
+1. **Does line against the trade go with lasting?**
+   - Counted in seconds it holds on all three days in both directions. In ticks and tape trades it is flat or reversed: in ticks, ups hold only on 2023-10-02, and downs hold on none of the three days.
+   - In tape trades, ups hold only on 2023-10-17 (and are flat on 2023-10-02).
+   - Example, 2023-10-02 ups, shortest|middle|longest: ticks, other 127|119|143 against own 151|162|150.
+   - Inside the three tape-speed groups it holds in at most 1 of 3 (by ticks and tape trades), against 3 of 3 by seconds on 2023-10-02.
+2. **Does early movement add to "line and dipole both against"?** It does, but the direction flips with the length.
+   - Seconds: moving goes with longest on all three days, both directions (2023-10-02 ups: calm 32|44|46, moving 17|29|47).
+   - Ticks and tape trades: calm goes with longest and moving with shortest (2023-10-02 ups by ticks: calm 21|28|73, moving 46|28|19).
+3. **Does either go away once tape speed is a piece?** The seconds effects mostly survive within speed groups: 3 of 3 groups for the line on 2023-10-02 and 2023-10-03 ups, and 2 of 3 for the early movement. The tick and tape-trade effects do not survive, at 0 or 1 of 3. The early movement behaves like a tape-speed stand-in.
+4. **Dipole on the exceptions** (seconds; "other-short" and "own-long" are the two kinds of exception).
+   - 2023-10-02 ups: other-short, dipole other 82, own 26, none 3; own-long, dipole other 45, own 88, none 3.
+   - 2023-10-03 ups: other-short 73/31/4; own-long 51/83/3.
+   - 2023-10-17 ups: other-short 58/36/1; own-long 43/78/4.
+   - Downs are alike. When the dipole is "own" the line-against finding goes flat (2023-10-02 other,own: 26|24).
+5. **First five on all three days** (readings that are in the first five on every trade day).
+   - By ticks, base exhaustion: ups, the two quote-run direction words (`calc-quote_runs.bid_run_direction` and `ask_run_direction`: which way each best quote's run is going). Downs, none.
+   - By seconds: `calc-research_columns.dipole_60s` (the 60-second dipole line's side) is there on both directions, with CX14 on ups and CX13 on downs.
+   - I read none of these as a cause.
+6. **32 list that fill gaps on all three days.**
+   - By ticks, base exhaustion: ups have `bid_run_direction` and `ask_run_direction` moving about 170 of 277 exceptions on 2023-10-02. Downs have the quote-run words plus CX03, which moves 176 of 292 there.
+   - The two-line pair base's best pieces on all three days include CX03, CX04 and the quote-run words.
+7. **Unexplained after the best second piece** (ticks, 2023-10-02/03/17): ups 55, 53, 20 of 277, 297, 264; downs 63, 0, 24 of 292, 333, 271. The 0 for downs on 2023-10-03 is the constant-reading artefact in the next caveat, so ignore it. By seconds: ups 93, 85, 105; downs 88, 114, 118. After the best third (pair base, ticks): ups 85, 86, 71; downs 94, 50, 65.
+
+**Caveat.** Where the stated rule contradicts the counts (the tick and tape-trade downs), any constant reading moves "all" exceptions (moved = exceptions). Treat those as artefacts, not explanations.
+
+**Open**
+- The time-of-day columns (`rows.x05_x07_grid_hour_utc` and similar) often rank high. I read them as clock stand-ins.
+- The platform's CL rules have no one-tick reading.
+- Early reads K=10 and the three lengths are named in the receipt.
+
+Tool calls: about 40.
