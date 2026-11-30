@@ -22,4 +22,14 @@
 | 490 | reviewer | 50 | NOT STARTED (after builder 489) | |
 | 491 | builder | 20 | a867d25c5a3f37336 | |
 | 492 | reviewer | 20 | NOT STARTED | |
-| 493 to 503 | reading scouts | 28 (decisions file lines 6153 to 10400, 31 pieces) | written below when started | |
+| 493 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0493.json) | a58bee0e45abfff2d | |
+| 494 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0494.json) | ae33c161f1a7e0ba1 | |
+| 495 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0495.json) | aace617c83cc8a26c | |
+| 496 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0496.json) | a6f801477ec517673 | |
+| 497 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0497.json) | a43ca3660c11f4038 | |
+| 498 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0498.json) | a093c2c3dedff0755 | |
+| 499 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0499.json) | a39379cc92d113f71 | |
+| 500 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0500.json) | abc6715412ccc1d11 | |
+| 501 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0501.json) | a94bd1b6067796ef9 | |
+| 502 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0502.json) | ab349f15b14a63add | |
+| 503 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0503.json) | aae660b81b1a869bd | |

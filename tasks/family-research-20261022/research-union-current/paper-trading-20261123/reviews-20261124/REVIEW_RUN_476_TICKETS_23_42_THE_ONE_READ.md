@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Reviewer run 476 (Opus): tickets 23 and 42, the one read
 
@@ -57,7 +57,7 @@ Tool calls: Read 4, Grep 1, Bash 9. That is 14 against the limit of 50. Wall clo
 
 Files: /home/user/out/briefs/run-0476.md; /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/builder-20261124/BUILDER_RUN_475_TICKETS_23_42_THE_LOOPS_CONTROL_FILES_THE_GATE_IN_A_PACED_RUN_AND_THE_PATH_OF_AN_ANSWER.md. My worktree /home/user/wt/r476 and the scratch clone are removed.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Reviewer run 476 (Opus): ticket 42, the one read of P9 to P13
 
@@ -102,3 +102,42 @@ Tool calls for this read: Bash 8, by name. The earlier read used Read 4, Grep 1,
   - The paced proof through run.py needs a real run.
   - 360 minutes against the 5.75 h limit plus decider waits.
 - **What code cannot hold:** branch protection on the trunk against `contents: write`.
+
+## Hand-back 3 of 3
+
+# Reviewer run 476 (Opus): ticket 42, the read of builder 475's pass on R1 to R6
+
+Tool calls for this read: Bash 4. I ran no check files and dispatched nothing.
+
+**R1: met as written, but the token can still be read.** Workflow line numbers below are the diff lines of `git show 39bc0fa`.
+- **Permission on the one job only:** yes. The workflow has `permissions: {}` (:25) and the job has `contents: write` (:29-30).
+- **Token in any other step:** no. The run step's `env` (:80-85) has no token.
+- **The run step can read the carrier's process:**
+  - The carrier subshell is forked from the step shell, and that shell was started with `GITHUB_TOKEN` in its environment. `unset` at :60 does not change `/proc/<pid>/environ`, so until `exec python` (:71) runs, that file still shows the raw token.
+  - After `exec`, python and every git child it starts hold `GIT_CONFIG_VALUE_0` (:59), which is base64 of `x-access-token:<token>`.
+  - The run step (:86-101) runs as the same user on the same runner, and its pid file is at `$RUNNER_TEMP/carrier.pid` (:77). So the run's python can read `/proc/$(cat carrier.pid)/environ` and decode the token.
+  - The token is on no command line: printf is a bash builtin (:54). It is in no URL (:73) and no git config file. `::add-mask::` (:55) keeps it out of log lines.
+- **Does `permission_violations` test what it says:** only partly.
+  - It reads the file's text only, so it cannot see the environment inheritance above.
+  - It lets through any line holding `| base64` (test file, diff :38). `echo "$GITHUB_TOKEN" | base64` printed to the log would pass.
+
+**R2: met.** The `until` loop ends on the `run-exited` marker (:63-67), and the EXIT trap writes it (:90). The final wait (:101) is bounded by `--stop-after-s` and `timeout-minutes: 360`. One edge: if the run step is skipped, nothing writes the marker and the carrier loops until the runner cleans it up at job end.
+
+**R3: met.** The head comment states the Pushover requirement (:11-13), and the head test asserts those words.
+
+**R4: met.** In mailbox_git.py, the refused branch returns `[]` before any copy, add, commit or push (diff :113-116). Questions pushed in earlier passes, before the journal diverged, stay on the branch.
+
+**R5: not met for the folder.**
+- The raise is gone: answers.py (2a287d7) catches the OSError, writes the reason to the journal and keeps the answer "none".
+- But closed.json is missing after a failed write, or it is a directory in the check's own case. mailbox_git.py:179 tests `CLOSED.is_file()`, so a later answer is placed and listed under `answers_placed` as if answered in time.
+- No check covers a late answer after a failed closed.json write.
+
+**R6: met.** test_paced_gate.py:22 defaults to the link.
+
+## Open after this read
+- **For the builder:**
+  - Workflow :59-60 and :77: the run step can read the token from the carrier's process. A fix needs the carrier's credential out of reach of the run's user.
+  - mailbox_git.py:179: a late answer after a failed closed.json write is listed as on time.
+  - test_paced_mailbox_workflow.py, `permission_violations` (diff :38): the `| base64` exemption.
+- **For the main session:** the token decision, the Pushover keys and the first dispatch are Greg's.
+- **What code cannot hold:** separating processes of the same user on one GitHub runner. Only a separate job or runner holds that.
