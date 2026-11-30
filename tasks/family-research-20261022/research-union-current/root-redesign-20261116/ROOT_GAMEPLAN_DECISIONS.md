@@ -11060,3 +11060,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   says what each of the 32 rules says at every tick, as columns lined up with the daily rows. NOTHING A RULE DOES IS CHANGED. HIS GO IS STILL NEEDED, by his standing hold, for the two runs
   the builder does not make: the file-driven rules' signals laid over the whole half hour beside the kept journal of run `9c738b13` (the proof they are the same), and the
   rules' sayings made for the three research trade days.
+- HIS GO (Greg, 2026-11-30, thirty-sixth session), to the two runs put to him: "Go both". GIVEN: (1) the file-driven rules' signals laid over the whole half hour (trade day 2023-10-02, 18:30 to 19:00 Eastern) beside
+  the kept journal of run `9c738b13`, signal by signal, no order, fill, trade or paper run; (2) what each of the 32 rules says at every tick of the three research trade days
+  (819,783, 878,671 and 845,246 ticks), stored files only, as columns lined up with the daily rows. Both are the main session's, made when builder 464 has handed back P5 with its
+  checks clean, one at a time on the machine. The go covers these two runs and nothing else: no run of the stretch with deciders, no paper run, nothing of 2023-10-18.
