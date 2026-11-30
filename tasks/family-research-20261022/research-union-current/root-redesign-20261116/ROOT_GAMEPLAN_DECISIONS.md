@@ -10728,3 +10728,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   row a tick, every calculation's columns beside the rows). THE DAILY EXCEL SHEETS are real Excel sheets, one set for each trade day. Neither
   name is ever used for the other. "The sheet" alone is not written again for the daily files. What stood before ("the daily sheets are
   the four `root-rows` branches", 2026-11-17 and 2026-11-23) was the sessions' reading and is replaced by this.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Ok. I was under the impression that they were excel sheets so my apologies. I thought those were new."; then, to
+  the three things put to him: "Yes lift the hold, afterwards subfolder, Excel at a slow time. I actually don't care if they are an excel
+  sheet. I just want to make sure that everything we've done is captured and that nothing is lost. If your daily sheets are doing
+  that then continue. No need for the excel unless you see a reason". DECIDED BY HIM: (1) THE HOLD ON BUILDING IS LIFTED; the three stopped runs are sent
+  on by message. (2) THE DAILY FILES ARE THE ONE RECORD; research is added there, as files beside the rows on each trade day's own branch.
+  (3) WHAT IS KNOWN ONLY AFTERWARDS goes in a subfolder `afterwards/` of the daily files, which the test's feed never reads. (4) THE DAILY EXCEL SHEETS:
+  at a slow time, and only if there is a reason; none is written now. WHAT HE ASKS FOR IS THAT EVERYTHING DONE IS CAPTURED AND NOTHING IS LOST. OWED FOR THAT, the
+  main session's, once the feed leaves `afterwards/` unread (builder 464's first point): on each of the three research trade days' branches
+  an `afterwards/` subfolder holding this session's added columns, the step table and the whole-trade-day read of that trade day (each
+  holds `after.` columns), with `FILES.md` brought up to date; the branches they stand on today stay as they are until he says.
