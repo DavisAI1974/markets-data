@@ -1,0 +1,24 @@
+{
+ "run": 627,
+ "session": "session_017eY1WR3eFGk3oww1KJMrtD",
+ "agent": "scout",
+ "model": "claude-haiku-5-5",
+ "task": "ticket 28: the whole unread record read into the graph on his word of 2026-11-30 (\"build graph instead of handoff\"): this reader's pieces (ROOT_GAMEPLAN_DECISIONS.a5a99f-L10097-10124, ROOT_GAMEPLAN_DECISIONS.a5a99f-L10130-10153, ROOT_GAMEPLAN_DECISIONS.a5a99f-L10160-10164) read into claims in extraction mode, JSON only, one piece a message",
+ "written_before_the_run_started": true,
+ "max_model_calls": 14,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 14,
+ "max_tokens": 600000,
+ "max_wall_clock_s": 2400,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_concurrent_workers_is": "workers the reader itself starts (none). Up to 17 other readers of the same deal run beside it at the same time, started by the main session: that is the deal, not a breach of this figure",
+ "max_graph_writes_is": "writes into the real graph of markets-data; the reader writes none (the main session's take and load write)",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the figure is reported against and the run goes on to its end: no piece is left unread and no answer shortened because of a figure (Greg, 2026-11-30)",
+ "note": "read-only; one of 150 reading scouts (runs 561 to 710) dealt by tools.kgraph.read_driver plan-read --all-unread at Markets d25eda6 (the deal: /home/user/out/reads3/reader-run-0627.json; 449 pieces, 23,862 lines, each offered once); it answers each of its pieces in order as its own visible message and stays on the ticket; its auditor is one of runs 711 to 716",
+ "tickets": [
+  "28"
+ ]
+}
