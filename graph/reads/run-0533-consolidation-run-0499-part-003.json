@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "new": "claim:31221833c267",
+   "old": "claim:3d3b3f9539b3",
+   "why": "The later auditor check reads runs=426, not_audited=0 and with_own_row=206, where the earlier count read runs=387, with_own_row=183 and plan_no_line=8."
+  },
+  {
+   "new": "claim:31221833c267",
+   "old": "claim:4158b9b47ad5",
+   "why": "The later auditor check reads runs=426 and not_audited=0, where the earlier count read runs=351 and not_audited=11."
+  },
+  {
+   "new": "claim:31221833c267",
+   "old": "claim:4946d105a6af",
+   "why": "The later auditor check reads runs=426, where the earlier check at e8f083c read runs=220."
+  },
+  {
+   "new": "claim:31221833c267",
+   "old": "claim:e21535d10d99",
+   "why": "The later auditor check reads runs=426, with_own_row=206 and auditor_runs=114, where the earlier close count read runs=407, with_own_row=195 and auditor_runs=106."
+  }
+ ]
+}

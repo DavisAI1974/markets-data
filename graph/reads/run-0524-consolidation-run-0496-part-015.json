@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "new": "claim:4ab92bff3cc4",
+   "old": "claim:3dc1b96e84bd",
+   "why": "The branch was later moved to 28d4dbb with a guarded forced push, so it no longer sits at c79b7ea."
+  },
+  {
+   "new": "claim:4946d105a6af",
+   "old": "claim:b01443fc5a95",
+   "why": "At e8f083c the check exited 0 with runs=220 and not_audited=0, replacing the session-start reading of exit 1 with not_audited=15."
+  },
+  {
+   "new": "claim:e21535d10d99",
+   "old": "claim:4946d105a6af",
+   "why": "The close's check reads runs=407 with not_audited=0, replacing the count of runs=220 at e8f083c."
+  },
+  {
+   "new": "claim:5d08e3ed4e2d",
+   "old": "claim:fbd5a311cadd",
+   "why": "Reviewer 405 and auditor 406 are on ticket 48's plans as written, so the plan to write those plans again first no longer stands."
+  }
+ ]
+}
