@@ -10791,3 +10791,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - BACK AND RECORDED: builder 463 (Markets `f165e0d`, `be05969`, `1ed9183`) and builder 464's second hand-back (Markets `b491d48`, merge `4be4b88`);
   both sent to reviewer 465 by message for its reads R2 and R3; auditor 466 started on the two builders. THE FIRST WHOLE-TRADE-DAY RUN of
   `tools.decider.research_sheet` is going (trade day 2023-10-02, 819,783 ticks, told to him before it started; Markets `29485b5`).
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), to the six comparisons: "That's the refine not tune comes in". HELD: REFINE, DO NOT TUNE means a finding is kept
+  on its mechanism and on its holding on a trade day it was not found on; nothing is adjusted to make it read better on the trade day
+  it came from, and a finding that holds on some cells and trade days and not others is said so, cell by cell.
