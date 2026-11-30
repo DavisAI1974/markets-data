@@ -10864,3 +10864,8 @@ figure. To bring back when the work reaches what moves the market and price-curv
   says). SENT TO BUILDER 463 BY MESSAGE, the same run, its brief in git as sent (`run-plans/briefs-s36-20261130/run-0463-P11.md`): the table of every trade's
   own arc from the stored line (no new calculation), the four groups by the extremes, one picture a trade with one graph in it;
   everything placed in `afterwards/exhaustion-shapes/`; the builder does not read the shapes.
+- HIS GUESS, WRITTEN DOWN BEFORE ANY PICTURE WAS LOOKED AT (Greg, 2026-11-30, thirty-sixth session): "I'll give you my guess but it should have no bearing on research, it's just for
+  fun. I think the 1st half is up/down and the second duration. But that's just a fun guess. Does not carry any weight". KEPT AS HE SAYS IT: a guess only, on record,
+  no weight in the research: THE FIRST HALF OF THE EXHAUSTION LINE GOES WITH THE DIRECTION (up or down), THE SECOND HALF WITH THE LENGTH (short or long). Nothing is built, picked or read to
+  suit it; the pictures mark the start, the end and the furthest point so any way of halving the line can be seen. No picture existed
+  when it was written down (builder 463's P11 had just been sent).
