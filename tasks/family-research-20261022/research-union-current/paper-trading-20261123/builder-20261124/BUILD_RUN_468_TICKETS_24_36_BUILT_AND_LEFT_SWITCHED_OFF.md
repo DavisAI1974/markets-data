@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 468 (Sonnet): tickets 24 and 36, a workflow file for one named loop, and the stage 8d trigger, both built and left off
 
@@ -49,3 +49,30 @@ Both points are pushed to `ccr-62a68894-8lp7y6`, and the working copy is removed
 - I did not measure wall clock or tokens.
 
 **Tool calls by name:** Read 5, Bash 39, Write 2, Edit 0, SubagentHandback 1. The Bash count includes several waits on background checks.
+
+## Hand-back 2 of 2
+
+# Builder run 468 (Sonnet): P3, one pass on reviewer 465's read of tickets 24 and 36
+
+P3 is pushed to `ccr-62a68894-8lp7y6`: the commit is `2d5776c`, merged into the branch as `c5cab97` because the first push was refused. The working copy is removed. Both check files are clean together: 24 passed in 313.83 s (`test_stage8_trigger.py` 11 plus `test_stage3_workflow.py` 13). Nothing was dispatched, called or run against market data.
+
+**Point 1: the commits input in `.github/workflows/ratchet_loop_dispatch.yml`**
+- The loop step now splits the input on blanks and newlines only, with no file-name expansion. It stops with a plain message on stderr and `exit 1` if the input is empty or any word is not a commit id (hexadecimal, 7 to 40 characters). It passes the ids on as `--replay "${IDS[@]}"`, quoted.
+- New checks in `tests/agent_program/test_stage3_workflow.py`:
+  - `test_the_commits_input_is_refused_unless_every_word_is_a_commit_id` runs the step's own script from the file in bash, with `python` replaced by a function that only prints its arguments. It tries `*`, `abc1234 *`, a 6-character id, non-hex, `;ls`, `$(ls)`, empty, blanks only, 41 characters, and an id followed by a newline and `*`. All must exit non-zero with a message and no python call. A valid mix must reach python with exactly those ids. The `*` case runs beside a decoy file, so an expansion would be seen.
+  - `test_the_commits_variable_is_never_used_unquoted` reads the file's text.
+  - `test_no_step_pushes_commits_to_a_remote_or_posts` bars `git push`, `git commit`, `git remote`, `git tag`, `git config`, `gh `, curl and wget. It bars any URL but the markets-data clone, and any `uses:` outside checkout, setup-python and upload-artifact. This one passes on the existing file by design: it guards against a future push step, so it was not red before the change.
+- Red before the code: the `*` case printed `PYTHON -m tools.ratchet.loop --program p.md --replay decoy-file-1 ...`, so the `*` had expanded into the decoy file's name. The assert failed as `assert (0 != 0)`. The unquoted-use check failed because `{7,40}` was not in the script. After the change all 13 pass.
+
+**Point 2: `tests/agent_program/test_stage8_trigger.py`**
+- The switch-on check is now `test_switch_on_refuses_before_anything_is_built_and_writes_nothing`. It replaces `T.build_task` and `T.FilePoster.post` with spies that raise if entered, and asserts neither was called.
+- Red: I moved the refusal in `trigger` to after the build, so `PostingRefused` was raised after `build_task`. The check failed with `AssertionError: build_task was entered with posting switched on`. I then put `tools/token_test/trigger.py` back and `git diff` was empty.
+- Held-back line: `build_task` now adds `held_back["claims_in_the_context"]`: "the claims in this task's context are not checked for the trade day they were drawn from: a claim may rest on that trade day's own results". It is in all four kinds. The new check `test_every_task_says_its_claims_are_not_checked_for_the_trade_day_they_were_drawn_from` ran red first, with `assert (None)` for the `event` kind, in 198 s. It is green now.
+- I did not touch which moment a `peak` task stands at, nor whether a live decider may carry claims drawn from the same trade day's results. Both stay with the main session.
+
+**Something you should know**
+- Another process deleted `/home/user/tmp-pytest` partway through my first full run. That run gave 4 failed and 5 errors (`FileNotFoundError` and `KeyError` on the extracted graph), and the cause was the missing folder, not the code. The clean 24-pass run used its own scratch folder outside that path, which I removed afterwards.
+- Two heavy `python3` jobs (`research_sheet` and `research_combine`) were running throughout. I ran the trigger file once more than the brief intended because of the deleted folder.
+- Not run against the real world: the anonymous markets-data clone step. The check only exercises the commits step by running its script in bash.
+
+**Tool calls by name:** Bash 17, Read 0, Write 0, Edit 0, SubagentHandback 1. Two of the Bash calls were 125-second waits on the check runs.
