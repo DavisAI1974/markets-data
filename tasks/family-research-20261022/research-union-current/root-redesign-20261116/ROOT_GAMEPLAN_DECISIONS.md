@@ -10922,3 +10922,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   and stop on 2026-11-23. PUT TO HIM, his to say, nothing changed until he does: whether the picture of the July kind is drawn again for each group (the mean
   of the group's trades, named as an average on the picture, each trade's own line faint behind it), over what span; and whether a
   single trade's picture is drawn as one unbroken line that holds its value between reads.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), to the two things put to him: "I understand but we can make one contiguous lines and have it curve from one point to the other". DECIDED BY HIM, for the
+  drawing of a single trade's exhaustion picture: ONE UNBROKEN LINE THAT CURVES FROM ONE READ TO THE NEXT. Held so that the curve stays true to the data: it passes through every
+  read, and between two reads it never goes above the higher or below the lower of the two (no peak is drawn that was not read; the fault
+  of the smoothed price curve of 2026-11-23 is not repeated); a stretch with no value breaks the line; the reads themselves stay in the
+  table. The drawing only: nothing stored changes. Sent to builder 463 by message, the same run. NOT ANSWERED BY HIM, so not done: the picture of the July kind (the
+  mean of a group's trades).
