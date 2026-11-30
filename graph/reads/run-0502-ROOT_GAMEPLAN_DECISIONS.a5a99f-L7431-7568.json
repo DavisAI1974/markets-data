@@ -1,0 +1,907 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@3f517bcea5#L7431-L7568",
+   "claims": [
+    {
+     "line_start": 7432,
+     "line_end": 7432,
+     "quote": "40 checks ran, none errored. NOT MARKED: 15 points are open after the",
+     "text": "The re-read of tickets 02 and 03 (agent run 107, reviewer) ran 40 checks, none errored, and 15 points are open after the read.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "agent run 107",
+      "tickets 02 and 03",
+      "3a6ac09"
+     ]
+    },
+    {
+     "line_start": 7433,
+     "line_end": 7433,
+     "quote": "Twelve from the first read's 15 findings",
+     "text": "Twelve of the 15 open points come from the first read's 15 findings.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "REVIEW_RUN_107.md"
+     ]
+    },
+    {
+     "line_start": 7438,
+     "line_end": 7439,
+     "quote": "and three new in the fix",
+     "text": "Three further open points are new in the fix.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "REVIEW_RUN_107.md"
+     ]
+    },
+    {
+     "line_start": 7439,
+     "line_end": 7440,
+     "quote": "the build notes still say DEPENDS_ON",
+     "text": "The build notes still say DEPENDS_ON.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DEPENDS_ON"
+     ]
+    },
+    {
+     "line_start": 7444,
+     "line_end": 7444,
+     "quote": "THE AUDITOR IS CALLED ON EVERY RUN OF THE OTHER THREE",
+     "text": "The performance auditor is called on every run of the scout, the builder and the reviewer.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 03b"
+     ]
+    },
+    {
+     "line_start": 7444,
+     "line_end": 7445,
+     "quote": "been called every run that we've done with the other 3 agents",
+     "text": "Greg said the auditor should have been called on every run done with the other three agents.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 03b"
+     ]
+    },
+    {
+     "line_start": 7446,
+     "line_end": 7448,
+     "quote": "a file makes sure of it so that it does not rest on",
+     "text": "A file makes sure the auditor is called on every run, so that this does not rest on anyone remembering.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 03b"
+     ]
+    },
+    {
+     "line_start": 7448,
+     "line_end": 7448,
+     "quote": "through run 110 the auditor had been given nothing",
+     "text": "Through run 110 the auditor had been given nothing; its first run is run 111.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run 110",
+      "run 111"
+     ]
+    },
+    {
+     "line_start": 7449,
+     "line_end": 7450,
+     "quote": "worked after 03 and before 04",
+     "text": "Ticket 03b is written and is worked after ticket 03 and before ticket 04.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "03b.md",
+      "tickets-44-20261124"
+     ]
+    },
+    {
+     "line_start": 7451,
+     "line_end": 7452,
+     "quote": "one auditor run may cover the runs of one batch",
+     "text": "The main session's reading, put to Greg: one auditor run may cover the runs of one batch, each run its own row.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "performance auditor"
+     ]
+    },
+    {
+     "line_start": 7454,
+     "line_end": 7454,
+     "quote": "It MAKES the claim but may not survive as A CLAIM",
+     "text": "A hypothesis makes the claim but may not survive as a claim.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7456,
+     "line_end": 7458,
+     "quote": "the hypothesis is the claim as it is made",
+     "text": "The hypothesis is the claim as it is made, and it stays in the reviewer's brief; the proposer's mechanism, alternatives, falsifiers and reasons stay out.",
+     "statement_kind": "decision",
+     "inference": true,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "reviewer brief"
+     ]
+    },
+    {
+     "line_start": 7460,
+     "line_end": 7461,
+     "quote": "Registration says a claim was proposed, never that it is so",
+     "text": "Registration says a claim was proposed, never that it is so.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7462,
+     "line_end": 7463,
+     "quote": "a fresh agent can read a hypothesis as settled",
+     "text": "The session text built from the graph does not show where a registered claim is in the steps, so a fresh agent can read a hypothesis as settled.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7464,
+     "line_end": 7465,
+     "quote": "each registered claim is shown with its place in the process",
+     "text": "Added to the plan for tickets 04 to 06: each registered claim is shown with its place in the process, in plain words and with no verdict label.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tickets 04 to 06"
+     ]
+    },
+    {
+     "line_start": 7467,
+     "line_end": 7467,
+     "quote": "It does not stay as a strategy unless it's proven first",
+     "text": "A hypothesis does not stay as a strategy unless it is proven first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7468,
+     "line_end": 7469,
+     "quote": "a hypothesis that makes a claim is on trial until it has been through the process",
+     "text": "A hypothesis that makes a claim is on trial until it has been through the process; it stays as a strategy only once it is proven.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7471,
+     "line_end": 7472,
+     "quote": "what is not proven stops being a rule a decider trades on",
+     "text": "What is not proven stops being a rule a decider trades on, and its record is kept.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7473,
+     "line_end": 7474,
+     "quote": "PUT TO HIM, NOT ANSWERED: who says",
+     "text": "Open question put to Greg and not answered: who says that a strategy is proven.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7476,
+     "line_end": 7476,
+     "quote": "his word makes one proven; nothing is promoted by code",
+     "text": "The main session recommends that code lists the strategies whose every falsifier has a check on record; Greg's word makes one proven, and nothing is promoted by code.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "verifier plan"
+     ]
+    },
+    {
+     "line_start": 7486,
+     "line_end": 7487,
+     "quote": "nothing is thrown out; every hypothesis stays as a possibility",
+     "text": "Nothing is thrown out; every hypothesis stays as a possibility and carries a confidence from none to high.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7487,
+     "line_end": 7487,
+     "quote": "it passes its steps (contested, validated) and after them it is scored by confidence",
+     "text": "A hypothesis passes its steps (contested, validated) and after them is scored by confidence.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7488,
+     "line_end": 7489,
+     "quote": "the main session asked him questions the zip already answers",
+     "text": "The main session asked Greg questions the zip already answers, a slip the start page warns of.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "frankie_handoff_20261123_2"
+     ]
+    },
+    {
+     "line_start": 7490,
+     "line_end": 7491,
+     "quote": "Four agents in total; no more",
+     "text": "The zip says there are four agents in total and no more.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "frankie_handoff_20261123_2"
+     ]
+    },
+    {
+     "line_start": 7491,
+     "line_end": 7492,
+     "quote": "cannot call each other, so the main session does the routing",
+     "text": "Subagents cannot call each other, so the main session does the routing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "frankie_handoff_20261123_2"
+     ]
+    },
+    {
+     "line_start": 7494,
+     "line_end": 7495,
+     "quote": "a claim revision is a REVISES edge, a refutation a CONTRADICTS edge",
+     "text": "A claim revision is a REVISES edge and a refutation is a CONTRADICTS edge; a superseded claim keeps SUPERSEDES and stays addressable.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "plan 4a-bis"
+     ]
+    },
+    {
+     "line_start": 7498,
+     "line_end": 7499,
+     "quote": "want verdict or pass/fail framing unless he asks for it",
+     "text": "Greg does not want verdict or pass/fail framing unless he asks for it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "frankie_handoff_20261123_2"
+     ]
+    },
+    {
+     "line_start": 7503,
+     "line_end": 7504,
+     "quote": "so token use is measured per run, not estimated",
+     "text": "Token use is measured per run, not estimated.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "token plan"
+     ]
+    },
+    {
+     "line_start": 7505,
+     "line_end": 7506,
+     "quote": "written in the run's plan JSON before it starts",
+     "text": "A run's eight limits are written in the run's plan JSON before it starts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run plan JSON"
+     ]
+    },
+    {
+     "line_start": 7505,
+     "line_end": 7505,
+     "quote": "AND NOT YET DONE AS IT SAYS",
+     "text": "The run limits rule in the zip is not yet done as it says.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7507,
+     "line_end": 7508,
+     "quote": "Auditor findings are source-tagged claims, and measured spend and tokens are AgentRun and Metric entries",
+     "text": "Auditor findings are source-tagged claims, and measured spend and tokens are AgentRun and Metric entries.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AgentRun",
+      "Metric"
+     ]
+    },
+    {
+     "line_start": 7508,
+     "line_end": 7509,
+     "quote": "the auditor's own file says it runs no scripts and no tests",
+     "text": "The auditor's own file says it runs no scripts and no tests.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "performance auditor"
+     ]
+    },
+    {
+     "line_start": 7508,
+     "line_end": 7509,
+     "quote": "run 111 was briefed to sum transcripts with a short program",
+     "text": "Run 111 was briefed to sum transcripts with a short program, which stretches what the auditor's file says.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 111"
+     ]
+    },
+    {
+     "line_start": 7510,
+     "line_end": 7510,
+     "quote": "HIS STOP ENDED TWO AGENTS (runs 110 and 113)",
+     "text": "Greg's stop ended two agents, runs 110 and 113.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "run 110",
+      "run 113"
+     ]
+    },
+    {
+     "line_start": 7511,
+     "line_end": 7512,
+     "quote": "unfinished (Markets `9ca6a48`, 197 lines added in two files)",
+     "text": "Run 110's written work is committed and pushed, marked unfinished, at Markets commit 9ca6a48, 197 lines added in two files.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "9ca6a48",
+      "run 110"
+     ]
+    },
+    {
+     "line_start": 7511,
+     "line_end": 7512,
+     "quote": "started again as run 114 from that commit",
+     "text": "Run 110 was started again as run 114 from that commit.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 114",
+      "run 110"
+     ]
+    },
+    {
+     "line_start": 7512,
+     "line_end": 7513,
+     "quote": "had returned nothing; the plan is changed first to what the",
+     "text": "Run 113, the reviewer on the plan for tickets 03b to 06, had returned nothing; the plan is changed first to match the zip, then read as run 115.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 113",
+      "run 115"
+     ]
+    },
+    {
+     "line_start": 7513,
+     "line_end": 7515,
+     "quote": "Markets' push printed a warning that the repository is approaching its size",
+     "text": "Markets' push printed a warning that the repository is approaching its size quota; this was said to Greg.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 7517,
+     "line_end": 7518,
+     "quote": "it is done as they say and he is not asked",
+     "text": "Where the adoption plan, the amendments, the verifier plan or the agents' own files say what to do, it is done as they say and Greg is not asked.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7518,
+     "line_end": 7519,
+     "quote": "asked only for what they leave to him by name",
+     "text": "Greg is asked only for what the plans leave to him by name.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7522,
+     "line_end": 7523,
+     "quote": "Should we fix the wasteful repeated runs that builder and reviewer do?",
+     "text": "Greg asked whether the wasteful repeated runs that the builder and the reviewer do should be fixed.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "builder agent",
+      "reviewer agent"
+     ]
+    },
+    {
+     "line_start": 7524,
+     "line_end": 7525,
+     "quote": "the builder and the reviewer make about one tool call a reply",
+     "text": "The auditor measured that the builder and the reviewer make about one tool call a reply.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runs 116 and 120"
+     ]
+    },
+    {
+     "line_start": 7525,
+     "line_end": 7526,
+     "quote": "their tokens are their own context read again at each reply",
+     "text": "Over nine tenths of the builder's and the reviewer's tokens are their own context read again at each reply.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runs 116 and 120"
+     ]
+    },
+    {
+     "line_start": 7526,
+     "line_end": 7526,
+     "quote": "builder 114: 93.7 per cent over 22 replies",
+     "text": "Builder run 114 read 93.7 per cent of its tokens as its own context over 22 replies.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder 114"
+     ]
+    },
+    {
+     "line_start": 7527,
+     "line_end": 7527,
+     "quote": "the largest things they read were whole files",
+     "text": "The largest things the builder and the reviewer read were whole files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder agent",
+      "reviewer agent"
+     ]
+    },
+    {
+     "line_start": 7527,
+     "line_end": 7528,
+     "quote": "the scout makes three calls a reply (run 117: 82.9 per cent over 10)",
+     "text": "The scout makes three tool calls a reply; run 117 read 82.9 per cent of its tokens as its own context over 10 replies.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run 117"
+     ]
+    },
+    {
+     "line_start": 7529,
+     "line_end": 7531,
+     "quote": "the main session's briefs told them to read whole files and find things themselves",
+     "text": "The reading of where the fault is: the main session's briefs told the builder and the reviewer to read whole files and find things themselves.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "builder agent",
+      "reviewer agent"
+     ]
+    },
+    {
+     "line_start": 7531,
+     "line_end": 7532,
+     "quote": "the scout locates first and the brief hands over line ranges, not files",
+     "text": "The fix from the next run: the scout locates first and the brief hands over line ranges, not files.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7532,
+     "line_end": 7533,
+     "quote": "each point with its file and line and stops to ask if something must be found",
+     "text": "The builder gets each point with its file and line and stops to ask if something must be found.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder agent"
+     ]
+    },
+    {
+     "line_start": 7535,
+     "line_end": 7536,
+     "quote": "the reviewer runs the checks itself",
+     "text": "The reviewer runs the checks itself.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reviewer agent"
+     ]
+    },
+    {
+     "line_start": 7535,
+     "line_end": 7537,
+     "quote": "is added to the builder's and the reviewer's own files by",
+     "text": "A line saying the builder and the reviewer do not search is to be added to their own files by the builder, under ticket 12.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 12"
+     ]
+    },
+    {
+     "line_start": 7536,
+     "line_end": 7537,
+     "quote": "It is a candidate saving until the auditor's figures show it",
+     "text": "The fix is a candidate saving until the auditor's figures show it.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7538,
+     "line_end": 7539,
+     "quote": "We need more builder agents working in parallel",
+     "text": "Greg decided that more than one builder works at a time.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "builder agent"
+     ]
+    },
+    {
+     "line_start": 7541,
+     "line_end": 7541,
+     "quote": "copy and works only on files no other builder is on",
+     "text": "Each builder has its own working copy and works only on files no other builder is on.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder agent"
+     ]
+    },
+    {
+     "line_start": 7542,
+     "line_end": 7543,
+     "quote": "each builder's change is still read by a reviewer before it goes further",
+     "text": "Each builder's change is still read by a reviewer before it goes further, and each run still gets its own row from the auditor.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder agent",
+      "reviewer agent"
+     ]
+    },
+    {
+     "line_start": 7543,
+     "line_end": 7544,
+     "quote": "Tickets 04, 05 and 06 are a chain on one file",
+     "text": "Tickets 04, 05 and 06 are a chain on one file and stay one after another behind the builder on tickets 02 and 03.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tickets 04, 05 and 06"
+     ]
+    },
+    {
+     "line_start": 7544,
+     "line_end": 7545,
+     "quote": "that are free to start and touch other files: 18, 19 and 25",
+     "text": "Tickets 18, 19 and 25 are added beside them as the next tickets free to start and touching other files.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tickets 18, 19 and 25"
+     ]
+    },
+    {
+     "line_start": 7549,
+     "line_end": 7550,
+     "quote": "each group gets all four kinds of agent",
+     "text": "Work is handed out by ticket group, and each group gets all four kinds of agent: a scout, a builder, a reviewer and the performance auditor.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tickets-20261124"
+     ]
+    },
+    {
+     "line_start": 7551,
+     "line_end": 7552,
+     "quote": "the groups are the fourteen of",
+     "text": "Claude's reading, for Greg to correct: the groups are the fourteen of the tickets-20261124 cut.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "paper-trading-20261123/tickets-20261124/"
+     ]
+    },
+    {
+     "line_start": 7553,
+     "line_end": 7554,
+     "quote": "the 47 numbered tickets stay the",
+     "text": "Claude's reading: the 47 numbered tickets stay the tracker, and their boxes are still marked one by one with evidence.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "47 numbered tickets"
+     ]
+    },
+    {
+     "line_start": 7555,
+     "line_end": 7556,
+     "quote": "Which ticket is in which group is written in",
+     "text": "Which ticket is in which group is written in GROUPS.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GROUPS.md"
+     ]
+    },
+    {
+     "line_start": 7556,
+     "line_end": 7557,
+     "quote": "placed by Claude and marked as that",
+     "text": "The ten tickets that no group file names are placed by Claude and marked as that.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "GROUPS.md"
+     ]
+    },
+    {
+     "line_start": 7557,
+     "line_end": 7558,
+     "quote": "is read as four KINDS, several of a",
+     "text": "Claude's reading: four agents in total is read as four kinds of agent, several of a kind at once.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7559,
+     "line_end": 7560,
+     "quote": "the scout locates, the builder builds from exact places",
+     "text": "Within a suite the order is the agents' own files: the scout locates, the builder builds from exact places, the reviewer reads the change, the auditor audits the group's runs.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7559,
+     "line_end": 7560,
+     "quote": "so no run is left without the auditor",
+     "text": "No run is left without the auditor.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "performance auditor"
+     ]
+    },
+    {
+     "line_start": 7560,
+     "line_end": 7561,
+     "quote": "that waits on his go or his decision gets no build",
+     "text": "A group that waits on Greg's go or his decision gets no build.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7561,
+     "line_end": 7562,
+     "quote": "Nothing new was started in this session after his",
+     "text": "Nothing new was started in this session after Greg's word; the agents already out were let finish and recorded.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7563,
+     "line_end": 7564,
+     "quote": "Make sure you have bext sess load the zip files into local memory",
+     "text": "Greg asked at the close of the twenty-fifth session that the next session load the zip files into local memory.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "frankie_handoff_20261123_2"
+     ]
+    },
+    {
+     "line_start": 7564,
+     "line_end": 7565,
+     "quote": "the zip's eight files are now in markets-data byte for byte in one folder",
+     "text": "The zip's eight files are now in markets-data, byte for byte, in one folder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "research-union-current/frankie_handoff_20261123_2/"
+     ]
+    },
+    {
+     "line_start": 7565,
+     "line_end": 7567,
+     "quote": "the read-first page and the start page make reading all eight in full the first thing a session does",
+     "text": "The read-first page and the start page make reading all eight files in full the first thing a session does.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "frankie_handoff_20261123_2"
+     ]
+    },
+    {
+     "line_start": 7567,
+     "line_end": 7568,
+     "quote": "has no memory that outlasts it, so git is where they are kept",
+     "text": "A cloud session has no memory that outlasts it, so git is where the files are kept.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    }
+   ]
+  }
+ ]
+}

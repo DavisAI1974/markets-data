@@ -1,0 +1,1411 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@3f517bcea5#L7818-L7951",
+   "claims": [
+    {
+     "line_start": 7818,
+     "line_end": 7818,
+     "quote": "CODEX BROUGHT THE DISCOVERY PIPELINE (Greg, 2026-11-24, passing on Codex's note",
+     "text": "Codex brought the discovery pipeline, passed on by Greg on 2026-11-24.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "od-refrag/markets-handoff"
+     ]
+    },
+    {
+     "line_start": 7819,
+     "line_end": 7819,
+     "quote": "Markets branch `od-refrag/markets-handoff`, commit `93ac56f`, 87 files, code and static definitions",
+     "text": "The discovery pipeline is on Markets branch od-refrag/markets-handoff at commit 93ac56f, 87 files of code and static definitions.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "od-refrag/markets-handoff",
+      "93ac56f"
+     ]
+    },
+    {
+     "line_start": 7820,
+     "line_end": 7820,
+     "quote": "only, no data, no history shared with the trunk; copies, the originals untouched.",
+     "text": "The pipeline copy holds no data and no history shared with the trunk, and the originals are untouched.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trunk"
+     ]
+    },
+    {
+     "line_start": 7821,
+     "line_end": 7821,
+     "quote": "numerical transformation, regardless of operator titles: market-data window -> log returns -> spectral encoding",
+     "text": "Codex's note says to focus on the numerical transformation, regardless of operator titles: market-data window, log returns, spectral encoding.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "operator_coefficients"
+     ]
+    },
+    {
+     "line_start": 7822,
+     "line_end": 7822,
+     "quote": "-> retrieval -> decoder -> operator_coefficients (normally 128 numbers)",
+     "text": "The chain runs on to retrieval, decoder, and operator_coefficients (normally 128 numbers).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "operator_coefficients"
+     ]
+    },
+    {
+     "line_start": 7824,
+     "line_end": 7824,
+     "quote": "`refrag/refrag_discovery/runtime/operator_decoder.py` and `operator_orchestrator.py`; the original scripts",
+     "text": "The main code is refrag/refrag_discovery/runtime/operator_decoder.py and operator_orchestrator.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "operator_decoder.py",
+      "operator_orchestrator.py"
+     ]
+    },
+    {
+     "line_start": 7825,
+     "line_end": 7825,
+     "quote": "Known gap: _markets_combined_info_flow_kfold.py was not located.",
+     "text": "Codex's note records a known gap: _markets_combined_info_flow_kfold.py was not located.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "_markets_combined_info_flow_kfold.py"
+     ]
+    },
+    {
+     "line_start": 7826,
+     "line_end": 7826,
+     "quote": "The gate and centroid exporter need it; coefficient generation does not",
+     "text": "The gate and centroid exporter need that file; coefficient generation does not.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "_markets_combined_info_flow_kfold.py"
+     ]
+    },
+    {
+     "line_start": 7827,
+     "line_end": 7827,
+     "quote": "Do not alter originals or trunk. Keep crypto data, discovery outputs, SENTINEL knowledge, and",
+     "text": "Codex's note says not to alter originals or trunk, and to keep crypto data, discovery outputs and SENTINEL knowledge out of GitHub.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "trunk"
+     ]
+    },
+    {
+     "line_start": 7828,
+     "line_end": 7828,
+     "quote": "READ BY THE MAIN SESSION SO FAR: the branch's README, whole",
+     "text": "The main session has read so far only the branch's README, whole.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "README"
+     ]
+    },
+    {
+     "line_start": 7829,
+     "line_end": 7829,
+     "quote": "Nothing is said of what the pipeline can or cannot do until its code is read",
+     "text": "Nothing is said of what the pipeline can or cannot do until its code is read.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "discovery pipeline"
+     ]
+    },
+    {
+     "line_start": 7830,
+     "line_end": 7830,
+     "quote": "it also asks for the code read and",
+     "text": "The box of ticket 47 for on GitHub is not marked, because it also asks for the code read and its inputs and outputs located.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7833,
+     "line_end": 7833,
+     "quote": "Is everything else on the build list done? Of not, finish that first.",
+     "text": "Greg asked whether everything else on the build list is done and said to finish that first if not.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "build list"
+     ]
+    },
+    {
+     "line_start": 7834,
+     "line_end": 7834,
+     "quote": "with and without the operator discovery coefficients to find out the effect of od",
+     "text": "Greg wants to run the agents with and without the operator discovery coefficients to find out the effect of od.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "operator discovery coefficients"
+     ]
+    },
+    {
+     "line_start": 7835,
+     "line_end": 7835,
+     "quote": "ANSWERED: no, one ticket of 48 is marked done (03b).",
+     "text": "Asked whether the build list is done, the answer is no: one ticket of 48 is marked done (03b).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "03b"
+     ]
+    },
+    {
+     "line_start": 7836,
+     "line_end": 7836,
+     "quote": "the rest of the build list is finished before the operator work",
+     "text": "Greg decided the rest of the build list is finished before the operator work.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "build list"
+     ]
+    },
+    {
+     "line_start": 7837,
+     "line_end": 7837,
+     "quote": "on the list to last. It REPLACES the order of the start page",
+     "text": "Ticket 47 moves from first on the list to last, and this replaces the order of the start page.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7838,
+     "line_end": 7838,
+     "quote": "are run for 30 minutes WITHOUT the operator discovery coefficients first",
+     "text": "The agents are run for 30 minutes without the operator discovery coefficients first.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "operator discovery coefficients"
+     ]
+    },
+    {
+     "line_start": 7839,
+     "line_end": 7839,
+     "quote": "and the agents are run WITH the coefficients, and the two are set side by side",
+     "text": "The operator part is built, then the agents are run with the coefficients, and the two are set side by side.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "operator discovery coefficients"
+     ]
+    },
+    {
+     "line_start": 7840,
+     "line_end": 7840,
+     "quote": "are the deciders at the tick (a live agent",
+     "text": "Claude's reading, his to correct: the agents are the deciders at the tick.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "deciders"
+     ]
+    },
+    {
+     "line_start": 7841,
+     "line_end": 7841,
+     "quote": "so the 30 minute test is group G12's first pass",
+     "text": "Claude's reading: the 30 minute test is group G12's first pass on tape (tickets 40, 41, 43).",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "G12",
+      "tickets 40, 41, 43"
+     ]
+    },
+    {
+     "line_start": 7842,
+     "line_end": 7842,
+     "quote": "and the \"with\" arm is that same run made again after ticket 47",
+     "text": "Claude's reading: the with arm is that same run made again after ticket 47.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7843,
+     "line_end": 7843,
+     "quote": "are made from the same commit of the rules, on the same stretch of tape",
+     "text": "Claude's reading: the two arms are made from the same commit of the rules, on the same stretch of tape.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7844,
+     "line_end": 7844,
+     "quote": "and are laid side by side decision by decision, with no pooled figure and no",
+     "text": "Claude's reading: the two arms are laid side by side decision by decision, with no pooled figure and no score.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7845,
+     "line_end": 7845,
+     "quote": "is all of ticket 47, both operator tools, the April engine and the discovery pipeline",
+     "text": "Claude's reading: the od part is all of ticket 47, both operator tools, the April engine and the discovery pipeline.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 47",
+      "April engine"
+     ]
+    },
+    {
+     "line_start": 7846,
+     "line_end": 7846,
+     "quote": "WHAT HIS SENTENCE IS NOT: it sets the order; it is not the go for the run",
+     "text": "Greg's sentence sets the order but is not the go for the run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7847,
+     "line_end": 7847,
+     "quote": "so it starts only on his go, told first with its limits",
+     "text": "The 30 minute test starts only on Greg's go, told first with its limits.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "30 minute test"
+     ]
+    },
+    {
+     "line_start": 7848,
+     "line_end": 7848,
+     "quote": "TEST NEEDS THAT THIS SESSION DOES NOT HAVE: paper-trading-platform was not selected when the session was",
+     "text": "This session did not have paper-trading-platform selected when it was started.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 7849,
+     "line_end": 7849,
+     "quote": "tickets 40, 41 and 43 are worked there",
+     "text": "Tickets 40, 41 and 43 are worked in paper-trading-platform.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tickets 40, 41, 43"
+     ]
+    },
+    {
+     "line_start": 7850,
+     "line_end": 7850,
+     "quote": "I think desktop might have the missing info we need",
+     "text": "Greg said he thinks Desktop might have the missing info.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Desktop"
+     ]
+    },
+    {
+     "line_start": 7851,
+     "line_end": 7851,
+     "quote": "taken to mean the helper Codex could not find",
+     "text": "Greg's lead is taken to mean the helper Codex could not find, _markets_combined_info_flow_kfold.py.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "_markets_combined_info_flow_kfold.py"
+     ]
+    },
+    {
+     "line_start": 7852,
+     "line_end": 7852,
+     "quote": "`_markets_gate_v2.py` and `_markets_dipole_export_centroids_v2.py`; not needed to make the coefficients",
+     "text": "The missing helper is needed by _markets_gate_v2.py and _markets_dipole_export_centroids_v2.py, and is not needed to make the coefficients.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "_markets_gate_v2.py",
+      "_markets_dipole_export_centroids_v2.py"
+     ]
+    },
+    {
+     "line_start": 7853,
+     "line_end": 7853,
+     "quote": "It is kept on ticket 47 for when the operator part is",
+     "text": "The Desktop lead is kept on ticket 47 for when the operator part is reached.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7853,
+     "line_end": 7853,
+     "quote": "A code session cannot open a Desktop chat or his drives",
+     "text": "A code session cannot open a Desktop chat or Greg's drives.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Desktop"
+     ]
+    },
+    {
+     "line_start": 7857,
+     "line_end": 7857,
+     "quote": "a new plan with its own eight limits written",
+     "text": "A send-back or a second part given to an agent is a new run with its own new plan, with its own eight limits written before it starts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "max_retries"
+     ]
+    },
+    {
+     "line_start": 7858,
+     "line_end": 7858,
+     "quote": "its own row from the auditor",
+     "text": "Each run gets its own row from the auditor.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "performance auditor"
+     ]
+    },
+    {
+     "line_start": 7860,
+     "line_end": 7860,
+     "quote": "limit `max_retries` counts only the same brief started again after a stop or a failure",
+     "text": "The max_retries limit counts only the same brief started again after a stop or a failure; a send-back is not a retry.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "max_retries"
+     ]
+    },
+    {
+     "line_start": 7863,
+     "line_end": 7863,
+     "quote": "One suite per ticket group. We need to get all of that done first and stay focused",
+     "text": "Greg's directive: one suite per ticket group, and get all of that done first and stay focused.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket group"
+     ]
+    },
+    {
+     "line_start": 7864,
+     "line_end": 7864,
+     "quote": "each ticket group is given one suite of the four kinds of",
+     "text": "Each ticket group is given one suite of the four kinds of agent.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket group"
+     ]
+    },
+    {
+     "line_start": 7865,
+     "line_end": 7865,
+     "quote": "the whole build list is done that way before anything",
+     "text": "The whole build list is done that way before anything else.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "build list"
+     ]
+    },
+    {
+     "line_start": 7866,
+     "line_end": 7866,
+     "quote": "else; the work is run by the Pocock skill",
+     "text": "The work is run by the Pocock skill.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skill"
+     ]
+    },
+    {
+     "line_start": 7867,
+     "line_end": 7867,
+     "quote": "`skills/engineering/implement/SKILL.md`, with `tdd` and `code-review` which it",
+     "text": "The skill text is at mattpocock/skills d653911, skills/engineering/implement/SKILL.md, with tdd and code-review.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "mattpocock/skills",
+      "d653911"
+     ]
+    },
+    {
+     "line_start": 7868,
+     "line_end": 7868,
+     "quote": "calls, and `skills/in-progress/chief-of-staff/SKILL.md` for handing work to agents",
+     "text": "The chief-of-staff SKILL.md is used for handing work to agents.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "chief-of-staff"
+     ]
+    },
+    {
+     "line_start": 7869,
+     "line_end": 7869,
+     "quote": "the ticket's title is stated before work starts",
+     "text": "The ticket's title is stated before work starts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7870,
+     "line_end": 7870,
+     "quote": "the builder writes the failing check first, one check and one change at a time",
+     "text": "The builder writes the failing check first, one check and one change at a time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tdd"
+     ]
+    },
+    {
+     "line_start": 7871,
+     "line_end": 7871,
+     "quote": "the public commands, expected values from the real record and never worked out the way the code works them",
+     "text": "Checks run at the public commands, with expected values taken from the real record and never worked out the way the code works them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tdd"
+     ]
+    },
+    {
+     "line_start": 7872,
+     "line_end": 7872,
+     "quote": "single check files are run as the work goes and the whole folder of checks once at the end",
+     "text": "Single check files are run as the work goes, and the whole folder of checks is run once at the end.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7873,
+     "line_end": 7873,
+     "quote": "the reviewer reads the change against the ticket's own",
+     "text": "The reviewer reads the change against the ticket's own shown done by line and the standing rules.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "code-review"
+     ]
+    },
+    {
+     "line_start": 7874,
+     "line_end": 7874,
+     "quote": "every piece is committed and pushed",
+     "text": "Every piece is committed and pushed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7875,
+     "line_end": 7875,
+     "quote": "session hands each piece to an agent with a fresh context and briefs it by pointing at the file and lines",
+     "text": "The main session hands each piece to an agent with a fresh context and briefs it by pointing at the file and lines.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "chief-of-staff"
+     ]
+    },
+    {
+     "line_start": 7876,
+     "line_end": 7876,
+     "quote": "what each run teaches is written into git, dated, with its commit",
+     "text": "What each run teaches is written into git, dated, with its commit.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7877,
+     "line_end": 7877,
+     "quote": "NOTHING OF THE SKILL IS INSTALLED and it is not a router",
+     "text": "Nothing of the skill is installed and it is not a router.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 7878,
+     "line_end": 7878,
+     "quote": "the skill's check examples build their own inputs",
+     "text": "The skill's check examples build their own inputs, but here no market data and no figure is made up.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tdd"
+     ]
+    },
+    {
+     "line_start": 7878,
+     "line_end": 7878,
+     "quote": "WHERE THE SKILL AND HIS RULES DIFFER, HIS RULES STAND",
+     "text": "Where the skill and Greg's rules differ, Greg's rules stand.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7879,
+     "line_end": 7879,
+     "quote": "The skill's review runs two readers",
+     "text": "The skill's review runs two readers, which is ticket 45, at the end.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 45"
+     ]
+    },
+    {
+     "line_start": 7882,
+     "line_end": 7882,
+     "quote": "Those skills should be in your library",
+     "text": "Greg said those skills should be in the library.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skills"
+     ]
+    },
+    {
+     "line_start": 7883,
+     "line_end": 7883,
+     "quote": "And there should be multiple groups of the 4 agents out working on the build",
+     "text": "Greg said there should be multiple groups of the 4 agents out working on the build groups.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "build groups"
+     ]
+    },
+    {
+     "line_start": 7884,
+     "line_end": 7884,
+     "quote": "five runs were out on three groups",
+     "text": "When Greg spoke, five runs were out on three groups.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "scout 157",
+      "scout 158",
+      "scout 159",
+      "reviewer 160",
+      "builder 161"
+     ]
+    },
+    {
+     "line_start": 7885,
+     "line_end": 7885,
+     "quote": "His stop ended 158, 159, 160 and 161",
+     "text": "Greg's stop ended runs 158, 159, 160 and 161; run 157 had handed back.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "run 158",
+      "run 159",
+      "run 160",
+      "run 161"
+     ]
+    },
+    {
+     "line_start": 7886,
+     "line_end": 7886,
+     "quote": "the Pocock skills are NOT in this session's list of skills and no copy",
+     "text": "The Pocock skills are not in this session's list of skills and no copy is installed on its machine.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skills"
+     ]
+    },
+    {
+     "line_start": 7888,
+     "line_end": 7888,
+     "quote": "Pocock publishes them, cloned read-only into the session's scratch folder at `d653911`",
+     "text": "The public repository mattpocock/skills is cloned read-only into the session's scratch folder at d653911.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "mattpocock/skills",
+      "d653911"
+     ]
+    },
+    {
+     "line_start": 7890,
+     "line_end": 7890,
+     "quote": "every session is a setting of his, not something a session can do for the next one",
+     "text": "Putting the Pocock skills in the library of every session is a setting of Greg's, not something a session can do.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skills"
+     ]
+    },
+    {
+     "line_start": 7892,
+     "line_end": 7892,
+     "quote": "was committed as it stood and pushed, marked UNFINISHED (Markets `60f8086`)",
+     "text": "Builder 161's unfinished file was committed as it stood and pushed, marked UNFINISHED, as Markets 60f8086.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "60f8086",
+      "builder 161"
+     ]
+    },
+    {
+     "line_start": 7893,
+     "line_end": 7893,
+     "quote": "runs 162 to 170 on six groups (G03, G05, G07, G08,",
+     "text": "Runs 162 to 170 were sent out on six groups, G03, G05, G07, G08, G09 and G11, at the same time.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "G03",
+      "G05",
+      "G07",
+      "G08",
+      "G09",
+      "G11"
+     ]
+    },
+    {
+     "line_start": 7894,
+     "line_end": 7894,
+     "quote": "A SEND-BACK OR A START AGAIN IS A NEW RUN",
+     "text": "A send-back or a start again is a new run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7895,
+     "line_end": 7895,
+     "quote": "`max_retries` is written 0 from run 162 on",
+     "text": "max_retries is written 0 from run 162 on.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "max_retries",
+      "run 162"
+     ]
+    },
+    {
+     "line_start": 7897,
+     "line_end": 7897,
+     "quote": "without it all 79 checks of `tests/agent_program/test_defend.py` are",
+     "text": "Without a paper-trading-platform checkout beside Markets, all 79 checks of tests/agent_program/test_defend.py are skipped.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tests/agent_program/test_defend.py"
+     ]
+    },
+    {
+     "line_start": 7898,
+     "line_end": 7898,
+     "quote": "skipped and the 10 of `test_outcome.py` end in a refusal",
+     "text": "Without that checkout the 10 checks of test_outcome.py end in a refusal.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "test_outcome.py"
+     ]
+    },
+    {
+     "line_start": 7899,
+     "line_end": 7899,
+     "quote": "This session was not started with that repository and adding it was refused",
+     "text": "This session was not started with the platform repository and adding it was refused.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 7902,
+     "line_end": 7902,
+     "quote": "they were only a read-only copy in the session's scratch folder",
+     "text": "Until then the Pocock skills were only a read-only copy in the session's scratch folder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skills"
+     ]
+    },
+    {
+     "line_start": 7904,
+     "line_end": 7904,
+     "quote": "source pinned at its tag `v1.3.2` and turns the plugin `mattpocock-skills` on",
+     "text": "On the session branch, Markets .claude/settings.json registered the repository as a plugin source pinned at tag v1.3.2 and turned the plugin on; this was later taken back.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      ".claude/settings.json",
+      "v1.3.2"
+     ]
+    },
+    {
+     "line_start": 7906,
+     "line_end": 7906,
+     "quote": "ON THE SESSION'S BRANCH `ccr-144315dd-pta2ze`, NOT THE TRUNK",
+     "text": "The plugin registration sat on the session branch ccr-144315dd-pta2ze, not the trunk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ccr-144315dd-pta2ze"
+     ]
+    },
+    {
+     "line_start": 7907,
+     "line_end": 7907,
+     "quote": "the plugin ships 27 skills, loaded under the prefix",
+     "text": "The plugin ships 27 skills, loaded under the prefix mattpocock-skills:.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "mattpocock-skills"
+     ]
+    },
+    {
+     "line_start": 7908,
+     "line_end": 7908,
+     "quote": "It conflicts with one line of `CLAUDE.md` written in session",
+     "text": "The plugin registration conflicts with one line of CLAUDE.md written in session 94.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 7910,
+     "line_end": 7910,
+     "quote": "words of today are taken to stand over that line for the Pocock skills",
+     "text": "Greg's words of today are taken to stand over that line for the Pocock skills.",
+     "statement_kind": "decision",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 7910,
+     "line_end": 7910,
+     "quote": "the line is left in place, his to",
+     "text": "The CLAUDE.md line is left in place, for Greg to strike or keep.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 7911,
+     "line_end": 7911,
+     "quote": "whether a cloud session's machine can fetch the plugin from GitHub when it starts",
+     "text": "It is not known whether a cloud session's machine can fetch the plugin from GitHub when it starts.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7914,
+     "line_end": 7914,
+     "quote": "Don't. Put them in your library",
+     "text": "Greg said not to put the skills in the repository but in his library, so he can run them in any environment.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skills"
+     ]
+    },
+    {
+     "line_start": 7915,
+     "line_end": 7915,
+     "quote": "DONE: the registration in Markets was taken",
+     "text": "The registration in Markets was taken back out by a new commit.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "38f051f"
+     ]
+    },
+    {
+     "line_start": 7916,
+     "line_end": 7916,
+     "quote": "back out by a new commit (Markets `38f051f`; nothing rewritten; `0b595f2` stays in the history)",
+     "text": "The Markets registration was taken back by commit 38f051f; nothing was rewritten and 0b595f2 stays in the history.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "38f051f",
+      "0b595f2"
+     ]
+    },
+    {
+     "line_start": 7917,
+     "line_end": 7917,
+     "quote": "the skills are in the plugin directory of his own",
+     "text": "The skills are in the plugin directory of Greg's own account, not turned on.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skills"
+     ]
+    },
+    {
+     "line_start": 7918,
+     "line_end": 7918,
+     "quote": "(Matt Pocock), not turned on; the card to turn it on was put in front",
+     "text": "The plugin is listed as Skills For Real Engineers (Matt Pocock), not turned on; a card to turn it on was put in front of Greg.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Skills For Real Engineers"
+     ]
+    },
+    {
+     "line_start": 7919,
+     "line_end": 7919,
+     "quote": "TURNING IT ON IS HIS CLICK: a session cannot add to his account's library by itself",
+     "text": "Turning the plugin on is Greg's click; a session cannot add to his account's library by itself.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7920,
+     "line_end": 7920,
+     "quote": "the Skill tool cannot call a Pocock skill by name, and the skills are run from the repository's own files",
+     "text": "Until it is on, the Skill tool cannot call a Pocock skill by name, and the skills are run from the repository's own files.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Skill tool"
+     ]
+    },
+    {
+     "line_start": 7922,
+     "line_end": 7922,
+     "quote": "followed. WHAT IT POINTS TO for work that already has tickets with blocking edges and is more than one",
+     "text": "The ask-matt skill, read whole and followed, points for work with ticketed blocking edges that is more than one session long to implement-spec.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ask-matt",
+      "implement-spec"
+     ]
+    },
+    {
+     "line_start": 7923,
+     "line_end": 7923,
+     "quote": "the tickets are a task graph; there is always a frontier of tickets ready to be",
+     "text": "Under implement-spec the tickets are a task graph, with always a frontier of tickets ready to be taken.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "implement-spec"
+     ]
+    },
+    {
+     "line_start": 7924,
+     "line_end": 7924,
+     "quote": "a fresh agent for each, each in its own working copy on its own branch",
+     "text": "Implement-spec sends a fresh agent for each ticket, each in its own working copy on its own branch.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "implement-spec"
+     ]
+    },
+    {
+     "line_start": 7925,
+     "line_end": 7925,
+     "quote": "each one's work merged onto one integration branch as it",
+     "text": "Each agent's work is merged onto one integration branch as it finishes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "implement-spec"
+     ]
+    },
+    {
+     "line_start": 7926,
+     "line_end": 7926,
+     "quote": "when the frontier changes, more are sent out; one `code-review` over the whole at the end",
+     "text": "When the frontier changes more are sent out, and one code-review runs over the whole at the end.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "code-review"
+     ]
+    },
+    {
+     "line_start": 7927,
+     "line_end": 7927,
+     "quote": "the integration branch is the session's branch; the implementer is the builder",
+     "text": "The suites are now run with the integration branch as the session's branch and the builder as the implementer.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "builder"
+     ]
+    },
+    {
+     "line_start": 7928,
+     "line_end": 7928,
+     "quote": "his own rules add what the skill does not have: the scout before the builder",
+     "text": "Greg's own rules add to the skill the scout before the builder, the reviewer on every change, the auditor on every run, and limits in git before each run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "scout",
+      "reviewer",
+      "performance auditor"
+     ]
+    },
+    {
+     "line_start": 7930,
+     "line_end": 7930,
+     "quote": "runs 166, 168, 169, 170, 175 and",
+     "text": "Greg's stop ended runs 166, 168, 169, 170, 175 and 179.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "run 166",
+      "run 179"
+     ]
+    },
+    {
+     "line_start": 7932,
+     "line_end": 7932,
+     "quote": "run 166: tickets 18 and 19, Markets `344e3e6` and",
+     "text": "What the stopped builder of run 166 had written, tickets 18 and 19, was pushed as it stood as Markets 344e3e6 and d7a44f7.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "344e3e6",
+      "d7a44f7"
+     ]
+    },
+    {
+     "line_start": 7933,
+     "line_end": 7933,
+     "quote": "run 175: its check file, `886dbf7`, marked UNFINISHED",
+     "text": "Run 175's check file was pushed as 886dbf7, marked UNFINISHED.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "886dbf7",
+      "run 175"
+     ]
+    },
+    {
+     "line_start": 7933,
+     "line_end": 7933,
+     "quote": "Each is started again as a new run, 180 to",
+     "text": "Each stopped run is started again as a new run, numbered 180 to 185.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "runs 180 to 185"
+     ]
+    },
+    {
+     "line_start": 7936,
+     "line_end": 7936,
+     "quote": "DONE BY HIM. WHAT IS SO IN",
+     "text": "Greg has put the Pocock skills in his library, marked Added, on the plugin Skills For Real Engineers.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "mattpocock/skills"
+     ]
+    },
+    {
+     "line_start": 7937,
+     "line_end": 7937,
+     "quote": "its machine took its copy of his library when it started",
+     "text": "This session's machine took its copy of Greg's library when it started, and the folder holds no Pocock skill.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7938,
+     "line_end": 7938,
+     "quote": "so here the Skill tool still answers",
+     "text": "In this session the Skill tool still answers Unknown skill for ask-matt, so the skills are run from the repository's own files.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ask-matt"
+     ]
+    },
+    {
+     "line_start": 7939,
+     "line_end": 7939,
+     "quote": "FOR THE NEXT SESSION: the skills should be in its list from the start, under",
+     "text": "For the next session the Pocock skills should be in its list from the start, under the plugin's name.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Pocock skills"
+     ]
+    },
+    {
+     "line_start": 7943,
+     "line_end": 7943,
+     "quote": "reading it is allowed and it was cloned",
+     "text": "Reading the platform repository is allowed and it was cloned whole, read-only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "DavisAI1974/paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 7944,
+     "line_end": 7944,
+     "quote": "the working copy is at `ccr-0ac78691-8zapbb`, `28d4dbb`, the change of the",
+     "text": "The working copy is at ccr-0ac78691-8zapbb, at 28d4dbb, the change of the twenty-fourth session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ccr-0ac78691-8zapbb",
+      "28d4dbb"
+     ]
+    },
+    {
+     "line_start": 7945,
+     "line_end": 7945,
+     "quote": "Attaching it WITH PUSH ACCESS was still refused",
+     "text": "Attaching the platform repository with push access was still refused, so nothing can be written to it from this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 7946,
+     "line_end": 7946,
+     "quote": "tickets 41, 42 and 43 and the 30 minute",
+     "text": "Tickets 41, 42 and 43 and the 30 minute test still need a session started with the repository selected.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tickets 41, 42, 43"
+     ]
+    },
+    {
+     "line_start": 7948,
+     "line_end": 7948,
+     "quote": "`tests/agent_program/test_defend.py` and `test_outcome.py` ran 89 checks, none skipped, none failing",
+     "text": "With the checkout in place, test_defend.py and test_outcome.py ran 89 checks, none skipped and none failing.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tests/agent_program/test_defend.py",
+      "test_outcome.py"
+     ]
+    },
+    {
+     "line_start": 7949,
+     "line_end": 7949,
+     "quote": "before, all 79 defend checks were skipped and the 10 outcome checks ended",
+     "text": "Before the checkout, all 79 defend checks were skipped and the 10 outcome checks ended in a refusal.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "20c13a1"
+     ]
+    },
+    {
+     "line_start": 7950,
+     "line_end": 7950,
+     "quote": "SO G01, G03 AND G04 ARE NO LONGER HELD",
+     "text": "So G01, G03 and G04 are no longer held.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "G01",
+      "G03",
+      "G04"
+     ]
+    },
+    {
+     "line_start": 7950,
+     "line_end": 7951,
+     "quote": "the reviewer's read of G01 and the builder for G03 are",
+     "text": "The reviewer's read of G01 and the builder for G03 are sent out, and G04 follows G03 on the same files.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "G01",
+      "G03",
+      "G04"
+     ]
+    }
+   ]
+  }
+ ]
+}

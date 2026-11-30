@@ -1,0 +1,917 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@3f517bcea5#L7952-L8084",
+   "claims": [
+    {
+     "line_start": 7956,
+     "line_end": 7956,
+     "quote": "it clones paper-trading-platform READ-ONLY beside Markets and puts it",
+     "text": "The Markets environment's setup script clones paper-trading-platform read-only beside Markets at the start of each new session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "paper-trading-platform",
+      "ccr-0ac78691-8zapbb"
+     ]
+    },
+    {
+     "line_start": 7957,
+     "line_end": 7957,
+     "quote": "it was run here twice from an empty folder and worked",
+     "text": "The environment setup script was run twice from an empty folder and worked, giving 32 rule files; it is unproven until a fresh session starts on that environment.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ccr-0ac78691-8zapbb"
+     ]
+    },
+    {
+     "line_start": 7958,
+     "line_end": 7959,
+     "quote": "are chosen when the session is started",
+     "text": "The environment gives no push access; a session's repositories with push access are chosen when the session is started.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "environment Markets"
+     ]
+    },
+    {
+     "line_start": 7959,
+     "line_end": 7959,
+     "quote": "markets-data's whole history was put back (721 commits; it",
+     "text": "markets-data's whole history was put back, 721 commits.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 7960,
+     "line_end": 7960,
+     "quote": "had been made shallow by a depth-limited fetch inside two programs",
+     "text": "markets-data's history had been made shallow by a depth-limited fetch inside two programs, which builder run 195 is taking out.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "builder run 195"
+     ]
+    },
+    {
+     "line_start": 7961,
+     "line_end": 7962,
+     "quote": "one sheet for the person who holds what the asker lacks",
+     "text": "The to-questionnaire skill run, from mattpocock/skills, produces one sheet for the person who holds what the asker lacks.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire",
+      "mattpocock/skills"
+     ]
+    },
+    {
+     "line_start": 7964,
+     "line_end": 7964,
+     "quote": "17 questions, the first five on the 30 minute test",
+     "text": "The sheet paper-trading-20261123/to-questionnaire-what-only-greg-can-say.md has 17 questions, the first five on the 30 minute test.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire-what-only-greg-can-say.md"
+     ]
+    },
+    {
+     "line_start": 7964,
+     "line_end": 7964,
+     "quote": "Nothing in it is done until he answers.",
+     "text": "Nothing on the questionnaire sheet is done until Greg answers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire-what-only-greg-can-say.md"
+     ]
+    },
+    {
+     "line_start": 7965,
+     "line_end": 7966,
+     "quote": "one line of the run record (run 179, stopped before its first reply) was",
+     "text": "A fault of this session: one line of the run record for run 179, stopped before its first reply, was written with an empty model.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "run 179",
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 7966,
+     "line_end": 7966,
+     "quote": "it stopped the graph's loader and 26 checks of ticket 25",
+     "text": "The empty-model line stopped the graph's loader and 26 checks of ticket 25.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 25"
+     ]
+    },
+    {
+     "line_start": 7968,
+     "line_end": 7969,
+     "quote": "cannot write an empty model again (builder run 194)",
+     "text": "The recorder is being changed so it cannot write an empty model again (builder run 194).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "builder run 194"
+     ]
+    },
+    {
+     "line_start": 7967,
+     "line_end": 7968,
+     "quote": "Whether that stands is question 9 of the sheet",
+     "text": "Whether the put-right line stands is question 9 of the questionnaire sheet.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "to-questionnaire-what-only-greg-can-say.md"
+     ]
+    },
+    {
+     "line_start": 7971,
+     "line_end": 7971,
+     "quote": "I have said multiple times with you that every data layer has to be available to",
+     "text": "Greg said that every data layer has to be available to agents, and that he had said so multiple times.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "data layers"
+     ]
+    },
+    {
+     "line_start": 7972,
+     "line_end": 7973,
+     "quote": "418 of 458 columns of the daily sheets are not given to a decider",
+     "text": "Ticket 38 has been open since the twenty-fourth session with 418 of 458 columns of the daily sheets not given to a decider.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 38"
+     ]
+    },
+    {
+     "line_start": 7974,
+     "line_end": 7974,
+     "quote": "this session's reviewer measured the same figures again",
+     "text": "This session's reviewer measured the same figures again: 27 in the packet, 13 after the fact, 418 not placed.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 38"
+     ]
+    },
+    {
+     "line_start": 7975,
+     "line_end": 7975,
+     "quote": "the per-tick dipole and exhaustion columns are among what is left out",
+     "text": "The reviewer found that the per-tick dipole and exhaustion columns are among what is left out of the packet.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "dipole",
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 7976,
+     "line_end": 7976,
+     "quote": "the main session put it to him as a question",
+     "text": "A slip of this session: the main session put to Greg as a question (question 2 of the sheet) something his rule already answers.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire sheet question 2"
+     ]
+    },
+    {
+     "line_start": 7978,
+     "line_end": 7978,
+     "quote": "ticket 38 is taken first among the groups",
+     "text": "On Greg's word, ticket 38 is taken first among the groups.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 38"
+     ]
+    },
+    {
+     "line_start": 7985,
+     "line_end": 7985,
+     "quote": "When the build is done the agents shluld be the deciders.",
+     "text": "Greg said that when the build is done the agents should be the deciders.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "agents as deciders"
+     ]
+    },
+    {
+     "line_start": 7986,
+     "line_end": 7986,
+     "quote": "I have answered these questions numerous tiez",
+     "text": "Greg said he has answered these questions numerous times, and that the answers are in the earlier sessions of the same day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire sheet"
+     ]
+    },
+    {
+     "line_start": 7987,
+     "line_end": 7987,
+     "quote": "And why are there only 2 tickets closed?",
+     "text": "Greg asked why there are only 2 tickets closed.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tickets closed"
+     ]
+    },
+    {
+     "line_start": 7990,
+     "line_end": 7990,
+     "quote": "question his words already answer is struck with the place of his answer beside it",
+     "text": "Every question his words already answer is struck from the sheet, with the place of his answer beside it.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire sheet"
+     ]
+    },
+    {
+     "line_start": 7992,
+     "line_end": 7992,
+     "quote": "decisions file only from the twenty-fifth session on",
+     "text": "A slip: this session read the decisions file only from the twenty-fifth session on, not the four sessions of the same day before it.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 7993,
+     "line_end": 7993,
+     "quote": "three stops ended fourteen agents mid-work and each was done again",
+     "text": "Three stops ended fourteen agents mid-work, and each was done again, which is why so few tickets are closed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tickets closed"
+     ]
+    },
+    {
+     "line_start": 7994,
+     "line_end": 7994,
+     "quote": "the first hour went to a missing platform checkout",
+     "text": "The first hour of the session went to a missing platform checkout.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 7995,
+     "line_end": 7996,
+     "quote": "for every further point a reviewer found, well past the ticket's own",
+     "text": "A ticket was held open for every further point a reviewer found, well past the ticket's own shown-done line; this was the main session's own fault.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "shown done by line"
+     ]
+    },
+    {
+     "line_start": 7996,
+     "line_end": 7996,
+     "quote": "every run on it has its auditor's row",
+     "text": "From now a ticket is marked when its own shown-done-by line is met and every run on it has its auditor's row.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "shown done by line",
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 7999,
+     "line_end": 7999,
+     "quote": "(pyarrow) was not on this machine at all",
+     "text": "The pyarrow library the packet's checks need to read the stored planes was not on this machine at all, so those checks could not have run in any session started on this environment.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "pyarrow"
+     ]
+    },
+    {
+     "line_start": 8002,
+     "line_end": 8002,
+     "quote": "We keep moving around creating read after read after read",
+     "text": "Greg said that the repeated reads are the token problem.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "token problem"
+     ]
+    },
+    {
+     "line_start": 8004,
+     "line_end": 8004,
+     "quote": "WHAT THE RECORD SHOWS: 45 runs, 25.5 million tokens in the",
+     "text": "The retro on this session's record shows 45 runs and 25.5 million tokens in the transcripts.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "paper-trading-20261123/RETRO_20261124_SESSION26.md"
+     ]
+    },
+    {
+     "line_start": 8005,
+     "line_end": 8005,
+     "quote": "21.8 million are an agent reading its own context again",
+     "text": "Of the 25.5 million tokens, 21.8 million are an agent reading its own context again.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "RETRO_20261124_SESSION26.md"
+     ]
+    },
+    {
+     "line_start": 8005,
+     "line_end": 8005,
+     "quote": "ticket 31 took 13 runs to close",
+     "text": "Ticket 31 took 13 runs to close.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 31"
+     ]
+    },
+    {
+     "line_start": 8006,
+     "line_end": 8006,
+     "quote": "tickets 18, 19, 02 and 03 are on their fifth read",
+     "text": "Tickets 18, 19, 02 and 03 are on their fifth read.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tickets 18, 19, 02, 03"
+     ]
+    },
+    {
+     "line_start": 8006,
+     "line_end": 8006,
+     "quote": "11 runs were stopped and done again",
+     "text": "11 runs were stopped and done again.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "RETRO_20261124_SESSION26.md"
+     ]
+    },
+    {
+     "line_start": 8007,
+     "line_end": 8007,
+     "quote": "ONE reviewer read for a ticket, measured against the",
+     "text": "Changed now: one reviewer read for a ticket, measured against the ticket's own shown-done-by line and the rules by name.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "reviewer agent"
+     ]
+    },
+    {
+     "line_start": 8008,
+     "line_end": 8008,
+     "quote": "500 words at most, then one builder pass, then the box",
+     "text": "The reviewer read is 500 words at most, then one builder pass, then the box is marked.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "reviewer agent",
+      "builder agent"
+     ]
+    },
+    {
+     "line_start": 8010,
+     "line_end": 8010,
+     "quote": "was the main session's reading (twenty-fifth session), not his word, and is withdrawn",
+     "text": "The rule Round again until the reviewer leaves nothing was the main session's reading from the twenty-fifth session, not Greg's word, and is withdrawn.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "twenty-fifth session"
+     ]
+    },
+    {
+     "line_start": 8011,
+     "line_end": 8012,
+     "quote": "auditor's row for each run made by a command with no model",
+     "text": "Put to Greg, his rule to change or keep: the auditor's row for each run made by a command with no model.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 8015,
+     "line_end": 8015,
+     "quote": "And when these agents get done, start new session",
+     "text": "Greg said that when these agents are done, a new session should be started.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "agents"
+     ]
+    },
+    {
+     "line_start": 8016,
+     "line_end": 8016,
+     "quote": "Just restart the ones i stopped and let them finish",
+     "text": "Greg said to just restart the agents he stopped and let them finish.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "builder runs"
+     ]
+    },
+    {
+     "line_start": 8016,
+     "line_end": 8017,
+     "quote": "the four builders he stopped are started again and left",
+     "text": "Decided by Greg: the four builders he stopped are started again and left to finish.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "run 191",
+      "run 196",
+      "run 204",
+      "run 209"
+     ]
+    },
+    {
+     "line_start": 8017,
+     "line_end": 8018,
+     "quote": "run 209 as run 213, ticket 46",
+     "text": "The four restarted builders are run 191 as run 210 (ticket 04), run 196 as run 211 (ticket 25), run 204 as run 212 (ticket 38 parts C and D), and run 209 as run 213 (ticket 46).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "run 210",
+      "run 211",
+      "run 212",
+      "run 213"
+     ]
+    },
+    {
+     "line_start": 8020,
+     "line_end": 8020,
+     "quote": "Thirteen auditor runs were made this",
+     "text": "Thirteen auditor runs were made this session (runs 171 to 173, 176 to 178, 188, 189, 198 to 201, 205).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor runs 171-205"
+     ]
+    },
+    {
+     "line_start": 8023,
+     "line_end": 8023,
+     "quote": "change to his rule, made without his word, and it left ten runs with no auditor's row",
+     "text": "Claude's change to Greg's auditor rule, made without his word, left ten runs with no auditor's row (191, 194, 196, 202, 203, 204, 206, 207, 208, 209).",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 8024,
+     "line_end": 8024,
+     "quote": "It is taken back: the standing page says again that every run is audited",
+     "text": "The one-auditor-run-at-the-close change is taken back: the standing page says again that every run is audited.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "standing page",
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 8026,
+     "line_end": 8026,
+     "quote": "no ticket's box is marked in this session",
+     "text": "No ticket's box is marked in this session, and the rows owing are the first job on the next session's start page.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "start page"
+     ]
+    },
+    {
+     "line_start": 8027,
+     "line_end": 8027,
+     "quote": "Read our discussion about data layers a nd after the fact data and how it gets handled",
+     "text": "Greg asked Claude to read the discussion about data layers and after-the-fact data and how it gets handled.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "data layers",
+      "after-the-fact data"
+     ]
+    },
+    {
+     "line_start": 8030,
+     "line_end": 8030,
+     "quote": "NO DATA LAYER IS DROPPED; EVERYTHING STAYS IN AT FIRST",
+     "text": "The twenty-fourth session's entries record that no data layer is dropped and everything stays in at first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 8039,
+     "line_end": 8040,
+     "quote": "the session value on those seven",
+     "text": "Decided by Greg: the session value on the seven correcting lines is put right in place, each with a session_note, and no figure on them changes.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "agent-runs.jsonl",
+      "session_note"
+     ]
+    },
+    {
+     "line_start": 8041,
+     "line_end": 8041,
+     "quote": "This is the one change in place he has allowed",
+     "text": "This is the one change in place Greg has allowed; the rule stays only add.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 8042,
+     "line_end": 8042,
+     "quote": "the recorder takes a correcting line's session from the line it corrects",
+     "text": "Still open for a builder: the recorder takes a correcting line's session from the line it corrects.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tools/kgraph/run_record.py"
+     ]
+    },
+    {
+     "line_start": 8046,
+     "line_end": 8046,
+     "quote": "It did not: that sentence is in this file",
+     "text": "A slip corrected: the standing page did not say one auditor run at the close; that sentence is in this file and in RETRO_20261124_SESSION26.md item 2.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "RETRO_20261124_SESSION26.md"
+     ]
+    },
+    {
+     "line_start": 8050,
+     "line_end": 8050,
+     "quote": "No more agent starts in this session",
+     "text": "Greg decided no more agent starts in this session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "agent starts"
+     ]
+    },
+    {
+     "line_start": 8050,
+     "line_end": 8051,
+     "quote": "(runs 210, 212, 213, 214) are left to finish",
+     "text": "The four builders then working, runs 210, 212, 213 and 214, are left to finish; nothing further is started.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "run 210",
+      "run 212",
+      "run 213",
+      "run 214"
+     ]
+    },
+    {
+     "line_start": 8052,
+     "line_end": 8052,
+     "quote": "A run that hands back blocked or unfinished is recorded as it stands",
+     "text": "A run that hands back blocked or unfinished is recorded as it stands and goes on the next session's start page.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "start page"
+     ]
+    },
+    {
+     "line_start": 8054,
+     "line_end": 8054,
+     "quote": "Put the questions to next",
+     "text": "Greg said to put the questions to the next session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "next session"
+     ]
+    },
+    {
+     "line_start": 8055,
+     "line_end": 8055,
+     "quote": "nothing more is asked of him in this session",
+     "text": "Decided by Greg: nothing more is asked of him in this session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire-what-only-greg-can-say.md"
+     ]
+    },
+    {
+     "line_start": 8056,
+     "line_end": 8058,
+     "quote": "The nine gos and decisions of",
+     "text": "The nine gos and decisions of the questionnaire, and three points from the data layer read, are carried on the next session's start page, each as one yes or no.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire-what-only-greg-can-say.md"
+     ]
+    },
+    {
+     "line_start": 8058,
+     "line_end": 8058,
+     "quote": "not checked on the data) are carried on the next",
+     "text": "The possible fault in root/dipole_peaks.py, not checked on the data, is carried on the next session's start page.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "root/dipole_peaks.py"
+     ]
+    },
+    {
+     "line_start": 8061,
+     "line_end": 8061,
+     "quote": "Then stop.running aditor for tje rest of this",
+     "text": "Greg said to stop running the auditor for the rest of this session and make fixing it job 1 in the next session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 8062,
+     "line_end": 8062,
+     "quote": "no auditor agent and no auditor check is run for",
+     "text": "Decided by Greg: no auditor agent and no auditor check is run for the rest of this session, the close included.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 8064,
+     "line_end": 8064,
+     "quote": "Claude's reading of what the fix covers, his to correct",
+     "text": "Claude's reading of what the fix covers, his to correct: the rows owed, and the way the auditor is called so that every group's suite goes out with its auditor.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 8066,
+     "line_end": 8067,
+     "quote": "Do as much of the handoff, updating, committing and pushing we can while the agents finish",
+     "text": "Greg said to do as much of the handoff, updating, committing and pushing as can be done while the agents finish.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "handoff"
+     ]
+    },
+    {
+     "line_start": 8069,
+     "line_end": 8069,
+     "quote": "runs 210, 212 and 213 were stopped by the main session before they handed back",
+     "text": "Runs 210, 212 and 213 were stopped by the main session before they handed back and are recorded with what each had pushed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 210",
+      "run 212",
+      "run 213"
+     ]
+    },
+    {
+     "line_start": 8072,
+     "line_end": 8072,
+     "quote": "three tickets marked done (03b, 21, 31); 15 runs",
+     "text": "At the close, three tickets are marked done (03b, 21, 31) and 15 runs owe an auditor's row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "03b",
+      "21",
+      "31"
+     ]
+    },
+    {
+     "line_start": 8073,
+     "line_end": 8073,
+     "quote": "the Markets session branch holds 11 failing checks from ticket 04's own",
+     "text": "The Markets session branch holds 11 failing checks from ticket 04's own change and one from the record (as first written; see the correction below).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 04"
+     ]
+    },
+    {
+     "line_start": 8077,
+     "line_end": 8077,
+     "quote": "What is shown is less: stopped run 210's output printed",
+     "text": "Correction: stopped run 210's output printed 11 failed, 68 passed under test_defend; the names of the 11 are not kept.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "run 210",
+      "test_defend",
+      "04.md"
+     ]
+    },
+    {
+     "line_start": 8081,
+     "line_end": 8081,
+     "quote": "The kept transcripts of all 15 runs that owe an auditor's row are in git",
+     "text": "The kept transcripts of all 15 runs that owe an auditor's row are in git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor"
+     ]
+    }
+   ]
+  }
+ ]
+}

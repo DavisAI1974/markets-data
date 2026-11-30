@@ -1,0 +1,2106 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@3f517bcea5#L10043-L10183",
+   "claims": [
+    {
+     "line_start": 10043,
+     "line_end": 10043,
+     "quote": "THE FOUR FAULTS THE RUN SHOWED ARE MENDED IN THE BUILD (builder 423, its fourth hand-back, the same run; each id checked",
+     "text": "The four faults the run showed are mended in the build by builder run 423, its fourth hand-back.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder 423"
+     ]
+    },
+    {
+     "line_start": 10044,
+     "line_end": 10044,
+     "quote": "auditor 435: no limit passed, nothing run past 50 rows, nothing posted off the machine)",
+     "text": "Auditor 435 found no limit passed, nothing run past 50 rows, and nothing posted off the machine.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor 435"
+     ]
+    },
+    {
+     "line_start": 10045,
+     "line_end": 10045,
+     "quote": "THE PRICE LINE: the cause found by a check that fails on the old code: the page's posting call was handed the whole",
+     "text": "F1, the price line: the cause, found by a check that fails on the old code, is that the page's posting call was handed the whole backlog.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F1",
+      "Markets 38e0962"
+     ]
+    },
+    {
+     "line_start": 10046,
+     "line_end": 10046,
+     "quote": "backlog and does not return while rows keep arriving; with a row written at every tick the journal never emptied,",
+     "text": "The posting call does not return while rows keep arriving, so with a row written at every tick the journal never emptied.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F1"
+     ]
+    },
+    {
+     "line_start": 10047,
+     "line_end": 10047,
+     "quote": "so the prints after it were never sent; now 128 rows at a time with the prints after each;",
+     "text": "The prints after it were never sent; the fix posts 128 rows at a time with the prints after each.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F1"
+     ]
+    },
+    {
+     "line_start": 10048,
+     "line_end": 10048,
+     "quote": "the journal's writer pushes the newest state only, as last time's runner did)",
+     "text": "F2: at the tape's pace the journal's writer pushes the newest state only, as last time's runner did.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F2"
+     ]
+    },
+    {
+     "line_start": 10048,
+     "line_end": 10048,
+     "quote": "Markets `17fd4d5` (F4, the run's side:",
+     "text": "Markets commit 17fd4d5 is F4, on the run's side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "17fd4d5",
+      "F4"
+     ]
+    },
+    {
+     "line_start": 10049,
+     "line_end": 10049,
+     "quote": "a row a tick for each trade that holds a contract, its open P/L and its highest open profit from that tick's own",
+     "text": "F4 on the run's side: a row a tick for each trade that holds a contract, with its open P/L and highest open profit from that tick's own stored quote.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F4",
+      "17fd4d5"
+     ]
+    },
+    {
+     "line_start": 10050,
+     "line_end": 10050,
+     "quote": "a skipped signal's card shows prices; F4: an open trade's card shows its",
+     "text": "F3 on the platform at commit 5334617: a skipped signal's card shows prices.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5334617",
+      "F3"
+     ]
+    },
+    {
+     "line_start": 10050,
+     "line_end": 10050,
+     "quote": "F4: an open trade's card shows its",
+     "text": "F4 on the platform at commit 5334617: an open trade's card shows its open P/L and highest open profit.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5334617",
+      "F4"
+     ]
+    },
+    {
+     "line_start": 10051,
+     "line_end": 10051,
+     "quote": "THE MAIN SESSION'S FAULT, found by auditor 435: it wrote the two Markets ids into",
+     "text": "The main session's fault, found by auditor 435: it wrote the two Markets ids into run 423's line the wrong way round.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 423"
+     ]
+    },
+    {
+     "line_start": 10052,
+     "line_end": 10052,
+     "quote": "copied from the builder's hand-back without reading each commit's subject;",
+     "text": "The two Markets ids were copied from the builder's hand-back without reading each commit's subject.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 423"
+     ]
+    },
+    {
+     "line_start": 10053,
+     "line_end": 10053,
+     "quote": "corrected by a line. Also from the auditor: the check of F1 was written first and seen failing;",
+     "text": "The wrong-way-round ids were corrected by a line.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 423"
+     ]
+    },
+    {
+     "line_start": 10053,
+     "line_end": 10053,
+     "quote": "the check of F1 was written first and seen failing;",
+     "text": "The check of F1 was written first and seen failing.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F1"
+     ]
+    },
+    {
+     "line_start": 10054,
+     "line_end": 10054,
+     "quote": "F4 were written in the same call as their code.",
+     "text": "The checks of F2, F3 and F4 were written in the same call as their code.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F2",
+      "F3",
+      "F4"
+     ]
+    },
+    {
+     "line_start": 10054,
+     "line_end": 10054,
+     "quote": "NOT DONE, said to him: the page fixes are in git and are NOT on the",
+     "text": "The page fixes are in git and are not on the live test page.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10055,
+     "line_end": 10055,
+     "quote": "(`ng-paper-test` still runs the platform's `5eef294`, the commit the run used).",
+     "text": "The live test page ng-paper-test still runs the platform's 5eef294, the commit the run used.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ng-paper-test",
+      "5eef294"
+     ]
+    },
+    {
+     "line_start": 10056,
+     "line_end": 10056,
+     "quote": "START PAGE AK is written and pushed (so the state is not lost); its foot is brought up to date at the close.",
+     "text": "Start page AK is written and pushed, and its foot is brought up to date at the close.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "start page AK"
+     ]
+    },
+    {
+     "line_start": 10057,
+     "line_end": 10057,
+     "quote": "builder 432's one pass on reviewer 433's six points is in (Markets",
+     "text": "Builder 432's one pass on reviewer 433's six points is in.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder 432",
+      "reviewer 433"
+     ]
+    },
+    {
+     "line_start": 10058,
+     "line_end": 10058,
+     "quote": "`724c0a3`, `8a6b7d5`, `db611e5`, `f02fa2e`, `890d676`, `5a96141`, `58e91ca`, `289c6ce`, each checked in git):",
+     "text": "Builder 432's pass is in Markets commits 724c0a3, 8a6b7d5, db611e5, f02fa2e, 890d676, 5a96141, 58e91ca and 289c6ce, each checked in git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "724c0a3",
+      "8a6b7d5",
+      "db611e5",
+      "f02fa2e",
+      "890d676",
+      "5a96141"
+     ]
+    },
+    {
+     "line_start": 10059,
+     "line_end": 10059,
+     "quote": "stand at a step are laid for five layers by their opening line only",
+     "text": "The facts that still stand at a step are laid for five layers by their opening line only.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder 432"
+     ]
+    },
+    {
+     "line_start": 10059,
+     "line_end": 10059,
+     "quote": "(two layers named as not laid: no stored",
+     "text": "Two layers are named as not laid, since there is no stored closing key.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder 432"
+     ]
+    },
+    {
+     "line_start": 10060,
+     "line_end": 10060,
+     "quote": "the compare of each value's own key; native-episodes laid; the counts by each stored value; the",
+     "text": "The compare of each value's own key, the native episodes and the counts by each stored value are laid.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder 432"
+     ]
+    },
+    {
+     "line_start": 10061,
+     "line_end": 10061,
+     "quote": "table written in parts; an option that walks the rows 40 columns at a time (2.1 GB on 200 step lines against 11.5",
+     "text": "The table is written in parts, and an option walks the rows 40 columns at a time: 2.1 GB on 200 step lines against 11.5 GB in one walk.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder 432"
+     ]
+    },
+    {
+     "line_start": 10062,
+     "line_end": 10062,
+     "quote": "AUDITOR 434 (builder 432, reviewer 433): no plan limit passed; no run above 200 step lines; only",
+     "text": "Auditor 434 found no plan limit passed and no run above 200 step lines.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor 434"
+     ]
+    },
+    {
+     "line_start": 10063,
+     "line_end": 10063,
+     "quote": "the two allowed files touched; and, made exact: TWO checks and TWO small program runs of builder 432 fell beside",
+     "text": "Only the two allowed files were touched, and two checks and two small program runs of builder 432 fell beside the 30 minute test.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder 432",
+      "auditor 434"
+     ]
+    },
+    {
+     "line_start": 10064,
+     "line_end": 10064,
+     "quote": "the 30 minute test between 20:22:15 and 20:25:36 UTC, the last pair inside the stretch (the run's README says which",
+     "text": "The two checks and two small runs fell between 20:22:15 and 20:25:36 UTC, the last pair inside the 30 minute test.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder 432"
+     ]
+    },
+    {
+     "line_start": 10065,
+     "line_end": 10065,
+     "quote": "THE MAIN SESSION'S OWN RUNS ON THE TIP, each file whole, once: `tests/root/test_research_steps.py`",
+     "text": "The main session's own runs on the tip, each file whole and once, include tests/root/test_research_steps.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tests/root/test_research_steps.py"
+     ]
+    },
+    {
+     "line_start": 10066,
+     "line_end": 10066,
+     "quote": "33 passed in 449 s (Markets `289c6ce`);",
+     "text": "tests/root/test_research_steps.py had 33 passed in 449 s at Markets commit 289c6ce.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "289c6ce"
+     ]
+    },
+    {
+     "line_start": 10066,
+     "line_end": 10066,
+     "quote": "`tests/agent_program/test_row_feed_run.py` 27 passed in 70 s (Markets `17fd4d5`,",
+     "text": "tests/agent_program/test_row_feed_run.py had 27 passed in 70 s at Markets commit 17fd4d5.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tests/agent_program/test_row_feed_run.py",
+      "17fd4d5"
+     ]
+    },
+    {
+     "line_start": 10067,
+     "line_end": 10067,
+     "quote": "`auditor_called --ticket 48` exited 0; the whole check: `not_audited=0`.",
+     "text": "The auditor_called check for ticket 48 exited 0, and the whole check showed not_audited=0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "auditor_called --ticket 48"
+     ]
+    },
+    {
+     "line_start": 10068,
+     "line_end": 10068,
+     "quote": "NOW, as it was put to him: `python3 -m root.research_steps 20231002 --rows <the stored files of root-rows-20231002",
+     "text": "The one run was started as it was put to him: python3 -m root.research_steps 20231002 on the stored files of root-rows-20231002.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "root.research_steps",
+      "root-rows-20231002"
+     ]
+    },
+    {
+     "line_start": 10069,
+     "line_end": 10069,
+     "quote": "at 360fdaa> --out <a folder outside git> --row-columns-per-walk 40`, trade day 2023-10-02 alone, stored files",
+     "text": "The run reads the stored files at 360fdaa, writes to a folder outside git, uses 40 row columns per walk, and covers trade day 2023-10-02 alone.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "360fdaa",
+      "root-rows-20231002"
+     ]
+    },
+    {
+     "line_start": 10070,
+     "line_end": 10070,
+     "quote": "only, 45,340 step lines, held to 30 minutes.",
+     "text": "The run covers 45,340 step lines, held to 30 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "root.research_steps"
+     ]
+    },
+    {
+     "line_start": 10070,
+     "line_end": 10070,
+     "quote": "The gate of `odcore/leakage.py` is not run on it (the table opens no",
+     "text": "The gate of odcore/leakage.py is not run on the table, since the table opens no trade and states no result.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 10071,
+     "line_end": 10071,
+     "quote": "the plan's own rule compares every value's key on every line); said to him.",
+     "text": "The plan's own rule compares every value's key on every line, and this was said to Greg.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 10072,
+     "line_end": 10072,
+     "quote": "THE MAIN SESSION'S FAULT WITH TICKET 48'S START, said to him: its first start command (22:48:12Z) put the change of folder",
+     "text": "The main session's fault with ticket 48's start: its first start command at 22:48:12Z put the change of folder into the background.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10073,
+     "line_end": 10073,
+     "quote": "so the program was started from the wrong folder and ended in the same",
+     "text": "The program was started from the wrong folder and ended in the same second, with no stored file read and nothing written.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10074,
+     "line_end": 10074,
+     "quote": "Started again properly at 22:48:31Z: that",
+     "text": "The restarted run at 22:48:31Z is the one run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "22:48:31Z"
+     ]
+    },
+    {
+     "line_start": 10076,
+     "line_end": 10076,
+     "quote": "Yes for hold rule. As long as we",
+     "text": "Greg said: Yes for hold rule.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "hold rule"
+     ]
+    },
+    {
+     "line_start": 10077,
+     "line_end": 10077,
+     "quote": "have the results from the test page, we can reuse the render page",
+     "text": "Greg said that as long as we have the results from the test page, we can reuse the render page.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10078,
+     "line_end": 10078,
+     "quote": "A HOLD RULE FOR THE DECIDER IS TO BE TRIED IN PLACE OF THE 20% GIVE-BACK.",
+     "text": "Decided by Greg: a hold rule for the decider is to be tried in place of the 20% give-back.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "hold rule"
+     ]
+    },
+    {
+     "line_start": 10078,
+     "line_end": 10078,
+     "quote": "Held as it was put to him: registered as a",
+     "text": "The hold rule is held as it was put to him: registered as a claim.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "hold rule"
+     ]
+    },
+    {
+     "line_start": 10079,
+     "line_end": 10079,
+     "quote": "challenged by a reviewer, and run only on his go.",
+     "text": "The hold rule is challenged by a reviewer and run only on Greg's go.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "hold rule"
+     ]
+    },
+    {
+     "line_start": 10080,
+     "line_end": 10080,
+     "quote": "(`paper-trading-20261123/tickets-44-20261124/50.md`; the list is now 51):",
+     "text": "The hold rule is opened as ticket 50 at paper-trading-20261123/tickets-44-20261124/50.md, and the list is now 51.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50",
+      "paper-trading-20261123/tickets-44-20261124/50.md"
+     ]
+    },
+    {
+     "line_start": 10081,
+     "line_end": 10081,
+     "quote": "tick of an open trade, learned from ticket 48's table per cell and per trade; the steps left never handed to it.",
+     "text": "Ticket 50 is the decider's stay-or-close call at every tick of an open trade, learned from ticket 48's table per cell and per trade.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50",
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10081,
+     "line_end": 10081,
+     "quote": "the steps left never handed to it.",
+     "text": "The steps left are never handed to the decider.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10082,
+     "line_end": 10082,
+     "quote": "Nothing is built; its plan follows ticket 48's counts.",
+     "text": "Nothing is built for ticket 50; its plan follows ticket 48's counts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10083,
+     "line_end": 10083,
+     "quote": "THE RENDER PAGE OF THE TEST IS KEPT AND REUSED (`ng-paper-test`): it is not removed.",
+     "text": "The render page of the test, ng-paper-test, is kept and reused, not removed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10084,
+     "line_end": 10084,
+     "quote": "rest on the page: its journal is on the branch `paper-runs/9c738b138d67400ab24718466c34041f` and its files with",
+     "text": "The run's journal is on branch paper-runs/9c738b138d67400ab24718466c34041f, so the results do not rest on the page.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "paper-runs/9c738b138d67400ab24718466c34041f"
+     ]
+    },
+    {
+     "line_start": 10085,
+     "line_end": 10085,
+     "quote": "every trade's own line are in git.",
+     "text": "The run's files with every trade's own line are in git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "paper-runs/9c738b138d67400ab24718466c34041f"
+     ]
+    },
+    {
+     "line_start": 10085,
+     "line_end": 10085,
+     "quote": "TAKEN AS, his to correct: the service stays as it is tonight",
+     "text": "Taken as his to correct: the service stays as it is tonight.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10086,
+     "line_end": 10086,
+     "quote": "the mended page code (`5334617`) is deployed to it when the next run is",
+     "text": "The mended page code 5334617 is deployed to the service when the next run is prepared, which clears what the page shows.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "5334617",
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10086,
+     "line_end": 10086,
+     "quote": "the run, on the platform's `5eef294`); the mended page code",
+     "text": "The service still shows the run, on the platform's 5eef294.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "5eef294"
+     ]
+    },
+    {
+     "line_start": 10088,
+     "line_end": 10088,
+     "quote": "NOT ANSWERED, still his: the wording of the done-lines of 40, 41 and 05.",
+     "text": "The wording of the done-lines of 40, 41 and 05 is not answered and is still Greg's.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "40",
+      "41",
+      "05"
+     ]
+    },
+    {
+     "line_start": 10089,
+     "line_end": 10089,
+     "quote": "TICKET 48'S ONE RUN IS MADE (trade day 2023-10-02 alone, stored files only; Markets `289c6ce`; exit code 0 in 170.5",
+     "text": "Ticket 48's one run is made on trade day 2023-10-02 alone, from stored files only, at Markets 289c6ce, with exit code 0.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48",
+      "289c6ce"
+     ]
+    },
+    {
+     "line_start": 10090,
+     "line_end": 10090,
+     "quote": "seconds against the 30 minutes told; memory high-water mark 3.7 GB): 45,340 lines, the count the plan said; 1,733",
+     "text": "The run took 170.5 seconds against the 30 minutes told, with a memory high-water mark of 3.7 GB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10090,
+     "line_end": 10090,
+     "quote": "45,340 lines, the count the plan said; 1,733",
+     "text": "The run made 45,340 lines, the count the plan said, with 1,733 columns.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10091,
+     "line_end": 10091,
+     "quote": "THE LEAKAGE RULE HELD on 13,713,336 values (none later than its step).",
+     "text": "The leakage rule held on 13,713,336 values, none later than its step.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10092,
+     "line_end": 10092,
+     "quote": "33,128 moves ended, 3 still going; STEPS LEFT AFTER A STEP: 0: 33,128; 1: 7,830; 2: 2,715; 3: 957; 4:",
+     "text": "Of the moves, 33,128 ended and 3 were still going.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10092,
+     "line_end": 10092,
+     "quote": "STEPS LEFT AFTER A STEP: 0: 33,128; 1: 7,830; 2: 2,715; 3: 957; 4:",
+     "text": "Steps left after a step, counts from 0 to 4: 33,128; 7,830; 2,715; 957; 404.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10093,
+     "line_end": 10093,
+     "quote": "404; 5: 161; 6: 74; 7: 38; 8: 13; 9: 7; 10: 4; more: 6 (the most 14).",
+     "text": "Steps left after a step, counts from 5 to more: 161, 74, 38, 13, 7 and 4, with 6 lines at more (the most 14).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10094,
+     "line_end": 10094,
+     "quote": "step 1: 7,830 and 25,298; step 2: 2,715 and 5,115; step 3: 957 and 1,758; step 4: 404 and 553; step",
+     "text": "Lines by step, as went on and ended there: step 1 7,830 and 25,298; step 2 2,715 and 5,115; step 3 957 and 1,758; step 4 404 and 553.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10095,
+     "line_end": 10095,
+     "quote": "5: 161 and 243; the sixth or later: 142 and 161.",
+     "text": "Lines by step: step 5 has 161 and 243; the sixth or later has 142 and 161.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10095,
+     "line_end": 10095,
+     "quote": "Kept in git: the receipt and the counts",
+     "text": "The receipt and the counts are kept in git at paper-trading-20261123/item48-20261129/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "paper-trading-20261123/item48-20261129/"
+     ]
+    },
+    {
+     "line_start": 10096,
+     "line_end": 10096,
+     "quote": "NOT IN GIT: the table itself (69 MB), until he says where it is kept; it is",
+     "text": "The table itself, 69 MB, is not in git until Greg says where it is kept.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10097,
+     "line_end": 10097,
+     "quote": "made again in three minutes. STILL HIS: where the table is kept; the go for the other three trade days.",
+     "text": "The table is made again in three minutes; still Greg's to say: where it is kept, and the go for the other three trade days.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10098,
+     "line_end": 10098,
+     "quote": "THE AUDITOR CHECK AT THE CLOSE: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` exited 0.",
+     "text": "The auditor check at the close, python3 -m tools.kgraph.auditor_called, exited 0.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 10099,
+     "line_end": 10099,
+     "quote": "COUNTS runs=426 not_audited=0 record_only=106 with_own_row=206 outside_roster=27 auditor_runs=114 no_report=0",
+     "text": "The auditor check's last line gives runs=426, not_audited=0, record_only=106, with_own_row=206, outside_roster=27, auditor_runs=114, no_report=0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 10100,
+     "line_end": 10100,
+     "quote": "plan_no_line=9`. `--ticket` exits 0 for 49, 07, 08, 40, 41, 05, 48 and 50.",
+     "text": "The auditor check's last line also gives plan_no_line=9.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 10100,
+     "line_end": 10100,
+     "quote": "plan_no_line=9`. `--ticket` exits 0 for 49, 07, 08, 40, 41, 05, 48 and 50.",
+     "text": "The auditor check with --ticket exits 0 for tickets 49, 07, 08, 40, 41, 05, 48 and 50.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "--ticket"
+     ]
+    },
+    {
+     "line_start": 10101,
+     "line_end": 10101,
+     "quote": "THE CLOSE OF THE THIRTY-THIRD SESSION (he asked \"Is it time for a new chat?\"; answered yes).",
+     "text": "Greg asked whether it was time for a new chat, and the answer was yes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "thirty-third session"
+     ]
+    },
+    {
+     "line_start": 10102,
+     "line_end": 10102,
+     "quote": "TWENTY-NINE of the 51 (ticket 50 added).",
+     "text": "Twenty-nine of the 51 tickets are marked; ticket 50 was added.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10102,
+     "line_end": 10102,
+     "quote": "MARKED IN THIS SESSION: 08, 49,",
+     "text": "Tickets 08, 49 and 07 were marked in this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "08",
+      "49",
+      "07"
+     ]
+    },
+    {
+     "line_start": 10103,
+     "line_end": 10103,
+     "quote": "all 30 rule versions tied; the 30 minute test built, read, run once on his go with the page",
+     "text": "All 30 rule versions are tied; the 30 minute test was built, read and run once on Greg's go with the page live.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minute test"
+     ]
+    },
+    {
+     "line_start": 10104,
+     "line_end": 10104,
+     "quote": "ticket 48's program built, read, passed, and run once on trade",
+     "text": "Ticket 48's program was built, read, passed, and run once on trade day 2023-10-02.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10105,
+     "line_end": 10105,
+     "quote": "day 2023-10-02; ticket 50 opened for the hold rule. NOTHING IS IN FLIGHT.",
+     "text": "Ticket 50 was opened for the hold rule.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10105,
+     "line_end": 10105,
+     "quote": "NOTHING IS IN FLIGHT. The working copies and the scratch copies",
+     "text": "Nothing is in flight, and the working copies and the scratch copies are removed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "working copies"
+     ]
+    },
+    {
+     "line_start": 10106,
+     "line_end": 10106,
+     "quote": "are removed. Start page AK holds all of it and what is owed (its foot at the close).",
+     "text": "Start page AK holds all of it and what is owed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "start page AK"
+     ]
+    },
+    {
+     "line_start": 10107,
+     "line_end": 10107,
+     "quote": "Let's stick with the same 30 minutes and",
+     "text": "Greg said: let's stick with the same 30 minutes and really refine things without tuning before moving on to different days.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minutes"
+     ]
+    },
+    {
+     "line_start": 10108,
+     "line_end": 10108,
+     "quote": "really refine things without tuning specifically before moving on to different days.",
+     "text": "Greg said the work is to really refine things without tuning specifically before moving on to different days.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minutes"
+     ]
+    },
+    {
+     "line_start": 10109,
+     "line_end": 10109,
+     "quote": "AlphaFold uses to get its outputs. You don't refine things by dumping new data on it.",
+     "text": "Greg said you do not refine things by dumping new data on it, the philosophy AlphaFold uses to get its outputs.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "AlphaFold"
+     ]
+    },
+    {
+     "line_start": 10110,
+     "line_end": 10110,
+     "quote": "minutes we'll see how it does with different data.",
+     "text": "Greg said that once the 30 minutes are nailed, they will see how it does with different data.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minutes"
+     ]
+    },
+    {
+     "line_start": 10111,
+     "line_end": 10111,
+     "quote": "THE WORK STAYS ON THE SAME 30 MINUTES (trade day 2023-10-02, 18:30 to 19:00 Eastern) UNTIL IT IS NAILED.",
+     "text": "Decided by Greg: the work stays on the same 30 minutes, trade day 2023-10-02, 18:30 to 19:00 Eastern, until it is nailed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "2023-10-02"
+     ]
+    },
+    {
+     "line_start": 10112,
+     "line_end": 10112,
+     "quote": "half hour, no other trade day, is brought in to refine anything.",
+     "text": "No other half hour and no other trade day is brought in to refine anything.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minutes"
+     ]
+    },
+    {
+     "line_start": 10113,
+     "line_end": 10113,
+     "quote": "REFINE, DO NOT TUNE: nothing is fitted to this half hour to make it look good.",
+     "text": "Refine, do not tune: nothing is fitted to this half hour to make it look good.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minutes"
+     ]
+    },
+    {
+     "line_start": 10114,
+     "line_end": 10114,
+     "quote": "scores well on these 2,271 ticks; a rule rests on its mechanism and its claims, is registered and challenged,",
+     "text": "No figure is chosen because it scores well on these 2,271 ticks; a rule rests on its mechanism and claims, is registered and challenged, and is then tried here.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "2,271 ticks"
+     ]
+    },
+    {
+     "line_start": 10116,
+     "line_end": 10116,
+     "quote": "DIFFERENT DATA COMES ONLY AFTERWARDS, AS THE TEST OF WHAT WAS REFINED",
+     "text": "Different data comes only afterwards, as the test of what was refined.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10117,
+     "line_end": 10117,
+     "quote": "TICKET 48'S OTHER THREE TRADE DAYS ARE NOT RUN NOW (the go put",
+     "text": "Taken as his to correct: ticket 48's other three trade days are not run now.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10118,
+     "line_end": 10118,
+     "quote": "the table of 2023-10-02 already made covers the whole trade day: for the hold rule",
+     "text": "The table of 2023-10-02 already made covers the whole trade day.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48",
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10119,
+     "line_end": 10119,
+     "quote": "only its lines inside the half hour are read, and the rest of that trade day and the other three",
+     "text": "For the hold rule, ticket 50, only the table's lines inside the half hour are read.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10120,
+     "line_end": 10120,
+     "quote": "trade days are HELD BACK UNSEEN, to be the different data he names;",
+     "text": "The rest of that trade day and the other three trade days are held back unseen, to be the different data Greg names.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10121,
+     "line_end": 10121,
+     "quote": "the half hour and are laid trade by trade against run `9c738b138d67400ab24718466c34041f`.",
+     "text": "Ticket 50's plan and every run of it stay on the half hour and are laid trade by trade against run 9c738b138d67400ab24718466c34041f. Where ticket 48's tables are kept is still Greg's.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "9c738b138d67400ab24718466c34041f",
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10126,
+     "line_end": 10126,
+     "quote": "#run mattpocock-skills to stay focused and finish quickly",
+     "text": "Greg said #run mattpocock-skills to stay focused and finish quickly, at the start of the thirty-fourth session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "mattpocock-skills"
+     ]
+    },
+    {
+     "line_start": 10127,
+     "line_end": 10127,
+     "quote": "test what has changed or added and keep agents on the ticket until it's completed",
+     "text": "Greg said only test what has changed or added, and keep agents on the ticket until it is completed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "thirty-fourth session"
+     ]
+    },
+    {
+     "line_start": 10127,
+     "line_end": 10127,
+     "quote": "THE ONE JOB of the drop-in: the 51",
+     "text": "The one job of the drop-in is the 51 tickets by group.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "drop-in"
+     ]
+    },
+    {
+     "line_start": 10128,
+     "line_end": 10128,
+     "quote": "groups of agents at the same time, a full suite of the four kinds of agent, no general agent;",
+     "text": "The drop-in asks for groups of agents at the same time, a full suite of the four kinds of agent, and no general agent.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "drop-in"
+     ]
+    },
+    {
+     "line_start": 10129,
+     "line_end": 10129,
+     "quote": "twenty-nine are marked; what needs no word of his, in his order: (1) TICKET 50, THE HOLD RULE (\"my yes is given\"): the",
+     "text": "Twenty-nine tickets are marked.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "drop-in"
+     ]
+    },
+    {
+     "line_start": 10129,
+     "line_end": 10129,
+     "quote": "(1) TICKET 50, THE HOLD RULE (\"my yes is given\"): the",
+     "text": "Step 1 of the drop-in is ticket 50, the hold rule, which Greg marked my yes is given.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10130,
+     "line_end": 10130,
+     "quote": "plan for the decider's stay-or-close call in place of the 20% give-back; look first at what is stored (ticket 48's",
+     "text": "The plan is for the decider's stay-or-close call in place of the 20% give-back, and first look at what is stored.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50",
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10131,
+     "line_end": 10131,
+     "quote": "counts of 2023-10-02 and the run's own sheet of every trade); then the plan, one reviewer read, and it is put to",
+     "text": "Then the plan gets one reviewer read, and it is put to Greg.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10132,
+     "line_end": 10132,
+     "quote": "a claim registered and challenged before anything is tried; a run only on his go;",
+     "text": "A claim is registered and challenged before anything is tried, and a run happens only on Greg's go.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10133,
+     "line_end": 10133,
+     "quote": "2023-10-02 made again when the plan for 50 needs it, only its lines inside the half hour read; the rest of that",
+     "text": "Ticket 48's table of 2023-10-02 is made again when the plan for 50 needs it, with only its lines inside the half hour read.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48",
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10134,
+     "line_end": 10134,
+     "quote": "trade day and the other three trade days held back unseen; where the tables are kept waits on his word;",
+     "text": "The rest of that trade day and the other three trade days are held back unseen; where the tables are kept waits on Greg's word.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10135,
+     "line_end": 10135,
+     "quote": "manifest entries of the session's files; the sheet. Ticket 47 last.",
+     "text": "The last items of the drop-in are the manifest entries of the session's files, the sheet, and ticket 47 last.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 10136,
+     "line_end": 10136,
+     "quote": "SETTLED BY HIM IN THE DROP-IN, new or said again (do not ask again): we stay on the same 30 minutes (trade day",
+     "text": "Settled by Greg in the drop-in: we stay on the same 30 minutes, trade day 2023-10-02, 18:30 to 19:00 Eastern, until it is nailed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "2023-10-02"
+     ]
+    },
+    {
+     "line_start": 10137,
+     "line_end": 10137,
+     "quote": "refine, do not tune; different data only afterwards, as the",
+     "text": "Refine, do not tune; different data only afterwards, as the test of what was refined.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minutes"
+     ]
+    },
+    {
+     "line_start": 10138,
+     "line_end": 10138,
+     "quote": "no other half hour and no other trade day is brought in to refine anything.",
+     "text": "No other half hour and no other trade day is brought in to refine anything.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minutes"
+     ]
+    },
+    {
+     "line_start": 10139,
+     "line_end": 10139,
+     "quote": "decider runs as it stands. The dipole and exhaustion lines, the decider's answers and each trade's P/L (open trades",
+     "text": "The second decider runs as it stands.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "second decider"
+     ]
+    },
+    {
+     "line_start": 10139,
+     "line_end": 10139,
+     "quote": "The dipole and exhaustion lines, the decider's answers and each trade's P/L (open trades",
+     "text": "The dipole and exhaustion lines, the decider's answers and each trade's P/L, open trades too, belong on the page.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10140,
+     "line_end": 10140,
+     "quote": "too) belong on the page. The Render page `ng-paper-test` is kept and reused: the main session reaches it through the",
+     "text": "The Render page ng-paper-test is kept and reused.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10141,
+     "line_end": 10141,
+     "quote": "Render connection and sets its token and view password anew, telling him the password.",
+     "text": "The main session reaches the render page through the Render connection, sets its token and view password anew, and tells Greg the password.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ng-paper-test"
+     ]
+    },
+    {
+     "line_start": 10142,
+     "line_end": 10142,
+     "quote": "already done for each tick: the layers are the trade day's sheet.",
+     "text": "The calculations are already done for each tick; the layers are the trade day's sheet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "trade day's sheet"
+     ]
+    },
+    {
+     "line_start": 10143,
+     "line_end": 10143,
+     "quote": "unknown: never handed to a decider, only laid against its call afterwards.",
+     "text": "How many steps are left in a trade is the unknown: it is never handed to a decider, only laid against its call afterwards.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "decider"
+     ]
+    },
+    {
+     "line_start": 10143,
+     "line_end": 10143,
+     "quote": "unknown: never handed to a decider, only laid against its call afterwards. The deleted number stays deleted.",
+     "text": "The deleted number stays deleted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "deleted number"
+     ]
+    },
+    {
+     "line_start": 10144,
+     "line_end": 10144,
+     "quote": "\"go\" of his is for the one thing last put to him.",
+     "text": "A go of Greg's is for the one thing last put to him.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "go"
+     ]
+    },
+    {
+     "line_start": 10144,
+     "line_end": 10144,
+     "quote": "A \"stop\" of his may be a stop to talk: the other tickets go on.",
+     "text": "A stop of Greg's may be a stop to talk, and the other tickets go on.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "stop"
+     ]
+    },
+    {
+     "line_start": 10145,
+     "line_end": 10145,
+     "quote": "STILL HIS, named by him: the plan for the hold rule when it is put to him, and its go;",
+     "text": "Still his, named by him: the plan for the hold rule when it is put to him, and its go.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "hold rule"
+     ]
+    },
+    {
+     "line_start": 10146,
+     "line_end": 10146,
+     "quote": "kept; the wording of the done-lines of 40, 41 and 05; what \"with or against\" means;",
+     "text": "Still his: where ticket 48's tables are kept, the wording of the done-lines of 40, 41 and 05, and what with or against means.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10147,
+     "line_end": 10147,
+     "quote": "crypto and ng program's 20 trade columns; ticket 22's figure.",
+     "text": "Still his: ticket 20's passing, the crypto and ng program's 20 trade columns, and ticket 22's figure.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 20",
+      "ticket 22"
+     ]
+    },
+    {
+     "line_start": 10148,
+     "line_end": 10148,
+     "quote": "calculated and nothing goes through the engine or the tape without his go, told first; no paper run without his",
+     "text": "Nothing is calculated and nothing goes through the engine or the tape without Greg's go, told first; no paper run without his go.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "engine",
+      "tape"
+     ]
+    },
+    {
+     "line_start": 10149,
+     "line_end": 10149,
+     "quote": "no Frankie, Granite, pod, swarm or token test; AWS is off limits; nothing to the trunk; at most four reading",
+     "text": "No Frankie, Granite, pod, swarm or token test; AWS is off limits; nothing goes to the trunk; at most four reading scouts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "AWS",
+      "trunk"
+     ]
+    },
+    {
+     "line_start": 10150,
+     "line_end": 10150,
+     "quote": "scouts; a run that must be alone on the machine starts only when every agent has handed back.",
+     "text": "A run that must be alone on the machine starts only when every agent has handed back.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run"
+     ]
+    },
+    {
+     "line_start": 10151,
+     "line_end": 10151,
+     "quote": "the session's branches (`ccr-df71820c-op1hut` in Markets, markets-data and",
+     "text": "The session's branches ccr-df71820c-op1hut in Markets, markets-data and paper-trading-platform were put on top of ccr-3809c430-7fecp0.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ccr-df71820c-op1hut",
+      "ccr-3809c430-7fecp0"
+     ]
+    },
+    {
+     "line_start": 10152,
+     "line_end": 10152,
+     "quote": "were put on top of `ccr-3809c430-7fecp0` (Markets `289c6ce`, markets-data `2fb15fb3`, the",
+     "text": "The base is ccr-3809c430-7fecp0: Markets 289c6ce, markets-data 2fb15fb3 and the platform 5334617.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "289c6ce",
+      "2fb15fb3",
+      "5334617"
+     ]
+    },
+    {
+     "line_start": 10153,
+     "line_end": 10153,
+     "quote": "Only that one branch of each was fetched; nothing was fetched into markets-data",
+     "text": "Only that one branch of each was fetched, and nothing was fetched into markets-data with a filter.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 10154,
+     "line_end": 10154,
+     "quote": "In the platform checkout `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` were",
+     "text": "In the platform checkout, codex/strategy-trades-and-mbo-capture and claude/tasty-runner were fetched by name.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "codex/strategy-trades-and-mbo-capture",
+      "claude/tasty-runner"
+     ]
+    },
+    {
+     "line_start": 10155,
+     "line_end": 10155,
+     "quote": "fetched by name and the checkout is on its branch tip (the session's branch had been cut from `main`, `c79b7ea`;",
+     "text": "The checkout is on its branch tip; the session's branch had been cut from main, c79b7ea.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "c79b7ea"
+     ]
+    },
+    {
+     "line_start": 10156,
+     "line_end": 10156,
+     "quote": "`main` is unchanged). In markets-data `codex/ng-blind-20261123` was fetched by name; nothing of it is merged.",
+     "text": "Main is unchanged on the platform.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "main"
+     ]
+    },
+    {
+     "line_start": 10156,
+     "line_end": 10156,
+     "quote": "In markets-data `codex/ng-blind-20261123` was fetched by name; nothing of it is merged.",
+     "text": "In markets-data, codex/ng-blind-20261123 was fetched by name, and nothing of it is merged.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "codex/ng-blind-20261123"
+     ]
+    },
+    {
+     "line_start": 10157,
+     "line_end": 10157,
+     "quote": "The stored rows of trade day 2023-10-02 are on the machine (`/home/user/planes.git`, `root-rows-20231002`, `360fdaa`).",
+     "text": "The stored rows of trade day 2023-10-02 are on the machine at /home/user/planes.git, root-rows-20231002, 360fdaa.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "/home/user/planes.git",
+      "root-rows-20231002",
+      "360fdaa"
+     ]
+    },
+    {
+     "line_start": 10158,
+     "line_end": 10158,
+     "quote": "Read in full, each whole: the eight files of `frankie_handoff_20261123_2/`, the verifier plan, start page AK with",
+     "text": "The eight files of frankie_handoff_20261123_2/, the verifier plan and start page AK were read in full, each whole.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "frankie_handoff_20261123_2/",
+      "start page AK"
+     ]
+    },
+    {
+     "line_start": 10159,
+     "line_end": 10159,
+     "quote": "its foot at the close and the section added after the close (NOTHING IS IN FLIGHT), the read-first page, this file",
+     "text": "The start page's foot at the close, the section added after the close, the read-first page and this file were read in full.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "start page AK"
+     ]
+    },
+    {
+     "line_start": 10160,
+     "line_end": 10160,
+     "quote": "the standing brief, the README of run `9c738b13...`, the sheet from",
+     "text": "The standing brief, the README of run 9c738b13, and the sheet were read in full.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "9c738b13"
+     ]
+    },
+    {
+     "line_start": 10161,
+     "line_end": 10161,
+     "quote": "THE SESSION HAS NO MEMORY FOLDER of its own: the folder in git stays where the",
+     "text": "The session has no memory folder of its own; the folder in git stays where the eight are kept.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "memory folder"
+     ]
+    },
+    {
+     "line_start": 10164,
+     "line_end": 10164,
+     "quote": "`grilling`, `writing-for-agents` (the same eleven, eight sessions running).",
+     "text": "The Pocock skills are the same eleven, eight sessions running.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "mattpocock-skills"
+     ]
+    },
+    {
+     "line_start": 10164,
+     "line_end": 10165,
+     "quote": "paper-trading-platform HAS PUSH ACCESS: the session's branch",
+     "text": "paper-trading-platform has push access, and the session's branch was pushed to it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 10165,
+     "line_end": 10165,
+     "quote": "The session's GitHub connection and its Render connection are both up.",
+     "text": "The session's GitHub connection and its Render connection are both up.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "Render connection"
+     ]
+    },
+    {
+     "line_start": 10166,
+     "line_end": 10166,
+     "quote": "The four agent types are not in the session's list in the first turn",
+     "text": "The four agent types were not in the session's list in the first turn, and nothing is started.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "agent types"
+     ]
+    },
+    {
+     "line_start": 10167,
+     "line_end": 10167,
+     "quote": "THE GROUP OF AGENTS OF THE SESSION, limits in `paper-trading-20261123/run-plans/`, in git before any starts,",
+     "text": "The group of agents of the session has its limits in paper-trading-20261123/run-plans/, in git before any starts.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "paper-trading-20261123/run-plans/"
+     ]
+    },
+    {
+     "line_start": 10168,
+     "line_end": 10168,
+     "quote": "in the first message; no general agent; nothing goes through the engine or the tape; no agent writes into the real",
+     "text": "No general agent is used, nothing goes through the engine or the tape, and no agent writes into the real graph.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "real graph"
+     ]
+    },
+    {
+     "line_start": 10169,
+     "line_end": 10169,
+     "quote": "each figure is one the run reports against, not a stop (tool calls, tokens, minutes).",
+     "text": "Each figure is one the run reports against, not a stop: tool calls, tokens and minutes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run-plans"
+     ]
+    },
+    {
+     "line_start": 10170,
+     "line_end": 10170,
+     "quote": "scout 436, locating the seams of a stay-or-close call (40, 300,000, 30); scout 437, A READING SCOUT, the",
+     "text": "Scout run 436 locates the seams of a stay-or-close call for ticket 50, with limits (40, 300,000, 30).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "scout 436",
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10171,
+     "line_end": 10171,
+     "quote": "first of at most four: his words on holding and the second decider's registered claims (40, 350,000, 30); their",
+     "text": "Scout run 437 is a reading scout, the first of at most four, on his words on holding and the second decider's registered claims (40, 350,000, 30).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "scout 437"
+     ]
+    },
+    {
+     "line_start": 10172,
+     "line_end": 10172,
+     "quote": "auditor 438 (16, 200,000, 20); reviewer 439, the one read of the plan before it is put to him (30, 400,000, 45);",
+     "text": "Auditor run 438 has limits (16, 200,000, 20), and reviewer run 439 gives the one read of the plan before it is put to Greg (30, 400,000, 45).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "auditor 438",
+      "reviewer 439"
+     ]
+    },
+    {
+     "line_start": 10173,
+     "line_end": 10173,
+     "quote": "builder 440, the build of the call as the plan settles it, NOT STARTED before his word on the plan and the claim's",
+     "text": "Builder run 440 builds the call as the plan settles it, and is NOT STARTED before Greg's word on the plan and the claim's registration and challenge.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder 440"
+     ]
+    },
+    {
+     "line_start": 10173,
+     "line_end": 10173,
+     "quote": "registration and challenge (150, 1,500,000, 300);",
+     "text": "Builder run 440 has limits (150, 1,500,000, 300).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder 440"
+     ]
+    },
+    {
+     "line_start": 10174,
+     "line_end": 10174,
+     "quote": "auditor 441 for 439, and for 440 if it has run (16, 250,000,",
+     "text": "Auditor run 441 is for 439, and for 440 if it has run, with limits (16, 250,000, 25).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "auditor 441"
+     ]
+    },
+    {
+     "line_start": 10175,
+     "line_end": 10175,
+     "quote": "The token limits of the six plans add to 3,000,000.",
+     "text": "The token limits of the six plans add to 3,000,000.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run-plans"
+     ]
+    },
+    {
+     "line_start": 10175,
+     "line_end": 10176,
+     "quote": "own run with its own auditor: their plans are written when the plan for the rule is settled.",
+     "text": "The reviewer's challenge of the registered claim is its own run with its own auditor, and their plans are written when the plan for the rule is settled.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "reviewer 439"
+     ]
+    },
+    {
+     "line_start": 10177,
+     "line_end": 10177,
+     "quote": "GIT AS SENT this time (`run-plans/briefs-s34-20261129/`): last session's were scratch files and were lost with the",
+     "text": "The briefs are kept in git as sent this time, in run-plans/briefs-s34-20261129/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run-plans/briefs-s34-20261129/"
+     ]
+    },
+    {
+     "line_start": 10177,
+     "line_end": 10177,
+     "quote": "last session's were scratch files and were lost with the",
+     "text": "Last session's briefs were scratch files and were lost with the machine.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "briefs"
+     ]
+    },
+    {
+     "line_start": 10179,
+     "line_end": 10179,
+     "quote": "THE MAIN SESSION'S OWN RUN, made in the first turn: ticket 48's table of trade day 2023-10-02 again, by the command",
+     "text": "The main session's own run, made in the first turn, made ticket 48's table of trade day 2023-10-02 again by the command in item48-20261129/COUNTS_20231002.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "item48-20261129/COUNTS_20231002.md"
+     ]
+    },
+    {
+     "line_start": 10180,
+     "line_end": 10180,
+     "quote": "in `item48-20261129/COUNTS_20231002.md` (stored files only, Markets `289c6ce`), the table kept outside git; of it only",
+     "text": "The table was made from stored files only at Markets 289c6ce and is kept outside git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "289c6ce",
+      "item48-20261129/COUNTS_20231002.md"
+     ]
+    },
+    {
+     "line_start": 10181,
+     "line_end": 10181,
+     "quote": "the lines inside the half hour are read. THE MAIN SESSION'S FAULT with its start, the same kind as last time: the",
+     "text": "Of the table only the lines inside the half hour are read.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10181,
+     "line_end": 10181,
+     "quote": "THE MAIN SESSION'S FAULT with its start, the same kind as last time:",
+     "text": "The main session's fault with its start was the same kind as last time.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10182,
+     "line_end": 10182,
+     "quote": "first start command (23:09:56Z) called a timing program this machine does not have and ended in the same second",
+     "text": "The first start command at 23:09:56Z called a timing program this machine does not have and ended in the same second.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "23:09:56Z"
+     ]
+    },
+    {
+     "line_start": 10183,
+     "line_end": 10183,
+     "quote": "(exit code 127; no stored file read, nothing written). Started again properly at 23:11:11Z: that is the run.",
+     "text": "The first start ended with exit code 127 and no stored file read; it was started again properly at 23:11:11Z, which is the run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "23:11:11Z"
+     ]
+    }
+   ]
+  }
+ ]
+}

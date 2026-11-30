@@ -1,0 +1,1084 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@3f517bcea5#L7679-L7817",
+   "claims": [
+    {
+     "line_start": 7679,
+     "line_end": 7680,
+     "quote": "The operator can definitely be used. That operator is describing the digital word.",
+     "text": "Greg said on 2026-11-24 that the operator can definitely be used, and that the operator is describing the digital word.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "April operator engine",
+      "natural gas tape"
+     ]
+    },
+    {
+     "line_start": 7681,
+     "line_end": 7682,
+     "quote": "CLAUDE WAS WRONG to tell him and to",
+     "text": "Claude was wrong to tell Greg, in the two entries above, in ticket 47 and on the start page, that the engine cannot be pointed at a market tape as it is.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7682,
+     "line_end": 7683,
+     "quote": "is \"a physics engine\": that was said from its notes and file names, before its code",
+     "text": "Claude's earlier call of the engine as a physics engine was said from its notes and file names, before its code was read.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "od_engine.py"
+     ]
+    },
+    {
+     "line_start": 7687,
+     "line_end": 7688,
+     "quote": "takes a state that is a 2 by 2 array at each time",
+     "text": "The engine takes a state that is a 2 by 2 array at each time, two populations on the diagonal and two cross terms off it.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "od_engine.py"
+     ]
+    },
+    {
+     "line_start": 7689,
+     "line_end": 7689,
+     "quote": "and finds the 4 by 4 operator L with d(state)/dt = L times state",
+     "text": "The engine finds the 4 by 4 operator L with d(state)/dt = L times state, by _discover_least_squares, lines 115 to 154.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "_discover_least_squares"
+     ]
+    },
+    {
+     "line_start": 7690,
+     "line_end": 7690,
+     "quote": "No line of that path asks for a quantum property.",
+     "text": "No line of the engine's fitting path asks for a quantum property.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "_discover_least_squares"
+     ]
+    },
+    {
+     "line_start": 7691,
+     "line_end": 7691,
+     "quote": "uneven times are used as they are.",
+     "text": "The engine takes any array of shape (n_t, 2, 2), and uneven times are used as they are.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "od_engine.py"
+     ]
+    },
+    {
+     "line_start": 7691,
+     "line_end": 7692,
+     "quote": "With `n_segments` above 1 it fits one L",
+     "text": "With n_segments above 1 the engine fits one L for each stretch of the trajectory, the operator per regime.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "n_segments"
+     ]
+    },
+    {
+     "line_start": 7692,
+     "line_end": 7693,
+     "quote": "What it returns for each L are its",
+     "text": "For each L the engine returns its eigenvalues: real parts are rates, how fast the state relaxes, and imaginary parts are cycles.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "od_engine.py"
+     ]
+    },
+    {
+     "line_start": 7694,
+     "line_end": 7695,
+     "quote": "Bought and sold are the two populations, and the dipole line",
+     "text": "A market's two sides are a two-state system: bought and sold are the two populations, and the dipole line is exactly the difference of the two populations.",
+     "statement_kind": "definition",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "dipole line"
+     ]
+    },
+    {
+     "line_start": 7696,
+     "line_end": 7697,
+     "quote": "The natural gas line files already hold `bought`, `sold` and `flow` at every read",
+     "text": "The natural gas line files already hold bought, sold and flow at every read, to the nanosecond.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "bought",
+      "sold",
+      "flow"
+     ]
+    },
+    {
+     "line_start": 7697,
+     "line_end": 7698,
+     "quote": "So the diagonal of the engine's input exists today for the four trade days.",
+     "text": "So the diagonal of the engine's input exists today for the four trade days.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "four trade days"
+     ]
+    },
+    {
+     "line_start": 7698,
+     "line_end": 7698,
+     "quote": "A rate of L is then how fast an",
+     "text": "A rate of L is then how fast an imbalance dies, what Greg calls exhaustion, and a change of L between stretches is a change of regime.",
+     "statement_kind": "definition",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 7699,
+     "line_end": 7700,
+     "quote": "THE OPERATOR WORK WAS NEVER ABOUT PHYSICS ONLY.",
+     "text": "The operator work was never about physics only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "INFO-014"
+     ]
+    },
+    {
+     "line_start": 7700,
+     "line_end": 7701,
+     "quote": "the same direction of",
+     "text": "The archive's finding INFO-014 says the same direction of the operator basis is reached by eight unlike systems, among them GARCH, pure noise and chaos.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "INFO-014",
+      "CLAUDE_ARCHIVE_OD.md"
+     ]
+    },
+    {
+     "line_start": 7701,
+     "line_end": 7702,
+     "quote": "\"rejected: non-physics systems are also on the attractor\"",
+     "text": "The reading physics-related is marked rejected: non-physics systems are also on the attractor.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "INFO-014"
+     ]
+    },
+    {
+     "line_start": 7702,
+     "line_end": 7703,
+     "quote": "Cross-domain probe from SENTINEL machinery",
+     "text": "The May handoff calls the market work a cross-domain probe from SENTINEL machinery.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "May handoff"
+     ]
+    },
+    {
+     "line_start": 7703,
+     "line_end": 7704,
+     "quote": "and `markets_adapter.py` maps the operator",
+     "text": "markets_adapter.py maps the operator pipeline onto markets part for part.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets_adapter.py"
+     ]
+    },
+    {
+     "line_start": 7704,
+     "line_end": 7705,
+     "quote": "The patents filed 24 March 2026 include \"Blind Lindblad\":",
+     "text": "The patents filed 24 March 2026 include Blind Lindblad: recovering this kind of operator blind, from the trajectory alone.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-03-24",
+     "mentions": [
+      "Blind Lindblad"
+     ]
+    },
+    {
+     "line_start": 7706,
+     "line_end": 7707,
+     "quote": "THE MAY PLAN WAS TO PORT THIS ENGINE TO MARKETS AND THAT WAS NEVER DONE",
+     "text": "The May plan was to port this engine to markets and that was never done; a nine-form stand-in was built instead.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "od_engine.py"
+     ]
+    },
+    {
+     "line_start": 7707,
+     "line_end": 7708,
+     "quote": "As far as was read, the engine itself has never been run on a market.",
+     "text": "As far as was read, the engine itself has never been run on a market; it is an untried path, not a discarded one.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "od_engine.py"
+     ]
+    },
+    {
+     "line_start": 7709,
+     "line_end": 7710,
+     "quote": "the April held-out figure was not",
+     "text": "The April held-out figure was not an independent test, per Codex's README and benchmark.py lines 91 to 116.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "benchmark.py"
+     ]
+    },
+    {
+     "line_start": 7710,
+     "line_end": 7711,
+     "quote": "the April fit cut the trajectory into",
+     "text": "The April fit cut the trajectory into EQUAL stretches, not stretches found from the data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "April fit"
+     ]
+    },
+    {
+     "line_start": 7712,
+     "line_end": 7712,
+     "quote": "a fit over a stretch reads that whole stretch, so the leakage gate decides what may be known at a tick",
+     "text": "A fit over a stretch reads that whole stretch, so the leakage gate decides what may be known at a tick.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 7713,
+     "line_end": 7715,
+     "quote": "the entropy form of the market dipole had its own trouble in June",
+     "text": "The entropy form of the market dipole had its own trouble in June: buy and sell entropies nearly equal, so the fit was a trivial identity.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-06-30",
+     "mentions": [
+      "market dipole"
+     ]
+    },
+    {
+     "line_start": 7714,
+     "line_end": 7715,
+     "quote": "the engine works",
+     "text": "The engine works on the flows themselves, not on entropies, so that trouble is not carried over, but the lesson is.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "od_engine.py"
+     ]
+    },
+    {
+     "line_start": 7716,
+     "line_end": 7719,
+     "quote": "what fills the two cross terms of the",
+     "text": "Greg is to say what fills the two cross terms of the state, which span the two populations are read over, how the stretches are cut, and the go with its budget.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7720,
+     "line_end": 7721,
+     "quote": "And we found an operator thaf",
+     "text": "Greg said on 2026-11-24: an operator was found that worked in the crypto sphere, and Desktop found it.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Desktop"
+     ]
+    },
+    {
+     "line_start": 7723,
+     "line_end": 7724,
+     "quote": "each trade was given a 128-number vector of OPERATOR COEFFICIENTS by the operator discovery",
+     "text": "Each trade was given a 128-number vector of operator coefficients by the operator discovery pipeline, from a window that ends at the entry.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "refrag",
+      "markets_refrag_adapter.py"
+     ]
+    },
+    {
+     "line_start": 7725,
+     "line_end": 7726,
+     "quote": "from a window that ends at the entry and holds nothing after it.",
+     "text": "The operator coefficients come from a window that ends at the entry and holds nothing after it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "refrag"
+     ]
+    },
+    {
+     "line_start": 7726,
+     "line_end": 7727,
+     "quote": "On those vectors the ALGEBRAIC DIPOLE was found",
+     "text": "On those vectors the algebraic dipole was found: H_a and H_b are a trade's projections on the winners' and the losers' centres.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "algebraic dipole"
+     ]
+    },
+    {
+     "line_start": 7727,
+     "line_end": 7729,
+     "quote": "Dipole is",
+     "text": "The archive, line 1050, reads: Dipole is REAL on the 128-dim per-pair basis; the algebraic surface reproduces per pair with R^2 up to 0.975 while POOLED collapses to 0.49.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md",
+      "archive/crypto"
+     ]
+    },
+    {
+     "line_start": 7729,
+     "line_end": 7730,
+     "quote": "real-vs-null z = +9.6 across all 12/12 pairs",
+     "text": "On pre-entry coefficients the archive records real-vs-null z = +9.6 across all 12/12 pairs.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md"
+     ]
+    },
+    {
+     "line_start": 7730,
+     "line_end": 7731,
+     "quote": "were never in git.",
+     "text": "The original _markets_*.py scripts were local untracked files and were never in git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "_markets_algebraic_dipole.py",
+      "_markets_gate_v2.py"
+     ]
+    },
+    {
+     "line_start": 7732,
+     "line_end": 7733,
+     "quote": "mashed all sources",
+     "text": "The earlier run mashed all sources together instead of analyzing them separately, in Greg's own words in the archive.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md"
+     ]
+    },
+    {
+     "line_start": 7733,
+     "line_end": 7734,
+     "quote": "tool-wrong, not signal-absent",
+     "text": "The earlier run used a hand-built 15-number vector in place of the original 128 and a fixed form in place of a discovered one; it was tool-wrong, not signal-absent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md"
+     ]
+    },
+    {
+     "line_start": 7735,
+     "line_end": 7737,
+     "quote": "winner-against-loser separation did not beat its null in any of 12 cells",
+     "text": "In June the +9.6 was marked superseded, and with both sides taken from the same period the winner-against-loser separation did not beat its null in any of 12 cells.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-06-30",
+     "mentions": [
+      "S35"
+     ]
+    },
+    {
+     "line_start": 7737,
+     "line_end": 7739,
+     "quote": "the wrong lens (S35)",
+     "text": "Greg set that grading down as the wrong lens (S35); what stands is that each cell's coefficients are exact, repeatable and distinct, a fingerprint.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "S35"
+     ]
+    },
+    {
+     "line_start": 7739,
+     "line_end": 7740,
+     "quote": "The dipole and",
+     "text": "The dipole and exhaustion read that the natural gas lines are made from today came out of this same work (S36).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S36"
+     ]
+    },
+    {
+     "line_start": 7741,
+     "line_end": 7742,
+     "quote": "we recovered moving",
+     "text": "The May handoff to Desktop says on the cyber project we recovered moving operator coefficients, with the drift itself being the diagnostic signal.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "May handoff to Desktop"
+     ]
+    },
+    {
+     "line_start": 7742,
+     "line_end": 7743,
+     "quote": "we should be able to",
+     "text": "Greg wrote: we should be able to find coefficients in a digital market.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "May handoff to Desktop"
+     ]
+    },
+    {
+     "line_start": 7745,
+     "line_end": 7747,
+     "quote": "there are TWO operator tools to bring to natural gas, not one",
+     "text": "For ticket 47 there are two operator tools to bring to natural gas: the April engine and the discovery pipeline that gives every trade its coefficient vector.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7747,
+     "line_end": 7748,
+     "quote": "THE GAP: the second is NOT in any repository a session can read.",
+     "text": "The gap: the discovery pipeline is not in any repository a session can read.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets_adapter.py",
+      "odcore/dipole_predictor.py"
+     ]
+    },
+    {
+     "line_start": 7748,
+     "line_end": 7749,
+     "quote": "not the pipeline that makes the 128 coefficients, nor the original",
+     "text": "Git holds the adapter's shape and rebuilt pieces, not the pipeline that makes the 128 coefficients, nor the original _markets_* scripts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/fingerprint.py"
+     ]
+    },
+    {
+     "line_start": 7750,
+     "line_end": 7752,
+     "quote": "ask Codex for those, as it did for April",
+     "text": "Claude's answer to Greg, his to decide: ask Codex for the discovery code and the _markets_* originals, code and notes only, on a branch of its own.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Codex"
+     ]
+    },
+    {
+     "line_start": 7753,
+     "line_end": 7754,
+     "quote": "THE THREE FAULTS NOT TO REPEAT on natural gas, from his own",
+     "text": "The three faults not to repeat on natural gas, from his own record: the wrong basis, a hard-coded form, pooling.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7755,
+     "line_end": 7756,
+     "quote": "And look back and read the discussion about the digital wotld and the natural one in sentinel",
+     "text": "Greg said on 2026-11-24 to look back and read the discussion about the digital world and the natural one in sentinel discussions, and it is deliberately not written in this file.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "sentinel discussions"
+     ]
+    },
+    {
+     "line_start": 7758,
+     "line_end": 7759,
+     "quote": "\"never gets discussed publicly\"",
+     "text": "In that session Greg decided this material is not for public places or cloud records and is to be told only through proper channels.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "sentinel discussions"
+     ]
+    },
+    {
+     "line_start": 7759,
+     "line_end": 7760,
+     "quote": "THESE REPOSITORIES ARE PUBLIC, so",
+     "text": "These repositories are public, so none of the discussion's content is written in this file, in ticket 47, on the start page or in any agent's brief.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7760,
+     "line_end": 7761,
+     "quote": "the pages of that session that were saved on this session's machine while reading were deleted.",
+     "text": "The pages of that session saved on this session's machine while reading were deleted.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7762,
+     "line_end": 7763,
+     "quote": "HIS TO SAY before the plan for ticket 47 is written",
+     "text": "It is Greg's to say how, and whether, the plan in git may refer to that idea at all, before the plan for ticket 47 is written.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7763,
+     "line_end": 7766,
+     "quote": "name that session, the repository and branch, two file paths",
+     "text": "Lines 7586 to 7597 of this file name that session, the repository and branch, two file paths and Greg's own folder; taking them out of a public history would need the history rewritten.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 7767,
+     "line_end": 7768,
+     "quote": "Let's use both options. Again, doesn't",
+     "text": "Greg said on 2026-11-24: let's use both options; it does not have to be either or, and stacking adds value a lot of the time.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7768,
+     "line_end": 7770,
+     "quote": "ticket 47 does not choose",
+     "text": "Decided by Greg: ticket 47 does not choose between the April engine and the discovery pipeline; both are brought to natural gas and their reads are stacked.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7771,
+     "line_end": 7772,
+     "quote": "tools are COMPLEMENTARY, not competing. Evaluate by",
+     "text": "The standing rule restated: tools are complementary, not competing; evaluate by stacking.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7772,
+     "line_end": 7773,
+     "quote": "\"both\" is these two tools, and the reading of the coefficients",
+     "text": "Claude's reading, his to correct: both is these two tools, and the reading of the coefficients is stacked with them as far as Greg allows it to be written.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7773,
+     "line_end": 7774,
+     "quote": "the second tool is on his machine only, so Codex is asked to bring it",
+     "text": "The second tool is on Greg's machine only, so Codex is asked to bring it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Codex"
+     ]
+    },
+    {
+     "line_start": 7775,
+     "line_end": 7776,
+     "quote": "Markets and markets-data are PUBLIC repositories",
+     "text": "Markets and markets-data are public repositories, and Greg said in April that anything od centric needs to be very secure.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-04-05",
+     "mentions": [
+      "Markets",
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 7776,
+     "line_end": 7777,
+     "quote": "the April engine's branch (`od-autoresearch/apr5-handoff`) is public",
+     "text": "The April engine's branch od-autoresearch/apr5-handoff is public today.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "od-autoresearch/apr5-handoff"
+     ]
+    },
+    {
+     "line_start": 7777,
+     "line_end": 7778,
+     "quote": "Claude's advice is a PRIVATE repository for it, given",
+     "text": "Claude's advice is a private repository for the discovery pipeline, given to a session by name, and Greg's word on whether the April branch stays where it is.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "od-autoresearch/apr5-handoff"
+     ]
+    },
+    {
+     "line_start": 7778,
+     "line_end": 7779,
+     "quote": "In the plan no tool is",
+     "text": "In the plan no tool is graded against the other; each read is kept per event, and what the stack adds is shown event by event.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 47"
+     ]
+    },
+    {
+     "line_start": 7780,
+     "line_end": 7781,
+     "quote": "When\n",
+     "text": "Greg said on 2026-11-24 that when the build is done the repositories go private, since no one knows these repos exist.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Markets",
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 7781,
+     "line_end": 7782,
+     "quote": "No one knows these repos exist so that is safety by itself",
+     "text": "No one knows these repos exist, so that is safety by itself.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 7782,
+     "line_end": 7784,
+     "quote": "no private repository is made now; Codex brings the discovery",
+     "text": "Decided by Greg: no private repository is made now; Codex brings the discovery pipeline to a branch of Markets, the April branch stays where it is, and no history is rewritten.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Markets",
+      "od-autoresearch/apr5-handoff"
+     ]
+    },
+    {
+     "line_start": 7784,
+     "line_end": 7785,
+     "quote": "AT THE END OF THE BUILD the",
+     "text": "At the end of the build the repositories are made private; that step is Greg's, and it is on the start page so it is not forgotten.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "start page"
+     ]
+    },
+    {
+     "line_start": 7786,
+     "line_end": 7788,
+     "quote": "it lets the plan for ticket 47 state the ONE idea it",
+     "text": "Claude's reading, his to correct: it lets the plan for ticket 47 state the one idea it needs from the April discussion, written in 47.md in three lines; everything else stays out of git.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "47.md"
+     ]
+    },
+    {
+     "line_start": 7789,
+     "line_end": 7790,
+     "quote": "And it was other things paired with that operator that",
+     "text": "Greg said on 2026-11-24 that it was other things paired with that operator that made it sensitive, not the operator alone.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "operator"
+     ]
+    },
+    {
+     "line_start": 7790,
+     "line_end": 7792,
+     "quote": "the operator itself, its engine, its coefficients",
+     "text": "Decided by Greg: the operator itself, its engine, its coefficients and the reading of them may be worked on and written in these repositories.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "operator"
+     ]
+    },
+    {
+     "line_start": 7792,
+     "line_end": 7794,
+     "quote": "What stays out of git, out of",
+     "text": "What stays out of git, out of agents' briefs and out of saved files is the other material of the April discussion that the operator was paired with.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7797,
+     "line_end": 7799,
+     "quote": "THE TWENTY-SIXTH SESSION STARTS (2026-11-24, session_017eY1WSS3Qut93aDb3jnVG6).",
+     "text": "The twenty-sixth session started on 2026-11-24 with the start page NEXT_SESSION_START_20261124AC.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "NEXT_SESSION_START_20261124AC.md"
+     ]
+    },
+    {
+     "line_start": 7801,
+     "line_end": 7802,
+     "quote": "were put",
+     "text": "The session's branches ccr-144315dd-pta2ze were put on top of ccr-659edd86-di9udt by fast-forward (Markets 74006f2, markets-data 557a3b0) and pushed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "ccr-144315dd-pta2ze",
+      "74006f2",
+      "557a3b0"
+     ]
+    },
+    {
+     "line_start": 7803,
+     "line_end": 7804,
+     "quote": "markets-data holds its whole history (696 commits).",
+     "text": "markets-data holds its whole history, 696 commits.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 7803,
+     "line_end": 7805,
+     "quote": "Markets holds the whole history of that branch (751",
+     "text": "Markets holds the whole history of that branch, 751 commits, and not every branch of the repository.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 7804,
+     "line_end": 7805,
+     "quote": "a fetch of every branch passed 32 GB and was about to fill the",
+     "text": "A fetch of every branch passed 32 GB and was about to fill the disk, so it was stopped and only the working branch was fetched whole.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 7805,
+     "line_end": 7807,
+     "quote": "the session HAS NO MEMORY FOLDER of its own (said to him)",
+     "text": "The session has no memory folder of its own, said to Greg, so frankie_handoff_20261123_2/ in git stays where it is kept.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "frankie_handoff_20261123_2/"
+     ]
+    },
+    {
+     "line_start": 7807,
+     "line_end": 7808,
+     "quote": "The four agent types loaded by name before any",
+     "text": "The four agent types were loaded by name before any agent was started, and no general agent was used.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "scout agent",
+      "builder agent",
+      "reviewer agent"
+     ]
+    },
+    {
+     "line_start": 7809,
+     "line_end": 7810,
+     "quote": "two are borrowed. `writing-for-agents` for every brief",
+     "text": "Two Pocock skills are borrowed, from mattpocock/skills at d653911; none is installed and none is used as a router.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "mattpocock/skills",
+      "d653911"
+     ]
+    },
+    {
+     "line_start": 7810,
+     "line_end": 7812,
+     "quote": "`writing-for-agents` for every brief (point at",
+     "text": "The writing-for-agents skill is used for every brief, pointing at the file and lines instead of retyping them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "writing-for-agents"
+     ]
+    },
+    {
+     "line_start": 7812,
+     "line_end": 7814,
+     "quote": "to-questionnaire` for what the plans leave to him by name",
+     "text": "The to-questionnaire skill is used for what the plans leave to Greg by name: one sheet, the most important first, one idea to a question.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "to-questionnaire"
+     ]
+    },
+    {
+     "line_start": 7814,
+     "line_end": 7814,
+     "quote": "`code-review` stays kept for ticket 45.",
+     "text": "The code-review skill stays kept for ticket 45.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "code-review",
+      "ticket 45"
+     ]
+    },
+    {
+     "line_start": 7815,
+     "line_end": 7817,
+     "quote": "exited 0: `COUNTS runs=156 not_audited=0 record_only=106 with_own_row=41 outside_roster=26 auditor_runs=9",
+     "text": "The check auditor_called exited 0 at markets-data 557a3b0 from Markets 74006f2, with runs=156, not_audited=0, record_only=106, with_own_row=41, outside_roster=26, auditor_runs=9, no_report=0, plan_no_line=0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "tools.kgraph.auditor_called",
+      "557a3b0",
+      "74006f2"
+     ]
+    },
+    {
+     "line_start": 7817,
+     "line_end": 7817,
+     "quote": "The next run is 157.",
+     "text": "The next run is 157.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    }
+   ]
+  }
+ ]
+}

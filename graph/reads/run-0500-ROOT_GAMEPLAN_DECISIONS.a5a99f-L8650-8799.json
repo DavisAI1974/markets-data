@@ -1,0 +1,974 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@3f517bcea5#L8650-L8799",
+   "claims": [
+    {
+     "line_start": 8650,
+     "line_end": 8650,
+     "quote": "TICKETS 05 AND 06 HAVE THEIR ONE BUILDER PASS AND TICKET 09 IS BUILT",
+     "text": "Tickets 05 and 06 have their one builder pass and ticket 09 is built (builder run 327, audited by run 328).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "builder run 327",
+      "audit run 328"
+     ]
+    },
+    {
+     "line_start": 8650,
+     "line_end": 8651,
+     "quote": "nine",
+     "text": "Ticket 09 work is nine commits, Markets d51857c to b7c86be, each id checked in git and each marked PROPOSED.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "d51857c",
+      "b7c86be"
+     ]
+    },
+    {
+     "line_start": 8651,
+     "line_end": 8652,
+     "quote": "THE AUDITOR'S FINDING: the",
+     "text": "The auditor's finding: the builder's whole-file run of test_verify.py read a working copy it went on editing, so its count of 50 stands on no commit.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "test_verify.py"
+     ]
+    },
+    {
+     "line_start": 8652,
+     "line_end": 8653,
+     "quote": "the rule is in the standing brief",
+     "text": "The rule against that is in the standing brief.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 8653,
+     "line_end": 8654,
+     "quote": "test_ingest_decisions.py",
+     "text": "The main session's own runs on the tip: test_ingest_decisions.py 16 and test_stage4a_graph_store.py 15.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "test_ingest_decisions.py",
+      "test_stage4a_graph_store.py"
+     ]
+    },
+    {
+     "line_start": 8655,
+     "line_end": 8656,
+     "quote": "CAN THIS CARRY INTO THE NEXT SESSION? I'D RATHER HAVE OTHER THINGS GOING IN PARALLEL WHILE I WAIT",
+     "text": "Greg asked whether the 23-minute test_verify.py run can carry into the next session, on 2026-11-29 in the twenty-ninth session.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_verify.py"
+     ]
+    },
+    {
+     "line_start": 8656,
+     "line_end": 8657,
+     "quote": "a running check does not outlast the session's machine",
+     "text": "Said to Greg: a running check does not outlast the session's machine, so it is run again at the start of the next session in the background.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_verify.py"
+     ]
+    },
+    {
+     "line_start": 8658,
+     "line_end": 8659,
+     "quote": "the run was stopped, no box was marked on",
+     "text": "On Greg's words the run was stopped, no box was marked on it, and the session closes now.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_verify.py"
+     ]
+    },
+    {
+     "line_start": 8659,
+     "line_end": 8660,
+     "quote": "the two boxes that stand on it (06 and 26)",
+     "text": "Start page AG's foot names the test as the next session's first background job, with the two boxes that stand on it (06 and 26).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NEXT_SESSION_START_20261129AG.md"
+     ]
+    },
+    {
+     "line_start": 8661,
+     "line_end": 8662,
+     "quote": "every run that ran (310 to 324, 327 to",
+     "text": "At the close of the twenty-ninth session (2026-11-29) no agent is in flight and every run that ran (310 to 324, 327 to 332) has its auditor's row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "auditor_called"
+     ]
+    },
+    {
+     "line_start": 8662,
+     "line_end": 8662,
+     "quote": "MARKED IN THIS SESSION: 16. Nineteen of the 48",
+     "text": "Sixteen boxes were marked in the twenty-ninth session, and nineteen of the 48 are built and waiting on a read or a write.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8662,
+     "line_end": 8664,
+     "quote": "05 and 06 (the pass done; the main session's whole-file run owed)",
+     "text": "Built and waiting: 05 and 06 (the pass done; the main session's whole-file run owed).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "05",
+      "06"
+     ]
+    },
+    {
+     "line_start": 8664,
+     "line_end": 8664,
+     "quote": "30 (tried on a scratch copy), 44 (two checks fixed; its",
+     "text": "Built and waiting: 09 (built, not read), 39 (written, not registered, not challenged), 30 (tried on a scratch copy) and 44.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "09",
+      "39",
+      "30",
+      "44"
+     ]
+    },
+    {
+     "line_start": 8665,
+     "line_end": 8665,
+     "quote": "WAITING ON HIM: 20, and everything on the sheet",
+     "text": "Waiting on Greg: ticket 20 and everything on the sheet.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "20"
+     ]
+    },
+    {
+     "line_start": 8665,
+     "line_end": 8667,
+     "quote": "NOT MADE: the write into the real",
+     "text": "Not made: the write into the real graph (ticket 30's three commands, the agent runs, the current versions, the fifteen claims of the second decider).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 30"
+     ]
+    },
+    {
+     "line_start": 8667,
+     "line_end": 8667,
+     "quote": "tried whole on a scratch copy, the short check files run on it, the four long ones not",
+     "text": "The write was tried whole on a scratch copy, the short check files run on it, and the four long ones not.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8669,
+     "line_end": 8669,
+     "quote": "Thirtieth session (2026-11-29, in a code session)",
+     "text": "The thirtieth session (2026-11-29, a code session) covered the write into the real graph, tickets 30, 39 and 09, then the sheet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "tickets 30, 39, 09"
+     ]
+    },
+    {
+     "line_start": 8671,
+     "line_end": 8673,
+     "quote": "the sheet is gone through with him",
+     "text": "Decided by Greg: the sheet is gone through with him while the agents and the checks run, not after them.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "session_017eY1WPt9EC5hj5UsmEc2Jg"
+     ]
+    },
+    {
+     "line_start": 8674,
+     "line_end": 8676,
+     "quote": "an answer that is a go for the engine, the tape, a paper run",
+     "text": "Taken as his to correct: an answer that is a go for the engine, the tape, a paper run, the 30 minute test, a swarm or a token test is still told back to him with its limits before anything starts.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8677,
+     "line_end": 8679,
+     "quote": "were put on top of `ccr-588c1e7c-mzmdb6`",
+     "text": "The session branches ccr-6fa6aea4-gjc4jo were put on top of ccr-588c1e7c-mzmdb6 (Markets b7c86be, markets-data ad208ee9, platform de2d342) and pushed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ccr-6fa6aea4-gjc4jo",
+      "ccr-588c1e7c-mzmdb6"
+     ]
+    },
+    {
+     "line_start": 8679,
+     "line_end": 8682,
+     "quote": "its session branch had been cut from `main` (`c79b7ea`)",
+     "text": "In the platform checkout the session branch had been cut from main (c79b7ea), which is not inside the working branch, and was put at de2d342; main is unchanged.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "c79b7ea",
+      "de2d342",
+      "main"
+     ]
+    },
+    {
+     "line_start": 8683,
+     "line_end": 8686,
+     "quote": "THE SESSION HAS NO MEMORY FOLDER of its",
+     "text": "The session has no memory folder of its own; the folder in git stays where the eight are kept.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "frankie_handoff_20261123_2/"
+     ]
+    },
+    {
+     "line_start": 8686,
+     "line_end": 8688,
+     "quote": "`diagnosing-bugs`, `tdd`, `prototype`, `research`, `domain-modeling`",
+     "text": "The session's Pocock skills under mattpocock-skills are the same eleven: diagnosing-bugs, tdd, prototype, research, domain-modeling, codebase-design, code-review, resolving-merge-conflicts, wizard, grilling, writing-for-agents.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "mattpocock-skills"
+     ]
+    },
+    {
+     "line_start": 8689,
+     "line_end": 8689,
+     "quote": "paper-trading-platform HAS PUSH ACCESS",
+     "text": "paper-trading-platform has push access, and the session's branch was pushed to it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 8690,
+     "line_end": 8693,
+     "quote": "THE MAIN SESSION'S OWN RUN OF `test_verify.py` WHOLE was started in the first turn",
+     "text": "The main session's own whole run of test_verify.py was started in the first turn, in the background, on Markets b7c86be and the data as it stands; tickets 06 and 26 are marked on it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_verify.py",
+      "b7c86be",
+      "ad208ee9"
+     ]
+    },
+    {
+     "line_start": 8694,
+     "line_end": 8696,
+     "quote": "each ended with exit code 0 and no refusal",
+     "text": "The twenty commands on the scratch copy of markets-data ad208ee9 each ended with exit code 0 and no refusal.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ad208ee9",
+      "ingest_agent_runs",
+      "ingest_artifacts",
+      "run:0319"
+     ]
+    },
+    {
+     "line_start": 8696,
+     "line_end": 8698,
+     "quote": "\"read\": 10, \"changed_since_read\": 1, \"not_read\": 110, \"lines_read\": 1311, \"lines_not_read\": 24958",
+     "text": "extract coverage printed read 10, changed_since_read 1, not_read 110, lines_read 1311, lines_not_read 24958.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "extract coverage"
+     ]
+    },
+    {
+     "line_start": 8698,
+     "line_end": 8699,
+     "quote": "\"claims\": 2698, \"no_lines_to_read\": 6, \"unreadable\": [], \"marks_written\": 60, \"already_marked\": 29",
+     "text": "extract recheck printed claims 2698, no_lines_to_read 6, unreadable empty, marks_written 60, already_marked 29.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "extract recheck"
+     ]
+    },
+    {
+     "line_start": 8699,
+     "line_end": 8699,
+     "quote": "\"marked_now\": 712",
+     "text": "platform_scope mark printed marked_now 712 and new 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "platform_scope mark"
+     ]
+    },
+    {
+     "line_start": 8699,
+     "line_end": 8699,
+     "quote": "'new': 46, 'revised': 81,",
+     "text": "ingest_agent_runs reported agent runs new 46, revised 81, unchanged 2.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ingest_agent_runs"
+     ]
+    },
+    {
+     "line_start": 8700,
+     "line_end": 8701,
+     "quote": "the sixteen",
+     "text": "The check files start page AG names are run on that copy by the main session: the sixteen short ones beside the whole-file run, the four long ones after it, one at a time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NEXT_SESSION_START_20261129AG.md"
+     ]
+    },
+    {
+     "line_start": 8702,
+     "line_end": 8705,
+     "quote": "reviewer 333 (G04, ticket 09: the ONE read; 40",
+     "text": "The first group of agents: reviewer 333 (G04, ticket 09, the one read; 40 tool calls, 450,000 tokens, 60 minutes) and its auditor 334 (14, 150,000, 15 minutes).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 333",
+      "run 334",
+      "G04"
+     ]
+    },
+    {
+     "line_start": 8704,
+     "line_end": 8706,
+     "quote": "builder 335 (ticket 09:",
+     "text": "Builder 335 (ticket 09, the one pass on what 333 leaves, 60 tool calls, 600,000 tokens, 90 minutes) and its auditor 336 (14, 150,000, 15 minutes).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 335",
+      "run 336"
+     ]
+    },
+    {
+     "line_start": 8706,
+     "line_end": 8709,
+     "quote": "reviewer 325 (G07, ticket 39: the independent challenge of each of the FIFTEEN",
+     "text": "Reviewer 325 (G07, ticket 39, the independent challenge of each of the fifteen claims, 45 tool calls, 450,000 tokens, 60 minutes) and its auditor 326 (12, 120,000, 15 minutes), started only after the fifteen claims are registered on the real graph.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 325",
+      "run 326",
+      "G07"
+     ]
+    },
+    {
+     "line_start": 8709,
+     "line_end": 8710,
+     "quote": "The token limits of the six add to 1,920,000",
+     "text": "The token limits of the six agents add to 1,920,000.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 8710,
+     "line_end": 8711,
+     "quote": "Nothing in the group goes through the engine or",
+     "text": "Nothing in the group goes through the engine or the tape; no agent writes into the real graph.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 8713,
+     "line_end": 8719,
+     "quote": "test_decider_v2.py` 13,",
+     "text": "The check run on the scratch copy: test_decider_v2.py 13, test_decider_v1.py 4, test_decider_afterwards.py 13, test_stage4a_graph_store.py 15, and further short files, all run on the copy holding the write.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "test_decider_v2.py",
+      "test_decider_v1.py",
+      "test_decider_afterwards.py",
+      "test_stage4a_graph_store.py"
+     ]
+    },
+    {
+     "line_start": 8719,
+     "line_end": 8720,
+     "quote": "FAILING:",
+     "text": "Failing: test_stage8_token_test.py, 2 of 23, the two modules not on the machine, the same two as on the data as it stands.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "test_stage8_token_test.py"
+     ]
+    },
+    {
+     "line_start": 8722,
+     "line_end": 8723,
+     "quote": "`reviewer` was",
+     "text": "The reviewer type was answered not found when run 333 was sent after his answers to the first four questions.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 333"
+     ]
+    },
+    {
+     "line_start": 8723,
+     "line_end": 8725,
+     "quote": "NO RUN STARTED and",
+     "text": "No run started and no general agent was sent in a role's place; the plan and the brief stand as written.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8726,
+     "line_end": 8727,
+     "quote": "THE SHEET, THE FIRST FOUR QUESTIONS PUT TO HIM",
+     "text": "The sheet's first four questions were put to Greg on 2026-11-29 in the thirtieth session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "thirtieth session"
+     ]
+    },
+    {
+     "line_start": 8727,
+     "line_end": 8729,
+     "quote": "What do we lose if we don't?",
+     "text": "Ticket 13 asked whether to go back to diff first, a question of Greg's that waits on his word after the answer.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 13"
+     ]
+    },
+    {
+     "line_start": 8730,
+     "line_end": 8731,
+     "quote": "Does it matter either way?",
+     "text": "Greg asked whether it matters either way for the aws-mcp entry of Markets .mcp.json; the entry is left as it is until he says.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "aws-mcp",
+      ".mcp.json"
+     ]
+    },
+    {
+     "line_start": 8732,
+     "line_end": 8734,
+     "quote": "If we don't good signal we should skip but do we have to write it?",
+     "text": "Greg asked whether a packet with no ground must be hard coded or can be decided, leaning to skip on no good signal; no text or constant is changed until he says the one word.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8735,
+     "line_end": 8737,
+     "quote": "Go: read them",
+     "text": "Decided by Greg: the documents that hold what the content test lacks are read into claims (ticket 20).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 20"
+     ]
+    },
+    {
+     "line_start": 8736,
+     "line_end": 8739,
+     "quote": "NOT the 97 documents of ticket 28 and",
+     "text": "Taken as his to correct: the three documents are the build checklist (201 lines), ticket 44's file (51 lines) and start page NEXT_SESSION_START_20261129AG.md (184 lines); not the 97 documents of ticket 28 and not the reads of tickets 07 and 08.",
+     "statement_kind": "decision",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "AGENT_BUILD_CHECKLIST_20261124.md",
+      "NEXT_SESSION_START_20261129AG.md"
+     ]
+    },
+    {
+     "line_start": 8740,
+     "line_end": 8742,
+     "quote": "scouts 337, 338",
+     "text": "Scouts 337, 338 and 339 were each limited to 6 tool calls, 250,000 tokens and 15 minutes; their auditor 340 to 14 calls, 150,000 tokens and 15 minutes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 337",
+      "run 338",
+      "run 339",
+      "run 340"
+     ]
+    },
+    {
+     "line_start": 8744,
+     "line_end": 8746,
+     "quote": "NO AGENT STOPS A PROCESS BECAUSE OF A LIMIT",
+     "text": "Decided by Greg on 2026-11-29: no agent stops a process because of a limit; a limit is a figure reported against, and an agent goes through to finish its task.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8745,
+     "line_end": 8746,
+     "quote": "They can go through to finish tasks",
+     "text": "Greg's words: \"They can go through to finish tasks\".",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8746,
+     "line_end": 8749,
+     "quote": "a scout on Haiku that stops at its",
+     "text": "A scout on Haiku that stops at its tool-call figure is sent on by message, the same run, as the standing brief's finding holds.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 8750,
+     "line_end": 8750,
+     "quote": "He did not answer questions A to G of the sheet in that message",
+     "text": "Greg did not answer questions A to G of the sheet in that message; they stand as put.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8751,
+     "line_end": 8753,
+     "quote": "THE FOUR AGENT TYPES LOADED at that message",
+     "text": "The four agent types loaded at that message; reviewer 333 and scouts 337, 338 and 339 were sent, with plans in git at 38d2703c and 9dc6d0eb before any started.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "38d2703c",
+      "9dc6d0eb",
+      "run 333",
+      "run 337"
+     ]
+    },
+    {
+     "line_start": 8754,
+     "line_end": 8755,
+     "quote": "\"1. As is 2. Remove it 3. Do what is best",
+     "text": "Greg's answers to the first three: 1. As is, 2. Remove it, 3. Do what is best.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8756,
+     "line_end": 8757,
+     "quote": "the brief stays the go; a builder does not show its diff and wait",
+     "text": "Ticket 13: the brief stays the go; a builder does not show its diff and wait; each change is a commit marked PROPOSED that a reviewer reads afterwards. Ticket 13 is closed as answered by that.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 13"
+     ]
+    },
+    {
+     "line_start": 8758,
+     "line_end": 8760,
+     "quote": "the entry stays in git's history; the bucket, its",
+     "text": "Decided by Greg: remove the aws-mcp entry of Markets .mcp.json; a builder (run 341, auditor 342) makes one commit marked PROPOSED; the entry stays in git history and the bucket, its data, the S3 code paths and deploy/aws/ are not touched.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "aws-mcp",
+      ".mcp.json",
+      "run 341",
+      "run 342"
+     ]
+    },
+    {
+     "line_start": 8762,
+     "line_end": 8763,
+     "quote": "LEFT TO THE MAIN SESSION BY HIM",
+     "text": "Greg left skip or take on no ground to the main session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8763,
+     "line_end": 8766,
+     "quote": "the two texts use \"no ground\" for two different things",
+     "text": "The main session's choice, Greg to correct: the two texts use no ground for two different things; set to skip, the second decider would skip every signal and a trial would show nothing.",
+     "statement_kind": "decision",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "second decider"
+     ]
+    },
+    {
+     "line_start": 8766,
+     "line_end": 8769,
+     "quote": "ONE RULE, said the same way",
+     "text": "One rule, said the same way in both texts and held by the second decider: the rule's own signal is the ground to take; a decider skips when something in the packet speaks against the signal.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "second decider"
+     ]
+    },
+    {
+     "line_start": 8769,
+     "line_end": 8771,
+     "quote": "a decider SKIPS when the",
+     "text": "A decider skips when the packet does not hold what it needs to read at the signal's tick; with the state there and nothing against, the answer is take.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8771,
+     "line_end": 8773,
+     "quote": "the second decider's answer for",
+     "text": "What changes: the second decider's answer for case (3) goes from take to skip; the door's line to a live decider (tools/decider/serve.py line 173) and the file proposer's rules (tools/ratchet/file_proposer.py line 56) are brought to these words.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "tools/decider/serve.py",
+      "tools/ratchet/file_proposer.py"
+     ]
+    },
+    {
+     "line_start": 8775,
+     "line_end": 8776,
+     "quote": "What does not change: the first decider",
+     "text": "What does not change: the first decider, registered and challenged, which is named as taking in case (3).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "decider_v1"
+     ]
+    },
+    {
+     "line_start": 8776,
+     "line_end": 8778,
+     "quote": "Limits, in git before it starts: 50 tool calls, 500,000 tokens, 60 minutes",
+     "text": "Run 343 (builder, auditor 344) was limited to 50 tool calls, 500,000 tokens and 60 minutes; the auditor to 14 calls, 150,000 tokens and 15 minutes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 343",
+      "run 344"
+     ]
+    },
+    {
+     "line_start": 8778,
+     "line_end": 8779,
+     "quote": "THE WRITE INTO THE REAL GRAPH WAITS FOR RUN 343",
+     "text": "The write into the real graph waits for run 343; the scratch copy is made again with its commits and claim files, and every check file is run on it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 343"
+     ]
+    },
+    {
+     "line_start": 8780,
+     "line_end": 8782,
+     "quote": "\"AND GO FOR START AGENTS\"",
+     "text": "Greg's standing word: an agent of the four kinds starts once its limits are written, pushed and told to him; this is not a go for the engine, the tape, a paper run, the 30 minute test, a swarm or a token test.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8783,
+     "line_end": 8783,
+     "quote": "SCOUT RUN 338 HANDED BACK",
+     "text": "Scout run 338 handed back (ticket 44's file read into claims, JSON only, one tool call).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "scout agent",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 338"
+     ]
+    },
+    {
+     "line_start": 8784,
+     "line_end": 8786,
+     "quote": "13:37:35",
+     "text": "The main session's whole run of test_verify.py on the tip ran from 13:37:35 to 13:55:41 UTC on 2026-11-29: 50 passed in 1086.33s, exit code 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_verify.py",
+      "b7c86be",
+      "ad208ee9"
+     ]
+    },
+    {
+     "line_start": 8786,
+     "line_end": 8788,
+     "quote": "MARKED ON IT: ticket 06 and ticket 26",
+     "text": "Marked on that run: ticket 06 and ticket 26; ticket 05's box is not marked on it, since its line ends shown on a real trial at the first pass on tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 05",
+      "ticket 06",
+      "ticket 26"
+     ]
+    },
+    {
+     "line_start": 8789,
+     "line_end": 8789,
+     "quote": "TICKET 13 IS MARKED, closed on his word",
+     "text": "Ticket 13 is marked, closed on Greg's word \"As is\".",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 13"
+     ]
+    },
+    {
+     "line_start": 8790,
+     "line_end": 8791,
+     "quote": "the `aws-mcp` entry is out of Markets `.mcp.json`",
+     "text": "Ticket 16's last piece is closed: the aws-mcp entry is out of Markets .mcp.json (builder run 341, Markets 21b358f, audited by run 342).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 16",
+      "21b358f",
+      "run 341",
+      "run 342"
+     ]
+    },
+    {
+     "line_start": 8792,
+     "line_end": 8792,
+     "quote": "TWENTY-TWO OF THE 48 STAND MARKED",
+     "text": "Twenty-two of the 48 stand marked (the nineteen, and 13, 06, 26).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 8793,
+     "line_end": 8795,
+     "quote": "177 claims from the",
+     "text": "Ticket 20's three reads are back: 177 claims from the build checklist (126,313 tokens), 76 from ticket 44's file (64,713), and 150 from start page AG (135,986).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "scout agent",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 337",
+      "run 338",
+      "run 339"
+     ]
+    },
+    {
+     "line_start": 8795,
+     "line_end": 8796,
+     "quote": "NOT LOADED YET: the three results are loaded on a scratch copy first",
+     "text": "Ticket 20's three results are not loaded yet; they are loaded on a scratch copy first, in the session's second write into the graph.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 340"
+     ]
+    },
+    {
+     "line_start": 8797,
+     "line_end": 8799,
+     "quote": "tickets 07 and 08's reads; ticket 28's 97 documents",
+     "text": "The sheet, put to Greg next: questions D to L, each with the main session's lean said as a lean, not yet answered.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 28",
+      "ticket 07",
+      "ticket 08",
+      "ticket 10",
+      "ticket 36",
+      "ticket 42"
+     ]
+    }
+   ]
+  }
+ ]
+}

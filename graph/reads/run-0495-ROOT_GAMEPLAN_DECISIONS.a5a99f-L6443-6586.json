@@ -1,0 +1,804 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@3f517bcea5#L6443-L6586",
+   "claims": [
+    {
+     "line_start": 6444,
+     "line_end": 6444,
+     "quote": "kept working after this one started, on the same numbers and the same",
+     "text": "A second Claude session (handoff Y, session_017eY1WPXaDdwBFUzSkPm5Hd) kept working on the same numbers and the same branch after this one started.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "session_017eY1WPXaDdwBFUzSkPm5Hd",
+      "handoff Y"
+     ]
+    },
+    {
+     "line_start": 6447,
+     "line_end": 6447,
+     "quote": "Codex built the item 17 plan",
+     "text": "Codex built the item 17 plan from his two deciders' answers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "item 17",
+      "a58ef5b"
+     ]
+    },
+    {
+     "line_start": 6448,
+     "line_end": 6448,
+     "quote": "then carried CL16 and CL17 into it (`95400eb`): 32 strategies.",
+     "text": "Codex then carried CL16 and CL17 into the item 17 plan at commit 95400eb, giving 32 strategies.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "CL16",
+      "CL17",
+      "95400eb"
+     ]
+    },
+    {
+     "line_start": 6450,
+     "line_end": 6450,
+     "quote": "a hook Claude Code calls before each tool call",
+     "text": "The item 23 hook paper_platform/agent_budget_hook.py is a hook that Claude Code calls before each tool call of a subagent.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "paper_platform/agent_budget_hook.py",
+      "8ac675b",
+      "ad12472"
+     ]
+    },
+    {
+     "line_start": 6451,
+     "line_end": 6451,
+     "quote": "It adds up the subagent's own transcript and refuses its tool calls",
+     "text": "The item 23 hook adds up the subagent's own transcript and refuses its tool calls once a budget on record is passed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "paper_platform/agent_budget_hook.py"
+     ]
+    },
+    {
+     "line_start": 6453,
+     "line_end": 6453,
+     "quote": "registered in no settings file, so it is not in force.",
+     "text": "The item 23 hook is registered in no settings file, so it is not in force.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "paper_platform/agent_budget_hook.py"
+     ]
+    },
+    {
+     "line_start": 6454,
+     "line_end": 6454,
+     "quote": "sends a notice on a refused start, reads only files committed in the platform",
+     "text": "The item 23 launcher sends a notice on a refused start and reads only files committed in the platform repository (commit e0da2fa).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "e0da2fa"
+     ]
+    },
+    {
+     "line_start": 6455,
+     "line_end": 6455,
+     "quote": "proves the push destination before any request that costs tokens",
+     "text": "The item 23 launcher proves the push destination before any request that costs tokens.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "e0da2fa"
+     ]
+    },
+    {
+     "line_start": 6458,
+     "line_end": 6458,
+     "quote": "the total is the size of the last step of the run's last model call, not the sum over its calls.",
+     "text": "The harness reports an agent's tokens as the size of the last step of the run's last model call, not the sum over its calls.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 6459,
+     "line_end": 6459,
+     "quote": "run 50, 278,875 reported and 3,297,977 over all",
+     "text": "Run 50 reported 278,875 tokens and used 3,297,977 over all its calls.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 50"
+     ]
+    },
+    {
+     "line_start": 6460,
+     "line_end": 6460,
+     "quote": "twelve calls, of which 532,296 were the advisor's",
+     "text": "Run 50's 3,297,977 tokens over twelve calls included 532,296 that were the advisor's.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 50"
+     ]
+    },
+    {
+     "line_start": 6460,
+     "line_end": 6460,
+     "quote": "run 51, 226,255 and 1,775,341 over nine calls",
+     "text": "Run 51 reported 226,255 tokens and used 1,775,341 over nine calls.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 51"
+     ]
+    },
+    {
+     "line_start": 6461,
+     "line_end": 6461,
+     "quote": "run 52, 114,843 and 661,943 over seven calls",
+     "text": "Run 52 reported 114,843 tokens and used 661,943 over seven calls.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 52"
+     ]
+    },
+    {
+     "line_start": 6461,
+     "line_end": 6461,
+     "quote": "run 53, 11,673 and 18,664 over two",
+     "text": "Run 53 reported 11,673 tokens and used 18,664 over two calls.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run 53"
+     ]
+    },
+    {
+     "line_start": 6461,
+     "line_end": 6462,
+     "quote": "tokens are in no reported total.",
+     "text": "The advisor's tokens are in no reported total.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 6462,
+     "line_end": 6462,
+     "quote": "Every `tokens_reported` in `agent-runs.jsonl` is the first kind of figure.",
+     "text": "Every tokens_reported in agent-runs.jsonl is the first kind of figure, the reported total.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl",
+      "tokens_reported"
+     ]
+    },
+    {
+     "line_start": 6463,
+     "line_end": 6463,
+     "quote": "a subagent's count CAN be read part-way",
+     "text": "A subagent's count CAN be read part-way, which corrects the earlier line under item 23 that said it cannot.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 23"
+     ]
+    },
+    {
+     "line_start": 6465,
+     "line_end": 6465,
+     "quote": "covers every manual workflow, stops plainly on an unset Pushover secret and retries",
+     "text": "The item 26 run-end notice covers every manual workflow, stops plainly on an unset Pushover secret, and retries (commit a5818fc).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "a5818fc",
+      "item 26"
+     ]
+    },
+    {
+     "line_start": 6467,
+     "line_end": 6467,
+     "quote": "a dead checkpoint publisher is named in the record-only workflow",
+     "text": "Under item 26, a dead checkpoint publisher is named in the record-only workflow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 26"
+     ]
+    },
+    {
+     "line_start": 6469,
+     "line_end": 6469,
+     "quote": "the run stops when Render cannot be reached mid-run",
+     "text": "Left to Codex: the run stops when Render cannot be reached mid-run.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 26",
+      "Render"
+     ]
+    },
+    {
+     "line_start": 6470,
+     "line_end": 6471,
+     "quote": "the measure and the figure of an agent's token budget",
+     "text": "Not decided, and his to decide: the measure and the figure of an agent's token budget.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "token budget"
+     ]
+    },
+    {
+     "line_start": 6473,
+     "line_end": 6473,
+     "quote": "render.com is not reachable from this session, run 53",
+     "text": "The Render blueprint's place and Python version are not done because render.com is not reachable from this session (run 53).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "render.com",
+      "run 53"
+     ]
+    },
+    {
+     "line_start": 6474,
+     "line_end": 6475,
+     "quote": "NINE NUMBERS ARE CLAUDE'S TO FIX AND FINISH",
+     "text": "On 2026-11-24 Greg decided that nine numbers are Claude's to fix and finish.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "nine numbers"
+     ]
+    },
+    {
+     "line_start": 6475,
+     "line_end": 6475,
+     "quote": "20 (the 5.75-hour stop), 24 (the real-time phone",
+     "text": "The nine numbers Claude is to fix and finish include item 20 (the 5.75-hour stop) and item 24 (the real-time phone view).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "item 20",
+      "item 24"
+     ]
+    },
+    {
+     "line_start": 6477,
+     "line_end": 6477,
+     "quote": "35 (the independent Claude review)",
+     "text": "The nine numbers Claude is to fix and finish include item 35 (the independent Claude review).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "item 35"
+     ]
+    },
+    {
+     "line_start": 6480,
+     "line_end": 6480,
+     "quote": "So item 35 no longer waits.",
+     "text": "Item 35 no longer waits for the withdrawn first prompt.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 35"
+     ]
+    },
+    {
+     "line_start": 6482,
+     "line_end": 6482,
+     "quote": "Six independent reviewers were started in parallel",
+     "text": "Six independent reviewers (runs 54 to 59, reviewer agent, reading only) were started in parallel.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "runs 54 to 59"
+     ]
+    },
+    {
+     "line_start": 6485,
+     "line_end": 6486,
+     "quote": "crosses 5 pm Eastern reaches its 5.75-hour stop inside the hour",
+     "text": "A run that crosses 5 pm Eastern reaches its 5.75-hour stop inside the hour, which conflicts with the rule of no trades in that hour.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "5.75-hour stop",
+      "item 20"
+     ]
+    },
+    {
+     "line_start": 6488,
+     "line_end": 6488,
+     "quote": "If 5.75 is going to land inside of the hour, flatten before 5 and end at 5",
+     "text": "Greg said: if 5.75 is going to land inside of the hour, flatten before 5 and end at 5.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "item 20"
+     ]
+    },
+    {
+     "line_start": 6492,
+     "line_end": 6492,
+     "quote": "a run started so late that its 5.75 hours land after 6 pm Eastern",
+     "text": "A run started so late that its 5.75 hours land after 6 pm Eastern is not covered by Greg's words.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5.75-hour stop"
+     ]
+    },
+    {
+     "line_start": 6495,
+     "line_end": 6495,
+     "quote": "The six reviewers' reports are in",
+     "text": "The six reviewers' reports are in paper-trading-20261123/review-20261124, word for word.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "paper-trading-20261123/review-20261124"
+     ]
+    },
+    {
+     "line_start": 6502,
+     "line_end": 6502,
+     "quote": "authorized run that items 20, 24 and 25 need",
+     "text": "The authorized run that items 20, 24 and 25 need is not done and needs Greg's go.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "items 20, 24, 25"
+     ]
+    },
+    {
+     "line_start": 6503,
+     "line_end": 6503,
+     "quote": "branch's first commit is made on a pinned commit in a checkout without file contents",
+     "text": "The run branch's first commit is made on a pinned commit in a checkout without file contents, and may fail to publish (item 25, not tried).",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 25"
+     ]
+    },
+    {
+     "line_start": 6504,
+     "line_end": 6504,
+     "quote": "the item 28 text first said the event table had 37 rows",
+     "text": "A slip: the item 28 text first said the event table had 37 rows; it has 40, and 4 more for rows never written.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 28"
+     ]
+    },
+    {
+     "line_start": 6506,
+     "line_end": 6506,
+     "quote": "the harness reported 845,876 in all (134,742 + 170,151 + 119,689 + 185,427 + 102,210 + 133,657",
+     "text": "The harness reported 845,876 tokens in all for the six reviewers (runs 54 to 59, claude-opus-5-5).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "runs 54 to 59",
+      "claude-opus-5-5",
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 6507,
+     "line_end": 6507,
+     "quote": "transcripts add to 18,524,726 over every call",
+     "text": "The six reviewers' own transcripts add to 18,524,726 tokens over every call, the advisor's 655,810 included.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "runs 54 to 59"
+     ]
+    },
+    {
+     "line_start": 6509,
+     "line_end": 6509,
+     "quote": "The token spend didn't give us a good read on budget because it",
+     "text": "Greg said the token spend gave no good read on budget because it was mostly building and not in a live environment.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "token budget"
+     ]
+    },
+    {
+     "line_start": 6513,
+     "line_end": 6513,
+     "quote": "The figures on record are his of the twenty-first session",
+     "text": "The budget figures on record are Greg's, of the twenty-first session, by the total the harness reports.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "twenty-first session"
+     ]
+    },
+    {
+     "line_start": 6514,
+     "line_end": 6514,
+     "quote": "300,000 tokens, builder 600,000, reviewer 250,000",
+     "text": "The budgets on record are scout 300,000 tokens, builder 600,000 and reviewer 250,000.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "scout",
+      "builder",
+      "reviewer"
+     ]
+    },
+    {
+     "line_start": 6514,
+     "line_end": 6514,
+     "quote": "He gave no new figure, so none is written",
+     "text": "Greg gave no new budget figure, so none is written, and the hook and launcher still have no default.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "budget hook",
+      "launcher"
+     ]
+    },
+    {
+     "line_start": 6517,
+     "line_end": 6517,
+     "quote": "Claude cannot fetch them: they are GitHub Actions secrets",
+     "text": "Claude cannot fetch the Pushover keys because they are GitHub Actions secrets that GitHub never gives back.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Pushover",
+      "GitHub Actions"
+     ]
+    },
+    {
+     "line_start": 6518,
+     "line_end": 6518,
+     "quote": "takes its two keys inside the message itself, not in a header",
+     "text": "Pushover takes its two keys inside the message itself, not in a header, so environment network secrets cannot carry them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Pushover"
+     ]
+    },
+    {
+     "line_start": 6519,
+     "line_end": 6519,
+     "quote": "he enters the two values himself in the Markets cloud environment's settings",
+     "text": "The way left is that Greg enters the two Pushover values himself in the Markets cloud environment's settings.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pushover",
+      "Markets cloud environment"
+     ]
+    },
+    {
+     "line_start": 6522,
+     "line_end": 6522,
+     "quote": "Nothing was sent to Pushover. The hook is still registered nowhere.",
+     "text": "Nothing was sent to Pushover, and the budget hook is still registered nowhere.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Pushover",
+      "budget hook"
+     ]
+    },
+    {
+     "line_start": 6523,
+     "line_end": 6523,
+     "quote": "I worked through #1-#19 and pushed the changes to draft PR #5.",
+     "text": "Codex reported it worked through items 1 to 19 and pushed the changes to draft PR #5.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "draft PR #5"
+     ]
+    },
+    {
+     "line_start": 6524,
+     "line_end": 6524,
+     "quote": "10 items are checked off and 9 remain open.",
+     "text": "Codex reported 10 items checked off and 9 remaining open.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "draft PR #5"
+     ]
+    },
+    {
+     "line_start": 6529,
+     "line_end": 6529,
+     "quote": "The whole checklist: 15 of 35 checked",
+     "text": "The whole checklist stands at 15 of 35 items checked (Codex's ten, and 21, 22, 29, 33, 34).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "checklist"
+     ]
+    },
+    {
+     "line_start": 6533,
+     "line_end": 6533,
+     "quote": "The publisher's first commit made git fetch 504 files",
+     "text": "The publisher's first commit made git fetch 504 files (405 MB, 13.2 seconds against a 25-second limit).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 25",
+      "37c5e91"
+     ]
+    },
+    {
+     "line_start": 6535,
+     "line_end": 6535,
+     "quote": "The publisher now starts the run branch that way.",
+     "text": "A branch with no parent holding only the run folder measured 347 bytes and fetched nothing; the publisher now starts the run branch that way.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 25",
+      "37c5e91"
+     ]
+    },
+    {
+     "line_start": 6548,
+     "line_end": 6548,
+     "quote": "Do what you can to finish what he didn't get done",
+     "text": "Greg asked Claude, on 2026-11-24, to do what it can to finish the open numbers Codex did not get done.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Codex open numbers"
+     ]
+    },
+    {
+     "line_start": 6551,
+     "line_end": 6551,
+     "quote": "Four reviewers started in parallel (runs 60 to 63",
+     "text": "Four reviewers (runs 60 to 63, reviewer agent, reading only) were started in parallel on Codex's open numbers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "runs 60 to 63"
+     ]
+    },
+    {
+     "line_start": 6559,
+     "line_end": 6559,
+     "quote": "we will be able to continue on next trade day",
+     "text": "Greg said a live run whose 5.75 hours land after 6 pm runs on into the next trade day, so the rule is not widened.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "5 pm to 6 pm hour"
+     ]
+    },
+    {
+     "line_start": 6564,
+     "line_end": 6564,
+     "quote": "a session is given one named trade day",
+     "text": "As the code stands, a session is given one named trade day, so at 5 pm its CL trades close at the first record at or after 5 pm.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "root/tape.py"
+     ]
+    },
+    {
+     "line_start": 6568,
+     "line_end": 6568,
+     "quote": "Done for the four reviews of",
+     "text": "Done for the four reviews of Codex's open numbers, each fixed as its report landed (to commit f45ea79).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "f45ea79"
+     ]
+    },
+    {
+     "line_start": 6573,
+     "line_end": 6573,
+     "quote": "item 9, none, one matter put to him",
+     "text": "Item 9 had no changes; one matter was put to Greg (commit 7cab0e4).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 9",
+      "7cab0e4"
+     ]
+    },
+    {
+     "line_start": 6575,
+     "line_end": 6576,
+     "quote": "the live contract file was written uncompressed",
+     "text": "Finding on item 1: the live contract file was written uncompressed, while NautilusTrader's loader opens every file as zstd, so every live run would have ended; fixed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 1",
+      "NautilusTrader loader.rs"
+     ]
+    },
+    {
+     "line_start": 6580,
+     "line_end": 6580,
+     "quote": "Databento's live service replays could not be read from this session",
+     "text": "How far back Databento's live service replays go could not be read from this session, and if it is 24 hours a live run can start only in the first 24 hours of the week.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento",
+      "item 6"
+     ]
+    },
+    {
+     "line_start": 6582,
+     "line_end": 6585,
+     "quote": "a change that let a CX entry rule open again after an interruption",
+     "text": "A slip on item 2: a change that let a CX entry rule open again after an interruption was pushed (a357451) and taken back within the hour (4b78e40).",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 2",
+      "a357451",
+      "4b78e40"
+     ]
+    },
+    {
+     "line_start": 6585,
+     "line_end": 6585,
+     "quote": "and Claude read the check only after the push",
+     "text": "Claude read Codex's check test_indeterminate_assessments_never_issue_a_strategy_close_or_reopen only after the push.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "item 2",
+      "test_indeterminate_assessments_never_issue_a_strategy_close_or_reopen"
+     ]
+    }
+   ]
+  }
+ ]
+}
