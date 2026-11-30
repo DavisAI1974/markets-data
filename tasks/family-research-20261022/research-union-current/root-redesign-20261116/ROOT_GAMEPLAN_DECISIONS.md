@@ -10508,3 +10508,30 @@ figure. To bring back when the work reaches what moves the market and price-curv
   group how many columns part the lines when the outcomes are slid along in time (each slide its own count), so that
   a clean split found among many columns is not taken for the answer without its mechanism. NOT TAKEN AS an answer to
   the seven things put to him just before (they stay his), except that the amounts are now read in this further read.
+- THE FURTHER READS ARE MADE AND TOLD TO HIM (the main session; stored files only; the same 248 lines; kept in
+  `paper-trading-20261123/item48-20261129/RESEARCH_SPLIT_20231002_1830_1900.md` with their files; programs Markets `6e766e0`, `ce052da`,
+  `22bad00`, each check seen failing first, not yet read by a reviewer): on every group where a reading has both results,
+  every other in-play column was laid (285 readings, 424 amounts, two readings together on groups of ten lines or
+  more), then what changes at the tick (which of two sides is larger, 43 pairs; each amount's change since the move's
+  step before). IN NO CELL DOES ANY OF THEM PART the steps where the move went on from those where it ended; the splits
+  seen are in groups of two to nine lines and the slid results part as often. READ AS IT STANDS: at the step's own tick
+  the difference is not yet on the step's line; what decides it comes in the ticks after the step, which the kept
+  table does not hold (248 step lines of 2,271 ticks). PUT TO HIM, one thing: the go for the read of the ticks after
+  each step up to the quote's next change, from the half hour's every-tick rows of the trade day's sheet.
+  ALSO RECORDED IN THIS STRETCH: builder 452's second hand-back (the platform `15f58c0`: the seam carries a set of options;
+  Markets `b8627df`), reviewer 455's second hand-back (the plan of options: its points are the plan's section 6; the
+  picking rule of step 4 withdrawn; O6a to O6c back to leads), builder 450 (tickets 05 and 11: Markets `0642f84`,
+  `e3786b6`; 23 check lines on its scratch copy), auditor 459 (the four runs of ticket 50's group: no limit passed;
+  P2's checks not seen failing first; one old refusal case dropped: sent back to builder 452 by message). The main
+  session's own run on the tips: the platform `15f58c0` `test_decider_call_exit.py` 24 passed; Markets
+  `test_lay_against.py` 7 passed. Reviewer 454 (the one read of builder 450's diff) is out.
+- HIS WORDS (Greg, 2026-11-30, thirty-fifth session), to the further reads and the go put to him: "Dipole is just a piece of the
+  puzzle. I think a big one, but probably not all of it. We don't have all of the answers yet which is why we need to do
+  research on the data that we have to accurately and predict how the trades behave depending on what the market
+  conditions and our calcs are showing And it's probably a multitude of columns on the excel sheet happening at the same
+  time to influence trades". DECIDED BY HIM: THE DIPOLE IS ONE PIECE, NOT THE WHOLE. The research is on ALL the data we have, and
+  what is looked for is MANY COLUMNS OF THE SHEET ACTING AT THE SAME TIME, to say how the trades behave from what the market
+  and our calculations show. TAKEN AS, his to correct: (1) the go for the research put to him last (the ticks after
+  each step, from the half hour's every-tick rows of the trade day's sheet: stored files, the same stretch, nothing
+  held back), read for MANY COLUMNS TOGETHER and not one or two; (2) on the step lines already read, how many columns
+  taken together it takes to part the two results is laid at once, beside the same for the slid results.
