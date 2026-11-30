@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Reviewer run 465 (Opus): tickets 48 and 50, read R1 (research_split / research_changes / research_together)
 
@@ -54,7 +54,7 @@ For the main session (what code cannot hold):
 **Tool calls by name:** Read 3, Bash 8.
 **Files:** a scratch copy of the table is at /tmp/claude-0/-home-user/3ce861fd-1c18-51cb-8a2d-0185676d5840/scratchpad/r465/steps.parquet. The working copy is kept for R2 and R3.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Reviewer run 465 (Opus): tickets 48 and 50, reads R2 (builder 463) and R3 (builder 464)
 
@@ -114,3 +114,78 @@ Working copy /home/user/wt/r465, detached at 29485b5. I broke the one-heavy-thin
 
 **Limits** (run-0465.json): 21 tool calls of 60 so far. 0 graph writes, 0 sub-agents.
 **Tool calls by name:** Read 3, Bash 17, SubagentHandback 1 (earlier).
+
+## Hand-back 3 of 3
+
+# Reviewer run 465 (Opus): tickets 48 and 50, read R4
+
+**What was checked**
+- Markets at 1f53f49, the platform at 8cfba00.
+- Check files, each run once, one at a time:
+
+| check file | result |
+|---|---|
+| test_exhaustion_shapes | 11 passed |
+| test_cl_rules_files | 11 passed |
+| test_closing_options | 11 passed |
+| test_research_combine | 18 passed, 91 s |
+| platform test_decider_call_exit | 29 passed |
+
+- Five put-backs, with `git checkout -- .` after each. Both trees are clean.
+- One 50-tick `read_columns` call, made while your 20231017 run (pid 2598) and pytest pid 21230 were running.
+
+**What was observed**
+
+Builder 463: your four R2 points
+- All four are met.
+  - The file beside the rows is now another trade day's choice (`_write_found_on`). This day's own choice goes to an `after.` file.
+  - The joint readings are numbered in the order they first appear.
+  - The gate check now reads the written file. Put-back at research_sheet.py:798 (`np.roll(..., -1)`): it fails.
+  - Slides counted against the real results: research_changes fails, research_together fails.
+- What the code still does not hold: each depth's word list holds every word of the part, including joint readings that first appear later.
+
+research_combine.py
+- Thirds (:99-102): n//3 shortest, n//3 longest, the rest middle. So "third" holds only up to rounding (n=10 gives 3/4/3).
+- The three lengths:
+  - Tape trades (:142-147) count both ends.
+  - Ticks (:148-151) count both ends, over every stored row from `stored_row_files`, not over the ticks the rows gate passes. That differs from research_sheet's ticks.
+  - The comment on :151 calls the ticks "the tape trades".
+  - Seconds come from the arcs file.
+- Relative to the trade (:105-109, :212-220): above zero, a first-larger or a rise is `own` for a buy and `other` for a sell. The check at test_research_combine.py:85 covers only the exhaustion line.
+  - It treats above zero as buyward for every sign column that ever goes below zero.
+  - It treats the first side as the buying side for every pair. Measured: 12 of 116 pairs carry the selling word in the first side's name, e.g. `bid_run__best_ask_at_first_step against ask_run__best_ask_at_first_step`. That pair compares two values of the same ask, so its "own" has no clear meaning.
+- The quote's own result (:686-689): the best bid for a buy, the best ask for a sell; up means "with" for a buy, down for a sell. That is right. The check at :360-368 counts it a second time.
+- Laying another trade day (:355-381): this trade day's counts use only the found day's names, values and order. The found day's counts are used only for the "same way" word.
+- Standing rules:
+  - Second pieces are sorted by the number of exceptions they move (:341), and only the first 20 are laid (:343). That is ranked and capped, though the whole order is kept.
+  - At a mark, a trade whose mark row is not a gated tick is left out (:641), with no count of how many.
+
+exhaustion_shapes.py
+- Fritsch-Carlson slopes with scipy's end rule (:216-234). Between two reads the curve stays between them.
+- Put-back at :226 (an arithmetic slope) makes the check fail.
+- Nothing is averaged; the curve is marked "drawing only" (:212-213).
+
+Builder 464
+- Unchanged from a9a3587: claude_rules.py and unsided_print_rules.py are byte for byte the same. In the 17 CL rule files no existing key changed; 9 keys were added.
+- Nothing in paper_platform/*.py reads the new keys outside cl_*.
+- In paper_execution.py nothing changes without `readings_hook`: only the offered list grows.
+- No rule, option or strategy was added. The rule files now carry the same logic as data.
+
+**Open after this read**
+
+Builder 463:
+- research_combine.py:151: correct the comment.
+- research_combine.py:148-150: say which ticks are counted, or count the gated ticks.
+- research_combine.py:641: count the trades left out at each mark.
+- research_combine.py:212-219: list, by name, each sided reading whose first side or above-zero is not buyward.
+- research_sheet.py `together_columns`: the word list holds later-appearing words.
+
+Builder 464: nothing is left for the builder.
+
+Main session:
+- Whether "first twenty by moved" (:341-343) stands under "nothing ranked".
+- Which sign columns are buyward above zero: the column definitions cannot be checked from the code.
+
+**Limits** (run-0465.json): 38 tool calls of 60 for the session, all reads. 0 graph writes, 0 sub-agents.
+
+**Tool calls by name:** Read 3, Bash 32, SubagentHandback 3.

@@ -11183,3 +11183,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   covers. Queued again to start when the whole-trade-day chain ends, one trade day at a time. His hold on runs of the old strategies stands; this is not one. Its output is kept where the test's feed does not hand
   it to a decider. Also asked by him and answered: what "who makes the gold set" means for ticket 29 (who writes the answer key the reader agents are measured against; the main session's lean: the reviewer writes
   it and he spot-checks a part); not yet answered by him.
+- REVIEWER 465'S LAST READ OF THE SESSION IS BACK AND RECORDED (R4: Markets `1f53f49`, the platform `8cfba00`; five check files run once each, all passing: 11, 11, 11, 18 and 29; five put-backs). BUILDER 464: nothing is left for the builder: the
+  old CL code and the engine are byte for byte as they were, nothing in a run changes unless a hook is given, no rule, option or strategy was added. BUILDER 463: its four earlier points are truly met (the file beside the rows
+  is another trade day's choice; the gate check fails under the put-back; the guard checks fail when the slides are counted against the real results). FIVE POINTS ON THE COMBINING PROGRAM, sent to builder 463 by message, the
+  same run: (1) THE TICKS OF A TRADE'S LENGTH are counted over every stored row and not over the ticks the rows gate passes, and a comment miscalls them; (2) a trade whose mark row is not a gated tick is left out
+  with no count; (3) "RELATIVE TO THE TRADE" IS NOT RIGHT FOR EVERY SIDED READING: it takes above zero as buyward for every sign column and the first side of every pair as the buying side, and 12 of 116 pairs carry the selling
+  word in the first side's name; (4) a word list still holds joint readings that appear later; (5) a "third" is n//3 at each end. WHAT THIS MEANS FOR WHAT WAS TOLD TO HIM: the exhaustion line and the dipole are each
+  bought minus sold over bought plus sold, so "against the trade" for those two is right and the counts told to him on them stand; any piece from a PAIR of sizes or runs said relative to the trade (among the
+  second pieces of the combining) is to be read again once the builder's list of which side is buyward is in; the tick counts may move slightly when only gated ticks are counted. SETTLED BY THE MAIN SESSION on the reviewer's
+  question: listing the first twenty second pieces stays, the whole order being kept; it is a bound on the laying.
