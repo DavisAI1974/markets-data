@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 464 (Sonnet): ticket 50, P0 pushed (the `afterwards/` subfolder); P1 to P3 not yet written
 
@@ -35,7 +35,7 @@ P0 is pushed. I have no message tool to "main", so this hand-back is the one-lin
 
 **Working copies:** `/home/user/wt/b464` and `/home/user/wt/b464-platform` are kept for P1 to P3. I will remove both and `/home/user/tmp-pytest/464` when the last point is pushed.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 464 (Sonnet): ticket 50, the hand-over that carries the set of closing options
 
@@ -86,3 +86,30 @@ P0 to P3 are pushed to `ccr-62a68894-8lp7y6`. My working copies and `/home/user/
 **Tool calls:** Read 6, Bash 33, Grep 0, Glob 0, Edit 0, Write 0.
 
 I went over the 110-call plan limit. The model-call and token figures are not counted here.
+
+## Hand-back 3 of 3
+
+# Builder run 464 (Sonnet): ticket 50, P4 (reviewer 465's three points)
+
+P4 is pushed to `ccr-62a68894-8lp7y6`. Commit `674133b`, then merge `c03c77c`. The first push was refused, so I merged FETCH_HEAD and pushed again, with no force and no rebase. Both working copies and `/home/user/tmp-pytest/464` are removed. I ran `test_closing_options.py` only after `pgrep` showed the research_sheet run finished.
+
+**Result:** `test_closing_options.py`, 10 passed (it was 7 before). That is 2 runs after the wait, one red and one green.
+
+**1. The disagreement check could not fail.**
+- `tests/agent_program/test_closing_options.py` now recomputes the disagreement from each record's entries and `decide`'s own `why`, not from `differs`. It fails on any tick not in `EXPLAINED_DIFFERENCES`, a named dict that is empty today.
+- Red: there was no code to change. A second check, `test_p3_the_check_above_fails_on_a_tick_where_they_disagree`, takes one real compared record and changes one entry (ground 1) to say close. The check then raises "not in the explained list", and the unchanged record gives none.
+- Result: 0 of 4 compared calls differ.
+
+**2. The stand-in question was made up.** I replaced the made-up questions with the run's own real hold-call questions from `events.jsonl`.
+- Nothing changed: on the first 50 rows no hold call was made for a CX01, CL09 or CL10 trade. Only CL11's own trade has an opening signal and real calls (4). Those 4 are laid on their real ticks and match the journal's sayings entry for entry. One entry is left out: `give_back_also_before_profit` needs the venue's position, and the check says so. 0 of 4 differ.
+- Separated section, with a `# change:` comment: a real CL11 question with exactly three fields changed (`rule`, `trade_id`, `side`, taken from CL10's real opening signal). It is laid only on the real calls at or after that signal, 4 of them. 0 differ. O3a said close once, and so did O3d. The four O3 entries gave close/stay/no reading as before.
+- This is smaller than the old check: the 84 ticks after the CX01 and CL09 signals are gone.
+
+**3. holds.jsonl held only `name` and `says`.**
+- `row_deciders.py` `hold()` now writes `entries=options`, so each line carries every entry's name, label, says, reason, read, reading, disposition and picking.
+- Red seen, first run: `test_p4_the_journal_line_of_a_real_call_holds_every_entry...` failed with `{'label','reason','read','reading','disposition','picking'}` missing, because only `{'name','says'}` were present.
+- Green: the check holds for all 232 calls. Each `holds.jsonl` line equals the platform's own hold-call row (`events.jsonl`) entry for entry.
+
+I saw one other failure in that first run. My laying check compared `give_back_also_before_profit` as "no reading" against the journal's "stay". It needs the venue's position, which the check does not have. I left that entry out of that comparison and said so in the check.
+
+**Tool calls:** Bash 11, Read 0, Edit 0, Write 0, Grep 0, Glob 0.
