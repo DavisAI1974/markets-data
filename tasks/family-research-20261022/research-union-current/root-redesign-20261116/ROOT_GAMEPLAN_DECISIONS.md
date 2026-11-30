@@ -10558,3 +10558,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   not yet his go for the other three trade days' tables (that go is his by name, and their tables do not exist): put
   to him as one thing, with what it leaves to test on: if all four trade days are read for the research, no trade day
   of the four is left unseen to try the result on.
+- HIS WORD (Greg, 2026-11-30, thirty-fifth session), to the three ways put to him (1: research on three trade days and one kept
+  unseen as the test; 2: research on all four; 3: 2023-10-02 alone for now): "Do 1". DECIDED BY HIM: THE RESEARCH READS TRADE DAYS
+  2023-10-02, 2023-10-03 AND 2023-10-17, WHOLE. TRADE DAY 2023-10-18 IS KEPT UNSEEN: it is the test of what the research finds;
+  no table, row, count or picture of it is opened by the main session or by any agent until he says. This is also the
+  go for ticket 48's tables of 2023-10-03 and 2023-10-17 (stored files only; each kept on its own branch as the first
+  is); the table of 2023-10-18 is NOT made. The paper test stays on the same 30 minutes of 2023-10-02.
