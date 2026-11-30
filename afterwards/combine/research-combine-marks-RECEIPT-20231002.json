@@ -1,0 +1,292 @@
+{
+ "what": "the readings made while a trade is open, laid against the program's result and the quote's own; counts only; PROVISIONAL AND GROSS",
+ "trade_day": "20231002",
+ "marks": [
+  50,
+  100,
+  200,
+  400,
+  800
+ ],
+ "marks_are": "counts of ticks of the daily file after the trade's start, Greg's to change (--marks)",
+ "depth_bound": 6,
+ "depth_bound_is": "a bound on the work, not a finding",
+ "why_two_results": "there are two results because the program ends a trade by its own rule on turns of the same line and by a wait counted in seconds, so its result is partly that rule; the quote's result is the market's, taken from the columns added to the daily files",
+ "rows_by_mark": {
+  "50": 1672,
+  "100": 1396,
+  "200": 961,
+  "400": 494,
+  "800": 167
+ },
+ "trades_left_out_of_a_mark": {
+  "50": {
+   "up": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   },
+   "down": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   }
+  },
+  "100": {
+   "up": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   },
+   "down": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   }
+  },
+  "200": {
+   "up": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   },
+   "down": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   }
+  },
+  "400": {
+   "up": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   },
+   "down": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   }
+  },
+  "800": {
+   "up": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   },
+   "down": {
+    "mark_row_not_a_gated_tick": 0,
+    "mark_row_beyond_the_daily_file": 0
+   }
+  }
+ },
+ "trades_left_out_of_a_mark_are": "trades still open at the mark whose mark row is not a tick of the rows gate, or lies beyond the daily file: counted, not read",
+ "thirds": "the three groups by place by length in the direction (1 = the shortest): the shortest and the longest hold n // 3 trades each and the middle the rest, so a third is up to rounding",
+ "bases": [
+  "dipole",
+  "dipole & bid run",
+  "dipole & ask run",
+  "dipole & CX03",
+  "dipole & CX04",
+  "dipole & bid run & CX03",
+  "dipole & bid run & CX04",
+  "dipole & ask run & CX03",
+  "dipole & ask run & CX04"
+ ],
+ "ticks_read": 9380,
+ "set_aside_readings": [
+  "rows.x02_mex_hour_14_utc",
+  "rows.x09_hour_4_utc",
+  "rows.x03_nymex_net_change_on_week",
+  "rows.x02_gfs_hour_9_utc",
+  "rows.x10_oldest_temperature_reading",
+  "rows.x09_hour_14_utc",
+  "rows.x02_nam_hour_7_utc",
+  "rows.x09_hour_21_utc",
+  "rows.x02_nam_hour_1_utc",
+  "rows.x09_hour_16_utc",
+  "rows.x08_ice_report_date",
+  "rows.x02_mex_hour_10_utc",
+  "rows.x09_hour_12_utc",
+  "rows.x09_hour_8_utc",
+  "rows.x02_mex_hour_11_utc",
+  "rows.x13_curve_settled_front_minus_next",
+  "rows.x02_nam_hour_10_utc",
+  "rows.x02_nam_hour_20_utc",
+  "rows.x13_curve_traded_regime",
+  "rows.x02_gfs_hour_8_utc",
+  "rows.x02_gfs_hour_4_utc",
+  "rows.x02_gfs_hour_15_utc",
+  "rows.x13_curve_traded_front_minus_next",
+  "rows.x02_nam_hour_11_utc",
+  "rows.x02_gfs_hour_19_utc",
+  "rows.x02_mex_hour_13_utc",
+  "rows.x12_estimate_missing_reason",
+  "rows.x01_nymex_funds_net",
+  "rows.x02_nam_hour_4_utc",
+  "rows.x09_hour_5_utc",
+  "rows.x02_nam_hour_3_utc",
+  "rows.x09_hour_3_utc",
+  "rows.x13_curve_settled_next_symbol",
+  "rows.x02_gfs_hour_5_utc",
+  "rows.x02_nam_run_utc",
+  "rows.x02_mex_hour_6_utc",
+  "rows.x09_hour_1_utc",
+  "rows.x06_last_expiry_date",
+  "rows.x02_gfs_hour_18_utc",
+  "rows.x02_nam_hour_16_utc",
+  "rows.x09_hour_2_utc",
+  "rows.x02_mex_hour_3_utc",
+  "rows.x02_nam_hour_21_utc",
+  "rows.x13_curve_settled_front_symbol",
+  "rows.x13_curve_traded_front_symbol",
+  "rows.x02_nam_hour_18_utc",
+  "rows.x11_storage_week_ending",
+  "rows.x02_gfs_hour_11_utc",
+  "rows.x09_hour_21_gfs_minus_nam_f",
+  "rows.x02_gfs_hour_1_utc",
+  "rows.x02_gfs_run_utc",
+  "rows.x09_hour_11_utc",
+  "rows.x09_hour_18_utc",
+  "rows.x02_gfs_hour_7_utc",
+  "rows.x09_hour_13_utc",
+  "rows.x09_hour_7_utc",
+  "rows.x02_mex_hour_4_utc",
+  "rows.x09_hour_10_utc",
+  "rows.x02_gfs_hour_10_utc",
+  "rows.x02_mex_hour_15_utc",
+  "rows.x02_nam_hour_19_utc",
+  "rows.x02_gfs_hour_16_utc",
+  "rows.x02_nam_hour_8_utc",
+  "rows.x02_nam_hour_9_utc",
+  "rows.x02_gfs_hour_2_utc",
+  "rows.x09_hour_9_utc",
+  "rows.x02_gfs_hour_14_utc",
+  "rows.x02_mex_hour_12_utc",
+  "rows.x01_nymex_report_date",
+  "rows.x12_estimate_week_ending",
+  "rows.x06_last_expired_symbol",
+  "rows.x13_curve_settled_regime",
+  "rows.x02_nam_hour_5_utc",
+  "rows.x02_gfs_hour_3_utc",
+  "rows.x02_mex_hour_2_utc",
+  "rows.x02_gfs_hour_6_utc",
+  "rows.x02_gfs_hour_20_utc",
+  "rows.x02_gfs_hour_21_utc",
+  "rows.x13_curve_traded_curvature",
+  "rows.x02_nam_hour_12_utc",
+  "rows.x02_mex_hour_8_utc",
+  "rows.x02_mex_hour_5_utc",
+  "rows.x02_gfs_hour_17_utc",
+  "rows.x09_run_utc",
+  "rows.x09_hour_17_utc",
+  "rows.x09_hour_20_utc",
+  "rows.x02_nam_hour_14_utc",
+  "rows.x13_curve_traded_next_symbol",
+  "rows.x02_nam_hour_13_utc",
+  "rows.x09_hour_15_utc",
+  "rows.x09_hour_6_utc",
+  "rows.x02_mex_hour_9_utc",
+  "rows.x02_nam_hour_17_utc",
+  "rows.x13_curve_settled_curvature",
+  "rows.x02_mex_run_utc",
+  "rows.x02_gfs_hour_13_utc",
+  "rows.x05_x07_grid_hour_utc",
+  "rows.x02_mex_hour_7_utc",
+  "rows.x02_gfs_hour_12_utc",
+  "rows.x02_mex_hour_1_utc",
+  "rows.x02_nam_hour_15_utc",
+  "rows.x02_nam_hour_6_utc",
+  "rows.x09_hour_19_utc",
+  "rows.x02_nam_hour_2_utc"
+ ],
+ "set_aside_why": "an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before",
+ "stop": "a piece is kept only if it leans the same way on the other trade days: see the take-laid files, the first depth that adds no right rows there",
+ "files": [
+  {
+   "path": "research-combine-marks-20231002.parquet",
+   "rows": 4690,
+   "bytes": 1549420,
+   "sha256": "1ca2637d062e727caf59692644183552f44396462333d881958f9ffa73cd4263",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  },
+  {
+   "path": "research-combine-marks-dispositions-20231002.csv",
+   "rows": 1738,
+   "bytes": 251227,
+   "sha256": "398d02cd6a67f6f855c690304a9fb94fa09dfdce0a2a756297c49f3b6d0b89c2",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  },
+  {
+   "path": "research-combine-take-20231002.csv",
+   "rows": 1890,
+   "bytes": 1704740,
+   "sha256": "52c9c1007ac30953edeeaa0de095a248d9f1282b78e3819663796ebecf680ac1",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  },
+  {
+   "path": "research-combine-take-20231002.json",
+   "rows": 270,
+   "bytes": 50409056,
+   "sha256": "1b2456c23e802b67178bbca70806f1cdb0dd9fa0c82e259199c1d699b47e3ebf",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  },
+  {
+   "path": "research-combine-take-not-taken-20231002.csv",
+   "rows": 864,
+   "bytes": 109503,
+   "sha256": "894b23d9ab9f0af452d94d3c27ba70b78d216f8a16ec1edb22cb72759292f250",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  },
+  {
+   "path": "research-combine-take-laid-from-20231003-on-20231002.csv",
+   "rows": 1890,
+   "bytes": 286500,
+   "sha256": "dcf59fe058a0d5493949d4514196aa780ff5fcfbbcd981d6aebc0967601b2722",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  },
+  {
+   "path": "research-combine-take-unexplained-from-20231003-on-20231002.csv.gz",
+   "rows": 47793,
+   "bytes": 196929,
+   "sha256": "303bbfce0d3e8a6c2046a5c9dd94f042e7c90a31f68839bc859e1bdbf5c654b6",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards",
+   "all_readings_of_each_row": "in research-combine-marks-20231002.parquet, by (mark, trade)"
+  },
+  {
+   "path": "research-combine-take-laid-from-20231017-on-20231002.csv",
+   "rows": 1890,
+   "bytes": 286366,
+   "sha256": "aa5d422d14f2e5dc4230d74648fc391a18c1bf172e4de7f97d235f5777b6e5c5",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  },
+  {
+   "path": "research-combine-take-unexplained-from-20231017-on-20231002.csv.gz",
+   "rows": 48229,
+   "bytes": 205093,
+   "sha256": "7f1dde389ac0bcc7014a56da8fe9eaa757d099b337156067ef331f74f21b1e81",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards",
+   "all_readings_of_each_row": "in research-combine-marks-20231002.parquet, by (mark, trade)"
+  },
+  {
+   "path": "pieces-20231002.csv",
+   "rows": 2905,
+   "bytes": 12026845,
+   "sha256": "350197b35daed15d28abd6f1053126ac9da067ada99b75edfff821f9b80c88b3",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length and the quote's next change are known only afterwards"
+  }
+ ],
+ "seconds": 76.0,
+ "peak_memory_mb": 2437.2
+}

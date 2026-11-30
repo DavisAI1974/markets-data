@@ -1,0 +1,16 @@
+{
+ "trade_day": "20231002",
+ "ticks": 819783,
+ "seconds": 187.3,
+ "peak_memory_mb": 5454.2
+}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/Markets/tools/decider/research_sheet.py", line 1002, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/Markets/tools/decider/research_sheet.py", line 998, in main
+    print("named groups:", json.dumps(r["named_groups"]))
+                                      ~^^^^^^^^^^^^^^^^
+KeyError: 'named_groups'
