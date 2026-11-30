@@ -1,0 +1,14 @@
+{
+ "pairs": [
+  {
+   "new": "claim:66f930ac8db8",
+   "old": "claim:648aca94e6ab",
+   "why": "The later claim says the per-trade arcs file no longer exists, so the earlier plan to store every trade's arc as crypto-ng-arcs-<trade day>.parquet no longer holds."
+  },
+  {
+   "new": "claim:7fb27e29516c",
+   "old": "claim:057fa3adc705",
+   "why": "The later run on the tip counted test_feed_rows.py at 19 passed and 11 skipped, which replaces the saved count of 27 that the earlier claim said stood."
+  }
+ ]
+}
