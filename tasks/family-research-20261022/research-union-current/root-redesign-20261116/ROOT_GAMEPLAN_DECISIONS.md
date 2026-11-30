@@ -10707,3 +10707,19 @@ figure. To bring back when the work reaches what moves the market and price-curv
   row. WHAT THE EXCEL DOES NOT HOLD: the every-tick rows (408 columns) and everything lined up with them (the book totals, the quote runs,
   the 328 research columns, the steps, sweeps, refills, the lines at every tick) and this session's added columns. PUT TO HIM, his to
   settle: which one is the daily file, and at what grain the Excel is written.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Does the daily sheet have mbo, full book, etc? Look back in your previous sessions and find where you said
+  you were updating the daily excel sheets". ANSWERED FROM THE STORED FILES (read-only, trade day 2023-10-02): YES. Each of the 820,670 rows is one
+  message of the tape as it came (its action, side, price, size, order number, flags, sequence number, both times to the nanosecond);
+  THE FULL BOOK is in `book-pictures`: at each of the 38,127 trade messages and at the first and last row, every resting order on both
+  sides with its price, its place in line, its order number, its size and when it first entered (47,069,561 order lines); the best bid
+  and best ask stand on every row, the book's totals at every tick; 323 outside columns; 18 tables lined up row for row. LOOKED BACK, AND
+  THE FAULT SAID AS IT IS: every time a session wrote that the daily sheets were kept up to date it meant the STORED FILES on the
+  `root-rows` branches, never an Excel file. The trail: 2026-11-17, his words "Just keep the daily sheets updated and we'll do the workbook
+  all at once at a slow time" and "When all of the calcs are done and the excel sheets have been updated I'll show you the earlier
+  discovery" were "read as (his to correct)" the stored files of each branch, and handoffs M and N carried "each trade day's stored
+  files are kept up to date as each calculation lands; the workbook is written later"; 2026-11-23, seventeenth session, his question
+  "You are only updating the outputs we currently have correct?" was answered yes and "the research columns added beside the
+  every-tick rows (the daily sheets)" were stored as files on the four branches; the sixteenth session had told him that nothing had
+  been written into an Excel file since 2026-11-16 but the pinned workbook and the short stretch. SO THE EXCEL HE HAS BEEN WAITING ON WAS NEVER
+  BROUGHT UP TO DATE: `ROOT_dipoles_pinned.xlsx` was last written on 2026-11-23 and holds three lists of events for each trade day. Nothing
+  is built until he settles which is the one daily file and what form the Excel takes.
