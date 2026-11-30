@@ -11178,3 +11178,8 @@ figure. To bring back when the work reaches what moves the market and price-curv
   it looks like ground for a new group and not only gap-filling; BUT three trades in a thin evening half hour say nothing of a whole trade day. WHAT THE MAP NEEDS: where each rule and each named fact stands at every tick of
   the three research trade days, which is the table cancelled on his hold of this session (`tools.decider.rules_say`; it makes no order, fill, trade or decision). PUT TO HIM as one word, since his hold stopped it:
   whether that table is made for the research.
+- HIS WORD (Greg, 2026-11-30, thirty-sixth session), to "Shall I make that table for the research?": "Yes". GIVEN: the table of what each of the 32 rules and each named fact says at every tick of the three research trade days
+  (819,783, 878,671 and 845,246 ticks; `tools.decider.rules_say` on Markets `1f53f49` and the platform `8cfba00`; stored files only; no order, fill, trade or decision), FOR THE RESEARCH: the map of what the initial list
+  covers. Queued again to start when the whole-trade-day chain ends, one trade day at a time. His hold on runs of the old strategies stands; this is not one. Its output is kept where the test's feed does not hand
+  it to a decider. Also asked by him and answered: what "who makes the gold set" means for ticket 29 (who writes the answer key the reader agents are measured against; the main session's lean: the reviewer writes
+  it and he spot-checks a part); not yet answered by him.
