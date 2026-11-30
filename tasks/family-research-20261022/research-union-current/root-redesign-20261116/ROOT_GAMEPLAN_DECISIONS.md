@@ -11020,3 +11020,8 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "I'm glad you made 3rd trade duration category". HELD: THE MIDDLE GROUP STAYS IN EVERY TABLE BY LENGTH (shortest, middle, longest; three equal groups by
   place, no line drawn by a figure), beside the extremes used for the pictures. It has already shown things the two ends alone would hide (the middle third of early
   movement leans to the short while the calm third is even; "line with, dipole against" leans to the middle and long).
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "That's a good lesson, on some things we look at dipole value change, on some it's number of ticks and some other measurement on a different piece.
+  We can't just stick to one measurement". DECIDED BY HIM, A STANDING RULE OF THE RESEARCH: NO ONE MEASUREMENT FOR EVERYTHING. Each piece is laid in more than one measure (a side, an amount, a change;
+  seconds, ticks, tape trades), and each piece of a combined strategy is read in the measure that suits it. A finding that holds in one measure and not in another is said
+  so, measure by measure, the way it is said cell by cell. Today's case behind it: length in seconds gave the 20-second line's side the credit that length in ticks
+  gave to the dipole's side and to the tape's speed.
