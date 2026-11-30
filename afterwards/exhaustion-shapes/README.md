@@ -1,0 +1,64 @@
+# The exhaustion line's shape over the run of each historic trade: trade day 2023-10-03, the four groups by the extremes (made 2026-11-30, thirty-sixth session)
+
+Greg, 2026-11-30: "I would group trades in one if 4 categories up-short (duration), up-long, down-short and down-long ... I would take the extreme of each and look at the shape"; "the run of a historic trade. No win/lose distinction."
+
+PROVISIONAL. One picture for each trade, one graph in it: that trade's own stretch of the stored 20-second line (bought minus sold over bought plus sold; above zero buying, below zero selling, as stored), against seconds from the trade's start. Green dashed line: the trade's start. Red dashed line: its end. Star: where the line stood furthest from zero. Nothing averaged, nothing smoothed, no winner or loser. Up is a buy, down is a sell. The 25 shortest and the 25 longest of each direction by length; no line is drawn between short and long. A trade's length is known only at its end, so this folder is under `afterwards/`.
+
+The table of EVERY trade's own arc (1895 trades, not only these): `research-exhaustion-arcs-20231003.parquet`. Made by `python3 -m root.exhaustion_shapes 20231003` (Markets `a82e336`) from the stored line and trades in `crypto-ng-tick/`; no new calculation of the line.
+
+## up-short (25 trades)
+
+<table>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0001-trade00331.png" width="330"><br>trade 331: 0.003 s</td><td><img src="exhaustion-shape-20231003-up-short-0002-trade00006.png" width="330"><br>trade 6: 0.003 s</td><td><img src="exhaustion-shape-20231003-up-short-0003-trade01519.png" width="330"><br>trade 1519: 0.003 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0004-trade01381.png" width="330"><br>trade 1381: 0.004 s</td><td><img src="exhaustion-shape-20231003-up-short-0005-trade00429.png" width="330"><br>trade 429: 0.004 s</td><td><img src="exhaustion-shape-20231003-up-short-0006-trade00845.png" width="330"><br>trade 845: 0.005 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0007-trade00259.png" width="330"><br>trade 259: 0.005 s</td><td><img src="exhaustion-shape-20231003-up-short-0008-trade00248.png" width="330"><br>trade 248: 0.006 s</td><td><img src="exhaustion-shape-20231003-up-short-0009-trade00344.png" width="330"><br>trade 344: 0.006 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0010-trade00379.png" width="330"><br>trade 379: 0.006 s</td><td><img src="exhaustion-shape-20231003-up-short-0011-trade01473.png" width="330"><br>trade 1473: 0.007 s</td><td><img src="exhaustion-shape-20231003-up-short-0012-trade01564.png" width="330"><br>trade 1564: 0.007 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0013-trade00994.png" width="330"><br>trade 994: 0.007 s</td><td><img src="exhaustion-shape-20231003-up-short-0014-trade00403.png" width="330"><br>trade 403: 0.008 s</td><td><img src="exhaustion-shape-20231003-up-short-0015-trade00068.png" width="330"><br>trade 68: 0.010 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0016-trade00944.png" width="330"><br>trade 944: 0.010 s</td><td><img src="exhaustion-shape-20231003-up-short-0017-trade00265.png" width="330"><br>trade 265: 0.010 s</td><td><img src="exhaustion-shape-20231003-up-short-0018-trade00337.png" width="330"><br>trade 337: 0.010 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0019-trade01640.png" width="330"><br>trade 1640: 0.011 s</td><td><img src="exhaustion-shape-20231003-up-short-0020-trade00278.png" width="330"><br>trade 278: 0.012 s</td><td><img src="exhaustion-shape-20231003-up-short-0021-trade01124.png" width="330"><br>trade 1124: 0.012 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0022-trade01022.png" width="330"><br>trade 1022: 0.013 s</td><td><img src="exhaustion-shape-20231003-up-short-0023-trade01215.png" width="330"><br>trade 1215: 0.016 s</td><td><img src="exhaustion-shape-20231003-up-short-0024-trade01718.png" width="330"><br>trade 1718: 0.017 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-short-0025-trade01103.png" width="330"><br>trade 1103: 0.017 s</td></tr>
+</table>
+
+## up-long (25 trades)
+
+<table>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0922-trade00115.png" width="330"><br>trade 115: 69.098 s</td><td><img src="exhaustion-shape-20231003-up-long-0923-trade00531.png" width="330"><br>trade 531: 69.343 s</td><td><img src="exhaustion-shape-20231003-up-long-0924-trade01828.png" width="330"><br>trade 1828: 69.356 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0925-trade00050.png" width="330"><br>trade 50: 70.079 s</td><td><img src="exhaustion-shape-20231003-up-long-0926-trade00078.png" width="330"><br>trade 78: 71.094 s</td><td><img src="exhaustion-shape-20231003-up-long-0927-trade00019.png" width="330"><br>trade 19: 71.419 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0928-trade00114.png" width="330"><br>trade 114: 71.447 s</td><td><img src="exhaustion-shape-20231003-up-long-0929-trade00246.png" width="330"><br>trade 246: 72.237 s</td><td><img src="exhaustion-shape-20231003-up-long-0930-trade01057.png" width="330"><br>trade 1057: 72.599 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0931-trade01825.png" width="330"><br>trade 1825: 72.668 s</td><td><img src="exhaustion-shape-20231003-up-long-0932-trade00997.png" width="330"><br>trade 997: 74.166 s</td><td><img src="exhaustion-shape-20231003-up-long-0933-trade00105.png" width="330"><br>trade 105: 75.298 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0934-trade01518.png" width="330"><br>trade 1518: 75.574 s</td><td><img src="exhaustion-shape-20231003-up-long-0935-trade01013.png" width="330"><br>trade 1013: 77.213 s</td><td><img src="exhaustion-shape-20231003-up-long-0936-trade00224.png" width="330"><br>trade 224: 78.390 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0937-trade00067.png" width="330"><br>trade 67: 79.200 s</td><td><img src="exhaustion-shape-20231003-up-long-0938-trade00118.png" width="330"><br>trade 118: 80.889 s</td><td><img src="exhaustion-shape-20231003-up-long-0939-trade01724.png" width="330"><br>trade 1724: 81.835 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0940-trade00079.png" width="330"><br>trade 79: 85.725 s</td><td><img src="exhaustion-shape-20231003-up-long-0941-trade00280.png" width="330"><br>trade 280: 87.514 s</td><td><img src="exhaustion-shape-20231003-up-long-0942-trade00021.png" width="330"><br>trade 21: 87.533 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0943-trade00640.png" width="330"><br>trade 640: 88.998 s</td><td><img src="exhaustion-shape-20231003-up-long-0944-trade00349.png" width="330"><br>trade 349: 89.611 s</td><td><img src="exhaustion-shape-20231003-up-long-0945-trade00022.png" width="330"><br>trade 22: 89.683 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-up-long-0946-trade01892.png" width="330"><br>trade 1892: 89.918 s</td></tr>
+</table>
+
+## down-short (25 trades)
+
+<table>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0001-trade00753.png" width="330"><br>trade 753: 0.004 s</td><td><img src="exhaustion-shape-20231003-down-short-0002-trade01748.png" width="330"><br>trade 1748: 0.006 s</td><td><img src="exhaustion-shape-20231003-down-short-0003-trade01520.png" width="330"><br>trade 1520: 0.008 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0004-trade00929.png" width="330"><br>trade 929: 0.008 s</td><td><img src="exhaustion-shape-20231003-down-short-0005-trade00382.png" width="330"><br>trade 382: 0.009 s</td><td><img src="exhaustion-shape-20231003-down-short-0006-trade01459.png" width="330"><br>trade 1459: 0.010 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0007-trade01311.png" width="330"><br>trade 1311: 0.012 s</td><td><img src="exhaustion-shape-20231003-down-short-0008-trade00348.png" width="330"><br>trade 348: 0.013 s</td><td><img src="exhaustion-shape-20231003-down-short-0009-trade00374.png" width="330"><br>trade 374: 0.013 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0010-trade01449.png" width="330"><br>trade 1449: 0.014 s</td><td><img src="exhaustion-shape-20231003-down-short-0011-trade01762.png" width="330"><br>trade 1762: 0.016 s</td><td><img src="exhaustion-shape-20231003-down-short-0012-trade01584.png" width="330"><br>trade 1584: 0.016 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0013-trade01229.png" width="330"><br>trade 1229: 0.016 s</td><td><img src="exhaustion-shape-20231003-down-short-0014-trade00815.png" width="330"><br>trade 815: 0.016 s</td><td><img src="exhaustion-shape-20231003-down-short-0015-trade01444.png" width="330"><br>trade 1444: 0.016 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0016-trade01359.png" width="330"><br>trade 1359: 0.017 s</td><td><img src="exhaustion-shape-20231003-down-short-0017-trade01815.png" width="330"><br>trade 1815: 0.018 s</td><td><img src="exhaustion-shape-20231003-down-short-0018-trade01154.png" width="330"><br>trade 1154: 0.019 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0019-trade00479.png" width="330"><br>trade 479: 0.020 s</td><td><img src="exhaustion-shape-20231003-down-short-0020-trade01032.png" width="330"><br>trade 1032: 0.022 s</td><td><img src="exhaustion-shape-20231003-down-short-0021-trade01725.png" width="330"><br>trade 1725: 0.023 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0022-trade01835.png" width="330"><br>trade 1835: 0.023 s</td><td><img src="exhaustion-shape-20231003-down-short-0023-trade01731.png" width="330"><br>trade 1731: 0.027 s</td><td><img src="exhaustion-shape-20231003-down-short-0024-trade01058.png" width="330"><br>trade 1058: 0.028 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-short-0025-trade00402.png" width="330"><br>trade 402: 0.028 s</td></tr>
+</table>
+
+## down-long (25 trades)
+
+<table>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0925-trade00321.png" width="330"><br>trade 321: 82.920 s</td><td><img src="exhaustion-shape-20231003-down-long-0926-trade01298.png" width="330"><br>trade 1298: 83.290 s</td><td><img src="exhaustion-shape-20231003-down-long-0927-trade00329.png" width="330"><br>trade 329: 84.285 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0928-trade00302.png" width="330"><br>trade 302: 84.417 s</td><td><img src="exhaustion-shape-20231003-down-long-0929-trade00334.png" width="330"><br>trade 334: 84.734 s</td><td><img src="exhaustion-shape-20231003-down-long-0930-trade00124.png" width="330"><br>trade 124: 84.783 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0931-trade00023.png" width="330"><br>trade 23: 86.205 s</td><td><img src="exhaustion-shape-20231003-down-long-0932-trade00103.png" width="330"><br>trade 103: 89.035 s</td><td><img src="exhaustion-shape-20231003-down-long-0933-trade00066.png" width="330"><br>trade 66: 89.058 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0934-trade00051.png" width="330"><br>trade 51: 89.550 s</td><td><img src="exhaustion-shape-20231003-down-long-0935-trade01690.png" width="330"><br>trade 1690: 89.566 s</td><td><img src="exhaustion-shape-20231003-down-long-0936-trade00301.png" width="330"><br>trade 301: 89.619 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0937-trade01873.png" width="330"><br>trade 1873: 89.631 s</td><td><img src="exhaustion-shape-20231003-down-long-0938-trade00009.png" width="330"><br>trade 9: 89.687 s</td><td><img src="exhaustion-shape-20231003-down-long-0939-trade00065.png" width="330"><br>trade 65: 89.843 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0940-trade00002.png" width="330"><br>trade 2: 89.891 s</td><td><img src="exhaustion-shape-20231003-down-long-0941-trade00096.png" width="330"><br>trade 96: 89.979 s</td><td><img src="exhaustion-shape-20231003-down-long-0942-trade00077.png" width="330"><br>trade 77: 89.995 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0943-trade00071.png" width="330"><br>trade 71: 89.999 s</td><td><img src="exhaustion-shape-20231003-down-long-0944-trade01368.png" width="330"><br>trade 1368: 91.056 s</td><td><img src="exhaustion-shape-20231003-down-long-0945-trade01437.png" width="330"><br>trade 1437: 91.789 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0946-trade00010.png" width="330"><br>trade 10: 95.658 s</td><td><img src="exhaustion-shape-20231003-down-long-0947-trade00187.png" width="330"><br>trade 187: 101.652 s</td><td><img src="exhaustion-shape-20231003-down-long-0948-trade00090.png" width="330"><br>trade 90: 103.985 s</td></tr>
+<tr><td><img src="exhaustion-shape-20231003-down-long-0949-trade00014.png" width="330"><br>trade 14: 138.346 s</td></tr>
+</table>
+

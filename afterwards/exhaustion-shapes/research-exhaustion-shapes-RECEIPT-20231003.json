@@ -1,0 +1,953 @@
+{
+ "what": "the exhaustion line's own arc over the run of each historic trade, in four groups by the extremes; counts only; no winner or loser, no money or price result of the program is read or written",
+ "trade_day": "20231003",
+ "trades": 1895,
+ "trades_up": 946,
+ "trades_down": 949,
+ "trades_open_at_the_last_tick": 0,
+ "trades_that_ended_at_no_tick_with_no_end_price": 116,
+ "extremes_asked": 25,
+ "extremes_is": "a count of trades for each direction at each end, Greg's to change; ties at the edge are all taken",
+ "groups": {
+  "up-short": {
+   "trades": 25,
+   "shortest_seconds": 0.002592616,
+   "longest_seconds": 0.016757442,
+   "pictures": 25
+  },
+  "up-long": {
+   "trades": 25,
+   "shortest_seconds": 69.097818473,
+   "longest_seconds": 89.918011253,
+   "pictures": 25
+  },
+  "down-short": {
+   "trades": 25,
+   "shortest_seconds": 0.004422941,
+   "longest_seconds": 0.028020953,
+   "pictures": 25
+  },
+  "down-long": {
+   "trades": 25,
+   "shortest_seconds": 82.920056148,
+   "longest_seconds": 138.34577627,
+   "pictures": 25
+  }
+ },
+ "pictures_asked": 100,
+ "pictures_drawn": 100,
+ "marks_in_a_picture": "a dashed line at the trade's start (green), one at its end (red), a star where the line stood furthest from zero within the arc, a zero line",
+ "arc": "the stored reads of the exhaustion line from the frame's start (root.trade_renders.edges) to the trade's end, or to the last read of the trade day for a trade still open",
+ "files": [
+  {
+   "path": "research-exhaustion-arcs-20231003.parquet",
+   "rows": 1895,
+   "bytes": 5167665,
+   "sha256": "ecb53887b326aa84d26c9cad2183ef68ebae3ba3507531fe7b213496a8d3f6d3",
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0001-trade00331.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 51415,
+   "sha256": "b64abc6cf8ce5393dc4f61fe3df0c279d217313898d956f16cb618f45455608f"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0002-trade00006.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 61348,
+   "sha256": "9cfdfd7514b47efff3cff99a670103132572a90f1cbf0341a618522a37e30154"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0003-trade01519.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 71079,
+   "sha256": "3679dda107ea1c11462ab1a224fe509d7498e09ede5e866c2928de5b2e78aced"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0004-trade01381.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 54252,
+   "sha256": "b59f7ebf52c3900942b19b2e078afeb72afc298b4b167028651d5228a33b3ed0"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0005-trade00429.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 51226,
+   "sha256": "58bc7668aad19cc099529c317715c1cb4bd8126de901ecb8049582082cd3c700"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0006-trade00845.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 65851,
+   "sha256": "c6e3954d9b9debd47a54eff1357b3e202cdf6cea82b611872166b7b1289a8303"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0007-trade00259.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 65074,
+   "sha256": "6f4150fd9cf701da1f131ee171f5ca692231f11418f6156062ab209857decbbb"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0008-trade00248.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 69007,
+   "sha256": "75bac48d3852a4452f0b2f9ae476c449af69cd0868571c8c1e039a48de8d4209"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0009-trade00344.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 50759,
+   "sha256": "00552223db8b0195624ea67b17a215c6670f69341d5565c1c870dde9d26485b4"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0010-trade00379.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 54599,
+   "sha256": "dca7112262eeef2634356844e4f5eaec5129e57fda676a4540b1b92b75e5de54"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0011-trade01473.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 56538,
+   "sha256": "d5caf80a2d652e93eeb02cadc9b7470eaa5b4f2f7c7b4ad8a92d14a5c8707b03"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0012-trade01564.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 56573,
+   "sha256": "24038d41e71cf92f22c4e47942473d8f0e0f5c5171220f78c98ab5baa6fca8b1"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0013-trade00994.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 57382,
+   "sha256": "476504093395f7bdb16bc7a693d7264d101567d13a4f4111ea64529008ac38dc"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0014-trade00403.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 46986,
+   "sha256": "7e84256f04698a3af36df68749ae5b770052583a5c2c6dbd0b500e4e94320175"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0015-trade00068.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 52818,
+   "sha256": "3dbb86cbddf2339d47e9773c4cd56333a9095109fdd0155d57cb9fd6a813ed3e"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0016-trade00944.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59944,
+   "sha256": "249e846230c6699c86e58d9d46b2c0c3c12a79849d47bb79b1bcca6ed380da23"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0017-trade00265.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 56083,
+   "sha256": "1993cadb05bbae3a3956225dc4fd2cb2f220b5bad19095da5a7f4ccfa6783c17"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0018-trade00337.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 54026,
+   "sha256": "c822b57a2b7951b234665402b17a188526fbabcb3abb4cd47cd2b0e31a4ccd99"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0019-trade01640.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60131,
+   "sha256": "7c48a1dec3fd07cfb2638c07393d6cc2952ea6bc27516d638d8dc64056c3bef7"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0020-trade00278.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59392,
+   "sha256": "cb86cb09be0f241053eaf7f801c99649844ba178ae2407a47126fb989f3d4b30"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0021-trade01124.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 50823,
+   "sha256": "1bbf53324fc326a1c2c68980af0d8de034c8a2863187da9f64a4c416ed3c55a3"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0022-trade01022.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60137,
+   "sha256": "56f684daab34ee1e74def5805cdfa99f8022d770e49ad65e25466a20a5cf9d7b"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0023-trade01215.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59024,
+   "sha256": "d5e90efb561cbdc391fdfd957f5b3d9293161106a7cdad24a1744e539664f8ae"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0024-trade01718.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 69398,
+   "sha256": "bec89b21ea437e1ece0c251ec4a3e1afe5a363e4b2b5f11e8a8bfc027a116e4f"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-short-0025-trade01103.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 62588,
+   "sha256": "c9d9666295861c618d069e6363817e83035a7b13c98ce474ec61669cd7d49e58"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0922-trade00115.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59904,
+   "sha256": "0b5a61ec7108ee59747e4ea569ee91fe140447c831e2296a69b336299ac51f25"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0923-trade00531.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 64271,
+   "sha256": "f940fbb91dbf123a28cb586607949432f127f3c4f1dd294e0c706f93188add3f"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0924-trade01828.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 58159,
+   "sha256": "3489676b53dc4aa84d9399c05d85a0417b66c7ab341513bc41bbaabceaaab694"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0925-trade00050.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60918,
+   "sha256": "4aec8c24101161287c351d84dc2773c503d7a2da5cb3aaee330609a01f5fc155"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0926-trade00078.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60129,
+   "sha256": "43807363bdf793d027b873858c513375758e2926ff003fb26db8190c89810bb4"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0927-trade00019.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 53440,
+   "sha256": "9fc6f0911276dd13cbafcb63f937c9979491ae00644af7db2e96cf2e745979e6"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0928-trade00114.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 58752,
+   "sha256": "243ab48977757962fd74b1eeb849bc36b3bf5de2d9d2d038d2f963578d9c5697"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0929-trade00246.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 65995,
+   "sha256": "57ab64da1f8c80bbea86f2f92a71016b49b470ec4dddd439355be0c4a9dc97e8"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0930-trade01057.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 77373,
+   "sha256": "e77d675a1222059282afd9e48526e555da4bcbce0a79196cff8ff90ec1cc1589"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0931-trade01825.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 57744,
+   "sha256": "58838ac4360c326673b7b99ec739ff318fbd265d78990baa8e8d0901c5fef0f2"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0932-trade00997.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 61504,
+   "sha256": "e528eef1bf054094dbd18f182dac49d4d3d08e1fc388a3564d7c6486ec8ff99c"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0933-trade00105.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59170,
+   "sha256": "515a144534133c16ef6e49615c7e4b9f09dbd7c42f74ceb42b312e95e5268cb8"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0934-trade01518.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 71715,
+   "sha256": "fbdfcbd503a51b592186c2a0484261df08161044aaf92b7a88de9456f30726c5"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0935-trade01013.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 69632,
+   "sha256": "61168f68aeb8c911b143eea01bfea8ea99fffafd2b11a83fc384fa03b580fe3b"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0936-trade00224.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60791,
+   "sha256": "baaf24a74ec74a9a9fafc2b11e8486e4f41cc782734bfcc12b20d2568da5df97"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0937-trade00067.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60406,
+   "sha256": "d46446dfa84476bc85dfb93a91085b11b7ae39d5140659c0ea7e57bf3918016d"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0938-trade00118.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 62000,
+   "sha256": "61bb7d15bc304384fa3235c8c1720149256e4cdbb6063cc49685c460f61f3de0"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0939-trade01724.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 53686,
+   "sha256": "68e5b4324bc48301d40ebb7b9f64b8aa21bde87f3c77237e7cbc22c64dd686d2"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0940-trade00079.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59942,
+   "sha256": "d1e533dcba4747679a563fdc9554f9af1cec0228e739767a9071b5584ce0e05e"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0941-trade00280.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 55254,
+   "sha256": "8f525a322031fde7ab9f5b165fd4a07a1a22fc5e3f85c6bb596ce0c864efe9cf"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0942-trade00021.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 63118,
+   "sha256": "c8ead2ce034fcedf019ad31a91fd126dfe924851305630cde66622681fde03e9"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0943-trade00640.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 77589,
+   "sha256": "066958ffc82fd08172ba8032d3c635ced00833bcaa55fe3e86c44f1a6fa5bc12"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0944-trade00349.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 55827,
+   "sha256": "0f5e568eb9eb3980b7af94b719481519eee5c7ea9a02cc38cdec339bba3b966f"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0945-trade00022.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 61742,
+   "sha256": "9d9da2d0e5603ac334711072d3e91e94ed83a7edd8c25e3a93a7794dace65616"
+  },
+  {
+   "path": "exhaustion-shape-20231003-up-long-0946-trade01892.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59151,
+   "sha256": "4511a2f632ca51a1e4d1bc6f938272dc40c2a2c3d9830516d6e7d428d29018aa"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0001-trade00753.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 66699,
+   "sha256": "a0baaf69a4a617f3446cd6d2ce9862542f7410156d61588dfac29ea86de9a2a7"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0002-trade01748.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 48609,
+   "sha256": "1226ce6abc37f0ffff6465f80e331054ba74efb56f67918929d67f3a56419f96"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0003-trade01520.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 71724,
+   "sha256": "7d38005a5d90493f06215a16d3b5eee1a21dddd6df6158e7834d9c880133c58f"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0004-trade00929.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 68283,
+   "sha256": "c9f76b2d5de2e8fa210041df68a7aabf4aa2aeb5fde1e8190790f19a0239db15"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0005-trade00382.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 56555,
+   "sha256": "8a573405db3b7d37d7b41f368a360aa87f6bfcd145b9ed539374cde27d526a13"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0006-trade01459.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 53924,
+   "sha256": "bde0e48470e4b2b113f5b6a28fe15b5d7a34fb07deeef4e2389ac4a51c1b836e"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0007-trade01311.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 64965,
+   "sha256": "7d7f9fafeb6f8da46fb5763a39bfcd589c3bda7fba37766c8051a40e319d7533"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0008-trade00348.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60543,
+   "sha256": "27a3c521e5b1cd3e2347ceb8d5b30da559ac3f668e2902f49614cbb31e53d9a7"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0009-trade00374.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 61196,
+   "sha256": "41652e0040b557327a960a9b41cc3b4fbf9f5937db590e082315206b58f8f94c"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0010-trade01449.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 57012,
+   "sha256": "2c97e1192e2f7659fa303f31314acfef8efaa5ccba1c349db26ed013647a1372"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0011-trade01762.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 69934,
+   "sha256": "9e1725a98e472ac14a313c71c567c167c71e8e22437d7db1abf0bba0c667419b"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0012-trade01584.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 56757,
+   "sha256": "192fdc8f8bc08716c541f6bde721cdc1ede52fa239a473e98fd9c25bacb21f64"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0013-trade01229.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 62752,
+   "sha256": "1430f17cfd0afd6e6255116fb9a23c1e98e039da9effd0a74a6ff3b35dcf7523"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0014-trade00815.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59359,
+   "sha256": "b41b94c64b6d434d72f625497911fba1da278255680c81a79596627b7be9b1b2"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0015-trade01444.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 62628,
+   "sha256": "8a4ffd3d62375901e49d8eabfd094f01bdba4c452c2c6599bcf241984664ff73"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0016-trade01359.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 53980,
+   "sha256": "9b0676be420589522d614d1239f232cc33f3201768798f28177de81552ef0716"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0017-trade01815.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60081,
+   "sha256": "574fdd2c5a28f88967457f752086f9573fc7c3c3102174aa4c306e04dd84ee06"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0018-trade01154.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 60635,
+   "sha256": "abaa27f5ace2a8e66aa170fe740c2adc920c12cea4ce10dcc5e51cee66cf70e6"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0019-trade00479.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 58661,
+   "sha256": "0122688930f2ff05fc8b4b81adb3d71f25b58253f49ad5ef479076494d3d438b"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0020-trade01032.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 69936,
+   "sha256": "5d7eb51accdea2a35be7c65d0c40bdfc8ba5854bddf710624c7ff2aab3943483"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0021-trade01725.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 50174,
+   "sha256": "f1187a69c3719dff360dff244d02f951ad95f00805754886a3835bf1ff27799f"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0022-trade01835.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 69745,
+   "sha256": "707a1e74d596636750dd3727902b832736b0225090c354166bb3ec97a3218aad"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0023-trade01731.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 57625,
+   "sha256": "25b194eaf03b5d17f160b2170e17cb59e0686f428aebf1802c8490fa7504a80b"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0024-trade01058.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 76991,
+   "sha256": "d15c17ccda6ffca91a4b8cbbb76f5861c8f43b853a5e1152ccd7141f94770683"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-short-0025-trade00402.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 48406,
+   "sha256": "ced9671948af86452c8c7c21f773ffd0aabc3fafa4f857ad4a1403325e1c4a92"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0925-trade00321.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 64217,
+   "sha256": "1506658f9a752ef118f59896d74a71ea95f8d355ef0e91c4934ccf8c7b1ffbeb"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0926-trade01298.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 73942,
+   "sha256": "a6c4cf252b5baad9ef49472a96b975684b484cad9b5ad4bc44739be23e073b12"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0927-trade00329.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 61831,
+   "sha256": "ac8275d97142e48fc9b26b395cad848e530a30219ce34da454f226cd9867e9c6"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0928-trade00302.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 61163,
+   "sha256": "fc1ba6e59252b7b158581efb58dc978575a47de7f4fab350818f861a14538d42"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0929-trade00334.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 58944,
+   "sha256": "46ac9ff95f609cb76cb9090d9626ae106cb9013a9a439f68e899d0c5e6f88eda"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0930-trade00124.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 51149,
+   "sha256": "801884dbf7fbcc7792698ecc662f5b962357faded5368be25120dd5cd4982101"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0931-trade00023.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59823,
+   "sha256": "997a9242b96384edb4de7df4761eee9a2a2b61d08129fce6df27756fcce7e3ab"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0932-trade00103.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 50748,
+   "sha256": "94e4479559172b62e5b9d4787484460f5f217fb7cbad3dff3ef74a6b49b1eb3b"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0933-trade00066.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 55897,
+   "sha256": "1b8f51bf7acd0a64e990a5636c6fdea66d2189c506fafb09bc80c5f075b29d7e"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0934-trade00051.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 64544,
+   "sha256": "a060c01e255a93069de764d4fbf58dc50a39fd11d9acbb89773a734bdf682bd3"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0935-trade01690.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 64814,
+   "sha256": "adbe892db660ffec255a53598c8677ab088b14c7d571a963205a01e03277f7bd"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0936-trade00301.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 59671,
+   "sha256": "5fd9bd2bf86c14305e767d4e6261ebfd6a7d785c30923798bf8d8089f278dcdb"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0937-trade01873.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 75462,
+   "sha256": "9ded0eda9f4d18aefc2f57ad56b94652688efa1ef50b7321ef17b906b8d3aa1c"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0938-trade00009.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 53264,
+   "sha256": "8a749f1fb0591849c701358475a7146bdae5b0a901697549e4e2b32193dfb916"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0939-trade00065.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 71285,
+   "sha256": "250f536abdb24f31b3182af7a9bd0c41436c6298e409d5677a961d0ba060507c"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0940-trade00002.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 57652,
+   "sha256": "8f3e72e423b36c63ca0a2d8e10bb03b7dde19318d9717e419c840da9aefa8abe"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0941-trade00096.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 61555,
+   "sha256": "abb8ce57b1c031437f1307eaaa8fedc77c5f6c51f33c6a58344107f4f780f226"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0942-trade00077.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 57924,
+   "sha256": "f07fec31efb99142b5c924c728d4b14b690be528133da43e1a248c24caeb77cb"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0943-trade00071.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 53193,
+   "sha256": "1422546de32108242b1a8a495854f7d39eef6523783dc2c337bc7aadce673f31"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0944-trade01368.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 64042,
+   "sha256": "702dcfe3e466a78839baa561ce60cde9f1f5598c296dbb38824fd3ce7df9b65c"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0945-trade01437.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 62342,
+   "sha256": "500efd9c674b9844cc040b678bb0295b7deb86d30cf66fe432fa4d722702abb4"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0946-trade00010.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 63277,
+   "sha256": "adf781c80f000166330ec40fb33dbcb034a6615b931f62ecd62568464fbfda20"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0947-trade00187.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 62968,
+   "sha256": "49dbd03632c73c12a9eed39c5836245f79229dc00f0167e543616c1db368aac8"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0948-trade00090.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 57099,
+   "sha256": "1a28b4af01d0f7ef331159ad295571c96d47e8a11f8f122af147a3ee1f03abd2"
+  },
+  {
+   "path": "exhaustion-shape-20231003-down-long-0949-trade00014.png",
+   "rows": null,
+   "source": "root.exhaustion_shapes over the stored crypto-ng-tick tables of the trade day",
+   "to_be_placed": "afterwards/exhaustion-shapes/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards",
+   "bytes": 56807,
+   "sha256": "a90a43c1848e62a0be48e7b68ec301f81f86b38a4f58f4400d8dd2aba18cc7b7"
+  }
+ ],
+ "seconds": 10.0
+}
