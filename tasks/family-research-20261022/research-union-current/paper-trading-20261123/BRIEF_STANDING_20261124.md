@@ -255,3 +255,12 @@ Everything above holds, with these read in place of what earlier sections name:
 - RESEARCH FIRST, NO RUN: no rule, option or strategy is written from a finding; no run of the rules, the stretch, with deciders or on paper is made by anyone until Greg says the strategies and the engine are updated. A research table made from stored files (what the rules say at each tick, the many-columns tables) is made by the main session alone, one at a time, its count told to Greg first.
 - `matplotlib` is not on this machine: `pip install matplotlib` before `root.exhaustion_shapes`.
 - ONE RUN STAYS ON ITS TICKET UNTIL IT IS COMPLETE AND IS SENT ON BY MESSAGE. ONLY WHAT IS NEW OR CHANGED IS TESTED (his words again at the start of this session: "Only test what has changed or added and keep agents on the ticket until it's completed"). A LIMIT IS A FIGURE REPORTED AGAINST. A BUILDER PUSHES A POINT WHEN ITS CHECKS ARE CLEAN and hands back the diff of a point whose check still fails.
+
+## ADDED 2026-11-30, later in the thirty-seventh session: THERE IS NO RANKING, NOTHING IS LEFT OUT, A LIMIT IS GONE THROUGH (Greg; Markets CLAUDE.md, the rule before "THE LOOP"). This holds over everything above.
+
+- No word limit on a hand-back or a report. Every earlier "at most N words" in this file and in a brief is void: the answer first, then everything, none shortened.
+- A run's figures (tokens, model calls, tool calls, wall clock) are reported against. The run goes on to the end of its job whatever they say. "On reaching a limit the run stops" in a run's plan file is void.
+- No agent orders, scores, weighs or picks between claims, findings, research pieces or options, and none sets one over another. Where two differ, both are given, each with its source and date.
+- Nothing is sampled, trimmed, capped or skipped. What is too large for one agent is cut into parts and every part is read.
+- What a check refuses is kept with its disposition and reason and is gone back to.
+- Still held: one heavy thing at a time on the machine (memory, not tokens); trade day 2023-10-18 unseen; no run of the rules, the stretch, a decider or paper without his go.
