@@ -10738,3 +10738,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   main session's, once the feed leaves `afterwards/` unread (builder 464's first point): on each of the three research trade days' branches
   an `afterwards/` subfolder holding this session's added columns, the step table and the whole-trade-day read of that trade day (each
   holds `after.` columns), with `FILES.md` brought up to date; the branches they stand on today stay as they are until he says.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Just make sure that the workbook doesn't have anything that your files don't". CHECKED, read-only, every cell of
+  `ROOT_dipoles_pinned.xlsx` for the three research trade days against the daily files (the sheets of 2023-10-18 NOT opened: the test trade
+  day; that fourth of the workbook is not checked): THE WORKBOOK HOLDS NOTHING THE DAILY FILES DO NOT. `dipoles`: 741 / 833 / 741 lines, each of the 25
+  columns the same on every line as `renders/dipoles-pinned-<day>.parquet` (`born_eastern` is the Eastern clock time of the stored
+  `native_birth_ns`). `peaks`: 9,525 / 10,577 / 8,619 lines, every peak a row of the daily files; `high_eastern` is that row's received
+  time; `bought_minus_sold_at_high` is `flow_bought_20s` minus `flow_sold_20s` of `calc-flow_peak` on that row, as a size; `peak_side` and
+  `story_ended_by` are `side` and `ended_by` of `calc-peak_links-facts`: the same on every line. (The index the peaks sheets were first
+  written from was deleted on 2026-11-18; every value in them is still in the daily files.) `crypto and ng`: 1,794 / 1,895 / 1,672
+  lines, each of the 20 columns the same on every line: 15 from `crypto-ng-tick-program-trades`, `exhaustion_20s_at_start` from the stored
+  20-second line at the read `onset_read_20s`, `bought_price` and `sold_price` the price of the tape trade at the start or the end,
+  `picture` a file stored in `trade-renders/`, `start_eastern` the clock time of the stored onset. A decimal was taken as the same to the
+  15 digits Excel keeps. The short stretch `ROOT_short_stretch_20231002_0900.xlsx`: its 408 column names are the daily rows' 408, none
+  more and none fewer (its 20,000 rows' values were proved equal when it was written, 2026-11-17, and were not read again now). The
+  check's two scratch programs are not kept: they made nothing.
