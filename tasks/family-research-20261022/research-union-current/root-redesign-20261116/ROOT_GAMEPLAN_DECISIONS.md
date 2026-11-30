@@ -10970,3 +10970,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   more movement. On an equal footing, THE FIRST TEN READS AFTER THE START, the long ones move LESS (the middle of the 25: lead-ins long 0.18, 0.20; 0.16, 0.22; 0.12, 0.18
   against lead-ins short 0.31, 0.35; 0.28, 0.31; 0.35, 0.32): just after its start a trade that lasts has a line that holds, and swings
   later; a trade that ends at once has a line already moving. A lead, to be laid properly as a piece that can be read as time moves.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "So now we have a 3rd piece possibly. Look at short trades to see if it holds up. We can add the small vs large y axis change to our strategy".
+  LOOKED AT ONCE, ON EVERY TRADE AND NOT ONLY THE 25 EXTREMES (the main session; a scratch read; the line's movement over the first ten reads after each trade's start, in three equal groups by place: calm,
+  middle, moving; against length in three equal groups, shortest | middle | longest; each direction and trade day its own): WHAT THE MAIN SESSION SAID FROM THE EXTREMES DOES NOT HOLD OVER ALL
+  THE TRADES AND IS WITHDRAWN ("a trade that lasts has a line that holds just after its start"). Over all trades the calm third is spread evenly (ups 96 | 100 | 100, 96 | 111 | 108,
+  87 | 97 | 94; downs 100 | 100 | 102, 100 | 114 | 102, 94 | 85 | 100); the MOVING third leans to the long (ups 89 | 91 | 116, 90 | 102 | 123, 68 | 86 | 124; downs 75 | 108 | 119,
+  96 | 102 | 118, 81 | 87 | 111); the middle third leans to the short. JOINED TO THE TWO PIECES ALREADY FOUND: where the line and the dipole are both against the trade AND the line
+  is moving early, the counts are shortest | longest 17 | 47, 16 | 52, 12 | 55 (ups) and 14 | 55, 24 | 60, 19 | 56 (downs), against 82 | 121, 73 | 146, 58 | 119 and
+  85 | 140, 86 | 147, 82 | 158 for both against alone. So the early movement IS a third piece that sharpens the first two, on the three trade days, and the other way
+  round from the first reading of the extremes. TO BE SEPARATED BEFORE IT IS LEANED ON: a slow tape makes a trade long in seconds AND makes the line jump further (the ten reads took
+  from under a second to over 400 seconds; the middle about 6): length is to be counted also in tape trades, and the tape's speed laid as a piece of its own. Sent to
+  builder 463 by message, the same run, into its P13.
