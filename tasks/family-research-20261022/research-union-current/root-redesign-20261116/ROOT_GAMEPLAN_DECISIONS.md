@@ -10723,3 +10723,8 @@ figure. To bring back when the work reaches what moves the market and price-curv
   been written into an Excel file since 2026-11-16 but the pinned workbook and the short stretch. SO THE EXCEL HE HAS BEEN WAITING ON WAS NEVER
   BROUGHT UP TO DATE: `ROOT_dipoles_pinned.xlsx` was last written on 2026-11-23 and holds three lists of events for each trade day. Nothing
   is built until he settles which is the one daily file and what form the Excel takes.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "And I will be saying daily files and daily excel sheets as 2 different things". DECIDED BY HIM, THE TWO NAMES, held
+  from here on in every page, brief and message: THE DAILY FILES are the stored files of a trade day on its `root-rows-<trade day>` branch (one
+  row a tick, every calculation's columns beside the rows). THE DAILY EXCEL SHEETS are real Excel sheets, one set for each trade day. Neither
+  name is ever used for the other. "The sheet" alone is not written again for the daily files. What stood before ("the daily sheets are
+  the four `root-rows` branches", 2026-11-17 and 2026-11-23) was the sessions' reading and is replaced by this.
