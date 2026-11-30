@@ -1,0 +1,124 @@
+{
+ "what": "the research read of a stretch of the kept table of step lines; PROVISIONAL AND GROSS; counts only",
+ "table": {
+  "file": "research-steps-20231003.parquet",
+  "bytes": 73785365,
+  "sha256": "4276b0639dda699e5b052a7687d8e112e548482f615e30801b46f8c0cecfa1c6"
+ },
+ "from_ns": 1696284000000000000,
+ "to_ns": 1696366800000000000,
+ "step_lines": 48145,
+ "set_apart": [
+  {
+   "line": 48131,
+   "known_received_time_ns": 1696366785037478917,
+   "known_position": 1699003,
+   "kind": "trade leg",
+   "direction": "up",
+   "move_start_position": 1698949,
+   "step": 1,
+   "outcome": "set apart"
+  },
+  {
+   "line": 48133,
+   "known_received_time_ns": 1696366796340042905,
+   "known_position": 1699081,
+   "kind": "trade leg",
+   "direction": "up",
+   "move_start_position": 1698949,
+   "step": 2,
+   "outcome": "set apart"
+  },
+  {
+   "line": 48141,
+   "known_received_time_ns": 1696366799490872968,
+   "known_position": 1699257,
+   "kind": "trade leg",
+   "direction": "up",
+   "move_start_position": 1698949,
+   "step": 3,
+   "outcome": "set apart"
+  },
+  {
+   "line": 48142,
+   "known_received_time_ns": 1696366799516125309,
+   "known_position": 1699269,
+   "kind": "run of the best bid",
+   "direction": "up",
+   "move_start_position": 1699269,
+   "step": 1,
+   "outcome": "set apart"
+  },
+  {
+   "line": 48145,
+   "known_received_time_ns": 1696366799697170525,
+   "known_position": 1699338,
+   "kind": "run of the best ask",
+   "direction": "up",
+   "move_start_position": 1699338,
+   "step": 1,
+   "outcome": "set apart"
+  }
+ ],
+ "lines_in_the_cells": 48140,
+ "by_cell": {
+  "run of the best ask, down": {
+   "went on": 1880,
+   "ended there": 7383
+  },
+  "run of the best ask, up": {
+   "went on": 2096,
+   "ended there": 7383
+  },
+  "run of the best bid, down": {
+   "went on": 2021,
+   "ended there": 7390
+  },
+  "run of the best bid, up": {
+   "went on": 2029,
+   "ended there": 7389
+  },
+  "trade leg, down": {
+   "went on": 1776,
+   "ended there": 3453
+  },
+  "trade leg, up": {
+   "went on": 1887,
+   "ended there": 3453
+  }
+ },
+ "columns_of_the_table": 1644,
+ "columns_by_disposition": {
+  "a number never below zero on any line of the stretch: it holds no sign": 962,
+  "an afterwards column: never in play at the tick": 348,
+  "laid as a side (true or false)": 27,
+  "laid as a sign": 59,
+  "laid as a word": 226,
+  "no value on any line of the stretch": 9,
+  "not a word, a side or a sign (its type is list<element: null>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<availability_note: string, available_second: int64, baseline: double, candidate_id: string, continuity_segment: int64, detection_lag_seconds: int64, direction_note: string, event_second: int64, magnitude: double, observations_behind_threshold: int64, polarity: int64, prominence: double, searched_span_seconds: int64, selection_rule: string, threshold: double, threshold_rule: string, window_truncated: bool>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<birth_recv_ns: int64, candidate_id: string, clock: string, continuity_segment: int64, detected: bool, failed_state_count: int64, failed_states: list<element: null>, family_id: string, lead_ns: int64, outcome: string, precursor_recv_ns: null, recognition_label: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>, recognized_recv_ns: int64, recognized_recv_ns_basis: string, session_phase: string, side: string, source_day: string, source_role: string, superseded_attempts: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<group_index: int64, input_cursor: int64, instrument_id: int64, phase: string, schema: string, ts_recv_ns: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<inflection_recv_ns: int64, orientation: string, persisted: bool, price_coupling_raw: int64, runway_id: string, sign_reversal_count: int64, sign_reversals: list<element: struct<from_direction: string, recv_ns: int64, stage_index: int64, to_direction: string>>, stage_count: int64, stages: list<element: struct<ask_depth: int64, ask_level_count: int64, ask_order_count: int64, bid_depth: int64, bid_level_count: int64, bid_order_count: int64, clock: string, direction: string, magnitude: int64, normalized_imbalance: double, orientation: string, price_raw: int64, recv_ns: int64, runway_id: string, signed_flow: int64, stage_bin: string, stage_bin_first_index: int64, stage_bin_last_index: int64, stage_bin_rule: string, stage_index: int64>>>>)": 1,
+  "not a word, a side or a sign (its type is list<element: timestamp[ns]>)": 7
+ },
+ "rows_of_the_laid_file": 83329,
+ "files": {
+  "lines": {
+   "file": "RESEARCH_READ_LINES_20231003_WHOLE_TRADE_DAY.csv.gz",
+   "bytes": 16887700,
+   "sha256": "515df53a25663c09c65cf2ee37a771258f08914e2fbe39f4c1b0850631d12cc3"
+  },
+  "laid": {
+   "file": "RESEARCH_READ_LAID_20231003_WHOLE_TRADE_DAY.csv.gz",
+   "bytes": 38888087,
+   "sha256": "5a1459677f92ab0992959fad0d6d432593443ad9da20df12d727d1c6c39f3626"
+  },
+  "dispositions": {
+   "file": "RESEARCH_READ_DISPOSITIONS_20231003_WHOLE_TRADE_DAY.csv",
+   "bytes": 197296,
+   "sha256": "5ef35b82708b0fcf7263409a91c3c15495acf36bdeb492560831c4e591b3e52a"
+  }
+ }
+}

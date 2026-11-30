@@ -1,0 +1,1645 @@
+column,type,disposition,read_as,distinct_readings,why
+step_line.known_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.known_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.move,string,laid,a word,3,
+step_line.fact,string,laid,a word,1,the same reading on every line of the stretch: step
+step_line.move_start_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.direction,string,laid,a word,2,
+step_line.step,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.price,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.steps_in_all,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.given_back,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.flow_bought_20s,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.flow_sold_20s,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.run_side,string,laid,a word,3,
+step_line.run_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.run_trades,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.best_bid,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.best_ask,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.best_bid_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.best_ask_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.best_bid_orders,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.best_ask_orders,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.bid_total_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.ask_total_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.buy_peak_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.buy_peak_since_high_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.buy_peak_story,string,laid,a word,4,
+step_line.sell_peak_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.sell_peak_since_high_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.sell_peak_story,string,laid,a word,4,
+step_line.rise_side,string,laid,a word,3,
+step_line.rise_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+step_line.rise_since_high_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.exchange_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.action,string,laid,a word,4,
+rows.side,string,laid,a word,3,
+rows.price,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.order_number,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.flags,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.ends_exchange_event,bool,laid,a side (true or false),2,
+rows.sequence_number,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.channel,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.publisher,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.contract_number,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.send_delay_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.record_type,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.record_length,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.row_label,string,laid,a word,1,the same reading on every line of the stretch: trade day
+rows.trade_day,string,laid,a word,1,the same reading on every line of the stretch: 2023-10-03
+rows.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.raw_file,string,laid,a word,2,
+rows.raw_file_fingerprint,string,laid,a word,2,
+rows.contract,string,laid,a word,1,the same reading on every line of the stretch: NG.v.0
+rows.in_settlement_window,bool,laid,a side (true or false),2,
+rows.exchange_event,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.what_happened,string,laid,a word,5,
+rows.order_size_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.order_size_after,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.orders_ahead_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.size_ahead_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.life_step,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.first_entered_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.previous_step_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.entered_before_written_record,bool,laid,a side (true or false),2,
+rows.first_entered_exchange_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.first_entered_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.took_place_exchange_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.took_place_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.rested_exchange_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.rested_received_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.rested_is_at_least,bool,laid,a side (true or false),2,
+rows.levels_from_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.left_price,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.left_line_size_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.left_line_size_after,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.left_line_orders_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.left_line_orders_after,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.irregular,string,not laid,a word,1,no value on any line of the stretch
+rows.best_bid,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.gap,int64,laid,a sign,3,
+rows.bid_total_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.bid_orders,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.bid_levels,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.ask_total_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.ask_orders,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.ask_levels,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_orders,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_front_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_front_first_entered_exchange_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_front_first_entered_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_front_took_place_exchange_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_front_took_place_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_front_is_at_least,bool,laid,a side (true or false),2,
+rows.best_ask_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_orders,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_front_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_front_first_entered_exchange_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_front_first_entered_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_front_took_place_exchange_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_front_took_place_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_front_is_at_least,bool,laid,a side (true or false),1,the same reading on every line of the stretch: false
+rows.touched_price,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.touched_line,string,laid,a word,18764,
+rows.touched_line_size_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.touched_line_size_after,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.touched_line_orders_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.touched_line_orders_after,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_moved_from,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_bid_moved_to,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_moved_from,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.best_ask_moved_to,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.level_appeared,bool,laid,a side (true or false),2,
+rows.level_emptied,bool,laid,a side (true or false),2,
+rows.front_of_line_changed,bool,laid,a side (true or false),2,
+rows.x01_nymex_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x01_nymex_report_date,string,laid,a word,1,the same reading on every line of the stretch: 2023-09-26
+rows.x01_nymex_funds_long,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x01_nymex_funds_short,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x01_nymex_funds_net,int64,laid,a sign,1,the same reading on every line of the stretch: below zero
+rows.x03_nymex_net_change_on_week,int64,laid,a sign,1,the same reading on every line of the stretch: below zero
+rows.x08_ice_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x08_ice_report_date,string,laid,a word,1,the same reading on every line of the stretch: 2023-09-26
+rows.x08_ice_funds_long,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x08_ice_funds_short,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x08_ice_funds_net,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x05_x07_grid_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x05_x07_grid_hour_utc,string,laid,a word,23,
+rows.x05_us48_wind_mwh,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x07_us48_gas_mwh,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x07_gas_burn_estimate_bcfd,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_weighted_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_gw_heating_degrees_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_gw_cooling_degrees_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_gw_wind_knots,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_gw_precip_in,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_cities_present,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_weight_covered,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_cities_missing,string,not laid,a word,1,no value on any line of the stretch
+rows.x10_oldest_temperature_reading,string,laid,a word,113,
+rows.x11_storage_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x11_storage_week_ending,string,laid,a word,1,the same reading on every line of the stretch: 2023-09-22
+rows.x11_storage_level_first_print_bcf,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x11_storage_change_bcf,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x12_estimate_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x12_estimate_week_ending,string,laid,a word,1,the same reading on every line of the stretch: 2023-09-22
+rows.x12_street_estimate_bcf,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x12_actual_change_bcf,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x12_surprise_bcf,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x12_estimate_missing_reason,string,laid,a word,1,"the same reading on every line of the stretch: the street estimate is on saved web pages (web.archive.org), which the cloud environment cannot reach; left for the later update (SPEC-outside.md, kept simple)"
+rows.x13_curve_settled_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_settled_front_symbol,string,laid,a word,1,the same reading on every line of the stretch: NGX3
+rows.x13_curve_settled_next_symbol,string,laid,a word,1,the same reading on every line of the stretch: NGZ3
+rows.x13_curve_settled_front,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_settled_next,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_settled_far,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_settled_far_rank,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_settled_slope_to_next,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_settled_slope_to_far,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_settled_curvature,double,laid,a sign,1,the same reading on every line of the stretch: below zero
+rows.x13_curve_settled_front_minus_next,double,laid,a sign,1,the same reading on every line of the stretch: below zero
+rows.x13_curve_settled_regime,string,laid,a word,1,the same reading on every line of the stretch: contango
+rows.x13_curve_settled_months_priced,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_front_symbol,string,laid,a word,1,the same reading on every line of the stretch: NGX3
+rows.x13_curve_traded_next_symbol,string,laid,a word,1,the same reading on every line of the stretch: NGZ3
+rows.x13_curve_traded_front,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_next,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_far,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_far_rank,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_slope_to_next,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_slope_to_far,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x13_curve_traded_curvature,double,laid,a sign,1,the same reading on every line of the stretch: below zero
+rows.x13_curve_traded_front_minus_next,double,laid,a sign,1,the same reading on every line of the stretch: below zero
+rows.x13_curve_traded_regime,string,laid,a word,1,the same reading on every line of the stretch: contango
+rows.x13_curve_traded_months_priced,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_nyc_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_nyc,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_nyc,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_nyc,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_bos_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_bos,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_bos,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_bos,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_phl_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_phl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_phl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_phl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_dca_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_dca,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_dca,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_dca,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_ord_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_ord,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_ord,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_ord,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_dtw_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_dtw,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_dtw,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_dtw,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_msp_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_msp,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_msp,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_msp,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_stl_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_stl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_stl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_stl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_iah_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_iah,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_iah,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_iah,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_dfw_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_dfw,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_dfw,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_dfw,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_atl_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_atl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_atl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_atl,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_den_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_den,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_den,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_den,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_phx_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_phx,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_phx,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_phx,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_lax_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_lax,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_lax,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_lax,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_sfo_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_sfo,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_sfo,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_sfo,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_sea_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_sea,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_sea,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_sea,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_aus_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_aus,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_aus,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_aus,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_sat_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_temp_f_sat,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_wind_knots_sat,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x10_precip_in_sat,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_run_utc,string,laid,a word,5,
+rows.x02_gfs_hour_1_utc,string,laid,a word,5,
+rows.x02_gfs_hour_1_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_2_utc,string,laid,a word,5,
+rows.x02_gfs_hour_2_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_3_utc,string,laid,a word,5,
+rows.x02_gfs_hour_3_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_4_utc,string,laid,a word,5,
+rows.x02_gfs_hour_4_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_5_utc,string,laid,a word,5,
+rows.x02_gfs_hour_5_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_6_utc,string,laid,a word,5,
+rows.x02_gfs_hour_6_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_7_utc,string,laid,a word,5,
+rows.x02_gfs_hour_7_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_8_utc,string,laid,a word,5,
+rows.x02_gfs_hour_8_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_9_utc,string,laid,a word,5,
+rows.x02_gfs_hour_9_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_10_utc,string,laid,a word,5,
+rows.x02_gfs_hour_10_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_11_utc,string,laid,a word,5,
+rows.x02_gfs_hour_11_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_12_utc,string,laid,a word,5,
+rows.x02_gfs_hour_12_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_13_utc,string,laid,a word,5,
+rows.x02_gfs_hour_13_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_14_utc,string,laid,a word,5,
+rows.x02_gfs_hour_14_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_15_utc,string,laid,a word,5,
+rows.x02_gfs_hour_15_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_16_utc,string,laid,a word,5,
+rows.x02_gfs_hour_16_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_17_utc,string,laid,a word,5,
+rows.x02_gfs_hour_17_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_18_utc,string,laid,a word,5,
+rows.x02_gfs_hour_18_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_19_utc,string,laid,a word,5,
+rows.x02_gfs_hour_19_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_20_utc,string,laid,a word,5,
+rows.x02_gfs_hour_20_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_gfs_hour_21_utc,string,laid,a word,5,
+rows.x02_gfs_hour_21_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_run_utc,string,laid,a word,3,
+rows.x02_nam_hour_1_utc,string,laid,a word,3,
+rows.x02_nam_hour_1_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_2_utc,string,laid,a word,3,
+rows.x02_nam_hour_2_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_3_utc,string,laid,a word,3,
+rows.x02_nam_hour_3_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_4_utc,string,laid,a word,3,
+rows.x02_nam_hour_4_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_5_utc,string,laid,a word,3,
+rows.x02_nam_hour_5_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_6_utc,string,laid,a word,3,
+rows.x02_nam_hour_6_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_7_utc,string,laid,a word,3,
+rows.x02_nam_hour_7_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_8_utc,string,laid,a word,3,
+rows.x02_nam_hour_8_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_9_utc,string,laid,a word,3,
+rows.x02_nam_hour_9_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_10_utc,string,laid,a word,3,
+rows.x02_nam_hour_10_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_11_utc,string,laid,a word,3,
+rows.x02_nam_hour_11_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_12_utc,string,laid,a word,3,
+rows.x02_nam_hour_12_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_13_utc,string,laid,a word,3,
+rows.x02_nam_hour_13_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_14_utc,string,laid,a word,3,
+rows.x02_nam_hour_14_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_15_utc,string,laid,a word,3,
+rows.x02_nam_hour_15_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_16_utc,string,laid,a word,3,
+rows.x02_nam_hour_16_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_17_utc,string,laid,a word,3,
+rows.x02_nam_hour_17_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_18_utc,string,laid,a word,3,
+rows.x02_nam_hour_18_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_19_utc,string,laid,a word,3,
+rows.x02_nam_hour_19_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_20_utc,string,laid,a word,3,
+rows.x02_nam_hour_20_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_nam_hour_21_utc,string,laid,a word,3,
+rows.x02_nam_hour_21_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_run_utc,string,laid,a word,3,
+rows.x02_mex_hour_1_utc,string,laid,a word,3,
+rows.x02_mex_hour_1_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_2_utc,string,laid,a word,3,
+rows.x02_mex_hour_2_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_3_utc,string,laid,a word,3,
+rows.x02_mex_hour_3_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_4_utc,string,laid,a word,3,
+rows.x02_mex_hour_4_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_5_utc,string,laid,a word,3,
+rows.x02_mex_hour_5_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_6_utc,string,laid,a word,3,
+rows.x02_mex_hour_6_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_7_utc,string,laid,a word,3,
+rows.x02_mex_hour_7_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_8_utc,string,laid,a word,3,
+rows.x02_mex_hour_8_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_9_utc,string,laid,a word,3,
+rows.x02_mex_hour_9_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_10_utc,string,laid,a word,3,
+rows.x02_mex_hour_10_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_11_utc,string,laid,a word,3,
+rows.x02_mex_hour_11_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_12_utc,string,laid,a word,3,
+rows.x02_mex_hour_12_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_13_utc,string,laid,a word,3,
+rows.x02_mex_hour_13_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_14_utc,string,laid,a word,3,
+rows.x02_mex_hour_14_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x02_mex_hour_15_utc,string,laid,a word,3,
+rows.x02_mex_hour_15_gw_temp_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_run_utc,string,laid,a word,3,
+rows.x09_hour_1_utc,string,laid,a word,3,
+rows.x09_hour_1_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_1_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_2_utc,string,laid,a word,3,
+rows.x09_hour_2_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_2_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_3_utc,string,laid,a word,3,
+rows.x09_hour_3_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_3_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_4_utc,string,laid,a word,3,
+rows.x09_hour_4_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_4_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_5_utc,string,laid,a word,3,
+rows.x09_hour_5_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_5_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_6_utc,string,laid,a word,3,
+rows.x09_hour_6_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_6_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_7_utc,string,laid,a word,3,
+rows.x09_hour_7_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_7_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_8_utc,string,laid,a word,3,
+rows.x09_hour_8_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_8_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_9_utc,string,laid,a word,3,
+rows.x09_hour_9_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_9_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_10_utc,string,laid,a word,3,
+rows.x09_hour_10_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_10_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_11_utc,string,laid,a word,3,
+rows.x09_hour_11_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_11_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_12_utc,string,laid,a word,3,
+rows.x09_hour_12_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_12_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_13_utc,string,laid,a word,3,
+rows.x09_hour_13_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_13_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_14_utc,string,laid,a word,3,
+rows.x09_hour_14_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_14_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_15_utc,string,laid,a word,3,
+rows.x09_hour_15_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_15_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_16_utc,string,laid,a word,3,
+rows.x09_hour_16_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_16_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_17_utc,string,laid,a word,3,
+rows.x09_hour_17_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_17_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_18_utc,string,laid,a word,3,
+rows.x09_hour_18_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_18_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_19_utc,string,laid,a word,3,
+rows.x09_hour_19_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_19_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_20_utc,string,laid,a word,3,
+rows.x09_hour_20_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_20_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_21_utc,string,laid,a word,3,
+rows.x09_hour_21_gfs_minus_nam_f,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x09_hour_21_cities,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x06_known_from_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x06_sessions_since_front_expiry,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+rows.x06_last_expired_symbol,string,laid,a word,1,the same reading on every line of the stretch: NGV23
+rows.x06_last_expiry_date,string,laid,a word,1,the same reading on every line of the stretch: 2023-09-27
+book-pictures.picture_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.why,list<element: string>,laid,a word,783,
+book-pictures.side,list<element: string>,laid,a word,8993,
+book-pictures.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.place_in_line,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.order_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.first_entered_exchange_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.first_entered_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.took_place_exchange_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.took_place_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+book-pictures.carried_over_weekend,list<element: bool>,laid,a side (true or false),10048,
+book-pictures.entered_before_written_record,list<element: bool>,laid,a side (true or false),783,
+calc-book_totals.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_added,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_pulled,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_filled,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_moved,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_added_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_pulled_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_filled_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_moved_from_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_moved_to_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_refilled,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_refilled_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.bid_filled_no_side,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_added,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_pulled,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_filled,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_moved,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_added_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_pulled_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_filled_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_moved_from_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_moved_to_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_refilled,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_refilled_at_best,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-book_totals.ask_filled_no_side,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks.chain_peak_lines_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks.chain_before_lines_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-before.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-before.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-before.peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-before.steps_back,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-before.earlier_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-before.earlier_known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-before.earlier_ended_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.peak_high_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.peak_known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.peak_known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.side,list<element: string>,laid,a word,26,
+calc-chain_peaks-facts.size,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.low_to_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.ended_by,list<element: string>,laid,a word,22,
+calc-chain_peaks-facts.high_to_end_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.lowest_share,list<element: double>,laid,a sign,30,
+calc-chain_peaks-facts.steps_down,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.price_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.price_at_end,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.highest_price_since_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.lowest_price_since_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.price_move_with_side,list<element: int64>,laid,a sign,109,
+calc-chain_peaks-facts.furthest_price_with_side,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.furthest_price_against_side,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.before_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-chain_peaks-facts.same_side_as_peak_before,list<element: bool>,laid,a side (true or false),25,
+calc-chain_peaks-facts.ended_peaks_before,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.flow_bought_20s,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.flow_sold_20s,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.flow_no_side_20s,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.flow_20s,double,laid,a sign,4,
+calc-flow_peak.peak_side,string,laid,a word,3,
+calc-flow_peak.peak_size,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.peak_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.peak_high_received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.peak_highest_for_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-flow_peak.peak_highest_since_open,bool,laid,a side (true or false),3,
+calc-flow_peak.peak_since_previous_peak_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks.leg_number,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks.leg_direction,string,laid,a word,3,
+calc-leg_peaks.leg_first_trade_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks.leg_start_price,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks.leg_furthest_price,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks.leg_steps,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks.leg_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.fact,list<element: string>,laid,a word,4,
+calc-leg_peaks-facts.leg_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.direction,list<element: string>,laid,a word,5,
+calc-leg_peaks-facts.leg_first_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.leg_first_trade_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.leg_start_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.steps,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.price_change,list<element: int64>,laid,a sign,5,
+calc-leg_peaks-facts.since_first_trade_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.leg_last_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.step_back,list<element: int64>,laid,a sign,3,
+calc-leg_peaks-facts.buy_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.buy_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.buy_peak_story,list<element: string>,laid,a word,7,
+calc-leg_peaks-facts.sell_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.sell_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.sell_peak_story,list<element: string>,laid,a word,8,
+calc-leg_peaks-facts.rise_side,list<element: string>,laid,a word,6,
+calc-leg_peaks-facts.rise_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-leg_peaks-facts.rise_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps.move_step_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.move,list<element: string>,laid,a word,6,
+calc-move_steps-facts.fact,list<element: string>,laid,a word,2,
+calc-move_steps-facts.move_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.direction,list<element: string>,laid,a word,4,
+calc-move_steps-facts.step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.steps_in_all,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.given_back,list<element: int64>,laid,a sign,3,
+calc-move_steps-facts.flow_bought_20s,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.flow_sold_20s,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.run_side,list<element: string>,laid,a word,6,
+calc-move_steps-facts.run_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.run_trades,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.best_bid,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.best_ask,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.best_bid_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.best_ask_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.best_bid_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.best_ask_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.bid_total_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.ask_total_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.buy_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.buy_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.buy_peak_story,list<element: string>,laid,a word,8,
+calc-move_steps-facts.sell_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.sell_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.sell_peak_story,list<element: string>,laid,a word,8,
+calc-move_steps-facts.rise_side,list<element: string>,laid,a word,6,
+calc-move_steps-facts.rise_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-move_steps-facts.rise_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.buy_open_stories,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.buy_open_stories_past_zero,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.buy_oldest_open_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.buy_newest_open_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.buy_largest_open_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.sell_open_stories,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.sell_open_stories_past_zero,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.sell_oldest_open_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.sell_newest_open_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-open_stories.sell_largest_open_high_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes.outside_change_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.figure,list<element: string>,laid,a word,39,
+calc-outside_changes-facts.kind,list<element: string>,laid,a word,27,
+calc-outside_changes-facts.value_before,list<element: string>,laid,a word,10141,
+calc-outside_changes-facts.value_now,list<element: string>,laid,a word,10141,
+calc-outside_changes-facts.known_from_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.buy_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.buy_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.buy_peak_story,list<element: string>,laid,a word,37,
+calc-outside_changes-facts.sell_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.sell_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.sell_peak_story,list<element: string>,laid,a word,36,
+calc-outside_changes-facts.rise_side,list<element: string>,laid,a word,36,
+calc-outside_changes-facts.rise_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.rise_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.bid_run_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.bid_run_direction,list<element: string>,laid,a word,30,
+calc-outside_changes-facts.bid_run_price_before,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.bid_run_moves,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.bid_run_distance,list<element: int64>,laid,a sign,30,
+calc-outside_changes-facts.bid_run_since_start_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.ask_run_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.ask_run_direction,list<element: string>,laid,a word,31,
+calc-outside_changes-facts.ask_run_price_before,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.ask_run_moves,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-outside_changes-facts.ask_run_distance,list<element: int64>,laid,a sign,31,
+calc-outside_changes-facts.ask_run_since_start_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links.peak_link_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.fact,list<element: string>,laid,a word,26,
+calc-peak_links-facts.side,list<element: string>,laid,a word,42,
+calc-peak_links-facts.price_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.same_side_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.same_side_high_to_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.same_side_price_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.same_side_story_open,list<element: bool>,laid,a side (true or false),34,
+calc-peak_links-facts.other_side_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.other_side_high_to_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.other_side_price_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.other_side_story_open,list<element: bool>,laid,a side (true or false),25,
+calc-peak_links-facts.before_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.before_same_side,list<element: bool>,laid,a side (true or false),34,
+calc-peak_links-facts.no_link_because,list<element: string>,laid,a word,15,
+calc-peak_links-facts.ended_by,list<element: string>,laid,a word,31,
+calc-peak_links-facts.later_peaks_while_open,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_links-facts.first_later_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story.peak_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.fact,list<element: string>,laid,a word,145,
+calc-peak_story-facts.since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.share_of_peak_left,list<element: double>,laid,a sign,133,
+calc-peak_story-facts.lowest_share_so_far,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.away_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.low_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.low_size,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.low_flow,list<element: double>,laid,a sign,68,
+calc-peak_story-facts.low_to_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.low_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.price_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.price_now,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.highest_price_since_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.lowest_price_since_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.highest_price_since_zero,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-peak_story-facts.lowest_price_since_zero,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks.quote_peak_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.quote,list<element: string>,laid,a word,5,
+calc-quote_peaks-facts.run_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.fact,list<element: string>,laid,a word,4,
+calc-quote_peaks-facts.buy_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.buy_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.buy_peak_story,list<element: string>,laid,a word,8,
+calc-quote_peaks-facts.sell_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.sell_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.sell_peak_story,list<element: string>,laid,a word,8,
+calc-quote_peaks-facts.rise_side,list<element: string>,laid,a word,6,
+calc-quote_peaks-facts.rise_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_peaks-facts.rise_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.bid_run_start_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.bid_run_direction,string,laid,a word,3,
+calc-quote_runs.bid_run_price_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.bid_run_moves,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.bid_run_distance,int64,laid,a sign,3,
+calc-quote_runs.bid_run_since_start_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.ask_run_start_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.ask_run_direction,string,laid,a word,2,
+calc-quote_runs.ask_run_price_before,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.ask_run_moves,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.ask_run_distance,int64,laid,a sign,2,
+calc-quote_runs.ask_run_since_start_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs.quote_run_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.quote,list<element: string>,laid,a word,5,
+calc-quote_runs-facts.run_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.fact,list<element: string>,laid,a word,4,
+calc-quote_runs-facts.direction,list<element: string>,laid,a word,5,
+calc-quote_runs-facts.price_before_run,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.price_before_tick,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.price_now,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.furthest_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.moves,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.distance,list<element: int64>,laid,a sign,5,
+calc-quote_runs-facts.since_run_start_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.since_previous_move_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.step_back,list<element: int64>,laid,a sign,3,
+calc-quote_runs-facts.since_furthest_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-quote_runs-facts.gap_now,list<element: int64>,laid,a sign,7,
+calc-refills.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills.refill_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.order_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.fact,list<element: string>,laid,a word,3,
+calc-refills-facts.side,list<element: string>,laid,a word,3,
+calc-refills-facts.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.price_after,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.levels_from_best,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.size_filled,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.size_before,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.size_after,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.size_put_back,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.same_size_or_larger,list<element: bool>,laid,a side (true or false),3,
+calc-refills-facts.times_put_back_so_far,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.size_filled_so_far,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.first_entered_exchange_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.first_entered_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-refills-facts.entered_before_written_record,list<element: bool>,laid,a side (true or false),2,
+calc-research_columns.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-research_columns.exhaustion_20s,double,laid,a sign,4,
+calc-research_columns.dipole_60s,double,laid,a sign,4,
+calc-research_columns.info_ratio,double,laid,a sign,3,
+calc-research_columns.info_ratio_log,double,laid,a sign,3,
+calc-research_columns.info_shared,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-research_columns.info_entropy_lean,double,laid,a sign,4,
+calc-research_columns.info_flow,double,laid,a sign,4,
+calc-research_columns.info_lean_change,double,laid,a sign,4,
+calc-research_columns.info_pieces_with_a_trade,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-research_columns.info_ratio_made_by_division,bool,laid,a side (true or false),3,
+calc-research_columns.humps_begun_between_ticks,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting.resting_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting.ahead_of_a_fill_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.exchange_event,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.order_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.side,list<element: string>,not laid,a word,1,no value on any line of the stretch
+calc-resting-ahead.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.what_happened,list<element: string>,not laid,a word,1,no value on any line of the stretch
+calc-resting-ahead.size_filled,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.orders_ahead,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.size_ahead,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-ahead.orders_ahead_numbers,list<element: string>,not laid,a word,1,no value on any line of the stretch
+calc-resting-ahead.orders_ahead_named,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.about,list<element: string>,laid,a word,73,
+calc-resting-facts.turn,list<element: string>,laid,a word,262,
+calc-resting-facts.earlier_turn_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.earlier_turn_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.since_earlier_turn_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.best_bid_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.best_ask_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_orders_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_size_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_carried_in,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_still_resting_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_still_resting_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_left_by_fill,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_left_by_cancel,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_filled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_filled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_pulled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_pulled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_added_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_side_moved_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_orders_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_size_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_carried_in,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_still_resting_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_still_resting_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_left_by_fill,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_left_by_cancel,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_filled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_filled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_pulled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_pulled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_added_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.bid_best_moved_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_orders_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_size_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_carried_in,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_still_resting_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_still_resting_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_left_by_fill,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_left_by_cancel,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_filled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_filled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_pulled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_pulled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_added_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_side_moved_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_orders_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_size_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_carried_in,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_still_resting_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_still_resting_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_left_by_fill,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_left_by_cancel,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_filled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_filled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_pulled_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_pulled_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_added_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-resting-facts.ask_best_moved_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps.sweep_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.fact,list<element: string>,laid,a word,4,
+calc-sweeps-facts.event_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.first_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.first_trade_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.since_first_trade_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.ticks_in_event,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.aggressor_sides,list<element: string>,laid,a word,2,
+calc-sweeps-facts.trades,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.size_traded,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.size_bought,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.size_sold,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.size_no_side,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.first_trade_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.last_trade_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.fill_messages,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.orders_filled,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.size_of_fills,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.price_levels_filled,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.first_fill_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.last_fill_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.best_bid_moved,list<element: bool>,laid,a side (true or false),2,
+calc-sweeps-facts.best_ask_moved,list<element: bool>,laid,a side (true or false),2,
+calc-sweeps-facts.best_bid_before,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.best_bid_after,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.best_ask_before,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.best_ask_after,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.gap_now,list<element: int64>,laid,a sign,4,
+calc-sweeps-facts.touched_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.lasted_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.ticks_lasted,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-sweeps-facts.lowest_gap,list<element: int64>,laid,a sign,3,
+calc-sweeps-facts.standing_at_first_tick,list<element: bool>,laid,a side (true or false),3,
+calc-together.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together.together_lines_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.fact,list<element: string>,laid,a word,27,
+calc-together-facts.set_exchange_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.orders_in_set,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.size_of_set,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.order_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.order_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.order_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.side,list<element: string>,laid,a word,60,
+calc-together-facts.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.how_left,list<element: string>,laid,a word,39,
+calc-together-facts.entered_in_this_trade_day,list<element: bool>,laid,a side (true or false),36,
+calc-together-facts.entered_exchange_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-together-facts.others_that_entered_with_it,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks.run_side,string,laid,a word,3,
+calc-turn_peaks.run_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks.run_trades,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks.run_first_trade_position,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks.run_no_side_size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks.turn_peak_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.peak_kind,list<element: string>,laid,a word,1112,
+calc-turn_peaks-facts.fact,list<element: string>,laid,a word,333,
+calc-turn_peaks-facts.peak_side,list<element: string>,laid,a word,1226,
+calc-turn_peaks-facts.peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.peak_high_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.peak_number,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.peak_trades,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.peak_first_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.print_price_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.print_price_when_known,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_direction,list<element: string>,laid,a word,461,
+calc-turn_peaks-facts.move_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_price_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_steps_at_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_steps_in_all,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_steps_after_high,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_end_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_ended_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+calc-turn_peaks-facts.move_ended_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.hump,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.side,list<element: string>,laid,a word,14,
+crypto-ng-tick-humps.began_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.how_it_began,list<element: string>,laid,a word,18,
+crypto-ng-tick-humps.ended_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.how_it_ended,list<element: string>,laid,a word,19,
+crypto-ng-tick-humps.length_seconds,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.furthest_flow,list<element: double>,laid,a sign,14,
+crypto-ng-tick-humps.furthest_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.trades_inside,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.first_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.last_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.first_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.last_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.highest_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.lowest_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.first_trade_leg,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.last_trade_leg,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-humps.trade_legs_under_way,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-lean-60s.read,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-lean-60s.moment_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-lean-60s.what,list<element: string>,laid,a word,52,
+crypto-ng-tick-lean-60s.position_on_tape,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-lean-60s.trades_left,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-lean-60s.bought,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-lean-60s.sold,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-lean-60s.flow,list<element: double>,laid,a sign,149,
+crypto-ng-tick-lean-60s.nothing_traded,list<element: bool>,laid,a side (true or false),45,
+crypto-ng-tick-line-20s.read,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-line-20s.moment_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-line-20s.what,list<element: string>,laid,a word,50,
+crypto-ng-tick-line-20s.position_on_tape,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-line-20s.trades_left,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-line-20s.bought,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-line-20s.sold,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-line-20s.flow,list<element: double>,laid,a sign,182,
+crypto-ng-tick-line-20s.nothing_traded,list<element: bool>,laid,a side (true or false),48,
+crypto-ng-tick-tape-trades.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-tape-trades.received_time_ns,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-tape-trades.side,string,laid,a word,3,
+crypto-ng-tick-tape-trades.size,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-tape-trades.price,double,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-tape-trades.read_20s,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-tape-trades.flow_20s_before,double,laid,a sign,4,
+crypto-ng-tick-tape-trades.flow_20s_at,double,laid,a sign,4,
+crypto-ng-tick-turns.turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-turns.side,list<element: string>,laid,a word,11,
+crypto-ng-tick-turns.marked_read,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-turns.marked_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-turns.marked_at,list<element: string>,laid,a word,8,
+crypto-ng-tick-turns.lean_at_mark,list<element: double>,laid,a sign,21,
+crypto-ng-tick-turns.furthest_read,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-turns.furthest_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+crypto-ng-tick-turns.lean_at_furthest,list<element: double>,laid,a sign,22,
+dipole-peaks.position_on_tape,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks.dipole_peak_facts_known,int64,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.fact,list<element: string>,laid,a word,2,
+dipole-peaks-facts.dipole,list<element: string>,laid,a word,301,
+dipole-peaks-facts.native_birth_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.native_recognized_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.native_line_written_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.native_detection_lag_seconds,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.native_orientation,list<element: string>,laid,a word,4,
+dipole-peaks-facts.native_recognition_outcome,list<element: string>,laid,a word,2,
+dipole-peaks-facts.since_birth_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.since_recognized_line_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.peak_side,list<element: string>,laid,a word,3,
+dipole-peaks-facts.buy_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.buy_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.buy_peak_story,list<element: string>,laid,a word,4,
+dipole-peaks-facts.sell_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.sell_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.sell_peak_story,list<element: string>,laid,a word,4,
+dipole-peaks-facts.rise_side,list<element: string>,laid,a word,3,
+dipole-peaks-facts.rise_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+dipole-peaks-facts.rise_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.read,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.moment_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.what,list<element: string>,laid,a word,50,
+info-measure.position_on_tape,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.imb_level,list<element: double>,laid,a sign,182,
+info-measure.ent_dipole,list<element: double>,laid,a sign,242,
+info-measure.C_signed,list<element: double>,laid,a sign,154,
+info-measure.mi_flow,list<element: double>,laid,a sign,242,
+info-measure.imb_flow,list<element: double>,laid,a sign,182,
+info-measure.log_signed_C,list<element: double>,laid,a sign,154,
+info-measure.mi_level,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.pieces_with_buying,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.pieces_with_selling,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.pieces_with_a_trade,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_01,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_02,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_03,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_04,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_05,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_06,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_07,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_08,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_09,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_10,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_11,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_12,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_13,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_14,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_15,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_16,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_17,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_18,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_19,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.bought_piece_20,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_01,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_02,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_03,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_04,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_05,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_06,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_07,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_08,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_09,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_10,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_11,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_12,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_13,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_14,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_15,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_16,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_17,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_18,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_19,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+info-measure.sold_piece_20,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.leg_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.direction,list<element: string>,laid,a word,3,
+leg-renders-index.steps,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.start_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.end_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.first_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.first_trade_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.known_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.last_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.last_trade_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.ended_known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.ended_known_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+leg-renders-index.trades_in_picture,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+native-episodes.birth_recv_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+native-episodes.candidate_id,list<element: string>,laid,a word,155,
+native-episodes.detection_lag_seconds,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+native-episodes.emitted_at_recv_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+native-episodes.emitted_on,list<element: string>,laid,a word,5,
+native-episodes.emitting_section,list<element: string>,laid,a word,5,
+native-episodes.frankie_emission,"list<element: struct<group_index: int64, input_cursor: int64, instrument_id: int64, phase: string, schema: string, ts_recv_ns: int64>>",not laid,,,"not a word, a side or a sign (its type is list<element: struct<group_index: int64, input_cursor: int64, instrument_id: int64, phase: string, schema: string, ts_recv_ns: int64>>)"
+native-episodes.orientation,list<element: string>,laid,a word,10,
+native-episodes.precursor_recv_ns,list<element: null>,not laid,,,"not a word, a side or a sign (its type is list<element: null>)"
+native-episodes.recognition_label,"list<element: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>>",not laid,,,"not a word, a side or a sign (its type is list<element: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>>)"
+native-episodes.recognition_outcome,list<element: string>,laid,a word,8,
+native-episodes.recognized_recv_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+native-episodes.recognized_recv_ns_basis,list<element: string>,laid,a word,8,
+native-episodes.candidate,"list<element: struct<availability_note: string, available_second: int64, baseline: double, candidate_id: string, continuity_segment: int64, detection_lag_seconds: int64, direction_note: string, event_second: int64, magnitude: double, observations_behind_threshold: int64, polarity: int64, prominence: double, searched_span_seconds: int64, selection_rule: string, threshold: double, threshold_rule: string, window_truncated: bool>>",not laid,,,"not a word, a side or a sign (its type is list<element: struct<availability_note: string, available_second: int64, baseline: double, candidate_id: string, continuity_segment: int64, detection_lag_seconds: int64, direction_note: string, event_second: int64, magnitude: double, observations_behind_threshold: int64, polarity: int64, prominence: double, searched_span_seconds: int64, selection_rule: string, threshold: double, threshold_rule: string, window_truncated: bool>>)"
+native-episodes.dipole,"list<element: struct<inflection_recv_ns: int64, orientation: string, persisted: bool, price_coupling_raw: int64, runway_id: string, sign_reversal_count: int64, sign_reversals: list<element: struct<from_direction: string, recv_ns: int64, stage_index: int64, to_direction: string>>, stage_count: int64, stages: list<element: struct<ask_depth: int64, ask_level_count: int64, ask_order_count: int64, bid_depth: int64, bid_level_count: int64, bid_order_count: int64, clock: string, direction: string, magnitude: int64, normalized_imbalance: double, orientation: string, price_raw: int64, recv_ns: int64, runway_id: string, signed_flow: int64, stage_bin: string, stage_bin_first_index: int64, stage_bin_last_index: int64, stage_bin_rule: string, stage_index: int64>>>>",not laid,,,"not a word, a side or a sign (its type is list<element: struct<inflection_recv_ns: int64, orientation: string, persisted: bool, price_coupling_raw: int64, runway_id: string, sign_reversal_count: int64, sign_reversals: list<element: struct<from_direction: string, recv_ns: int64, stage_index: int64, to_direction: string>>, stage_count: int64, stages: list<element: struct<ask_depth: int64, ask_level_count: int64, ask_order_count: int64, bid_depth: int64, bid_level_count: int64, bid_order_count: int64, clock: string, direction: string, magnitude: int64, normalized_imbalance: double, orientation: string, price_raw: int64, recv_ns: int64, runway_id: string, signed_flow: int64, stage_bin: string, stage_bin_first_index: int64, stage_bin_last_index: int64, stage_bin_rule: string, stage_index: int64>>>>)"
+native-episodes.dipole_path_withheld,list<element: bool>,laid,a side (true or false),8,
+native-episodes.recognition,"list<element: struct<birth_recv_ns: int64, candidate_id: string, clock: string, continuity_segment: int64, detected: bool, failed_state_count: int64, failed_states: list<element: null>, family_id: string, lead_ns: int64, outcome: string, precursor_recv_ns: null, recognition_label: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>, recognized_recv_ns: int64, recognized_recv_ns_basis: string, session_phase: string, side: string, source_day: string, source_role: string, superseded_attempts: int64>>",not laid,,,"not a word, a side or a sign (its type is list<element: struct<birth_recv_ns: int64, candidate_id: string, clock: string, continuity_segment: int64, detected: bool, failed_state_count: int64, failed_states: list<element: null>, family_id: string, lead_ns: int64, outcome: string, precursor_recv_ns: null, recognition_label: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>, recognized_recv_ns: int64, recognized_recv_ns_basis: string, session_phase: string, side: string, source_day: string, source_role: string, superseded_attempts: int64>>)"
+native-episodes.stage_count,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+native-episodes.terminal_phase,list<element: string>,laid,a word,8,
+peak-lives.trade_day,list<element: large_string>,laid,a word,13,
+peak-lives.kind,list<element: large_string>,laid,a word,21,
+peak-lives.side,list<element: large_string>,laid,a word,34,
+peak-lives.lots,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.trades,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.begin_position,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.high_position,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.end_position,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.known_position,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.ended_by,list<element: large_string>,laid,a word,31,
+peak-lives.begin_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.high_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.end_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.begin_to_high_ns,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.high_to_end_ns,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.begin_to_end_ns,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.high_to_known_ns,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+peak-lives.begin_et,list<element: timestamp[ns]>,not laid,,,"not a word, a side or a sign (its type is list<element: timestamp[ns]>)"
+peak-lives.high_et,list<element: timestamp[ns]>,not laid,,,"not a word, a side or a sign (its type is list<element: timestamp[ns]>)"
+peak-lives.end_et,list<element: timestamp[ns]>,not laid,,,"not a word, a side or a sign (its type is list<element: timestamp[ns]>)"
+peak-lives.known_et,list<element: timestamp[ns]>,not laid,,,"not a word, a side or a sign (its type is list<element: timestamp[ns]>)"
+research-humps.hump,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.side,list<element: string>,laid,a word,14,
+research-humps.began_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.how_it_began,list<element: string>,laid,a word,18,
+research-humps.ended_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.how_it_ended,list<element: string>,laid,a word,19,
+research-humps.length_seconds,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.furthest_flow,list<element: double>,laid,a sign,14,
+research-humps.furthest_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.trades_inside,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.first_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.first_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.highest_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.lowest_trade_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.first_trade_leg,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_trade_leg,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.trade_legs_under_way,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.began_on,list<element: string>,laid,a word,9,
+research-humps.began_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.ended_on,list<element: string>,laid,a word,6,
+research-humps.best_bid_at_began,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.best_ask_at_began,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.dipole_60s_at_began,list<element: double>,laid,a sign,13,
+research-humps.best_bid_at_furthest,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.best_ask_at_furthest,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.dipole_60s_at_furthest,list<element: double>,laid,a sign,12,
+research-humps.best_bid_at_ended,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.best_ask_at_ended,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.dipole_60s_at_ended,list<element: double>,laid,a sign,10,
+research-humps.last_bid_step_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_bid_step_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_bid_step_price_from,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_bid_step_price_to,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_ask_step_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_ask_step_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_ask_step_price_from,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_ask_step_price_to,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_same_side_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_same_side_trade_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_other_side_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-humps.last_other_side_trade_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.move,list<element: string>,laid,a word,4,
+research-moves.direction,list<element: string>,laid,a word,3,
+research-moves.move_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.first_step_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.first_step_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.first_step_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.second_step_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.steps_in_all,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.end_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.end_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.end_price,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.given_back,list<element: double>,laid,a sign,3,
+research-moves.best_bid_at_first_step,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.best_ask_at_first_step,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.best_bid_size_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.best_ask_size_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.best_bid_orders_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.best_ask_orders_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.bid_total_size_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.ask_total_size_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.run_side_at_first_step,list<element: string>,laid,a word,3,
+research-moves.run_size_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.run_trades_at_first_step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.exhaustion_20s_at_first_step,list<element: double>,laid,a sign,4,
+research-moves.dipole_60s_at_first_step,list<element: double>,laid,a sign,4,
+research-moves.best_bid_at_end,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.best_ask_at_end,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.exhaustion_20s_at_end,list<element: double>,laid,a sign,4,
+research-moves.dipole_60s_at_end,list<element: double>,laid,a sign,4,
+research-moves.best_bid_at_first_trade,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.best_ask_at_first_trade,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.level_orders_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.level_size_at_turn,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.level_left_by_fill,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.level_left_by_cancel,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.level_still_resting_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-moves.level_moved_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.move,list<element: string>,laid,a word,3,
+research-trace-first-steps.move_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.first_step_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.first_step_received_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.step_bought_20s,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.step_sold_20s,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.step_flow,list<element: double>,laid,a sign,5,
+research-trace-first-steps.line_by_time,list<element: double>,laid,a sign,4,
+research-trace-first-steps.read_by_time,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.line_by_place,list<element: double>,laid,a sign,5,
+research-trace-first-steps.read_by_place,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.reads_at_that_nanosecond,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+research-trace-first-steps.equal_by_place,list<element: bool>,laid,a side (true or false),3,
+vendor-restatements.raw_file,list<element: string>,not laid,a word,1,no value on any line of the stretch
+vendor-restatements.record_in_file,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.exchange_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.action,list<element: string>,not laid,a word,1,no value on any line of the stretch
+vendor-restatements.side,list<element: string>,not laid,a word,1,no value on any line of the stretch
+vendor-restatements.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.order_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.flags,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.sequence_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+vendor-restatements.our_book_has_this_order_the_same,list<element: bool>,not laid,a side (true or false),1,no value on any line of the stretch
+standing.calc-move_steps-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.move,list<element: string>,laid,a word,9,
+standing.calc-move_steps-facts.fact,list<element: string>,laid,a word,3,
+standing.calc-move_steps-facts.move_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.direction,list<element: string>,laid,a word,11,
+standing.calc-move_steps-facts.step,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.steps_in_all,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.given_back,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.flow_bought_20s,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.flow_sold_20s,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.run_side,list<element: string>,laid,a word,14,
+standing.calc-move_steps-facts.run_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.run_trades,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.best_bid,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.best_ask,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.best_bid_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.best_ask_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.best_bid_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.best_ask_orders,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.bid_total_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.ask_total_size,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.buy_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.buy_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.buy_peak_story,list<element: string>,laid,a word,32,
+standing.calc-move_steps-facts.sell_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.sell_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.sell_peak_story,list<element: string>,laid,a word,36,
+standing.calc-move_steps-facts.rise_side,list<element: string>,laid,a word,29,
+standing.calc-move_steps-facts.rise_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-move_steps-facts.rise_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.fact,list<element: string>,laid,a word,2,
+standing.calc-leg_peaks-facts.leg_number,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.direction,list<element: string>,laid,a word,3,
+standing.calc-leg_peaks-facts.leg_first_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.leg_first_trade_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.leg_start_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.steps,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.price_change,list<element: int64>,laid,a sign,3,
+standing.calc-leg_peaks-facts.since_first_trade_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.leg_last_trade_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.step_back,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.buy_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.buy_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.buy_peak_story,list<element: string>,laid,a word,4,
+standing.calc-leg_peaks-facts.sell_peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.sell_peak_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.sell_peak_story,list<element: string>,laid,a word,4,
+standing.calc-leg_peaks-facts.rise_side,list<element: string>,laid,a word,3,
+standing.calc-leg_peaks-facts.rise_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-leg_peaks-facts.rise_since_high_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.quote,list<element: string>,laid,a word,3,
+standing.calc-quote_runs-facts.run_start_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.fact,list<element: string>,laid,a word,2,
+standing.calc-quote_runs-facts.direction,list<element: string>,laid,a word,5,
+standing.calc-quote_runs-facts.price_before_run,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.price_before_tick,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.price_now,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.furthest_price,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.moves,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.distance,list<element: int64>,laid,a sign,5,
+standing.calc-quote_runs-facts.since_run_start_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.since_previous_move_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.step_back,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.since_furthest_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-quote_runs-facts.gap_now,list<element: int64>,laid,a sign,8,
+standing.calc-chain_peaks-facts.peak_high_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-chain_peaks-facts.peak_high_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-chain_peaks-facts.peak_known_position,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-chain_peaks-facts.peak_known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.calc-chain_peaks-facts.side,list<element: string>,laid,a word,519,
+standing.peak-lives.trade_day,list<element: large_string>,laid,a word,46,
+standing.peak-lives.kind,list<element: large_string>,laid,a word,46,
+standing.peak-lives.side,list<element: large_string>,laid,a word,280,
+standing.peak-lives.begin_position,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.high_position,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.known_position,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.begin_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.high_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.known_received_time_ns,list<element: int64>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.begin_to_high_ns,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.high_to_known_ns,list<element: double>,not laid,,,a number never below zero on any line of the stretch: it holds no sign
+standing.peak-lives.begin_et,list<element: timestamp[ns]>,not laid,,,"not a word, a side or a sign (its type is list<element: timestamp[ns]>)"
+standing.peak-lives.high_et,list<element: timestamp[ns]>,not laid,,,"not a word, a side or a sign (its type is list<element: timestamp[ns]>)"
+standing.peak-lives.known_et,list<element: timestamp[ns]>,not laid,,,"not a word, a side or a sign (its type is list<element: timestamp[ns]>)"
+after.calc-research_columns.ask_run__ask_total_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_ask_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_ask_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_ask_at_first_trade,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_ask_orders_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_ask_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_bid_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_bid_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_bid_at_first_trade,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_bid_orders_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__best_bid_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__bid_total_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__dipole_60s_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__dipole_60s_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__direction,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__end_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__end_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__end_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__exhaustion_20s_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__exhaustion_20s_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__first_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__first_step_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__first_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__given_back,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_entropy_lean_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_entropy_lean_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_flow_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_flow_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_lean_change_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_lean_change_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_pieces_with_a_trade_at_end,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_pieces_with_a_trade_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_ratio_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_ratio_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_ratio_log_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_ratio_log_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_ratio_made_by_division_at_end,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_ratio_made_by_division_at_first_step,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_shared_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__info_shared_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__level_left_by_cancel,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__level_left_by_fill,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__level_moved_orders,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__level_orders_at_turn,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__level_size_at_turn,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__level_still_resting_orders,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__move,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__move_start_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__second_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.ask_run__steps_in_all,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__ask_total_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_ask_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_ask_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_ask_at_first_trade,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_ask_orders_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_ask_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_bid_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_bid_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_bid_at_first_trade,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_bid_orders_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__best_bid_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__bid_total_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__dipole_60s_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__dipole_60s_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__direction,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__end_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__end_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__end_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__exhaustion_20s_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__exhaustion_20s_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__first_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__first_step_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__first_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__given_back,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_entropy_lean_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_entropy_lean_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_flow_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_flow_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_lean_change_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_lean_change_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_pieces_with_a_trade_at_end,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_pieces_with_a_trade_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_ratio_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_ratio_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_ratio_log_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_ratio_log_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_ratio_made_by_division_at_end,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_ratio_made_by_division_at_first_step,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_shared_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__info_shared_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__level_left_by_cancel,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__level_left_by_fill,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__level_moved_orders,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__level_orders_at_turn,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__level_size_at_turn,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__level_still_resting_orders,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__move,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__move_start_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__second_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.bid_run__steps_in_all,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__began_on,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__began_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__began_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__best_ask_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__best_ask_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__best_ask_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__best_bid_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__best_bid_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__best_bid_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__dipole_60s_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__dipole_60s_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__dipole_60s_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__ended_on,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__ended_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__first_trade_leg,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__first_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__first_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__furthest_flow,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__furthest_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__highest_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__how_it_began,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__how_it_ended,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__hump,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_entropy_lean_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_entropy_lean_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_entropy_lean_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_flow_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_flow_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_flow_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_lean_change_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_lean_change_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_lean_change_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_pieces_with_a_trade_at_began,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_pieces_with_a_trade_at_ended,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_pieces_with_a_trade_at_furthest,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_log_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_log_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_log_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_made_by_division_at_began,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_made_by_division_at_ended,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_ratio_made_by_division_at_furthest,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_shared_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_shared_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__info_shared_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_ask_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_ask_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_ask_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_ask_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_bid_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_bid_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_bid_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_bid_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_other_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_other_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_same_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_same_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_trade_leg,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__last_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__length_seconds,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__lowest_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_ask_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_ask_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_ask_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_ask_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_ask_step_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_bid_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_bid_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_bid_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_bid_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_bid_step_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_other_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_other_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_other_side_trade_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_same_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_same_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__next_same_side_trade_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__side,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__trade_legs_under_way,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump__trades_inside,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__began_on,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__began_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__began_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__best_ask_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__best_ask_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__best_ask_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__best_bid_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__best_bid_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__best_bid_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__dipole_60s_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__dipole_60s_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__dipole_60s_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__ended_on,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__ended_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__first_trade_leg,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__first_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__first_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__furthest_flow,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__furthest_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__highest_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__how_it_began,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__how_it_ended,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__hump,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_entropy_lean_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_entropy_lean_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_entropy_lean_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_flow_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_flow_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_flow_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_lean_change_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_lean_change_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_lean_change_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_pieces_with_a_trade_at_began,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_pieces_with_a_trade_at_ended,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_pieces_with_a_trade_at_furthest,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_log_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_log_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_log_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_made_by_division_at_began,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_made_by_division_at_ended,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_ratio_made_by_division_at_furthest,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_shared_at_began,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_shared_at_ended,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__info_shared_at_furthest,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_ask_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_ask_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_ask_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_ask_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_bid_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_bid_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_bid_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_bid_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_other_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_other_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_same_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_same_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_trade_leg,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__last_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__length_seconds,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__lowest_trade_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_ask_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_ask_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_ask_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_ask_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_ask_step_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_bid_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_bid_step_price_from,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_bid_step_price_to,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_bid_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_bid_step_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_other_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_other_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_other_side_trade_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_same_side_trade_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_same_side_trade_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__next_same_side_trade_same_event,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__side,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__trade_legs_under_way,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.hump_between_ticks__trades_inside,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__ask_total_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_ask_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_ask_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_ask_at_first_trade,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_ask_orders_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_ask_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_bid_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_bid_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_bid_at_first_trade,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_bid_orders_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__best_bid_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__bid_total_size_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__dipole_60s_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__dipole_60s_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__direction,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__end_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__end_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__end_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__exhaustion_20s_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__exhaustion_20s_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__first_step_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__first_step_price,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__first_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__given_back,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_entropy_lean_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_entropy_lean_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_flow_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_flow_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_lean_change_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_lean_change_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_pieces_with_a_trade_at_end,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_pieces_with_a_trade_at_first_step,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_ratio_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_ratio_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_ratio_log_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_ratio_log_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_ratio_made_by_division_at_end,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_ratio_made_by_division_at_first_step,bool,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_shared_at_end,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__info_shared_at_first_step,double,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__level_left_by_cancel,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__level_left_by_fill,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__level_moved_orders,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__level_orders_at_turn,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__level_size_at_turn,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__level_still_resting_orders,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__move,string,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__move_start_position,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__second_step_received_ns,int64,not laid,,,an afterwards column: never in play at the tick
+after.calc-research_columns.leg__steps_in_all,int64,not laid,,,an afterwards column: never in play at the tick
+after.crypto-ng-tick-turns.what_became_of_it,list<element: string>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks-facts.dipoles_known_minus,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks-facts.dipoles_known_no_polarity,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks-facts.dipoles_known_plus,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks-facts.native_magnitude,list<element: double>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks-facts.native_polarity,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks-facts.native_stage_count,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks-facts.native_terminal_phase,list<element: string>,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks.native_dipoles_known_minus,int64,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks.native_dipoles_known_no_polarity,int64,not laid,,,an afterwards column: never in play at the tick
+after.dipole-peaks.native_dipoles_known_plus,int64,not laid,,,an afterwards column: never in play at the tick
+after.leg-renders-index.picture_first_ns,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.leg-renders-index.picture_last_ns,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.leg-renders-index.render,list<element: string>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_ask_step_position,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_ask_step_price_from,list<element: double>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_ask_step_price_to,list<element: double>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_ask_step_received_ns,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_ask_step_same_event,list<element: bool>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_bid_step_position,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_bid_step_price_from,list<element: double>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_bid_step_price_to,list<element: double>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_bid_step_received_ns,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_bid_step_same_event,list<element: bool>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_other_side_trade_position,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_other_side_trade_received_ns,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_other_side_trade_same_event,list<element: bool>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_same_side_trade_position,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_same_side_trade_received_ns,list<element: int64>,not laid,,,an afterwards column: never in play at the tick
+after.research-humps.next_same_side_trade_same_event,list<element: bool>,not laid,,,an afterwards column: never in play at the tick
+after.next,string,not laid,,,an afterwards column: never in play at the tick
+after.steps_left,int64,not laid,,,an afterwards column: never in play at the tick
