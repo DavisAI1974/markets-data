@@ -11134,3 +11134,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   or live run: his decision to build it). WAIT ON A RUN OR A HOLD, so on his words of today they wait: 10, 22, 23, 24, 28, 33, 34, 35; 17 cannot be done while AWS is off limits. THE MAIN SESSION'S CALL (he left
   the time of the new session to it): the two build groups that need no word (tickets 20 and 40; tickets 44 and 45) start as the FIRST ACT of the next session, side by side with the research, their
   plans and briefs written there; they are not started in this session's last hour, where a run would be cut off before its reviewer and auditor.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "No more runs until we've updated the strategies and the engine. No point in running old stuff. We know the paper trader fires. There's no reason to keep confirming old
+  strategies. Did the previous 30 minute run tell us anything that our research can't?" DECIDED BY HIM, A STANDING HOLD: NO RUN (of the rules, of the stretch, with deciders, on paper) UNTIL THE STRATEGIES AND THE ENGINE HAVE BEEN UPDATED from the
+  research. The old strategies are not run again to confirm them. ANSWERED TO HIS QUESTION, from the record of run `9c738b13`: it told two kinds of things. (1) THAT THE MACHINE WORKS, which research cannot tell and which is now settled: the
+  feed hands the daily files' ticks in order, the 32 rules fire (418 CL signals in the half hour), the deciders are called, every call is journaled, a file known only afterwards is refused. No reason to
+  show it again. (2) WHAT THE OLD STRATEGIES DO, and all of that research can tell from the daily files, on three whole trade days and not one half hour: that the rules' own closes come within 10 seconds
+  for 335 of 534 trades and leave 490 of 527 below zero by about the spread; that the give-back closed 192 trades at 14 instants on the first tick back. NOTHING OF ITS TRADING RESULT IS BEYOND THE RESEARCH. The one thing only a
+  run gives is how the pieces behave acting together in order through the engine (the timing of calls and fills, what is open when the next thing fires): wanted again when the strategies and the engine
+  are new, not before. So his hold costs the research nothing.
