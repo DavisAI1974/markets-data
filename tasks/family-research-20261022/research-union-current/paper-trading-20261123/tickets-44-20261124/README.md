@@ -38,7 +38,7 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 21 | The record's first users (the build plan workbook's Experiment Arms sheet, the experiment orchestrator's steps | None | DONE: marked 2026-11-24 with its evidence in its file (reviewer run 164; the check exits 0 at markets-data `4233bd2`) |
 | 22 | The loop has never run. | Greg's go and Greg's figure | needs Greg's go |
 | 23 | The plan's own candidate loops have no control file: the extraction prompt itself (the paper's "graph autorese | 29 for the extraction loop; Granite is on HOLD for the other | blocked |
-| 24 | Nothing runs a loop on a GitHub runner or a pod; there is no workflow file (dispatch is on HOLD). | HOLD: dispatch is his | needs Greg's go |
+| 24 | Nothing runs a loop on a GitHub runner or a pod; there is no workflow file (dispatch is on HOLD). | HOLD: dispatch is his | DONE: marked 2026-11-30 with its evidence in its file (the workflow built and NOT dispatched; his word "Mark them") |
 | 25 | NO ARTIFACT NODES AND NO METRIC NODES. | None | ready |
 | 26 | NO OPEN CONFLICTS in the session context (the plan asks for them): there is no CONTRADICTS link to show. | 6 | blocked |
 | 27 | Merging names (Sonnet resolution) was not run on today's 1,547 new claims. | None; a model run, its budget told first | ready |
@@ -50,7 +50,7 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 33 | Frankie's packet from the graph: built beside the old path, never run side by side (HOLD). | HOLD | needs Greg's go |
 | 34 | The swarm: built, never run (needs his go and a model key; none exists). | Greg's go and a model key; none exists | needs Greg's go |
 | 35 | The token test: built to plan, never run; its baseline cannot be made from git. | Greg's go, a model key, and receipts that are on AWS | needs Greg's go |
-| 36 | Stage 8d: the trigger is to be Frankie's own state (events, births, peaks, exhaustion) "posting a task with it | Greg's decision | needs Greg's decision |
+| 36 | Stage 8d: the trigger is to be Frankie's own state (events, births, peaks, exhaustion) "posting a task with it | Greg's decision | DONE: marked 2026-11-30 with its evidence in its file (the trigger built SWITCHED OFF; his word "Mark them") |
 | 37 | Rule versions are not nodes of the experiment record for the own platform (the plan: each rule edit a commit,  | None | ready |
 | 38 | The packet with every data layer (ROOT's stored planes, the whole state beside the brief, the after-the-fact f | None: half done, being finished first | partly built; OPEN (418 of 458 columns not given to a decider) |
 | 39 | The first decider was written before the dipole and exhaustion lines and the depth reached the packet; it does | 38, and 2 and 3 (it goes through the defended-claim door) | blocked |
@@ -74,3 +74,5 @@ Added at the close of the twenty-fifth session, on his word: ticket 47 (an opera
 State in the twenty-sixth session (2026-11-24): THREE tickets are marked done: 03b, 21 and 31. The work is out by group, a suite of the four kinds of agent on each; `GROUPS.md` holds the order his word set (the rest of the list, then the 30 minute test without the operator coefficients, then ticket 47).
 
 State at the close of the twenty-sixth session (2026-11-24): THREE tickets are marked done (03b, 21, 31). No further box was marked: the auditor's rows for the session's last runs are owed and he said no more agents were to be started. Each worked ticket's own file ends with its state at this close; `GROUPS.md` ends with where each group stands and what comes next. The next start page is `../../NEXT_SESSION_START_20261124AD.md`.
+
+State at the close of the thirty-sixth session (2026-11-30): THIRTY-TWO of the 51 tickets are marked. Marked in this session, on his word "Mark them": 24 (the loop's workflow, built and not dispatched) and 36 (the trigger from Frankie's own events, built switched off). Not marked: 05, 10, 17, 20, 22, 23, 28, 29, 33, 34, 35, 40, 41, 42, 44, 45, 47, 48, 50. PAUSED BY HIM until the research has run its course: 10, 29 and 22's run; the order of the work is the research on what we already have first, then what it leaves uncovered decides the paused tickets (the decisions file, "## Thirty-sixth session"). Each worked ticket's own file ends with its state.

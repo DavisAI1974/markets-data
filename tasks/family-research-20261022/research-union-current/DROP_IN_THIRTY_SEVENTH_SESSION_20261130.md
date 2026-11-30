@@ -54,7 +54,7 @@ reported against, one heavy thing at a time on the machine, plain words, the ans
 
 HOLDS: no run of any kind without my go. No Frankie, Granite, pod, swarm or token test. AWS is off limits. Nothing goes
 to the trunk without my word. Paused by me: tickets 10, 29 and the loop's run. You say when it is time for a new chat.
-Still mine: the marking of 24 and 36; the skip criteria and the loop's measure, after the research; where a CL rule's
-words and code differ; how the decider picks; when the test on 2023-10-18 is made.
+Still mine: the skip criteria and the loop's measure, after the research; where a CL rule's words and code differ; how
+the decider picks; when the test on 2023-10-18 is made.
 
 Only test what has changed or added and keep agents on the ticket until it's completed.

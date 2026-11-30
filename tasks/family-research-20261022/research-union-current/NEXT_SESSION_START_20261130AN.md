@@ -89,10 +89,9 @@ IN EACH DAILY BRANCH'S `afterwards/`: `research-after/` (what each quote did nex
 ## THE FOOT AT THE CLOSE (the thirty-sixth session; where it differs from what stands above, this holds)
 
 - NOTHING IS IN FLIGHT. Every run has handed back and is recorded with its report word for word and its transcript. `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` EXITED 0 at the close:
-  `COUNTS runs=456 not_audited=0 record_only=106 with_own_row=227 outside_roster=27 auditor_runs=123 no_report=0 plan_no_line=12`; `--ticket` exits 0 for 24, 36, 44, 48 and 50.
-- NO BOX WAS MARKED THIS SESSION: thirty of the 51 stand marked. Not marked: 05, 10, 17, 20, 22, 23, 24, 28, 29, 33, 34, 35, 36, 40, 41, 42, 44, 45, 47, 48, 50. TICKETS 24 AND 36 ARE BUILT, READ, PASSED ONCE AND AUDITED (builder 468:
-  Markets `14b4723`, `0e30928`, `2d5776c`; the workflow not dispatched, the trigger switched off); their done-lines begin "his word": the main session took his "Start agent groups" as that word for the building only, so THE
-  MARKING IS PUT TO HIM.
+  `COUNTS runs=456 not_audited=0 record_only=106 with_own_row=227 outside_roster=27 auditor_runs=123 no_report=0 plan_no_line=12`; `--ticket` exits 0 for 24, 36, 44, 48 and 50 (run again for 24 and 36 before their boxes were marked).
+- THIRTY-TWO OF THE 51 TICKETS ARE MARKED. Marked in this session, on his word at the close ("Mark them"): 24 (the loop's workflow, built and NOT dispatched) and 36 (the trigger from Frankie's own events, built SWITCHED OFF);
+  builder 468 (Markets `14b4723`, `0e30928`, `2d5776c`, merge `c5cab97`), reviewer 465's one read, auditor 466; each ticket's file holds its evidence. Not marked: 05, 10, 17, 20, 22, 23, 28, 29, 33, 34, 35, 40, 41, 42, 44, 45, 47, 48, 50.
 - AGENT RUNS OF THIS SESSION, SIX, each kept on its ticket and sent on by message: builder 463 (ticket 48 and 50's research: eight hand-backs, P1 to P16), builder 464 (ticket 50: five hand-backs, P0 to P6), reviewer 465
   (five reads), auditor 466 (three passes over all the others), builder 467 (ticket 44: one), builder 468 (tickets 24 and 36: two). THE NEXT NEW RUN IS 469.
 - THE MAIN SESSION'S OWN RUN OF THE CHECK FILES ON THE TIPS, each once: `test_research_sheet.py` 15, `test_stage3_workflow.py` 13, `test_stage8_trigger.py` 11 (39 passed together on Markets `c5cab97`); `test_research_combine.py`
@@ -114,7 +113,7 @@ IN EACH DAILY BRANCH'S `afterwards/`: `research-after/` (what each quote did nex
   the CL rules' logic in their rule files (the platform `23eb515`: proved on the half hour, 209 openings and 206 closes the same as the kept journal; NOT USED by any run; nothing mended). Not built: 23 (the loops' control
   files: buildable, left off). PAUSED BY HIM until the research has run its course: 10, 29, and 22's run. Left by the reviewer for him before posting is ever switched on (ticket 36): which moment a "peak" task stands at;
   whether a task for a live decider may carry claims drawn from the same trade day's results.
-- STILL HIS (the sheet has each, under the thirty-sixth session): the marking of 24 and 36; the skip criteria and the loop's measure (after the research); where a CL rule's words and code differ (ten rules close "at the
+- STILL HIS (the sheet has each, under the thirty-sixth session): the skip criteria and the loop's measure (after the research); where a CL rule's words and code differ (ten rules close "at the
   run's first step back" in words and not in code); whether the branches `research-after-`, `research-steps-`, `research-read-<day>` go now that `afterwards/` holds them; the five carried words (the done-lines of 40, 41 and
   05; 20's "passing"; 28; 17; 42); how the decider picks; when the test on trade day 2023-10-18 is made; the token for a loop's first dispatch.
 - THE MANIFEST ENTRIES of this session's files are made through the commit before the last one; start pages and drop-ins are not entered. The working copies and scratch folders are removed; nothing is unpushed in any of
