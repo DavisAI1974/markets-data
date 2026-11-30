@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 452 (Sonnet): ticket 50, the failing check of the platform's tip
 
@@ -33,7 +33,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 **Limits (`run-0452.json`):** at most 80 tool calls, 80 model calls and 800,000 tokens. I used about 28 tool calls (it may be off by one or two): about 12 Read, 4 Grep, 12 Bash, no Edit or Write. I can't see the token or wall-clock totals from inside the run.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 452 (Sonnet): ticket 50, P2 (the seam carries a set of options) and P3 (lay_against), after P1 c871f46
 
@@ -74,3 +74,15 @@ All three points are pushed to `ccr-0fa81926-0jqgdu`.
 - The working copies `/home/user/wt/b452-platform` and `/home/user/wt/b452` are still in place.
 
 **Tool calls:** 49 by my count: about 20 Bash, 16 Read, 5 Grep, plus the Bash and Edit-style Python edit calls. The count is approximate.
+
+## Hand-back 3 of 3
+
+Builder run 452, the empty-reason point.
+
+Before any change the code already refused the case. A close whose picked option is present and says close but has `reason=""` fails `_refusal` at "the picked option gives its reason" (`paper_execution.py`, last check in `_refusal`). The call is journaled as a "hold call" row with outcome "refused", and the trade stays. So there was no failing check and no code change.
+
+The check was missing from the list. I put it back in `/home/user/wt/b452-platform/paper_platform/test_decider_call_exit.py`: one line in the bad-answers list of `test_a_malformed_answer_is_refused_journaled_and_the_trade_stays`, 2 insertions with no deletions. Its assertions are unchanged: one "hold call" row, outcome refused, reason set, inventory 1, no order working.
+
+`test_decider_call_exit.py` is 24 of 24 clean, run in a call before the commit. Commit `a9a3587`, pushed `15f58c0..a9a3587` to `ccr-0fa81926-0jqgdu`.
+
+Both working copies, `/home/user/wt/b452-platform` and `/home/user/wt/b452`, stay in place.
