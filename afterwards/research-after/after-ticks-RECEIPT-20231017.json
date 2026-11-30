@@ -1,0 +1,50 @@
+{
+ "what": "ROOT research after: the columns of a tick known only afterwards, lined up with the sheet by position",
+ "trade_day": "2023-10-17",
+ "from_ns": null,
+ "to_ns": null,
+ "table": "the trade day whole",
+ "rows_written": 845246,
+ "ticks_between_counts": "the ticks the rows gate passes that lie strictly between this tick and the one it is counted to (neither end counted); sheet rows the gate leaves out are not counted: ticks, not sheet rows",
+ "step_facts_left_out_for_no_received_time": {
+  "best_bid": 0,
+  "best_ask": 0
+ },
+ "step_facts_left_out_reason": "a stored line of the quote's run with no received time has no place in time, so it is not laid at a tick; each is counted here by quote, none is dropped without a count",
+ "ticks_walked_before_the_stretch": 0,
+ "files": [
+  {
+   "path": "after-ticks-20231017-part000.parquet",
+   "rows": 261722,
+   "bytes": 2309188,
+   "sha256": "e50df2724667dd8d6450dda8958611b88c2bc3ca525b7e605e323f76f4fe9617",
+   "source": "root.research_after over the stored files of the trade day",
+   "sheet_part": "rows-20231017-part000.parquet"
+  },
+  {
+   "path": "after-ticks-20231017-part001.parquet",
+   "rows": 262144,
+   "bytes": 2484806,
+   "sha256": "5960837803ebd3e04e44772a24e13e81ade2923c8a257cb594b7c9d62f98bb4d",
+   "source": "root.research_after over the stored files of the trade day",
+   "sheet_part": "rows-20231017-part001.parquet"
+  },
+  {
+   "path": "after-ticks-20231017-part002.parquet",
+   "rows": 262144,
+   "bytes": 2414863,
+   "sha256": "512c0b665675d8a908290b3bd62a135e2eb75fd17cb2b8c719fa85d1554a39cf",
+   "source": "root.research_after over the stored files of the trade day",
+   "sheet_part": "rows-20231017-part002.parquet"
+  },
+  {
+   "path": "after-ticks-20231017-part003.parquet",
+   "rows": 59236,
+   "bytes": 708093,
+   "sha256": "c2bbb54a2c6443a0804ded19f2c2553447a1e8671cf9ffa2fb8bd172f6d19ca3",
+   "source": "root.research_after over the stored files of the trade day",
+   "sheet_part": "rows-20231017-part003.parquet"
+  }
+ ],
+ "seconds": 9.5
+}
