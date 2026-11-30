@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Reviewer run 471 (Opus): tickets 48 and 50, R1 (builder 469's seat, `0ba3470` and `eb76706`)
 
@@ -51,7 +51,7 @@ Working copy: /home/user/wt/r471 at `eb76706`. `test_row_feed_seat.py` gave 12 p
 
 Tool calls: Read 5, Grep 1, Bash 10 (16).
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Reviewer run 471 (Opus): tickets 48 and 50, R2 and R3 (builder 470, P1 to P4, tip `881032c`)
 
@@ -100,3 +100,62 @@ Tool calls: Read 5, Grep 1, Bash 10 (16).
 I am keeping the working copy at /home/user/wt/r471 because points are left for the builder.
 
 **Tool calls:** Read 5, Grep 1, Bash 17, SubagentHandback 2 (25 for the run).
+
+## Hand-back 3 of 3
+
+# Reviewer run 471 (Opus): tickets 48 and 50, the read of builder 470's P5 to P9
+
+I read the code with `git -C /home/user/Markets show`, and /home/user/wt/r471 was not touched. I ran no check files, because three python3 runs of other agents were on the machine. The one figure I measured comes from a light read of the stored 2023-10-02 files.
+
+**(1) P5**
+- The kind is taken from the rule file's own words.
+  - `research_rules_pieces.py:66-72` reads `role` and `when_confirmed`.
+  - :76-86 reads the close from `close_any`, `directional_close` or the spec's `- CLOSES` lines.
+  - Each piece carries the words it was taken from.
+- A close's side is decided at :132-145: it is the union of the rule's `fires` words since that rule's previous close, however long ago.
+  - A close with nothing fired before it counts as `no side`.
+  - A `buy+sell` word counts both on the trade's side and against it (:205).
+- This rule is written only in the docstring (:19-21). The map CSV and the receipt (:213-215) do not state it.
+- "The first close ends them all" is said to be the rules-say table's own reading. Its rules_say.py lines were not located, so I could not check it.
+
+**(2) P8**
+- `research_pieces_joined.py:52` counts an exit piece in any open part or at the end tick. This window is stated only in the docstring (:7-8); no output column or receipt names it.
+- P5's headline figures (1,128 / 1,193 / 1,041, "last part or end tick") are not a field of any P5 output. They are the builder's own tally from the per-part columns, so the outputs cannot be used to tell the two windows apart.
+- The figure 1,577 / 1,664 / 1,484 is computed as the docstring says (:163, dist > n // 3).
+  - It is exactly the first part plus the middle part: 1,375 + 202, 1,427 + 237, 1,319 + 165.
+  - This follows from :160-161: a piece in the first or middle part has dist >= k + 1.
+  - So it is the same count as those two parts together, not a separate figure.
+
+**(3) P9**
+- **Moments 4 and 2 read at or after the moment** (`research_prebirth.py:85-87`, :160).
+  - Moment 1 alone takes same-moment reads by tape position (:89-96).
+  - Measured on 2023-10-02: for all 1,329 trades that begin at the trade before's end moment, moment 4 takes a 20 s line read, and a quote-run/leg tick, at or after this trade's own start position. So these values are not from before the trade's birth.
+  - I did not measure moment 2 (the hump's start, which can share the start's nanosecond).
+- **"The tick before the start"** (:159):
+  - On those 1,329 trades it is the trade before's last open tick, so it reads inside the trade before.
+  - In 1 trade (gap 1) it is the trade before's own end tick.
+- **AMOUNT is not a value at its own tick.** `_thirds` (:63-70) places each value among all of that trade day's trades in the direction, later trades included. Its word therefore depends on trades after the moment.
+- **Leans from fewer than every trade:**
+  - The lean file states "yes" for every split (:270-271).
+  - The split "there is no trade before" holds only the first trade of each day: 1 trade per day.
+
+**(4) The lean file's "yes"**
+- Prebirth `lean` (:296-300): a tie on any day gives "no: a tie", and a missing day gives "not on all three trade days".
+- There is no smallest count, so counts of 1|0|0 on each of the three days give "yes".
+- `research_pieces_joined.py:80-86, :119-120` behaves the same way: a tie gives "no", and there is no smallest count.
+
+**Beyond the ticket:** the pieces receipt (:215) records the platform's path but not its commit.
+
+## Open after this read
+- For the builder:
+  - `research_prebirth.py:160` with :85-87: moments 2 to 4 need the same-moment, by-position limit that moment 1 has.
+  - `research_prebirth.py:63-70`: say that the amount word is placed among the whole trade day's trades, or read it from what was known at the moment.
+  - `research_prebirth.py:270-271, :300`: a "yes" from the one-trade split, and from cells of any size, is stated with no count beside it.
+  - `research_rules_pieces.py:213-215`: write the close-side rule into the receipt.
+  - `research_pieces_joined.py:7-8`: write the exit window into the outputs.
+- For the main session:
+  - The check files of P5, P8 and P9 were not run by me.
+  - The rules_say.py lines for how ideas close need locating.
+- What code cannot hold: a moment that shares the start's nanosecond has no order except tape position.
+
+**Tool calls:** Read 5, Grep 1, Bash 22, SubagentHandback 3 (31 for the run).
