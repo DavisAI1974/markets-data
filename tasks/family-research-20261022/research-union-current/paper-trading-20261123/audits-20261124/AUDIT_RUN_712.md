@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Performance auditor run 712
 
@@ -156,3 +156,53 @@ Summary across the 25 (each count taken per run, none averaged):
 - Runs that departed from "one piece a message, JSON only" are 588, 590, 591, 595, 597, 598, 602, 603, 605, 607 and 609, as each section says. Run 602's bare piece objects without the wrapper are the shape most likely to need a fix before the take.
 
 My own tool calls, by name: Read (the brief), Read (my plan), Bash (list the transcripts, the reads3 directory and the run_record help), Bash (run_record figures, the plan, the agent-runs line and the transcript's first lines for run 586), Bash (transcript structure of run 586 and its list), Bash (the 25-run table), Bash (JSON and message counts), Bash (message inspection for the odd runs), Bash (piece counts per message), then SubagentHandback. That is 2 Read, 7 Bash and the SubagentHandback, which is 10 against my limit of 30.
+
+## Hand-back 2 of 2
+
+## Run 712, added sections (sent on by message)
+
+How read: the kept file run-NNNN.jsonl.gz holds all parts together. Each part file (run-NNNN.partN.jsonl.gz) is the earlier cut, so a later part's own figures are the difference between the two. The "later part" lines below are those differences. The sum is the final file, which equals the newest agent-runs line (tokens by the harness total, input and output as in the transcript). Plan limits for all seven are unchanged: model calls 14, tool calls 14, tokens 600,000, wall 2,400 s, sub-agents 0, retries 0, graph writes 0. For all seven runs: no tool input in any part names 2023-10-18 or 20231018, and no tool other than Read and SubagentHandback was used (no dispatch, no graph write, no sub-agent). Every extra Read is on a file of the run's own list.
+
+## Run 590
+Parts: part1 (replies 6, tools 5 Read, in 421,751, out 178,375, wall 598 s) and the later part (replies +2, tools +1 Read of ROOT_GAMEPLAN_DECISIONS.a5a99f-L3500-3660.txt again, in +481,052, out +20,767).
+Sum of all parts against the plan: model calls 8 of 14; tool calls 6 of 14; harness tokens 265,165 of 600,000 (transcript in 902,803, out 199,142); wall 866 s of 2,400 (the later part ended 11:18:21Z); retries 0.
+What the later part wrote: one message of 49,268 characters, the piece L3500-3660 (152 quote entries).
+Spent to no use: the repeated Read of that brief, one tool call. The first write of that piece (45,896 characters, 137 quote entries) was the one the take could not read; the later write replaces it.
+
+## Run 595
+Parts: part1 (replies 6, tools 5 Read, in 316,595, out 54,927, wall 195 s) and the later part (replies +2, tools +1 Read of L5764-5845 again, in +198,318, out +13,921).
+Sum against the plan: model calls 8 of 14; tool calls 6 of 14; harness tokens 115,281 of 600,000 (transcript in 514,913, out 68,848); wall 557 s of 2,400; retries 0.
+What the later part wrote: one message of 33,201 characters, the piece L5764-5845 (102 quote entries).
+Spent to no use: one repeated Read of that brief. The earlier write of the same piece was 34,996 characters (102 entries).
+
+## Run 597
+Parts: part1 (replies 5, tools 5 Read, in 182,944, out 11,812, wall 48 s) and the later part (replies +1, tools +0, in +50,228, out +943).
+Sum against the plan: model calls 6 of 14; tool calls 5 of 14; harness tokens 51,171 of 600,000 (transcript in 233,172, out 12,755); wall 491 s of 2,400 (the later part ended 11:17:24Z; the wall is mostly the wait for the message); retries 0.
+What the later part wrote: one message of 1,326 characters, the piece L5936-5945 (3 quote entries), with no re-read of its brief.
+Spent to no use: none measured beyond the rewrite itself (943 output tokens).
+
+## Run 598
+Parts: part1 (replies 5, tools 5 Read, in 193,845, out 26,417, wall 105 s) and the later part (replies +1, tools +0, in +65,723, out +2,134).
+Sum against the plan: model calls 6 of 14; tool calls 5 of 14; harness tokens 67,857 of 600,000 (transcript in 259,568, out 28,551); wall 488 s of 2,400; retries 0.
+What the later part wrote: one message of 4,345 characters, the piece L5981-6006 (15 quote entries), with no re-read.
+Spent to no use: none measured beyond the rewrite itself (2,134 output tokens).
+
+## Run 602
+Parts: part1 (replies 6, tools 5 Read, in 242,245, out 9,727, wall 42 s); part2 (replies 8, in 343,509, out 11,596, wall 436 s); final (replies 9, in 395,677, out 11,995, wall 793 s). Later parts alone: part2 adds replies +2, tools +0, in +101,264, out +1,869; the final adds replies +1, tools +0, in +52,168, out +399.
+Sum against the plan: model calls 9 of 14; tool calls 5 of 14 (SubagentHandback not counted; 3 hand-backs in all); harness tokens 52,567 of 600,000; wall 793 s of 2,400 (ended 11:23:26Z); retries 0.
+What the later parts wrote: part2, two messages: 1,323 characters (piece L6218-6253, 3 entries) and 963 characters (pieces L6256-6272 and L6290-6295, 1 entry). The final part, one message of 769 characters (piece L6290-6295, 1 entry). The later messages carry the `{"pieces":[...]}` wrapper that the first three lacked.
+Spent to no use: part2's 963-character message holds a piece that the final part wrote again (L6290-6295); no cost figure of it alone was measured. No extra Read in any part.
+
+## Run 607
+Parts: part1 (replies 5, tools 5 Read, in 187,382, out 20,194, wall 78 s) and the later part (replies +1, tools +0, in +60,874, out +2,221).
+Sum against the plan: model calls 6 of 14; tool calls 5 of 14; harness tokens 63,095 of 600,000 (transcript in 248,256, out 22,415); wall 387 s of 2,400; retries 0.
+What the later part wrote: one message of 4,486 characters, the piece L6782-6829 (13 quote entries), with no re-read.
+Spent to no use: none measured beyond the rewrite itself (2,221 output tokens).
+
+## Run 609
+Parts: part1 (replies 5, tools 5 Read, in 186,199, out 72,110, wall 260 s); part2 (replies 8, tools 7, in 549,465, out 86,347, wall 424 s); final (replies 9, tools 7, in 690,308, out 96,358, wall 772 s). Later parts alone: part2 adds replies +3, tools +2 Read (L7042-7052 and L7140-7287 again), in +363,266, out +14,237; the final adds replies +1, tools +0, in +140,843, out +10,011.
+Sum against the plan: model calls 9 of 14; tool calls 7 of 14 (3 hand-backs in all); harness tokens 150,854 of 600,000; wall 772 s of 2,400 (ended 11:23:53Z); retries 0.
+What the later parts wrote: part2, two messages: 1,182 characters (piece L7042-7052, 3 entries) and 26,613 characters (L7042-7052 and L7140-7287 together, 82 entries). The final part, one message of 25,429 characters (piece L7140-7287, 79 entries).
+Spent to no use: part2's 26,613-character message repeats L7042-7052, already written in its 1,182-character message, and L7140-7287 is then written a second time in the final part (25,429 characters, 79 entries). Two repeated Reads in part2. By measure that is about 14,237 output tokens in part2 and 10,011 in the final part, of which the repeated share was not isolated.
+
+My own tool calls by name for this added part: Bash (list the part files and read the newest agent-runs lines), Bash (figures of each part and file), Bash (the pieces named in the later messages), then SubagentHandback. That is 3 Bash and 1 SubagentHandback for this part, and with the first report 14 of my 30 tool calls (2 Read, 10 Bash, 2 SubagentHandback).
