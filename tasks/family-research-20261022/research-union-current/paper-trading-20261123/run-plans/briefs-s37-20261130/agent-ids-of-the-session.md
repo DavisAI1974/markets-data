@@ -15,7 +15,7 @@
 | 483 | scout | 20, 44, 45 | a69e86456a14921bf | |
 | 484 | builder | 28 (the reading tools) | aeeffa8dcb52e2e08 (started again after the stop) | aa6b7580c433c3b38 (one hand-back, then stopped) |
 | 485 | reviewer | 28 | acb4964782243f4c1 | |
-| 486 | auditor | runs 483 to 485, 487 to 503 | NOT STARTED | |
+| 486 | auditor | runs 483 to 485, 487 to 503 | a6bd4bc804e20658b | |
 | 487 | scout | 20 (the ten questions) | a8db92abe1fdfc482 | |
 | 488 | scout | 50 (the inventory of research pieces) | a7ed7a98d4a120c7c | aee0d362ea45af32a (stopped) |
 | 489 | builder | 50 (every research piece an entry of the register) | ad20f01cb69dc7f77 | |
