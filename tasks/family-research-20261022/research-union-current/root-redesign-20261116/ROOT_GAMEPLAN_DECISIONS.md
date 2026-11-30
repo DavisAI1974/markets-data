@@ -11168,3 +11168,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   STANDS, said to him: the aim of none left is NOT reached with pieces read at a tick mark; what was gained on a trade day by adding pieces was that trade day's own shape, which is what his "refine, do not
   tune" is there to catch. What stands across trade days today: the larger size at the best quote and the quote's next change (first and second depth, 2023-10-02 on 2023-10-03); the dipole's side at a trade's
   start and while it is open. Where the missing part is looked for next is his pre-birth work and the whole-trade-day tables' deeper depths with the time-naming columns set aside.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "We can take the rules pulled from code and see if they help fill gaps or if they are something that we want to start building from to cover different trades. We can see
+  what types of trades our initial list covers and where it's different from the group we just did or overlap amd start building for a new group". DECIDED BY HIM, THE NEXT STEP OF THE RESEARCH ON THE 32: A MAP OF WHAT THE INITIAL LIST COVERS: which instances
+  each of the 32 rules (and each named fact pulled out of the CL code) speaks to; where that overlaps the group just studied (the stored program's historic trades, read by the dipole and the exhaustion line) and
+  where it is different; then building for a NEW group of trades the first group does not cover. A FIRST LOOK WITH NO NEW RUN (the main session; the kept journal of run `9c738b13`, the half hour of trade day 2023-10-02): the 32 rules
+  opened 217 times in the half hour (CL03 36, CL06 36, CL09 30, CL15 22, CL10 17, CL11 17, CL02 12, CL07 10, CL05 8, CL14 7, CL01 5, CL08 5, CX03 3, CL04 2, CL13 2, CX04 2, CX01 1, CX07 1, CX10 1; thirteen rules not at
+  all: CX02, CX05, CX06, CX08, CX09, CX11 to CX15, CL12, CL16, CL17); the stored program started 3 trades in the same half hour; 153 of the 217 openings came at a tick where NO historic trade of the program was open; of the
+  64 that came during one, 21 were on its side and 41 on the other, and one (a CX03) at its own start tick. READ AS IT STANDS: in that half hour the initial list speaks mostly to instances the first group does not hold, so
+  it looks like ground for a new group and not only gap-filling; BUT three trades in a thin evening half hour say nothing of a whole trade day. WHAT THE MAP NEEDS: where each rule and each named fact stands at every tick of
+  the three research trade days, which is the table cancelled on his hold of this session (`tools.decider.rules_say`; it makes no order, fill, trade or decision). PUT TO HIM as one word, since his hold stopped it:
+  whether that table is made for the research.
