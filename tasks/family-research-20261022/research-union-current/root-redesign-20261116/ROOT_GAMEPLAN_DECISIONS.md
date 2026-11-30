@@ -10571,3 +10571,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   reviewer 454 read it; the catch told to him: the graph then shows run 382 as the producer of lines it never saw, and
   a graph line cannot be taken back): "Write". DECIDED BY HIM: THE LINES ARE WRITTEN INTO THE REAL GRAPH AS THE LEAN SAYS. Scratch
   copy first, the check files that read what it adds, then the real write, committed at once.
+- THE WRITE INTO THE REAL GRAPH IS MADE (the main session, on his word "Write"; scratch copy first: 16 releases and 23 check lines
+  there, `test_stage4a_graph_store.py` 15 passed on it): markets-data `6777add8`, committed at once and pushed: 16 outcome
+  releases (Task) and 23 check lines (Evaluation) for the second decider's registered falsifiers, with their EVALUATES,
+  MENTIONS and PRODUCED edges, written by `tools.decider.falsifier_checks` (Markets `1f725b6`) from the kept files of run
+  `9c738b13...` at `532abd56`; each line in the three plain fields, no verdict label; run 0382 named as the challenger
+  the lines answer, each line's text saying who made it and that reviewer 454 read it. It waited until builder 451's
+  whole-file check had ended. ALSO BACK AND RECORDED: auditor 457 (builder 450 and reviewer 454: no limit passed; the
+  module before its check file; when its first check failed on the test's own expected count the builder corrected
+  the test, 26 to the real 23); builder 451's second hand-back (Markets `b4c952f`: the making of the ties is checked
+  again on the real record at the commit before they were written: 503 new from none; the put-back check asserts
+  none, as the deleted one did; 36 passed). A PROCESS WAS KILLED FOR MEMORY ON THE MACHINE at about that time (10.7 GB, not
+  the main session's table run, which went on): several heavy things ran side by side (the table of 2023-10-03, a
+  builder's whole-file check, builder 462's checks); the main session's fault for starting the table beside them.

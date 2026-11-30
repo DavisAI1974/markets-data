@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 451 (Sonnet): ticket 45, reader one's two builder points
 
@@ -41,3 +41,19 @@ Both points are pushed to ccr-0fa81926-0jqgdu, and the working copy /home/user/w
 - No graph writes. The new check writes only into a temp copy.
 
 **Tool calls by name:** Read 5 (brief, head, plan, two output reads), Bash 33, Edit 0, Write 0, Grep 0, Glob 0. One Monitor attempt failed because the tool does not exist, so I did not count it.
+
+## Hand-back 2 of 2
+
+Builder run 451, follow-up on audit 458 (A1 and A2): both points are pushed to ccr-0fa81926-0jqgdu. Commit b4c952f carries both, and the merge e96754f is the pushed tip. The working copy is removed. test_rule_ties.py: 36 passed on the committed tip (334.76 s). A kernel out-of-memory notice appeared during the run, but the run finished with all 36 passed.
+
+**A1** (a new test, +27 lines in tests/agent_program/test_rule_ties.py, placed before the idempotence test, which is unchanged):
+- The new test is `test_real_before_7a076b93_the_rule_makes_503_ties_new_from_none_and_the_thirteen_cx_versions_have_none_yet`.
+- I used markets-data 7a076b93^ (214034f4). `git log` on graph/edges/DERIVED_FROM.jsonl shows 7a076b93 as the only commit that wrote the rule-version ties. There are 0 such lines at its parent, and all 591 came in that one write, together with the three Codex reads.
+- At the parent the Codex claims are not loaded, so the 13 CX versions cannot be tied there. The real record therefore gives 503 new, not 591. The assertions are 30 versions, 17 with ties, 13 without (reason: "the document it points at is not read into claims"), 503 new, 0 revised, 0 unchanged, 0 not found. Per rule, CL01 to CL17 hold the same counts as CL_TIES_ON_REAL and every CX version has 0.
+- A missing commit or platform checkout is a skip that says so.
+
+**A2** (2 changed lines in `test_08_3_grounding_a_claim_that_is_not_an_inference_does_not_walk_its_derived_from_ties`):
+- The real graph at 7a076b93 gives `decision is None` for claim:a7602c88940d, and also for claim:846735cb6005. It does not give "unread".
+- Both asserts, before and after the added tie, now read `is None`.
+
+Tool calls by name, this follow-up: Bash 11, Read 0, Edit 0, Write 0, Grep 0, Glob 0.
