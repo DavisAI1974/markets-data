@@ -10780,3 +10780,5 @@ figure. To bring back when the work reaches what moves the market and price-curv
   result alone in `afterwards/`. THE GATE FOR A COLUMN BESIDE THE ROWS: its value at a tick is the same bytes when every row after that tick is cut
   off. SAID TO HIM, one thing kept in view: which columns are taken together is found from a trade day's own results, so whether a
   finding holds is read on another trade day and, last, on the unseen one.
+- HIS WORD (Greg, 2026-11-30, thirty-sixth session), to the split as said back to him: "You have the right distinction with your afterwards separation". CONFIRMED BY
+  HIM: beside the rows, what is known at its tick; in `afterwards/`, only what needs something later than its tick.
