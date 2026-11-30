@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 491 (Sonnet): ticket 20, why the graph's text misses answers the graph holds
 
@@ -41,3 +41,23 @@ With a task, a claim that holds more of the task's words (whole words, the commo
 
 ## Counts
 Frankie half untouched, no model called, nothing written into markets-data or the real graph. Tool calls, counted by me from memory so approximate: Read 4, Bash about 83, Edit/Write/Grep/Glob 0, total about 87 of 110. The worktree /home/user/wt/b491 is kept; scratch is /home/user/tmp491.
+
+## Hand-back 2 of 2
+
+Builder run 491, held on Greg's "no ranking". Nothing more is pushed.
+
+PUSHED: 1938856 (the word-count order in sections and by-words fill, with two checks), on ccr-e06e2ba0-esr681 via merge b75b43c. That commit is itself an order, so it is yours to withdraw or keep.
+
+UNCOMMITTED in /home/user/wt/b491 (not pushed, not run to a pass): tools/kgraph/context.py (bucket weights, id order, no dates in sorts, called-last in the fill) and tests/agent_program/test_stage5a_context.py (new checks on cb9e8e22). My failing-first run was killed unfinished. Scratch /home/user/tmp491 is kept; /home/user/out/item20b holds the older texts.
+
+ORDERS, PICKS AND CUTS in context.py as of 1938856:
+- :201 called_last = sorted(over | parked).
+- :240-242 by-words fill: date desc, rules first, word count.
+- :264-272 fold head: date desc, then standing. The newest becomes the head of a fold.
+- :383-393 section order: date, restated count for rules, Greg's rules, word count, hop, Greg's decisions first, standing last.
+- :464-481 section shares: each section's quota of the budget, taken in order.
+- :516-519 trim: the longest section loses its last line.
+- :558 fill from the cut: the first 60 of each section, in order.
+- :540-551 fill by words: skips a claim that does not fit.
+- :496-502 the "earlier" mark on the older of two lines naming the same thing (a time-based mark, not a sort).
+- :215 not_reached; :300 title "newest first" in SECTIONS and SECTION_SHARES.
