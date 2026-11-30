@@ -33,4 +33,13 @@
 | 501 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0501.json) | a94bd1b6067796ef9 | |
 | 502 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0502.json) | ab349f15b14a63add | |
 | 503 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0503.json) | aae660b81b1a869bd | |
-| 504 to 513 | consolidation readers | 28, 46 (the newest five reads, 44 parts) | written below when started | |
+| 504 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0504.json) | a8bfdf72e78609b31 | |
+| 505 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0505.json) | a4d14826e44a2b6f4 | |
+| 506 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0506.json) | ab9c1c7bbd63c42f8 | |
+| 507 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0507.json) | a6d1a6dfaa9d4df01 | |
+| 508 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0508.json) | afaad8c5cd84c9c16 | |
+| 509 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0509.json) | a909dfa69461303ed | |
+| 510 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0510.json) | ac72b7dcf0e50ec9b | |
+| 511 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0511.json) | a9313bada83615e2b | |
+| 512 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0512.json) | aeb24600a1fcc1ff2 | |
+| 513 | consolidation reader | 28, 46 (its parts: cons3-deal/reader-run-0513.json) | a42a5b56a73b9bbd6 | |
