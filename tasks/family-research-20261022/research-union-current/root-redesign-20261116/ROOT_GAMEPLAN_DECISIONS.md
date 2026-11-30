@@ -10595,3 +10595,22 @@ figure. To bring back when the work reaches what moves the market and price-curv
   afterwards), as one more table lined up row for row with the sheet. ONE THING KEPT, his to correct: those added
   columns are known only afterwards, so their file is kept OUTSIDE the trade day's folder and branch (the paper test's
   feeder takes every file of that folder as a stored layer); every column name begins `after.`.
+- HIS WORDS (Greg, 2026-11-30, thirty-fifth session): "Start new chat when agents are done". THE CLOSE FOLLOWS THE LAST HAND-BACK.
+- THE THREE RESEARCH TRADE DAYS ARE READ, EACH WHOLE, EACH ITS OWN (the main session; stored files only; nothing of 2023-10-18 fetched,
+  opened or counted): the tables of 2023-10-03 (48,145 step lines) and 2023-10-17 (48,493) made by the kept command and
+  kept on their own branches (`research-steps-20231003` `0b3cca86`; `research-steps-20231017` `579ee421`); the same read on each
+  (`research-read-20231002` `62427194`, `research-read-20231003` `196a3f8b`, `research-read-20231017` `b51894ba`); laid side by side in
+  `paper-trading-20261123/item48-20261129/RESEARCH_READ_THREE_TRADE_DAYS_20261130.md`. WHAT HOLDS ON ALL THREE: the 20-second line leans
+  the same way in all twelve cell-days (with the line on the step's side the move went on at more of the lines); the
+  60-second dipole in eleven of the twelve, less strongly (2023-10-03, best bid up, the other way by a hair); the
+  other quote running the same way is the largest difference and only for the steps that open the spread (about a
+  third of the lines went on against about a fifth); none parts the lines.
+- BUILDER 462 IS BACK, READ AND SENT ON, ALL BY MESSAGE: Markets `b867567` (`root/research_after.py`: the columns the sheet does not
+  have, all beginning `after.`, for every tick the gate passes, joined to the sheet by position); reviewer 455's third
+  hand-back (no value comes from its own tick or earlier; THE FEEDER DID NOT REFUSE an afterwards file put under a folder
+  it is given); the builder's pass, Markets `6b43407` (the feeder refuses by name any file beginning `after-ticks-` and
+  any parquet file with a column beginning `after.`) and `df89b8d`. THE MAIN SESSION'S OWN RUN on the tip:
+  `tests/root/test_research_after.py` and `tests/agent_program/test_feed_rows.py`: 26 passed, 11 skipped (the eleven that stand on
+  the platform at `de2d342`). LEFT FOR HIM OR A LATER READ: whether the move-steps facts must also pass through the gate
+  (`research_steps.py` reads them the same way today). THE WHOLE-TRADE-DAY RUN of `root.research_after` IS NOT MADE: it is the
+  first thing the next session runs, one trade day at a time, alone on the machine.

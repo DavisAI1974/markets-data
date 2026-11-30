@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 462 (Sonnet): tickets 48 and 50, the every-tick table of a stretch
 
@@ -49,3 +49,39 @@ Everything below this line is the agent's own report, word for word; nothing bel
 **Working copy** `/home/user/wt/b462` is removed, with `/home/user/tmp-pytest/b462`, `/home/user/tmp-pytest/462-cache` and `/home/user/scr462`. `git status` was empty.
 
 **Tool calls.** I counted about 36 across the three versions; the number is approximate. By name: Bash about 26, Read 4, Write 0 (files were written through Bash), Edit 0, plus a few more Bash calls that ran in the background. SubagentHandback not counted. That is under the plan's 120.
+
+## Hand-back 2 of 2
+
+# Builder run 462 (Sonnet): ticket 50, reviewer 455's points R1 to R4
+
+Two commits, both pushed to ccr-0fa81926-0jqgdu with `git push origin b462:ccr-0fa81926-0jqgdu`; ids copied from `git log`:
+- 6b43407: R1.
+- df89b8d: R2, R3 and R4.
+
+**R1**
+- `/home/user/Markets/tools/decider/feed_rows.py`: `layer_files` now refuses, through `checks.need`, with the file's relative path in the message. It refuses any file whose name begins `after-ticks-`, and any `.parquet` anywhere under the folder that has a column beginning `after.`. It does this before the `_stretch` and tag filters, so nothing is skipped silently. `checks` is imported there.
+- `/home/user/Markets/tests/agent_program/test_feed_rows.py`: new `test_r1_a_file_known_only_afterwards_is_refused_by_name_not_skipped`.
+  - It writes a real part with `research_after.run` for the first 50 ticks of the stretch.
+  - It links that part into a scratch copy of the rows folder, once under its own name and once under another name in a sub folder.
+  - It checks that both copies are refused by name and that the real folder alone is still taken.
+- The check was seen failing first (DID NOT RAISE). My first runs skipped because `MARKETS_PLANES_GIT` was not set; that is why the failing run came a call late.
+- Run with `-k`: `r1`, `every_stored_layer`, `a_ticks_row`, `the_count_of_the_stretch`, `p1_` and `p2_`. Result: 6 passed, 22 deselected, 0 skipped. I did not run the file's engine and platform checks, which skip when the platform checkout is missing or not at `PLATFORM_COMMIT`. I did not run `test_research_steps.py` or `test_row_feed_run.py` either: they use `layer_files` on stored folders only, and I had no scratch copy of the rows for them.
+
+**R2 and R3** (`/home/user/Markets/root/research_after.py`)
+- The receipt gains `ticks_between_counts`: strictly between, only ticks the gate passes, not sheet rows.
+- `runs_of_a_quote` now returns `(runs, count)`. The receipt gains `step_facts_left_out_for_no_received_time`, a count per quote, and `step_facts_left_out_reason`.
+
+**R4** (`/home/user/Markets/tests/root/test_research_after.py`)
+- The cache folder is named `462-rows-at-<the full commit 360fdaa...>`.
+- The plain second pass now covers a change to or from no quote.
+- The first 50 ticks hold no empty quote. I checked: 0 empty bids and 0 empty asks in 51 ticks. The test asserts this, with a comment.
+- The case is proved separately on the real best-bid series with ticks 10 and 11 made empty. It sits in the separated section with a `# change:` docstring.
+- One new check covers the R2 and R3 receipt words.
+
+**Counts:** `test_research_after.py` 9 passed, run before the commit. It was 8 passed, 1 failed (the receipt check) before the R2/R3 code went in. `test_feed_rows.py` selection: 6 passed, as above.
+
+**Open:** nothing for the builder. Not mine, as the brief said: the whole-day run, and whether the move-steps facts must pass through the gate.
+
+**Working copy and scratch removed:** `/home/user/wt/b462`, `/home/user/tmp-pytest/b462`, the rows cache and my fetch scripts. `git status` was empty.
+
+**Tool calls** (this pass): Bash 10 (one ran in the background), no Read, Edit or Write. I wrote and edited files through Bash scripts. SubagentHandback not counted.
