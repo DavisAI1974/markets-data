@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Performance auditor run 458
 
@@ -75,3 +75,16 @@ Builder, claude-sonnet-5-5, agent a4984287bf7a68173, ticket 45. One hand-back. C
 - The 2.4M cache-read input tokens come from 42 replies over a growing context.
 
 **Verdict:** the work holds. The hand-back's tool count is understated (41 against a true 43, or 44 with the hand-back), and "I passed it" is a wording slip that means "stayed under". The reviewer should look at the 591/0 assertion (it shows idempotence only) and at the "unread" allowance in the put-back check.
+
+## Hand-back 2 of 2
+
+# Performance auditor run 458
+
+## Run 451
+Second hand-back (b4c952f, merged e96754f), audited from the transcript after the first hand-back.
+
+- **Tool calls:** 9 Bash plus the SubagentHandback call, so 10. It says Bash 11. That is 2 too many, or 1 if the hand-back is not counted. It made no Read, Edit or Write calls. Edits were done by python inside Bash.
+- **A1, new test `test_real_before_7a076b93_...`:** it never ran absent or failing, because it is a new test on existing code. In call 2 the agent ran `rule_ties.tie` by hand on the graph at 7a076b93^ to get the figures (503 new, 13 CX without ties). It then wrote the test in call 3. In call 5 it ran `-k "test_08_3_grounding or real_before"` and got "2 passed", and the test was not seen failing first. It asserts 30/17/13/503, 503 new with 0 revised and unchanged, not_found 0, and the CL counts against `CL_TIES_ON_REAL`. Every CX version has 0 ties.
+- **Whole-file run:** it ran after the commit, in the same call as `git commit`. The run was started in the background and read back over three waits (calls 6 to 8). It was on the committed tip b4c952f, before the merge. The result was "36 passed in 334.76s". The merge e96754f was not re-run. A kernel out-of-memory notice appeared in the tool result: "the kernel killed at least one process for lack of memory". It names no process, and says it may have been a test worker, another command or another program. The agent's text adds nothing more about it. I cannot say what was killed.
+- **`git show b4c952f`:** A2's two asserts (`before["decision"]` and `after["decision"]`) now read `is None and ...` instead of `in (None, "unread") and ...`. Their `supporting_paths` terms are unchanged. The only other changes are the 27 added lines of the new test, in a file that has only that one test. No assertion was removed or loosened elsewhere.
+- **Clean-up:** `git cat-file -e` succeeds for b4c952f and e96754f. e96754f is the tip of origin/ccr-0fa81926-0jqgdu. The first push was refused (fast-forward), then it merged and pushed again without force. /home/user/wt/b451 is not in `git worktree list`, and the temp dir was removed. Nothing is left unpushed.
