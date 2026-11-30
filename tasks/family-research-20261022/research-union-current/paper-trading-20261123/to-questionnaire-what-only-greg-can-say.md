@@ -255,3 +255,18 @@ STILL HIS: the go for the research read of the half hour (the 248 step lines, ev
 - Ticket 20's "passing" (the lean: all ten questions answered from the graph-built text; needs the newest start page read into the graph each session).
 - How the decider picks among the options (after the reads of the three research trade days are in).
 - Carried: whether ticket 09 stays marked; "the depth" in ticket 39; "with or against"; the crypto and ng program's 20 trade columns; ticket 22's figure; when the test on trade day 2023-10-18 is made.
+
+## ANSWERED BY HIM, 2026-11-30 (thirty-sixth session): not asked again
+
+- The two names: "I will be saying daily files and daily excel sheets as 2 different things". THE DAILY FILES are the stored files of a trade day on its `root-rows` branch; THE DAILY EXCEL SHEETS are real Excel files.
+- Which is the one record: the daily files. "I just want to make sure that everything we've done is captured and that nothing is lost. If your daily sheets are doing that then continue. No need for the excel unless you see a reason." Excel: at a slow time, only if there is a reason.
+- Where research goes: added to the daily files as columns ("can't we just use the daily file to build the table on and just add columns?").
+- What is kept apart: "afterwards subfolder"; "You have the right distinction with your afterwards separation": beside the rows what is known at its tick; in `afterwards/` only what needs something later than its tick. "just because we found it later, we can use it in real time".
+- How findings are read: "we'll want to compare if things found on one day's research works on another"; "That's the refine not tune comes in".
+- How runs are kept: a run stays on its ticket; adjustments go by message; groups work side by side with the research and the test.
+
+## STILL HIS after the thirty-sixth session
+
+- Everything under "STILL HIS after the thirty-fifth session" above: the done-lines of 40, 41 and 05; ticket 10's go; tickets 28, 17 and 20; how the decider picks; when the test on trade day 2023-10-18 is made; the carried ones. Five of them were put to him again this session as one list ("Yes to all five" starts them); not answered.
+- Whether the branches `research-after-<day>`, `research-steps-<day>` and `research-read-<day>` are removed now that the same files are in each trade day's daily files under `afterwards/`.
+- The quarter of `ROOT_dipoles_pinned.xlsx` that is trade day 2023-10-18 was not checked against the daily files (unseen): checked when he opens that trade day.
