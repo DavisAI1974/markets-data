@@ -11108,3 +11108,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the base has no lean there: an artefact, said so). (6) Columns that name the time of day rank high and are clock stand-ins. P14 WAS SENT TO IT BY MESSAGE AT ONCE, the same run, with three things from
   this looking: time-naming columns set aside by name; a constant reading not counted as moving all; the bases to push on are the dipole's side, with the quote-run direction words, with CX03 and
   CX04, each laid against the QUOTE'S own result.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), after the list of where the CL rules' words and code differ: "Let's hold off on writing the old rules as code right now. Let's do more research before we
+  write things." DECIDED BY HIM: NO MORE OF THE OLD RULES IS WRITTEN AS CODE NOW; RESEARCH FIRST. HELD AS: (1) nothing is mended: the places where a CL rule's words and its code differ stay as they are, listed, neither side changed;
+  (2) the engine goes on using the old code: the rules worked from their files (builder 464's P5, the platform `23eb515`) stay as built, proved and unused by any run; no further point on them is sent;
+  (3) no rule, option or strategy is written from today's findings until the research has gone further: the findings stay findings, with their counts and cautions. WHAT GOES ON IS RESEARCH: builder 463's
+  P14 (readings while a trade is open against the quote's own result), the whole-trade-day chain, the pre-birth work after it. PUT TO HIM, one thing: the second run of his "Go both" (what
+  each of the 32 rules says at every tick of the three research trade days) writes no rule; it makes research columns from what is already built; it is left queued unless he says
+  to drop it, and its output is not placed in the daily files until he says.
