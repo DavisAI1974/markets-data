@@ -10564,3 +10564,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   no table, row, count or picture of it is opened by the main session or by any agent until he says. This is also the
   go for ticket 48's tables of 2023-10-03 and 2023-10-17 (stored files only; each kept on its own branch as the first
   is); the table of 2023-10-18 is NOT made. The paper test stays on the same 30 minutes of 2023-10-02.
+- HIS WORD (Greg, 2026-11-30, thirty-fifth session), to the one thing put to him on ticket 05 (the 23 check lines for the second
+  decider's registered falsifiers: the code holds a trial's outcome back from a run that has no challenge of its own
+  on record; reviewer 454 read the lines and has none; run 382 has the challenge and never saw the lines; the main
+  session's lean: name run 382 as the challenger the lines answer and say in each line's text who made it and that
+  reviewer 454 read it; the catch told to him: the graph then shows run 382 as the producer of lines it never saw, and
+  a graph line cannot be taken back): "Write". DECIDED BY HIM: THE LINES ARE WRITTEN INTO THE REAL GRAPH AS THE LEAN SAYS. Scratch
+  copy first, the check files that read what it adds, then the real write, committed at once.
