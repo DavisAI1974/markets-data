@@ -11003,3 +11003,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   116 | 128 | 116; 120 | 127 | 113, 97 | 92 | 77 (nearly even: its lean to the short by seconds, 142 | 121 | 88 and alike, was mostly the tape's speed). READ AS IT STANDS: counted in ticks,
   what stays is THE DIPOLE'S SIDE: against the trade goes with more ticks before the end, with the trade (the line against) goes with fewer; the 20-second line's own side
   adds little once the tape's speed is taken out. Builder 463's program counts length three ways (seconds, tape trades, ticks) from here on.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "And the strategy could be watch tail length. Short trades exhaustion dies or slows around x number of ticks. If we don't see that in our trade,
+  continue holding. Or something like that". LOOKED AT ONCE AS A READING MADE WHILE A TRADE IS OPEN (the main session; a scratch read; every trade; at 50, 100, 200, 400 and 800 ticks after its start, the
+  trades still open, and of them those ended before twice that many ticks / still open then; each direction and trade day its own). (1) THERE IS NO NUMBER OF TICKS AFTER WHICH A TRADE IS
+  SAFE: half the trades end by 211 to 231 ticks; of those open at 50 ticks about five in six reach 100 (ended / still open: ups 135 / 683, 128 / 746, 134 / 642; downs 141 / 713,
+  122 / 756, 100 / 661); of those open at 200 about half reach 400 (230 / 236, 235 / 267, 204 / 242; 237 / 258, 249 / 275, 222 / 239); of those open at 800 about one in four
+  reaches 1,600. (2) WHAT THE LINE SHOWS AT THAT TICK DOES TELL: with the 20-second line WITH the trade at the mark more go on, with it AGAINST more end: at 200 ticks, against 100 / 83,
+  110 / 107, 78 / 76 (ups) and 124 / 91, 115 / 95, 124 / 103 (downs); with 123 / 150, 111 / 157, 114 / 161 and 102 / 165, 122 / 176, 85 / 131. (3) THE LINE AND THE DIPOLE TOGETHER AT THE
+  MARK: THE LINE AGAINST THE TRADE WHILE THE DIPOLE IS WITH IT is where trades end: at 200 ticks 19 / 9, 26 / 12, 18 / 8 (ups) and 31 / 16, 25 / 17, 18 / 9 (downs); at 400 ticks 12 / 2, 10 / 0,
+  16 / 1 and 17 / 5, 13 / 6, 13 / 3. THE LINE WITH THE TRADE WHILE THE DIPOLE IS STILL AGAINST IT is where they go on: at 50 ticks 6 / 88, 11 / 108, 7 / 78 and 9 / 116, 8 / 103, 11 / 102; at 100 ticks 22 / 72,
+  24 / 81, 19 / 62 and 33 / 75, 16 / 84, 29 / 81. The same on the three trade days and both directions. READ AS IT STANDS, his idea in the form the counts support: not "past x
+  ticks, hold", but AT EVERY TICK OF AN OPEN TRADE, HOLD WHILE THE 20-SECOND LINE IS ON THE TRADE'S SIDE AND THE DIPOLE HAS NOT YET COME ROUND; the line back against the trade once the
+  dipole is with it is the sign it is over. THE CAUTION SAID WITH IT: these trades are ended by the program's own rule, which acts on turns of the same line, so part of
+  this is that rule seen from inside. The test that is not circular: the same reading laid against what the QUOTE did next (the columns added to the daily
+  files), which the whole-trade-day chain's tables hold.
