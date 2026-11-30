@@ -11034,3 +11034,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   directions. THE CAUTION SAID WITH IT: the stored program ends a trade by a wait counted in SECONDS (30), so on a slow tape its trades end after fewer ticks by its own rule; the
   reading that is not circular is against what the quote did. OWED AS A BUILDER'S POINT on ticket 48 (not yet sent): the readings made WHILE a trade is open, at tick marks after its
   start (the line's and the dipole's side at the mark, the seconds the ticks took), as kept pieces with checks, laid against the quote's own result as well.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Send it to the builder when he's done. When do we start new session?"; then: "And let's not be satisfied with 7/10. Let's get 10/10 if we can."
+  DECIDED BY HIM: (1) the readings made while a trade is open go to builder 463 when its combining program is handed back, the same run. (2) THE AIM OF THE COMBINING IS NONE LEFT UNEXPLAINED, not
+  seven in ten: piece is joined to piece on what is still unexplained. HELD WITH IT, from his own "refine, do not tune" and the comparison across trade days: enough pieces will put any
+  one trade day right, so a piece is kept only where it leans the same way on the other trade days, and what is still unexplained is listed row by row and said. ANSWERED ON THE NEW
+  SESSION: when the chain of whole-trade-day runs has ended and its results are in git (about 05:00 to 05:10 UTC by the first step's 58 minutes), builder 463 has handed back,
+  and the auditor has made its last pass; the close is prepared meanwhile. The brief of the builder's next point is in git before it is sent
+  (`run-plans/briefs-s36-20261130/run-0463-P14.md`): the readings at tick marks of an open trade, two results beside each (the program's and THE QUOTE'S OWN), the combining carried
+  on to a stated depth with the count put right at each depth on the trade day found and on the other two.
