@@ -11051,3 +11051,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "That goes for all of our findings if applicable. Some may only describe one instance though". HELD: EVERY FINDING, earlier ones included, is kept as a piece that may
   serve several strategies; where it serves is what the counts show, piece by piece. A FINDING THAT DESCRIBES ONLY ONE KIND OF INSTANCE IS KEPT AS THAT, said so, and is not stretched to others; a piece
   that works in one place only is not a failed piece.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "17 CL rules keep their logic in the engine rather than in their rule files, can't we pull that logic out ? We made the engine, it's our decision".
+  ANSWERED: YES. LOOKED AT FIRST (the platform at `a9a3587`): the 15 CX rule files carry their conditions as machine-read keys (`direction`, `confirm_all`, `close_any`), read by `rulebook.py`; the 17 CL
+  rule files carry only a specification in words, and their logic is about 440 lines of code (`paper_platform/claude_rules.py`, 361 lines, one method of about 240 for CL01 to
+  CL15; `unsided_print_rules.py`, 80 lines, CL16 and CL17; one link in `engine.py:199`). DECIDED BY HIM: THE CL RULES' LOGIC IS PULLED OUT OF THE CODE. Sent to builder 464 by message, the same run, its brief in git
+  as sent (`run-plans/briefs-s36-20261130/run-0464-P5.md`): every thing the code tests named as a FACT at the tick; each CL rule file gains machine-read keys saying what arms,
+  fires and closes it (its words kept); a reader works the rule from its file; the old code stays as the reference until the same signals are proved; and one function that
+  says what each of the 32 rules says at every tick, as columns lined up with the daily rows. NOTHING A RULE DOES IS CHANGED. HIS GO IS STILL NEEDED, by his standing hold, for the two runs
+  the builder does not make: the file-driven rules' signals laid over the whole half hour beside the kept journal of run `9c738b13` (the proof they are the same), and the
+  rules' sayings made for the three research trade days.
