@@ -1,0 +1,74 @@
+{
+ "what": "groups found on other trade days counted on this trade day; counts only; no rate, no score, nothing ranked",
+ "trade_day": "20231003",
+ "ticks": 878671,
+ "first_ticks": null,
+ "found_on_trade_days": [
+  "20231017"
+ ],
+ "larger_side_compared_on": "ticks (the side with more ticks on each trade day)",
+ "taking_not_done": "--lay-only: this trade day's own taking and slides are not made",
+ "groups_laid_by_block": {
+  "20231017": 62475
+ },
+ "files": [
+  {
+   "path": "research-daily-laid-from-20231017-on-20231003.csv.gz",
+   "rows": 62475,
+   "bytes": 1081465,
+   "sha256": "9f8809d8704e630bec5d9785dac43acceb54febe84fc10729e103f9d4af8a514",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "calc-research_together-found-on-20231017-20231003-part000.parquet",
+   "rows": 261726,
+   "bytes": 2940288,
+   "sha256": "f7b7eec709a92b290ba56f3bc11d2a1b63d8542160e2ed4289efb91526b525aa",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part000.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231017",
+   "why": "the columns are those trade day 20231017's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  },
+  {
+   "path": "calc-research_together-found-on-20231017-20231003-part001.parquet",
+   "rows": 262144,
+   "bytes": 2219503,
+   "sha256": "93c77ee1a7c7a6a9a4c90e500250caa6605847b7a15d81b2d328b1a80cd73324",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part001.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231017",
+   "why": "the columns are those trade day 20231017's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  },
+  {
+   "path": "calc-research_together-found-on-20231017-20231003-part002.parquet",
+   "rows": 262144,
+   "bytes": 2042705,
+   "sha256": "de085dd431144d37037ac71a2388f60e531c2e8a0c6b53baf47c3e1eafee2cf1",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part002.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231017",
+   "why": "the columns are those trade day 20231017's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  },
+  {
+   "path": "calc-research_together-found-on-20231017-20231003-part003.parquet",
+   "rows": 92657,
+   "bytes": 791585,
+   "sha256": "b24c1780716e9ca7d28be0c51095c21c87fcc45ee8b18be1ef833ddfad39b0c3",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part003.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231017",
+   "why": "the columns are those trade day 20231017's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  }
+ ],
+ "seconds": 122.0,
+ "seconds_reading": 27.9,
+ "peak_memory_mb": 5259.6
+}

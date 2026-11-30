@@ -1,0 +1,579 @@
+{
+ "what": "research on the daily files themselves: many columns together at every tick; PROVISIONAL AND GROSS; counts only",
+ "trade_day": "20231003",
+ "ticks": 878671,
+ "first_ticks": null,
+ "depth_bound": 6,
+ "depth_bound_is": "a bound on the work, not a finding",
+ "slides": 20,
+ "slide_0_is": "the real results; slide k moves the units' results k*units/(slides+1) units along in time order",
+ "daily_files": [
+  "rows-20231003-part000.parquet",
+  "rows-20231003-part001.parquet",
+  "rows-20231003-part002.parquet",
+  "rows-20231003-part003.parquet"
+ ],
+ "tables_lined_up": [
+  "rows",
+  "calc-book_totals",
+  "calc-chain_peaks",
+  "calc-flow_peak",
+  "calc-leg_peaks",
+  "calc-move_steps",
+  "calc-open_stories",
+  "calc-outside_changes",
+  "calc-peak_links",
+  "calc-peak_story",
+  "calc-quote_peaks",
+  "calc-quote_runs",
+  "calc-refills",
+  "calc-research_columns",
+  "calc-resting",
+  "calc-sweeps",
+  "calc-together",
+  "calc-turn_peaks",
+  "dipole-peaks"
+ ],
+ "files_not_lined_up": [
+  {
+   "table": "book-pictures",
+   "part_rows": [
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    721625
+   ],
+   "why": "its row counts [4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 721625] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-chain_peaks-before",
+   "part_rows": [
+    63438
+   ],
+   "why": "its row counts [63438] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-chain_peaks-facts",
+   "part_rows": [
+    10576
+   ],
+   "why": "its row counts [10576] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-chain_peaks-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-leg_peaks-facts",
+   "part_rows": [
+    17478
+   ],
+   "why": "its row counts [17478] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-leg_peaks-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-move_steps-facts",
+   "part_rows": [
+    84596
+   ],
+   "why": "its row counts [84596] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-outside_changes-facts",
+   "part_rows": [
+    76713
+   ],
+   "why": "its row counts [76713] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_links-facts",
+   "part_rows": [
+    21153
+   ],
+   "why": "its row counts [21153] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_links-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_story-facts",
+   "part_rows": [
+    68185
+   ],
+   "why": "its row counts [68185] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_story-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-quote_peaks-facts",
+   "part_rows": [
+    67118
+   ],
+   "why": "its row counts [67118] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-quote_runs-facts",
+   "part_rows": [
+    67118
+   ],
+   "why": "its row counts [67118] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-quote_runs-open-at-the-end",
+   "part_rows": [
+    2
+   ],
+   "why": "its row counts [2] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-refills-facts",
+   "part_rows": [
+    1727
+   ],
+   "why": "its row counts [1727] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-resting-ahead",
+   "part_rows": [
+    3312
+   ],
+   "why": "its row counts [3312] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-resting-facts",
+   "part_rows": [
+    123234
+   ],
+   "why": "its row counts [123234] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-sweeps-facts",
+   "part_rows": [
+    41789
+   ],
+   "why": "its row counts [41789] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-sweeps-open-at-the-end",
+   "part_rows": [
+    0
+   ],
+   "why": "its row counts [0] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-together-facts",
+   "part_rows": [
+    37470
+   ],
+   "why": "its row counts [37470] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-together-open-at-the-end",
+   "part_rows": [
+    0
+   ],
+   "why": "its row counts [0] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-turn_peaks-facts",
+   "part_rows": [
+    93044
+   ],
+   "why": "its row counts [93044] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-turn_peaks-open-at-the-end",
+   "part_rows": [
+    0
+   ],
+   "why": "its row counts [0] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-humps-20231003.parquet",
+   "part_rows": [
+    4579
+   ],
+   "why": "one file of 4579 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-lean-60s-20231003.parquet",
+   "part_rows": [
+    78446
+   ],
+   "why": "one file of 78446 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-line-20s-20231003.parquet",
+   "part_rows": [
+    78454
+   ],
+   "why": "one file of 78454 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-program-trades-20231003.parquet",
+   "part_rows": [
+    1895
+   ],
+   "why": "one file of 1895 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-tape-trades-20231003.parquet",
+   "part_rows": [
+    41410
+   ],
+   "why": "one file of 41410 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-turns-20231003.parquet",
+   "part_rows": [
+    4446
+   ],
+   "why": "one file of 4446 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "desktop/peak-lives-20231003.parquet",
+   "part_rows": [
+    23261
+   ],
+   "why": "one file of 23261 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "dipole-peaks-facts-20231003.parquet",
+   "part_rows": [
+    12243
+   ],
+   "why": "one file of 12243 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "info-measure/info-measure-20231003.parquet",
+   "part_rows": [
+    78454
+   ],
+   "why": "one file of 78454 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "leg-renders/leg-renders-index-20231003.parquet",
+   "part_rows": [
+    6907
+   ],
+   "why": "one file of 6907 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "renders/dipoles-pinned-20231003.parquet",
+   "part_rows": [
+    833
+   ],
+   "why": "one file of 833 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "research-threads/research-humps-20231003.parquet",
+   "part_rows": [
+    4579
+   ],
+   "why": "one file of 4579 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "research-threads/research-moves-20231003.parquet",
+   "part_rows": [
+    36454
+   ],
+   "why": "one file of 36454 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "research-trace/research-trace-first-steps-20231003.parquet",
+   "part_rows": [
+    144
+   ],
+   "why": "one file of 144 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "trade-renders/trade-renders-index-20231003.parquet",
+   "part_rows": [
+    1895
+   ],
+   "why": "one file of 1895 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "vendor-restatements-20231003.parquet",
+   "part_rows": [
+    1474
+   ],
+   "why": "one file of 1474 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  }
+ ],
+ "columns_of_the_daily_files_and_tables": 840,
+ "readings": 1636,
+ "readings_laid": 1005,
+ "named_groups": {
+  "best_bid run": {
+   "no run in progress at the tick": 14,
+   "no result inside the table": 72
+  },
+  "best_bid whole": {
+   "no result inside the table": 72
+  },
+  "best_ask run": {
+   "no run in progress at the tick": 11,
+   "no result inside the table": 3
+  },
+  "best_ask whole": {
+   "no result inside the table": 3
+  }
+ },
+ "research_together_note": "which columns are taken together was found from this trade day's own results; the values in the calc-research_together files are known at the tick; whether the finding holds is read on another trade day (--lay-groups), not on this one",
+ "cells": [
+  {
+   "cell": "best_bid | the run in progress | down",
+   "ticks": 481220,
+   "units": 9411,
+   "runs": 7390,
+   "columns_taken_from": 712,
+   "columns_constant_in_the_cell": 292,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_bid | the run in progress | up",
+   "ticks": 397365,
+   "units": 9418,
+   "runs": 7389,
+   "columns_taken_from": 669,
+   "columns_constant_in_the_cell": 335,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_bid | the quote whole",
+   "ticks": 878599,
+   "units": 18830,
+   "runs": 18830,
+   "columns_taken_from": 982,
+   "columns_constant_in_the_cell": 22,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_ask | the run in progress | down",
+   "ticks": 393848,
+   "units": 9263,
+   "runs": 7383,
+   "columns_taken_from": 706,
+   "columns_constant_in_the_cell": 298,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_ask | the run in progress | up",
+   "ticks": 484809,
+   "units": 9479,
+   "runs": 7383,
+   "columns_taken_from": 677,
+   "columns_constant_in_the_cell": 327,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_ask | the quote whole",
+   "ticks": 878668,
+   "units": 18743,
+   "runs": 18743,
+   "columns_taken_from": 982,
+   "columns_constant_in_the_cell": 22,
+   "columns_that_name_the_tick_not_taken": 1
+  }
+ ],
+ "files": [
+  {
+   "path": "research-daily-dispositions-20231003.csv",
+   "rows": 1636,
+   "bytes": 223765,
+   "sha256": "8d85cd298d5b2384c1e12a3fe80bd2aadbe790076fccf98b6f14339b70ccfd75",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "research-daily-one-column-20231003.csv.gz",
+   "rows": 2279318,
+   "bytes": 55535998,
+   "sha256": "00dc7c754579dc0ec67017a22e1884c3357f1cbe4968dd6007a650a4f0fed442",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "research-daily-together-20231003.csv.gz",
+   "rows": 59398,
+   "bytes": 903113,
+   "sha256": "de9a7a5b84f47410c97df52fff193c942b47521d6de85b256cc04f072e755a00",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "research-daily-cell-dispositions-20231003.csv.gz",
+   "rows": 5088,
+   "bytes": 29956,
+   "sha256": "0c0e205cb1aa8455ff3febbffd504906cfb0323ee59f69d4a190159af1f12033",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "research-daily-laid-from-20231002-on-20231003.csv.gz",
+   "rows": 60925,
+   "bytes": 1033036,
+   "sha256": "36080e74087ca1a4fa1cb46e8c3a50ba42aa7b3fe9af7c4cc1b37f43fe2dcd0e",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part000.parquet",
+   "rows": 261726,
+   "bytes": 2762001,
+   "sha256": "512ddbb06e3a42f9c63e42795ba3a5219fb7bdac437cb7f124b39d7544954238",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part000.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part000.parquet",
+   "rows": 261726,
+   "bytes": 556126,
+   "sha256": "513dcbe456499b83a55ba8a73a24775e63389629b55757e252f706b5c28ad517",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part000.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part001.parquet",
+   "rows": 262144,
+   "bytes": 2082122,
+   "sha256": "28aeed8c9594d3ba460e9cf8525b0adcd712b2b9a199a62136c67596878924c5",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part001.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part001.parquet",
+   "rows": 262144,
+   "bytes": 552304,
+   "sha256": "5dcd87b158713a9dc46f9d2ce1d187b4c208982f2ff052762d872e89b262149e",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part001.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part002.parquet",
+   "rows": 262144,
+   "bytes": 1916650,
+   "sha256": "3b7b5150079b0e0b54404177faa07bbb0e5b74274a575e50423e492d85830054",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part002.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part002.parquet",
+   "rows": 262144,
+   "bytes": 549613,
+   "sha256": "affed67e933150204d0c1a6ef76e8a973dd4fbc442f06da489fbd53b6b79ac56",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part002.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part003.parquet",
+   "rows": 92657,
+   "bytes": 752518,
+   "sha256": "f3859becb5ddd3b528058e177eafc1751d6056e8ea23cbfeed43bf5144c7ae1c",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part003.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part003.parquet",
+   "rows": 92657,
+   "bytes": 283012,
+   "sha256": "8e44269bc674b67c199f82aade5a4c9d79cc6f2116b3e3c9706aaadc141d9909",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part003.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  },
+  {
+   "path": "calc-research_together-found-on-20231002-20231003-part000.parquet",
+   "rows": 261726,
+   "bytes": 2832408,
+   "sha256": "4cc74b5c9afa90a00c0a1a37e45f1ff60ce81448fa1462556dd374d50f30071d",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part000.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231002",
+   "why": "the columns are those trade day 20231002's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  },
+  {
+   "path": "calc-research_together-found-on-20231002-20231003-part001.parquet",
+   "rows": 262144,
+   "bytes": 2135030,
+   "sha256": "697c81177bea19addc382a7da68124de74f615fc595c8220566f97345a7b5a36",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part001.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231002",
+   "why": "the columns are those trade day 20231002's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  },
+  {
+   "path": "calc-research_together-found-on-20231002-20231003-part002.parquet",
+   "rows": 262144,
+   "bytes": 1962906,
+   "sha256": "03b693dc23f1c1b89603da9c6e33d303141148dfcd9700260fa375dd87fd3ff6",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part002.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231002",
+   "why": "the columns are those trade day 20231002's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  },
+  {
+   "path": "calc-research_together-found-on-20231002-20231003-part003.parquet",
+   "rows": 92657,
+   "bytes": 766398,
+   "sha256": "fa469bd89f9e9334e56b91243a3f40e6e89612b982bae5d5f34e98f42eb60485",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part003.parquet",
+   "to_be_placed": "beside the rows, in the daily files",
+   "found_on_trade_day": "20231002",
+   "why": "the columns are those trade day 20231002's own taking chose; nothing of this trade day's results enters it",
+   "columns_not_on_this_trade_day": {}
+  }
+ ],
+ "seconds": {
+  "read": 26.3,
+  "one_column_done_at": 170.0,
+  "together_done_at": 3447.4,
+  "all": 3611.4
+ },
+ "peak_memory_mb": 5487.0
+}
