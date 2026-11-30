@@ -11017,3 +11017,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
   dipole is with it is the sign it is over. THE CAUTION SAID WITH IT: these trades are ended by the program's own rule, which acts on turns of the same line, so part of
   this is that rule seen from inside. The test that is not circular: the same reading laid against what the QUOTE did next (the columns added to the daily
   files), which the whole-trade-day chain's tables hold.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "I'm glad you made 3rd trade duration category". HELD: THE MIDDLE GROUP STAYS IN EVERY TABLE BY LENGTH (shortest, middle, longest; three equal groups by
+  place, no line drawn by a figure), beside the extremes used for the pictures. It has already shown things the two ends alone would hide (the middle third of early
+  movement leans to the short while the calm third is even; "line with, dipole against" leans to the middle and long).
