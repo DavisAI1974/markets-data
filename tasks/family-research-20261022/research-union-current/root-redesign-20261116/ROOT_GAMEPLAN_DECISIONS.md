@@ -10465,3 +10465,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   reviewer 454 (the one read of builder 450's diff; 30, 400,000, 45); reviewer 456 (the one read of the plan written
   again as options; 30, 400,000, 45); auditors 457 (450, 454; 20, 300,000, 30), 458 (451; 16, 200,000, 20), 459 (452,
   453, 461, 455; 24, 350,000, 35), 460 (456; 16, 200,000, 20). The token limits of the twelve plans add to 5,800,000.
+- THE FOUR AGENT TYPES WERE REFUSED BY NAME IN THE FIRST TURN (the trap held again; one try of the scout type, no general agent
+  started in a role's place). HIS NEXT WORDS (Greg, 2026-11-30, thirty-fifth session): "Just read the overall description".
+  TAKEN AS, his to correct: of the agent build plan, the overall description is what he wants read and said back (what
+  it is for and what it gives us), not its stages and build steps. SAID BACK TO HIM in plain words; nothing of the
+  plan's steps is reopened. At that message the four types loaded and THE SIX RUNS WENT OUT SIDE BY SIDE, as told to him
+  with their limits before they started: scouts 453 and 461 (reading scouts one and two of at most four), builders
+  450, 451 and 452, reviewer 455.
