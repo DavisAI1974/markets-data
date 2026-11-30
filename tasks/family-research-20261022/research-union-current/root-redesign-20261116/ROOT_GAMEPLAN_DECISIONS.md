@@ -11123,3 +11123,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   the research says first which are pieces, which are full answers, and which stand alone. THE SECOND RUN OF "Go both" (what each of the 32 says at every tick) IS KEPT, on these words: it is how the 32 become pieces
   the research can lay. Its output is research material and is kept where the test's feed does not hand it to a decider (`afterwards/rules-say/` of each daily branch, with a line saying its values are
   known at the tick and why it sits there) until he says how the 32 are used.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Hold off on any more runs until research is done and we complete more of our build. Are we still building while research is going other than research related
+  stuff?" DECIDED BY HIM: NO MORE RUNS until the research is done and more of the build is complete. DONE AT ONCE: the queued second run of "Go both" (what each of the 32 rules says at every tick of the three
+  research trade days) was CANCELLED BEFORE IT STARTED (04:14 UTC); his go for it is spent and is asked again when the time comes. HELD AS: no run of the rules over a trade day or the stretch, no run with
+  deciders, no paper run, no test on 2023-10-18. NOT TAKEN AS stopping the research itself: the whole-trade-day chain already under way (research on stored files, step 3 of 5) and builder 463's research
+  program go on unless he says stop. ANSWERED TO HIS QUESTION, PLAINLY: NO. Outside the research and ticket 50 nothing is being built at this moment; this session's runs were builder 463 (research), builder 464 (ticket 50),
+  reviewer 465 and auditor 466. FROM THE KEPT REPORT OF SCOUT 443 (what each unmarked ticket waits on): CAN BE BUILT WITH NO WORD OF HIS AND NO RUN: ticket 20's builder point on the graph-built context
+  (`tools/kgraph/context.py`); ticket 40's hash-fault point (named next, then set aside); ticket 44's stage 6 builder point and the manifest check; ticket 45's reading of the later tickets;
+  ticket 47's locating and planning (his "47 last"). WAIT ON ONE DECISION OF HIS EACH, NO RUN NEEDED TO BUILD: 29 (who makes the gold set), 36 (the trigger from Frankie's own state), 42 (the gate for a paced
+  or live run: his decision to build it). WAIT ON A RUN OR A HOLD, so on his words of today they wait: 10, 22, 23, 24, 28, 33, 34, 35; 17 cannot be done while AWS is off limits. THE MAIN SESSION'S CALL (he left
+  the time of the new session to it): the two build groups that need no word (tickets 20 and 40; tickets 44 and 45) start as the FIRST ACT of the next session, side by side with the research, their
+  plans and briefs written there; they are not started in this session's last hour, where a run would be cut off before its reviewer and auditor.
