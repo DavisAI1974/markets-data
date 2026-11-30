@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 4
+## Hand-back 1 of 5
 
 P6 is pushed with its checks clean. Tool calls: Bash 9, Read 4, plus this hand-back. No model called, nothing written into markets-data or the real graph; checks used scratch clones at named commits.
 
@@ -51,7 +51,7 @@ python3 -m tools.kgraph.consolidate apply --read run:00NN --run run:00MM --cut b
 python3 -m tools.kgraph.consolidate status    (the read is finished when it shows "through the step")
 ```
 
-## Hand-back 2 of 4
+## Hand-back 2 of 5
 
 T1 to T8 are pushed to ccr-e06e2ba0-esr681 and their checks are clean. Both working copies, b484b and the old b484, are removed. The branch tip is 69d3a5d. No model was called and nothing was written into markets-data or the real graph.
 
@@ -118,7 +118,7 @@ python3 -m tools.kgraph.consolidate status
 
 **Tool calls in this stretch:** Bash 38, Read 8, Edit 0, Write 0, Grep 0, Glob 0, SubagentHandback 1.
 
-## Hand-back 3 of 4
+## Hand-back 3 of 5
 
 T9 is pushed to ccr-e06e2ba0-esr681 with its checks clean, and the working copy is removed. No model was called and nothing was written into markets-data or the real graph.
 
@@ -145,7 +145,7 @@ T9 is pushed to ccr-e06e2ba0-esr681 with its checks clean, and the working copy 
 
 **Tool calls for this message:** Bash 8, SubagentHandback 1. The earlier stretch's counts stand as in my last hand-back.
 
-## Hand-back 4 of 4
+## Hand-back 4 of 5
 
 C1 is pushed to ccr-e06e2ba0-esr681 and its checks are clean. The C1 commit is cb25c2c, and the pushed tip is the merge 9ce8713. The working copy is removed. No model was called, and nothing was written into markets-data or the real graph.
 
@@ -194,3 +194,40 @@ python3 -m tools.kgraph.consolidate_driver apply-all --dir <dir> --reads graph/r
 Before `apply-all`, runs 504 to 513 must be recorded as AgentRuns in the graph. `apply-all` applies under `run:NNNN` and reports "is not an AgentRun of the graph" per part otherwise. Do not run `consolidate apply --pairs` for any of these reads once parts are answered.
 
 **Tool calls for this message:** Bash 15, Read 2, Write 2, SubagentHandback 1.
+
+## Hand-back 5 of 5
+
+C2 is pushed to ccr-e06e2ba0-esr681 and its checks are clean. The commit is 34bade5, and the tip is the same commit, since no merge was needed. The working copy is removed. No model was called and nothing was written into markets-data or the real graph.
+
+**Failing check first.** I ran the five new C2 checks before the fix, and all 5 failed. Runs 506 and 509 were taken for their first object per message only. After the fix, test_consolidate_driver passes (12) and test_manual_reading_steps passes (7).
+
+**What `take-all` does now (consolidate_driver.py)**
+- **Reading a message.** It walks the text with a JSON decoder, object by object, never splitting on blank lines. Each object with a "part" key is taken for its part, with the same test as before (every pair in that part of the stored cut).
+- **Output line.** The line of a part taken this way says "one of N objects in one message", and the result carries `objects_in_message`.
+- **Cut-off message.** A message cut off at the limit loses only the object it was cut in. The whole objects before it are taken, and the cut one is refused for its part.
+- **Still refused, with the words:**
+  - An object with no key in a message of several is refused as an extra line with the part shown as "?". A keyless single-object message is still tied by order, when the counts match.
+  - The same part twice with different pairs is refused, naming both places ("message M object J of N"). With identical pairs it is taken once, and the repeat is counted.
+  - Text between objects that is not white space or a code fence refuses the objects around it. Text before the first or after the last object is still allowed.
+  - A part keyed that is not dealt to the reader, and a wrong-part pair, stay refused.
+- **Behaviour change.** A part answered twice in two separate messages used to take the newest. It now refuses when the pairs differ, as you asked.
+
+**Check on the real transcripts (markets-data ae3f75e8)**
+- The real reader files and cuts of cons3-deal are copied to scratch, with only the cut path rewritten to the scratch copy.
+- The check's own decoder walk finds exactly the five whole objects for each of runs 506 and 509 (parts 1 to 5). All ten parts are taken, each file equal to `{"pairs": that object's pairs}`.
+- In the separated `# change:` section, run 506's real last message (parts 4 and 5) is rewritten, with parts 1 to 3 still taken each time:
+  - with no key on part 5's object;
+  - with part 5 renamed 4, so part 4 is answered twice with different pairs, and with part 4 repeated exactly;
+  - with words inserted between the objects, and with each object in its own code fence;
+  - cut in the middle of part 5's object, so part 4 is taken and part 5 is refused as cut off.
+
+**The reader brief and manual**
+- CONSOLIDATION_READER_BRIEF.md now says one object a part, each with its "part" key, and never split a part over two messages. It also says several objects in one reply are taken, with only white space or a fence between them, and a cut-off message loses only the object it was cut in.
+- The manual section says the same.
+- The earlier brief check that looked for the words "SAME reply" now looks for "ONE reply". I changed the check to follow the new brief text.
+
+**What to do with the 16 parts that were refused (runs 506 to 510)**
+
+Run take-all again on the same transcripts into `graph/reads`. The 28 parts already taken report "not overwriting" and are left alone. The other 16 should now be taken. I did not run this against the kept transcripts of runs 504 to 513.
+
+**Tool calls for this message:** Bash 12, Edit 0, Write 0, Read 0, SubagentHandback 1.

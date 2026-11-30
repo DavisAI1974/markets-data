@@ -1,0 +1,44 @@
+{
+ "pairs": [
+  {
+   "new": "claim:340f512f482c",
+   "old": "claim:b141cc035721",
+   "why": "The later auditor_called check reads runs=456 with not_audited=0, so this earlier count of runs=431 is no longer the present state."
+  },
+  {
+   "new": "claim:340f512f482c",
+   "old": "claim:630dd1ce1cab",
+   "why": "The later auditor_called check reads runs=456 with not_audited=0, so this earlier count of runs=395 is no longer the present state."
+  },
+  {
+   "new": "claim:616b53469178",
+   "old": "claim:630dd1ce1cab",
+   "why": "The later auditor_called counts read runs=456 with not_audited=0, so this earlier count of runs=395 is no longer the present state."
+  },
+  {
+   "new": "claim:616b53469178",
+   "old": "claim:e2eead224d21",
+   "why": "The later auditor_called counts read runs=456 with not_audited=0, so this earlier count of runs=357 is no longer the present state."
+  },
+  {
+   "new": "claim:38b6240314f0",
+   "old": "claim:34f3f0631be0",
+   "why": "The first whole-trade-day run is now in on 2023-10-02, where this earlier claim said it was going on."
+  },
+  {
+   "new": "claim:65a1bb6211ad",
+   "old": "claim:cb7e98b80402",
+   "why": "The fire counts show CX09 with 4 and CX10 with 7, so the earlier claim that they never opened no longer stands."
+  },
+  {
+   "new": "claim:65a1bb6211ad",
+   "old": "claim:6b4a203e8342",
+   "why": "The fire counts show CX02, CX05, CX06 and CX09 opened, where this earlier claim said thirteen rules did not open at all in the half hour."
+  },
+  {
+   "new": "claim:6cd2266cb51b",
+   "old": "claim:6b2987f418dc",
+   "why": "The daily branch root-rows-20231017 is now at 1a578c8, where this earlier claim gave its head as 733442a."
+  }
+ ]
+}
