@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Performance auditor run 486
 
@@ -233,3 +233,225 @@ Scout, haiku-5-5. Ticket 50. Its two starts are audited as one run, each at its 
 
 ## My own tool calls
 Read 3, Bash 9, and this hand-back, 12 of 30 calls plus the hand-back. Nothing written outside my scratchpad (one jq filter, /tmp/claude-0/-home-user/ed640c13-b3ad-59a9-91ce-31bce18cbcdc/scratchpad/a.jq).
+
+## Hand-back 2 of 2
+
+## Run 486, added sections (second part of the run, sent on by message)
+
+Everything below is the agent's own report, word for word, and is added to the sections already handed back (runs 483, 484 first start, 485, 487, 488), which stand.
+
+Sources and method:
+- P is /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123.
+- Figures come from `zcat P/transcripts/<file> | jq -s`, from P/run-plans/run-NNNN.json, from the newest line of each run in P/agent-runs.jsonl and P/later-starts.jsonl, and from `git log` on Markets and markets-data.
+- Replies are counted once per message.id. "Calls" excludes SubagentHandback.
+- A "claim" in a JSON message is counted by occurrences of `"line_start"`.
+- Nothing was run except read-only commands.
+- "Share" is cache-read over fresh plus cache-write plus cache-read.
+
+Trade day 2023-10-18 and dispatch, runs 489, 493 to 503 and the second start of 484:
+- No tool input in any of these 13 transcripts names 20231018 or 2023-10-18 as a path or command.
+- The one text hit is builder 489's own hand-back sentence "Trade day 2023-10-18 was not opened. No engine, stretch or decider was run by me beyond that existing fixture."
+- No command is a `gh`, workflow-dispatch, curl, RunPod or model call.
+- A text match for "anthropic" in builders 489 and 484 is the noreply@anthropic.com line of their commit messages. A match for "gh" in other commands is heredoc text, not a command.
+- Scouts 493 to 503 ran no Bash.
+
+## Run 493 to 503: the eleven reading scouts (ticket 28, decisions file lines 6153 to 10400, 31 pieces)
+
+All eleven are haiku-5-5. Each plan has the same limits: 12 model calls, 12 tool calls, 500,000 tokens, 2,400 s, 0 sub-agents, 1 worker, 0 retries, 0 graph writes.
+- The plans were in git at ee692055, 08:53:07. The first timestamp of each is 08:53:25.8 to 08:53:26.1, about 19 s later.
+- Every line matches its transcript on replies, calls, hand-backs and wall clock (checked for all eleven).
+- Every limit is inside its figure in every run. Tool calls were 4 to 7, replies 3 to 7.
+- No sub-agent, no retry and no graph write is shown in any.
+- Every transcript holds one SubagentHandback call and all calls were Read.
+
+| Run | Replies | Calls | Harness tokens | Output | Cache-write | Cache-read | Share | Cache-read per reply | Wall clock | Largest result (Read, characters) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 493 | 5 | 5 | 132,177 | 76,728 | 117,325 | 196,454 | 62.6% | 39,291 | 255 s | 19,592 |
+| 494 | 7 | 7 | 219,170 | 159,905 | 163,985 | 364,653 | 69.0% | 52,093 | 538 s | 19,692 |
+| 495 | 5 | 5 | 125,314 | 71,027 | 100,937 | 172,681 | 63.1% | 34,536 | 245 s | 19,828 |
+| 496 | 6 | 5 | 179,519 | 124,518 | 178,766 | 326,801 | 64.6% | 54,467 | 418 s | 19,525 |
+| 497 | 6 | 6 | 198,464 | 135,574 | 177,090 | 326,191 | 64.8% | 54,365 | 460 s | 19,774 |
+| 498 | 5 | 5 | 213,572 | 157,878 | 157,404 | 202,216 | 56.2% | 40,443 | 529 s | 19,663 |
+| 499 | 7 | 6 | 241,595 | 185,589 | 241,264 | 483,075 | 66.7% | 69,011 | 619 s | 19,873 |
+| 500 | 5 | 5 | 147,171 | 92,052 | 102,931 | 182,498 | 63.9% | 36,500 | 306 s | 19,841 |
+| 501 | 5 | 5 | 173,915 | 120,389 | 143,053 | 193,567 | 57.5% | 38,713 | 414 s | 19,716 |
+| 502 | 4 | 4 | 109,683 | 62,874 | 79,466 | 98,261 | 55.3% | 24,565 | 221 s | 18,988 |
+| 503 | 3 | 4 | 134,262 | 88,441 | 46,152 | 58,847 | 56.0% | 19,616 | 305 s | 18,713 |
+
+The transcript's fresh tokens are 10, 14, 10, 14, 12, 10, 16, 10, 10, 8 and 6, in the order above.
+
+Against runs 478 to 482 (whole runs, from AUDIT_RUN_477.md, output / cache-write / cache-read):
+
+| Scout | Output | Cache-write | Cache-read | Wall clock | Messages and hand-backs |
+|---|---|---|---|---|---|
+| 478 | 188,083 | 325,532 | 511,926 | 2,037 s | 8 replies, 3 hand-backs |
+| 479 | 179,934 | 288,367 | 434,259 | 2,049 s | 7 replies, 3 hand-backs |
+| 480 | 190,746 | 332,982 | 334,086 | 2,051 s | 6 replies, 3 hand-backs |
+| 481 | 156,073 | 288,801 | 342,826 | 1,962 s | 6 replies, 3 hand-backs |
+| 482 | 179,098 | 398,970 | 474,292 | 1,962 s | 7 replies, 4 hand-backs |
+
+- Each of 493 to 503 answered every piece in one run with no wait for a message. Their wall clock is 221 to 619 s, against 1,962 to 2,051 s for 478 to 482, which took a message and a hand-back a piece and waited about 23 minutes between.
+- Each of the five earlier scouts gave 4 or more pieces' worth of output; the new ones gave 2 or 3 pieces each. So the figures are not per piece and I do not divide them. They are given as measured.
+
+JSON messages and claims, from the transcripts:
+- Each of 493 to 502 has one visible text message per piece. 503 has two pieces in one message.
+- Pieces and claims in the JSON (messages of text length in characters in brackets):
+  - 493: 3 pieces, 138, 82 and 90 claims (45,821; 29,344; 33,853).
+  - 494: 3 pieces, 124, 107 and 147 claims (41,907; 36,871; 49,694).
+  - 495: 3 pieces, 59, 68 and 77 claims (20,535; 24,405; 28,325).
+  - 496: 3 pieces, 99, 104 and 117 claims (34,205; 37,666; 41,362).
+  - 497: 3 pieces, 141, 128 and 146 claims (46,711; 43,662; 49,030), and a fourth text of 57 characters with no claim.
+  - 498: 3 pieces, 149, 154 and 149 claims (48,961; 53,443; 52,157).
+  - 499: 3 pieces, 152, 156 and 158 claims (54,860; 57,825; 57,998).
+  - 500: 3 pieces, 111, 73 and 128 claims (37,377; 27,051; 44,656).
+  - 501: 3 pieces, 137, 144 and 95 claims (46,544; 51,083; 34,251).
+  - 502: 2 pieces, 71 and 88 claims (23,595; 30,420).
+  - 503: 2 pieces in one message, 187 claims (71,908 characters).
+- The claims per run are 310, 378, 204, 320, 415, 452, 466, 312, 376, 159 and 187.
+- These sum to 3,579, the same as the main session's take (3,579 claims in the JSON). The take's 3,363 loaded and 216 thrown out are not re-checked here.
+- The 31 pieces are 3 each for 493 to 501, 2 for 502 and 2 for 503. That is 27 + 2 + 2 = 31, as the take's count.
+
+Replies that composed in thinking and wrote no JSON in the same reply (output tokens of the reply whose only blocks are thinking and a Read):
+- Run 494: reply 3, 27,680 output tokens, and reply 4, 11,246 output tokens, 38,926 together. Neither wrote any text. Reply 5 (23,302 output) then wrote the first piece's JSON of 41,907 characters. The first piece's file was read three times (the same file, L6298-L6442).
+- Run 499: reply 3, 45,615 output tokens, thinking then a Read of a pieces file, no text. Reply 4 (22,272 output) then wrote the first piece's JSON of 54,860 characters. That is 24.6% of the run's 185,589 output tokens. The pieces file is `ROOT_GAMEPLAN_DECISIONS.a5a99f-L7016-7154.txt.pieces.json`, which its own hand-back says was outside the brief's list.
+- Run 497: reply 4, 21,181 output tokens, which wrote only a 57-character text and then a Read. Its piece's JSON came in reply 5 (41,177 output). Its third piece was also read twice (the same file, L9763-L9903).
+- No such reply in 493, 495, 496, 498, 500, 501, 502 or 503.
+
+Run 496 handed back twice:
+- Its last JSON text (reply 5, 40,909 output, 41,362 characters) had no tool call.
+- At 09:00:18.771 the harness sent "[handback-send-enforce] Your report has not been delivered. Call SubagentHandback ... now".
+- The reply at 09:00:23 (749 output) is its one SubagentHandback call, as its line states (1 hand-back).
+- That hand-back says "My earlier hand-back gave claim counts (69, 91, 96) and a tool count (6 Reads) that I did not verify".
+- The transcript has no text block with those counts. Its JSON messages hold 99, 104 and 117 claims, and it made 5 Reads. So the "earlier hand-back" is not among the kept blocks, and what it stated is not seen here.
+
+Statements against transcripts (where a hand-back's count was seen):
+- 493 states 58, about 80 and about 105 claims (243); the transcript has 310. It lists "six" Reads; it made 5.
+- 494 states 89, 99 and 124 claims (312); the transcript has 378.
+- 497 states 143, 111 and 113 (367); the transcript has 415. It states Read x6, which matches.
+- 499 states 152, 156 and "about 150" (458); the transcript has 466. It states Read x6, which matches.
+- All of these are in the scouts' own words ("my tally"); the main session's take has the true counts.
+
+Spend by run:
+- Output tokens are 70.4% to 85.4% of the transcript's total output-plus-input-side figure... not computed. The measured fact: output tokens (62,874 to 185,589) are on the JSON messages; the thinking blocks in the same replies carry no separate count.
+- The largest tool results (Reads) are 18,713 to 19,873 characters, the piece briefs.
+- Spent to no use, by measured figure: 494's 38,926 and 499's 45,615 output tokens in replies with no text, and 497's 21,181 in a reply that wrote 57 characters. In each the piece's JSON was then written in a following reply. The reread files are 494's piece file ×3 and 497's ×2.
+- What would have saved it: the only measured fact is that those replies hold no text block. I did not measure whether the JSON that followed used what was composed in thinking.
+
+## Run 489
+
+Builder, sonnet-5-5. Ticket 50. Its report is P/builder-20261124/BUILDER_RUN_489_TICKET_50_EVERY_RESEARCH_PIECE_AN_ENTRY_OF_THE_OPTIONS_REGISTER.md, which I did not read. I read the hand-back in the transcript.
+
+**(1) Limits of run-0489.json:**
+
+| Limit | Plan | Reached |
+|---|---|---|
+| model calls | 130 | 50 |
+| tool calls | 130 | 58 (Bash 48, Read 9, Write 1) |
+| tokens | 1,300,000 | harness 262,994 |
+| wall clock | 10,800 s | 963 s (08:51:56 to 09:07:58) |
+| sub-agents | 0 | 0 |
+| workers | 1 | 1 |
+| retries | 0 | 0 |
+| graph writes | 0 | none shown |
+
+- The transcript's tokens are fresh 102, cache-write 253,700, cache-read 8,919,692 and output 89,094.
+- The plan was in git at c2e37ba9, 08:40:54, before the first timestamp.
+
+**(2) Line against transcript and statements:**
+- The line matches the transcript: 50 replies, 58 calls, 1 hand-back, 962,615 ms.
+- Its hand-back states "Bash 33, Read 12, Write 1, ... about 46 in all, counted by hand ... (limit 130)". The transcript has Bash 48, Read 9, Write 1 (58). The stated total is 12 short.
+- Commits as git shows them: 1838d8b (09:05:46) and 6fc6e95 (09:06:57), both "ticket 50 run 489". Each commit was in a call that also ran pytest. The transcript has 2 commit calls and 4 push calls.
+- Pushes went to ccr-e06e2ba0-esr681 only.
+- The one Write is tools/decider/closing_pieces.py under /home/user/wt/b489.
+
+**What it ran, and how long each took** (the time is the transcript's result time less the call's time, or the `time` figure in the result):
+
+| Call | What | Time |
+|---|---|---|
+| 2 | `git worktree add` for b489, `git fetch` | about 35 s |
+| 3 to 24 | reads: sed, grep, `ls`, small `python3 -I` readers over stored parquet in /home/user/out/rows/20231002 and the platform's rules, `pgrep`; call 24 read an existing /home/user/out/paper-run-ea4c1d2e/events.jsonl, written by someone else | each 0 to 2 s |
+| 25 | probe1.py (scratchpad): copied the fixture's rows from the planes repo with `git show` into /home/user/tmp-pytest/b489probe (4.2 s), then `feed_rows.end_of_first` and `walk` over the fixture, 50 ticks, printed the last tick's quote-run columns | 25 s (24.2 s inside) |
+| 32 | pytest `-k "p8 or p9_each or p11"` on tests/agent_program/test_closing_options.py | 21.8 s |
+| 37 | pytest `-k "p11"` with PLATFORM_DIR=/home/user/wt/paper-trading-platform, "1 passed, 22 deselected in 41.47 s" | 42.0 s |
+| 38 | pytest `-k "not p7 and not p8 and not p9 and not p10 and not p11 and not p12"`, "11 passed, 12 deselected in 63.35 s (0:01:03)" | 63.9 s |
+| 45 | pytest `-k "p7 or p10 or p12 or p9_the_32"`, then commit and push | 32 s for the call |
+| 33 to 35, 43 | python edits and small runs | 4 to 29 s |
+
+- So the old check file ran 63.35 s (63.9 s by `time`), over the 60-second light line by 3.4 s, as its hand-back says ("63 s ... over by 3 s"). Both 42 s and 21.8 s are inside it.
+- That figure was taken while other python3 processes were on the machine. The `pgrep` output in call 37 shows three: a pytest of test_read_driver, `drive.py` over /home/user/tmp491 and `tools.decider.research_sheet 20231002`. They are other agents' or the main session's, not run by 489.
+- `PLATFORM_DIR=/home/user/wt/paper-trading-platform` was set in calls 37, 38 and 45 only, as an environment variable for the pytest. The path is its own worktree link, not the checkout.
+- Beyond the check file's own 50-row fixture, no command in the transcript ran an engine, a stretch or a decider. Its probe1.py walked the same fixture, 50 ticks, copied from git; it did not run the platform. The fixture's own run program is the existing 50-row one, as the hand-back states.
+- It did not run a whole trade day.
+
+**(3) Spend:**
+- Cache-read share 97.2%, 178,394 per reply.
+- 1.16 calls per reply.
+- The largest result was 23,919 characters, a Read.
+- Spent to no use: nothing found by a measured figure beyond the 63.9 s check over the light line by 3.4 s, while three other processes were running.
+
+## Run 484, second start (agent aeeffa8dcb52e2e08), the kept file whole
+
+The kept file is run-0484.later-start-aeeffa8dcb52e2e08.jsonl.gz, 355,921 bytes compressed, with an earlier part beside it (.part1, the first 12 replies, which I audited before). The newest line in later-starts.jsonl (1,193,091 bytes uncompressed, 214 lines) matches the file whole.
+
+The file ends at 09:06:10.611 with the third hand-back. The agent is working again after it, so work after 09:06:10 is not in what I audited. The sections of run 484 already handed back stand.
+
+**(1) Limits of run-0484.json: the second start, and the two starts as one run:**
+
+| Limit | Plan | Second start whole | First start (section earlier) | Sum |
+|---|---|---|---|---|
+| model calls | 100 | 63 | 84 | 147, over by 47 |
+| tool calls | 100 | 69 (Bash 56, Read 13) | 87 | 156, over by 56 |
+| tokens (harness) | 1,000,000 | 215,806 | 151,624 at hand-back 1, none after it | not available |
+| wall clock | 9,000 s | 1,326 s (08:44:05 to 09:06:10) | 1,605 s | 2,931 s |
+| sub-agents | 0 | 0 | 0 | 0 |
+| workers | 1 | 1 | 1 | 1 |
+| retries | 0 | 0 | 0 | 0 |
+| graph writes | 0 | none shown | none shown | none shown |
+
+Transcript tokens (second start whole / first start whole / sum):
+
+| Figure | Second start | First start | Sum |
+|---|---|---|---|
+| fresh | 132 | 174 | 306 |
+| cache-write | 275,953 | 234,579 | 510,532 |
+| cache-read | 8,995,490 | 12,452,172 | 21,447,662 |
+| output | 54,524 | 118,444 | 172,968 |
+
+- The model-call and tool-call limits are passed over both starts. Each start alone: the second is inside 100 on both, and the first start is inside 100 on model calls and at 87 on calls.
+- The plan is the same file, in git at e987663f, 08:14:58.
+- The line has 63 replies, 69 calls, 3 hand-backs and 1,325,606 ms, and matches.
+
+By hand-back:
+
+| Part | Replies | Calls | Cache-write | Cache-read | Output | Ends |
+|---|---|---|---|---|---|---|
+| to hand-back 1 (P6) | 12 | 16 (Bash 11, Read 5) | 68,229 | 622,940 | 5,269 | 08:45:28 |
+| to hand-back 2 (T1 to T8) | 44 | 47 (Bash 39, Read 8) | 196,831 | 6,903,718 | 42,717 | 09:04:19 |
+| to hand-back 3 (T9) | 7 | 6 (Bash) | 10,893 | 1,468,832 | 6,538 | 09:06:10 |
+
+- There was an idle wait from 08:45:28 to 08:54:45 (557 s) for the coordinator's message. The second message (T9) came at 09:04:27.
+
+**(2) Statements against the transcript:**
+- Commits as git shows them (Markets), with the transcript's commit-call times:
+  - 73e1751 (P6, 08:44:59 call; the first hand-back's commit).
+  - e61d4cd (T1 and T2, 08:56:26).
+  - bfe1d44 (T3, T4, T5 and T7 in part, 08:59:59).
+  - 69d3a5d (T6, T7 in part and T8, 09:03:54).
+  - 31c0b72 (T9, 09:05:58).
+- That is 5 own commits in 5 commit calls. The transcript has 25 calls with pytest and 7 calls with `git push`.
+- Hand-back 2 states the commits e61d4cd, bfe1d44 and 69d3a5d and the branch tip 69d3a5d. Hand-back 3 states the T9 commit 31c0b72 and a pushed tip 5a029f8, which I did not check.
+- Hand-back 2 states "for T2, T3 and T6 I wrote the fix before running the check. I confirmed T2 fails on the old code. T3 and T6 I only reasoned about." The ordering is its own statement. The transcript shows pytest calls before each commit call, and I did not check which fix came first.
+- Hand-back 2 states test_consolidate_parts "11, about 105 s". That is over the 60-second light line by about 45 s, by the hand-back's own figure; I did not time it.
+- Hand-back 2 also states test_consolidate.py was not run.
+- Tool counts in hand-backs 2 and 3: I did not find a stated total, so no comparison is made.
+- Trade day 2023-10-18: none. Dispatch: none. Pushes went to ccr-e06e2ba0-esr681 only.
+
+**(3) Spend:**
+- Cache-read share 97.0%, 142,786 per reply.
+- 1.10 calls per reply.
+- The largest result was 32,301 characters, a Read of tools/kgraph/run_record.py in the b484b worktree.
+- Spent to no use, by measured figure: the 557-second wait is not spend. The measured fact in this part is the context size: each of the 63 replies carried a cache-read of about 143,000 tokens on average. Over both starts the whole run read 21.4 million cache-read tokens against 172,968 output tokens. I did not measure a saving.
+
+## My own tool calls (second part)
+
+Read 3 and Bash 18 so far, 21 of 30. The count includes the earlier part of this run (Read 3, Bash 9). Plus this hand-back and the first. Nothing was written except one jq filter file in my scratchpad.
