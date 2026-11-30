@@ -1,8 +1,8 @@
-# Reviewer run 455 (Opus): ticket 50, the one read of the seams and the research read's program
+# Reviewer run 455 (Opus): ticket 50, the one read (the seams and the research read's program; then the plan of closing options)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Reviewer run 455 (Opus): ticket 50, the one read of the seams and the research read's program
 
@@ -35,3 +35,52 @@ Everything below this line is the agent's own report, word for word; nothing bel
 - Code cannot hold: what the hook reads.
 
 Tool calls: Read 5, Grep 1, Bash 10 (1 refused).
+
+## Hand-back 2 of 2
+
+# Reviewer run 455 (Opus): ticket 50, the one read, second part: the plan of closing options
+
+The ticket's done-line is still not met: the plan's way of picking (step 4) can leave only one option standing per cell, and its order lets the half hour that suggested O6a, O6b and O6c also stand as their evidence.
+
+## 1. Options dropped or crowned
+- **"The stop" is missing.** Section 3 step 2 lays each option "beside what the give-back and the stop did", but the stop is not among section 2's options.
+- **The give-back variant is missing.** The variant that also fires before a trade is in profit (`also_before_profit`, paper_execution.py:356) is a written way of closing. Section 2 lists only O2.
+- **Some rules have no written close.** CX05, CX06 and CX15 have an empty close list (scout 461 A). Two rule-file keys, `release_any` and `directional_close`, are unread. So O1 is not shown to exist for every trade.
+- **Three decider grounds have no disposition.** The decider's grounds 1-3 (decider_v2.py:127-150; the crossed quote at 148-150) are not in O3.
+- **Step 4 can crown and silence.** Under step 4 an option is picked only where its claim has stood. O2's own mechanism is "none of the market's", so it can never stand and is always "not picked". In a cell where no claim stands, every option is not picked and nothing closes the trade. That narrows the set, possibly to none.
+
+## 2. Mechanism in the code's own words
+- **O6a:** research_columns.py:49 says "bought minus sold ... Above zero buying, below selling." The side is carried; "on the step's side" is the plan's reading. O6a is O4 combined with O3a's own column, not a new column.
+- **O6b:** settled. quote_runs.py:43-44 says "the {quote} now minus the price before the run ... below zero for a run down". But a run stays "in progress" until its first move back (quote_runs.py:8-9), however old it is. So "running the same way" can mean a run that last moved minutes ago. The code does not carry "the price moving" without `run_since_start_ns`.
+- **O6c:** research_threads.py:266-268 reads the line at the ENDED line's tick, and known_at.py:131 places the row at `end_received_ns`. Which earlier move fills a given step line is not settled by the code I was given: it could be another kind, such as the other quote or a trade leg. So "the move before" is undefined. Not located: the research_steps.py placement lines.
+
+## 3. Tuning
+- **Counts:** I checked O4 and O5 through O6c against the LAID file. Every count the plan quotes matches. Readings it leaves out: O5 bid down zero 0/2, ask up (none) 0/1 and zero 1/2; O6a ask up (none) 2/5 and zero 2/3.
+- **O6a turns over between cells.** It runs one way on the bid and the other way on the ask (ask up, above zero 18/30). Claiming the bid cell only would be picked from these counts.
+- **What the guard needs.** Each claim would have to state:
+  - its direction from the mechanism alone, the same for both sides;
+  - that the half hour's counts are where it came from, not evidence;
+  - test data named in advance: the held-back trade days;
+  - the falsifier per instant on those days only;
+  - for O6b, a bound on the run's age;
+  - for O6c, which move is "before".
+
+## 4. The afterwards wall
+- **No leak to the decider.** No step hands anything known only afterwards to the decider.
+- **Step 2 is a new calculation, not a reading.** The kept `ticks.jsonl.gz` holds counts per layer (`handed.per_tick`: rows and columns), not values. `research-moves` is not named in its first 3 lines. Laying O5 and O6a through O6c needs the stored rows or ticket 48's table.
+
+## 5. The order
+Registering claims before step 2 does not separate the data. The claims are written after the step laying of the same 248 lines, and step 2 lays the same half hour's trades. Step 4 then picks by "stood" on that laying, which conflicts with section 2's "different data afterwards is the test".
+
+## Open after this read
+- **Main session:**
+  - add the stop, the `also_before_profit` variant and the decider's grounds 1-3 to section 2, each with a disposition;
+  - read `release_any` and `directional_close`;
+  - name which data step 2 needs;
+  - state what closes a trade in a cell where no claim stands.
+- **Greg:**
+  - whether "stood" in step 4 may rest on this half hour;
+  - whether O2, with no market mechanism, can ever be picked.
+- **What code cannot hold:** which move's end O6c reads at a step line (research_steps.py placement, not located).
+
+Tool calls: Read 5, Grep 1, Bash 16 (1 refused), SubagentHandback 2.

@@ -1,8 +1,8 @@
-# Builder run 452 (Sonnet): ticket 50, the failing check of the platform's tip
+# Builder run 452 (Sonnet): ticket 50, the failing check of the platform's tip, then the seam that carries a set of options
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 452 (Sonnet): ticket 50, the failing check of the platform's tip
 
@@ -32,3 +32,45 @@ Everything below this line is the agent's own report, word for word; nothing bel
 - I ran no stretch and read no rows beyond the one kept tick the check already uses.
 
 **Limits (`run-0452.json`):** at most 80 tool calls, 80 model calls and 800,000 tokens. I used about 28 tool calls (it may be off by one or two): about 12 Read, 4 Grep, 12 Bash, no Edit or Write. I can't see the token or wall-clock totals from inside the run.
+
+## Hand-back 2 of 2
+
+# Builder run 452 (Sonnet): ticket 50, P2 (the seam carries a set of options) and P3 (lay_against), after P1 c871f46
+
+All three points are pushed to `ccr-0fa81926-0jqgdu`.
+
+**P2, platform `15f58c0`** (pushed fast-forward `c871f46..15f58c0`). Files: `/home/user/wt/b452-platform/paper_platform/paper_execution.py` and `test_decider_call_exit.py`.
+- **(a) The question.** It now carries two more readings, beside what it held before.
+  - `rule_close`: `signalled`, `reason` and `received` of the trade's own rule close. `instructions()` keeps the last such signal per (rule, trade) under decider_call. The signal still sends no order.
+  - `give_back`: `fraction` "1/5", `open_profit`, `highest_open_profit`, `armed` and `would_close`. It is a reading only.
+  - Both give-back paths now use one helper, `_give_back_state`, with the same arithmetic as before.
+  - Under decider_call the fraction is fixed at 1/5, the give-back plan's value, with no `also_before_profit`. The plan file stays `{"decider_call": true}` alone.
+- **(b) The answer.** It is `action`, `picked` and `options`, each option with `name`, `says`, `disposition`, `read` and `reason`. `_refusal` refuses an answer when:
+  - it is malformed;
+  - an offered option (`rule_close` or `give_back`) is missing;
+  - a disposition is not "picked" or "not picked: <why>";
+  - a stay picks something;
+  - a close's `picked` is absent from `options`, or that option does not say close.
+- **(c) The journal.** Every call writes a "hold call" row with `outcome` and the whole `options`. The outcomes are stay, close, refused, and not asked (an order is working, or there is no quote). A close also sends the order, now carrying `picked`, `options`, `hold_call_read` and the picked option's reason. A refused answer leaves the trade unchanged.
+- **(d) Existing plans.** The give-back plan, and a plan with no exit, behave as before. Under decider_call only a picked option, the end of the stretch and the administrative closes close a trade.
+- **Count and figure.**
+  - `test_decider_call_exit.py` is 24 of 24 clean.
+  - `test_answers.py` is 67 of 67, with `MARKETS_DATA` and `MARKETS_PLANES_GIT` set.
+  - The journal figure is one "hold call" row per held trade per message, so 50 messages with one held trade give 50 rows. N held trades give 50N, plus the open's own rows.
+  - That figure was measured on 50 stand-in messages on the kept tick's own book, with one stand-in trade held and the always-stay device. I did not run the real first 50 stretch rows through the engine, so it is not measured on them.
+  - I changed the old malformed-answer check, which expected a raised ValueError, to the new rule: refused, journaled, trade stays. I changed two other existing checks to the new answer shape. The first one's fill assertions are unchanged. The second one's question assertion gains the two new readings, and its name loses "only".
+  - The checks were written and run together with the code, so I did not run a separate "fails first" step on the old code.
+
+**P3, Markets `b8627df`**, merged with `0642f84` as `8b40613`. The first push was refused, so I fetched, merged and pushed. Files: `tools/decider/lay_against.py` and `tests/agent_program/test_lay_against.py`.
+- **The case.** The kept sheets at `fe62a71f` hold no such case: every a trade has a signal rule and no b trade has one.
+- **The mend.** The second pass now pairs a's unlabelled trades first, with b's unlabelled rows. Then every trade left is paired as before.
+- **The check.** It is in the file's separated section, built from real rows with the change named in a `# change:` comment. At key (CX05, buy, 1696199432654174580), a's second trade has its signal_rule emptied, and b is cut to its first row of that key. It failed before the mend and passes now.
+- **Count.** `test_lay_against.py` is 7 of 7. I did not rerun it on the merged tree beyond that file.
+
+**Open:**
+- P3 hand-over (`row_deciders.py`) still waits on the plan of options.
+- The hold hook is the session owner's function, and code cannot stop it reading ahead.
+- `research_read.py` lines 85-86 and 106 from the review were not in this brief.
+- The working copies `/home/user/wt/b452-platform` and `/home/user/wt/b452` are still in place.
+
+**Tool calls:** 49 by my count: about 20 Bash, 16 Read, 5 Grep, plus the Bash and Edit-style Python edit calls. The count is approximate.
