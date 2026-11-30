@@ -10667,3 +10667,18 @@ figure. To bring back when the work reaches what moves the market and price-curv
   entry, the picking unchanged and named; 110, 1,100,000, 180); reviewer 465 (the one read of the three research programs, then by
   message of each builder's diff; 60, 800,000, 120); auditor 466 (the three runs, sent on by message; 30, 400,000, 60). The token
   figures add to 3,700,000. Builders 463 and 464 and reviewer 465 go out side by side.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Did you read the agent build zip file from when we started the agent building"; "Is that folder the excel
+  sheet that we built last week or the week before?"; then: "I have been saying over and over to use the daily excel sheets from each
+  of the 4 days. Stop everything and find those. We should be using those as the source of truth and adding our research there".
+  DONE AT ONCE: builders 463 and 464 and reviewer 465 STOPPED (each can be sent on by message from where it stopped; no new plan or run).
+  FOUND, from this file's own entries (2026-11-17, line "Just keep the daily sheets updated and we'll do the workbook all at once at a
+  slow time"; 2026-11-23, "THERE ARE NO FOUR EXCEL WORKBOOKS ... The daily sheets are the four `root-rows-<trade day>` branches"): THE DAILY SHEETS ARE
+  THE STORED FILES OF EACH TRADE DAY ON ITS `root-rows-<trade day>` BRANCH OF markets-data (one row a tick, 408 columns, every calculation's columns as
+  files beside the rows, `FILES.md`). Three are on the machine (`root-rows-20231002` `360fdaa`, `-20231003` `c8a0b75`, `-20231017` `733442a`);
+  `root-rows-20231018` is not fetched (the test, kept unseen on his "Do 1"). No `.xlsx` of a whole trade day exists: the workbook in
+  parts was planned for "a slow time" and not written (`root/sheet.py`). THE MAIN SESSION'S FAULT, said as it is: the research has READ the
+  daily sheets, but what it MADE was kept elsewhere: the step tables and reads of the thirty-fourth and thirty-fifth sessions
+  (`research-steps-<day>`, `research-read-<day>`) and this session's added columns (`research-after-<day>`) are branches of their own, not
+  files beside the rows of the daily sheets. PUT TO HIM: that research columns are added beside the rows on each daily sheet's own
+  branch, and where the columns known only afterwards go (the test's feed stops when a file beginning `after-ticks-` is in the trade
+  day's folder, Markets `tools/decider/feed_rows.py:60`).
