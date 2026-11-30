@@ -10854,3 +10854,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   at. (C) SET ASIDE AS NAMING THE TIME, NOT A MECHANISM, until one is named: `rows.x10_oldest_temperature_reading` (an outside column that changes slowly) was taken
   second or third in every cell. (D) In the run cells the slid results part more easily than the real ones, as reviewer 465 said they
   must (a slide breaks the one-end-per-run pattern): the slides say nothing there; the other trade days are the comparison.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), to "the trade of your July picture is a trade of the program, its start to its end" and to the short or long split
+  coming back with winner and loser still out: "Yes, the run of a historic trade. No win/lose distinction. That wasi mislabeled." DECIDED BY HIM: THE TRADE IS THE RUN OF A HISTORIC
+  TRADE (a trade of the stored crypto and ng program, its start to its end); NO WINNER OR LOSER, which was a mislabel of the July picture; the four
+  groups are up or down by short or long, by the extremes, no line drawn between short and long, each trade its own graph. THIS AMENDS, for
+  this research, the line of `CLAUDE.md` that the short or long split stays out (the amendment is owed in Markets when the chain of runs
+  has ended, the checkout being in use). NOT YET SAID BY HIM: his guess of which piece of the line goes with the direction and which with the
+  length (to be written down before any picture is looked at); the count of extremes (the main session's 25 of each stands until he
+  says). SENT TO BUILDER 463 BY MESSAGE, the same run, its brief in git as sent (`run-plans/briefs-s36-20261130/run-0463-P11.md`): the table of every trade's
+  own arc from the stored line (no new calculation), the four groups by the extremes, one picture a trade with one graph in it;
+  everything placed in `afterwards/exhaustion-shapes/`; the builder does not read the shapes.
