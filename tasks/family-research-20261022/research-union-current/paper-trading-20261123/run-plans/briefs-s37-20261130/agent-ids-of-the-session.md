@@ -15,9 +15,11 @@
 | 483 | scout | 20, 44, 45 | a69e86456a14921bf | |
 | 484 | builder | 28 (the reading tools) | aeeffa8dcb52e2e08 (started again after the stop) | aa6b7580c433c3b38 (one hand-back, then stopped) |
 | 485 | reviewer | 28 | acb4964782243f4c1 | |
-| 486 | auditor | runs 483 to 485, 487 to 492 | NOT STARTED | |
+| 486 | auditor | runs 483 to 485, 487 to 503 | NOT STARTED | |
 | 487 | scout | 20 (the ten questions) | a8db92abe1fdfc482 | |
 | 488 | scout | 50 (the inventory of research pieces) | a7ed7a98d4a120c7c | aee0d362ea45af32a (stopped) |
-| 489, 490 | builder, reviewer | 50 | NOT STARTED (after scout 488's inventory) | |
+| 489 | builder | 50 (every research piece an entry of the register) | ad20f01cb69dc7f77 | |
+| 490 | reviewer | 50 | NOT STARTED (after builder 489) | |
 | 491 | builder | 20 | a867d25c5a3f37336 | |
 | 492 | reviewer | 20 | NOT STARTED | |
+| 493 to 503 | reading scouts | 28 (decisions file lines 6153 to 10400, 31 pieces) | written below when started | |
