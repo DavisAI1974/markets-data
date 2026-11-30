@@ -10693,3 +10693,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   were planned for "a slow time" and never written (`root/sheet.py` writes them; `WORKBOOK_README_PAGE.md`); (4) THE OLD EXCEL FILES
   (`Frankie_four_day_research_current.xlsx`, `trade-layers/<trade day>-all-trade-layer-values-NN.xlsx`, `research-pins/`) on three older
   `codex/` branches: old data cut on the wrong clock, removed from the working branch on his word of 2026-11-16, nothing carried.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "The excel sheets are already pinned together by timestamp. We should update that with what is on your daily
+  sheets unless that is pinned too. One of them should be updated with whatever is missing from the other sheet. The excel makes
+  sense to me because everything is already put together. Do not do any more building or coding until we figure this out. There
+  shouldn't be 2 daily files". HELD: NO BUILDING AND NO CODING until he has settled it; the three runs stay stopped. LOOKED AT, read-only (the
+  workbook's sheet names, sizes and headings for the three research trade days; the sheets of 2023-10-18 not opened; the daily
+  branch's file list and column names): `ROOT_dipoles_pinned.xlsx` holds, for each trade day, three lists of events: `dipoles` (741 / 833 /
+  741 lines, 25 columns), `peaks` (9,525 / 10,577 / 8,619 lines, 5 columns), `crypto and ng` (1,794 / 1,895 / 1,672 lines, 20 columns). On
+  trade day 2023-10-02 each has its table on the daily branch: `renders/dipoles-pinned-20231002.parquet` (741 lines, the same 24 columns
+  and the workbook's Eastern clock column), `crypto-ng-tick/crypto-ng-tick-program-trades-20231002.parquet` (1,794 lines),
+  `calc-chain_peaks-facts-20231002` (9,524 lines, 23 columns; one line fewer than the sheet, not yet explained). THE DAILY BRANCH IS PINNED TOO, at
+  every tick: each of its 820,670 rows carries `received_time_ns` and `position_on_tape`, and 18 more tables are lined up with it row for
+  row. WHAT THE EXCEL DOES NOT HOLD: the every-tick rows (408 columns) and everything lined up with them (the book totals, the quote runs,
+  the 328 research columns, the steps, sweeps, refills, the lines at every tick) and this session's added columns. PUT TO HIM, his to
+  settle: which one is the daily file, and at what grain the Excel is written.
