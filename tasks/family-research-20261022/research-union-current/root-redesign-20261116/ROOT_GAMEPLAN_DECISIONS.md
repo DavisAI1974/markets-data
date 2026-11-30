@@ -10623,3 +10623,47 @@ figure. To bring back when the work reaches what moves the market and price-curv
   first, nothing of 2023-10-18 opened). `auditor_called` exited 0 (`not_audited=0`), and `--ticket` exits 0 for 05, 11, 45,
   48 and 50. NOTHING IS IN FLIGHT. The working copies and scratch folders are removed. Start page AM and the drop-in for
   the thirty-sixth session hold all of it and what is owed.
+
+## Thirty-sixth session (2026-11-30, in a code session): the columns added to the three sheets, many columns together on the sheet itself, groups of agents side by side
+
+- HIS WORDS AT THE START (Greg, session_017eY1WNkRMdj2EX6oigChRK): the drop-in kept as `DROP_IN_THIRTY_SIXTH_SESSION_20261130.md`, pasted as it stands. THE ONE JOB,
+  his order: (1) the columns added to the sheet for trade days 2023-10-02, 2023-10-03 and 2023-10-17; (2) many columns together on the sheet
+  itself, per cell and per trade day, the guard beside every finding; (3) ticket 50's options from what the research shows; (4) the
+  manifest entries, the sheet; ticket 47 last.
+- SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-62a68894-8lp7y6` in Markets, markets-data and the platform) put on top of
+  `ccr-0fa81926-0jqgdu` (Markets `df89b8d`, markets-data `36826ef5`, the platform `a9a3587`) and pushed; only that one branch of each fetched;
+  nothing fetched into markets-data with a filter; in the platform `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` fetched by
+  name; in markets-data the six step and read branches fetched by name; `root-rows-20231003` (`c8a0b75`) and `root-rows-20231017` (`733442a`)
+  fetched by name into `/home/user/planes.git` beside `root-rows-20231002` (`360fdaa`). NOTHING OF TRADE DAY 2023-10-18 WAS FETCHED OR OPENED. The eight
+  files of `frankie_handoff_20261123_2/` were read whole with the verifier plan; the session has no memory folder of its own. THE POCOCK
+  SKILLS in the list, under `mattpocock-skills:`: `diagnosing-bugs`, `tdd`, `prototype`, `research`, `domain-modeling`, `codebase-design`,
+  `code-review`, `resolving-merge-conflicts`, `wizard`, `grilling`, `writing-for-agents` (the same eleven; `writing-for-agents` loaded for the
+  briefs). paper-trading-platform HAS PUSH ACCESS (the session's branch was pushed to it).
+- THE COLUMNS ADDED TO THE SHEET ARE MADE FOR THE THREE RESEARCH TRADE DAYS (the main session; `python3 -m root.research_after <day> --rows <the stored files> --out
+  <a folder outside them> --expect-rows <the stored count>` on Markets `df89b8d`; stored files only, nothing through the engine or the tape;
+  one at a time, alone on the machine; the count told to him before each): 2023-10-02: 819,783 lines, 9.7 s; 2023-10-03: 878,671 lines,
+  9.5 s; 2023-10-17: 845,246 lines, 9.5 s. Each kept on its own branch of markets-data, never in a trade day's folder:
+  `research-after-20231002` (`e48fb1d5`), `research-after-20231003` (`df008097`), `research-after-20231017` (`844c6b40`). 14 columns, each beginning
+  `after.`. Counted as made (each trade day its own): the best bid's next change up / down / none inside the table: 431,578 / 388,093 / 112
+  (2023-10-02); 469,540 / 409,059 / 72 (2023-10-03); 432,487 / 412,563 / 196 (2023-10-17); the best ask's: 387,455 / 432,173 / 155;
+  418,980 / 459,688 / 3; 391,867 / 453,272 / 107.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session, as the three were being kept): "We have to be more efficient with our agent runs. Whenever we stop on a
+  ticket and then restart we are wasting runs rebuilding our plan and reevaluating as opposed to just sticking to that ticket so we
+  don't have to keep doing that. Any adjustments could be passed on by message. And we need to have groups of agents working on these
+  tickets in parallel so we can get this done. We can be doing that while we're doing research and the 30 minute test amongst other
+  things. We shouldn't be doing things one at a time. And use the excel sheets for the test feed and why can't we use the daily ones
+  for the tables that we need to build with our research results? All of the data to do the research is right there and we could just
+  add columns for the research results". DECIDED BY HIM, said again and widened: (1) A RUN STAYS ON ITS TICKET; ADJUSTMENTS GO BY MESSAGE; (2) GROUPS OF
+  AGENTS WORK ON TICKETS SIDE BY SIDE WITH THE RESEARCH AND THE TEST, not one thing at a time; (3) THE TEST'S FEED IS THE SHEET, and THE RESEARCH RESULTS ARE COLUMNS ADDED TO
+  THE DAILY SHEET, not tables of their own. ANSWERED TO HIM: the test's feed already is the trade day's sheet (the feeder takes the stored
+  files of the trade day's folder); the research results are now written as columns lined up with the daily sheet tick for tick and
+  part for part; the one thing kept apart is a column known only afterwards (`after.`, files `after-ticks-`), outside the trade day's
+  folder so the feed can never hand it to a decider, and the feeder refuses such a file by name (Markets `6b43407`). HIS TO SAY: whether,
+  with that refusal built, the afterwards columns may sit in the trade day's own folder.
+- THE GROUP OF THE SESSION, plans and briefs in git before any starts (`paper-trading-20261123/run-plans/run-0463.json` to `run-0466.json`;
+  `run-plans/briefs-s36-20261130/`), told to him, each figure reported against and not a stop (tool calls, tokens, minutes): builder 463
+  (tickets 48 and 50: many columns together laid on the sheet itself, the slid results as the guard, its results as columns added to
+  the sheet; 140, 1,400,000, 240); builder 464 (ticket 50: the hand-over that carries the set of closing options, an option one
+  entry, the picking unchanged and named; 110, 1,100,000, 180); reviewer 465 (the one read of the three research programs, then by
+  message of each builder's diff; 60, 800,000, 120); auditor 466 (the three runs, sent on by message; 30, 400,000, 60). The token
+  figures add to 3,700,000. Builders 463 and 464 and reviewer 465 go out side by side.
