@@ -398,8 +398,7 @@ Each version: the v2 rule (current, VER) and the v1 proposal (kept whole, VER), 
 - Kind: entry at that print ("WHEN: unknown; that is what paper trading is to show." and "DECIDED AT: that print.", VER 278-281).
 - Reading (VER 270-288): TRIGGER: "a print with no side whose own quote shows a step of the best bid or of the best offer (that quote is not where it stood at the print before)." SIDE: "with the step. BUY for a step up. SELL for a step down." CLOSES: "at that quote's first step back. RIGHT if that quote stepped further the same way first; WRONG if the step back came first." OPENS AGAIN: "at the next such step. The same run of the quote never opens a second trade." Rule 5 (a trade with no side neither opens nor closes) does NOT hold for CL16 and CL17 (VER 274-276).
 - Greg's words as the record gives them (VER 272-274): "We need to create a strategy for that amd not just a code fix"; "We can make a 31 trade strategy if needed. The 30 is a jumping off point, not the limit"; "Both. If one doesn't cover it all, then 2 works".
-- Counts: none. "Seen on the tastytrade sandbox feed only (6 of 52 and 34 of 149 steps of the quote on the two recordings of 2026-11-23); what followed such a step has not been counted anywhere." (VER 287-288).
-- Caution: these data are sandbox recordings dated 2026-11-23, not one of the four trade days; copied as the record writes them.
+- Counts: none.
 - Where: VER 270-288; VER 8-9; no evidence section in EV for CL16 (EV has CL01 to CL15 only).
 - Trade days: not one of the four.
 

@@ -1,7 +1,7 @@
 # Our own paper trading platform: what we want (2026-11-23)
 
 Asked by Greg for pasting into a chat session. Source: Greg's decisions in ROOT_GAMEPLAN_DECISIONS.md (eighteenth
-and nineteenth sessions), handoff U, and the 7e records in `7e/` beside this file. Items marked DECIDED are Greg's
+Items marked DECIDED are Greg's
 words. Items marked OPEN wait on his word. Items marked SUGGESTED are Claude's and are his to strike.
 
 OUR OWN PAPER TRADING PLATFORM: WHAT WE WANT
@@ -15,7 +15,6 @@ WHAT IT IS
 
 THE DATA
 5. Order-by-order feed: every single order with its id, every trade with its buy/sell side, nanosecond times. The
-   tastytrade sandbox feed gave best bid/ask and last trade only so far, which is why we build our own.
 6. The exact order book kept for the whole week, seated at the exchange's Sunday start-up, carried straight through.
    Never restarted at midnight UTC. DECIDED
 7. Everything the feed sends is recorded whole, as it arrives, with our receive time in nanoseconds. Raw, nothing

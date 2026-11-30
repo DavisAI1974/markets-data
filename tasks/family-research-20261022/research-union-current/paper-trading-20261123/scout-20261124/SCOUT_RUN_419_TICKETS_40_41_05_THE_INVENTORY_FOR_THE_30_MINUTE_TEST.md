@@ -54,7 +54,6 @@ NOT FINISHED (named)
 - Tickets: 39.md, 48.md, 38.md (only top read), PLAN_38, PLAN_48 (only described in gameplan), PLAN_09, PLAN_07_08 not read.
 - Platform: views.py, static/, README.md, cx_observations.py and unsided_print_rules.py (docstrings read: CX prints follow each decision's print reference; CL16/CL17 use best bid and offer at each trade print).
 - Markets: `root/calcs/*.py` docstrings not read (file list only, 18 modules); `root/research_threads.py` docstring read to line 12 only.
-- `RULES_ON_TASTY_FEED_20261123.md` grep only (no graph/hold hits in its lines).
 - Reviewer 382 report, scout 414 report, reviewer 417, builder 416 reports: referenced, not located by me.
 Tool calls used: 30 (of 40). Tokens: about 150k. Stopped to hand back within the time limit.
 

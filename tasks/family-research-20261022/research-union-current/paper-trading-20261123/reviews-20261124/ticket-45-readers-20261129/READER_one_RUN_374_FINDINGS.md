@@ -277,7 +277,7 @@ I did not open any earlier reviewer's report.
 - Platform: `1757145` and `95400eb` are in the platform HEAD; `afcf107`, `4142f97`, `7e506e5`, `0d6226e`, `13ddfa9` exist and are NOT in the platform HEAD; `git branch -a --contains` for afcf107 and 13ddfa9 gives `remotes/origin/claude/tasty-runner` (the old runner's branch, rule_versions.py:39 says so).
 - `tools/kgraph/rule_versions.py:41` `OWN_RULES_DIR = "paper_platform/rules"`; `:73` and `:102` `key=f"rule-version:{c}"`.
 - `experiments/trials.jsonl` at rec HEAD: exactly 7 `rule-version:` keys, one each: afcf107, 4142f97, 7e506e5, 0d6226e, 13ddfa9, 1757145, 95400eb.
-- `graph/nodes/Entity.jsonl`: 60 lines with `"rule version"`; their commits: 1757145 28, 95400eb 2, 562b6f3 17, 74b1f22 13. 562b6f3 and 74b1f22 are platform commits on `claude/tasty-runner`; in trials.jsonl each is the `change.commit` of a paper run (`paper-run:feed-only-20261124T011440Z`, `paper-run:orders-20261124T010517Z`), not a `rule-version:` key.
+- `graph/nodes/Entity.jsonl`: 60 lines with `"rule version"`; their commits: 1757145 28, 95400eb 2, 562b6f3 17, 74b1f22 13.
 - auditor_called --ticket 37: exit 0; last line "run 285 | frankie-performance-auditor | claude-sonnet-5-5 | limit told: plan run-plans/run-0285.json ...".
 
 (3) WHERE THE TWO DIFFER

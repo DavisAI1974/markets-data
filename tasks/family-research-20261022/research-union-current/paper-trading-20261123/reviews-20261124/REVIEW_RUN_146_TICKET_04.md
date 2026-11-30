@@ -14,7 +14,7 @@ S1. CHECKS (each run once, MARKETS_DATA=/home/user/markets-data, basetemp under 
 - test_decider_loop.py + test_stage3_proposer.py (-rs): no counts. My own `timeout 560` wrapper printed "Terminated" before pytest finished, so there is no summary and no list of skipped checks. The cause was my wrapper, not the code.
 - test_decider_afterwards.py: 10 skipped in 0.12 s. Seven SKIPPED lines are printed (lines 93, 104, 111, 132, 139, 148, 160), each saying "no record branch for 0f33fec49f8c4905b6c212912077d439 in /home/user/markets-data". That matches what the builder said.
 
-S2. THE RULE, on a scratch copy of the real graph (claim condition-1, registered by run:0002 as claim:reg-70bed7b1dcb9), through `outcome.main release`. Record handed over: markets-data:<PAPER>/live-runs/feed-only-20261124T011440Z/events.jsonl at its last commit.
+S2. THE RULE, on a scratch copy of the real graph (claim condition-1, registered by run:0002 as claim:reg-70bed7b1dcb9), through `outcome.main release`.
 
 | when | run | result | reason printed | refusal Task | release Task |
 |---|---|---|---|---|---|

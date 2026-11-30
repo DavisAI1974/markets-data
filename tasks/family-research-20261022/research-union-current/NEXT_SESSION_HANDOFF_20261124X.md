@@ -16,7 +16,7 @@ not built yet, in the plan's order, and does not stop after one of them. NO PAPE
    ten entries.
 4. Handoff W (`NEXT_SESSION_HANDOFF_20261124W.md`), only its sections "WHERE THINGS STAND", "THE RUNS" and "THE
    AGENTS": the paper record that stages 2 and 4 have to take in.
-5. The list of gaps and misses: `tasty/RUNNING_LIST.md` in `DavisAI1974/paper-trading-platform`, branch
+5. The list of gaps and misses:
    `claude/tasty-runner`.
 
 ## WHAT "EVERYTHING FOR THE AGENTS" IS, AND WHERE EACH STEP STANDS
@@ -37,7 +37,6 @@ not built yet, in the plan's order, and does not stop after one of them. NO PAPE
 
 The plan's own order: 2 and 4a together, then 4b, then 3, then 5a, then 5b and 6. Then 7d and 7f, then 8.
 
-## STEP 0, BEFORE ANYTHING IS BUILT
 
 - Bring Markets `ccr-532eaea6-vgz20z` (`65f71a9`) onto the session's own branch first: that is what makes the agent
   types `scout`, `builder` and `reviewer` available. They were not there at the start of the twentieth session.
@@ -67,7 +66,6 @@ STILL NEEDS HIS GO, each said to him first with its budget, because the standing
   near its GitHub size limit: code only, no output.
 - Outputs: markets-data only: `graph/`, `experiments/`, each with a `MANIFEST.json` entry.
 - The first things to load into stages 2 and 4, already on this branch: `paper-trading-20261123/agent-runs.jsonl`
-  (13 agent runs, each with its model and tokens), the three run folders in `paper-trading-20261123/live-runs/`,
   the `NEXT_SESSION_HANDOFF_*.md` files and the decisions file.
 - Paper runner code: `DavisAI1974/paper-trading-platform`, `claude/tasty-runner` (`e077b2e`). Not worked on this
   session except where 7d and 7f read its records. Codex's `main` there is not touched until Greg says he is done.
@@ -93,7 +91,6 @@ data: a brief has to say which of those are lifted and why, or the builder stall
 
 - The paper runner: 32 strategies, 26 checks passing, three run records, none scored. Runs are ledger-only when
   they resume (Greg: "We can just observe on ledger"). The runner makes no pictures and no graph links (list C24).
-- The sandbox account 5WY79188 is short 13 lots of /NGF7 and is left as it is; sandbox-only issues are parked.
 - Richer data is coming; nothing more is built around the thin feed.
 - Keys: the three sandbox values are in `paper-trading-20261123/tasty-sandbox.env`. They are not needed while no
   paper run is made.

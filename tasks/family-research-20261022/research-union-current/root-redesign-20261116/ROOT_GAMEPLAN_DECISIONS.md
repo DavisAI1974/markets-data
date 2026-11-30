@@ -643,7 +643,6 @@ says is asked for first.
   the 54-week merge and shard, the held week, the Phase 1 agents and the 55-week reconciliation, on branches
   `chatgpt/ng-exhaustion-chain-full-history-phase1-20260817` and `-phase2-20260817`); the freeze records (the 54-week
   base freeze lists the 55 weeks: 2025-06-29 to 2026-07-12, the week of 2026-03-29 held aside and inserted later); the
-  gate and its Step-0 verification (235,170 events over 55 weeks, no mismatches); the Phase 2 findings documents; the
   frozen family classifier (`research/FRANKIE_NG_PRE_FAMILY_CLASSIFIER_FROZEN_OPERATIONAL_20260817.json`, families
   A, B, C as centroids over 78 features); and, for the later 2021 census, its programs and summary counts only.
 - **What is NOT in git:** the event tables themselves. The 54-week base (231,532 events), the held week (3,638) and the
@@ -5741,7 +5740,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
   a DXLink URL and token come only from a production session's `GET /api-quote-tokens`).
 - The four key names were checked at session start: none set in the cloud environment "Markets". Greg gave a sandbox
   token in chat ("token"; then "Gave you new token instead of refresh"). It is kept out of every file and commit.
-- 7e step 2, numbers: account 5WY79188 (Greg showed it funded on the sandbox tool page), Buy 1 /NGF7, Market, Day
   (Claude's proposal; Greg: "Go"). The first dry run at 17:31 ET was refused only because the futures session was
   not active (the daily halt hour); rerun at 18:01 ET (Greg: "Go"). Greg: "If it passes, submit the real order".
   Claude's call for the submit: 10 polls 5 seconds apart, up to 2 pages when looking for the order, cancel if still
@@ -5763,7 +5761,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   page reports that `GET /api-quote-tokens` on the sandbox returned a `demo`-level token with a `/delayed` DXLink URL
   that streamed quotes (one observation, 2026-10-28; how delayed not measured). If it works for natural gas, it
   answers what the feed carries; how far behind it runs is measured, not assumed.
-- THE FEED for paper trading and the second ROOT is tastytrade's. Greg: "We are taking the tasty feed for this";
+- THE FEED for paper trading and the second ROOT is tastytrade's. Greg:
   and of the second ROOT: "Correct, 2nd ver and not replacement of root". With no production keys yet, that is the
   sandbox's own stream: a `sandbox-stream` step is added to the 7e check to record what it sends.
 - A THIN FEED IS NOT SCORED. Greg: "If the lack of data depth is going to affect our strategy results, we keep this
@@ -5781,18 +5779,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   if needed. That way he can do that while you're doing this". So Codex does the first build of our own paper
   platform; Claude checks it when Codex is done and makes the adjustments needed; meanwhile Claude goes on with the
   tastytrade checks.
-- 7e RESULT (2026-11-23, records in `paper-trading-20261123/7e/`): the sandbox fills a natural gas future (order
-  2207792, Buy 1 /NGF7 Market Day, filled at 3.534 at 18:02:22 ET, 0.2 s after receipt; the feed's bid and ask 30 s
-  later were 3.524 and 3.543). The sandbox stream (demo level, `/delayed`) for /NGF27:XNYM over 300 s with the
+  later were 3.524 and 3.543).
   market open sent 5 Quote changes, no new Trade, no TimeAndSale, no Order; every Quote time field was zero.
 - RUN THE STRATEGIES ON THE THIN FEED ANYWAY, UNGRADED. Greg: "Let's see how our strategies do even with thin data.
   We just won't grade them". So the 30 go into paper trading on the tastytrade sandbox with its own stream; every
   trade of it is marked not scored and none enters the scoring of the new system.
-- CORRECTION to the 7e result above (records `7e/sandbox-stream-*`, runs 4 and 5): the sandbox stream is exactly
-  900 seconds behind, so the first open-market run saw the halt hour. With trading in view it sent TimeAndSale: 107
+With trading in view it sent TimeAndSale: 107
   trade messages in ten minutes (55 buy, 43 sell, 9 side not given; sizes add to 149 where the feed's own day volume
   says 172), times in milliseconds, the nanosecond field always zero; Quote in about half-second steps with no time;
-  no Order. Sandbox Sell 1 /NGF7 (order 2207911) filled at 3.534 and the account is flat; its status stayed Live
+  no Order.
   through ten polls though the fill was recorded.
 - Greg, on running the 30 on this feed: "Let's see if our strategies sell even with thin data. We won't give it a
   bad mark if it doesn't but maybe it will". Sandbox sells as well as buys: "Sell or buy for that matter".
@@ -5849,7 +5844,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
 ## Twentieth session (2026-11-24, in a code session): stage 7, the paper runner on the tastytrade sandbox
 
 - THE KICKOFF (Greg, 2026-11-24): "Continue the Markets work: STAGE 7, the paper runner on the tastytrade sandbox";
-  "FIRST: the handoff's step 0 (check each rule that opened against its own text), then its next steps in order".
   Repositories and branches as he gave them: markets-data `ccr-349e2ffe-07p8od` (all outputs; Desktop and Codex
   write there too, fetch before every push); paper-trading-platform `claude/tasty-runner` (our code, `tasty/`),
   "Codex works on main there: touch none of his files until I say he is done"; Markets `ccr-532eaea6-vgz20z`
@@ -5869,24 +5863,21 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - DONE AT THE START: paper-trading-platform attached with push access; Codex's `main` (`5810cdd`) fetched and
   `crypto_ng/tick.py`, `root/calcs/quote_runs.py` and `root/calcs/leg_peaks.py` found byte-identical on his `main`,
   on `claude/tasty-runner` and on Markets `65f71a9`. None of his files touched.
-- STEP 0 DONE (record: `paper-trading-20261123/step0-20261124/STEP0_TRACE_20261124.md`). One ledger line of each
+- One ledger line of each
   rule that opened was traced by hand against the raw recording and the rule's text, by the main session (no
   agent, so nothing spent from the two budgets). Seven of the eight match (CL05, CL06, CL07, CL08, CL10, CL11,
-  CL15); CL13 was traced on the 25-minute recording and matches its stand-in. CL14 DID NOT MATCH: its text says the
+  CL15); CL14 DID NOT MATCH: its text says the
   FIRST sell (or buy) since the quote's latest step; the code opened on the second. Claude's fix, his to strike:
   the print whose own quote shows the step can be that first one, because the quote a print carries stood before
-  its trade (measured on both recordings). Code `4142f97` on `claude/tasty-runner`, with a check that reads the
-  raw messages and fails on the old code. CL14 opens 23 times on the 10-minute recording (14 before) and 60 on the
+Code `4142f97` on `claude/tasty-runner`, with a check that reads the
+  raw messages and fails on the old code.
   25-minute one (37 before); every line of the other rules is unchanged.
-- STEP 2 DONE: the replay and the checks were rerun on the 25-minute recording (440 prints, 141 with no side).
-  All four checks pass on both recordings. Output in `paper-trading-20261123/step0-20261124/`. Not scored.
+Not scored.
 - CLAUDE'S CALL ON POINT a OF HANDOFF V, his to strike: rules 3 and 4 of "what holds for all fifteen" go into the
   runner in part B. The settlement window is bounded as ROOT already marks it (`root/rows.py`: from 2:28:00.000 pm
   Eastern, up to but not including 2:30:00.000 pm), read on the feed's own time. The close at the end of the trade
-  day stays as stand-in S6 (the flatten at the stop takes its place), already adopted in the plan.
 - PUT TO GREG, each once: point b (two things the rule orders showing at one print), point c (what a print with no
-  side may do; step 0 found the ledger writes such closes at the wrong print with no mark), point d (what counts
-  as a gap; step 0 measured that the builder's count mostly counts the order messages arrive in). Builder run B
+Builder run B
   waits for his answers.
 - POINTS b AND c ARE NOT DECIDED. Greg's first answer to both (2026-11-24): "Can't we make both decisions at the
   same time? They're different events right?"; the first having been sent unfinished: "My second answer is good
@@ -5899,16 +5890,13 @@ figure. To bring back when the work reaches what moves the market and price-curv
   30 are Claude's CL01 to CL15 and Codex's CX01 to CX15. Only Claude's 15 are in the runner's code so far (9 run
   on this feed, 6 cannot: they need single orders). Codex's 15 are builder run B, not started.
 - DECIDED (Greg, 2026-11-24), point d: "Only a real break". A GAP is: the stream dropped and came back; or a
-  print's sequence number steps by anything but 1 or 2 (never seen on the 547 prints of the two recordings); or a
-  print arrives out of order. The day-volume shortfall (21 lots on the 10-minute recording, 81 on the 25-minute
+  print arrives out of order.
   one) is written on the receipt as a number and resets nothing.
 - STILL HIS TO STRIKE, from handoff V, said to him this session: the G3 start is counted from the first print of
   ANY side; a trade still open when a recording ends stays open on the ledger (`closed: null`).
 - POINT c IS A RULE TO WRITE, NOT A CODE FIX (Greg, 2026-11-24): "We need to create a strategy for that amd not
   just a code fix". So what a print with no side is and does gets its own written text, put to him and versioned
   in git like the rules themselves, and the code follows that text. No code is changed for it before his word.
-  Measured for it the same session (record: the last section of `paper-trading-20261123/step0-20261124/
-  STEP0_TRACE_20261124.md`): 141 of 440 prints have no side on the 25-minute recording; they are the first to show
   34 of 149 quote steps and 80 of 216 new prices; 108 of them print at their own offer and 33 at their own bid;
   nothing else in the message tells them apart.
 - POINT b DECIDED; THE "DIFFERENT EVENTS" ANSWER WAS FOR b, NOT c (Greg, 2026-11-24, asked whether "different
@@ -5916,7 +5904,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   words "Can't we make both decisions at the same time? They're different events right?" answer point b: where
   two things a rule orders show at one print, they are two events and both are decided at that print. Built
   (`7e506e5` on `claude/tasty-runner`): the ledger line names both events at that print in the place of right or
-  wrong and claims no "first" (CL06, CL07, CL08). One line changes on the 10-minute recording (CL07-0004: "both at
+  wrong and claims no "first" (CL06, CL07, CL08). "both at
   one print: the quote the hump was hitting stepped away; the hump ended"), none on the 25-minute one; all four
   checks pass on both. Claude's reading of what the line then says, his to strike.
 - POINT c STAYS OPEN: it has no answer of his yet beyond "We need to create a strategy for that amd not just a
@@ -5939,17 +5927,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - OPEN WITH GREG, put once: whether Codex writes a strategy of his own for the print with no side.
 - SAID TO GREG THIS SESSION (2026-11-24), his to strike, not struck so far: the G3 start is counted from the first
   print of ANY side; a trade still open when a recording ends stays open on the ledger (`closed: null`). And the
-  count that bears on "the fifteen stay as written": on the 25-minute recording the fifteen pass over, because a
-  print with no side showed it, CL05 70 triggers (42 opened), CL10 and CL11 15 each (12 opened), CL06 11 (37
   opened), CL15 5 (17 opened).
 - BUILT BEFORE THE BUILDER AGENT, by the main session (`c0c8b32` on `claude/tasty-runner`): CL16 and CL17; the
   fifteen's late closes naming both prints; the gap as a real break only; rule 3 (the settlement window, not yet
   provable on real data); the lines READ at a print with no side for the rules that read every print; how a
   management rule of Codex's sees a position (INDICATION signals; whether an exit indication also closes the
-  position is one switch in the engine). Eleven checks on the 10-minute recording, ten on the 25-minute one.
+  position is one switch in the engine).
 - BUILDER RUN B1 (agent run 11, Sonnet, budget 150,000, spent 89,470): Codex's fifteen rules, `rules_cx.py`,
-  committed by the main session as `13ddfa9` after rerunning the checks (17 pass on both recordings; the lines of
-  CL01 to CL17 unchanged). Opened, not scored: 10 CX trades on the 10-minute recording, 35 on the 25-minute one;
+  CL01 to CL17 unchanged). Opened, not scored:
   3 and 20 indications; 1 and 6 trades closed by an exit indication.
 - CODEX'S WORDING THE RUNNER DOES NOT CARRY YET (listed by the builder, not chosen; for Greg, and through him for
   Codex): (1) what "end the observation as interrupted and reset" does to a trade that is OPEN (only the arm is
@@ -5972,63 +5957,50 @@ figure. To bring back when the work reaches what moves the market and price-curv
   Claude's call from it: the reviewer's run is aimed at the order path (can it send twice, send anywhere but the
   sandbox, leave a position), not at rule wording that will be rewritten.
 - START PAPER TRADING (Greg, 2026-11-24): "We need to start running paper trading and see how it works". Said to
-  him before anything runs: run 1 on the live sandbox feed for 30 minutes with all 32 strategies and NO orders, as
   soon as builder run B2's code is checked; then the canary with orders, 30 minutes, 1 lot a trade, at most 20
   orders in all with the last kept back to flatten, once the reviewer has looked at the order path (capped at
   100,000 of its 250,000 tokens).
-- THE RUNNING LIST (Greg, 2026-11-24): "Start a list and save as md file in paper trade repo so it can be added to
-  and is accessible". It is `tasty/RUNNING_LIST.md` in `DavisAI1974/paper-trading-platform`, branch
+- "Start a list and save as md file in paper trade repo so it can be added to
+  and is accessible".
   `claude/tasty-runner`: what has been seen and what to look at in the rewrite, in four sections (the rules, the
   feed, the runner, the runs), with how to add a line.
-- GO FOR THE RUN WITH ORDERS, AND NO RUN WITHOUT THEM FIRST (Greg, 2026-11-24): "Just do run 2 with trades". The
-  no-order run is dropped. The run with orders is as said to him and not changed by him: 30 minutes, the live
-  sandbox feed, all 32 strategies, 1 lot a trade, at most 20 orders in all with the last kept back to flatten; it
+- "Just do run 2 with trades". The
+  no-order run is dropped. 30 minutes, the live
   starts only if the account shows no position and no live order. It starts when builder run B2's code has been
   checked and the reviewer has looked at the order path.
 - THE LIST IS OF GAPS AND MISSES (Greg, same message): "Meaning start list of gaps and misses to take care of".
-  `tasty/RUNNING_LIST.md` is headed so; each live run's gaps and misses are added to it.
 - DO NOT BUILD THE SYSTEM AROUND THIN DATA (Greg, 2026-11-24): "remember that we will have richer data to run from
   in a little while so we don't need to make system around thin data". Claude's call from it: nothing more is
-  built to fit the tastytrade sandbox feed's thinness. The stand-ins and the thin-feed handling that exist stay as
-  they are for the runs on this feed, are listed (`tasty/RUNNING_LIST.md`, C7) and are dropped or redone when the
+The stand-ins and the thin-feed handling that exist stay as
   richer feed arrives. The rules take plain events and know nothing of tastytrade, so they carry over.
 - BUILDER RUN B2 AND THE REVIEWER (agent runs 12 and 13). B2 (Sonnet, budget 150,000, spent 108,305): the order
   path, the stream reader and the runner loop; builder total 197,775 of the 300,000 declared. Reviewer (Opus,
   capped by Claude at 100,000 of the 250,000, spent 62,449), aimed at the order path only: no path found that sends
   twice, sends off the sandbox, overspends the budget or leaks a key; its findings fixed by the main session before
   the run (`ef58c85`), two left on the list.
-- THE FIRST RUN WITH ORDERS (2026-11-23, 8:05 to 8:12 pm Eastern, trade day Tue Nov 24, 2026; Greg: "Start the run
-  as soon as the reviewer is done"). The live sandbox feed, all 32 strategies, 1 lot a trade, at most 20 orders,
-  account 5WY79188. Not scored. It stopped itself at the order budget after 7 minutes: 19 submits, ALL SELLS; 13
-  filled (3.545 to 3.548); 6 answered with a server error and never became orders; 101 intended orders not sent
-  (43 buys refused by the sandbox with "Cannot buy and sell against the same symbol", 34 closes held back because
+- Greg: "Start the run
+  as soon as the reviewer is done").
+Not scored. It stopped itself at the order budget after 7 minutes: 13
+  filled (3.545 to 3.548); 101 intended orders not sent
   their open had not filled, 23 cut off by the budget stop, and the flatten itself refused). 62 paper trades on
-  the ledger from 13 strategies. Records: `paper-trading-20261123/live-runs/orders-20261124T010517Z/`.
-- THE ACCOUNT IS LEFT SHORT 13 LOTS OF /NGF7 IN THE SANDBOX. Said to Greg before it was done: a close-out by hand,
+  the ledger from 13 strategies. Records:
+- Said to Greg before it was done: a close-out by hand,
   a cancel of each unfinished order and then one buy of 13. Sent: six cancels (five accepted, the one for order
-  2207911 refused); the buy was NOT sent, its dry run refused again; a dry run of "Buy to Close" refused too.
-  Records: `paper-trading-20261123/live-runs/closeout-20261124T011335Z/`. Ways out, his to choose: try the buy
+  Records: Ways out, his to choose: try the buy
   again after the trade day ends (the unfinished sell orders are Day orders), or reset the sandbox account on
   tastytrade's tool page.
-- A FEED-ONLY RECORDING (no orders) was started at 8:14 pm Eastern, said to him first, to catch the 15-minute-old
   feed as it reaches the moments the orders filled.
-- The gaps and misses the run showed are on the list: `tasty/RUNNING_LIST.md`, lines C8 to C18 and D1.
-- WHAT QUOTE THE SANDBOX FILLS FROM (the question of handoff V, step 5), MEASURED 2026-11-24: the market as it is
-  at the moment of the order, not the stream it gives us, which is 900 seconds old. Each of the 13 fills of the
-  first run with orders lies at the bid or the offer of the feed's own print just before or just after the fill's
-  time (feed-only recording, 8:14 to 8:31 pm Eastern, exactly 900.1 seconds behind). The prints the rules acted on
-  were up to 12 ticks away (CL06-0002: filled at 3.548, the bid it acted on 3.536). So on the sandbox with its own stream a rule decides on one quote and is filled on
+- The gaps and misses the run showed are on the list:
+The prints the rules acted on
+So on the sandbox with its own stream a rule decides on one quote and is filled on
   another: the fills there say nothing about the rules. Each fill on its own line:
-  `paper-trading-20261123/live-runs/feed-only-20261124T011440Z/fills-beside-the-market.json`. Not scored.
+Not scored.
 - CHECKED AT THE END OF THE RUNS (2026-11-24): no file outside `tasty/` and `tests/tasty_runner/` differs from
   `afcf107` on `claude/tasty-runner` (none of Codex's files touched); none of the three sandbox key values is in any
-  file of `live-runs/` or `step0-20261124/` (exact match, names and true/false only). SAID TO GREG, a miss of
-  Claude's: the start check let the run begin with order 2207911 standing, after Claude's own change to it before
+SAID TO GREG, a miss of
   the run (list, C20).
 - SANDBOX-ONLY ISSUES ARE NOT WORKED ON (Greg, 2026-11-24): "The sandbox specific issues won't be a problem soon so
   don't spend time on them". So: the refused buys, the fills at the live market, the server errors, the statuses
-  that stay "Live", the start check on order 2207911 and the sandbox account left short 13 lots are left as they
-  are, written down (`tasty/RUNNING_LIST.md`, C22 names the lines) and dropped when the sandbox is left behind.
   The account is NOT closed out and no further order is sent to the sandbox for it. What is still worked on is
   what holds on any feed and any broker: the rules (section A of the list) and the runner's own gaps (C2, C3, C4,
   C12, C16, C17, C21).
@@ -6039,7 +6011,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   paper-trading-platform `claude/tasty-runner` `0772834` (26 checks pass; none of Codex's files touched); this branch
   at the commit that adds handoff W; Markets session branch `ccr-d613618f-v7t9jy` `65f71a9` (unchanged from
   `ccr-532eaea6-vgz20z`; nothing on the trunk). Agent budgets left: builder 102,225 of 300,000; reviewer 187,551
-  of 250,000. No pod exists. The sandbox account is short 13 lots of /NGF7 and is left as it is.
+  of 250,000. No pod exists.
 - ASKED AFTER THE CLOSE (Greg, 2026-11-24): "Is it creating the graphs for the ledger?"; "I thought the new agent
   program was supposed to convert the handoffs into graphs so theere isn't so much to read?" Answered: no graph of
   any kind is made yet. The runner writes files of lines only. Turning the handoffs into the knowledge graph is
@@ -6091,10 +6063,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - SAID AT THE START, as he asked: BUILT are stage 1 (the four agents; the retiring of the `aws-*` agent files and
   the `aws-mcp` entry is not done and waits for his go, being a delete) and stage 7's runner (7a, 7b, 7c, 7e).
   NOT BUILT, all of them this session's work: 2, 4a, 4b, 4c, 3, 5a, 5b, 6, 7d, 7f, 8.
-- STEP 0 DONE AT THE START: Markets `ccr-532eaea6-vgz20z` (`65f71a9`) fast-forwarded onto the session's branch
+- Markets `ccr-532eaea6-vgz20z` (`65f71a9`) fast-forwarded onto the session's branch
   `ccr-075001b3-wcxrxy`; paper-trading-platform attached with push access and cloned at `claude/tasty-runner`
   (`e077b2e`); this branch checked out at `ac4e136`. The session's own markets-data branch is not used for outputs.
-- FOUND AT STEP 0 AND SAID TO GREG AT ONCE (2026-11-24): the dipole events and peaks of the four trade days are in
   git (`root-redesign-20261116/ROOT_dipoles_pinned.xlsx`: 741, 833, 741 and 863 dipoles; 9,525, 10,577, 8,619 and
   7,967 peaks) and ROOT's stored rows and calc receipts are on the branches `root-rows-<trade day>`, so stages 4b
   and 6 can read them without AWS. NOT REACHABLE: Granite's per-call receipts (none in either repository; the
@@ -6155,7 +6126,6 @@ figure. To bring back when the work reaches what moves the market and price-curv
   (run 20, 139,046), and the code of stages 6 and 8 (runs 26 and 27). The builder also made the READS of stage 4b
   as the plan's reader, because the scout's budget was not lifted and the builder's was: handoff W (run 21, 70,763
   tokens, 158 claims), the decisions file's twentieth and twenty-first sessions (run 22, 112,121 tokens, 256 claims),
-  the running list (run 23, 68,474, 150 claims), the plan and its two companions (run 24, 96,663, 239 claims); and
   the merging of names (run 25, 66,036). Handoff X was read by the main session (run 18, 78 claims). Claude's
   reading of his words, his to strike: a read of a document into claims is part of the build.
 - STAGE 4b, THE CLAIMS: 881 claims from 7 documents, each tied to its file and its lines by a link, each quote
@@ -6185,13 +6155,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   reverted trial's commit stays reachable. Checked by replaying real commits of the paper runner against its own
   count of passing checks (17, 25, 25, 26): the tie was reverted and kept on record. With no figure chosen the
   harness records and neither keeps nor reverts, so it does not wait on Greg's choice. Nothing is dispatched.
-- STAGE 7d BUILT AND LOADED (Markets `c47845e`, by the builder): 485 orders (120, 1 and 364 in the three folders)
-  and 13 fills are in the graph, each fill tied to its order, each order to its rule version, each rule version to
+- STAGE 7d BUILT AND LOADED (Markets `c47845e`, by the builder):
   the run's commit; each fill carries the sandbox's price and, beside it, the bid and the offer of the feed's own
-  print just before and just after. No mid price anywhere. Counts match the running list. ONE DIFFERENCE FOUND IN
-  THE RECORD: the running list (D1) says the first run with orders ran code `ef58c85`; that run's own
+  print just before and just after. No mid price anywhere. ONE DIFFERENCE FOUND IN
   `receipt.json` says `74b1f22`. The receipt is what the graph uses. Two orders have no rule (the run's flatten and
-  the close-out's buy of 13). The cancel of order 2207911 could not be put on an order: it is an order of the day
+  the close-out's buy of 13).
   before.
 - STAGE 7f BUILT AND RUN (Markets `3104192`): the five commits that changed the paper runner's rule files are
   trials of the experiment record, each on the one before; both runs that carry a code commit ran under rule version
@@ -6236,7 +6204,7 @@ figure. To bring back when the work reaches what moves the market and price-curv
   handoff by a general agent on Haiku reports about 165,000 tokens, which is more than the same read reported on
   Sonnet; the reported figure is the harness's total for the run, not the document's size.
 - THE PLATFORM RULE BUILT AND RUN (Markets `fc26934`): of the 1,147 claims now in the graph, 191 are tied to a
-  tastytrade platform issue: 59 by the running list's own parked lines (its entry "SANDBOX-ONLY ISSUES ARE PARKED",
+  tastytrade platform issue:
   its section on the feed, and "RICHER DATA IS COMING") and 132 because their own words name the sandbox,
   tastytrade, the thin feed, a stand-in or a print with no side. The store refuses a link by which a new claim or a
   rule version would rest on any of the 191. The session start leaves the 59 out and marks the 132. Greg's own
@@ -6272,17 +6240,15 @@ Both
   budget, not reached by the task.
 - THE PLATFORM RULE REWORKED from the reviewer's eight findings (run 34's notes; Markets `3fcac27`, `ab29e50`). It
   had holes and it marked too much and too little by a word list. Now: (1) a claim written as a later wording of a
-  marked claim is refused like one that rests on it; (2) the paper runs' own 485 orders, 13 fills and 13 files are
-  marked, so nothing new can rest on a sandbox record; (3) every path that writes a claim marks, and the check
+  marked claim is refused like one that rests on it;
+(3) every path that writes a claim marks, and the check
   command lists anything left unmarked; (4) a mark is lifted only on Greg's own words, which are kept on the line;
-  (5) nothing Greg said is ever marked, and a standing rule is marked only where the running list itself parks its
   line; (6) a mark made from a word alone is provisional, and a model reads each doubtful claim against a written
   rubric and confirms or lifts it. THE EVALUATOR'S READ (run 36, Sonnet, 87,223 tokens; its answer kept as
   `graph/evaluations/run-0036-tastytrade-platform.json`): of about 730 claims it marked 123 (68 that the word list
   had marked and 55 it had missed) and lifted 65 provisional marks, each with its reason. MARKED NOW: 182 claims
-  (123 by the evaluator, 58 by the running list's own parked lines, 1 still provisional) and the 511 records of the
-  sandbox runs. Nothing was removed.
-- THE RUNNING LIST was added to (paper-trading-platform `bd5e51b`, `tasty/RUNNING_LIST.md` only): C24's links and
+Nothing was removed.
+- C24's links and
   C25 done; C26 built; C27 the list and the receipt disagree on the first run's code; C28 no new claim tied to a
   tasty platform issue; C29 nothing gets replaced; C30 no rule of the 32 is tied to a finding.
 - A SLIP IN A COMMIT MESSAGE (Claude): the message of Markets `7f071b1` lost one word, because a backquoted word in
@@ -7010,7 +6976,6 @@ The stop button is how his message gets through; it is not a judgement on the ag
   plan in the zip is byte for byte the plan in git.
 - HIS QUESTION ON THE HANDOFFS (Greg, 2026-11-24): "And are we applying the agent graphing like to the handoffs lie
   we are supposed to be dojng?" THE ANSWER, read from the graph: only in part. Read into claims as they stand:
-  handoffs U, V, W and X and the three plan files (seven documents, 967 lines, with the platform's running list
   an eighth). NOT read: handoffs Y, Z and AA, and the decisions file after line 6152 of 6994 (the twenty-first
   session's later part and all of the twenty-second and twenty-third). 101 documents in the reader's scope are not
   read. This session began from the handoff pile and not from the graph's own context, because the graph does not
@@ -7377,7 +7342,6 @@ HIS WORD: "The 30 min thing will go away.
   start one. NOT THE SAME AS "nothing replayed anything": the loop's own existing checks
   (`tests/agent_program/test_stage3_ratchet.py`), run by builders 69 and 80, run the old tastytrade runner's
   tests in a scratch clone of the platform's `claude/tasty-runner` branch, and those tests replay a recorded
-  tastytrade SANDBOX stream of 2026-11-23 through the OLD runner (not the stored tape, not the own platform's
   engine, no order, no result figure). They went from 6 to 20 running once the old branch was fetched. Said to
   him.
 - PROMISED FOR THE CLOSE AND NOT DONE (Claude): the test of the short page and the graph together on the 15

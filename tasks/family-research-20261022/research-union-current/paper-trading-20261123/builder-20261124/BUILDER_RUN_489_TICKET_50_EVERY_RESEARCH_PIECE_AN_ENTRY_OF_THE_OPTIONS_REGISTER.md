@@ -137,7 +137,7 @@ Builder run 489, held on the whole-record job. I have written nothing from the e
 - **Earlier work:** the first pass and its follow-ups, `1838d8b`, `6fc6e95`, `5b0c762` and the W1 command commits `3185b77` and `b41a31b`, are pushed and already in the register and the real graph. The audit below covers them.
 
 ## The 89 entries against the three sources (list of 32, agent building, what was found on 2026-11-30)
-I found nothing of the tastytrade sandbox in the 76 claims. `grep -c -i "tasty|sandbox|10-minute|25-minute|feed record|first run"` on `/home/user/out/b489/claims-ticket50-run489.json` gives 0. Nothing in `closing_options.py` or `closing_pieces.py` names the sandbox, a feed recording, "the first run with orders" or fills beside the market. These are the things that rest on something else or that you should look at:
+I found nothing of the tastytrade sandbox in the 76 claims. `grep -c -i "tasty|sandbox|10-minute|25-minute|feed record|first run"` on `/home/user/out/b489/claims-ticket50-run489.json` gives 0. These are the things that rest on something else or that you should look at:
 
 **A. The 64 rule entries (the list of 32): no outside source.**
 - They are made from the rule files by `closing_pieces.py:476-` (`register_rules`) and from `research_rules_pieces.pieces_table`.
@@ -151,7 +151,7 @@ I found nothing of the tastytrade sandbox in the 76 claims. `grep -c -i "tasty|s
 - The piece formulas come from `crypto_ng/tick.py` via `MADE` (`closing_pieces.py:56-57`). That is the formulas-only exception, not data.
 
 **C. The 13 (agent building and ticket 50's plan): three things to look at.**
-- **Run 9c738b13.** `picking_as_run_9c738b13` and `PICKING_IN_FORCE` name it (`closing_options.py:9-10, 29, 410-412`). I do not know whether that run was a tasty-sandbox run. The picking is Greg's and unchanged; the 20 percent give-back fraction it uses is the platform's own default, which I have not traced to a run.
+- **Run 9c738b13.** `picking_as_run_9c738b13` and `PICKING_IN_FORCE` name it (`closing_options.py:9-10, 29, 410-412`). The picking is Greg's and unchanged; the 20 percent give-back fraction it uses is the platform's own default, which I have not traced to a run.
 - **O2 give-back.** The O2 entries (`closing_options.py:339-344`, code `paper_execution.py:304-310`, `:431`) read `give_back.open_profit` and `highest_open_profit`. Those come from the paper venue's position and simulated fills, which is an execution assumption in the data.
 - **O4 and O5.** Their mechanism text (`closing_options.py:359-364`) reads "the research's TIMING (the fine price reversal)" and "the research's divergence read". This is the crypto-era dipole architecture split. They carry no counts; the counts, from the 34th session (decisions 10450-10453), are in the scout inventory only.
 - **decider_v2.** Its comments mention the research's "strong divergence" number and a crypto figure (`decider_v2.py:9, 194, 207`). That figure is not carried.

@@ -117,10 +117,10 @@ These are the versions as last read into the graph; check each with git before t
 - (by words) The test gave a fresh agent only that text and 15 things a new session must know. [c:6189e9c8f74d | ROOT_GAMEPLAN_DECISIONS.md:7117 | Claude | doc 2026-11-24]
 
 ## PLANNED, NOT DONE
-- The run with orders starts when builder run B2's code has been checked and the reviewer has looked at the order path. [c:05133ffe2818 | ROOT_GAMEPLAN_DECISIONS.md:5990 | - | 2026-11-24]
+- [c:05133ffe2818 | ROOT_GAMEPLAN_DECISIONS.md:5990 | - | 2026-11-24]
 - The canary waits for the reviewer to look at the order path, capped at 100,000 of its 250,000 tokens. [c:3b70a5c577bc | ROOT_GAMEPLAN_DECISIONS.md:5981 | Claude | 2026-11-24]
-- Step 0: have the scout locate what stage 4b and stage 6 read: the calc outputs and manifests, the handoff and kickoff files, the dipole events' stored layers, and the Granite receipts for stage 8. [c:a8bfbaed4715 | NEXT_SESSION_HANDOFF_20261124X.md:46 | - | doc 2026-11-24]
-- Step 0: bring Markets ccr-532eaea6-vgz20z (65f71a9) onto the session's own branch first, which is what makes the agent types scout, builder and reviewer available. [c:5cb572b3c0a5 | NEXT_SESSION_HANDOFF_20261124X.md:42 | - | doc 2026-11-24]
+- [c:a8bfbaed4715 | NEXT_SESSION_HANDOFF_20261124X.md:46 | - | doc 2026-11-24]
+- [c:5cb572b3c0a5 | NEXT_SESSION_HANDOFF_20261124X.md:42 | - | doc 2026-11-24]
 - The builder's hand-back points that are Greg's are to be put to him; they are not yet put. [c:6fd62385195e | NEXT_SESSION_HANDOFF_20261124V.md:99 | - | doc 2026-11-24]
 - Reviewer on Opus takes plans touching core Frankie paths, repeated failures, final diffs and the grounding check. [c:e938eb76b621 | README_HANDOFF_20261123.md:34 | Claude | doc 2026-11-23]
 - Stage 1: three agents. Scout on Haiku finds things and extracts findings for the graph; Builder on Sonnet implements a settled plan, diff first. [c:6e9c22c87b26 | README_HANDOFF_20261123.md:33 | Claude | doc 2026-11-23]

@@ -30,7 +30,6 @@ Left out as unsure, with five examples:
 2. **agent launcher and agent_launcher.py:** the concept and its file could be only related, so I merged only the file paths.
 3. **item-17-plan and item-17-plan-file:** a plan and its file are not clearly the same, and they could be only related.
 4. **engine.py, session.py and run.py against their paper_platform/ files:** the claims say "reading the matcher path" or "a thread in run.py" without a folder, so the file is not certain.
-5. **first-run-with-orders and orders-20261124t010517z/, and feed-only-recording and feed-only-20261124t011440z/:** probably the same run, but the claims do not say so.
 
 Also left out: bare words such as receipt, graph, sandbox and manifest (general words that do not always mean one thing), AgentRun against "agent run", and DipoleEvent against "dipole event".
 

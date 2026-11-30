@@ -1,8 +1,6 @@
 # The paper runner on the tastytrade sandbox: the build plan (2026-11-23), for the reviewer before the builder
 
-Greg's go, 2026-11-23: run the 30 on the tastytrade sandbox feed, ungraded ("Let's see if our strategies sell even
 with thin data. We won't give it a bad mark if it doesn't but maybe it will"). Read beside this:
-`RULES_ON_TASTY_FEED_20261123.md` (which rules run, the stand-ins S1 to S4), the 7e records in `7e/`, handoff U
 (the runner rules), and the rules themselves (Claude's `strategy-20261123-claude/VERSIONS.md` v2; Codex's
 `strategy-20261123-codex/VERSIONS.md` on branch `codex/ng-blind-20261123`).
 
@@ -33,10 +31,9 @@ All under `strategies/paper/`:
    this feed beyond S1 to S4 the builder STOPS and lists it, and makes no choice of its own.
 5. `ledger.py`. One line for each paper trade of each strategy, never netted across strategies: the events that
    opened and closed it, both quotes at each end each on its own, the rule's own trigger values, the stand-ins
-   used, "not scored: tastytrade sandbox feed". No result figure, no mid price, no cost.
+No result figure, no mid price, no cost.
 6. `broker_tasty.py`. For each OPEN or CLOSE: dry-run, then one Market Day order of 1 lot with a unique
    `external-identifier` that carries the strategy and the trade; never re-sent; an order's outcome is read from
-   its FILLS and the POSITIONS, never from status alone (order 2207911 stayed "Live" with a recorded fill).
 7. `runner.py`. The loop. Arguments, none defaulted by the code: `--out` (a markets-data folder; refuses Markets),
    `--account`, `--symbol`, `--streamer-symbol`, `--seconds` (how long to run), `--max-orders` (the order budget:
    at that count it stops opening, flattens and stops), `--replay FILE` (read a recording instead of the socket;
@@ -51,7 +48,6 @@ All under `strategies/paper/`:
 
 ## The checks (real data only; no made-up message anywhere)
 
-- The only inputs for a check are the real recordings in `7e/` (run 5, ten minutes; a 25-minute one is being
   recorded now). A test that cannot find them is skipped, not fed invented data.
 - CUT EQUALS WHOLE (Greg's check): for a recording, the trades the 24 rules open and close on the recording cut at
   message k equal those on the whole recording up to message k, for every k tried.
@@ -100,10 +96,8 @@ the graph links; any scoring.
 
 ## Adopted (Claude's, from the review)
 
-- S5, a named stand-in: a moment at which trades only leave a span is known at the next print; a close that depends
   on it is made then and says so. This suppression of OPENS at such a moment is for Claude's rules only (rule 6);
   Codex's preamble lets trades leaving a span count, at the next print.
-- S6, a named stand-in: the end-of-trade-day close (5 pm) cannot be sent; the flatten at the stop takes its place.
 - The lines: the time is the feed's milliseconds made into nanoseconds exactly; the sequence only orders prints
   that share a time; `until` is the latest print's time plus one, as `root/crypto_ng_tick.py` does. EMPTY is carried
   apart from zero: a rule that reads an empty line is "indeterminate" (Codex) or does not open (Claude's rule 5),
@@ -122,7 +116,7 @@ the graph links; any scoring.
   the sandbox address; the order budget keeps back enough orders to flatten; a kill signal runs the flatten.
 - STOPS: by the wall clock as well as the feed, whichever comes first: no opening after 4:44 pm on the feed or
   4:50 pm Eastern on the wall clock; no order from 5 to 6 pm Eastern by the wall clock. The refusal in that hour is
-  on record: `7e/sandbox-order-20261123T223131712768164Z.jsonl`, HTTP 422 `tif.futures_session_not_active` at
+  on record:
   17:31 Eastern.
 - THE LEAKAGE GATE: the cut-equals-whole check stands in for `odcore/leakage.py` on a replay and the receipt says
   so; nothing here is a backtest result.
@@ -144,7 +138,7 @@ The code is in `DavisAI1974/paper-trading-platform`, branch `claude/tasty-runner
   claims no "first" (`rule_base.both`).
 - A GAP (point d): "Only a real break". A gap is the stream dropping and coming back, a print's sequence number
   stepping by anything but 1 or 2, or a print out of order. The day volume ahead of the prints is a number on the
-  receipt and resets nothing. (On the two recordings: 0 gaps; the day volume is ahead by 21 and 81 lots.)
+  receipt and resets nothing. 0 gaps; the day volume is ahead by 21 and 81 lots.)
 - THE PRINT WITH NO SIDE (point c): "We need to create a strategy for that amd not just a code fix"; "The 30 is a
   jumping off point, not the limit"; "Both". CL16 and CL17 are two strategies made for it
   (`strategy-20261123-claude/VERSIONS.md`). There are 32 strategies: CL01 to CL17, CX01 to CX15.
@@ -154,12 +148,11 @@ The code is in `DavisAI1974/paper-trading-platform`, branch `claude/tasty-runner
 - THE FIFTEEN STAY AS WRITTEN (CL01 to CL15). A print with no side is never given to them (their rule 5). Where
   such a print shows the step or the leg end that closes one of their trades, the trade is closed at the next print
   that has a side and the ledger line names both prints: "closed" is the print that showed it, "acted_at" the print
-  acted at, marked known late (stand-in S7). A trigger such a print shows is counted as passed over.
-- CL14: the print whose own quote shows the step can be the first sell or buy since it (step 0 found the code
+A trigger such a print shows is counted as passed over.
   passing it over). The quote a print carries stood before its trade.
 - RULES 3 AND 4 (point a). Rule 3: nothing opens on a print whose feed time is inside the settlement window,
   bounded as ROOT marks it (2:28:00.000 pm Eastern in, 2:30:00.000 pm out); a trade open when it begins is marked.
-  In the code (`clock.py`, `Rule.open`), not yet provable on real data. Rule 4 stays stand-in S6 (the flatten at
+  In the code (`clock.py`, `Rule.open`), not yet provable on real data.
   the stop), which is the runner's.
 
 ## What the rules are given now (the interface builder run B builds on)

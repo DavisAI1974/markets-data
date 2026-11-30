@@ -112,7 +112,7 @@ Test 2, the second test (after the builder change):
 - The budget under which the 36,029-character text was made is not stated. DEC:7224-7226 gives 6,000 tokens for the text after the run-80 change. The two figures are reported as written, not reconciled.
 - Graph-built text size measured after the builder change: none found in DEC or the checklist. The 36,029 figure is the only graph-text size recorded.
 - Frankie packet: 92,427 input tokens at 3,262 rows (plan P/frankie_handoff_20261123_2/CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md:51 and :200; ticket PW/tickets-44-20261124/20.md:3; PW/MISSING_PIECES_20261124.md:72-74). "The Frankie packet: not run" (MISSING_PIECES :74; 20.md:3). HELD: the Frankie packet half is on HOLD (20.md:5).
-- 92,427 also appears in: PW/step0-20261124/run6-replay-{afcf107,4142f97,0d6226e}/ledger.jsonl; PW/7e/sandbox-stream-20261123T233543011745306Z.jsonl; PW/live-runs/feed-only-20261124T011440Z/orders.jsonl; PW/audits-20261124/AUDIT_RUN_111.md; PW/scout-20261124/SCOUT_RUN_126_TICKETS_18_19.md. (Not opened; they match the number only.)
+- 92,427 also appears in: PW/audits-20261124/AUDIT_RUN_111.md; PW/scout-20261124/SCOUT_RUN_126_TICKETS_18_19.md. (Not opened; they match the number only.)
 
 ## Not found
 

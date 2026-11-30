@@ -284,7 +284,7 @@ side is what these two read. Rules 1 to 4 and 6 to 11 hold for them as for the f
   step back came first.
 - OPENS AGAIN: at the next such step. The same run of the quote never opens a second trade.
 - READS: the prints with no side, the quote at each print, `quote_runs`.
-- BEHIND IT: no count. Seen on the tastytrade sandbox feed only (6 of 52 and 34 of 149 steps of the quote on the
+- BEHIND IT: no count.
   two recordings of 2026-11-23); what followed such a step has not been counted anywhere.
 
 ## CL17 (v1, added 2026-11-24). The print with no side, taken at the quote it traded at

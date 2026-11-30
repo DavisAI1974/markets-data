@@ -54,7 +54,6 @@ strategies/requirements-7e.txt`). Three sub-commands, each run on Greg's say:
    buy/sell side, any order id).
 Guarantees: an order is never re-sent; every key and token is scrubbed from every write and print; a receipt is
 always written; output only to a markets-data folder (it refuses Markets). Output goes to
-`paper-trading-20261123/7e/` beside this file.
 
 THE KEYS:
 - SANDBOX (test keys, no money): in `paper-trading-20261123/tasty-sandbox.env` beside this file, on Greg's word

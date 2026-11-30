@@ -29,7 +29,7 @@ Working copy: /home/user/wt/r163 at 74006f2, clean at the end. Data checkout: /h
 
 **How the two sides relate.**
 - The two sides count different things. A graph node is a strategy at a run's commit. A record node is a commit that edited a rule file.
-- 74b1f223 and 562b6f30 do appear in the record, but as the change of paper-run trials (exp-1c51cc953e8b `paper-run:orders-20261124T010517Z` and exp-8124c70783d8 `paper-run:feed-only-...`), not as rule-version trials. 1757145f and 95400eba appear nowhere in the record.
+- 1757145f and 95400eba appear nowhere in the record.
 - All nine commits have Commit nodes in the graph (`commit:paper-trading-platform:<10>`).
 - DERIVED_FROM edges whose src starts with `rulever:` number 120. Their distinct dst are commits 13ddfa9666, 1757145fa7, 562b6f3041, 74b1f22345, 95400eba11 and three `src:link:` EVIDENCE/VERSIONS files. The edge I sampled was written by `code:tools.kgraph.ingest_paper@c47845e2c6+uncommitted`.
 - Of the record's five commits, only 13ddfa96 is reached by an edge from a graph rule-version node. The literal key `"rule version in force"` (rule_versions.py ~line 68) matches 0 lines in graph/edges.

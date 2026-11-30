@@ -362,7 +362,7 @@ Note: the two lines at P29 (the crypto formulas, the 20-second and 60-second lin
 - The 2023-10 research job runs and pod costs (DF:4738-4741, 4780-4787, 4960-4970, 5055-5057, 5183-5185, 5233-5237): infrastructure, not pieces. Not reproduced.
 - The fetch program fault (DF:4787-4790): a fault of `root/pod_fetch.py` on the receipt layout, fixed. Not a piece.
 - Codex's and Claude's chat reads of 2026-11-08 to 11-18 (DF:5483-5501) and platform notes (DF:5493-5499): not pieces. The platforms (Tradovate, CME practice simulator, tastytrade sandbox, NinjaTrader) are named as options.
-- tastytrade sandbox facts (DF:5552-5568; 5788-5800): the order types and the sandbox stream. Not pieces; the stream record counts (5 quote changes; 107 trade messages in ten minutes: 55 buy, 43 sell, 9 side not given, DF:5796-5798) are data-feed facts, not readings of the natural gas tape.
+- tastytrade sandbox facts (DF:5552-5568; Not pieces; the stream record counts (5 quote changes; 55 buy, 43 sell, 9 side not given, DF:5796-5798) are data-feed facts, not readings of the natural gas tape.
 - Graph and agent program (DF:5570-5618; 5636-5687): the plan, the agents, the budgets, the 5.75-hour stop and the flatten rule (DF:5636-5642). Not pieces. Open with Greg (DF:5588-5590): the metric of each keep-if-better loop; Granite as grounding checker; the S3 bucket.
 - Keys and secrets: the sandbox client ID, secret and refresh token are in `paper-trading-20261123/tasty-sandbox.env` (DF:5692-5701; 5847-5849). Production keys are in the cloud environment settings only (DF:5695-5696). Not copied.
 - Account and pod identifiers (for example DF:5748, 5235, 5055): not copied.
@@ -379,7 +379,7 @@ Note: the two lines at P29 (the crypto formulas, the 20-second and 60-second lin
 8. DF:5127-5135: set-aside items 1 to 3 (P23), each a reading not made.
 9. DF:5094-5095: the RESEARCH COLUMNS questions as written (P37), including "the dive, the flip and the tail against the price", "which comes first after an event begins", "anything observable before it".
 10. DF:5385-5386 and 5384: "The largest way a level empties ('some filled, some pulled') is left in no version; its split is a number of his." (a split not made).
-11. DF:5582-5583 (the 7e step, the production stream check): "record which event types and fields the production stream delivers for natural gas (quotes, trades, any book depth) and at what timestamp resolution." (The sandbox stream reading is at DF:5795-5800; the production stream reading waits for prod keys, DF:5742-5745.)
+11. DF:5582-5583 (the 7e step, the production stream check):
 12. DF:5593-5594: "what the production stream carries decides which rules can run (the two lines need every trade with its side; six of Claude's fifteen need single orders with their numbers)".
 13. DF:5808-5809: "Before any code: a 30-row table of what each rule reads and whether the feed has it." (not made).
 14. DF:5704-5717: the held items (forecast model runs, storage surprise X12, supply and demand balance, exchange status messages) (P24) — "Check whether the curve inputs on S3 already hold them once AWS is reachable."

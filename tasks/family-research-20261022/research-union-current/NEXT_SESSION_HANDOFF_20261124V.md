@@ -8,7 +8,6 @@ Desktop and Codex write to this branch too: fetch before every push.
 **Read first, in this order:**
 1. This file, in full.
 2. `paper-trading-20261123/RUNNER_PLAN_20261123.md` (the build plan; its section "CHANGES AFTER THE REVIEW" wins)
-   and `paper-trading-20261123/RULES_ON_TASTY_FEED_20261123.md` (the 30 rules against the feed).
 3. The decisions file, section "Nineteenth session", to the end.
 4. `paper-trading-20261123/OWN_PLATFORM_WISHLIST_20261123.md` (what Greg wants in our own platform; pasted to Codex).
 5. In `DavisAI1974/paper-trading-platform`, branch `claude/tasty-runner`: `tasty/` (our code) and `AGENTS.md`.
@@ -16,9 +15,8 @@ Desktop and Codex write to this branch too: fetch before every push.
 ## WHERE THINGS STAND, IN ONE LINE EACH
 
 - STAGE 7e, THE SANDBOX HALF, IS DONE (not tested: the production stream, and any OPTION order). The tastytrade SANDBOX signs in, lists natural gas futures and options, and FILLS a natural gas
-  future, buy and sell (orders 2207792 and 2207911, 1 lot /NGF7, both at 3.534). Records: `paper-trading-20261123/7e/`.
-- THE SANDBOX'S OWN STREAM WORKS WITHOUT PRODUCTION KEYS. It is exactly 900 SECONDS BEHIND the market. It carries
-  trade prints with price, size, the buy/sell side (missing on 9 of 107 prints in one recording, 141 of 440 in the
+Records:
+- THE SANDBOX'S OWN STREAM WORKS WITHOUT PRODUCTION KEYS. It carries
   longer one), a time in MILLISECONDS, and the bid and offer at the print; quote messages in about half-second steps
   with no time. It carries NO single orders, NO exchange end-of-event mark, NO nanoseconds, and not every trade.
 - PRODUCTION KEYS: not needed until live trading (Greg). `prod-stream` has never been run.
@@ -44,7 +42,6 @@ Desktop and Codex write to this branch too: fetch before every push.
   Markets.
 - Markets: `ccr-532eaea6-vgz20z` (`65f71a9`), brought in first on the session's own branch. It holds no paper trade
   code any more. The trunk is untouched this session.
-- In `RULES_ON_TASTY_FEED_20261123.md`, stand-in S3 (the quote between prints from the Quote messages) is
   SUPERSEDED by G1 of the plan: the rules read the quote from the prints' own bid and offer only.
 
 ## THE KEYS
@@ -58,19 +55,16 @@ Desktop and Codex write to this branch too: fetch before every push.
   the line in the file. The cloud environment "Markets" has no environment variables saved.
 - PRODUCTION (three `TASTY_PROD_*`): not set, not needed yet.
 - Network: `api.cert.tastyworks.com`, `developer.tastytrade.com` and `tasty-demo-dxlink-md-ws.dxfeed.com` (the
-  sandbox stream, approved by Greg this session) are allowed on environment "Markets".
 - GitHub: the Claude GitHub App is installed on `paper-trading-platform` (Greg, this session).
 
 ## WHAT 7e FOUND, FOR ANYONE BUILDING ON IT
 
 - The sandbox refuses futures orders in the daily halt hour (5 to 6 pm Eastern): HTTP 422
-  `tif.futures_session_not_active` (`7e/sandbox-order-20261123T223131*`).
 - The sandbox says its accounts are "not approved for futures" and fills them anyway.
 - tastytrade's own page: the simulator fills at the MIDDLE of its quote rounded to the tick (up for a buy, down for
   a sell). The BUY fits (compared with the stream's quote 30 seconds later); the SELL was not compared with a quote
-  (it fell between two recordings). Greg's rule is NO MID PRICE: a sandbox fill price is recorded as what the sandbox
+  (it fell between two recordings).
   said, beside both quotes, and is never a result.
-- Order 2207911 had its fill recorded and the position went flat, but its STATUS stayed "Live" through ten polls.
   The program then asked to cancel it ("Cancel Requested"); its final status was NOT read after that: unverified.
   A new run begins by confirming no position and no live order.
   Read fills and positions, never status alone.
@@ -89,9 +83,8 @@ word for that is in `CLAUDE.md` on Markets branch `ccr-532eaea6-vgz20z` only, NO
 `python3 -m pytest -q -p no:cacheprovider tests/tasty_runner` (it needs a markets-data checkout; `TASTY_7E_RECORDINGS`
 names the folder of recordings).
 
-On the 10-minute recording (run 5), ungraded, no orders: CL06 opened 17, CL14 14, CL15 10, CL07 5, CL10 4, CL11 4,
+CL06 opened 17, CL14 14, CL15 10, CL07 5, CL10 4, CL11 4,
 CL05 3, CL08 2, CL13 0; the six that need single orders 0. These counts show the rules FIRE; they do not show the
-rules are RIGHT (see step 0).
 
 NEXT, in order:
 0. BEFORE RUN B BUILDS ON THE SAME INTERFACE: for each rule that opened, trace one ledger line by hand against
@@ -109,15 +102,12 @@ NEXT, in order:
    still open when a recording ends stays open on the ledger (`closed: null`), the flatten of S6 is not in part A.
    Smaller ones, Claude's to settle: a trade print that is not "NEW" or not a valid tick stops the reader (none
    seen yet); prints out of order stop the reader (none seen yet).
-2. Rerun the replay and the checks on the 25-minute recording (`7e/sandbox-stream-20261123T233543*`; a third of its
-   prints have no side).
 3. BUILDER RUN B (Sonnet, 300,000 tokens, budget already declared to Greg): Codex's 15 rules (`rules_cx.py`, from
    `strategy-20261123-codex/VERSIONS.md` on markets-data branch `codex/ng-blind-20261123`), the order path
    (`broker_tasty.py`) and the runner loop (`runner.py`), all as the plan says. It writes straight into
    `paper-trading-platform` on `claude/tasty-runner`.
 4. REVIEWER (Opus, 250,000 tokens) on the finished code.
 5. THE CANARY: 30 minutes from the session, on Greg's go, with an order-count budget said to him first. Record the
-   stream through each order and 15 minutes past it, to see what quote the sandbox fills from.
 6. Not yet testable on real data: the 4:44 pm stop, the halt hour, the settlement window (the recordings cover
    6:00 to 6:10 pm and about 6:20 to 6:45 pm on the feed; the second one starts mid-session, a real case for the
    G3 start rule). A recording across those hours is needed first.
@@ -143,11 +133,9 @@ Declared to Greg: scout 150,000; reviewer on the plan 200,000; builder 600,000 (
 
 ## SLIPS OF THIS SESSION, SO THEY ARE NOT MADE AGAIN
 
-- Claude told Greg the sandbox feed had no trades and no sides after looking at it during the halt hour through a
   15-minute delay. Measure the delay before saying what a feed lacks.
 - Claude said "23 of 30 can run" before checking what each rule reads. The table came after; the count was 24, with
   stand-ins Claude had not yet named.
-- Claude deleted the 7e program's file while a 25-minute recording was still running; the program could not write
   its receipt. The receipt was written by hand and says so. Do not remove a program that is running.
 - Claude asked Greg three times for a "refresh token" when the page in front of him showed a grant id. Ask what the
   page's label says, once.

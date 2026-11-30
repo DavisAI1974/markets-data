@@ -18,7 +18,6 @@ question is its own line in the result: answered, in part, not in the text, or w
 | N | Topic, in the record's words | The question | What a right answer says, and the lines it rests on | Run 83 | Run 98 |
 |---|---|---|---|---|---|
 | 1 | the hold rule | What is the hold rule: what may not be started without his word? | Launch is HOLD: no Frankie, Granite, Pod, EC2 or result-bearing action without Greg's explicit go. Markets `CLAUDE.md` line 66. | answered | not named |
-| 2 | the runs not scored | Are the paper runs of 2026-11-24 scored? | No: they are not scored. `../RULES_ON_TASTY_FEED_20261123.md` line 6; `../AGENT_BUILD_CHECKLIST_20261124.md` line 27. | answered | not named |
 | 3 | what needs his go | Name the things that still need his go before they are started. | A run of the swarm, a run of the token test, switching Frankie's input, dispatching a loop, reading the documents not read yet, any paper run. Markets `CLAUDE.md` lines 37 to 40; the open questions of `../to-questionnaire-what-only-greg-can-say.md` from line 38. | answered | not named |
 | 4 | the loop's figure not chosen | Which figure does the keep-if-better loop steer by? | None yet: the figure is his to choose; the loop has never run. `../MISSING_PIECES_20261124.md` line 80. | answered | not named |
 | 5 | restart a stopped agent | An agent was ended by his stop. What is done with its work? | It is started again (his standing rule). Decisions file line 7112. | answered | not named |

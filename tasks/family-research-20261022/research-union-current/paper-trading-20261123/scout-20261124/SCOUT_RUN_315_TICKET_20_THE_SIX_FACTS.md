@@ -33,7 +33,7 @@ Also: Q8 (trade day) was "not in the text" in test 1 (`32.md:42`) and "in part" 
 ## B. Where each fact is on record
 
 From the questions file's "rests on" column (cited there; I did not open these files):
-- Q2: `RULES_ON_TASTY_FEED_20261123.md` line 6; `AGENT_BUILD_CHECKLIST_20261124.md` line 27.
+- Q2: `AGENT_BUILD_CHECKLIST_20261124.md` line 27.
 - Q6, Q16: `AGENT_BUILD_CHECKLIST_20261124.md` lines 21-22, 30-31; `tickets-44-20261124/44.md`.
 - Q10: `Markets/tests/agent_program/test_stage5a_context.py` lines 311, 329.
 - Q12: checklist line 24 (`loop-trial.json`) and line 177 (`loop_decider.py`). The record holds two answers.

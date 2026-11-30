@@ -99,8 +99,6 @@ The report's tool-call counts, by name:
   Each was piped to python3 that counted the `kind` values.
 - **Line 125:** `git show origin/paper-runs/036ed...:paper-trading/036ed.../start.json`, walked to depth 3. The same call ran `find` in the live-runs folder.
 - **Line 128:** working-tree files, not `git show`:
-  - PAPER/live-runs/feed-only-20261124T011440Z/feed.jsonl, line count only.
-  - PAPER/live-runs/orders-20261124T010517Z/feed.jsonl, first 700 bytes and a count of kinds.
   
   The same call ran `git log --oneline -1 -- .`.
 - **Line 137:** `git show 55d8ab3d6590f4ab4403281793b7a39421c3ec61:paper-trading/036ed.../events.jsonl`. It read the first 6 signal rows (sequence, position, received, exchange, bid, ask) and the instrument.

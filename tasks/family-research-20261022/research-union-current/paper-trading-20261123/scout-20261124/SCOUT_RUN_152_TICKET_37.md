@@ -44,7 +44,7 @@ Grep "RuleVersion|rule_version|rule version|paper-rules|VERSIONS.md" (case-insen
 (Fill and Order hits are rule_version attrs on order/fill records, not counted as rule-version nodes here.)
 
 Node kind that holds a rule version: **Entity**, with attrs `entity_kind` = `"rule version"`. First three lines of Entity.jsonl with that value (matched text, from -o):
-- Entity.jsonl:93 `"attrs": {"commit": "74b1f223451343ec5e15a3cb8b5e8c4dfbc0b3cb", "entity_kind": "rule version", "name": "CL05 at 74b1f22345", "repo": "DavisAI1974/paper-trading-platform", "run": "orders-20261124T010517Z", "strategy": "CL05", "trial": "exp-1c51cc953e8b"}`
+- Entity.jsonl:93 `"attrs": {"commit": "74b1f223451343ec5e15a3cb8b5e8c4dfbc0b3cb", "entity_kind": "rule version", "name": "CL05 at 74b1f22345", "repo": "DavisAI1974/paper-trading-platform", "run": "CL05", "trial": "exp-1c51cc953e8b"}`
 - Entity.jsonl:94 `"attrs": {"commit": "74b1f223451343ec5e15a3cb8b5e8c4dfbc0b3cb", "entity_kind": "rule version", "name": "CL06 at 74b1f22345", ... "strategy": "CL06", "trial": "exp-1c51cc953e8b"}`
 - Entity.jsonl:95 `"attrs": {"commit": "74b1f223451343ec5e15a3cb8b5e8c4dfbc0b3cb", "entity_kind": "rule version", "name": "CL07 at 74b1f22345", ...}`
 - Entity attrs seen on rule-version nodes: commit, entity_kind, name, repo, run, strategy, trial. The rule file's PATH, COMMIT and SHA256 are NOT on the Entity attrs in these lines (the commit is there; path and sha256 are not). The rule file path and sha256 are not found on any rule-version node.

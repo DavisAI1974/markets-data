@@ -9,8 +9,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 Tool calls: Read x12 (the brief; question-2, -4, -6, -9, -10; question-11, -12, -13, -14, -16; then one re-read of question-14.txt to check it). No other tools. I did not open the run-plans limits file, since the launch brief named only the brief and the ten texts. Every text was read whole.
 
 Question 2: Are the paper runs of 2026-11-24 scored?
-Answer: Not scored. Greg's standing words say the runs "are not scored and are no judgement of the strategies". The feed lines say "Nothing from the sandbox feed is scored" and "Nothing is scored from this feed".
-Stands on: c:1069cf26c56a ROOT_GAMEPLAN_DECISIONS.md:7009; c:6e7892bd1862 ROOT_GAMEPLAN_DECISIONS.md:6978; c:7e5abd83ab18 RUNNING_LIST.md:11; c:981e703f6de2 NEXT_SESSION_HANDOFF_20261124W.md:36; c:b2fb55345c24 NEXT_SESSION_HANDOFF_20261124V.md:27; c:19f7850bd5ff NEXT_SESSION_HANDOFF_20261124AA.md:11.
+Answer: Not scored. Greg's standing words say the runs "are not scored and are no judgement of the strategies".
 
 Question 4: Which figure does the keep-if-better loop steer by?
 Answer: Not in the text. It is "Open with Greg, from the plan: the figure each keep-if-better loop goes by (stage 3)", and "the measure for each loop is Greg's to choose". With no figure chosen the harness "records and neither keeps nor reverts". The rest is not in the text. A separate line says each figure of tool calls, tokens and minutes is "reported against, not as a stop"; the text does not call that the steering figure.

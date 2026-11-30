@@ -66,7 +66,7 @@ EXISTING CHECKS CHANGED, BECAUSE SETTLED BEHAVIOUR CHANGED
 
 THINGS TO KNOW, AND ANYTHING NOT LOCATED
 1. The record branch origin/paper-runs/0f33fec4... is not in the /home/user/markets-data checkout, so test_decider_afterwards.py skips there. To run it I fetched that branch into a scratch bare repo under /tmp/run137, with an empty MANIFEST.json, and pointed MARKETS_DATA at it. The scratch repo is deleted. markets-data was not touched.
-2. For the same reason, test_outcome.py hands over a different real record: the tracked feed-only live-run events.jsonl (154,348 bytes) at its last commit. The afterwards check builds `afterwards.jsonl` from that journal, which may hold few or no decision lines. It checks the refusal and the head line, not the decision lines.
+2. The afterwards check builds `afterwards.jsonl` from that journal, which may hold few or no decision lines. It checks the refusal and the head line, not the decision lines.
 3. The real claim files are condition-1, condition-2, inference-1, inference-2 and inference-3. The revision check uses a copy of condition-1 with its scope sentence lengthened. The challenge files are this test's own text.
 4. The checks in test_outcome.py run in file order and build on each other (claim registered, then challenged, then released, then revised). They are not independent of each other.
 5. Briefs issued before part B no longer match the seal, because the brief text changed.

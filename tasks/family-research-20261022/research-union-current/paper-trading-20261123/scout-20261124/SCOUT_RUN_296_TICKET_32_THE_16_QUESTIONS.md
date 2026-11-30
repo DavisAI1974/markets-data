@@ -40,8 +40,8 @@ Everything below this line is the agent's own report, word for word; nothing bel
 
 13. not in the text
 
-14. The text does not name one next piece. It lists tickets marked "ready": 02, 12, 13, 14, 38, 44. Ticket 47 is OPENED (a scout is locating the pieces, run 155). The planned run with orders waits for builder run B2's code to be checked and the reviewer to look at the order path.
-   Source: SHORT_PAGE.md, lines 24, 35-37, 61, 67 (ready tickets) and line 70 "ticket 47 ... Status: OPENED"; GRAPH_TEXT.md, c:05133ffe2818 "The run with orders starts when builder run B2's code has been checked and the reviewer has looked at the order path."
+14. The text does not name one next piece. It lists tickets marked "ready": 02, 12, 13, 14, 38, 44. Ticket 47 is OPENED (a scout is locating the pieces, run 155).
+   Source: SHORT_PAGE.md, lines 24, 35-37, 61, 67 (ready tickets) and line 70 "ticket 47 ... Status: OPENED";
 
 15. Repository: paper-trading-platform. Branch: ccr-90468471-cjaqem per the graph (where "OUR change is on this branch"), head de2d342. The page gives branch ccr-c5bddb47-56g29o with the same head de2d342. The two texts disagree on the branch name; both are reported, not resolved. Codex's branch, origin/codex/strategy-trades-and-mbo-capture (head 47fa1c5), does NOT hold our change.
    Source: SHORT_PAGE.md, line 8 "paper-trading-platform: branch ccr-c5bddb47-56g29o, head de2d342 (2026-11-29)"; GRAPH_TEXT.md, line 10 "paper-trading-platform (the platform; OUR change is on this branch): branch ccr-90468471-cjaqem, head de2d342 (2026-11-29)"; GRAPH_TEXT.md, line 11 (Codex's branch).

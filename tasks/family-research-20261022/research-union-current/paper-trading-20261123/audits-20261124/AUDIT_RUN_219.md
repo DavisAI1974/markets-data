@@ -113,7 +113,7 @@ Builder, claude-sonnet-5-5 (run 209 started again), STOPPED before it handed bac
   - The call timed out at 120 s and moved to the background (ID bow88ko1m). Its output file was read by a Bash call at 18:49:07.955 (`cat` of the file), result returned 18:53:13.269.
   - A `grep -E "^(FAILED|ERROR)"` of that file at 18:53:16 printed "(Bash completed with no output)".
   - The error text that is in the transcript, exactly, in that tool result:
-    - `E       FileNotFoundError: [Errno 2] No such file or directory: '/home/user/wt/paper-trading-platform/tasty/RUNNING_LIST.md'`
+    - `E       FileNotFoundError:
     - `/usr/local/lib/python3.13/pathlib/_local.py:537: FileNotFoundError`
     - `2 failed, 40 passed, 2 xfailed in 367.08s (0:06:07)`
   - That is one failure's text, and it belongs to one of the two. The second failure has no text or name in the transcript.

@@ -9,7 +9,7 @@ Everything below this line is the agent's own report, word for word; nothing bel
 Both named checks run clean, neither edited. Pushed to ccr-90468471-cjaqem. One check in test_stage4b_extract.py fails, and it failed before my change (see Open).
 
 ## Point 1: test_a_sentence_is_looked_up_by_its_own_numbers_and_names
-- The clone holds the commit: `git cat-file -t e077b2e462` gives `commit`, and `git show e077b2e462:tasty/RUNNING_LIST.md | wc -l` gives 212.
+- The clone holds the commit:
 - New check, written first: `test_a_reads_source_is_the_file_at_the_commit_its_piece_names` in test_stage4b_extract.py, inserted before the coverage test. It loads the real run-0023 read and checks the Source's commit, bytes, lines and sha256 against `git show <cut>:<path>`. It also checks that a piece with a commit not in the clone is refused with the repo, the path and the commit. It passes.
 - tools/kgraph/sources.py: new `source_node_at(repo, repo_dir, rel, commit)`. It takes bytes, sha256 and line count from `git show`, and the node carries the full named commit. A missing commit or path raises a sentence naming the clone, the path and the commit.
 - tools/kgraph/extract.py: `_prepare_piece` uses `source_node_at` when the file is not in the checkout's working copy, and turns its error into `schema.Refused`. The import line is changed to match.

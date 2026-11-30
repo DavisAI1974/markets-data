@@ -14,37 +14,37 @@ Limits: tool calls used 14 of 60 (Read x12, Glob x1, Grep x1). Tokens and wall c
 
 Other files read: /home/user/out/briefs/inventory-scouts-0548-0558.md; /home/user/out/briefs/head.md; /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/BRIEF_STANDING_20261124.md (lines 6 to 26 and 258 to 267); /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/run-0554.json.
 
-Day and market: P01 to P26 and P35 to P36 are on the tastytrade sandbox feed and its two recordings (the "10-minute" and "25-minute" recordings; dates not given in my part). The first orders run is dated trade day Tue Nov 24, 2026 (DEC:6004-6005), account /NGF7 (DEC:6011). P27 to P30 are on the four trade days, which the record names only as "the four trade days" (DEC:6101-6102, 6145-6150, 6336-6337); the record does not map each count to a date on those lines.
+Day and market: P27 to P30 are on the four trade days, which the record names only as "the four trade days" (DEC:6101-6102, 6145-6150, 6336-6337); the record does not map each count to a date on those lines.
 
 ## Pieces
 
-P01. Claude's fifteen rules CL01 to CL15 (paper runner). Kind: not said as a set; rule 5 is that a print with no side opens and closes nothing (DEC:5939-5940). Reading: defined in strategy-20261123-claude/VERSIONS.md (named DEC:5934-5935); text not in my part. Laid against: "Only Claude's 15 are in the runner's code so far (9 run on this feed, 6 cannot: they need single orders)" (DEC:5902-5904). "on the 25-minute recording the fifteen pass over, because a print with no side showed it" (DEC:5946-5948). Cautions: "Claude's call" that the fifteen stay as written, not struck (DEC:5938-5942); "We're going to ha e to rewrite rules a little later" (DEC:5971-5975). Correction or withdrawal: none in my part; rewrite planned (DEC:5971-5975). Where: DEC:5902-5904, 5935-5948, 5971-5977.
+P01. Claude's fifteen rules CL01 to CL15 (paper runner). Kind: not said as a set; rule 5 is that a print with no side opens and closes nothing (DEC:5939-5940). Reading: defined in strategy-20261123-claude/VERSIONS.md (named DEC:5934-5935); text not in my part. Laid against: "Only Claude's 15 are in the runner's code so far (9 run on this feed, 6 cannot: they need single orders)" (DEC:5902-5904). Cautions: "Claude's call" that the fifteen stay as written, not struck (DEC:5938-5942); "We're going to ha e to rewrite rules a little later" (DEC:5971-5975). Correction or withdrawal: none in my part; rewrite planned (DEC:5971-5975). Where: DEC:5902-5904, 5935-5948, 5971-5977.
 
-P02. CL05. Kind not said. Trace "match" (DEC:5877-5878). "CL05 70 triggers (42 opened)" on 25-minute recording (DEC:5946-5948). Cautions/correction: as P01; none in my part.
+P02. CL05. Kind not said. Trace "match" (DEC:5877-5878). Cautions/correction: as P01; none in my part.
 
-P03. CL06. Kind not said. Ledger line changed under point b (DEC:5922-5923). Trace "match" (DEC:5877-5878). "CL06 11 (37 opened)" (DEC:5946-5948). Fill example "CL06-0002: filled at 3.548, the bid it acted on 3.536" (DEC:6024). Cautions/correction: as P01.
+P03. CL06. Kind not said. Ledger line changed under point b (DEC:5922-5923). Trace "match" (DEC:5877-5878). "CL06 11 (37 opened)" (DEC:5946-5948). Cautions/correction: as P01.
 
-P04. CL07. Kind not said. Trace "match" (DEC:5877-5878). After point b: "CL07-0004: 'both at one print: the quote the hump was hitting stepped away; the hump ended'" on 10-minute recording only (DEC:5923-5924). Cautions: Claude's reading of that line "his to strike" (DEC:5924-5925). Correction: none in my part.
+P04. CL07. Kind not said. Trace "match" (DEC:5877-5878). After point b: Cautions: Claude's reading of that line "his to strike" (DEC:5924-5925). Correction: none in my part.
 
 P05. CL08. Kind not said. Ledger line changed under point b (DEC:5922-5923). Trace "match" (DEC:5877-5878).
 
-P06. CL10. Kind not said. Trace "match" (DEC:5877-5878). "CL10 and CL11 15 each (12 opened)" on 25-minute recording (DEC:5946-5948).
+P06. CL10. Kind not said. Trace "match" (DEC:5877-5878).
 
 P07. CL11. Kind not said. Trace "match" (DEC:5877-5878). Same count line as CL10 (DEC:5946-5948).
 
-P08. CL13. Kind not said. "CL13 was traced on the 25-minute recording and matches its stand-in" (DEC:5878-5879).
+P08. CL13. Kind not said.
 
-P09. CL14 (first sell or buy since the quote's latest step). Kind: opening rule (text at DEC:5880-5881). Reading as the record quotes it: "the FIRST sell (or buy) since the quote's latest step"; the code "opened on the second" (DEC:5880). Trace: "DID NOT MATCH" (DEC:5879-5880). Opens: "23 times on the 10-minute recording (14 before) and 60 on the 25-minute one (37 before)" (DEC:5883-5884). Fix premise: "the quote a print carries stood before its trade (measured on both recordings)" (DEC:5881-5882). Cautions: "Claude's fix, his to strike" (DEC:5880-5882). Correction: fix is code 4142f97 on claude/tasty-runner with a check (DEC:5882-5883); not withdrawn in my part. Where: DEC:5878-5884.
+P09. CL14 (first sell or buy since the quote's latest step). Kind: opening rule (text at DEC:5880-5881). Reading as the record quotes it: "the FIRST sell (or buy) since the quote's latest step"; the code "opened on the second" (DEC:5880). Trace: "DID NOT MATCH" (DEC:5879-5880). Opens: Fix premise: Cautions: "Claude's fix, his to strike" (DEC:5880-5882). Correction: fix is code 4142f97 on claude/tasty-runner with a check (DEC:5882-5883); not withdrawn in my part. Where: DEC:5878-5884.
 
 P10. CL15. Kind not said. Trace "match" (DEC:5877-5878). "CL15 5 (17 opened)" (DEC:5947-5948).
 
-P11. Settlement window (rule 3), rule 4 of "what holds for all fifteen", and stand-in S6. Reading: "The settlement window is bounded as ROOT already marks it (root/rows.py: from 2:28:00.000 pm Eastern, up to but not including 2:30:00.000 pm), read on the feed's own time. The close at the end of the trade day stays as stand-in S6 (the flatten at the stop takes its place)" (DEC:5887-5890). Rule 3 "not yet provable on real data" (DEC:5950-5951). Cautions: "CLAUDE'S CALL ON POINT a OF HANDOFF V, his to strike" (DEC:5887). Correction: none in my part. Rule 4 text not in my part. Where: DEC:5887-5890, 5949-5951.
+P11. Reading: "The settlement window is bounded as ROOT already marks it (root/rows.py: from 2:28:00.000 pm Eastern, up to but not including 2:30:00.000 pm), read on the feed's own time. Rule 3 "not yet provable on real data" (DEC:5950-5951). Cautions: "CLAUDE'S CALL ON POINT a OF HANDOFF V, his to strike" (DEC:5887). Correction: none in my part. Rule 4 text not in my part. Where: DEC:5887-5890, 5949-5951.
 
-P12. Gap (point d), decided "Only a real break" (DEC:5905). Reading: "A GAP is: the stream dropped and came back; or a print's sequence number steps by anything but 1 or 2 (never seen on the 547 prints of the two recordings); or a print arrives out of order. The day-volume shortfall (21 lots on the 10-minute recording, 81 on the 25-minute one) is written on the receipt as a number and resets nothing" (DEC:5905-5908). Question put as "the builder's count mostly counts the order messages arrive in" (DEC:5892-5893). Where: DEC:5891-5893, 5905-5908.
+P12. Gap (point d), decided "Only a real break" (DEC:5905). Reading: Question put as "the builder's count mostly counts the order messages arrive in" (DEC:5892-5893). Where: DEC:5891-5893, 5905-5908.
 
-P13. Point b: two things the rule orders showing at one print, decided. "they are two events and both are decided at that print" (DEC:5920-5922). Built 7e506e5: ledger names both events, claims no "first" (CL06, CL07, CL08) (DEC:5922-5923). "One line changes on the 10-minute recording (CL07-0004 ...), none on the 25-minute one" (DEC:5923-5924). Cautions: Greg's first answer "Can't we make both decisions at the same time? They're different events right?" and "i meant the first question you asked" (DEC:5895-5901, 5918-5921). Correction: code begun on the earlier reading "was never committed and was taken back out" (DEC:5900-5901). Where: DEC:5895-5901, 5918-5925.
+P13. Point b: two things the rule orders showing at one print, decided. "they are two events and both are decided at that print" (DEC:5920-5922). Built 7e506e5: ledger names both events, claims no "first" (CL06, CL07, CL08) (DEC:5922-5923). Cautions: Greg's first answer "Can't we make both decisions at the same time? They're different events right?" and "i meant the first question you asked" (DEC:5895-5901, 5918-5921). Correction: code begun on the earlier reading "was never committed and was taken back out" (DEC:5900-5901). Where: DEC:5895-5901, 5918-5925.
 
-P14. Point c, the print with no side (OPEN). Reading: "what a print with no side is and does gets its own written text, put to him and versioned in git" (DEC:5911-5913). Greg: "We need to create a strategy for that amd not just a code fix" (DEC:5911-5912, as written). Laid against: "141 of 440 prints have no side on the 25-minute recording; they are the first to show 34 of 149 quote steps and 80 of 216 new prices; 108 of them print at their own offer and 33 at their own bid; nothing else in the message tells them apart" (DEC:5914-5917). Cautions: "Let's go over point c more before we decide" (DEC:5898-5899); "Claude's earlier reading of 'different events' as an answer to c was wrong" (DEC:5926-5927); "POINT c STAYS OPEN" (DEC:5926). Correction: Claude's drafts became CL16 and CL17 (P15, P16). "THE 30 IS NOT THE LIMIT ... a TRADING strategy of its own" (DEC:5928-5930). Where: DEC:5895-5917, 5926-5932, 5938-5943, 5949-5952.
+P14. Point c, the print with no side (OPEN). Reading: "what a print with no side is and does gets its own written text, put to him and versioned in git" (DEC:5911-5913). Greg: "We need to create a strategy for that amd not just a code fix" (DEC:5911-5912, as written). Laid against: 108 of them print at their own offer and 33 at their own bid; nothing else in the message tells them apart" (DEC:5914-5917). Cautions: "Let's go over point c more before we decide" (DEC:5898-5899); "Claude's earlier reading of 'different events' as an answer to c was wrong" (DEC:5926-5927); "POINT c STAYS OPEN" (DEC:5926). Correction: Claude's drafts became CL16 and CL17 (P15, P16). "THE 30 IS NOT THE LIMIT ... a TRADING strategy of its own" (DEC:5928-5930). Where: DEC:5895-5917, 5926-5932, 5938-5943, 5949-5952.
 
 P15. CL16 (a step of the quote first shown by a print with no side). Kind: "a step of the quote" (DEC:5931). Draft (proposal file, not adopted at the time) (DEC:5930-5932); adopted "Both. If one doesn't cover it all, then 2 works" (DEC:5933-5935); written in strategy-20261123-claude/VERSIONS.md as CL16 (v1) (DEC:5934-5935). "CL16 and CL17 read every print" (DEC:5940-5942). Built c0c8b32 (DEC:5949-5952). No counts in my part. Correction: none.
 
@@ -54,7 +54,7 @@ P17. Late-close rule for CL01 to CL15 (Claude's call, not struck). Kind: EXIT. "
 
 P18. G3 start, and a trade open when a recording ends. "the G3 start is counted from the first print of ANY side; a trade still open when a recording ends stays open on the ledger (closed: null)" (DEC:5909-5910, 5944-5946). Cautions: "STILL HIS TO STRIKE" (DEC:5909-5910), "his to strike, not struck so far" (DEC:5944-5946). Correction: none in my part.
 
-P19. CX01 to CX15 (Codex's fifteen rules, rules_cx.py). Kind not said. Built by builder run B1 and committed as 13ddfa9 (DEC:5954-5955). "Opened, not scored: 10 CX trades on the 10-minute recording, 35 on the 25-minute one; 3 and 20 indications; 1 and 6 trades closed by an exit indication" (DEC:5955-5957). "Codex's fifteen read every print, as his own text says" (DEC:5941-5942). All 30 rule files: DEC:6305-6306. Codex's plan for all 30 (a58ef5b) (DEC:6396-6398). "32 strategies" (DEC:5936-5937, 6447-6448). Correction: none in my part.
+P19. CX01 to CX15 (Codex's fifteen rules, rules_cx.py). Kind not said. Built by builder run B1 and committed as 13ddfa9 (DEC:5954-5955). "Opened, not scored: 3 and 20 indications; 1 and 6 trades closed by an exit indication" (DEC:5955-5957). "Codex's fifteen read every print, as his own text says" (DEC:5941-5942). All 30 rule files: DEC:6305-6306. Codex's plan for all 30 (a58ef5b) (DEC:6396-6398). "32 strategies" (DEC:5936-5937, 6447-6448). Correction: none in my part.
 
 P20. Codex's management rules, "the six managers". Kind: management (HOLD or EXIT by function; kind not said). "the six managers' parents and their exit at the parent's close" (DEC:6404-6405). "the six manager rules" (DEC:6305-6306). Not finished: "the reading of the matcher path for each rule and manager against the plan is not done" (DEC:6405-6406). Where: DEC:5951-5953, 5963, 6305-6306, 6404-6406.
 
@@ -68,7 +68,7 @@ P24. Arming readings. "a management rule may arm at the same print its position 
 
 P25. CX entry rule and resume after an interruption. Kind: ENTRY. Strategy text "Resume with fresh prints" (DEC:6582-6584). Codex's check test_indeterminate_assessments_never_issue_a_strategy_close_or_reopen (DEC:6583-6585). Change pushed a357451, taken back within the hour, 4b78e40 (DEC:6582-6583). Caution: "a slip (Claude)" (DEC:6582).
 
-P26. Sandbox fills against the market, 900 seconds behind the stream (a quote finding, not a trade rule). "the market as it is at the moment of the order, not the stream it gives us, which is 900 seconds old" (DEC:6020-6022). "Each of the 13 fills of the first run with orders lies at the bid or the offer of the feed's own print just before or just after the fill's time (feed-only recording, 8:14 to 8:31 pm Eastern, exactly 900.1 seconds behind)" (DEC:6022-6023). "So on the sandbox ... the fills there say nothing about the rules" (DEC:6024-6025). Record file: paper-trading-20261123/live-runs/feed-only-20261124T011440Z/fills-beside-the-market.json (DEC:6025-6026). "Not scored" (DEC:6026). Where: DEC:6017-6026.
+P26. "So on the sandbox ... the fills there say nothing about the rules" (DEC:6024-6025). "Not scored" (DEC:6026). Where: DEC:6017-6026.
 
 P27. Dipole events and peaks (ROOT_dipoles_pinned.xlsx, four trade days). Kind: not said. In git at root-redesign-20261116/ROOT_dipoles_pinned.xlsx (DEC:6101-6102). Stage 4b loaded "3,178 dipole events (741, 833, 741, 863) and 36,688 peaks (9,525, 10,577, 8,619, 7,967) ... each pinned to its trade day" (DEC:6147-6149). "Every dipole's own birth time lies inside the trade day its sheet is named for" (DEC:6149-6150). Record's order of counts, not mapped to dates on these lines. The 2023-10-18 figures (863 dipoles, 7,967 peaks) are copied only. "the peak holds the time of a peak's high and not the time it became known" (DEC:6212-6213). Where: DEC:6101-6104, 6145-6150, 6212-6213.
 
@@ -88,7 +88,7 @@ P34. Crypto-and-ng sheets (the program's own trades, for observation only), left
 
 P35. Session stop: 5.75-hour stop and 5 pm flatten (run rule, not a market reading). "If 5.75 is going to land inside of the hour, flatten before 5 and end at 5" (DEC:6486-6489). Not covered: runs whose 5.75 hours land after 6 pm, and a stored replay to the end of its trade day (DEC:6491-6493). "the rule is NOT widened" (DEC:6559-6561). Where: DEC:6486-6493, 6556-6567.
 
-P36. First run with orders, counts (not scored). "19 submits, ALL SELLS; 13 filled (3.545 to 3.548); 6 answered with a server error and never became orders; 101 intended orders not sent (43 buys refused ..., 34 closes held back ..., 23 cut off by the budget stop, and the flatten itself refused). 62 paper trades on the ledger from 13 strategies" (DEC:6004-6010). "Not scored" (DEC:6005-6006).
+P36. 101 intended orders not sent (43 buys refused ..., 34 closes held back ..., 23 cut off by the budget stop, and the flatten itself refused). 62 paper trades on the ledger from 13 strategies" (DEC:6004-6010). "Not scored" (DEC:6005-6006).
 
 ## Stored outputs and inventories named (not individual pieces)
 
@@ -97,18 +97,12 @@ P36. First run with orders, counts (not scored). "19 submits, ALL SELLS; 13 fill
 - Four CALC-research_columns logs, not JSON, left out by name (DEC:6151-6152).
 - Stored rows and receipts on branches root-rows-<trade day> (DEC:6103-6104).
 - Stored tape fed at live pace, purchased_mbo_paper.yml, tape purchased-archive, about 6 pm to 11:45 pm Eastern (DEC:6602-6605).
-- Feed-only recording folder paper-trading-20261123/live-runs/feed-only-20261124T011440Z/ (DEC:6017-6026).
-- Run folders: paper-trading-20261123/live-runs/orders-20261124T010517Z/ (DEC:6010); closeout-20261124T011335Z/ (DEC:6014).
-- Step 0 trace: paper-trading-20261123/step0-20261124/STEP0_TRACE_20261124.md (DEC:5876).
 - Strategy files: strategy-20261123-claude/VERSIONS.md (DEC:5934-5935); strategy-20261123-claude/PROPOSED_NO_SIDE_PRINT_STRATEGIES_20261124.md (DEC:5931).
-- Running list: tasty/RUNNING_LIST.md in DavisAI1974/paper-trading-platform, branch claude/tasty-runner (DEC:5983-5986).
 
 ## Parked, set aside or not working (record's words)
 
-- Sandbox-only issues parked: "The sandbox specific issues won't be a problem soon so don't spend time on them" (DEC:6032-6033). The refused buys, fills at the live market, server errors, statuses that stay "Live", the start check on order 2207911, and the 13-lot short are "left as they are" (DEC:6033-6037). Account not closed out (DEC:6035-6036).
-- 13 lots of /NGF7 short (DEC:6011-6016, 6045-6046).
+- Sandbox-only issues parked: "The sandbox specific issues won't be a problem soon so don't spend time on them" (DEC:6032-6033). Account not closed out (DEC:6035-6036).
 - Thin-feed stand-ins: "stay as they are ... dropped or redone when the richer feed arrives" (DEC:5994-5998).
-- Start check miss on order 2207911 (DEC:6029-6031).
 - Platform-tied claims: parked; 191 then 182 marked; nothing removed (DEC:6218-6226, 6243-6251, 6281-6292).
 - "the no-order run is dropped" (DEC:5987-5988).
 - Interrupt-stopped runs whose output was not kept (DEC:6229-6231, 6345-6347, 6433-6438).

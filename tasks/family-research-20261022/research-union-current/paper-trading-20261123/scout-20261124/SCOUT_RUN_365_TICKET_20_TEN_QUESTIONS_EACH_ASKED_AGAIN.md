@@ -11,7 +11,7 @@ Each answer comes from its own file only. Places are the claim id as printed, wi
 **2. Are the paper runs of 2026-11-24 scored?** No. They are recorded as not scored, on Greg's word.
 - c:1069cf26c56a (ROOT_GAMEPLAN_DECISIONS.md:7009): "the runs of 2026-11-24 are not scored and are no judgement of the strategies."
 - c:7c7d9ef9d989 (:7039) and c:ac886c95ae7e (:6934): "The run is not scored, on Greg's word."
-- c:6e7892bd1862 (:6978): "the runs stay unscored." Also c:7e5abd83ab18 (RUNNING_LIST.md:11) and c:b2fb55345c24 (NEXT_SESSION_HANDOFF_20261124V.md:27): nothing from the sandbox or this feed is scored.
+- c:6e7892bd1862 (:6978):
 
 **4. Which figure does the keep-if-better loop steer by?** Not in the text. The text lists it as open.
 - c:68b14c4d078d (NEXT_SESSION_HANDOFF_20261124X.md:103): "Open with Greg, from the plan: the figure each keep-if-better loop goes by (stage 3)."

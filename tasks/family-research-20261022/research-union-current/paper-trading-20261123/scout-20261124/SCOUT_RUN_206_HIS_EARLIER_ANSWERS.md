@@ -13,8 +13,7 @@ Tool calls: 25 of 30 (Grep 8, Read 17). No writes, no runs.
 1. The 30 minute test or run
 
 - DEC:5978-5982 "START PAPER TRADING (Greg, 2026-11-24): 'We need to start running paper trading and see how it works'." Run 1 was to be a 30 minute no-order run; the canary was to follow with orders.
-- DEC:5983-5986 "THE RUNNING LIST (Greg, 2026-11-24): 'Start a list and save as md file in paper trade repo...'".
-- DEC:5987-5989 "GO FOR THE RUN WITH ORDERS, AND NO RUN WITHOUT THEM FIRST (Greg, 2026-11-24): 'Just do run 2 with trades'. The no-order run is dropped."
+- The no-order run is dropped."
 - DEC:5992-5993 "THE LIST IS OF GAPS AND MISSES (Greg, same message): 'Meaning start list of gaps and misses to take care of'."
 - DEC:5994-5995 "DO NOT BUILD THE SYSTEM AROUND THIN DATA (Greg, 2026-11-24): 'remember that we will have richer data to run from in a little while so we don't need to make system around thin data'."
 - DEC:5773 (grep line only) "A THIN FEED IS NOT SCORED. Greg: 'If the lack of data depth is going to affect our strategy results, we keep this'" (quote cut off in the grep).
@@ -98,7 +97,6 @@ Tool calls: 25 of 30 (Grep 8, Read 17). No writes, no runs.
 - DEC:7004-7005 "NO PAPER RUNS: not the GitHub workflow, not the trial runner, not the loop. Build it, have it ready, and ask me before anything puts the tape through the engine. Also no go for Frankie, Granite, a pod, the swarm or the token test." (Greg, start of the twenty-fourth session.)
 - DEC:7006-7007 "Nothing is run without telling me first, with its budget. AWS is off limits. Launch is HOLD."
 - DEC:6075-6077 (Greg's kickoff text) "These still need my go, each told to me first with its budget: anything that launches or changes Frankie, Granite or a pod; switching Frankie's input; a run of the swarm or of the token test; any paper run; deleting a saved file."
-- DEC:5978-5982 "Said to him before anything runs: run 1 on the live sandbox feed for 30 minutes with all 32 strategies and NO orders..." (Claude's text, with Greg's words at 5978.)
 - DEC:6991-6994 (see topic 1).
 - DEC:6087-6090 (Claude's restatement of his rules) "nothing is run without telling him first; AWS is off limits."
 - NS/NEXT_SESSION_START_20261124AB.md:74-76 "NO PAPER RUNS: not the workflow, not the trial runner, not the loop ... No go for Frankie, Granite, a pod, the swarm or the token test. AWS is off limits. Launch is HOLD."
@@ -246,7 +244,7 @@ Cross-topic record items
 
 Limits of this run
 - The PT grep output was capped at 400 lines, so auditor-folder hits were not fully read; no Greg quote from the capped part was found.
-- Not read: PT/to-questionnaire-what-only-greg-can-say.md; DEC lines 7011-7082 only glanced at; PT/RUNNER_PLAN_20261123.md, RULES_ON_TASTY_FEED_20261123.md and other PT files only through grep lines.
+- Not read: PT/to-questionnaire-what-only-greg-can-say.md; DEC lines 7011-7082 only glanced at;
 
 NOT FOUND
 - "We don't keep wrong data": no hit in any file searched.

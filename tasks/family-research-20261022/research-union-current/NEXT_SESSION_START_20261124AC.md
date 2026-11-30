@@ -167,7 +167,6 @@ DO FIRST, group by group (GROUPS.md has the whole table):
    After that read, `ingest_artifacts` is run on the real graph (a graph write). Ticket 37 may need only a
    showing: scout run 152 found the code that already writes rule versions into the experiment record.
 4. G08, tickets 18 and 19. The builder takes the lists in `18.md` and `19.md`. The main session's own part of
-   ticket 19: the run lines of 107 to 154 were written by a scratch helper and lack fields (`started_at` on all,
    `model_replies` on 109 to 121, `agent_id` on most); put them right with `run_record append --corrects`
    from the kept transcripts; `run_record missing` lists each.
 5. G09, ticket 03b: see the line below on the check at this close. Tickets 12, 13, 14 are shown by how the runs

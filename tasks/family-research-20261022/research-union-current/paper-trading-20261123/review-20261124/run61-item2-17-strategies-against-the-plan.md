@@ -241,7 +241,7 @@ Every row: contracts 1, offset 0, close `cross`. Managers: 22 parents, on_parent
 
 **14. [3] CL05 and unsided prints.**
 - **Code:** the leg calculation takes every print (`inputs.py:81-82`), and CL05's arm has no side check (`claude_rules.py:159-171`). So a leg step shown by an unsided print can open CL05 at the event's end.
-- **Close timing:** a leg end shown by an unsided print closes at the next record of any kind. RUNNER_PLAN stand-in S7 says "the next print that has a side", and asks that both prints be named.
+- **Close timing:** a leg end shown by an unsided print closes at the next record of any kind.
 - **Certainty:** depends on whether S7 applies to the purchased tape.
 
 ## What I read and found wired

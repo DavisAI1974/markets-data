@@ -24,9 +24,6 @@ I took the key prefix before the first `:` of each line in trials.jsonl (`collec
 | `measure` | 1 | `code:tools.kgraph.context@3104192618+uncommitted` |
 
 The nodes, by trials.jsonl line, id and key:
-1. `exp-1c51cc953e8b` `paper-run:orders-20261124T010517Z`
-2. `exp-b13ec15d010b` `paper-run:closeout-20261124T011335Z`
-3. `exp-8124c70783d8` `paper-run:feed-only-20261124T011440Z`
 4. `exp-dec6b66218cb` `rule-version:afcf107c4c1024d9e4965bfb1ac788cd21f2881a`
 5. `exp-08a4a2a139e6` `rule-version:4142f97e51cc86b12aa89876cf00f8347e1ca51e`
 6. `exp-fdb915300b3a` `rule-version:7e506e59ef43b9940587b0e277b0892026ff7c30`
@@ -81,7 +78,6 @@ All six platform runs name trade day 2023-10-02 and plan `ngx3-12be6ea6...`. Two
 ## About `fetch`: it is not a lookup by key
 Unpiped, with output to a scratch file:
 - `fetch arm:D0` gave rc=0 and 0 bytes.
-- `fetch paper-run:orders-20261124T010517Z`, a key that does exist, also gave rc=0 and 0 bytes.
 
 So `fetch` matches by id only. On an unknown id it prints nothing and exits 0. That is why the absences above rest on the full list of 15 keys and the term search, not on `fetch`. My first round of fetch probes printed `rc=0` after a pipe into `head`, so that rc was `head`'s exit code, not the tool's. I do not use those probes as evidence.
 

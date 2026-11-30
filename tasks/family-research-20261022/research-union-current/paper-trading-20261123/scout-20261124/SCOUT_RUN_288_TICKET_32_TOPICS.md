@@ -10,7 +10,7 @@ Abbreviations: PAPER = /home/user/markets-data/tasks/family-research-20261022/re
 
 1. Hold rule. (a) "the hold rule" DEC:7119. (b) run 83 answered (DEC:7119-7120, claim ids); run 98 not named individually (DEC:7254, "9 answered"). (c) CHK:25 "the hold rule in force"; /home/user/Markets/CLAUDE.md:66 "Launch is HOLD."
 
-2. Runs not scored. (a) DEC:7119. (b) run 83 answered (DEC:7119-7120); run 98 not named. (c) PAPER/RULES_ON_TASTY_FEED_20261123.md:6; PAPER/OWN_PLATFORM_WISHLIST_20261123.md:43; CHK:27.
+2. Runs not scored. (a) DEC:7119. (b) run 83 answered (DEC:7119-7120); run 98 not named. PAPER/OWN_PLATFORM_WISHLIST_20261123.md:43; CHK:27.
 
 3. What needs his go. (a) DEC:7119. (b) run 83 answered; run 98 not named. (c) /home/user/Markets/CLAUDE.md:66 ("without Greg's explicit go"); PAPER/MISSING_PIECES_20261124.md:90.
 

@@ -36,7 +36,7 @@ The record push, L52-59, verbatim:
       change={"repo": REPOS[REPO], "commit": c}, metrics=[], links=under,
       environment={"what": "one edit of the paper runner's rules", "rule_files_changed": [f for f in files if f in RULE_FILES],
                    "files_changed": len(files)},
-      note="A rule version. It carries no figure: nothing from the sandbox feed is scored. "
+      note="A rule version. "
            "Linked: the paper runs that ran under it.",
       key=f"rule-version:{c}", written_by=by)
   Key = `rule-version:<commit>`; parent = previous rule commit (None for the first); status = "recorded"; links = `under` (L51: sorted ids of paper runs whose in_force commit == c); L60 ids[c] = parent.

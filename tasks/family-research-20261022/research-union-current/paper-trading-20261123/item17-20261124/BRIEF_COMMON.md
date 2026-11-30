@@ -64,7 +64,7 @@ Managers (the six rules whose file says `"role": "manager"`):
 
 ## The contract (from the stored exchange definition of the purchased tape)
 
-NGX3, natural gas futures, November 2023, NYMEX. Price step 0.001 dollars per MMBtu. Smallest order 1 contract,
+NGX3, natural gas futures, November 2023, NYMEX. Smallest order 1 contract,
 largest 1,999. These are the only size figures on record anywhere for this choice.
 
 ## The rules you hold yourself to

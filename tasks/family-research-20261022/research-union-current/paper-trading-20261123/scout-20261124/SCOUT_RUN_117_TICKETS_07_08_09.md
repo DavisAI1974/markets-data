@@ -49,7 +49,6 @@ SCOPE = (
     ("markets-data", f"{WORK}/paper-trading-20261123/*.md"),
     ("markets-data", f"{WORK}/strategy-20261123-claude/*.md"),
     ("markets-data", f"{WORK}/root-redesign-20261116/*.md"),
-    ("paper-trading-platform", "tasty/RUNNING_LIST.md"),
     ("Markets", "research/kalshi/frankie_boss/*20261123.md"),
     ("Markets", "SESSION_HANDOFF_*.md"),
     ("Markets", "KICKOFF_*.md"),
@@ -73,8 +72,8 @@ Note: the glob f"{WORK}/strategy-20261123-claude/*.md" (line 45) covers the clau
  Real decisions.jsonl in markets-data: Glob **/decisions.jsonl under /home/user/markets-data = NO FILES FOUND. None kept there. I did not search /home/user/Markets for a decisions.jsonl.
 (g) ingest_* modules in /home/user/Markets/tools/kgraph/ (Glob): 4 files: ingest_det.py, ingest_agent_runs.py, ingest_paper.py, ingest_platform.py.
  - ingest_det.py (lines 1-10): "Stage 4b, the part with no model: saved calculation outputs, renders, manifests, dipole events and peaks become graph nodes. Every value is read from a saved record; no calculation is made on any tick..." Node types written: TradeDay (line 61), Task (95), Source (180), CalcOutput (204), a variable ntype (253), Render (285).
- - ingest_agent_runs.py (lines 1-10): "Agent runs into the graph and the paper runs into the experiment record ... Reads ... agent-runs.jsonl (one AgentRun node per line) and live-runs/<run>/receipt.json (one trial per run folder)." Node type AgentRun (line 65); also trials (not nodes). 
- - ingest_paper.py (lines 1-10): "Stage 7d: each order and each fill of the paper runs becomes a node, linked to its rule version. ... Reads only the saved records in markets-data paper-trading-20261123/live-runs/<folder>/." Node types Order (220), Fill (244), Entity (328, rule version).
+ - ingest_agent_runs.py (lines 1-10): "Agent runs into the graph and the paper runs into the experiment record ...
+ - ingest_paper.py (lines 1-10): "Stage 7d: each order and each fill of the paper runs becomes a node, linked to its rule version. ...
  - ingest_platform.py (lines 1-10): "Stage 7d for the own paper platform: each run's orders and fills become nodes, each run one trial. Reads records with git only ... paper-runs/<run id> ..." Node types Order (202), Fill (207), Commit (231), Entity (235), Source (161, 183).
  - Decisions: NONE of the four reads a decisions.jsonl. My Grep for "decisions" over all of /home/user/Markets/tools/kgraph/ matched only context.py:383, defend.py (no), extract.py:391 (a comment on the decisions file being added to the brief), platform_scope.py:26 (prose). No ingest_ module matched.
 (h) /home/user/Markets/tools/decider/afterwards.py, function build_lines (line 162 def). Dict lines copied from grep (line numbers as shown):

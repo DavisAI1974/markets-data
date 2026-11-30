@@ -42,9 +42,9 @@ Three commits, each pushed to ccr-90468471-cjaqem (a merge with FETCH_HEAD was n
 ## What is open
 - `test_stage7f::test_the_rules_loop_has_its_control_file_guards_the_right_files_and_waits_for_no_figure` fails.
   - It was hidden before by the fixture errors.
-  - Cause: 8 tracked files outside `tasty/` match no `protected` glob in `tools/ratchet/programs/paper_rules.md`. They are `docs/platform/BUILD_NOTES_ANSWERS.md`, `HANDOFF.md`, `NAUTILUSTRADER_COVERAGE.md`, `OWN_PLATFORM_WISHLIST_20261123.md`, `README.md`, `RULES_ON_TASTY_FEED_20261123.md`, `RUNNER_PLAN_20261123.md` and `previews/ng-paper.html`.
+  - Cause: 8 tracked files outside `tasty/` match no `protected` glob in `tools/ratchet/programs/paper_rules.md`.
   - The control file is outside my three files and I did not loosen the test. A `docs/**` entry in `protected` would fix it, if you decide so.
-- `test_stage4c_grounding::test_a_sentence_is_looked_up_by_its_own_numbers_and_names` fails with `FileNotFoundError: /home/user/wt/paper-trading-platform/tasty/RUNNING_LIST.md`. That path is a checkout beside the worktree and is not in the platform checkout I was given. Not from my change; not touched.
+- That path is a checkout beside the worktree and is not in the platform checkout I was given. Not from my change; not touched.
 
 ## The command for the real record and graph
 `cd <Markets at wt-b234 or after merge> && python3 -m tools.kgraph.rule_versions --data /home/user/markets-data --platform /home/user/paper-trading-platform load`

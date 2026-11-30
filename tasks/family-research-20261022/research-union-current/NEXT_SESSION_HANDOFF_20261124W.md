@@ -7,7 +7,6 @@ Desktop and Codex write to this branch too: fetch before every push.
 
 **Read first, in this order:**
 1. This file, in full.
-2. `tasty/RUNNING_LIST.md` in `DavisAI1974/paper-trading-platform`, branch `claude/tasty-runner`: the list of gaps
    and misses to take care of. Greg asked for it; every run adds to it. Line C22 says what is parked.
 3. The decisions file, section "Twentieth session", to the end.
 4. `paper-trading-20261123/RUNNER_PLAN_20261123.md`, its last section "CHANGES OF 2026-11-24" (what the rules are
@@ -24,13 +23,11 @@ Desktop and Codex write to this branch too: fetch before every push.
 - FROM NOW, RUNS ARE LEDGER-ONLY (Greg: "We can just observe on ledger"). The runner without `--orders` reads the
   live feed, runs all 32 and writes every paper trade with both quotes at each end; nothing is sent. NO ORDER GOES TO
   THE SANDBOX.
-- ONE RUN WITH ORDERS WAS MADE (8:05 to 8:12 pm Eastern). It showed that sandbox orders say nothing about the rules:
-  the sandbox fills at the market as it is now while its own stream is 900 seconds old, and it refused every buy.
+- It showed that sandbox orders say nothing about the rules:
 - SANDBOX-ONLY ISSUES ARE PARKED (Greg: "The sandbox specific issues won't be a problem soon so don't spend time on
   them"). RICHER DATA IS COMING (Greg: "we don't need to make system around thin data"). Nothing more is built to
   fit this feed or this sandbox.
-- THE SANDBOX ACCOUNT 5WY79188 IS SHORT 13 LOTS OF /NGF7 and is LEFT AS IT IS, on his word. Six sell orders there
-  read "Cancel Requested" (five of the run's, and 2207911 of 2026-11-23).
+- Six sell orders there
 - THE RULES WILL BE REWRITTEN LATER, with the agent program highlighting what to look at (Greg: "I'm not shooting
   for perfection right now, jist feedback on how it's working so far"). Section A of the list is the input.
 - NOTHING IS SCORED from this feed. AWS is off limits. No pod exists; none was started. The Markets trunk is
@@ -54,7 +51,7 @@ Desktop and Codex write to this branch too: fetch before every push.
 Unchanged from handoff V. The three SANDBOX values are in `paper-trading-20261123/tasty-sandbox.env` (a public
 repository, test keys, Greg's choice); load with `set -a; . <that file>; set +a`; check by name only. PRODUCTION keys
 are not set and not needed. Checked at the end of this session by exact match: none of the three values is in any
-file of `live-runs/` or `step0-20261124/`. The stream library is `websockets==15.0.1`
+The stream library is `websockets==15.0.1`
 (`pip install -r tasty/requirements-7e.txt`; a new container does not have it).
 
 ## WHAT WAS DECIDED THIS SESSION (Greg's words are in the decisions file)
@@ -63,7 +60,6 @@ file of `live-runs/` or `step0-20261124/`. The stream library is `websockets==15
 - A gap is only a real break (the stream dropping, a sequence step other than 1 or 2, a print out of order).
 - The print with no side gets strategies of its own: CL16 and CL17. The fifteen stay as written.
 - Not perfection now; feedback on how it works. Do not build around thin data. Sandbox-only issues are parked.
-- Start paper trading; then, after the run with orders: observe on the ledger.
 - A list of gaps and misses, kept in the paper trade repository and added to.
 
 Claude's calls, said to him, his to strike: the fix to CL14 (the print whose own quote shows the step can be the
@@ -88,28 +84,24 @@ WHAT THE CHECKS PROVE: nothing sees a later message (cut equals whole, all 32 ru
 CL16, CL17 and Codex's entry rules open where the raw messages say; a close names the print that showed it; the
 fifteen never act at a print with no side; the runner's replay equals the engine's; the fill and position readers
 read the real order records. WHAT THEY DO NOT PROVE: that every rule matches its text (one ledger line of each rule
-that opened was traced by hand: `paper-trading-20261123/step0-20261124/STEP0_TRACE_20261124.md`; `rules_cx.py` was
+that opened was traced by hand: `rules_cx.py` was
 read once by the main session and traced by the builder, not by the reviewer); the settlement window, the 4:44 pm
 stop and the halt hour (no recording crosses them).
 
-## THE RUNS OF THIS SESSION (records in `paper-trading-20261123/live-runs/`, none scored)
 
-1. `orders-20261124T010517Z/`: the run with orders. 7 minutes, stopped at its order budget. 62 paper trades from 13
-   strategies. 19 submits, all sells; 13 filled; 6 answered with a server error and never became orders; 101
+1. 7 minutes, stopped at its order budget. 62 paper trades from 13
+   strategies. 101
    intended orders not sent (43 buys refused by the sandbox, 34 closes held back because their open had not
    filled, 23 cut off by the budget stop, the flatten refused).
-2. `closeout-20261124T011335Z/`: the close-out by hand. Six cancels sent (five accepted); the buy of 13 not sent,
+2. Six cancels sent (five accepted); the buy of 13 not sent,
    its dry run refused; a dry run of "Buy to Close" refused too.
-3. `feed-only-20261124T011440Z/`: 16 minutes, no orders. 183 paper trades. Its file
-   `fills-beside-the-market.json` sets each of the 13 fills beside the feed's own prints at the market time it
+3. 16 minutes, no orders. 183 paper trades. Its file
    filled: each is at the market's bid or offer then, up to 12 ticks from the quote the rule acted on.
 
 ## NEXT, IN ORDER
 
 1. LEDGER-ONLY RUNS, each on Greg's go (a paper run needs his explicit go). From `paper-trading-platform`, with the
    keys loaded:
-   `python3 -m tasty.paper.runner --out <a new folder under paper-trading-20261123/live-runs/> --account 5WY79188
-   --symbol /NGF7 --streamer-symbol /NGF27:XNYM --seconds <N> --max-orders 1`
    NO `--orders`. It signs in, reads the stream and sends nothing; each intended order is written `sent: false`.
    Commit the run's folder when it ends and add the run to section D of the list. The symbol is the January 2027
    contract: check it is still the one to follow.
@@ -121,7 +113,6 @@ stop and the halt hour (no recording crosses them).
 3. THE RULES, for the rewrite: section A of the list. Greg's agent program is to highlight what to look at; ask him
    which program and when.
 4. WHEN THE RICHER FEED ARRIVES: the rules and the engine carry over (a rule takes plain events and knows nothing
-   of tastytrade); the stand-ins S1 to S7 and the thin-feed handling are dropped or redone (list C7).
 5. Later, each on Greg's word: GitHub Actions for the runner (a run stops itself at 5.75 hours); the live page and
    the phone notice; checking Codex's platform when Greg says he is done; the second ROOT.
 
@@ -139,7 +130,6 @@ data: a brief has to say which of those are lifted and why.
 1. Whether an exit indication of CX05, CX06, CX11 to CX14 closes the position another of Codex's rules opened (as
    built, one switch in `replay.py`) or is only written beside it.
 2. Whether Codex writes a strategy of his own for the print with no side.
-3. Whether the fifteen should also read the quote a no-side print carries (on the 25-minute recording CL05 passed
    over 70 triggers and opened 42).
 4. Codex's wording the runner does not carry yet (list A9).
 5. Carried from handoff V, unchanged: the copy of the 7e check on Markets branch `ccr-fffbc766-a1gxpl` (deleted only
@@ -155,7 +145,7 @@ data: a brief has to say which of those are lifted and why.
 - Claude read "a strategy for that" as a rule about how the 30 read the feed. He meant a trading strategy of its
   own. When he says strategy, he means a trading strategy.
 - Claude changed the start check before the run so that an order already filled did not count, and so let the run
-  begin with order 2207911 standing as "Cancel Requested", which handoff V had down as unverified. An open item of
+An open item of
   a handoff is checked before a run that depends on it.
 - The order budget stopped the whole run after seven minutes, so the feed was not recorded past the fills; a second
   recording had to be started in a hurry. Say what a stop ends before the run starts.

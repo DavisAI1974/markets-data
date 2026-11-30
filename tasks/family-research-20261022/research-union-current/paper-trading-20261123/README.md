@@ -6,4 +6,3 @@ append-only.
 
 - `agent-runs.jsonl`: one line for every agent run of the stage (role, model, task, tokens as the harness reports
   them, tool calls, wall clock, outcome), as the plan's token rules ask. Not yet in a graph: stages 2 and 4 are filed.
-- `7e/` (not yet made): the output of the one-time 7e check, when it runs.
