@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Performance auditor run 711
 
@@ -264,3 +264,66 @@ Facts that hold for all 25 runs:
 - SubagentHandback 1.
 - Total 13 tool calls against my limit of 30, and about 13 model calls against 30. No sub-agents, retries or graph writes.
 - Runs audited by this report: 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585.
+
+## Hand-back 2 of 2
+
+## Run 711, added sections (sent on by message)
+
+Source for each run: P/transcripts/run-NNNN.jsonl.gz (both parts, as one file) and run-NNNN.part1.jsonl.gz (the earlier part). P is /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123. The second part is the whole transcript minus part 1, computed by me from the usage records. Plan limits are as before: 14 model calls, 14 tool calls, 0 sub-agents, 1 worker, 600000 tokens, 2400 s, 0 retries, 0 graph writes. "Tool calls" excludes the hand-back, as in the agent-runs line. "Wall of part 2" is the time from part 1's last timestamp to the whole file's last timestamp. It includes the wait for the message, so it is not working time. None of the four second parts has a tool input that names 2023-10-18 or 20231018. None has any tool but Read and SubagentHandback, so nothing is dispatched. No tool result carries an error flag. No sub-agent was started.
+
+## Run 566
+- Second part:
+  - 2 model replies, and 1 Read plus the hand-back. The Read was NEXT_SESSION_HANDOFF_20261124W.33c6fc-L1-17.txt.
+  - Input 87,567 tokens, output 1,512 tokens.
+  - Wall of part 2: 926.9 s (11:02:00.888 to 11:17:27.809).
+- Both parts together (agent-runs line, agent ab9835def2a00c390, hand_backs 2):
+  - Model replies 7 of 14, tool calls 6 of 14, hand-backs 2.
+  - Tokens: harness 45,892, transcript sum 267,805 (input 262,189, output 5,616), of 600,000.
+  - Wall 947.2 s of 2400. Part 1 was 20.3 s (input 174,622, output 4,104).
+- What part 2 wrote: one message of 590 characters holding one piece, NEXT_SESSION_HANDOFF_20261124W.md#L1-L17. In part 1 that piece had shared a 769-character message with L95-L107. The two pieces now stand one to a message.
+- Spend to no use, measured: L1-17.txt was read twice in all (1 repeat read, in part 2). The 87,567 input tokens of part 2 are the re-read plus the cached context.
+
+## Run 568
+- Second part:
+  - 1 model reply and the hand-back only, with no Read.
+  - Input 57,299 tokens, output 443 tokens.
+  - Wall of part 2: 873.3 s (11:02:49.659 to 11:17:22.910).
+- Both parts together (agent a899da66432adc999, hand_backs 2):
+  - Model replies 7 of 14, tool calls 5 of 14.
+  - Tokens: harness 57,742, transcript sum 299,958 (input 283,128, output 16,830), of 600,000.
+  - Wall 942.2 s of 2400. Part 1 was 69.0 s (input 225,829, output 16,387).
+- What part 2 wrote: one message of 174 characters, pure JSON, for the piece NEXT_SESSION_HANDOFF_20261124W.md#L154-L161, with "claims": []. That is the piece that had no message in part 1.
+- Spend to no use: none measured. There were no repeat reads. Part 1's two messages are untouched (part 1 holds 279 and 5,186 characters).
+
+## Run 571
+- Second part:
+  - 1 model reply and the hand-back only, with no Read.
+  - Input 40,768 tokens, output 532 tokens.
+  - Wall of part 2: 931.2 s (11:01:51.958 to 11:17:23.173).
+- Both parts together (agent a0001fe609faf0c99, hand_backs 2):
+  - Model replies 7 of 14, tool calls 5 of 14.
+  - Tokens: harness 41,300, transcript sum 249,866 (input 247,641, output 2,225), of 600,000.
+  - Wall 942.5 s of 2400. Part 1 was 11.2 s (input 206,873, output 1,693).
+- What part 2 wrote: one message of 163 characters, pure JSON, for the piece NEXT_SESSION_HANDOFF_20261124AA.md#L116-L129, with "claims": []. In part 1 that piece had no message, and L70-L74 had been given twice (165 and 319 characters).
+- Spend to no use: none measured in part 2 (no reads). The L70-L74 entry from part 1 is still in the first part, unchanged.
+
+## Run 585
+- Second part:
+  - 3 model replies, and 2 Reads plus the hand-back. The Reads were ROOT_GAMEPLAN_DECISIONS.a5a99f-L1052-1228.txt and -L1229-1402.txt.
+  - Input 661,075 tokens, output 70,857 tokens.
+  - Wall of part 2: 671.2 s (11:09:33.290 to 11:20:44.506).
+- Both parts together (agent a585df14cd07704ed, hand_backs 2):
+  - Model replies 8 of 14, tool calls 7 of 14.
+  - Tokens: harness 275,018, which is under 600,000. Transcript sum 1,234,055 (input 1,031,300, output 202,755), which is over 600,000 by 634,055. The plan counts the harness figure.
+  - Wall 1,100.7 s of 2400. Part 1 was 429.4 s (input 370,225, output 131,898).
+- What part 2 wrote: three messages, one piece each, and the three are the same three listed pieces part 1 wrote.
+  - ROOT_GAMEPLAN_DECISIONS.md#L885-L1051: 57,717 characters, replacing part 1's 57,575.
+  - #L1052-L1228: 57,286 characters, replacing part 1's 57,269.
+  - #L1229-L1402: 57,005 characters, replacing part 1's 56,817.
+- Spend to no use, measured: 2 repeat reads (L1052-1228 and L1229-1402, each read twice in all). Part 2 re-wrote all three pieces in full (70,857 output tokens, 172,008 characters). The earlier version of each is kept in part 1, so the earlier output was written once more. I cannot tell from the transcripts which of the three earlier messages failed the take, only that two of them had prose around the JSON in part 1.
+
+## My own tool calls for this added part, by name
+- Bash 1, read-only. It listed the transcripts and ran a python3 -I read-only script over the kept transcripts and agent-runs.jsonl. Nothing was written.
+- SubagentHandback 1.
+- Running totals for my whole run: Read 2, Bash 11, SubagentHandback 2. That is 15 tool calls against my limit of 30.
+- Runs audited here: 566, 568, 571 and 585. Their sections in my first report stand, apart from the second parts given above.
