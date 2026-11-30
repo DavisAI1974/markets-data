@@ -264,3 +264,5 @@ Everything above holds, with these read in place of what earlier sections name:
 - Nothing is sampled, trimmed, capped or skipped. What is too large for one agent is cut into parts and every part is read.
 - What a check refuses is kept with its disposition and reason and is gone back to.
 - Still held: one heavy thing at a time on the machine (memory, not tokens); trade day 2023-10-18 unseen; no run of the rules, the stretch, a decider or paper without his go.
+- THE RESEARCH PROCESS (how a finding with two results is worked into a fuller strategy; fifteen steps, his words): /home/user/markets-data/tasks/family-research-20261022/research-union-current/THE_RESEARCH_PROCESS_COMBINING_20261130.md. A research builder, scout or reviewer reads it before its own brief. It is also how two claims that differ are handled.
+- STRATEGIES AND RULES COME ONLY FROM THREE SOURCES (Greg, 2026-11-30): the agent building, the list of 32, and what was found on 2026-11-30. NOTHING OF THE TASTYTRADE SANDBOX IS DATA: its results were taken out; none is used, quoted or built on. THE MANY-COLUMNS RUNS OF THE THREE TRADE DAYS WAIT FOR THE END OF THE RESEARCH.
