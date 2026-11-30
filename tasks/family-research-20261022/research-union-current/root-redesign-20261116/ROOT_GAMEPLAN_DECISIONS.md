@@ -11192,3 +11192,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   bought minus sold over bought plus sold, so "against the trade" for those two is right and the counts told to him on them stand; any piece from a PAIR of sizes or runs said relative to the trade (among the
   second pieces of the combining) is to be read again once the builder's list of which side is buyward is in; the tick counts may move slightly when only gated ticks are counted. SETTLED BY THE MAIN SESSION on the reviewer's
   question: listing the first twenty second pieces stays, the whole order being kept; it is a bound on the laying.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Let's hold off on 29 for now. I think our research is going to do a lot of this work for us. And we will probably end up not using some of the tickets we built too. Hold off on any
+  rules discovery in the tickets for now unless the open ticket covers something our research isn't". DECIDED BY HIM: (1) TICKET 29 IS HELD (the gold set for the readers): not asked again until he raises it. (2) NO RULES DISCOVERY IN THE TICKETS FOR NOW:
+  an open ticket whose work is finding, testing or improving rules is held, because the research is doing that; an open ticket is worked only where it covers something the research does not. (3) Said by him as he expects it: some
+  of what the tickets built will not be used. HELD AS, ticket by ticket, his to correct: HELD AS RULES DISCOVERY: 10 (a refuter's finding on each ground of the decider and each of the 32 links: the go taken from his earlier words is
+  withdrawn, it is NOT started next session), 22, 23 and 24 (the keep-if-better loops, their control files and the workflow that would run one), 29. STILL WORKED, as not rules discovery and not covered by the research: 36 (the
+  trigger from Frankie's own events, built switched off), 44 and 45 (the close of the build), 50's plumbing as built (the set carried through the seam; no rule or option added), and what he has not yet spoken to: 20, 28, 33,
+  34, 35, 42, 17 (each on its own hold or word as before). DONE AT ONCE: builder 468 told by message, the same run, that its point on ticket 24 is held (not started, or left exactly as it stands if already pushed, and
+  said plainly which) and that ticket 36 goes on.
