@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 6
+## Hand-back 1 of 7
 
 # Builder run 463 (Sonnet): tickets 48 and 50, many columns together laid on the daily files
 
@@ -68,7 +68,7 @@ My working copy `/home/user/wt/b463` is removed. Scratch outputs are removed too
 
 **Tool calls:** about 35 in total. Bash 22, Write 2, Read 7, Grep 0, Edit 0, SubagentHandback 1.
 
-## Hand-back 2 of 6
+## Hand-back 2 of 7
 
 # Builder run 463 (Sonnet): tickets 48 and 50, P9 and P10 on the many-columns-together program
 
@@ -113,7 +113,7 @@ python3 -m tools.decider.research_sheet 20231002 --rows /home/user/out/rows/2023
 
 Tool calls: about 24. Bash 17, Edit 0, Write 0, Read 0, Grep 0, SubagentHandback 1 (the rest were waits on background runs).
 
-## Hand-back 3 of 6
+## Hand-back 3 of 7
 
 # Builder run 463 (Sonnet): ticket 48, P11 exhaustion line shapes in four groups
 
@@ -168,7 +168,7 @@ The receipt records trades that ended at no tick and so have no end price: 99, 1
 
 Tool calls: about 14. Bash 8, Write 2, Read 2, Edit 0, SubagentHandback 1 (plus background-wait checks).
 
-## Hand-back 4 of 6
+## Hand-back 4 of 7
 
 # Builder run 463 (Sonnet): ticket 48, P12 (hump frame, twelve groups, curved pictures)
 
@@ -206,7 +206,7 @@ I looked at the counts, and at three pictures myself (2023-10-02 trades 13, 249 
 
 Tool calls: about 20.
 
-## Hand-back 5 of 6
+## Hand-back 5 of 7
 
 # Builder run 463 (Sonnet): ticket 48, P13 combining findings (a to f)
 
@@ -255,7 +255,7 @@ Working copy removed. Pushed to `ccr-62a68894-8lp7y6`: `3083702` (P13a to P13e),
 
 Tool calls: about 40.
 
-## Hand-back 6 of 6
+## Hand-back 6 of 7
 
 # Builder run 463 (Sonnet): ticket 48, P14 readings while a trade is open, with the combining carried on
 
@@ -304,3 +304,44 @@ At 200 ticks, ups, the figures reproduced: line against 100/83, line with 123/15
 - The P13 outputs in the same folders predate the set-aside and constant-reading changes.
 
 Tool calls: about 30.
+
+## Hand-back 7 of 7
+
+# Builder run 463 (Sonnet): ticket 48, P15 the pass on the reviewer's read
+
+P15 is pushed to `ccr-62a68894-8lp7y6` (tip `826a812`, a merge on my P15 commit). The check files `test_research_combine.py` and `test_research_sheet.py` give 36 passed (22 and 14), 109 s. Outputs are remade for all three trade days into `/home/user/out/combine/<day>/`, with no failures. My working copy is removed.
+
+**Red seen first**
+- Point 1, ticks: `KeyError: 'ticks_counted'`.
+- Point 2, marks: `KeyError: 'trades_left_out_of_a_mark'`.
+- Point 3, sided readings: `KeyError: 'sided'`.
+- Point 5, receipt: `assert 'up to rounding' in 'by place by length...'`.
+- Point 4 has no red (see below). The three-named-pairs check was green before and after, because the pair logic was already right for those names.
+
+**The five points**
+1. **Ticks the rows gate passes.**
+   - The length is now counted over those ticks, both ends in. This is the same set research_sheet counts. The receipt says so in a plain line (`ticks_counted`) and the comment on that line is corrected.
+   - Trades changing third: 0 on 2023-10-02, 0 on 2023-10-03, 0 on 2023-10-17, in both directions. No trade's length differs between the two counts, because no trade spans an un-gated stretch.
+   - The quoted figure (2023-10-02, ups, line and dipole both against, by ticks) stays 91 | 95 | 120, and the check still passes.
+2. **Marks left out.** The receipt (`trades_left_out_of_a_mark`) now counts them per mark, per direction, per trade day, split into "mark row not a gated tick" and "mark row beyond the daily file". On 2023-10-02 all ten counts are 0 (5 marks, 2 directions). Check the other two receipts for theirs.
+3. **Sided readings.**
+   - The list is `sided-readings-<day>.csv`: every sign column and every pair, with the buyward side, the source as file:line (found by searching the code for the phrase, and failing if it moves), and the reason where there is no relative form.
+   - The sign columns that get one are:
+     - `exhaustion_20s` and `dipole_60s`, from `root/research_columns.py` (the dipole's line says "read the same way")
+     - `flow_20s`, from `root/calcs/flow_peak.py`
+     - `info_lean_change` and `info_entropy_lean`, from `root/research_excel.py`
+     - the change of each of those sign columns
+   - The 65 other sign columns on 2023-10-02 are listed "not said relative to the trade: its buyward side is not stated in its code", including `info_ratio`, `info_flow` and the quote-run distances.
+   - Pairs get a relative form only when each side's name carries exactly one side word, the first a buying one. 62 of 116 pairs do on 2023-10-02, and 54 do not (laid or not laid). I counted more than the reviewer's 12, because I also exclude names with a second side word, such as `bid_run__best_bid_at_first_step`.
+   - Checks: both lines and three named pairs (best-bid size, total size, orders) come out right for a buy and for a sell, and the exclusion rule is tested against the list.
+   - Results that changed:
+     - The P13 order and `pieces-<day>.csv` changed, because fewer readings have a relative form. The 60-second dipole's place in the order moved: 2023-10-02, seconds, ups 12 → 9 and downs 28 → 4; ticks 123 ups and 140 downs.
+     - The P14 take on 2023-10-02 is unchanged on its headline figures: base dipole at 200 ticks, ups, 241 → 334 of 466 for the program, and the quote's 249 → 324. I did not re-check every one of the P14 lines.
+4. **Word list gate.**
+   - `together_columns` already held only words that a written row used. I strengthened the cut-off gate to check exactly that (every word used, and the cut file's list equal to the words the full file's first 2,000 rows used).
+   - It was already green, so I made no code change and there was no red to show.
+5. **Receipts.** `thirds` says the shortest and the longest hold n//3 each and the middle the rest, "up to rounding". `first_twenty_is` says the twenty is a bound on the laying, not a finding, and the whole order is kept in `research-combine-order-*.csv`. Both are in the P13 and P14 receipts.
+
+**Open:** I did not diff every old P13 and P14 result against the new ones. Only the dipole's place and the P14 headline figures are compared above.
+
+Tool calls: about 40.
