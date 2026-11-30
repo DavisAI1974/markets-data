@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 5
+## Hand-back 1 of 6
 
 # Builder run 463 (Sonnet): tickets 48 and 50, many columns together laid on the daily files
 
@@ -68,7 +68,7 @@ My working copy `/home/user/wt/b463` is removed. Scratch outputs are removed too
 
 **Tool calls:** about 35 in total. Bash 22, Write 2, Read 7, Grep 0, Edit 0, SubagentHandback 1.
 
-## Hand-back 2 of 5
+## Hand-back 2 of 6
 
 # Builder run 463 (Sonnet): tickets 48 and 50, P9 and P10 on the many-columns-together program
 
@@ -113,7 +113,7 @@ python3 -m tools.decider.research_sheet 20231002 --rows /home/user/out/rows/2023
 
 Tool calls: about 24. Bash 17, Edit 0, Write 0, Read 0, Grep 0, SubagentHandback 1 (the rest were waits on background runs).
 
-## Hand-back 3 of 5
+## Hand-back 3 of 6
 
 # Builder run 463 (Sonnet): ticket 48, P11 exhaustion line shapes in four groups
 
@@ -168,7 +168,7 @@ The receipt records trades that ended at no tick and so have no end price: 99, 1
 
 Tool calls: about 14. Bash 8, Write 2, Read 2, Edit 0, SubagentHandback 1 (plus background-wait checks).
 
-## Hand-back 4 of 5
+## Hand-back 4 of 6
 
 # Builder run 463 (Sonnet): ticket 48, P12 (hump frame, twelve groups, curved pictures)
 
@@ -206,7 +206,7 @@ I looked at the counts, and at three pictures myself (2023-10-02 trades 13, 249 
 
 Tool calls: about 20.
 
-## Hand-back 5 of 5
+## Hand-back 5 of 6
 
 # Builder run 463 (Sonnet): ticket 48, P13 combining findings (a to f)
 
@@ -254,3 +254,53 @@ Working copy removed. Pushed to `ccr-62a68894-8lp7y6`: `3083702` (P13a to P13e),
 - Early reads K=10 and the three lengths are named in the receipt.
 
 Tool calls: about 40.
+
+## Hand-back 6 of 6
+
+# Builder run 463 (Sonnet): ticket 48, P14 readings while a trade is open, with the combining carried on
+
+P14 is pushed to `ccr-62a68894-8lp7y6` (tip `1f53f49`, a merge on my P14 commit). Code is in `tools/decider/research_combine.py` and the check file, which has 18 checks, all passing, 97 s. The three trade days are run into `/home/user/out/combine/<day>/`: each ran without `--lay-order` first, then with the other two. One run takes 93 s and 2.4 GB. My working copy is removed.
+
+**Red first.** `AttributeError: module 'tools.decider.research_combine' has no attribute 'run_marks'` (4 checks). The scratch figures came out exactly once I used these conventions:
+- Open at a mark means the end row is after start + M.
+- Ended by twice the mark means the end row is at most start + 2M.
+- The seconds groups use the same n//3 rule as P13.
+
+At 200 ticks, ups, the figures reproduced: line against 100/83, line with 123/150, against and dipole with 19/9, fast 58/97, slow 104/51, line with on a fast tape 32/62, line against on a slow tape 41/17.
+
+**Your three items**
+1. **Time-naming columns.**
+   - Every `rows.x01_` to `rows.x13_` column is set aside by name from the ordering and the taking in both P13 and P14, with the reason, in `research-combine-set-aside-<day>.csv`.
+   - Only their change since the tick before stays as a piece.
+2. **Constant-reading artefact.**
+   - A stated lean that is not in the counts lists no exceptions, and the receipt says so in a plain line for each direction and measure.
+   - A reading's "moved" count stays the count of exceptions whose side changes when it is added.
+3. **Bases run.** All nine, at all five marks:
+   - dipole's side
+   - dipole with each of the two quote-run words
+   - each of those with CX03 and with CX04
+
+**Rules-say file.** `/home/user/out/rules-say/` held only `chain.log` when I ran, so I went on without the 32 rules' sayings.
+
+**P14b and P14d.** Each row has the program's result (ended by 2M or open), the quote's own next change (with or against), and the quote's run-in-progress next line (step or ended). Pairs of measures are taken as pieces: seconds with tape trades so far, and each line's amount with its direction. The reason for two results is written into the receipt.
+
+**Looking (counts)**
+1. **Program against quote.**
+   - For base dipole at 200 ticks, ups, 2023-10-02: program 241 → 334 of 466 right (depth 0 → 6). Quote's next change 249 → 324. The quote's run next line 283 → 324.
+   - All three results land close on the base. In short, the dipole side puts about half to 60% of rows right against either result, and each piece taken adds some on its own day.
+2. **How many right at each depth.** Base `dipole & bid run & CX03` at 200 ticks (ups, 2023-10-02), laid on the other days, right at depth 0, then depth 6 on the other day:
+   - Found on 2023-10-17, laid on 2023-10-02: program 285 → 231 of 466. Quote 281 → 246. Run 281 → 233.
+   - Found on 2023-10-03, laid on 2023-10-02: program 285 → 167. Quote 282 → 264.
+   - Found on 2023-10-02, laid on 2023-10-03: program 288 → 261 of 502. Quote 306 → 268.
+   - Found on 2023-10-02, laid on 2023-10-17: program 262 → 240 of 446. Quote 242 → 227.
+   - The own-day count at depth 6 is higher, for example 309 against 262 for the program at 2023-10-17.
+3. **Where it stops holding.** At depth 0 or 1 on every trade day laid: `stop_depth_here` is 0 for the program on all of them and for the quote on 5 of 6, and 1 for the quote in one case (found 2023-10-02, laid on 2023-10-17). No piece beyond the base keeps adding right rows on another trade day. The base itself, the dipole's side, is what carries over.
+4. **What the unexplained rows have in common.** I found no common mark in the counts. The unexplained rows are listed one line each in `research-combine-take-unexplained-from-<f>-on-<day>.csv.gz`, with their joint reading, result and (mark, trade), so all readings are in `research-combine-marks-<day>.parquet`. I did not look at the rows beyond that.
+
+**Open**
+- Pieces beyond the base do not hold across days, so the aim "none left" is not reached.
+- Time and memory per run: 93 s, 2.4 GB.
+- The take files (`research-combine-take-<day>.csv/.json`, `-laid-from-`, `-unexplained-from-`, `research-combine-marks-*`, `pieces-<day>.csv`) all carry results and are for `afterwards/combine/`.
+- The P13 outputs in the same folders predate the set-aside and constant-reading changes.
+
+Tool calls: about 30.

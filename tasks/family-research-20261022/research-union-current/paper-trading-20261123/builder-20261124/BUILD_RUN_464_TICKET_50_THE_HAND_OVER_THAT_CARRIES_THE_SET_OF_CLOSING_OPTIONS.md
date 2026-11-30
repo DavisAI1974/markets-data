@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 4
+## Hand-back 1 of 5
 
 # Builder run 464 (Sonnet): ticket 50, P0 pushed (the `afterwards/` subfolder); P1 to P3 not yet written
 
@@ -35,7 +35,7 @@ P0 is pushed. I have no message tool to "main", so this hand-back is the one-lin
 
 **Working copies:** `/home/user/wt/b464` and `/home/user/wt/b464-platform` are kept for P1 to P3. I will remove both and `/home/user/tmp-pytest/464` when the last point is pushed.
 
-## Hand-back 2 of 4
+## Hand-back 2 of 5
 
 # Builder run 464 (Sonnet): ticket 50, the hand-over that carries the set of closing options
 
@@ -87,7 +87,7 @@ P0 to P3 are pushed to `ccr-62a68894-8lp7y6`. My working copies and `/home/user/
 
 I went over the 110-call plan limit. The model-call and token figures are not counted here.
 
-## Hand-back 3 of 4
+## Hand-back 3 of 5
 
 # Builder run 464 (Sonnet): ticket 50, P4 (reviewer 465's three points)
 
@@ -114,7 +114,7 @@ I saw one other failure in that first run. My laying check compared `give_back_a
 
 **Tool calls:** Bash 11, Read 0, Edit 0, Write 0, Grep 0, Glob 0.
 
-## Hand-back 4 of 4
+## Hand-back 4 of 5
 
 # Builder run 464 (Sonnet): ticket 50, P5 (the CL rules' logic in their files; what each of the 32 rules says at a tick)
 
@@ -168,3 +168,39 @@ All pushed to `ccr-62a68894-8lp7y6`. Both working copies and my scratch folder a
 **Platform side-effect.** The 17 rule files changed, so `rule_commits` in a run's start row will differ from 9c738b13's.
 
 **Tool calls:** Bash 28, Read 4, Write 3, Edit 0, Grep 0, Glob 0. About 28 over the plan's 110.
+
+## Hand-back 5 of 5
+
+# Builder run 464 (Sonnet): ticket 50, P6 (the question carries every offered entry's reading)
+
+P6 is pushed on both sides to `ccr-62a68894-8lp7y6`. Both working copies and the scratch folder are removed. Plumbing only: no run, no rule, option or strategy added or changed, and the picking is untouched.
+
+**Commits** (from `git log`):
+- Platform `8cfba00` (on top of `23eb515`).
+- Markets `af1e488` (on top of `c1853fd`).
+
+**What changed**
+- **Platform:** `PaperExecution` gets an optional `readings_hook`. `Session` gets an optional `hold_readings`, which needs `hold_call` or it raises. `ask_hold_calls` asks the readings hook with the question, before the hold hook.
+  - It must return a list of named entries. Each name must be given once, and not `rule_close` or `give_back`.
+  - They ride in the question as `question["offered"]`, so the platform's own hold-call row records them there.
+  - `OFFERED` stays `("rule_close", "give_back")` plus the offered names, and `_refusal` checks that the answer has an entry for each, as before.
+  - A malformed readings list gives a refused hold call and the hold hook is not asked.
+- **Markets:** `Driver._read` reads the whole register once per call and keeps it, so the question and the answer carry the same readings. `Driver.hold_readings` returns the 11 entries the platform does not read itself, as readings with no disposition. `hold` picks with `closing_options.picking_as_run_9c738b13` as before. `paper_from_rows` passes `hold_readings` only under the decider-call plan.
+
+**Red seen, each before its code**
+- Platform: 4 failed, 25 passed. Three failed on a missing `offered` and one on `hold_readings` not in `Session.__init__`.
+- Markets: `KeyError: 'offered'` in `test_p6_the_platforms_hold_call_row_names_every_entry...`, when it ran against the unchanged Markets code.
+- One of my own checks was wrong: it called `{name: "x"}` malformed, but that is a valid entry. I changed the case to an entry with no name. I did not loosen anything else.
+
+**Checks**
+- `paper_platform/test_decider_call_exit.py`: 29 passed (24 as at `23eb515` plus 5 new). With `test_cl_observations.py`, 31 passed.
+- With no readings hook, the question has no `offered` key and is as before. The existing exact-dict checks still pass.
+- Markets `test_closing_options.py`: 11 passed on the first 50 rows. The new check asserts, for every real call (232):
+  - the question's `offered` has the 11 entries by name, each with says, reason, read and reading and no disposition;
+  - `rule_close` and `give_back` are in the question as before;
+  - the answer's 13 options carry the same readings and a disposition each.
+- I did not run `test_row_feed_run.py`: it uses the default plan, and `Driver.hold`, `hold_readings` and `paper_from_rows` only act under the decider-call plan.
+
+**Choice for you:** none. The only change to what a run records is one added key, `offered`, in the question of a hold-call row under the decider-call plan. Earlier rows have no such key, so they read as before.
+
+**Tool calls:** Bash 14, Read 0, Edit 0, Write 0, Grep 0, Glob 0.
