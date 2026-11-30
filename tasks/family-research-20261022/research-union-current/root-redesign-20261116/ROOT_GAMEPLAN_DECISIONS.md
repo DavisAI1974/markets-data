@@ -11078,3 +11078,17 @@ figure. To bring back when the work reaches what moves the market and price-curv
   DECIDED BY HIM: THE NEXT RESEARCH AFTER THE COMBINING PART IS THE PRE-BIRTH OF A TRADE: what the dipole, the flow, the exhaustion line and momentum show before a trade starts, alone and together; the stretch
   before the start; the trade before and its tail. NOT STARTED: the current part is finished first, on his word. Written as item 13 of `FURTHER_RESEARCH_LIST.md` with what is already
   stored for it, and carried on the start page. His "60 seconds" is taken as his example, laid in more than one measure when the work begins (his rule of the same day).
+- BUILDER 464'S P5 IS BACK AND THE PROOF RUN IS MADE, ON HIS GO (the platform `23eb515`, Markets `0af2dc5`; the main session's own run on those tips: `test_cl_rules_files.py` 11 passed). THE 17 CL RULES' LOGIC IS OUT OF THE CODE: 34
+  named facts (16 that arm, 9 that must stand, 9 that close) in `paper_platform/cl_facts.py`; each CL rule file keeps its words and gains machine-read keys (`arms_on`, `side`, `identity`, `conditions`,
+  `fires_at`, `fires_when`, `closes_when`, a `logic_version` line); `cl_rules_from_files.py` works each rule from its file; the old code is byte for byte as it was, kept as the reference. THE PROOF (the main
+  session; `tools.decider.lay_cl_signals`; the whole half hour, trade day 2023-10-02, 18:30 to 19:00 Eastern; stored rows only; no order, fill, trade or decision made; one second): the kept journal of run
+  `9c738b13` holds 418 CL signals; the rules worked from their files give 415 of them the same, field for field: ALL 209 OPENINGS AND 206 CLOSES, rule by rule (CL01 5 and 5; CL02 12 and 12; CL03 36 and 34;
+  CL04 2 and 2; CL05 8 and 8; CL06 36 and 36; CL07 10 and 10; CL08 5 and 5; CL09 30 and 30; CL10 17 and 17; CL11 17 and 17; CL13 2 and 2; CL14 7 and 7; CL15 22 and 21). THE THREE THAT ARE ONLY IN THE JOURNAL
+  are closes of CL03 (two) and CL15 (one) at the last tick, reason "end of purchased input": the test's own closing of what was still open at the end of its input, not a rule's signal. Nothing
+  comes out of the files that the journal does not hold. Kept: `paper-trading-20261123/item50-20261130/` (the laid signals, the receipt, the log). CL12, CL16 and CL17 gave no signal in the half hour.
+  THE BUILDER'S LIST OF WHERE THE WORDS AND THE CODE DIFFER, not mended, HIS TO SAY: (1) the specifications of CL01, CL02, CL03, CL09, CL10, CL11, CL14 and CL15 (and CL04, CL08 in their own words) say the trade
+  closes "at the run's first step back"; the code does not close there: it closes when the next run starts or the run passes its allowed steps; (2) "no trade if the run has
+  already stepped back by then" (CL01, CL02, CL03, CL09, CL15) is not tested by the code; (3) CL16 skips the first run it sees and CL17 skips a print where bid equals ask or after
+  a gap in the quote, which the words do not say. (The builder read these and did not measure them.) Also said: the 17 rule files changed, so a new run's record of rule
+  versions will differ from run `9c738b13`'s. THE SECOND RUN OF HIS GO (what each of the 32 rules says at every tick of the three research trade days) is queued to start the moment the whole-trade-day
+  chain ends (`/home/user/h/rules_say_chain.sh`), one trade day at a time.

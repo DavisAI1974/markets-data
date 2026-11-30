@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Builder run 464 (Sonnet): ticket 50, P0 pushed (the `afterwards/` subfolder); P1 to P3 not yet written
 
@@ -35,7 +35,7 @@ P0 is pushed. I have no message tool to "main", so this hand-back is the one-lin
 
 **Working copies:** `/home/user/wt/b464` and `/home/user/wt/b464-platform` are kept for P1 to P3. I will remove both and `/home/user/tmp-pytest/464` when the last point is pushed.
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Builder run 464 (Sonnet): ticket 50, the hand-over that carries the set of closing options
 
@@ -87,7 +87,7 @@ P0 to P3 are pushed to `ccr-62a68894-8lp7y6`. My working copies and `/home/user/
 
 I went over the 110-call plan limit. The model-call and token figures are not counted here.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Builder run 464 (Sonnet): ticket 50, P4 (reviewer 465's three points)
 
@@ -113,3 +113,58 @@ P4 is pushed to `ccr-62a68894-8lp7y6`. Commit `674133b`, then merge `c03c77c`. T
 I saw one other failure in that first run. My laying check compared `give_back_also_before_profit` as "no reading" against the journal's "stay". It needs the venue's position, which the check does not have. I left that entry out of that comparison and said so in the check.
 
 **Tool calls:** Bash 11, Read 0, Edit 0, Write 0, Grep 0, Glob 0.
+
+## Hand-back 4 of 4
+
+# Builder run 464 (Sonnet): ticket 50, P5 (the CL rules' logic in their files; what each of the 32 rules says at a tick)
+
+All pushed to `ccr-62a68894-8lp7y6`. Both working copies and my scratch folder are removed. Over the word limit, because you asked for 17 lines.
+
+**Commits** (from `git log`):
+- Platform `23eb515`: P5a, P5b, P5c (`cl_facts.py`, `cl_rules_from_files.py`, 17 rule files).
+- Markets `0af2dc5`: P5d, P5e (`tools/decider/{rules_say,lay_cl_signals}.py`, `tests/agent_program/test_cl_rules_files.py`).
+
+**What was built**
+- **P5a:** `paper_platform/cl_facts.py` names 16 arming facts, 9 standing facts and 9 closing facts, one function each, and a hump timer. `claude_rules.py`, `unsided_print_rules.py`, `engine.py` and `rulebook.py` are byte-identical to `a9a3587`.
+- **P5b:** each CL file keeps its specification word for word and gains `logic_version` (it says what changed and why), `arms_on`, `side`, `identity`, `reason`, `conditions`, `fires_at`, `fires_when` and `closes_when`.
+- **P5c:** `FileRules` works every CL rule from those files.
+- **P5d:** the reference and the file-driven reader agree on every signal and every close. That covers 7,009 ticks including the warm-up, all 17 rules signalling, and 29,582 close calls. Laid beside the kept journal of 9c738b13 on the first 50 rows, the 3 signals that fall there (CL09, CL10, CL11) match field for field.
+- **P5e:** `RulesSay.tick(message)` is the tick-by-tick function. The CL fires equal the reference, the CX entry fires equal the engine's open events, and the CL closes equal the engine's (705 at a tick; 16 hump-span closes fall between messages).
+
+**Red seen**, against the unmodified platform (`a9a3587`), first run: `ImportError: cannot import name 'cl_facts'` and `ModuleNotFoundError: paper_platform.cl_rules_from_files`; 1 of the 3 tests that run without the new code passed. I wrote the code before the check file, so that run is the red.
+
+**Checks:** `test_cl_rules_files.py` 11 passed. In the platform, `test_cl_observations` and `test_cx_observations` 5 passed, `test_decider_call_exit` 24 passed.
+
+**Commands, not run by me.** They write to a folder you name.
+- `python3 -m tools.decider.lay_cl_signals --rows /home/user/out/rows/20231002 --platform <platform at 23eb515> --trade-day 2023-10-02 --from-ns 1696199400000000000 --to-ns 1696201200000000000 --journal <the 9c738b13 folder>/events.jsonl.gz --out <folder>`
+  - It writes `cl-signals-laid-20231002.jsonl` (one line per signal, with `match` both / only_journal / only_file_driven / differ) and a receipt of counts.
+- `python3 -m tools.decider.rules_say <day> --rows /home/user/out/rows/<day> --platform <platform at 23eb515> --out <folder>`
+  - It writes `calc-rules_say-<day>-partNNN.parquet`, one per part of the daily rows (2 + 96 + 16 columns, none `after.`), and `CALC-rules_say-<day>.json`. Lines are one per in-session tick: 819,783 / 878,671 / 845,246 expected. I checked tick = gate place only on the first 50 rows.
+
+**The 17 rules** (claude_rules.py line numbers; unsided_print_rules.py for CL16 and CL17). Each fires at the end of its exchange event, once per (rule, identity), outside the settlement window, with the standing facts listed.
+- **CL01** (210-218): second step with every first-level order filled; with the run. Needs the run to stand. Closes on the first step back (326-338).
+- **CL02** (219-227): second step with every order pulled and none hit; against the run. Run stands (max 2 steps). Closes when the standing facts are lost.
+- **CL03** (188-197): first step by removal of a filled order; with. Run stands, and the aggressor side seen. Closes on lost standing facts.
+- **CL04** (124-135): only fills at the standing best; with. Level undisturbed. Closes at 325-338.
+- **CL05** (159-171): leg's first print step, quote changed, same-side exhaustion; with. Leg stands.
+- **CL06** (257-263): both quotes stepped the same way; with. Pair stands.
+- **CL07** (150-158): hump began on a trade on the prior dipole side; with. Hump stands. Closes on lost facts, or the hump timer.
+- **CL08** (242-256): later quote step confirms a trade-born opposing hump; with. Hump and run stand. Same closes as CL07.
+- **CL09** (198-207): first step by cancellation, no trade in the event; against. Run stands (max 1).
+- **CL10** (228-229): second step against the dipole; with. Run stands.
+- **CL11** (230-237): the same fact as CL10; against. Run stands (max 2).
+- **CL12** (106-114): reload of a resting order, same size or larger; against. Order not gone. Closes at 339-351 (order left, quote stepped away, stepped through).
+- **CL13** (283-291): one aggressor side filled several levels; with. Closes when the swept quote steps back (352-360).
+- **CL14** (265-279): first opposing print at the latest step; against. Run stands (max = its steps so far).
+- **CL15** (238-241): return after one step back; with. Run stands.
+- **CL16** (unsided_print_rules.py 38-55): unsided print showing a step of a new run; with the step. Fires at the print. Closes at 68-79.
+- **CL17** (56-66): first unsided print at the quote since its last step; side by quote. Fires at the print. Closes at 68-79.
+
+**Specification against code, listed and not mended. I read these and did not measure them.**
+1. The specification of CL01, CL02, CL03, CL09, CL10, CL11, CL14 and CL15 closes "at the run's first step back". The code's close is `active()`, and a step back never changes `self.runs` (`claude_rules.py:181-183` returns before it). So these rules close when the next run starts, or when the steps pass `max_steps`, not at the step back. The same holds for CL04's "first step back after level gave" and CL08.
+2. The specifications of CL01, CL02, CL03, CL09 and CL15 say "no trade if the run has already stepped back by then". For the same reason the code does not test that.
+3. CL16 skips the first run seen, and CL17 skips a print where bid equals ask and a print after a quote gap. The specification says neither.
+
+**Platform side-effect.** The 17 rule files changed, so `rule_commits` in a run's start row will differ from 9c738b13's.
+
+**Tool calls:** Bash 28, Read 4, Write 3, Edit 0, Grep 0, Glob 0. About 28 over the plan's 110.
