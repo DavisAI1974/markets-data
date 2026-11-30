@@ -11042,3 +11042,9 @@ figure. To bring back when the work reaches what moves the market and price-curv
   and the auditor has made its last pass; the close is prepared meanwhile. The brief of the builder's next point is in git before it is sent
   (`run-plans/briefs-s36-20261130/run-0463-P14.md`): the readings at tick marks of an open trade, two results beside each (the program's and THE QUOTE'S OWN), the combining carried
   on to a stated depth with the count put right at each depth on the trade day found and on the other two.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "I'll let you decide when to start new"; then: "Start with our 32 list and see if something fills more gaps. And these findings can be used for more
+  than one strategy. They can be parts of multiple strategies for multiple instances". DECIDED BY HIM: (1) the main session says when the new session starts. (2) THE 32 STARTING RULES' OWN READINGS ARE TRIED
+  FIRST as the pieces that might explain a finding's exceptions, before the other columns. (3) A PIECE IS NOT USED UP BY ONE STRATEGY: a finding is a part that can sit in several
+  strategies and serve several kinds of instance; it is kept once, with every combination it serves. Sent to builder 463 by message, the same run (a kept list of every
+  term the 32 rules read with the stored reading that is the same thing, each rule's whole opening condition laid where the platform's own function can work it out from
+  one tick, the second pieces given with the 32 list's first, a table of pieces with every base each served); written into the brief of its next point before that is sent.
