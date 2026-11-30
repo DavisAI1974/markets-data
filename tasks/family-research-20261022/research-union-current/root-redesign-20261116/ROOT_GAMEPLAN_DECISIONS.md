@@ -10794,3 +10794,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
 - HIS WORDS (Greg, 2026-11-30, thirty-sixth session), to the six comparisons: "That's the refine not tune comes in". HELD: REFINE, DO NOT TUNE means a finding is kept
   on its mechanism and on its holding on a trade day it was not found on; nothing is adjusted to make it read better on the trade day
   it came from, and a finding that holds on some cells and trade days and not others is said so, cell by cell.
+- REVIEWER 465'S READS OF THE TWO BUILDERS ARE BACK, AND ONE POINT BEARS ON HIS RULE (told to him): the file builder 463's program wrote for beside the rows holds words that
+  are known at the tick, but WHICH columns' words it holds was chosen from that same trade day's own results, later ticks included. HELD BY
+  THE MAIN SESSION, his to correct, as what his own rule and "refine, do not tune" ask: THE VALUE IS KNOWN AT THE TICK; THE CHOICE IS NOT, ON THE TRADE DAY IT WAS MADE FROM. So the
+  file that sits beside trade day A's rows (and may be fed to a decider there) holds the columns chosen on ANOTHER trade day, laid on A;
+  the file made from A's own choice goes to A's `afterwards/`. Sent to builder 463 by message, the same run, with the reviewer's other
+  points (a gate check that notices a read of the next row: the reviewer's put-back went unnoticed; a word list that does not depend
+  on later rows; two guard checks that still do not break). Sent to builder 464 by message: a check whose last assert cannot fail; a
+  stand-in question built whole where a real hold call's question must be taken and only named fields changed; each entry's reading
+  written into the journal line. The reviewer ran four short check runs beside the whole-trade-day run and said so; the run went on.
