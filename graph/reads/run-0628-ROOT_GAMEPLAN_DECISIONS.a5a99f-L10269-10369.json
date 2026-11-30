@@ -1,0 +1,341 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L10269-L10369",
+   "claims": [
+    {
+     "line_start": 10274,
+     "line_end": 10274,
+     "quote": "its plan file; 11 checks passed by its own run),",
+     "text": "Builder 442's P1, platform commit 9673556 (a third kind of exit in the plan, exit.decider_call), has its plan file and 11 checks passed by its own run.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "9673556",
+      "exit.decider_call"
+     ]
+    },
+    {
+     "line_start": 10274,
+     "line_end": 10274,
+     "quote": "the platform `3714776` (P2: the hold call asked inside the step;",
+     "text": "Builder 442's P2 is platform commit 3714776, with the hold call asked inside the step.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "3714776"
+     ]
+    },
+    {
+     "line_start": 10285,
+     "line_end": 10285,
+     "quote": "no plan limit passed; P1 and P4 had their failing check first,",
+     "text": "Auditor 446 records that no plan limit was passed on builder 442's work, and that P1 and P4 had their failing check first.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor 446",
+      "builder 442"
+     ]
+    },
+    {
+     "line_start": 10285,
+     "line_end": 10286,
+     "quote": "had their failing check first, P2'S CODE WAS",
+     "text": "Auditor 446 records that P2's code was written before its checks.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor 446",
+      "P2"
+     ]
+    },
+    {
+     "line_start": 10288,
+     "line_end": 10288,
+     "quote": "tip by the next session before anything stands on them.",
+     "text": "Markets a783cb2 and the platform 3714776 are each to have their own check files run on the tip by the next session before anything stands on them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "a783cb2",
+      "3714776"
+     ]
+    },
+    {
+     "line_start": 10288,
+     "line_end": 10289,
+     "quote": "THE AUDITOR CHECK AT THE CLOSE: `python3 -m",
+     "text": "The auditor check at the close, python3 -m tools.kgraph.auditor_called with --data /home/user/markets-data, exited 0 with not_audited=0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 10297,
+     "line_end": 10297,
+     "quote": "holds all of it and what is owed.",
+     "text": "Start page AL holds all of it and what is owed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Start page AL"
+     ]
+    },
+    {
+     "line_start": 10300,
+     "line_end": 10300,
+     "quote": "on everything in the excel sheets to build the rest of them",
+     "text": "Greg said: we started with 32 initial strategies with the expectation that we would do research on everything in the excel sheets to build the rest of them.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "excel sheets"
+     ]
+    },
+    {
+     "line_start": 10307,
+     "line_end": 10307,
+     "quote": "hold rule is READ FROM THE SHEET AND TICKET 48'S TABLE, per cell and per trade",
+     "text": "The hold rule is read from the sheet and ticket 48's table, per cell and per trade, taken as what answers question C of the plan for the done-line as it is written.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 48"
+     ]
+    },
+    {
+     "line_start": 10313,
+     "line_end": 10313,
+     "quote": "in-play column that holds a word, a side or a sign laid against whether the move went on or ended there, in each",
+     "text": "The next research read of the half hour from the kept table is to lay every in-play column that holds a word, a side or a sign against whether the move went on or ended there.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "kept table"
+     ]
+    },
+    {
+     "line_start": 10316,
+     "line_end": 10316,
+     "quote": "build was that we don't have to only pick one rule to use for things.",
+     "text": "Greg said one of the big advantages of the new agent build is that we don't have to only pick one rule to use for things.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "agent build"
+     ]
+    },
+    {
+     "line_start": 10316,
+     "line_end": 10317,
+     "quote": "There are a bunch of different options that the",
+     "text": "Greg said there are a bunch of different options that the agents pick from, and nothing is dropped.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "agent build"
+     ]
+    },
+    {
+     "line_start": 10321,
+     "line_end": 10321,
+     "quote": "trade, each named with what it reads: the rule's own written close",
+     "text": "Each closing option is named with what it reads, and the rule's own written close is one of them.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10321,
+     "line_end": 10321,
+     "quote": "(already a signal in the journal for every",
+     "text": "The rule's own written close is already a signal in the journal for every opening.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10325,
+     "line_end": 10325,
+     "quote": "the decider did not pick is recorded with its disposition, as a skipped signal is.",
+     "text": "A closing option the decider did not pick is recorded with its disposition, as a skipped signal is.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 50"
+     ]
+    },
+    {
+     "line_start": 10337,
+     "line_end": 10337,
+     "quote": "from here on narrows a set of options to one.",
+     "text": "Nothing built from here on narrows a set of options to one.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "options"
+     ]
+    },
+    {
+     "line_start": 10354,
+     "line_end": 10354,
+     "quote": "one's two builder points, the platform tip's failing check, the main session's own run of the two new check files;",
+     "text": "The one job's second item is tickets 05 and 11, reader one's two builder points, the platform tip's failing check, and the main session's own run of the two new check files, beside the research read.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ticket 05",
+      "ticket 11"
+     ]
+    },
+    {
+     "line_start": 10357,
+     "line_end": 10357,
+     "quote": "ticket 09 stays marked; \"the depth\" in ticket 39;",
+     "text": "Whether ticket 09 stays marked is still his, named by him.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 09"
+     ]
+    },
+    {
+     "line_start": 10357,
+     "line_end": 10357,
+     "quote": "the done-lines of 40, 41 and 05;",
+     "text": "The done-lines of tickets 40, 41 and 05 are still his, named by him.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 40",
+      "ticket 41",
+      "ticket 05"
+     ]
+    },
+    {
+     "line_start": 10357,
+     "line_end": 10358,
+     "quote": "05; \"with or against\"; ticket 20's",
+     "text": "The 'with or against' item and ticket 20's 'passing' are still his, named by him.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 20"
+     ]
+    },
+    {
+     "line_start": 10361,
+     "line_end": 10361,
+     "quote": "CHECKED: the zip `frankie_handoff_20261123_2.zip` has sha256",
+     "text": "The zip frankie_handoff_20261123_2.zip has sha256 3da59107ddad6b71b4ff7f58212fa46dd1e447d1c2a02f37af192f6317f539bd, the one recorded in the twenty-fifth session, with 8 files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "frankie_handoff_20261123_2.zip"
+     ]
+    },
+    {
+     "line_start": 10366,
+     "line_end": 10366,
+     "quote": "lines that the grounding check is the verifier's check register;",
+     "text": "The earlier draft of the plan lacks the two lines that the grounding check is the verifier's check register.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md"
+     ]
+    },
+    {
+     "line_start": 10366,
+     "line_end": 10366,
+     "quote": "\"Tasty's for now\" and the stream test of 7e) and",
+     "text": "The earlier draft of the plan lacks the passages 'Tasty's for now' and the stream test of 7e.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md"
+     ]
+    },
+    {
+     "line_start": 10369,
+     "line_end": 10369,
+     "quote": "later one. THE SESSION HAS NO MEMORY FOLDER of its own:",
+     "text": "The earlier draft is not added to git: everything in it is in the later one.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md"
+     ]
+    },
+    {
+     "line_start": 10369,
+     "line_end": 10369,
+     "quote": "THE SESSION HAS NO MEMORY FOLDER of its own: the folder in git stays where the eight are kept.",
+     "text": "The session has no memory folder of its own; the folder in git stays where the eight are kept.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "frankie_handoff_20261123_2/"
+     ]
+    }
+   ]
+  }
+ ]
+}

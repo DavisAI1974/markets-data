@@ -1,0 +1,295 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/NEXT_SESSION_HANDOFF_20261124V.md@1151a50bee#L57-L139",
+   "claims": [
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Network: `api.cert.tastyworks.com`, `developer.tastytrade.com` and `tasty-demo-dxlink-md-ws.dxfeed.com` (the",
+     "text": "The network endpoints listed are api.cert.tastyworks.com, developer.tastytrade.com and tasty-demo-dxlink-md-ws.dxfeed.com.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "api.cert.tastyworks.com",
+      "developer.tastytrade.com",
+      "tasty-demo-dxlink-md-ws.dxfeed.com"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "The sandbox refuses futures orders in the daily halt hour (5 to 6 pm Eastern): HTTP 422",
+     "text": "The sandbox refuses futures orders in the daily halt hour (5 to 6 pm Eastern) with HTTP 422.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sandbox"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "The sandbox says its accounts are \"not approved for futures\" and fills them anyway.",
+     "text": "The sandbox says its accounts are \"not approved for futures\" and fills them anyway.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sandbox"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 65,
+     "quote": "the simulator fills at the MIDDLE of its quote rounded to the tick (up for a buy, down for a sell).",
+     "text": "tastytrade's own page says the simulator fills at the MIDDLE of its quote rounded to the tick (up for a buy, down for a sell).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tastytrade",
+      "simulator"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "The BUY fits (compared with the stream's quote 30 seconds later)",
+     "text": "The BUY fill fits, compared with the stream's quote 30 seconds later.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BUY",
+      "stream"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 66,
+     "quote": "the SELL was not compared with a quote (it fell between two recordings).",
+     "text": "The SELL was not compared with a quote; it fell between two recordings.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SELL"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "The program then asked to cancel it (\"Cancel Requested\");",
+     "text": "The program then asked to cancel the order, with the status \"Cancel Requested\".",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "program"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "its final status was NOT read after that: unverified.",
+     "text": "Its final status was NOT read after the cancel request, so it is unverified.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "program"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "The dry run returned two server errors (HTTP 500) before it passed;",
+     "text": "The dry run returned two server errors (HTTP 500) before it passed.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dry run"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "before it passed; the program's retry handled it.",
+     "text": "The program's retry handled the two server errors of the dry run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "program"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "The access token lasts 15 minutes;",
+     "text": "The access token lasts 15 minutes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "access token"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "an order path must sign in fresh before each submit.",
+     "text": "An order path must sign in fresh before each submit.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "order path"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "Whether the sandbox's fill quote is the same 15-minute-old market as the stream is NOT proven (two fills only).",
+     "text": "Whether the sandbox's fill quote is the same 15-minute-old market as the stream is NOT proven; there are two fills only.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sandbox",
+      "stream"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "CL06 opened 17, CL14 14, CL15 10, CL07 5, CL10 4, CL11 4,",
+     "text": "Rule counts opened: CL06 17, CL14 14, CL15 10, CL07 5, CL10 4, CL11 4.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL06",
+      "CL14",
+      "CL15",
+      "CL07",
+      "CL10",
+      "CL11"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "CL05 3, CL08 2, CL13 0;",
+     "text": "Rule counts opened: CL05 3, CL08 2, CL13 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL05",
+      "CL08",
+      "CL13"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "the six that need single orders 0.",
+     "text": "The six rules that need single orders have a count of 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "single orders"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "These counts show the rules FIRE; they do not show the",
+     "text": "These counts show the rules FIRE; they do not show the (the sentence is cut off in the file at this line).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL06",
+      "CL14"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "A gap is counted when the feed's day volume grows by more than the prints seen.",
+     "text": "A gap is counted when the feed's day volume grows by more than the prints seen.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "gap"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 100,
+     "quote": "the prints seen. That definition is the builder's.",
+     "text": "That gap definition is the builder's.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "gap"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "Claude said \"23 of 30 can run\" before checking what each rule reads.",
+     "text": "Claude said \"23 of 30 can run\" before checking what each rule reads.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "23 of 30 can run"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 138,
+     "quote": "The table came after; the count was 24, with stand-ins Claude had not yet named.",
+     "text": "The table came after; the count was 24, with stand-ins Claude had not yet named.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "23 of 30 can run"
+     ]
+    }
+   ]
+  }
+ ]
+}

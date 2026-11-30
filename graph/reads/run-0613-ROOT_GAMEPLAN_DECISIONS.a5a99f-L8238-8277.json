@@ -1,0 +1,160 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L8238-L8277",
+   "claims": [
+    {
+     "line_start": 8238,
+     "line_end": 8238,
+     "quote": "TICKET 46: The agent runs recorded since run 250 were",
+     "text": "For ticket 46, the agent runs recorded since run 250 were loaded first (markets-data 5cecf2d3).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5cecf2d3",
+      "run 250",
+      "ticket 46"
+     ]
+    },
+    {
+     "line_start": 8241,
+     "line_end": 8241,
+     "quote": "applied; the main session ran the command and has no run number). 7 of",
+     "text": "One apply was made for each of the 15 reads (05f329a9), with the applying run named as reviewer run 277, the run whose marks decided what was applied; the main session ran the command and has no run number.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "05f329a9",
+      "reviewer run 277"
+     ]
+    },
+    {
+     "line_start": 8250,
+     "line_end": 8250,
+     "quote": "file is registered again with the same content and other bytes, the other bytes' sha256 is STORED on the graph,",
+     "text": "When a claim file is registered again with the same content and other bytes, the other bytes' sha256 is stored on the graph, not only said (Claude's reading, for ticket 02's three small points given to builder run 223).",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder run 223",
+      "ticket 02"
+     ]
+    },
+    {
+     "line_start": 8255,
+     "line_end": 8255,
+     "quote": "`rule_versions load` (markets-data `f9c4212a`): the experiment",
+     "text": "The rule_versions load at markets-data f9c4212a was run on the experiment record.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "f9c4212a",
+      "rule_versions load"
+     ]
+    },
+    {
+     "line_start": 8263,
+     "line_end": 8263,
+     "quote": "THE RULE BUILT FIRST (builder run 234, Markets `5a7c3dd`): a builder's outcome text is credited with a commit only when it CLAIMS the",
+     "text": "The rule built first (builder run 234, Markets 5a7c3dd): a builder's outcome text is credited with a commit only when it claims the commit as its own work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder run 234",
+      "5a7c3dd"
+     ]
+    },
+    {
+     "line_start": 8264,
+     "line_end": 8264,
+     "quote": "commit as its own work, never when it merely names it and never when it says no commit was made; the 32 platform",
+     "text": "A builder's outcome text is never credited with a commit when it merely names the commit or when it says no commit was made.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder run 234"
+     ]
+    },
+    {
+     "line_start": 8265,
+     "line_end": 8265,
+     "quote": "rule files went from \"run 229\" to \"made outside the agent runs\", which is what git says. Both boxes wait on the",
+     "text": "The 32 platform rule files went from \"run 229\" to \"made outside the agent runs\", which is what git says.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 229"
+     ]
+    },
+    {
+     "line_start": 8266,
+     "line_end": 8266,
+     "quote": "auditor's row for the later parts of run 234 (auditor run 281).",
+     "text": "Both boxes wait on the auditor's row for the later parts of run 234 (auditor run 281).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "run 234",
+      "auditor run 281"
+     ]
+    },
+    {
+     "line_start": 8268,
+     "line_end": 8268,
+     "quote": "found three times today: `test_run_record.py` against",
+     "text": "The rule that checks on a real record must name the commit they read it at was found three times today, including test_run_record.py run against the kept parts of run 244.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_run_record.py",
+      "run 244"
+     ]
+    },
+    {
+     "line_start": 8270,
+     "line_end": 8271,
+     "quote": "lines). A check on real data reads it from git at a named commit, or asserts only what stays true as the record",
+     "text": "A check on real data reads it from git at a named commit, or asserts only what stays true as the record is added to.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_stage4a_graph_store.py"
+     ]
+    },
+    {
+     "line_start": 8274,
+     "line_end": 8274,
+     "quote": "message to finish the point it was on, push and hand back; each was recorded and audited; the one run he allowed",
+     "text": "At the close of the twenty-seventh session no new work went out; each builder out was told by message to finish the point it was on, push and hand back, and each was recorded and audited.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "twenty-seventh session"
+     ]
+    }
+   ]
+  }
+ ]
+}

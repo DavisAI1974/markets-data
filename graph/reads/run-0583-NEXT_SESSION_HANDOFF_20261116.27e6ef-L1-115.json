@@ -1,0 +1,1392 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/NEXT_SESSION_HANDOFF_20261116.md@fed8d910dd#L1-L115",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "`DavisAI1974/markets-data`, started from `codex/evidence-availability-20261113` at",
+     "text": "The handoff branch ccr-349e2ffe-07p8od in markets-data was started from codex/evidence-availability-20261113 at 1dd7d93.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ccr-349e2ffe-07p8od",
+      "codex/evidence-availability-20261113",
+      "1dd7d93"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "It contains Codex's work plus this session's two folders:",
+     "text": "The branch contains Codex's work plus this session's two folders.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s-field-test-20261116/",
+      "trade-day-rebuild-20261116/"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "Read both READMEs/receipts before doing anything.",
+     "text": "Read both READMEs/receipts of the two session folders before doing anything.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s-field-test-20261116/",
+      "trade-day-rebuild-20261116/"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "A trade day is the CME session: 17:00 ET the evening before",
+     "text": "A trade day is the CME session running from 17:00 ET the evening before to 17:00 ET on the named date.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 10,
+     "quote": "17:00 ET the evening before (the halt; trading resumes",
+     "text": "The 17:00 ET halt is followed by trading resuming at 18:00 ET.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "to 17:00 ET on the named date. Never write a bare",
+     "text": "A trade day ends at 17:00 ET on the named date.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Never write a bare \"day\" or bare date",
+     "text": "Never write a bare day or a bare date; say trade day or UTC clock day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day",
+      "UTC clock day"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "The UTC clock day exists only because the vendor cuts raw tape files that way.",
+     "text": "The UTC clock day exists only because the vendor cuts raw tape files that way.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "UTC clock day"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 12,
+     "quote": "Download whichever UTC clock-day files cover a trade day;",
+     "text": "Download whichever UTC clock-day files cover a trade day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "UTC clock day",
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "build, label and analyze on the trade day;",
+     "text": "Build, label and analyze on the trade day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "shelve (do not delete, do not use)",
+     "text": "Shelve the hours that belong to another trade day (do not delete, do not use).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "Any exception needs a specific stated reason.",
+     "text": "Any exception to the trade day rule needs a specific stated reason.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "No rates, correlations, averages or model scores as a readout, and no market rule",
+     "text": "No rates, correlations, averages or model scores are used as a readout, and no market rule is derived from an average.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Recurring explanations may be noted only after the individual trades are laid out",
+     "text": "Recurring explanations may be noted only after the individual trades are laid out.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "the trades where they hold and where they do not.",
+     "text": "Recurring explanations are noted with the trades where they hold and where they do not.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "Keep every ID and clock with each trade. They must not be",
+     "text": "Keep every ID and clock with each trade; they must not be values in a calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Durations (order age) and counts of elapsed groups are the two time-derived values in",
+     "text": "Durations (order age) and counts of elapsed groups are the two time-derived values in the S calculation.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S calculation"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "whether they count as market conditions is Greg's call.",
+     "text": "Whether the two time-derived values count as market conditions is Greg's call.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S calculation"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Unavailable stays empty with an explicit status.",
+     "text": "Unavailable values stay empty with an explicit status.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Frankie output fields stay blank (L077-L079, L091-L092, L094-L098).",
+     "text": "Frankie output fields stay blank at L077-L079, L091-L092 and L094-L098.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L077-L079",
+      "L091-L092",
+      "L094-L098"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "(L077-L079, L091-L092, L094-L098). Launch is HOLD.",
+     "text": "Launch is HOLD.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Frankie"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "the connector needed a new sign-in; one attempt only, do not spend time on it.",
+     "text": "The AWS connector needed a new sign-in; one attempt only, and do not spend time on it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "one attempt only, do not spend time on it. Pods may be used if needed.",
+     "text": "Pods may be used if needed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "(`main` / `codex/claude-independent-research-20261113`) is not to be read or allowed",
+     "text": "Earlier Claude analysis on main and codex/claude-independent-research-20261113 is not to be read or allowed to shape new strategies.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "main",
+      "codex/claude-independent-research-20261113"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "to shape new strategies. An informal side-by-side comes after the new work is done.",
+     "text": "The earlier Claude analysis is not to shape new strategies.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "An informal side-by-side comes after the new work is done.",
+     "text": "An informal side-by-side comparison comes after the new work is done.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Save to git only. Nothing on local drives is durable.",
+     "text": "Save to git only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Nothing on local drives is durable.",
+     "text": "Nothing on local drives is durable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Empty-cell census of the R2 workbook (5,513 ticks)",
+     "text": "An empty-cell census of the R2 workbook (5,513 ticks) was done and saved to s-field-test-20261116/results/census.json.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s-field-test-20261116/results/census.json"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Empty on all four trade days: L024, L026, L060-L063, L067-L071, L077-L080, L083-L089, L091-L092, L094-L098.",
+     "text": "Empty on all four trade days: L024, L026, L060-L063, L067-L071, L077-L080, L083-L089, L091-L092, L094-L098.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L024",
+      "L060-L063",
+      "L067-L071",
+      "L077-L080",
+      "L083-L089",
+      "L091-L092"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Empty on trade days Oct 2, 3, 17: S01-S19. Nothing else.",
+     "text": "Empty on trade days Oct 2, 3 and 17: S01-S19. Nothing else is empty.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S01-S19"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "2. **S-field source found.** `recover_second_set.py` on Markets",
+     "text": "The S-field source was found: recover_second_set.py on Markets codex/frankie-brain-four-day-pins-20261109.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "recover_second_set.py",
+      "codex/frankie-brain-four-day-pins-20261109"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "(`7f34afa`); GitHub run 42640458600 holds checkpoint 9 for trade day Oct 2",
+     "text": "The source is at commit 7f34afa, and GitHub run 42640458600 holds checkpoint 9 for trade day Oct 2.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "7f34afa",
+      "GitHub run 42640458600"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "for trade day Oct 2 (never finished, not restarted).",
+     "text": "The checkpoint 9 run for trade day Oct 2 never finished and was not restarted.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GitHub run 42640458600"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "It runs unchanged in a cloud container via `s-field-test-20261116/scripts/run_second_set.py`,",
+     "text": "run_second_set.py runs unchanged in a cloud container.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s-field-test-20261116/scripts/run_second_set.py"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 35,
+     "quote": "It runs unchanged in a cloud container via `s-field-test-20261116/scripts/run_second_set.py`, about 35-50",
+     "text": "run_second_set.py runs at about 35-50 messages per second per core.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s-field-test-20261116/scripts/run_second_set.py"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "3. **Oct 18 per-trade ledger** (30,739 trades) and **twin pairs**:",
+     "text": "The Oct 18 per-trade ledger has 30,739 trades and twin pairs are recorded in s-field-test-20261116/results/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s-field-test-20261116/results/"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Six S fields (S02, S05, S07, S09, S10, S13) track elapsed session time.",
+     "text": "Six S fields (S02, S05, S07, S09, S10, S13) track elapsed session time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S02",
+      "S05",
+      "S07",
+      "S09",
+      "S10",
+      "S13"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "4. **Trade-day replay built and verified for all four trade days**:",
+     "text": "The trade-day replay is built and verified for all four trade days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade-day-rebuild-20261116/"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "Oct 2 | 820,642 | 38,127 | 457 | cursor +12,189, group +9,320",
+     "text": "Trade day Oct 2 has 820,642 session messages, 38,127 trades, 457 new trades (18:00-20:00 ET) and a position shift of cursor +12,189, group +9,320 against the old archive.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 2"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Oct 3 | 879,830 | 41,410 | 0 | none",
+     "text": "Trade day Oct 3 has 879,830 session messages, 41,410 trades, 0 new trades and no position shift against the old archive.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 3"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "Oct 17 | 846,406 | 33,703 | 252 | cursor +4,805, group +3,154",
+     "text": "Trade day Oct 17 has 846,406 session messages, 33,703 trades, 252 new trades and a position shift of cursor +4,805, group +3,154 against the old archive.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 17"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Oct 18 | 771,787 | 30,739 | 0 | none",
+     "text": "Trade day Oct 18 has 771,787 session messages, 30,739 trades, 0 new trades and no position shift against the old archive.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 18"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Every message equals the archived message at the mapped position, on all four.",
+     "text": "Every message equals the archived message at the mapped position on all four trade days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Every existing trade (143,270) is found identical at the mapped cursor and group.",
+     "text": "Every existing trade (143,270) is found identical at the mapped cursor and group.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "found identical at the mapped cursor and group. New total: 143,979.",
+     "text": "The new total trade count is 143,979.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "`*_trades.parquet` lists every trade of the trade day with its new cursor, its old cursor",
+     "text": "The *_trades.parquet file lists every trade of the trade day with its new cursor and its old cursor.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "*_trades.parquet"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "(`prior_archive_trade_cursor`) and `in_prior_trade_list`.",
+     "text": "The trades file carries prior_archive_trade_cursor and in_prior_trade_list for each trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "prior_archive_trade_cursor",
+      "in_prior_trade_list"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "On all four evenings the book carried through the prior file equals the",
+     "text": "On all four evenings the book carried through the prior file equals the exchange's 00:00 UTC snapshot: the midnight UTC carry is exact.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "00:00 UTC"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "exchange's 00:00 UTC snapshot: same orders, sides, prices, sizes, and identical queue order on every price level.",
+     "text": "The carried book has the same orders, sides, prices and sizes as the exchange's 00:00 UTC snapshot, with identical queue order on every price level.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "00:00 UTC"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "The old replay applied that snapshot, which restarted every resting order's priority time",
+     "text": "The old replay applied that snapshot, which restarted every resting order's priority time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book issue"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "and last-update time at 00:00 UTC (20:00 ET). The new replay carries the book through.",
+     "text": "The old snapshot application also restarted every resting order's last-update time at 00:00 UTC (20:00 ET); the new replay carries the book through.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "00:00 UTC"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 57,
+     "quote": "carries the book through. The only differences from",
+     "text": "The only differences from the archive are the two time fields (priority time and last-update time).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book issue"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "Snapshot records carry each order's true event time.",
+     "text": "Snapshot records carry each order's true event time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "snapshot records"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "For 225-278 resting orders per trade day (Oct 3, 17, 18)",
+     "text": "For 225-278 resting orders per trade day (Oct 3, 17, 18) the snapshot event time is more than a second older than what the replay knows.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 3",
+      "Oct 17",
+      "Oct 18"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "that time is more than a second older than what the replay knows, i.e. orders resting from before the warm-up",
+     "text": "For those orders the snapshot time is more than a second older than the replay's time, meaning they were resting from before the warm-up file.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "warm-up file"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "file. Their ages remain lower bounds unless the snapshot event time is adopted.",
+     "text": "Their ages remain lower bounds unless the snapshot event time is adopted.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "file. Their ages remain lower bounds unless the snapshot event time is adopted. Not yet decided.",
+     "text": "Whether the snapshot event time is adopted is not yet decided.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "Recompute the book/FIFO record at every trade on the carried book and compare, trade by trade,",
+     "text": "Recompute the book/FIFO record at every trade on the carried book and compare trade by trade with the sheet (book issue, first step in Greg's order).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book issue"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "Expected to differ after 20:00 ET on all four trade days: order-age and queue fields",
+     "text": "Differences are expected after 20:00 ET on all four trade days in order-age and queue fields.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "20:00 ET"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "(L041-L043, and age parts of L065), S04, S09, anything following the same orders over time.",
+     "text": "The fields expected to change include L041-L043, the age parts of L065, S04, S09, and anything following the same orders over time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L041-L043",
+      "L065",
+      "S04",
+      "S09"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "cell; correct in place with source and method.",
+     "text": "Every changed cell is to be listed and corrected in place with its source and method.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "2. **Fill the two hours.** Trade day Oct 2: 457 new trades; trade day Oct 17: 252.",
+     "text": "The two hours are to be filled: 457 new trades on trade day Oct 2 and 252 on trade day Oct 17.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 2",
+      "Oct 17"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "Each needs its book snapshot",
+     "text": "Each new trade needs its book snapshot and all per-trade fields.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "and all per-trade fields, built the same way as existing trades.",
+     "text": "Per-trade fields for the new trades are to be built the same way as for existing trades.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "None of the 32 selected cases is in those",
+     "text": "None of the 32 selected cases is in the new hours.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "32 selected cases"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "hours, so this affects the full four-trade-day sheet, not the eight-trade sheet's tick rows.",
+     "text": "The fill therefore affects the full four-trade-day sheet, not the eight-trade sheet's tick rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "eight-trade sheet"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "3. **S fields on trade days Oct 2, 3, 17** — pending Greg's answers below.",
+     "text": "The S fields on trade days Oct 2, 3 and 17 are pending Greg's answers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S fields"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "stream (`trade_day_stream.py`), not the old archives, and must be",
+     "text": "The replay must consume the trade-day stream (trade_day_stream.py), not the old archives.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade_day_stream.py"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "and must be validated against the stored Oct 18 values on",
+     "text": "The replay must be validated against the stored Oct 18 values on a first stretch.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 18"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "a first stretch before any full run.",
+     "text": "The validation on a first stretch happens before any full run.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "4. Then write the new workbook release (R3) and apply the same to",
+     "text": "Then write the new workbook release R3 and apply the same to Frankie_four_day_research_current.xlsx.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "R3",
+      "Frankie_four_day_research_current.xlsx"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "Raise this with Greg at the start of the next session, before the book issue is worked.",
+     "text": "The resting-order age question is to be raised with Greg at the start of the next session, before the book issue is worked.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "resting-order age question"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "after the midnight carry, an order placed during the warm-up file or the trade day has its true",
+     "text": "After the midnight carry, an order placed during the warm-up file or the trade day has its true priority time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "warm-up file"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "An order that was already resting when the warm-up file opens does not: the replay first sees it",
+     "text": "An order already resting when the warm-up file opens does not have its true priority time; the replay first sees it in that file's opening snapshot.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "warm-up file"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "in that file's opening snapshot and stamps it with the snapshot's receive time (00:00 UTC of the warm-up file).",
+     "text": "The replay stamps such an order with the snapshot's receive time, 00:00 UTC of the warm-up file.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "00:00 UTC"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "on trade days Oct 3, 17 and 18, 252, 225 and 278 resting orders at the 00:00 UTC check have a",
+     "text": "On trade days Oct 3, 17 and 18, 252, 225 and 278 resting orders at the 00:00 UTC check have a snapshot event time more than one second older than the replay's priority time.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 3",
+      "Oct 17",
+      "Oct 18"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "snapshot event time more than one second older than the priority time the replay holds.",
+     "text": "The snapshot event time of those orders is more than one second older than the priority time the replay holds.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 84,
+     "line_end": 85,
+     "quote": "On trade day Oct 2 the",
+     "text": "On trade day Oct 2 the count is 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 2"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "count is 0 (the warm-up is Sunday's file).",
+     "text": "On trade day Oct 2 the count is 0 because the warm-up is Sunday's file.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 2"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "every order-age value built on those orders (front-order age, queue-age percentiles, S04, S09)",
+     "text": "Every order-age value built on those orders (front-order age, queue-age percentiles, S04, S09) is affected.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S04",
+      "S09"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "is a lower bound, not the true age, for as long as the order rests.",
+     "text": "Such an order-age value is a lower bound, not the true age, for as long as the order rests.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "adopt the exchange snapshot's own event time as the order's priority time, or keep the receive-time",
+     "text": "The open question is whether to adopt the exchange snapshot's own event time as the order's priority time, or keep the receive-time stamp.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "resting-order age question"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "stamp and mark those ages as lower bounds.",
+     "text": "The alternative is to keep the receive-time stamp and mark those ages as lower bounds.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "Adopting it changes the adapter's rule (it uses receive time), mixes",
+     "text": "Adopting the snapshot event time changes the adapter's rule, which uses receive time, and mixes event time with receive time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "event time with receive time for those orders, and has not been tested.",
+     "text": "Adopting the snapshot event time has not been tested.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 90,
+     "line_end": 91,
+     "quote": "Not yet checked: whether a snapshot",
+     "text": "It is not yet checked whether a snapshot event time is the order's original entry or its last priority-changing modification.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "event time is the order's original entry or its last priority-changing modification.",
+     "text": "Whether a snapshot event time is the order's original entry or its last priority-changing modification is an open check.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "The six clock-like S fields: rebuild on a rolling window, keep and mark",
+     "text": "The six clock-like S fields are open to rebuild on a rolling window, keep and mark as tracking session time, or drop.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S fields"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "Run the S replay for the other three trade days now, or first read the Oct 18 chain fields",
+     "text": "Open decision: run the S replay for the other three trade days now, or first read the Oct 18 chain fields.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S replay",
+      "Oct 18"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 97,
+     "quote": "read the Oct 18 chain fields (S01, S19) against",
+     "text": "The Oct 18 chain fields S01 and S19 are to be read against each dipole's life.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S01",
+      "S19"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "L024, L026, L080, L083-L089 are defined as the sealed October 2021 package;",
+     "text": "L024, L026, L080 and L083-L089 are defined as the sealed October 2021 package.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L024",
+      "L026",
+      "L080",
+      "L083-L089"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 99,
+     "quote": "package; proposal is to mark them",
+     "text": "The proposal is to mark them as \"not applicable to 2023 trades\".",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L024",
+      "L026",
+      "L080",
+      "L083-L089"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "L060-L063, L067-L071: definitions are prose; no complete runnable producer was found in git.",
+     "text": "The definitions of L060-L063 and L067-L071 are prose, and no complete runnable producer was found in git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L060-L063",
+      "L067-L071"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "- The resting-order age question above.",
+     "text": "The resting-order age question is an open decision for Greg.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "resting-order age question"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "Merge the trade-day rule into the Markets trunk. It is committed as",
+     "text": "Open decision: merge the trade-day rule into the Markets trunk.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade-day rule",
+      "Markets trunk"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "`ccr-349e2ffe-07p8od` (one commit on top of trunk `c93895e`); the trunk",
+     "text": "The trade-day rule is committed as b827fbe on branch ccr-349e2ffe-07p8od, one commit on top of trunk c93895e.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "b827fbe",
+      "ccr-349e2ffe-07p8od",
+      "c93895e"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "not have it yet, so a session cut from the trunk will not see it in",
+     "text": "The trunk claude/kalshi-s79-kickoff-ij8t9o does not have the trade-day rule yet, so a session cut from the trunk will not see it in CLAUDE.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "Disk allowance is tight (about 6 GB free).",
+     "text": "Disk allowance is tight, about 6 GB free.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "Never fetch the book-recovery or replay-archive branches whole: use",
+     "text": "Never fetch the book-recovery or replay-archive branches whole.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "`git fetch --depth 1 --filter=blob:none origin <branch>` and read single files with `git show`.",
+     "text": "Fetch branches with git fetch --depth 1 --filter=blob:none origin <branch> and read single files with git show.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "`pip install databento pyarrow pandas scikit-learn scipy`.",
+     "text": "Install databento, pyarrow, pandas, scikit-learn and scipy with pip.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pip"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "`torch` cannot be installed; the S replay never calls",
+     "text": "torch cannot be installed; the S replay never calls it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "torch"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "`run_second_set.py` installs a stand-in that raises if it is ever used.",
+     "text": "run_second_set.py installs a stand-in for torch that raises if it is ever used.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_second_set.py",
+      "torch"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 113,
+     "quote": "checked out at `/home/user/work/pins`; the scripts hard-code that path",
+     "text": "The code worktree is Markets 7f34afa checked out at /home/user/work/pins, and the scripts hard-code that path and /home/user/markets-data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "7f34afa",
+      "/home/user/work/pins",
+      "/home/user/markets-data"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "Raw tape: `data/nymex_mbo/ng_v0_oct2023/` (UTC clock-day files Oct 1, 2, 3, 16, 17, 18).",
+     "text": "The raw tape is data/nymex_mbo/ng_v0_oct2023/, with UTC clock-day files Oct 1, 2, 3, 16, 17 and 18.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex_mbo/ng_v0_oct2023/"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "R2 workbook: release `eight-trade-types-repair-20261115-r2`, SHA256 `49dd87cc80b5bea8b0d7d6ab320c63f70432ea705f554807f5a3948f2dce8257`.",
+     "text": "The R2 workbook is release eight-trade-types-repair-20261115-r2 with SHA256 49dd87cc80b5bea8b0d7d6ab320c63f70432ea705f554807f5a3948f2dce8257.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "eight-trade-types-repair-20261115-r2"
+     ]
+    }
+   ]
+  }
+ ]
+}

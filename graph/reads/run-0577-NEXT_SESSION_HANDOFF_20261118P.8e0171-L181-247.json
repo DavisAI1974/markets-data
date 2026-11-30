@@ -1,0 +1,1080 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/NEXT_SESSION_HANDOFF_20261118P.md@c5686ebbf6#L181-L247",
+   "claims": [
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "Progress: `https://<pod id>-8000.proxy.runpod.net/STATUS` (send the agent name `curl/8`).",
+     "text": "Progress on a pod is read at its STATUS address, sent with the agent name curl/8.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "STATUS",
+      "curl/8"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 182,
+     "quote": "(send the agent name `curl/8`). A further run:",
+     "text": "A further run is requested at the pod's run address with word, commit and job given.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run"
+     ]
+    },
+    {
+     "line_start": 183,
+     "line_end": 184,
+     "quote": "Fetch and prove: `python3 -m root.pod_fetch https://<pod id>-8000.proxy.runpod.net <trade day>",
+     "text": "The fetch-and-prove step is run with root.pod_fetch, given the pod address, the trade day, the commit the pod last ran, a folder in a clone of root-rows-<trade day> and the jobs.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root.pod_fetch",
+      "root-rows-<trade day>"
+     ]
+    },
+    {
+     "line_start": 184,
+     "line_end": 185,
+     "quote": "Clone each daily branch shallow and",
+     "text": "Each daily branch is cloned shallow and sparse, with --filter=blob:none --sparse and git sparse-checkout set --no-cone /FILES.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git sparse-checkout",
+      "/FILES.md"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 186,
+     "quote": "`git add --sparse`. NEVER list a daily branch with file sizes.",
+     "text": "New files are added with git add --sparse, and a daily branch is never listed with file sizes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git add --sparse"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "Store, push, confirm each push, THEN delete the pods and read the account.",
+     "text": "After storing and pushing, each push is confirmed, then the pods are deleted and the account is read.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pods"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "The two things above; then the layout at the tick for his yes;",
+     "text": "The two things above come first, then the layout at the tick for his yes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "layout at the tick"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "then build, first run on the pods (one launch,",
+     "text": "Open item 1 then builds and makes a first run on the pods, as one launch.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pods"
+     ]
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "his go at the time with the price, the count of trades said first)",
+     "text": "The launch on the pods needs his go at the time, with the price and the count of trades said first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pods"
+     ]
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "first), check, store, delete the pods.",
+     "text": "The pods are checked, stored and then deleted.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pods"
+     ]
+    },
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "The exhaustion render for the one trade carried over; steps and curve side by side for him to choose.",
+     "text": "Open item 2: the exhaustion render for the one trade carried over, with steps and curve side by side for him to choose.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion render"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "The program's outputs into the Excel sheets (observation and verification only).",
+     "text": "Open item 3: the program's outputs go into the Excel sheets as observation and verification only.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Excel sheets"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "Show him the stored three renders and stacked pairs; his word on one graph per render for them",
+     "text": "Open item 4: show him the stored three renders and stacked pairs, and take his word on one graph per render for them.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "three renders",
+      "stacked pairs"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "dipole at the tick as a stored calculation.",
+     "text": "Open item 4 also takes his word on the dipole at the tick as a stored calculation.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole at the tick"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "The stored pictures have NO EXCEL SHEET yet.",
+     "text": "The stored pictures have no Excel sheet yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "stored pictures",
+      "Excel sheets"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 198,
+     "quote": "His standing rule: pictures are saved alongside the Excel sheets,",
+     "text": "His standing rule is that pictures are saved alongside the Excel sheets, each row linked to its picture.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Excel sheets",
+      "pictures"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "Add to `ROOT_dipoles_pinned.xlsx` (fetch first; keep Desktop's sheets) a sheet",
+     "text": "Open item 4b: add to ROOT_dipoles_pinned.xlsx, fetching it first and keeping Desktop's sheets, a sheet per trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT_dipoles_pinned.xlsx"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "per trade day from `three-renders-index-<trade day>.parquet` and one from `dipole-leg-pairs-<trade day>.parquet`,",
+     "text": "One sheet per trade day is made from three-renders-index-<trade day>.parquet and one from dipole-leg-pairs-<trade day>.parquet.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "three-renders-index-<trade day>.parquet",
+      "dipole-leg-pairs-<trade day>.parquet"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "every row linked to its picture in `tick-renders/` on that trade day's branch.",
+     "text": "Every row is linked to its picture in tick-renders/ on that trade day's branch.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick-renders/"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 201,
+     "quote": "A read of stored files: tell",
+     "text": "A read of stored files is told to him first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "stored files"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 202,
+     "quote": "5. Carried from handoff O, in its order: his stacked-pair question counted with no window;",
+     "text": "Open item 5 is carried from handoff O, in its order: his stacked-pair question is counted with no window.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "handoff O"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 203,
+     "quote": "strategies start (he raises the effort setting): 15 versions, laid out in one message first,",
+     "text": "Tell him before the strategies start, since he raises the effort setting: 15 versions are laid out in one message first.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "15 versions",
+      "strategies"
+     ]
+    },
+    {
+     "line_start": 203,
+     "line_end": 204,
+     "quote": "version is formed blind to its own trade day;",
+     "text": "The first thing told is how a version is formed blind to its own trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "version"
+     ]
+    },
+    {
+     "line_start": 204,
+     "line_end": 204,
+     "quote": "then his open calls, each put once",
+     "text": "After the versions, his open calls are each put once.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "open calls"
+     ]
+    },
+    {
+     "line_start": 204,
+     "line_end": 205,
+     "quote": "(deleting last week's two folders from `main`;",
+     "text": "Among his open calls: deleting last week's two folders from main.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "main"
+     ]
+    },
+    {
+     "line_start": 205,
+     "line_end": 205,
+     "quote": "the five-step process and its two streams;",
+     "text": "Among his open calls: the five-step process and its two streams.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "five-step process"
+     ]
+    },
+    {
+     "line_start": 205,
+     "line_end": 205,
+     "quote": "streams; Bedrock; Native's missing two hours);",
+     "text": "Among his open calls: Bedrock.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Bedrock"
+     ]
+    },
+    {
+     "line_start": 205,
+     "line_end": 205,
+     "quote": "Bedrock; Native's missing two hours); removing",
+     "text": "Among his open calls: Native's missing two hours.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 206,
+     "line_end": 206,
+     "quote": "the stopped chain matching code; the full workbooks",
+     "text": "Open item 5 includes removing the stopped chain matching code.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "stopped chain matching code"
+     ]
+    },
+    {
+     "line_start": 206,
+     "line_end": 206,
+     "quote": "the full workbooks (with a sheet of the peak lives).",
+     "text": "Open item 5 includes the full workbooks, with a sheet of the peak lives.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full workbooks"
+     ]
+    },
+    {
+     "line_start": 207,
+     "line_end": 207,
+     "quote": "Finish reading `STEP1_STEP2_LAYOUTS.md` and `STEP2_PLAN.md` line by line before the strategy lay-out.",
+     "text": "Open item 6: finish reading STEP1_STEP2_LAYOUTS.md and STEP2_PLAN.md line by line before the strategy lay-out.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "STEP1_STEP2_LAYOUTS.md",
+      "STEP2_PLAN.md"
+     ]
+    },
+    {
+     "line_start": 207,
+     "line_end": 208,
+     "quote": "layout \"Exhaustion with no window\" at the end of the first is overtaken; do not build it.",
+     "text": "The layout 'Exhaustion with no window' at the end of the first document is overtaken, and it is not to be built.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Exhaustion with no window",
+      "STEP1_STEP2_LAYOUTS.md"
+     ]
+    },
+    {
+     "line_start": 212,
+     "line_end": 212,
+     "quote": "Every calculation is made at the tick, each trade at its own nanosecond.",
+     "text": "Every calculation is made at the tick, each trade at its own nanosecond.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nanosecond"
+     ]
+    },
+    {
+     "line_start": 212,
+     "line_end": 212,
+     "quote": "No time grid of any size, and that includes anything copied from crypto.",
+     "text": "No time grid of any size is used, and that includes anything copied from crypto.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "time grid"
+     ]
+    },
+    {
+     "line_start": 213,
+     "line_end": 213,
+     "quote": "WRONG DATA IS DELETED, NOT KEPT (\"We don't keep wrong data\")",
+     "text": "Wrong data is deleted, not kept: 'We don't keep wrong data'.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "wrong data"
+     ]
+    },
+    {
+     "line_start": 214,
+     "line_end": 215,
+     "quote": "THE CRYPTO AND NG PROGRAM is the one exception to",
+     "text": "The crypto and NG program is the one exception to the no bitcoin-era rules, on his word.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "crypto and NG program"
+     ]
+    },
+    {
+     "line_start": 215,
+     "line_end": 215,
+     "quote": "verification only; its outputs go into the Excel sheet under that name.",
+     "text": "The crypto and NG program is observation and verification only, and its outputs go into the Excel sheet under that name.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto and NG program",
+      "Excel sheet"
+     ]
+    },
+    {
+     "line_start": 216,
+     "line_end": 216,
+     "quote": "NO WINNER OR LOSER. NO AVERAGE. NO SHORT OR LONG LABEL before a run;",
+     "text": "No winner or loser, no average, and no short or long label before a run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winner or loser",
+      "average"
+     ]
+    },
+    {
+     "line_start": 216,
+     "line_end": 216,
+     "quote": "a trade's length is a number.",
+     "text": "A trade's length is a number.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade length"
+     ]
+    },
+    {
+     "line_start": 217,
+     "line_end": 217,
+     "quote": "EVERY TRADE INDIVIDUALLY: its own line, its own graph.",
+     "text": "Every trade is handled individually, with its own line and its own graph.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "every trade"
+     ]
+    },
+    {
+     "line_start": 217,
+     "line_end": 218,
+     "quote": "No more than one graph per render (as read: the",
+     "text": "No more than one graph per render, as read for the exhaustion pictures.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "render",
+      "exhaustion pictures"
+     ]
+    },
+    {
+     "line_start": 219,
+     "line_end": 219,
+     "quote": "EXHAUSTION IS MEASURED BEFORE A TRADE STARTS AND AFTER IT ENDS;",
+     "text": "Exhaustion is measured before a trade starts and after it ends.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 219,
+     "line_end": 220,
+     "quote": "prebirth signals are part of the research;",
+     "text": "Prebirth signals are part of the research.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "prebirth signals"
+     ]
+    },
+    {
+     "line_start": 220,
+     "line_end": 220,
+     "quote": "render must not cut the line off at the start and the end.",
+     "text": "A render must not cut the exhaustion line off at the start and the end.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "render"
+     ]
+    },
+    {
+     "line_start": 221,
+     "line_end": 221,
+     "quote": "BEFORE A RUN, SAY WHAT IT WILL COVER: how many trades get a line, and how long it should take.",
+     "text": "Before a run, say what it will cover: how many trades get a line, and how long it should take.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run"
+     ]
+    },
+    {
+     "line_start": 222,
+     "line_end": 222,
+     "quote": "Everything else in handoffs N and O holds",
+     "text": "Everything else in handoffs N and O holds.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "handoff N",
+      "handoff O"
+     ]
+    },
+    {
+     "line_start": 222,
+     "line_end": 222,
+     "quote": "only the four trade days in a calculation; no",
+     "text": "Only the four trade days enter a calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 223,
+     "line_end": 223,
+     "quote": "averaging without naming it; no ranks, labels, caps or limits; gross;",
+     "text": "There is no averaging without naming it, no ranks, labels, caps or limits, and figures are gross.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gross"
+     ]
+    },
+    {
+     "line_start": 223,
+     "line_end": 223,
+     "quote": "no ranks, labels, caps or limits;",
+     "text": "No ranks, labels, caps or limits.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ranks",
+      "caps"
+     ]
+    },
+    {
+     "line_start": 223,
+     "line_end": 224,
+     "quote": "the leakage gate; runs on pods in one",
+     "text": "The leakage gate applies.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 223,
+     "line_end": 224,
+     "quote": "launch with his go and the price; a read of stored files is told to him first;",
+     "text": "Runs on pods happen in one launch with his go and the price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pods"
+     ]
+    },
+    {
+     "line_start": 224,
+     "line_end": 224,
+     "quote": "a read of stored files is told to him first;",
+     "text": "A read of stored files is told to him first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "stored files"
+     ]
+    },
+    {
+     "line_start": 224,
+     "line_end": 224,
+     "quote": "notes written as we go; valid",
+     "text": "Notes are written as we go.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "notes"
+     ]
+    },
+    {
+     "line_start": 224,
+     "line_end": 225,
+     "quote": "data never discarded; nothing to the Markets trunk without his word;",
+     "text": "Valid data is never discarded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "valid data"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 225,
+     "quote": "nothing to the Markets trunk without his word;",
+     "text": "Nothing goes to the Markets trunk without his word.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets trunk"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 225,
+     "quote": "AWS off limits; the 20-second window is",
+     "text": "AWS is off limits.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 226,
+     "quote": "used in the exhaustion calculation as crypto used it and is otherwise a picture to confirm from).",
+     "text": "The 20-second window is used in the exhaustion calculation as crypto used it, and is otherwise a picture to confirm from.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "20-second window",
+      "exhaustion calculation"
+     ]
+    },
+    {
+     "line_start": 230,
+     "line_end": 230,
+     "quote": "The trades were put on a time grid because the crypto collector did.",
+     "text": "The trades were put on a time grid because the crypto collector did.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto collector"
+     ]
+    },
+    {
+     "line_start": 231,
+     "line_end": 231,
+     "quote": "outranks \"rows are ticks, timed to the nanosecond\".",
+     "text": "'Exactly like crypto' never outranks 'rows are ticks, timed to the nanosecond'.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rows are ticks"
+     ]
+    },
+    {
+     "line_start": 231,
+     "line_end": 232,
+     "quote": "When a crypto step would collapse ticks, say so to him and",
+     "text": "When a crypto step would collapse ticks, say so to him and do it at the tick.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto step"
+     ]
+    },
+    {
+     "line_start": 233,
+     "line_end": 233,
+     "quote": "The run's reach was not said before it ran.",
+     "text": "The run's reach was not said before it ran.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run reach"
+     ]
+    },
+    {
+     "line_start": 233,
+     "line_end": 234,
+     "quote": "He was thinking of every trade on the tape; the run followed the",
+     "text": "He was thinking of every trade on the tape; the run followed the program's own trades.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tape"
+     ]
+    },
+    {
+     "line_start": 234,
+     "line_end": 234,
+     "quote": "program's own trades. Say the count first.",
+     "text": "Say the count of trades first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "count of trades"
+     ]
+    },
+    {
+     "line_start": 235,
+     "line_end": 235,
+     "quote": "Pages of 40 panels and pictures holding every trade at once were proposed.",
+     "text": "Pages of 40 panels and pictures holding every trade at once were proposed.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "40 panels"
+     ]
+    },
+    {
+     "line_start": 235,
+     "line_end": 235,
+     "quote": "He wants one trade, one graph.",
+     "text": "He wants one trade, one graph.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "one graph"
+     ]
+    },
+    {
+     "line_start": 236,
+     "line_end": 236,
+     "quote": "He asked for the render of one trade and got a picture cut at fixed marks",
+     "text": "He asked for the render of one trade and got a picture cut at fixed marks.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "render"
+     ]
+    },
+    {
+     "line_start": 236,
+     "line_end": 236,
+     "quote": "It looks like we are truncating",
+     "text": "He said: 'It looks like we are truncating'.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "truncating"
+     ]
+    },
+    {
+     "line_start": 237,
+     "line_end": 237,
+     "quote": "An in-session dry run was attempted after telling him; the session refused it.",
+     "text": "An in-session dry run was attempted after telling him; the session refused it.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "in-session dry run"
+     ]
+    },
+    {
+     "line_start": 237,
+     "line_end": 237,
+     "quote": "refused it. Do not plan on one.",
+     "text": "Do not plan on an in-session dry run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dry run"
+     ]
+    },
+    {
+     "line_start": 238,
+     "line_end": 238,
+     "quote": "Questions put to him as a form are dismissed.",
+     "text": "Questions put to him as a form are dismissed.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "questions"
+     ]
+    },
+    {
+     "line_start": 238,
+     "line_end": 238,
+     "quote": "Say the call, make it, let him correct it from the picture.",
+     "text": "Say the call, make it, and let him correct it from the picture.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "picture"
+     ]
+    },
+    {
+     "line_start": 239,
+     "line_end": 239,
+     "quote": "The agent-skills plugin does not load in the container;",
+     "text": "The agent-skills plugin does not load in the container.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent-skills plugin"
+     ]
+    },
+    {
+     "line_start": 239,
+     "line_end": 240,
+     "quote": "the router and the git workflow skill were read from",
+     "text": "The router and the git workflow skill were read from the pinned public source (tag 0.6.8).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "0.6.8",
+      "git workflow skill"
+     ]
+    },
+    {
+     "line_start": 240,
+     "line_end": 240,
+     "quote": "Superpowers loads by itself; his rule is one router only. Not used.",
+     "text": "Superpowers loads by itself; his rule is one router only, and Superpowers is not used.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Superpowers"
+     ]
+    },
+    {
+     "line_start": 242,
+     "line_end": 242,
+     "quote": "(Greg: carry into every handoff until done)",
+     "text": "Greg's direction: carry the TO REVISIT item into every handoff until done.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "TO REVISIT"
+     ]
+    },
+    {
+     "line_start": 244,
+     "line_end": 244,
+     "quote": "Native's record is built on predetermined windows (a 20-second roll,",
+     "text": "Native's record is built on predetermined windows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 244,
+     "line_end": 244,
+     "quote": "a level set from 85 in 100 seconds, 60-second",
+     "text": "The predetermined windows include a 20-second roll and a level set from 85 in 100 seconds.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 245,
+     "line_end": 245,
+     "quote": "horizons, a 45-second spacing and a 50-second wait before a dipole is made known),",
+     "text": "The predetermined windows include 60-second horizons, a 45-second spacing and a 50-second wait before a dipole is made known.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Native",
+      "dipole"
+     ]
+    },
+    {
+     "line_start": 245,
+     "line_end": 246,
+     "quote": "\"windows\" rule does not allow for our own work.",
+     "text": "His 'no predetermined windows' rule does not allow for our own work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "no predetermined windows"
+     ]
+    },
+    {
+     "line_start": 246,
+     "line_end": 246,
+     "quote": "He chose to keep Native as it was made for now.",
+     "text": "He chose to keep Native as it was made for now.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 246,
+     "line_end": 247,
+     "quote": "was used only as a mark saying where to look.",
+     "text": "In this session it was used only as a mark saying where to look.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    }
+   ]
+  }
+ ]
+}

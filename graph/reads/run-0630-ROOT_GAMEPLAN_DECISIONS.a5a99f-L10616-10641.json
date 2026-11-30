@@ -1,0 +1,51 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L10616-L10641",
+   "claims": [
+    {
+     "line_start": 10620,
+     "line_end": 10620,
+     "quote": "Just keep the daily sheets updated and we'll do the workbook all at once at a",
+     "text": "Greg's words of 2026-11-17, quoted in this file: keep the daily sheets updated and do the workbook all at once at a slow time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-17",
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 10620,
+     "line_end": 10623,
+     "quote": "FOUND, from this file's own entries (2026-11-17, line",
+     "text": "Found from this file's own entries: the daily sheets are the stored files of each trade day on its root-rows-<trade day> branch of markets-data, one row a tick, 408 columns, with every calculation's columns as files beside the rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-<trade day>",
+      "FILES.md",
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 10629,
+     "line_end": 10630,
+     "quote": "where the columns known only afterwards go (the test's feed stops when a file beginning `after-ticks-` is in the trade day's folder, Markets `tools/decider/feed_rows.py:60`).",
+     "text": "Put to Greg: where the columns known only afterwards go; the test's feed stops when a file beginning after-ticks- is in the trade day's folder (Markets tools/decider/feed_rows.py:60).",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "after-ticks-",
+      "tools/decider/feed_rows.py:60"
+     ]
+    }
+   ]
+  }
+ ]
+}

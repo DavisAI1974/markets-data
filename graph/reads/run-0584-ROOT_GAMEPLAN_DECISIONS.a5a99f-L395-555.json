@@ -1,0 +1,1657 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L395-L555",
+   "claims": [
+    {
+     "line_start": 395,
+     "line_end": 395,
+     "quote": "Why everything is on one timeline.",
+     "text": "Everything is put on one timeline.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 395,
+     "line_end": 396,
+     "quote": "And he can see what else in the market is changing as these things",
+     "text": "Greg said he can see what else in the market is changing as these things appear or continue, and start making connections that we may have missed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 397,
+     "line_end": 397,
+     "quote": "picture is side by side: the tape, the book, the outside data points and, later, the lifecycles.",
+     "text": "At any tick the whole picture is side by side: the tape, the book, the outside data points and, later, the lifecycles.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 398,
+     "line_end": 398,
+     "quote": "For a single order the tape gives the stages.",
+     "text": "For a single order the tape gives the stages.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 399,
+     "line_end": 399,
+     "quote": "work belongs to the stage after ROOT and its results go onto the same timeline.",
+     "text": "For the bigger lifecycles the stages have to be defined first, and that work belongs to the stage after ROOT, with its results going onto the same timeline.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 403,
+     "line_end": 403,
+     "quote": "I think we should figure out all of the calcs we're wanting to do including sql step and the other new",
+     "text": "Greg proposed working out all the calcs wanted, including the sql step and the other new workflow step.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 404,
+     "line_end": 404,
+     "quote": "have those all done in root. Thoughts?",
+     "text": "Greg proposed that the calcs, including any dipole and anything else, all be done in ROOT, so the other steps are just analysis, pattern matching and logic.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 405,
+     "line_end": 405,
+     "quote": "That's just one part of root right?",
+     "text": "Greg said earlier the same day that the calcs are just one part of ROOT.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 406,
+     "line_end": 406,
+     "quote": "have root calcs to figure out.",
+     "text": "ROOT calcs still have to be figured out.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 408,
+     "line_end": 409,
+     "quote": "is part 1, the foundation: the timeline, the book, one row per",
+     "text": "The specification written so far (SPEC-root.md) is part 1, the foundation: the timeline, the book, one row per tick with what the tape and the book say directly.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SPEC-root.md"
+     ]
+    },
+    {
+     "line_start": 410,
+     "line_end": 410,
+     "quote": "Part 2 is the ROOT calculations built on top. They are not designed yet.",
+     "text": "Part 2 is the ROOT calculations built on top, and they are not designed yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 411,
+     "line_end": 411,
+     "quote": "the foundation plus calculations added one at a time, each named,",
+     "text": "Claude proposed the shape, awaiting Greg's yes: the foundation plus calculations added one at a time, each named.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 412,
+     "line_end": 414,
+     "quote": "pinning its own columns and passing its own checks; a calculation may only add",
+     "text": "Each calculation runs tick by tick over the timeline, pins its own columns and passes its own checks; a calculation may only add columns.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 413,
+     "line_end": 413,
+     "quote": "anything that puts a value on a tick is a ROOT calculation",
+     "text": "Anything that puts a value on a tick is a ROOT calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 413,
+     "line_end": 414,
+     "quote": "Working out the calculations is the calculation inventory",
+     "text": "Anything that reads rows and draws a conclusion is analysis; working out the calculations is the calculation inventory (old ROOT sections, the SQL step, the other workflow step, dipoles, S fields).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-root.md"
+     ]
+    },
+    {
+     "line_start": 416,
+     "line_end": 417,
+     "quote": "We'll still do that ahead of time.",
+     "text": "Greg said the definitions (a dipole stage, a pre-birth) are still worked out ahead of time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 417,
+     "line_end": 418,
+     "quote": "Frankie will just have to learn why and how dipole works and apply",
+     "text": "Frankie will just have to learn why and how dipole works and apply what he has learned when he sees it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 419,
+     "line_end": 419,
+     "quote": "Frankie does not calculate; he learns why and how each thing works",
+     "text": "Frankie does not calculate; he learns why and how each thing works and recognizes it when it appears in playback.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 420,
+     "line_end": 421,
+     "quote": "So everything is calc and pinned correctly for the next steps and we",
+     "text": "Greg restated the idea: everything is calc and pinned correctly for the next steps, so separate processes are eliminated and all done at once.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 425,
+     "line_end": 425,
+     "quote": "He can still have the classroom where he learns about dipole",
+     "text": "Frankie can still have the classroom where he learns about dipole and does things on his own to further research.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 426,
+     "line_end": 426,
+     "quote": "and for his own knowledge base to apply later on things that we have figured out ahead of time.",
+     "text": "Frankie's own knowledge base is for applying later on the things figured out ahead of time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 427,
+     "line_end": 428,
+     "quote": "we have done it for the historical data so when he's doing his analysis in real time",
+     "text": "The historical data has already been worked out, so when Frankie does his analysis in real time it has also been done already and can be checked against.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 428,
+     "line_end": 428,
+     "quote": "We just have to hide that from him and the other calculated pieces.",
+     "text": "The answer key must be hidden from Frankie and from the other calculated pieces.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 429,
+     "line_end": 429,
+     "quote": "It'll be like the blind forecast where we know what happens",
+     "text": "The playback will be like the blind forecast, where we know what happens.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 429,
+     "line_end": 429,
+     "quote": "and he's coming up with his answers and we'll score him.",
+     "text": "Frankie comes up with his answers and is scored on them.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 431,
+     "line_end": 431,
+     "quote": "Frankie keeps his classroom: he learns why and how things such as the dipole work",
+     "text": "Frankie keeps his classroom: he learns why and how things such as the dipole work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 432,
+     "line_end": 432,
+     "quote": "builds his own knowledge to apply later.",
+     "text": "Frankie does his own research and builds his own knowledge to apply later.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 433,
+     "line_end": 433,
+     "quote": "For the historical trade days we have already worked the same things out and calculated them in ROOT.",
+     "text": "For the historical trade days the same things have already been worked out and calculated in ROOT.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 433,
+     "line_end": 434,
+     "quote": "calculated them in ROOT. That is the",
+     "text": "The historical calculations in ROOT are the answer key.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 435,
+     "line_end": 435,
+     "quote": "In playback Frankie does his own analysis tick by tick without seeing the answer key.",
+     "text": "In playback Frankie does his own analysis tick by tick without seeing the answer key.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 435,
+     "line_end": 436,
+     "quote": "His answers are then scored",
+     "text": "His answers are then scored against the answer key, as in the blind forecast.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 437,
+     "line_end": 437,
+     "quote": "every column on the timeline carries a mark: shown to Frankie in playback, or answer key",
+     "text": "Every column on the timeline carries a mark: shown to Frankie in playback, or answer key (hidden from him, used to score him).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 438,
+     "line_end": 438,
+     "quote": "Playback serves only the shown columns.",
+     "text": "Playback serves only the shown columns.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 439,
+     "line_end": 439,
+     "quote": "Which calculated columns are shown and which are answer key is decided with Greg, calculation by calculation.",
+     "text": "Which calculated columns are shown and which are answer key is decided with Greg, calculation by calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 440,
+     "line_end": 440,
+     "quote": "Until it is decided for a column, a calculated column is treated as hidden.",
+     "text": "Until it is decided for a column, a calculated column is treated as hidden.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 441,
+     "line_end": 441,
+     "quote": "This corrects the earlier note in this file that the calculated data is all shown to Frankie one tick at a time.",
+     "text": "This corrects the earlier note in this file that the calculated data is all shown to Frankie one tick at a time.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 442,
+     "line_end": 442,
+     "quote": "After I thought about it, he's going to have to do the calcs too because",
+     "text": "Greg raised, right after, that Frankie is going to have to do the calcs too, because that is what his real-time environment will be like unless there is some other piece of calcs instead of him in real time.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 443,
+     "line_end": 443,
+     "quote": "that's what his real time environment will be like unless we have some other piece of calcs instead of him rt.",
+     "text": "Greg's open question: Frankie's real-time environment will be like the doing of the calcs unless another piece of calcs stands in for him in real time.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 444,
+     "line_end": 444,
+     "quote": "Claude's answer, awaiting Greg: ROOT is that other piece.",
+     "text": "Claude's answer, awaiting Greg, is that ROOT is that other piece.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 444,
+     "line_end": 444,
+     "quote": "It is built to run the same way on a live feed as on",
+     "text": "ROOT is built to run the same way on a live feed as on the historical tape, tick by tick.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 445,
+     "line_end": 445,
+     "quote": "so in real time ROOT does the calculating and Frankie reads its columns and does",
+     "text": "So in real time ROOT does the calculating and Frankie reads its columns and does the reasoning.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 446,
+     "line_end": 446,
+     "quote": "A language model cannot keep an exact order book or do exact arithmetic on hundreds of thousands of",
+     "text": "A language model cannot keep an exact order book or do exact arithmetic on hundreds of thousands of ticks at the speed they arrive.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 447,
+     "line_end": 447,
+     "quote": "On that view, what is always hidden in playback is what happens next",
+     "text": "On that view, what is always hidden in playback is what happens next (the later rows).",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 448,
+     "line_end": 448,
+     "quote": "rows), which is what he forecasts and is scored on;",
+     "text": "The later rows are what Frankie forecasts and is scored on.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 448,
+     "line_end": 449,
+     "quote": "is a separate training choice, to test whether he recognizes a thing himself.",
+     "text": "Hiding particular calculated columns on historical trade days is a separate training choice, to test whether he recognizes a thing himself.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 451,
+     "line_end": 451,
+     "quote": "He's going to have to learn in the classroom and then apply",
+     "text": "Greg said Frankie is going to have to learn in the classroom and then apply that in real time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 451,
+     "line_end": 451,
+     "quote": "You had it right but I switched it up.",
+     "text": "Greg said that Claude had it right earlier but that he switched the idea up.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 454,
+     "line_end": 454,
+     "quote": "everything we worked out ahead of time is on the rows and is shown",
+     "text": "For the historical trade days, everything worked out ahead of time is on the rows and is shown to Frankie one tick at a time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 455,
+     "line_end": 455,
+     "quote": "so he learns how each thing forms, what else is changing with it, and what follows.",
+     "text": "The classroom lets Frankie learn how each thing forms, what else is changing with it, and what follows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 456,
+     "line_end": 456,
+     "quote": "he applies what he learned.",
+     "text": "In real time he applies what he learned.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 457,
+     "line_end": 457,
+     "quote": "Each column still carries a mark saying whether it is shown to Frankie, and the default is shown.",
+     "text": "Each column still carries a mark saying whether it is shown to Frankie, and the default is shown.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 458,
+     "line_end": 458,
+     "quote": "nothing and leaves room to run a blind test later; no hidden answer key is being built now.",
+     "text": "The mark costs nothing and leaves room to run a blind test later; no hidden answer key is being built now.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 459,
+     "line_end": 459,
+     "quote": "So root will do this part in the build and then play a similar but slightly different role in rt.",
+     "text": "Greg said ROOT will do this part in the build and then play a similar but slightly different role in real time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 460,
+     "line_end": 460,
+     "quote": "ROOT works out whole historical trade days ahead of time for the classroom.",
+     "text": "In the build, ROOT works out whole historical trade days ahead of time for the classroom.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 461,
+     "line_end": 461,
+     "quote": "same calculations as each tick arrives, with only what has arrived so far.",
+     "text": "In real time ROOT would do the same calculations as each tick arrives, with only what has arrived so far.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 461,
+     "line_end": 462,
+     "quote": "The real-time role is designed for,",
+     "text": "The real-time role is designed for, not built now.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 464,
+     "line_end": 464,
+     "quote": "But we don't want to have Frankie learn from the 4 days.",
+     "text": "Greg said they do not want Frankie to learn from the four trade days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 465,
+     "line_end": 465,
+     "quote": "learn its relationship to trades, prebirth signals, exhaustion, etc and then apply that to specific situations.",
+     "text": "Greg said they want Frankie to learn the relationship to trades, prebirth signals, exhaustion, etc and then apply that to specific situations.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 466,
+     "line_end": 466,
+     "quote": "Dipole lifecycle isn't specific to each trade.",
+     "text": "Dipole lifecycle isn't specific to each trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 466,
+     "line_end": 467,
+     "quote": "There are behaviors that apply to all of them but act specifically in",
+     "text": "There are behaviors that apply to all trades but act specifically in each trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 469,
+     "line_end": 469,
+     "quote": "What he learns is general: how a lifecycle such as the dipole's behaves",
+     "text": "What he learns is general: how a lifecycle such as the dipole's behaves, how it relates to trades, and what its pre-birth signals and exhaustion look like.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 470,
+     "line_end": 470,
+     "quote": "Those behaviors hold across all trades.",
+     "text": "Those behaviors hold across all trades.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 471,
+     "line_end": 471,
+     "quote": "What he applies is specific: in a given situation, each trade individually,",
+     "text": "What he applies is specific: in a given situation, each trade individually.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 471,
+     "line_end": 472,
+     "quote": "the general behavior shows up in that",
+     "text": "In a given situation the general behavior shows up in that trade's own way.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 473,
+     "line_end": 473,
+     "quote": "The four trade days are not the lesson and are not to be memorized.",
+     "text": "The four trade days are not the lesson and are not to be memorized.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 473,
+     "line_end": 474,
+     "quote": "They are where the general behaviors can be",
+     "text": "The four trade days are where the general behaviors can be seen playing out in particular trades.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 475,
+     "line_end": 475,
+     "quote": "the timeline shows, tick by tick, where each general behavior is in its course",
+     "text": "For the build, the timeline shows, tick by tick, where each general behavior is in its course.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 475,
+     "line_end": 476,
+     "quote": "for each trade its own place in it as known at that tick.",
+     "text": "For the build, each trade has its own place in the course of each general behavior as known at that tick.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 480,
+     "line_end": 481,
+     "quote": "is brought into line once all five questions are answered;",
+     "text": "SPEC-root.md is brought into line once all five questions are answered; until then this section governs where the two differ.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-root.md"
+     ]
+    },
+    {
+     "line_start": 483,
+     "line_end": 483,
+     "quote": "Yes that's right, add the",
+     "text": "Greg closed Question 1: add the mark and give the extra ticks whatever fills the book in completely.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 484,
+     "line_end": 484,
+     "quote": "Give it whatever fills the book in completely.",
+     "text": "Give the extra ticks whatever fills the book in completely.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 484,
+     "line_end": 484,
+     "quote": "Those days won't be counted on the excel sheet or run through",
+     "text": "Those days will not be counted on the excel sheet or run through any calcs.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 485,
+     "line_end": 485,
+     "quote": "Just use the extra days to complete the book",
+     "text": "Just use the extra days to complete the book.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 485,
+     "line_end": 486,
+     "quote": "them completely separate from the 4 days.",
+     "text": "If anything does need calculated on those extra days, keep it completely separate from the 4 days.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 486,
+     "line_end": 486,
+     "quote": "You can make a completely different excel sheet for those days.",
+     "text": "A completely different excel sheet can be made for those days.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 487,
+     "line_end": 487,
+     "quote": "want those days bleeding into the work we're doing on the 4 days.",
+     "text": "Greg does not want those days bleeding into the work being done on the 4 days.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 489,
+     "line_end": 489,
+     "quote": "Rows are written for: each of the four trade days, 6 pm to 5 pm Eastern;",
+     "text": "Rows are written for each of the four trade days, 6 pm to 5 pm Eastern.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 490,
+     "line_end": 490,
+     "quote": "just after each of them, marked;",
+     "text": "The 5 pm to 6 pm stretch just before and just after each trade day is marked.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 490,
+     "line_end": 490,
+     "quote": "and the exchange's Sunday start-up before trade day Mon Oct 2, marked.",
+     "text": "The exchange's Sunday start-up before trade day Mon Oct 2 is marked and gets rows.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 491,
+     "line_end": 492,
+     "quote": "The extra ticks (the Sunday Oct 15 start-up, trade day Mon Oct 16, and the hours after 6 pm on the evenings of",
+     "text": "The extra ticks (the Sunday Oct 15 start-up, trade day Mon Oct 16, and the hours after 6 pm on the evenings of Oct 3 and Oct 18) exist for one purpose.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 492,
+     "line_end": 492,
+     "quote": "exist for one purpose: to complete the book.",
+     "text": "The extra ticks exist for one purpose: to complete the book.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 492,
+     "line_end": 492,
+     "quote": "They are run through the book with whatever the",
+     "text": "The extra ticks are run through the book with whatever the book needs to be complete.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 493,
+     "line_end": 494,
+     "quote": "they are not counted there, and no",
+     "text": "The extra ticks are not rows on the four trade-day sheets and are not counted there, and no calculation is run on them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 495,
+     "line_end": 495,
+     "quote": "If anything ever does have to be calculated on those extra ticks,",
+     "text": "If anything ever does have to be calculated on the extra ticks, it is kept completely separate from the four trade days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 496,
+     "line_end": 496,
+     "quote": "its own output and, if a workbook is wanted, its own workbook.",
+     "text": "Anything calculated on the extra ticks gets its own output and, if a workbook is wanted, its own workbook.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 496,
+     "line_end": 497,
+     "quote": "Nothing from it is mixed into the four",
+     "text": "Nothing from the extra ticks is mixed into the four trade days' rows, counts, checks or calculations.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 498,
+     "line_end": 498,
+     "quote": "A row on trade day Tue Oct 17 or Wed Oct 18 can touch an order that entered during the extra ticks.",
+     "text": "A row on trade day Tue Oct 17 or Wed Oct 18 can touch an order that entered during the extra ticks.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 499,
+     "line_end": 500,
+     "quote": "Its pointers back (the tick where the order first entered, the tick of its previous step)",
+     "text": "Its pointers back (the tick where the order first entered, the tick of its previous step) then name ticks that were never written out.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 500,
+     "line_end": 500,
+     "quote": "Such a row carries a mark saying the order entered before the written record.",
+     "text": "Such a row carries a mark saying the order entered before the written record.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 501,
+     "line_end": 501,
+     "quote": "first-entry and last-place times are still on the row, on both clocks, because they are facts of the book.",
+     "text": "The first-entry and last-place times are still on the row, on both clocks, because they are facts of the book.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 502,
+     "line_end": 502,
+     "quote": "Consequence to carry into part 2 (not decided here):",
+     "text": "Consequence to carry into part 2, not decided here: since no calculation runs on the extra ticks, a calculation starts with nothing behind it.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 503,
+     "line_end": 503,
+     "quote": "starts with nothing behind it at the first written row of each week's record",
+     "text": "A calculation starts with nothing behind it at the first written row of each week's record (the Sunday start-up for week 1; 5 pm Eastern Mon Oct 16 for week 2).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 504,
+     "line_end": 504,
+     "quote": "Only the book itself arrives complete.",
+     "text": "Only the book itself arrives complete.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 506,
+     "line_end": 506,
+     "quote": "Questions 3, 4 and 5: settled from what Greg had already said",
+     "text": "Questions 3, 4 and 5 are settled from what Greg had already said, plus one measurement (2026-11-16).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 506,
+     "line_end": 506,
+     "quote": "I thought we covered the excel issues in last chat.",
+     "text": "Greg said he thought they had covered the excel issues in last chat.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 506,
+     "line_end": 507,
+     "quote": "The transcripts of the first and third sessions of 2026-11-16 were",
+     "text": "The transcripts of the first and third sessions of 2026-11-16 were read back in full.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 507,
+     "line_end": 507,
+     "quote": "read back in full. He was right on the substance:",
+     "text": "Greg was right on the substance of the excel issues.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 510,
+     "line_end": 510,
+     "quote": "Already closed in the third session: one row per tick, one sheet per",
+     "text": "Question 3, the size of the workbook, was already closed in the third session: one row per tick, one sheet per trade day.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 511,
+     "line_end": 511,
+     "quote": "the whole book is not on every row",
+     "text": "The whole book is not on every row.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 511,
+     "line_end": 511,
+     "quote": "Option 2 if it's going to have the book in memory",
+     "text": "Greg's word from the third session: Option 2 if it's going to have the book in memory.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 512,
+     "line_end": 512,
+     "quote": "carries the full line at the touched price (group 3, closed).",
+     "text": "The row carries the full line at the touched price (group 3, closed).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 512,
+     "line_end": 513,
+     "quote": "were never put to him; they came only from the spec.",
+     "text": "The 32,767-character cell limit and a trial sheet were never put to Greg; they came only from the spec.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-root.md"
+     ]
+    },
+    {
+     "line_start": 513,
+     "line_end": 513,
+     "quote": "The limit is now settled by measurement on the seven raw",
+     "text": "The cell limit is now settled by measurement on the seven raw files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 514,
+     "line_end": 514,
+     "quote": "the longest line of orders at one price at any tick is 49",
+     "text": "The longest line of orders at one price at any tick is 49.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 514,
+     "line_end": 515,
+     "quote": "the usual line 7 to 8, and 99 of every 100",
+     "text": "The usual line is 7 to 8, and 99 of every 100 ticks have 24 or fewer.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 515,
+     "line_end": 515,
+     "quote": "The count was checked against the exchange's snapshot at all five file boundaries.",
+     "text": "The count was checked against the exchange's snapshot at all five file boundaries.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 516,
+     "line_end": 516,
+     "quote": "A full line always fits in one cell.",
+     "text": "A full line always fits in one cell.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 516,
+     "line_end": 516,
+     "quote": "Writing a short stretch first and reporting its size is a step of the build.",
+     "text": "Writing a short stretch first and reporting its size is a step of the build.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 517,
+     "line_end": 517,
+     "quote": "I'm not picky about where you save things to as",
+     "text": "Greg, first session: he is not picky about where things are saved, as long as it is to git and not the e drive.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 518,
+     "line_end": 518,
+     "quote": "to git and not the e drive",
+     "text": "Saving is to git and not the e drive.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 518,
+     "line_end": 519,
+     "quote": "isn't going to have old work bleed over",
+     "text": "Saving on the old branch is not going to have old work bleed over into new work.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 519,
+     "line_end": 519,
+     "quote": "So: git, fresh branches made for this build, none that holds old work.",
+     "text": "So: git, fresh branches made for this build, none that holds old work.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 520,
+     "line_end": 520,
+     "quote": "What a row holds was closed piece by piece",
+     "text": "What a row holds was closed piece by piece (piece 2, groups 3 and 4, the split, the additions).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 521,
+     "line_end": 521,
+     "quote": "add any additional columns as needed",
+     "text": "Greg's word at the end of the third session was add any additional columns as needed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 522,
+     "line_end": 522,
+     "quote": "column list is kept by the build; a change to what a row holds still comes to him first.",
+     "text": "The column list is kept by the build; a change to what a row holds still comes to Greg first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 523,
+     "line_end": 523,
+     "quote": "second price and its line when an order changes price;",
+     "text": "Added on that word: the second price and its line when an order changes price.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 523,
+     "line_end": 523,
+     "quote": "the mark for an order that entered before the written",
+     "text": "Added on that word: the mark for an order that entered before the written record.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 524,
+     "line_end": 524,
+     "quote": "the full set of outside figures.",
+     "text": "Added on that word: the full set of outside figures.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 524,
+     "line_end": 524,
+     "quote": "The old names on the part 2 placeholder columns are settled with part 2.",
+     "text": "The old names on the part 2 placeholder columns are settled with part 2.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 525,
+     "line_end": 525,
+     "quote": "is brought into line with all five answers.",
+     "text": "SPEC-root.md is brought into line with all five answers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-root.md"
+     ]
+    },
+    {
+     "line_start": 525,
+     "line_end": 525,
+     "quote": "Part 1 now waits only for Greg's approval.",
+     "text": "Part 1 now waits only for Greg's approval.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-root.md"
+     ]
+    },
+    {
+     "line_start": 526,
+     "line_end": 526,
+     "quote": "Not answered in any session read: the shape of part 2 in so many words",
+     "text": "Not answered in any session read: the shape of part 2 in so many words.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 526,
+     "line_end": 526,
+     "quote": "he restated the idea twice and did not",
+     "text": "Greg restated the idea of part 2 twice and did not object.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 527,
+     "line_end": 527,
+     "quote": "whether the calculations are worked out first or the foundation is built first.",
+     "text": "Not answered in any session read: whether the calculations are worked out first or the foundation is built first.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 529,
+     "line_end": 529,
+     "quote": "Yes that's the shape I want for part 2.",
+     "text": "Greg confirmed the shape of part 2.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 530,
+     "line_end": 530,
+     "quote": "And if we are answering with our new data one of the old columns, you don't have to state it 2x.",
+     "text": "Greg said that where new data answers an old column, the old column does not have to be stated twice.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 531,
+     "line_end": 531,
+     "quote": "look at our calcs before we run them to make sure they are adding what we want and that its relevant.",
+     "text": "Greg said calcs should be looked at before they are run to make sure they add what is wanted and are relevant.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 532,
+     "line_end": 533,
+     "quote": "we might eliminate columns but for the time being everything is kept and that may not",
+     "text": "Greg said columns might be eliminated, but for the time being everything is kept and that may not change.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 535,
+     "line_end": 535,
+     "quote": "The shape stands: the foundation, plus calculations added on top one at a time",
+     "text": "The shape stands: the foundation, plus calculations added on top one at a time, each named, run tick by tick.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 536,
+     "line_end": 536,
+     "quote": "pinning its own columns and passing its own checks.",
+     "text": "Each calculation pins its own columns and passes its own checks.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 537,
+     "line_end": 537,
+     "quote": "Nothing is stated twice: where a new column already answers what an old column was for,",
+     "text": "Nothing is stated twice: where a new column already answers what an old column was for, the old column gets no column of its own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 538,
+     "line_end": 538,
+     "quote": "the column list says which new column answers it.",
+     "text": "The column list says which new column answers it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 539,
+     "line_end": 539,
+     "quote": "Every calculation is looked at before it is run, to make sure it adds what we want and is relevant.",
+     "text": "Every calculation is looked at before it is run, to make sure it adds what is wanted and is relevant.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 540,
+     "line_end": 541,
+     "quote": "For the time being everything is kept, and that may not",
+     "text": "Columns may be eliminated later on Greg's decision; for the time being everything is kept, and that may not change. No row is ever removed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 542,
+     "line_end": 542,
+     "quote": "a placeholder is kept only until its question is",
+     "text": "This also settles the old names on the part 2 placeholder columns: a placeholder is kept only until its question is looked at.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 543,
+     "line_end": 543,
+     "quote": "if a new column answers it, it is not repeated.",
+     "text": "If a new column answers a placeholder, it is not repeated.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 545,
+     "line_end": 545,
+     "quote": "Foundation first definitely. The calcs come",
+     "text": "Greg decided: foundation first; the calcs come from the initial foundation.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 546,
+     "line_end": 546,
+     "quote": "The foundation (timeline, book, rows, the 13) is built before the calculations are",
+     "text": "The foundation (timeline, book, rows, the 13) is built before the calculations are worked out.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 547,
+     "line_end": 547,
+     "quote": "each calculation is then looked at with real rows in view.",
+     "text": "Each calculation is then looked at with real rows in view.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 549,
+     "line_end": 549,
+     "quote": "I would clear everything from the old excel sheet and",
+     "text": "Greg would clear everything from the old excel sheet and start from scratch.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 550,
+     "line_end": 550,
+     "quote": "So much of that data is bad or incomplete that it isn't worth separating good from bad.",
+     "text": "So much of that data is bad or incomplete that it isn't worth separating good from bad.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 551,
+     "line_end": 551,
+     "quote": "we don't need to save old bad data.",
+     "text": "We don't need to save old bad data; it gets discarded and replaced with the correct data.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 552,
+     "line_end": 552,
+     "quote": "And just delete old stuff so it doesn't creep back into the new calcs.",
+     "text": "Just delete old stuff so it does not creep back into the new calcs.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 554,
+     "line_end": 554,
+     "quote": "The rebuilt workbook starts from nothing.",
+     "text": "The rebuilt workbook starts from nothing.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 554,
+     "line_end": 554,
+     "quote": "No value from an old workbook is carried, sorted or kept beside it.",
+     "text": "No value from an old workbook is carried, sorted or kept beside the rebuilt workbook.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 555,
+     "line_end": 555,
+     "quote": "The old material is deleted, not archived, so that it cannot be picked up by a new calculation.",
+     "text": "The old material is deleted, not archived, so that it cannot be picked up by a new calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": []
+    }
+   ]
+  }
+ ]
+}

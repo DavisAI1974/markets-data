@@ -1,0 +1,1417 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/NEXT_SESSION_HANDOFF_20261117K.md@f56705f364#L1-L108",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Handoff K, end of the tenth session (2026-11-17, about 05:40 UTC)",
+     "text": "Handoff K is the end-of-session handoff of the tenth session, dated 2026-11-17 about 05:40 UTC.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-17",
+     "mentions": [
+      "NEXT_SESSION_HANDOFF_20261117K.md"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Branch: `ccr-349e2ffe-07p8od` in `DavisAI1974/markets-data` for data and documents.",
+     "text": "Data and documents are on branch ccr-349e2ffe-07p8od in DavisAI1974/markets-data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ccr-349e2ffe-07p8od",
+      "DavisAI1974/markets-data"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "This file replaces `NEXT_SESSION_HANDOFF_20261116J.md` as the starting point.",
+     "text": "This file replaces NEXT_SESSION_HANDOFF_20261116J.md as the starting point.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NEXT_SESSION_HANDOFF_20261116J.md"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "`root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, section \"Tenth session\" (its last entries are the newest).",
+     "text": "The decisions of this session, with Greg's words, are recorded in root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md, section Tenth session, whose last entries are the newest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Desktop writes to the same branch: fetch before every push.",
+     "text": "Desktop writes to the same branch, so fetch before every push.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "FIRST: four pods are running (Greg's go). Fetch, prove, store, then delete them",
+     "text": "Four pods are running on Greg's go and are to be fetched, proved, stored, then deleted.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "General Purpose `cpu3g`, 8 CPUs, 32 GB, $0.32 an hour each",
+     "text": "Each of the four pods is a General Purpose cpu3g with 8 CPUs and 32 GB, at $0.32 an hour each.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cpu3g"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "($1.28 for the four), started 05:34 UTC, running Markets",
+     "text": "The four pods together cost $1.28 an hour and were started at 05:34 UTC.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "`e083757` job `rebuild`: the rows built again with the outside tables as they now stand",
+     "text": "The pods run Markets e083757 job rebuild, which builds the rows again with the outside tables as they now stand.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "e083757",
+      "rebuild"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "the rows built again with the outside tables as they now stand (hourly, no averages, no",
+     "text": "The rebuild is hourly, with no averages and no windows.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rebuild"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "then `flow_peak` (its ranked column removed) and `outside_changes` beside the new rows.",
+     "text": "After the rebuild, flow_peak (its ranked column removed) and outside_changes are run beside the new rows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flow_peak",
+      "outside_changes"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "Pods: Oct 2 `oh6ne2gwlcildy`, Oct 3 `k021jyj7mk7hxf`, Oct 17 `e7iourinnnbz79`, Oct 18 `xjrhxh3z3o0wg9`.",
+     "text": "The four pods are oh6ne2gwlcildy (Oct 2), k021jyj7mk7hxf (Oct 3), e7iourinnnbz79 (Oct 17) and xjrhxh3z3o0wg9 (Oct 18).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "oh6ne2gwlcildy",
+      "k021jyj7mk7hxf",
+      "e7iourinnnbz79",
+      "xjrhxh3z3o0wg9"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 15,
+     "quote": "`https://<pod id>-8000.proxy.runpod.net/STATUS`: wait for `build passed`, `flow_peak passed`, `outside_changes passed`",
+     "text": "Progress is read at the pod STATUS URL, waiting for build passed, flow_peak passed, outside_changes passed and finished rebuild.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "STATUS"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "A `FAILED` line: read `build.log` / `flow_peak.log` / `outside_changes.log` there.",
+     "text": "A FAILED line on STATUS means reading build.log, flow_peak.log or outside_changes.log on the pod.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build.log",
+      "flow_peak.log",
+      "outside_changes.log"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "Fetch and prove each trade day into its own shallow clone of `root-rows-<trade day>`:",
+     "text": "Each trade day is fetched and proved into its own shallow clone of root-rows-<trade day>.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-<trade day>"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "`python3 -m root.pod_fetch https://<pod>-8000.proxy.runpod.net <trade day> e0837576c466967fc4387dcb1de7ed6544f5b8ac",
+     "text": "The fetch runs root.pod_fetch with the argument e0837576c466967fc4387dcb1de7ed6544f5b8ac and the calculations build, flow_peak and outside_changes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root.pod_fetch",
+      "e0837576c466967fc4387dcb1de7ed6544f5b8ac"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "(Markets branch `claude/loving-hawking-pwxr2c`). It replaces the rows,",
+     "text": "The pod fetch runs from Markets branch claude/loving-hawking-pwxr2c.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/loving-hawking-pwxr2c"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "It replaces the rows, book pictures, vendor restatements,",
+     "text": "The fetch replaces the rows, book pictures and vendor restatements on the rows branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "`RECEIPT.json`, the `calc-flow_peak-*` and `calc-outside_changes-*` files and their receipts.",
+     "text": "The fetch also replaces RECEIPT.json, the calc-flow_peak-* and calc-outside_changes-* files and their receipts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RECEIPT.json",
+      "calc-flow_peak-*",
+      "calc-outside_changes-*"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Update `FILES.md`",
+     "text": "FILES.md is to be updated after the fetch.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FILES.md"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "(the rows now carry 323 outside columns;",
+     "text": "The rows now carry 323 outside columns.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FILES.md"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "`peak_standing_so_far` is gone; the other calculations' outputs stand,",
+     "text": "peak_standing_so_far is gone from the rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "peak_standing_so_far"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "made beside the earlier rows, whose tape, book and trade columns are unchanged),",
+     "text": "The other calculations' outputs stand, made beside the earlier rows whose tape, book and trade columns are unchanged.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "unchanged), commit, push, confirm, THEN delete",
+     "text": "After commit, push and confirm, the pods are deleted.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "the pods with the Runpod MCP (load `runpod:runpod-mcp` first) and check the account shows none.",
+     "text": "The pods are deleted with the Runpod MCP, and the account is checked to show none.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runpod:runpod-mcp"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "Greg's rule for the peaks (2026-11-17): \"Of the peaks come out differently, then we keep old values and just",
+     "text": "Greg's rule for the peaks: if any peak value comes out differently, keep the old values and just delete the column from the stored values.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-17",
+     "mentions": [
+      "peak_standing_so_far"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Before storing the new `calc-flow_peak-*` files, compare every one of their",
+     "text": "Before the new calc-flow_peak files are stored, every one of their columns is compared with the stored ones.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calc-flow_peak-*"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "columns, row by row, with the stored ones (all columns except `peak_standing_so_far`).",
+     "text": "The comparison is row by row with the stored ones, all columns except peak_standing_so_far.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "peak_standing_so_far"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "(all columns except `peak_standing_so_far`). If all are equal, store the",
+     "text": "If all columns are equal, the new calc-flow_peak files are stored.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calc-flow_peak-*"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "If ANY value differs: do not store the new `flow_peak` output; keep the old stored files",
+     "text": "If any value differs, the new flow_peak output is not stored and the old stored files are kept.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flow_peak"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "the `peak_standing_so_far` column from them (rewrite each part without that column, everything else byte-for-value",
+     "text": "In that case only the peak_standing_so_far column is deleted from the old stored files, each part rewritten with everything else byte-for-value the same.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "peak_standing_so_far"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "the same), and say so in `FILES.md`. Either way tell Greg which happened.",
+     "text": "Either way the change is said in FILES.md and Greg is told which happened.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FILES.md"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "`playback-<trade day>.json` on each branch was made on the first build; not run again",
+     "text": "The playback-<trade day>.json file on each branch was made on the first build and not run again.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "playback-<trade day>.json"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 30,
+     "quote": "(no tests except on changed pieces). Say so in `FILES.md`.",
+     "text": "No tests are run except on changed pieces, and FILES.md says the playback files were not run again.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FILES.md"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Then write the short-stretch workbook again from the rebuilt rows",
+     "text": "The short-stretch workbook is to be written again from the rebuilt rows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "(`python3 -m root.sheet 20231002 --rows ... --out",
+     "text": "The workbook is written with python3 -m root.sheet 20231002 from the rebuilt rows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root.sheet"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "--from-eastern 09:00 --count 20000`; the stored `root-redesign-20261116/ROOT_short_stretch_20231002_0900.xlsx`",
+     "text": "The workbook is written from 09:00 Eastern with a count of 20000.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-redesign-20261116/ROOT_short_stretch_20231002_0900.xlsx"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "carries the old averaged and ranked outside columns and is replaced).",
+     "text": "The stored root-redesign-20261116/ROOT_short_stretch_20231002_0900.xlsx carries the old averaged and ranked outside columns and is replaced.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT_short_stretch_20231002_0900.xlsx"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "Tell Greg before running it in the session.",
+     "text": "Greg is to be told before the workbook is run in the session.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "The ROOT branch merged into Markets `claude/loving-hawking-pwxr2c` (code only; nothing on the trunk).",
+     "text": "The ROOT branch was merged into Markets claude/loving-hawking-pwxr2c, code only, with nothing on the trunk.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/loving-hawking-pwxr2c"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "`quote_peaks`, `together` stored on all four `root-rows` branches, checks passed.",
+     "text": "quote_peaks and together are stored on all four root-rows branches, and checks passed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "quote_peaks",
+      "together",
+      "root-rows"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 39,
+     "quote": "(`outside_changes` is being made again by the pods above.)",
+     "text": "outside_changes is being made again by the pods above.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside_changes"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "The trade legs of 6 pm to 8 pm on trade days Oct 2 and Oct 17, by the old rule from 6 pm",
+     "text": "The trade legs of 6 pm to 8 pm on trade days Oct 2 and Oct 17 were made by the old rule from 6 pm.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root/trade_legs.py"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "every old trade and every old leg after the first came out again; stored on those two branches.",
+     "text": "Every old trade and every old leg after the first came out again and is stored on those two branches.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "Averages out (Greg: the cardinal rule): the averaged chain-model results and read-out deleted;",
+     "text": "The averaged chain-model results and read-out were deleted, under the heading Averages out (Greg: the cardinal rule).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 42,
+     "line_end": 43,
+     "quote": "`chain_models.py` removed. Outside figures made again hour by hour",
+     "text": "chain_models.py was removed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "chain_models.py"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "Outside figures made again hour by hour (`data/outside/ng_oct2023/made`, markets-data `5eab71f`)",
+     "text": "Outside figures were made again hour by hour, stored under data/outside/ng_oct2023/made in markets-data 5eab71f.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "data/outside/ng_oct2023/made",
+      "5eab71f"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "observed temperature, wind and rain per city as reported,",
+     "text": "Hourly observed temperature, wind and rain per city are kept as reported.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 44,
+     "line_end": 45,
+     "quote": "the cities' latest readings weighted at every new reading with degrees from 65 F",
+     "text": "The cities' latest readings are weighted at every new reading, with degrees from 65 F.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "every forecast run hour by hour with GFS minus NAM;",
+     "text": "Every forecast run is kept hour by hour as GFS minus NAM.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GFS",
+      "NAM"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "year windows), gas-day figures, the forecast high-low midpoint;",
+     "text": "Fund standings over 1 and 3 year windows, gas-day figures and the forecast high-low midpoint are out.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 46,
+     "line_end": 47,
+     "quote": "storage five-year comparison kept in its table as information only, never on a row or in a calculation.",
+     "text": "The storage five-year comparison is kept in its table as information only, never on a row or in a calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "Ranks out: `peak_standing_so_far` (a percentile) removed from `flow_peak`.",
+     "text": "The rank peak_standing_so_far (a percentile) is removed from flow_peak.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "peak_standing_so_far",
+      "flow_peak"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "The chain matching (\"closest peak\") STOPPED by Greg: our system deciding what is alike.",
+     "text": "The chain matching (closest peak) was stopped by Greg: our system deciding what is alike.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "root/chain_ways.py"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "deciding what is alike. Nothing of it was stored.",
+     "text": "Nothing of the chain matching was stored.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "No averaging, blending, pooling or grouping of cases, ever, unless he asks for it by name;",
+     "text": "No averaging, blending, pooling or grouping of cases, ever, unless he asks for it by name.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "combine cases is named to him as averaging, in that word, before anything is written.",
+     "text": "Anything that would combine cases is named to him as averaging, in that word, before anything is written.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "ZERO predetermined windows. No ranking of any data (no place in line, percentile, standing).",
+     "text": "There are zero predetermined windows and no ranking of any data (no place in line, percentile, standing).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "We let the data group data together, not our systems.",
+     "text": "\"We let the data group data together, not our systems.\"",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 56,
+     "line_end": 57,
+     "quote": "No labels, groups or identifiers until all four trade days have run all their calcs; grouping is done with him.",
+     "text": "No labels, groups or identifiers are used until all four trade days have run all their calcs, and grouping is done with Greg.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "No tests except on changed pieces.",
+     "text": "No tests except on changed pieces.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "Unchanged calculations are not run again.",
+     "text": "Unchanged calculations are not run again.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "It's wasteful to be rerunning these\": a plain removal (a column) is deleted from the stored values",
+     "text": "A plain removal (a column) is deleted from the stored values, never made by running the calculation again.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "by running the calculation again. A rerun is only for a piece whose values change.",
+     "text": "A rerun is only for a piece whose values change.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "Temperatures hour by hour; the gas day only as a label.",
+     "text": "Temperatures are kept hour by hour, and the gas day is used only as a label.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "Unchanged: trade day 6 pm to 5 pm Eastern; only the four trade days enter a calculation;",
+     "text": "Unchanged: the trade day runs 6 pm to 5 pm Eastern, and only the four trade days enter a calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 62,
+     "line_end": 63,
+     "quote": "outside data seats the book only;",
+     "text": "Outside data seats the book only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "rows are ticks; empty is never zero;",
+     "text": "Rows are ticks, and empty is never zero.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "every trade individually; never invent data;",
+     "text": "Every trade is handled individually, and data is never invented.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 63,
+     "line_end": 64,
+     "quote": "gross; AWS off limits; Markets is code only;",
+     "text": "Gross stays the rule, AWS is off limits, and Markets is code only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "nothing to the trunk without his word; no pod without his go with the price.",
+     "text": "Nothing goes to the trunk without Greg's word, and no pod without his go with the price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "The pods above: fetch, store, delete; the short-stretch workbook again.",
+     "text": "Open item 1: the pods are fetched, stored and deleted, and the short-stretch workbook is written again.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "Remove the stopped chain matching code (`root/chain_ways.py`, `root/chain_common.py`, the `ways` pod job and",
+     "text": "Open item 2: remove the stopped chain matching code (root/chain_ways.py, root/chain_common.py, the ways pod job and their constants).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root/chain_ways.py",
+      "root/chain_common.py"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "Don't worry about it now! Just run the data!",
+     "text": "Greg said: Don't worry about it now! Just run the data!",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "do it quietly as clean-up; nothing runs.",
+     "text": "The chain matching removal is done quietly as clean-up, and nothing runs.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "Native's missing two hours (DECIDED: made as its other hours; revisit its windows later, see below).",
+     "text": "Native's missing two hours are DECIDED to be made as its other hours, with its windows revisited later.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "the stored record was made by the Frankie box (Markets `7f34afa`",
+     "text": "The stored record was made by the Frankie box (Markets 7f34afa).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "7f34afa",
+      "frankie_box_bedrock.py"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "`deploy/aws/box/frankie_box_bedrock.py` `run()` driving Native's pinned replay driver, Markets `2ebb8ce8`),",
+     "text": "The Frankie box run() drives Native's pinned replay driver (Markets 2ebb8ce8).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "deploy/aws/box/frankie_box_bedrock.py",
+      "2ebb8ce8"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "recovery mode (the box's emission stamp `frankie_emission` is on every ledger row).",
+     "text": "The stored record was made in recovery mode, and the box's emission stamp frankie_emission is on every ledger row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "frankie_emission"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 75,
+     "quote": "Oct 2 was fed only the Oct 2 UTC file (808,453 records to the 21:00 UTC halt, no opening book).",
+     "text": "Oct 2 was fed only the Oct 2 UTC file, 808,453 records to the 21:00 UTC halt, with no opening book.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 75,
+     "line_end": 76,
+     "quote": "Oct 3 (which covers 6 pm) was fed: the opening book warmed from the previous UTC file up to its halt (book only, not counted)",
+     "text": "Oct 3 was fed the opening book warmed from the previous UTC file up to its halt, book only and not counted.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 76,
+     "line_end": 77,
+     "quote": "then that file's tail after the halt plus the trade day's file to its halt",
+     "text": "Oct 3 was then fed that file's tail after the halt plus the trade day's file to its halt.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "(the box's `opening_scope: PREVIOUS_UTC_TAIL`). Make Oct 2 and Oct 17",
+     "text": "The box's opening_scope is PREVIOUS_UTC_TAIL.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "opening_scope"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 78,
+     "quote": "Make Oct 2 and Oct 17 the same way (Greg: the earlier file seats the book only).",
+     "text": "Make Oct 2 and Oct 17 the same way, with the earlier file seating the book only (Greg).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 78,
+     "line_end": 79,
+     "quote": "A short test run on the Oct 2 file alone must match the stored record",
+     "text": "A short test run on the Oct 2 file alone must match the stored record.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "stored record (markets-data `codex/frankie-lifecycle-recovery-20231002-42621496819`, fetched by single file only)",
+     "text": "The stored record is on markets-data branch codex/frankie-lifecycle-recovery-20231002-42621496819, fetched by single file only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "codex/frankie-lifecycle-recovery-20231002-42621496819"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "line for line before anything else.",
+     "text": "The Oct 2 test must match the stored record line for line before anything else.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 80,
+     "line_end": 81,
+     "quote": "The stored receipts: that branch's `RECOVERY_RECEIPT.json`, `source-binding.json`.",
+     "text": "The stored receipts are RECOVERY_RECEIPT.json and source-binding.json on that branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RECOVERY_RECEIPT.json",
+      "source-binding.json"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "Greg's go for the Native test pod was given this session;",
+     "text": "Greg gave his go for the Native test pod this session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 82,
+     "quote": "a full run needs the price put to him again.",
+     "text": "A full run needs the price put to Greg again.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "Still with Greg (put once each, when the work reaches it): replacing the 16 typed city weights with measured gas",
+     "text": "Replacing the 16 typed city weights with measured gas use is still with Greg, put once each when the work reaches it.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "use (EIA residential and commercial deliveries by state, split by Census population; a new outside input);",
+     "text": "The measured gas use would be EIA residential and commercial deliveries by state, split by Census population, a new outside input.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "`peak_highest_for_ns` (how long since the flow was last larger - not a rank, but \"bigger than\");",
+     "text": "peak_highest_for_ns (how long since the flow was last larger, not a rank but bigger than) is still with Greg.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "peak_highest_for_ns"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "writes six steps of before lines (the chain follows by rule at any depth from the peak lines);",
+     "text": "chain_peaks writes six steps of before lines, and the chain follows by rule at any depth from the peak lines; this is still with Greg.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "chain_peaks"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 87,
+     "quote": "the 20-second flow is his standing exception.",
+     "text": "The 20-second flow is his standing exception.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 87,
+     "line_end": 88,
+     "quote": "we already have clearly defined family chain rules that were derived from runs months ago",
+     "text": "Greg's remark: we already have clearly defined family chain rules that were derived from runs months ago.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "the old Step 1 families and Step 2 chain groupings are the base for the grouping stage",
+     "text": "The old Step 1 families and Step 2 chain groupings are the base for the grouping stage.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "(decisions file, fourth and seventh sessions; `STEP2_PLAN.md` \"Step 2's own grouping\");",
+     "text": "The grouping base is in the decisions file (fourth and seventh sessions) and STEP2_PLAN.md, Step 2's own grouping.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "STEP2_PLAN.md"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 90,
+     "quote": "he said not to worry about it now.",
+     "text": "Greg said not to worry about it now.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "Then the strategy versions as a paper-trade barometer (handoff J item 2; Codex's handoff of 2026-11-13 on",
+     "text": "The strategy versions come next as a paper-trade barometer (handoff J item 2).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "handoff J"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "markets-data `main`, `claude-independent-research-20261113/HANDOFF.md` and",
+     "text": "Codex's handoff of 2026-11-13 is on markets-data main at claude-independent-research-20261113/HANDOFF.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": "2026-11-13",
+     "mentions": [
+      "claude-independent-research-20261113/HANDOFF.md"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "`research-union-current/codex-review-and-gaps-20261113/REVIEW_AND_GAPS.md`; both read this session).",
+     "text": "Codex's review and gaps file is research-union-current/codex-review-and-gaps-20261113/REVIEW_AND_GAPS.md, and both were read this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": "2026-11-13",
+     "mentions": [
+      "REVIEW_AND_GAPS.md"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 94,
+     "quote": "differ from tonight's rules, tonight's win, and he is told where:",
+     "text": "Where they differ from tonight's rules, tonight's win, and Greg is told where.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 94,
+     "line_end": 95,
+     "quote": "the handoff's 32 selected cases, eight realized trade types (labels)",
+     "text": "The handoff's 32 selected cases and eight realized trade types (labels) conflict with the rules above.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "the 141 old fields and its cost and fill handling all conflict with the rules above.",
+     "text": "The 141 old fields and its cost and fill handling conflict with the rules above.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "Native's record is built on predetermined windows (a 20-second roll, a level set from 85 in 100 seconds, 60-second",
+     "text": "Native's record is built on predetermined windows: a 20-second roll, a level set from 85 in 100 seconds, and 60-second horizons.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "which his \"no predetermined windows\" rule does not allow for our own work.",
+     "text": "Under his no predetermined windows rule, Native's predetermined windows are not allowed for our own work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 100,
+     "line_end": 101,
+     "quote": "He chose to keep Native as it was made for now.",
+     "text": "Greg chose to keep Native as it was made for now.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Native"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "Code: Markets `claude/loving-hawking-pwxr2c`, tip `e083757` or later.",
+     "text": "Code is on Markets branch claude/loving-hawking-pwxr2c, tip e083757 or later.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/loving-hawking-pwxr2c",
+      "e083757"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "Stored rows and outputs: `root-rows-20231002` (`d9fc971` or later), `-20231003` (`4cbfd75`), `-20231017`",
+     "text": "Stored rows and outputs are on root-rows-20231002 (d9fc971 or later), -20231003 (4cbfd75) and -20231017.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-20231002",
+      "d9fc971",
+      "4cbfd75"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "(`70ac9d4`), `-20231018` (`e4d0f02`). Clone each shallow.",
+     "text": "The -20231017 rows are at 70ac9d4, the -20231018 rows at e4d0f02, and each is cloned shallow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "70ac9d4",
+      "e4d0f02"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "Clone each shallow. Never fetch old branches whole.",
+     "text": "Clone each shallow, and never fetch old branches whole.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "Agent skills: read from `addyosmani/agent-skills` tag 0.6.8 (git workflow skill).",
+     "text": "Agent skills are read from addyosmani/agent-skills tag 0.6.8 (git workflow skill).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "addyosmani/agent-skills"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "Runpod: the MCP and its skills.",
+     "text": "Runpod is read from the MCP and its skills.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runpod"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2185 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L885-L1051",
+   "claims": [
+    {
+     "line_start": 885,
+     "line_end": 885,
+     "quote": "This is the first approved part to build.",
+     "text": "SPEC-outside.md was approved by Greg on 2026-11-16 (\"Yes I approve it.\") and is the first approved part to build.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-outside.md"
+     ]
+    },
+    {
+     "line_start": 886,
+     "line_end": 886,
+     "quote": "It is built on Opus with the Fable advisor.",
+     "text": "The SPEC-outside build is built on Opus with the Fable advisor.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SPEC-outside.md"
+     ]
+    },
+    {
+     "line_start": 886,
+     "line_end": 886,
+     "quote": "First the 13 point tables and their small workbook;",
+     "text": "The first step of the build is the 13 point tables and their small workbook, with pinning onto ticks when the rows exist.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "13 point tables"
+     ]
+    },
+    {
+     "line_start": 889,
+     "line_end": 889,
+     "quote": "Making the 13 from these files is the `outside` part of ROOT and is a build:",
+     "text": "Making the 13 from these files is the outside part of ROOT and is a build.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside"
+     ]
+    },
+    {
+     "line_start": 890,
+     "line_end": 890,
+     "quote": "(each point's source, formula and timing, with the fixes already decided), Greg's approval, and then the switch to",
+     "text": "The outside build needs a short specification (each point's source, formula and timing, with the fixes already decided), then Greg's approval, then the switch to Opus.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside"
+     ]
+    },
+    {
+     "line_start": 891,
+     "line_end": 891,
+     "quote": "The old builder is not rerun, because it carries what was ruled wrong.",
+     "text": "The old builder is not rerun because it carries what was ruled wrong.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "frankie_day_external.py"
+     ]
+    },
+    {
+     "line_start": 892,
+     "line_end": 893,
+     "quote": "until then what can exist is each point's table of values with the time each became",
+     "text": "Until the ROOT build has written the rows, what can exist is each point's table of values with the time each became available.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 895,
+     "line_end": 895,
+     "quote": "The 13 do not wait on AWS.",
+     "text": "The 13 points do not wait on AWS.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "13 points"
+     ]
+    },
+    {
+     "line_start": 895,
+     "line_end": 896,
+     "quote": "original source and anything missing or wrong is fixed.",
+     "text": "Where a made file or an input cannot be reached, the data is fetched again from its original source and anything missing or wrong is fixed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 898,
+     "line_end": 899,
+     "quote": "The made files for the four trade days and the fetched inputs are stored on AWS only",
+     "text": "The made files for the four trade days and the fetched inputs are stored on AWS only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "frankie/day_external/",
+      "frankie/day_history/",
+      "nymex/ng_fut_parent_v0/"
+     ]
+    },
+    {
+     "line_start": 899,
+     "line_end": 899,
+     "quote": "They are not in either repository.",
+     "text": "The made files and fetched inputs for the four trade days are not in either repository.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "frankie/day_external/",
+      "frankie/day_history/",
+      "nymex/ng_fut_parent_v0/"
+     ]
+    },
+    {
+     "line_start": 900,
+     "line_end": 900,
+     "quote": "Git holds the programs, for reading: the fetcher `research/kalshi/frankie_boss/operations/fetch_day_history.py`",
+     "text": "Git holds the fetcher research/kalshi/frankie_boss/operations/fetch_day_history.py as a program for reading.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fetch_day_history.py"
+     ]
+    },
+    {
+     "line_start": 901,
+     "line_end": 901,
+     "quote": "and `pull_curve_days.py` (Markets `7f34afa`), and the builder `frankie_day_external.py`.",
+     "text": "Git holds the fetcher pull_curve_days.py at Markets commit 7f34afa as a program for reading.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_curve_days.py",
+      "7f34afa"
+     ]
+    },
+    {
+     "line_start": 901,
+     "line_end": 901,
+     "quote": "and `pull_curve_days.py` (Markets `7f34afa`), and the builder `frankie_day_external.py`.",
+     "text": "Git holds the builder frankie_day_external.py as a program for reading.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "frankie_day_external.py"
+     ]
+    },
+    {
+     "line_start": 902,
+     "line_end": 902,
+     "quote": "The old workbook holds the 13 on trade rows only, and is not a source (decided earlier).",
+     "text": "The old workbook holds the 13 on trade rows only and is not a source (decided earlier).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 907,
+     "line_end": 907,
+     "quote": "positioning (NYMEX and ICE contracts) | CFTC weekly report files, `www.cftc.gov` | yes",
+     "text": "Points X01, X03, X04 and X08 (positioning, NYMEX and ICE contracts) come from CFTC weekly report files at www.cftc.gov and are free.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X01",
+      "X03",
+      "X04",
+      "X08",
+      "www.cftc.gov"
+     ]
+    },
+    {
+     "line_start": 908,
+     "line_end": 908,
+     "quote": "forecast temperature, disagreement between models | Iowa State weather archive, `mesonet.agron.iastate.edu` | yes",
+     "text": "Points X02 and X09 (forecast temperature, disagreement between models) come from the Iowa State weather archive at mesonet.agron.iastate.edu and are free.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X02",
+      "X09",
+      "mesonet.agron.iastate.edu"
+     ]
+    },
+    {
+     "line_start": 909,
+     "line_end": 909,
+     "quote": "observed weather, hourly station readings | the same archive | yes",
+     "text": "Point X10 (observed weather, hourly station readings) comes from the same archive and is free.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X10"
+     ]
+    },
+    {
+     "line_start": 910,
+     "line_end": 910,
+     "quote": "wind, gas burned for power (hourly grid data) | EIA, `www.eia.gov` files or `api.eia.gov` with a free key | yes",
+     "text": "Points X05 and X07 (wind, gas burned for power, hourly grid data) come from EIA www.eia.gov files or api.eia.gov with a free key, and are free.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X05",
+      "X07",
+      "www.eia.gov",
+      "api.eia.gov"
+     ]
+    },
+    {
+     "line_start": 911,
+     "line_end": 911,
+     "quote": "the level: EIA's own file of original estimates, `ir.eia.gov`",
+     "text": "The X11 weekly storage level as first printed comes from EIA's own file of original estimates at ir.eia.gov.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X11",
+      "ir.eia.gov"
+     ]
+    },
+    {
+     "line_start": 911,
+     "line_end": 911,
+     "quote": "the change and five-year figures as printed: the report page as saved on the Internet Archive",
+     "text": "The X11 change and five-year figures as printed come from the report page as saved on the Internet Archive.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X11"
+     ]
+    },
+    {
+     "line_start": 912,
+     "line_end": 912,
+     "quote": "saved pages on the Internet Archive (TradingEconomics, investing.com) and EIA's report",
+     "text": "X12 (storage estimate against actual) comes from saved pages on the Internet Archive (TradingEconomics, investing.com) and EIA's report.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X12"
+     ]
+    },
+    {
+     "line_start": 913,
+     "line_end": 913,
+     "quote": "the exchange calendar; nothing to fetch",
+     "text": "X06 (sessions since the front contract expired) comes from the exchange calendar, with nothing to fetch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X06"
+     ]
+    },
+    {
+     "line_start": 914,
+     "line_end": 914,
+     "quote": "Databento (definitions, statistics, order tape of every month) | paid",
+     "text": "X13 (the futures curve, every contract month) comes from Databento (definitions, statistics, order tape of every month) and is paid.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X13",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 916,
+     "line_end": 916,
+     "quote": "The outside data files are saved to git (Greg:",
+     "text": "The outside data files are saved to git, on Greg's instruction \"Save those files to git please\".",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "data/outside/ng_oct2023/"
+     ]
+    },
+    {
+     "line_start": 917,
+     "line_end": 917,
+     "quote": "are kept in markets-data, not on AWS alone, with a file list and fingerprints",
+     "text": "The fetched inputs and the files made from them are kept in markets-data, not on AWS alone, with a file list and fingerprints.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 918,
+     "line_end": 918,
+     "quote": "order tape, at `data/outside/ng_oct2023/`. GitHub refuses a single file over 100 MB",
+     "text": "The outside data is kept beside the raw order tape at data/outside/ng_oct2023/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/outside/ng_oct2023/"
+     ]
+    },
+    {
+     "line_start": 918,
+     "line_end": 919,
+     "quote": "GitHub refuses a single file over 100 MB, so large text files are",
+     "text": "GitHub refuses a single file over 100 MB, so large text files are stored compressed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GitHub"
+     ]
+    },
+    {
+     "line_start": 919,
+     "line_end": 919,
+     "quote": "Done for the public sources on 2026-11-16 (see",
+     "text": "The outside data saving was done for the public sources on 2026-11-16.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "State at the end of the fetch"
+     ]
+    },
+    {
+     "line_start": 920,
+     "line_end": 920,
+     "quote": "cloud environment, whose network allows a listed set of sites.",
+     "text": "The session runs in the Markets cloud environment, whose network allows a listed set of sites.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets cloud environment"
+     ]
+    },
+    {
+     "line_start": 921,
+     "line_end": 921,
+     "quote": "request to add five public sites (with `web.archive.org`) was rejected by the environments service.",
+     "text": "A first request to add five public sites, including web.archive.org, was rejected by the environments service.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "web.archive.org"
+     ]
+    },
+    {
+     "line_start": 922,
+     "line_end": 922,
+     "quote": "request without it was approved by Greg: `www.cftc.gov`, `www.eia.gov`, `ir.eia.gov` and",
+     "text": "A second request without web.archive.org was approved by Greg, allowing www.cftc.gov, www.eia.gov and ir.eia.gov.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "www.cftc.gov",
+      "www.eia.gov",
+      "ir.eia.gov"
+     ]
+    },
+    {
+     "line_start": 923,
+     "line_end": 923,
+     "quote": "`mesonet.agron.iastate.edu` are now allowed.",
+     "text": "mesonet.agron.iastate.edu is now an allowed site.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "mesonet.agron.iastate.edu"
+     ]
+    },
+    {
+     "line_start": 923,
+     "line_end": 923,
+     "quote": "`web.archive.org` and `api.eia.gov` are not; Greg can add them by",
+     "text": "web.archive.org and api.eia.gov are not allowed sites.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "web.archive.org",
+      "api.eia.gov"
+     ]
+    },
+    {
+     "line_start": 923,
+     "line_end": 924,
+     "quote": "hand (cloud environment menu, Edit, Network access, Allowed domains) if X12 and the US48 total are wanted from",
+     "text": "Greg can add web.archive.org and api.eia.gov by hand through the cloud environment menu if X12 and the US48 total are wanted from those sources.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "web.archive.org",
+      "api.eia.gov",
+      "X12"
+     ]
+    },
+    {
+     "line_start": 926,
+     "line_end": 926,
+     "quote": "the saved key entry was wrong (the right key, saved with a line break and a date after it).",
+     "text": "The saved Databento key entry was wrong: the right key was saved with a line break and a date after it.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 927,
+     "line_end": 927,
+     "quote": "re-saved it through the secure form on 2026-11-16 and Databento now answers.",
+     "text": "Greg re-saved the Databento key through the secure form on 2026-11-16 and Databento now answers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 927,
+     "line_end": 928,
+     "quote": "No key is ever written into either",
+     "text": "No key is ever written into either repository.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets-data",
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 928,
+     "line_end": 929,
+     "quote": "Prices quoted by Databento the same day for the futures curve (X13), every natural gas contract month",
+     "text": "Databento quoted prices on 2026-11-16 for the futures curve (X13), every natural gas contract month (NG.FUT), for UTC clock days Sep 29, Oct 1 to 3 and Oct 16 to 18, 2023; nothing bought yet.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "NG.FUT",
+      "X13",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 930,
+     "line_end": 930,
+     "quote": "$0.04; exchange statistics (settlements, open interest) $0.01; trades of every month $0.75;",
+     "text": "Databento quoted contract definitions at $0.04 for the outside futures curve pull.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Databento",
+      "NG.FUT"
+     ]
+    },
+    {
+     "line_start": 930,
+     "line_end": 930,
+     "quote": "$0.04; exchange statistics (settlements, open interest) $0.01; trades of every month $0.75;",
+     "text": "Databento quoted exchange statistics (settlements, open interest) at $0.01.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 930,
+     "line_end": 930,
+     "quote": "$0.04; exchange statistics (settlements, open interest) $0.01; trades of every month $0.75;",
+     "text": "Databento quoted trades of every month at $0.75.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 931,
+     "line_end": 931,
+     "quote": "every month $4.83 (about 2.9 GB before compression).",
+     "text": "Databento quoted the full order tape of every month at $4.83 (about 2.9 GB before compression).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 932,
+     "line_end": 932,
+     "quote": "Do the 3 now and if we decide we need it we can buy it later",
+     "text": "Greg decided: do the 3 now, and if we decide we need it we can buy it later.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "futures curve pull"
+     ]
+    },
+    {
+     "line_start": 933,
+     "line_end": 934,
+     "quote": "Pulled 2026-11-16 for $0.80: contract definitions, exchange statistics and every trade of every contract month, 23 native",
+     "text": "The futures curve pull was made on 2026-11-16 for $0.80: contract definitions, exchange statistics and every trade of every contract month.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "futures curve pull"
+     ]
+    },
+    {
+     "line_start": 934,
+     "line_end": 934,
+     "quote": "files in `data/outside/ng_oct2023/raw/curve/`, listed in the manifest with fingerprints.",
+     "text": "The futures curve pull is 23 native files in data/outside/ng_oct2023/raw/curve/, listed in the manifest with fingerprints.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/outside/ng_oct2023/raw/curve/"
+     ]
+    },
+    {
+     "line_start": 935,
+     "line_end": 935,
+     "quote": "outright contract months plus the calendar spreads in each definitions file;",
+     "text": "Read and confirmed: each definitions file of the curve pull has 146 outright contract months plus the calendar spreads.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "curve definitions files"
+     ]
+    },
+    {
+     "line_start": 936,
+     "line_end": 936,
+     "quote": "records in each statistics file. The full order tape of the other contract months is not bought.",
+     "text": "Each statistics file of the curve pull holds settlement-price and open-interest records.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "curve statistics files"
+     ]
+    },
+    {
+     "line_start": 936,
+     "line_end": 936,
+     "quote": "records in each statistics file. The full order tape of the other contract months is not bought.",
+     "text": "The full order tape of the other contract months is not bought.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "curve pull"
+     ]
+    },
+    {
+     "line_start": 937,
+     "line_end": 938,
+     "quote": "interest as published are now held for these clock days.",
+     "text": "The statistics files also answer the earlier note under Held for the later stage: the exchange's settlement prices and open interest as published are now held for these clock days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Held for the later stage"
+     ]
+    },
+    {
+     "line_start": 940,
+     "line_end": 940,
+     "quote": "Fifth session (2026-11-16, on Opus with the Fable advisor)",
+     "text": "The fifth session was held on 2026-11-16 on Opus with the Fable advisor.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Fable advisor"
+     ]
+    },
+    {
+     "line_start": 942,
+     "line_end": 942,
+     "quote": "We made that repo specifically for the data.",
+     "text": "Greg said: We made that repo specifically for the data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 943,
+     "line_end": 943,
+     "quote": "ROOT code goes to Markets on its own branch; only code goes there, never data.",
+     "text": "Greg chose Markets (code) for the ROOT code: it goes to Markets on its own branch, and only code goes there, never data.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 944,
+     "line_end": 944,
+     "quote": "All outputs, tables and documents go to markets-data.",
+     "text": "All outputs, tables and documents go to markets-data.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 945,
+     "line_end": 945,
+     "quote": "The ROOT code from the fourth session (`a1b3ad2`, `6208460`) was brought onto this session's Markets branch,",
+     "text": "The ROOT code from the fourth session (a1b3ad2, 6208460) was brought onto this session's Markets branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "a1b3ad2",
+      "6208460",
+      "claude/plugin-company-customization-z50yb3"
+     ]
+    },
+    {
+     "line_start": 946,
+     "line_end": 946,
+     "quote": "(as `27975f9`, `53469eb`). All 21 tests pass there on the real source",
+     "text": "The ROOT code was brought onto the Markets branch as 27975f9 and 53469eb.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "27975f9",
+      "53469eb",
+      "claude/plugin-company-customization-z50yb3"
+     ]
+    },
+    {
+     "line_start": 946,
+     "line_end": 947,
+     "quote": "All 21 tests pass there on the real source",
+     "text": "All 21 tests pass on the real source files on that Markets branch.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "claude/plugin-company-customization-z50yb3"
+     ]
+    },
+    {
+     "line_start": 948,
+     "line_end": 948,
+     "quote": "about 5.9 GB on the trunk, pushed Oct 22 to",
+     "text": "About 5.9 GB of material that belonged in markets-data went to the Markets trunk, pushed Oct 22 to Nov 7.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets trunk"
+     ]
+    },
+    {
+     "line_start": 949,
+     "line_end": 949,
+     "quote": "`artifacts/recovered-c-drive/` 4.7 GB, `artifacts/sqlite-triage/` 1.2 GB, `tasks/` 15 MB.",
+     "text": "The Markets trunk holds artifacts/recovered-c-drive/ at 4.7 GB, artifacts/sqlite-triage/ at 1.2 GB and tasks/ at 15 MB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "artifacts/recovered-c-drive/",
+      "artifacts/sqlite-triage/",
+      "tasks/"
+     ]
+    },
+    {
+     "line_start": 949,
+     "line_end": 950,
+     "quote": "`tasks/` 15 MB. The code is",
+     "text": "The code in Markets is about 4 MB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 950,
+     "line_end": 950,
+     "quote": "is now in Markets `CLAUDE.md`, a new `AGENTS.md` (for Codex), the",
+     "text": "The rule Markets is code only is now in Markets CLAUDE.md, in a new AGENTS.md (for Codex), and in the repo-conventions skill and .gitignore.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "CLAUDE.md",
+      "AGENTS.md",
+      "repo-conventions",
+      ".gitignore"
+     ]
+    },
+    {
+     "line_start": 951,
+     "line_end": 951,
+     "quote": "`repo-conventions` skill and `.gitignore` (trunk `da0101c`).",
+     "text": "The Markets-is-code-only rule is in the repo-conventions skill and .gitignore on trunk da0101c.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "da0101c",
+      "repo-conventions",
+      ".gitignore"
+     ]
+    },
+    {
+     "line_start": 952,
+     "line_end": 952,
+     "quote": "We can probably delete sqllite outputs because we ran it on bad data and ran",
+     "text": "Greg said: We can probably delete sqllite outputs because we ran it on bad data and ran it for wrong hrs.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "sqlite-triage"
+     ]
+    },
+    {
+     "line_start": 953,
+     "line_end": 953,
+     "quote": "We want to keep the run code though to make changes to.",
+     "text": "Greg said: keep the run code of the sqlite-triage work to make changes to.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "sqlite-triage"
+     ]
+    },
+    {
+     "line_start": 953,
+     "line_end": 954,
+     "quote": "and outputs is put to him before anything is deleted.",
+     "text": "The split of the sqlite-triage folder into run code and outputs is put to Greg before anything is deleted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sqlite-triage"
+     ]
+    },
+    {
+     "line_start": 955,
+     "line_end": 955,
+     "quote": "Greg chose S3 for the large parts plus markets-data for the rest, then:",
+     "text": "Greg chose S3 for the large parts and markets-data for the rest for the move off Markets.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "S3",
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 956,
+     "line_end": 956,
+     "quote": "So the move waits on AWS for the large parts; nothing has been moved or deleted yet.",
+     "text": "The move waits on AWS for the large parts, and nothing has been moved or deleted yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 958,
+     "line_end": 958,
+     "quote": "Inspect the code the sql files ran on. If it was using",
+     "text": "Greg said: inspect the code the sql files ran on; if it was using incomplete data, scrap the outputs and fix the code.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "sql files"
+     ]
+    },
+    {
+     "line_start": 959,
+     "line_end": 959,
+     "quote": "It was: the SQL triage read the old ROOT",
+     "text": "The SQL triage did use incomplete data: it read the old ROOT search database.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SQL triage"
+     ]
+    },
+    {
+     "line_start": 960,
+     "line_end": 960,
+     "quote": "search database (`experiment-search/20231018/cycle-00/discovery.partial/recovery/indexed-v1/cells.sqlite`, one trade",
+     "text": "The old ROOT search database read by the SQL triage covers one trade day, a partial run that was recovered.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "experiment-search/20231018/cycle-00/discovery.partial/recovery/indexed-v1/cells.sqlite"
+     ]
+    },
+    {
+     "line_start": 961,
+     "line_end": 961,
+     "quote": "and the family research read the old ROOT run and teacher rows for Oct 18",
+     "text": "The family research read the old ROOT run and teacher rows for Oct 18 only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "family research"
+     ]
+    },
+    {
+     "line_start": 962,
+     "line_end": 962,
+     "quote": "Delete output and md.",
+     "text": "Greg said: Delete output and md, and the sqlite-triage outputs were deleted.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "sqlite-triage"
+     ]
+    },
+    {
+     "line_start": 962,
+     "line_end": 962,
+     "quote": "Markets trunk `420fd65`: 1,514 files, about 1.2 GB (outputs, 818 Markdown and 29",
+     "text": "The deletion on Markets trunk 420fd65 removed 1,514 files, about 1.2 GB (outputs, 818 Markdown and 29 text notes).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "420fd65"
+     ]
+    },
+    {
+     "line_start": 962,
+     "line_end": 963,
+     "quote": "the 286 code files kept.",
+     "text": "The 286 code files were kept when the sqlite-triage outputs were deleted.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "420fd65"
+     ]
+    },
+    {
+     "line_start": 963,
+     "line_end": 963,
+     "quote": "We will have to make notes to track down where these old files are being read",
+     "text": "Greg said: notes will have to track down where these old files are being read.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "OLD_INPUT_READS.md"
+     ]
+    },
+    {
+     "line_start": 964,
+     "line_end": 964,
+     "quote": "`root-audit-20261116/OLD_INPUT_READS.md` (170 programs). Fixing that code means rebuilding",
+     "text": "The notes on where old files are read are kept in root-audit-20261116/OLD_INPUT_READS.md, which lists 170 programs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "root-audit-20261116/OLD_INPUT_READS.md"
+     ]
+    },
+    {
+     "line_start": 964,
+     "line_end": 965,
+     "quote": "it as part 2 calculations on the new rows, after the foundation.",
+     "text": "Fixing the old code means rebuilding it as part 2 calculations on the new rows, after the foundation.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "part 2 calculations"
+     ]
+    },
+    {
+     "line_start": 968,
+     "line_end": 968,
+     "quote": "faster do that. Or use the git box.",
+     "text": "Greg said: do the step 1 and 2 calculations on the pods if that is faster, or use the git box.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "git box"
+     ]
+    },
+    {
+     "line_start": 968,
+     "line_end": 968,
+     "quote": "We can use 4 boxes and run them all in parallel.",
+     "text": "Greg said: we can use 4 boxes and run them all in parallel, and said do it.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "4 boxes"
+     ]
+    },
+    {
+     "line_start": 969,
+     "line_end": 969,
+     "quote": "Four boxes, one per trade day, run at the same time.",
+     "text": "Four boxes, one per trade day, run at the same time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "4 boxes"
+     ]
+    },
+    {
+     "line_start": 970,
+     "line_end": 971,
+     "quote": "each box walks its own week from the Sunday start-up and writes rows only for its own",
+     "text": "Each box walks its own week from the Sunday start-up and writes rows only for its own trade day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "box"
+     ]
+    },
+    {
+     "line_start": 971,
+     "line_end": 971,
+     "quote": "the warm-up ticks go through the BOOK only.",
+     "text": "CORRECTED the same session: the warm-up ticks go through the book only.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "No commingling"
+     ]
+    },
+    {
+     "line_start": 972,
+     "line_end": 972,
+     "quote": "A calculation starts at the first written row of its week",
+     "text": "A calculation starts at the first written row of its week: the Sunday start-up for week 1, and 5 pm Eastern Mon Oct 16 for week 2.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "week 1",
+      "week 2"
+     ]
+    },
+    {
+     "line_start": 973,
+     "line_end": 973,
+     "quote": "The Oct 3 box reruns its calculations over trade day Oct 2 (one of the four) so its output is identical",
+     "text": "The Oct 3 box reruns its calculations over trade day Oct 2 so its output is identical to one long run.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Oct 3 box"
+     ]
+    },
+    {
+     "line_start": 974,
+     "line_end": 974,
+     "quote": "the Oct 17 and Oct 18 boxes walk Oct 16 through the book only, and their calculations cover only",
+     "text": "The Oct 17 and Oct 18 boxes walk Oct 16 through the book only, and their calculations cover only written rows.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Oct 17 box",
+      "Oct 18 box"
+     ]
+    },
+    {
+     "line_start": 975,
+     "line_end": 975,
+     "quote": "written rows (Oct 17, and for the Oct 18 box Oct 17 and 18).",
+     "text": "The calculations of the Oct 17 box cover Oct 17 written rows, and those of the Oct 18 box cover Oct 17 and 18 written rows.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Oct 17 box",
+      "Oct 18 box"
+     ]
+    },
+    {
+     "line_start": 975,
+     "line_end": 975,
+     "quote": "The \"same result twice\" check proves each box.",
+     "text": "Each box is proved by the same result twice check.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "same result twice"
+     ]
+    },
+    {
+     "line_start": 976,
+     "line_end": 976,
+     "quote": "How it is started: a GitHub workflow uses the saved `RUNPOD_API_KEY` to start CPU pods; each pod takes the code",
+     "text": "A GitHub workflow uses the saved RUNPOD_API_KEY to start CPU pods, and each pod takes the code from Markets.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "RUNPOD_API_KEY",
+      "GitHub workflow"
+     ]
+    },
+    {
+     "line_start": 977,
+     "line_end": 977,
+     "quote": "from Markets and the tape from markets-data, runs, pushes its outputs to markets-data and shuts itself down.",
+     "text": "Each pod takes the tape from markets-data, runs, pushes its outputs to markets-data and shuts itself down.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 978,
+     "line_end": 978,
+     "quote": "Prices read 2026-11-16: CPU pods $0.03 per CPU-hour (compute-optimized), so about $1 an hour per 32-CPU pod, about",
+     "text": "Prices read 2026-11-16: CPU pods cost $0.03 per CPU-hour (compute-optimized), about $1 an hour per 32-CPU pod.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "CPU pods"
+     ]
+    },
+    {
+     "line_start": 978,
+     "line_end": 979,
+     "quote": "so about $1 an hour per 32-CPU pod, about",
+     "text": "Four pods cost about $4 an hour in total.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "CPU pods"
+     ]
+    },
+    {
+     "line_start": 979,
+     "line_end": 979,
+     "quote": "Last week's three 32-CPU pods (Nov 8 to 9) cost $39 in about 13.5 hours.",
+     "text": "Last week's three 32-CPU pods (Nov 8 to 9) cost $39 in about 13.5 hours.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "32-CPU pods"
+     ]
+    },
+    {
+     "line_start": 980,
+     "line_end": 980,
+     "quote": "US-CA-2 on Nov 16 never started, so another US data center is used.",
+     "text": "Four pods tried in US-CA-2 on Nov 16 never started, so another US data center is used.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "US-CA-2"
+     ]
+    },
+    {
+     "line_start": 980,
+     "line_end": 981,
+     "quote": "Greg sees the pod type and the total before",
+     "text": "Greg sees the pod type and the total before anything starts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pod type"
+     ]
+    },
+    {
+     "line_start": 981,
+     "line_end": 981,
+     "quote": "The GitHub runner (4 CPUs, 6 hours a job) stays the fallback.",
+     "text": "The GitHub runner (4 CPUs, 6 hours a job) stays the fallback.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GitHub runner"
+     ]
+    },
+    {
+     "line_start": 982,
+     "line_end": 982,
+     "quote": "The endpoint `frankie-reading-granite42` is the Granite reader on a GPU, not a box for ROOT.",
+     "text": "The endpoint frankie-reading-granite42 is the Granite reader on a GPU, not a box for ROOT.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "frankie-reading-granite42"
+     ]
+    },
+    {
+     "line_start": 984,
+     "line_end": 984,
+     "quote": "Before we run these let's take a look at the",
+     "text": "Greg said: before we run these, let's take a look at the calcs to make sure they're doing any we need.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "calcs"
+     ]
+    },
+    {
+     "line_start": 985,
+     "line_end": 985,
+     "quote": "Build it and we also need to inspect st 1 and 2 calcs before",
+     "text": "Greg said: build it, and inspect the step 1 and 2 calcs before running.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "st 1",
+      "st 2"
+     ]
+    },
+    {
+     "line_start": 986,
+     "line_end": 986,
+     "quote": "So each calculation is laid out (what we want, what the original did, what changes) and Greg says yes",
+     "text": "Each calculation is laid out (what we want, what the original did, what changes) and Greg says yes before it is built or run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "calculation"
+     ]
+    },
+    {
+     "line_start": 987,
+     "line_end": 987,
+     "quote": "The Step 1 and Step 2 calculations get the same inspection before anything runs",
+     "text": "The Step 1 and Step 2 calculations get the same inspection before anything runs.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Step 1",
+      "Step 2"
+     ]
+    },
+    {
+     "line_start": 988,
+     "line_end": 988,
+     "quote": "them out is gameplan work, done on Fable.",
+     "text": "Laying out the Step 1 and Step 2 calculations is gameplan work, done on Fable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Fable"
+     ]
+    },
+    {
+     "line_start": 990,
+     "line_end": 990,
+     "quote": "BUILT (2026-11-16). Markets session branch, `root/outside.py`;",
+     "text": "The storage part (X11, X12) was laid out, approved by Greg (\"Build it\") and built on 2026-11-16 on the Markets session branch as root/outside.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "root/outside.py",
+      "X11",
+      "X12"
+     ]
+    },
+    {
+     "line_start": 991,
+     "line_end": 991,
+     "quote": "tables in `data/outside/ng_oct2023/made/` (`storage_weekly.csv`, `storage_estimate.csv`).",
+     "text": "The storage tables are kept in data/outside/ng_oct2023/made/ as storage_weekly.csv and storage_estimate.csv.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage_weekly.csv",
+      "storage_estimate.csv"
+     ]
+    },
+    {
+     "line_start": 992,
+     "line_end": 993,
+     "quote": "`revisions.xls` holds the EIA's first print for every week from 2015-06-19, so the printed",
+     "text": "revisions.xls holds the EIA's first print for every week from 2015-06-19, so the printed pages are not needed for the storage level.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "revisions.xls"
+     ]
+    },
+    {
+     "line_start": 993,
+     "line_end": 993,
+     "quote": "Week ending 2023-01-20: first print 2,729, later revised to 2,734.",
+     "text": "For the week ending 2023-01-20 the first print was 2,729, later revised to 2,734.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "2023-01-20"
+     ]
+    },
+    {
+     "line_start": 994,
+     "line_end": 994,
+     "quote": "this week's first print minus the week before's.",
+     "text": "The change on the week is this week's first print minus the week before's first print; it is not called as printed.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X11"
+     ]
+    },
+    {
+     "line_start": 995,
+     "line_end": 995,
+     "quote": "the printed change used the revised level (2023-01-27: -146 here, -151 by the EIA).",
+     "text": "In the week after a revision the printed change used the revised level: 2023-01-27 is -146 here and -151 by the EIA.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "2023-01-27"
+     ]
+    },
+    {
+     "line_start": 996,
+     "line_end": 996,
+     "quote": "in 2023 on Jan 20, Jan 27, Jun 30 and Jul 7, none near the four trade days.",
+     "text": "Since 2015 that happens on 28 weeks; in 2023 it happens on Jan 20, Jan 27, Jun 30 and Jul 7, none near the four trade days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "2015",
+      "2023"
+     ]
+    },
+    {
+     "line_start": 997,
+     "line_end": 997,
+     "quote": "The EIA's current change is a later figure, so it is in the receipt as a check and on no row.",
+     "text": "The EIA's current change is a later figure, kept in the receipt as a check and on no row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "receipt"
+     ]
+    },
+    {
+     "line_start": 998,
+     "line_end": 998,
+     "quote": "Five-year comparison: the original's fallback exactly (same ISO week number, five prior calendar years, empty",
+     "text": "The five-year comparison uses the original's fallback exactly: same ISO week number, five prior calendar years, empty unless all five.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "five-year comparison"
+     ]
+    },
+    {
+     "line_start": 999,
+     "line_end": 999,
+     "quote": "The prior years use the EIA's current values (Claude's call, stated to Greg;",
+     "text": "The prior years in the five-year comparison use the EIA's current values, Claude's call, stated to Greg.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "five-year comparison"
+     ]
+    },
+    {
+     "line_start": 1000,
+     "line_end": 1000,
+     "quote": "their first prints are available if he prefers).",
+     "text": "The first prints of the prior years are available if Greg prefers them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "first prints"
+     ]
+    },
+    {
+     "line_start": 1001,
+     "line_end": 1001,
+     "quote": "Release time: Thursday 10:30 am Eastern after the week, marked as a rule.",
+     "text": "The storage release time is Thursday 10:30 am Eastern after the week, marked as a rule.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X11"
+     ]
+    },
+    {
+     "line_start": 1001,
+     "line_end": 1002,
+     "quote": "Holiday weeks can move it; no shift of",
+     "text": "Holiday weeks can move the release time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X11"
+     ]
+    },
+    {
+     "line_start": 1002,
+     "line_end": 1002,
+     "quote": "Sep 28 or Oct 12 could reach into a trade day.",
+     "text": "No shift of the Sep 28 or Oct 12 release could reach into a trade day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Sep 28",
+      "Oct 12"
+     ]
+    },
+    {
+     "line_start": 1003,
+     "line_end": 1003,
+     "quote": "Oct 2 and 3 the week ending Sep 22 (3,359; change 90; five-year +199.0)",
+     "text": "On the four trade days, Oct 2 and 3 carry the week ending Sep 22: level 3,359, change 90, five-year +199.0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 2",
+      "Oct 3",
+      "week ending Sep 22"
+     ]
+    },
+    {
+     "line_start": 1003,
+     "line_end": 1004,
+     "quote": "the week ending Oct 6 (3,529; change 84; five-year +168.6).",
+     "text": "On the four trade days, Oct 17 and 18 carry the week ending Oct 6: level 3,529, change 84, five-year +168.6.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 17",
+      "Oct 18",
+      "week ending Oct 6"
+     ]
+    },
+    {
+     "line_start": 1004,
+     "line_end": 1004,
+     "quote": "No report comes out inside a trade day.",
+     "text": "No report comes out inside a trade day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 1005,
+     "line_end": 1005,
+     "quote": "Street estimate (X12): empty on every row with its reason (needs `web.archive.org`).",
+     "text": "The street estimate (X12) is empty on every row, with its reason: it needs web.archive.org.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "X12",
+      "web.archive.org"
+     ]
+    },
+    {
+     "line_start": 1006,
+     "line_end": 1006,
+     "quote": "The history file and the EIA API series agree on all 480 shared weeks.",
+     "text": "The history file and the EIA API series agree on all 480 shared weeks.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "history file",
+      "EIA API series"
+     ]
+    },
+    {
+     "line_start": 1006,
+     "line_end": 1007,
+     "quote": "27 tests pass on the real files; the 16",
+     "text": "27 tests pass on the real files for the storage build.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root/outside.py"
+     ]
+    },
+    {
+     "line_start": 1007,
+     "line_end": 1007,
+     "quote": "earlier tables are byte-identical to the previous build.",
+     "text": "The 16 earlier tables are byte-identical to the previous build.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "16 earlier tables"
+     ]
+    },
+    {
+     "line_start": 1009,
+     "line_end": 1009,
+     "quote": "Markets session branch `8333ed0` (`root/calendar.py`,",
+     "text": "The tape part was built on 2026-11-16 on the Markets session branch 8333ed0.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "8333ed0",
+      "root/calendar.py"
+     ]
+    },
+    {
+     "line_start": 1010,
+     "line_end": 1010,
+     "quote": "`root/tape.py`, `root/run.py`); check-week records in `receipts/`.",
+     "text": "The tape part's code is root/calendar.py, root/tape.py and root/run.py, and its check-week records are in receipts/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "root/tape.py",
+      "root/run.py",
+      "receipts/"
+     ]
+    },
+    {
+     "line_start": 1011,
+     "line_end": 1011,
+     "quote": "The Sunday re-listed orders carry the vendor's snapshot flag",
+     "text": "The Sunday re-listed orders carry the vendor's snapshot flag.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Sunday re-listed orders"
+     ]
+    },
+    {
+     "line_start": 1012,
+     "line_end": 1012,
+     "quote": "342 orders on Sunday Oct 1 and 350 on Sunday Oct 15, right after the exchange's clear, which is not flagged.",
+     "text": "There are 342 re-listed orders on Sunday Oct 1 and 350 on Sunday Oct 15, right after the exchange's clear, which is not flagged.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Sunday Oct 1",
+      "Sunday Oct 15"
+     ]
+    },
+    {
+     "line_start": 1012,
+     "line_end": 1013,
+     "quote": "They also carry the flag",
+     "text": "The Sunday re-listed orders also carry the flag saying the received time is unreliable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Sunday re-listed orders"
+     ]
+    },
+    {
+     "line_start": 1013,
+     "line_end": 1013,
+     "quote": "saying the received time is unreliable (the clear too).",
+     "text": "The unreliable-received-time flag also applies to the clear.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "clear"
+     ]
+    },
+    {
+     "line_start": 1013,
+     "line_end": 1014,
+     "quote": "they are ticks with start-up rows; their flags stay on the row.",
+     "text": "Claude's call, stated to Greg: the re-listed orders are the exchange's Sunday start-up as he ruled, so they are ticks with start-up rows and their flags stay on the row.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Sunday start-up"
+     ]
+    },
+    {
+     "line_start": 1014,
+     "line_end": 1015,
+     "quote": "file and position, never by the flag alone.",
+     "text": "Classification is by file and position, never by the flag alone.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "classification"
+     ]
+    },
+    {
+     "line_start": 1015,
+     "line_end": 1016,
+     "quote": "The unreliable received time matters when the 13 are pinned by received",
+     "text": "The unreliable received time matters when the 13 are pinned by received time on those rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "13"
+     ]
+    },
+    {
+     "line_start": 1017,
+     "line_end": 1017,
+     "quote": "Every later file opens with the vendor's restatement: a flagged clear and 696 to 740 flagged orders, received",
+     "text": "Every later file opens with the vendor's restatement: a flagged clear and 696 to 740 flagged orders.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "restatement"
+     ]
+    },
+    {
+     "line_start": 1018,
+     "line_end": 1018,
+     "quote": "exactly at 8 pm Eastern (00:00 UTC).",
+     "text": "The restatement records are received exactly at 8 pm Eastern (00:00 UTC).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "restatement"
+     ]
+    },
+    {
+     "line_start": 1018,
+     "line_end": 1018,
+     "quote": "These go to the snapshot table and never reach the book.",
+     "text": "The vendor restatement records go to the snapshot table and never reach the book.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "snapshot table"
+     ]
+    },
+    {
+     "line_start": 1019,
+     "line_end": 1019,
+     "quote": "Refused with the file named: a missing file, a changed fingerprint, a count that differs from the manifest,",
+     "text": "The build refuses, with the file named: a missing file, a changed fingerprint, and a count that differs from the manifest.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "manifest"
+     ]
+    },
+    {
+     "line_start": 1020,
+     "line_end": 1020,
+     "quote": "a flagged record later in a file, a second contract in a week.",
+     "text": "The build also refuses a flagged record later in a file and a second contract in a week.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flagged record"
+     ]
+    },
+    {
+     "line_start": 1021,
+     "line_end": 1021,
+     "quote": "triggers none of the last three; they are listed as never exercised.",
+     "text": "The held tape triggers none of the last three refusals; they are listed as never exercised.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "held tape"
+     ]
+    },
+    {
+     "line_start": 1022,
+     "line_end": 1022,
+     "quote": "one contract all four trade days (instrument 150611);",
+     "text": "The held tape has one contract across all four trade days, instrument 150611.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "150611"
+     ]
+    },
+    {
+     "line_start": 1022,
+     "line_end": 1022,
+     "quote": "no record carries the vendor's \"maybe bad book\"",
+     "text": "No record carries the vendor's maybe bad book flag.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "maybe bad book flag"
+     ]
+    },
+    {
+     "line_start": 1023,
+     "line_end": 1023,
+     "quote": "actions are adds, cancels, modifies, trades, fills and the exchange's \"none\" messages",
+     "text": "The actions in the tape are adds, cancels, modifies, trades, fills and the exchange's none messages.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tape actions"
+     ]
+    },
+    {
+     "line_start": 1023,
+     "line_end": 1024,
+     "quote": "the only clear is the",
+     "text": "The only clear in the tape is the Sunday one.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "clear"
+     ]
+    },
+    {
+     "line_start": 1024,
+     "line_end": 1024,
+     "quote": "Per box, every tick is written, warm-up or shelved, and the counts add up exactly.",
+     "text": "Per box, every tick is written, warm-up or shelved, and the counts add up exactly.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "box"
+     ]
+    },
+    {
+     "line_start": 1025,
+     "line_end": 1025,
+     "quote": "a whole week reads, checks and labels in 8 to 22 seconds here",
+     "text": "A whole week reads, checks and labels in 8 to 22 seconds here, about 4.3 million records in the seven files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "seven files"
+     ]
+    },
+    {
+     "line_start": 1026,
+     "line_end": 1026,
+     "quote": "The foundation does not need pods; whether the calculations do is measured when they are built.",
+     "text": "The foundation does not need pods; whether the calculations do is measured when they are built.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "foundation"
+     ]
+    },
+    {
+     "line_start": 1028,
+     "line_end": 1030,
+     "quote": "Any calculations that you need to fill in book data will be kept separate from the 4 day",
+     "text": "Greg said: any calculations that are needed to fill in book data will be kept separate from the 4 day data.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "No commingling"
+     ]
+    },
+    {
+     "line_start": 1029,
+     "line_end": 1030,
+     "quote": "The warm up days are only warm up days. No data is comingled.",
+     "text": "Greg said: the warm up days are only warm up days, and no data is commingled.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "warm up days"
+     ]
+    },
+    {
+     "line_start": 1031,
+     "line_end": 1031,
+     "quote": "The warm-up ticks (Sunday Oct 15, trade day Mon Oct 16, the shelved hours after 6 pm Eastern on the evenings of",
+     "text": "The warm-up ticks are Sunday Oct 15, trade day Mon Oct 16, and the shelved hours after 6 pm Eastern on the evenings of Oct 2, Oct 3, Oct 17 and Oct 18.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "warm-up ticks"
+     ]
+    },
+    {
+     "line_start": 1032,
+     "line_end": 1032,
+     "quote": "run through the book so that it is complete, and for nothing else.",
+     "text": "The warm-up ticks are run through the book so that it is complete, and for nothing else.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "warm-up ticks"
+     ]
+    },
+    {
+     "line_start": 1033,
+     "line_end": 1034,
+     "quote": "written for them; no calculation runs on them; nothing from them enters the four trade days' rows, counts, checks",
+     "text": "No row is written for the warm-up ticks, no calculation runs on them, and nothing from them enters the four trade days' rows, counts, checks or calculations.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "warm-up ticks"
+     ]
+    },
+    {
+     "line_start": 1035,
+     "line_end": 1036,
+     "quote": "The one thing that crosses is the book itself, as already ruled: an order that entered during warm-up and is still",
+     "text": "The one thing that crosses is the book itself: an order that entered during warm-up and is still resting shows on a written row with its entry time and mark.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "book"
+     ]
+    },
+    {
+     "line_start": 1037,
+     "line_end": 1037,
+     "quote": "That is the true book, not a calculation.",
+     "text": "A resting warm-up order shown on a written row is the true book, not a calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "book"
+     ]
+    },
+    {
+     "line_start": 1038,
+     "line_end": 1039,
+     "quote": "Anything ever calculated on warm-up ticks to fill in book data is kept completely apart: its own output, its own",
+     "text": "Anything ever calculated on warm-up ticks to fill in book data is kept completely apart: its own output, its own workbook, never joined to the four trade days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "warm-up ticks"
+     ]
+    },
+    {
+     "line_start": 1040,
+     "line_end": 1040,
+     "quote": "The check-week records count warm-up and shelved ticks only to prove every record of a raw file is accounted for",
+     "text": "The check-week records count warm-up and shelved ticks only to prove every record of a raw file is accounted for (success criterion 1).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "check-week records",
+      "success criterion 1"
+     ]
+    },
+    {
+     "line_start": 1041,
+     "line_end": 1041,
+     "quote": "those counts are bookkeeping about the input files, not data about the four trade days.",
+     "text": "Those counts are bookkeeping about the input files, not data about the four trade days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "check-week records"
+     ]
+    },
+    {
+     "line_start": 1042,
+     "line_end": 1042,
+     "quote": "A statement written earlier the same session",
+     "text": "A statement written earlier the same session that calculations use the Oct 18 box through Oct 16 and 17 was wrong and is corrected above.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Oct 18 box"
+     ]
+    },
+    {
+     "line_start": 1045,
+     "line_end": 1046,
+     "quote": "none of the hours outside of the 4 trade days are used in our calculations.",
+     "text": "Greg said: none of the hours outside of the 4 trade days are used in our calculations.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "4 trade days"
+     ]
+    },
+    {
+     "line_start": 1045,
+     "line_end": 1046,
+     "quote": "The warm up starts on",
+     "text": "Greg said: the warm up starts on the four trade days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "warm up"
+     ]
+    },
+    {
+     "line_start": 1047,
+     "line_end": 1047,
+     "quote": "times but I'm getting more and more nervous that it's not going to be adhered to.",
+     "text": "Greg said: he has repeated the rule multiple times and is getting more and more nervous that it is not going to be adhered to.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "4 trade days"
+     ]
+    },
+    {
+     "line_start": 1047,
+     "line_end": 1048,
+     "quote": "Do whatever you have to do to make",
+     "text": "Greg said: do whatever you have to do to make this happen.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "4 trade days"
+     ]
+    },
+    {
+     "line_start": 1048,
+     "line_end": 1049,
+     "quote": "Those are only used in our calculations that will affect our research and analysis and creation",
+     "text": "Greg said: those hours are only used in calculations that affect the research, the analysis and the creation of trade strategies based on trade signals found in this 4 day exercise.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "4 day exercise"
+     ]
+    },
+    {
+     "line_start": 1049,
+     "line_end": 1050,
+     "quote": "I don't know if you will have to",
+     "text": "Greg said he does not know whether prior days will have to be used for book info that feeds the 4 day data.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "prior days",
+      "book info"
+     ]
+    },
+    {
+     "line_start": 1050,
+     "line_end": 1050,
+     "quote": "use prior days for book info that will be then used in our 4 day data or not.",
+     "text": "Greg said: prior days may be used for book info that will then be used in the 4 day data, or not.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "prior days",
+      "book info"
+     ]
+    },
+    {
+     "line_start": 1050,
+     "line_end": 1051,
+     "quote": "needed must be discussed with me first.",
+     "text": "Greg said: anything other than that, if it is needed, must be discussed with him first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "4 trade days"
+     ]
+    }
+   ]
+  }
+ ]
+}

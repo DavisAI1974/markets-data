@@ -1,0 +1,149 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@cfd59d7c75#L8181-L8232",
+   "claims": [
+    {
+     "line_start": 8182,
+     "line_end": 8182,
+     "quote": "session, that builder run 252 is changing the platform's workflow so it takes a go file, starts the follower and",
+     "text": "Builder run 252 is changing the platform's workflow so that it takes a go file, starts the follower and keeps what the follower wrote.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder run 252",
+      "purchased_mbo_paper.yml"
+     ]
+    },
+    {
+     "line_start": 8183,
+     "line_end": 8183,
+     "quote": "keeps what the follower wrote, and that the run is then told to him with its limits and started by a dispatch of",
+     "text": "The run is to be told to Greg with its limits and then started by a dispatch of that workflow.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "purchased_mbo_paper.yml"
+     ]
+    },
+    {
+     "line_start": 8186,
+     "line_end": 8186,
+     "quote": "the go for the 30 minute test of the deciders.",
+     "text": "Greg's go for the run is not read as the go for the 30 minute test of the deciders.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "30 minute test of the deciders"
+     ]
+    },
+    {
+     "line_start": 8191,
+     "line_end": 8192,
+     "quote": "(platform `4a20b3d` on `ccr-90468471-cjaqem`, builder run 252); the go file is",
+     "text": "The workflow change is prepared on platform 4a20b3d on branch ccr-90468471-cjaqem by builder run 252, and the go file is at markets-data paper-trading/go/go-20261129-ticket43-follower.json.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "4a20b3d",
+      "ccr-90468471-cjaqem",
+      "go-20261129-ticket43-follower.json",
+      "builder run 252"
+     ]
+    },
+    {
+     "line_start": 8200,
+     "line_end": 8201,
+     "quote": "THE RULE (builder run 244, Markets `7b667d7`): a pair is proposed when the two",
+     "text": "The rule of builder run 244 (Markets 7b667d7): a pair is proposed when the two claims share a named thing that at most 19 claims name, or share at least 2 uncommon words.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder run 244",
+      "7b667d7"
+     ]
+    },
+    {
+     "line_start": 8205,
+     "line_end": 8206,
+     "quote": "each brief's foot, and `brief --wide` still writes the whole list. THE READ, told to him first: the 15 narrowed",
+     "text": "What the narrowed rule leaves out is counted in each brief's foot, and brief --wide still writes the whole list.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "brief --wide"
+     ]
+    },
+    {
+     "line_start": 8215,
+     "line_end": 8215,
+     "quote": "THE CAUSE: builder run 252's workflow change fetched the follower's code, and pushed the",
+     "text": "The cause of the failed run is that builder run 252's workflow change fetched the follower's code and pushed the follower's graph with secrets.MARKETS_DATA_TOKEN, which is empty in the platform's repository.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder run 252",
+      "MARKETS_DATA_TOKEN",
+      "purchased_mbo_paper.yml"
+     ]
+    },
+    {
+     "line_start": 8225,
+     "line_end": 8226,
+     "quote": "write a branch named `graph-follow/...` (it writes `paper-runs/...` today). If the run opens the tape and a later",
+     "text": "Not proven until a run: that the deploy key may write a branch named graph-follow/..., since it writes paper-runs/... today.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "graph-follow/...",
+      "paper-runs/..."
+     ]
+    },
+    {
+     "line_start": 8228,
+     "line_end": 8229,
+     "quote": "Its two rules, taken as the main session's rule for the apply",
+     "text": "The reviewer's two rules are taken as the main session's rule for the apply.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "reviewer run 277",
+      "ticket 46"
+     ]
+    },
+    {
+     "line_start": 8232,
+     "line_end": 8232,
+     "quote": "by the run that judged its pair (builder run 244, Markets `ee1c5f1`).",
+     "text": "Each pair's judging run is builder run 244 at Markets ee1c5f1.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder run 244",
+      "ee1c5f1"
+     ]
+    }
+   ]
+  }
+ ]
+}
