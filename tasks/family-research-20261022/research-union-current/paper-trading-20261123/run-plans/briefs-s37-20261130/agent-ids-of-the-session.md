@@ -19,7 +19,7 @@
 | 487 | scout | 20 (the ten questions) | a8db92abe1fdfc482 | |
 | 488 | scout | 50 (the inventory of research pieces) | a7ed7a98d4a120c7c | aee0d362ea45af32a (stopped) |
 | 489 | builder | 50 (every research piece an entry of the register) | ad20f01cb69dc7f77 | |
-| 490 | reviewer | 50 | NOT STARTED (after builder 489) | |
+| 490 | reviewer | 50 | adc05f9badc923ec3 | |
 | 491 | builder | 20 | a867d25c5a3f37336 | |
 | 492 | reviewer | 20 | NOT STARTED | |
 | 493 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0493.json) | a58bee0e45abfff2d | |
@@ -33,3 +33,4 @@
 | 501 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0501.json) | a94bd1b6067796ef9 | |
 | 502 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0502.json) | ab349f15b14a63add | |
 | 503 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0503.json) | aae660b81b1a869bd | |
+| 504 to 513 | consolidation readers | 28, 46 (the newest five reads, 44 parts) | written below when started | |
