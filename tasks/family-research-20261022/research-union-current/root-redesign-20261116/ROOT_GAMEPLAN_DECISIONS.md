@@ -10803,3 +10803,29 @@ figure. To bring back when the work reaches what moves the market and price-curv
   on later rows; two guard checks that still do not break). Sent to builder 464 by message: a check whose last assert cannot fail; a
   stand-in question built whole where a real hold call's question must be taken and only named fields changed; each entry's reading
   written into the journal line. The reviewer ran four short check runs beside the whole-trade-day run and said so; the run went on.
+- AUDITOR 466'S SECOND REPORT IS RECORDED (reviewer 465's whole run and the builders' last parts: no figure of a plan passed, nothing of 2023-10-18 opened); `python3 -m
+  tools.kgraph.auditor_called` then gave `COUNTS runs=454 not_audited=0 ... no_report=0` and `--ticket` exits 0 for 48 and 50. Builder 464's third hand-back
+  (Markets `674133b`, merge `c03c77c`): the main session's own run on that tip, `test_closing_options.py` 10 passed, `test_feed_rows.py` 19 passed and 11
+  skipped. Builder 463's second (Markets `4792232`, `9cf1878`): `test_research_sheet.py` 14 passed on the tip. THE CHAIN OF WHOLE-TRADE-DAY RUNS (`/home/user/h/chain.sh`,
+  Markets `9cf1878`) was started at 01:55:58 UTC after the six-minute-old first run on the superseded code was stopped: trade day 2023-10-02
+  own; 2023-10-03 own with 2023-10-02's laid on it; 2023-10-17 own with both laid; then the other two laid on 2023-10-02 and 2023-10-17's on
+  2023-10-03: the six comparisons. Its first step had run 52 minutes with no file written when he asked what the research had found.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), after he was told what the reads of the three trade days found and that the many-columns run was not in yet: "I
+  would start with exhaustion. I believe we have already calced it for every trade. This is the or one of the crypto equations that
+  we are using for ng. Earlier research showed distinct shapes for certain trades. We ran it on bad data first so i think it got
+  pushed aside but we need to take a serious look at it. I would group trades in one if 4 categories up-short (duration), up-long,
+  down-short and down-long. There is absolutely 4 distinct exhaustion graph shapes for each just like there was in the crypto renders
+  i sent numerous times. I don't know where you draw the line between short on and but I would take the extreme of each and look at
+  the shape. There's also probably a similar shape for part of the exhaustion graph for the ups and down and the shorts and longs. So
+  if you broke the exhaustion into two pieces, the same directions would match and the same durations would match. Probably. And I
+  don't know which part goes with which bjt I have a guess". TAKEN AS, his to correct: THE NEXT RESEARCH STARTS WITH THE EXHAUSTION LINE'S SHAPE (the 20-second line, the
+  crypto formula, as stored), trade by trade, in four groups: up and short, up and long, down and short, down and long; NO LINE IS DRAWN BETWEEN
+  SHORT AND LONG: the extremes of each are taken and their shapes looked at, each trade its own line, no average; then the line in two
+  pieces, to see whether one piece goes with the direction and the other with the duration. LOOKED AT WHAT IS STORED FIRST (trade day 2023-10-02): the
+  20-second line at every read (`crypto-ng-tick-line-20s`, 71,220 reads) and at every trade on the tape (`crypto-ng-tick-tape-trades`, 38,127);
+  its humps (4,459); every trade leg with its direction, its steps and its first and last trade (`leg-renders-index`, 6,119 legs; only
+  10 pictures were ever drawn, by `root/leg_renders.py`); the crypto and ng program's own 1,794 trades with side and length (observation
+  only by his rule of 2026-11-18). PUT TO HIM before anything is built: which "trade" he means (the trade legs, the main session's lean, or
+  the program's own trades); that this brings back the short or long split he had left out of the crypto work (`CLAUDE.md`), with
+  winner and loser and the average line still out; his guess of which piece goes with which, to be written down BEFORE any picture is
+  looked at; how many of each extreme.
