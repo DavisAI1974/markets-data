@@ -10584,3 +10584,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   none, as the deleted one did; 36 passed). A PROCESS WAS KILLED FOR MEMORY ON THE MACHINE at about that time (10.7 GB, not
   the main session's table run, which went on): several heavy things ran side by side (the table of 2023-10-03, a
   builder's whole-file check, builder 462's checks); the main session's fault for starting the table beside them.
+- HIS WORDS (Greg, 2026-11-30, thirty-fifth session): "Can't we use the excel sheet as the table and just add columns?". ANSWERED: YES, AND THE
+  MAIN SESSION'S FAULT SAID AS IT IS: it had sent builder 462 to make a second every-tick table, without first looking at
+  what is stored. COUNTED NOW on the stored files of trade day 2023-10-03: the sheet (`rows-<day>-partNNN.parquet`) is
+  879,497 rows, one a tick, 408 columns; 18 more stored tables are one row a tick with the same row count, lined up
+  row for row (`calc-research_columns` 328 columns, `calc-book_totals`, `calc-flow_peak`, `calc-quote_runs` and the rest). THE SHEET
+  IS ALREADY THE EVERY-TICK TABLE. DECIDED BY HIM: THE SHEET IS THE TABLE; COLUMNS ARE ADDED TO IT; no second table is built.
+  DONE AT ONCE: builder 462 told by message, the same run, to drop the second table and make only the columns the sheet
+  does not have (each quote's next change after a tick, and whether the move in progress went on: known only
+  afterwards), as one more table lined up row for row with the sheet. ONE THING KEPT, his to correct: those added
+  columns are known only afterwards, so their file is kept OUTSIDE the trade day's folder and branch (the paper test's
+  feeder takes every file of that folder as a stored layer); every column name begins `after.`.
