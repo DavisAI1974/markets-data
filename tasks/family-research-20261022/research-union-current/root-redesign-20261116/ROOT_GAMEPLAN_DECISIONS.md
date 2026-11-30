@@ -10535,3 +10535,14 @@ figure. To bring back when the work reaches what moves the market and price-curv
   each step, from the half hour's every-tick rows of the trade day's sheet: stored files, the same stretch, nothing
   held back), read for MANY COLUMNS TOGETHER and not one or two; (2) on the step lines already read, how many columns
   taken together it takes to part the two results is laid at once, beside the same for the slid results.
+- MANY COLUMNS TAKEN TOGETHER ON THE STEP LINES (the main session, on his words; Markets `6391084`; kept in the further read's page):
+  three to six columns together part or nearly part the two results in each cell, AND the slid results part with as
+  few columns or fewer in most slides (best bid down: 5 columns part the real results; 23 of the 31 slides part, 12
+  of them with fewer). So on the step lines the columns together say no more of the real results than of any other
+  arrangement: the multitude is looked for on every tick between a step and the quote's next change. FOR THAT: builder
+  462 (tickets 48 and 50: the program that makes the every-tick table of a stretch; limits 120 tool calls, 1,200,000
+  tokens, 240 minutes; plan and brief in git before it starts); its reviewer and auditor are the runs already on
+  ticket 50 (455 and 459), sent on by message. The run on the half hour (2,271 ticks, stored files only) is the main
+  session's, on his words as taken above. ALSO BACK AND RECORDED: builder 451 (ticket 45: Markets `3443d1b`, `465a02e`; it
+  names one changed assertion, 503 unchanged and 88 new on the scratch copy being 591 unchanged on the real record);
+  builder 452's third hand-back (the platform `a9a3587`). Auditor 458 (builder 451) goes out now.
