@@ -1,0 +1,508 @@
+{
+ "what": "the pieces at each historic trade's start, a base finding, its exceptions and the second pieces, by all three lengths; counts only; PROVISIONAL AND GROSS",
+ "trade_day": "20231017",
+ "trades": 1672,
+ "ticks_read": 3344,
+ "readings": 1065,
+ "base_parts": [
+  "calc-research_columns.exhaustion_20s | relative to the trade"
+ ],
+ "base_tag": "exhaustion_20s",
+ "early_reads": 10,
+ "early_reads_is": "a count of the line's reads after the start, Greg's to change (--early-reads)",
+ "why_the_tape_speed": "a trade's length in seconds may be long simply because the tape is slow, and on a slow tape the line also jumps further: the trades in the last 20 seconds at the start read and the seconds the first reads took are pieces for that",
+ "lengths": "the length in ticks of the daily file (its rows from the start to the end, both counted), in tape trades (both ends counted) and in seconds; every count is given by all three, ticks first",
+ "lean_rule": "the stated rule",
+ "exceptions": {
+  "ticks": {
+   "up": 114,
+   "down": 139
+  },
+  "trades": {
+   "up": 252,
+   "down": 0
+  },
+  "seconds": {
+   "up": 220,
+   "down": 213
+  }
+ },
+ "the_order_is": "this trade day only: the order is a finding of this trade day, to be laid on another trade day (--lay-order), not carried",
+ "dipole_place": {
+  "ticks": {
+   "up": {
+    "relative": 84,
+    "raw": 83
+   },
+   "down": {
+    "relative": 107,
+    "raw": 106
+   }
+  },
+  "trades": {
+   "up": {
+    "relative": 88,
+    "raw": 87
+   },
+   "down": {
+    "relative": 29,
+    "raw": 28
+   }
+  },
+  "seconds": {
+   "up": {
+    "relative": 4,
+    "raw": 3
+   },
+   "down": {
+    "relative": 3,
+    "raw": 2
+   }
+  }
+ },
+ "unexplained_after_the_best_second_piece": {
+  "ticks": {
+   "up": 12,
+   "down": 12
+  },
+  "trades": {
+   "up": 54,
+   "down": 0
+  },
+  "seconds": {
+   "up": 105,
+   "down": 118
+  }
+ },
+ "best_second_piece": {
+  "ticks": {
+   "up": {
+    "reading": "change since the tick before: calc-turn_peaks.run_no_side_size",
+    "moved": 102,
+    "exceptions": 114,
+    "values": 2,
+    "in_the_32_list": false
+   },
+   "down": {
+    "reading": "calc-research_columns.leg__info_lean_change_at_first_step",
+    "moved": 127,
+    "exceptions": 139,
+    "values": 4,
+    "in_the_32_list": false
+   }
+  },
+  "trades": {
+   "up": {
+    "reading": "seconds the first 10 reads took",
+    "moved": 198,
+    "exceptions": 252,
+    "values": 3,
+    "in_the_32_list": false
+   },
+   "down": {
+    "reading": "rows.action",
+    "moved": 0,
+    "exceptions": 0,
+    "values": 1,
+    "in_the_32_list": false
+   }
+  },
+  "seconds": {
+   "up": {
+    "reading": "seconds the first 10 reads took",
+    "moved": 115,
+    "exceptions": 220,
+    "values": 3,
+    "in_the_32_list": false
+   },
+   "down": {
+    "reading": "seconds the first 10 reads took",
+    "moved": 95,
+    "exceptions": 213,
+    "values": 3,
+    "in_the_32_list": false
+   }
+  }
+ },
+ "first_twenty": {
+  "ticks": {
+   "up": [
+    "change since the tick before: calc-turn_peaks.run_no_side_size",
+    "trades in the last 20 seconds at the start read",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories | relative to the trade",
+    "the line's movement over the first 10 reads after the start",
+    "calc-leg_peaks.leg_direction",
+    "change since the tick before: calc-resting.resting_facts_known",
+    "calc-research_columns.info_lean_change",
+    "calc-research_columns.info_lean_change | relative to the trade",
+    "which is larger: calc-quote_runs.bid_run_start_position against calc-quote_runs.ask_run_start_position",
+    "which is larger: calc-quote_runs.bid_run_start_position against calc-quote_runs.ask_run_start_position | relative to the trade",
+    "which is larger: calc-quote_runs.bid_run_since_start_ns against calc-quote_runs.ask_run_since_start_ns",
+    "which is larger: calc-quote_runs.bid_run_since_start_ns against calc-quote_runs.ask_run_since_start_ns | relative to the trade",
+    "change since the tick before: calc-research_columns.info_ratio",
+    "change since the tick before: calc-research_columns.info_ratio_log",
+    "change since the tick before: rows.x13_curve_traded_known_from_ns",
+    "change since the tick before: calc-outside_changes.outside_change_facts_known",
+    "change since the tick before: rows.x13_curve_traded_slope_to_next",
+    "change since the tick before: rows.x13_curve_traded_front_minus_next",
+    "change since the tick before: rows.x13_curve_traded_front"
+   ],
+   "down": [
+    "calc-research_columns.leg__info_lean_change_at_first_step",
+    "which is larger: calc-research_columns.leg__best_bid_size_at_first_step against calc-research_columns.leg__best_ask_size_at_first_step",
+    "change since the tick before: calc-turn_peaks.run_no_side_size",
+    "trades in the last 20 seconds at the start read",
+    "the line's movement over the first 10 reads after the start",
+    "calc-research_columns.leg__info_entropy_lean_at_first_step",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories | relative to the trade",
+    "calc-quote_runs.bid_run_direction",
+    "calc-quote_runs.bid_run_distance",
+    "calc-research_columns.leg__exhaustion_20s_at_end",
+    "calc-research_columns.leg__info_ratio_at_end",
+    "calc-research_columns.leg__info_ratio_log_at_end",
+    "which is larger: rows.best_bid_orders against rows.best_ask_orders",
+    "which is larger: rows.best_bid_orders against rows.best_ask_orders | relative to the trade",
+    "calc-research_columns.leg__dipole_60s_at_first_step",
+    "which is larger: calc-quote_runs.bid_run_moves against calc-quote_runs.ask_run_moves",
+    "which is larger: calc-quote_runs.bid_run_moves against calc-quote_runs.ask_run_moves | relative to the trade",
+    "which is larger: calc-research_columns.leg__best_bid_orders_at_first_step against calc-research_columns.leg__best_ask_orders_at_first_step | relative to the trade",
+    "calc-research_columns.leg__info_ratio_made_by_division_at_end"
+   ]
+  },
+  "trades": {
+   "up": [
+    "seconds the first 10 reads took",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories | relative to the trade",
+    "which is larger: rows.bid_levels against rows.ask_levels",
+    "which is larger: rows.bid_levels against rows.ask_levels | relative to the trade",
+    "the line's movement over the first 10 reads after the start",
+    "which is larger: calc-quote_runs.bid_run_since_start_ns against calc-quote_runs.ask_run_since_start_ns",
+    "which is larger: calc-quote_runs.bid_run_since_start_ns against calc-quote_runs.ask_run_since_start_ns | relative to the trade",
+    "which is larger: calc-quote_runs.bid_run_start_position against calc-quote_runs.ask_run_start_position",
+    "which is larger: calc-quote_runs.bid_run_start_position against calc-quote_runs.ask_run_start_position | relative to the trade",
+    "which is larger: calc-book_totals.bid_filled against calc-book_totals.ask_filled",
+    "which is larger: calc-book_totals.bid_filled against calc-book_totals.ask_filled | relative to the trade",
+    "which is larger: calc-book_totals.bid_filled_at_best against calc-book_totals.ask_filled_at_best",
+    "which is larger: calc-book_totals.bid_filled_at_best against calc-book_totals.ask_filled_at_best | relative to the trade",
+    "change since the tick before: calc-leg_peaks.leg_furthest_price",
+    "change since the tick before: calc-leg_peaks.leg_facts_known",
+    "change since the tick before: calc-move_steps.move_step_facts_known",
+    "change since the tick before: calc-research_columns.info_pieces_with_a_trade",
+    "change since the tick before: rows.x13_curve_traded_front",
+    "change since the tick before: rows.x13_curve_traded_slope_to_next"
+   ],
+   "down": [
+    "rows.action",
+    "rows.side",
+    "rows.ends_exchange_event",
+    "rows.row_label",
+    "rows.trade_day",
+    "rows.raw_file",
+    "rows.raw_file_fingerprint",
+    "rows.contract",
+    "rows.in_settlement_window",
+    "rows.what_happened",
+    "rows.entered_before_written_record",
+    "rows.rested_is_at_least",
+    "rows.best_bid_front_is_at_least",
+    "rows.best_ask_front_is_at_least",
+    "rows.touched_line",
+    "rows.level_appeared",
+    "rows.level_emptied",
+    "rows.front_of_line_changed",
+    "calc-flow_peak.flow_20s",
+    "calc-flow_peak.flow_20s | relative to the trade"
+   ]
+  },
+  "seconds": {
+   "up": [
+    "seconds the first 10 reads took",
+    "the line's movement over the first 10 reads after the start",
+    "calc-research_columns.dipole_60s",
+    "calc-research_columns.dipole_60s | relative to the trade",
+    "which is larger: rows.best_bid_front_first_entered_exchange_time_ns against rows.best_ask_front_first_entered_exchange_time_ns",
+    "which is larger: rows.best_bid_front_first_entered_exchange_time_ns against rows.best_ask_front_first_entered_exchange_time_ns | relative to the trade",
+    "which is larger: rows.best_bid_front_first_entered_received_time_ns against rows.best_ask_front_first_entered_received_time_ns",
+    "which is larger: rows.best_bid_front_first_entered_received_time_ns against rows.best_ask_front_first_entered_received_time_ns | relative to the trade",
+    "which is larger: rows.best_bid_front_took_place_exchange_time_ns against rows.best_ask_front_took_place_exchange_time_ns",
+    "which is larger: rows.best_bid_front_took_place_exchange_time_ns against rows.best_ask_front_took_place_exchange_time_ns | relative to the trade",
+    "which is larger: rows.best_bid_front_took_place_received_time_ns against rows.best_ask_front_took_place_received_time_ns",
+    "which is larger: rows.best_bid_front_took_place_received_time_ns against rows.best_ask_front_took_place_received_time_ns | relative to the trade",
+    "calc-quote_runs.ask_run_direction",
+    "calc-quote_runs.ask_run_distance",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories",
+    "which is larger: calc-open_stories.buy_open_stories against calc-open_stories.sell_open_stories | relative to the trade",
+    "calc-quote_runs.bid_run_direction",
+    "calc-quote_runs.bid_run_distance",
+    "rule CX14: its condition holds at this tick (the platform's function, this tick and the tick before)",
+    "calc-research_columns.leg__info_ratio_made_by_division_at_end"
+   ],
+   "down": [
+    "seconds the first 10 reads took",
+    "calc-research_columns.dipole_60s",
+    "calc-research_columns.dipole_60s | relative to the trade",
+    "trades in the last 20 seconds at the start read",
+    "rule CX13: its condition holds at this tick (the platform's function, this tick and the tick before)",
+    "change since the tick before: calc-turn_peaks.run_size",
+    "change since the tick before: calc-research_columns.info_flow",
+    "which is larger: rows.bid_levels against rows.ask_levels",
+    "which is larger: rows.bid_levels against rows.ask_levels | relative to the trade",
+    "which is larger: calc-quote_runs.bid_run_distance against calc-quote_runs.ask_run_distance",
+    "which is larger: calc-quote_runs.bid_run_distance against calc-quote_runs.ask_run_distance | relative to the trade",
+    "change since the tick before: calc-peak_links.peak_link_facts_known",
+    "change since the tick before: calc-peak_story.peak_facts_known",
+    "which is larger: calc-quote_runs.bid_run_moves against calc-quote_runs.ask_run_moves",
+    "which is larger: calc-quote_runs.bid_run_moves against calc-quote_runs.ask_run_moves | relative to the trade",
+    "calc-research_columns.leg__info_lean_change_at_end",
+    "change since the tick before: calc-turn_peaks.turn_peak_facts_known",
+    "change since the tick before: calc-turn_peaks.run_trades",
+    "change since the tick before: calc-turn_peaks.run_first_trade_position",
+    "calc-research_columns.leg__dipole_60s_at_first_step"
+   ]
+  }
+ },
+ "no_exceptions_because": {
+  "ticks": [
+   "up: the stated lean of `own` (shortest) is not in the counts [145, 169, 150]: no exceptions are listed for it",
+   "down: the stated lean of `own` (shortest) is not in the counts [128, 144, 132]: no exceptions are listed for it"
+  ],
+  "trades": [
+   "down: the stated lean of `other` (longest) is not in the counts [149, 127, 133]: no exceptions are listed for it",
+   "down: the stated lean of `own` (shortest) is not in the counts [119, 145, 140]: no exceptions are listed for it"
+  ],
+  "seconds": []
+ },
+ "set_aside_readings": [
+  "rows.x01_nymex_report_date",
+  "rows.x08_ice_report_date",
+  "rows.x05_x07_grid_hour_utc",
+  "rows.x10_oldest_temperature_reading",
+  "rows.x11_storage_week_ending",
+  "rows.x12_estimate_week_ending",
+  "rows.x12_estimate_missing_reason",
+  "rows.x13_curve_settled_front_symbol",
+  "rows.x13_curve_settled_next_symbol",
+  "rows.x13_curve_settled_curvature",
+  "rows.x13_curve_settled_front_minus_next",
+  "rows.x13_curve_settled_regime",
+  "rows.x13_curve_traded_front_symbol",
+  "rows.x13_curve_traded_next_symbol",
+  "rows.x13_curve_traded_curvature",
+  "rows.x13_curve_traded_front_minus_next",
+  "rows.x13_curve_traded_regime",
+  "rows.x02_gfs_run_utc",
+  "rows.x02_gfs_hour_1_utc",
+  "rows.x02_gfs_hour_2_utc",
+  "rows.x02_gfs_hour_3_utc",
+  "rows.x02_gfs_hour_4_utc",
+  "rows.x02_gfs_hour_5_utc",
+  "rows.x02_gfs_hour_6_utc",
+  "rows.x02_gfs_hour_7_utc",
+  "rows.x02_gfs_hour_8_utc",
+  "rows.x02_gfs_hour_9_utc",
+  "rows.x02_gfs_hour_10_utc",
+  "rows.x02_gfs_hour_11_utc",
+  "rows.x02_gfs_hour_12_utc",
+  "rows.x02_gfs_hour_13_utc",
+  "rows.x02_gfs_hour_14_utc",
+  "rows.x02_gfs_hour_15_utc",
+  "rows.x02_gfs_hour_16_utc",
+  "rows.x02_gfs_hour_17_utc",
+  "rows.x02_gfs_hour_18_utc",
+  "rows.x02_gfs_hour_19_utc",
+  "rows.x02_gfs_hour_20_utc",
+  "rows.x02_gfs_hour_21_utc",
+  "rows.x02_nam_run_utc",
+  "rows.x02_nam_hour_1_utc",
+  "rows.x02_nam_hour_2_utc",
+  "rows.x02_nam_hour_3_utc",
+  "rows.x02_nam_hour_4_utc",
+  "rows.x02_nam_hour_5_utc",
+  "rows.x02_nam_hour_6_utc",
+  "rows.x02_nam_hour_7_utc",
+  "rows.x02_nam_hour_8_utc",
+  "rows.x02_nam_hour_9_utc",
+  "rows.x02_nam_hour_10_utc",
+  "rows.x02_nam_hour_11_utc",
+  "rows.x02_nam_hour_12_utc",
+  "rows.x02_nam_hour_13_utc",
+  "rows.x02_nam_hour_14_utc",
+  "rows.x02_nam_hour_15_utc",
+  "rows.x02_nam_hour_16_utc",
+  "rows.x02_nam_hour_17_utc",
+  "rows.x02_nam_hour_18_utc",
+  "rows.x02_nam_hour_19_utc",
+  "rows.x02_nam_hour_20_utc",
+  "rows.x02_nam_hour_21_utc",
+  "rows.x02_mex_run_utc",
+  "rows.x02_mex_hour_1_utc",
+  "rows.x02_mex_hour_2_utc",
+  "rows.x02_mex_hour_3_utc",
+  "rows.x02_mex_hour_4_utc",
+  "rows.x02_mex_hour_5_utc",
+  "rows.x02_mex_hour_6_utc",
+  "rows.x02_mex_hour_7_utc",
+  "rows.x02_mex_hour_8_utc",
+  "rows.x02_mex_hour_9_utc",
+  "rows.x02_mex_hour_10_utc",
+  "rows.x02_mex_hour_11_utc",
+  "rows.x02_mex_hour_12_utc",
+  "rows.x02_mex_hour_13_utc",
+  "rows.x02_mex_hour_14_utc",
+  "rows.x02_mex_hour_15_utc",
+  "rows.x09_run_utc",
+  "rows.x09_hour_1_utc",
+  "rows.x09_hour_1_gfs_minus_nam_f",
+  "rows.x09_hour_2_utc",
+  "rows.x09_hour_3_utc",
+  "rows.x09_hour_4_utc",
+  "rows.x09_hour_5_utc",
+  "rows.x09_hour_6_utc",
+  "rows.x09_hour_7_utc",
+  "rows.x09_hour_8_utc",
+  "rows.x09_hour_9_utc",
+  "rows.x09_hour_10_utc",
+  "rows.x09_hour_11_utc",
+  "rows.x09_hour_12_utc",
+  "rows.x09_hour_13_utc",
+  "rows.x09_hour_14_utc",
+  "rows.x09_hour_15_utc",
+  "rows.x09_hour_16_utc",
+  "rows.x09_hour_17_utc",
+  "rows.x09_hour_18_utc",
+  "rows.x09_hour_19_utc",
+  "rows.x09_hour_20_utc",
+  "rows.x09_hour_21_utc",
+  "rows.x06_last_expired_symbol",
+  "rows.x06_last_expiry_date"
+ ],
+ "set_aside_why": "an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before",
+ "thirds": "the three groups by place by length in the direction (1 = the shortest): the shortest and the longest hold n // 3 trades each and the middle the rest, so a third is up to rounding",
+ "first_twenty_is": "the twenty second pieces listed are a bound on the laying (the first twenty of the order are counted on another trade day), not a finding: the whole order is kept in research-combine-order-*.csv",
+ "ticks_counted": "length in ticks counts the ticks the rows gate passes (the same ticks research_sheet counts) from the start tick to the end tick, both ends in; where no end position is stored, to the last such tick at or before the end moment",
+ "sided_readings_file": "sided-readings-20231017.csv",
+ "files": [
+  {
+   "path": "research-combine-pieces-20231017.parquet",
+   "rows": 1672,
+   "bytes": 663126,
+   "sha256": "0a33c9e4f7eea21f64d4b8bd6857c3704c060667dfbd4a94818d87d19e355d9d",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-dispositions-20231017.csv",
+   "rows": 1744,
+   "bytes": 251769,
+   "sha256": "a34f998bf23b79a08575b7921d711d9b395ad9193e87c60e6aa4b330ef7c5aa1",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "sided-readings-20231017.csv",
+   "rows": 189,
+   "bytes": 40530,
+   "sha256": "950a6617749fe0a9edc251a224a14ff3bcf8c3e7822cb4aa42591fdb8bc7ac17",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-set-aside-20231017.csv",
+   "rows": 102,
+   "bytes": 26733,
+   "sha256": "c98b4c0f89b58f4dd8eb46b1b9ddde5f5e7be08a806c9417c4b4dd84add025a5",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-base-exhaustion_20s-20231017.csv",
+   "rows": 6,
+   "bytes": 984,
+   "sha256": "42c4a8ce10b97b3a1197ac84b049b7d905ec53ed175f7053a7f8c791c8dbb970",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-exceptions-exhaustion_20s-20231017.csv.gz",
+   "rows": 938,
+   "bytes": 153220,
+   "sha256": "d48036ee00e8cd82bdda539ea1dfc89f234d9d457453259a0abb6f331305920b",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-second-exhaustion_20s-20231017.csv.gz",
+   "rows": 7502,
+   "bytes": 56478,
+   "sha256": "c4b35383d79fedab458c5543b4d4597259944f04f6e8ea84389c5d0cbc393787",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-order-exhaustion_20s-20231017.csv",
+   "rows": 5754,
+   "bytes": 726516,
+   "sha256": "3fd31091c689f10f7f4fb54d2d49522903bfab4da34439976f472ecaa853e798",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "the-32-list-readings.csv",
+   "rows": 246,
+   "bytes": 52972,
+   "sha256": "79a13f5e9b94e122c0f08f9d621a4bf0a759b70170a74cda5c7b40e805f42aa9",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-order-exhaustion_20s-20231017.json",
+   "rows": 120,
+   "bytes": 342334,
+   "sha256": "6fcc813117aabd934830a146ef0988bb932ac093b8f35224f114c60b5c699cff",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "pieces-20231017.csv",
+   "rows": 131,
+   "bytes": 52409,
+   "sha256": "77b62a69a5f86f47beb87325008e10990b1fd20651fbd0bb39be875e98b33f69",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-laid-exhaustion_20s-from-20231002-on-20231017.csv",
+   "rows": 1703,
+   "bytes": 329882,
+   "sha256": "a2afc7c3f769aa4a3939b2e8a2b1fc8954558877860231be1ef8705344ccd4f4",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  },
+  {
+   "path": "research-combine-laid-exhaustion_20s-from-20231003-on-20231017.csv",
+   "rows": 1507,
+   "bytes": 286860,
+   "sha256": "b94dca6a48f546d6b8b8a348cc817b0b16627802d4a895ddda8cc7cffce6db98",
+   "source": "tools.decider.research_combine over the daily files and the exhaustion-shapes table of the trade day",
+   "to_be_placed": "afterwards/combine/",
+   "why": "a trade's length is known only at its end, so this is known only afterwards"
+  }
+ ],
+ "seconds": 10.7,
+ "peak_memory_mb": 2342.7
+}

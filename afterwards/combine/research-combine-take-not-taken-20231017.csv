@@ -1,0 +1,882 @@
+reading,why_it_is_not_taken
+rows.row_label,one reading only on these rows
+rows.trade_day,one reading only on these rows
+rows.contract,one reading only on these rows
+rows.best_bid_front_is_at_least,one reading only on these rows
+rows.best_ask_front_is_at_least,one reading only on these rows
+rows.touched_line,a name of the row: more readings than half the rows
+rows.x01_nymex_report_date,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x08_ice_report_date,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x05_x07_grid_hour_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x10_oldest_temperature_reading,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x11_storage_week_ending,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x12_estimate_week_ending,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x12_estimate_missing_reason,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_settled_front_symbol,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_settled_next_symbol,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_settled_curvature,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_settled_front_minus_next,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_settled_regime,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_traded_front_symbol,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_traded_next_symbol,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_traded_curvature,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_traded_front_minus_next,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x13_curve_traded_regime,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_run_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_1_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_2_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_3_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_4_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_5_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_6_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_7_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_8_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_9_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_10_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_11_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_12_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_13_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_14_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_15_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_16_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_17_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_18_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_19_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_20_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_gfs_hour_21_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_run_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_1_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_2_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_3_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_4_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_5_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_6_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_7_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_8_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_9_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_10_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_11_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_12_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_13_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_14_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_15_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_16_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_17_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_18_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_19_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_20_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_nam_hour_21_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_run_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_1_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_2_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_3_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_4_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_5_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_6_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_7_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_8_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_9_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_10_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_11_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_12_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_13_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_14_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x02_mex_hour_15_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_run_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_1_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_1_gfs_minus_nam_f,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_2_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_3_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_4_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_5_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_6_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_7_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_8_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_9_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_10_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_11_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_12_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_13_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_14_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_15_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_16_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_17_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_18_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_19_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_20_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x09_hour_21_utc,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x06_last_expired_symbol,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+rows.x06_last_expiry_date,"an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before"
+change since the tick before: rows.channel,one reading only on these rows
+change since the tick before: rows.publisher,one reading only on these rows
+change since the tick before: rows.contract_number,one reading only on these rows
+change since the tick before: rows.record_type,one reading only on these rows
+change since the tick before: rows.record_length,one reading only on these rows
+change since the tick before: rows.position_on_tape,one reading only on these rows
+change since the tick before: rows.best_bid_moved_from,one reading only on these rows
+change since the tick before: rows.best_bid_moved_to,one reading only on these rows
+change since the tick before: rows.best_ask_moved_from,one reading only on these rows
+change since the tick before: rows.best_ask_moved_to,one reading only on these rows
+change since the tick before: rows.x01_nymex_known_from_ns,one reading only on these rows
+change since the tick before: rows.x01_nymex_funds_long,one reading only on these rows
+change since the tick before: rows.x01_nymex_funds_short,one reading only on these rows
+change since the tick before: rows.x01_nymex_funds_net,one reading only on these rows
+change since the tick before: rows.x03_nymex_net_change_on_week,one reading only on these rows
+change since the tick before: rows.x08_ice_known_from_ns,one reading only on these rows
+change since the tick before: rows.x08_ice_funds_long,one reading only on these rows
+change since the tick before: rows.x08_ice_funds_short,one reading only on these rows
+change since the tick before: rows.x08_ice_funds_net,one reading only on these rows
+change since the tick before: rows.x05_x07_grid_known_from_ns,one reading only on these rows
+change since the tick before: rows.x05_us48_wind_mwh,one reading only on these rows
+change since the tick before: rows.x07_us48_gas_mwh,one reading only on these rows
+change since the tick before: rows.x07_gas_burn_estimate_bcfd,one reading only on these rows
+change since the tick before: rows.x10_weighted_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x10_gw_heating_degrees_f,one reading only on these rows
+change since the tick before: rows.x10_gw_cooling_degrees_f,one reading only on these rows
+change since the tick before: rows.x10_gw_wind_knots,one reading only on these rows
+change since the tick before: rows.x10_gw_precip_in,one reading only on these rows
+change since the tick before: rows.x10_cities_present,one reading only on these rows
+change since the tick before: rows.x10_weight_covered,one reading only on these rows
+change since the tick before: rows.x11_storage_known_from_ns,one reading only on these rows
+change since the tick before: rows.x11_storage_level_first_print_bcf,one reading only on these rows
+change since the tick before: rows.x11_storage_change_bcf,one reading only on these rows
+change since the tick before: rows.x12_estimate_known_from_ns,one reading only on these rows
+change since the tick before: rows.x12_street_estimate_bcf,one reading only on these rows
+change since the tick before: rows.x12_actual_change_bcf,one reading only on these rows
+change since the tick before: rows.x12_surprise_bcf,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_known_from_ns,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_front,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_next,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_far,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_far_rank,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_slope_to_next,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_slope_to_far,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_curvature,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_front_minus_next,one reading only on these rows
+change since the tick before: rows.x13_curve_settled_months_priced,one reading only on these rows
+change since the tick before: rows.x13_curve_traded_far_rank,one reading only on these rows
+change since the tick before: rows.x13_curve_traded_months_priced,one reading only on these rows
+change since the tick before: rows.x10_temp_nyc_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_nyc,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_nyc,one reading only on these rows
+change since the tick before: rows.x10_precip_in_nyc,one reading only on these rows
+change since the tick before: rows.x10_temp_bos_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_bos,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_bos,one reading only on these rows
+change since the tick before: rows.x10_precip_in_bos,one reading only on these rows
+change since the tick before: rows.x10_temp_phl_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_phl,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_phl,one reading only on these rows
+change since the tick before: rows.x10_precip_in_phl,one reading only on these rows
+change since the tick before: rows.x10_temp_dca_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_dca,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_dca,one reading only on these rows
+change since the tick before: rows.x10_precip_in_dca,one reading only on these rows
+change since the tick before: rows.x10_temp_ord_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_ord,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_ord,one reading only on these rows
+change since the tick before: rows.x10_precip_in_ord,one reading only on these rows
+change since the tick before: rows.x10_temp_dtw_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_dtw,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_dtw,one reading only on these rows
+change since the tick before: rows.x10_precip_in_dtw,one reading only on these rows
+change since the tick before: rows.x10_temp_msp_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_msp,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_msp,one reading only on these rows
+change since the tick before: rows.x10_precip_in_msp,one reading only on these rows
+change since the tick before: rows.x10_temp_stl_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_stl,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_stl,one reading only on these rows
+change since the tick before: rows.x10_precip_in_stl,one reading only on these rows
+change since the tick before: rows.x10_temp_iah_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_iah,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_iah,one reading only on these rows
+change since the tick before: rows.x10_precip_in_iah,one reading only on these rows
+change since the tick before: rows.x10_temp_dfw_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_dfw,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_dfw,one reading only on these rows
+change since the tick before: rows.x10_precip_in_dfw,one reading only on these rows
+change since the tick before: rows.x10_temp_atl_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_atl,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_atl,one reading only on these rows
+change since the tick before: rows.x10_precip_in_atl,one reading only on these rows
+change since the tick before: rows.x10_temp_den_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_den,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_den,one reading only on these rows
+change since the tick before: rows.x10_precip_in_den,one reading only on these rows
+change since the tick before: rows.x10_temp_phx_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_phx,one reading only on these rows
+change since the tick before: rows.x10_precip_in_phx,one reading only on these rows
+change since the tick before: rows.x10_temp_lax_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_lax,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_lax,one reading only on these rows
+change since the tick before: rows.x10_precip_in_lax,one reading only on these rows
+change since the tick before: rows.x10_temp_sfo_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_sfo,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_sfo,one reading only on these rows
+change since the tick before: rows.x10_precip_in_sfo,one reading only on these rows
+change since the tick before: rows.x10_temp_sea_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_sea,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_sea,one reading only on these rows
+change since the tick before: rows.x10_precip_in_sea,one reading only on these rows
+change since the tick before: rows.x10_temp_aus_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_aus,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_aus,one reading only on these rows
+change since the tick before: rows.x10_precip_in_aus,one reading only on these rows
+change since the tick before: rows.x10_temp_sat_known_from_ns,one reading only on these rows
+change since the tick before: rows.x10_temp_f_sat,one reading only on these rows
+change since the tick before: rows.x10_wind_knots_sat,one reading only on these rows
+change since the tick before: rows.x10_precip_in_sat,one reading only on these rows
+change since the tick before: rows.x02_gfs_known_from_ns,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_1_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_2_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_3_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_4_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_5_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_6_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_7_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_8_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_9_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_10_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_11_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_12_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_13_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_14_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_15_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_16_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_17_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_18_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_19_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_20_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_gfs_hour_21_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_known_from_ns,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_1_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_2_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_3_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_4_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_5_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_6_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_7_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_8_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_9_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_10_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_11_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_12_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_13_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_14_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_15_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_16_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_17_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_18_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_19_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_20_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_nam_hour_21_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_known_from_ns,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_1_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_2_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_3_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_4_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_5_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_6_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_7_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_8_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_9_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_10_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_11_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_12_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_13_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_14_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x02_mex_hour_15_gw_temp_f,one reading only on these rows
+change since the tick before: rows.x09_known_from_ns,one reading only on these rows
+change since the tick before: rows.x09_hour_1_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_1_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_2_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_2_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_3_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_3_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_4_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_4_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_5_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_5_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_6_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_6_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_7_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_7_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_8_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_8_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_9_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_9_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_10_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_10_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_11_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_11_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_12_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_12_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_13_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_13_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_14_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_14_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_15_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_15_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_16_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_16_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_17_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_17_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_18_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_18_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_19_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_19_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_20_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_20_cities,one reading only on these rows
+change since the tick before: rows.x09_hour_21_gfs_minus_nam_f,one reading only on these rows
+change since the tick before: rows.x09_hour_21_cities,one reading only on these rows
+change since the tick before: rows.x06_known_from_ns,one reading only on these rows
+change since the tick before: rows.x06_sessions_since_front_expiry,one reading only on these rows
+change since the tick before: calc-book_totals.position_on_tape,one reading only on these rows
+change since the tick before: calc-book_totals.bid_filled_no_side,one reading only on these rows
+change since the tick before: calc-book_totals.ask_refilled,one reading only on these rows
+change since the tick before: calc-book_totals.ask_refilled_at_best,one reading only on these rows
+change since the tick before: calc-chain_peaks.position_on_tape,one reading only on these rows
+change since the tick before: calc-flow_peak.position_on_tape,one reading only on these rows
+change since the tick before: calc-flow_peak.peak_size,one reading only on these rows
+change since the tick before: calc-flow_peak.peak_high_position,one reading only on these rows
+change since the tick before: calc-flow_peak.peak_high_received_time_ns,one reading only on these rows
+change since the tick before: calc-flow_peak.peak_highest_for_ns,one reading only on these rows
+change since the tick before: calc-flow_peak.peak_since_previous_peak_ns,one reading only on these rows
+change since the tick before: calc-leg_peaks.position_on_tape,one reading only on these rows
+change since the tick before: calc-move_steps.position_on_tape,one reading only on these rows
+change since the tick before: calc-open_stories.position_on_tape,one reading only on these rows
+change since the tick before: calc-outside_changes.position_on_tape,one reading only on these rows
+change since the tick before: calc-peak_links.position_on_tape,one reading only on these rows
+change since the tick before: calc-peak_story.position_on_tape,one reading only on these rows
+change since the tick before: calc-quote_peaks.position_on_tape,one reading only on these rows
+change since the tick before: calc-quote_runs.position_on_tape,one reading only on these rows
+change since the tick before: calc-refills.position_on_tape,one reading only on these rows
+change since the tick before: calc-research_columns.position_on_tape,one reading only on these rows
+change since the tick before: calc-research_columns.leg__move_start_position,one reading only on these rows
+change since the tick before: calc-research_columns.leg__first_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.leg__first_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.leg__first_step_price,one reading only on these rows
+change since the tick before: calc-research_columns.leg__second_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.leg__steps_in_all,one reading only on these rows
+change since the tick before: calc-research_columns.leg__end_position,one reading only on these rows
+change since the tick before: calc-research_columns.leg__end_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.leg__end_price,one reading only on these rows
+change since the tick before: calc-research_columns.leg__given_back,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_bid_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_ask_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_bid_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_ask_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_bid_orders_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_ask_orders_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__bid_total_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__ask_total_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__exhaustion_20s_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__dipole_60s_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__exhaustion_20s_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__dipole_60s_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_bid_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_ask_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_bid_at_first_trade,one reading only on these rows
+change since the tick before: calc-research_columns.leg__best_ask_at_first_trade,one reading only on these rows
+change since the tick before: calc-research_columns.leg__level_orders_at_turn,one reading only on these rows
+change since the tick before: calc-research_columns.leg__level_size_at_turn,one reading only on these rows
+change since the tick before: calc-research_columns.leg__level_left_by_fill,one reading only on these rows
+change since the tick before: calc-research_columns.leg__level_left_by_cancel,one reading only on these rows
+change since the tick before: calc-research_columns.leg__level_still_resting_orders,one reading only on these rows
+change since the tick before: calc-research_columns.leg__level_moved_orders,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_ratio_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_ratio_log_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_shared_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_entropy_lean_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_flow_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_lean_change_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_pieces_with_a_trade_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_ratio_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_ratio_log_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_shared_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_entropy_lean_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_flow_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_lean_change_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.leg__info_pieces_with_a_trade_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__move_start_position,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__first_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__first_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__first_step_price,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__second_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__steps_in_all,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__end_position,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__end_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__end_price,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__given_back,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_bid_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_ask_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_bid_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_ask_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_bid_orders_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_ask_orders_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__bid_total_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__ask_total_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__exhaustion_20s_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__dipole_60s_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__exhaustion_20s_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__dipole_60s_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_bid_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_ask_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_bid_at_first_trade,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__best_ask_at_first_trade,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__level_orders_at_turn,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__level_size_at_turn,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__level_left_by_fill,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__level_left_by_cancel,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__level_still_resting_orders,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__level_moved_orders,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_ratio_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_ratio_log_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_shared_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_entropy_lean_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_flow_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_lean_change_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_pieces_with_a_trade_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_ratio_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_ratio_log_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_shared_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_entropy_lean_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_flow_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_lean_change_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.bid_run__info_pieces_with_a_trade_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__move_start_position,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__first_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__first_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__first_step_price,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__second_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__steps_in_all,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__end_position,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__end_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__end_price,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__given_back,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_bid_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_ask_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_bid_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_ask_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_bid_orders_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_ask_orders_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__bid_total_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__ask_total_size_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__exhaustion_20s_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__dipole_60s_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__exhaustion_20s_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__dipole_60s_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_bid_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_ask_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_bid_at_first_trade,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__best_ask_at_first_trade,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__level_orders_at_turn,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__level_size_at_turn,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__level_left_by_fill,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__level_left_by_cancel,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__level_still_resting_orders,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__level_moved_orders,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_ratio_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_ratio_log_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_shared_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_entropy_lean_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_flow_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_lean_change_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_pieces_with_a_trade_at_first_step,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_ratio_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_ratio_log_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_shared_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_entropy_lean_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_flow_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_lean_change_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.ask_run__info_pieces_with_a_trade_at_end,one reading only on these rows
+change since the tick before: calc-research_columns.hump__hump,one reading only on these rows
+change since the tick before: calc-research_columns.hump__began_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__ended_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__length_seconds,one reading only on these rows
+change since the tick before: calc-research_columns.hump__began_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__trades_inside,one reading only on these rows
+change since the tick before: calc-research_columns.hump__furthest_flow,one reading only on these rows
+change since the tick before: calc-research_columns.hump__furthest_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__first_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__first_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump__highest_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump__lowest_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump__first_trade_leg,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_trade_leg,one reading only on these rows
+change since the tick before: calc-research_columns.hump__trade_legs_under_way,one reading only on these rows
+change since the tick before: calc-research_columns.hump__best_bid_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__best_ask_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__dipole_60s_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__best_bid_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__best_ask_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__dipole_60s_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__best_bid_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__best_ask_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__dipole_60s_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_bid_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_bid_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_bid_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_bid_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_ask_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_ask_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_ask_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_ask_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_same_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_same_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_other_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__next_other_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_bid_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_bid_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_bid_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_bid_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_ask_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_ask_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_ask_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_ask_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_same_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_same_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_other_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump__last_other_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_ratio_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_ratio_log_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_shared_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_entropy_lean_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_flow_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_lean_change_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_pieces_with_a_trade_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_ratio_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_ratio_log_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_shared_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_entropy_lean_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_flow_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_lean_change_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_pieces_with_a_trade_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_ratio_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_ratio_log_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_shared_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_entropy_lean_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_flow_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_lean_change_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump__info_pieces_with_a_trade_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__began_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__first_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__first_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__highest_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__lowest_trade_price,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__first_trade_leg,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_trade_leg,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_ratio_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_ratio_log_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_shared_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_entropy_lean_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_flow_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_lean_change_at_ended,one reading only on these rows
+change since the tick before: calc-resting.position_on_tape,one reading only on these rows
+change since the tick before: calc-sweeps.position_on_tape,one reading only on these rows
+change since the tick before: calc-together.position_on_tape,one reading only on these rows
+change since the tick before: calc-turn_peaks.position_on_tape,one reading only on these rows
+change since the tick before: dipole-peaks.position_on_tape,one reading only on these rows
+"rule CX01: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX02: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX04: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX05: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+"rule CX05: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX06: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+"rule CX06: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX07: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX08: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX09: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX10: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX11: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX12: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX13: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX14: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+"rule CX15: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+change since the tick before: rows.x13_curve_traded_far,one reading only on these rows
+change since the tick before: calc-book_totals.bid_refilled,one reading only on these rows
+change since the tick before: calc-book_totals.bid_refilled_at_best,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__hump,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__began_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__ended_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__length_seconds,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__trades_inside,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__furthest_flow,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__furthest_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__trade_legs_under_way,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__best_bid_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__best_ask_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__dipole_60s_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__best_bid_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__best_ask_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__dipole_60s_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__best_bid_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__best_ask_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__dipole_60s_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_bid_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_bid_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_bid_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_bid_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_ask_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_ask_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_ask_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_ask_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_same_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_same_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_other_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__next_other_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_bid_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_bid_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_bid_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_bid_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_ask_step_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_ask_step_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_ask_step_price_from,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_ask_step_price_to,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_same_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_same_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_other_side_trade_position,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__last_other_side_trade_received_ns,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_ratio_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_ratio_log_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_shared_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_entropy_lean_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_flow_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_lean_change_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_pieces_with_a_trade_at_began,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_ratio_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_ratio_log_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_shared_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_entropy_lean_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_flow_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_lean_change_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_pieces_with_a_trade_at_furthest,one reading only on these rows
+change since the tick before: calc-research_columns.hump_between_ticks__info_pieces_with_a_trade_at_ended,one reading only on these rows
+change since the tick before: calc-research_columns.humps_begun_between_ticks,one reading only on these rows
+change since the tick before: calc-turn_peaks.run_no_side_size,one reading only on these rows
+"rule CX04: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+change since the tick before: rows.x10_wind_knots_phx,one reading only on these rows
+change since the tick before: calc-book_totals.bid_moved_from_best,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_price_to against calc-research_columns.hump_between_ticks__next_ask_step_price_to | relative to the trade,one reading only on these rows
+"rule CX02: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+"rule CX03: its condition holds at this tick (the platform's function, this tick and the tick before) | relative to the trade",one reading only on these rows
+rows.raw_file,one reading only on these rows
+rows.raw_file_fingerprint,one reading only on these rows
+rows.gap,one reading only on these rows
+calc-research_columns.hump__side,one reading only on these rows
+calc-research_columns.hump__how_it_began,one reading only on these rows
+calc-research_columns.hump__how_it_ended,one reading only on these rows
+calc-research_columns.hump__began_on,one reading only on these rows
+calc-research_columns.hump__ended_on,one reading only on these rows
+calc-research_columns.hump__furthest_flow,one reading only on these rows
+calc-research_columns.hump__dipole_60s_at_began,one reading only on these rows
+calc-research_columns.hump__dipole_60s_at_furthest,one reading only on these rows
+calc-research_columns.hump__dipole_60s_at_ended,one reading only on these rows
+calc-research_columns.hump__next_bid_step_same_event,one reading only on these rows
+calc-research_columns.hump__next_ask_step_same_event,one reading only on these rows
+calc-research_columns.hump__next_same_side_trade_same_event,one reading only on these rows
+calc-research_columns.hump__next_other_side_trade_same_event,one reading only on these rows
+calc-research_columns.hump__info_ratio_at_began,one reading only on these rows
+calc-research_columns.hump__info_ratio_log_at_began,one reading only on these rows
+calc-research_columns.hump__info_entropy_lean_at_began,one reading only on these rows
+calc-research_columns.hump__info_flow_at_began,one reading only on these rows
+calc-research_columns.hump__info_lean_change_at_began,one reading only on these rows
+calc-research_columns.hump__info_ratio_made_by_division_at_began,one reading only on these rows
+calc-research_columns.hump__info_ratio_at_furthest,one reading only on these rows
+calc-research_columns.hump__info_ratio_log_at_furthest,one reading only on these rows
+calc-research_columns.hump__info_entropy_lean_at_furthest,one reading only on these rows
+calc-research_columns.hump__info_flow_at_furthest,one reading only on these rows
+calc-research_columns.hump__info_lean_change_at_furthest,one reading only on these rows
+calc-research_columns.hump__info_ratio_made_by_division_at_furthest,one reading only on these rows
+calc-research_columns.hump__info_ratio_at_ended,one reading only on these rows
+calc-research_columns.hump__info_ratio_log_at_ended,one reading only on these rows
+calc-research_columns.hump__info_entropy_lean_at_ended,one reading only on these rows
+calc-research_columns.hump__info_flow_at_ended,one reading only on these rows
+calc-research_columns.hump__info_lean_change_at_ended,one reading only on these rows
+calc-research_columns.hump__info_ratio_made_by_division_at_ended,one reading only on these rows
+which is larger: rows.best_bid against rows.best_ask,one reading only on these rows
+which is larger: rows.best_bid against rows.best_ask | relative to the trade,one reading only on these rows
+which is larger: calc-book_totals.bid_added against calc-book_totals.ask_added,one reading only on these rows
+which is larger: calc-book_totals.bid_added against calc-book_totals.ask_added | relative to the trade,one reading only on these rows
+which is larger: calc-book_totals.bid_pulled against calc-book_totals.ask_pulled,one reading only on these rows
+which is larger: calc-book_totals.bid_pulled against calc-book_totals.ask_pulled | relative to the trade,one reading only on these rows
+which is larger: calc-book_totals.bid_pulled_at_best against calc-book_totals.ask_pulled_at_best,one reading only on these rows
+which is larger: calc-book_totals.bid_pulled_at_best against calc-book_totals.ask_pulled_at_best | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__best_bid_at_began against calc-research_columns.hump__best_ask_at_began,one reading only on these rows
+which is larger: calc-research_columns.hump__best_bid_at_began against calc-research_columns.hump__best_ask_at_began | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__best_bid_at_furthest against calc-research_columns.hump__best_ask_at_furthest,one reading only on these rows
+which is larger: calc-research_columns.hump__best_bid_at_furthest against calc-research_columns.hump__best_ask_at_furthest | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__best_bid_at_ended against calc-research_columns.hump__best_ask_at_ended,one reading only on these rows
+which is larger: calc-research_columns.hump__best_bid_at_ended against calc-research_columns.hump__best_ask_at_ended | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_position against calc-research_columns.hump__next_ask_step_position,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_position against calc-research_columns.hump__next_ask_step_position | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_received_ns against calc-research_columns.hump__next_ask_step_received_ns,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_received_ns against calc-research_columns.hump__next_ask_step_received_ns | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_price_from against calc-research_columns.hump__next_ask_step_price_from,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_price_from against calc-research_columns.hump__next_ask_step_price_from | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_price_to against calc-research_columns.hump__next_ask_step_price_to,one reading only on these rows
+which is larger: calc-research_columns.hump__next_bid_step_price_to against calc-research_columns.hump__next_ask_step_price_to | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_position against calc-research_columns.hump__last_ask_step_position,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_position against calc-research_columns.hump__last_ask_step_position | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_received_ns against calc-research_columns.hump__last_ask_step_received_ns,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_received_ns against calc-research_columns.hump__last_ask_step_received_ns | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_price_from against calc-research_columns.hump__last_ask_step_price_from,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_price_from against calc-research_columns.hump__last_ask_step_price_from | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_price_to against calc-research_columns.hump__last_ask_step_price_to,one reading only on these rows
+which is larger: calc-research_columns.hump__last_bid_step_price_to against calc-research_columns.hump__last_ask_step_price_to | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_price_from against calc-research_columns.hump_between_ticks__last_ask_step_price_from | relative to the trade,one reading only on these rows
+change since the tick before: rows.left_price,one reading only on these rows
+change since the tick before: rows.left_line_size_before,one reading only on these rows
+change since the tick before: rows.left_line_size_after,one reading only on these rows
+change since the tick before: rows.left_line_orders_before,one reading only on these rows
+change since the tick before: rows.left_line_orders_after,one reading only on these rows
+change since the tick before: calc-book_totals.ask_moved_from_best,one reading only on these rows
+change since the tick before: calc-book_totals.ask_moved_to_best,one reading only on these rows
+change since the tick before: calc-book_totals.ask_filled_no_side,one reading only on these rows
+change since the tick before: calc-open_stories.sell_open_stories_past_zero,one reading only on these rows
+change since the tick before: dipole-peaks.native_dipoles_known_plus,one reading only on these rows
+change since the tick before: dipole-peaks.native_dipoles_known_minus,one reading only on these rows
+change since the tick before: dipole-peaks.native_dipoles_known_no_polarity,one reading only on these rows
+"rule CX12: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_received_ns against calc-research_columns.hump_between_ticks__next_ask_step_received_ns | relative to the trade,one reading only on these rows
+change since the tick before: calc-book_totals.bid_moved_to_best,one reading only on these rows
+change since the tick before: calc-flow_peak.flow_no_side_20s,one reading only on these rows
+change since the tick before: calc-refills.refill_facts_known,one reading only on these rows
+calc-research_columns.leg__move,one reading only on these rows
+calc-research_columns.leg__direction,one reading only on these rows
+calc-research_columns.leg__given_back,one reading only on these rows
+calc-research_columns.leg__exhaustion_20s_at_first_step,one reading only on these rows
+calc-research_columns.leg__dipole_60s_at_first_step,one reading only on these rows
+calc-research_columns.leg__exhaustion_20s_at_end,one reading only on these rows
+calc-research_columns.leg__dipole_60s_at_end,one reading only on these rows
+calc-research_columns.leg__info_ratio_at_first_step,one reading only on these rows
+calc-research_columns.leg__info_ratio_log_at_first_step,one reading only on these rows
+calc-research_columns.leg__info_entropy_lean_at_first_step,one reading only on these rows
+calc-research_columns.leg__info_flow_at_first_step,one reading only on these rows
+calc-research_columns.leg__info_lean_change_at_first_step,one reading only on these rows
+calc-research_columns.leg__info_ratio_made_by_division_at_first_step,one reading only on these rows
+calc-research_columns.leg__info_ratio_at_end,one reading only on these rows
+calc-research_columns.leg__info_ratio_log_at_end,one reading only on these rows
+calc-research_columns.leg__info_entropy_lean_at_end,one reading only on these rows
+calc-research_columns.leg__info_flow_at_end,one reading only on these rows
+calc-research_columns.leg__info_lean_change_at_end,one reading only on these rows
+calc-research_columns.leg__info_ratio_made_by_division_at_end,one reading only on these rows
+calc-research_columns.hump_between_ticks__side,one reading only on these rows
+calc-research_columns.hump_between_ticks__how_it_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__how_it_ended,one reading only on these rows
+calc-research_columns.hump_between_ticks__began_on,one reading only on these rows
+calc-research_columns.hump_between_ticks__ended_on,one reading only on these rows
+calc-research_columns.hump_between_ticks__furthest_flow,one reading only on these rows
+calc-research_columns.hump_between_ticks__dipole_60s_at_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__dipole_60s_at_furthest,one reading only on these rows
+calc-research_columns.hump_between_ticks__dipole_60s_at_ended,one reading only on these rows
+calc-research_columns.hump_between_ticks__next_bid_step_same_event,one reading only on these rows
+calc-research_columns.hump_between_ticks__next_ask_step_same_event,one reading only on these rows
+calc-research_columns.hump_between_ticks__next_same_side_trade_same_event,one reading only on these rows
+calc-research_columns.hump_between_ticks__next_other_side_trade_same_event,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_at_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_log_at_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_entropy_lean_at_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_flow_at_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_lean_change_at_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_made_by_division_at_began,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_at_furthest,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_log_at_furthest,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_entropy_lean_at_furthest,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_flow_at_furthest,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_lean_change_at_furthest,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_made_by_division_at_furthest,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_at_ended,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_log_at_ended,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_entropy_lean_at_ended,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_flow_at_ended,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_lean_change_at_ended,one reading only on these rows
+calc-research_columns.hump_between_ticks__info_ratio_made_by_division_at_ended,one reading only on these rows
+which is larger: calc-book_totals.bid_moved against calc-book_totals.ask_moved,one reading only on these rows
+which is larger: calc-book_totals.bid_moved against calc-book_totals.ask_moved | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_at_first_step against calc-research_columns.leg__best_ask_at_first_step,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_at_first_step against calc-research_columns.leg__best_ask_at_first_step | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_size_at_first_step against calc-research_columns.leg__best_ask_size_at_first_step,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_size_at_first_step against calc-research_columns.leg__best_ask_size_at_first_step | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_orders_at_first_step against calc-research_columns.leg__best_ask_orders_at_first_step,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_orders_at_first_step against calc-research_columns.leg__best_ask_orders_at_first_step | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.leg__bid_total_size_at_first_step against calc-research_columns.leg__ask_total_size_at_first_step,one reading only on these rows
+which is larger: calc-research_columns.leg__bid_total_size_at_first_step against calc-research_columns.leg__ask_total_size_at_first_step | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_at_end against calc-research_columns.leg__best_ask_at_end,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_at_end against calc-research_columns.leg__best_ask_at_end | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_at_first_trade against calc-research_columns.leg__best_ask_at_first_trade,one reading only on these rows
+which is larger: calc-research_columns.leg__best_bid_at_first_trade against calc-research_columns.leg__best_ask_at_first_trade | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__best_bid_at_began against calc-research_columns.hump_between_ticks__best_ask_at_began,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__best_bid_at_began against calc-research_columns.hump_between_ticks__best_ask_at_began | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__best_bid_at_furthest against calc-research_columns.hump_between_ticks__best_ask_at_furthest,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__best_bid_at_furthest against calc-research_columns.hump_between_ticks__best_ask_at_furthest | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__best_bid_at_ended against calc-research_columns.hump_between_ticks__best_ask_at_ended,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__best_bid_at_ended against calc-research_columns.hump_between_ticks__best_ask_at_ended | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_position against calc-research_columns.hump_between_ticks__next_ask_step_position,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_position against calc-research_columns.hump_between_ticks__next_ask_step_position | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_received_ns against calc-research_columns.hump_between_ticks__next_ask_step_received_ns,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_price_from against calc-research_columns.hump_between_ticks__next_ask_step_price_from,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_price_from against calc-research_columns.hump_between_ticks__next_ask_step_price_from | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__next_bid_step_price_to against calc-research_columns.hump_between_ticks__next_ask_step_price_to,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_position against calc-research_columns.hump_between_ticks__last_ask_step_position,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_position against calc-research_columns.hump_between_ticks__last_ask_step_position | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_received_ns against calc-research_columns.hump_between_ticks__last_ask_step_received_ns,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_received_ns against calc-research_columns.hump_between_ticks__last_ask_step_received_ns | relative to the trade,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_price_from against calc-research_columns.hump_between_ticks__last_ask_step_price_from,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_price_to against calc-research_columns.hump_between_ticks__last_ask_step_price_to,one reading only on these rows
+which is larger: calc-research_columns.hump_between_ticks__last_bid_step_price_to against calc-research_columns.hump_between_ticks__last_ask_step_price_to | relative to the trade,one reading only on these rows
+change since the tick before: rows.x13_curve_traded_front,one reading only on these rows
+change since the tick before: rows.x13_curve_traded_slope_to_far,one reading only on these rows
+change since the tick before: rows.x13_curve_traded_curvature,one reading only on these rows
+change since the tick before: calc-leg_peaks.leg_number,one reading only on these rows
+change since the tick before: calc-leg_peaks.leg_first_trade_position,one reading only on these rows
+change since the tick before: calc-leg_peaks.leg_start_price,one reading only on these rows
+change since the tick before: calc-leg_peaks.leg_furthest_price,one reading only on these rows
+change since the tick before: calc-leg_peaks.leg_steps,one reading only on these rows
+change since the tick before: calc-open_stories.buy_open_stories_past_zero,one reading only on these rows
+change since the tick before: calc-quote_runs.bid_run_moves,one reading only on these rows
+change since the tick before: calc-resting.ahead_of_a_fill_known,one reading only on these rows
+"rule CX01: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+"rule CX03: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+"rule CX11: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+which is larger: calc-book_totals.bid_added_at_best against calc-book_totals.ask_added_at_best,one reading only on these rows
+which is larger: calc-book_totals.bid_added_at_best against calc-book_totals.ask_added_at_best | relative to the trade,one reading only on these rows
+change since the tick before: rows.x13_curve_traded_next,one reading only on these rows
+change since the tick before: calc-book_totals.ask_moved,one reading only on these rows
+change since the tick before: calc-open_stories.sell_open_stories,one reading only on these rows
+calc-flow_peak.peak_side,one reading only on these rows
+calc-flow_peak.peak_highest_since_open,one reading only on these rows
+change since the tick before: calc-chain_peaks.chain_before_lines_known,one reading only on these rows
+change since the tick before: calc-open_stories.buy_open_stories,one reading only on these rows
+change since the tick before: calc-quote_runs.ask_run_moves,one reading only on these rows
+change since the tick before: dipole-peaks.dipole_peak_facts_known,one reading only on these rows
+"rule CX10: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
+calc-research_columns.bid_run__move,one reading only on these rows
+calc-research_columns.bid_run__direction,one reading only on these rows
+calc-research_columns.bid_run__given_back,one reading only on these rows
+calc-research_columns.bid_run__exhaustion_20s_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__dipole_60s_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__exhaustion_20s_at_end,one reading only on these rows
+calc-research_columns.bid_run__dipole_60s_at_end,one reading only on these rows
+calc-research_columns.bid_run__info_ratio_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__info_ratio_log_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__info_entropy_lean_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__info_flow_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__info_lean_change_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__info_ratio_made_by_division_at_first_step,one reading only on these rows
+calc-research_columns.bid_run__info_ratio_at_end,one reading only on these rows
+calc-research_columns.bid_run__info_ratio_log_at_end,one reading only on these rows
+calc-research_columns.bid_run__info_entropy_lean_at_end,one reading only on these rows
+calc-research_columns.bid_run__info_flow_at_end,one reading only on these rows
+calc-research_columns.bid_run__info_lean_change_at_end,one reading only on these rows
+calc-research_columns.bid_run__info_ratio_made_by_division_at_end,one reading only on these rows
+change since the tick before: calc-quote_runs.bid_run_start_position,one reading only on these rows
+change since the tick before: calc-quote_runs.bid_run_price_before,one reading only on these rows
+change since the tick before: calc-together.together_lines_known,one reading only on these rows
+"rule CX09: its condition holds at this tick (the platform's function, this tick and the tick before)",one reading only on these rows
