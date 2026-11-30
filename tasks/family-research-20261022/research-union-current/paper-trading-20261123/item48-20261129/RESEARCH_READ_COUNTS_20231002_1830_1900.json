@@ -1,0 +1,84 @@
+{
+ "what": "the research read of a stretch of the kept table of step lines; PROVISIONAL AND GROSS; counts only",
+ "table": {
+  "file": "research-steps-20231002.parquet",
+  "bytes": 69476238,
+  "sha256": "6909dfd24a90883144553d1e91eaf7b6c4ef8ec20d75d70f19d62d2c5e9e9440"
+ },
+ "from_ns": 1696199400000000000,
+ "to_ns": 1696201200000000000,
+ "step_lines": 248,
+ "set_apart": [
+  {
+   "line": 243,
+   "known_received_time_ns": 1696201070777695648,
+   "known_position": 9637,
+   "kind": "run of the best bid",
+   "direction": "down",
+   "move_start_position": 9637,
+   "step": 1,
+   "outcome": "set apart"
+  }
+ ],
+ "lines_in_the_cells": 247,
+ "by_cell": {
+  "run of the best ask, down": {
+   "went on": 19,
+   "ended there": 48
+  },
+  "run of the best ask, up": {
+   "went on": 26,
+   "ended there": 49
+  },
+  "run of the best bid, down": {
+   "went on": 14,
+   "ended there": 18
+  },
+  "run of the best bid, up": {
+   "went on": 15,
+   "ended there": 19
+  },
+  "trade leg, down": {
+   "went on": 9,
+   "ended there": 10
+  },
+  "trade leg, up": {
+   "went on": 9,
+   "ended there": 11
+  }
+ },
+ "columns_of_the_table": 1656,
+ "columns_by_disposition": {
+  "a number never below zero on any line of the stretch: it holds no sign": 978,
+  "an afterwards column: never in play at the tick": 350,
+  "laid as a side (true or false)": 21,
+  "laid as a sign": 52,
+  "laid as a word": 212,
+  "no value on any line of the stretch": 30,
+  "not a word, a side or a sign (its type is list<element: null>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<availability_note: string, available_second: int64, baseline: double, candidate_id: string, continuity_segment: int64, detection_lag_seconds: int64, direction_note: string, event_second: int64, magnitude: double, observations_behind_threshold: int64, polarity: int64, prominence: double, searched_span_seconds: int64, selection_rule: string, threshold: double, threshold_rule: string, window_truncated: bool>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<birth_recv_ns: int64, candidate_id: string, clock: string, continuity_segment: int64, detected: bool, failed_state_count: int64, failed_states: list<element: null>, family_id: string, lead_ns: int64, outcome: string, precursor_recv_ns: null, recognition_label: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>, recognized_recv_ns: int64, recognized_recv_ns_basis: string, session_phase: string, side: string, source_day: string, source_role: string, superseded_attempts: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<clock: string, label: string, lead_ns: int64, observed_ns: int64, reference_ns: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<group_index: int64, input_cursor: int64, instrument_id: int64, phase: string, schema: string, ts_recv_ns: int64>>)": 1,
+  "not a word, a side or a sign (its type is list<element: struct<inflection_recv_ns: int64, orientation: string, persisted: bool, price_coupling_raw: int64, runway_id: string, sign_reversal_count: int64, sign_reversals: list<element: struct<from_direction: string, recv_ns: int64, stage_index: int64, to_direction: string>>, stage_count: int64, stages: list<element: struct<ask_depth: int64, ask_level_count: int64, ask_order_count: int64, bid_depth: int64, bid_level_count: int64, bid_order_count: int64, clock: string, direction: string, magnitude: int64, normalized_imbalance: double, orientation: string, price_raw: int64, recv_ns: int64, runway_id: string, signed_flow: int64, stage_bin: string, stage_bin_first_index: int64, stage_bin_last_index: int64, stage_bin_rule: string, stage_index: int64>>>>)": 1,
+  "not a word, a side or a sign (its type is list<element: timestamp[ns]>)": 7
+ },
+ "rows_of_the_laid_file": 3628,
+ "files": {
+  "lines": {
+   "file": "RESEARCH_READ_LINES_20231002_1830_1900.csv.gz",
+   "bytes": 50870,
+   "sha256": "1c197d5e8b245c7d2e8a27c60e3d5f9a1e6ad334ec320490173be9dad768ff17"
+  },
+  "laid": {
+   "file": "RESEARCH_READ_LAID_20231002_1830_1900.csv.gz",
+   "bytes": 46399,
+   "sha256": "583596edabb238e3c8ac2c48b3cfefa091b1693a934477ee1b9e82e9427e20b4"
+  },
+  "dispositions": {
+   "file": "RESEARCH_READ_DISPOSITIONS_20231002_1830_1900.csv",
+   "bytes": 206275,
+   "sha256": "5243bee85074ffd8a530d8735fb5e6a7a7da4a8b48482656a79888c2556583d8"
+  }
+ }
+}

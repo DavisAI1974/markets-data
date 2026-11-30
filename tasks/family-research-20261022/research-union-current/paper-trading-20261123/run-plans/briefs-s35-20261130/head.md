@@ -1,0 +1,18 @@
+# Common head of every brief of the thirty-fifth session (2026-11-30, session_017eY1WSpyJf6gvSjePFgPsM)
+
+READ FIRST, WHOLE: /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/BRIEF_STANDING_20261124.md (its last section is this session's and holds over the earlier ones).
+YOUR LIMITS: /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/run-NNNN.json (NNNN is your run number, four digits). Each is a figure you report against: finish the job, and say which figure you passed, by how much and on what.
+
+WHERE THINGS ARE: Markets (code) /home/user/Markets at 2f6a1f0; the platform /home/user/paper-trading-platform at 3714776; markets-data (records) /home/user/markets-data; all three on branch ccr-0fa81926-0jqgdu. The stored rows of trade day 2023-10-02: /home/user/planes.git, branch root-rows-20231002 (360fdaa). The kept files of the 30 minute test (run 9c738b138d67400ab24718466c34041f), read in place and never changed: /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/trials-20261129/30-minute-test-from-the-sheet-9c738b138d67400ab24718466c34041f/ .
+
+WHAT THE BUILD IS FOR (Greg, 2026-11-29 and 2026-11-30; every agent works to this): MANY OPTIONS THE DECIDERS PICK FROM AT THE TICK, NONE DROPPED, EVERY DECISION RECORDED. This holds for everything a decider answers (openings, takes and skips, the hold, the close). An option that is not picked is recorded with its disposition. Whatever you build, read or review: a set of options stays a set. The 32 rules are the starting strategies; the rest are built by research on what the trade day's sheet already holds, so look at what is stored (the sheet, the run's kept journal, the rule files) before anything new is written.
+
+HELD THIS SESSION, every agent:
+- THE WORK STAYS ON THE SAME 30 MINUTES: trade day 2023-10-02, 18:30:00 to 19:00:00 Eastern (received nanoseconds 1696199400000000000 to 1696201200000000000). The rest of that trade day and the other three trade days are HELD BACK UNSEEN: the only stored rows, table lines and counts you open are the half hour's. The receipt /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/item48-20261129/RESEARCH-STEPS-20231002.json.gz covers the whole trade day: it is read for COLUMN NAMES ONLY.
+- REFINE, DO NOT TUNE: a rule rests on its mechanism and its registered claims; a figure that merely scores well on this half hour is no ground.
+- HOW MANY STEPS ARE LEFT IN A MOVE IS THE UNKNOWN: laid against a call afterwards only, never handed to a decider.
+- Agents read and build; the main session alone runs anything through the engine, the tape or the stretch, and only on Greg's go. No paper run, Frankie, Granite, pod, swarm or token test. AWS is off limits. The trunk is left alone.
+- The deleted figure (the crypto flow cut-off, ticket 49) is written as "[figure deleted]" wherever a report must point at a place that held it. A ticket's own number is written as usual.
+- Only what is new or changed is tested. A builder stays on its ticket or group until it is done; it pushes a point only when that point's checks are clean, and hands back the diff of a point whose check still fails.
+- The main session alone writes into /home/user/markets-data, /home/user/paper-trading-platform and the real graph.
+- A hand-back is 500 words at most (a scout's pointers: 900). Count your tool calls by name, every one, and report the true count. Every commit id in a report is copied from git's own output.

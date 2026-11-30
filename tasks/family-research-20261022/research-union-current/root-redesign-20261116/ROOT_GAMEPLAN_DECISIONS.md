@@ -10397,3 +10397,71 @@ figure. To bring back when the work reaches what moves the market and price-curv
   in full, checks them against the folder in git, and says back to him in its first message, in plain words, what
   the build is for: many options the agents pick from at the tick, nothing dropped, every decision recorded, the
   sheet's research used to build the rest beyond the 32 starting strategies.
+
+## Thirty-fifth session (2026-11-30, in a code session): the research read of the half hour, groups of agents side by side, ticket 50 as a set of options
+
+- HIS WORDS AT THE START (Greg, session_017eY1WSpyJf6gvSjePFgPsM): the drop-in kept as `DROP_IN_THIRTY_FIFTH_SESSION_20261129.md`, pasted as it
+  stands but for the markets-data tip it names (`532abd56` or later), with: "I AM DROPPING IN THE AGENT BUILD PLAN ZIP AGAIN ... to
+  refresh your memory about what our intent is"; "#run mattpocock-skills to stay focused and finish quickly"; "Only test what
+  has changed or added and keep agents on the ticket until it's completed. I'll attach the zip next". THE ONE JOB, his
+  order: (1) the research read (go given; made first; told before it starts); (2) beside it tickets 05 and 11, reader
+  one's two builder points, the platform tip's failing check, the main session's own run of the two new check files;
+  (3) ticket 50's plan written again from the read as a set of options, none dropped, one reviewer read, put to him;
+  (4) the manifest entries, the sheet; ticket 47 last. STILL HIS, named by him: ticket 50's plan and its go; whether
+  ticket 09 stays marked; "the depth" in ticket 39; the done-lines of 40, 41 and 05; "with or against"; ticket 20's
+  "passing"; the 20 trade columns; ticket 22's figure; the go for ticket 48's other three trade days (not now).
+- HIS WORDS WITH THE ZIP (Greg, 2026-11-30): "I think these are the right files. The agent arch plan should be saved on git
+  somewhere. If these aren't right look there. And don't focus on the actual build steps, but read the intent and
+  advantages". CHECKED: the zip `frankie_handoff_20261123_2.zip` has sha256
+  `3da59107ddad6b71b4ff7f58212fa46dd1e447d1c2a02f37af192f6317f539bd` (the one recorded in the twenty-fifth session), 8 files,
+  EACH THE SAME BYTES as the folder `frankie_handoff_20261123_2/` in git. The loose file he sent beside it,
+  `CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.md` (13,438 bytes, sha256 `ae145ab6...90bb`), is an EARLIER DRAFT of the same
+  plan: it lacks four passages the zip's copy has ("ALSO NOW: stage 1 ..."; "4a-bis. One register, not two"; the two
+  lines that the grounding check is the verifier's check register; "Tasty's for now" and the stream test of 7e) and
+  files stage 1 for later. The zip's copy is the complete one and is in git in three places (the folder; Markets
+  `research/kalshi/frankie_boss/`; the same bytes). The earlier draft is not added to git: everything in it is in the
+  later one. THE SESSION HAS NO MEMORY FOLDER of its own: the folder in git stays where the eight are kept.
+- SAID BACK TO HIM, WHAT THE BUILD IS FOR (read for intent, not for build steps): many options live side by side and the
+  agents pick from them at the tick; nothing is dropped (a rule not picked, a trial reverted, a claim refuted or
+  superseded stays, with its disposition, and can be looked at again); every decision is recorded with what it
+  rested on (order -> rule version -> the claims it rests on -> the events on the tape); a claim's proposer is never
+  its only checker; the research on the sheets is what the rest of the strategies are built from, beyond the 32
+  starting ones; the cheap models carry the bulk so the token cost stays inside what he can run.
+- SET UP AS THE DROP-IN ASKS: the session's branches (`ccr-0fa81926-0jqgdu` in Markets, markets-data and the platform) put
+  on top of `ccr-df71820c-op1hut` (Markets `a783cb2`, markets-data `532abd56`, the platform `3714776`) and pushed; only that
+  one branch of each fetched; nothing fetched into markets-data with a filter; in the platform
+  `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` fetched by name (the session's branch had been cut from
+  `main`, `c79b7ea`; `main` is unchanged); in markets-data `codex/ng-blind-20261123` and `research-steps-20231002` (`c373dcb`)
+  fetched by name. THE POCOCK SKILLS in the list, under `mattpocock-skills:`: `diagnosing-bugs`, `tdd`, `prototype`,
+  `research`, `domain-modeling`, `codebase-design`, `code-review`, `resolving-merge-conflicts`, `wizard`, `grilling`,
+  `writing-for-agents` (the same eleven, nine sessions running; `writing-for-agents` was loaded for the briefs).
+  paper-trading-platform HAS PUSH ACCESS (the session's branch was pushed to it).
+- THE MAIN SESSION'S OWN RUN OF THE TWO NEW CHECK FILES ON THE TIPS, once: the platform `3714776`,
+  `paper_platform/test_decider_call_exit.py`: 17 passed, 1 FAILED
+  (`test_a_close_answer_crosses_for_the_contracts_held_at_that_messages_time_and_book`, line 154: no fill row after the close
+  order), as builder 442 said; Markets `a783cb2`, `tests/agent_program/test_lay_against.py`: 6 passed.
+- THE RESEARCH READ IS MADE (his go of 2026-11-29; told to him before it started what it would write): from the kept table
+  only (`c373dcb`, the same sha256), the filter on the file as it was opened, stored files only, nothing through the
+  engine or the tape, nothing held back opened. Program: Markets `2f6a1f0` (`tools/decider/research_read.py`, 5 checks on
+  the real table; PROPOSED, NOT YET READ BY A REVIEWER; THE MAIN SESSION'S FAULT, said as it is: its check file was written with
+  the program, not seen failing first). Kept in `paper-trading-20261123/item48-20261129/` (`RESEARCH_READ_20231002_1830_1900.md`
+  and five files). WHAT IT IS: 248 step lines, one set apart (line 243, 18:57:50.777, its move ends in the held-back),
+  247 in six cells; every one of the table's 1,656 columns with a disposition; 285 laid (212 words, 52 signs, 21
+  sides), each reading with the lines where the move went on and where it ended named. WHAT IT SHOWS, as counts: in
+  every cell more lines ended at the step than went on; a step against alone does not say the move goes on (best bid
+  down 14 went on, 18 ended; best ask up 26, 49); THE 60-SECOND DIPOLE'S SIDE OF ZERO DOES NOT SORT THE STEP AGAINST ON THIS HALF HOUR
+  (best bid down, dipole below zero: 7 went on, 6 ended; above zero: 7, 10); the 20-second line lays differently on
+  the bid's runs than on the ask's; 989 of the 3,628 laid rows are one-sided and 807 of those rest on a single line,
+  so a one-sided row is no ground: a column enters an option only with its mechanism named and its claim registered.
+- THE GROUPS OF AGENTS OF THE SESSION, limits in `paper-trading-20261123/run-plans/` and briefs as sent in
+  `run-plans/briefs-s35-20261130/`, in git before any starts, told to him; no general agent; each figure reported against,
+  not a stop (tool calls, tokens, minutes). SIDE BY SIDE FROM THE FIRST TURN THE FOUR TYPES LOAD: TICKETS 05 AND 11: builder 450
+  (the checks after the trial for the second decider's registered falsifiers, scratch copy; 120, 1,200,000, 240).
+  TICKET 45: builder 451 (reader one's two builder points; 60, 600,000, 120). TICKET 50: builder 452 (the failing check
+  of the platform's tip, root cause first, then the one pass on reviewer 455's points; 80, 800,000, 150); scout 453,
+  A READING SCOUT, the first of at most four (what each laid column is in its own code's words; 45, 450,000, 40); scout
+  461, A READING SCOUT, the second (what each option that exists today reads; 40, 400,000, 35); reviewer 455 (the one
+  read of what is built and not yet read: builder 442's seams and the read's program; 40, 500,000, 60). AFTER THEM:
+  reviewer 454 (the one read of builder 450's diff; 30, 400,000, 45); reviewer 456 (the one read of the plan written
+  again as options; 30, 400,000, 45); auditors 457 (450, 454; 20, 300,000, 30), 458 (451; 16, 200,000, 20), 459 (452,
+  453, 461, 455; 24, 350,000, 35), 460 (456; 16, 200,000, 20). The token limits of the twelve plans add to 5,800,000.
