@@ -1,0 +1,878 @@
+{
+ "what": "research on the daily files themselves: many columns together at every tick; PROVISIONAL AND GROSS; counts only",
+ "trade_day": "20231003",
+ "ticks": 878671,
+ "first_ticks": null,
+ "depth_bound": 6,
+ "depth_bound_is": "a bound on the work, not a finding",
+ "slides": 20,
+ "slide_0_is": "the real results; slide k moves the units' results k*units/(slides+1) units along in time order",
+ "daily_files": [
+  "rows-20231003-part000.parquet",
+  "rows-20231003-part001.parquet",
+  "rows-20231003-part002.parquet",
+  "rows-20231003-part003.parquet"
+ ],
+ "tables_lined_up": [
+  "rows",
+  "calc-book_totals",
+  "calc-chain_peaks",
+  "calc-flow_peak",
+  "calc-leg_peaks",
+  "calc-move_steps",
+  "calc-open_stories",
+  "calc-outside_changes",
+  "calc-peak_links",
+  "calc-peak_story",
+  "calc-quote_peaks",
+  "calc-quote_runs",
+  "calc-refills",
+  "calc-research_columns",
+  "calc-resting",
+  "calc-sweeps",
+  "calc-together",
+  "calc-turn_peaks",
+  "dipole-peaks"
+ ],
+ "files_not_lined_up": [
+  {
+   "table": "book-pictures",
+   "part_rows": [
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    4194304,
+    721625
+   ],
+   "why": "its row counts [4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 4194304, 721625] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-chain_peaks-before",
+   "part_rows": [
+    63438
+   ],
+   "why": "its row counts [63438] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-chain_peaks-facts",
+   "part_rows": [
+    10576
+   ],
+   "why": "its row counts [10576] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-chain_peaks-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-leg_peaks-facts",
+   "part_rows": [
+    17478
+   ],
+   "why": "its row counts [17478] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-leg_peaks-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-move_steps-facts",
+   "part_rows": [
+    84596
+   ],
+   "why": "its row counts [84596] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-outside_changes-facts",
+   "part_rows": [
+    76713
+   ],
+   "why": "its row counts [76713] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_links-facts",
+   "part_rows": [
+    21153
+   ],
+   "why": "its row counts [21153] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_links-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_story-facts",
+   "part_rows": [
+    68185
+   ],
+   "why": "its row counts [68185] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-peak_story-open-at-the-end",
+   "part_rows": [
+    1
+   ],
+   "why": "its row counts [1] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-quote_peaks-facts",
+   "part_rows": [
+    67118
+   ],
+   "why": "its row counts [67118] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-quote_runs-facts",
+   "part_rows": [
+    67118
+   ],
+   "why": "its row counts [67118] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-quote_runs-open-at-the-end",
+   "part_rows": [
+    2
+   ],
+   "why": "its row counts [2] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-refills-facts",
+   "part_rows": [
+    1727
+   ],
+   "why": "its row counts [1727] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-resting-ahead",
+   "part_rows": [
+    3312
+   ],
+   "why": "its row counts [3312] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-resting-facts",
+   "part_rows": [
+    123234
+   ],
+   "why": "its row counts [123234] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-sweeps-facts",
+   "part_rows": [
+    41789
+   ],
+   "why": "its row counts [41789] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-sweeps-open-at-the-end",
+   "part_rows": [
+    0
+   ],
+   "why": "its row counts [0] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-together-facts",
+   "part_rows": [
+    37470
+   ],
+   "why": "its row counts [37470] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-together-open-at-the-end",
+   "part_rows": [
+    0
+   ],
+   "why": "its row counts [0] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-turn_peaks-facts",
+   "part_rows": [
+    93044
+   ],
+   "why": "its row counts [93044] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "calc-turn_peaks-open-at-the-end",
+   "part_rows": [
+    0
+   ],
+   "why": "its row counts [0] are not the daily files' [262144, 262144, 262144, 93065]"
+  },
+  {
+   "table": "afterwards/combine/research-combine-marks-20231003.parquet",
+   "part_rows": [
+    5018
+   ],
+   "why": "one file of 5018 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "afterwards/combine/research-combine-pieces-20231003.parquet",
+   "part_rows": [
+    1895
+   ],
+   "why": "one file of 1895 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "afterwards/exhaustion-shapes/research-exhaustion-arcs-20231003.parquet",
+   "part_rows": [
+    1895
+   ],
+   "why": "one file of 1895 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "afterwards/research-steps/research-steps-20231003.parquet",
+   "part_rows": [
+    48145
+   ],
+   "why": "one file of 48145 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-humps-20231003.parquet",
+   "part_rows": [
+    4579
+   ],
+   "why": "one file of 4579 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-lean-60s-20231003.parquet",
+   "part_rows": [
+    78446
+   ],
+   "why": "one file of 78446 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-line-20s-20231003.parquet",
+   "part_rows": [
+    78454
+   ],
+   "why": "one file of 78454 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-program-trades-20231003.parquet",
+   "part_rows": [
+    1895
+   ],
+   "why": "one file of 1895 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-tape-trades-20231003.parquet",
+   "part_rows": [
+    41410
+   ],
+   "why": "one file of 41410 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "crypto-ng-tick/crypto-ng-tick-turns-20231003.parquet",
+   "part_rows": [
+    4446
+   ],
+   "why": "one file of 4446 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "desktop/peak-lives-20231003.parquet",
+   "part_rows": [
+    23261
+   ],
+   "why": "one file of 23261 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "dipole-peaks-facts-20231003.parquet",
+   "part_rows": [
+    12243
+   ],
+   "why": "one file of 12243 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "info-measure/info-measure-20231003.parquet",
+   "part_rows": [
+    78454
+   ],
+   "why": "one file of 78454 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "leg-renders/leg-renders-index-20231003.parquet",
+   "part_rows": [
+    6907
+   ],
+   "why": "one file of 6907 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "renders/dipoles-pinned-20231003.parquet",
+   "part_rows": [
+    833
+   ],
+   "why": "one file of 833 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "research-threads/research-humps-20231003.parquet",
+   "part_rows": [
+    4579
+   ],
+   "why": "one file of 4579 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "research-threads/research-moves-20231003.parquet",
+   "part_rows": [
+    36454
+   ],
+   "why": "one file of 36454 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "research-trace/research-trace-first-steps-20231003.parquet",
+   "part_rows": [
+    144
+   ],
+   "why": "one file of 144 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "trade-renders/trade-renders-index-20231003.parquet",
+   "part_rows": [
+    1895
+   ],
+   "why": "one file of 1895 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  },
+  {
+   "table": "vendor-restatements-20231003.parquet",
+   "part_rows": [
+    1474
+   ],
+   "why": "one file of 1474 rows: not part for part with the daily files ([262144, 262144, 262144, 93065])"
+  }
+ ],
+ "columns_of_the_daily_files_and_tables": 840,
+ "readings": 1636,
+ "readings_laid": 1005,
+ "set_aside_readings": [
+  "rows.x01_nymex_known_from_ns",
+  "rows.x01_nymex_report_date",
+  "rows.x01_nymex_funds_long",
+  "rows.x01_nymex_funds_short",
+  "rows.x01_nymex_funds_net",
+  "rows.x03_nymex_net_change_on_week",
+  "rows.x08_ice_known_from_ns",
+  "rows.x08_ice_report_date",
+  "rows.x08_ice_funds_long",
+  "rows.x08_ice_funds_short",
+  "rows.x08_ice_funds_net",
+  "rows.x05_x07_grid_known_from_ns",
+  "rows.x05_x07_grid_hour_utc",
+  "rows.x05_us48_wind_mwh",
+  "rows.x07_us48_gas_mwh",
+  "rows.x07_gas_burn_estimate_bcfd",
+  "rows.x10_weighted_known_from_ns",
+  "rows.x10_gw_temp_f",
+  "rows.x10_gw_heating_degrees_f",
+  "rows.x10_gw_cooling_degrees_f",
+  "rows.x10_gw_wind_knots",
+  "rows.x10_gw_precip_in",
+  "rows.x10_cities_present",
+  "rows.x10_weight_covered",
+  "rows.x10_cities_missing",
+  "rows.x10_oldest_temperature_reading",
+  "rows.x11_storage_known_from_ns",
+  "rows.x11_storage_week_ending",
+  "rows.x11_storage_level_first_print_bcf",
+  "rows.x11_storage_change_bcf",
+  "rows.x12_estimate_known_from_ns",
+  "rows.x12_estimate_week_ending",
+  "rows.x12_street_estimate_bcf",
+  "rows.x12_actual_change_bcf",
+  "rows.x12_surprise_bcf",
+  "rows.x12_estimate_missing_reason",
+  "rows.x13_curve_settled_known_from_ns",
+  "rows.x13_curve_settled_front_symbol",
+  "rows.x13_curve_settled_next_symbol",
+  "rows.x13_curve_settled_front",
+  "rows.x13_curve_settled_next",
+  "rows.x13_curve_settled_far",
+  "rows.x13_curve_settled_far_rank",
+  "rows.x13_curve_settled_slope_to_next",
+  "rows.x13_curve_settled_slope_to_far",
+  "rows.x13_curve_settled_curvature",
+  "rows.x13_curve_settled_front_minus_next",
+  "rows.x13_curve_settled_regime",
+  "rows.x13_curve_settled_months_priced",
+  "rows.x13_curve_traded_known_from_ns",
+  "rows.x13_curve_traded_front_symbol",
+  "rows.x13_curve_traded_next_symbol",
+  "rows.x13_curve_traded_front",
+  "rows.x13_curve_traded_next",
+  "rows.x13_curve_traded_far",
+  "rows.x13_curve_traded_far_rank",
+  "rows.x13_curve_traded_slope_to_next",
+  "rows.x13_curve_traded_slope_to_far",
+  "rows.x13_curve_traded_curvature",
+  "rows.x13_curve_traded_front_minus_next",
+  "rows.x13_curve_traded_regime",
+  "rows.x13_curve_traded_months_priced",
+  "rows.x10_temp_nyc_known_from_ns",
+  "rows.x10_temp_f_nyc",
+  "rows.x10_wind_knots_nyc",
+  "rows.x10_precip_in_nyc",
+  "rows.x10_temp_bos_known_from_ns",
+  "rows.x10_temp_f_bos",
+  "rows.x10_wind_knots_bos",
+  "rows.x10_precip_in_bos",
+  "rows.x10_temp_phl_known_from_ns",
+  "rows.x10_temp_f_phl",
+  "rows.x10_wind_knots_phl",
+  "rows.x10_precip_in_phl",
+  "rows.x10_temp_dca_known_from_ns",
+  "rows.x10_temp_f_dca",
+  "rows.x10_wind_knots_dca",
+  "rows.x10_precip_in_dca",
+  "rows.x10_temp_ord_known_from_ns",
+  "rows.x10_temp_f_ord",
+  "rows.x10_wind_knots_ord",
+  "rows.x10_precip_in_ord",
+  "rows.x10_temp_dtw_known_from_ns",
+  "rows.x10_temp_f_dtw",
+  "rows.x10_wind_knots_dtw",
+  "rows.x10_precip_in_dtw",
+  "rows.x10_temp_msp_known_from_ns",
+  "rows.x10_temp_f_msp",
+  "rows.x10_wind_knots_msp",
+  "rows.x10_precip_in_msp",
+  "rows.x10_temp_stl_known_from_ns",
+  "rows.x10_temp_f_stl",
+  "rows.x10_wind_knots_stl",
+  "rows.x10_precip_in_stl",
+  "rows.x10_temp_iah_known_from_ns",
+  "rows.x10_temp_f_iah",
+  "rows.x10_wind_knots_iah",
+  "rows.x10_precip_in_iah",
+  "rows.x10_temp_dfw_known_from_ns",
+  "rows.x10_temp_f_dfw",
+  "rows.x10_wind_knots_dfw",
+  "rows.x10_precip_in_dfw",
+  "rows.x10_temp_atl_known_from_ns",
+  "rows.x10_temp_f_atl",
+  "rows.x10_wind_knots_atl",
+  "rows.x10_precip_in_atl",
+  "rows.x10_temp_den_known_from_ns",
+  "rows.x10_temp_f_den",
+  "rows.x10_wind_knots_den",
+  "rows.x10_precip_in_den",
+  "rows.x10_temp_phx_known_from_ns",
+  "rows.x10_temp_f_phx",
+  "rows.x10_wind_knots_phx",
+  "rows.x10_precip_in_phx",
+  "rows.x10_temp_lax_known_from_ns",
+  "rows.x10_temp_f_lax",
+  "rows.x10_wind_knots_lax",
+  "rows.x10_precip_in_lax",
+  "rows.x10_temp_sfo_known_from_ns",
+  "rows.x10_temp_f_sfo",
+  "rows.x10_wind_knots_sfo",
+  "rows.x10_precip_in_sfo",
+  "rows.x10_temp_sea_known_from_ns",
+  "rows.x10_temp_f_sea",
+  "rows.x10_wind_knots_sea",
+  "rows.x10_precip_in_sea",
+  "rows.x10_temp_aus_known_from_ns",
+  "rows.x10_temp_f_aus",
+  "rows.x10_wind_knots_aus",
+  "rows.x10_precip_in_aus",
+  "rows.x10_temp_sat_known_from_ns",
+  "rows.x10_temp_f_sat",
+  "rows.x10_wind_knots_sat",
+  "rows.x10_precip_in_sat",
+  "rows.x02_gfs_known_from_ns",
+  "rows.x02_gfs_run_utc",
+  "rows.x02_gfs_hour_1_utc",
+  "rows.x02_gfs_hour_1_gw_temp_f",
+  "rows.x02_gfs_hour_2_utc",
+  "rows.x02_gfs_hour_2_gw_temp_f",
+  "rows.x02_gfs_hour_3_utc",
+  "rows.x02_gfs_hour_3_gw_temp_f",
+  "rows.x02_gfs_hour_4_utc",
+  "rows.x02_gfs_hour_4_gw_temp_f",
+  "rows.x02_gfs_hour_5_utc",
+  "rows.x02_gfs_hour_5_gw_temp_f",
+  "rows.x02_gfs_hour_6_utc",
+  "rows.x02_gfs_hour_6_gw_temp_f",
+  "rows.x02_gfs_hour_7_utc",
+  "rows.x02_gfs_hour_7_gw_temp_f",
+  "rows.x02_gfs_hour_8_utc",
+  "rows.x02_gfs_hour_8_gw_temp_f",
+  "rows.x02_gfs_hour_9_utc",
+  "rows.x02_gfs_hour_9_gw_temp_f",
+  "rows.x02_gfs_hour_10_utc",
+  "rows.x02_gfs_hour_10_gw_temp_f",
+  "rows.x02_gfs_hour_11_utc",
+  "rows.x02_gfs_hour_11_gw_temp_f",
+  "rows.x02_gfs_hour_12_utc",
+  "rows.x02_gfs_hour_12_gw_temp_f",
+  "rows.x02_gfs_hour_13_utc",
+  "rows.x02_gfs_hour_13_gw_temp_f",
+  "rows.x02_gfs_hour_14_utc",
+  "rows.x02_gfs_hour_14_gw_temp_f",
+  "rows.x02_gfs_hour_15_utc",
+  "rows.x02_gfs_hour_15_gw_temp_f",
+  "rows.x02_gfs_hour_16_utc",
+  "rows.x02_gfs_hour_16_gw_temp_f",
+  "rows.x02_gfs_hour_17_utc",
+  "rows.x02_gfs_hour_17_gw_temp_f",
+  "rows.x02_gfs_hour_18_utc",
+  "rows.x02_gfs_hour_18_gw_temp_f",
+  "rows.x02_gfs_hour_19_utc",
+  "rows.x02_gfs_hour_19_gw_temp_f",
+  "rows.x02_gfs_hour_20_utc",
+  "rows.x02_gfs_hour_20_gw_temp_f",
+  "rows.x02_gfs_hour_21_utc",
+  "rows.x02_gfs_hour_21_gw_temp_f",
+  "rows.x02_nam_known_from_ns",
+  "rows.x02_nam_run_utc",
+  "rows.x02_nam_hour_1_utc",
+  "rows.x02_nam_hour_1_gw_temp_f",
+  "rows.x02_nam_hour_2_utc",
+  "rows.x02_nam_hour_2_gw_temp_f",
+  "rows.x02_nam_hour_3_utc",
+  "rows.x02_nam_hour_3_gw_temp_f",
+  "rows.x02_nam_hour_4_utc",
+  "rows.x02_nam_hour_4_gw_temp_f",
+  "rows.x02_nam_hour_5_utc",
+  "rows.x02_nam_hour_5_gw_temp_f",
+  "rows.x02_nam_hour_6_utc",
+  "rows.x02_nam_hour_6_gw_temp_f",
+  "rows.x02_nam_hour_7_utc",
+  "rows.x02_nam_hour_7_gw_temp_f",
+  "rows.x02_nam_hour_8_utc",
+  "rows.x02_nam_hour_8_gw_temp_f",
+  "rows.x02_nam_hour_9_utc",
+  "rows.x02_nam_hour_9_gw_temp_f",
+  "rows.x02_nam_hour_10_utc",
+  "rows.x02_nam_hour_10_gw_temp_f",
+  "rows.x02_nam_hour_11_utc",
+  "rows.x02_nam_hour_11_gw_temp_f",
+  "rows.x02_nam_hour_12_utc",
+  "rows.x02_nam_hour_12_gw_temp_f",
+  "rows.x02_nam_hour_13_utc",
+  "rows.x02_nam_hour_13_gw_temp_f",
+  "rows.x02_nam_hour_14_utc",
+  "rows.x02_nam_hour_14_gw_temp_f",
+  "rows.x02_nam_hour_15_utc",
+  "rows.x02_nam_hour_15_gw_temp_f",
+  "rows.x02_nam_hour_16_utc",
+  "rows.x02_nam_hour_16_gw_temp_f",
+  "rows.x02_nam_hour_17_utc",
+  "rows.x02_nam_hour_17_gw_temp_f",
+  "rows.x02_nam_hour_18_utc",
+  "rows.x02_nam_hour_18_gw_temp_f",
+  "rows.x02_nam_hour_19_utc",
+  "rows.x02_nam_hour_19_gw_temp_f",
+  "rows.x02_nam_hour_20_utc",
+  "rows.x02_nam_hour_20_gw_temp_f",
+  "rows.x02_nam_hour_21_utc",
+  "rows.x02_nam_hour_21_gw_temp_f",
+  "rows.x02_mex_known_from_ns",
+  "rows.x02_mex_run_utc",
+  "rows.x02_mex_hour_1_utc",
+  "rows.x02_mex_hour_1_gw_temp_f",
+  "rows.x02_mex_hour_2_utc",
+  "rows.x02_mex_hour_2_gw_temp_f",
+  "rows.x02_mex_hour_3_utc",
+  "rows.x02_mex_hour_3_gw_temp_f",
+  "rows.x02_mex_hour_4_utc",
+  "rows.x02_mex_hour_4_gw_temp_f",
+  "rows.x02_mex_hour_5_utc",
+  "rows.x02_mex_hour_5_gw_temp_f",
+  "rows.x02_mex_hour_6_utc",
+  "rows.x02_mex_hour_6_gw_temp_f",
+  "rows.x02_mex_hour_7_utc",
+  "rows.x02_mex_hour_7_gw_temp_f",
+  "rows.x02_mex_hour_8_utc",
+  "rows.x02_mex_hour_8_gw_temp_f",
+  "rows.x02_mex_hour_9_utc",
+  "rows.x02_mex_hour_9_gw_temp_f",
+  "rows.x02_mex_hour_10_utc",
+  "rows.x02_mex_hour_10_gw_temp_f",
+  "rows.x02_mex_hour_11_utc",
+  "rows.x02_mex_hour_11_gw_temp_f",
+  "rows.x02_mex_hour_12_utc",
+  "rows.x02_mex_hour_12_gw_temp_f",
+  "rows.x02_mex_hour_13_utc",
+  "rows.x02_mex_hour_13_gw_temp_f",
+  "rows.x02_mex_hour_14_utc",
+  "rows.x02_mex_hour_14_gw_temp_f",
+  "rows.x02_mex_hour_15_utc",
+  "rows.x02_mex_hour_15_gw_temp_f",
+  "rows.x09_known_from_ns",
+  "rows.x09_run_utc",
+  "rows.x09_hour_1_utc",
+  "rows.x09_hour_1_gfs_minus_nam_f",
+  "rows.x09_hour_1_cities",
+  "rows.x09_hour_2_utc",
+  "rows.x09_hour_2_gfs_minus_nam_f",
+  "rows.x09_hour_2_cities",
+  "rows.x09_hour_3_utc",
+  "rows.x09_hour_3_gfs_minus_nam_f",
+  "rows.x09_hour_3_cities",
+  "rows.x09_hour_4_utc",
+  "rows.x09_hour_4_gfs_minus_nam_f",
+  "rows.x09_hour_4_cities",
+  "rows.x09_hour_5_utc",
+  "rows.x09_hour_5_gfs_minus_nam_f",
+  "rows.x09_hour_5_cities",
+  "rows.x09_hour_6_utc",
+  "rows.x09_hour_6_gfs_minus_nam_f",
+  "rows.x09_hour_6_cities",
+  "rows.x09_hour_7_utc",
+  "rows.x09_hour_7_gfs_minus_nam_f",
+  "rows.x09_hour_7_cities",
+  "rows.x09_hour_8_utc",
+  "rows.x09_hour_8_gfs_minus_nam_f",
+  "rows.x09_hour_8_cities",
+  "rows.x09_hour_9_utc",
+  "rows.x09_hour_9_gfs_minus_nam_f",
+  "rows.x09_hour_9_cities",
+  "rows.x09_hour_10_utc",
+  "rows.x09_hour_10_gfs_minus_nam_f",
+  "rows.x09_hour_10_cities",
+  "rows.x09_hour_11_utc",
+  "rows.x09_hour_11_gfs_minus_nam_f",
+  "rows.x09_hour_11_cities",
+  "rows.x09_hour_12_utc",
+  "rows.x09_hour_12_gfs_minus_nam_f",
+  "rows.x09_hour_12_cities",
+  "rows.x09_hour_13_utc",
+  "rows.x09_hour_13_gfs_minus_nam_f",
+  "rows.x09_hour_13_cities",
+  "rows.x09_hour_14_utc",
+  "rows.x09_hour_14_gfs_minus_nam_f",
+  "rows.x09_hour_14_cities",
+  "rows.x09_hour_15_utc",
+  "rows.x09_hour_15_gfs_minus_nam_f",
+  "rows.x09_hour_15_cities",
+  "rows.x09_hour_16_utc",
+  "rows.x09_hour_16_gfs_minus_nam_f",
+  "rows.x09_hour_16_cities",
+  "rows.x09_hour_17_utc",
+  "rows.x09_hour_17_gfs_minus_nam_f",
+  "rows.x09_hour_17_cities",
+  "rows.x09_hour_18_utc",
+  "rows.x09_hour_18_gfs_minus_nam_f",
+  "rows.x09_hour_18_cities",
+  "rows.x09_hour_19_utc",
+  "rows.x09_hour_19_gfs_minus_nam_f",
+  "rows.x09_hour_19_cities",
+  "rows.x09_hour_20_utc",
+  "rows.x09_hour_20_gfs_minus_nam_f",
+  "rows.x09_hour_20_cities",
+  "rows.x09_hour_21_utc",
+  "rows.x09_hour_21_gfs_minus_nam_f",
+  "rows.x09_hour_21_cities",
+  "rows.x06_known_from_ns",
+  "rows.x06_sessions_since_front_expiry",
+  "rows.x06_last_expired_symbol",
+  "rows.x06_last_expiry_date"
+ ],
+ "set_aside_why": "an outside column (rows.x01_ to rows.x13_) whose value stands unchanged over long stretches names the time, not the tape: it is set aside from the ordering and the taking as it stands, and laid only as its change since the tick before",
+ "named_groups": {
+  "best_bid run": {
+   "no run in progress at the tick": 14,
+   "no result inside the table": 72
+  },
+  "best_bid whole": {
+   "no result inside the table": 72
+  },
+  "best_ask run": {
+   "no run in progress at the tick": 11,
+   "no result inside the table": 3
+  },
+  "best_ask whole": {
+   "no result inside the table": 3
+  }
+ },
+ "research_together_note": "which columns are taken together was found from this trade day's own results; the values in the calc-research_together files are known at the tick; whether the finding holds is read on another trade day (--lay-groups), not on this one",
+ "cells": [
+  {
+   "cell": "best_bid | the run in progress | down",
+   "ticks": 481220,
+   "units": 9411,
+   "runs": 7390,
+   "columns_taken_from": 628,
+   "columns_constant_in_the_cell": 273,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_bid | the run in progress | up",
+   "ticks": 397365,
+   "units": 9418,
+   "runs": 7389,
+   "columns_taken_from": 585,
+   "columns_constant_in_the_cell": 316,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_bid | the quote whole",
+   "ticks": 878599,
+   "units": 18830,
+   "runs": 18830,
+   "columns_taken_from": 898,
+   "columns_constant_in_the_cell": 3,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_ask | the run in progress | down",
+   "ticks": 393848,
+   "units": 9263,
+   "runs": 7383,
+   "columns_taken_from": 622,
+   "columns_constant_in_the_cell": 279,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_ask | the run in progress | up",
+   "ticks": 484809,
+   "units": 9479,
+   "runs": 7383,
+   "columns_taken_from": 593,
+   "columns_constant_in_the_cell": 308,
+   "columns_that_name_the_tick_not_taken": 1
+  },
+  {
+   "cell": "best_ask | the quote whole",
+   "ticks": 878668,
+   "units": 18743,
+   "runs": 18743,
+   "columns_taken_from": 898,
+   "columns_constant_in_the_cell": 3,
+   "columns_that_name_the_tick_not_taken": 1
+  }
+ ],
+ "files": [
+  {
+   "path": "research-daily-dispositions-20231003.csv",
+   "rows": 1636,
+   "bytes": 223765,
+   "sha256": "8d85cd298d5b2384c1e12a3fe80bd2aadbe790076fccf98b6f14339b70ccfd75",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "research-daily-one-column-20231003.csv.gz",
+   "rows": 2279318,
+   "bytes": 55535998,
+   "sha256": "00dc7c754579dc0ec67017a22e1884c3357f1cbe4968dd6007a650a4f0fed442",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "research-daily-together-20231003.csv.gz",
+   "rows": 5978,
+   "bytes": 96901,
+   "sha256": "713e1b873f2b89d65f73b2b605896f102f0554cfe2e57e268465bcfe628d1c35",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "research-daily-cell-dispositions-20231003.csv.gz",
+   "rows": 5592,
+   "bytes": 35442,
+   "sha256": "8469575cc83af3ddbc0e106987a80d384b28698a9186e86d1ae35ccb0c861059",
+   "source": "tools.decider.research_sheet over the daily files of the trade day"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part000.parquet",
+   "rows": 261726,
+   "bytes": 2543265,
+   "sha256": "177b4f1830541600a38992dd16b1bf4ea7a80285a95eeb5bcb4d0e1dbfeb7ce8",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part000.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part000.parquet",
+   "rows": 261726,
+   "bytes": 556126,
+   "sha256": "513dcbe456499b83a55ba8a73a24775e63389629b55757e252f706b5c28ad517",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part000.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part001.parquet",
+   "rows": 262144,
+   "bytes": 2274854,
+   "sha256": "833341f1184638762eb0bd023a9c5a437f2d3371f97b3a08e59ce0a3b1fd6792",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part001.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part001.parquet",
+   "rows": 262144,
+   "bytes": 552304,
+   "sha256": "5dcd87b158713a9dc46f9d2ce1d187b4c208982f2ff052762d872e89b262149e",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part001.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part002.parquet",
+   "rows": 262144,
+   "bytes": 2161492,
+   "sha256": "9552965125500c91b903c47f1efe9effdd7f520a1f3c6d52fb34062a34eeaa1e",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part002.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part002.parquet",
+   "rows": 262144,
+   "bytes": 549613,
+   "sha256": "affed67e933150204d0c1a6ef76e8a973dd4fbc442f06da489fbd53b6b79ac56",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part002.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  },
+  {
+   "path": "after-ticks-research-own-choice-20231003-part003.parquet",
+   "rows": 92657,
+   "bytes": 791522,
+   "sha256": "293c06f3eac7400acf3136bb5700836d5d2b5143865c08bb80ed4c0392a42e0c",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part003.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the columns were chosen with this trade day's own results: the words are known at the tick, the choice is not"
+  },
+  {
+   "path": "after-ticks-research-20231003-part003.parquet",
+   "rows": 92657,
+   "bytes": 283012,
+   "sha256": "8e44269bc674b67c199f82aade5a4c9d79cc6f2116b3e3c9706aaadc141d9909",
+   "source": "tools.decider.research_sheet over the daily files of the trade day",
+   "sheet_part": "rows-20231003-part003.parquet",
+   "to_be_placed": "afterwards/",
+   "why": "the results of each tick's cells: known only afterwards"
+  }
+ ],
+ "seconds": {
+  "read": 53.5,
+  "one_column_done_at": 229.8,
+  "together_done_at": 4141.8,
+  "all": 4278.5
+ },
+ "peak_memory_mb": 5470.9
+}
