@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 469 (Sonnet): tickets 48 and 50, the feed seated at a trade day that is not the week's first
 
@@ -67,3 +67,62 @@ Run 3 with the same `--platform` and `--out`, only the day and `--rows` changed.
 - Trade day 2023-10-17 has no earlier week rows on this machine, so `rules_say`'s count of 0 differing ticks is its only proof there.
 
 **Tool calls:** about 38: Bash 25, Read 6, Write 2, Edit 0, Grep 0, Glob 0. I counted these roughly, not exactly.
+
+## Hand-back 2 of 2
+
+# Builder run 469 (Sonnet): tickets 48 and 50, P5 to P7 on reviewer 471's read of the seat
+
+P5 to P7 are pushed to `ccr-e06e2ba0-esr681`. My commit is `e6a3a31`; the pushed tip is merge `02e1e5e`. The merge only brought in other runs' files. `pgrep -af seat_proof` showed nothing running before I edited, and I did not touch `seat_proof.py` or `row_feed.py`. `test_row_feed_seat.py` has 17 passed, run before the commit. I did not rerun the three older files, since `row_feed.py` is unchanged and my `rules_say.py` change was not in what they exercise.
+
+**P5: seat against the trade day's own pictures** (new `tools/decider/seat_pictures.py`)
+- It runs for a seated trade day only; for a trade day starting at place 0 it refuses.
+- It carries the seated book through the trade day's rows and compares it at each stored picture's place. That covers the first written row, every trade and the last written row. The stored pictures are written after the row's own message, so the book after that row is what is compared.
+- The comparison is exact on side, price, order number and size in book order, which fixes each order's place in line. A differing picture is then compared order by order with `seat_proof.compare_book_to_picture`.
+- The output reports pictures compared, the same, and different. It lists every differing picture's place with its counts, and gives the first differing picture with its differing orders listed.
+- Output goes to `<OUT>/CALC-seat_pictures-<day>.json` and is never rewritten. The program prints the bytes and sha256 for the MANIFEST entry.
+- **Which stretch the checks use:** no trade picture lies inside the first 50 rows. The first trade picture of 2023-10-03 is at place 820670, 418 rows after the first place (820252); for 2023-10-17 it is 949670 against a first place of 949223. The checks therefore use the smallest real stretch that reaches it: places 820252 to 820670, 419 rows, with `to_place` 820671. That gives 2 pictures, the first written row's and the trade's at 820670.
+- **Checks, run on that stretch:**
+  - The real seat gives 2 compared, 2 the same, 0 different.
+  - With the line order reversed in the seat, the first picture (place 820252) differs and its order-by-order list is kept. `book_check` over the first 50 rows still reports 0 differences, so the best bid/ask count cannot see this.
+  - With only the deepest order's size made one larger, the deepest order is the one named. `book_check` again stays at 0.
+  - A trade day starting at place 0 is refused.
+- This was not strictly red-first: I wrote the module before the checks. The reversed-seat and deep-size checks are the evidence that it catches what the best bid/ask count cannot.
+- **Command lines for the main session** (whole trade days, heavy; `<OUT>` is a markets-data checkout folder). Set `export MARKETS_DATA=/home/user/markets-data MARKETS_PLANES_GIT=/home/user/planes.git`, then run from `/home/user/wt/b469` at `02e1e5e` or later.
+  - `python3 -m tools.decider.seat_pictures 2023-10-03 --rows /home/user/out/rows/20231003 --platform /home/user/paper-trading-platform --out <OUT>`
+  - `python3 -m tools.decider.seat_pictures 2023-10-17 --rows /home/user/out/rows/20231017 --platform /home/user/paper-trading-platform --out <OUT>`
+  - I have not run either over a whole trade day, so I have no cost figure for them. On a rough reading they are the platform's book carried through the day plus an equality test on about 50 million picture rows, so do not treat that as a figure.
+
+**P6: readers of `order_change`, `entered_levels`, `entered_pos`, `placed_pos` and `steps`**
+
+Grep of `paper_platform/`, `root/calcs/` and `tools/decider/`. For each reader, whether a seated order or the first row can make it differ from a week-long carry:
+- `paper_platform/cl_facts.py:138-142`: `old`, `new` and `filled_in_event` are read; `old[3]` (`entered_pos`) keys the `gone` set.
+  - A seated order's `entered_pos` is the first stored place, not its true place.
+  - The key's value differs from a week-long carry. Used inside the trade day it is consistent, because the same value is compared with itself.
+- `cl_facts.py:151-165`: reads the price and size parts of `old` and `new`. These are equal to a week-long carry.
+- `cl_facts.py:174`: reads `entered_levels`. The first row's is `{}` here. That row is not read by any rule (see below).
+- `cl_facts.py:296-299`: compares `old[3]` with the armed order's key. Same reading as `:138`.
+- `paper_platform/claude_rules.py:74`, `:138` and `:340`: the reference rules. `rules_say` does not call them. The readings are the same as in `cl_facts.py`.
+- `paper_platform/paper_execution.py:264`: builds the native book's delta from `old` and `new`. The first row gives none.
+- `paper_platform/session.py:806-807`: compares the held order's `entered_pos` with the message's `new[3]`. Both come from the same book, so they agree.
+- `session.py:154-155` and `:174`: the order provenance write-out reads `entered_pos`, `placed_pos`, `previous_pos` and `steps`. These are the seat's values for a seated order.
+- `paper_platform/feed.py:37`: puts `placed_pos` into the queue digest at each UTC date change. `queue_sha256_before` at 00:00 UTC differs from a week-long carry while a seated order is still resting.
+- `steps` is read nowhere except that provenance write-out.
+- `root/calcs/leg_peaks.py` and `chain_peaks.py`: their `steps` are their own legs and chains. They are not readers of the seat's fields.
+- `tools/decider/`: `row_feed.py` only. `feed_rows.py` is the other feeder and builds from stored columns, so the seat does not touch it.
+- **The first row's message:**
+  - The first row of 2023-10-03 (place 820252) and of 2023-10-17 (place 949223) is at 21:00 UTC, which is 17:00 ET, in the daily halt. It is not in session and no rule reads it.
+  - Its `order_change` holds `old=None`: the order the picture is missing is not known.
+  - Its `new` is `None`, its `entered_levels` is `{}`, and it carries `book_change_inside_the_seat`.
+  - I chose to refuse rather than skip. `rules_say.RulesSay.tick` raises `ValueError` on a seat row that is marked in session; skipping it would be a silent drop. The check marks the real first message `in_session=True` and sees the refusal.
+- All of this is added to the receipt's `seat_cannot_hold` list.
+
+**P7**
+- Check (a) now loads `tools/decider/row_feed.py` as it stood at `36d7675` from git, read from the repo with `git show`.
+- It asserts that the old module has no `first_place` or `seat`.
+- It asserts that the old `stored_rows` and the old `RowFeed.pairs()` both raise `PlaceGap` with "place 820252 where place 0 was due" on the real 2023-10-03 rows.
+- It asserts that the new feed runs the first 50 rows from 820252.
+
+**Open**
+- `seat_pictures` has not been run over a whole trade day. That, and the three command lines from my first hand-back, are the main session's.
+
+**Tool calls, rough count:** Bash 12, Write 0, Edit 0. I did not count the exact total.

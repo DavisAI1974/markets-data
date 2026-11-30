@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 475 (Sonnet): tickets 23 and 42, the loops' control files, the gate in a paced run and the path of an answer
 
@@ -50,3 +50,20 @@ Not run: tests/agent_program/test_ingest_artifacts.py (slow). Its control-file c
 - Ticket 42: the gate in a paced run is built and off by default, but the byte-for-byte proof is at the call to Session, not on 50 rows. The answer path is built and checked on real questions; wiring a runner to it waits on the token decision.
 
 The working copies /home/user/wt/b475 and /home/user/wt/b475-platform are still in place.
+
+## Hand-back 2 of 2
+
+# Builder run 475 (Sonnet): the one pass on reviewer 476's read, P5 to P8
+
+Everything is pushed in one Markets commit, a5816c3, to ccr-e06e2ba0-esr681. The platform is unchanged since 467f2b3 (pushed earlier). Both working copies had an empty `git status --short` and are removed.
+
+- **P5:** tests/agent_program/test_paced_gate.py now finds the platform at the link /home/user/wt/paper-trading-platform (or PLATFORM_DIR). Run.py as it stood before is read from git at 8cfba00, as it was already.
+  - **Needs 467f2b3 merged:** the link points at /home/user/paper-trading-platform, which is still at 8cfba00 (my P3 change is not merged there). Run against it, the 7 checks do not skip: 7 fail with KeyError 'decider'.
+  - **With 467f2b3 in place:** run with PLATFORM_DIR=/home/user/wt/b475-platform, the three files gave 45 passed (7 paced, 22 mailbox, 16 stage-3).
+- **P6:** new check `test_what_stands_on_the_branch_is_each_files_own_bytes_under_its_own_name` in tests/agent_program/test_mailbox_git.py. It compares the bytes on the branch with the mailbox's own file and with the kept real file, for each question and each answer of the 5 real questions. I put back the reviewer's change (answer bytes pushed under a question's name). That run gave 3 failed and 19 passed, so the check notices it. The put-back is reverted.
+- **P7:** nothing in the folder tells a late answer, so I left the code as it is. On timeout `MailboxDecider.ask` returns the "none" answer (paper_platform/answers.py:130-131) and writes nothing to the `q-N` folder: no marker, no file. The mailbox's `answer.json` is therefore the only trace. An answer that arrives late looks the same as one that arrived in time. A mark would need the runner's journal, or a file `MailboxDecider` writes at timeout, which would be a change on the platform's side.
+- **P8:** two one-line notes added at the end of tools/ratchet/programs/extraction_prompt_v1.md: the figure is computed by code inside the mutable file, and the escalate line for a change outside BRIEF_HEAD is recorded and does not stop a trial (loop.py:453, :481).
+
+The 50-row paced proof through run.py was not made, as you said.
+
+I stayed on the tickets with no further tool use beyond the checks above.
