@@ -55,7 +55,7 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 38 | The packet with every data layer (ROOT's stored planes, the whole state beside the brief, the after-the-fact f | None: half done, being finished first | partly built; OPEN (418 of 458 columns not given to a decider) |
 | 39 | The first decider was written before the dipole and exhaustion lines and the depth reached the packet; it does | 38, and 2 and 3 (it goes through the defended-claim door) | blocked |
 | 40 | The gate, the question's whole state, the MBO window, the book and the market series have never met the tape. | Greg's go, told with its budget | DONE: marked 2026-11-30 on his word ("Yes daily files"), with its evidence in its file (the pass fed from the daily files: 0 differences row for row; the check exits 0 at markets-data `f72c0bf4`) |
-| 41 | The platform change is on its own branch, not on Codex's. | 40 | blocked |
+| 41 | The platform change is on its own branch, not on Codex's. | 40 | DONE: marked 2026-11-30 on his word ("Leave it"): our branch holds all of Codex's branch and 44 commits more; nothing pushed to his; evidence in its file |
 | 42 | The gate exists in a trial only. | Greg's decision to build it | needs Greg's decision |
 | 43 | Nothing starts the live graph follower when a run starts. | None to build; it starts with a run, which is his go | ready |
 | 44 | From this morning's list, still open: the Markets checkout's history (5), the whole suite on the data as it st | None | ready |
