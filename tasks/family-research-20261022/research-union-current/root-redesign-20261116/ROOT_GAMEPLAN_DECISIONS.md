@@ -10546,3 +10546,15 @@ figure. To bring back when the work reaches what moves the market and price-curv
   session's, on his words as taken above. ALSO BACK AND RECORDED: builder 451 (ticket 45: Markets `3443d1b`, `465a02e`; it
   names one changed assertion, 503 unchanged and 88 new on the scratch copy being 591 unchanged on the real record);
   builder 452's third hand-back (the platform `a9a3587`). Auditor 458 (builder 451) goes out now.
+- HIS WORDS (Greg, 2026-11-30, thirty-fifth session), after the reads of the half hour's 248 step lines were told to him: "We should
+  be looking at the whole day to do the research and probably all 4 days and not just the 30 minutes. The 30 minutes is
+  just to run the test". DECIDED BY HIM, AND IT CHANGES WHAT STOOD: THE RESEARCH READS THE WHOLE TRADE DAY, and probably all four trade
+  days; THE 30 MINUTES (trade day 2023-10-02, 18:30 to 19:00 Eastern) IS WHERE THE TEST IS RUN, not the bound of the research.
+  What this replaces: "the rest of that trade day and the other three trade days are HELD BACK UNSEEN" (his words of
+  2026-11-29 as the main session had carried them into every brief) no longer holds for a research read. What stays:
+  the paper test stays on the same 30 minutes until it is nailed; refine, do not tune; nothing known only afterwards
+  is handed to a decider. TAKEN AS, his to correct: (1) the whole of trade day 2023-10-02 is read for research NOW (its
+  table of 45,340 step lines is kept at markets-data `c373dcb`; nothing is made again); (2) "probably all 4 days" is
+  not yet his go for the other three trade days' tables (that go is his by name, and their tables do not exist): put
+  to him as one thing, with what it leaves to test on: if all four trade days are read for the research, no trade day
+  of the four is left unseen to try the result on.
