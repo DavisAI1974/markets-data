@@ -10913,3 +10913,12 @@ figure. To bring back when the work reaches what moves the market and price-curv
   and direction lean to the other side on every trade day (A: 16/8 and 14/10; 15/9 and 16/9; 19/6 and 21/4. B: 18/6 and 19/6; 15/8 and 19/6;
   14/11 and 22/3. C: 12/8 and 18/6; 16/7 and 20/4; 14/10 and 21/3; ups then downs, 2023-10-02, -03, -17); the shortest of each kind are mixed. So
   the lean of the long trades is not made by mixing the kinds.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session), of the exhaustion pictures: "The old crypto graphs were smoother curves. Like an actual single line graph". ANSWERED FROM THIS FILE'S OWN RECORD OF THE JULY
+  PICTURE (2026-11-18, the script `regroup2.py` read then): the crypto lines were smooth for three reasons: (1) each line was THE MEAN over all the trades of one kind,
+  not one trade; (2) it was read on a time grid from 45 seconds before a trade's start to 60 after; (3) crypto had many more trades in any 20
+  seconds, so one trade moved the figure little. Ours is one trade's own line read at each nanosecond the 20 seconds change, on a tape
+  where the 20 seconds often hold one to three trades, so the figure can only stand at a few values and jumps. He left the average line
+  out on 2026-11-18 ("We will want to do our trades individually and see how they seperate organically") and ruled out a hard-coded start
+  and stop on 2026-11-23. PUT TO HIM, his to say, nothing changed until he does: whether the picture of the July kind is drawn again for each group (the mean
+  of the group's trades, named as an average on the picture, each trade's own line faint behind it), over what span; and whether a
+  single trade's picture is drawn as one unbroken line that holds its value between reads.
