@@ -33,3 +33,6 @@
 | 501 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0501.json) | a94bd1b6067796ef9 | |
 | 502 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0502.json) | ab349f15b14a63add | |
 | 503 | reading scout | 28 (decisions file lines 6153 to 10400; its pieces: reads2-deal/reader-run-0503.json) | aae660b81b1a869bd | |
+| 548 to 558 | inventory scouts | 50 | /home/user/h/inv-ids.txt: 548 a99612f1d725b5b11, 549 a0c92fd98f840c8bf, 550 a9aed06ad5f459463, 551 ab325681ad923d15e, 552 a488a632527bf51e2, 553 a8c461f1eba935396, 554 a5b5ba7951a6bd483, 555 a41deedcd4dc72d74, 556 a3fc02544155b2693, 557 a049ad59bdbf50a0c, 558 a9331bc4181f38cd0 | |
+| 559 | scout | the sandbox's results located | ad5ce88f9916a69cb | |
+| 560 | builder | the sandbox's results out of the code and checks | a67ab5ba64051a9bf | |
