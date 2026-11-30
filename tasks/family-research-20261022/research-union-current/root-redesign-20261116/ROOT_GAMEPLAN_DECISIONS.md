@@ -11115,3 +11115,11 @@ figure. To bring back when the work reaches what moves the market and price-curv
   P14 (readings while a trade is open against the quote's own result), the whole-trade-day chain, the pre-birth work after it. PUT TO HIM, one thing: the second run of his "Go both" (what
   each of the 32 rules says at every tick of the three research trade days) writes no rule; it makes research columns from what is already built; it is left queued unless he says
   to drop it, and its output is not placed in the daily files until he says.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "Let's look at the first 32 as things to build from. And there might be some that are stand alone, but let's not code half answers along with the full answers that
+  use the half answers. That will cause problems". DECIDED BY HIM: (1) THE 32 STARTING RULES ARE THINGS TO BUILD FROM: pieces for fuller strategies; some may stand alone. (2) A HALF ANSWER IS NOT CODED BESIDE THE FULL ANSWER THAT USES IT: when a
+  fuller strategy is made from pieces, the pieces are not also written as strategies of their own acting next to it. HELD WITH HIS EARLIER WORDS ("nothing dropped"; "a piece is not used up by one strategy"), his to
+  correct: a piece is KEPT, as a piece: on record with its counts, its mechanism and every combination it serves, and free to serve several; what is not done is to have it act as its own rule or option alongside a
+  full one built on it. Whether a rule of the 32 is a stand-alone or a piece is read from the research, rule by rule, before anything is written. (3) Taken with his hold of a moment before: nothing is coded now;
+  the research says first which are pieces, which are full answers, and which stand alone. THE SECOND RUN OF "Go both" (what each of the 32 says at every tick) IS KEPT, on these words: it is how the 32 become pieces
+  the research can lay. Its output is research material and is kept where the test's feed does not hand it to a decider (`afterwards/rules-say/` of each daily branch, with a line saying its values are
+  known at the tick and why it sits there) until he says how the 32 are used.
