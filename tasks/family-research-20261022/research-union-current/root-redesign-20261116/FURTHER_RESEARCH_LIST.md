@@ -55,3 +55,14 @@ is a question, not a result. The record of each is in `ROOT_GAMEPLAN_DECISIONS.m
 20. THE ORDERS OF A STANDING BEST LEVEL, followed from the tick it became the best and at every tick, not only at
     the turns of a run (the stored `resting` rule with a different starting tick). Version CL04 reads a coarser
     form from the running totals; this would be the exact one.
+
+## Added 2026-11-30, thirty-sixth session (his words; to be started when the combining part in hand is finished, not before)
+
+13. THE PRE-BIRTH OF A TRADE. Greg, 2026-11-30: "We also need to start looking at prebirth signals and I think some combination of or singularly dipole, flow, exhaustion,
+    momentum might be a key to that. After we get done with this part, we need to start looking at let's say 60 seconds before trade starts amd even the trade before and
+    its tail. But finish this current part first". What stands BEFORE a trade's start: the dipole (60 seconds), the flow, the exhaustion line (20 seconds) and momentum, each
+    alone and together; the stretch before the start (his "let's say 60 seconds": an example of his, so laid in more than one measure: seconds, ticks, tape trades, and the
+    line's own humps); THE TRADE BEFORE AND ITS TAIL (how the trade before ended, what its tail did, and what that says of the trade that follows). Read with the rules of the same
+    day: research may use what is known later; findings are combined (a finding's exceptions and what explains them); counted on the other trade days; the 32 list tried first;
+    no one measurement. It takes up items 3 and 11 above (the pre-birth; the dipole read before an entry). What is stored for it: every trade's own arc with its lead-in in
+    `afterwards/exhaustion-shapes/` of each daily branch (the hump before, the hump the trade began in), the line and the dipole at every tick, the humps, the trades in order.

@@ -11073,3 +11073,8 @@ figure. To bring back when the work reaches what moves the market and price-curv
   25,339 on 2023-10-03. (3) FROM THE THIRD DEPTH NOTHING CAN BE COMPARED: every joint reading there has "no ticks on this trade day", because the column taken second or third on 2023-10-02 was
   `rows.x10_oldest_temperature_reading`, an outside value that names that trade day's weather and never recurs. OWED AS A BUILDER'S POINT (the next session's, with the runs made again from that depth): a
   column whose values do not recur on another trade day is not taken as a piece as it stands (laid by its change or set aside by name), so the deeper depths can be compared.
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "We also need to start looking at prebirth signals and I think some combination of or singularly dipole, flow, exhaustion, momentum might be a key to that.
+  After we get done with this part, we need to start looking at let's say 60 seconds before trade starts amd even the trade before and its tail. But finish this current part first".
+  DECIDED BY HIM: THE NEXT RESEARCH AFTER THE COMBINING PART IS THE PRE-BIRTH OF A TRADE: what the dipole, the flow, the exhaustion line and momentum show before a trade starts, alone and together; the stretch
+  before the start; the trade before and its tail. NOT STARTED: the current part is finished first, on his word. Written as item 13 of `FURTHER_RESEARCH_LIST.md` with what is already
+  stored for it, and carried on the start page. His "60 seconds" is taken as his example, laid in more than one measure when the work begins (his rule of the same day).
