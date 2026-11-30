@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 7
+## Hand-back 1 of 8
 
 # Builder run 463 (Sonnet): tickets 48 and 50, many columns together laid on the daily files
 
@@ -68,7 +68,7 @@ My working copy `/home/user/wt/b463` is removed. Scratch outputs are removed too
 
 **Tool calls:** about 35 in total. Bash 22, Write 2, Read 7, Grep 0, Edit 0, SubagentHandback 1.
 
-## Hand-back 2 of 7
+## Hand-back 2 of 8
 
 # Builder run 463 (Sonnet): tickets 48 and 50, P9 and P10 on the many-columns-together program
 
@@ -113,7 +113,7 @@ python3 -m tools.decider.research_sheet 20231002 --rows /home/user/out/rows/2023
 
 Tool calls: about 24. Bash 17, Edit 0, Write 0, Read 0, Grep 0, SubagentHandback 1 (the rest were waits on background runs).
 
-## Hand-back 3 of 7
+## Hand-back 3 of 8
 
 # Builder run 463 (Sonnet): ticket 48, P11 exhaustion line shapes in four groups
 
@@ -168,7 +168,7 @@ The receipt records trades that ended at no tick and so have no end price: 99, 1
 
 Tool calls: about 14. Bash 8, Write 2, Read 2, Edit 0, SubagentHandback 1 (plus background-wait checks).
 
-## Hand-back 4 of 7
+## Hand-back 4 of 8
 
 # Builder run 463 (Sonnet): ticket 48, P12 (hump frame, twelve groups, curved pictures)
 
@@ -206,7 +206,7 @@ I looked at the counts, and at three pictures myself (2023-10-02 trades 13, 249 
 
 Tool calls: about 20.
 
-## Hand-back 5 of 7
+## Hand-back 5 of 8
 
 # Builder run 463 (Sonnet): ticket 48, P13 combining findings (a to f)
 
@@ -255,7 +255,7 @@ Working copy removed. Pushed to `ccr-62a68894-8lp7y6`: `3083702` (P13a to P13e),
 
 Tool calls: about 40.
 
-## Hand-back 6 of 7
+## Hand-back 6 of 8
 
 # Builder run 463 (Sonnet): ticket 48, P14 readings while a trade is open, with the combining carried on
 
@@ -305,7 +305,7 @@ At 200 ticks, ups, the figures reproduced: line against 100/83, line with 123/15
 
 Tool calls: about 30.
 
-## Hand-back 7 of 7
+## Hand-back 7 of 8
 
 # Builder run 463 (Sonnet): ticket 48, P15 the pass on the reviewer's read
 
@@ -345,3 +345,8 @@ P15 is pushed to `ccr-62a68894-8lp7y6` (tip `826a812`, a merge on my P15 commit)
 **Open:** I did not diff every old P13 and P14 result against the new ones. Only the dipole's place and the P14 headline figures are compared above.
 
 Tool calls: about 40.
+
+## Hand-back 8 of 8
+
+P16 pushed to `ccr-62a68894-8lp7y6` as commit `675059d`; `test_research_sheet.py` gives 15 passed, and my working copy is removed.
+Red first: `KeyError: 'named_groups'` from the new `--lay-only` command check. The line now prints the named groups only when the run made its own taking.
