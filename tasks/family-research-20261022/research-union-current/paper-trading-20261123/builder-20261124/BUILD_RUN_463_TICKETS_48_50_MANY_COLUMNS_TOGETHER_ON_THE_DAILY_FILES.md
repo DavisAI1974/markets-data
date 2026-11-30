@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 463 (Sonnet): tickets 48 and 50, many columns together laid on the daily files
 
@@ -68,7 +68,7 @@ My working copy `/home/user/wt/b463` is removed. Scratch outputs are removed too
 
 **Tool calls:** about 35 in total. Bash 22, Write 2, Read 7, Grep 0, Edit 0, SubagentHandback 1.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 463 (Sonnet): tickets 48 and 50, P9 and P10 on the many-columns-together program
 
@@ -112,3 +112,58 @@ python3 -m tools.decider.research_sheet 20231002 --rows /home/user/out/rows/2023
 - The whole-day found-on file's size is unmeasured.
 
 Tool calls: about 24. Bash 17, Edit 0, Write 0, Read 0, Grep 0, SubagentHandback 1 (the rest were waits on background runs).
+
+## Hand-back 3 of 3
+
+# Builder run 463 (Sonnet): ticket 48, P11 exhaustion line shapes in four groups
+
+P11a to P11c are pushed as commit `a82e336` on `ccr-62a68894-8lp7y6`, the tip, "already up to date" at merge. Files: `root/exhaustion_shapes.py` and `tests/root/test_exhaustion_shapes.py`. The 6 checks pass on trade day 2023-10-02. The working copy is removed. I did not read or describe any shape.
+
+**Red first.** The checks first failed with `ImportError: cannot import name 'exhaustion_shapes' from 'root'`. I did not run a put-back test on these checks.
+
+**What the checks cover (real stored 2023-10-02 tables, `--extremes 2`)**
+- Every stored trade has exactly one row, in order.
+- No `program_*`, bps, net or gross column is in the table.
+- Direction word: `up` for a buy, `down` for a sell.
+- A named trade's arc equals a plain second read of the line between the same two moments. Two trades are named (first and 100th) plus every open trade.
+- No arc holds a read after its trade's end. The frame start equals `root.trade_renders.edges`.
+- The four groups equal a plain sort with ties taken.
+- A picture exists for each grouped trade and for no other, and the receipt's counts match.
+- An `--out` inside `--rows` is refused with nothing written.
+
+**Command**
+```
+python3 -m root.exhaustion_shapes <day> --rows /home/user/out/rows/<day> --out /home/user/out/exhaustion-shapes/<day> [--extremes 25]
+```
+Each day ran in about 10 seconds. The default of 25 is written into the receipt (`extremes_asked`) and into the table. Output is in `/home/user/out/exhaustion-shapes/<day>/`: the arcs table, a receipt, and the pictures. Every receipt entry carries `to_be_placed: afterwards/exhaustion-shapes/` and the reason (a trade's length is known only at its end).
+
+**Counts per trade day** (each group holds exactly 25 trades; no ties at any edge; all asked pictures were drawn)
+
+| Day | Trades | Up | Down | Pictures |
+|---|---|---|---|---|
+| 20231002 | 1794 | 888 | 906 | 100 |
+| 20231003 | 1895 | 946 | 949 | 100 |
+| 20231017 | 1672 | 835 | 837 | 100 |
+
+Shortest and longest length in seconds:
+
+| Day | up-short | up-long | down-short | down-long |
+|---|---|---|---|---|
+| 20231002 | 0.004 to 0.017 | 75.649 to 142.011 | 0.003 to 0.014 | 73.781 to 141.141 |
+| 20231003 | 0.003 to 0.017 | 69.098 to 89.918 | 0.004 to 0.028 | 82.920 to 138.346 |
+| 20231017 | 0.002 to 0.023 | 75.423 to 95.429 | 0.002 to 0.017 | 80.969 to 117.431 |
+
+The receipt records trades that ended at no tick and so have no end price: 99, 116 and 129 on the three days. No trade was open at the last tick on any day.
+
+**Decisions to confirm**
+1. The arc runs from the frame's start to the trade's end. It is not cut at the trade's start.
+2. The star on a picture marks the furthest read from zero over the whole arc. The table also holds the furthest read within the run itself (`arc_furthest_in_the_run_index`).
+3. Place by length is a plain sort order. Ties are broken by trade number.
+4. A picture carries no legend, as the brief says. The receipt explains the marks: a green dashed line at the trade's start, a red one at its end, a star at the furthest read, and a zero line. Axis labels carry only the unit and the sign. Say so if you want a key.
+5. Picture x-axis is seconds from the trade's start, each read at its own nanosecond.
+6. I installed `matplotlib` with pip, because it was missing on this machine.
+7. The frame uses the larger of the last tape trade and the last exhaustion read as the "last tick", so I did not read the quote rows.
+
+**Open:** none beyond Greg's look at the pictures.
+
+Tool calls: about 14. Bash 8, Write 2, Read 2, Edit 0, SubagentHandback 1 (plus background-wait checks).

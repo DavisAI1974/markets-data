@@ -10869,3 +10869,10 @@ figure. To bring back when the work reaches what moves the market and price-curv
   no weight in the research: THE FIRST HALF OF THE EXHAUSTION LINE GOES WITH THE DIRECTION (up or down), THE SECOND HALF WITH THE LENGTH (short or long). Nothing is built, picked or read to
   suit it; the pictures mark the start, the end and the furthest point so any way of halving the line can be seen. No picture existed
   when it was written down (builder 463's P11 had just been sent).
+- THE EXHAUSTION SHAPES ARE MADE AND PLACED, NOT YET LOOKED AT BY ANYONE (builder 463's P11, the same run, Markets `a82e336`, `root/exhaustion_shapes.py`; the main session's own run of its
+  check file on that tip: 6 passed): for each research trade day a table of EVERY historic trade's own arc of the stored 20-second line (1,794, 1,895 and 1,672
+  trades; buys 888, 946, 835; sells 906, 949, 837) and 100 pictures, one a trade, one graph in each: the 25 shortest and 25 longest of
+  the ups and of the downs. Placed in `afterwards/exhaustion-shapes/` of each daily branch with a page that lays them out by group and
+  `FILES.md` listing each file: `root-rows-20231002` `3ee90fa`, `root-rows-20231003` `8d8eafc`, `root-rows-20231017` `90b3342`. TOLD TO HIM BEFORE HE LOOKS: THE 25 SHORTEST OF EACH
+  DIRECTION LAST 0.002 TO 0.028 SECONDS (trades ended at once by the next fill), so their pictures are almost all lead-in; the 25 longest last 69 to 142
+  seconds. Whether "short" should be taken somewhere other than the very shortest is his.
