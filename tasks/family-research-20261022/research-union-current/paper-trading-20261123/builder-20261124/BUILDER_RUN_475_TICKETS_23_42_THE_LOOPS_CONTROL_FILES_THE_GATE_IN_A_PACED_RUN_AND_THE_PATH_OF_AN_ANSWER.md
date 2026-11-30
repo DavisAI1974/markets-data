@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 475 (Sonnet): tickets 23 and 42, the loops' control files, the gate in a paced run and the path of an answer
 
@@ -51,7 +51,7 @@ Not run: tests/agent_program/test_ingest_artifacts.py (slow). Its control-file c
 
 The working copies /home/user/wt/b475 and /home/user/wt/b475-platform are still in place.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 475 (Sonnet): the one pass on reviewer 476's read, P5 to P8
 
@@ -67,3 +67,55 @@ Everything is pushed in one Markets commit, a5816c3, to ccr-e06e2ba0-esr681. The
 The 50-row paced proof through run.py was not made, as you said.
 
 I stayed on the tickets with no further tool use beyond the checks above.
+
+## Hand-back 3 of 3
+
+# Builder run 475 (Sonnet): ticket 42, P9 to P13, the gate shown on rows, the whole path, the journal, the late mark, the runner's workflow
+
+All points are pushed to ccr-e06e2ba0-esr681. Both working copies were clean and are removed. Nothing was run over a stretch, dispatched or switched on, and every new behaviour is off unless its flag is given.
+
+Checks on the committed tip (PLATFORM_DIR set to my platform copy): test_gate_on_rows.py, test_mailbox_git.py, test_paced_gate.py, test_paced_mailbox_workflow.py and test_stage3_workflow.py gave 72 passed in 25 s.
+
+**Commits**
+
+| Point | Repository | Commit | Files |
+|---|---|---|---|
+| P12 | platform | 1f09eba | paper_platform/answers.py |
+| P9 + P12 | Markets | 21d4f3e | tests/agent_program/test_gate_on_rows.py (new), tools/decider/mailbox_git.py, tests/agent_program/test_paced_gate.py |
+| P10 | Markets | ebccd77 | test_gate_on_rows.py |
+| P11 | Markets | 156e26f | mailbox_git.py, tools/decider/serve.py, test_gate_on_rows.py |
+| P13 | Markets | da41749 | .github/workflows/paced_run_decider_mailbox.yml (new), tests/agent_program/test_paced_mailbox_workflow.py (new) |
+
+- **P9, gate on rows.** The smallest real stretch that reaches the first opening signal is the first 12 rows of trade day 2023-10-02. The signal is rule CX01, buy, asked at the 11th row. N=11 passes only 10 rows and no signal.
+  - With `MailboxDecider`, q-1/question.json is written. An answer file placed in the folder is read, and the journal answer row names it (`skip`, `by` check, `applied`) and places no order.
+  - With a 0.3 s wait and no answer, the journal row says `none` with "no answer within 0.3 seconds".
+  - Nothing is kept as a result.
+- **P10, end to end.** The check runs `MailboxDecider` on the same 12 rows while a carrier thread runs `mailbox_git runner` and `mailbox_git session` against a bare remote in scratch. The question goes out. It is answered with the decision file `tools.decider.answer` writes, made into answer.json by `serve.Server.answer`. It comes back, is placed in the runner's folder byte for byte, and the waiting session reads it. The remote ends with one branch holding exactly q-1/question.json and q-1/answer.json.
+- **P11, the journal.** I chose to carry the journal file by `mailbox_git` rather than put journal lines in each question. `serve` reads the whole journal file up to a sequence. Putting the lines in each question would copy the journal into every question, and the questions of the 30 minute test are up to 1 MB. Carrying the file needs no change to the platform.
+  - The runner pushes `journal/events.jsonl` with `--journal`, in the same commit as the questions. It is append-only and byte for byte: a longer file goes out whole, and a file that is not an extension of the branch's is refused and named.
+  - The session side writes it with `--journal-to`, and `serve --journal` reads that copy in place of the path each question names.
+  - Checked on the kept journal of run 9c738b13 (markets-data commit 05085359a2a77a60f9c4ebc9b0595ce815d78a36, 5,666 lines, 4,151,350 bytes). That covers byte equality after the round trip, the half-then-whole append, a one-byte change refused, and `serve` reading the carried copy.
+  - Packet building from the carried journal is not checked: serve's packet path needs the graph store and the platform, and I did not run it.
+- **P12, late answer.**
+  - **Platform:** `MailboxDecider` writes `q-N/closed.json` (wall time, wait, reason) when it gives up. It writes nothing when an answer comes in time.
+  - **Carrier:** `mailbox_git runner` lists an answer placed into a closed question under `placed_after_the_question_was_closed`, apart from `answers_placed`. The answer is still kept in the folder.
+  - **Not carried:** `closed.json` is not pushed to the session side. Nothing reads it, and the run has already moved on.
+- **P13, the workflow.** It is dispatch-only, with all 7 inputs required and none with a default. It has no schedule or push trigger. It names no secret and uses the job's own token for the one `decider-mailbox/` branch. A step refuses any other branch name. The head states what must be supplied (the token decision) and that the first dispatch is Greg's.
+  - Each rule is a function of the file's text. Putting back a schedule, a push trigger, a default, a not-required input, a named secret or an input reaching the shell is named. Putting back another branch name is also named. All of that is in the check file.
+  - ratchet_loop_dispatch.yml is untouched, shown by a diff against 36d7675.
+
+**Done-line against what stands.**
+- The gate in a paced run is built and off by default (run.py, 467f2b3). It is shown on 12 real rows with an answer and with none.
+- The path from a session to a run on a runner is shown end to end through a bare git remote. The journal and the late-answer mark are carried.
+- The runner's workflow is written and left off.
+
+**What still needs a real paced run on Greg's go.** run.py has not been run over the tape with a mailbox. Still unshown:
+- a tape-replayed signal reaching `_ask_decider` through `run.py`'s own feed;
+- the tape pace and the guard thread across a wait of up to 600 s;
+- the carrier in a GitHub runner with real credentials.
+
+The workflow's first dispatch needs the token decision: read access to paper-trading-platform and markets-data, the Pushover keys `run.py` requires, and acceptance of `contents: write` for that one branch.
+
+**Not completed.** test_decider.py failed 8 tests after 25 passes: the first failure compared the daily-files folder's listing against an expected set, which my change does not touch. Memory kills from other processes cut the rerun short. test_decider_loop.py timed out at 280 s on the busy machine. Neither file was run clean.
+
+Tool calls: about 45 in this stretch, Bash and Read only.
