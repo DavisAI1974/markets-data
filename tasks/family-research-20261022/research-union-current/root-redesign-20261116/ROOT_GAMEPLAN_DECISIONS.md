@@ -10767,3 +10767,16 @@ figure. To bring back when the work reaches what moves the market and price-curv
   points, sent to builder 463 as its last point with what bears on its own guard); builder 464's first point (the feed and `afterwards/`,
   Markets `afbe310`, 19 passed and 11 skipped in `test_feed_rows.py`) and its four findings on the plan, each answered by message (CX15 has a
   written close, its `directional_close`; only CX05 and CX06 have none; the 17 CL rules' close lives in the engine).
+- HIS WORDS (Greg, 2026-11-30, thirty-sixth session): "But I still have my previous statement of can't we just ise the daily file to build the table on and just add
+  columns? And we can show whatever we find in our research after the fact tick by tick as the time moves. We can't see it before its
+  timestamp but just because we foind it later, we can use it in real time. The calculations will be something that we have to do in
+  real time when we get to that point". DECIDED BY HIM: (1) THE DAILY FILE IS THE TABLE: no table of its own is built for the research; what the research
+  makes is columns added to the daily files. (2) WHAT DECIDES WHERE A COLUMN LIVES IS WHEN ITS VALUE IS KNOWN, NOT WHEN THE FINDING WAS MADE. A value made only from what stands
+  at its own tick or earlier is a column of the daily files like any other, shown tick by tick as time moves and usable by a
+  decider, even though the finding behind it came from looking afterwards. Only a value that needs something later than its tick
+  (what the quote did next, how the move ended) is known only afterwards and stays in `afterwards/`. (3) EACH FINDING BECOMES A CALCULATION MADE AT THE TICK
+  when the work goes live. WHAT THIS CORRECTS: the main session had sent builder 463's joint readings to `afterwards/` together with their
+  results; by message, the same run, they are split: the joint reading at the tick beside the rows (`calc-research_together-<day>`), the
+  result alone in `afterwards/`. THE GATE FOR A COLUMN BESIDE THE ROWS: its value at a tick is the same bytes when every row after that tick is cut
+  off. SAID TO HIM, one thing kept in view: which columns are taken together is found from a trade day's own results, so whether a
+  finding holds is read on another trade day and, last, on the unseen one.
