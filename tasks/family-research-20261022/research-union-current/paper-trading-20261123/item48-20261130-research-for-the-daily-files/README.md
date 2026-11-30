@@ -1,5 +1,10 @@
-# The research of the thirty-seventh session, laid out as it is to sit in THE DAILY FILES (held here until it is placed)
+# MOVED INTO THE DAILY FILES (2026-11-30, 11:04 UTC)
 
-Each folder `<trade day>/afterwards/...` holds, byte for byte, what goes into the folder `afterwards/` of that trade day's daily files (markets-data branch `root-rows-<trade day>`). IT IS HELD HERE, on the session's branch, because the session may push only to its own branch: placing it in the daily files is a push to the three `root-rows-` branches and waits for Greg's word. The placing program is the main session's `place_s37.py` (builds each commit in the bare copy, stops on a count check, writes over nothing, adds the rows to `FILES.md`); it was proved without pushing: 2023-10-02 1,375 files before, 117 added; 2023-10-03 1,458 and 126; 2023-10-17 1,462 and 111 (those counts include the many-columns tables kept in `../item48-20261130-many-columns/`).
+Greg, 2026-11-30: "As long as the data is with the daily files then we're good. We want all of that data in one place and with the daily files specifically."
 
-PROVISIONAL AND GROSS. Made by Markets `3743df4` (builder 470, ticket 48); its five check files pass on the main session's own run (11, 6, 7, 6 and 8 passed). Nothing of trade day 2023-10-18 was opened or used. What each folder is: the `README-thirty-seventh-session-research.md` inside each trade day's `afterwards/`. `MANIFEST.json` lists every file with its bytes and sha256. The files that hold the three trade days together (the laid, lean, six-pairs and cells-by-trade-day tables) are the same bytes in each trade day's folder.
+What this folder held is now in THE DAILY FILES of each trade day, folder `afterwards/`, and nowhere else:
+- markets-data branch `root-rows-20231002` at `8c63526e` (117 files added)
+- markets-data branch `root-rows-20231003` at `596e4e66` (126 files added)
+- markets-data branch `root-rows-20231017` at `5770e6d0` (111 files added)
+
+Folders there: `afterwards/prebirth/`, `afterwards/prebirth-combine/`, `afterwards/uncovered-fires/`, `afterwards/exhaustion-hold/`, `afterwards/rules-coverage/`, `afterwards/rules-say/` (2023-10-03 and 2023-10-17 added), `afterwards/together-20261130/` (the many-columns tables of 2023-10-02 and 2023-10-03; to be made again at the end of the research), with `afterwards/README-thirty-seventh-session-research.md` and the rows added to each branch's `FILES.md`. Every file was compared byte for byte with the copy held here before the copy was taken out (339 files the same, none different). `MANIFEST.json` here still lists what was held, with bytes and sha256. PROVISIONAL AND GROSS. Nothing of trade day 2023-10-18.
