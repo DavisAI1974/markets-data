@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Reviewer run 911 (Opus): tickets 28 and 20, the one read
 
@@ -135,4 +135,145 @@ What code cannot hold: whether a reader's claims mean their piece; the Frankie p
 - **Others:** sub-agents 0 of 0; graph writes 0 of 0; retries 0.
 - **Wall clock:** inside 5,400 s by the message's start time (not measured to the second).
 - **Working copy:** /home/user/wt/r911, kept for builder 910's commits.
+
+
+## Hand-back 2 of 2
+
+# Reviewer run 911 (Opus): tickets 28 and 20, builder 910's commits (hand-back 2)
+
+The code read here is the take, the load, what readers are offered, the memo, the ordering and the sweep. Before 216 readers start, the main points are:
+- **Take stops part way (point 18):** a reader message that holds a non-object entry beside a whole answer stops `take-all` part way. Pieces later in the deal then get no line at all.
+- **Refusals live only on stdout (point 19):** take-all, load-all and plan-read write their refused, not-loaded and left-out lines to the screen, not to the deal folder.
+- **H3 does not hold in real use (point 22):** the guard works only inside one pieces file, and take-all takes one piece per file.
+
+Read in /home/user/wt/r911, detached at 43bfbdb. The checkout command in the message (`git -C /home/user/wt/r911 checkout -q --detach FETCH_HEAD`) fails with "fatal: git checkout: --detach does not take a path argument 'FETCH_HEAD'": FETCH_HEAD is kept per worktree, and the fetch ran in /home/user/Markets. I checked out 43bfbdb by id instead. Light read-only commands only: no pytest, no build. Points go on from my last number (17).
+
+## 1. The take and the load (G2, H1, H2, H3, H6, H7)
+
+**18. take-all stops part way on an entry that is not an object.**
+- extract.py:586 (`same = [p for p in entries if p.get("piece") == w]`), :592 and :595 call `p.get` on every entry with no `isinstance` guard. Lines :578 and :582 do have the guard.
+- Case: a message holds `{"pieces": [{"piece": A, ...}, "a note"]}` and A is asked for. `gone` and `dup` are both empty, so :584 is entered and `"a note".get` raises AttributeError.
+- read_driver.py `take_all` (the `try` around `extract.take`) catches only `schema.Refused`, so the run stops. Taken files already written stay. Every later piece of the deal gets no line, taken or refused.
+- This is the same shape reviewer 485 found in `load_all`; e61d4cd mended `load_all` (it catches `Exception`) but not `take_all`.
+- Rule: every refusal leaves a record with its reason.
+
+**19. The refusal and not-loaded lines go only to the screen.**
+- `take_all` and `load_all` return lists that `main` prints. Nothing writes them into `--dir` or `--reads`.
+- The plan's LEFT OUT, KEPT ON RECORD and QUOTE IN SEVERAL PLACES lines are also printed only. read_driver.py:313 returns `left_out`, and the only files written are briefs, pieces files, deal files and `docs-unread.txt` (:303-311, :546).
+- The `.thrown-out.json` files are the one disposition written as a file.
+- Case: plan-read `--all-unread --out D` for 216 readers leaves 1,034 LEFT OUT/KEPT lines and 429 SEVERAL lines (the builder's counts) in no file under D. They can be rebuilt only while the graph and the documents are unchanged; the builder's own words are "worked out at every plan".
+
+**20. H1 (478d0b0).**
+- extract.py:569-572: a newest cut-off message that names no piece is refused for every asked piece. The H1 check writes exactly that case (`{"pieces": [{"claims": [` cut at max_tokens).
+- Not covered: the cut is noticed only when `'"piece' in rest` (:558). A message cut at max_tokens before any `"piece` text (prose, or `{"pie`) is not recorded as cut. An older answer is then taken, and nothing is printed about the newer one.
+- Consequence, as the builder states it: a reader dealt P1, P2 and P3 whose P3 answer is cut before naming a piece has P1 and P2 refused too, though their answers are whole. With 3 pieces per reader, one such cut sends three pieces back to be read.
+
+**21. A newest answer that does not parse is passed over with no record (unchanged by G2).**
+- extract.py:556-561: a message that ended normally (not max_tokens) and whose JSON does not decode (a trailing comma, say) gives no block and no cut, so it never enters `found`.
+- Case: a reader answers P1, then corrects P1 in a later message whose JSON is malformed. take returns the older answer, and no line names the newer message.
+- Rule: no claim a reader wrote is lost without a record.
+
+**22. H3 (478d0b0) does not reach the take as it is used.**
+- extract.py:509-519 counts how many asked pieces of ONE pieces file share a range. `take` passes only that file's pieces (:602), and every pieces file `plan-read` writes holds one piece (read_driver.py:304).
+- So a reader dealt `A.md#L1-L120` and `B.md#L1-L120` in two pieces files still gets the hand-back's one figure for both.
+- `test_h3_...` calls `_stated_counts(real, [a, b])` directly, a pairing take-all never makes. It prints only, so nothing wrong is written to the graph.
+
+**23. H2 (478d0b0).** extract.py:582 now counts a doubled entry only for asked pieces. Two blocks of one message naming the same piece with different claims are refused (:587-589); identical ones are taken once (:590-594). Nothing is lost there.
+- :599: when several blocks are used, the written JSON keeps the top-level keys of the first used block only (`{**used[0], "pieces": kept}`). Speculation: lost only if readers put other top-level keys in a block; the brief's schema was not read.
+
+**24. H6, H7, H8 (1979c58).** read_driver.py `thrown_out_records` keys on run, piece and claim and keeps every file record. A graph Task cancels one matching file record each. `--write-files` writes `r["index"]` (null for graph Tasks). The `[:60]`, `[:200]` and `[:300]` cuts are gone. Nothing open here.
+
+## 2. What is offered (G3, H4, H5)
+
+**25. Can a line now be neither offered nor listed with a reason?** In read_driver.py I found none:
+- documents never read are offered whole;
+- changed documents and documents read at the current commit go through `_unread_ranges` (H4, :183-195);
+- every gap is either offered, LEFT OUT (blank or rule lines) or KEPT ON RECORD (short);
+- documents that are not committed files are listed.
+
+The listing is stdout only (point 19). Not read: what `extract.documents` leaves out by its SCOPE patterns.
+
+**26. G3 (02d0fe3) sets aside lines that can carry a decision.**
+- read_driver.py `_unread_ranges`: an uncited stretch of fewer than 6 words in all is not offered.
+- Case: "Yes to all four" (4 words; CLAUDE.md quotes it as Greg's go on four points) on its own line between two cited lines is never offered. Its cited neighbours are `[shown]` and may not be claimed from, so the line cannot become a claim unless a neighbour stops being cited.
+- It is listed (KEPT ON RECORD, with its words and reason), so it is not a silent drop.
+
+**27. H5 (71f41f6).** A quote found in more than one place cites none of its places, and each place is listed. That can only add lines to offer.
+- `test_h5_...` checks the listing only. If the change were taken out and the first place were cited again while still listed, the check would not fail: no assertion says the places' lines are absent from `cited`.
+- The check reads `several[:200]`, the first 200 records of the list (a figure in a check; the standing rule says nothing is sampled).
+
+## 3. G4, the memo (54ad5a1)
+
+**28.** store.py:96-102 keys the memo on `_version`.
+- `_version` is raised in `_load_lines` (:119) and at the end of `write` (:261).
+- `withdraw_edge` (:287-296) goes through `write`.
+- I found no other code that changes `_nodes` or `_edges` (a grep over tools/kgraph for outside access found none).
+- Callers do not change what the memo returns: resolve.py:69 and :81 only read it; verify.py:409 returns a copy.
+- Within one GraphStore object I found no write path that skips the version raise.
+- Not covered by the memo: a second GraphStore, or another process, writing the same graph folder. That is the same as before G4, since tables are cached anyway.
+
+## 4. No ranking (G5, H10, H11)
+
+**29.** Mended: grounding.py:300-304 sorts by document, line and claim id, and :338 has no default cut. context.py:234-237 places each differ group at its first member's position (H11), and the foot is ordered by reason words (:286).
+
+Places where a count, a match or a date still orders or cuts:
+- resolve.py:77-88 `canonical`: where a surface form has two standing merges, it follows the EARLIEST written one (a pick by date). Every claim's reach in context.py goes through it. Entities, not claims, but a choice by time; `kgraph check` lists such forms.
+- verify.py:332, :360-375 `open_conflicts_lines`: a budget cut with a `break` (`CONFLICT_SHARE = 0.08`) and "N more not shown". context.py:263 passes NO_LIMIT, so the text is whole today. The cut stays in the code and is in none of the builder's three lists; the H13 guard scans slices only, so it cannot see it.
+- signal_packet.py:1233: "cut for want of budget (the oldest first)". The decider packet, see point 31.
+- schema.py:53 still describes SUPERSEDES as "called last". The builder named this.
+
+## 5. The sweep (H13)
+
+**30. The "not a cut of data" list.** I disagree with none of the entries I read.
+- The guard check `test_no_figure_cuts_a_message_in_the_graph_tools.py` lets a slice through on loose rules. Its ABBREVIATION regex passes any slice whose text holds `date`, `read_at`, `source_commit` or `m.group(1)`. Its rule (b) passes every `x[N:]`.
+- So `lines[5:]`, dropping a list's first five, or `m.group(1)[:200]` would pass. Cuts made with a loop and `break` (verify.py:368, signal_packet.py:1380 and :1394, packet.py:183) are not scanned at all.
+
+**31. The decider packet's own cuts: the builder's list is not complete.** Named by the builder: ROW_CHARS (:386), PLANE_ROW_CHARS (:896), the book levels (:1241), packet.py:157-188. Not named:
+- signal_packet.py:1233, variable sections "cut for want of budget (the oldest first)";
+- signal_packet.py:1372-1403, the fill shares (`STATE_SHARE = 0.5` at :113, `fill` at :1377-1384, `fill_state_layers` at :1387-1400, which split a share among generations);
+- packet.py:165, "earlier events are not shown for want of budget (the oldest are cut first)". This falls inside the builder's 157-188, so it is covered by that range.
+
+**32. The `continue`s left open.** I did not read each line the builder lists, so I say nothing on which of them lose a record.
+
+## 6. The checks
+
+**33. Would each check fail if its change were taken out?** By the builder's own record:
+- **Failed first:** G1, G2 (4 of 5), H1, H2, H3, H4, H6 and H7 (2 of 5, and the index through the command), H11, G4 (the read count), G5 (2), the H13 guard.
+- **Could not fail first:** G6, G7.
+- **Not run against the old code:** H5. My point 27 says its check would not notice the "cites none" half being taken out.
+- **No check named:** H9, H8's context half, the lift of `mentions[:6]` (extract.py:724; the guard catches the slice coming back).
+- **H12:** not run on committed code.
+- H3's check does not reach the use (point 22).
+
+**34. The builder's heavy chain**, read in /home/user/tmp-pytest/chain910 while it was still running (4 of 12 files done):
+- test_no_ranking: 3 passed.
+- test_no_sandbox_results: 1 failed. Its two lines are test_ingest_agent_runs_ends_clean.py:3 and :25, which name the sandbox's `live-runs` folder. dfd84d2 is the mend; I did not establish which tree the chain ran on.
+- test_stage4a_graph_store: 7 failed, 8 passed. test_stage4b_resolve: 1 failed, 1 passed, 3 errors. Every failing line is `RuntimeError: .../paper-trading-20261123/agent-runs.jsonl has uncommitted changes in markets-data`. The root cause is the live markets-data working copy, which the fixtures read, not G4's code.
+
+## Open after this read
+
+For the builder:
+- extract.py:586, :592, :595: guard `p.get` against entries that are not objects, and read_driver.py `take_all`: catch any error and write a line for the piece (point 18).
+- read_driver.py `take_all`, `load_all` and `plan_read` / `main` (:313, :546-566): write each run's lines (taken or refused with reason; loaded or not; LEFT OUT, KEPT and SEVERAL) into a file under `--dir` (point 19).
+- extract.py:557-558: treat every max_tokens message as cut, whether or not it holds `"piece` (point 20).
+- extract.py:556-561: a message that is neither a whole block nor cut but holds `"pieces"` is named, and blocks an older answer for the pieces it may hold (point 21).
+- extract.py:509-519 and :602: give the H3 guard every piece of the reader's deal, not only the pieces file's; and make test_h3 go through `take` (point 22).
+- test_unread_short_lines_dispositions.py `test_h5_...`: assert the places' lines are not in `cited`, and drop `several[:200]` (point 27).
+- verify.py:332, :360-375: lift the conflicts budget cut, or name it in the sweep's lists (points 29 and 31).
+- test_no_figure_cuts_a_message_in_the_graph_tools.py: narrow ABBREVIATION and rule (b), and scan cuts made by loop and `break` (point 30).
+
+For the main session:
+- resolve.py:77-88: `canonical` follows the earliest written merge. Whether that is a ranking is his to say (point 29).
+- G3's six-word rule sets aside short decision lines, listed and not offered (point 26). Whether to read them is his word.
+- The decider packet cuts not in the builder's list: signal_packet.py:1233 (oldest first) and :1372-1403 (shares) (point 31). These go to Greg with the others.
+- The chain's stage4a and 4b failures come from the uncommitted agent-runs.jsonl in the live markets-data checkout (point 34).
+- run_plan.py:69 still writes "the run stops and returns ..." into every plan file. Mine holds it, while the standing brief calls that sentence void.
+
+What code cannot hold: whether a short uncited line carries meaning; whether a reader's claims mean their piece.
+
+## Figures against the limits (run-0911.json)
+- **Tool calls, the whole run:** Read 12, Grep 3, Bash 34, SubagentHandback 2. That is 51 against max_tool_calls 50: passed by 1 on this hand-back, as the standing brief says a limit is gone through.
+- **Model calls and tokens:** for the harness to give.
+- **Others:** sub-agents 0; graph writes 0.
+- **Working copy:** /home/user/wt/r911 at 43bfbdb, kept while more may come by message.
 
