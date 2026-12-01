@@ -1,8 +1,8 @@
-# Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
+# Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not; then the job START
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 5
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 3
+## Hand-back 2 of 5
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 3
+## Hand-back 3 of 5
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -326,3 +326,111 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
+
+## Hand-back 4 of 5
+
+# Builder run 916 (Sonnet): hold on S1 to S5
+
+**Pushed and clean:**
+- S1 is pushed as `1cff5a4` on `ccr-b719bb19-vz3udq`. The working copy is equal to the branch tip and has no uncommitted changes.
+- S1 is in `tools/decider/research_layers_laid.py`. L2 now also writes `research-layers-direction.parquet`: every reading and value is a row, the up trades against the down trades, each trade day, the six pairs, and the middle group kept.
+  - Amounts for this table are placed among all the trade day's trades of both directions together.
+  - Its two checks pass (`-k S1`, 26 s). One checks the counts and rows; the other checks the placing against a plain pandas rank.
+- The earlier Q1 to Q8 and M1 to M11 are untouched and stand as pushed.
+
+**Half-written:**
+- Nothing is half-written in the files.
+- For S5 I had only read and planned:
+  - **Stored bases to use:** the stored combine pieces `research-combine-pieces-<day>.parquet` for the seven stored bases that hold the exhaustion line. The `exhaustion_20s | relative to the trade` and `dipole_60s | relative to the trade` columns give the state (own, other, none).
+  - **Plan:** rebuild each base's exceptions with `rc.base_findings` and check them against the stored base and exceptions files.
+
+**Not begun:**
+- S5 code or checks.
+- S2, S3 and S4.
+- The per-state direction table.
+- The per-state length-against-reading table.
+
+I will wait for the points by message, in the same run.
+
+## Hand-back 5 of 5
+
+# Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
+
+T1 to T4 are written, checked and pushed (`1c49481`, `1ddf62b`; the remote tip is now past them at `568fc95`). I ran no whole trade day. The check file `test_research_layers_moves.py` passes (8 tests) and takes 61 s, one second over the light limit; the cost is the T2 fixture. After the merge, `test_research_layers.py` was last run (55 passed) at the refactor, before the T1 step.
+
+## What it stands on (part B of the scout's list, `second-job.md`)
+- **Finding 1:** most moves are over at the moment they can first be known. The new step table reproduces the paper's count exactly. On 2023-10-02, runs that took a second step number 2,734 (bid) + 2,856 (ask) = 5,590 = 3,716 + 1,874. Trade legs number 2,240 = 1,399 + 841.
+- **Finding 2:** a one-step trade leg is mostly the print bouncing between bid and offer. The laying uses it for trade legs.
+- **Finding 3 and CL05/CL11:** where the 20-second line stands at a first step says little. This is said in `FIRST_STEP_NOTE`.
+- **Piece 12:** the larger size at the best quote is carried as a state in T2.
+- **The paper's open line:** "Nothing yet warns BEFORE a move's first step". T1 reads the tick before.
+- **Further-research items:** 3 and 13 (the pre-birth of a trade, and the stretch before), and item 18 (steps in the same exchange event, T3).
+- **Working method:** every piece below is for JOB START, and a piece that turns out to serve DIRECTION, HOLD or EXIT is kept under that job.
+
+## T1: the layers at a move's first step (JOB START)
+- **Module:** `tools/decider/research_layers_moves.py`.
+  - **Refactor:** `research_layers.build` is now `prepare` + `lines_for` (a slice of lines at a time). The L1 lines are unchanged and its checks passed.
+  - **Keying:** a line is keyed at the first-step tick (`onset_position_on_tape` = `first_step_position`). Every reading is read at the tick before and says so.
+  - **Readings:** the L1 readings (book, MBO, calculations, clock, outside) plus the pre-birth readings. For the 60-second dipole and the 20-second line these are the read strictly before the first step (value, side own/other/none against the move's direction, change since the read before, value 20 s and 60 s before). The 20-second flow's bought, sold and sum are read the same way. The trade leg under way gives the momentum.
+  - **How a move ended:** `steps_in_all` is known only afterwards. It is not a reading and is not in the wide line. It is in the afterwards table `research-moves-steps-<day>.parquet`.
+  - **Memory:** it writes a part at a time (2,000 moves a part) and frees a trade day before the next.
+- **Check:** the moves are 33,131 | 36,454 | 34,337 and 13,680 | 13,332 | 6,119 by kind. The pre-birth values equal a plain read of the stored line tables. The readings made again from arrays cut at the tick are identical.
+- **Measured on 50 moves of each kind (150 moves, 2023-10-02):** 4.0 s, peak 1,268 MB.
+  - **Lines written:** 150 wide, 52,030 book and 22,977 MBO.
+  - **Whole-run estimates** (times and memory not measured): wide lines are the moves, 33,131 | 36,454 | 34,337.
+    - **Book lines:** about 347 a move, so about 11.5 M | 12.6 M | 11.9 M.
+    - **MBO lines:** about 153 a move, so about 5.1 M | 5.6 M | 5.3 M.
+  - **Time:** the L1 run's 28 ms a trade gives about 16 min per trade day.
+- **Command line (not run):** `python3 -m tools.decider.research_layers_moves --rows-root /home/user/out/rows --out <folder> --days 20231002` (then 20231003 and 20231017). `--first-of-each-kind N` is the part run.
+- **Memory warning:** the prepare step holds one trade day's rows, calculations and facts. I did not measure it on a whole trade day; L1 peaked at 7.6 GB with the three held together. Run one trade day per command.
+
+## T3: what is built in (JOB START)
+Second and third steps in the same exchange event as the step before, counted from `exchange_event` at the steps' tape positions (further-research item 18). The step positions are found for every move with a stored second step (the check asserts it).
+
+| | 2nd step, same event | 3rd step, same event |
+|---|---|---|
+| 2023-10-02 bid | 48 of 2,734 | 32 of 914 |
+| 2023-10-02 ask | 36 of 2,856 | 19 of 960 |
+| 2023-10-02 trade leg | 117 of 2,240 | 77 of 841 |
+| 2023-10-03 bid | 36 of 2,810 | 22 of 842 |
+| 2023-10-03 ask | 49 of 2,792 | 31 of 810 |
+| 2023-10-03 trade leg | 146 of 2,327 | 57 of 809 |
+| 2023-10-17 bid | 58 of 3,382 | 29 of 1,091 |
+| 2023-10-17 ask | 86 of 3,194 | 29 of 1,053 |
+| 2023-10-17 trade leg | 151 of 2,379 | 88 of 988 |
+
+- **Group of their own:** those moves are in a group of their own in T2 (`n_same_event_<day>`), in neither the went-on nor the over group.
+- **Step table:** `research-moves-steps-<day>.parquet`, one line a move (33,131 | 36,454 | 34,337).
+
+## T2: the laying for START (JOB START)
+- **What it compares:** `lay_start(layers, out)` takes, per kind, direction and trade day, the moves that took a second step against those over at their first step. Its own table does the same for a third step against those that stopped at two.
+- **Rows and groups:** every reading and value is a row. Amounts are in three equal groups by place with the middle kept, placed among the kind's moves of that direction. Counts are as they are, with the six pairs of trade days and the floor's words. A move with no end by the day's close is in no group.
+- **Beside every count** the same count stands inside each state of what is already found: the larger size at the best quote (bid larger, ask larger, equal), and the 20-second line's side at the tick before (own, other, none).
+- **State's own facts:** `research-layers-start-own-facts.csv` names a reading that only repeats a state.
+- **Read-first:** its first lines say what is already found, that this looks only at what is left, and the same-event group.
+- **Check on the 50-move fixture** (one kind, trade legs):
+  - went-on, over and same-event groups add up to every move of the direction whose end is known;
+  - the counts inside the states add up to the whole;
+  - the READ-FIRST names finding 1 and item 18.
+- **Command line (not run):** `python3 -c "from tools.decider import research_layers_moves as m; m.lay_start('<the folder the T1 run wrote>', '<out>')"`. There is no `--lay-start` flag yet; the module's `main` only runs T1.
+  - **Lines:** 3 kinds x 2 directions x 2 comparisons x 7 states, each about 67,000 rows, so about 5.6 M lines. The exact count is printed.
+  - **Cost:** the check fixture of one kind took about 50 s with only 150 moves, so a whole run will be heavy. The Readings step holds a trade day's matrix; I estimate 2 to 3 GB, not measured.
+
+## T4: against no move (counts only)
+- **Tape trades and where no move starts:**
+
+| | Tape trades | Where a move's first step falls | Where none falls |
+|---|---|---|---|
+| 2023-10-02 | 38,127 | 6,119 | 32,008 |
+| 2023-10-03 | 41,410 | 6,907 | 34,503 |
+| 2023-10-17 | 33,703 | 5,660 | 28,043 |
+
+  - **Reading:** the first steps at tape trades equal the trade legs. A quote run's first step falls on no tape trade.
+- **Measured on 50 consecutive tape trades** (from the 3,000th, 2023-10-02, read with the same T1 readings via `tape_pseudo_moves`): 1.9 s, peak 1,268 MB, 50 wide lines, 19,087 book lines (382 a tick), 7,300 MBO lines (146 a tick).
+- **Whole run at the no-move ticks (an estimate):** about 12.2 M | 13.2 M | 10.7 M book lines, about 4.7 M | 5.0 M | 4.1 M MBO lines, and one wide line a tick.
+- **Not built:** the run itself.
+
+## What is open
+- **Fixes this needs:** a `--lay-start` command line, and the memory of a whole T1 run measured.
+- **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
+- **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
