@@ -27,6 +27,12 @@ one trade day from another, the 32 rules, the data, the cautions, WHAT IS NEXT, 
    explain trades the stack leaves unexplained, on each trade day. A new finding is not finished until both are written: its entry, and what it did
    to the stacks (the count of unexplained trades before and after, each trade day its own). Stacking follows the process page (PROCESS): a piece's
    exceptions are taken out and what explains them is joined to it; nothing is disqualified for not carrying; no ranking.
+0c. RESEARCH KNOWS WHAT CAME AFTER; A TEST DOES NOT (Greg, 2026-12-01: "when we're doing research we can know things after the tick, when we test
+   things things should only be known at the tick. We want to use the things realized later to figure research things out, reverse engineering
+   things, etc. When we don't want that look ahead is to test what we've found"). Research works back from results: how a move ended, a hump's
+   whole life, what the quote did next are all used to find what explains a trade. What each entry and each stored column must carry is WHEN ITS
+   VALUE IS KNOWN, so that when a piece is tested, run on paper or handed to a decider, only what is known at the tick goes in. An entry found by
+   looking back is as valid as any other; its test is made without the look back.
 1. EVERY FINDING IS ENTERED HERE WHEN IT IS RECORDED, in the same commit as its entry in the decisions file. A finding that is not here is not yet kept.
 2. EVERY OPEN QUESTION AND EVERY PLANNED PIECE OF RESEARCH IS ENTERED HERE under the job it serves. When it is answered, its answer is entered as a
    finding and the question's line says which finding answers it. Nothing is deleted from this file: an entry that is corrected or withdrawn stays, with
