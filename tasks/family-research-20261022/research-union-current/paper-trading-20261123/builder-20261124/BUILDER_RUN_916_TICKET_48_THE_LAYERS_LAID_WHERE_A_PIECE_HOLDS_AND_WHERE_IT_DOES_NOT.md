@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 12
+## Hand-back 1 of 13
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 12
+## Hand-back 2 of 13
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 12
+## Hand-back 3 of 13
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 12
+## Hand-back 4 of 13
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 12
+## Hand-back 5 of 13
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 12
+## Hand-back 6 of 13
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -501,7 +501,7 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
 
-## Hand-back 7 of 12
+## Hand-back 7 of 13
 
 # Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
 
@@ -562,7 +562,7 @@ The same facts are written to `research-layers-moves-<day>-receipt.json`. The co
 - Nothing was run whole by me.
 - Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
 
-## Hand-back 8 of 12
+## Hand-back 8 of 13
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's points on the START programs (Q1 to Q15, S-A, S-B, the two-step laying)
 
@@ -645,7 +645,7 @@ Under `<laying folder>/afterwards/`:
 - Run the START check file alone behind the chain. It needs more than 60 s, and the earlier runs took 60 to 100 s per selection. The unrun checks are the two-step equality, Q12 and the T2/T5 laying checks.
 - The Q5/Q6 counts, the Q7-Q10 files and the two-step laying have not been run on a whole trade day.
 
-## Hand-back 9 of 12
+## Hand-back 9 of 13
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's U1 to U7 on the START programs
 
@@ -690,7 +690,7 @@ U1 to U7 are written and pushed as `15ce693`, one commit. I wrote the checks but
 - The T1 run is not touched by anything outstanding in U1 to U6. U7 touches only the laying.
 - I measured nothing whole, and no whole-day peak memory.
 
-## Hand-back 10 of 12
+## Hand-back 10 of 13
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's V1 to V4 on the START programs
 
@@ -750,7 +750,7 @@ V1 to V4 are pushed as `8c74b49`, in one commit. Every check I wrote for them wa
 - Run `test_research_layers_moves.py` alone when the machine is free. It includes the checks of the earlier pushes that had not run.
 - I did not touch anything the main session's check files read.
 
-## Hand-back 11 of 12
+## Hand-back 11 of 13
 
 # Builder run 916 (Sonnet): ticket 48, W1 to W4 (the humps' place on the tape)
 
@@ -805,7 +805,7 @@ W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it t
 - Run `test_research_layers_moves.py` through the lock when it is free. The new checks, the earlier unrun ones, and the old ones I edited are all in that file.
 - The T1 run waits only on that check, not on any code.
 
-## Hand-back 12 of 12
+## Hand-back 12 of 13
 
 # Builder run 916 (Sonnet): ticket 48, F1 to F3, Y1 to Y6 written; NOT PUSHED, waiting for the lock
 
@@ -852,4 +852,41 @@ W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it t
 
 ## Not done
 - The file's checks have not run. The run and the push wait on the lock.
+- I measured nothing whole.
+
+## Hand-back 13 of 13
+
+# Builder run 916 (Sonnet): ticket 48, the five mended, F1 to F3 and Y1 to Y6 pushed
+
+**Pushed as `136bb70`** on `ccr-b719bb19-vz3udq`: one commit, two files (`tools/decider/research_layers_moves.py` and its check file), on top of `8caf55d`. Every check of the file ran through `/home/user/tmp-pytest/research.lock`, with no `-w`.
+
+| Selection | Result line | Count held |
+|---|---|---|
+| 30 checks without the laying fixture (`not (T2 or start_laying or laying_has or Q12 or U7 or two_step or Y4)`) | `30 passed, 8 deselected in 37.08s` | 30 |
+| the 8 checks that use the laying fixture (`T2 or start_laying or laying_has or Q12 or U7 or two_step or Y4`) | `8 passed, 30 deselected in 132.41s (0:02:12)` | 8 |
+
+- **Total:** 30 + 8 = 38, and the file holds 38 (`--collect-only`).
+- **Cut of the command:** my first run of the 8 hit my own 118 s command limit and was killed, not failed. I ran it again in the background through the same lane.
+- **Waiting runs:** I stopped my queued selections that were waiting on `heavy.lock`.
+
+## The five, each mended and which side was wrong
+1. **The hump under way (trade 132) and W4's trade 132.** The check was out of date, not the code.
+   - On the stored files, trade 132 is a run of the best ask. The tick row is at place 2890, and its first step is at 2891.
+   - The Y1 read (read 143, place 2872) and the Y2 read (also read 143) are the same read, with flow +0.23, buy side.
+   - Hump 9 is a buy hump covering reads 141 to 159 (end read 160). Read 143 is inside it, so "hump under way: yes" is right.
+   - The old plain read said no because it counted every read from the hump's beginning moment, and read 140 (sell, −0.33) shares that nanosecond with the hump's first read 141 but comes before it in the line's own order.
+   - So the shared nanosecond is between the hump's beginning and an earlier read of the line, not the read before the first step. `moment_coincides` named only the second case. It now also names the first (an earlier read of the line shares the hump's beginning nanosecond), using the proved `began_read` of each hump. The expected 17 and 6 moves of W4 are unchanged, and nothing was loosened.
+2. **S-B: the class set.** The check was out of date. The new whole-life moves file has a class "known at the first step (not at the tick before it)" for its first-step columns, so the check now leaves that file out of the "afterwards only" assertion. Y6 checks that file's classes exactly.
+3. **U7: `KeyError: '20231002'`.** The check was wrong: it built a one-day `Readings` outside the one-day context. It now builds it inside `_OneDay`.
+4. **Y6: `assert 10 > 10`.** The check's figure was wrong. My threshold (more than 10 hump-under-way cases in the 15-move sample at both reads) was a guess. There are exactly 10. The check now asserts that the count equals the number of non-empty hump-number columns of the lines, independently counted.
+5. **F3's old assertion `n > 10`:** it is not left anywhere; the `10 > 10` in the output was Y6's.
+
+F1 (`AMOUNT_LABELS` in `own_fact_record`) and F2 (`SRC`) were fixed in the same commit and are covered by the passing selections.
+
+## Working copies
+- **Removed:** `/home/user/wt/b916` and `/home/user/wt/b916y`. Disk is 18 GB free, 74% used.
+- **Kept:** `/home/user/wt/b916z`, now on branch `b916push` at `136bb70`. The other worktrees there are others'.
+
+## Open
+- The main session's whole-file run on `136bb70`, then the T1 run.
 - I measured nothing whole.
