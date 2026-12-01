@@ -1,8 +1,8 @@
-# Scout run 915 (Haiku): the commits no reviewer's report names, the run parts no auditor's report names
+# Scout run 915 (Haiku): the commits no reviewer's report names, the run parts no auditor's report names; then the open questions and the stated findings of the research on the rebuilt data
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Scout run 915 (Haiku): the commits no reviewer's report names, the run parts no auditor's report names, the check files owed
 
@@ -494,4 +494,513 @@ Run-number check: the 491 and 560 numbers in the reviews are not builder 491 or 
 
 ## PART C
 Done by the main session (left out).
+
+
+## Hand-back 2 of 2
+
+# Scout run 915 (Haiku): the open questions and the stated findings of the research on the rebuilt data
+
+Second locating job, run 915, as the coordinator's message asked. Part C of the first job is still the main session's.
+
+## Reading record (what was read, and how far)
+
+- Read whole, to the last line: RESEARCH_PAPER_20261123.md (136 lines); root-redesign-20261116/FURTHER_RESEARCH_LIST.md (69 lines); strategy-20261123-claude/EVIDENCE.md (389 lines), EVIDENCE_COUNTS.md (618 lines), OPEN_QUESTIONS.md (65 lines), VERSIONS.md (786 lines), BLIND_FORMATION.md (50 lines); strategy-20261123-codex/EVIDENCE.md (35 lines) and VERSIONS.md (172 lines).
+- Glob of strategy-20261123-codex/**/*.md returned exactly two files (EVIDENCE.md, VERSIONS.md). No observations/ subfolder .md file exists there.
+- strategy-20261123-claude/ also holds ACCESS_RECORD.md (not in the message's list; not read).
+- root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md: read in 40-line parts from line 10340 through line 11399 with no gap (27 Read calls). The message's end line is "## Thirty-eighth session" at about line 11395; the last part ran on to 11399 so the heading's opening bullet is also covered.
+- Not opened (per the message): every older research document.
+- Paths: P = /home/user/markets-data/tasks/family-research-20261022/research-union-current (the prefix; every path below is P/ plus the name shown). File:line below are the line numbers of the file as read.
+
+Open-question items are A; findings stated as found are B; named stored files and columns for A items are C. Quoted text is copied from the files. Long sentences are quoted whole where the open question sits in them. Where a finding's counts are a table, the counts are cited by the table's line range and were not reproduced, so the line ranges are the link to them.
+
+---
+
+## A. Every sentence that leaves a research question open (document order)
+
+### A1. P/RESEARCH_PAPER_20261123.md
+- L12: "No test of chance has been made: each is a lead, not a result."
+- L14: "Say how you use this paper before you form a version, or leave it shut."
+- L99–100: "PARTLY BUILT IN for a hump that began on a trade: a buy that takes out the best offer steps it in the same exchange event (a stored column says so; not counted yet)."
+- L114: "Not for strategy yet: it has not been compared with the original dipole equations."
+- L118: "- Nothing yet warns BEFORE a move's first step: only the lines AT the first step and at the end were read."
+- L119–120: "- "Do large moves come back" is not answered: the stored figure is only the first step back, one tick nearly every time."
+- L121: "- Set aside by Greg for later: `root-redesign-20261116/FURTHER_RESEARCH_LIST.md` (seventeen items)."
+
+### A2. P/root-redesign-20261116/FURTHER_RESEARCH_LIST.md (the file says each item "is a question, not a result")
+- L9–14, item 1 (THE CRYPTO OPERATOR): "Is `odcore/info_dipole.py`, the operator behind Codex's information measure, the same as the original dipole equations? Proved so far: it is the operator Codex's measure ran (fingerprint) and the one the crypto work wrote on 2026-06-22, formula lines unchanged since. NOT proved: that it matches the original scripts in `DavisAI1974/Basic_equations` (the code says it was rebuilt from the research log). Needs that repository added to the session. Until then the measure is in the sheets, marked, and feeds no strategy."
+- L15–17, item 2 (THE INFORMATION RATIO WHERE TRADING IS ON BOTH SIDES): "How large is it, how does it go with the number of one-second pieces holding a trade, and with what the price did afterwards? What counts as "large" is Greg's number. (Where trading is all on one side the ratio is made by the division: that part is settled and marked.)"
+- L18–20, item 3 (DEEPER THAN THE FIRST STEP OF A MOVE): "The tables hold a move's first step and its end. Not looked at: every step in between; what the exhaustion, the dipole and the measure did BEFORE the first step (the pre-birth), not only at it; how far the lines stood, not only which side."
+- L21–22, item 4 (DO LARGE MOVES COME BACK?): "Not answered: the stored figure is only the first step back (one tick). Needs the moves that follow a move."
+- L23–24, item 5 (THE ORDERS AT EVERY LEVEL OF A MOVE): "not only the first level (eaten or pulled), and ONE ORDER'S LIFE after a part fill: what became of it, and what took its place when it gave way."
+- L25–26, item 6 (WHICH COMES FIRST, COUNTED PROPERLY): "how many of the quote steps that follow a hump are in the same exchange event as the hump's own trade (the column is stored; not counted)."
+- L27–28, item 7 (THE ONE-STEP TRADE LEG): "More often than not it is the print bouncing between bid and offer. Is a move better marked by the quote's own runs, or by trade legs of two steps and more?"
+- L32–33, item 8 (THE OUTSIDE FIGURES): "(weather, forecasts, storage) against the tape: held by him for the later stage; too few changes inside four trade days."
+- L34, item 9 (WHERE IN THE TRADE DAY things happen): "not read by the hour (that would be a time grid)."
+- L35–36, item 10 (NATIVE'S RECORD): "built on fixed windows (20-second roll, 45-second spacing, 50-second wait); its 6 pm to 8 pm on trade days Oct 2 and Oct 17 is missing. His TO REVISIT."
+- L37–38, item 11 (THE CRYPTO DIPOLE READ BEFORE AN ENTRY): "Not built for natural gas; its span needs his word."
+- L39–40, item 12 (THE FIVE-STEP PROCESS): "which two streams (the hitting side and the standing side are the natural pair). His call before anything is run."
+- L41, item 13 (HIS STACKED-PAIR QUESTION): "counted with no window: do the price and the dipole line move at the same moments."
+- L42–43, item 14 (THE BEST BID AND THE BEST OFFER as their own graphs): "through a trade day (his saved idea), and whether they go into every picture."
+- L44, item 15 (A BRIEF DIP THROUGH ZERO): "splits one build of the exhaustion line into two humps: should it end a hump?"
+- L45, item 16 (THE FULL EVERY-TICK WORKBOOKS): "("at a slow time"), and Desktop's peak lives as a sheet ("Workbook later")."
+- L46, item 17 (THE CRYPTO AND NG PROGRAM'S OWN TRADES): "observation only (settings tuned on crypto results). Not confirmed by him."
+- L50–52, item 18 (STEPS INSIDE ONE EXCHANGE EVENT): "How many of a run's second, third and later steps lie in the same exchange event as the step before (one order trading through several levels)? It bears on "a level that was eaten leads on" (the paper's finding 4): a third step in the same event as the second did not follow anything."
+- L53–54, item 19 (A BETTER QUOTE STEPPING IN FRONT): "whose first level is then "every order filled" by the second step: what happens there. The count is stored; the mechanism is not understood."
+- L55–57, item 20 (THE ORDERS OF A STANDING BEST LEVEL): "followed from the tick it became the best and at every tick, not only at the turns of a run (the stored `resting` rule with a different starting tick). Version CL04 reads a coarser form from the running totals; this would be the exact one."
+- L61–68, item 13 (second, THE PRE-BIRTH OF A TRADE; numbered 13 again in the file, as written): "What stands BEFORE a trade's start: the dipole (60 seconds), the flow, the exhaustion line (20 seconds) and momentum, each alone and together; the stretch before the start (his "let's say 60 seconds": an example of his, so laid in more than one measure: seconds, ticks, tape trades, and the line's own humps); THE TRADE BEFORE AND ITS TAIL (how the trade before ended, what its tail did, and what that says of the trade that follows)." and "It takes up items 3 and 11 above (the pre-birth; the dipole read before an entry)." and "NOT STARTED" is not in the file; the file says "But finish this current part first" (his words, L62–63).
+
+### A3. P/strategy-20261123-claude/EVIDENCE.md
+- L8–9: "No test of chance has been made: each count is a lead, not a result."
+- L20–21: "THE VERSIONS WERE FORMED ON THESE SAME FOUR TRADE DAYS. A count below is where an idea came from. It is not a test of it."
+- L74–77 (AGAINST CL01): "the "every order filled" rows are small (the first table), and in seven of the eight more runs ended at two steps than took a third (the exception: best offer up on trade day Oct 18). By the FIFTH step the lead is not there in every row: on trade day Oct 3, best offer up, the eaten runs reached a fifth step least often of the three ways, set against their number (second table)."
+- L78–79 (AGAINST CL02): "the pulled-only rows are small too, and by the fifth step the pulled-only runs are no longer the ones that went on least in every row (second table: trade day Oct 2, best offer up)."
+- L80–83 (UNRESOLVED, CL01/CL02): "(1) how many of those third steps lie in the SAME exchange event as the second step (one order trading through several levels). Until that is counted, part of "an eaten level leads on" may be built in. (2) The largest way, "some filled, some pulled", is in neither version. (3) Only the first level of a run is stored this way."
+- L84: "THE OTHER TWO DIRECTIONS (a better quote stepping in front), counted apart, no stance taken:"
+- L122: "BEHIND ... nothing counted at the first step or before it."; L124–125 (AGAINST, CL03): "the paper, in its own words: "Nothing yet warns BEFORE a move's first step: only the lines AT the first step and at the end were read.""
+- L128–129 (UNRESOLVED, CL03/CL04): "how many first steps are made by a fill and how many by a cancel; what follows each. For CL04, how often a level is traded into with nothing pulled or added since the quote took that price."
+- L184–185 (UNRESOLVED, CL05): "the second table is read at a leg's END. Whether the quotes had moved AT the first step (the condition CL05 uses) is not counted."
+- L202–203 (AGAINST, CL06): "AGAINST: none counted. By eye on one trade (running notes, sixteenth session): the offer moved back and forth a tick several times while the bid stood."
+- L204: "UNRESOLVED: how often the state begins, and what the next step of either quote is."
+- L258–259 (AGAINST CL08): "by eye on five pictures (running notes, fifteenth session) the two lines turned after the price, never before."
+- L260–261 (UNRESOLVED, CL07/CL08): "the split of the first table's trade-begun humps by where the dipole line stood just before the trade. It is the whole difference between CL07 and CL08 and it has not been counted."
+- L294–295 (AGAINST BOTH, CL10/CL11): "the two groups are close in every cell. And the versions read the dipole at the SECOND step, which has not been counted at all."
+- L296–297 (UNRESOLVED, CL10/CL11): "the same table at the second step (third step or not), which settles one against the other cell by cell."
+- L315–316 (CL12 BEHIND): "nothing counted against the moves."; L317 (AGAINST CL12): "AGAINST: none counted."
+- L318: "UNRESOLVED: how many of these are at the best price on the side being hit, and whether the level then holds."
+- L331: "BEHIND: nothing counted. How many events filled more than one level is in the stored table, not in the receipt."
+- L332–333: "AGAINST: none counted; the opposite reading (the book fills in behind and the quote comes back) is as likely on its face."
+- L334: "UNRESOLVED: the number of such events, and the next step of the swept quote in a later exchange event."
+- L362–364 (AGAINST CL14): "the notes call the reading "to test, not shown". These counts are of a run of trades read at its LAST trade, which is known only at the first trade on the other side; CL14 acts on a single print, earlier. That form is not counted."
+- L365–366 (UNRESOLVED CL14): "whether the print was the first on the other side since the run's latest step; whether the level still stood after it."
+- L386: "AGAINST: that says nothing about what comes next. The paper: "Do large moves come back" is not answered."
+- L387–388 (UNRESOLVED CL15): "the whole version. It needs the moves that follow a move, which Greg has saved for later (`FURTHER_RESEARCH_LIST.md`, item 4)."
+
+### A4. P/strategy-20261123-claude/EVIDENCE_COUNTS.md
+- No sentence in this file states a question. Its count tables (headings and line numbers, not reproduced): L15 "how a hump began | buy" (L17–21); L23 "how a hump began | sell" (L25–29); L31 "how much of a move was left at its first step | run of the best ask down" (L33–44); L46 "... | run of the best ask up" (L48–60); L62 "... | run of the best bid down" (L64–76); L78 "... | run of the best bid up" (L80–92); L94 "... | trade leg down" (L96–112); L114 "... | trade leg up" (L116–127); L129 "how the first level emptied by the second step | run of the best ask down" (L131–138); L140 "... | run of the best ask up" (L142–151); L153 "... | run of the best bid down" (L155–164); L166 "... | run of the best bid up" (L168–175); L177 "the dipole_60s line at the first step | run of the best ask down" (L179–188); L190 "... | run of the best ask up" (L192–201); L203 "... | run of the best bid down" (L205–214); L216 "... | run of the best bid up" (L218–227); L229 "... | trade leg down" (L231–240); L242 "... | trade leg up" (L244–253); L255 "the exhaustion_20s line at the first step | run of the best ask down" (L257–266); L268 "... | run of the best ask up" (L270–279); L281 "... | run of the best bid down" (L283–292); L294 "... | run of the best bid up" (L296–305); L307 "... | trade leg down" (L309–318); L320 "... | trade leg up" (L322–331); L333 "the print against the quote | trade leg down" (L335–354); L356 "... | trade leg up" (L358–372); L374 "what a move gave back | run of the best ask down" (L376–400); L402 "... | run of the best ask up" (L404–436); L438 "... | run of the best bid down" (L440–474); L476 "... | run of the best bid up" (L478–503); L505 "... | trade leg down" (L507–545); L547 "... | trade leg up" (L549–581); L583 "what came first after a hump began | buy, began on: a trade was received" (L585–590); L592 "... | buy, began on: trades left the span at a moment with no tick" (L594–599); L601 "... | sell, began on: a trade was received" (L603–608); L610 "... | sell, began on: trades left the span at a moment with no tick" (L612–617). L8–13: receipt SHA256 lines.
+- Whether any of these tables is "not counted" is not stated in the file; no row is marked as open.
+
+### A5. P/strategy-20261123-claude/OPEN_QUESTIONS.md (the whole file is the open-question list; each row and item is quoted)
+- L5: "Each item says what is open; where Claude made a call it is stated, his to correct."
+- L14 (CL01): "After an eaten first level, does a third step come in a LATER exchange event, or was it mostly the same event? What the best bid did while the best offer ran."
+- L15 (CL02): "After a level only pulled, does the run step back before it steps on?"
+- L16 (CL03): "Does a first step made by a fill take a second step more than one made by a cancel?"
+- L17 (CL04): "How often a level that has only been eaten gives way, and how often the state breaks first. Nothing is known here before paper trading."
+- L18 (CL05): "Whether the quotes have moved at a trade leg's FIRST step often enough to trade; whether legs up on a trade day like Oct 3 go on reading the other way."
+- L19 (CL06): "What comes after both quotes have stepped: a further step, or the step back. Nothing is known here before paper trading."
+- L20 (CL07): "Whether fresh trading on the dipole's side is followed by the quote stepping away in a later event. How many of its closes are set by the 20-second span (a hump holding one trade ends when that trade leaves)."
+- L21 (CL08): "Whether a later step of the hit quote ever comes before the hump ends, and what follows it."
+- L22 (CL09): "Whether a first step made by a cancel comes back before it steps on."
+- L23 (CL10, CL11): "Which side of a run going against the dipole is right, cell by cell. They hold opposite sides of the same events, so on every event one is right and one is wrong."
+- L24 (CL12): "Whether a reloaded level holds, or the order is filled out and the quote steps through."
+- L25 (CL13): "Whether the quote goes on after an aggressor paid up, or comes straight back."
+- L26 (CL14): "Whether the first print on the other side at a run's top step is followed by the step back."
+- L27 (CL15): "Whether a move comes again after a one-step pause."
+- L29–31: "FOR ALL FIFTEEN, the first thing paper trading will show: a run's first step back is one tick nearly every time, so on the followed quote alone a trade closed there is one tick behind unless the move took another step. How often each rule gets that further step is its whole case."
+- L33 (his to say): "What paper trading needs before it can start (Greg's to say)"
+- L35–37 (item 1): "WHICH PLATFORM AND WHICH FEED. The rules need the order-by-order tape ... A feed of trades and best prices alone cannot run CL01, CL02, CL03, CL04, CL09 or CL12."
+- L38–39 (item 2): "HOW A PAPER FILL IS PRICED. ... No fill or cost is set here (his rule: trade cost is not a market condition)."
+- L40–41 (item 3): "ONE TRADE FOR EACH TRIGGER, OR ONE AT A TIME FOR EACH STRATEGY. Claude's call: one for each trigger, each on its own line."
+- L42 (item 4): "A TRADE STILL OPEN AT 5 PM EASTERN. Claude's call: closed at the last tick of the trade day."
+- L44 (his to correct, heading): "Calls Claude made in the rules, his to correct"
+- L46 (item 5): "A rule decides only at the end of an exchange event; only what comes in a later event counts as following."
+- L47–48 (item 6): "CL09 as first written never opened a trade. It is now rule 6 of all fifteen, and CL09 (v2) is the first step made by a cancel, faded."
+- L49 (item 7): "CL10 and CL11 are left as he saw them: opposite sides of the same events."
+- L50–51 (item 8): "CL04 subtracts a stored running total between two ticks the data sets; CL07 and CL08 read the dipole line just before a trade. Treated as reads of stored values, not as new lines."
+- L52–53 (item 9): "Left out: the crypto and ng program's turns table, with its trades. Still not for strategy: the information measure."
+- L54–57 (item 10): "Two count files of the peak research of 2026-11-17 ... are cited in `EVIDENCE.md` ... They were read without being named to him first: owned. If he rules last week's research out whole, those tables and the sentences drawn from them come out."
+- L58–59 (item 11): "NUMBERS LEFT OPEN AS HIS: how the largest way a level empties ("some filled, some pulled") would be split. No rule trades it today."
+- L61–64 (On the later research list, not started): "How many of a run's later steps lie in the same exchange event as the step before (item 18)." and "Do large moves come back (item 4). CL15 trades without waiting for it."
+
+### A6. P/strategy-20261123-claude/VERSIONS.md (the fifteen v2 rules and the v1 proposals; open items by section, line numbers as read)
+- L73 (CL01 v2 BEHIND IT): "counted (the paper's finding 4)." — not open; skip.
+- L101? none.
+- L127 (CL09 v2 BEHIND text): "CL09 (v2) stands on the same two things read the other way: ..." — no open.
+- L267–268 (CL15 v2 BEHIND IT): "no count. The first step back of a run is one tick nearly every time; whether the move then comes again has not been read."
+- L278 (CL16 v1 WHEN): "- WHEN: unknown; that is what paper trading is to show."
+- L287 (CL16 BEHIND IT): "- BEHIND IT: no count."
+- L292 (CL17 WHEN): "- WHEN: unknown."
+- L301–302 (CL17 BEHIND IT): "- BEHIND IT: no count. It asks one question on its own: does a print with no side at the offer behave like a buy."
+- L200 (CL10 v2 BEHIND): "one case by eye. No count at the second step."
+- L212–213 (CL11 v2 BEHIND): "no count at the second step."
+- L227 (CL12 v2 BEHIND): "no count." — (v2 CL12 BEHIND IT is "BEHIND IT: no count.")
+- L239 (CL13 v2 BEHIND): "no count."
+- L253 (CL14 v2 BEHIND): "counted last week in another form (a run of trades read at its last trade); not in this form."
+- L171 (CL08 v2 BEHIND): "no count."
+- L145 (CL06 v2 BEHIND): "no count."
+- L116 (CL04 v2 BEHIND): "no count. Nothing has yet been read before a first step."
+- L100 (CL03 v2 BEHIND): "no count at the first step."
+- L87 (CL02): "counted (the paper's finding 4)."
+- L185–186 (CL09 v2): "Finding 4 (a level only pulled leads on least often) and finding 1 (most runs end at one step), carried one step earlier."
+- L158 (CL07 v2): "counted for humps that begin on a trade (the paper's finding 6); not yet split by the dipole's side."
+- L129–130 (CL05 v2): "counted for the line (the paper's finding 3); it read the other way for legs up on trade day Oct 3. The condition on the quotes at the first step is not counted."
+- v1 section, CL01 (L381–410): L387 "Known at T2 and not before: the level finishes emptying at T2." (not open); L394–399 "BUILT IN, AND WHAT IS LEFT: the fill that empties the level and the second step are one exchange event, so the state completes on a trade. What is not built in is a third step in a LATER exchange event. NOT YET COUNTED: how many of the third steps behind the paper's finding 4 lie in the same exchange event as the second step (a sweep through several levels)."
+- L403–405 (CL01 WHAT WOULD SHOW IT WRONG): "On the four it cannot be tested: it was formed on them."
+- L406–408 (CL01 CELLS): "The other two directions ... hold the same stored read, but an old level stays behind there and the mechanism is not understood: no stance is taken on them; they are counted apart."
+- L425–426 (CL02): "What is left for (b), on the followed quote alone: one tick when the run ends at two steps; one tick against it, and invalidated, when the run takes a third step."
+- L431–433 (CL02 CELLS): "THE MIDDLE CELL, "some filled, some pulled", is the largest (about a thousand runs a trade day in each direction): neither CL01 nor CL02 takes a stance there. How much filled against how much pulled would split it is a number of Greg's; the sizes are stored."
+- L452–456 (CL03 BUILT IN, AND WHAT IS LEFT): "What is left: most runs end at one step (the paper's finding 1), and a one-step run stands one tick behind at its first step back."
+- L464–465 (CL03 READ FROM WHAT IS STORED TODAY): "yes (...). NOT COUNTED YET."
+- L485–487 (CL04 BUILT IN): "This is the only version that can hold a stance before a first step; what is left is the first step itself and whatever follows it."
+- L488–489 (CL04 OBSERVATION): "NO OBSERVATION. The paper says so: "Nothing yet warns BEFORE a move's first step". The whole version is a proposed rule, carried back from finding 4."
+- L493–495 (CL04 READS): "NOT COUNTED YET. Put to Greg: the subtraction of a stored running total between two ticks the data sets is not a new line in Claude's reading; his to strike."
+- L514–516 (CL05 BUILT IN): "What is left: about one run of the quote in five and about two trade legs in five take a second step at all."
+- L524–525 (CL05 READS): "The condition on a trade leg's quotes AT its first step is not counted yet: the paper counted it at the leg's end."
+- L542–544 (CL06 BUILT IN): "What is left is NOT KNOWN: nothing has been counted on it."
+- L551 (CL06 READS): "NOT COUNTED YET."
+- L569–574 (CL07 BUILT IN, AND WHAT IS LEFT): "... What is left: after a hump that began on a trade, what came first was the quote it was hitting stepping, or more trading on its side, far more often than the other side (the paper's finding 6)."
+- L570 (CL07 (1)): "(the stored column `next_ask_step_same_event` says so; not counted)."
+- L575–576 (CL07 OBSERVATION): "observation: finding 6, not yet split by where the dipole stood."
+- L581–582 (CL07 READS): "The split by the dipole's side is NOT COUNTED YET."
+- L601–603 (CL08 BUILT IN): "What is left after the confirming step is a run that has just started, and most runs end at one step."
+- L604–605 (CL08 OBSERVATION): "no count."
+- L609 (CL08 READS): "NOT COUNTED YET."
+- L629–630 (CL09 WHAT WOULD SHOW IT WRONG): "How much more is a number of Greg's."
+- L624–625 (CL09 BUILT IN): "Nothing is left: after such a hump the next trade is on its side about as often as on the other side."
+- L646–647 (CL10 BUILT IN): "What is left on the followed quote: as CL01 (one tick behind at two steps, level at three)."
+- L654–655 (CL10 READS): "NOT COUNTED YET at the second step."
+- L667–668 (CL11 BUILT IN): "What is left, on the followed quote alone: one tick when the run ends at two steps."
+- L677 (CL11 READS): "NOT COUNTED YET at the second step."
+- L696–697 (CL12 BUILT IN): "What is left is NOT KNOWN."
+- L698–699 (CL12 OBSERVATION): "no count against the moves (the running notes: refills "not looked at")."
+- L703 (CL12 READS): "NOT COUNTED YET."
+- L718–721 (CL13 BUILT IN): "What is left is only what happens in LATER exchange events, and that is NOT KNOWN. The opposite reading is as likely on its face: the book fills in behind a sweep and the quote comes straight back. Each event's line shows which happened."
+- L722–723 (CL13 OBSERVATION): "no count."
+- L727 (CL13 READS): "NOT COUNTED YET."
+- L748–750 (CL14 BUILT IN): "What is NOT built in is the level still standing after the print. What is left for (b), on the followed quote: one tick at the first step back."
+- L751–754 (CL14 OBSERVATION): "The notes call the reading itself "to test, not shown"."
+- L759–760 (CL14 READS): "NOT COUNTED YET in this form."
+- L776–777 (CL15 BUILT IN): "What is left is NOT KNOWN: "do large moves come back" is not answered (the stored figure is only the first step back), and Greg has saved that question for later."
+- L784–785 (CL15 READS): "the facts are stored, but COUNTING IT IS PART OF THE RESEARCH GREG HAS SAVED FOR LATER (`FURTHER_RESEARCH_LIST.md`, item 4). It cannot be evaluated until he opens that item."
+- L782 (CL15 CELLS): "The number of steps of the first run is written on each line, not grouped." (not open; skip)
+- L13–14 (header): "The counts behind each are in `EVIDENCE.md`; what paper trading must settle is in `OPEN_QUESTIONS.md`." (not open; skip)
+- L22–24 (CL09 changes list, v2 header): "CL11 is unchanged in substance ... Both go forward; one of the two will be on the losing side of each event, by construction." (not open; skip)
+
+### A7. P/strategy-20261123-claude/BLIND_FORMATION.md
+- L13–14: "THE TEST IS PAPER TRADING ... Every one stays provisional until it clears live."
+- L28: "- NOT SEEN: Codex's work of this step; last week's strategy documents; the old research and strategy documents."
+- L46–49: "## Said to Greg `STRATEGY_HANDOFF_FOR_CODEX_20261123.md` still asks Codex to form each version blind to its own trade day. It was not changed by this session. Whether Codex forms on all four as well is his to say."
+- L9–10 (not open): "FORMED ON: all four trade days ... TRIED ON: only those four exist. A try of a version on any of them is therefore NOT a blind test" — statement, skip.
+
+### A8. P/strategy-20261123-codex/EVIDENCE.md
+- L23: "This is an inventory of observed market conditions, not an activation log. Position state and prices after q are outside this discovery step."
+- L19 (not open): "The Oct 2 passage motivates requiring a distinct exchange event in CX01 and CX02." — not open; skip.
+
+### A9. P/strategy-20261123-codex/VERSIONS.md
+- L3: "The Oct 2, 3, 17 and 18, 2023 trade days supplied observations for v2. Paper trading is the first trial."
+- L141: "The following is the original v1 freeze. The current paper rules above supersede its one-print management horizon. No historical trial was run."
+
+### A10. P/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md, lines 10340–11399, in order
+- L10356–10358 (STILL HIS, named by him): "ticket 50's plan and its go; whether ticket 09 stays marked; "the depth" in ticket 39; the done-lines of 40, 41 and 05; "with or against"; ticket 20's "passing"; the 20 trade columns; ticket 22's figure; the go for ticket 48's other three trade days (not now)." [his to say; "with or against" and "the 20 trade columns" are research items]
+- L10455–10456: "NOT TAKEN AS an answer to the seven things put to him just before (they stay his), except that the amounts are now read in this further read." [the seven things are not restated in this span]
+- L10464–10466: "READ AS IT STANDS: at the step's own tick the difference is not yet on the step's line; what decides it comes in the ticks after the step, which the kept table does not hold (248 step lines of 2,271 ticks). PUT TO HIM, one thing: the go for the read of the ticks after each step up to the quote's next change, from the half hour's every-tick rows of the trade day's sheet."
+- L10498–10506: "(2) "probably all 4 days" is not yet his go for the other three trade days' tables (that go is his by name, and their tables do not exist): put to him as one thing, with what it leaves to test on: if all four trade days are read for the research, no trade day of the four is left unseen to try the result on."
+- L10554–10562: "LEFT FOR HIM OR A LATER READ: whether the move-steps facts must also pass through the gate (`research_steps.py` reads them the same way today). THE WHOLE-TRADE-DAY RUN of `root.research_after` IS NOT MADE: it is the first thing the next session runs, one trade day at a time, alone on the machine."
+- L10599–10608: "HIS TO SAY: whether, with that refusal built, the afterwards columns may sit in the trade day's own folder."
+- L10616–10630: "PUT TO HIM: that research columns are added beside the rows on each daily sheet's own branch, and where the columns known only afterwards go (the test's feed stops when a file beginning `after-ticks-` is in the trade day's folder, Markets `tools/decider/feed_rows.py:60`)."
+- L10642–10655: "PUT TO HIM, his to settle: which one is the daily file, and at what grain the Excel is written." and L10651–10652: "`calc-chain_peaks-facts-20231002` (9,524 lines, 23 columns; one line fewer than the sheet, not yet explained)."
+- L10677–10686: "OWED FOR THAT, the main session's, once the feed leaves `afterwards/` unread (builder 464's first point): on each of the three research trade days' branches an `afterwards/` subfolder holding this session's added columns, the step table and the whole-trade-day read of that trade day (each holds `after.` columns), with `FILES.md` brought up to date; the branches they stand on today stay as they are until he says."
+- L10701–10709: "The branches `research-after-`, `research-steps-` and `research-read-<day>` stay as they are until he says."
+- L10728: "SAID TO HIM, one thing kept in view: which columns are taken together is found from a trade day's own results, so whether a finding holds is read on another trade day and, last, on the unseen one."
+- L10743–10751: "HELD BY THE MAIN SESSION, his to correct, as what his own rule and "refine, do not tune" ask: THE VALUE IS KNOWN AT THE TICK; THE CHOICE IS NOT, ON THE TRADE DAY IT WAS MADE FROM."
+- L10774–10777: "PUT TO HIM before anything is built: which "trade" he means (the trade legs, the main session's lean, or the program's own trades); that this brings back the short or long split he had left out of the crypto work (`CLAUDE.md`), with winner and loser and the average line still out; his guess of which piece goes with which, to be written down BEFORE any picture is looked at; how many of each extreme."
+- L10803–10812: "NOT YET SAID BY HIM: his guess of which piece of the line goes with the direction and which with the length (to be written down before any picture is looked at); the count of extremes (the main session's 25 of each stands until he says). ... THIS AMENDS, for this research, the line of `CLAUDE.md` that the short or long split stays out (the amendment is owed in Markets when the chain of runs has ended, the checkout being in use)."
+- L10813–10817 (a guess, not a question; listed so nothing is left out): "I'll give you my guess but it should have no bearing on research, it's just for fun. ... KEPT AS HE SAYS IT: a guess only, on record, no weight in the research".
+- L10818–10824: "THE EXHAUSTION SHAPES ARE MADE AND PLACED, NOT YET LOOKED AT BY ANYONE" and L10824: "Whether "short" should be taken somewhere other than the very shortest is his."
+- L10843–10844 (a mechanism to be named and challenged): "Mechanism to be named and challenged: a trade begun against the last 20 seconds' flow is begun into flow that is running out (the crypto divergence read); a trade begun with the flow joins it late."
+- L10851–10861: "SAID TO HIM: kinds B and C and every length of C rest on the program's 30-second wait, a setting carried from the crypto work."
+- L10862–10876: "PUT TO HIM, his to say, nothing changed until he does: whether the picture of the July kind is drawn again for each group (the mean of the group's trades, named as an average on the picture, each trade's own line faint behind it), over what span; and whether a single trade's picture is drawn as one unbroken line that holds its value between reads." and L10875–10876: "NOT ANSWERED BY HIM, so not done: the picture of the July kind (the mean of a group's trades)."
+- L10901–10906: "To be said beside it: the program's own rule for where a trade starts reads the 60-second lean, so the dipole's side at a start is partly set by that rule."
+- L10913–10918: "A lead, to be laid properly as a piece that can be read as time moves."
+- L10927–10928: "TO BE SEPARATED BEFORE IT IS LEANED ON: a slow tape makes a trade long in seconds AND makes the line jump further (...): length is to be counted also in tape trades, and the tape's speed laid as a piece of its own."
+- L10938–10939: "THE QUESTION IT LEAVES, for the combining work: among the trades begun against the flow, what stands at the start for those still open when the flow turns their way, against those ended before it turns."
+- L10952–10965: "The test that is not circular: the same reading laid against what the QUOTE did next (the columns added to the daily files), which the whole-trade-day chain's tables hold." and L10963–10965: "THE CAUTION SAID WITH IT: these trades are ended by the program's own rule, which acts on turns of the same line, so part of this is that rule seen from inside."
+- L10980–10982: "OWED AS A BUILDER'S POINT on ticket 48 (not yet sent): the readings made WHILE a trade is open, at tick marks after its start (the line's and the dipole's side at the mark, the seconds the ticks took), as kept pieces with checks, laid against the quote's own result as well."
+- L11005–11008: "HIS GO IS STILL NEEDED, by his standing hold, for the two runs the builder does not make: the file-driven rules' signals laid over the whole half hour beside the kept journal of run `9c738b13`, and the rules' sayings made for the three research trade days."
+- L11020–11021: "OWED AS A BUILDER'S POINT (the next session's, with the runs made again from that depth): a column whose values do not recur on another trade day is not taken as a piece as it stands (laid by its change or set aside by name), so the deeper depths can be compared."
+- L11024–11026: "NOT STARTED: the current part is finished first, on his word. Written as item 13 of `FURTHER_RESEARCH_LIST.md` ..."
+- L11035–11038: "THE BUILDER'S LIST OF WHERE THE WORDS AND THE CODE DIFFER, not mended, HIS TO SAY: (1) the specifications of CL01, ... say the trade closes "at the run's first step back"; the code does not close there ...; (2) "no trade if the run has already stepped back by then" (...) is not tested by the code; (3) CL16 skips the first run it sees and CL17 skips a print where bid equals ask or after a gap in the quote, which the words do not say. (The builder read these and did not measure them.)"
+- L11038–11040: "THE SECOND RUN OF HIS GO (what each of the 32 rules says at every tick of the three research trade days) is queued to start the moment the whole-trade-day chain ends".
+- L11055–11056: "(5) STILL UNEXPLAINED after the best second piece, by ticks: ups 55, 53 and 20 of 277, 297 and 264 exceptions; downs 63 and 24 of 292 and 271 (2023-10-03's downs show none left only because the base has no lean there: an artefact, said so)."
+- L11060–11063: "PUT TO HIM, one thing: the second run of his "Go both" ... writes no rule; it makes research columns from what is already built; it is left queued unless he says to drop it, and its output is not placed in the daily files until he says."
+- L11068–11071: "Whether a rule of the 32 is a stand-alone or a piece is read from the research, rule by rule, before anything is written." (L11068) and "Its output is research material and is kept where the test's feed does not hand it to a decider (...) until he says how the 32 are used." (L11070–11071)
+- L11083–11090: "The one thing only a run gives is how the pieces behave acting together in order through the engine (...): wanted again when the strategies and the engine are new, not before."
+- L11105–11116: "READ AS IT STANDS: the aim of none left is NOT reached with pieces read at a tick mark; ... Where the missing part is looked for next is his pre-birth work and the whole-trade-day tables' deeper depths with the time-naming columns set aside."
+- L11113: "(4) The rows still unexplained are listed one by one; it found nothing they share."
+- L11125–11126: "PUT TO HIM as one word, since his hold stopped it: whether that table is made for the research." (answered at L11127: "Yes")
+- L11138–11140: "any piece from a PAIR of sizes or runs said relative to the trade (among the second pieces of the combining) is to be read again once the builder's list of which side is buyward is in; the tick counts may move slightly when only gated ticks are counted."
+- L11163–11164: "NOT YET SAID BY HIM and still his: the measure by which a change is "better", and on which trade days it is judged (the main session's lean from his own rule: on trade days the change was not made on)."
+- L11171–11172 (ticket build, not research; listed so nothing is left out): "It says plainly that the first real dispatch will stop where markets-data cannot be cloned without a token (the token is a decision still to make)..."
+- L11186–11190: "LEFT TO THE MAIN SESSION AND TO HIM, written here so they are not lost: (1) a "peak" task holds values known only once the high is confirmed and the graph holds no moment at which a peak became known; (2) nothing says whether a task for a LIVE decider may carry graph claims drawn from the same trade day's results (...); (3) whether the loop in replay opens the network on a runner was not read."
+- L11182–11184: "For it the journal must say of a skip WHICH of these it was; today a skip carries its reason in words."
+- L11191–11192: "WHEN A TRADE IS SKIPPED (what counts as not confident enough, as undecided) is worked out AFTER the research is completed, with him; it is not set now, not by a figure of today's and not by the old second decider's skips."
+- L11198–11199: "THE SECOND PIECES TOLD TO HIM FROM THE FIRST ORDER (the two quote-run direction words, CX03, CX04, CX13, CX14) ARE TO BE READ AGAIN from the new outputs before they are leaned on: owed first in the next session."
+- L11201–11202: "The fifth step (2023-10-17's findings on 2023-10-03) did not run and is made when the fault is mended."
+- L11204–11205: "The 525 to 585 second-depth readings that do not occur there are the ones made with the outside temperature column (a builder's point already recorded)."
+- L11216–11218: "So the 32 are mostly pieces that mark moments INSIDE a trade of the first group (to be laid as pieces against how that trade goes on), and a new group is to be looked for among the 8,605 fires outside any historic trade and the rules that fire against. One trade day; the other two wait on the builder's point above."
+- L11248: "a kept program with checks is builder 470's P3 and it is NOT LEANED ON before then"
+- L11252: "It fills a quarter to four in ten of the gaps; most are still open."
+- L11263–11265: "(6) A LEAD SEEN ON THE WAY, counted on every trade, each trade day its own, NOT YET A KEPT PROGRAM: ... (the main session's reading of the code, NOT YET CHECKED: the tick before the start is itself a trade print, so no field is missing) ... It belongs to the pre-birth work (the tick before, the trade before): kept as a lead for item 5."
+- L11268–11269: "The gaps still open are most of them, and at a trade's start the 32 list has no more to give: the next pieces are looked for in what the rules say INSIDE a trade and in the stretch before its start."
+- L11274–11275: "the many-columns tables again with the outside columns set aside (819,783, 878,671 and 845,246 ticks, about an hour each)."
+- L11302–11305: "WHAT IS WITHDRAWN: that CX13 and CX14 are not pieces, and every count of how many starts a CX rule "holds" at: those are to be read again from the platform's own table on all three trade days (builder 470's P6a: the 32 block takes each rule's saying at a trade's start from the rules-say table)."
+- L11311–11312: "OWED FOR THESE READS: the" (the sentence is cut off in the file at that point; nothing follows it in the file).
+- L11331–11333: "it is a research piece, kept once with everything it serves, and nothing is coded from it until he says."
+- L11334–11337: "The mends are with builder 470 (R1 to R5) before any further count."
+- L11338–11341: "PUT TO HIM, ONE THING, the main session's reading until he says otherwise: his rule of the thirty-sixth session "a half answer is not coded beside the full answer that uses it" is read with this one as: every piece is an entry of its own AND every fuller strategy made of pieces is an entry, each recorded apart, so paper trading shows which is used; if he wants a piece to act only inside the fuller strategy that uses it, he says so."
+- L11372–11373: "Did we lose those trade strategies?" (his question to the main session); the reread entry of L11373 is the main session's answer to it.
+- L11375: "The same process is applied to them: ... a pair nothing explains is listed as still unexplained. To be built as a kept step with its check."
+- L11380: "STILL STANDING, 80 claims marked only by their own words as possibly the sandbox's and never read by an evaluator: to be read and those that are its results taken out."
+- L11381: "PUT TO HIM, his to say (the list of 32 is his): rule text that was written or changed BECAUSE OF the sandbox's feed, as scout 559 lists it: CL16 and CL17 (...), CL14's wording (...), the late-close rule and the stand-ins made for that feed. Nothing of it is changed."
+- L11384: "research outputs still sit as tables in a working folder (owed: placed in the daily files before the session ends)"
+- L11385: "OWED BY THE RESEARCH: why the pieces added beyond the base of three (found on one trade day) put fewer right on the others has not been looked for; they are kept, each with where it holds and where it does not, and that is worked next to the rest."
+- L11386 (the last part of the entry): "THE FLOOR OF FIVE TRADES FOR EACH VALUE of a cell is the main session's and reviewer 471's choice, not a figure of his; it is written in each read-first so it can be changed in one place." and "WHAT DIFFERS BETWEEN THE TRADE DAYS WHERE A PIECE HOLDS AND WHERE IT DOES NOT IS THE NEXT RESEARCH STEP; it starts from that file." and "The aim of none left is not reached; the unexplained are listed row by row (`research-prebirth-combine-unexplained.csv`)."
+- L11387: "NOT HELD: OPTIONS (no options data is in the daily files or in markets-data): a new outside input, so what it is and its size are put to him before anything is pulled; he has named it as a candidate. ... Whether more trade days are brought in for that is his (data outside the four trade days is put to him first; 2023-10-18 stays unseen)."
+- L11388: "THE NEXT SESSION OPENS THAT STEP WITH AN INVENTORY: every kind of thing that could be a marker, in two lists: held in the daily files now (...), and not held (...), the second list put to him before anything is pulled."
+- L11389: "The main session's question whether more trade days are brought in is not answered by this and is not asked again unless he raises it." and "So a piece is kept WITH the conditions it works in, and the reading of a trade day's conditions from the book and the MBO messages is itself a thing to build toward".
+- L11390: "STILL OWED, a builder's point: the readings that are known at their tick split out as columns BESIDE THE ROWS (today everything sits in `afterwards/` because each file also holds something known only later)."
+- L11391: "(1) which of today's readings are known at their tick and so belong as columns BESIDE THE ROWS and not in `afterwards/` ...; (2) where what the 32 rules say at every tick goes (`afterwards/rules-say/`: its values are known at the tick, "kept here until he says"); (3) how a file that holds both kinds is split (the reading beside the rows, its result in `afterwards/`), and who builds it; (4) whether the branches `research-after-`, `research-steps-`, `research-read-<day>` go now that `afterwards/` holds the same bytes (carried from the thirty-sixth session, never answered). Nothing of these is built or moved before he says."
+- L11394 (close, research items named): "(6) THE 592 DIFFERING PAIRS: the kept step as builder 484 wrote it up (...), put to him before it is built. ... (9) The 80 claims marked only "its own words" need an evaluator's read before any is deleted. (12) THE READINGS KNOWN AT THEIR TICK split out as columns beside the rows, after the afterwards questions are settled with him. (14) THE MANY-COLUMNS RUNS wait for the end of the research." [items (1)–(5), (7), (8), (10), (11), (13) are tickets, agents, the build or the sandbox files and are not repeated here]
+- L11396–11398 (thirty-eighth session, his order): "(1) the reasons, not only the patterns, opened with an inventory in two lists, the second put to him before anything is pulled; (2) the afterwards questions, settled with him before anything is moved; (3) the other half of the graph build; (4) what the last session left unchecked and unaudited; (5) the 592 pairs of claims that differ get the combining process, the step as builder 484 wrote it up put to him before it is built. The many-columns runs wait for the end of the research."
+
+---
+
+## B. Every finding stated as found (counts as written; file:line)
+
+### B1. P/RESEARCH_PAPER_20261123.md
+- L28 (finding 1, runs of the quote that ended): Oct 2 27,010; Oct 3 29,545; Oct 17 28,675; Oct 18 27,143.
+- L29 (one step only): 21,420 | 23,943 | 22,099 | 20,824.
+- L30 (two steps): 3,716 | 3,950 | 4,432 | 4,171.
+- L31 (three or more): 1,874 | 1,652 | 2,144 | 2,148.
+- L32 (trade legs that ended): 6,118 | 6,906 | 5,659 | 5,119.
+- L33 (trade legs one step only): 3,878 | 4,580 | 3,281 | 2,920.
+- L34 (trade legs two steps): 1,399 | 1,518 | 1,390 | 1,250.
+- L35 (trade legs three or more): 841 | 808 | 988 | 949.
+- L42 (finding 2, one-step legs, both quotes where they were at the leg's first trade): 2,323 of 3,878 | 2,779 of 4,580 | 1,690 of 3,281 | 1,513 of 2,920.
+- L43 (two-step legs): 114 of 1,399 | 146 of 1,518 | 161 of 1,390 | 109 of 1,250.
+- L44 (three or more): 4 of 841 | 4 of 808 | 1 of 966? — as written: 1 of 988 | 6 of 949 (Oct 17: "1 of 988"; Oct 18: "6 of 949"); Oct 2: "4 of 841"; Oct 3: "4 of 808".
+- L52–63 (finding 3, moves that took a second step, line with/against; eight rows of offer/bid and four trade-leg rows; each row Oct 2 | Oct 3 | Oct 17 | Oct 18 as written): e.g. L52 Best offer up, with 716 of 3,267 | 681 of 3,687 | 893 of 3,782 | 800 of 3,448; L53 against 598 of 3,329 | 682 of 3,470 | 571 of 2,909 | 580 of 2,836; L54 Best offer down, with 712 of 3,386 | 687 of 3,571 | 751 of 2,946 | 747 of 2,932; L55 against 651 of 3,115 | 619 of 3,518 | 814 of 3,597 | 747 of 3,256; L56 Best bid up, with 657 of 3,171 | 686 of 3,500 | 932 of 3,840 | 808 of 3,343; L57 against 629 of 3,188 | 709 of 3,574 | 659 of 3,194 | 702 of 3,155; L58 Best bid down, with 708 of 3,339 | 724 of 3,746 | 794 of 3,304 | 849 of 3,317; L59 against 595 of 3,080 | 566 of 3,392 | 808 of 3,800 | 689 of 3,258; L60 Trade leg up, with 546 of 1,422 | 607 of 1,791 | 695 of 1,528 | 569 of 1,239; L61 against 507 of 1,536 | 542 of 1,545 | 470 of 1,208 | 470 of 1,208; L62 Trade leg down, with 598 of 1,497 | 580 of 1,573 | 512 of 1,170 | 530 of 1,209; L63 against 508 of 1,451 | 523 of 1,767 | 620 of 1,548 | 516 of 1,217.
+- L65–66 (finding 3 note): "PARTLY BUILT IN for a trade leg ... The same rows for the dipole line are in each receipt." (B, with the caveat as written)
+- L73–78 (finding 4, level eaten vs pulled, runs that took a second step, took a third step): L73 Offer up, every order filled 53 of 123 | 39 of 150 | 91 of 228 | 83 of 162; L74 some filled, some pulled 362 of 959 | 368 of 1,099 | 419 of 1,097 | 438 of 1,035; L75 every order pulled 63 of 212 | 20 of 101 | 24 of 135 | 26 of 177; L76 Bid down, every order filled 60 of 135 | 51 of 149 | 60 of 173 | 74 of 154; L77 some filled, some pulled 383 of 1,060 | 321 of 947 | 461 of 1,245 | 422 of 1,130; L78 every order pulled 37 of 144 | 26 of 126 | 43 of 196 | 50 of 245.
+- L84–86 (finding 5, humps made by the 20-second span): Began on a trade 2,326 | 2,416 | 2,192 | 2,232; began as old trades left, no trade inside 1,324 | 1,290 | 1,148 | 1,193; began as old trades left, trades came later 809 | 873 | 763 | 738.
+- L92–97 (finding 6, what comes first after a hump): on a trade, the quote it was hitting stepped 1,055 | 989 | 1,060 | 1,113; another trade on its side 880 | 986 | 760 | 751; the other quote stepped 215 | 235 | 236 | 256; a trade on the other side 176 | 206 | 136 | 112; old trades left, a trade on its side 845 | 810 | 684 | 666; old trades left, a trade on the other side 786 | 814 | 646 | 651.
+- L99–100 (finding 6 note): "A hump made by the span carries no direction." (B)
+- L108–112 (finding 7, information measure): reads with figures 70,393 | 77,645 | 60,608 | 55,168; nothing traded in the 20 seconds 827 | 809 | 817 | 853; all trading on one side 4,594 | 4,869 | 4,360 | 5,268; reads standing on one piece of twenty 3,750 | 3,611 | 3,699 | 4,278; reads standing on two pieces 5,068 | 4,856 | 4,627 | 5,873.
+- L125–127 (one fault found and corrected): "only the trade leg rows of finding 3 moved, by 2 to 13 lines each."
+- L14 (the stated rule, not a finding): "THE COUNTS WERE READ FROM ALL FOUR TRADE DAYS." (B note)
+
+### B2. P/strategy-20261123-claude/EVIDENCE.md (the counts sentences; tables cited by line range)
+- L33–44 table: CL01 runs by what became of first-level orders and third step (Oct 2 53 / 39 / 91 / 83 for "every order filled: took a third step", etc.; full table L33–44).
+- L52–69 table: the same runs with moves, third step and fifth step counts (L52–69).
+- L71–73 BEHIND (CL01/CL02): "in every one of the eight rows ... the third step came more often after "every order filled" than after "every order pulled", set against the number of runs in each."
+- L74–77 AGAINST CL01 (as quoted in A3).
+- L78–79 AGAINST CL02 (as quoted in A3).
+- L90–101 (best offer down and best bid up table, L90–101).
+- L122–123 BEHIND CL03: "most runs make one step only."
+- L109–120 (table of steps in all, CL03).
+- L140–163 (table, CL05, line on its side / against).
+- L165–176 (table, trade legs both quotes where they were at the leg's end; L169–176).
+- L178–179 BEHIND CL05: "in most cells more moves took a second step, set against their number, when the line stood on their side at the first step."
+- L180–182 AGAINST CL05: "it reads the other way in three cells, all on trade day Oct 3 and all upward: best offer up, best bid up, trade leg up."
+- L187–204 (CL06 table, L193–198): ticks with the book crossed 1,858 | 2,084 | 1,886 | 1,910; times touched or crossed 587 | 636 | 553 | 557; runs of the best bid started 13,332 | 14,780 | 14,813 | 13,877; runs of the best offer started 13,680 | 14,767 | 13,864 | 13,268.
+- L200–201 BEHIND CL06: "a trade leg of two steps has nearly always moved a quote, a one-step leg mostly has not."
+- L215–222 (humps table, CL07/CL08): humps in all 4,459 | 4,579 | 4,103 | 4,163; buy hump began on a trade 1,197 | 1,211 | 1,152 | 1,156; sell 1,129 | 1,205 | 1,040 | 1,076; buy, old trades left, no trade inside 695 | 664 | 521 | 558; sell 629 | 626 | 627 | 635; buy, trades came later 415 | 446 | 384 | 368; sell 394 | 427 | 379 | 370; humps holding one trade 881 | 928 | 827 | 840.
+- L228–235 (what came first, began on a trade): buy hump: step of the best offer 534 | 452 | 509 | 535; trade on its side 438 | 496 | 403 | 384; step of the best bid 145 | 154 | 155 | 174; trade on the other side 80 | 109 | 85 | 63; sell hump: step of the best bid 521 | 537 | 551 | 578; trade on its side 442 | 490 | 357 | 367; step of the best offer 70 | 81 | 81 | 82; trade on the other side 96 | 97 | 51 | 49.
+- L241–248 (what came first, old trades left): buy: best offer 146 | 110 | 131 | 132; trade on its side 433 | 424 | 317 | 318; best bid 127 | 172 | 128 | 147; trade on the other side 404 | 404 | 328 | 329; sell: best bid 115 | 149 | 150 | 163; trade on its side 412 | 386 | 367 | 348; best offer 114 | 108 | 171 | 172; trade on the other side 382 | 410 | 318 | 322.
+- L250–252 BEHIND CL07/CL08: "after a hump that began on a trade, the quote it was hitting stepped, or more trading came on its side, far more often than a trade on the other side came, in every cell."
+- L253–254 BEHIND RULE 6: "a trade on its side and a trade on the other side came in close numbers in every cell: a little more often on its side in five of the eight cells, on the other side in three."
+- L258–259 AGAINST CL08: "by eye on five pictures (...) the two lines turned after the price, never before." (B: observation by eye)
+- L265–266 (CL10/CL11 one case by eye): "trade day Oct 18, trade leg 2990, a fall of six steps with the dipole on the buying side throughout."
+- L272–287 (CL10/CL11 table, L272–287): e.g., L272 best offer up, line on its side: took a second step 715 | 651 | 903 | 799; ... (full table L272–287).
+- L289–292 BEHIND CL11: "in twelve of the sixteen cells runs with the dipole against them at the first step took a second step somewhat less often, set against their number, than runs with it behind them. It reads the other way in four: best offer up on trade day Oct 3, best offer down on Oct 2, best bid up on Oct 3 and, by a hair, best bid up on Oct 18."
+- L305–313 (refills table, CL12): stayed 1,232 | 1,195 | 976 | 1,079; lost place size raised 321 | 223 | 270 | 267; price changed 126 | 116 | 107 | 111; shrank by fill 60 | 60 | 47 | 47; left by fill 121 | 133 | 122 | 104; orders with size put back 383 | 404 | 357 | 379; most times on one order 70 | 66 | 99 | 76.
+- L316 BEHIND CL12: "a few hundred orders a trade day do it, some of them many times."
+- L328–329 (sweeps, CL13): exchange events holding a trade 37,238 | 40,517 | 32,728 | 29,797; most price levels filled in one event 13 | 7 | 6 | 5.
+- L345–356 (runs of trades on one side, CL14, table L345–356): at the end of a move how many 1,837 | 1,876 | 1,900 | 1,721; pushing with the move 506 | 522 | 556 | 437; the side pushed into the thinner 1,345 | 1,361 | 1,338 | 1,219; in between 1,339 | 1,241 | 1,310 | 1,156; at the beginning 2,599 | 2,869 | 2,429 | 2,161; one-step move 5,792 | 6,698 | 4,762 | 4,508.
+- L358–359 BEHIND CL14: "at the end of a move the run of trades in play pushed WITH the move far less often than at its beginning or in between, and most often hit the thinner of the two best levels."
+- L376–383 (CL15 table, gave back one tick): best offer up 2 steps 854 | 946 | 951 | 872 of 872 | 976 | 964 | 880 ... (L376–383).
+- L385 BEHIND CL15: "the first step back is one tick nearly every time. So the step back is small."
+
+### B3. P/strategy-20261123-claude/EVIDENCE_COUNTS.md — the count tables (A4 lists the headings and line ranges; the figures are as written in those ranges; no sentence states a finding).
+
+### B4. P/strategy-20261123-claude/VERSIONS.md (observations; each stated as observed, with counts as written in the cited table)
+- L129–130 (CL05): "counted for the line ... it read the other way for legs up on trade day Oct 3."
+- L158 (CL07): "counted for humps that begin on a trade (the paper's finding 6)".
+- L175? none.
+- L212–213 (CL11 BEHIND): "At the first step, runs with the dipole against them took a second step somewhat less often than runs with it behind them in twelve of sixteen cells."
+- L253 (CL14 v2): "counted last week in another form (a run of trades read at its last trade); not in this form."
+- L400–402 (CL01 observation): "in all eight rows (four trade days, offer up and bid down) the runs whose first level was every order filled took a third step more often than the runs whose first level was every order pulled."
+- L427–428 (CL02 observation): "in all eight rows the pulled-only runs went on least often".
+- L449? (none)
+- L517–518 (CL05 observation, finding 3): "where the line stands at the first step says little for a run of the quote and somewhat more for a trade leg."
+- L520–522 (CL05 WHAT WOULD SHOW IT WRONG, already seen): "it reads the other way in three cells, all on trade day Oct 3 and all upward (best offer up, best bid up, trade leg up)."
+- L545–547 (CL06 observation): "a trade leg of two steps or more has nearly always moved a quote, a one-step leg mostly has not (the paper's finding 2); and, by eye on one trade, the bid and the offer do not always step together."
+- L575–576 (CL07 observation): "finding 6, not yet split by where the dipole stood."
+- L604–605 (CL08 observation): "by eye on five pictures (running notes, fifteenth session): the two lines turned after the price, never before."
+- L626–627 (CL09 observation): "about three humps in ten are made by the span, and such a hump carries no direction."
+- L648–650 (CL10 observation): "one case, by eye (...: trade day Oct 18, trade leg 2990, a fall of six steps with the dipole on the buying side throughout). At the FIRST step the counts say little either way."
+- L669–673 (CL11 observation): "At the first step, runs with the dipole against them took a second step a little less often than runs with it behind them in most cells, not all."
+- L698–699 (CL12 observation): "no count against the moves."
+- L722–723 (CL13 observation): "no count."
+- L751–754 (CL14 observation): "at the end of a move of the quote the run of trades in play was on the OTHER side about three times in four, was short, and most often hit the thinner of the two best levels. The notes call the reading itself "to test, not shown"."
+- L778–780 (CL15 observation): "the first step back of a run is one tick nearly every time."
+- L488–489 (CL04): "NO OBSERVATION."
+- L611–617 (rule 6 not in v2 separately): none.
+
+### B5. P/strategy-20261123-codex/EVIDENCE.md (the four passages as written)
+- L3: "The Oct 2 trade day shows why: the price stepped up inside a single exchange event while both quotes stood still. The Oct 17 trade day shows the converse: a seller printed lower while the bid stepped up."
+- L11 (Oct 2, CX01): "Positions 2,832 → 2,836. Print 2.941 → 2.942, bid 2.937 → 2.937, offer 2.940 → 2.940. D 0.38461538461538464 → 0.4666666666666667, E 0.2 → 0.3333333333333333. At q the aggressor is a buyer. Exchange events 2,829 → 2,829."
+- L13 (Oct 3, CX07): "Positions 821,323 → 821,332. Print 2.841 → 2.843, bid 2.840 → 2.840, offer 2.841 → 2.843. D 0.0 → -0.25, E -0.6666666666666666 → 1.0. At q the aggressor is a buyer. Exchange events 821,323 → 821,332."
+- L15 (Oct 17, CX11): "Positions 950,534 → 950,548. Print 3.120 → 3.119, bid 3.118 → 3.119, offer 3.120 → 3.120. D 1.0 → 0.3333333333333333, E 1.0 → 0.3333333333333333. At q the aggressor is a seller. Exchange events 950,534 → 950,548."
+- L17 (Oct 18, CX15): "Positions 1,795,994 → 1,795,997. Print 3.058 → 3.058, bid 3.058 → 3.058, offer 3.059 → 3.059. D 0.2972972972972973 → 0.23076923076923078, E 0.058823529411764705 → -0.05263157894736842. At q the aggressor is a seller. Exchange events 1,795,994 → 1,795,997."
+- L19: "The Oct 2 passage motivates requiring a distinct exchange event in CX01 and CX02. The Oct 3 passage motivates tracking whether the other quote follows in CX07 and CX08. The Oct 17 passage motivates testing a hold against the quote on which the aggressor just traded in CX11 and CX12. The Oct 18 passage motivates CX15's unchanged quote endpoints."
+
+### B6. P/strategy-20261123-codex/VERSIONS.md
+- No finding stated as found (the file lists rules and "Why" design choices; no counts).
+
+### B7. P/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md (findings as stated, lines 10340–11399)
+- L10396–10401 (the half-hour read): "248 step lines, one set apart (line 243, 18:57:50.777, its move ends in the held-back), 247 in six cells; every one of the table's 1,656 columns with a disposition; 285 laid (212 words, 52 signs, 21 sides) ... IN EVERY CELL MORE LINES ENDED AT THE STEP THAN WENT ON; a step against alone does not say the move goes on (best bid down 14 went on, 18 ended; best ask up 26, 49); THE 60-SECOND DIPOLE'S SIDE OF ZERO DOES NOT SORT THE STEP AGAINST ON THIS HALF HOUR (best bid down, dipole below zero: 7 went on, 6 ended; above zero: 7, 10) ... 989 of the 3,628 laid rows are one-sided and 807 of those rest on a single line."
+- L10460–10463: "285 readings, 424 amounts, two readings together on groups of ten lines or more ... 43 pairs ... IN NO CELL DOES ANY OF THEM PART the steps where the move went on from those where it ended; the splits seen are in groups of two to nine lines and the slid results part as often."
+- L10484–10491 (many columns on the step lines): "three to six columns together part or nearly part the two results in each cell, AND the slid results part with as few columns or fewer in most slides (best bid down: 5 columns part the real results; 23 of the 31 slides part, 12 of them with fewer)."
+- L10533–10538: "the sheet (`rows-<day>-partNNN.parquet`) is 879,497 rows, one a tick, 408 columns; 18 more stored tables are one row a tick with the same row count ... (`calc-research_columns` 328 columns, ...)" (trade day 2023-10-03).
+- L10545–10553 (three research trade days, what holds on all three): "the 20-second line leans the same way in all twelve cell-days (...); the 60-second dipole in eleven of the twelve, less strongly (2023-10-03, best bid up, the other way by a hair); the other quote running the same way is the largest difference and only for the steps that open the spread (about a third of the lines went on against about a fifth); none parts the lines." Counts: tables of 2023-10-03 (48,145 step lines) and 2023-10-17 (48,493); trade day 2023-10-02 table 45,340 step lines (L10500–10503).
+- L10588–10595 (after-columns counts): 2023-10-02 best bid's next change up / down / none: 431,578 / 388,093 / 112; 2023-10-03: 469,540 / 409,059 / 72; 2023-10-17: 432,487 / 412,563 / 196; best ask's: 387,455 / 432,173 / 155; 418,980 / 459,688 / 3; 391,867 / 453,272 / 107.
+- L10657–10661: "each of the 820,670 rows is one message ... 38,127 trade messages ... 47,069,561 order lines ... 323 outside columns; 18 tables lined up row for row."
+- L10690–10699 (workbook counts): `dipoles` 741 / 833 / 741 lines; `peaks` 9,525 / 10,577 / 8,619 lines; `crypto and ng` 1,794 / 1,895 / 1,672 lines; short stretch 408 column names; "THE WORKBOOK HOLDS NOTHING THE DAILY FILES DO NOT."
+- L10790–10802 (first whole-trade-day run, trade day 2023-10-02): "1,636 readings, 1,006 laid"; (A) direction of a quote's next change: bid larger: up 261,164, down 131,849; ask larger: up 146,996, down 235,354; equal 23,418 and 20,890; best ask's next change bid larger up 240,293 down 152,682; ask larger up 126,952 down 255,393; equal 20,210 and 24,098; "That one column leaves 299,735 ticks on the smaller side for the bid (388,093 with no column) and under each of the 20 slides 387,856 to 396,013 are left: the slid results do not part by it at all."; (B) best bid run up, bid's size larger went on 66,538 ticks, ended 34,675; ask's larger 81,173 and 162,570; best ask run down: ask's larger 72,059 and 32,738; bid's larger 86,342 and 169,977; (C) `rows.x10_oldest_temperature_reading` "taken second or third in every cell"; (D) "the slid results part more easily than the real ones in the run cells".
+- L10818–10824 (exhaustion shapes, placed): "for each research trade day a table of EVERY historic trade's own arc ... (1,794, 1,895 and 1,672 trades; buys 888, 946, 835; sells 906, 949, 837) and 100 pictures ... THE 25 SHORTEST OF EACH DIRECTION LAST 0.002 TO 0.028 SECONDS ...; the 25 longest last 69 to 142 seconds."
+- L10837–10849 (main session's arcs read): (1) of the 25 longest ups the line was below zero at the start in 21, 17 and 17; of the 25 longest downs above zero in 19, 19 and 24; shortest ups below 12, 9 and 11 and above 11, 15 and 13; shortest downs below 18, 13 and 12 and above 7, 11 and 11. (2) ten groups by place by length: shortest tenth ups 32/52, 26/66, 27/54; downs 24/66, 38/52, 38/42; longest tenth ups 49/36, 59/32, 52/30; downs 56/33, 65/29, 68/15 (on the line's own side / other side as written). (3) the shortest ended at once by the next fill; the line moved against them: fell in 21, 18, 18 of the 25 shortest ups; rose in 21, 21, 20 of the 25 shortest downs; the longest often ended with nothing traded in the last 20 seconds (12, 8, 12 of the 25 longest ups; 10, 18, 12 of the longest downs). (5) the pictures as first drawn cannot be read for shape.
+- L10851–10861 (new categories): (A) lead-in trade 1,329, 1,404 and 1,213 trades (0.003 to about 89 seconds; 48, 49 and 49 of the 50 shortest first pictured); (B) "a trade on the other side came within the 30-second wait" 366, 375, 330 (shortest 0.006 to about 9 seconds); (C) "the wait ran out" 99, 116, 129 (none shorter than 22.8 seconds); the 25 longest of each kind and direction lean to the other side on every trade day (A: 16/8 and 14/10; 15/9 and 16/9; 19/6 and 21/4. B: 18/6 and 19/6; 15/8 and 19/6; 14/11 and 22/3. C: 12/8 and 18/6; 16/7 and 20/4; 14/10 and 21/3).
+- L10880–10889 (pictures, builder 463 P12): "295, 300 and 300 pictures"; "in the long groups of the lead-ins and of the trades ended by the other side the line crosses zero INSIDE the run in 22 to 25 of the 25; in their short groups in 1 to 10; no lead-in and no trade ended by the other side ends with nothing traded in the last 20 seconds, while 13 to 23 of each 25 ended by the wait do."
+- L10899–10906 (made-up example, scratch read, the trades in three equal groups): BOTH AGAINST THE TRADE: ups 82 | 103 | 121, 73 | 102 | 146, 58 | 75 | 119; downs 85 | 98 | 140, 86 | 105 | 147, 82 | 100 | 158. THE 20-SECOND LINE AGAINST BUT THE DIPOLE WITH THE TRADE: ups 26 | 26 | 24, 31 | 33 | 15, 36 | 29 | 15; downs 24 | 41 | 19, 43 | 35 | 17, 32 | 23 | 10. THE LINE WITH BUT THE DIPOLE AGAINST: ups 27 | 34 | 45, 34 | 48 | 51, 19 | 32 | 43; downs 35 | 49 | 45, 27 | 43 | 44, 34 | 57 | 39. BOTH WITH THE TRADE: ups 142 | 121 | 88, 158 | 117 | 83, 156 | 126 | 78; downs 143 | 95 | 90, 148 | 121 | 91, 121 | 88 | 57.
+- L10909–10918 (tails): "THE LINE MOVES 1.0 OR MORE IN THE TAIL in 22 and 23 of the 25 longest lead-ins (downs, ups; 2023-10-02), 20 and 21 (2023-10-03), 20 and 19 (2023-10-17), against 2 and 4, 3 and 6, 10 and 10 of the 25 shortest lead-ins; in 25 and 25, 24 and 23, 25 and 24 of the longest trades ended by the other side, against 6 and 5, 6 and 10, 6 and 4 of their shortest"; tails 72 to 92 seconds against 10 to 20; first ten reads after the start: longest lead-ins 0.18, 0.20; 0.16, 0.22; 0.12, 0.18 against shortest 0.31, 0.35; 0.28, 0.31; 0.35, 0.32.
+- L10920–10929 (calm, middle, moving over all trades): calm third ups 96 | 100 | 100, 96 | 111 | 108, 87 | 97 | 94; downs 100 | 100 | 102, 100 | 114 | 102, 94 | 85 | 100; moving third leans to the long (ups 89 | 91 | 116, 90 | 102 | 123, 68 | 86 | 124; downs 75 | 108 | 119, 96 | 102 | 118, 81 | 87 | 111); the lead-in counts "where the line and the dipole are both against the trade AND the line is moving early: shortest | longest 17 | 47, 16 | 52, 12 | 55 (ups) and 14 | 55, 24 | 60, 19 | 56 (downs), against 82 | 121, 73 | 146, 58 | 119 and 85 | 140, 86 | 147, 82 | 158 for both against alone." (L10921–10926; the withdrawal of the extremes finding at L10921–10922 is a finding statement).
+- L10931–10939 (hump before, hump in which the trade began): hump before: ups 94 | 91 | 99, 91 | 105 | 89, 99 | 89 | 96; trade ends inside the hump it began in (shortest third inside / later hump): ups 204 / 80, 201 / 101, 189 / 78; downs 189 / 104, 207 / 101, 187 / 83; longest third ups 12 / 272, 25 / 277, 19 / 248; downs 16 / 277, 22 / 286, 17 / 253; a hump seldom runs past 20 seconds (three quarters end by 20.0 to 20.2 seconds).
+- L10941–10945 (ticks): middle trade of shortest third 121 to 141 ticks; middle third 233 to 264; longest third 365 to 388; middle trade seconds 35 to 39 (longest) against 3 (shortest); ticks a second 52 to 66 (shortest third), 15 to 18 (middle), 10 to 12 (longest); seconds and ticks put a trade in the same third for about half the trades (435 of 888, 444 of 906, 461 of 946, 467 of 949, 395 of 835, 424 of 837).
+- L10945–10950 (two pieces in ticks, shortest | middle | longest): line and dipole against 91 | 95 | 120, 104 | 93 | 126; 91 | 105 | 125, 112 | 112 | 114; 79 | 70 | 103, 101 | 112 | 127; line against, dipole with 32 | 21 | 23, 29 | 38 | 17; 39 | 23 | 17, 42 | 30 | 23; 34 | 27 | 19, 37 | 16 | 12; line with, dipole against 29 | 37 | 40, 31 | 57 | 41; 35 | 46 | 52, 24 | 33 | 57; 21 | 40 | 33, 27 | 50 | 53; line and dipole with 121 | 120 | 110, 116 | 99 | 113; 115 | 133 | 110, 116 | 128 | 116; 120 | 127 | 113, 97 | 92 | 77.
+- L10954–10964 (reading while open): half the trades end by 211 to 231 ticks; of those open at 50 ticks about five in six reach 100 (ups 135 / 683, 128 / 746, 134 / 642; downs 141 / 713, 122 / 756, 100 / 661); at 200 about half reach 400 (230 / 236, 235 / 267, 204 / 242; 237 / 258, 249 / 275, 222 / 239); at 800 about one in four reaches 1,600; with the 20-second line with the trade at 200 ticks: against 100 / 83, 110 / 107, 78 / 76 (ups) and 124 / 91, 115 / 95, 124 / 103 (downs); with 123 / 150, 111 / 157, 114 / 161 and 102 / 165, 122 / 176, 85 / 131; line against with dipole with at 200 ticks 19 / 9, 26 / 12, 18 / 8 (ups) and 31 / 16, 25 / 17, 18 / 9 (downs); at 400 12 / 2, 10 / 0, 16 / 1 and 17 / 5, 13 / 6, 13 / 3; line with while dipole against at 50 ticks 6 / 88, 11 / 108, 7 / 78 and 9 / 116, 8 / 103, 11 / 102; at 100 22 / 72, 24 / 81, 19 / 62 and 33 / 75, 16 / 84, 29 / 81.
+- L10974–10979 (fast/slow tape at 200 ticks): fast 58 / 97, 47 / 120, 48 / 100 (ups) and 52 / 113, 58 / 116, 46 / 107 (downs); slow 104 / 51, 105 / 62, 93 / 55 and 114 / 51, 121 / 53, 109 / 44; at 400 ticks fast 31 / 47, 49 / 40, 32 / 48 and 50 / 36, 35 / 56, 30 / 49; slow 63 / 15, 74 / 15, 62 / 18 and 73 / 13, 70 / 21, 63 / 16; "ticks, seconds and the line together move the count from about even to about seven in ten either way".
+- L11013–11019 (the first comparison across trade days; found 2023-10-02, counted 2023-10-03): bid larger found 261,164 / 131,849, on 2023-10-03 289,326 / 142,850; ask larger found 146,996 / 235,354, there 156,994 / 245,999; equal 23,418 / 20,890 and 23,220 / 20,210; best ask's: bid larger 240,293 / 152,682 and 267,431 / 164,745; ask larger 126,952 / 255,393 and 131,446 / 271,553; "Every group of the first depth has its larger side the same on both trade days, but one ... 10,368 / 10,321 and 9,450 / 9,632"; second depth: 10 of 12 "quote whole" joint readings lean the same way on both trade days; best bid up / down 78,717 / 21,728 found, 84,999 / 25,339 on 2023-10-03; third depth: every joint reading "no ticks on this trade day".
+- L11027–11035 (CL rules pulled from code; proof on 2023-10-02): 418 CL signals; 415 the same; all 209 openings and 206 closes; rule by rule CL01 5 and 5; CL02 12 and 12; CL03 36 and 34; CL04 2 and 2; CL05 8 and 8; CL06 36 and 36; CL07 10 and 10; CL08 5 and 5; CL09 30 and 30; CL10 17 and 17; CL11 17 and 17; CL13 2 and 2; CL14 7 and 7; CL15 22 and 21; the three only in the journal are closes of CL03 (two) and CL15 (one). CL12, CL16 and CL17 gave no signal in the half hour.
+- L11041–11056 (combining, builder 463): (1) "20-second line against the trade goes with lasting" holds in seconds on all three trade days and both directions; in ticks the ups hold only on 2023-10-02 and the downs on none; in tape trades the ups hold only on 2023-10-17 (2023-10-02, ups, by ticks, shortest | middle | longest: line against 127 | 119 | 143, line with 151 | 162 | 150). (2) inside "line and dipole both against": by seconds moving goes with the longest (17 | 29 | 47), by ticks CALM goes with the longest (calm 21 | 28 | 73, moving 46 | 28 | 19). (3) dipole's side holds on the exceptions (dipole against 82, with 26; dipole against 45, with 88; 2023-10-02, ups, seconds). (4) list of 246 lines; BY TICKS the pieces in the first five on all three trade days: the two quote-run direction words for the ups; CX03 for the downs, moving 176 of 292 exceptions on 2023-10-02 (for the pair base also CX04); by seconds the dipole's side with CX14 (ups) and CX13 (downs). (5) still unexplained by ticks: ups 55, 53 and 20 of 277, 297 and 264; downs 63 and 24 of 292 and 271. (6) time-naming columns rank high and are clock stand-ins.
+- L11062–11063? none.
+- L11083–11090 (what the old strategies do, on the three research trade days — the record of run 9c738b13): "the rules' own closes come within 10 seconds for 335 of 534 trades and leave 490 of 527 below zero by about the spread; the give-back closed 192 trades at 14 instants on the first tick back."
+- L11105–11116 (readings while a trade is open; combining to six pieces): at 200 ticks the dipole's side puts about half to six in ten of the open trades right; 2023-10-02 ups 241 and 249 of 466; base of three (dipole's side, bid's run direction, CX03) program 285 of 466, 288 of 502, 262 of 446; quote 281, 306, 242; six pieces on the trade day found 334 of 466 and 309 of 446; on another trade day fewer: found 2023-10-17 laid on 2023-10-02: 285 down to 231; found 2023-10-03 laid on 2023-10-02: 285 down to 167; found 2023-10-02 laid on 2023-10-03: 288 down to 261; on 2023-10-17: 262 down to 240; "the depth at which it stops holding is 0 or 1 on every pair."
+- L11117–11124 (map, half hour): the 32 rules opened 217 times (CL03 36, CL06 36, CL09 30, CL15 22, CL10 17, CL11 17, CL02 12, CL07 10, CL05 8, CL14 7, CL01 5, CL08 5, CX03 3, CL04 2, CL13 2, CX04 2, CX01 1, CX07 1, CX10 1); thirteen rules not at all; the stored program started 3 trades; 153 of 217 openings with no historic trade open; of the 64 during one, 21 on its side and 41 on the other, one a CX03 at its own start tick.
+- L11133–11134 (reviewer 465's last read; builder 463's four earlier points "truly met") — not research finding; skip.
+- L11136–11138 (combining program: five points): the 12 of 116 pairs carry the selling word in the first side's name. (B)
+- L11194–11199 (builder 463, P15): (1) tick counts stand (line and dipole both against, by ticks, 91 | 95 | 120); (2) no trade left out at a mark on 2023-10-02; (3) relative to the trade only for exhaustion line, dipole, 20-second flow and two information columns; 65 other sign columns and 54 of 116 pairs get no such form; dipole moved up (by seconds ups from 12th to 9th, downs from 28th to 4th). Headline: dipole at 200 ticks, ups, 2023-10-02: 241 to 334 of 466 for the program, 249 to 324 for the quote.
+- L11200–11205 (whole-trade-day chain, first depth): larger side same on the other trade day for 17 of 18 groups (found 2023-10-02, counted 2023-10-03), 16 of 18 (2023-10-02 on 2023-10-17), 18 of 18 (2023-10-03 on 2023-10-17), 17 of 18 (2023-10-03 on 2023-10-02), 17 of 18 (2023-10-17 on 2023-10-02). Second depth: 34 the same and 4 the other; 37 and 1; 35 and 3; 34 and 4; 38 and 1. "The 525 to 585 second-depth readings that do not occur there."
+- L11206: "THE TABLE OF WHAT THE 32 RULES SAY ... 2023-10-02 ONLY ... 819,783 lines, 102 s; 114 columns" (B).
+- L11210–11218 (map, 2023-10-02): "THE 32 RULES FIRE 44,220 TIMES in the trade day (CL03 8,651; CL06 8,650; CL14 5,646; CL09 4,118; CL15 4,085; CL10 1,984; CL11 1,976; CL17 1,434; CL05 1,259; CL04 1,067; CL07 921; CL08 639; CX13 611; CL16 611; CX14 514; CL13 454; CL02 359; CL12 288; CL01 257; CX11 247; CX12 245; CX07 138; CX05 21; CX06 21; CX10 7; CX01 5; CX09 4; CX02 2; CX03 2; CX15 2; CX04 1; CX08 1). 35,615 of the 44,220 fire while a historic trade is open; only 27 of the 1,794 historic trades have no rule firing during their run (231 have 1 to 3; 1,536 have 4 or more)." Same side / other side counts: CL03 2,831 / 4,251; CL06 2,865 / 4,063; CL14 1,826 / 3,003; CL10 642 / 978; CL04 359 / 523; CL07 200 / 411; CX13 193 / 346; CX14 157 / 296; CL11 973 / 640; CL15 1,826 / 1,401; CL09 1,656 / 1,509; CL12 152 / 85; CX11 135 / 77; CX12 130 / 82. "A rule fires at a historic trade's own start tick 155 times in all (CX13 41, CX14 42, CX11 35, CX12 30, and seven others) ... 8,605 fires come with no historic trade open."
+- L11219–11222 (sixth comparison; all six pairs): found on 2023-10-17, counted on 2023-10-03: first depth 17 of 18 same side; second 33 same, 3 other. "SO ALL SIX PAIRS OF TRADE DAYS HOLD at the first two depths."
+- L11246–11247? the scratch read: its counts L11250–11259 (see next).
+- L11250–11252 (scratch read, combining read again): base "the tape's speed": ups 43 of 169, 56 of 180, 36 of 148; downs 55 of 162, 47 of 175, 58 of 158; base "the early movement": ups 46 of 174, 62 of 178, 28 of 154; downs 50 of 175, 64 of 179, 59 of 157; base "the exhaustion line": ups 76 of 277, 39 of 133, 34 of 114; "fills a quarter to four in ten of the gaps".
+- L11253–11254: bid's run 174 of 277, 49 of 133, 51 of 114; ask's run 170 of 277, 50 of 133, 47 of 114; base of the line and dipole together: ups 26 of 256, 58 of 263, 32 of 237.
+- L11255–11256: CX03 20 of 136 (2023-10-02, downs), none on 2023-10-03, 15 of 139; with the line and dipole base 20 of 268, 16 of 165, 15 of 226; CX03 holds at 33, 20 and 35 trade starts; CX04 at 16, 26 and 16 (CX04 moves 11, 4 and 7 for the ups).
+- L11257–11259: CX13 "not" 1,459 and 335; 1,527 and 368; 1,397 and 275 (CX13); CX14 "not" 1,435 and 359; 1,528 and 367; 1,304 and 368; on 2023-10-02 all 359 starts with "cannot" for CX14 are ups, 351 of them have the dipole on the trade's side.
+- L11260–11262: eleven of fifteen CX rules hold at no trade's start (CX01, CX02, CX05 to CX12 say "not" at every start); CX15 "cannot" at 1,675, 1,776 and 1,571; 139 of 246 terms the 32 rules read have no stored reading at a tick.
+- L11263–11264 (lead, not checked): ups, longest | middle | shortest by ticks: 24 | 29 | 45, 19 | 26 | 52, 19 | 34 | 45 against 110 | 120 | 121, 110 | 132 | 114, 113 | 125 | 119; downs 18 | 39 | 35, 25 | 34 | 49, 13 | 18 | 43 against 113 | 99 | 116, 116 | 128 | 116, 77 | 92 | 97.
+- L11266–11268: by seconds, dipole's side base "the tape's speed": ups 172 of 285, 189 of 291, 153 of 246; downs 163 of 277, 115 of 264, 144 of 242; exhaustion line's side 156, 175, 104; 153, 49, 95. By tape trades the dipole's side holds under most bases (base "early movement": ups 43 of 141, 50 of 166, 30 of 144; downs 50 of 156, 57 of 159, 59 of 144).
+- L11306–11309 (seat): trade day 2023-10-02's rows carried through the platform's book to 2023-10-03's first place (820,253 rows, 13 s): 724 orders carried, 724 in the stored picture, the same on side, price, size and place in line; 2023-10-03 879,497 rows, 41,412 pictures compared, 41,412 the same (87 s); 2023-10-17 846,158 rows, 33,705 pictures compared, 33,705 the same (160 s).
+- L11334–11337 (builder 470's third hand-back): an entry piece on the trade's side at or before its start in 52 | 75 | 48 trades of 1,794 | 1,895 | 1,672; hold piece on its side while open in 156 | 163 | 168; exit piece on its side in its last part or at its end tick in 1,128 | 1,193 | 1,041; all three in 6 | 5 | 8; the first exit piece on a trade's side falls in the first third in 1,375 | 1,427 | 1,319, middle 202 | 237 | 165, last 85 | 92 | 53; hold and exit together with the longest third (CX11's hold with CL06's close, shortest | middle | longest: 3 | 12 | 59, 6 | 9 | 57, 7 | 13 | 73); pre-birth: dipole against the trade at the tick before the start (longest | middle | shortest: 324 | 285 | 247, 344 | 286 | 259, 311 | 269 | 230) and with the trade to the shortest (333 against 270, 353 against 280, 319 against 234). Reviewer's: "went on for more than its own last third" 1,577 | 1,664 | 1,484 (the first part plus the middle part).
+- L11355: scout 488's inventory: 13 entries in the options register; 16 research pieces not entered; the 20 further-research items are questions with no reading.
+- L11375: 592 distinct pairs; for 12 a claim of the pair is no longer in the graph.
+- L11386: builder 470's third start hand-back: 891 second pieces laid; 109 move the base's split the same way on all six pairs of trade days (ticks: 14 up, 17 down; tape trades: 25 up, 15 down; seconds: 21 up, 17 down); "18 of those 60 were the base's own values read again"; exceptions by ticks: 2023-10-02 208 unexplained, 309 explained; 2023-10-03 230, 309; 2023-10-17 115, 349; 4,483 cells laid on all three trade days; 1,091 cells (501 readings) hold at least fifteen trades on each trade day and move the split differently on at least one; 5,515 cells in the file.
+- L11386 continued: "CL11 buy stands above base (a) on 2023-10-02 and 2023-10-17 and below it on 2023-10-03 (116/88, 147/140, 76/66)."
+- L11386 continued: "(3) ... seconds down, '20s flow bought | end of the trade before | change', value 'same' where the dipole's side is 'own': toward the shortest on 2023-10-02 (134|103|80 against the base alone 178|146|114) and 2023-10-03 (147|118|84 against 205|168|121), toward the longest on 2023-10-17 (113|95|53 against 162|120|75)."
+- L11355 (also): the scout counts.
+- L11394 close (B): graph claim counts — skip (not research).
+- L11372–11373 (reread entry): none.
+
+### B8. Other B lines
+- L10533–10543 "THE SHEET IS ALREADY THE EVERY-TICK TABLE" — statement; B (finding about the sheet).
+- L10651–10652: "calc-chain_peaks-facts-20231002 (9,524 lines, 23 columns; one line fewer than the sheet)" — B.
+- L11336? covered.
+
+---
+
+## C. Stored files and columns named in the A items (as written)
+
+- A1 L99–100: "a stored column" (no name given).
+- A2 item 1: `odcore/info_dipole.py`; `DavisAI1974/Basic_equations`; "the sheets" (marked).
+- A2 item 3: "the exhaustion, the dipole and the measure"; A2 item 5: none; A2 item 6: "the column is stored".
+- A2 item 8: "weather, forecasts, storage".
+- A2 item 10: "Native's record" (no file named).
+- A2 item 12: `Basic_equations`, `level2_four_sciences.py`.
+- A2 item 14: "the best bid and the best offer".
+- A2 item 16: "Desktop's peak lives as a sheet" (no file).
+- A2 item 18: "a run's second, third and later steps" (no file).
+- A2 item 20: `resting` (stored rule), "CL04" (version).
+- A2 (second item 13): "the flow", "momentum", "the stored `afterwards/exhaustion-shapes/`" — at L67–68 the file says: "`afterwards/exhaustion-shapes/` of each daily branch (the hump before, the hump the trade began in), the line and the dipole at every tick, the humps, the trades in order." (named in the A2 second item 13 text, L67–68).
+- A3 (EVIDENCE.md) L80–83: "the SAME exchange event"; "the largest way, 'some filled, some pulled'"; "Only the first level of a run is stored this way."
+- A3 L128–129: none; L184–185: "the second table", "CL05"; L204: "the state begins, and the next step of either quote" (no file).
+- A3 L260–261: "the first table's trade-begun humps"; L294–297: "the second step"; L318: none; L334: none; L362–366: "the notes" (`TRADE_LIFECYCLE_NOTES.md` is named in codex/claude BLIND_FORMATION L21 not in A — see below); L387–388: `FURTHER_RESEARCH_LIST.md`, item 4.
+- A5 (OPEN_QUESTIONS): L17 "CL04"; L18 "legs up on a trade day like Oct 3"; L20 "the 20-second span"; L50–51 "CL04 subtracts a stored running total ... CL07 and CL08 read the dipole line"; L54–57 `ATTRIBUTES_BY_PILE.json`, `HOW_A_LEVEL_EMPTIED.json`, `EVIDENCE.md`; L52–53 "the crypto and ng program's turns table" (no file named); L33–42 "the order-by-order tape", "the two lines", "CL01, CL02, CL03, CL04, CL09 or CL12".
+- A6 (VERSIONS.md): L127? none; L394–395: "the paper's finding 4"; L402–405 none; L406–408 "odcore"? none; L431–433 "the sizes are stored"; L452–456 none; L464–465 `calc-sweeps-facts`, `calc-together-facts`, `calc-quote_runs-facts` (named in the READS line of CL03; L464–465 "the rows, `calc-sweeps-facts`, `calc-together-facts`, `calc-quote_runs-facts`"); L485–487 "the first step itself"; L493–495 `calc-book_totals`, "the rows' marks of the quote moving", `calc-quote_runs-facts` (READS line L493–494); L514–516 none; L524–525 `calc-leg_peaks-facts`, `calc-research_columns` (named on the READS line at L128, not L524); L542–544 none; L551 `calc-quote_runs-facts`; L569–574 `next_ask_step_same_event`; L570: `next_ask_step_same_event` (stored column); L581–582 `research-humps`, `crypto-ng-tick-lean-60s`, `calc-research_columns`; L601–603 none; L609: `calc-quote_runs-facts`; L646–647 `calc-quote_runs-facts`, `calc-research_columns` (READS L654–655: `calc-quote_runs-facts`, `calc-research_columns` (`dipole_60s`)); L667–668 none; L677 `calc-quote_runs-facts`, `calc-research_columns`; L696–697 `calc-refills-facts`, the rows (READS L703); L718–721: `calc-sweeps-facts`, `calc-quote_runs-facts` (READS L727); L748–750 none; L759–760 `calc-quote_runs`, `calc-turn_peaks`; L776–777 none; L784–785 `FURTHER_RESEARCH_LIST.md` item 4; L278 none; L287 none.
+  Named in the v1 BUILT-IN/READS lines as written: CL01 L387 `research-moves`, `level_orders_at_turn`, `level_left_by_fill`, `level_left_by_cancel`, `level_still_resting_orders`, `level_moved_orders`; CL01 READS L409 `calc-quote_runs-facts`, `calc-resting-facts`, `research-moves`; CL04 L471–473 `calc-book_totals`, `ask_filled_at_best`, `ask_pulled_at_best`, `ask_added_at_best`, `ask_moved_from_best`, `ask_moved_to_best`; CL05 L501–504 `exhaustion_20s`, `research-moves`, `exhaustion_20s_at_first_step`, `best_bid_at_first_trade`, `best_ask_at_first_trade`; CL05 READS L524–525; CL06 L532–533 `best_bid_moved_from/to`, `best_ask_moved_from/to`, `calc-quote_runs`; CL07 L558–560 `began_on`, `began_position`, `calc-research_columns`, `crypto-ng-tick-lean-60s`; CL07 READS L581–582 `research-humps`, `crypto-ng-tick-lean-60s`, `calc-research_columns`; CL08 L589–591 `next_bid_step_same_event`, `next_ask_step_same_event`, `calc-quote_runs-facts`, `exchange_event`; CL09 L615–616 `what`, `began_on`, `ended_on`, `research-humps`; CL10 L638–639 `new furthest price`, `moves`, `dipole_60s`; CL12 L683–685 `calc-refills-facts`, `size_put_back`, `same_size_or_larger`, `levels_from_best`, `side`, `price`, `order_number`, `times_put_back_so_far`; CL13 L709–710 `calc-sweeps-facts`, `price_levels_filled`, `aggressor_sides`, `size_bought`, `size_sold`, `best_bid_moved`, `best_ask_moved`; CL14 L734–736 `bid_run_direction`, `best_bid_size`, `best_ask_size`, `calc-quote_runs`, `calc-turn_peaks`; CL15 L766–768 `calc-quote_runs-facts`. CL03 L440–442 `best_ask_moved_from`, `best_ask_moved_to`, `level_emptied`, `what_happened`, `exchange_event`, `calc-sweeps-facts` (`size_bought`, `size_sold`, `best_ask_moved`, `price_levels_filled`), `calc-together-facts`.
+- A7 BLIND_FORMATION: L28 none; L46–49 `STRATEGY_HANDOFF_FOR_CODEX_20261123.md`, `VERSIONS.md` (L20?).
+- A8 codex EVIDENCE L23: "Position state and prices after q" (no file).
+- A9 codex VERSIONS: none.
+- A10 ROOT_GAMEPLAN_DECISIONS items with names (as written):
+  - L10356–10358: "ticket 50's plan", "ticket 09", "ticket 39", "ticket 20", "ticket 22", "the 20 trade columns" (no file).
+  - L10464–10466: "the half hour's every-tick rows of the trade day's sheet", "(248 step lines of 2,271 ticks)".
+  - L10498–10506: "its table of 45,340 step lines is kept at markets-data `c373dcb`" (L10503).
+  - L10554–10562: `research_steps.py`, `root.research_after`.
+  - L10599–10608: "afterwards columns", "the trade day's own folder".
+  - L10616–10630: `after-ticks-`, `tools/decider/feed_rows.py:60`, `afterwards/`.
+  - L10642–10655: "the Excel", `ROOT_dipoles_pinned.xlsx` (named at L10635, L10647), `calc-chain_peaks-facts-20231002`, `renders/dipoles-pinned-20231002.parquet`, `crypto-ng-tick/crypto-ng-tick-program-trades-20231002.parquet`, `book-pictures`, `calc-*`.
+  - L10677–10686: `afterwards/`, `after.` columns, `FILES.md`.
+  - L10701–10709: `research-after-`, `research-steps-`, `research-read-<day>`, `root-rows-20231002`, `root-rows-20231003`, `root-rows-20231017`.
+  - L10728: "the unseen one" (trade day 2023-10-18).
+  - L10743–10751: `calc-research_together-<day>` (L10724–10726 names it), `afterwards/`, `after-ticks-`, `FILES.md`, `after.` (as named).
+  - L10774–10777: `CLAUDE.md`, "the crypto work"; L10819? "research/shape_s71/regroup2.py" at L10780-? (L10779-10780) — the names are in the text at L10779–10781 "(`research/shape_s71/regroup2.py`, Markets `75b15fa`)".
+  - L10803–10812: `CLAUDE.md`; `run-plans/briefs-s36-20261130/run-0463-P11.md`; `afterwards/exhaustion-shapes/`.
+  - L10818–10824: `root/exhaustion_shapes.py`, `afterwards/exhaustion-shapes/`, `FILES.md`, branches `root-rows-20231002` `3ee90fa` etc.
+  - L10843–10844: "the crypto divergence read".
+  - L10851–10861: `afterwards/`, "the 30-second wait" (program setting).
+  - L10862–10876: "the picture of the July kind", `research/shape_s71/regroup2.py` (L10780-ish), "the July picture".
+  - L10899–10906: `run-plans/briefs-s36-20261130/run-0463-P13.md`, "the program's own rule".
+  - L10952–10965: "the columns added to the daily files", "the whole-trade-day chain's tables".
+  - L10980–10982: "the seconds the ticks took" (no file).
+  - L11005–11008: `9c738b13` (run), "the file-driven rules' signals", "the rules' sayings".
+  - L11020–11021: `rows.x10_oldest_temperature_reading` (named L11019–11020).
+  - L11024–11026: `FURTHER_RESEARCH_LIST.md`, item 13.
+  - L11035–11038: "CL01 ... CL16 ... CL17".
+  - L11038–11040: `/home/user/h/rules_say_chain.sh`, "the 32 rules".
+  - L11055–11056: "(2023-10-03's downs ...)"; no file.
+  - L11060–11063: `tools.decider.rules_say`, `afterwards/rules-say/`.
+  - L11068–11071: `afterwards/rules-say/`.
+  - L11083–11090: `9c738b13` (run), "the rules' own closes".
+  - L11105–11116: "the whole-trade-day tables"; `research-prebirth-combine...` not named here; "a builder's point".
+  - L11117–11126: `tools.decider.rules_say`; "the 32 rules".
+  - L11133–11140: "the builder's list of which side is buyward".
+  - L11163–11164: "ticket 22's page" (no file).
+  - L11186–11190: `a "peak" task`, "the graph", "markets-data".
+  - L11191–11192: "the sheet" (no file).
+  - L11198–11199: "the new outputs".
+  - L11204–11205: `rows.x10_oldest_temperature_reading`? (named earlier) – "the outside temperature column".
+  - L11216–11218: "the 32".
+  - L11248: "builder 470's P3".
+  - L11263–11265: "`rules-say`"? — "the code" (no file).
+  - L11270–11275: `tools.decider.rules_say`, "the 1,000"? (none).
+  - L11302–11305: `afterwards/rules-say/`, `rules-say` table, "builder 470's P6a".
+  - L11306–11309: `paper-trading-20261123/item48-20261130-seat/`, "the receipt".
+  - L11311–11312: "OWED FOR THESE READS: the" (cut).
+  - L11331–11333: none.
+  - L11338–11341: "the options register".
+  - L11372–11373: "`research-union-current` ... this file ..." 
+  - L11375: `paper-trading-20261123/differing-claims-20261130/pairs.jsonl`.
+  - L11380–11381: "the sandbox's", `scout 559` (no file in A).
+  - L11384: `afterwards/` (no file named in quote; the quoted sentence names "daily files").
+  - L11385–11386: `research-prebirth-combine-unexplained.csv`, `research-prebirth-combine-cells-by-trade-day.csv` (L11386 names the two .csv files).
+  - L11387–11391: `SPEC-outside.md` (named L11387, not an A-line name: "section G; `SPEC-outside.md`"), `X01`–`X13` (named in L11387), `afterwards/`, `afterwards/rules-say/`, `afterwards/` (L11391 names `afterwards/README` not), `research-after-`, `research-steps-`, `research-read-<day>` (L11391), "the MBO messages" (L11389), "the book" (L11389).
+  - L11394 (close, research items): "(6) ... `builder 484` report 'What a kept step for the 592 differing pairs would take'"; "(9) ... 80 claims"; "(12) ... afterwards"; "(14) ... many-columns runs".
+  - L11396–11398: "the graph", "the research paper", "the strategy documents" (no file in quote).
+- Names of stored files and columns that appear in A quotations (the list for C, all as written): `odcore/info_dipole.py`; `DavisAI1974/Basic_equations`; `root-redesign-20261116/FURTHER_RESEARCH_LIST.md`; `calc-chain_peaks-facts-20231002`; `ROOT_dipoles_pinned.xlsx`; `renders/dipoles-pinned-20231002.parquet`; `crypto-ng-tick/crypto-ng-tick-program-trades-20231002.parquet`; `rows-<day>-partNNN.parquet`; `calc-research_columns`; `calc-book_totals`; `calc-flow_peak`; `calc-quote_runs`; `calc-peak_links-facts`; `research_steps.py`; `root.research_after`; `after-ticks-`; `tools/decider/feed_rows.py:60`; `after.` (column prefix); `research-after-<day>`; `research-steps-<day>`; `research-read-<day>`; `afterwards/`; `afterwards/rules-say/`; `afterwards/exhaustion-shapes/`; `afterwards/together/`; `afterwards/combine/`; `FILES.md`; `root/exhaustion_shapes.py`; `root/leg_renders.py`; `research/shape_s71/regroup2.py`; `crypto-ng-tick-lean-60s`; `crypto-ng-tick-line-20s`; `crypto-ng-tick-tape-trades`; `crypto-ng-tick-program-trades`; `leg-renders-index`; `research-humps`; `research-moves`; `research-prebirth-combine-unexplained.csv`; `research-prebirth-combine-cells-by-trade-day.csv`; `calc-research_together-<day>`; `calc-sweeps-facts`; `calc-together-facts`; `calc-refills-facts`; `calc-leg_peaks-facts`; `calc-turn_peaks`; `calc-resting-facts`; `calc-quote_runs-facts`; `calc-quote_runs`; `next_ask_step_same_event`; `next_bid_step_same_event`; `ATTRIBUTES_BY_PILE.json`; `HOW_A_LEVEL_EMPTIED.json`; `exhaustion_20s`; `dipole_60s`; `exhaustion_20s_at_first_step`; `best_bid_at_first_trade`; `best_ask_at_first_trade`; `best_bid_moved_from/to`; `best_ask_moved_from/to`; `began_on`; `began_position`; `ended_on`; `what`; `size_put_back`; `same_size_or_larger`; `levels_from_best`; `times_put_back_so_far`; `price_levels_filled`; `aggressor_sides`; `size_bought`; `size_sold`; `best_bid_moved`; `best_ask_moved`; `bid_run_direction`; `best_bid_size`; `best_ask_size`; `exchange_event`; `level_orders_at_turn`; `level_left_by_fill`; `level_left_by_cancel`; `level_still_resting_orders`; `level_moved_orders`; `ask_filled_at_best`; `ask_pulled_at_best`; `ask_added_at_best`; `ask_moved_from_best`; `ask_moved_to_best`; `best_ask_moved_from`; `best_ask_moved_to`; `level_emptied`; `what_happened`; `new furthest price`; `moves`; `first step back`; `rows.x10_oldest_temperature_reading`; `dipole_60s`; `X01`–`X13`; `SPEC-outside.md`; `ENTRIES`? none; `9c738b13` (run); `differing-claims-20261130/pairs.jsonl`; `paper-trading-20261123/item48-20261130-seat/`; `run-plans/briefs-s36-20261130/run-0463-P11.md`, `run-0463-P13.md`, `run-0463-P14.md`; `run-plans/briefs-s37-20261130/scratch-read32b.py`; `research-union-current/THE_RESEARCH_PROCESS_COMBINING_20261130.md`; `DROP_IN_THIRTY_EIGHTH_SESSION_20261130.md`; `TRADE_LIFECYCLE_NOTES.md` (named in codex/claude BLIND_FORMATION L21 — not an A line; listed for completeness); `ACCESS_RECORD.md` (not an A line); `STRATEGY_HANDOFF_FOR_CODEX_20261123.md` (BLIND_FORMATION L48); `RESEARCH_PAPER_20261123.md` (BLIND_FORMATION L20, EVIDENCE? — not an A line); `/home/user/h/rules_say_chain.sh`; `/home/user/h/together2.sh` (named L11329, not an A line).
+
+---
+
+Tool calls for this second job, by name: Read 37 (the message, the paper, FURTHER_RESEARCH_LIST, five claude files, two codex files, ROOT_GAMEPLAN_DECISIONS in 27 parts), Glob 2. Running total for run 915: 83 (first job 44, this job 39).
+
+Not done, said plainly: (a) B-tables in EVIDENCE.md and EVIDENCE_COUNTS.md are cited by line range, not reproduced cell by cell; (b) ACCESS_RECORD.md was not read (not in the message's list); (c) the one-line-per-finding B list for the decisions file is by line and count as written, with the longest sentences quoted in part where the counts sit inside them.
 
