@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 5
+## Hand-back 1 of 6
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 5
+## Hand-back 2 of 6
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -321,7 +321,7 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
 
-## Hand-back 3 of 5
+## Hand-back 3 of 6
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
 
@@ -458,7 +458,7 @@ Each family:
 - **Tokens and wall clock:** not visible to me.
 - I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.
 
-## Hand-back 4 of 5
+## Hand-back 4 of 6
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's answer to Q1 to Q15 (a1c12f2, tip c0b9249)
 
@@ -555,7 +555,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 - Tool calls for the run: Read 12, Grep 3, Bash 36, SubagentHandback 4 (55). That is 5 over the plan's 50, all on the fourth message.
 - No working copy is held.
 
-## Hand-back 5 of 5
+## Hand-back 5 of 6
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's U1 to U7 (15ce693)
 
@@ -604,3 +604,41 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 - **For the main session:** the check file and the equality check of the two-step laying.
 
 Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That is 10 over the plan's 50.
+
+## Hand-back 6 of 6
+
+# Reviewer run 912 (Opus): ticket 48, the read of builder 916's V1 to V4 (8c74b49)
+
+**Before the T1 run:** No. With 8c74b49 I found nothing in the T1 path (`run_day` and what it calls) that reads later than the tick before the first step, puts what is known afterwards on the readings side, or lets a record fall away with no file. There is one limit of the stored data, not of the code, under V1. Line numbers below are from the 8c74b49 diff. I did not read `916-12.txt` and did not check the builder's 4, 2 and 2 counts. No pytest was run.
+
+**V1: met.**
+- The "had ended" branch now takes the last hump begun only where `r.m[i] > began_received_ns` (diff +213).
+- Where the moments are equal, it takes `j - 1` (diff +215-217), or "not decided" where `j` is 0 (the else branch).
+- `j - 1` had ended by the read: the order proof at load holds `ended(j-1) <= began(j) = m[i]`.
+- Each case is flagged on the line (`shape | the last hump began at the read's own nanosecond`, diff +237), counted in the receipt (`moves_where_the_last_hump_began_at_the_reads_own_nanosecond`, diff +815 and +850), and has its own count function for the check (diff +257-271).
+- What code cannot hold: when `ended(j-1)` equals `m[i]`, the stored end has a moment and no tape position. Whether that end lies before read i on the tape cannot be decided inside the nanosecond. The comment at diff +216 says hump j began earlier on the tape than the read, and nothing in the code shows that.
+
+**V2: met.**
+- Every file `run_day` writes is in the table (diff +859-873):
+  - the wide, book and MBO parts, with columns from each part's own schema;
+  - the steps table, by its schema;
+  - the open-at-the-end CSV;
+  - the set-aside CSV;
+  - the receipt, the receipt-afterwards and no-move-ticks, by their JSON keys;
+  - the columns table itself.
+- The table is now written after every other file (diff +870-873).
+- Two notes:
+  - Only the JSON files' top-level keys are listed, not the nested ones (for example `lines.wide`).
+  - `book_columns` from `book[:1]` (diff +391 of 15ce693) is still built but no longer used.
+
+**V3: met.** `load_tapes` refuses 20231018 itself (diff +74). In `load_legs` the docstring now comes first (diff +79-80).
+
+**V4: met.** The own-facts wording names the trade days laid when there are not three (diff +504).
+
+**Broken by this commit:** nothing I found that was met before. The own/other proof (`prove_tape_words`) now runs on the union of the part schemas (diff +766-768), so it still raises if a tape-words column is missing.
+
+## Open after this read
+- **For the builder:** nothing left from V1 to V4 in these lines.
+- **For the main session:** the check file, and the equality check of the two-step laying.
+
+Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That is 13 over the plan's 50.
