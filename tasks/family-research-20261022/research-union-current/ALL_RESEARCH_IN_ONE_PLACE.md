@@ -343,6 +343,18 @@ later is written under it with the count it moved. The pieces stay entries of th
   (its `read` number), `research-threads/research-humps-<day>.parquet`. To be written as a table of its own by the START run (each hump's beginning
   read, end read and place on the tape).
 
+- M-09 "THE READ BEFORE A FIRST STEP" IS NOT ALWAYS "THE READ AT THE TICK BEFORE IT" (2026-12-01, measured by reviewer 912 on the stored line, the
+  moves and the rows). The 20-second line is also read at moments with no tick, when old trades leave the span. For a stored move, the last read of
+  the line before its first step has no place on the tape on 3,780 | 3,973 | 3,994 of the 33,131 | 36,454 | 34,337 moves, and on 765 | 952 | 756
+  moves that read's moment is LATER than the tick before the first step (it falls between that tick and the first step). It is still before the
+  first step, and its value is known as time passes with no new data; but it is not what stood at the tick. HELD FROM HERE: both are written and
+  each is named for what it is: the line AT THE TICK BEFORE THE FIRST STEP (the last read no later than that tick: his rule that a span of time is
+  read at each tick's own nanosecond; what a decider asked at that tick would see) and the line JUST BEFORE THE FIRST STEP (the last read before it),
+  with the moves where the two differ marked. A CAUTION ON EARLIER ENTRIES: the pre-birth readings of 2026-11-30 (S-08, S-09, ST-03, H-11) were
+  made with the same "last read before" and may be of the second kind on some trades; how many is not measured yet (N-15). Inside one nanosecond
+  the stored line is in tape order: 486 | 555 | 592 nanoseconds hold several reads, in none do reads with a place fall out of tape order, and none
+  mixes reads with a place and reads without.
+
 ## 8. WHAT IS NEXT (open questions, planned research, directions; each under the job it serves)
 
 Under way or with his go:
@@ -392,6 +404,9 @@ Open questions already written down (each stays here until a finding answers it)
   START piece the whole run finds laid on the others the same way; (c) ONE STACK ACROSS THE JOBS: for the same trade, what the START pieces said at
   the tick before, what the DIRECTION pieces said, the HOLD stack while it was open and the EXIT stack at its end, counted trade by trade, with the
   trades no stack explains listed; (d) each layer of the full book and the MBO messages laid on what the stacks leave unexplained (N-03, N-06).
+- N-15 (START, HOLD) FOR THE HISTORIC TRADES OF THE STORED PROGRAM: on how many is the read taken as "the tick before the start" in the pre-birth
+  work of 2026-11-30 a read made after that tick (M-09)? Counted per trade day; where it is, the entries S-08, S-09, H-11 and ST-03 are read again
+  with both readings side by side (a named fault in how they were counted, written into those entries).
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 

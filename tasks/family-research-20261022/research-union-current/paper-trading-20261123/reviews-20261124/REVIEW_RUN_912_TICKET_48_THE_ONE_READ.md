@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 6
+## Hand-back 1 of 7
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 6
+## Hand-back 2 of 7
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -321,7 +321,7 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
 
-## Hand-back 3 of 6
+## Hand-back 3 of 7
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
 
@@ -458,7 +458,7 @@ Each family:
 - **Tokens and wall clock:** not visible to me.
 - I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.
 
-## Hand-back 4 of 6
+## Hand-back 4 of 7
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's answer to Q1 to Q15 (a1c12f2, tip c0b9249)
 
@@ -555,7 +555,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 - Tool calls for the run: Read 12, Grep 3, Bash 36, SubagentHandback 4 (55). That is 5 over the plan's 50, all on the fourth message.
 - No working copy is held.
 
-## Hand-back 5 of 6
+## Hand-back 5 of 7
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's U1 to U7 (15ce693)
 
@@ -605,7 +605,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 
 Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That is 10 over the plan's 50.
 
-## Hand-back 6 of 6
+## Hand-back 6 of 7
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's V1 to V4 (8c74b49)
 
@@ -642,3 +642,57 @@ Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That 
 - **For the main session:** the check file, and the equality check of the two-step laying.
 
 Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That is 13 over the plan's 50.
+
+## Hand-back 7 of 7
+
+# Reviewer run 912 (Opus): ticket 48, the read of builder 916's humps on the tape (8caf55d)
+
+**Before the T1 run: yes, one thing reads later than the tick before the first step.** The read before the first step is found by `Reads.before` (`research_prebirth.py:101-109`), used at `research_layers_moves.py` prebirth_for (`r.before(...)`, :95 at c0b9249) and in `shape_for`. On some moves that read falls in time after the tick before the first step, though still before the first step.
+- **What I measured** (light python over the stored line, the moves and the rows; tick = the row before the first step, as `rl.trade_ticks` sets it):
+
+  | trade day | moves | read before the first step has no tape place | read's moment is later than the tick row's received time |
+  |---|---|---|---|
+  | 2023-10-02 | 33,131 | 3,780 | 765 |
+  | 2023-10-03 | 36,454 | 3,973 | 952 |
+  | 2023-10-17 | 34,337 | 3,994 | 756 |
+
+- **Why:** these are reads with no tape place, made when old trades leave the 20-second window. Each falls between the tick row and the first step.
+- **What it carries:** on those moves every prebirth value and side, and the hump under way and the hump before, describe the line after the tick row.
+- **Not new in 8caf55d:** the same `before` was used before this commit, so this is in the T1 path as it stands.
+- **The rest of the question:** nothing known afterwards is on the readings side, and no record falls away with no file.
+
+## W1: met
+- `match_humps_to_the_line` (diff +173-200) cuts the stored line into runs of one side in its own read order; an empty or zero flow is no side.
+- It refuses to run when the number of runs differs from the number of humps (+192-193). It also refuses on any hump whose first read's moment, side or beginning place, or whose end moment (the moment of the first read after the run), differs (+194-198).
+- It uses only the stored line and the stored humps, with no moment arithmetic of its own.
+
+## W2: proved for reads at the first step's own nanosecond; not met for the moves above
+- **At the first step's own nanosecond.** Measured on the stored line for all three trade days:
+  - 486, 555 and 592 nanoseconds hold several reads;
+  - inside each of them, placed reads rise in tape order in read order (0 do not);
+  - no nanosecond mixes placed and placeless reads (0).
+
+  So where read i lies at the first step's nanosecond, it has a place before the first step. Every read at or before i in that nanosecond, a hump's beginning read included, has a place at or before i's, which is at or before the tick row. For moves like trade 128 (reads 140 to 142, the hump beginning at 141), the beginning read cannot lie after the tick on the tape.
+- **Where nothing in the code rules it out.**
+  - These are the facts of the stored files, not a check in the code. The old guard `if bp is not None and bp > int(ctx.pos[tick])` (c0b9249 :171-172) was removed, and no new line refuses a beginning read placed after the tick.
+  - Where read i has no place and lies after the tick row in time (the 765 | 952 | 756 above), a beginning read b at or before i can also lie after the tick row in time. One with no place between the tick row and i, for example.
+- **New clip:** `L[key + "ticks so far"] = max(tick - first + 1, 1)` (diff, in `shape_for`). It turns a beginning row after the tick into 1 instead of showing it.
+- **What "under way" uses.** "Under way" is `began_read <= i < end_read`. Using `end_read` in that comparison reads nothing past i, because the runs are proved equal to the line's sign runs: `i < end_read` holds exactly when every read from `began_read` to i is on the hump's side. The hump before (`end_read <= i`) likewise uses only reads up to i.
+
+## W3: met
+- `research-humps-on-the-tape-<day>.parquet` is written to `afterwards/` (diff, in `run_day`), and nothing reads it back.
+- `began_read` and `end_read` come into the readings from `match_humps_to_the_line` in memory (`prepare_moves`, diff +341-343), made from the stored line.
+- The stored hump fields read are as before: for the hump under way, `side`, `began_received_ns`, `began_position`, `how_it_began` and `began_on`; for the hump before (proved ended at or before read i), `length_seconds`, `furthest_flow`, `how_it_ended`, `how_it_began` and `side`.
+
+## W4: changed by this commit, which was met before
+- **The removed guard and the clip.** The `bp > pos[tick]` guard and the "not decided" answer are gone. The clip `max(..., 1)` hides the case the guard used to name. On the stored files the case does not occur at the first step's own nanosecond (W2).
+- **The columns table.** It now carries the hump file's columns with their own classes (diff, `hump_classes`): beginning columns "known at the hump's beginning", end columns "known only at the hump's end". The file is in `afterwards/`, which matches those classes.
+
+## Open after this read
+- **For the builder:**
+  - the read before the first step that lies after the tick row in time (765 | 952 | 756 moves), at `research_prebirth.py:101-109` as used in prebirth_for and `shape_for`. Either name these readings "before the first step" rather than "at the tick before", or limit `before` to reads no later than the tick row's received time;
+  - the `max(tick - first + 1, 1)` clip in `shape_for`;
+  - a check in code that a hump's beginning read is placed at or before the tick (the removed :171-172).
+- **For the main session:** whether "at the tick before the first step" or "before the first step" is the line the T1 readings are to keep. That is Greg's frame, and the code cannot choose it.
+
+Tool calls for the run: Read 16, Grep 3, Bash 42, SubagentHandback 7 (68). That is 18 over the plan's 50.
