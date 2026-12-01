@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Reviewer run 911 (Opus): tickets 28 and 20, the one read
 
@@ -137,7 +137,7 @@ What code cannot hold: whether a reader's claims mean their piece; the Frankie p
 - **Working copy:** /home/user/wt/r911, kept for builder 910's commits.
 
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Reviewer run 911 (Opus): tickets 28 and 20, builder 910's commits (hand-back 2)
 
@@ -276,4 +276,44 @@ What code cannot hold: whether a short uncited line carries meaning; whether a r
 - **Model calls and tokens:** for the harness to give.
 - **Others:** sub-agents 0; graph writes 0.
 - **Working copy:** /home/user/wt/r911 at 43bfbdb, kept while more may come by message.
+
+
+## Hand-back 3 of 3
+
+# Reviewer run 911 (Opus): tickets 28 and 20, read of 90e5de9 and 750a1fe (hand-back 3)
+
+**Can a claim still be lost, taken twice or left without a line in a file? Yes, in one case.** A message whose text holds a malformed claims block BEFORE a whole block is handled as follows:
+- The whole block is taken.
+- The malformed block is in no line or file, because the not-parse rule reads only `rest`, the text after the last whole block (extract.py:563, :567).
+- Case: one message holds a malformed P1 answer, then a whole P2 answer. When P1 is asked for, P1 is "missing" from that message, and an older P1 answer can be taken with nothing naming the newer malformed one.
+
+I found no path that takes a claim twice. Separately, a whole answer can be set aside unloaded; that is the R20 cost below. It is named in the refusal line, which take-all now writes to a file, so it is not lost from the record.
+
+Working copy /home/user/wt/r911, checked out at 8c74b49 by id. Light read-only commands; no pytest.
+
+- **R18: met.**
+  - Every `p.get` in `take` now has an `isinstance` guard, and an entry that is not an object is named in `also_held`.
+  - read_driver.py `take_all` catches `Exception`, writes a refused line with the error's words, and goes on to the next piece.
+  - Check: `test_r18_..._take_all_goes_on...` (:81).
+- **R19: met for the three commands, with one broken line.**
+  - take-all, load-all and plan-read each write `<kind>-<n>.jsonl` in the deal folder through `_write_log` (read_driver.py:368). The next free number is used, so nothing is written over.
+  - Printed only: the `left-out` verb's lines when `--out` is not given, and the counts summary of `thrown-out` (its records are in the `.thrown-out` files).
+  - Broken: read_driver.py:666 and :710 name the file as `sorted(glob('take-all-*.jsonl'))[-1]` (and the same for load-all). That sort is by text, so once `take-all-10.jsonl` exists the message names `take-all-9.jsonl`. The file is written correctly; only the printed name is wrong.
+- **R20: met as stated** (extract.py:565, :581). Every message that ended at max_tokens is cut. One that names no piece, or names an asked piece, refuses the asked piece and names the older whole answer in the refusal.
+  - Can it lose a whole claim? Not from the record: the transcript and the refusal line (now in take-all-n.jsonl) name it. From the graph, yes, unless the re-read writes it again. The whole answer is never loaded, and nothing ever loads it later.
+  - What a reader's three pieces cost: a cut message that names no piece and is newer than all three answers sends all three back to be read. This includes any max_tokens text with no JSON at all, for example a long prose message, and a whole block followed by cut prose. A cut message between answers costs only the pieces answered before it.
+- **R21: met for a malformed block that comes last in its message** (extract.py:567). It is named, and it blocks the asked piece or a piece it cannot name. Not met when the malformed block comes before a whole block in the same message (the top line).
+- **R22: met.** take-all passes each reader's whole deal (`deal_of[run]`) to `_stated_counts`. `test_r22_...` (:152) goes through `extract.take` with a deal of two pieces. `extract take` run from the command line passes no deal, so it keeps the old one-file rule.
+- **R-A: met.** extract.py:111-112 says the line number is the `<n>|` prefix printed at the start of the line, copied and never counted.
+- **P1: met.** test_stage4a_graph_store.py and test_stage4b_resolve.py read markets-data at 40467cc7 in a scratch copy (`scratch_markets_data`). Not verified: whether that scratch copy still holds e987663f, which the stage 4b read fixture (`_read_at_commit`) asks for. If it does not, the fixture skips.
+- **P2: met.** No ranking words remain in schema.py:53 or grounding.py:19. The scan in test_no_ranking.py lets through lines holding "no claim is set over another", which schema.py:53 holds, and it cuts its own report lines to 120 characters (`[:120]`).
+- **What these commits broke:** read_driver.py:666 and :710, the printed file name past the 9th log.
+
+**Open, for the builder:**
+- extract.py:563-567: name a malformed block that comes before a whole block in the same message.
+- read_driver.py:666 and :710: print the path `_write_log` returns, not a text-sorted glob.
+
+**For the main session:** whether R20's refusal of a whole answer behind a max_tokens prose message should stand while 216 readers read 3 pieces each.
+
+**Tool calls, the whole run:** Read 13, Grep 3, Bash 37, SubagentHandback 3, so 56 against max_tool_calls 50: passed by 6, and reported against. Sub-agents 0, graph writes 0.
 
