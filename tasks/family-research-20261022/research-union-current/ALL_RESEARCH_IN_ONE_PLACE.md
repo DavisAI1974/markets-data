@@ -8,7 +8,7 @@ Greg, the same day: "And whatever file they go into should be the only file that
 relitigating things."
 
 THIS FILE IS THAT PLACE, AND IT IS THE ONLY FILE USED FOR RESEARCH RESULTS. It is the first thing read before any research is planned and before any
-strategy is drawn, and no other document is drawn from for a result. It is arranged by THE FOUR JOBS (START, DIRECTION, HOLD, EXIT), then what tells
+strategy is drawn, and no other document is drawn from for a result. It is arranged by THE FOUR JOBS (START, DIRECTION, HOLD, EXIT), then THE STACKS (the pieces laid together), what tells
 one trade day from another, the 32 rules, the data, the cautions, WHAT IS NEXT, and at its end THE FULL COUNT TABLES.
 
 ## How this file is kept (the rule)
@@ -21,6 +21,12 @@ one trade day from another, the 32 rules, the data, the cautions, WHAT IS NEXT, 
    NOT RELITIGATED: an entry here is not counted again and not argued again. It is opened again only for one of three things, written into the entry
    itself: NEW DATA (another trade day, a new layer), A NAMED FAULT in how it was counted, or HIS WORD. Laying a new piece ON an entry to explain its
    exceptions is not relitigating it: the entry stands and the new piece is joined to it.
+0b. A FINDING IS A PIECE ON ITS OWN AND A MEMBER OF A STACK (Greg, 2026-12-01: "don't forget that the findings can act as a single piece but we
+   should also be looking to stack them together to better explain trades like we did when we got to 7 of 10 trades a couple of days ago"). Every
+   entry stands as a single piece the deciders can be offered. AND every entry is laid on the stacks of its job (section 4b, THE STACKS): does it
+   explain trades the stack leaves unexplained, on each trade day. A new finding is not finished until both are written: its entry, and what it did
+   to the stacks (the count of unexplained trades before and after, each trade day its own). Stacking follows the process page (PROCESS): a piece's
+   exceptions are taken out and what explains them is joined to it; nothing is disqualified for not carrying; no ranking.
 1. EVERY FINDING IS ENTERED HERE WHEN IT IS RECORDED, in the same commit as its entry in the decisions file. A finding that is not here is not yet kept.
 2. EVERY OPEN QUESTION AND EVERY PLANNED PIECE OF RESEARCH IS ENTERED HERE under the job it serves. When it is answered, its answer is entered as a
    finding and the question's line says which finding answers it. Nothing is deleted from this file: an entry that is corrected or withdrawn stays, with
@@ -229,6 +235,30 @@ and the MBO messages. Where each job stands on 2026-12-01:
   202 | 237 | 165, the last in 85 | 92 | 53: the exit pieces speak early. Record: DEC L11334-11337.
 - X-06 HOW THE SHORTEST AND THE LONGEST END (2026-11-30): H-01 (ended at once by the next fill; or with nothing traded in the last 20 seconds).
 
+## 4b. THE STACKS (pieces laid together to explain more trades than any one does; each trade day its own)
+
+What each stack is made of, what it reaches, and what it still leaves unexplained. A stack is entered here when it is laid; a piece added to it
+later is written under it with the count it moved. The pieces stay entries of their own above.
+
+- ST-01 (HOLD, at the start and while open) THE "7 OF 10" STACK (2026-11-30). Pieces: the 20-second line's side with the 60-second dipole's side
+  (H-03), the tape's speed (H-08), length read in ticks and in seconds side by side (H-06), the line with the dipole while the trade is open (H-07).
+  Reaches: from about even to about seven in ten either way, on the three trade days and both directions (H-08). Left: about three in ten; and most
+  of its strength against the program's own ending is the program's own rule (M-04), so it is counted against the quote's next change too (X-04).
+- ST-02 (HOLD, while open, at 200 ticks) THE BASE OF THREE AND THE SIX PIECES (2026-11-30). Pieces: the dipole's side, the bid's run direction,
+  CX03; then three more found on one trade day. Reaches: the base 285 of 466, 288 of 502, 262 of 446 for the program (281, 306, 242 for the quote);
+  six pieces 334 of 466 on the trade day they were found on and fewer on the others (H-10). Left: why the added pieces do not carry (K-03, N-06).
+- ST-03 (HOLD, from before the start) THE PRE-BIRTH BASE WITH A SECOND PIECE (2026-11-30). Pieces: the dipole's side at the tick before the start
+  (S-08), then each of 891 second pieces. Reaches: 109 second pieces move the split the same way on all six pairs of trade days; by ticks explained
+  309 | 309 | 349, unexplained 208 | 230 | 115 (H-11). Left: those unexplained, listed trade by trade (`research-prebirth-combine-unexplained.csv`).
+- ST-04 (HOLD with EXIT) A HOLD PIECE AND A CLOSE PIECE OF THE 32 TOGETHER (2026-11-30): CX11's hold with CL06's close goes with the longest third
+  (3 | 12 | 59, 6 | 9 | 57, 7 | 13 | 73; H-12). Left: only this one pair of the 32 has been laid together.
+- ST-05 (EXIT) THE LINE BACK AGAINST ONCE THE DIPOLE IS WITH THE TRADE (2026-11-30, 2026-12-01): two pieces read together tick by tick (X-04).
+  Reaches: strong against the program's own ending, a modest lean against the quote's next change. Left: an exit piece that holds against the quote.
+- NOT YET STACKED, SAID SO: (1) START has no stack: its first pieces come from the whole START run (N-01). (2) DIRECTION has pieces that have not
+  been laid together: the larger size at the best quote (D-01), the size at the best price at a trade's start (S-10, which reads the other way),
+  the line's and the dipole's side at a first step (D-03, D-04), the other quote running the same way (S-06). (3) NO STACK YET RUNS ACROSS THE JOBS:
+  one strategy from a trade's start to its end (START, then DIRECTION, then HOLD, then EXIT) is what the four jobs are for. See N-14.
+
 ## 5. WHAT TELLS ONE TRADE DAY FROM ANOTHER (the reasons; where a piece holds and where it does not)
 
 - K-01 THE OUTSIDE FIGURES MOSTLY STAND ONCE FOR A WHOLE TRADE DAY (2026-12-01, the inventory). Storage, positioning and the like stand once a trade
@@ -358,6 +388,10 @@ Open questions already written down (each stays here until a finding answers it)
   the full book away from the best price as a layer of its own; the other contract months' trades and statistics. Record: DEC L11403.
 - N-12 THE 592 PAIRS OF CLAIMS THAT DIFFER get the combining process (neither is set aside; the other pieces are laid on them to find what explains
   each); the step as builder 484 wrote it is put to him before it is built. Record: DEC L11375, L11394.
+- N-14 (all four) THE STACKING THAT IS OWED: (a) the DIRECTION pieces laid together, on the quote's next change, each trade day its own; (b) every
+  START piece the whole run finds laid on the others the same way; (c) ONE STACK ACROSS THE JOBS: for the same trade, what the START pieces said at
+  the tick before, what the DIRECTION pieces said, the HOLD stack while it was open and the EXIT stack at its end, counted trade by trade, with the
+  trades no stack explains listed; (d) each layer of the full book and the MBO messages laid on what the stacks leave unexplained (N-03, N-06).
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
