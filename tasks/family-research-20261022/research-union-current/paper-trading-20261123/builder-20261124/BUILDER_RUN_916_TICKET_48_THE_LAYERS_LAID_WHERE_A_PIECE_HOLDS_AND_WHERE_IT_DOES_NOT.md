@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 5
+## Hand-back 1 of 6
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 5
+## Hand-back 2 of 6
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 5
+## Hand-back 3 of 6
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 5
+## Hand-back 4 of 6
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 5
+## Hand-back 5 of 6
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -434,3 +434,69 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Fixes this needs:** a `--lay-start` command line, and the memory of a whole T1 run measured.
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
+
+## Hand-back 6 of 6
+
+# Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
+
+T5 is written, checked and pushed. Its commit is the one titled "JOB START T5 ..." just before the merge commit `6b1b548`, which is now the tip of `ccr-b719bb19-vz3udq`. I did not copy the T5 commit id from git's output; `git log` on the branch shows it. The check file `test_research_layers_moves.py` passes, 11 tests in 78 s. That is over the 60-second light limit: the T2 and T5 fixture lays 14 groups of the 50-move sample twice, and I did not cut it. I ran no whole trade day.
+
+## What T5 adds (JOB START; what it tells of direction is kept under the job DIRECTION)
+It stands on Greg's word that the exhaustion graph was looked at for the direction and beginning of trades, and on the stored humps (`research-threads/research-humps-<day>.parquet`, 4,459 humps on 2023-10-02). Every reading is made at the tick before the first step.
+
+**22 `shape |` columns in every T1 line:**
+- **Hump under way:**
+  - yes or no
+  - side (own or other against the move)
+  - ticks so far
+  - tape trades so far
+  - seconds so far
+  - furthest read so far
+  - rising or falling over its last reads, against 1 and 5 reads back
+  - how it began (the stored word)
+  - began on (a trade or as old trades left)
+- **Hump before:** side, length in seconds, furthest flow, how it ended, how it began.
+- **Crossings of zero:** the line's sign changes among its reads in each of the 8 T1 spans.
+
+**How "under way" is decided:**
+- The line's own side at the read before decides it. It takes the last stored hump that began at or before that read on that side. The hump's stored end is never used in the reading.
+- The check does use the stored end, to prove the hump found really was still going.
+- A hump still open at the day's end is handled.
+
+**Check:**
+- The hump under way and the hump before equal a plain read of the stored humps and line table, for the 150-move sample (more than 30 moves with a hump under way).
+- The crossings in the 20-second, 60-second and 100-tick spans equal a plain count of sign changes of the stored reads.
+- The readings made again from arrays cut at the tick are identical.
+
+## Laying
+- **With everything:** the shape readings are columns of every T1 line, so T2 (`lay_start`) lays them like the others. They stand beside every count and inside each state (the larger size at the best quote, the 20-second line's side at the tick before). The moves that went on are set against those over at their first step; a third step against a stop at two has its own table. The middle is kept and there are six pairs.
+- **Its own table, job DIRECTION:** `lay_direction` (also called by `lay_start`) writes `research-layers-start-direction.parquet`.
+  - Moves that went UP are set against those that went DOWN.
+  - Each kind of move and each trade day has its rows.
+  - Amounts are placed among all of a kind's moves of the day.
+  - There are six pairs, with the same states, the middle kept and the floor's words.
+  - It has its own READ-FIRST.
+- **Check:** the shape readings are in both tables; the up and down counts equal the moves' directions on each trade day (trade legs, 50-move sample).
+
+## Size of a whole T1 run now (measured on 50 moves of each kind, 2023-10-02)
+The wide line is now 1,704 columns, of which 22 are the shape.
+
+| | Measured on the 150-move sample | Whole run, trade days 2023-10-02, 2023-10-03, 2023-10-17 |
+|---|---|---|
+| Wide lines | 150 | 33,131 \| 36,454 \| 34,337 (one per move) |
+| Book lines | 52,030 | unchanged estimate, about 11.5 M \| 12.6 M \| 11.9 M |
+| MBO lines | 22,977 | unchanged estimate, about 5.1 M \| 5.6 M \| 5.3 M |
+
+- **Time and memory:** the sample ran in 4 s at a peak of 1,222 MB. I did not measure a whole trade day.
+- **Steps table:** with `--first-of-each-kind`, the afterwards steps table has 150 lines (one per sampled move). For a whole trade day it has one line per move (33,131 | 36,454 | 34,337).
+
+## Command lines for the main session (not run)
+- **T1:** `python3 -m tools.decider.research_layers_moves --rows-root /home/user/out/rows --out <folder> --days 20231002`, then the other two trade days. It writes the lines a part at a time.
+- **T2 and T5 laying:**
+  - There is still no command-line flag for them. The call is `python3 -c "from tools.decider import research_layers_moves as m; m.lay_start('<T1 folder>', '<out>')"`.
+  - It writes `research-layers-start-laid.parquet`, `research-layers-start-own-facts.csv`, `research-layers-start-direction.parquet` and the READ-FIRST files.
+  - Estimated lines are about 5.6 M for the start table and about 0.9 M for the direction table. The call returns the exact counts.
+
+## Open
+- A `--lay-start` flag is not built, as before.
+- Whole-trade-day memory and time of T1 and of the laying are not measured.
