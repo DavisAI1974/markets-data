@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 11
+## Hand-back 1 of 12
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 11
+## Hand-back 2 of 12
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 11
+## Hand-back 3 of 12
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 11
+## Hand-back 4 of 12
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 11
+## Hand-back 5 of 12
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 11
+## Hand-back 6 of 12
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -501,7 +501,7 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
 
-## Hand-back 7 of 11
+## Hand-back 7 of 12
 
 # Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
 
@@ -562,7 +562,7 @@ The same facts are written to `research-layers-moves-<day>-receipt.json`. The co
 - Nothing was run whole by me.
 - Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
 
-## Hand-back 8 of 11
+## Hand-back 8 of 12
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's points on the START programs (Q1 to Q15, S-A, S-B, the two-step laying)
 
@@ -645,7 +645,7 @@ Under `<laying folder>/afterwards/`:
 - Run the START check file alone behind the chain. It needs more than 60 s, and the earlier runs took 60 to 100 s per selection. The unrun checks are the two-step equality, Q12 and the T2/T5 laying checks.
 - The Q5/Q6 counts, the Q7-Q10 files and the two-step laying have not been run on a whole trade day.
 
-## Hand-back 9 of 11
+## Hand-back 9 of 12
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's U1 to U7 on the START programs
 
@@ -690,7 +690,7 @@ U1 to U7 are written and pushed as `15ce693`, one commit. I wrote the checks but
 - The T1 run is not touched by anything outstanding in U1 to U6. U7 touches only the laying.
 - I measured nothing whole, and no whole-day peak memory.
 
-## Hand-back 10 of 11
+## Hand-back 10 of 12
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's V1 to V4 on the START programs
 
@@ -750,7 +750,7 @@ V1 to V4 are pushed as `8c74b49`, in one commit. Every check I wrote for them wa
 - Run `test_research_layers_moves.py` alone when the machine is free. It includes the checks of the earlier pushes that had not run.
 - I did not touch anything the main session's check files read.
 
-## Hand-back 11 of 11
+## Hand-back 11 of 12
 
 # Builder run 916 (Sonnet): ticket 48, W1 to W4 (the humps' place on the tape)
 
@@ -804,3 +804,52 @@ W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it t
 ## Open
 - Run `test_research_layers_moves.py` through the lock when it is free. The new checks, the earlier unrun ones, and the old ones I edited are all in that file.
 - The T1 run waits only on that check, not on any code.
+
+## Hand-back 12 of 12
+
+# Builder run 916 (Sonnet): ticket 48, F1 to F3, Y1 to Y6 written; NOT PUSHED, waiting for the lock
+
+**Nothing of this round is pushed.** The code and checks are written and committed locally, but none of the file's checks has run yet, and your rule is that nothing goes out with a check unrun. The two selections that cover the whole file are queued behind the main session's own runs on `/home/user/tmp-pytest/heavy.lock`, with no `-w` limit. They had not started after about 15 polls of 2 minutes each, and the run in front of them was `test_research_home_marks.py` with several others queued before mine.
+
+## Where the work is
+- **Working copy:** `/home/user/wt/b916z`, branch `b916z`, tip `f1213d7`. It holds F1 to F3, Y1 to Y6 and the checks for them. It is built on `b916y` and `b916`, which are local branches of the same worktree set.
+- **Queued commands (background, started through the lock):**
+  - `-k "not (T2 or start_laying or laying_has or Q12 or U7 or two_step or Y4)"` runs 30 of the 38 tests, base temp `b916z_a`.
+  - `-k "T2 or start_laying or laying_has or Q12 or U7 or two_step or Y4"` runs the other 8 (the ones that use the laying fixture), base temp `b916z_b`.
+  - Their output files are in `/tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/tasks/bdyhac73b.output` (30 tests) and `.../blv6aexqs.output` (8 tests), 38 in all, matching `--collect-only`'s 38.
+- **To push when both print "passed" and nothing failed:** `git -C /home/user/wt/b916z push origin b916z:ccr-b719bb19-vz3udq` (fetch and merge first if it is refused). I will do it when the result reaches me by message, or tell me to.
+
+## What each point became (all in `tools/decider/research_layers_moves.py`)
+- **F1.** `own_fact_record` now uses `lay.AMOUNT_LABELS`.
+- **F2.** `SRC` is defined in the check file.
+- **F3.** The tape-words check asserts the exact pairs by name. The count was never wrong: `prove_tape_words` finds exactly 10 pairs on the first-step columns. With Y1 and Y2 both written the pairs become 16 (4 row and leg ones, plus 6 for each of the two reads), and the check lists all 16.
+- **Y1, the read at the tick before the first step.**
+  - `read_at_the_tick`: the last read of a line that is no later than the tick row, and at the tick row's own nanosecond a read whose place is at or before the tick row's place.
+  - Every prebirth and shape column named "at the tick before the first step" now comes from this read, for the dipole, the 20-second line and the flow alike.
+  - The hump under way and the hump before are decided at this read by the line's own order of reads.
+- **Y2, the read just before the first step.**
+  - The `Reads.before` read is kept in a second set of columns named "just before the first step".
+  - In the columns table these are in a class of their own: "known before the first step; later than the tick before it on the moves marked".
+  - Per line and per line-table, columns say whether the two reads are the same read, whether the later read is later than the tick row, and whether the later read has no place on the tape.
+  - The receipt counts them per trade day.
+  - **Checked in plain python on 2023-10-02:** the 20-second line gives 765 moves where the two reads differ and 3,780 moves where the read just before the first step has no place on the tape, the same as the reviewer's counts. The 60-second dipole gives 754 and 3,431.
+- **Y3.**
+  - The clip `max(tick - first + 1, 1)` is gone.
+  - For the Y1 read the program refuses to write a line where the read is later than the tick row or where the hump under way began after the tick row (a `# change:` check forces that refusal).
+  - For the Y2 read, "ticks so far" counts to the tick row, and a hump that began after the tick row says so in its own column ("began after the tick row": "yes ..." or "no") with ticks and tape trades so far written as 0.
+- **Y4.** The laying's states come from the Y1 column (`prebirth | exhaustion 20s | at the tick before the first step | side`). The Y2 columns are laid as readings of their own beside them, neither set over the other.
+- **Y6, what is known later is written and labelled.**
+  - A new afterwards file `research-moves-hump-whole-life-<day>.parquet`, one line a move. For the hump under way at each of the two reads it holds the whole-life fields as stored (every research-humps column but the number): length, furthest flow and its moment, how it ended, its end moment, and the others.
+  - It also holds how much the hump still had to run after the read: seconds, reads and ticks, and whether it is open at the end of the day.
+  - A second afterwards file `research-moves-whole-life-<day>.parquet` holds every stored column of the move from the stored moves file, which I had not written before (the end position, end price, given-back, the book and dipole at the end, and the rest). Its first-step columns are classed "known at the first step"; the end columns "known only afterwards".
+  - Both files are in the columns table with their classes. I put them on the afterwards side, in files of their own, so the lines beside the rows keep only what is known at the tick. The at-the-tick columns stay exactly as Y1 makes them, plus two identifier columns (`hump number`, `read number`).
+  - The humps' place on the tape table is unchanged.
+- **Y5.** The checks on the real files (written, not run) cover:
+  - the two counts on 2023-10-02;
+  - one of the 765 moves with its two reads named against a plain read;
+  - that no Y1 read is later than its tick row, on the 150-move sample and on the first fifty of the 765;
+  - Y3, Y4 and Y6.
+
+## Not done
+- The file's checks have not run. The run and the push wait on the lock.
+- I measured nothing whole.
