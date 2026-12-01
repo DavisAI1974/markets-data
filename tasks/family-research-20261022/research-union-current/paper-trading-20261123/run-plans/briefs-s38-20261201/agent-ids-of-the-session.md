@@ -10,3 +10,5 @@
 | 912 | reviewer | a92698116ea67563c | 2026-12-01 21:06 |
 | 913 | reviewer | a1efbe8550f994a1a | 2026-12-01 21:06 |
 | 918 | builder | a38e4c042908eaff3 | 2026-12-01 21:16 |
+| 717 | scout (reader) | aa7cf360cfe3f6687 | 2026-12-01 21:52 |
+| 718 | scout (reader) | a8839dbd4a591bc4e | 2026-12-01 21:52 |
