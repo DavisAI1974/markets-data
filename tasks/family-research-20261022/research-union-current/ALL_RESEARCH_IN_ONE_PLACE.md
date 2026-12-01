@@ -254,8 +254,9 @@ and the MBO messages. Where each job stands on 2026-12-01:
 
 - R-01 THE CL RULES RUN FROM THEIR FILES GIVE THE SAME SIGNALS AS THE KEPT JOURNAL (2026-11-30, the half hour of 2023-10-02): 418 signals, 415 the
   same; the three that differ are closes of CL03 (two) and CL15 (one). Record: DEC L11027-11035.
-- R-02 THE MAP OF A WHOLE TRADE DAY (2023-10-02 only, 2026-11-30). The 32 rules fire 44,220 times (CL03 8,651; CL06 8,650; CL14 5,646; CL09 4,118;
-  CL15 4,085; and on: DEC L11210-11218). 35,615 fire while a historic trade is open; only 27 of the 1,794 historic trades have no rule firing during
+- R-02 THE MAP OF A WHOLE TRADE DAY (2026-11-30; first read on 2023-10-02; THE WHOLE TABLE FOR ALL THREE TRADE DAYS IS TABLE D at the end of this file,
+  copied from the daily files on 2026-12-01: the 32 fire 44,220 | 46,895 | 46,146 times, 8,605 | 8,081 | 9,424 of them with no historic trade open). On 2023-10-02 the 32 rules fire 44,220 times (CL03 8,651; CL06 8,650; CL14 5,646; CL09 4,118;
+  CL15 4,085; every rule and every trade day: table D). 35,615 fire while a historic trade is open; only 27 of the 1,794 historic trades have no rule firing during
   their run. Same side / other side: CL03 2,831 / 4,251; CL06 2,865 / 4,063; CL14 1,826 / 3,003; CL11 973 / 640; CL15 1,826 / 1,401. 8,605 FIRES COME
   WITH NO HISTORIC TRADE OPEN: a second group of trades the base does not speak to (N-07). Read as it stands: the 32 are mostly pieces that mark
   moments INSIDE a trade. Record: DEC L11117-11124, L11206-11218. Data: `afterwards/rules-say/`.
@@ -307,7 +308,7 @@ Open questions already written down (each stays here until a finding answers it)
   FRL item 6. And the same for a run's later steps: first counted in S-11 (FRL item 18).
 - N-06 (the reasons) WHAT DIFFERS, IN THE FULL BOOK AND THE MBO MESSAGES, BETWEEN THE TRADE DAYS WHERE A PIECE HOLDS AND WHERE IT DOES NOT: starts
   from the 1,091 cells of H-11 and from K-02, K-03.
-- N-07 (START) THE 8,605 FIRES OF THE 32 RULES WITH NO HISTORIC TRADE OPEN: a group of trades of their own to be looked for.
+- N-07 (START) THE 8,605 | 8,081 | 9,424 FIRES OF THE 32 RULES WITH NO HISTORIC TRADE OPEN (table D): a group of trades of their own to be looked for.
 - N-08 THE OPEN QUESTION OF EACH CL RULE (OPENQ L14-27): after an eaten first level, does a third step come in a LATER exchange event (CL01); after a
   level only pulled, does the run step back first (CL02); does a first step made by a fill take a second step more than one made by a cancel (CL03,
   CL09); how often a level that has only been eaten gives way (CL04); whether the quotes have moved at a trade leg's FIRST step (CL05); what comes
@@ -1313,9 +1314,58 @@ trade day or of four trade days. Each count is a count of lines of that trade da
 | Best bid down, 3 steps in all | 297 | 272 | 377 |
 
 
+### D. What the 32 rules do through a whole trade day (entry R-02; from the daily files, `afterwards/rules-coverage/research-rules-coverage-<trade day>.csv` and `...-trades-<trade day>.csv`; copied by script on 2026-12-01, no figure changed)
+
+Each cell: 2023-10-02 | 2023-10-03 | 2023-10-17. A rule with no line on a trade day shows `none`.
+
+| rule | fires in the trade day | fires while a historic trade is open | on the trade's side | on the other side | at a trade's own start tick | fires with no historic trade open |
+|---|---|---|---|---|---|---|
+| CL01 | 257 \| 298 \| 399 | 184 \| 239 \| 275 | 74 \| 106 \| 117 | 110 \| 133 \| 158 | 0 \| 0 \| 0 | 73 \| 59 \| 124 |
+| CL02 | 359 \| 235 \| 346 | 195 \| 136 \| 235 | 112 \| 72 \| 134 | 83 \| 64 \| 101 | 0 \| 0 \| 0 | 164 \| 99 \| 111 |
+| CL03 | 8,651 \| 9,651 \| 8,302 | 7,082 \| 8,089 \| 6,787 | 2,831 \| 3,309 \| 2,746 | 4,251 \| 4,780 \| 4,041 | 0 \| 0 \| 0 | 1,569 \| 1,562 \| 1,515 |
+| CL04 | 1,067 \| 1,161 \| 959 | 882 \| 991 \| 757 | 359 \| 394 \| 325 | 523 \| 597 \| 432 | 0 \| 0 \| 0 | 185 \| 170 \| 202 |
+| CL05 | 1,259 \| 1,532 \| 1,341 | 950 \| 1,226 \| 1,021 | 483 \| 629 \| 541 | 467 \| 597 \| 480 | 0 \| 0 \| 0 | 309 \| 306 \| 320 |
+| CL06 | 8,650 \| 9,200 \| 8,919 | 6,928 \| 7,582 \| 7,022 | 2,865 \| 3,194 \| 2,964 | 4,063 \| 4,388 \| 4,058 | 0 \| 0 \| 0 | 1,722 \| 1,618 \| 1,897 |
+| CL07 | 921 \| 986 \| 889 | 611 \| 612 \| 570 | 200 \| 183 \| 145 | 411 \| 429 \| 425 | 0 \| 0 \| 0 | 310 \| 374 \| 319 |
+| CL08 | 639 \| 652 \| 616 | 428 \| 438 \| 398 | 199 \| 175 \| 175 | 229 \| 263 \| 223 | 0 \| 0 \| 0 | 211 \| 214 \| 218 |
+| CL09 | 4,118 \| 4,249 \| 4,908 | 3,165 \| 3,441 \| 3,782 | 1,656 \| 1,759 \| 1,859 | 1,509 \| 1,682 \| 1,923 | 0 \| 0 \| 0 | 953 \| 808 \| 1,126 |
+| CL10 | 1,984 \| 2,027 \| 2,473 | 1,620 \| 1,710 \| 2,037 | 642 \| 677 \| 862 | 978 \| 1,033 \| 1,175 | 0 \| 0 \| 0 | 364 \| 317 \| 436 |
+| CL11 | 1,976 \| 2,023 \| 2,467 | 1,613 \| 1,707 \| 2,033 | 973 \| 1,031 \| 1,172 | 640 \| 676 \| 861 | 0 \| 0 \| 0 | 363 \| 316 \| 434 |
+| CL12 | 288 \| 281 \| 260 | 237 \| 239 \| 216 | 152 \| 146 \| 139 | 85 \| 93 \| 77 | 0 \| 0 \| 0 | 51 \| 42 \| 44 |
+| CL13 | 454 \| 499 \| 530 | 370 \| 417 \| 429 | 144 \| 174 \| 188 | 226 \| 243 \| 241 | 0 \| 0 \| 0 | 84 \| 82 \| 101 |
+| CL14 | 5,646 \| 5,942 \| 4,700 | 4,829 \| 5,126 \| 3,924 | 1,826 \| 1,934 \| 1,496 | 3,003 \| 3,192 \| 2,428 | 0 \| 0 \| 0 | 817 \| 816 \| 776 |
+| CL15 | 4,085 \| 4,266 \| 4,750 | 3,227 \| 3,511 \| 3,726 | 1,826 \| 2,049 \| 2,090 | 1,401 \| 1,462 \| 1,636 | 0 \| 0 \| 0 | 858 \| 755 \| 1,024 |
+| CL16 | 611 \| 524 \| 925 | 509 \| 447 \| 734 | 226 \| 209 \| 304 | 283 \| 238 \| 430 | 0 \| 0 \| 0 | 102 \| 77 \| 191 |
+| CL17 | 1,434 \| 1,222 \| 1,743 | 1,221 \| 1,032 \| 1,407 | 580 \| 485 \| 648 | 641 \| 547 \| 759 | 0 \| 0 \| 0 | 213 \| 190 \| 336 |
+| CX01 | 5 \| 1 \| 3 | 1 \| 1 \| 1 | 1 \| 0 \| 0 | 0 \| 1 \| 1 | 0 \| 1 \| 0 | 4 \| 0 \| 2 |
+| CX02 | 2 \| 4 \| 4 | 1 \| 0 \| 1 | 0 \| 0 \| 1 | 1 \| 0 \| 0 | 0 \| 0 \| 0 | 1 \| 4 \| 3 |
+| CX03 | 2 \| 2 \| 2 | 0 \| 0 \| 0 | 0 \| 0 \| 0 | 0 \| 0 \| 0 | 0 \| 0 \| 0 | 2 \| 2 \| 2 |
+| CX04 | 1 \| 2 \| 1 | 1 \| 1 \| 0 | 0 \| 0 \| 0 | 1 \| 1 \| 0 | 0 \| 0 \| 0 | 0 \| 1 \| 1 |
+| CX05 | 21 \| 15 \| 30 | 15 \| 13 \| 24 | 8 \| 9 \| 11 | 7 \| 4 \| 13 | 1 \| 1 \| 3 | 6 \| 2 \| 6 |
+| CX06 | 21 \| 46 \| 27 | 17 \| 42 \| 20 | 9 \| 23 \| 12 | 8 \| 19 \| 8 | 1 \| 2 \| 1 | 4 \| 4 \| 7 |
+| CX07 | 138 \| 25 \| 81 | 106 \| 6 \| 72 | 40 \| 0 \| 38 | 66 \| 6 \| 34 | 2 \| 0 \| 2 | 32 \| 19 \| 9 |
+| CX08 | 1 \| 299 \| 30 | 0 \| 264 \| 21 | 0 \| 97 \| 10 | 0 \| 167 \| 11 | 0 \| 3 \| 0 | 1 \| 35 \| 9 |
+| CX09 | 4 \| 2 \| 7 | 2 \| 1 \| 5 | 0 \| 0 \| 1 | 2 \| 1 \| 4 | 1 \| 0 \| 0 | 2 \| 1 \| 2 |
+| CX10 | 7 \| 5 \| 5 | 5 \| 4 \| 4 | 3 \| 1 \| 1 | 2 \| 3 \| 3 | 2 \| 0 \| 0 | 2 \| 1 \| 1 |
+| CX11 | 247 \| 272 \| 298 | 212 \| 232 \| 250 | 135 \| 140 \| 148 | 77 \| 92 \| 102 | 35 \| 38 \| 31 | 35 \| 40 \| 48 |
+| CX12 | 245 \| 254 \| 227 | 212 \| 214 \| 195 | 130 \| 129 \| 120 | 82 \| 85 \| 75 | 30 \| 26 \| 35 | 33 \| 40 \| 32 |
+| CX13 | 611 \| 568 \| 339 | 539 \| 501 \| 303 | 193 \| 173 \| 119 | 346 \| 328 \| 184 | 41 \| 38 \| 26 | 72 \| 67 \| 36 |
+| CX14 | 514 \| 651 \| 564 | 453 \| 591 \| 473 | 157 \| 206 \| 194 | 296 \| 385 \| 279 | 42 \| 43 \| 45 | 61 \| 60 \| 91 |
+| CX15 | 2 \| 1 \| 1 | 0 \| 1 \| 0 | 0 \| 0 \| 0 | 0 \| 1 \| 0 | 0 \| 0 \| 0 | 2 \| 0 \| 1 |
+| all 32 | 44,220 \| 46,895 \| 46,146 | 35,615 \| 38,814 \| 36,722 | 15,824 \| 17,304 \| 16,560 | 19,791 \| 21,510 \| 20,162 | 155 \| 152 \| 143 | 8,605 \| 8,081 \| 9,424 |
+
+The historic trades by how many fires fall in their run:
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| no fire | 27 | 32 | 26 |
+| 1 to 3 | 231 | 240 | 215 |
+| 4 or more | 1,536 | 1,623 | 1,431 |
+| historic trades in all | 1,794 | 1,895 | 1,672 |
+
 ## OWED (what is still to be copied into this file so that no other file is read for a result)
 
-- The whole tables of the thirty-fifth to thirty-seventh sessions that an entry above names by its lines only: R-02 (the 32 rules' fires rule by rule and the same-side / other-side counts of every rule), S-06 (the step-line tables of the three trade days), D-01 (every first-depth and second-depth group of the six pairs), H-02, H-04, H-05, H-07 and H-13 (the downs and the other marks beside the ups given), X-05. Their stored tables are in the daily files' `afterwards/` folders; the figures are copied here from those tables, not from the decisions file's prose.
+- The whole tables of the thirty-fifth to thirty-seventh sessions that an entry above names by its lines only: S-06 (the step-line tables of the three trade days), D-01 (every first-depth and second-depth group of the six pairs), H-02, H-04, H-05, H-07 and H-13 (the downs and the other marks beside the ups given), X-05. Their stored tables are in the daily files' `afterwards/` folders; the figures are copied here from those tables, not from the decisions file's prose.
 - The sessions of the decisions file before the thirty-fifth: read for findings and open questions, entered under their jobs (section 9).
 - A check that fails when a finding recorded in the decisions file names no entry of this file.
 - This file read into the graph, so the text built for a research task comes from it.
