@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 4
+## Hand-back 1 of 5
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 4
+## Hand-back 2 of 5
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -321,7 +321,7 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
 
-## Hand-back 3 of 4
+## Hand-back 3 of 5
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
 
@@ -458,7 +458,7 @@ Each family:
 - **Tokens and wall clock:** not visible to me.
 - I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.
 
-## Hand-back 4 of 4
+## Hand-back 4 of 5
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's answer to Q1 to Q15 (a1c12f2, tip c0b9249)
 
@@ -554,3 +554,53 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 ## Limits
 - Tool calls for the run: Read 12, Grep 3, Bash 36, SubagentHandback 4 (55). That is 5 over the plan's 50, all on the fourth message.
 - No working copy is held.
+
+## Hand-back 5 of 5
+
+# Reviewer run 912 (Opus): ticket 48, the read of builder 916's U1 to U7 (15ce693)
+
+**Before the T1 run:** in the T1 path (`run_day` and what it calls) I found nothing known afterwards on the readings side, and no record that falls away without a file. One case can still read later than the tick, at the begin nanosecond (U1). Line numbers below are from the 15ce693 diff (`git show 15ce693`). I read `916-11.txt` only for what U6 asked. No pytest was run.
+
+## Not met
+- **U1, almost all of it.**
+  - **Met:** `prove_no_hump_runs_through_a_zero_read` runs in `prepare_moves`, before any line is made (diff +86). It checks every read strictly inside each hump's life (`lo = searchsorted(m, began, "right")`, `hi = searchsorted(m, ended, "left")`, diff +66-67) and refuses to run on an empty, zero or other-side read.
+  - **Not covered:** reads at a hump's own begin nanosecond or end nanosecond are left out of the proof.
+  - **The case:** the line's read before the first step is 0 or None and lies at the same nanosecond as the last hump's `began_received_ns`, earlier on the tape than the read that began it. Then the hump has begun and has not ended. Yet :187-189 take it as "the hump before". They write its whole-life `length_seconds`, `furthest_flow` and `how_it_ended` into the line, which reads later than the tick.
+  - **What would close it:** the "had ended" branch should also require the read's moment to be after that hump's begin moment.
+- **U3, the columns table (diff +406-408).**
+  - Five files the run writes are not listed, nor their columns:
+    - `research-layers-moves-<day>-set-aside.csv` (its 5 columns);
+    - `research-layers-moves-<day>-receipt.json`;
+    - `afterwards/research-layers-moves-<day>-receipt-afterwards.json`;
+    - `afterwards/research-layers-moves-<day>-no-move-ticks.json`;
+    - `columns-by-when-known.csv` itself.
+  - The book columns are taken from `book[:1]`, the first book line of each part (diff +391). That holds only because every book line has the same keys.
+- **U5, partly.**
+  - **Not met:** `load_tapes` (:73-74) opens `crypto-ng-tick-tape-trades-<day>.parquet` and refuses nothing itself. In the run it is reached after `run_day`'s refusal (:720) and through `no_move_ticks`'s refusal.
+  - **Also:** in `load_legs` the refusal stands above the docstring (diff +35), so the docstring is no longer the function's docstring.
+  - **Met:** `load_moves`, `load_humps`, `step_table` and `no_move_ticks` each refuse 20231018 (diff +27, +51, +94, +102). `tape_pseudo_moves` is gone (diff -110 to -120).
+
+## Met
+- **U2.**
+  - The change words now have tape-words columns (diff +43).
+  - `own_other_columns` (diff +327-339) pairs every own/other column of the wide line: prebirth and shape sides, the leg's direction, the dipole and 20-second change words, and L1's `at the tick, own or other` beside its raw `at the tick`.
+  - `prove_tape_words` raises if a pair is missing (diff +342-348). It runs when the columns table is written, which is after the reading files.
+- **U4.** These are now in `afterwards/`: the steps table, open-at-the-end, no-move-ticks (diff +401), the new receipt-afterwards (diff +421-423), groups (diff +230, +261) and everything laid.
+  - The receipt on the readings side no longer carries the second-step agreement, the open moves or T4 (diff +413-420).
+  - I found no file left on the wrong side.
+- **U6.** The `_lay_start` docstring now says "at the tick before the first step" (diff +216). READ-FIRST item 2 names all six values (diff +313).
+- **U7.**
+  - Both paths now join on labels: `own_fact_record` writes the per-day word and amount labels (diff +133-164), and `own_facts_merged` joins them (diff +167-201). The one call `state_own_facts` is the same function over the same records (diff +204-205).
+  - A trade day that lacks a reading reads "none" in both paths, and the line says which days lack it.
+  - By reading, the merge and the one call now give the same lines, provided `lay.Readings` built for one day gives the same per-day amount thirds and word labels as when built over three days. That part of research_layers_laid.py was not located for me.
+  - Left over: the wording "on all three trade days" (diff +199) is written even when `lay_start` or `lay_merge` is given two trade days.
+
+## Open after this read
+- **For the builder:**
+  - U1: the hump that begins at the read's own nanosecond, at :187-189 and diff +66.
+  - U3: the files missing from the table, and `book[:1]`, at diff +391 and +406-408.
+  - U5: `load_tapes` at :73, and the `load_legs` docstring.
+  - U7: the "three trade days" wording at diff +199.
+- **For the main session:** the check file and the equality check of the two-step laying.
+
+Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That is 10 over the plan's 50.
