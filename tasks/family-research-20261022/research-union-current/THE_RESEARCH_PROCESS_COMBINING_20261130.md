@@ -5,6 +5,10 @@ It is the process of the thirty-fifth and thirty-sixth sessions (2026-11-30), ta
 
 It is used wherever two results stand for similar data: a finding that holds most times and not others; two readings that differ; two claims that differ (the 177 and the 425: `paper-trading-20261123/differing-claims-20261130/`).
 
+## THE FRAME FIRST: THE FOUR JOBS (Greg, 2026-12-01, thirty-eighth session)
+
+His words: "That looks great as a frame and let's make sure that frame directs all of the rest of our research. Let's keep it simple and focused." A trade has four jobs, and every piece of research is for one of them: START (when a trade starts: what stands before a move that goes on, against a move that is over at its first step, against no move), DIRECTION (which way), HOLD (how long to stay, read tick by tick while the trade is open), EXIT (when to get out). The four joined are one strategy from a trade's start to its end. Before the steps below are begun on anything: say which job it is for; read what is already found for that job and stand on it ("We need to read prior research before we plan new research"; "Are we trying to discover things we already found?"); take up the open questions already written down for that job before a new one is made up; count against the quote's own result beside the stored program's; then look for the why in the full book and the MBO messages. A reading is said for everything it tells ("Even if it's not what we expected to find it's valuable info"). Where each job stands, with the counts: Markets `CLAUDE.md`, "Standing rules of the research", its first rule; `root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Thirty-eighth session".
+
 ## What it rests on (his words)
 
 - "So when we have multiple results for similar data, this is when we do further research to see why it does one thing sometimes and something else a different time. We have all of these layers of data to use. The answers are in there somewhere. Those aren't random occasions. There's something different that makes a different result."
