@@ -1,0 +1,4 @@
+# Messages sent to builder run 916, word for word
+
+## 1 (2026-12-01, 21:16 UTC by the machine's clock): Greg's word on limits
+GREG (2026-12-01): "Limits should be lifted if it cuts off messages or drops data". It is a standing rule now (Markets CLAUDE.md, commit e8a78bb on your branch: merge it in with your next push; the standing brief's last section carries it). For your programs: no figure cuts a table, a list of levels, a list of readings or a text short, and no record falls away: every level of the book, every span, every reading, every trade is written; a value with too few trades is WRITTEN with the words "too few to say" (it is not dropped); a text is written whole. If anything you have already pushed slices by a figure or keeps only a first N, lift it and say so in your hand-back with its commit. Go on from where you are.
