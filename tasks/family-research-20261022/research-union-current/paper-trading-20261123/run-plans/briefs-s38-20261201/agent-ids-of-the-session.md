@@ -1,0 +1,8 @@
+# The agent ids of the thirty-eighth session's runs (their live transcripts: SUB of the standing brief's last section, `agent-<id>.jsonl`)
+
+| run | role | agent id | started (UTC, the machine's clock) |
+|---|---|---|---|
+| 910 | builder | a6fe2e718c9136abe | 2026-12-01 20:48 |
+| 916 | builder | aaa7a9d7bc80b54b7 | 2026-12-01 20:48 |
+| 915 | scout | a1d2e4bc61aba16d2 | 2026-12-01 20:48 |
+| 914 | frankie-performance-auditor | aa517a129c8786333 | 2026-12-01 20:48 |
