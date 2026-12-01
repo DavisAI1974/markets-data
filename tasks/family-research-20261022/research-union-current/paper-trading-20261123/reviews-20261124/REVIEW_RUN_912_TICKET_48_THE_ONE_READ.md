@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -190,3 +190,133 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 - **Wall clock:** not measured (limit 5,400 s).
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
+
+## Hand-back 2 of 2
+
+# Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
+
+I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --detach FETCH_HEAD` failed inside the worktree ("invalid reference: FETCH_HEAD"), so I moved the worktree with `git switch --detach 31bab63`. No pytest was run and no line was put back. I ran one light measurement on 2023-10-02, given under kind 1 below. Nothing of trade day 2023-10-18 was opened.
+
+## Answer first
+- Most of L1's readings read nothing later than the tick before the start. The lines for each are listed below.
+- Three things in L1 do read later:
+  - **The line's key.** Each line sits at the tick before a historic trade's start and carries `trade_side`. Its own/other words read that side. So the line's presence and its side tell of the trade that starts at the NEXT row.
+  - **The time to the next settlement window's start.** It is the received time of a later row.
+  - **The column names** of the resting-facts kinds, the facts' values and the MBO combinations are taken from the whole trade day. Only names come from later rows, not values.
+- No L1 file carries a word placed among the trade day's trades. The low/middle/high placing is in L2 only: `_thirds_codes`, called at `research_layers_laid.py:238`.
+
+## L1, `tools/decider/research_layers.py` (472080f): each reading and what it reads
+
+**The tick**
+- `trade_ticks` :340-349 sets `tick = first - 1`, with `first = searchsorted(pos, onset_position_on_tape)`. That is the row just before the onset row.
+- `tick_is_trade_day_row` (:389) says whether that row is a trade day row.
+- Trades with no row before the start are set aside with a reason (:556-558) and named in the receipt.
+
+**(a) The book**
+- `book_at` :254-269 takes the last stored picture with `picture_position <= pos[tick]` (`Pictures.last_at_or_before` :232-241). It carries that picture through the rows `start .. tick` (:267).
+- Ages are counted from the tick row's own clocks (:272-297).
+- `book_matches_the_row_totals` compares with `R[...][tick]` (:563-565).
+- Nothing in these lines reads past the tick.
+
+**(b) MBO messages**
+- `mbo_lines` :367-377 counts the rows `lo .. hi`, with `hi = tick`.
+- The spans come from `span_bounds` :352-364. The seconds spans search `recv[:tick+1]`. The tick spans run `tick - n + 1 .. tick`. The "since the trade before ended" span starts at `prev_end + 1`, and only when `prev_end < tick`.
+- The codes come from `Ctx.combos` (:313-315), the set of (action, side, where, what_happened) over the whole trade day. Only combinations with a count above zero are written, so later rows give names only.
+
+**(c) The calculations**
+- `calc-* | at the tick` reads `arr[tick]` (:400-404).
+- `change over <span>` is `arr[hi] - arr[lo-1]` (:405-416).
+- The own/other words for the quote runs and turn peaks are read at `[tick]` (:417-424) and are said against `t["side"]`, the trade's own side (see the key point under kind 2).
+- The resting facts are the last line with `known_position <= pos[tick]` (:426-434).
+- The fact counts take lines with `known_position` between `pos[lo]` and `pos[hi]` (:436-445).
+- Column names from the whole trade day: `kinds = sorted(set(rf["about"]))` (:428) and `values = sorted(set(f["fact"]))` (:440). A kind first seen later in the trade day gets a column whose value is None, or a count of 0, at earlier ticks.
+
+**(d) The clock and the calendar**
+- `clock_and_calendar` :455-470 reads the tick row's own received and exchange times, the trade day's date, and `in_settlement_window[tick]`. These read nothing later.
+- The two settlement-window distances are kind 1, below.
+
+**(e) Outside columns that change inside the trade day**
+- The value is the tick row's own value: `vals[c][tick]` (:510).
+- The change since the trade before ended uses `prev_end` when it is `< tick`. The change over 60 seconds uses `j60` from `recv[:tick+1]` (:503-504).
+- `read_rows_at` :480-497 reads those row indexes only.
+- I did not find, in L1's code, the check that each column's own `known_from_ns` is at or before the tick. The docstring (:31-32) says it is in the check file, which I did not read.
+
+**The key and the side**
+- Every line carries `trade`, `onset_position_on_tape` and `trade_side` (:387).
+- The own/other words read `t["side"]` (:419, :424).
+- The tick is the row before the start, but the trade and its side become known only at the start row. A line beside the rows at the tick therefore says "a historic trade on this side starts at the next row".
+
+**The three kinds the builder names as not proved by its cut**
+1. **The settlement window's times.**
+   - `build` :550-551 reads `in_settlement_window` and `received_time_ns` over every stored row of the trade day. `_runs` :326-337 turns each run of flagged rows into (the first flagged row's received time, the last flagged row's received time).
+   - `calendar_seconds_to_the_settlement_window_start` (:466-468) is `min(start > r) - r`. That start is a later row's received time, not the schedule.
+   - Measured on 2023-10-02: one run, from 14:28:00.000548 to 14:29:59.999367 ET, 22,335 rows. So the "start" read is the first message received 548 µs after 14:28:00.
+   - `..._since_the_settlement_window_end` (`max(end < r)`) is the last flagged row before the tick. At the tick it is known only by a row after that one.
+2. **`trade_before_had_ended_by_the_tick`** (:390).
+   - It is `prev_end < tick`, where `prev_end` is the trade before's end row from its stored `end_position_on_tape` or `end_received_ns` (:346-347).
+   - Where the end is after the tick, the stored end is a later fact, but the code uses it only for the comparison: the value is False, the stretch is empty (:356), and `gap_seconds` is None (:398).
+   - An end exactly at the tick row also gives False, because `<` is strict.
+3. **The stands-once outside columns.**
+   - Each is read at the tick row (`vals[c][tick]`, :508-509).
+   - `constant_proof` :584-597 counts the distinct values over the trade day's own rows and over every stored row, and writes both counts in the receipt (:640, not made on a part run).
+   - The value at the tick is the row's own. If a column holds one value, that value appears at the first row too.
+
+**Figures that cut or let a record fall away (Greg's rule of today)**
+- :373: `np.maximum(sizes, 0)`. A message with no size (`_ints` fills it as -1, :84-88) adds 0 to `size`. How many such messages there are is not written.
+- :398: `max(recv[tick] - end_received_ns, 0)` clips a negative gap to 0.
+- :547 and :549: `--first-trades` cuts the trade list and the rows. The receipt carries `first_trades_only`.
+- :193-196 (`Pictures._read` cache of 3): a cache only; nothing is dropped.
+- :488: read in groups of 40 columns: batching only.
+- :635: the column dictionary takes the columns of `wide[0]` only. Today every line of a trade day has the same keys, so nothing is missed. A line with a key the first line lacks would have no dictionary row.
+- MBO combinations with a count of zero have no line. This is stated (:16-17).
+
+## L2, `tools/decider/research_layers_laid.py` (a8b15f0, 31bab63)
+
+- **:104-113 `select_cells`.** A cell is laid only if it has at least `LAID_MIN_TRADES` = 15 trades on EACH trade day, and its words on the three trade days are exactly {toward the shortest, toward the longest}.
+  - Cells under 15 trades on any trade day are not laid, and neither are cells with "no move" or "too few to say" on a trade day.
+  - The code I read writes no count of the cells not selected.
+  - This is a figure that cuts the table (Greg's rule of today).
+- **:238 `_thirds_codes`.** Each amount is placed in three equal groups among the trade day's trades of the direction, later trades included. The docstring says so (:17-18). The tables go to `--out`.
+- **:310 floor.** Code 9 where `na < FLOOR` or `nb < FLOOR`, FLOOR = 5. This is per value count and matches its note. It is a figure that turns counts into "too few to say"; the counts themselves stand in the columns beside it.
+- **31bab63, at the loop over `np.nonzero(tot)`.** A reading where no trade of the cell has a value is now written (value `none`, counts 0).
+  - Where `tot` has some value, only the values with `tot > 0` are written. A label that none of the cell's trades holds still has no row.
+- **:339 slides.** `np.roll(th[rows], max(int(len(rows) * shift_share), 1))`, each slide its own.
+- **:247-251 and :254-269 constants and same facts.** Constant readings are listed. Readings identical on every trade are named `same_fact_as`. A reading constant on all three trade days is not compared for sameness (:258). Nothing is removed from the laid tables (docstring :29-32).
+- **Middle third.** The cells' words come from `rpc.movement` (`research_prebirth_combine.py:155-161`, via `moves_word` :288), which compares shortest against longest only. This is the same point as M-list item (middle third not in the word).
+- **:518** `--cells` (`only_cells`): a part-run cut.
+
+## L3, `tools/decider/research_layers_guards.py` (25e3860)
+
+- **:124 slides.** `shifts = [0.0] + [k/(slides+1) ...]` with `--slides 6` as the default. Each slide is its own count, and the docstring says a slide equal to the real results is marked so.
+- **:81 own-fact check.** `if first not in w.columns: continue`. A book-totals and MBO pair whose first column is missing is skipped. No line and no count says so.
+- **Slide counts.** Readings named `same_fact_as` are left out of the slide counts (docstring :24-26), and the number left out is written.
+- **:118** `--cells`: a part-run cut.
+
+## Speculation (labelled)
+- On other trade days the settlement window's first row may come later than 548 µs. Then `calendar_seconds_to_the_settlement_window_start` would carry the market's message timing more than it does on 2023-10-02.
+
+## Open after this read
+
+**For the builder:**
+- `research_layers.py:387`, :419 and :424: every L1 line carries the next row's trade start and `trade_side`, and own/other words said against it. Beside the rows at the tick before, this is the next row's fact.
+- `research_layers.py:466-469` with :550-551 and :326-337: the start of the settlement window is the received time of a later row (14:28:00.000548 on 2023-10-02), not the schedule's time.
+- `research_layers.py:373`: messages with no size are counted as size 0, and their number is not written.
+- `research_layers.py:398`: a negative gap is clipped to 0.
+- `research_layers.py:635`: the column dictionary is built from the first line's keys.
+- `research_layers_laid.py:104-113`: the cells cut by `LAID_MIN_TRADES` = 15, or by their words, have no count or list written.
+- `research_layers_laid.py` (31bab63's loop): labels with a zero total in a cell still have no row where the cell holds other values.
+- `research_layers_guards.py:81`: a skipped pair writes no line and no count.
+
+**For the main session:**
+- The check files' results are not in. The `known_from_ns` check said to be in `test_research_layers.py` was not read by me.
+- Whether a decider is ever handed L1's lines keyed at the tick before a historic start is yours to rule.
+
+**What code cannot hold:**
+- A stored schedule time for the settlement window is not in the daily files' columns I was shown. Only the per-row flag is, so the window's start can be read only from rows.
+
+## Limits
+- **Tool calls for the run:** Read 10, Grep 3, Bash 31, SubagentHandback 2 (46 of 50).
+- **Sub-agents, graph writes:** 0 and 0.
+- **Tokens and wall clock:** not visible to me.
+
+I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
