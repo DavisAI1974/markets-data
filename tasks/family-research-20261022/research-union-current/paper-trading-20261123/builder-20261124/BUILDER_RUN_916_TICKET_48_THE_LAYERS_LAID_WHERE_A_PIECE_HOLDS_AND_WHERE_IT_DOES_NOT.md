@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 7
+## Hand-back 1 of 8
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 7
+## Hand-back 2 of 8
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 7
+## Hand-back 3 of 8
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 7
+## Hand-back 4 of 8
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 7
+## Hand-back 5 of 8
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 7
+## Hand-back 6 of 8
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -501,7 +501,7 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
 
-## Hand-back 7 of 7
+## Hand-back 7 of 8
 
 # Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
 
@@ -561,3 +561,86 @@ The same facts are written to `research-layers-moves-<day>-receipt.json`. The co
 - Whole-trade-day memory and time of both commands are not measured. The T1 command was last measured as 1,222 MB on the 150-move sample.
 - Nothing was run whole by me.
 - Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
+
+## Hand-back 8 of 8
+
+# Builder run 916 (Sonnet): ticket 48, reviewer 912's points on the START programs (Q1 to Q15, S-A, S-B, the two-step laying)
+
+All of the points are written and pushed as `c0b9249` on `ccr-b719bb19-vz3udq` (one commit, not one per point). **Not everything is checked:** the check that proves the two-step laying equals the one-call laying, the Q12 check and the laying checks of the 50-move fixture were not run. I tried to run the full START check file alone, in the background and then in the foreground with a longer limit. The permission was denied both times, so I did not try again by any other route. I ran nothing whole. Until those checks run, treat the two-step laying and the laid tables as unproven.
+
+## Checks that ran and passed
+- **`test_research_layers_moves.py`**, in parts, with `-k` selections, each under 115 s:
+  - Q1, Q2/Q3, Q4, Q5/Q6, Q15 and S-A passed (the whole selection of 13 tests).
+  - Q7 to Q11, T1 (the moves), T3, T4 and the command-line tests passed (6 of 7). The seventh was the S-B check.
+  - S-B failed, and I fixed it once. The check had confused two files that share a column name (`move_direction`). It passed after the fix.
+- **`test_research_layers.py`:** 55 passed in 8.2 s.
+- **`test_research_layers_laid.py`:** 16 passed in 40 s. This covers the block-wise Readings and the refusal of the unseen trade day.
+- **`test_research_layers_guards.py`:** 7 passed in 42 s.
+- **Not run:**
+  - the Q12 check;
+  - the two-step equality check;
+  - the T2 and T5 laying checks that use the 50-move laying fixture.
+- **Checks not edited:** I did not edit `test_research_exhaustion_hold.py`, `test_research_combine.py` or the other heavy files in this round.
+
+## What each point became
+
+| Point | What changed |
+|---|---|
+| Q1 | The two states are named "at the tick before the first step". |
+| Q2 | The hump under way is the last stored hump begun at or before the read, and only where the line's own side at the read is its side. It is proved still going from the line itself: every read from its beginning to the read must be on that side. There is no walk back and no stored end is read. A hump that began at the tick's own nanosecond with no tick of its own says "not decided inside one nanosecond", and the line is counted. A new `how it was decided` word stands beside each reading. |
+| Q3 | At load, the humps are proved in order, with no hump beginning before the one before ends. A side word that is not buy or sell is refused. Both refusals are checked on the real humps with `# change:` lines. The hump before is the hump stored before the one under way, or, where the line stands at zero, the last hump begun. Otherwise it says "not decided". |
+| Q4 | "Ticks so far" is at least 1 where a hump is under way. A hump that began after the tick's row is not under way. |
+| Q5 and Q6 | A step's row is proved found (`pos[k] == position`) before its event is read, and a row not found leaves the flag empty and counted. The second step is the first row where the count is 2 or more, the third the first row where it is 3 or more. A count that goes 1 to 3 in one row gives both steps that row, the same exchange event. One key per kind (runs: `first_step_position`; trade legs: `move_start_position`); the key is chosen by kind, not by trying one field then another. |
+| Q5 and Q6, measured | Checked on 2023-10-02 (all moves): every one of the 2,856 ask runs, 2,734 bid runs and 2,240 trade legs with a second step agrees with the stored `second_step_received_ns`, 0 differ. The receipt of each trade day now prints agree, differ and not found, per kind. |
+| Q7 to Q10 | New files: `research-layers-moves-<day>-set-aside.csv` (each move with its reason), the moves open at the end of the trade day per kind and direction, the laying's group counts (`research-layers-start-groups.csv`), and T4's counts (`research-layers-moves-<day>-no-move-ticks.json`, written by the T1 command). |
+| Q11 | `<out>/` holds the readings only. `<out>/afterwards/` holds the steps table, the moves open at the end, and every laid table. |
+| Q12 | The size state has its own words (no best bid, no best ask, no best quote on either side), never a size of 0. |
+| Q15 | `--days 20231018` is refused by name, in the code, in these places: `research_layers.run` and `prepare`, `research_layers_laid.run` and `Day`, `research_layers_guards.run`, and `research_layers_moves.run_day`, `MoveDay`, the laying calls and `main`. The reason is written in `refuse_unseen`. So `research_layers.py` and the laid programs did have the same gap, and they are now closed the same way. |
+| S-A | Every own/other reading also carries the tape's own words (buy, sell, up, down). The START read-first states that the move's kind, direction and number are the key, known at the first step. |
+| S-B | `columns-by-when-known.csv` is written by the run. The three classes are: known at the tick before the first step; needs the move's direction; known only afterwards (the steps columns). The settlement-window distances are in the first class: they come from the calendar's own clock time in `root/calendar.py`, not a later row's received time. |
+
+## The laying in two steps (the memory point)
+- **Step a, per trade day and per kind:**
+  `python3 -m tools.decider.research_layers_moves --lay-group --t1 <T1 folder> --out <groups folder> --days <one trade day> [--kinds <one kind>]`
+  - It writes `groups/<kind>-<day>.parquet`, its group json and its own-facts json, prints its lines and peak memory, then frees everything.
+- **Step b (light):**
+  `python3 -m tools.decider.research_layers_moves --lay-merge --groups <groups folder> --out <folder> [--days ...] [--kinds ...]`
+  - It reads the saved group tables and writes the laid tables, with the six pairs, into `<folder>/afterwards/`. They are the same tables the one-call `--lay-start` writes.
+- **Not proved:** equality of the two-step and one-call tables, value for value, is exactly the check that did not run.
+- **Peak memory:** not measured on the 50-move sample, because that is the same unrun check.
+- **What grows with the number of moves:** Readings' float matrices (moves x readings, 8 bytes each). I now make them 512 readings at a time (`BLOCK`), so the whole matrix is never held. The code matrices (moves x readings, 1 byte each) still grow, and so do the book and MBO tables of the kind, which are held while the readings are made. The largest kind is about 14,000 moves, so the code matrices are about 14,000 x 15,000 = 0.2 GB per trade day and group. Nothing has been measured on a whole trade day.
+
+## Command lines for the whole run (not run by me)
+- **T1, one trade day a command:** `python3 -m tools.decider.research_layers_moves --rows-root /home/user/out/rows --out <T1 folder> --days 20231002` (then 20231003 and 20231017). It prints each file's lines, the wall clock, the peak memory and the receipt's verdict.
+- **Laying:** step a for each trade day and kind (9 commands), then step b once. `--lay-start` is still the one-call form (heavy, for the check).
+
+**Files the run writes**
+
+Under `<T1 folder>/` (readings, known at the tick before the first step):
+- `research-layers-moves-<day>-partNNN.parquet`
+- `research-layers-moves-<day>-book-partNNN.parquet`
+- `research-layers-moves-<day>-mbo-partNNN.parquet`
+- `research-layers-moves-<day>-receipt.json`
+- `research-layers-moves-<day>-set-aside.csv`
+- `research-layers-moves-<day>-no-move-ticks.json`
+- `columns-by-when-known.csv`
+
+Under `<T1 folder>/afterwards/` (known only afterwards):
+- `research-moves-steps-<day>.parquet`
+- `research-moves-open-at-the-end-<day>.csv`
+
+Under `<laying folder>/groups/`:
+- `<kind>-<day>.parquet`
+- `<kind>-<day>.json`
+- `<kind>-<day>-own-facts.json`
+
+Under `<laying folder>/afterwards/`:
+- `research-layers-start-laid.parquet`
+- `research-layers-start-direction.parquet`
+- `research-layers-start-own-facts.csv`
+- `research-layers-start-groups.csv`
+- the two READ-FIRST texts
+
+## Open
+- Run the START check file alone behind the chain. It needs more than 60 s, and the earlier runs took 60 to 100 s per selection. The unrun checks are the two-step equality, Q12 and the T2/T5 laying checks.
+- The Q5/Q6 counts, the Q7-Q10 files and the two-step laying have not been run on a whole trade day.
