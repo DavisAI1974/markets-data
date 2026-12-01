@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 10
+## Hand-back 1 of 11
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 10
+## Hand-back 2 of 11
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 10
+## Hand-back 3 of 11
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 10
+## Hand-back 4 of 11
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 10
+## Hand-back 5 of 11
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 10
+## Hand-back 6 of 11
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -501,7 +501,7 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
 
-## Hand-back 7 of 10
+## Hand-back 7 of 11
 
 # Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
 
@@ -562,7 +562,7 @@ The same facts are written to `research-layers-moves-<day>-receipt.json`. The co
 - Nothing was run whole by me.
 - Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
 
-## Hand-back 8 of 10
+## Hand-back 8 of 11
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's points on the START programs (Q1 to Q15, S-A, S-B, the two-step laying)
 
@@ -645,7 +645,7 @@ Under `<laying folder>/afterwards/`:
 - Run the START check file alone behind the chain. It needs more than 60 s, and the earlier runs took 60 to 100 s per selection. The unrun checks are the two-step equality, Q12 and the T2/T5 laying checks.
 - The Q5/Q6 counts, the Q7-Q10 files and the two-step laying have not been run on a whole trade day.
 
-## Hand-back 9 of 10
+## Hand-back 9 of 11
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's U1 to U7 on the START programs
 
@@ -690,7 +690,7 @@ U1 to U7 are written and pushed as `15ce693`, one commit. I wrote the checks but
 - The T1 run is not touched by anything outstanding in U1 to U6. U7 touches only the laying.
 - I measured nothing whole, and no whole-day peak memory.
 
-## Hand-back 10 of 10
+## Hand-back 10 of 11
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's V1 to V4 on the START programs
 
@@ -749,3 +749,58 @@ V1 to V4 are pushed as `8c74b49`, in one commit. Every check I wrote for them wa
 ## Open
 - Run `test_research_layers_moves.py` alone when the machine is free. It includes the checks of the earlier pushes that had not run.
 - I did not touch anything the main session's check files read.
+
+## Hand-back 11 of 11
+
+# Builder run 916 (Sonnet): ticket 48, W1 to W4 (the humps' place on the tape)
+
+W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it through `flock -w 90 /home/user/tmp-pytest/heavy.lock`. The lock was busy for the full 90 s, so I did not wait longer or go round it. What ran was plain python on the real stored files, listed below.
+
+## What ran, on the real files
+- **W1.** Every stored hump matched its run of the line on all three trade days: 4,459 | 4,579 | 4,103, the counts in your message. Nothing was refused.
+- **W3, on a 50-per-kind run of 2023-10-02:**
+  - The table has 4,459 lines.
+  - 2,133 beginnings take "the place of the last read before it that has one" and 2,326 take the read's own position. The 2,133 matches the main session's count of humps with an empty `began_position`.
+  - One hump is open at the end of the trade day, and its end says so.
+  - The run printed a clean verdict.
+- **W4, the 150-move sample of 2023-10-02, compared with the old moment-based read:**
+  - The hump under way differs on 17 moves (trades 128, 130, 132, 133, 135, 136, 137, 138, 141, 143, 144, 146, 149, 151, 187, 193, 195).
+  - The hump before differs on 6 moves (trades 111, 119, 120, 121, 202, 230).
+  - In every difference the line's own order says "yes, under way", and the moment-based read had said "no" because a zero or opposite read of the same nanosecond comes before the hump's beginning in the line's order. I checked this on two moves: trade 128 has reads 140, 141 and 142 at one nanosecond, with the hump beginning at read 141, and the old read had counted read 140.
+  - So the old read was wrong on those moves and the new one is exact. The earlier checks on the 150-move sample had agreed with the old read.
+  - The 4 real V1 cases all run and show the flag.
+
+## What each point became
+- **W1, `match_humps_to_the_line`.**
+  - At load, and with the order proof kept, the runs of one side of the stored line (an empty flow and a zero flow are no side) must equal the humps.
+  - For every hump the run's first read must have the hump's beginning moment, side and beginning place, and the first read after the run must have its end moment (none for the open hump).
+  - It refuses to run if one does not match.
+  - Each hump keeps `began_read` and `end_read`, numbers of the line's own reads. The receipt carries the count of humps matched.
+- **W2, `shape_for`.**
+  - With read i the read before the first step, a hump is under way where began_read <= i < end_read. It had ended where end_read <= i, so the hump before is the last hump with end_read <= i, or the hump stored before the one under way.
+  - No moment, tape place or stored end decides any hump.
+  - Nothing is left "not decided inside one nanosecond"; the word and its constant are gone. The line says so and counts none.
+  - The kept column `shape | the last hump began at the read's own nanosecond` (4 | 2 | 2 moves) still marks the moves where the read before the first step is zero or empty and shares its nanosecond with the last hump's beginning.
+  - It now carries a second column, `... | how the line's order decides it`: "its beginning read comes AFTER the read ... the hump has not begun" or "at or before ... has begun and ... has ended".
+  - The receipt counts the moves of each reading (`of_them_the_hump_begins_after_the_read_in_the_lines_order`).
+- **W3, `research-humps-on-the-tape-<day>.parquet`.**
+  - One line a hump: the hump's number and side; beginning read, moment, place on the tape and `began_place_is`; end read, moment, place and `ended_place_is`.
+  - The place is the read's own `position_on_tape` where it has one, otherwise the place of the last read before it (in read order) that has one, with the column saying which of the two it is.
+  - The T1 command writes it, and its line count is in the receipt as `humps_on_the_tape`.
+  - **I put it on the afterwards side**, at `<out>/afterwards/research-humps-on-the-tape-<day>.parquet`, because the end columns are known only at the hump's end.
+  - The columns table lists the beginning columns and the hump number and side as "known at the hump's beginning". The end columns are listed as "known only at the hump's end (later than its beginning)".
+- **W4, checks written, not run** (all in `tests/agent_program/test_research_layers_moves.py`):
+  - **The match:** the counts 4,459 | 4,579 | 4,103, plus the three refusals: a hump's moment moved, a hump's side changed, and a hump taken out.
+  - **The places on the tape:** the table's places against a plain read of the stored line, with the 2,133 count.
+  - **The 150-move sample:** the named moves above, each shown to share its nanosecond with a stored hump's beginning or end.
+  - **The V1 cases:** the 4 real cases, and one `# change:` case.
+  - **The columns table:** the new file and its classes.
+  - Older checks that named the old word and wording were edited to match.
+
+## Not changed or not measured
+- I measured nothing whole.
+- The T1 files and the laying are unchanged by W1 to W4 apart from the column of the V1 cases, the new decided-by columns, and the new file.
+
+## Open
+- Run `test_research_layers_moves.py` through the lock when it is free. The new checks, the earlier unrun ones, and the old ones I edited are all in that file.
+- The T1 run waits only on that check, not on any code.
