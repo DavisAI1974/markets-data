@@ -1,5 +1,7 @@
 # The evidence behind each version (Claude, 2026-11-23, eighteenth session)
 
+> RESEARCH RESULTS ARE KEPT IN ONE FILE (Greg, 2026-12-01): `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md`. The counts, the BEHIND, AGAINST and UNRESOLVED lines of this file are entered there, and its tables are copied there (three research trade days). THIS DOCUMENT IS NO LONGER DRAWN FROM FOR A RESULT; it stays in git as it was written, as the origin its entries there name.
+
 ## How to read it
 
 - EVERY FIGURE IS A COUNT OF LINES OF ONE TRADE DAY, in the order Oct 2; Oct 3; Oct 17; Oct 18 (2023). Nothing is

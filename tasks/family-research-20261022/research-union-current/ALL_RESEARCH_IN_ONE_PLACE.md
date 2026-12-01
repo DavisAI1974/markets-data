@@ -4,19 +4,33 @@ Greg, 2026-12-01 (thirty-eighth session): "we need to make sure all of our resea
 found with the 7 of 10 trades, the things since then and what we will be doing in the future along with our original findings. Everything should be in one
 place to draw from for strategies and new research topics or directions."
 
-THIS FILE IS THAT PLACE. It is the first thing read before any research is planned and before any strategy is drawn. It is arranged by THE FOUR JOBS
-(START, DIRECTION, HOLD, EXIT), then what tells one trade day from another, the 32 rules, the data, the cautions, and WHAT IS NEXT.
+Greg, the same day: "And whatever file they go into should be the only file that we use for the research results so we don't waste time and effort
+relitigating things."
+
+THIS FILE IS THAT PLACE, AND IT IS THE ONLY FILE USED FOR RESEARCH RESULTS. It is the first thing read before any research is planned and before any
+strategy is drawn, and no other document is drawn from for a result. It is arranged by THE FOUR JOBS (START, DIRECTION, HOLD, EXIT), then what tells
+one trade day from another, the 32 rules, the data, the cautions, WHAT IS NEXT, and at its end THE FULL COUNT TABLES.
 
 ## How this file is kept (the rule)
 
+0. THE ONLY FILE. A research result is written ONCE, HERE. The decisions file keeps his words and what was decided and names the entry here by its
+   id (S-10, H-08); it does not carry the result a second time. The documents the results used to lie in (the research paper, the strategy evidence
+   and its counts, the open questions, the further-research list) each say at their head that their results are kept here and that they are no longer
+   drawn from. An agent's brief for research names this file and no other for results. A report of a run (a builder's, a scout's, a reviewer's) is
+   the record of that run, kept word for word; what it found is entered here by the main session before it is used.
+   NOT RELITIGATED: an entry here is not counted again and not argued again. It is opened again only for one of three things, written into the entry
+   itself: NEW DATA (another trade day, a new layer), A NAMED FAULT in how it was counted, or HIS WORD. Laying a new piece ON an entry to explain its
+   exceptions is not relitigating it: the entry stands and the new piece is joined to it.
 1. EVERY FINDING IS ENTERED HERE WHEN IT IS RECORDED, in the same commit as its entry in the decisions file. A finding that is not here is not yet kept.
 2. EVERY OPEN QUESTION AND EVERY PLANNED PIECE OF RESEARCH IS ENTERED HERE under the job it serves. When it is answered, its answer is entered as a
    finding and the question's line says which finding answers it. Nothing is deleted from this file: an entry that is corrected or withdrawn stays, with
    what corrected it.
 3. NO RANKING. The order inside a job is the order found. No entry is set over another; where two differ both stand, each with where it holds.
 4. EACH TRADE DAY ITS OWN. Counts are written 2023-10-02 | 2023-10-03 | 2023-10-17. Nothing is pooled or averaged. Gross only.
-5. AN ENTRY SAYS: what was found; its counts; where it holds and where it does not; what it leaves open; where its record is (file and lines) and where
-   its stored data is in THE DAILY FILES. The record keeps every figure; this file keeps enough to draw from and the pointer to the rest.
+5. AN ENTRY SAYS: what was found; its counts; where it holds and where it does not; what it leaves open; where it came from (file and lines, as its
+   proof of origin, not as a second place to read); and where its stored data is in THE DAILY FILES. THE FIGURES ARE HERE: an entry's headline counts
+   are in the entry and its whole tables are in THE FULL COUNT TABLES at the end of this file. WHERE AN ENTRY OF SECTIONS 1 TO 7 STILL SAYS "and on"
+   OR NAMES A TABLE BY ITS LINES ONLY, those figures are owed here and are copied in before that entry is next drawn from (the list: OWED, at the end).
 6. PROVISIONAL UNTIL LIVE. Every entry is a lead counted on three trade days. No test of chance has been made on any of them.
 7. TRADE DAY 2023-10-18 IS THE TEST, KEPT UNSEEN. The counts of 2026-11-23 (the research paper and the strategy evidence) were read from four trade
    days, before it was set apart. THEIR FOURTH FIGURE IS NOT COPIED INTO THIS FILE; it stays where it was written and is not drawn from.
@@ -335,3 +349,973 @@ TO SAY.
   staircase; the turning point as far-side liquidity recruitment): Markets `CLAUDE.md`, "Recent arc", and the `SESSION_HANDOFF_*` files named there.
 - The earlier sessions of the decisions file (before L10,347, the thirty-fifth session): not yet read into this file. OWED: a read of them for
   findings and open questions, entered here under their jobs.
+
+---
+
+## THE FULL COUNT TABLES (the whole tables behind the entries above; three research trade days)
+
+Copied by script on 2026-12-01 from the three documents the counts of 2026-11-23 were written in, EVERY TABLE, with the column of trade day 2023-10-18
+(the test, kept unseen) taken out and no figure changed. The words standing just above a table are kept as its caption, unless they speak of the test
+trade day or of four trade days. Each count is a count of lines of that trade day alone; nothing is added across trade days; no test of chance was made.
+
+### A. Every stored count of the research tables (from `strategy-20261123-claude/EVIDENCE_COUNTS.md`; the receipts `research-threads/RESEARCH-THREADS-<trade day>.json` of each trade day's daily files)
+
+**how a hump began | buy**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| a trade was received; trades inside: one or more | 1,197 | 1,211 | 1,152 |
+| trades left the span at a moment with no tick; trades inside: none | 695 | 664 | 521 |
+| trades left the span at a moment with no tick; trades inside: one or more | 415 | 446 | 384 |
+
+**how a hump began | sell**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| a trade was received; trades inside: one or more | 1,129 | 1,205 | 1,040 |
+| trades left the span at a moment with no tick; trades inside: none | 629 | 626 | 627 |
+| trades left the span at a moment with no tick; trades inside: one or more | 394 | 427 | 379 |
+
+**how much of a move was left at its first step | run of the best ask down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all | 5,361 | 6,013 | 5,258 |
+| 2 steps in all | 1,024 | 1,006 | 1,177 |
+| 3 steps in all | 312 | 258 | 331 |
+| 4 steps in all | 92 | 78 | 106 |
+| 5 steps in all | 34 | 19 | 38 |
+| 6 steps in all | 9 | 7 | 11 |
+| 7 steps in all | 4 | 1 | 6 |
+| 8 steps in all | 4 | 1 | 4 |
+| 9 steps in all | none | none | 1 |
+| 10 steps in all | none | none | none |
+
+**how much of a move was left at its first step | run of the best ask up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all | 5,462 | 5,961 | 5,411 |
+| 2 steps in all | 872 | 976 | 964 |
+| 3 steps in all | 341 | 302 | 337 |
+| 4 steps in all | 94 | 95 | 116 |
+| 5 steps in all | 42 | 30 | 69 |
+| 6 steps in all | 21 | 11 | 25 |
+| 7 steps in all | 4 | 6 | 5 |
+| 8 steps in all | 2 | 1 | 2 |
+| 9 steps in all | 1 | none | 1 |
+| 12 steps in all | none | none | 1 |
+| 14 steps in all | none | 1 | none |
+
+**how much of a move was left at its first step | run of the best bid down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all | 5,298 | 6,054 | 5,717 |
+| 2 steps in all | 882 | 902 | 1,104 |
+| 3 steps in all | 297 | 272 | 377 |
+| 4 steps in all | 114 | 105 | 123 |
+| 5 steps in all | 47 | 37 | 55 |
+| 6 steps in all | 10 | 14 | 17 |
+| 7 steps in all | 8 | 4 | 7 |
+| 8 steps in all | 8 | 1 | 3 |
+| 9 steps in all | 1 | none | 2 |
+| 10 steps in all | none | none | 1 |
+| 12 steps in all | 1 | 1 | none |
+
+**how much of a move was left at its first step | run of the best bid up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all | 5,299 | 5,915 | 5,713 |
+| 2 steps in all | 938 | 1,066 | 1,187 |
+| 3 steps in all | 305 | 302 | 346 |
+| 4 steps in all | 77 | 79 | 107 |
+| 5 steps in all | 31 | 21 | 34 |
+| 6 steps in all | 9 | 4 | 13 |
+| 7 steps in all | 2 | none | 6 |
+| 8 steps in all | 2 | 1 | none |
+| 9 steps in all | 1 | none | none |
+| 11 steps in all | 1 | none | none |
+| 12 steps in all | none | 1 | none |
+
+**how much of a move was left at its first step | trade leg down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all | 1,914 | 2,315 | 1,652 |
+| 2 steps in all | 706 | 756 | 677 |
+| 3 steps in all | 255 | 229 | 271 |
+| 4 steps in all | 100 | 89 | 116 |
+| 5 steps in all | 43 | 35 | 59 |
+| 6 steps in all | 19 | 21 | 28 |
+| 7 steps in all | 13 | 6 | 16 |
+| 8 steps in all | 4 | 2 | 3 |
+| 9 steps in all | 1 | none | 1 |
+| 10 steps in all | 2 | none | 3 |
+| 11 steps in all | none | none | 1 |
+| 12 steps in all | 1 | none | 1 |
+| 14 steps in all | none | none | 1 |
+| 15 steps in all | 1 | none | none |
+| 19 steps in all | none | none | 1 |
+
+**how much of a move was left at its first step | trade leg up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all | 1,964 | 2,265 | 1,629 |
+| 2 steps in all | 693 | 762 | 713 |
+| 3 steps in all | 248 | 269 | 258 |
+| 4 steps in all | 76 | 92 | 136 |
+| 5 steps in all | 46 | 34 | 55 |
+| 6 steps in all | 19 | 18 | 28 |
+| 7 steps in all | 5 | 7 | 4 |
+| 8 steps in all | 5 | 5 | 5 |
+| 9 steps in all | 2 | 1 | none |
+| 10 steps in all | 1 | none | 1 |
+
+**how the first level emptied by the second step | run of the best ask down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| every order filled: took a third step | 84 | 70 | 82 |
+| every order filled: two steps only | 222 | 193 | 210 |
+| every order pulled: took a third step | 59 | 43 | 74 |
+| every order pulled: two steps only | 146 | 164 | 179 |
+| other (an order still rested or changed price): took a third step | 312 | 251 | 341 |
+| other (an order still rested or changed price): two steps only | 656 | 649 | 788 |
+
+**how the first level emptied by the second step | run of the best ask up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| every order filled: took a third step | 53 | 39 | 91 |
+| every order filled: two steps only | 70 | 111 | 137 |
+| every order pulled: took a third step | 63 | 20 | 24 |
+| every order pulled: two steps only | 149 | 81 | 111 |
+| other (an order still rested or changed price): took a third step | 27 | 19 | 22 |
+| other (an order still rested or changed price): two steps only | 56 | 53 | 38 |
+| some filled, some pulled: took a third step | 362 | 368 | 419 |
+| some filled, some pulled: two steps only | 597 | 731 | 678 |
+
+**how the first level emptied by the second step | run of the best bid down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| every order filled: took a third step | 60 | 51 | 60 |
+| every order filled: two steps only | 75 | 98 | 113 |
+| every order pulled: took a third step | 37 | 26 | 43 |
+| every order pulled: two steps only | 107 | 100 | 153 |
+| other (an order still rested or changed price): took a third step | 6 | 36 | 21 |
+| other (an order still rested or changed price): two steps only | 23 | 78 | 54 |
+| some filled, some pulled: took a third step | 383 | 321 | 461 |
+| some filled, some pulled: two steps only | 677 | 626 | 784 |
+
+**how the first level emptied by the second step | run of the best bid up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| every order filled: took a third step | 76 | 89 | 84 |
+| every order filled: two steps only | 187 | 229 | 177 |
+| every order pulled: took a third step | 65 | 53 | 73 |
+| every order pulled: two steps only | 139 | 136 | 161 |
+| other (an order still rested or changed price): took a third step | 287 | 266 | 349 |
+| other (an order still rested or changed price): two steps only | 612 | 701 | 849 |
+
+**the dipole_60s line at the first step | run of the best ask down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 107 | 83 | 105 |
+| the line stood at zero: took a second step | 35 | 23 | 45 |
+| the line was against the move: one step only | 2,487 | 2,862 | 2,995 |
+| the line was against the move: took a second step | 694 | 617 | 916 |
+| the line was empty: one step only | 24 | 29 | 54 |
+| the line was empty: took a second step | 28 | 7 | 20 |
+| the line was on the move's side: one step only | 2,743 | 3,039 | 2,104 |
+| the line was on the move's side: took a second step | 722 | 723 | 693 |
+
+**the dipole_60s line at the first step | run of the best ask up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 110 | 97 | 110 |
+| the line stood at zero: took a second step | 39 | 39 | 30 |
+| the line was against the move: one step only | 2,838 | 2,969 | 2,220 |
+| the line was against the move: took a second step | 621 | 730 | 584 |
+| the line was empty: one step only | 6 | 3 | 18 |
+| the line was empty: took a second step | 2 | 2 | 3 |
+| the line was on the move's side: one step only | 2,508 | 2,892 | 3,063 |
+| the line was on the move's side: took a second step | 715 | 651 | 903 |
+
+**the dipole_60s line at the first step | run of the best bid down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 99 | 121 | 85 |
+| the line stood at zero: took a second step | 39 | 24 | 44 |
+| the line was against the move: one step only | 2,554 | 2,886 | 3,303 |
+| the line was against the move: took a second step | 634 | 571 | 911 |
+| the line was empty: one step only | 9 | 9 | 30 |
+| the line was empty: took a second step | 5 | 3 | 4 |
+| the line was on the move's side: one step only | 2,636 | 3,038 | 2,299 |
+| the line was on the move's side: took a second step | 690 | 738 | 730 |
+
+**the dipole_60s line at the first step | run of the best bid up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 94 | 121 | 84 |
+| the line stood at zero: took a second step | 36 | 33 | 38 |
+| the line was against the move: one step only | 2,623 | 2,943 | 2,339 |
+| the line was against the move: took a second step | 639 | 771 | 665 |
+| the line was empty: one step only | 13 | 19 | 40 |
+| the line was empty: took a second step | 11 | 9 | 15 |
+| the line was on the move's side: one step only | 2,569 | 2,832 | 3,250 |
+| the line was on the move's side: took a second step | 680 | 661 | 975 |
+
+**the dipole_60s line at the first step | trade leg down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 45 | 56 | 38 |
+| the line stood at zero: took a second step | 31 | 21 | 33 |
+| the line was against the move: one step only | 937 | 1,214 | 975 |
+| the line was against the move: took a second step | 547 | 519 | 665 |
+| the line was empty: one step only | none | 1 | 1 |
+| the line was empty: took a second step | 3 | none | none |
+| the line was on the move's side: one step only | 932 | 1,044 | 638 |
+| the line was on the move's side: took a second step | 564 | 598 | 480 |
+
+**the dipole_60s line at the first step | trade leg up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 33 | 62 | 26 |
+| the line stood at zero: took a second step | 25 | 29 | 24 |
+| the line was against the move: one step only | 1,041 | 1,089 | 713 |
+| the line was against the move: took a second step | 520 | 573 | 473 |
+| the line was empty: one step only | none | 1 | 1 |
+| the line was empty: took a second step | 1 | none | 1 |
+| the line was on the move's side: one step only | 890 | 1,113 | 889 |
+| the line was on the move's side: took a second step | 549 | 586 | 702 |
+
+**the exhaustion_20s line at the first step | run of the best ask down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 131 | 138 | 147 |
+| the line stood at zero: took a second step | 44 | 42 | 50 |
+| the line was against the move: one step only | 2,464 | 2,899 | 2,783 |
+| the line was against the move: took a second step | 651 | 619 | 814 |
+| the line was empty: one step only | 92 | 92 | 133 |
+| the line was empty: took a second step | 72 | 22 | 59 |
+| the line was on the move's side: one step only | 2,674 | 2,884 | 2,195 |
+| the line was on the move's side: took a second step | 712 | 687 | 751 |
+
+**the exhaustion_20s line at the first step | run of the best ask up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 145 | 140 | 131 |
+| the line stood at zero: took a second step | 54 | 56 | 46 |
+| the line was against the move: one step only | 2,731 | 2,788 | 2,338 |
+| the line was against the move: took a second step | 598 | 682 | 571 |
+| the line was empty: one step only | 35 | 27 | 53 |
+| the line was empty: took a second step | 9 | 3 | 10 |
+| the line was on the move's side: one step only | 2,551 | 3,006 | 2,889 |
+| the line was on the move's side: took a second step | 716 | 681 | 893 |
+
+**the exhaustion_20s line at the first step | run of the best bid down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 152 | 178 | 144 |
+| the line stood at zero: took a second step | 49 | 37 | 71 |
+| the line was against the move: one step only | 2,485 | 2,826 | 2,992 |
+| the line was against the move: took a second step | 595 | 566 | 808 |
+| the line was empty: one step only | 30 | 28 | 71 |
+| the line was empty: took a second step | 16 | 9 | 16 |
+| the line was on the move's side: one step only | 2,631 | 3,022 | 2,510 |
+| the line was on the move's side: took a second step | 708 | 724 | 794 |
+
+**the exhaustion_20s line at the first step | run of the best bid up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 158 | 149 | 158 |
+| the line stood at zero: took a second step | 39 | 45 | 48 |
+| the line was against the move: one step only | 2,559 | 2,865 | 2,535 |
+| the line was against the move: took a second step | 629 | 709 | 659 |
+| the line was empty: one step only | 68 | 87 | 112 |
+| the line was empty: took a second step | 41 | 34 | 54 |
+| the line was on the move's side: one step only | 2,514 | 2,814 | 2,908 |
+| the line was on the move's side: took a second step | 657 | 686 | 932 |
+
+**the exhaustion_20s line at the first step | trade leg down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 69 | 77 | 63 |
+| the line stood at zero: took a second step | 36 | 33 | 44 |
+| the line was against the move: one step only | 943 | 1,244 | 928 |
+| the line was against the move: took a second step | 508 | 523 | 620 |
+| the line was empty: one step only | 3 | 1 | 3 |
+| the line was empty: took a second step | 3 | 2 | 2 |
+| the line was on the move's side: one step only | 899 | 993 | 658 |
+| the line was on the move's side: took a second step | 598 | 580 | 512 |
+
+**the exhaustion_20s line at the first step | trade leg up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| the line stood at zero: one step only | 58 | 75 | 54 |
+| the line stood at zero: took a second step | 41 | 36 | 29 |
+| the line was against the move: one step only | 1,029 | 1,003 | 738 |
+| the line was against the move: took a second step | 507 | 542 | 470 |
+| the line was empty: one step only | 1 | 3 | 4 |
+| the line was empty: took a second step | 1 | 3 | 6 |
+| the line was on the move's side: one step only | 876 | 1,184 | 833 |
+| the line was on the move's side: took a second step | 546 | 607 | 695 |
+
+**the print against the quote | trade leg down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all: the best bid and the best offer both stood where they were | 1,121 | 1,466 | 834 |
+| 1 steps in all: the best bid and the best offer were not both where they were | 793 | 849 | 818 |
+| 2 steps in all: the best bid and the best offer both stood where they were | 60 | 79 | 78 |
+| 2 steps in all: the best bid and the best offer were not both where they were | 646 | 677 | 599 |
+| 3 steps in all: the best bid and the best offer both stood where they were | 2 | 2 | 1 |
+| 3 steps in all: the best bid and the best offer were not both where they were | 253 | 227 | 270 |
+| 4 steps in all: the best bid and the best offer were not both where they were | 100 | 89 | 116 |
+| 5 steps in all: the best bid and the best offer were not both where they were | 43 | 35 | 59 |
+| 6 steps in all: the best bid and the best offer were not both where they were | 19 | 21 | 28 |
+| 7 steps in all: the best bid and the best offer were not both where they were | 13 | 6 | 16 |
+| 8 steps in all: the best bid and the best offer were not both where they were | 4 | 2 | 3 |
+| 9 steps in all: the best bid and the best offer were not both where they were | 1 | none | 1 |
+| 10 steps in all: the best bid and the best offer were not both where they were | 2 | none | 3 |
+| 11 steps in all: the best bid and the best offer were not both where they were | none | none | 1 |
+| 12 steps in all: the best bid and the best offer were not both where they were | 1 | none | 1 |
+| 14 steps in all: the best bid and the best offer were not both where they were | none | none | 1 |
+| 15 steps in all: the best bid and the best offer were not both where they were | 1 | none | none |
+| 19 steps in all: the best bid and the best offer were not both where they were | none | none | 1 |
+
+**the print against the quote | trade leg up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all: the best bid and the best offer both stood where they were | 1,202 | 1,313 | 856 |
+| 1 steps in all: the best bid and the best offer were not both where they were | 762 | 952 | 773 |
+| 2 steps in all: the best bid and the best offer both stood where they were | 54 | 67 | 83 |
+| 2 steps in all: the best bid and the best offer were not both where they were | 639 | 695 | 630 |
+| 3 steps in all: the best bid and the best offer both stood where they were | 2 | 2 | none |
+| 3 steps in all: the best bid and the best offer were not both where they were | 246 | 267 | 258 |
+| 4 steps in all: the best bid and the best offer were not both where they were | 76 | 92 | 136 |
+| 5 steps in all: the best bid and the best offer were not both where they were | 46 | 34 | 55 |
+| 6 steps in all: the best bid and the best offer were not both where they were | 19 | 18 | 28 |
+| 7 steps in all: the best bid and the best offer were not both where they were | 5 | 7 | 4 |
+| 8 steps in all: the best bid and the best offer were not both where they were | 5 | 5 | 5 |
+| 9 steps in all: the best bid and the best offer were not both where they were | 2 | 1 | none |
+| 10 steps in all: the best bid and the best offer were not both where they were | 1 | none | 1 |
+
+**what a move gave back | run of the best ask down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all, gave back +0.001 | 5,317 | 5,966 | 5,224 |
+| 1 steps in all, gave back +0.002 | 38 | 43 | 32 |
+| 1 steps in all, gave back +0.003 | 4 | 4 | 2 |
+| 1 steps in all, gave back +0.004 | 2 | none | none |
+| 2 steps in all, gave back +0.001 | 1,007 | 996 | 1,168 |
+| 2 steps in all, gave back +0.002 | 14 | 10 | 9 |
+| 2 steps in all, gave back +0.003 | 1 | none | none |
+| 2 steps in all, gave back +0.005 | 1 | none | none |
+| 2 steps in all, gave back +0.008 | 1 | none | none |
+| 3 steps in all, gave back +0.001 | 310 | 257 | 327 |
+| 3 steps in all, gave back +0.002 | 2 | 1 | 3 |
+| 3 steps in all, gave back +0.004 | none | none | 1 |
+| 4 steps in all, gave back +0.001 | 88 | 77 | 106 |
+| 4 steps in all, gave back +0.002 | 4 | 1 | none |
+| 5 steps in all, gave back +0.001 | 34 | 19 | 36 |
+| 5 steps in all, gave back +0.002 | none | none | 2 |
+| 6 steps in all, gave back +0.001 | 8 | 7 | 11 |
+| 6 steps in all, gave back +0.002 | 1 | none | none |
+| 7 steps in all, gave back +0.001 | 3 | 1 | 6 |
+| 7 steps in all, gave back +0.003 | 1 | none | none |
+| 8 steps in all, gave back +0.001 | 4 | 1 | 4 |
+| 9 steps in all, gave back +0.001 | none | none | 1 |
+| 10 steps in all, gave back +0.001 | none | none | none |
+
+**what a move gave back | run of the best ask up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all, gave back -0.001 | 5,388 | 5,877 | 5,351 |
+| 1 steps in all, gave back -0.002 | 61 | 75 | 58 |
+| 1 steps in all, gave back -0.003 | 6 | 7 | 2 |
+| 1 steps in all, gave back -0.004 | 6 | 1 | none |
+| 1 steps in all, gave back -0.005 | 1 | none | none |
+| 1 steps in all, gave back -0.007 | none | 1 | none |
+| 2 steps in all, gave back -0.001 | 854 | 946 | 951 |
+| 2 steps in all, gave back -0.002 | 15 | 29 | 13 |
+| 2 steps in all, gave back -0.003 | 1 | 1 | none |
+| 2 steps in all, gave back -0.004 | 1 | none | none |
+| 2 steps in all, gave back -0.009 | 1 | none | none |
+| 3 steps in all, gave back -0.001 | 333 | 294 | 335 |
+| 3 steps in all, gave back -0.002 | 7 | 3 | none |
+| 3 steps in all, gave back -0.003 | none | 5 | 2 |
+| 3 steps in all, gave back -0.007 | 1 | none | none |
+| 4 steps in all, gave back -0.001 | 89 | 90 | 113 |
+| 4 steps in all, gave back -0.002 | 5 | 5 | 2 |
+| 4 steps in all, gave back -0.004 | none | none | 1 |
+| 5 steps in all, gave back -0.001 | 41 | 27 | 67 |
+| 5 steps in all, gave back -0.002 | 1 | 3 | 2 |
+| 6 steps in all, gave back -0.001 | 21 | 11 | 23 |
+| 6 steps in all, gave back -0.002 | none | none | 2 |
+| 6 steps in all, gave back -0.003 | none | none | none |
+| 7 steps in all, gave back -0.001 | 4 | 4 | 5 |
+| 7 steps in all, gave back -0.002 | none | 1 | none |
+| 7 steps in all, gave back -0.003 | none | 1 | none |
+| 8 steps in all, gave back -0.001 | 1 | none | 2 |
+| 8 steps in all, gave back -0.002 | 1 | 1 | none |
+| 9 steps in all, gave back -0.001 | 1 | none | 1 |
+| 12 steps in all, gave back -0.001 | none | none | 1 |
+| 14 steps in all, gave back -0.001 | none | 1 | none |
+
+**what a move gave back | run of the best bid down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all, gave back +0.001 | 5,242 | 5,996 | 5,641 |
+| 1 steps in all, gave back +0.002 | 51 | 55 | 69 |
+| 1 steps in all, gave back +0.003 | 4 | 3 | 6 |
+| 1 steps in all, gave back +0.004 | none | none | none |
+| 1 steps in all, gave back +0.005 | none | none | 1 |
+| 1 steps in all, gave back +0.006 | 1 | none | none |
+| 2 steps in all, gave back +0.001 | 861 | 882 | 1,074 |
+| 2 steps in all, gave back +0.002 | 17 | 17 | 29 |
+| 2 steps in all, gave back +0.003 | 3 | 3 | 1 |
+| 2 steps in all, gave back +0.005 | 1 | none | none |
+| 3 steps in all, gave back +0.001 | 292 | 267 | 372 |
+| 3 steps in all, gave back +0.002 | 3 | 4 | 5 |
+| 3 steps in all, gave back +0.003 | 1 | 1 | none |
+| 3 steps in all, gave back +0.004 | 1 | none | none |
+| 4 steps in all, gave back +0.001 | 108 | 99 | 117 |
+| 4 steps in all, gave back +0.002 | 5 | 5 | 6 |
+| 4 steps in all, gave back +0.003 | 1 | none | none |
+| 4 steps in all, gave back +0.004 | none | 1 | none |
+| 5 steps in all, gave back +0.001 | 42 | 35 | 53 |
+| 5 steps in all, gave back +0.002 | 3 | 2 | 2 |
+| 5 steps in all, gave back +0.003 | 1 | none | none |
+| 5 steps in all, gave back +0.004 | 1 | none | none |
+| 6 steps in all, gave back +0.001 | 10 | 14 | 17 |
+| 6 steps in all, gave back +0.002 | none | none | none |
+| 7 steps in all, gave back +0.001 | 5 | 2 | 7 |
+| 7 steps in all, gave back +0.002 | 3 | 2 | none |
+| 8 steps in all, gave back +0.001 | 7 | none | 3 |
+| 8 steps in all, gave back +0.002 | none | 1 | none |
+| 8 steps in all, gave back +0.003 | 1 | none | none |
+| 9 steps in all, gave back +0.001 | 1 | none | 2 |
+| 9 steps in all, gave back +0.002 | none | none | none |
+| 10 steps in all, gave back +0.001 | none | none | 1 |
+| 12 steps in all, gave back +0.001 | 1 | 1 | none |
+
+**what a move gave back | run of the best bid up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all, gave back -0.001 | 5,267 | 5,882 | 5,682 |
+| 1 steps in all, gave back -0.002 | 28 | 33 | 31 |
+| 1 steps in all, gave back -0.003 | 2 | none | none |
+| 1 steps in all, gave back -0.004 | 1 | none | none |
+| 1 steps in all, gave back -0.005 | 1 | none | none |
+| 2 steps in all, gave back -0.001 | 930 | 1,058 | 1,172 |
+| 2 steps in all, gave back -0.002 | 7 | 7 | 15 |
+| 2 steps in all, gave back -0.003 | 1 | none | none |
+| 2 steps in all, gave back -0.005 | none | 1 | none |
+| 3 steps in all, gave back -0.001 | 301 | 300 | 344 |
+| 3 steps in all, gave back -0.002 | 2 | 2 | 2 |
+| 3 steps in all, gave back -0.003 | 1 | none | none |
+| 3 steps in all, gave back -0.004 | 1 | none | none |
+| 4 steps in all, gave back -0.001 | 76 | 79 | 107 |
+| 4 steps in all, gave back -0.002 | 1 | none | none |
+| 5 steps in all, gave back -0.001 | 31 | 21 | 34 |
+| 6 steps in all, gave back -0.001 | 7 | 4 | 13 |
+| 6 steps in all, gave back -0.002 | 1 | none | none |
+| 6 steps in all, gave back -0.003 | 1 | none | none |
+| 7 steps in all, gave back -0.001 | 2 | none | 6 |
+| 8 steps in all, gave back -0.001 | 2 | 1 | none |
+| 9 steps in all, gave back -0.001 | 1 | none | none |
+| 11 steps in all, gave back -0.001 | 1 | none | none |
+| 12 steps in all, gave back -0.001 | none | 1 | none |
+
+**what a move gave back | trade leg down**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all, gave back +0.001 | 1,816 | 2,207 | 1,540 |
+| 1 steps in all, gave back +0.002 | 95 | 106 | 109 |
+| 1 steps in all, gave back +0.003 | 2 | 2 | 2 |
+| 1 steps in all, gave back +0.005 | none | none | 1 |
+| 1 steps in all, gave back +0.024 | 1 | none | none |
+| 2 steps in all, gave back +0.001 | 645 | 712 | 628 |
+| 2 steps in all, gave back +0.002 | 56 | 44 | 48 |
+| 2 steps in all, gave back +0.003 | 4 | none | 1 |
+| 2 steps in all, gave back +0.005 | 1 | none | none |
+| 3 steps in all, gave back +0.001 | 231 | 213 | 251 |
+| 3 steps in all, gave back +0.002 | 23 | 15 | 19 |
+| 3 steps in all, gave back +0.003 | 1 | 1 | 1 |
+| 4 steps in all, gave back +0.001 | 86 | 83 | 103 |
+| 4 steps in all, gave back +0.002 | 7 | 5 | 12 |
+| 4 steps in all, gave back +0.003 | 6 | 1 | 1 |
+| 4 steps in all, gave back +0.004 | 1 | none | none |
+| 5 steps in all, gave back +0.001 | 40 | 30 | 53 |
+| 5 steps in all, gave back +0.002 | 2 | 4 | 5 |
+| 5 steps in all, gave back +0.003 | 1 | 1 | 1 |
+| 6 steps in all, gave back +0.001 | 16 | 20 | 27 |
+| 6 steps in all, gave back +0.002 | 3 | 1 | none |
+| 6 steps in all, gave back +0.004 | none | none | 1 |
+| 7 steps in all, gave back +0.001 | 11 | 5 | 15 |
+| 7 steps in all, gave back +0.002 | 1 | 1 | none |
+| 7 steps in all, gave back +0.003 | 1 | none | 1 |
+| 8 steps in all, gave back +0.001 | 4 | 2 | 2 |
+| 8 steps in all, gave back +0.002 | none | none | 1 |
+| 9 steps in all, gave back +0.001 | 1 | none | 1 |
+| 9 steps in all, gave back +0.002 | none | none | none |
+| 10 steps in all, gave back +0.001 | 2 | none | 1 |
+| 10 steps in all, gave back +0.002 | none | none | 1 |
+| 10 steps in all, gave back +0.003 | none | none | 1 |
+| 11 steps in all, gave back +0.001 | none | none | 1 |
+| 12 steps in all, gave back +0.001 | 1 | none | 1 |
+| 14 steps in all, gave back +0.001 | none | none | 1 |
+| 15 steps in all, gave back +0.001 | 1 | none | none |
+| 19 steps in all, gave back +0.001 | none | none | 1 |
+
+**what a move gave back | trade leg up**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| 1 steps in all, gave back -0.001 | 1,851 | 2,172 | 1,539 |
+| 1 steps in all, gave back -0.002 | 105 | 90 | 84 |
+| 1 steps in all, gave back -0.003 | 5 | 3 | 5 |
+| 1 steps in all, gave back -0.004 | 2 | none | 1 |
+| 1 steps in all, gave back -0.006 | 1 | none | none |
+| 2 steps in all, gave back -0.001 | 642 | 713 | 663 |
+| 2 steps in all, gave back -0.002 | 45 | 47 | 50 |
+| 2 steps in all, gave back -0.003 | 4 | 1 | none |
+| 2 steps in all, gave back -0.004 | 2 | 1 | none |
+| 3 steps in all, gave back -0.001 | 235 | 251 | 236 |
+| 3 steps in all, gave back -0.002 | 10 | 17 | 21 |
+| 3 steps in all, gave back -0.003 | 2 | 1 | 1 |
+| 3 steps in all, gave back -0.005 | 1 | none | none |
+| 4 steps in all, gave back -0.001 | 73 | 82 | 124 |
+| 4 steps in all, gave back -0.002 | 3 | 9 | 11 |
+| 4 steps in all, gave back -0.003 | none | 1 | 1 |
+| 5 steps in all, gave back -0.001 | 41 | 31 | 54 |
+| 5 steps in all, gave back -0.002 | 5 | 3 | 1 |
+| 5 steps in all, gave back -0.003 | none | none | none |
+| 6 steps in all, gave back -0.001 | 17 | 15 | 27 |
+| 6 steps in all, gave back -0.002 | 1 | 1 | none |
+| 6 steps in all, gave back -0.003 | 1 | 1 | none |
+| 6 steps in all, gave back -0.004 | none | 1 | none |
+| 6 steps in all, gave back -0.005 | none | none | 1 |
+| 7 steps in all, gave back -0.001 | 5 | 4 | 4 |
+| 7 steps in all, gave back -0.002 | none | 3 | none |
+| 8 steps in all, gave back -0.001 | 4 | 5 | 5 |
+| 8 steps in all, gave back -0.002 | 1 | none | none |
+| 9 steps in all, gave back -0.001 | 2 | 1 | none |
+| 9 steps in all, gave back -0.003 | none | none | none |
+| 10 steps in all, gave back -0.001 | 1 | none | 1 |
+
+**what came first after a hump began | buy, began on: a trade was received**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| a step of the best bid | 145 | 154 | 155 |
+| a step of the best offer | 534 | 452 | 509 |
+| a trade on the hump's side | 438 | 496 | 403 |
+| a trade on the other side | 80 | 109 | 85 |
+
+**what came first after a hump began | buy, began on: trades left the span at a moment with no tick**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| a step of the best bid | 127 | 172 | 128 |
+| a step of the best offer | 146 | 110 | 131 |
+| a trade on the hump's side | 433 | 424 | 317 |
+| a trade on the other side | 404 | 404 | 328 |
+
+**what came first after a hump began | sell, began on: a trade was received**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| a step of the best bid | 521 | 537 | 551 |
+| a step of the best offer | 70 | 81 | 81 |
+| a trade on the hump's side | 442 | 490 | 357 |
+| a trade on the other side | 96 | 97 | 51 |
+
+**what came first after a hump began | sell, began on: trades left the span at a moment with no tick**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| a step of the best bid | 115 | 149 | 150 |
+| a step of the best offer | 114 | 108 | 171 |
+| a trade on the hump's side | 412 | 386 | 367 |
+| a trade on the other side | 382 | 410 | 318 |
+
+
+### B. The tables of the seven findings (from `RESEARCH_PAPER_20261123.md`)
+
+**How to read it**
+
+**What was found**
+
+1. MOST MOVES ARE OVER AT THE MOMENT THEY CAN FIRST BE KNOWN.
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Runs of the quote that ended | 27,010 | 29,545 | 28,675 |
+| ... one step only | 21,420 | 23,943 | 22,099 |
+| ... two steps | 3,716 | 3,950 | 4,432 |
+| ... three or more | 1,874 | 1,652 | 2,144 |
+| Trade legs that ended | 6,118 | 6,906 | 5,659 |
+| ... one step only | 3,878 | 4,580 | 3,281 |
+| ... two steps | 1,399 | 1,518 | 1,390 |
+| ... three or more | 841 | 808 | 988 |
+
+2. A ONE-STEP TRADE LEG IS MOSTLY THE PRINT BOUNCING BETWEEN BID AND OFFER. Trade legs at whose end the best bid and the best offer both stood where they were at the leg's first trade:
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| One-step legs | 2,323 of 3,878 | 2,779 of 4,580 | 1,690 of 3,281 |
+| Two-step legs | 114 of 1,399 | 146 of 1,518 | 161 of 1,390 |
+| Three or more | 4 of 841 | 4 of 808 | 1 of 988 |
+
+3. WHERE THE EXHAUSTION LINE STANDS AT A MOVE'S FIRST STEP SAYS LITTLE ABOUT WHETHER A RUN OF THE QUOTE GOES ON, AND SOMEWHAT MORE FOR A TRADE LEG. Moves that took a second step, the line on the move's side ("with") against the line against it:
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer up, with | 716 of 3,267 | 681 of 3,687 | 893 of 3,782 |
+| Best offer up, against | 598 of 3,329 | 682 of 3,470 | 571 of 2,909 |
+| Best offer down, with | 712 of 3,386 | 687 of 3,571 | 751 of 2,946 |
+| Best offer down, against | 651 of 3,115 | 619 of 3,518 | 814 of 3,597 |
+| Best bid up, with | 657 of 3,171 | 686 of 3,500 | 932 of 3,840 |
+| Best bid up, against | 629 of 3,188 | 709 of 3,574 | 659 of 3,194 |
+| Best bid down, with | 708 of 3,339 | 724 of 3,746 | 794 of 3,304 |
+| Best bid down, against | 595 of 3,080 | 566 of 3,392 | 808 of 3,800 |
+| Trade leg up, with | 546 of 1,422 | 607 of 1,791 | 695 of 1,528 |
+| Trade leg up, against | 507 of 1,536 | 542 of 1,545 | 470 of 1,208 |
+| Trade leg down, with | 598 of 1,497 | 580 of 1,573 | 512 of 1,170 |
+| Trade leg down, against | 508 of 1,451 | 523 of 1,767 | 620 of 1,548 |
+
+4. A LEVEL THAT WAS EATEN LEADS ON MORE OFTEN THAN A LEVEL THAT WAS ONLY PULLED. Runs of the quote that took a second step, by what became of the orders at the first level, and how many then took a third step:
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Offer up, every order filled | 53 of 123 | 39 of 150 | 91 of 228 |
+| Offer up, some filled, some pulled | 362 of 959 | 368 of 1,099 | 419 of 1,097 |
+| Offer up, every order pulled | 63 of 212 | 20 of 101 | 24 of 135 |
+| Bid down, every order filled | 60 of 135 | 51 of 149 | 60 of 173 |
+| Bid down, some filled, some pulled | 383 of 1,060 | 321 of 947 | 461 of 1,245 |
+| Bid down, every order pulled | 37 of 144 | 26 of 126 | 43 of 196 |
+
+5. ABOUT THREE HUMPS IN TEN ARE MADE BY THE 20-SECOND SPAN, NOT BY THE MARKET.
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Began on a trade | 2,326 | 2,416 | 2,192 |
+| Began as old trades left, no trade inside at all | 1,324 | 1,290 | 1,148 |
+| Began as old trades left, trades came later | 809 | 873 | 763 |
+
+6. WHAT COMES FIRST AFTER A HUMP BEGINS.
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Began on a trade: the quote it was hitting stepped | 1,055 | 989 | 1,060 |
+| Began on a trade: another trade on its side | 880 | 986 | 760 |
+| Began on a trade: the other quote stepped | 215 | 235 | 236 |
+| Began on a trade: a trade on the other side | 176 | 206 | 136 |
+| Began as old trades left: a trade on its side | 845 | 810 | 684 |
+| Began as old trades left: a trade on the other side | 786 | 814 | 646 |
+
+7. THE INFORMATION MEASURE (Codex's measure: the crypto information dipole operator on twenty one-second pieces counted back from each read of the exhaustion line). Its first figure equals the stored exhaustion line at every read. Where all the trading of the 20 seconds is on one side its ratio is made by the division.
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Reads with figures | 70,393 | 77,645 | 60,608 |
+| Nothing traded in the 20 seconds | 827 | 809 | 817 |
+| All trading on one side (ratio made by the division) | 4,594 | 4,869 | 4,360 |
+| Reads standing on one piece of twenty | 3,750 | 3,611 | 3,699 |
+| Reads standing on two pieces | 5,068 | 4,856 | 4,627 |
+
+**What was not found, and what is not answered**
+
+**One fault found and corrected**
+
+**Where it is stored**
+
+
+### C. The tables behind each rule's evidence (from `strategy-20261123-claude/EVIDENCE.md`)
+
+**How to read it**
+
+**CL01. The eaten level: with the run. CL02. The abandoned level: not followed**
+
+**Runs of the quote that took a second step, by what became of the orders at the first level, and whether a third step followed**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer up, every order filled: took a third step | 53 | 39 | 91 |
+| Best offer up, every order filled: two steps only | 70 | 111 | 137 |
+| Best offer up, some filled, some pulled: took a third step | 362 | 368 | 419 |
+| Best offer up, some filled, some pulled: two steps only | 597 | 731 | 678 |
+| Best offer up, every order pulled: took a third step | 63 | 20 | 24 |
+| Best offer up, every order pulled: two steps only | 149 | 81 | 111 |
+| Best bid down, every order filled: took a third step | 60 | 51 | 60 |
+| Best bid down, every order filled: two steps only | 75 | 98 | 113 |
+| Best bid down, some filled, some pulled: took a third step | 383 | 321 | 461 |
+| Best bid down, some filled, some pulled: two steps only | 677 | 626 | 784 |
+| Best bid down, every order pulled: took a third step | 37 | 26 | 43 |
+| Best bid down, every order pulled: two steps only | 107 | 100 | 153 |
+
+**The same runs: how many, how many took a third step, how many took a fifth step**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer up, every order filled: moves | 123 | 150 | 228 |
+| Best offer up, every order filled: took a third step | 53 | 39 | 91 |
+| Best offer up, every order filled: took a fifth step | 10 | 3 | 17 |
+| Best offer up, some filled, some pulled: moves | 959 | 1,099 | 1,097 |
+| Best offer up, some filled, some pulled: took a third step | 362 | 368 | 419 |
+| Best offer up, some filled, some pulled: took a fifth step | 45 | 42 | 81 |
+| Best offer up, every order pulled: moves | 212 | 101 | 135 |
+| Best offer up, every order pulled: took a third step | 63 | 20 | 24 |
+| Best offer up, every order pulled: took a fifth step | 12 | 3 | 2 |
+| Best bid down, every order filled: moves | 135 | 149 | 173 |
+| Best bid down, every order filled: took a third step | 60 | 51 | 60 |
+| Best bid down, every order filled: took a fifth step | 8 | 10 | 8 |
+| Best bid down, some filled, some pulled: moves | 1,060 | 947 | 1,245 |
+| Best bid down, some filled, some pulled: took a third step | 383 | 321 | 461 |
+| Best bid down, some filled, some pulled: took a fifth step | 61 | 42 | 68 |
+| Best bid down, every order pulled: moves | 144 | 126 | 196 |
+| Best bid down, every order pulled: took a third step | 37 | 26 | 43 |
+| Best bid down, every order pulled: took a fifth step | 6 | 0 | 9 |
+
+**Best offer down and best bid up: the same read**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer down, every order filled: took a third step | 84 | 70 | 82 |
+| Best offer down, every order filled: two steps only | 222 | 193 | 210 |
+| Best offer down, some filled, some pulled: took a third step | none | none | none |
+| Best offer down, some filled, some pulled: two steps only | none | none | none |
+| Best offer down, every order pulled: took a third step | 59 | 43 | 74 |
+| Best offer down, every order pulled: two steps only | 146 | 164 | 179 |
+| Best bid up, every order filled: took a third step | 76 | 89 | 84 |
+| Best bid up, every order filled: two steps only | 187 | 229 | 177 |
+| Best bid up, some filled, some pulled: took a third step | none | none | none |
+| Best bid up, some filled, some pulled: two steps only | none | none | none |
+| Best bid up, every order pulled: took a third step | 65 | 53 | 73 |
+| Best bid up, every order pulled: two steps only | 139 | 136 | 161 |
+
+**CL03. The first step made by a fill. CL04. A level that has only been eaten, before it gives. CL09 (v2). The first step made by a cancel**
+
+**Runs of the best offer up and of the best bid down, by how many steps they made in all**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer up: 1 step in all | 5,462 | 5,961 | 5,411 |
+| Best offer up: 2 steps in all | 872 | 976 | 964 |
+| Best offer up: 3 steps in all | 341 | 302 | 337 |
+| Best offer up: 4 steps in all | 94 | 95 | 116 |
+| Best offer up: 5 steps in all | 42 | 30 | 69 |
+| Best bid down: 1 step in all | 5,298 | 6,054 | 5,717 |
+| Best bid down: 2 steps in all | 882 | 902 | 1,104 |
+| Best bid down: 3 steps in all | 297 | 272 | 377 |
+| Best bid down: 4 steps in all | 114 | 105 | 123 |
+| Best bid down: 5 steps in all | 47 | 37 | 55 |
+
+**CL05. A first step with the exhaustion line on its side (v2: trade legs only)**
+
+**Moves by where the exhaustion line stood at their first step, and whether they took a second step**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer up, line on its side: took a second step | 716 | 681 | 893 |
+| Best offer up, line on its side: one step only | 2,551 | 3,006 | 2,889 |
+| Best offer up, line against it: took a second step | 598 | 682 | 571 |
+| Best offer up, line against it: one step only | 2,731 | 2,788 | 2,338 |
+| Best offer down, line on its side: took a second step | 712 | 687 | 751 |
+| Best offer down, line on its side: one step only | 2,674 | 2,884 | 2,195 |
+| Best offer down, line against it: took a second step | 651 | 619 | 814 |
+| Best offer down, line against it: one step only | 2,464 | 2,899 | 2,783 |
+| Best bid up, line on its side: took a second step | 657 | 686 | 932 |
+| Best bid up, line on its side: one step only | 2,514 | 2,814 | 2,908 |
+| Best bid up, line against it: took a second step | 629 | 709 | 659 |
+| Best bid up, line against it: one step only | 2,559 | 2,865 | 2,535 |
+| Best bid down, line on its side: took a second step | 708 | 724 | 794 |
+| Best bid down, line on its side: one step only | 2,631 | 3,022 | 2,510 |
+| Best bid down, line against it: took a second step | 595 | 566 | 808 |
+| Best bid down, line against it: one step only | 2,485 | 2,826 | 2,992 |
+| Trade leg up, line on its side: took a second step | 546 | 607 | 695 |
+| Trade leg up, line on its side: one step only | 876 | 1,184 | 833 |
+| Trade leg up, line against it: took a second step | 507 | 542 | 470 |
+| Trade leg up, line against it: one step only | 1,029 | 1,003 | 738 |
+| Trade leg down, line on its side: took a second step | 598 | 580 | 512 |
+| Trade leg down, line on its side: one step only | 899 | 993 | 658 |
+| Trade leg down, line against it: took a second step | 508 | 523 | 620 |
+| Trade leg down, line against it: one step only | 943 | 1,244 | 928 |
+
+**Trade legs: where both quotes stood at the leg's END against the leg's first trade**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Trade leg up, 1 step: both quotes where they were | 1,202 | 1,313 | 856 |
+| Trade leg up, 1 step: not both where they were | 762 | 952 | 773 |
+| Trade leg up, 2 steps: both quotes where they were | 54 | 67 | 83 |
+| Trade leg up, 2 steps: not both where they were | 639 | 695 | 630 |
+| Trade leg down, 1 step: both quotes where they were | 1,121 | 1,466 | 834 |
+| Trade leg down, 1 step: not both where they were | 793 | 849 | 818 |
+| Trade leg down, 2 steps: both quotes where they were | 60 | 79 | 78 |
+| Trade leg down, 2 steps: not both where they were | 646 | 677 | 599 |
+
+**CL06. Both quotes have stepped the same way**
+
+**How often the quote was touched or crossed (no stance is taken then)**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Ticks with the book crossed | 1,858 | 2,084 | 1,886 |
+| Times the quote touched or crossed | 587 | 636 | 553 |
+| Runs of the best bid started | 13,332 | 14,780 | 14,813 |
+| Runs of the best offer started | 13,680 | 14,767 | 13,864 |
+
+**CL07. Fresh trading on the dipole's side. CL08. Fresh trading against the dipole. Rule 6 of all fifteen (v1's CL09): a change of side made by the span**
+
+**Humps of the exhaustion line, by how they began**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Humps in all | 4,459 | 4,579 | 4,103 |
+| Buy hump, began on a trade | 1,197 | 1,211 | 1,152 |
+| Sell hump, began on a trade | 1,129 | 1,205 | 1,040 |
+| Buy hump, began as old trades left, no trade inside | 695 | 664 | 521 |
+| Sell hump, began as old trades left, no trade inside | 629 | 626 | 627 |
+| Buy hump, began as old trades left, trades came later | 415 | 446 | 384 |
+| Sell hump, began as old trades left, trades came later | 394 | 427 | 379 |
+| Humps holding one trade | 881 | 928 | 827 |
+
+**What came first after a hump that began ON A TRADE (CL07 and CL08 together: not yet split by the dipole)**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| buy hump: a step of the best offer (the quote it hits) | 534 | 452 | 509 |
+| buy hump: a trade on its side | 438 | 496 | 403 |
+| buy hump: a step of the best bid (the other quote) | 145 | 154 | 155 |
+| buy hump: a trade on the other side | 80 | 109 | 85 |
+| sell hump: a step of the best bid (the quote it hits) | 521 | 537 | 551 |
+| sell hump: a trade on its side | 442 | 490 | 357 |
+| sell hump: a step of the best offer (the other quote) | 70 | 81 | 81 |
+| sell hump: a trade on the other side | 96 | 97 | 51 |
+
+**What came first after a hump that began AS OLD TRADES LEFT (rule 6; v1's CL09)**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| buy hump: a step of the best offer (the quote it hits) | 146 | 110 | 131 |
+| buy hump: a trade on its side | 433 | 424 | 317 |
+| buy hump: a step of the best bid (the other quote) | 127 | 172 | 128 |
+| buy hump: a trade on the other side | 404 | 404 | 328 |
+| sell hump: a step of the best bid (the quote it hits) | 115 | 149 | 150 |
+| sell hump: a trade on its side | 412 | 386 | 367 |
+| sell hump: a step of the best offer (the other quote) | 114 | 108 | 171 |
+| sell hump: a trade on the other side | 382 | 410 | 318 |
+
+**CL10 and CL11. The price runs against the dipole (with the price; against the price)**
+
+**Runs of the quote by where the dipole line stood at their FIRST step, and whether they took a second step**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer up, line on its side: took a second step | 715 | 651 | 903 |
+| Best offer up, line on its side: one step only | 2,508 | 2,892 | 3,063 |
+| Best offer up, line against it: took a second step | 621 | 730 | 584 |
+| Best offer up, line against it: one step only | 2,838 | 2,969 | 2,220 |
+| Best offer down, line on its side: took a second step | 722 | 723 | 693 |
+| Best offer down, line on its side: one step only | 2,743 | 3,039 | 2,104 |
+| Best offer down, line against it: took a second step | 694 | 617 | 916 |
+| Best offer down, line against it: one step only | 2,487 | 2,862 | 2,995 |
+| Best bid up, line on its side: took a second step | 680 | 661 | 975 |
+| Best bid up, line on its side: one step only | 2,569 | 2,832 | 3,250 |
+| Best bid up, line against it: took a second step | 639 | 771 | 665 |
+| Best bid up, line against it: one step only | 2,623 | 2,943 | 2,339 |
+| Best bid down, line on its side: took a second step | 690 | 738 | 730 |
+| Best bid down, line on its side: one step only | 2,636 | 3,038 | 2,299 |
+| Best bid down, line against it: took a second step | 634 | 571 | 911 |
+| Best bid down, line against it: one step only | 2,554 | 2,886 | 3,303 |
+
+**CL12. The reloaded level**
+
+**Filled orders with size put back, by what the order's row says happened**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Stayed (same place in line) | 1,232 | 1,195 | 976 |
+| Lost its place: size raised | 321 | 223 | 270 |
+| Lost its place: price changed | 126 | 116 | 107 |
+| Shrank by fill | 60 | 60 | 47 |
+| Left by fill | 121 | 133 | 122 |
+| Orders with size put back | 383 | 404 | 357 |
+| Most times on one order | 70 | 66 | 99 |
+
+**CL13. Paying up through more than one level**
+
+**Trade events**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Exchange events holding a trade | 37,238 | 40,517 | 32,728 |
+| Most price levels filled in one event | 13 | 7 | 6 |
+
+**CL14. The other side arrives at the top step of a run**
+
+**Runs of trades on one side, by where their last trade sat in a move of the quote**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| At the END of a move: how many | 1,837 | 1,876 | 1,900 |
+| At the END: pushing with the move | 506 | 522 | 556 |
+| At the END: the side pushed into was the thinner at the best price | 1,345 | 1,361 | 1,338 |
+| IN BETWEEN: how many | 1,339 | 1,241 | 1,310 |
+| IN BETWEEN: pushing with the move | 854 | 825 | 912 |
+| IN BETWEEN: the side pushed into was the thinner | 846 | 782 | 835 |
+| At the BEGINNING: how many | 2,599 | 2,869 | 2,429 |
+| At the BEGINNING: pushing with the move | 1,681 | 1,889 | 1,656 |
+| At the BEGINNING: the side pushed into was the thinner | 1,707 | 1,829 | 1,543 |
+| A ONE-STEP move: how many | 5,792 | 6,698 | 4,762 |
+| A ONE-STEP move: pushing with the move | 1,252 | 1,422 | 891 |
+| A ONE-STEP move: the side pushed into was the thinner | 4,614 | 5,340 | 3,755 |
+
+**CL15. The step back and the return**
+
+**Runs of two and of three steps: what the first step back was**
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---:|---:|---:|
+| Best offer up, 2 steps: gave back one tick | 854 | 946 | 951 |
+| Best offer up, 2 steps in all | 872 | 976 | 964 |
+| Best offer up, 3 steps: gave back one tick | 333 | 294 | 335 |
+| Best offer up, 3 steps in all | 341 | 302 | 337 |
+| Best bid down, 2 steps: gave back one tick | 861 | 882 | 1,074 |
+| Best bid down, 2 steps in all | 882 | 902 | 1,104 |
+| Best bid down, 3 steps: gave back one tick | 292 | 267 | 372 |
+| Best bid down, 3 steps in all | 297 | 272 | 377 |
+
+
+## OWED (what is still to be copied into this file so that no other file is read for a result)
+
+- The whole tables of the thirty-fifth to thirty-seventh sessions that an entry above names by its lines only: R-02 (the 32 rules' fires rule by rule and the same-side / other-side counts of every rule), S-06 (the step-line tables of the three trade days), D-01 (every first-depth and second-depth group of the six pairs), H-02, H-04, H-05, H-07 and H-13 (the downs and the other marks beside the ups given), X-05. Their stored tables are in the daily files' `afterwards/` folders; the figures are copied here from those tables, not from the decisions file's prose.
+- The sessions of the decisions file before the thirty-fifth: read for findings and open questions, entered under their jobs (section 9).
+- A check that fails when a finding recorded in the decisions file names no entry of this file.
+- This file read into the graph, so the text built for a research task comes from it.

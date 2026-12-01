@@ -1,5 +1,7 @@
 # Research on the rebuilt data: the research threads read again (Claude, 2026-11-23)
 
+> RESEARCH RESULTS ARE KEPT IN ONE FILE (Greg, 2026-12-01): `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md`. The seven findings of this paper and their tables (three research trade days) are entered there under the jobs they serve. THIS DOCUMENT IS NO LONGER DRAWN FROM FOR A RESULT; it stays in git as it was written, as the origin its entries there name.
+
 Written on Greg's word so that both strategy sessions have it to look at if needed. It replaces every earlier
 research report: THE OLD RESEARCH AND STRATEGY DOCUMENTS OF EARLIER SESSIONS ARE NOT TO BE USED (they stand on data
 that was built wrong).

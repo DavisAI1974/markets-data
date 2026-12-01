@@ -1,5 +1,7 @@
 # What paper trading must settle, and what is open with Greg (Claude, 2026-11-23, v2)
 
+> RESEARCH RESULTS ARE KEPT IN ONE FILE (Greg, 2026-12-01): `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md`. The open question of each rule is entered there under WHAT IS NEXT (N-08); what is his to say about paper trading stays his. THIS DOCUMENT IS NO LONGER DRAWN FROM FOR A RESULT; it stays in git as it was written, as the origin its entries there name.
+
 Greg, 2026-11-23: "we will be testing strategies in paper trading. That's what it's there for"; "We will be doing
 more research and refining as it is going on. The answers to Your questions will be added to the update". So nothing
 here holds the fifteen back. Each item says what is open; where Claude made a call it is stated, his to correct.

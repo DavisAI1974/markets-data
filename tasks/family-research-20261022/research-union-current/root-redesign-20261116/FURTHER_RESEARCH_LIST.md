@@ -1,5 +1,7 @@
 # Further research, so none of it is forgotten (started 2026-11-23, seventeenth session)
 
+> RESEARCH RESULTS ARE KEPT IN ONE FILE (Greg, 2026-12-01): `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md`. Every item of this list is entered there under WHAT IS NEXT (N-04, N-05, N-10) and new items are added THERE. No item has come off: an item comes off only on his word. THIS DOCUMENT IS NO LONGER DRAWN FROM FOR A RESULT; it stays in git as it was written, as the origin its entries there name.
+
 Greg, 2026-11-23: "Make a list so none of the further research projects get forgotten about. Make sure crypto op is
 in it". ADD to this list; an item comes off only on his word. Nothing here is built or run until he says. Each item
 is a question, not a result. The record of each is in `ROOT_GAMEPLAN_DECISIONS.md` and in the running notes.

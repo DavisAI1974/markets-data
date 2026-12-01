@@ -1,5 +1,7 @@
 # Every stored count of the research tables, all four trade days side by side
 
+> RESEARCH RESULTS ARE KEPT IN ONE FILE (Greg, 2026-12-01): `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md`. Every table of this file is copied there (three research trade days). THIS DOCUMENT IS NO LONGER DRAWN FROM FOR A RESULT; it stays in git as it was written, as the origin its entries there name.
+
 Copied by script from the receipt `research-threads/RESEARCH-THREADS-<trade day>.json` of each daily
 branch (its `the_counts`), unchanged. Each is a count of lines of that trade day alone. Nothing is added
 across trade days, nothing is divided, no test of chance was made: each is a lead, not a result.
