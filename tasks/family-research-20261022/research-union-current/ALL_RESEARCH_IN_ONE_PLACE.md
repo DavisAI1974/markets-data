@@ -290,6 +290,18 @@ and the MBO messages. Where each job stands on 2026-12-01:
   L11386.
 - M-06 THE VALUE IS KNOWN AT THE TICK; THE CHOICE OF WHICH COLUMNS GO TOGETHER IS NOT, on the trade day it was made from. Record: DEC L10743-10751.
 
+- M-07 WHAT THE STORED HUMPS, EVENTS AND MOVES ARE, PROVED ON THE FILES (2026-12-01, read by the main session for the reviewer's questions on the
+  START programs). THE HUMPS (4,459 | 4,579 | 4,103) are stored in the order of their beginning and of their end; none begins before the one before
+  it ends; the next begins exactly at the end of the one before 1,779 | 1,913 | 1,672 times and after a gap 2,679 | 2,665 | 2,430 times; a hump has
+  the same side as the one before it 1,061 | 1,100 | 1,029 times; one a trade day is still open at its end; 2,133 | 2,163 | 1,911 began at a moment
+  with no tick (trades leaving the span). NO HUMP RUNS THROUGH A ZERO OR AN EMPTY READ of the 20-second line: of the 63,967 | 71,077 | 54,738 reads
+  strictly inside a hump none is empty, zero or on the other side (the line has 71,220 | 78,454 | 61,425 reads, 827 | 809 | 817 of them empty and
+  1,865 | 1,862 | 1,624 zero, every one outside a hump). THE ROWS' EXCHANGE EVENT is a whole number that never falls along the tape and changes
+  exactly after each row that ends an exchange event (2023-10-02: 820,670 rows, 609,671 events): equal numbers are the same exchange event. THE MOVES
+  are stored in the order of their first steps. A CAUTION FOR ANY PROGRAM: a time column with one empty value read through pandas turns to rounded
+  numbers and loses the nanoseconds; such columns are read as whole numbers. Data: `research-threads/research-humps-<day>.parquet`,
+  `crypto-ng-tick/crypto-ng-tick-line-20s-<day>.parquet`, the rows, `research-threads/research-moves-<day>.parquet`.
+
 ## 8. WHAT IS NEXT (open questions, planned research, directions; each under the job it serves)
 
 Under way or with his go:
