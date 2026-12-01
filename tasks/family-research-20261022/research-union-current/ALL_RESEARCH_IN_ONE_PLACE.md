@@ -302,6 +302,17 @@ and the MBO messages. Where each job stands on 2026-12-01:
   numbers and loses the nanoseconds; such columns are read as whole numbers. Data: `research-threads/research-humps-<day>.parquet`,
   `crypto-ng-tick/crypto-ng-tick-line-20s-<day>.parquet`, the rows, `research-threads/research-moves-<day>.parquet`.
 
+- M-08 EVERY STORED HUMP IS EXACTLY ONE RUN OF ONE SIDE OF THE STORED 20-SECOND LINE, IN THE LINE'S OWN ORDER OF READS (2026-12-01, proved on the
+  files by the main session, on Greg's word "If we need to put the hump info on the tape then do so"). The runs of one side in the line number
+  4,459 | 4,579 | 4,103, the same as the stored humps, and for EVERY hump the beginning moment, the side, the end moment and the beginning's place on
+  the tape are equal (4,459 of 4,459 | 4,579 of 4,579 | 4,103 of 4,103 on each of the four). So each hump's beginning and its end ARE a numbered read
+  of the line, and the line's own order of reads says which came first where two things share a nanosecond: nothing has to be guessed. How often it
+  matters: the line has 71,220 | 78,454 | 61,425 reads, 35,323 | 38,914 | 30,369 of them at a moment with no tick (old trades leaving the span);
+  569 | 621 | 684 pairs of reads share one nanosecond; 88 | 108 | 111 humps begin and 58 | 82 | 87 end at a nanosecond another read shares. A read
+  with no tick sits on the tape after the last read before it that has a place. Data: `crypto-ng-tick/crypto-ng-tick-line-20s-<day>.parquet`
+  (its `read` number), `research-threads/research-humps-<day>.parquet`. To be written as a table of its own by the START run (each hump's beginning
+  read, end read and place on the tape).
+
 ## 8. WHAT IS NEXT (open questions, planned research, directions; each under the job it serves)
 
 Under way or with his go:
