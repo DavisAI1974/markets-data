@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 8
+## Hand-back 1 of 9
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 8
+## Hand-back 2 of 9
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 8
+## Hand-back 3 of 9
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 8
+## Hand-back 4 of 9
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 8
+## Hand-back 5 of 9
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 8
+## Hand-back 6 of 9
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -501,7 +501,7 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
 
-## Hand-back 7 of 8
+## Hand-back 7 of 9
 
 # Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
 
@@ -562,7 +562,7 @@ The same facts are written to `research-layers-moves-<day>-receipt.json`. The co
 - Nothing was run whole by me.
 - Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
 
-## Hand-back 8 of 8
+## Hand-back 8 of 9
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's points on the START programs (Q1 to Q15, S-A, S-B, the two-step laying)
 
@@ -644,3 +644,48 @@ Under `<laying folder>/afterwards/`:
 ## Open
 - Run the START check file alone behind the chain. It needs more than 60 s, and the earlier runs took 60 to 100 s per selection. The unrun checks are the two-step equality, Q12 and the T2/T5 laying checks.
 - The Q5/Q6 counts, the Q7-Q10 files and the two-step laying have not been run on a whole trade day.
+
+## Hand-back 9 of 9
+
+# Builder run 916 (Sonnet): ticket 48, reviewer 912's U1 to U7 on the START programs
+
+U1 to U7 are written and pushed as `15ce693`, one commit. I wrote the checks but could not run any of them under pytest: a pytest run (the main session's) was on the machine, as your message says. What I did run is plain python, light, against the real stored files, and its results are below.
+
+## What ran, plain python on the real stored files
+- **U1:** the proof passes on all three trade days. Reads proved not empty, zero or on the other side: 63,967 | 71,077 | 54,738, the same counts the main session read.
+- **U3:** one `run_day` of 5 moves of each kind (2023-10-02) gave a clean verdict. The columns table has these counts by file and class:
+  - 1,696 wide columns known at the tick before the first step and 17 that need the move's direction;
+  - book: 32 known at the tick before, 5 need the move's direction;
+  - MBO: 10 known at the tick before, 5 need the move's direction;
+  - steps: 15, all known only afterwards;
+  - open-at-the-end: 4, all known only afterwards.
+- **U4:** the afterwards folder holds the steps table, the open-at-the-end file, the no-move-ticks json and the afterwards receipt.
+- **U5:** a direct call of `load_moves` for 2023-10-18 is refused by name.
+
+## What each point became
+
+| Point | What changed |
+|---|---|
+| U1 | `prove_no_hump_runs_through_a_zero_read(humps, reads, day)` runs at load, beside the order proof, on the trade day's own line table. It refuses if any read strictly inside a hump's life is empty, zero or on the other side. |
+| U2 | Every change word said against the move's direction also has its tape-word column (rose, fell, the same, none). `prove_tape_words` makes the run fail if any own/other column has no tape-words column. The columns table says "proved" in the note only after that proof. |
+| U3 | The table lists every column of every file the run writes, each with its file and class: the wide lines, the book lines, the MBO lines, the steps table and the open-at-the-end file. `move`, `move_direction`, `trade_side`, `trade` and `onset_position_on_tape` of the book and MBO lines are in the class "needs the move's direction". `trade_day` is now known at the tick. |
+| U4 | In `afterwards/`: the no-move-ticks json, a second receipt `research-layers-moves-<day>-receipt-afterwards.json` with `second_step_moment_against_the_stored_one`, `moves_open_at_the_end` and `no_move_ticks`, and the laying's `groups/` (now `<out>/afterwards/groups/`; `--lay-merge --groups` reads from there). In `<out>/` stays what says how the run went: lines, wall clock, peak memory, the verdict, and the new count of reads proved. |
+| U5 | `load_moves`, `load_legs`, `load_humps`, `step_table` and `no_move_ticks` each refuse 20231018 themselves. `tape_pseudo_moves` is gone; no check used it. |
+| U6 | The old state name is gone from the docstring. READ-FIRST item 2 names all six size values. |
+| U7 (code written; its check not run) | Each trade day's group step now saves, for each state value, each reading's one label (or none where it holds several): a record in words, not codes. The merge joins on the label. The one-call and the merge use the same functions. A reading a trade day lacks is said as lacking in the line, never "on all three trade days". |
+
+## Checks written, not run under pytest (all in `tests/agent_program/test_research_layers_moves.py`)
+- **U1:** the real counts, plus three `# change:` cases that must be refused (a read made zero, empty, or on the other side).
+- **U2:** that each own/other column has its tape-words column, the change words, and a `# change:` that must fail.
+- **U3:** every column of every file against the files' own schemas.
+- **U4:** the new locations.
+- **U5:** every loader refuses, and the function is gone.
+- **U6:** the left-over words.
+- **U7:** the reviewer's case made from the real sample with `# change:` lines. Three words differ by trade day, so the codes would have agreed and the words do not. The merge and the one call must agree and say "not the state's own fact". A third trade day with none of the readings must be said as lacking.
+- Edited existing checks: the receipts' location in the Q7 to Q11 check, the S-B check (now the table of every column of every file), and the two-step check (now `afterwards/groups`).
+- I did not run `test_research_layers.py` after this push; it was not touched by these changes.
+
+## Open
+- Run `test_research_layers_moves.py` alone when no pytest is on the machine. It includes the two-step equality, Q12 and the laying checks of the earlier push (`c0b9249`).
+- The T1 run is not touched by anything outstanding in U1 to U6. U7 touches only the laying.
+- I measured nothing whole, and no whole-day peak memory.
