@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 3
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -211,3 +211,118 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 - Not counted: this hand-back call.
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
+
+## Hand-back 2 of 3
+
+# Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
+
+Greg's limits word is merged in and pushed. The tip is now `31bab63` (pushed `e8a78bb..31bab63`). Markets CLAUDE.md at `e8a78bb` came in by fast-forward, so there is no merge commit. My earlier report stands, with the one change below. The earlier commits are `472080f` (L1), `a8b15f0` (L2) and `25e3860` (L3).
+
+I went through all three programs for anything that slices by a figure or keeps a first N. Only one thing dropped data, and it is lifted.
+
+**Lifted, commit `31bab63` (`tools/decider/research_layers_laid.py`):**
+- **What it did:** the word-reading tables (the laid-words and exceptions-words tables) wrote a row only for values with at least one trade. A word reading that no trade of a cell had a line for got no row, so the reading fell away for that cell.
+- **What it does now:** it writes one row for every word reading of every cell, with value `none` and counts 0 where no trade of the cell has a line.
+- **Check:** `test_research_layers_laid.py` now asserts that every word reading has a row for every one of the 40 cells. All 11 checks pass in 36.7 s.
+
+**Checked and left as it is:**
+- **Part-run options:** `--first-trades` (L1), `--cells` and `only_cells` (L2, L3) are opt-in part-run switches. They default to the whole of every trade day and every cell, and only my checks use them, because the brief caps a check at 50 trades.
+- **Book levels and readings:** the book writes every level from the best, with no top-N. Every reading is written.
+- **Amounts tables:** every cell and every amount reading has a row, including readings with no difference.
+- **Floor:** a value with fewer than five trades is written with code 9 ("too few to say") and its counts. It is never dropped.
+- **MBO combinations:** a combination of action, side, place and what_happened that did not occur in a span has no line. Its count is zero, and the docstring says so. No record falls away.
+- **Picture cache:** the 3-entry limit in `Pictures` is a read cache, not a limit on output.
+- **Texts:** all texts are written whole. Line counts in my earlier report are unchanged except that the two words tables each gain one row per word reading for any cell that had none.
+
+**Tool calls since the report:**
+- Bash: 4
+- Read: 0
+- Edit: 0
+- Write: 0
+
+## Hand-back 3 of 3
+
+# Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
+
+All of Q1 to Q8 and M1 to M11 are written and pushed; the branch tip is `be804e1` on `ccr-b719bb19-vz3udq`. Q1 to Q8 are checked clean here. Of M1 to M11, three are checked clean here (M1, M2, M4); the others are only partly checked here or not at all. Their checks that need a whole trade day, or the heavy existing check files, were not run (list under "Not run" below).
+
+## The L1 command line again (Q1 to Q8 are in)
+`python3 -m tools.decider.research_layers --rows-root /home/user/out/rows --out <L1 folder>`
+
+The counts are unchanged by Q1 to Q8; only the cells file grows:
+
+| File | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---|---|---|
+| `research-layers-<day>.parquet` | 1,794 | 1,895 | 1,672 |
+| `research-layers-<day>-book.parquet` | 707,481 | 788,026 | 772,734 |
+| `research-layers-<day>-mbo.parquet` | about 280,000, estimate | about 290,000, estimate | about 255,000, estimate |
+
+- The MBO counts are estimates from the first 50 trades; the program prints the true ones.
+- The wide file gains one column (`gap_is_negative`) and the mbo file one column (`messages_with_no_size`). Neither adds lines.
+- `research-layers-columns.csv` is now the union of every line's keys.
+- L2 adds `research-layers-cells-all.csv`, with exactly 5,515 lines (one per cell of the stored file).
+- L2 command: `python3 -m tools.decider.research_layers_laid --rows-root /home/user/out/rows --layers <L1 folder> --out <L2 folder>`
+- L3 command: `python3 -m tools.decider.research_layers_guards --rows-root /home/user/out/rows --layers <L1 folder> --out <L2 folder> --slides 6`
+- L2 now writes a row for every label of every word reading of every cell. The words files grow to cells x total labels (each cell has the same rows); the receipt prints the count.
+
+## Q1 to Q8 (reviewer 912, L1 to L3)
+
+| Point | What changed | Commit |
+|---|---|---|
+| Q1 | An L1 line is a line AT THE TRADE'S START TICK. The key is the onset position. Every reading says "read at the tick before the start; known by the start tick". The key, side and own/other columns say "known at the start tick: it names the trade or its side". The docstring and the columns file say so. | `03480ed` (one diff for Q1 to Q5) |
+| Q2 | The settlement window is the schedule's own times, `SETTLE_FROM_EASTERN` and `SETTLE_TO_EASTERN` in `root/calendar.py:16-17`. `root/rows.py:212-213` and `:349` set `in_settlement_window` from `settle_from <= te < settle_to`, with `te` the exchange time. So the clock is the exchange clock. Seconds since the window's end is given only once the window has ended by the tick. | `03480ed` |
+| Q3 | A message with no size keeps `messages_with_no_size` (its own count) beside the size sum. | `03480ed` |
+| Q4 | The gap is written as it is, with `gap_is_negative` saying "negative: ..." or "not negative". | `03480ed` |
+| Q5 | The dictionary is the union of every line's keys (`union_keys`). The check proves it with one real line given one extra key, marked `# change:`. | `03480ed` |
+| Q6 | `research-layers-cells-all.csv` lists all 5,515 cells with their counts on each trade day, `laid` yes or no, and `why_not`. READ-FIRST says 15 trades is the main session's choice of the last session, kept in one place. | `df01192` is the merge of earlier work; the commit is on `b916` just before `923d755` |
+| Q7 | Every label of a word reading has its row, count 0 where no trade of the cell holds it. | same commit as Q6 |
+| Q8 | A skipped own-fact pair is written as a line with `skipped_because`. The receipt counts skipped pairs as `own_fact_pairs_skipped`. | `923d755` |
+
+- The commit ids for Q6 and Q7 are from the output of my commit step: I did not copy it in full. In git they are the commit named "L2 lists every one of the 5,515 cells ... (reviewer 912 Q6 and Q7 ...)".
+- Checks run here, each in its own call under 60 s:
+  - `test_research_layers.py`: 55 passed in 11.0 s.
+  - `test_research_layers_laid.py`: 14 passed in 37.7 s.
+  - `test_research_layers_guards.py`: 7 passed in 36.3 s.
+
+## M1 to M11 (reviewer 912, the older programs)
+The check file is `tests/agent_program/test_reviewer_912_points.py`: 12 passed in 5.0 s on real stored files. The 12 tests also cover M0 and the third-piece point.
+
+| Point | What changed | Commit |
+|---|---|---|
+| M0 (the 501) | L2's read-first names both counts: 148 reading names, and 501 when a reading is counted once for each length measure and direction (338 by name and measure, 245 by name and direction). | the commit named "L2's read-first names both counts of readings" |
+| M1 | `research_prebirth.laying(..., afterwards=False)` lays no amount placed among the whole trade day. Those amounts have their own files: `research-prebirth-laid-known-only-afterwards.csv`, `research-prebirth-lean-known-only-afterwards.csv` and a READ-FIRST. Together the two layings hold every reading, none dropped. | `2cd67ba` |
+| M2 | The start read of the line is placed by tape position: the last read at or before the start tick, with the same-nanosecond read at a later position excluded. The check finds the 26 trades of 2023-10-02 the old code read wrongly. The words placed among the day's trades are named `known only afterwards`: `words_placed_among_the_day`, `WORDS_PLACED_NOTE`, a column in the order file, and both receipts. | `4ff2b3c` |
+| M3 | The mark rows no longer say "known at the tick: yes". They carry `state_at_the_mark_known_at_the_mark`, `quote_next_change_known` and `group_known_at_the_mark`. | `7a16698` (merged as `02ca92c`) |
+| M4 | One floor note in `research_tick_reads`: "five times the number of values in all". Prebirth imports it, and the other five programs' notes say the same. | `fee62d9` |
+| M5 | The exhaustion-hold checks now assert equality with the plain read, the trades ended by the wait included. The heavy check file was edited and NOT run. | with M3 |
+| M6 | A check lays `qualifies` and the six-pair row side by side on the stored files. A new column `cells_leaning_the_same_way_on_all_six_pairs` stands in the second-pieces file. | `5c79611` (merged as `246e3df`) |
+| M7 | `research-prebirth-combine-not-laid.csv` counts the trades each reading cannot be laid on. The check compares it with a plain count of the stored readings. | `5c79611` |
+| M8 | `middle_word` is written beside the two-ends word in the six-pairs rows (`..._middle`). The read-first says the movement word, the lean and the exceptions are made from the two ends only. Not done: the base's exceptions in `research_combine` still come from the two ends only, and the read-first now says so. | `5c79611` |
+| Step 11 | A third piece is made for EVERY second piece (`second_pieces_for_third`). The count of pairs it carries on stays beside it as `second_piece_leans_the_same_way_on_all_six_pairs`. The unexplained file gains a column for pieces that do not lean the same way on all six pairs, as a record and not a gate. | `5c79611` |
+| M9 | Every ordered reading is laid on the other trade days (`ordered_cells` in the order JSON). Every scored candidate's counts are written per block (`candidates_32_list` and `candidates_other`; the "next four" is gone). A tie leans to neither result. The check lays the readings 2023-10-02 to 2023-10-03 through the real `lay_order` and finds them all. An order file made last session holds only the first twenty and says so in the block word; make it again. | `02a4f95` |
+| M10 | `research_split` writes a group whose lines hold one result, with the word "the group holds one result only (all lines went on / all lines ended)". Its check is a source check only. | `31eeee9` |
+| M11 | `TWO_TICK_COUNTS_NOTE` names the two ways of counting ticks beside each other (length over the rows gate, marks over all stored rows). It stands in both receipts. | `be804e1` |
+
+### Not run
+- **Whole-trade-day checks.** The existing heavy check files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, `test_research_prebirth.py` and the split check) need a whole trade day. I edited what they assert and did not run them.
+- **Check I edited.** `test_research_combine.py` line 385 now asserts that `candidates_32_list` and `candidates_other` exist.
+- **M10 source check.** M10's check only tests that the code text changed.
+- **Whole-day programs.** None of the changed programs was run on a whole trade day.
+
+## Commands that make the changed outputs again
+The main session runs these, one at a time, after telling Greg the counts. All are `python3 -m tools.decider.<program>` with `--rows-root /home/user/out/rows --out <folder>` unless noted. I could not count the lines without running them, so the lines are what each program prints (name and "lines").
+
+1. `research_prebirth`: the three `research-prebirth-trades-<day>.csv` files are 1,794 | 1,895 | 1,672 lines, as before. The laid and lean files lose the whole-day amounts. Two new files plus a READ-FIRST hold them.
+2. `research_prebirth_combine`: gains `research-prebirth-combine-not-laid.csv`, the `..._middle` columns, the all-six cell count, and a third piece for every second piece (more third-piece lines; heavy).
+3. `research_exhaustion_hold`: the quote-by-mark and hold-marks files change their columns. Line counts are the same as before.
+4. `research_combine <day> --rows <daily files> --arcs <exhaustion-shapes folder of the day> --out <folder>`, with further arguments per its docstring (header lines 31 onward). The order CSV gains a column, its JSON gains `ordered_cells`, and the laid files grow to every reading. Its marks run is `run_marks` with its own arguments.
+5. `research_split --table <research-steps-YYYYMMDD.parquet> --from-ns <ns> --to-ns <ns> ...` (docstring line 25 onward). It gains the one-result groups.
+
+## What is open
+- **M8 (open):** the base's lean and exceptions in `research_combine` are still made from the two ends only. A middle-third trade is never an exception there. The read-first says so.
+- **Q6 and Q7 commit id:** see the note under the Q table.
+- **Reviewer 912's remaining points:** none are open from this list.
+- **Working copy:** `/home/user/wt/b916` is kept for the next piece.
+
+## Tool calls since the last hand-back
+Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
