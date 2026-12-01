@@ -1,0 +1,24 @@
+{
+ "run": 911,
+ "session": "session_017eY1WSgz5tgacQJSqfZ48b",
+ "agent": "reviewer",
+ "model": "claude-opus-5-5",
+ "task": "tickets 28 and 20: the one read of the graph's code no reviewer has read (builders 484 and 491), then of builder 910's commits by message",
+ "written_before_the_run_started": true,
+ "max_model_calls": 50,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 50,
+ "max_tokens": 700000,
+ "max_wall_clock_s": 5400,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "read-only; each figure is reported against; sent on by message",
+ "tickets": [
+  "28",
+  "20"
+ ]
+}
