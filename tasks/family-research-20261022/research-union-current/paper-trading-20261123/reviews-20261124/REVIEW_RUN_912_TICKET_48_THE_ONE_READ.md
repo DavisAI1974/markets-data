@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -321,7 +321,7 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
 
@@ -457,3 +457,100 @@ Each family:
 - **Sub-agents, graph writes:** 0 and 0.
 - **Tokens and wall clock:** not visible to me.
 - I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.
+
+## Hand-back 4 of 4
+
+# Reviewer run 912 (Opus): ticket 48, the read of builder 916's answer to Q1 to Q15 (a1c12f2, tip c0b9249)
+
+I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/research_layers_moves.py` (saved as /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m2.py; line numbers below are that file's), and the a1c12f2 diff of research_layers.py and research_layers_guards.py. I did not read the builder's hand-back file or /home/user/out/msgs/916-10.txt. I ran no pytest and no working copy.
+
+## Not met
+
+- **Q3, the hump before when no hump is under way (:187-189).** The code says the last hump begun "had ended" because the line's read is 0 or None. Nothing compares that with the hump's stored end; the code does not prove it.
+  - The read is None when nothing traded in the 20 seconds (`Reads`, `research_prebirth.py`).
+  - If a stored hump can run through a zero or empty read, its `length_seconds`, `furthest_flow` and `how_it_ended` (:212-213) are whole-life fields of a hump that had not ended by the tick.
+  - The humps' definition was not located, so this is not settled either way.
+- **Q11, files on the readings side that hold what is known afterwards.**
+  - `lay_group_day` writes the per-group counts, made against how each move ended, to `<out>/groups/`, not to `afterwards/` (:561, :575-578).
+  - `research-layers-moves-<day>-no-move-ticks.json` holds whole-trade-day counts of where moves' first steps fall. It sits in `<out>/` (:771).
+  - The receipt `research-layers-moves-<day>-receipt.json` sits in `<out>/` (:785). It carries `second_step_moment_against_the_stored_one` and `moves_open_at_the_end`, both results of the moves.
+- **Q15, functions that open a trade day's files with no refusal of their own.** `step_table` :267, `no_move_ticks` :328, `tape_pseudo_moves` :338, `load_moves` :56, `load_humps` :128 and `load_legs` :76.
+  - In the program they are reached only through guarded paths: `run_day` :720 and `rl.prepare` (`research_layers.py:569`).
+  - Called directly, any of them opens `<folder>/<day>` with 20231018 not refused.
+  - `tape_pseudo_moves` is called from nowhere.
+- **The two-step laying: where the merge can differ from one-call `lay_start`, by reading.**
+  - `state_own_facts_merged` (:654-679) takes the per-day lowest and highest CODES of each word reading. Each trade day codes words from its own labels: in `lay_group_day`, `lay.Readings({day: D})` is built per day (:565). The one call codes words from labels joined over the three trade days (`research_layers_laid.py` `Readings`). So in the merge, code 1 can be one word on 2023-10-02 and another on 2023-10-03.
+    - Concrete case: a word reading with labels [none, a] on one trade day and [none, b] on another, each one value inside a state. The merge names it "the state's own fact again ... on all three trade days". The one call sees two values and does not.
+  - A reading that one trade day lacks: the merge tests it only on the days that have it (:666-675). The written text still says "on all three trade days" (:678). The comment at :655 ("a trade day lacks has the code of `none` there") is not what the code does.
+  - `merge_counts`, `skeleton_of`, `counts_rows` and `two_group_table` are in research_layers_laid.py, which I was not given lines for. Whether the laid tables themselves are equal was not shown by reading. The main session's check is the proof.
+- **S-A, change readings.** `prebirth | ... | change since the read before` (:102) is a word relative to the move's direction, with no tape-words reading beside it. Only the present `value` stands. Yet `columns_by_when_known` writes "the tape's own words stand beside every own/other reading" (:712).
+- **The columns-by-when-known table (:705-715) lists the wide columns and the steps columns only.** The book and MBO files carry `move`, `move_direction` and `trade_side` in every line (`_key_extra` :228, and the L1 key). They are not listed.
+
+## Met, each with its line
+
+- **Q1.** `STATES` now say "at the tick before the first step" (:352).
+  - Left over: the `_lay_start` docstring at :470 still says "at the first step".
+  - Left over: READ-FIRST item 2 (:688) lists only bid larger | ask larger | equal, while `STATE_VALUES` (:353) has six values.
+- **Q2.**
+  - No walk back. The last hump begun is taken (:162). If its side is not the line's side, the answer is "no" with the reason (:166-167).
+  - No stored end is read in `shape_for` (:151-225). `hump_ended` is gone from `prepare_moves` (:241-248).
+  - "Yes" only where every read from the hump's beginning to read i is on its side (:176-180). A hump that has ended cannot give a "yes": the read that ends it would fail :177.
+  - "Not decided inside one nanosecond" covers one case: a hump with no `began_position` that began at the tick row's own received nanosecond (:173-174). Its readings are then None and the line is counted.
+  - A hump with `began_position` after the tick row gives "no" (:171-172).
+  - Reads at the begin nanosecond but earlier on the tape than the hump's begin fall inside `a:i+1` (:176). Such a read on the other side gives "no", where "yes" might be right: the reading goes against the hump, never to a later read.
+- **Q3, the rest.** `prove_humps_in_order` (:134-145) refuses to run on humps out of begin order, on a hump beginning before the one before ends, on an open hump that is not the last, and on side words other than buy and sell. With a hump under way, `jb = h - 1` (:208) has ended by the begin of h, which is at or before the read. No stored end reaches a reading.
+- **Q4.** `first` comes from `began_position` (:195), at or before the tick row by :171. Where there is no position, it comes from a received time below the tick's, because :173 takes out an equal one. So "ticks so far" is 1 or more.
+- **Q5 and Q6.**
+  - Steps are counted "2 or more" and "3 or more" (:284).
+  - One key for each kind (`STEP_KEY` :45, :297).
+  - The row is proved found (`found` :287-291, :299-303).
+  - The second step's moment is set beside the stored one (:304-306), and counted per kind (`step_agreement` :311-325) into the receipt.
+  - The "0 differ of 2,856, 2,734 and 2,240" is the check's figure; I did not run it.
+  - Still open: the value `exchange_event` holds (event number or time) was not located for me.
+- **Q7.** `research-layers-moves-<day>-set-aside.csv` (:756-759).
+- **Q8.** `afterwards/research-moves-open-at-the-end-<day>.csv` (:760-769).
+- **Q9.** `afterwards/research-layers-start-groups.csv` (:502-506 one call, :635-639 merge).
+- **Q10.** The no-move-ticks JSON (:770-771), but on the readings side (see Q11).
+- **Q11, the rest.** In `afterwards/`: the steps table (:753), the open-at-the-end file (:764), and everything laid (:471, :444, :598).
+- **Q12.** No best on a side is its own word, not 0 (:383-391).
+- **Q15, the rest.** 20231018 is refused by name (`research_layers.py:70-76`) in:
+  - `rl.prepare` :569 and `rl.run` :689;
+  - guards :115;
+  - laid :160 and :662;
+  - moves `MoveDay` :365, `lay_group_day` :560, `lay_merge` :597 and `run_day` :720.
+- **S-A.** The tape's words stand beside the own/other readings in:
+  - the prebirth side (:101);
+  - the leg's direction (:116);
+  - the hump's side (:200, :212).
+- **S-B.** The window distances now read the schedule, not rows.
+  - `research_layers.py:468-471` computes the window from `root_calendar.SETTLE_FROM_EASTERN` and `SETTLE_TO_EASTERN` for the trade day's date.
+  - :489-490 compare it with the tick's exchange time. Nothing later is read.
+  - `_runs` (:339) is still defined. I found no use of `window_runs` at the tip.
+
+## New since my last read
+- Nothing new reads later than the tick before the first step.
+- Nothing new falls away without a count. The "no" and "not decided" lines are written with their reasons (:182, :216).
+- `run_day` writes a `verdict` word ("clean" or "NOT clean") into the receipt (:783).
+
+## Open after this read
+
+**For the builder:**
+- Q3, :187-189.
+- Q11, :561, :771 and :785.
+- Q15, :56, :76, :128, :267, :328 and :338.
+- The two-step own facts, :654-679 and :655.
+- S-A, :102 and :712.
+- The columns table, :705-715.
+- Q1's left-overs, :470 and :688.
+
+**For the main session:**
+- The check that the two-step tables equal the one-call tables.
+- What `exchange_event` holds.
+- Whether a stored hump runs through a zero or empty read.
+
+**What code cannot hold:**
+- The order inside one nanosecond for a hump with no tape position.
+
+## Limits
+- Tool calls for the run: Read 12, Grep 3, Bash 36, SubagentHandback 4 (55). That is 5 over the plan's 50, all on the fourth message.
+- No working copy is held.
