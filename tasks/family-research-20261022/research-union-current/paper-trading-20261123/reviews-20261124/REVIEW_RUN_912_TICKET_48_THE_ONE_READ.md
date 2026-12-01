@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 7
+## Hand-back 1 of 8
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 7
+## Hand-back 2 of 8
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -321,7 +321,7 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
 
-## Hand-back 3 of 7
+## Hand-back 3 of 8
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
 
@@ -458,7 +458,7 @@ Each family:
 - **Tokens and wall clock:** not visible to me.
 - I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.
 
-## Hand-back 4 of 7
+## Hand-back 4 of 8
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's answer to Q1 to Q15 (a1c12f2, tip c0b9249)
 
@@ -555,7 +555,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 - Tool calls for the run: Read 12, Grep 3, Bash 36, SubagentHandback 4 (55). That is 5 over the plan's 50, all on the fourth message.
 - No working copy is held.
 
-## Hand-back 5 of 7
+## Hand-back 5 of 8
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's U1 to U7 (15ce693)
 
@@ -605,7 +605,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 
 Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That is 10 over the plan's 50.
 
-## Hand-back 6 of 7
+## Hand-back 6 of 8
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's V1 to V4 (8c74b49)
 
@@ -643,7 +643,7 @@ Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That 
 
 Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That is 13 over the plan's 50.
 
-## Hand-back 7 of 7
+## Hand-back 7 of 8
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's humps on the tape (8caf55d)
 
@@ -696,3 +696,59 @@ Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That 
 - **For the main session:** whether "at the tick before the first step" or "before the first step" is the line the T1 readings are to keep. That is Greg's frame, and the code cannot choose it.
 
 Tool calls for the run: Read 16, Grep 3, Bash 42, SubagentHandback 7 (68). That is 18 over the plan's 50.
+
+## Hand-back 8 of 8
+
+# Reviewer run 912 (Opus): ticket 48, the read of builder 916's F1 to F3 and Y1 to Y6 (136bb70)
+
+**Is any column labelled wrong? Yes, two columns of the wide file, on 4 | 2 | 2 moves.**
+- **The two columns:**
+  - `shape | the last hump began at the read's own nanosecond at the tick before the first step`
+  - `... | how the line's order decides it`
+- **Their label.** `columns_by_when_known` classes them "known at the tick before the first step". They do not contain "just before", so they fall to the default class (diff +234).
+- **What they read.** Where the read at the tick shares the tick row's own nanosecond and reads zero or nothing, the flag is True. The text then says "its beginning read comes AFTER". That is the fact that a hump began on a read placed after the tick row.
+- **Measured on the stored line, humps, moves and rows** (light python): the flag is True on 4 | 2 | 2 moves (2023-10-02 | 2023-10-03 | 2023-10-17). On every one of them the hump's `began_position` is after the tick row's place.
+
+**Labelled later than they are.** In `afterwards/research-moves-hump-whole-life-<day>.parquet` every column is classed "known only afterwards", and the check asserts it.
+- That includes `move_number`, `tick__side`, `tick__began_received_ns` and `tick__how_it_began`, which are known at the first step or at the hump's beginning.
+- Their note reads "the steps of a move are its result, or a count of moves by how they ended", which does not describe this file.
+
+## Y points
+- **Y1: met.**
+  - `read_at_the_tick` (diff +22-31) takes the last read no later than the tick row. At the tick row's own nanosecond it takes only a read placed at or before the tick row, and leaves out a placeless read.
+  - Every TICK_LABEL column of the dipole, the 20-second line, the flow and the shape is made from it (+76, +78).
+  - A line whose read is later than the tick row is refused (+71-74).
+- **Y2: met.** The `just before the first step` columns are their own class (+234-236). Each line carries the same-read flag, the later-than-the-tick-row flag and the no-place flag (+80-83), and the receipt counts them.
+  - My plain read on 2023-10-02 matches the builder's for the 20-second line: 765 later than the tick row, 3,780 with no place.
+  - I did not measure the dipole's 754 and 3,431.
+- **Y3: met.** The clip is gone. A hump under way that began after the tick row is refused at TICK_LABEL (+126-127). At JUST_LABEL it is written as 0 with "began after the tick row" (+128-131).
+- **Y4: met.** The 20-second line's state is taken from the TICK column (+220). The JUST columns are laid as readings, which the check asserts.
+- **Y6: met, apart from the labels above.**
+  - Both files are in `afterwards/` (+271, +278).
+  - The moves file holds every stored column of each move. Its classes are decided by column-name patterns (+297-299): first-step columns "known at the first step", the rest "known only afterwards".
+  - Not checked: whether those patterns class every one of the 37 stored columns right. The check tests examples plus the full column set.
+
+## The five checks
+- **Trade 132 (move 132 of 2023-10-02): confirmed from the stored files.**
+  - It is a run of the best ask, down. The tick row is at place 2890, ns ...781663299159.
+  - `read_at_the_tick` gives read 143 (ns ...781541449598, flow 0.23).
+  - Hump 9 (buy, `began_position` 2832) is reads 141 to 159. Read 160 is 0.0 at its `ended_received_ns`.
+  - Read 140 (flow -0.33, place 2830) shares hump 9's beginning nanosecond and comes before read 141 in line order.
+  - So the code's "under way" stands, and the older moment-based plain read was out of date.
+- **Loosened:** `moment_coincides` (test, at 8caf55d against 136bb70) has a new branch that lets more moves pass. It now also returns True where the last hump begun by moment began at a nanosecond an earlier read shares (`searchsorted(reads.m, began) < began_read`).
+  - It is the escape clause of the T5 assertion (test :182, "yes or no" equal to the plain read `or moment_coincides(...)`) and of W4 (:509).
+  - On the moves of that branch (trade 132's kind), the code's "yes or no" is no longer set beside any independent read. The plain read was not brought to line order; the exemption was widened.
+- **Not loosened:**
+  - The T1 check now compares the JUST columns with the plain `before` read (:55-57). The TICK columns have their own plain check in the new Y1/Y2 test, on 50 lines of the 765.
+  - S_B's set equality now leaves out the whole-life files (:393). The Y6 test checks them instead: the hump file is all "known only afterwards"; the moves file by examples and the full column set.
+  - U2 is tightened from `n > 10` to exactly 16 named pairs.
+  - U7 is rewritten inside `_OneDay`, with the same assertion.
+
+## Open after this read
+- **For the builder:**
+  - The at-tick same-nanosecond columns (shape_for, `same_ns` and its "how decided" text at TICK_LABEL): either class them as reading later than the tick, or limit them to reads at or before the tick row. 4 | 2 | 2 moves are affected.
+  - The hump-whole-life classes and note.
+  - `moment_coincides`' new branch: replace it with a line-order plain read so those moves are checked.
+- **For the main session:** the whole check file on 136bb70, and the dipole counts 754 and 3,431.
+
+Tool calls for the run: Read 18, Grep 3, Bash 46, SubagentHandback 8 (75). That is 25 over the plan's 50.
