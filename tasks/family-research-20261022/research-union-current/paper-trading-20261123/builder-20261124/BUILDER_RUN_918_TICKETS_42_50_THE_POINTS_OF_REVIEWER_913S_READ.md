@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 918 (Sonnet): tickets 42 and 50 and the sandbox's removal, the points of reviewer 913's read
 
@@ -118,3 +118,54 @@ Pushes were refused 4 times by pushes from builders 910 and 916. Each was met wi
 - Model calls: about 50, under 120.
 - Sub-agents 0, graph writes 0, retries 0.
 - Tokens and wall clock were not measured here. The longest single call was the wait for the machine's pytest chain to finish, then the 28 s run of the register-claims file.
+
+## Hand-back 2 of 2
+
+# Builder run 918 (Sonnet): N12, the citations that no longer stood on their lines
+
+Answer first: N12 is pushed to `ccr-b719bb19-vz3udq` as commit 11cb895 (id from `git log --oneline -1` after the commit; 0 commits were left unpushed). `test_closing_pieces_register_claims.py` is clean: 5 passed in 33 s. That includes `test_w1_the_command_registers_all_77_claims…`, run on a scratch copy of the graph (markets-data c4495d2a), with a second run registering nothing new ("unchanged 77", "registered 0").
+
+I also ran `test_closing_options.py -k "p7 or p8 or p9 or p10 or p12"`: 15 passed, 36 s. The 17 passed in my first hand-back counted the `n5` check, which I did not select this time. Nothing was registered on the real graph. Nothing was written into markets-data. The working copy is removed, `git status --short` was empty, and scratch folders are removed. Disk was 16G free at the start.
+
+## What I did
+- The decisions file is `ROOT_GAMEPLAN_DECISIONS.md`. The file at `git show c342bed5` is byte-identical to the working-tree file (checked with `cmp`). markets-data HEAD is `c342bed5` (from `git rev-parse --short=8 HEAD`).
+- For each cited quote I searched the file by its exact words (whitespace normalised, including quotes that run over 1 to 3 lines). Every one of the 19 distinct quotes was found at exactly one place. None was found at several places or at none, so there is nothing for the main session to rule on and no entry was held back from registration.
+- The citations are `RECORD` (the pieces' `_put` tuples), `RULE_ALL` and `RULE_RECORD` (the CX03, CX04, CX11, CX12, CX13 and CX14 tuples). There are no other tables of that file.
+- I also corrected the line numbers written in prose, because they moved by the same amounts: the comment at line 276, `_BASE`, the `RULE_ALL` text, and the `RULE_RECORD` texts. They now read "decisions 11210-11218", "11255-11256, 11303", "11256, 11303", "11331-11334", "11257-11259" and "(11303-11304)". The new number is the old one minus 54, or minus 55 for those at or above 11380.
+- I looked at the text of the new lines 11210/11211, 11218, 11257, 11303, 11331 and 11334. Each is what the prose says it is: the map of the 32 rules' firings; the "CX13 AND CX14 ARE NOT PIECES" item; the platform's own table; Greg's words after the counts; builder 470's hand-back.
+- `test_closing_options.py` lines 737 and 738 had the old numbers (11386 and 11310, and 11264). They now read 11331 and 11256, and 11210.
+
+## Every citation (entry, old line, present line)
+| Entry (claim) | Old | Present |
+|---|---|---|
+| quote_run… step_with_the_20s_line_on_its_side | 10604 | 10550 |
+| size_larger_at_the_best_quotes | 10847 | 10793 |
+| quote_run_goes_on_with_the_larger_size | 10850 | 10796 |
+| line_on_the_other_side_at_the_start | 10895 | 10841 |
+| line_has_crossed_zero_since_the_start | 10990 | 10936 |
+| line_and_dipole_both_against_at_the_start | 11004 | 10950 |
+| dipole_against_at_the_start | 11004 | 10950 |
+| ticks_held_since_the_start | 11009 | 10955 |
+| line_against_the_trade_once_the_dipole_is_with | 11013 | 10959 |
+| line_with_the_trade_while_the_dipole_is_against | 11016 | 10962 |
+| RULE_ALL, and all 64 rules' second citation | 11264 | 11210 |
+| bid_run_direction_word, ask_run_direction_word | 11307 | 11253 |
+| CX03 | 11309 | 11255 |
+| CX03, CX04 | 11310 | 11256 |
+| CX13, CX14 | 11313 | 11259 |
+| CX13, CX14 | 11358 | 11304 |
+| CX11, CX12 | 11386 | 11331 |
+| dipole_against_at_the_tick_before_the_start | 11390 | 11335 |
+
+Quotes found: 18 quote rows for 19 distinct quotes? No. The list holds 18 distinct (line, quote) pairs, and every one is found once each, with no multiple places and none missing.
+
+## The test
+- `tests/agent_program/test_closing_pieces_register_claims.py` now reads `ROOT_GAMEPLAN_DECISIONS.md` from git at `DECISIONS_AT = "c342bed5"` into its own scratch folder (`SCRATCH/data-at-the-commit`).
+- That folder is a small git repo with the file committed, because the registration pins a cited file to a commit and refuses a folder that is not a git repo. The command's `--data` is that folder.
+- The check skips with the reason if markets-data has no such commit.
+- The store itself still resolves through `MARKETS_DATA`, as before.
+
+## Notes
+- The register-claims dirty guard refuses a checkout whose two code files are uncommitted. So the test has to run on a committed tree. I committed locally, ran it, and squashed to one commit before pushing.
+- Open, not mine: the real graph's registration, the challenge and the run, all on Greg's go. Citations are by line number, so the numbers are right only for the file at `c342bed5`. The main session said the file is only added to at its end from here on.
+- Tool calls for N12, by name: Bash 14, Read 0. Nothing else. All other figures are as in my first hand-back.
