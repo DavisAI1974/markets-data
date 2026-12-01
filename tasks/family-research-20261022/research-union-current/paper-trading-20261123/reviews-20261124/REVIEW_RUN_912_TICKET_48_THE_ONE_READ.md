@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -320,3 +320,140 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 - **Tokens and wall clock:** not visible to me.
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
+
+## Hand-back 3 of 3
+
+# Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
+
+I read the code with git alone: `git show 6b1b548:tools/decider/research_layers_moves.py` (saved to /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py; line numbers below are that file's) and the diff of 1c49481. I added no working copy, did not touch /home/user/Markets' working tree, and ran no pytest. I read the check files' diffs only as their file sizes, not their content. For the field lists I used one grep of INVENTORY_OF_MARKERS_20261201.md. I opened nothing of 2023-10-18. Points are labelled Q1 to Q15, so they can go on to builder 916 as written.
+
+## Answer first
+- **Wrong label on a state.** The 20-second line's state is named "at the first step" (`STATES[1]`, :274), but its value is read at the tick before (:300).
+- **Two hump readings are not shown to be "before the tick".**
+  - The hump under way can be a hump that has already ended: the code walks back to an older hump on the same side and never checks its stored end (:135-138).
+  - The hump before is shown to have ended only when no hump is under way (:144). Where one is under way it rests on the humps being stored in time order (:160).
+- **The stored end of a hump is used once in the readings, not only in the check.** That one use (:144, `pr.hump_ended`) picks which hump the "hump before" is when the line reads 0 or has no value.
+- **Some records fall away with no count written:**
+  - the moves set aside (:449-450, :458);
+  - the moves still open at the end of the trade day (:314-315);
+  - the group counts in `log` (:399, only its length is returned);
+  - T4 (`no_move_ticks`, :250-256, never called by `run_day`).
+- **How a move ended is in its own file.** `research-moves-steps-<day>.parquet` holds it, but it is written into the same `--out` folder as the readings (:461).
+
+## 1. The tick: each family of readings and the line that reads it
+
+The tick itself:
+- `rl.trade_ticks` sets `tick = first - 1`, where `first = searchsorted(pos, onset_position_on_tape)` and `onset_position_on_tape = first_step_position` (:58-59). So the tick is the stored row just before the first step's row.
+- 1c49481 only splits `build` into `prepare` and `lines_for`. The diff shows the same reads (book_at, level_lines, the outside line, mbo_lines on `span_bounds`), with `extra_fn` and `key_extra` added after them.
+
+Each family:
+- **The book by level.** `book_at(R, pictures, tick)` takes the last picture at or before the tick's place, carried through the rows up to the tick (`research_layers.py`, as I read it at 31bab63, :254-269). Nothing later.
+- **The MBO messages of the stretch before.** `mbo_lines` counts the rows from lo to tick (`research_layers.py` :367-377, `span_bounds` :352-364). Nothing later.
+  - "Since the trade before ended" here means since the stored move before's FIRST STEP: `end_position_on_tape = first_step_position` (:59).
+  - The "move before" is the move before in the file's stored order (`trade=i`, :57). I did not find whether research-moves is ordered by first step. If it is not, that span is often empty (prev_end >= tick), which reads nothing later.
+- **The calculations.** `arr[tick]`, changes `arr[hi] - arr[lo-1]`, and facts by `known_position <= pos[tick]` (`research_layers.py` :400-445). Nothing later.
+- **The clock.** The tick row's own times. Nothing later.
+- **The calendar's settlement-window distances.** `calendar_seconds_to_the_settlement_window_start` is a later row's received time: on 2023-10-02 the window's first row is at 14:28:00.000548 ET (my last report). Unchanged here.
+- **The outside columns.** `vals[c][tick]`, with changes from `prev_end` and `j60`, both before the tick. Nothing later.
+- **The dipole and the 20-second line.** `r.before(onset_ns, onset_pos)` (:87) is the last read strictly before the first step, by moment and then by tape position (`research_prebirth.py:101-109`). A read with no tape place at the same moment is left out (`0 <= pos`). The value 20 or 60 seconds before is `min(r.at(m[i] - span), i)` (:95). Nothing later.
+- **The 20-second flow (bought, sold, sum).** `r.v[w][i]` and `[i-1]` (:98-102). Nothing later.
+- **The trade leg under way.** `pr.legs[...][tick]` (:105-107), the calc-leg_peaks row at the tick. `load_legs` aligns by row index after `slice(0, n)` (:76).
+- **The 22 shape columns** (9 for the hump under way, 5 for the hump before, 8 crossings of zero):
+  - Crossings of zero: the reads from `recv[lo]` to read i (:172-174). Nothing later.
+  - Hump under way: see Q2.
+  - Hump before: see Q3.
+
+**What the key carries, and what is relative to direction.** Every line carries `move_kind`, `move_direction` and `move_number` (:179, :186). Every "own/other" word, and every word "relative to the move's direction", is said against `t["side"]`, which is the move's direction (:92, :106, :130).
+- A move and its direction are known at the first step, not at the tick before.
+- The docstring says the line is keyed at the first-step tick (:11, :186).
+- A decider handed these lines at the tick before would be handed the next row's move and its direction.
+
+## The points
+
+- **Q1 (:274 against :300 and READ-FIRST item 2, :418).**
+  - `STATES[1]` is "the 20-second line's side at the first step", and that string is written into `state_value` and `state_kind` rows.
+  - The value is `prebirth | exhaustion 20s | at the tick before | side` (:300).
+  - The READ-FIRST says "at the tick before".
+- **Q2 (:133-138, the hump under way).**
+  - The code takes the last hump with `began_received_ns <= m[i]`. Then, while that hump's side is not the line's present side, it walks back `j -= 1`, with no check of `ended_received_ns`.
+  - Concrete case: if the last hump that began at or before the read is on the other side, the walk lands on an older hump on the line's side. That hump ended before the later one began. Its "ticks so far" (:153), "seconds so far" (:155) and "furthest read so far" (:150, :156) then run from that older hump's begin, across the other-side hump.
+  - Of the hump's stored fields, the under-way branch uses `side`, `began_received_ns`, `how_it_began` and `began_on` only (:152-159). `furthest_flow`, `length_seconds`, `how_it_ended` and `ended_received_ns` do not reach it.
+  - Whether `how_it_began` and `began_on` are fixed at the hump's begin was not located (they are fields of research-humps, inventory :266).
+  - Whether the stored `side` words are "buy" and "sell" (`want`, :134) was not located. If they are not, the hump under way is "no" on every line.
+- **Q3 (:160-166, the hump before).**
+  - Where a hump is under way, `jb = h - 1` is the hump stored just before. Its `length_seconds`, `furthest_flow` and `how_it_ended` (:164) are whole-life fields.
+  - The code does not check that hump's `ended_received_ns <= m[i]`. It has ended by the tick only if the humps are stored in time order and none overlaps.
+  - Where none is under way (:144), `jb` comes from `pr.hump_ended`, the stored end (:198). That is a reading's use of the stored end.
+  - `searchsorted` on `hump_ended` assumes the ends are sorted, with an open hump set to 2^62.
+  - An end at exactly `m[i]` (`"right"`) counts as ended, though the read that ended the hump may lie at that same nanosecond after the first step's tape position.
+- **Q4 (:148, :153).** `first = searchsorted(ctx.recv, began_received_ns)`. When the hump began at the tick's nanosecond but after the tick row, `ticks so far = tick - first + 1` is 0 or negative. :154 caps only the tape count (`min(first, tick)`).
+- **Q5 (T3, :222-245; how "the same exchange event" is decided).**
+  - It compares the stored rows' `exchange_event` column at the two steps' tape positions: `ev[searchsorted(pos, a)] == ev[searchsorted(pos, b)]` (:245). There is no check that the position was found.
+  - The inventory lists both `exchange_event` and `ends_exchange_event` among the rows' columns (:14, :126). What values `exchange_event` holds (an event number, or a time) was not located. If it is a time or a kind word, two different events with equal values count as the same, and the counts would be long.
+- **Q6 (:229-241, how a step's position is found).**
+  - The second (third) step is the first row where `bid_run_moves`, `ask_run_moves` or `leg_steps` equals 2 (3) for a run start position (:232-234).
+  - A count that goes from 1 to 3 in one row gives no "2" row. The second step is then None and `same` is None, so `groups_of` puts the move in "went on" (:316-320), not in the same-event group. The counts would be short.
+  - The lookup `d.get(first_step_position, d.get(move_start_position))` (:241) tries a key from one field, then from another. A different run of the same kind whose start position equals this move's first step position would be taken first.
+  - The 2023-10-02 counts (48 of 2,734, 36 of 2,856, 117 of 2,240) could be short or long by Q5 and Q6. I did not measure that (it needs a whole trade day).
+  - research-moves stores `second_step_received_ns` (inventory :268). `step_table` does not set it beside its own second step as a check.
+- **Q7 (:449-450, :458).** Set-aside moves and their reasons are collected and then only counted. No file holds them, and `run_day` writes no receipt; the counts are printed (:478).
+- **Q8 (:313-315).** A move with `steps_in_all` None (still open at the end of the trade day) is in no group, as READ-FIRST item 5 says. How many there are, per trade day, kind and direction, is not written.
+- **Q9 (:399, :411).** `log` holds the went-on, over and same-event counts for each day and group. Only `len(log)` is returned, so whether those counts reach a file depends on `lay.two_group_table`, which was not located for me.
+- **Q10 (:250-256, :260-270).** `no_move_ticks` (T4) and `tape_pseudo_moves` are not called by `run_day` or `main`. T4's counts are not written by the run.
+- **Q11 (:461).** `research-moves-steps-<day>.parquet` (how each move ended, its steps and the same-event flags: known only afterwards) is written into `--out`, the same folder as `research-layers-moves-<day>-part*.parquet` (the readings, :455-457). They are kept apart by file name only.
+  - The laid tables are made against results and are also written into `--out`: `research-layers-start-laid.parquet`, `-start-own-facts.csv`, `-start-READ-FIRST.txt`, `-start-direction.parquet` and its READ-FIRST (:371-372, :403-409).
+  - No wide, book or MBO line carries `steps_in_all`. `_extra` and `_key_extra` add kind, direction and number only.
+- **Q12 (:299).** Where the book has no best on one side, `size_state` is decided with that side's size as 0. Both sides missing gives "equal".
+- **Q13 (`lay_direction` :349-373, `lay_start` :376-411, against the research rules).**
+  - Each trade day is its own `MoveDay`, and the groups are built per day (:360-363, :389).
+  - Amounts in `lay_direction` are placed among ALL the kind's moves of the trade day (`R.Aall`, :364; docstring :350), later moves included. The direction table is research, written to `--out` (Q11).
+  - "Six pairs", "the middle kept" and the codes all live in `lay.two_group_table`, which was not located for me.
+  - `state_own_facts` (:326-346) names readings and drops none.
+  - No ranking in these lines.
+- **Q14 (figures that cut, under Greg's rule).**
+  - `CHUNK = 2000` (:44) writes in parts and drops nothing.
+  - `--first-of-each-kind` (:64-66, :441-442) is a part run.
+  - What does let records fall away: Q7, Q8, Q9, Q10.
+  - `step_table` records the second and third steps only (:231), by design of T3.
+- **Q15 (trade day 2023-10-18).** `DAYS = rl.DAYS` (the three research trade days) is the default. `lay_start` and `lay_direction` loop over `DAYS` only.
+  - `--days` takes any trade day (:473), and `run_day` opens `<rows-root>/<day>` (:439) with no refusal of 20231018.
+  - Its daily files are not on this machine, so a run with `--days 20231018` would fail on the missing folder. Only that keeps it closed, not the code.
+
+## Speculation (labelled)
+- If the humps file stores one hump per side-run with no gaps, then the Q2 walk-back and Q3's unchecked end never happen on stored data. The code does not show that.
+
+## Open after this read
+
+**For the builder:**
+- Q1 :274.
+- Q2 :135-138.
+- Q3 :160-164 and :144.
+- Q4 :153.
+- Q5 :245.
+- Q6 :232-241.
+- Q7 :449-458.
+- Q8 :313-315.
+- Q9 :399.
+- Q10 :250-270.
+- Q11 :461.
+- Q12 :299.
+- Q15 :473 and :439.
+- Earlier, still standing on these lines: every line's key and own/other words carry the next row's move and direction (`research_layers.py` key, :186 here). The settlement-window start is read from a later row.
+
+**For the main session:**
+- What `exchange_event` holds.
+- Whether research-moves is in first-step order.
+- The humps' `side` words.
+- Whether `how_it_began` and `began_on` are fixed at the hump's begin.
+- `lay.two_group_table` (six pairs, middle, codes, counts).
+- The check files' contents and results.
+- Measuring Q5 and Q6 on 2023-10-02 needs a whole trade day's rows: that is yours.
+
+**What code cannot hold:**
+- Inside one nanosecond the only order is the tape position, and the stored hump ends carry a moment only.
+
+## Limits
+- **Tool calls for the run:** Read 11, Grep 3, Bash 34, SubagentHandback 3 (51). That is 1 over the plan's 50, on this third hand-back.
+- **Sub-agents, graph writes:** 0 and 0.
+- **Tokens and wall clock:** not visible to me.
+- I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.

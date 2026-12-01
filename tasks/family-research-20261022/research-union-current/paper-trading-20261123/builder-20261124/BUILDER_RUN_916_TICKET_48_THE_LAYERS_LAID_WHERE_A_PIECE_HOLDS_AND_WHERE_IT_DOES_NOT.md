@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 6
+## Hand-back 1 of 7
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 6
+## Hand-back 2 of 7
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 6
+## Hand-back 3 of 7
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 6
+## Hand-back 4 of 7
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 6
+## Hand-back 5 of 7
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 6
+## Hand-back 6 of 7
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -500,3 +500,64 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 ## Open
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
+
+## Hand-back 7 of 7
+
+# Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
+
+The command lines are written, checked and pushed as `88f5308` (it is in the remote branch). `test_research_layers_moves.py` passes, 13 tests in 90 s. I ran nothing whole.
+
+## 1. The laying command line
+`python3 -m tools.decider.research_layers_moves --lay-start --t1 <the T1 folder> --out <folder> [--days 20231002 ...] [--kinds ...]`
+- **What it calls:** `lay_start` as it stands, and through it `lay_direction`.
+- **What it prints:** the lines of each table it writes, then the wall clock and the peak memory.
+- **Days:** with `--days`, only those trade days are laid. The six pairs need two trade days or more, so a one-day command writes no pair columns. The module's three trade days are put back afterwards; the check proves it.
+- **Option I added:** `--kinds` lays only some kinds of move (a part run). It is not required.
+- **Measured on the 50-move sample, one kind (trade leg), one trade day:** 9.4 s, peak 2,743 MB.
+  - **Lines:** 1,358,784 in the start table, 339,696 in the direction table, 28 groups.
+  - **Memory:** that is much higher than my earlier estimate. The Readings step holds float matrices of a trade day, so a whole run is heavier still. Run one trade day per command.
+
+## 2. The T1 command prints its counts
+`python3 -m tools.decider.research_layers_moves --rows-root /home/user/out/rows --out <folder> --days <one trade day>` prints, for each trade day:
+- the lines of the wide, book, MBO and steps files;
+- the number of moves without a line;
+- the wall clock and the peak memory;
+- the receipt's verdict.
+
+The verdict is "clean" only if three things hold:
+- every move has a line;
+- no order was unseen;
+- the carried book equals the rows' totals at every tick.
+
+The same facts are written to `research-layers-moves-<day>-receipt.json`. The command frees the trade day when it ends, and the check covers this (a 5-per-kind run prints its counts and a clean verdict).
+
+## 3. The check file (90 s now)
+- **What is shared:** the T2 and T5 fixture is already laid once and read by every T2 and T5 check, and the two new command-line checks read the same fixture folder.
+- **What is heavy:** the laying of the 50-move sample is the cost, and nothing could be removed without changing what is proved. It stays heavy, and the main session runs it.
+- **Time:** 90 s against 78 s before, because of the two command-line checks, which add 12 s (a 5-per-kind T1 run and a one-day laying).
+
+## 4. Where each file is written under `--out`, and when its values are known
+
+**T1 command** (per trade day, `<day>` = 20231002 | 20231003 | 20231017; parts are `-part000`, `-part001`, ... of 2,000 moves each):
+
+| File | Holds | Known at |
+|---|---|---|
+| `research-layers-moves-<day>-partNNN.parquet` | the wide line of each move: keyed at the first step (`onset_position_on_tape`), `move_kind`, `move_direction`, `move_number`, all L1 readings, 22 `shape \|` columns and the `prebirth \|` readings | the tick before the first step, so it can sit beside the rows |
+| `research-layers-moves-<day>-book-partNNN.parquet` | the full book by level, every level of both sides | the tick before |
+| `research-layers-moves-<day>-mbo-partNNN.parquet` | the MBO counts by span | the tick before |
+| `research-layers-moves-<day>-receipt.json` | counts, wall clock, peak memory, verdict | not a column |
+| `research-moves-steps-<day>.parquet` | the steps table: `steps_in_all`, the second and third step's positions, whether each is in the same exchange event | **afterwards**, the result of the move, so it goes in `afterwards/` |
+
+**Laying command** (the three trade days together, or those given):
+
+| File | Holds | Known at |
+|---|---|---|
+| `research-layers-start-laid.parquet` | the went-on against over table, with states and same-event counts | afterwards, because it uses how moves ended |
+| `research-layers-start-direction.parquet` | up against down, for the job DIRECTION | afterwards: it holds placings among the whole day |
+| `research-layers-start-own-facts.csv` | readings that only repeat a state | afterwards |
+| `research-layers-start-READ-FIRST.txt` and `research-layers-start-direction-READ-FIRST.txt` | the notes | not a column |
+
+## Open
+- Whole-trade-day memory and time of both commands are not measured. The T1 command was last measured as 1,222 MB on the 150-move sample.
+- Nothing was run whole by me.
+- Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
