@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 8
+## Hand-back 1 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 8
+## Hand-back 2 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -321,7 +321,7 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
 
-## Hand-back 3 of 8
+## Hand-back 3 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
 
@@ -458,7 +458,7 @@ Each family:
 - **Tokens and wall clock:** not visible to me.
 - I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.
 
-## Hand-back 4 of 8
+## Hand-back 4 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's answer to Q1 to Q15 (a1c12f2, tip c0b9249)
 
@@ -555,7 +555,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 - Tool calls for the run: Read 12, Grep 3, Bash 36, SubagentHandback 4 (55). That is 5 over the plan's 50, all on the fourth message.
 - No working copy is held.
 
-## Hand-back 5 of 8
+## Hand-back 5 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's U1 to U7 (15ce693)
 
@@ -605,7 +605,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 
 Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That is 10 over the plan's 50.
 
-## Hand-back 6 of 8
+## Hand-back 6 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's V1 to V4 (8c74b49)
 
@@ -643,7 +643,7 @@ Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That 
 
 Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That is 13 over the plan's 50.
 
-## Hand-back 7 of 8
+## Hand-back 7 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's humps on the tape (8caf55d)
 
@@ -697,7 +697,7 @@ Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That 
 
 Tool calls for the run: Read 16, Grep 3, Bash 42, SubagentHandback 7 (68). That is 18 over the plan's 50.
 
-## Hand-back 8 of 8
+## Hand-back 8 of 9
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's F1 to F3 and Y1 to Y6 (136bb70)
 
@@ -752,3 +752,80 @@ Tool calls for the run: Read 16, Grep 3, Bash 42, SubagentHandback 7 (68). That 
 - **For the main session:** the whole check file on 136bb70, and the dipole counts 754 and 3,431.
 
 Tool calls for the run: Read 18, Grep 3, Bash 46, SubagentHandback 8 (75). That is 25 over the plan's 50.
+
+## Hand-back 9 of 9
+
+# Reviewer run 912 (Opus): ticket 48, the read of the stacking (aa83203), the laying memory change (776c4fb) and Z1 to Z3 (ef11275)
+
+`pgrep` showed the stacking's heavy step running (start, trade leg, 2023-10-02), so I measured nothing. I read code only, at 776c4fb (`research_layers_stack.py`; line numbers below are that file's), plus the diffs of 776c4fb and ef11275. No pytest.
+
+## Not met
+
+- **S4: the amounts in the stacking are labelled by their raw column, but laid as thirds of the trade day.**
+  - `code_matrix` (:175-182) lays every amount as its third among the trade day's moves (`R.A` for START, `R.Aall` for DIRECTION). Those thirds are placed with later moves included, so they are known only afterwards.
+  - `reading_class` (:147-159) gives that reading the class of the raw column. For example, `book | B | level 0 | size` is classed "known at the tick before the first step", which does not hold for the code the stacking uses.
+- **S4: the base's class is not on the cell lines.**
+  - It is written only in `stack-readings-*.json` (`base_class`, :321).
+  - The cells table carries `reading_class` and no base class (:394), and so does the six-pairs CSV.
+  - The exceptions files carry no class at all (:314-316, :435-437).
+  - So a stack whose BASE is known later (the third-piece bases from `stack-third-bases`, joined with second pieces of any class) does not say so on its own lines.
+- **S2/S3: a reading is set aside by a part of its name, for a wrong reason.**
+  - `SET_ASIDE_CONTAINS` has `"_ns"` (:71), so every age in nanoseconds of the book is set aside: `book | B | level 0 | oldest_first_entered_exchange_age_ns`, `front_..._age_ns` and the others.
+  - They are listed, but under "names the time of day, a place, a key or an identifier: it does not recur on another trade day" (:89). They are durations that recur. That label is wrong, and real readings leave the second pieces.
+- **S3: a gate.** The third piece is laid only on second pieces that lean the same way on all six pairs (`joint` only `if q and not note`, :418-419; `stack-third-bases`, :425). That uses the carry to other trade days as a gate, against process step 11 ("never to disqualify").
+- **S3: a column name that does not match its values.** `stack-exceptions-all` and `stack-still-unexplained` head the column `readings_that_move_it` (:435) but write `moved_by_count`, a number. Which readings move each exception is only in the per-slice parquet (`moved_bits`, :288, :316).
+- **S6: the function `merge` does not refuse 2023-10-18 itself (:355).** It is refused in `main` before `merge` is called (:469), in `stack_heavy` (:229) and in `load` (:137).
+- **S2: the slides.**
+  - Each slide rolls the results by a share over the moves in stored move order (`slid` :121-123, applied to `idx`, which is sorted by move number at :194). Whether the stored moves file is in time order was not located for me.
+  - A slide is laid for every kept reading, but only as the number of exceptions each reading moves on that day (:289-293). There are no six-pair words for the slides, and no mark where a slide equals the real results.
+
+## Met
+
+- **S1: the formulas match.**
+  - `move_codes` (:338-341) gives what `rpc.movement` gives with went on (up) in the place of longest and over (down) in the place of shortest. `lhs = one*B_other > rhs = other*A_one` is the kept test for "toward the longest". The floor is FLOOR × 2 = 10 in place of × 3, which the docstring says.
+  - `pair_codes` (:344-346) gives `moves_word`: too few, then "does not move", then same or other. The stack's own `movement` (:126-131) is the same.
+  - The reading-level "qualifies" (:412) is `rpc.qualifies`.
+  - The base alone is counted over the same moves the cells are (the moves with a result, `idx`). Every reading has a value on every move, so the V2 point (the same trades) holds.
+- **S1: what an exception is.**
+  - In the code's terms: a move whose base value has a lean (the result with more moves; none on a tie) and whose result is the other one (`base_lean_and_exceptions`, :94-100).
+  - Each exception is one line, with trade day, base, value, move and result (:288, :431-437). The moves no reading moves are listed move by move (still-unexplained).
+  - That is step 3's "the times the finding does not hold, each on its own line".
+  - "Moves it" (:117) is `research_combine.second_pieces`' formula: the other moves of the cell, the exception itself taken out.
+  - A tie value has no exceptions. Its counts are in `stack-base` (lean -1).
+- **S2, the rest.**
+  - The floor is in the code (0 = too few).
+  - A constant reading and "the base's own fact again" are written with their note in `stack-readings-six-pairs` (:407-417), and their rows are kept.
+  - The set-aside readings are written per day (json) and merged (`stack-set-aside`, :438-439).
+  - Bases not present are listed (:320).
+- **S3, the rest.**
+  - Every kept reading is laid on every base's exceptions.
+  - Cells are written whenever any day has a count (zero cells only are absent).
+  - Nothing is sorted by how much it moves; the groups are in name order.
+  - The moves with no result (the same exchange event, open at the end of the trade day) are in `stack-left-out` (:190-191).
+  - Not listed there: in "a third step against stopped at two", the moves that stopped at one are in neither group by the comparison's own definition, and no file names them.
+- **S5: the memory change.**
+  - `_exact32` (`research_layers_laid.py`, in 776c4fb) keeps float32 only where `array_equal(a.astype(float64), v, equal_nan=True)`; otherwise the float64 array is kept as it was. So the values, their order and their ties are the same, and the thirds are the same.
+  - `read_of_kind` filters each part by kind and joins the parts in the same order as the old whole-table filter.
+  - The streamed `lay_merge` writes each group as it is made, with the same per-group slicing (`si * width`). A batch boundary cannot change a figure.
+  - A later group with another schema would make `write_table` raise, not change silently.
+  - If a kind has no start or no direction group, `w_laid` or `w_direction` is None and `.close()` raises. That is an error, not a dropped record.
+- **Z1: met.** The two same-nanosecond columns are classed "reads later than the tick on the moves marked" (`class_of`, ef11275).
+- **Z2: met.** In the hump whole-life file, beginning fields are "known at the hump's beginning", the move keys "known at the first step", `*__hump_under_way` by its read, the rest "known only afterwards", and the file has its own note. `class_of` refuses a column no rule names.
+- **Z3: not read.** The commit message says `moment_coincides`' way out is replaced by a plain line-order read with no `or`, and the moment-based read stays only on W4's 17 and 6 moves. I did not read ef11275's test lines, so this is the commit's word only.
+- **Also in ef11275:** MBO lines now carry `messages_with_no_size` (MBO_TICK), which answers my earlier point on the size clip.
+
+## Open after this read
+
+**For the builder:**
+- S4: :175-182 against :147-159 (the class of a thirds-coded amount), and :394 (base class on the cell lines and the exceptions files).
+- `"_ns"` in :71 (ages set aside under a wrong reason).
+- :418-425 (the third piece gated by the six pairs).
+- :435 (the exceptions column name).
+- :355 (`merge` without its own refusal).
+- :121 and :289-293 (slides: the stored order, no pair words, no equal-to-real mark).
+
+**For the main session:**
+- What the stacking now running writes carries the S4 labels as above. Read its tables with that in mind.
+- Z3 needs the test lines read, or the check run.
+
+Tool calls for the run: Read 20, Grep 3, Bash 48, SubagentHandback 9 (80). That is 30 over the plan's 50.
