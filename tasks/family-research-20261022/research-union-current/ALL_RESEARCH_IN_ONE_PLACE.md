@@ -67,7 +67,7 @@ and the MBO messages. Where each job stands on 2026-12-01:
 
 | Job | Where it stands |
 |---|---|
-| START | Nothing found yet that warns before a move's first step. The first whole run for it has his go (see N-01). |
+| START | The whole run and its laying are made (S-12). First leads at the tick before a first step: the larger size behind the move, the other side's flow just risen, how new the quote and its newest order are, how busy the tape is (S-13 to S-17). Not yet stacked or laid against slid results. |
 | DIRECTION | The larger size at the best quote goes with the quote's next change, about two to one, on all six pairs of trade days. The dipole's side at a start does not say the direction. |
 | HOLD | The 20-second line WITH the 60-second dipole, the tape's speed, the dipole's side at the start: together from about even to about seven in ten. |
 | EXIT | The line back against the trade once the dipole is with it: strong against the program's own ending (partly its own rule), modest against the quote's next change. |
@@ -121,11 +121,55 @@ and the MBO messages. Where each job stands on 2026-12-01:
   the bid's next change UP; here an up trade starts with the ASK the larger); both stand, and what explains each is looked for (the stored program
   starts a trade on a turn of the 20-second line, after the other side was traded into). Record: DEC L11429, L11432.
   Data: on the machine, the L1 layers run (`/home/user/out/layers/L1/`), not yet placed in the daily files (see N-09).
-- S-11 A MOVE'S LATER STEPS ARE SELDOM IN THE SAME EXCHANGE EVENT AS THE STEP BEFORE (2026-12-01, measured by the builder's program; the reviewer's
-  points on how a step is found are being fixed, so the counts may move: see N-01). Second steps in the same event: best bid 48 of 2,734 | 36 of 2,810
+- S-11 A MOVE'S LATER STEPS ARE SELDOM IN THE SAME EXCHANGE EVENT AS THE STEP BEFORE (2026-12-01; CONFIRMED BY THE WHOLE RUN on 2026-12-02: the same
+  counts from the run's own steps tables, every second step agreeing with the stored moment, none differing. ADDED BY IT: the second steps in the
+  same event are nearly all on the side being EATEN: best bid down 48 | 36 | 58 and best ask up 35 | 49 | 86, against best bid up 0 | 0 | 0 and
+  best ask down 1 | 0 | 0: one order trading through several levels). Second steps in the same event: best bid 48 of 2,734 | 36 of 2,810
   | 58 of 3,382; best ask 36 of 2,856 | 49 of 2,792 | 86 of 3,194; trade legs 117 of 2,240 | 146 of 2,327 | 151 of 2,379. Third steps: 32 of 914,
   19 of 960, 77 of 841 | 22 of 842, 31 of 810, 57 of 809 | 29 of 1,091, 29 of 1,053, 88 of 988. So nearly every second step came in a later exchange
   event: a second step did follow something. Answers FRL item 18 in a first count. Record: DEC, thirty-eighth session ("BUILDER 916 ON THE JOB START").
+
+- S-12 THE START RUN AND ITS LAYING (2026-12-01 and 2026-12-02; on his go; Markets `136bb70`). What stands at the tick before the first step of
+  EVERY stored move (33,131 | 36,454 | 34,337, each with its line, none without): every layer (the full book by level, 13,033,284 | 15,130,054 |
+  15,846,544 lines; the MBO messages of the stretch before, 5,095,870 | 5,549,886 | 5,298,213 lines; every calculation; the clock; the outside
+  columns), the pre-birth readings and the shape of the exhaustion line, BOTH READS OF THE LINE (M-09), and in afterwards files what is known later
+  (how each move ended, the whole life of the hump under way). All three receipts clean. THE LAYING sets the moves that took a second step against
+  those over at their first step (and a third step against a stop at two), each kind, direction and trade day its own, 18,190 readings, inside the
+  states of the size at the best quote and of the 20-second line's side: 14,403,160 lines; and up against down for DIRECTION: 3,600,790 lines.
+  THE MOVES THEMSELVES, went on / over at the first step: best bid up 1,366 / 5,299 | 1,474 / 5,915 | 1,693 / 5,713; best bid down 1,320 / 5,298 |
+  1,300 / 6,054 | 1,631 / 5,717; best ask up 1,342 / 5,462 | 1,373 / 5,961 | 1,434 / 5,411; best ask down 1,478 / 5,361 | 1,370 / 6,013 |
+  1,674 / 5,258; trade leg up 1,049 / 1,964 | 1,102 / 2,265 | 1,103 / 1,629; trade leg down 1,074 / 1,914 | 1,078 / 2,315 | 1,124 / 1,652. Of the
+  38,127 | 41,410 | 33,703 tape trades no move's first step falls on 32,008 | 34,503 | 28,043 (the ticks for starts against non-starts).
+  Data: on the machine (`/home/user/out/start/T1`, 170 files; `/home/user/out/start/LAY`), not yet placed in the daily files (N-09).
+- S-13 TO S-17 ARE A FIRST READ OF THE LAYING (2026-12-02, the main session's; `reasons-20261201/scratch-first-look/start_laid_first_look.py` and
+  `.out`; not a kept program). SAID WITH ALL FIVE: each is written as went on / over for the moves that hold the value, to be set beside S-12's
+  counts for all moves of that kind and direction; every one leans the same way on all three trade days; NO SLID RESULTS HAVE BEEN LAID YET, and of
+  about 127,000 reading-values a kind and direction some 22,000 lean the same way on three trade days by their sign alone, so each is a LEAD; the
+  stacking (N-14) with its guards is what tests them. All five are read AT THE TICK BEFORE THE FIRST STEP (the read just before it gives the same
+  counts to within a few moves).
+- S-13 THE LARGER SIZE BEHIND A MOVE GOES WITH ITS GOING ON. Best bid up: bid larger 904 / 3,052 | 983 / 3,476 | 1,084 / 3,210 against ask larger
+  361 / 1,933 | 408 / 2,096 | 477 / 2,086. Best ask down: ask larger 877 / 2,853 | 861 / 3,045 | 1,083 / 3,122 against bid larger 492 / 2,150 |
+  447 / 2,605 | 497 / 1,747. Trade leg up: bid larger 591 / 863 | 679 / 1,237 | 560 / 733 against ask larger 384 / 1,001 | 348 / 908 | 449 / 768.
+  Trade leg down: ask larger 646 / 942 | 533 / 971 | 648 / 815 against bid larger 369 / 860 | 466 / 1,218 | 386 / 714. It is D-01 seen from the
+  START side. BY CONSTRUCTION, said: a run of the best bid DOWN starts with the ask the larger side on nearly every move (bid larger on only 32 | 20
+  | 58 of them) and a run of the best ask UP with the bid the larger (ask larger on 52 | 49 | 57): a quote steps away when its own side has been
+  eaten, so the size state does not sort those two.
+- S-14 A STEP AWAY MADE JUST AS THE FLOW ON THE OTHER SIDE ROSE IS MORE OFTEN OVER AT ONCE. Best ask up, the 20-second sold flow rose at the read
+  before: 91 / 854 | 124 / 1,050 | 170 / 1,157 (all best ask up moves: 1,342 / 5,462 | 1,373 / 5,961 | 1,434 / 5,411). Best bid down, the bought
+  flow rose: 134 / 973 | 89 / 940 | 177 / 1,143 (all: 1,320 / 5,298 | 1,300 / 6,054 | 1,631 / 5,717). The 60-second dipole moving away from the
+  move at the read before gives nearly the same counts (best ask up: 100 / 968 | 139 / 1,131 | 195 / 1,257). About half as often going on.
+- S-15 HOW NEW THE QUOTE IS. A run that began a short time ago is over at its first step more often: best ask down, the ask's run young (lowest
+  third of `ask_run_since_start_ns`): 291 / 1,988 | 322 / 2,139 | 389 / 1,921; best bid up, the bid's run young: 297 / 1,925 | 304 / 2,159 |
+  400 / 2,068. The age of the NEWEST order at the best level: trade leg down, the best bid's newest order old (highest third): 468 / 526 |
+  470 / 658 | 474 / 458 (all trade legs down: 1,074 / 1,914 | 1,078 / 2,315 | 1,124 / 1,652); MANY ORDERS at the best bid: 275 / 739 | 272 / 869 |
+  311 / 621. Trade leg up, the best ask's newest order old: 427 / 578 | 433 / 690 | 434 / 479.
+- S-16 A BUSY TAPE BEFORE A TRADE LEG GOES WITH ITS BEING OVER AT ONE STEP. Trade leg up, many tape trades in the last 100 ticks (highest third):
+  255 / 750 | 292 / 834 | 304 / 611; few in the last 50 ticks (lowest third): 430 / 566 | 435 / 683 | 423 / 482 (all trade legs up: 1,049 / 1,964
+  | 1,102 / 2,265 | 1,103 / 1,629). The tape's speed again (H-08), now on the START side.
+- S-17 THE LAST RESTING-ORDER FACT BEFORE THE TICK. Where it marks a turn at a NEW FURTHEST PRICE, a run of the quote that improves goes on more
+  often: best ask down 244 / 463 | 197 / 517 | 237 / 479; best bid up 198 / 487 | 204 / 471 | 327 / 629. Where no open story stands on the move's
+  side (`calc-open_stories ... high_position` = none): best ask down 263 / 670 | 273 / 754 | 299 / 618; best bid up 261 / 681 | 273 / 687 |
+  311 / 712. What these two calculations mark in the book is to be said in plain words before they are leaned on.
 
 ## 2. DIRECTION (which way)
 
@@ -260,7 +304,7 @@ later is written under it with the count it moved. The pieces stay entries of th
   (3 | 12 | 59, 6 | 9 | 57, 7 | 13 | 73; H-12). Left: only this one pair of the 32 has been laid together.
 - ST-05 (EXIT) THE LINE BACK AGAINST ONCE THE DIPOLE IS WITH THE TRADE (2026-11-30, 2026-12-01): two pieces read together tick by tick (X-04).
   Reaches: strong against the program's own ending, a modest lean against the quote's next change. Left: an exit piece that holds against the quote.
-- NOT YET STACKED, SAID SO: (1) START has no stack: its first pieces come from the whole START run (N-01). (2) DIRECTION has pieces that have not
+- NOT YET STACKED, SAID SO: (1) START has no stack: its first pieces are S-13 to S-17, from the whole START run; the stacking program is built and waits to be run. (2) DIRECTION has pieces that have not
   been laid together: the larger size at the best quote (D-01), the size at the best price at a trade's start (S-10, which reads the other way),
   the line's and the dipole's side at a first step (D-03, D-04), the other quote running the same way (S-06). (3) NO STACK YET RUNS ACROSS THE JOBS:
   one strategy from a trade's start to its end (START, then DIRECTION, then HOLD, then EXIT) is what the four jobs are for. See N-14.
@@ -364,7 +408,8 @@ later is written under it with the count it moved. The pieces stay entries of th
 ## 8. WHAT IS NEXT (open questions, planned research, directions; each under the job it serves)
 
 Under way or with his go:
-- N-01 (START, DIRECTION) THE WHOLE START RUN, his go of 2026-12-01: at the tick before the first step of every stored move (33,131 | 36,454 |
+- N-01 (START, DIRECTION) DONE FOR THE RUN AND THE LAYING (S-12); WHAT IS LEFT OF IT: the stacking (N-14, his go given), the same reading at the
+  32,008 | 34,503 | 28,043 tape trades where no move starts (starts against non-starts), and the DIRECTION table read. As it was written, the whole START run, his go of 2026-12-01: at the tick before the first step of every stored move (33,131 | 36,454 |
   34,337), every layer (the book by level, the MBO messages of the stretch before, the calculations, the clock, the outside columns), the pre-birth
   readings (the dipole, the 20-second line, the flow, momentum) and THE SHAPE OF THE EXHAUSTION LINE (the hump under way, the hump before, the
   crossings of zero); laid for START (went on against over at the first step) and in its own table for DIRECTION (up against down). Waits for the
