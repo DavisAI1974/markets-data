@@ -68,7 +68,7 @@ and the MBO messages. Where each job stands on 2026-12-01:
 | Job | Where it stands |
 |---|---|
 | START | The whole run and its laying are made (S-12). First leads at the tick before a first step: the larger size behind the move, the other side's flow just risen, how new the quote and its newest order are, how busy the tape is (S-13 to S-17). STACKED (ST-06): for START the readings at the tick do not yet explain the exceptions; most single second pieces are what chance gives. |
-| DIRECTION | The larger size at the best quote goes with the quote's next change, about two to one, on all six pairs of trade days. The dipole's side at a start does not say the direction. THE STACKING (ST-07): what stands in the book, the MBO messages and the lines at the tick sorts up from down far beyond the slid results, most cleanly for the trade legs. |
+| DIRECTION | The larger size at the best quote goes with the quote's next change, about two to one, on all six pairs of trade days. The dipole's side at a start does not say the direction. THE STACKING (ST-07, as corrected the same day): the readings at the tick sort up from down beyond the slid results by about four to ten times on the bases that are not the other quote's run; a first count thirty to forty times was inflated by the move's own direction laid as a reading. |
 | HOLD | The 20-second line WITH the 60-second dipole, the tape's speed, the dipole's side at the start: together from about even to about seven in ten. |
 | EXIT | The line back against the trade once the dipole is with it: strong against the program's own ending (partly its own rule), modest against the quote's next change. |
 
@@ -331,6 +331,22 @@ later is written under it with the count it moved. The pieces stay entries of th
   the direction; the TRADE LEGS are where the direction reading is not built in. This is D-01 and S-13 widened: what stands in the book, the MBO
   messages and the lines at the tick says WHICH WAY far better than it says WHETHER A MOVE GOES ON. The stack is not yet joined into a rule:
   which second pieces are joined to which base is the next step (N-16).
+- ST-07 CORRECTED, A NAMED FAULT IN HOW IT WAS COUNTED (2026-12-02, found by the main session the same day while it made ready the third piece;
+  the entry above stays as it was written, and THIS is what stands). THE MOVE'S OWN DIRECTION WAS LAID AS A READING. Every book line and MBO line
+  of the START run carries the move's key beside its figures (`move`, `move_direction`, `trade_side`), and the laying and the stacking laid those
+  key fields as readings, one for every level of the book (`book | A | level 0 | move_direction` and about 1,090 like it). For the job DIRECTION
+  that is the answer handed in as a reading. WHAT IT DID TO THE COUNTS of second pieces leaning the same way on all six pairs (real against the
+  three slid): of the trade legs' 3,331, 2,182 were those key fields; of the best bid's 2,913, 1,811; of the best ask's 3,767, 1,837. WITHOUT
+  THEM: trade legs 1,149 against 168, 1,724, 177; best bid 1,102 against 698, 487, 145; best ask 1,930 against 134, 263, 1,027. By base for the
+  trade legs: on the larger size at the best quote 88 against 9, 13, 11 (not 451 against 11, 13, 11); on the 20-second line's side 174 against
+  18, 27, 12; on the dipole's side 91 against 10, 87, 69. SO WHAT STANDS: the readings at the tick still sort up from down beyond what the slid
+  results give, on the bases that are not "the other quote running the same way", by about four to ten times and not by thirty to forty; the
+  high slide on that one base stands as written; the full book by level is NOT shown to be the largest family for DIRECTION (most of that
+  family's count was the key fields). ST-06 (START) is nearly unchanged by it: without the key fields, trade legs 1,214 against 718, 723, 566;
+  best bid 6,432 against 2,580, 1,529, 1,025; best ask 2,171 against 2,232, 738, 887. The laid tables (S-12) hold the same key-field readings;
+  the leads S-13 to S-17 are not among them. THE MEND: the key fields of the book and MBO lines are set aside by rule, the stacking is made
+  again whole, and this entry is written again from the mended run (N-16). The reviewer's reads, the builder's own list of what is set aside
+  and the main session's reading of that list all missed it: the list was searched for places and numbers, not for the move's own key.
 - NOT YET STACKED, SAID SO: (1) the START and DIRECTION stacking is run at its second piece (ST-06, ST-07); THE THIRD PIECE IS NOT LAID: there are
   81,409 joint bases for the trade legs' START job alone (43,912 and 49,039 for the runs; 87,652, 67,010 and 75,441 for DIRECTION), every one
   listed with how it carries, and laying all of them is not possible as one run (about 10 seconds a base a trade day): which are laid is named (N-16). (2) DIRECTION has pieces that have not
@@ -487,7 +503,7 @@ Open questions already written down (each stays here until a finding answers it)
 - N-15 (START, HOLD) FOR THE HISTORIC TRADES OF THE STORED PROGRAM: on how many is the read taken as "the tick before the start" in the pre-birth
   work of 2026-11-30 a read made after that tick (M-09)? Counted per trade day; where it is, the entries S-08, S-09, H-11 and ST-03 are read again
   with both readings side by side (a named fault in how they were counted, written into those entries).
-- N-16 (START, DIRECTION) AFTER THE STACKING: (a) each lead S-13 to S-17 read from the stacking's tables against its three slid counts, and said
+- N-16 (START, DIRECTION) AFTER THE STACKING: (0) FIRST: the key fields of the book and MBO lines set aside by rule, the stacking made again whole, ST-06 and ST-07 written again from it, and only then the third piece; (a) each lead S-13 to S-17 read from the stacking's tables against its three slid counts, and said
   as carrying beyond chance or not; (b) THE THIRD PIECE on joint bases NAMED (put to him: the main session's lean is the joint bases made of the
   five named bases with the full-book readings that carry under no slide, DIRECTION on the trade legs first, where the reading is not built in);
   (c) the high slide on "the other quote running the same way" understood (which share of the trade day it slides by, and what repeats at that
