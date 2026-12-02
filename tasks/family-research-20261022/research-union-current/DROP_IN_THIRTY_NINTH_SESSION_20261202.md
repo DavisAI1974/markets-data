@@ -22,9 +22,9 @@ one the disk): commit records at once, and have agents commit their work as they
 
 WHERE THE RESEARCH STANDS (the one file has it whole): the START run is made on the three research trade days (103,922 moves, each with its
 line: every layer at the tick before a move's first step, both reads of the 20-second line, what is known later in afterwards files; S-12),
-its laying (14.4 million lines for START, 3.6 million for DIRECTION), and the stacking at its second piece (ST-06, ST-07): AT THE TICK THE
-BOOK, THE MESSAGES AND THE LINES SAY WHICH WAY A MOVE GOES FAR BEYOND WHAT SLID RESULTS GIVE; THEY DO NOT YET SAY WHETHER A MOVE GOES ON.
-The largest family of readings that carry is the full book by level.
+its laying (14.4 million lines for START, 3.6 million for DIRECTION), and the stacking at its second piece (ST-06, ST-07, AS CORRECTED): AT
+THE TICK THE READINGS SAY WHICH WAY A MOVE GOES BEYOND WHAT SLID RESULTS GIVE (by how much is not settled until the stacking is made again:
+see below); THEY DO NOT YET SAY WHETHER A MOVE GOES ON.
 THE START RUN'S FILES ARE ON THE DAILY FILES (my word of 2026-12-02): each trade day's branch `root-rows-<trade day>`, folder
 `afterwards/start-run/` (tips b0d4373, 83914d9, 50357fa). THE LAYING AND THE STACKING are on the machine only and are to be made again:
 THE FIRST STACKING'S COUNT FOR DIRECTION WAS INFLATED (the move's own direction had been laid as a reading through the book lines' key field;
@@ -34,8 +34,8 @@ in a listing and finds one: a gap in the mend or a wrong expectation, for a revi
 PATCH: `paper-trading-20261123/run-plans/briefs-s38-20261201/builder-916-unpushed-mend-of-the-key-fields-on-1a96302.patch` (apply on Markets
 `1a96302` if the machine is new; its working copy was /home/user/wt/b916z). IT ALSO FOUND three more laid readings that are the move's own
 direction by another name, one a kind (the trade leg under way's direction; the best bid's run direction; the best ask's run direction): set
-aside for the DIRECTION job. FIRST THING: a builder finishes that mend with reviewer 912's read, pushes with every check run; then make the laying and the stacking again (about 15 and 60 minutes, each
-heavy step alone on the machine), write ST-06 and ST-07 again from them, place both on the daily files, and ONLY THEN THE THIRD PIECE (my go
+aside for the DIRECTION job. FIRST THING: a builder finishes that mend with reviewer 912's read, pushes with every check run; then make the laying and
+the stacking again (about 15 and 60 minutes, each heavy step alone on the machine), write ST-06 and ST-07 again from them, place both on the daily files, and ONLY THEN THE THIRD PIECE (my go
 of 2026-12-02 stands: joint bases named, DIRECTION on the trade legs first; about a hundred joint bases is an hour of the machine).
 THE CLOSE IS IN THE GRAPH: the one research file, the decisions of the thirty-eighth session, the standing rules and this drop-in were read by
 eleven readers (runs 719 to 729: 2,683 claims written, 28 thrown out and kept with their reasons, the check: no breach). The one file's lines
@@ -62,7 +62,8 @@ THE ORDER OF THE WORK:
 4. WHAT IS OWED ON THE ONE FILE (its OWED list): the whole tables of 2026-11-30 an entry still names by lines only; the decisions file before
    its thirty-fifth session; a check that fails when a recorded finding names no entry; N-15 (the pre-birth readings of 2026-11-30 counted
    again with both reads of the line).
-5. STILL MINE TO ANSWER, asked and not acted on: where the new files go in the daily files (the four afterwards questions); which of the
+5. STILL MINE TO ANSWER, asked and not acted on: the rest of the afterwards questions (the START run is placed under `afterwards/start-run/`
+   on my word; the older research files and the nine research branches are not settled); which of the
    not-held list is pulled (Claude's lean: options trades, statistics and definitions, under 20 cents; the status messages; the street
    estimate); how a text reaches claims for a task (Claude's lean: the claims of the things it names AND the claims that hold any of its own
    words, nothing ordered or cut); the decider packet's own cuts (Claude's lean: lifted, under my rule that limits are lifted); whether
