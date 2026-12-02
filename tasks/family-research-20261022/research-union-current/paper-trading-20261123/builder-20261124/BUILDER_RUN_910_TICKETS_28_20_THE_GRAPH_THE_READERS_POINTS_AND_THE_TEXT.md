@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Builder run 910 (Sonnet): tickets 28 and 20, the graph: the readers' points and the text
 
@@ -102,7 +102,7 @@ Bash about 150, Read 10, Write 2 (the two test files written whole; all other ed
 - schema.py:53 "called last" in the SUPERSEDES description (not in what you named).
 
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 Addendum to builder run 910's hand-back, from the first chain results.
 
@@ -121,7 +121,7 @@ Addendum to builder run 910's hand-back, from the first chain results.
 
 Everything else in my hand-back stands.
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Builder run 910 (Sonnet): tickets 28 and 20, the graph: the readers' points, G-ONE, and the rest
 
@@ -269,4 +269,50 @@ The cause is the same throughout: reach goes only through shared entity names (`
 
 ## Tool calls
 Counted from my own record, to within a few: Bash about 380, Read about 14, Write 4, Edit 0, Grep 0, Glob 0 (edits were Bash scripts). I went well past the 120-call and 120-model-call figures and finished the work, as the standing brief says. I wrote nothing into markets-data or the real graph.
+
+
+## Hand-back 4 of 4
+
+# Builder run 910 (Sonnet): tickets 28 and 20, M1 and M2 of G-ONE (the last piece on my tickets in this chat)
+
+M1 and M2 are fixed and pushed as `4642599` (push `741ff79..4642599` to ccr-b719bb19-vz3udq). `research_home` now marks 530 claims instead of 1,189. The G-ONE checks ran under heavy.lock in the foreground: `test_research_home_marks.py` gave 10 passed in 100.8 s. `test_no_figure_cuts` passed in the earlier combined run. I did not run the new M1 and M2 checks against the old code. The old module has no `left_reason`, so they would fail there with an AttributeError.
+
+## M1, his words
+A claim is now left, never marked, if any of these holds:
+- its `said_by` names Greg in any form;
+- its text or quote names him;
+- its kind is a decision.
+
+The check uses the real forms, "Greg Davis, 2026-11-29, as recorded ..." and "Markets CLAUDE.md ... quotes Greg ...". "Gregory" is not treated as him. Each left claim goes to the list with its reason. On the real graph, no claim whose `said_by` names Greg is marked.
+
+## M2, only a result is marked
+I take one kind as a result: `measurement`, a counted or measured figure. Every other kind is left, and so is any kind the code does not know. These are the kinds among the 1,189 claims the earlier command would mark, on markets-data `d83c0398`:
+
+| Kind | Count | Two examples | Taken as |
+|---|---|---|---|
+| measurement | 530 | "Table 1 count for Oct 2, Oct 3, Oct 17, Oct 18 in lines: 53, 39, 91, 83." (and the same for 70, 111, 137, 79) | result, marked |
+| state | 400 | "Where a sentence compares two pairs of counts, the pairs were compared by hand and the sentence is that comparison." / "No test of chance has been made, and each count is a lead, not a result." | left |
+| plan | 80 | "The lead is to be laid properly as a piece that can be read as time moves." / "Length is to be counted also in tape trades, and the tape's speed laid as a piece of its own." | left |
+| rule | 48 | "Every figure is a count of lines of one trade day, in the order Oct 2, Oct 3, Oct 17, Oct 18 (2023)." / "Nothing is added across trade days, nothing is averaged, and no share is written." | left |
+| definition | 44 | "The file is the evidence behind each version, written by Claude on 2026-11-23 in the eighteenth session." / "The word none means that the trade day's receipt has no such row." | left |
+| open_question | 35 | "It is unresolved how many of those third steps lie in the same exchange event as the second step (one order trading through several levels)." / "It is unresolved how many first steps are made by a fill and how many by a cancel, and what follows each." | left |
+| slip | 32 | "The main session's fault: it had told builder 463 not to read the shapes it drew." / "The main session had spoken of afterwards as if it limited the research." | left |
+| decision | 20 | "The outside column rows.x10_oldest_temperature_reading is set aside as naming the time, not a mechanism, until one is named." / "Taken as Greg's to correct: the trades are set in categories by how each ended." | left |
+
+I was unsure whether `state` claims such as "No test of chance has been made, and each count is a lead, not a result" count as results. By your rule they are left.
+
+## Counts after the mend, by document
+
+| Document | Marked | Left for his words | Left as decisions | Left for kind |
+|---|---|---|---|---|
+| `ROOT_GAMEPLAN_DECISIONS.md` | 362 | 110 said_by + 36 text or quote | 18 | 451 |
+| `EVIDENCE.md` | 168 | 2 said_by | 0 | 89 |
+| `FURTHER_RESEARCH_LIST.md` | 0 | 5 said_by + 10 text or quote | 0 | 55 |
+
+- **Totals:** 530 marked and 776 left. The left are 117 said by Greg, 46 naming him in text or quote, 18 decisions and 595 for kind.
+- **Left for kind, by kind:** state 374, plan 73, rule 43, definition 44, open_question 31, slip 30.
+- **`FURTHER_RESEARCH_LIST.md`:** it has no measurement claims, so none of it is marked, and the check now asserts that.
+- **Not located:** the 1,218 decisions-file claims whose place at `81ea0221` cannot be told are still left and listed, as before.
+
+The mark is still not run on the real graph; it waits until the one file has been read into it. Everything else in my earlier hand-back stands.
 
