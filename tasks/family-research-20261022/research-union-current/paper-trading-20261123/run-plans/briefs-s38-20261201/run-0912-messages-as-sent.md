@@ -70,3 +70,10 @@ S4. THE LABELS: does each line of the stacking's tables carry the class of the r
 S5. THE LAYING'S MEMORY CHANGE (776c4fb): float32 "where exact": the line that proves a reading is held exactly, and what happens to one that is not; the streamed merge: can a batch boundary change a figure?
 S6. 2023-10-18 refused in the stacking program's every entry point.
 Hand back short, the not-met first. You stay on this ticket.
+
+## 10 (2026-12-02, 02:58 UTC by the machine's clock): builder 916's K1 to K7 (e01eaec); the run starts on the first line
+Builder 916 has pushed its answer to your seven points on the stacking program (K1 to K7; Markets e01eaec, in the branch at 95e1bbf), with the five layers check files run before the push (130 passed of 130 by its runs). Greg has given his go for the stacking run "when the builder pushes"; the main session starts it on YOUR FIRST LINE, so answer that first and fast.
+READ WITH GIT ALONE: `git -C /home/user/Markets fetch -q origin ccr-b719bb19-vz3udq`, then `git -C /home/user/Markets show e01eaec` (never a fetch without the branch's name: the standing brief's newest bullets). Light, read-only; no pytest; no measuring (the run takes the whole machine).
+FIRST LINE: with e01eaec, is any reading still set aside that is not a moment of the clock, the time of day or the calendar, a key or an identifier, or a place on the tape; or any line of the stacking's tables labelled wrong: yes (with the line) or no.
+THEN, one line each, met or not met with the line: K1 (the `_ns` rule gone; set aside only by a rule that says why: 92 set aside a trade day, 15,699 to 18,222 laid; name any of the four rules you would not set a reading aside for); K2 (an amount's class says its third of the trade day is known only afterwards; the base's class on every cell and exception line); K3 (no gate: every joint base listed with how it carries as a fact; which are laid given by a file); K4; K5; K6 (the slides' words and the mark where a slide equals the real result); K7.
+Hand back short.
