@@ -25,9 +25,17 @@ line: every layer at the tick before a move's first step, both reads of the 20-s
 its laying (14.4 million lines for START, 3.6 million for DIRECTION), and the stacking at its second piece (ST-06, ST-07): AT THE TICK THE
 BOOK, THE MESSAGES AND THE LINES SAY WHICH WAY A MOVE GOES FAR BEYOND WHAT SLID RESULTS GIVE; THEY DO NOT YET SAY WHETHER A MOVE GOES ON.
 The largest family of readings that carry is the full book by level.
-THE RUN'S FILES ARE ON THE MACHINE ONLY (`/home/user/out/start/T1` 2.5 GB, `LAY`, `STACK` 3.8 GB): they are not in git because where they go
-in the daily files is still mine to say (the four afterwards questions, N-09). IF THE MACHINE IS NEW, they are made again by the recorded
-commands (about 35 minutes for the run, 15 for the laying, 60 for the stacking) before anything is read from them.
+THE START RUN'S FILES ARE ON THE DAILY FILES (my word of 2026-12-02): each trade day's branch `root-rows-<trade day>`, folder
+`afterwards/start-run/` (tips b0d4373, 83914d9, 50357fa). THE LAYING AND THE STACKING are on the machine only and are to be made again:
+THE FIRST STACKING'S COUNT FOR DIRECTION WAS INFLATED (the move's own direction had been laid as a reading through the book lines' key field;
+the one file's ST-07 is corrected in place: direction is still readable beyond the slid results, by about four to ten times, not thirty to
+forty). Builder 916 has the mend (the key of a book or MBO line is never a reading; a check that no laid reading is the answer by another
+name): LOOK FOR ITS PUSH ON THE BRANCH, have reviewer 912 read it, then make the laying and the stacking again (about 15 and 60 minutes, each
+heavy step alone on the machine), write ST-06 and ST-07 again from them, place both on the daily files, and ONLY THEN THE THIRD PIECE (my go
+of 2026-12-02 stands: joint bases named, DIRECTION on the trade legs first; about a hundred joint bases is an hour of the machine).
+THE CLOSE IS IN THE GRAPH: the one research file, the decisions of the thirty-eighth session, the standing rules and this drop-in were read by
+eleven readers (runs 719 to 729: 2,683 claims written, 28 thrown out and kept with their reasons, the check: no breach). The one file's lines
+changed after they read it (ST-07's correction, S-12's data line) are offered again by the next plan.
 
 THE ORDER OF THE WORK:
 1. THE READERS OF THE GRAPH'S OTHER HALF, on my go of 2026-12-02 ("Go for the readers in the next chat"): plan-read on a clean checkout

@@ -140,7 +140,10 @@ and the MBO messages. Where each job stands on 2026-12-01:
   1,300 / 6,054 | 1,631 / 5,717; best ask up 1,342 / 5,462 | 1,373 / 5,961 | 1,434 / 5,411; best ask down 1,478 / 5,361 | 1,370 / 6,013 |
   1,674 / 5,258; trade leg up 1,049 / 1,964 | 1,102 / 2,265 | 1,103 / 1,629; trade leg down 1,074 / 1,914 | 1,078 / 2,315 | 1,124 / 1,652. Of the
   38,127 | 41,410 | 33,703 tape trades no move's first step falls on 32,008 | 34,503 | 28,043 (the ticks for starts against non-starts).
-  Data: on the machine (`/home/user/out/start/T1`, 170 files; `/home/user/out/start/LAY`), not yet placed in the daily files (N-09).
+  Data: ON THE DAILY FILES since 2026-12-02 (his word: "Put them on the daily files ... Must survive after this session"): each trade day's
+  branch `root-rows-<trade day>` of markets-data, folder `afterwards/start-run/` (63 | 69 | 66 files; its `columns-by-when-known.csv` says for
+  every column when its value is known; its README says how it was made). The laying and the stacking are made again after the mend of
+  ST-07 and placed then; until then they are on the machine only.
 - S-13 TO S-17 ARE A FIRST READ OF THE LAYING (2026-12-02, the main session's; `reasons-20261201/scratch-first-look/start_laid_first_look.py` and
   `.out`; not a kept program). SAID WITH ALL FIVE: each is written as went on / over for the moves that hold the value, to be set beside S-12's
   counts for all moves of that kind and direction; every one leans the same way on all three trade days; NO SLID RESULTS HAVE BEEN LAID YET, and of
