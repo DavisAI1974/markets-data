@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 15
+## Hand-back 1 of 17
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 15
+## Hand-back 2 of 17
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 15
+## Hand-back 3 of 17
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 15
+## Hand-back 4 of 17
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 15
+## Hand-back 5 of 17
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 15
+## Hand-back 6 of 17
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -501,7 +501,7 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
 
-## Hand-back 7 of 15
+## Hand-back 7 of 17
 
 # Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
 
@@ -562,7 +562,7 @@ The same facts are written to `research-layers-moves-<day>-receipt.json`. The co
 - Nothing was run whole by me.
 - Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
 
-## Hand-back 8 of 15
+## Hand-back 8 of 17
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's points on the START programs (Q1 to Q15, S-A, S-B, the two-step laying)
 
@@ -645,7 +645,7 @@ Under `<laying folder>/afterwards/`:
 - Run the START check file alone behind the chain. It needs more than 60 s, and the earlier runs took 60 to 100 s per selection. The unrun checks are the two-step equality, Q12 and the T2/T5 laying checks.
 - The Q5/Q6 counts, the Q7-Q10 files and the two-step laying have not been run on a whole trade day.
 
-## Hand-back 9 of 15
+## Hand-back 9 of 17
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's U1 to U7 on the START programs
 
@@ -690,7 +690,7 @@ U1 to U7 are written and pushed as `15ce693`, one commit. I wrote the checks but
 - The T1 run is not touched by anything outstanding in U1 to U6. U7 touches only the laying.
 - I measured nothing whole, and no whole-day peak memory.
 
-## Hand-back 10 of 15
+## Hand-back 10 of 17
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's V1 to V4 on the START programs
 
@@ -750,7 +750,7 @@ V1 to V4 are pushed as `8c74b49`, in one commit. Every check I wrote for them wa
 - Run `test_research_layers_moves.py` alone when the machine is free. It includes the checks of the earlier pushes that had not run.
 - I did not touch anything the main session's check files read.
 
-## Hand-back 11 of 15
+## Hand-back 11 of 17
 
 # Builder run 916 (Sonnet): ticket 48, W1 to W4 (the humps' place on the tape)
 
@@ -805,7 +805,7 @@ W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it t
 - Run `test_research_layers_moves.py` through the lock when it is free. The new checks, the earlier unrun ones, and the old ones I edited are all in that file.
 - The T1 run waits only on that check, not on any code.
 
-## Hand-back 12 of 15
+## Hand-back 12 of 17
 
 # Builder run 916 (Sonnet): ticket 48, F1 to F3, Y1 to Y6 written; NOT PUSHED, waiting for the lock
 
@@ -854,7 +854,7 @@ W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it t
 - The file's checks have not run. The run and the push wait on the lock.
 - I measured nothing whole.
 
-## Hand-back 13 of 15
+## Hand-back 13 of 17
 
 # Builder run 916 (Sonnet): ticket 48, the five mended, F1 to F3 and Y1 to Y6 pushed
 
@@ -891,7 +891,7 @@ F1 (`AMOUNT_LABELS` in `own_fact_record`) and F2 (`SRC`) were fixed in the same 
 - The main session's whole-file run on `136bb70`, then the T1 run.
 - I measured nothing whole.
 
-## Hand-back 14 of 15
+## Hand-back 14 of 17
 
 NOT A FINAL HAND-BACK: interim state, so the main session knows where Z1 to Z3 and T6 stand. Nothing new is pushed. The origin tip is still 136bb70.
 
@@ -903,7 +903,7 @@ T6: written, not yet run through the lane.
 
 I am waiting on the lane. I have not run anything against the data outside it.
 
-## Hand-back 15 of 15
+## Hand-back 15 of 17
 
 Z1 to Z3 are pushed as one commit, ef11275, on top of 136bb70 (branch ccr-b719bb19-vz3udq).
 
@@ -924,3 +924,99 @@ What changed:
 T6, the stacking: tools/decider/research_layers_stack.py and tests/agent_program/test_research_layers_stack.py are written, not pushed, and not yet through the lane in a passing run. The first lane run gave `1 failed, 1 passed`: the START check passed and the DIRECTION check failed. The cause was a real fault in `labels_of`. It read the amount thirds within the move's direction for the DIRECTION job, where the code matrix uses thirds among both directions. Fixed once, in the program and the check. The 9 checks are re-queued in the lane. I push T6 as one commit only when they all pass, and hand back the commands, estimated lines and memory, and what I changed from the kept definitions and why.
 
 I did not touch /home/user/out/start/ and did not open 2023-10-18 or nymex_mbo.
+
+## Hand-back 16 of 17
+
+T6 stack checks: all 10 pass. I have not committed or pushed anything, and the work is in /home/user/wt/b916z.
+
+**Cause of the earlier failure.** The `OSError: No space left on device` came from my merge. It wrote one CSV line per cell and pair, which was six times too many lines.
+
+**Fix.** In /home/user/wt/b916z/tools/decider/research_layers_stack.py, `merge` now works through one (comparison, direction, base) group at a time and writes one line per cell to `stack-cells-<kind>-<job>.parquet`. That line carries:
+- each trade day's counts;
+- the base alone's counts;
+- each day's movement word;
+- the six pair words side by side.
+- Qualifying readings, exceptions, still-unexplained, set-aside and third-bases files are written as before.
+- Nothing is sorted or cut.
+- The module docstring says the merge now writes one line per cell.
+
+**Test changes** in /home/user/wt/b916z/tests/agent_program/test_research_layers_stack.py:
+- The merge check now recomputes movement and pair words from the cell counts and compares them to the written file. It also recounts which readings qualify.
+- In the unseen-trade-day test, the code's refusal reads "trade day 2023-10-18 is refused by name", but the test matched "20231018". I changed the match to "2023-10-18 is refused by name". It is no looser than before.
+
+**Results.**
+- The first run of the full file passed 9 of 10. The only failure was the regex above.
+- I reran that test alone after the fix and it passed.
+- I did not rerun the full file after the regex edit.
+- The full-file run took 155 s on the 50-row sample, and the rerun of the one test took 112 s.
+- The sample merge produced about 1.68M cells for the start job.
+- Disk is at 15 GB free.
+- I deleted only my own `b916z_*` scratch folders.
+
+**Still open.**
+- A PerformanceWarning at research_layers_stack.py line 143 (fragmented DataFrame inserts). It is cosmetic.
+- The final report still needs the commands, estimated lines and memory, and what I changed from the kept definitions. The read-first test for that passes.
+- I need your go to commit and push the one commit.
+
+## Hand-back 17 of 17
+
+T6 (the stacking) and the laying's memory work are pushed to branch b916push as two commits, with all five layer check files passing: 129 of 129, nothing left unrun. I measured the stacking's heavy step and merge on the real files, and both stay under 8 GB.
+
+COMMITS
+- aa83203 T6: the stacking. It adds `tools/decider/research_layers_stack.py` and its check file. The fragmented-inserts warning is mended: the afterwards columns are added at once with one concat.
+- 776c4fb Laying memory. It changes `tools/decider/research_layers_moves.py` and `tools/decider/research_layers_laid.py`.
+
+CHECK RESULTS (all through `flock /home/user/tmp-pytest/research.lock`, one at a time)
+- Stack file alone: 10 passed in 225 s, run before the memory commit.
+- After the memory commit, the stack file and the four older layer files (`test_research_layers.py`, `_guards`, `_laid`, `_moves`) together: 129 passed in 503 s.
+- Count held and count run are equal at 129. The earlier 9 of 10 failure was a regex in the unseen-trade-day test (the code says "2023-10-18"). I changed the test's match to the dashed form and it is no looser.
+
+MEASURED FIGURES (real files at /home/user/out/start/T1, alone on the machine; the peak is the process's own)
+
+| Step | Peak | Wall clock | Output |
+|---|---|---|---|
+| Stack heavy, trade leg 20231002 (before the fix) | 9,639 MB | 105 s | 1,976,429 cells |
+| Stack heavy, trade leg 20231002 (after) | 3,300 MB | 70 s | 1,976,429 cells, 13 MB on disk |
+| Stack heavy, trade leg 20231003 | 3,810 MB | 113 s | 1,998,290 cells |
+| Stack heavy, trade leg 20231017 | 3,517 MB | 93 s | 2,268,634 cells |
+| Stack heavy, run of the best bid 20231017 (the heaviest: 14,813 moves) before the fix | 7,975 MB | 183 s | 2,107,544 cells |
+| Same step, after the fix | 7,403 MB | 155 s | 2,107,544 cells, 15 MB |
+| Stack merge, trade leg, start job, three days | 1,307 MB | 104 s | 2,589,817 cells, 219 MB on disk |
+
+- **Heavy-step outputs:** the heavy step wrote the same exceptions, base, left-out, slid and readings files, and a second-piece table equal to the earlier output.
+- **Merge size:** the merge wrote `stack-cells` as a parquet of 21 MB. Its other lines were:
+  - 279,816 readings lines (153 MB CSV)
+  - 53,634 exception lines
+  - 26,066 unexplained lines
+  - 1,081 joint bases
+  - 17,961 set-aside lines
+- **Disk:** 13 GB was free afterwards. A whole kind and job (nine heavy steps plus the merge) is about 0.4 GB, so the stacking for three kinds and two jobs is roughly 3 GB or less, by scaling from the trade leg figures.
+- **Not measured:** the merge for the run kinds, and the direction job. I expect the merge to be near the trade leg figures because the cell counts per day are similar (2.1M for the run). Please run one run-kind merge first.
+- **Run-kind heavy steps:** the heavy step on the run kinds peaks near 7.4 GB, which is under 8 GB but thin. Run them strictly alone.
+
+LAYING MEMORY (the owed item)
+- **Cause:** MoveDay read every part of the whole day's book and MBO lines for all three kinds, then kept one kind.
+- **Fix:** it now reads each part with the kind's filter, one part at a time. Readings that float32 holds exactly are kept as float32 and put back into float64 when the codes are made.
+- **`--lay-group`:** peak fell from 12,238 MB to 7,321 MB for run of the best bid on 20231017, the heaviest step. The groups table (4,424,550 lines) and both JSON files are equal to the tables now in `/home/user/out/start/LAY/afterwards/groups`.
+- **`--lay-merge`:** `lay_merge` now streams. It reads the columns as arrays and writes the laid and direction tables as they are made with ParquetWriter. Peak fell from 12.7 GB to 2,204 MB and wall clock from 148 s to 27 s.
+  - Lines written: 14,403,160 (laid) and 3,600,790 (direction), 12 own-facts and 120 groups lines.
+  - Both parquet files have the same schema and equal batches against `/home/user/out/start/LAY/afterwards`, and the CSV and text files are byte-identical.
+  - Row-group layout differs, as the file is written in pieces.
+- **Not changed:** the moves' own table is still read whole, because filtering it first changes 142 integer columns to float64 (a column with gaps in another kind). The book and MBO frames matched the old read exactly, including dtypes.
+- **Scratch removed:** I removed all my scratch outputs under `/home/user/out/start/` (STACK-measure, STACK-measure2, STACK-new, LAY-new, LAY-merge-new). `LAY` and `T1` are untouched.
+
+COMMANDS FOR THE MAIN SESSION (one heavy step at a time, each through the lock)
+Every command starts with `cd /home/user/wt/b916z; MARKETS_DATA=/home/user/markets-data flock /home/user/tmp-pytest/research.lock python3 -m tools.decider.research_layers_stack`, and these are the arguments:
+- Heavy step: `--stack-heavy --t1 /home/user/out/start/T1 --out <OUT> --days <DAY> --kinds "<KIND>" --job start`. Run it once per day for 20231002, 20231003 and 20231017, for each KIND in "trade leg", "run of the best bid" and "run of the best ask". Run the same again with `--job direction`.
+- Merge: `--stack-merge --out <OUT> --kinds "<KIND>" --job start`, once per kind, after that kind's three heavy steps. Repeat with `--job direction`.
+- Output goes under `<OUT>/afterwards/stack/`. Use a folder under the markets-data checkout or under `/home/user/out`, and then give the outputs a MANIFEST.json entry.
+- For the second pieces on a joint base, `--bases file:<the stack-third-bases-<kind>-<job>.json the merge writes>` on the heavy step.
+- `--slice i/n` splits a heavy step by base if a kind ever needs it.
+
+WHAT I CHANGED FROM THE KEPT COMBINING PROGRAMS' DEFINITIONS, AND WHY
+- Movement and the pair words are `research_prebirth_combine.movement` and `moves_word` reimplemented as array codes (0 too few, 1 toward the one, 2 toward the other, 3 no move). The code is `move_codes` and `pair_codes`, and the check recomputes them with a plain reading from the cell counts. I did this to avoid one line per cell and pair, which ran the disk out of space.
+- The six pairs sit side by side on one line per cell, not six lines. Nothing is sorted, cut or dropped.
+- The stack covers two results (went on or over) with the base alone's counts beside each cell, per trade day. Per-comparison moves whose second step was in the same exchange event as the step before are kept in their own left-out group, as the laying does.
+- A reading that is the base's own fact again, or constant, is named in a note and not counted as qualifying. It is still written out.
+- The unseen trade day 2023-10-18 is refused by name.
+- All of this is gross counts only, provisional.
