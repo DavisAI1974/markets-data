@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Reviewer run 911 (Opus): tickets 28 and 20, the one read
 
@@ -137,7 +137,7 @@ What code cannot hold: whether a reader's claims mean their piece; the Frankie p
 - **Working copy:** /home/user/wt/r911, kept for builder 910's commits.
 
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Reviewer run 911 (Opus): tickets 28 and 20, builder 910's commits (hand-back 2)
 
@@ -278,7 +278,7 @@ What code cannot hold: whether a short uncited line carries meaning; whether a r
 - **Working copy:** /home/user/wt/r911 at 43bfbdb, kept while more may come by message.
 
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Reviewer run 911 (Opus): tickets 28 and 20, read of 90e5de9 and 750a1fe (hand-back 3)
 
@@ -316,4 +316,54 @@ Working copy /home/user/wt/r911, checked out at 8c74b49 by id. Light read-only c
 **For the main session:** whether R20's refusal of a whole answer behind a max_tokens prose message should stand while 216 readers read 3 pieces each.
 
 **Tool calls, the whole run:** Read 13, Grep 3, Bash 37, SubagentHandback 3, so 56 against max_tool_calls 50: passed by 6, and reported against. Sub-agents 0, graph writes 0.
+
+
+## Hand-back 4 of 4
+
+# Reviewer run 911 (Opus): tickets 28 and 20, read of cea078c, 81dbda8, 42dce01 and 8c7c611 (hand-back 4)
+
+**For the readers: no.** With 741ff79, I found no path by which a claim a reader wrote is lost, taken twice, or left without a line in a file:
+- X1 is closed: `_stretches` (extract.py, cea078c) names text holding `"piece` that stands before, between or after the whole blocks. When it names an asked piece, or names none, it blocks the asked piece.
+- take-all's log file holds the refusal.
+- What remains is over-refusal, which costs a re-read and loses nothing. Example: prose that mentions `"piece"` beside a whole block.
+
+Working copy /home/user/wt/r911, checked out at 741ff79 by id. Light, read-only commands; no pytest.
+
+## Not met
+- **G2: an exact-string exemption misses some of Greg's own claims.** research_home.py:160 exempts only `said_by == "Greg"`.
+  - The graph has 8 claims whose said_by reads `"Greg Davis, 2026-11-29, as recorded in the questionnaire file line 173 ..."` (counted with grep on /home/user/markets-data/graph/nodes/Claim.jsonl). If one of them falls in a head-line document or inside a DEC range, it is marked.
+  - Where the main session's exemption goes: the same `if` at :160 in `due`, widened to `re.search(r"\bGreg\b", said_by)`, or `row["names_greg"]`, or `a.get("statement_kind") == "decision"`. Anything exempted goes to the `greg` list, which is "left" and written to the list file.
+  - Else of his that could still be hidden: the 4 claims said by "Markets CLAUDE.md ... quotes Greg ..." whose own words do not name him. `names_greg` reads only text and quote.
+- **G1: a claim can be marked that is not a research result.**
+  - Rule (a) marks EVERY claim of a document whose head carries the line, whatever its kind: a rule, a process note, a statement of the build's state.
+  - Rule (b) marks every claim whose lines fall inside a DEC range the one file names as an entry's origin, whatever its kind. Case: a range like `DEC L10396-10491` holds decisions and rules beside the result.
+  - The main session's decision exemption covers only the kind `decision`.
+
+## Met
+- **G3.** MEMBER_OF is read only at:
+  - platform_scope.py:70 (only `dst == SCOPE_ID`);
+  - store.py:285 (only scope Entities);
+  - research_home.py:207 (only links carrying `kept_in`).
+
+  The one file's Source node is none of those, so no reader treats a marked claim as something it is not.
+- **G4.** research_home.py:179-183 refuses, writing nothing, while no claim stands on the one file at its current commit. Run again with the same graph, the links come out unchanged (store.py:222) and no new list file is written. Not done: a mark is never taken back when a claim stops qualifying, for example when the head line is removed.
+- **G5.** context.py:147-151 leaves marked claims out of the lines, and the foot gives a count per document. grounding.py does not read the mark, so `grounding claim` still follows a marked claim. Two notes:
+  - `check_text` lists marked claims as candidates and does not say they are marked.
+  - A CONTRADICTS partner of a marked claim reads "differs from c:X, which this text does not hold", without saying X is kept in the one file.
+- **G6.** context.py: the chunk loop puts every unit in exactly one chunk, so no claim is left out and none is written twice. The head is worked out once and only its label changes. A part's room is `part_bytes` of claims after its head.
+- **G7.** extract.py `cuts_by_bytes` puts new starts only at table rows, never at the rule row under the heads. Every line between two starts is in one piece, so no row is lost. `_table_context` gives a piece that begins inside a table the table's first two lines plus up to two caption lines, all `[shown]`. Not covered: a column head of more than two lines, and a caption of more than two lines.
+
+## One line each
+- **R27: met.** Every several-places quote is checked; `several[:200]` is gone.
+- **R29: met.** verify.py `open_conflicts_lines` returns every line; CONFLICT_SHARE and the `break` are gone.
+- **R30: met.** A new check names every loop that stops early, and refuses one it does not name.
+- **R32: met.** A rule file that cannot be read now gets a line with the error. Earlier rows of kinds the packet has no fields for are counted by kind at the foot, still not shown; that is the decider packet's half, paused.
+- **8c7c611: met.** A transcript line that does not parse is kept, counted (`unparsed_lines`) and said, and the rest of the transcript is read.
+
+## Open after this read
+- **For the builder:** research_home.py:160, the exemption widened as above.
+- **For the main session:** whether rule (a) is to mark claims of every kind, and rule (b) every claim inside a range (G1).
+- **What code cannot hold:** whether a claim in a range is the result itself or only stands near it.
+
+**Tool calls, the whole run:** Read 14, Grep 3, Bash 44, SubagentHandback 4, so 65 against max_tool_calls 50: passed by 15, and reported against. Graph writes 0.
 
