@@ -67,8 +67,8 @@ and the MBO messages. Where each job stands on 2026-12-01:
 
 | Job | Where it stands |
 |---|---|
-| START | The whole run and its laying are made (S-12). First leads at the tick before a first step: the larger size behind the move, the other side's flow just risen, how new the quote and its newest order are, how busy the tape is (S-13 to S-17). Not yet stacked or laid against slid results. |
-| DIRECTION | The larger size at the best quote goes with the quote's next change, about two to one, on all six pairs of trade days. The dipole's side at a start does not say the direction. |
+| START | The whole run and its laying are made (S-12). First leads at the tick before a first step: the larger size behind the move, the other side's flow just risen, how new the quote and its newest order are, how busy the tape is (S-13 to S-17). STACKED (ST-06): for START the readings at the tick do not yet explain the exceptions; most single second pieces are what chance gives. |
+| DIRECTION | The larger size at the best quote goes with the quote's next change, about two to one, on all six pairs of trade days. The dipole's side at a start does not say the direction. THE STACKING (ST-07): what stands in the book, the MBO messages and the lines at the tick sorts up from down far beyond the slid results, most cleanly for the trade legs. |
 | HOLD | The 20-second line WITH the 60-second dipole, the tape's speed, the dipole's side at the start: together from about even to about seven in ten. |
 | EXIT | The line back against the trade once the dipole is with it: strong against the program's own ending (partly its own rule), modest against the quote's next change. |
 
@@ -304,7 +304,36 @@ later is written under it with the count it moved. The pieces stay entries of th
   (3 | 12 | 59, 6 | 9 | 57, 7 | 13 | 73; H-12). Left: only this one pair of the 32 has been laid together.
 - ST-05 (EXIT) THE LINE BACK AGAINST ONCE THE DIPOLE IS WITH THE TRADE (2026-11-30, 2026-12-01): two pieces read together tick by tick (X-04).
   Reaches: strong against the program's own ending, a modest lean against the quote's next change. Left: an exit piece that holds against the quote.
-- NOT YET STACKED, SAID SO: (1) START has no stack: its first pieces are S-13 to S-17, from the whole START run; the stacking program is built and waits to be run. (2) DIRECTION has pieces that have not
+- ST-06 (START) THE STACKING OF THE MOVES FOR THE JOB START (2026-12-02; on his go; Markets `1a96302`; every step exit 0; a first read by the main
+  session, `reasons-20261201/scratch-first-look/stacking_first_read.py` and `.out`). What was laid: on each of five bases at the tick before the
+  first step (the larger size at the best quote; the 20-second line's side; the 60-second dipole's side; the hump under way and its side; the other
+  quote running the same way), the moves the base gets wrong (its EXCEPTIONS, each on its own line), and on them EVERY other reading as a second
+  piece (15,651 to 18,174 readings a trade day laid; 140 set aside, each by a rule that says why), each kind of move, direction and trade day its
+  own, the six pairs of trade days, with three SLID results as the guard. WHAT IT SHOWS, SAID AS IT IS: FOR START THE READINGS AT THE TICK DO NOT
+  YET EXPLAIN THE EXCEPTIONS. Exceptions | of them moved by NO reading: trade legs 17,322 | 8,592, 17,586 | 13,660, 18,726 | 3,523; runs of the
+  best bid 17,840 | 15,596, 17,970 | 17,160, 21,924 | 20,210; runs of the best ask 18,803 | 15,951, 17,608 | 16,797, 20,660 | 18,893. So for the
+  quote's runs about nine exceptions in ten are moved by nothing laid. AND THE GUARD: the second pieces that lean the same way on all six pairs
+  of trade days number, with the real results against the three slid ones: trade legs 1,318 against 762, 949, 712; best bid 6,602 against 2,794,
+  1,949, 1,431; best ask 2,423 against 2,662, 1,098, 1,227. For the best ask's runs the real results carry no more second pieces than a slid
+  result does; for the best bid's and the trade legs there is an excess of about one and a half to four times. So most single second pieces for
+  START are what chance gives, and the leads S-13 to S-17 are to be read against the slid counts one by one before any is leaned on (N-16). The
+  largest family among the carrying second pieces is THE FULL BOOK BY LEVEL (537 of 762 distinct readings for the trade legs, 1,830 of 3,034 for
+  the best bid), then the MBO messages of the stretch before and the outside columns. Data: on the machine, `/home/user/out/start/STACK` (3.8 GB).
+- ST-07 (DIRECTION) THE SAME STACKING FOR THE JOB DIRECTION: THE READINGS AT THE TICK DO SORT UP FROM DOWN, FAR BEYOND WHAT THE SLID RESULTS GIVE
+  (2026-12-02, the same run and first read). Second pieces leaning the same way on all six pairs, real against the three slid: trade legs 3,331
+  against 201, 1,752, 206; best bid 2,913 against 1,090, 517, 161; best ask 3,767 against 154, 308, 2,835. By base for the trade legs: on the
+  larger size at the best quote 451 against 11, 13, 11; on the 20-second line's side 536 against 18, 32, 13; on the dipole's side 447 against 10,
+  87, 69. Exceptions: 16,435 | 18,536 | 15,286 (trade legs), 28,542 | 31,422 | 31,981 (best bid), 29,779 | 32,265 | 29,729 (best ask); every one is
+  moved by at least one reading, which with fifteen thousand readings laid says little by itself. SAID WITH IT: (1) ONE SLIDE IN EACH KIND IS HIGH
+  (1,752; 1,090; 2,835), nearly all of it on the base "the other quote running the same way": the direction of one move goes with the direction
+  of its neighbours along the tape, so that base and that slide are to be understood before the base is leaned on; (2) for the QUOTE'S RUNS part
+  of the direction is by construction: a quote steps away when its own side has been eaten (S-13), so the book just before the step nearly gives
+  the direction; the TRADE LEGS are where the direction reading is not built in. This is D-01 and S-13 widened: what stands in the book, the MBO
+  messages and the lines at the tick says WHICH WAY far better than it says WHETHER A MOVE GOES ON. The stack is not yet joined into a rule:
+  which second pieces are joined to which base is the next step (N-16).
+- NOT YET STACKED, SAID SO: (1) the START and DIRECTION stacking is run at its second piece (ST-06, ST-07); THE THIRD PIECE IS NOT LAID: there are
+  81,409 joint bases for the trade legs' START job alone (43,912 and 49,039 for the runs; 87,652, 67,010 and 75,441 for DIRECTION), every one
+  listed with how it carries, and laying all of them is not possible as one run (about 10 seconds a base a trade day): which are laid is named (N-16). (2) DIRECTION has pieces that have not
   been laid together: the larger size at the best quote (D-01), the size at the best price at a trade's start (S-10, which reads the other way),
   the line's and the dipole's side at a first step (D-03, D-04), the other quote running the same way (S-06). (3) NO STACK YET RUNS ACROSS THE JOBS:
   one strategy from a trade's start to its end (START, then DIRECTION, then HOLD, then EXIT) is what the four jobs are for. See N-14.
@@ -458,6 +487,12 @@ Open questions already written down (each stays here until a finding answers it)
 - N-15 (START, HOLD) FOR THE HISTORIC TRADES OF THE STORED PROGRAM: on how many is the read taken as "the tick before the start" in the pre-birth
   work of 2026-11-30 a read made after that tick (M-09)? Counted per trade day; where it is, the entries S-08, S-09, H-11 and ST-03 are read again
   with both readings side by side (a named fault in how they were counted, written into those entries).
+- N-16 (START, DIRECTION) AFTER THE STACKING: (a) each lead S-13 to S-17 read from the stacking's tables against its three slid counts, and said
+  as carrying beyond chance or not; (b) THE THIRD PIECE on joint bases NAMED (put to him: the main session's lean is the joint bases made of the
+  five named bases with the full-book readings that carry under no slide, DIRECTION on the trade legs first, where the reading is not built in);
+  (c) the high slide on "the other quote running the same way" understood (which share of the trade day it slides by, and what repeats at that
+  distance); (d) whether an open story stands at all on a side, as a reading of its own (S-17 read it from a position column, now set aside);
+  (e) starts against non-starts: the same readings at the 32,008 | 34,503 | 28,043 tape trades where no move starts.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
