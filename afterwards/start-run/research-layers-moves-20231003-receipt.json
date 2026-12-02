@@ -1,0 +1,33 @@
+{
+ "trade_day": "20231003",
+ "job": "START",
+ "moves": 36454,
+ "lines": {
+  "wide": 36454,
+  "book": 15130054,
+  "mbo": 5549886,
+  "steps": 36454,
+  "humps_on_the_tape": 4579,
+  "hump_whole_life": 36454,
+  "moves_whole_life": 36454
+ },
+ "moves_without_a_line": 0,
+ "carry_unseen_orders": 0,
+ "book_differs_from_the_rows_totals": 0,
+ "hump_reads_proved_not_empty_zero_or_on_the_other_side": 71077,
+ "moves_where_the_last_hump_began_at_the_reads_own_nanosecond": 2,
+ "moves_where_the_read_just_before_the_first_step_is_later_than_the_tick_row": {
+  "20-second line": 952,
+  "60-second dipole": 945
+ },
+ "moves_where_the_read_just_before_the_first_step_has_no_place_on_the_tape": {
+  "20-second line": 3973,
+  "60-second dipole": 3837
+ },
+ "of_them_the_hump_begins_after_the_read_in_the_lines_order": 2,
+ "humps_matched_to_runs_of_the_line": 4579,
+ "seconds": 713.7,
+ "peak_memory_mb": 5167.9,
+ "verdict": "clean: every move has its line, no order unseen, the carried book equals the rows' totals at every tick",
+ "part_run_first_of_each_kind": null
+}
