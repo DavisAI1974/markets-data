@@ -10,3 +10,4 @@ Nothing here is ever handed to a decider. PROVISIONAL AND GROSS.
 - `research-steps/`: ticket 48's table, one line for each stored step line with everything in play at its tick and its afterwards columns (the same files as branch `research-steps-20231017`).
 - `research-read/`: the read of that table for the whole trade day (the same files as branch `research-read-20231017`).
 Each subfolder's own README says how it was made and from which commit.
+- `start-run/`: THE START RUN (placed 2026-12-02): at the tick before the first step of every stored move, every layer, both reads of the exhaustion line, the full book by level and the MBO messages of the stretch before; its `columns-by-when-known.csv` says for every column when its value is known; its own README says how it was made.
