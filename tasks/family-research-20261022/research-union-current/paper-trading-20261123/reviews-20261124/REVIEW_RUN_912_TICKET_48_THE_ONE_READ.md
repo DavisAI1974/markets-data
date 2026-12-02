@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 9
+## Hand-back 1 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the one read
 
@@ -191,7 +191,7 @@ Working copy: /home/user/wt/r912 (detached at `e8f407a`, from FETCH_HEAD of `ccr
 
 I am keeping the working copy /home/user/wt/r912, because builder 916's programs reach me by message in this same run.
 
-## Hand-back 2 of 9
+## Hand-back 2 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's programs
 
@@ -321,7 +321,7 @@ I read the three programs at `31bab63` in /home/user/wt/r912. `git checkout --de
 
 I am keeping the working copy /home/user/wt/r912 in case more comes by message. Remove it with `git -C /home/user/Markets worktree remove /home/user/wt/r912` when nothing more is owed.
 
-## Hand-back 3 of 9
+## Hand-back 3 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the one read of builder 916's START programs (1c49481, 1ddf62b, 400ac1d at 6b1b548)
 
@@ -458,7 +458,7 @@ Each family:
 - **Tokens and wall clock:** not visible to me.
 - I have no working copy (removed by the main session). The scratch copy of the program is /tmp/claude-0/-home-user/91d0e58b-f0cd-5c6c-a648-da4a7ed200aa/scratchpad/m.py.
 
-## Hand-back 4 of 9
+## Hand-back 4 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's answer to Q1 to Q15 (a1c12f2, tip c0b9249)
 
@@ -555,7 +555,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 - Tool calls for the run: Read 12, Grep 3, Bash 36, SubagentHandback 4 (55). That is 5 over the plan's 50, all on the fourth message.
 - No working copy is held.
 
-## Hand-back 5 of 9
+## Hand-back 5 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's U1 to U7 (15ce693)
 
@@ -605,7 +605,7 @@ I read with git alone: `git show a1c12f2`, `git show c0b9249:tools/decider/resea
 
 Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That is 10 over the plan's 50.
 
-## Hand-back 6 of 9
+## Hand-back 6 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's V1 to V4 (8c74b49)
 
@@ -643,7 +643,7 @@ Tool calls for the run: Read 14, Grep 3, Bash 38, SubagentHandback 5 (60). That 
 
 Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That is 13 over the plan's 50.
 
-## Hand-back 7 of 9
+## Hand-back 7 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's humps on the tape (8caf55d)
 
@@ -697,7 +697,7 @@ Tool calls for the run: Read 15, Grep 3, Bash 39, SubagentHandback 6 (63). That 
 
 Tool calls for the run: Read 16, Grep 3, Bash 42, SubagentHandback 7 (68). That is 18 over the plan's 50.
 
-## Hand-back 8 of 9
+## Hand-back 8 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the read of builder 916's F1 to F3 and Y1 to Y6 (136bb70)
 
@@ -753,7 +753,7 @@ Tool calls for the run: Read 16, Grep 3, Bash 42, SubagentHandback 7 (68). That 
 
 Tool calls for the run: Read 18, Grep 3, Bash 46, SubagentHandback 8 (75). That is 25 over the plan's 50.
 
-## Hand-back 9 of 9
+## Hand-back 9 of 10
 
 # Reviewer run 912 (Opus): ticket 48, the read of the stacking (aa83203), the laying memory change (776c4fb) and Z1 to Z3 (ef11275)
 
@@ -829,3 +829,45 @@ Tool calls for the run: Read 18, Grep 3, Bash 46, SubagentHandback 8 (75). That 
 - Z3 needs the test lines read, or the check run.
 
 Tool calls for the run: Read 20, Grep 3, Bash 48, SubagentHandback 9 (80). That is 30 over the plan's 50.
+
+## Hand-back 10 of 10
+
+# Reviewer run 912 (Opus): ticket 48, the read of builder 916's K1 to K7 (e01eaec)
+
+**FIRST LINE: yes. Places on the tape and identifiers that the four rules miss are still laid, and one flag is set aside under a wrong rule.**
+- **The cause.** `SET_ASIDE_RULES` (e01eaec diff +35-42) takes a place only by `position_on_tape` or `read place on the tape`, and an identifier only by `hump number`, `read number` and the move keys.
+- **Laid though they are places on the tape:**
+  - `calc-resting-facts | last line before the tick: <kind> | known_position`. `research_layers.py` wide_line writes every column of the resting facts, and `known_position` is one of them.
+  - Every `calc-<calc>.<x>_position | at the tick` column, for example `calc-quote_runs.bid_run_start_position | at the tick`. The at-the-tick loop lays every calc column; only the change-over-span loop leaves the position columns out.
+  - `book_picture_place_used`.
+  - `afterwards | hump whole life | tick__first_trade_position`, `tick__last_trade_position` and `tick__began_position`, with their `just__` columns (`HUMP_FULL_COLUMNS`).
+- **Laid though they are identifiers:** the resting facts' `order_number`, and any `exchange_event` or `sequence_number` column such a file holds. I did not locate the resting-facts file's full column list.
+- **Set aside under a wrong rule:** `tick_is_trade_day_row` falls under "a moment of the clock" by the `tick_` prefix. It is a flag, not a moment.
+- **The labels on the stacking's tables:** I found no wrong label in the lines e01eaec adds.
+
+## K1 to K7
+- **K1: partly met.** The `_ns` rule is gone. Ages and durations are laid. Each set-aside reading carries its rule, and the counts by rule are written (+177-178, +391-393).
+  - Of the four rules, I would not set a reading aside by `starts ("tick_",)` under "a moment of the clock", because it also takes `tick_is_trade_day_row`.
+  - The "place on the tape" and "key or identifier" rules are too narrow, as in the first line.
+  - I did not check the 92 set aside and 15,699 to 18,222 laid. No measuring was allowed.
+- **K2: met.**
+  - `full_class` (+70-77) labels an amount "the reading <class>; its third of the trade day known only afterwards", and keeps the raw class beside it in the readings file.
+  - `base_class` is on every base line, cell line, exception line, six-pairs line and joint line (+113, +123, +136, +279, +319, +330).
+- **K3: met.**
+  - Every base and reading pair where the reading moves at least one exception on some trade day, and leaves at least one on some trade day, is listed, with its counts per day and its six-pair lean as a fact (`stack-third-bases-facts`, +327-331, +358-359).
+  - Which are laid comes from `--laid file:`. The others are marked "not yet laid".
+- **K4: met.** The exceptions' column is now `how_many_readings_move_it`. The new `stack-exceptions-moved-by-<kind>-<job>.parquet` gives, for each exception, which readings move it and each one's class (+362-389).
+- **K5: met.** `merge` refuses 2023-10-18 itself (+217).
+- **K6: met.**
+  - Each slide gets per-cell movement words per day and the six pair words, from its own base-alone counts (+263-278, +289-293; `assert (v2 == values).all()` at +145).
+  - It also gets `slide<k>_counts_equal_the_real_ones_on_every_trade_day` (+294), and a per-reading lean for each slide in the six-pairs file (+321-323).
+  - The order along the tape rests on the main session's M-07, not on a check in the code.
+- **K7: met.** The moves that stopped before the comparison's own step are listed in `stack-left-out` with their reason (+87-88).
+
+## Open for the builder
+`SET_ASIDE_RULES` (+35-42):
+- take `*_position` / `known_position` / `place_used` columns as places on the tape;
+- take `order_number`, `exchange_event` and `sequence_number` as identifiers;
+- give `tick_is_trade_day_row` its own rule, or lay it.
+
+Tool calls for the run: Read 22, Grep 3, Bash 49, SubagentHandback 10 (84). That is 34 over the plan's 50.
