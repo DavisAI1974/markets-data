@@ -1,0 +1,125 @@
+diff --git a/tests/agent_program/test_research_layers_laid.py b/tests/agent_program/test_research_layers_laid.py
+index 4f4ba56..ba08f55 100644
+--- a/tests/agent_program/test_research_layers_laid.py
++++ b/tests/agent_program/test_research_layers_laid.py
+@@ -88,7 +88,9 @@ def test_run_writes_every_table_and_the_lines_follow_from_the_readings(laid):
+     assert (out / "research-layers-laid-READ-FIRST.txt").exists() and Rw > 50 and Ra > 10000
+     listing = pd.read_csv(out / "research-layers-readings.csv")
+     assert (listing.reading_number >= 0).sum() == Ra + Rw
+-    assert listing[listing.reading_number < 0].not_laid.eq("an identifier, not a figure").all()
++    not_laid = listing[listing.reading_number < 0].not_laid
++    assert not_laid.isin(["an identifier, not a figure", lay.KEY_REASON]).all()          # each set aside by a named reason
++    assert (not_laid == lay.KEY_REASON).sum() >= 4 and (not_laid == "an identifier, not a figure").sum() >= 1          # the key fields of the lines are never readings (counted), and the order number
+ 
+ 
+ def test_each_cell_and_reading_counts_the_trades_with_a_line_and_none_is_left_out(laid):
+diff --git a/tests/agent_program/test_research_layers_stack.py b/tests/agent_program/test_research_layers_stack.py
+index cf85092..cb461e0 100644
+--- a/tests/agent_program/test_research_layers_stack.py
++++ b/tests/agent_program/test_research_layers_stack.py
+@@ -320,3 +320,34 @@ def test_a_place_or_an_identifier_is_set_aside_and_an_age_a_duration_a_size_a_co
+         if PLACE_OR_IDENTIFIER.search(f) and f not in lay.KEYS + ("tick_position_on_tape", "onset_position_on_tape"):
+             assert f in lay.NOT_FIGURES, f                                   # the laying's own list of identifiers: front_order_number
+     assert st.set_aside_rule("tick_is_trade_day_row") is None and "tick_is_trade_day_row" in wide     # a flag: laid (constant on the trade days, so the constant-reading guard names it)
++
++
++def test_no_key_field_of_a_line_is_a_reading_and_no_laid_reading_is_the_moves_direction_by_another_name(stacked):
++    layers, out, ran = stacked
++    for job in ("start", "direction"):
++        for d in DAYS:
++            meta = _readings_json(out, job, d)
++            assert not [r["reading"] for r in meta["readings"] if re.search(r"\| (move|move_direction|move_kind|move_number|trade_side|trade)$|^(move|move_kind|move_direction|move_number|trade_side)$", r["reading"])]
++            assert ran[(job, d)]["lines"]["key_fields_of_the_lines_set_aside"] >= 4          # the book's move and move_direction on both sides, and the wide key columns
++    t1 = Path("/home/user/out/start/T1")
++    if not (t1 / "research-layers-moves-20231002-part000.parquet").exists():
++        pytest.skip("the real T1 files are not on this machine")
++    # on the real files (all the moves of the kind on each of the three trade days): a reading whose every value holds moves of one direction only, on every trade day
++    per = {}
++    for d in DAYS:
++        D, R = st.load(t1, d, KIND)
++        C, names, ks = st.code_matrix(R, D, "direction")
++        up = np.asarray(D.direction).astype(str) == "up"
++        found = set()
++        for j, n in enumerate(names):
++            if st.set_aside_rule(n):
++                continue
++            col = C[:, j].astype(np.int64)
++            cu, cd = np.bincount(col[up], minlength=int(ks[j])), np.bincount(col[~up], minlength=int(ks[j]))
++            if (cu + cd > 0).sum() > 1 and not ((cu > 0) & (cd > 0)).any():
++                found.add(n)
++        per[d] = found
++        del D, R, C
++    every_day = set.intersection(*per.values())
++    assert every_day <= set(st.DIRECTION_BY_ANOTHER_NAME[KIND]), sorted(every_day)        # any found is named by the rule: the check lists it
++    assert not any(st.set_aside_rule(n) is None and n not in st.DIRECTION_BY_ANOTHER_NAME[KIND] for n in every_day)
+diff --git a/tools/decider/research_layers_laid.py b/tools/decider/research_layers_laid.py
+index db861aa..3018007 100644
+--- a/tools/decider/research_layers_laid.py
++++ b/tools/decider/research_layers_laid.py
+@@ -59,6 +59,10 @@ LAID_MIN_TRADES = 15
+ MEASURE_KEY = {"ticks": "third_by_ticks", "trades": "third_by_tape_trades", "seconds": "third"}
+ KEYS = ("trade_day", "trade", "onset_position_on_tape", "tick_position_on_tape")
+ NOT_FIGURES = ("front_order_number",)
++# THE KEY OF A LINE (what the lines of the moves file carry beside their figures to say WHICH move they belong to: `_key_extra` in research_layers_moves and the key of research_layers.lines_for): it names the move, it is NOT a reading of the
++# book, the MBO messages or the move's own columns. A key field laid as a reading would hand the move's own direction or kind in as a reading (for the job DIRECTION, the answer).
++LINE_KEY_FIELDS = KEYS + ("trade_side", "move", "move_kind", "move_direction", "move_number", "line_is_keyed_at")
++KEY_REASON = "the key of the line: it names the move, it is not a reading of the book, the messages or the move"
+ AMOUNT_LABELS = ("low", "middle", "high", "none")
+ MOVES = ("toward the shortest", "toward the longest")
+ PAIRS = [(a, b) for a in DAYS for b in DAYS if a != b]
+@@ -186,6 +190,9 @@ class Day:
+         for c in self.wide.columns:
+             if c in KEYS:
+                 continue
++            if c in LINE_KEY_FIELDS:
++                aside[c] = KEY_REASON
++                continue
+             col = self.wide[c]
+             if not _is_amount(col):
+                 v = np.full(self.N, None, object)
+@@ -203,6 +210,9 @@ class Day:
+             r, lv = rows[sel], lv_all[sel]
+             nl = int(lv.max()) + 1
+             for field in [c for c in b.columns if c not in KEYS + ("side", "level", "trade_side")]:
++                if field in LINE_KEY_FIELDS:
++                    aside[f"book | {side} | level n | {field}"] = KEY_REASON
++                    continue
+                 if field in NOT_FIGURES:
+                     aside[f"book | {side} | level n | {field}"] = "an identifier, not a figure"
+                     continue
+diff --git a/tools/decider/research_layers_stack.py b/tools/decider/research_layers_stack.py
+index b9ca498..ea9ee69 100644
+--- a/tools/decider/research_layers_stack.py
++++ b/tools/decider/research_layers_stack.py
+@@ -86,6 +86,12 @@ SET_ASIDE_RULES = (
+      ("move_number", "move_kind", "move_direction", "move |", "line_is_keyed_at", "trade_day"), ("__first_trade_leg", "__last_trade_leg"), None),
+ )
+ DIRECTION_RULE = "the direction job leaves out a reading said own or other against the move's direction"
++# FOUND BY A CHECK ON THE REAL FILES (trade legs, runs of the best bid and of the best ask, the three trade days): a laid reading every value of which holds moves of ONE direction only, on every trade day, is the move's direction by another
++# name. For the job DIRECTION it is the answer handed in as a reading: set aside by this rule. (The key fields of the lines are not readings at all: research_layers_laid.LINE_KEY_FIELDS.) No word reading is the move's KIND by another name (checked
++# across the three kinds on a trade day).
++DIRECTION_BY_ANOTHER_NAME_RULE = "the move's own direction by another name: every value of the reading holds moves of one direction only, on every trade day (the answer of the DIRECTION job handed in as a reading)"
++DIRECTION_BY_ANOTHER_NAME = {"run of the best bid": ("calc-quote_runs.bid_run_direction | at the tick",), "run of the best ask": ("calc-quote_runs.ask_run_direction | at the tick",),
++                             "trade leg": ("prebirth | the trade leg under way at the tick before | direction in the tape's words",)}
+ BASE_SPECS = (("the larger size at the best quote at the tick before the first step", "@size_state"),
+               ("the 20-second line's side at the tick before the first step", f"prebirth | exhaustion 20s | {lm.TICK_LABEL} | side"),
+               ("the 60-second dipole's side at the tick before the first step", f"prebirth | dipole 60s | {lm.TICK_LABEL} | side"),
+@@ -279,6 +285,9 @@ def stack_heavy(layers, out, day, kind, job="start", bases="named", slides=3, pa
+         if aside[n] is None and job == "direction" and raw_cls[n][0].startswith("needs the move's direction"):
+             aside[n] = "said own or other against the move's direction: the result of the DIRECTION job is that direction (its tape-words column is read instead)"
+             rule_of[n] = DIRECTION_RULE
++        if aside[n] is None and job == "direction" and n in DIRECTION_BY_ANOTHER_NAME.get(kind, ()):
++            aside[n] = DIRECTION_BY_ANOTHER_NAME_RULE
++            rule_of[n] = "the move's own direction by another name"
+     kept = [i for i, n in enumerate(names) if aside[n] is None]
+     Ck = C[:, kept]
+     del C
+@@ -376,7 +385,7 @@ def stack_heavy(layers, out, day, kind, job="start", bases="named", slides=3, pa
+                 classes_of_readings_not_known_at_the_tick=sorted({c[0] for c in cls.values() if c[0] != "known at the tick before the first step"}))
+     (out / f"stack-readings-{tag}.json").write_text(json.dumps(meta))
+     by_rule = collections.Counter(rule_of[n] for n in names if aside[n])
+-    lines = dict(cells=n_cells, exceptions=len(exc_rows), slid_counts=len(slid_rows), readings_laid=len(nk), readings_set_aside=sum(by_rule.values()), set_aside_by_rule=dict(by_rule), moves=int(D.N))
++    lines = dict(cells=n_cells, exceptions=len(exc_rows), slid_counts=len(slid_rows), readings_laid=len(nk), readings_set_aside=sum(by_rule.values()), set_aside_by_rule=dict(by_rule), moves=int(D.N), key_fields_of_the_lines_set_aside=sum(1 for v in R.aside.values() if v == lay.KEY_REASON))
+     peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
+     del D, R, Ck
+     gc.collect()

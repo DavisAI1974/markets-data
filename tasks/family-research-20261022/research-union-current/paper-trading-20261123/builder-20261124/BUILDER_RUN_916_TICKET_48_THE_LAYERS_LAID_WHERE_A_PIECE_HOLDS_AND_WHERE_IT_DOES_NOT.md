@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 18
+## Hand-back 1 of 20
 
 # Builder run 916 (Sonnet): ticket 48, the layers laid where a piece holds and where it does not
 
@@ -212,7 +212,7 @@ This gives exactly 1,091 cells. My count of readings in those cells is 148, not 
 
 I am ready for the tables to come back by message for step 6 (again on what is still unexplained).
 
-## Hand-back 2 of 18
+## Hand-back 2 of 20
 
 # Builder run 916 (Sonnet): ticket 48, addendum on Greg's limits word
 
@@ -240,7 +240,7 @@ I went through all three programs for anything that slices by a figure or keeps 
 - Edit: 0
 - Write: 0
 
-## Hand-back 3 of 18
+## Hand-back 3 of 20
 
 # Builder run 916 (Sonnet): ticket 48, Q1 to Q8 and M1 to M11 on top of L1 to L3
 
@@ -327,7 +327,7 @@ The main session runs these, one at a time, after telling Greg the counts. All a
 ## Tool calls since the last hand-back
 Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
-## Hand-back 4 of 18
+## Hand-back 4 of 20
 
 # Builder run 916 (Sonnet): hold on S1 to S5
 
@@ -352,7 +352,7 @@ Read 1, Bash about 44, Write 0. I did not count Edit separately (0).
 
 I will wait for the points by message, in the same run.
 
-## Hand-back 5 of 18
+## Hand-back 5 of 20
 
 # Builder run 916 (Sonnet): ticket 48, JOB START (T1 to T4)
 
@@ -435,7 +435,7 @@ Second and third steps in the same exchange event as the step before, counted fr
 - **Whole-day checks I did not run:** the earlier heavy files (`test_research_exhaustion_hold.py`, `test_research_combine.py`, the split check) are still unrun, as before.
 - **S1 and the earlier L2/L3:** S1 is pushed (`1cff5a4`, a DIRECTION table) and stands; L2 and L3 are not run as they stand.
 
-## Hand-back 6 of 18
+## Hand-back 6 of 20
 
 # Builder run 916 (Sonnet): ticket 48, T5, the exhaustion line's shape before a first step
 
@@ -501,7 +501,7 @@ The wide line is now 1,704 columns, of which 22 are the shape.
 - A `--lay-start` flag is not built, as before.
 - Whole-trade-day memory and time of T1 and of the laying are not measured.
 
-## Hand-back 7 of 18
+## Hand-back 7 of 20
 
 # Builder run 916 (Sonnet): ticket 48, the command lines for JOB START
 
@@ -562,7 +562,7 @@ The same facts are written to `research-layers-moves-<day>-receipt.json`. The co
 - Nothing was run whole by me.
 - Reviewer 912's points on the START commits (`1c49481`, `1ddf62b`, `400ac1d`) have not reached me yet.
 
-## Hand-back 8 of 18
+## Hand-back 8 of 20
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's points on the START programs (Q1 to Q15, S-A, S-B, the two-step laying)
 
@@ -645,7 +645,7 @@ Under `<laying folder>/afterwards/`:
 - Run the START check file alone behind the chain. It needs more than 60 s, and the earlier runs took 60 to 100 s per selection. The unrun checks are the two-step equality, Q12 and the T2/T5 laying checks.
 - The Q5/Q6 counts, the Q7-Q10 files and the two-step laying have not been run on a whole trade day.
 
-## Hand-back 9 of 18
+## Hand-back 9 of 20
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's U1 to U7 on the START programs
 
@@ -690,7 +690,7 @@ U1 to U7 are written and pushed as `15ce693`, one commit. I wrote the checks but
 - The T1 run is not touched by anything outstanding in U1 to U6. U7 touches only the laying.
 - I measured nothing whole, and no whole-day peak memory.
 
-## Hand-back 10 of 18
+## Hand-back 10 of 20
 
 # Builder run 916 (Sonnet): ticket 48, reviewer 912's V1 to V4 on the START programs
 
@@ -750,7 +750,7 @@ V1 to V4 are pushed as `8c74b49`, in one commit. Every check I wrote for them wa
 - Run `test_research_layers_moves.py` alone when the machine is free. It includes the checks of the earlier pushes that had not run.
 - I did not touch anything the main session's check files read.
 
-## Hand-back 11 of 18
+## Hand-back 11 of 20
 
 # Builder run 916 (Sonnet): ticket 48, W1 to W4 (the humps' place on the tape)
 
@@ -805,7 +805,7 @@ W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it t
 - Run `test_research_layers_moves.py` through the lock when it is free. The new checks, the earlier unrun ones, and the old ones I edited are all in that file.
 - The T1 run waits only on that check, not on any code.
 
-## Hand-back 12 of 18
+## Hand-back 12 of 20
 
 # Builder run 916 (Sonnet): ticket 48, F1 to F3, Y1 to Y6 written; NOT PUSHED, waiting for the lock
 
@@ -854,7 +854,7 @@ W1 to W4 are pushed as `8caf55d`, in one commit. **No pytest ran.** I tried it t
 - The file's checks have not run. The run and the push wait on the lock.
 - I measured nothing whole.
 
-## Hand-back 13 of 18
+## Hand-back 13 of 20
 
 # Builder run 916 (Sonnet): ticket 48, the five mended, F1 to F3 and Y1 to Y6 pushed
 
@@ -891,7 +891,7 @@ F1 (`AMOUNT_LABELS` in `own_fact_record`) and F2 (`SRC`) were fixed in the same 
 - The main session's whole-file run on `136bb70`, then the T1 run.
 - I measured nothing whole.
 
-## Hand-back 14 of 18
+## Hand-back 14 of 20
 
 NOT A FINAL HAND-BACK: interim state, so the main session knows where Z1 to Z3 and T6 stand. Nothing new is pushed. The origin tip is still 136bb70.
 
@@ -903,7 +903,7 @@ T6: written, not yet run through the lane.
 
 I am waiting on the lane. I have not run anything against the data outside it.
 
-## Hand-back 15 of 18
+## Hand-back 15 of 20
 
 Z1 to Z3 are pushed as one commit, ef11275, on top of 136bb70 (branch ccr-b719bb19-vz3udq).
 
@@ -925,7 +925,7 @@ T6, the stacking: tools/decider/research_layers_stack.py and tests/agent_program
 
 I did not touch /home/user/out/start/ and did not open 2023-10-18 or nymex_mbo.
 
-## Hand-back 16 of 18
+## Hand-back 16 of 20
 
 T6 stack checks: all 10 pass. I have not committed or pushed anything, and the work is in /home/user/wt/b916z.
 
@@ -958,7 +958,7 @@ T6 stack checks: all 10 pass. I have not committed or pushed anything, and the w
 - The final report still needs the commands, estimated lines and memory, and what I changed from the kept definitions. The read-first test for that passes.
 - I need your go to commit and push the one commit.
 
-## Hand-back 17 of 18
+## Hand-back 17 of 20
 
 T6 (the stacking) and the laying's memory work are pushed to branch b916push as two commits, with all five layer check files passing: 129 of 129, nothing left unrun. I measured the stacking's heavy step and merge on the real files, and both stay under 8 GB.
 
@@ -1021,7 +1021,7 @@ WHAT I CHANGED FROM THE KEPT COMBINING PROGRAMS' DEFINITIONS, AND WHY
 - The unseen trade day 2023-10-18 is refused by name.
 - All of this is gross counts only, provisional.
 
-## Hand-back 18 of 18
+## Hand-back 18 of 20
 
 K1 to K7 are done. They are pushed to ccr-b719bb19-vz3udq at 95e1bbf, a merge. My one work commit is e01eaec, on 776c4fb. The first push was refused, so I ran `git fetch -q origin ccr-b719bb19-vz3udq` and `git merge --no-edit FETCH_HEAD`, which merged cleanly, then pushed again. I ran no other fetch.
 
@@ -1088,3 +1088,96 @@ COMMANDS (each starts `flock /home/user/tmp-pytest/heavy.lock flock /home/user/t
 - Merge: `--stack-merge --out <OUT> --kinds "<KIND>" --job start|direction [--laid file:<json>]`.
 
 DIRECTION job: the direction job is still not measured.
+
+## Hand-back 19 of 20
+
+The rules mend is pushed to ccr-b719bb19-vz3udq at 1a96302, one commit on 95e1bbf. The five layer check files gave 131 passed, 131 held, run in the research lane before the push. I ran no heavy step.
+
+I took the reading names from a real load of trade legs 2023-10-02 (15,791 readings). That is a light read, under 4 GB.
+
+Counts by rule on that trade leg now:
+- a place on the tape: 46
+- a moment of the clock: 72
+- a key or an identifier: 12
+- the time of day or the calendar: 10
+- laid: 15,651
+- Total set aside: 140 (was 92).
+
+L1: the matching names, by group, with my call (kept to one line each)
+
+SET ASIDE as a place on the tape. The rule matches names ending `_position`, `position_on_tape`, `onset_` and `book_picture_place_used`.
+- `calc-open_stories.{buy,sell}_{largest,newest,oldest}_open_high_position | at the tick` (6), because each is a tape position.
+- `calc-quote_runs.{ask,bid}_run_start_position | at the tick` (2) and `calc-turn_peaks.run_first_trade_position | at the tick` (1).
+- `calc-resting-facts | last line before the tick: {any, peak, run of the best ask, run of the best bid, trade leg} | known_position` and `| earlier_turn_position` (10).
+- `book_picture_place_used`, the place of the picture on the tape.
+- Hump whole-life `just__*_position` and `tick__*_position`: began, first_trade, last_trade, last/next ask/bid step, last/next same-side and other-side trade (about 22).
+- `prebirth ... | read place on the tape` (4), `tick_position_on_tape` and `onset_position_on_tape`.
+
+SET ASIDE as a key or an identifier:
+- `move_number`, `line_is_keyed_at`, `shape | hump under way ... | hump number` and `| read number` (4).
+- Hump whole-life `tick__first_trade_leg` and `tick__last_trade_leg`. These are leg numbers: 0 to 1,688 values, an ordinal of the leg on the trade day.
+- `book | ... front_order_number` is set aside by the laying's own `NOT_FIGURES`, so it is never a reading. The check confirms this.
+
+SET ASIDE as a moment of the clock:
+- `tick_exchange_ns` and `tick_received_ns`.
+- Hump whole-life `*_received_ns` (the began, ended, furthest, last/next step and trade times).
+- `prebirth ... | read moment ns` and `known_received_time_ns`.
+- Every `x*_known_from_ns`.
+- `x10_oldest_temperature_reading` at the tick and both of its change readings. Its values are time stamps such as "2023-10-01 20:51", which is a moment of the clock.
+
+LAID, each a real reading:
+- `book | A/B | level N | *_took_place_*_age_ns` (ages), and `orders_with_a_took_place_*_time` (counts of orders).
+- `book_rows_carried_from_the_picture` (a count of rows).
+- `book_matches_the_row_totals` (a flag).
+- Hump whole-life `*_still_to_run_after_the_*` (counts and seconds), `*_same_event` (a yes/no flag per step), `trade_legs_under_way` (a count) and `trades_inside` (a count).
+- `calc-refills-facts | lost its place: ... | lines in last_N` and `since_trade_before_ended` (counts of lines).
+- `calc-sweeps-facts | trade event | lines in ...` (counts).
+- `mbo | last_N | ... lost its place: ... | messages` and `| size` (counts and sizes; "place" there means the order's queue place).
+- `prebirth | ... | change since the read before` and the "in the tape's words" variants (changes of a flow or the dipole).
+- `prebirth ... | the read just before ... has no place on the tape`, `... is later than the tick row` and `... the two reads are the same read` (flags).
+- `shape | ... | furthest read so far` (a flow figure), `rising or falling over its last reads` and `began after the tick row` (flags), and the "began at the read's own nanosecond" flags.
+- `outside inside | ... | oldest_temperature_reading` is no longer in this group; it moved to the moment rule above.
+
+L2: `tick_is_trade_day_row` is a flag, with one value on the trade day (always True). It is now laid, and the constant-reading guard names it. The bare `tick_` prefix is gone from every rule. `tick_exchange_ns`, `tick_received_ns` and `tick_position_on_tape` are named by their own parts.
+
+L3: the new check (`test_a_place_or_an_identifier_is_set_aside_and_an_age_a_duration_a_size_a_count_or_a_side_is_laid_on_the_real_T1_schema_and_the_real_readings`) does three things.
+- **Readings on the 50-move layers:** on both jobs and all three trade days, no laid reading matches the place and identifier patterns. No reading set aside by a rule (other than the clock and calendar rule, and the direction job's own) is an age, a duration, a size, a count or a side.
+- **Real T1 schema (`research-layers-moves-20231002-part*.parquet`, 1,781 columns):** every place or identifier column is set aside, and every age, size, count, side or price column is laid.
+- **Book fields:** the book's identifier fields are in the laying's `NOT_FIGURES`.
+
+## Hand-back 20 of 20
+
+NOT PUSHED. I stopped because the same check failed twice: `tests/agent_program/test_research_layers_laid.py::test_run_writes_every_table_and_the_lines_follow_from_the_readings`. Nothing from this change is on ccr-b719bb19-vz3udq; the last push there is still 1a96302. The work is committed locally in /home/user/wt/b916z as WIP commits on 1a96302.
+
+What the check run gave, in the research lane, all five layer files: 131 passed, 1 failed, both times.
+
+The two failures of that one check:
+1. The old assertion at line 91 wanted every set-aside reading's reason to be "an identifier, not a figure". The key fields now carry a second reason, so that was right to fail. I changed it to accept either of the two named reasons.
+2. My new line (the second one below, at line 93) asserts `(not_laid == lay.KEY_REASON).sum() >= 4`. It fails with the count at 1. The listing at `research-layers-readings.csv` shows one key-reason line, where I expected four. The first of those two lines (`not_laid.isin([...]).all()`) passed.
+
+So the code made one key-reason entry in that run's listing, not four. I do not yet know why. I had assumed the book's `move` and `move_direction` on both sides plus the wide key columns would show as several entries. It may be that in that run's data only one of them reaches the listing, or the listing dedups by name. I did not look further, as the rule says stop.
+
+The unseen question is whether the 1 is right or a gap in the mend. Please have the reviewer check it before the run. Do not loosen the assertion to make it pass.
+
+What I changed (diff is the WIP commits on 1a96302):
+- **Laying (`research_layers_laid.py`):**
+  - New `LINE_KEY_FIELDS` (the four existing keys plus `trade_side`, `move`, `move_kind`, `move_direction`, `move_number`, `line_is_keyed_at`) and `KEY_REASON`: "the key of the line: it names the move, it is not a reading of the book, the messages or the move".
+  - Both `raw_readings` loops (the moves' wide columns and the book fields) set those fields aside, recorded in `Readings.aside`.
+  - The MBO lines only ever lay `messages` and `size`, so there was nothing to set aside there.
+- **Stacking (`research_layers_stack.py`):**
+  - The heavy step prints `key_fields_of_the_lines_set_aside`.
+  - New rule `DIRECTION_BY_ANOTHER_NAME`, for the DIRECTION job only, per kind.
+- **Tests:** new test `test_no_key_field_of_a_line_is_a_reading_and_no_laid_reading_is_the_moves_direction_by_another_name`. The stack file passed this time, including that new test.
+
+P3, reading counts for one kind and trade day (trade legs, 2023-10-02): readings went from 15,791 to 14,870 after the mend. That is 921 fewer.
+
+P2, on the real T1 files, trade legs, runs of the best bid and runs of the best ask, on all three trade days:
+- **Direction by another name:** after the key fields were set aside, one laid reading per kind has every value holding moves of one direction only, on every trade day. These are the only ones found besides the key fields:
+  - trade leg: `prebirth | the trade leg under way at the tick before | direction in the tape's words`
+  - run of the best bid: `calc-quote_runs.bid_run_direction | at the tick`
+  - run of the best ask: `calc-quote_runs.ask_run_direction | at the tick`
+- **Rule for those three:** each is set aside for the DIRECTION job only, by the rule "the move's own direction by another name".
+- **START job:** I did not set them aside for START. Inside a direction group they hold one value and are constant.
+- **Against the move's kind:** checked across the three kinds on 2023-10-02, word readings only: 1,297 present in all three kinds, 0 with every value held by one kind only. Amount readings were not checked against kind, because their thirds are not comparable across kinds.
+
+Not run: no heavy step, and no stacking run.

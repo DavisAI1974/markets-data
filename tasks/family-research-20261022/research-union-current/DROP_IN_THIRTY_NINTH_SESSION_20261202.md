@@ -29,8 +29,12 @@ THE START RUN'S FILES ARE ON THE DAILY FILES (my word of 2026-12-02): each trade
 `afterwards/start-run/` (tips b0d4373, 83914d9, 50357fa). THE LAYING AND THE STACKING are on the machine only and are to be made again:
 THE FIRST STACKING'S COUNT FOR DIRECTION WAS INFLATED (the move's own direction had been laid as a reading through the book lines' key field;
 the one file's ST-07 is corrected in place: direction is still readable beyond the slid results, by about four to ten times, not thirty to
-forty). Builder 916 has the mend (the key of a book or MBO line is never a reading; a check that no laid reading is the answer by another
-name): LOOK FOR ITS PUSH ON THE BRANCH, have reviewer 912 read it, then make the laying and the stacking again (about 15 and 60 minutes, each
+forty). Builder 916 WROTE THE MEND AND DID NOT PUSH IT: one check failed twice and it stopped, as its rule says (it expects four key-reason lines
+in a listing and finds one: a gap in the mend or a wrong expectation, for a reviewer to say; no check is loosened). ITS CHANGE IS KEPT AS A
+PATCH: `paper-trading-20261123/run-plans/briefs-s38-20261201/builder-916-unpushed-mend-of-the-key-fields-on-1a96302.patch` (apply on Markets
+`1a96302` if the machine is new; its working copy was /home/user/wt/b916z). IT ALSO FOUND three more laid readings that are the move's own
+direction by another name, one a kind (the trade leg under way's direction; the best bid's run direction; the best ask's run direction): set
+aside for the DIRECTION job. FIRST THING: a builder finishes that mend with reviewer 912's read, pushes with every check run; then make the laying and the stacking again (about 15 and 60 minutes, each
 heavy step alone on the machine), write ST-06 and ST-07 again from them, place both on the daily files, and ONLY THEN THE THIRD PIECE (my go
 of 2026-12-02 stands: joint bases named, DIRECTION on the trade legs first; about a hundred joint bases is an hour of the machine).
 THE CLOSE IS IN THE GRAPH: the one research file, the decisions of the thirty-eighth session, the standing rules and this drop-in were read by

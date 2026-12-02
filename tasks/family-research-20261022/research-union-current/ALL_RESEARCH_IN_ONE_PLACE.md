@@ -347,7 +347,11 @@ later is written under it with the count it moved. The pieces stay entries of th
   high slide on that one base stands as written; the full book by level is NOT shown to be the largest family for DIRECTION (most of that
   family's count was the key fields). ST-06 (START) is nearly unchanged by it: without the key fields, trade legs 1,214 against 718, 723, 566;
   best bid 6,432 against 2,580, 1,529, 1,025; best ask 2,171 against 2,232, 738, 887. The laid tables (S-12) hold the same key-field readings;
-  the leads S-13 to S-17 are not among them. THE MEND: the key fields of the book and MBO lines are set aside by rule, the stacking is made
+  the leads S-13 to S-17 are not among them. ADDED THE SAME DAY (builder 916, on the real files): THREE MORE LAID READINGS ARE THE MOVE'S OWN
+  DIRECTION BY ANOTHER NAME, one a kind: the direction of the trade leg under way at the tick (trade legs), the best bid's run direction (runs
+  of the best bid), the best ask's run direction (runs of the best ask): every value of each holds moves of one direction only, on every trade
+  day. They too were in the first DIRECTION count, so the counts "without them" above are still too high by whatever those three carried; the
+  mended run says by how much. THE MEND: the key fields of the book and MBO lines are set aside by rule, the stacking is made
   again whole, and this entry is written again from the mended run (N-16). The reviewer's reads, the builder's own list of what is set aside
   and the main session's reading of that list all missed it: the list was searched for places and numbers, not for the move's own key.
 - NOT YET STACKED, SAID SO: (1) the START and DIRECTION stacking is run at its second piece (ST-06, ST-07); THE THIRD PIECE IS NOT LAID: there are
