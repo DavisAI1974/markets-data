@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 3
 
 # Builder run 910 (Sonnet): tickets 28 and 20, the graph: the readers' points and the text
 
@@ -100,4 +100,173 @@ Bash about 150, Read 10, Write 2 (the two test files written whole; all other ed
 - Ten texts: /home/user/out/item20c/question-N.txt for N = 2, 4, 6, 9, 10, 11, 12, 13, 14 and 16 (the ten builder 491 built; the question's own words are the "Task:" line of /home/user/markets-data/.../item20-20261129/question-N.txt; Q2 is not in QUESTIONS_32's table lines 20 to 35, so I took the task string from the earlier text). Built on markets-data 40467cc7 in a scratch clone, one at a time, about 7 s each, one file each (`--part-bytes 100000000`). Sizes: Q2 49,305; Q4 50,277; Q6 50,001; Q9 3,552,513 and Q16 3,552,501 (the task names nothing the graph holds, so every claim is written, which is the rule); Q10 49,852; Q11 49,481; Q12 51,881; Q13 51,664; Q14 48,788 bytes. Q11 is larger than the G4 comparison build (23,097) because verify's `_short` now gives every registered and conflict line whole. I did not read them for answers; the content test is the scouts'.
 - Not mine: where ticket 20's "two sizes side by side" is read from, and the Frankie half.
 - schema.py:53 "called last" in the SUPERSEDES description (not in what you named).
+
+
+## Hand-back 2 of 3
+
+Addendum to builder run 910's hand-back, from the first chain results.
+
+1. I mended one failure of my own. test_no_sandbox_results.py failed because my G6 check named the sandbox's deleted folder in its text. Commit dfd84d2 rewords it. test_no_sandbox_results and test_ingest_agent_runs_ends_clean now pass (4 passed). The pushed tip is 43bfbdb, which is dfd84d2 merged with the branch.
+
+2. The chain on my committed tip 568fc95 had four results when I looked. The files below ran against the live markets-data checkout, so these results are not about my code.
+   - test_no_ranking: 3 passed.
+   - test_no_sandbox_results: 1 failed (my G6 check, mended in 1 above), 2 passed.
+   - test_stage4a_graph_store: 7 failed, 8 passed.
+   - test_stage4b_resolve: 1 failed, 1 passed, 3 errors.
+   - Every failure in the last two files has the same text. The live markets-data agent-runs.jsonl had uncommitted changes (the main session writing), so `source_node` refuses to read it as a source.
+   - These files read the live checkout. That is the same cause as the five test_stage4c_grounding failures I pinned. I did not pin these two files. If you want them pinned to a named commit (scratch_markets_data), tell me.
+   - My G4 check, test_build_reads_the_links_once, passed on the graph at 9a224bdb. In the same run test_stage4a_graph_store (7 tests) and test_stage4b_resolve passed on the clean data.
+
+3. The rest of the chain is still running: test_verify, test_auditor_called, test_stage4b_extract, test_platform_scope, test_ingest_artifacts, test_defend with test_outcome, test_decider, then test_stage5a_context. Read /home/user/tmp-pytest/chain910/summary.txt. The whole output of each file is beside it as <file>.out.
+
+Everything else in my hand-back stands.
+
+## Hand-back 3 of 3
+
+# Builder run 910 (Sonnet): tickets 28 and 20, the graph: the readers' points, G-ONE, and the rest
+
+ANSWER FIRST. Everything is committed and pushed: `git push origin HEAD:ccr-b719bb19-vz3udq` gave `776c4fb..741ff79`. The pushed tip is 741ff79 (merge). Nothing is left only in my working copy (`git status` is empty). Every check I hold a result for passed, except 2 in `test_ingest_artifacts` (budget-era checks, below), 2 in `test_auditor_called`, 1 in `test_stage3_proposer` and one `test_stage4b_resolve` skip, each with its cause. Several of these failures were already there before my changes. After the second container restart the remaining checks were rerun through the lock.
+
+## What is pushed
+- **Earlier, in the pushed history:**
+  - `32c94f2` (G2)
+  - `45addde`, `8d1443f` (G1)
+  - `02d0fe3` and `e8f407a` (G3)
+  - `ecae42f`, `fd23e1f` (G5, G6, G7)
+  - `478d0b0` (H1 to H3)
+  - `c319467` (H4)
+  - `71f41f6` (H5)
+  - `1979c58` (H6 to H8)
+  - `54ad5a1` (G4)
+  - `fad3deb` (H9)
+  - `c2d3610` (rule ties)
+  - `df97e32` (grounding)
+  - `1d3ab79` (H11 to H13)
+  - `dfd84d2`
+  - `750a1fe` (P1, P2)
+  - `90e5de9` (R18 to R22, R-A)
+- **New in this push, in the order pushed:**
+  - `cea078c`: X1 (a malformed block before or between whole blocks is named and blocks the asked piece). X2 (the path `_write_log` returned is printed). R27. The `[:120]` lift in `test_no_ranking`. G-ONE point 4 (the one file's tables cut between rows).
+  - `81dbda8`: G-ONE (`research_home`, the text's foot), and the large-head fix to `context.py`.
+  - `42dce01`: R29, R30, R32, and the evaluations read once.
+  - `8c7c611`: `run_record` keeps a transcript line that does not parse, counts it, says so, and goes on.
+
+## Check results (each line is the run's own)
+
+| Check file | Result | Run time |
+|---|---|---|
+| `test_verify.py` | 52 passed | 887.76 s |
+| `test_defend.py` + `test_outcome.py` | 108 passed | 347.40 s |
+| `test_platform_scope.py` | 6 passed | 17.22 s |
+| `test_decider.py` | 31 passed, 19 skipped | 82.60 s |
+| `test_stage5a_context.py` | 19 passed | 28.47 s (was 2,214 s on `bdb2c55`, 36 min 54 s) |
+| `test_ingest_artifacts.py` | 2 failed, 28 passed | 377.95 s |
+| `test_research_home_marks.py` (G-ONE) | 7 passed | 90.43 s (was over 40 min) |
+| `test_no_figure_cuts_a_message_in_the_graph_tools.py`, `test_packet_names_what_it_cannot_read.py`, `test_build_reads_the_links_once.py`, `test_context_parts_with_a_large_head.py` | 7 passed together | 15.40 s |
+| `test_no_ranking.py` | 4 passed | 7.44 s |
+| `test_take_points_r18_to_r22.py` (with X1) | 9 passed | 0.38 s |
+| `test_take_blocks_in_one_message.py` + `test_extract_take.py` | 21 passed | 0.61 s |
+| `test_read_driver.py` | 8 passed | 44.20 s |
+| `test_unread_short_lines_dispositions.py` (R27) | 4 passed | 31.76 s |
+| `test_run_record.py` (with the unparsed-line check) | 39 passed, 15 skipped | 24.46 s |
+
+- **Skips in `test_run_record.py`:** the live transcripts of an earlier session are not on this machine.
+- **Skips in `test_decider.py`:** no `root-rows` git directory (`MARKETS_PLANES_GIT` is not set).
+
+**The earlier chain on the older tip (different code):**
+- **`test_stage3_proposer`:** 1 failed, 22 passed. The failing check is `test_one_value_is_applied_and_every_earlier_trial_is_in_the_next_brief`, on `rep["recorded"] == rep["trials"]`. Trial `exp-363fd6c01bd9` is in `trials` but not in `recorded`. The check reads the live markets-data as its data root. I did not find why the trial was not recorded, and I do not know whether it also fails on `bdb2c55`.
+- **`test_auditor_called`:** 2 failed, 37 passed. These are the report lines the check trips on (details below).
+- **`test_no_sandbox_results`:** my own G6 check named a sandbox folder. Fixed in `dfd84d2`; 4 passed after.
+- **`test_stage4a_graph_store` and `test_stage4b_resolve`:** they failed because the live checkout had uncommitted record lines. Pinned in `750a1fe`, they gave 19 passed, 1 skipped.
+- **`test_stage4b_resolve`'s skip:** the real graph has no surface form with two standing merges, and the check says so.
+
+**Two failures I did not mend, in `test_ingest_artifacts`.** `test_session_text_is_within_its_budget_with_the_block_counted` and `test_the_block_is_counted_in_the_room_the_claims_are_chosen_from` check a token budget the text builder no longer has. Builder 491 removed it in `d4a0724`, and the head no longer prints a budget. The first asserts the text is at most 2,500 × 4 characters and gets 3,679,007. The second asserts a printed budget has the same width. They fail on code I did not change in this respect. They need rewriting or deleting by you or Greg.
+
+**Not run on the old tree after the restart:** the failing-first run of the R32 check against the previous commit was not repeated after the first restart killed it; the old code has no line for an unreadable rule file, so the check would fail there.
+
+## The two reports `test_auditor_called` trips on (nothing mended)
+- **Run 293:** the check wants `# Performance auditor run 293` followed by a space or `(`. `AUDIT_RUN_293.md` at markets-data `59aab4a7` has exactly `# Performance auditor run 293` and nothing after it, on L1 and again on L7. The `agent-runs.jsonl` line that names it is line 403.
+- **Run 486:** the check finds no `## Run N` heading in `AUDIT_RUN_486.md` at `113fed87` for 495, 498, 500, 501, 502 and 503. That commit is named by `agent-runs.jsonl` lines 836 and 837.
+  - At that commit the report covers them in one range heading on L258 (`## Run 493 to 503: the eleven reading scouts ...`).
+  - The same runs also appear in a table on L271 to L278 and in a list on L301 to L308.
+  - They have their own `## Run N` headings (L475 to L720) in the later report at `228ff3c2`, where the check passes.
+
+## What the 40-minute check file was, and the fix
+- **The cause:** the registered-claim lines (`place`, `challenges_of`, `checks_of`) read all the EVALUATES links for each registered claim. After the lift of `_short` and of the open-conflicts budget, the head of the text holds every registered claim whole and is larger than the 40,000-byte part size. The builder cut parts to `part_bytes` minus the head, so one claim made one part. That gave 1,100 or more parts, with the head worked out afresh for each.
+- **The fix:**
+  - A part now holds `part_bytes` of claims after its head.
+  - The head is worked out once for the build.
+  - The evaluations of a claim come from one memoised index (`defend.evaluations_on`).
+- **Check:** `test_context_parts_with_a_large_head.py` on the graph at 40467cc7 passed.
+
+## G-ONE (the one research file in the graph)
+- **Code:** `tools/kgraph/research_home.py`, plus the foot in `context.py`.
+- **Mark:** one `MEMBER_OF` link from each marked claim to the one file's Source node. The tastytrade scope marks already use `MEMBER_OF`, and a claim stays in the graph and is not set over another. The link carries the reason in words, the entry ids, and `kept_in`.
+- **Marks and command:** the claims are chosen from the files, with no typed list.
+  - **Marked:** every claim of a document that carries the head line `> RESEARCH RESULTS ARE KEPT IN ONE FILE` in its first 20 lines. I read "at the commit it is read at" as the document's current commit. Also every decisions-file claim whose lines, as they stood at `81ea0221`, fall inside a `DEC L...` range the one file names.
+  - **Left:** a claim said by Greg is never marked.
+  - **The command:** `research_home mark` refuses before the one file is read into the graph, and writes nothing. Run again it writes no link and no new list. It prints counts by document and writes the list to a file. `research_home list` shows what would be marked.
+- **Text:** a marked claim is not written as a line. The foot says how many of each document are left out, and that each is addressable by its id. Grounding gives the same answer for a marked claim as before.
+- **Counts on markets-data `d83c0398`** (scratch copy):
+
+  | Document | Marked | Greg's, left |
+  |---|---|---|
+  | `ROOT_GAMEPLAN_DECISIONS.md` | 867 | 110 |
+  | `EVIDENCE.md` | 257 | 2 |
+  | `FURTHER_RESEARCH_LIST.md` | 65 | 5 |
+
+  - In all, 1,189 are marked and 117 are Greg's and left.
+  - 1,218 decisions-file claims are left unmarked and listed with the reason. 843 were written after `81ea0221`, and 375 have a quote in more than one place at that commit.
+  - The other three head-line documents (`RESEARCH_PAPER_20261123.md`, `EVIDENCE_COUNTS.md`, `OPEN_QUESTIONS.md`) have no claims in the graph.
+- **Check:** `test_research_home_marks.py` builds the one file's claims in a stand-in read, because the one file is not in the real graph yet. The stand-in is three claims whose quotes are copied by code from its own lines 88 to 90, loaded as a read of that piece under `run:0018`.
+- **What would hide his words, for you or Greg to decide before the command runs on the real graph:**
+  - 47 marked claims name Greg in their text or quote while their `said_by` is not Greg. The list flags them as `names_greg`; I did not exempt them.
+  - 20 marked claims are of kind `decision`.
+  - Anything is lost only if the one file's own claims, once read, do not carry the result a marked claim carried.
+- **The one file's pieces for the readers.** At its current commit `86ff7c10` the file has 1,494 lines.
+  - At `--max-bytes 15500 --pieces-per-reader 3`: 9 pieces, 3 readers.
+  - At `--max-bytes 6000`: 21 pieces, 7 readers. I would plan this file at 6000, since 15500 gives table pieces of about 290 rows.
+- **Table rows:** 687 table rows could be quoted at an earlier commit; every row passes the loader's six-word and on-its-line test, because `|` counts as a word under `len(split())`.
+  - A table over the piece size is now cut between its rows.
+  - The rule line under the heads stays with them.
+  - A piece that begins inside a table carries the caption and heads as `[shown]` lines.
+  - This applies to other documents too, but only to an entry that is over the size on its own.
+
+## Plans and counts for the readers
+- **The plan from my tip:** plan-read counts for all unread documents, on markets-data `40467cc7`.
+  - Old code: 580 pieces, 194 readers.
+  - Mine: 647 pieces, 216 readers, 132 documents. 33 of those documents were read at their current commit but have lines no claim cites (H4).
+- **Plan command:** `cd /home/user/wt/b910 && MARKETS_DATA=/home/user/markets-data python3 -m tools.kgraph.read_driver --data /home/user/markets-data --platform /home/user/paper-trading-platform plan-read --all-unread --max-bytes 15500 --out <new folder> --pieces-per-reader 3 --first-run 717`. Use a clean markets-data checkout.
+- **G4:** one build reads the links once. A task build went from 300.5 s to 10.0 s, and the text is the same byte for byte except the `Built by code:...@<commit>` stamp line.
+
+## Scout 917's six questions (P3 follow-up)
+Counts are on markets-data `40467cc7`.
+
+| Question | Cited source | In the graph? | Why the task did not reach it |
+|---|---|---|---|
+| Q6 | `AGENT_BUILD_CHECKLIST_20261124.md` lines 21-22 and 30-31 | Yes, 4 claims (`9a5105631c76`, `892697d0c235`, `d63ba404eca4`, `fadb98ae0ee1`) | The task names `check`, `HOLD`, `run`, `trial`. These claims mention only `paper_platform`, `nautilus_trader`, `databento`, `numpy` and `markets-data`. |
+| Q11 | line 158 | Yes, `d19920a667cb` | It has no mentions at all, so it is not linked to "tick". |
+| Q12 | lines 24 and 177 | Yes, `cb897c673a56`, `24551d80e360` | They mention `loop-trial.json` and `loop_decider.py`; the task names `decider`, `loop`, `trial`. |
+| Q14 | the "Where the work stopped" table in `NEXT_SESSION_START_20261129AE.md` | The document has 0 claims, so it is not read into the graph. | Nothing to reach. |
+| Q10 | rule claims `22762fb637ed`, `931e6c72c604`, `0b16fe0e28ec` | Yes, all three | `22762fb…` mentions only `ng-paper-viewer`; the other two have no mentions, so none links to "phone" or "phone page". |
+| Q2 | No row in the table; the question is the Task line. | 15 claims hold "scored" with "paper" or "runs". | Four are unreachable the same way (for example "The runs are not scored…" with no mentions). |
+
+The cause is the same throughout: reach goes only through shared entity names (`context.py` `_task_entities` and `_reach`). Questions 9 and 16 reach every claim because their words match no entity. I did not change what is reached.
+
+## R30 to R32, and what I left
+- **R31:** the decider packet's cuts are unchanged and go to Greg: ROW_CHARS, PLANE_ROW_CHARS, the fill shares at `signal_packet.py` `fill` and `fill_state_layers`, the foot's "cut for want of budget (the oldest first)", and `packet.py`'s budget.
+- **R32:** two real losses are written as lines: a rule file that cannot be read, and journal rows of an unknown kind.
+  - `manifest_check.py` 191, 196 and 240 lose nothing; malformed entries are reported at line 134.
+  - `ingest_det.py` 283 loses nothing.
+  - `short_page.py` 137, 141 and 177 lose nothing.
+  - `short_page.py` 192 writes only the first sentence after a bold lead. That is a text cut I did not change (it is the short page's contract). I raise it for you.
+- **R26** stands as built.
+- **`schema.py` and `resolve.py`:** `schema.py` is clean of the ranking words. `resolve.py` follows the earliest written merge; I left it for Greg.
+
+## Open, for you
+- The two budget-era checks in `test_ingest_artifacts`.
+- The `test_stage3_proposer` failure, the two `test_auditor_called` reports, and the 47 + 20 flagged claims before `research_home mark` runs on the real graph.
+
+## Tool calls
+Counted from my own record, to within a few: Bash about 380, Read about 14, Write 4, Edit 0, Grep 0, Glob 0 (edits were Bash scripts). I went well past the 120-call and 120-model-call figures and finished the work, as the standing brief says. I wrote nothing into markets-data or the real graph.
 
