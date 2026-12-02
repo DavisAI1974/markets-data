@@ -37,6 +37,12 @@ THE CLOSE IS IN THE GRAPH: the one research file, the decisions of the thirty-ei
 eleven readers (runs 719 to 729: 2,683 claims written, 28 thrown out and kept with their reasons, the check: no breach). The one file's lines
 changed after they read it (ST-07's correction, S-12's data line) are offered again by the next plan.
 
+MY WORD FOR THIS SESSION (2026-12-02, at the close of the thirty-eighth): "So next session we need to dig into the 4 of 10 cases". THE RESEARCH
+OF THIS SESSION IS THE TRADES THE STACKS DO NOT EXPLAIN, TRADE BY TRADE (the one file, N-17): Claude's reading of "the 4 of 10", mine to
+correct at the start: where the pieces together put about six in ten right (the base of three at 200 ticks, ST-02: 285 of 466, 288 of 502,
+262 of 446) and about seven in ten at best (ST-01), the other three to four in ten are the cases: each on its own line, with everything that
+stood at its tick, to find what differs (the full book, the MBO messages, the other layers), nothing called random.
+
 THE ORDER OF THE WORK:
 1. THE READERS OF THE GRAPH'S OTHER HALF, on my go of 2026-12-02 ("Go for the readers in the next chat"): plan-read on a clean checkout
    from the branch tip (`--all-unread --max-bytes 15500 --pieces-per-reader 3`; 216 readers by builder 910's plan, the plan's own count is the

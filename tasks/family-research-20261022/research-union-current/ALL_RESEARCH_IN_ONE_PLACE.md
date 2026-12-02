@@ -512,6 +512,14 @@ Open questions already written down (each stays here until a finding answers it)
   (c) the high slide on "the other quote running the same way" understood (which share of the trade day it slides by, and what repeats at that
   distance); (d) whether an open story stands at all on a side, as a reading of its own (S-17 read it from a position column, now set aside);
   (e) starts against non-starts: the same readings at the 32,008 | 34,503 | 28,043 tape trades where no move starts.
+- N-17 (all four; HIS WORD FOR THE NEXT SESSION, 2026-12-02: "So next session we need to dig into the 4 of 10 cases") THE TRADES THE STACKS DO NOT
+  EXPLAIN, TRADE BY TRADE. The main session's reading of "the 4 of 10", his to correct: the stacks put about six in ten right at the base of
+  three (ST-02) and about seven in ten at best (ST-01); the remaining three to four in ten are the cases. For each: its own line (the stored
+  lists exist: `research-prebirth-combine-unexplained.csv` for ST-03, 208 | 230 | 115 by ticks; the exceptions of ST-01 and ST-02 in
+  `afterwards/combine/` and `afterwards/exhaustion-hold/`; the stacking's still-unexplained moves once it is made again), everything that stood
+  at its tick and what came after (research may know what came after), and the other pieces and layers laid on them to find what differs:
+  the full book by level, the MBO messages, the tape's speed, the trade before, the kind of trade day. None is called random; what is still
+  unexplained after that is listed and said.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
