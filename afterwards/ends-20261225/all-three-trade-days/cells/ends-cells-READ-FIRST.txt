@@ -1,0 +1,25 @@
+READ FIRST (research_ends, cells). PROVISIONAL AND GROSS. Counts and one line a start; each trade day its own; nothing pooled, averaged or ranked; no rule, option, order, fill, spread,
+fee or slippage; NOTHING HERE IS A RULE. Trade day 2023-10-18 is refused.
+THE ORIGIN. Every price result is counted from the ORIGIN: the last row of the exchange event the start tick stands in (known at the end of the start's own event). WITH THE TRADE: the quote moved
+up for an up start and down for a down start; AGAINST THE TRADE: the other way; NO CHANGE: the same price at the end as at the origin. Changes are in price steps.
+THE ENDS, each its own, none combined, none picked: exit_state (the first tick after the origin at which the 20-second line is against the trade and the 60-second dipole with it: X-04);
+exit_state_begins (the first tick after the origin at which that state begins); hold_state_end (the first tick at or after the origin at which the line is with and the dipole against, then the first
+tick after it at which that no longer holds); hump_end (the end of the hump of the 20-second line under way at the origin, as the humps file stores it: the trade's own tick, or for an end between
+ticks the last tick at or before it, known at the next tick); leg_end, bid_run_end, ask_run_end (the end of the stored move of that kind under way at the origin: first step at or before it, end
+after it; for a start that is a step of a move, that move's own end is the end of its kind); program_end (the stored program's own, program starts only). An end at or before the origin is said as
+such and has no result. No fixed count of ticks, tape trades or seconds is used anywhere; how long is a result, known only afterwards.
+THE KINDS, never mixed: program; bid-run, ask-run and leg, each first-step and second-step; rule-<name> (each rule its own; a buy+sell fire is one line each way); hump-on-trade (the trade on which a
+hump began); hump-no-trade (a hump that began at a moment with no tick: its start tick is the FIRST TICK at or after that moment, the first at which it can be read; many of them had already ended by
+then and say so). The hump-no-trade starts were left out of the older tables (research_cases.hump_starts takes only humps that began on a trade, and a hump with no trade has no began_position).
+FILES, one set of three a kind: ends-cells-counts-<kind>, -pairs-<kind>, -would-take-<kind> (.parquet; for program, rule-CL14, rule-CL17, rule-CL04, rule-CL07 and leg-second-step also .csv, the same rows).
+counts: a line a trade day, set, direction, end, base and cell. starts, inside_settlement_window, starts_outside_window; for bid, ask and both: with | no change | against, no such end, end at or before the origin,
+no quote (the starts OUTSIDE the window); the same with overlap taken out (made among all the kind's starts of the direction as in the tables, then counted by cell); and for ticks, tape trades and
+seconds how many of the cell's starts stand in the shortest, middle and longest third of the tables' thirds (among the set's starts of the trade day and direction with an end after the origin).
+pairs: the six pairs of trade days: a cell's lean on a (found_on) and b's (taken_on) counts. quantity bid | ask | both: the lean is the side with more starts, with or against (no change apart; a tie is
+none); quantity ticks | tape_trades | seconds: shortest or longest (the middle third apart). b_with_the_lean | b_middle | b_against_the_lean are of b's starts in the cell; b_no_result: no such end, at or
+before the origin, or no quote (for a length, no end after the origin).
+would-take: trade day b's starts in the cells whose lean is the SAME on BOTH other trade days, with two floors: every cell; at least 15 starts (outside the window) in the cell on each of the two other
+trade days. The 15 is a count of starts, a choice of ours and not a finding. Overlap is not taken out in pairs and would-take.
+set: real, and the guard's moved-along starts of the guard part (the same cells worked out at the moved tick; a moved tick's speed is placed among the program's stored figures, or for the strict base the
+program's figures made at the tick, and among its own set). The program's end has no guard.
+A LEAN IS KNOWN IN TIME ONLY FOR 2023-10-17 (would-take: both leans come from earlier trade days). For 2023-10-02 both leans come from later trade days and for 2023-10-03 one does.
