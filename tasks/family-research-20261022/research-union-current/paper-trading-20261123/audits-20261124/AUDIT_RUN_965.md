@@ -6511,3 +6511,60 @@ Tool calls by name (transcript): Read 27, Grep 26, SubagentHandback 1.
 Read and Grep only (the plan's note), 27 and 26, as its hand-back states. Two calls gave errors (a Grep of a path that does not exist, a Read of a folder). The places and quotes of its hand-back are not checked by this audit.
 Tool results marked error: 2 (Grep: Path does not exist: /home/user/paper-trading-platform/tasty/paper. Note: your c; Read: EISDIR: illegal operation on a directory, read '/home/user/paper-trading-platfor).
 Spend: 18 replies; cache read 93.6% of input; 185,503 cache read a reply; tool calls a reply {1: 2, 2: 4, 3: 6, 4: 4, 5: 2}; largest tool result 62,916 characters (Read); first reply 2 s after the task message.
+
+# Performance auditor run 965
+
+## Run 966
+builder (claude-sonnet-5-6), ticket 48, agent ab9860cc5338074d0; 1 line in agent-runs.jsonl; no later start found. Meta: agent type general-purpose, model sonnet.
+How it ended: three hand-backs (10:06:20Z Part A; 10:46:05Z plan tables; 11:46:46Z price piece), each found word for word in builder-20261124/BUILDER_RUN_966_TICKET_48_THE_TRADES_THE_STACKS_DO_NOT_EXPLAIN.md. Part B was set down unfinished. Messages from the main session reached it at 10:07:48Z and 10:57:54Z; the transcript holds compaction continuations at 10:09:03Z and 11:02:17Z.
+Transcript: sha256 66023f90... and bytes match its list file; 4,253,497 bytes, 433 lines; no earlier parts; the live file equals it; no unparsed line.
+Plan run-plans/run-0966.json: present content in git at 7a57a9f0 (09:57:34Z), before the run's task message (09:57:47Z).
+
+Limits, each against the figure reached:
+- max_model_calls 130: 96 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 130: 112 (the 3 hand-backs apart), within.
+- max_tokens 1,300,000: harness total 205,294, within. Transcript: input 204, cache written 1,980,115, cache read 22,079,106, output 174,252; the four together 24,233,677, past the figure by 22,933,677.
+- max_wall_clock_s 10800: 6,539 s from the task message to the last entry, within; the line's 7,337 s (it starts at an inherited entry, 09:44:29Z), within.
+- max_retries 0: none recorded.
+- max_graph_writes 0: none found in its commands.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree; code_commit c10bc3f is the last commit.
+Tool calls by name: Bash 94, Read 9, Monitor 4, Write 2, ToolSearch 2, TaskStop 1, SubagentHandback 3.
+
+COMMITS AND WHAT THE TOOL RESULTS SHOWED BEFORE EACH (standing brief: "The checks run clean in a tool call BEFORE the call that commits"):
+- afa54e3 (10:05:36Z). The committing call (10:03:42Z) first changed research_cases.py, ran Part A, ran the check file ("10 passed in 51.72s") and committed in the same call. The earlier clean call (10:02:51Z, "10 passed in 43.14s") was before that change. NOT AS THE RULE SAYS: the checks of the committed program ran clean inside the committing call, not in a call before it.
+- f60a1d2 (10:35:49Z). The last check result before it: 10:18:33Z call, ended in the background, notice 10:32:18Z: "1 failed, 9 passed, 7 deselected in 309.28s", peak 3,650 MB; the failure was test_the_quote_column_is_the_stored_marks_and_the_difference_is_written. No edit and no check between that result and the commit. COMMITTED WITH A FAILING CHECK. The commit message says "one check of nine run fails"; ten ran (9 passed, 1 failed). The quote-column check passed in the next call that selected it (10:37:58Z).
+- ab80903 (10:42:14Z). Call before it (10:40:44Z): "6 passed, 17 deselected in 49.69s" (-k "plan"); the commit call ran no check. As the rule says. (The 10:37:58Z run had shown 1 failed, 6 passed: test_plan_counts_and_leans_equal_the_stored_base_files, 'shortest' against 'none'; the program was changed at 10:40:44Z and the plan checks then passed.)
+- 4c360ea (11:39:35Z). One call (11:36:07Z): kill, a change to the check file, the checks ("1 failed, 6 passed, 23 deselected in 70.74s": test_price_cells_are_the_plan_cells, KeyError: 0) and the commit, which was not conditional on the result. COMMITTED WITH A FAILING CHECK.
+- c10bc3f (11:42:54Z). One call (11:39:39Z): the check changed, "1 passed, 29 deselected", committed in the same call. NOT IN A CALL BEFORE.
+- After c10bc3f: "6 passed, 24 deselected" for the plan checks (read 11:46:09Z). So the plan wordings in 4c360ea were committed before the plan checks had run on them. The Part A and Part B checks were not rerun after the program changed for the price part; the third hand-back says so.
+
+THE CHECK IT STOPPED ITSELF:
+- Started 11:21:56Z (-k "price or other_kinds", research.lock only; its loop tested membership in a list made again for every item). The call went to the background at its timeout (result 11:31:57Z). At 11:35:59Z a process list shows the START stacking's --stack-heavy waiting on research.lock. Stopped by `kill 20688`, its own pytest, in the call of 11:36:07Z.
+- Its own output: "seconds 737.8 peak_MB 1068 exit -15". So pytest held the lock about 12 minutes 18 seconds (from about 11:23:50Z, after about 2 minutes of waiting for it, to about 11:36:08Z). The third hand-back says "about 10 minutes".
+- Under .claude/agents/builder.md as now written ("A check that does not complete counts as a failure: one that runs past its timeout, or that you stop yourself, has failed once... Two such in a row is the second failure") it is ONE failure. It was not followed by a second: the mended test is among the 6 that passed in the next run (11:36:07Z call). The one failure of that next run was a different test, which passed on its rerun. No second failure of one test, and no two non-completions in a row among its checks.
+- The sentence was committed to builder.md at 11:27:43Z (b48e01b), after this run read the file (09:57:48Z) and after the stopped check had started; no message to the run carries it. The run could not have been working from it.
+- Also stopped by the run: m6.py, a counting script for the slid figures (not a check file), ended by TaskStop at 10:35:45Z; its output is "[killed]". It had waited for the lock behind the 10:18:33Z check and then held it about three and a half minutes (10:32:18Z to 10:35:45Z, from the notice and the stop).
+
+LOCKS AND PEAK MEMORY (peak as the command's own output shows it; calls with no figure had none printed):
+- research.lock only: Part A runs 692 (exit 1), 919, 923 MB; the Part B named part (ST-01, ticks, one slide) 104.5 s, 2,528 MB; check file at 10:18:33Z 3,650 MB; plan part and its checks 1,024 to 1,070 MB; the stopped check 1,068 MB; the price checks at 11:36:07Z 1,242 MB; the scratch scripts m2 to m6, the Part A rerun at 10:42:17Z and the check calls at 10:02:51Z, 11:39:39Z and 11:43:34Z, no figure.
+- heavy.lock and research.lock: m1.py; price 2023-10-02 (971 MB); price all three trade days at 11:01:38Z (1,098 MB); hump and move starts of 2023-10-02 (410, 692 MB); at 11:10:25Z price (1,073 MB), starts of all three trade days (135.1 s, 1,185 MB) and plan (1,014 MB).
+- No figure shown passes 4 GB, so no command needed both locks on that account.
+- The plan's note says "a whole-trade-day program is the main session's". The run itself ran Part A, price, starts and plan over all three trade days; the starts run took 135 s, longer than the standing brief's 60 s for "light". Part B it did not run whole and handed back. Whether those runs are "whole-trade-day programs" in the note's sense the record does not say.
+
+PUSH, FETCH, MARKETS-DATA: its git commands are add, commit, log, status and diff; no push, fetch or pull. No command was found that writes into markets-data (outputs went to /home/user/out/cases, code to /home/user/wt/b966, scratch and test folders); this is a search of the command texts, not a trace of the file system.
+Other: at 10:05:55Z it opened the live sub-agent transcripts of the session to find its own and count its calls; it printed counts of its own only. The role file says to show a diff and wait for the go before writing; it wrote the program without that (its brief told it to write a new program and commit locally).
+
+THE SENTENCE "the quote goes with the trade after a program start" (third hand-back: "Program starts by themselves (\"all\") already have the quote going with the trade far more often than against at 200 ticks, ups and downs, all three days (e.g. 455/246/187)"):
+- It is the opposite of the table. research-cases-price-would-take.csv, every start, up, bid, mark_200, 2023-10-02: with_the_lean 455, not_at_all 246, against_the_lean 187, taken_in_cells_leaning_with 0, taken_in_cells_leaning_against 888; all_with_the_trade 187, all_against_the_trade 455. Read for this audit: in all twelve rows (up and down, three trade days, bid and ask) all_against_the_trade is the larger.
+- What the transcript shows it looked at before writing it: (1) 11:21:45Z, its summary script's output, which prints with_the_lean / not_at_all / against_the_lean only, with no mark of which way the cell leans ("1002 all up | 888 455/246/187"); (2) 11:43:03Z, the column names of the would-take table (all_with_the_trade and all_against_the_trade among them), and the READ-FIRST file, which says with_the_lean means the quote moved the way the cell leans and that against is a lean too; (3) 11:43:14Z, a second summary that prints the count of taken trades in cells leaning against ("all up: 888[888] 455/246/187"), again from with_the_lean and against_the_lean.
+- No call shown in the transcript printed a value of all_with_the_trade or all_against_the_trade. The sentence reads the first figure of a lean-relative triple as "with the trade", where the [888] beside it says all 888 lean against; the same hand-back's point 1 states that rule correctly. The next sentences (the drift, "I have NOT explained why") rest on the same reading.
+
+The run's figures in its hand-backs against the transcript:
+- First: model calls about 28 (28), tool calls 40 plus the hand-back (40), about 325 thousand tokens without cache reads (about 323 thousand): agree.
+- Second: about 70 model calls (61), about 80 tool calls (75), about 61 of 180 minutes (48 from the task message): all higher than the transcript.
+- Third: about 122 of 180 minutes (109); "tool calls and model calls ... at or over 130" (112 and 96): NOT SO, both under.
+
+Tool results marked error: 2 (two Bash reads of stored files, exit codes 2 and 1).
+Spend: 96 replies; cache read 91.8% of input; 229,991 cache read a reply; tool calls a reply {1: 83, 2: 8, 3: 4, 4: 1}; largest tool result 41,441 characters (Read of tools/decider/research_combine.py); first reply 2 s after the task message.
