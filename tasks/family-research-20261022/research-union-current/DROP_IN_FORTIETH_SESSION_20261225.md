@@ -1,0 +1,71 @@
+#run mattpocock-skills to stay focused and finish quickly
+
+Fortieth session. THERE IS NO START PAGE. Markets and markets-data are on branch `claude/sharp-franklin-ym3kc7` (Markets `35cfc17` or later;
+markets-data its tip); paper-trading-platform is unchanged on `ccr-b719bb19-vz3udq` (`65ad7b6`).
+
+READ FIRST, IN THIS ORDER, AND NOTHING ELSE WHOLE (my rule of 2026-12-25, NOTHING IS DONE TWICE): (1) THE LEDGER,
+`research-union-current/WHAT_IS_DONE_AND_IS_NOT_DONE_AGAIN.md`: what is done and is not done again, where every output is kept, the next free
+run number (993). (2) This page. (3) Markets `CLAUDE.md`, the standing rules of the research: THE FOUR JOBS, THE TRADING PLAN FIRST, NOTHING
+IS DONE TWICE, and the amendment of 2026-12-25 on the program's starts. (4) Of `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md` (THE ONLY
+FILE USED FOR RESEARCH RESULTS) only the entries of the job at hand: S-18, N-18, N-20, H-16, ST-06 MADE AGAIN, X-04, and ST-03 OPENED with
+N-19. (5) `root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Thirty-ninth session", only from my word "just focus on the trades that we
+can already predict" to its end.
+
+SET UP: put this session's branches on top of the branches named above. THE ONLY GIT COMMANDS THAT TOUCH A REMOTE: `git fetch -q origin <the
+one named branch>` and `git push origin HEAD:<this session's branch>`; a file placed on the daily files is one new commit on a
+`root-rows-<trade day>` branch pushed by its name without force, on my word of 2026-12-02 and of the thirty-ninth drop-in. NEVER a fetch or a
+pull without the branch's name; NEVER `--filter=blob:none` on markets-data. NEVER FETCH OR OPEN ANYTHING OF TRADE DAY 2023-10-18: it is the
+test, kept unseen. THE MACHINE: 15 GB of memory, about 250 GB of disk of which the checkouts take most (23 GB was free at the close): a command
+that may peak over 4 GB runs alone under both locks (`flock /home/user/tmp-pytest/heavy.lock flock /home/user/tmp-pytest/research.lock`);
+read the free disk before anything that writes more than 1 GB; commit records at once. A NEW MACHINE HOLDS NOTHING of `/home/user/out` or
+`/home/user/wt`: everything a session needs is on the daily files or in git (the ledger says where). AWS is not available: no AWS tool is called.
+
+MY WORDS THAT SET THE WORK (2026-12-25): "just focus on the trades that we can already predict and get a functioning trading plan going with
+the hundreds of trades that we are good with. That and finish any tickets to get the new agent plan finish so we can start trading ASAP";
+"We want to know when to start a trade. That's essential ... by predict I mean when to start it, how long to hold and when to exit"; "Yes,
+use the exhaustion starts if the price table shows they carry"; "And we did new calcs that aren't based on crypto".
+
+WHERE IT STANDS (the one file has it whole; PROVISIONAL AND GROSS; each trade day its own):
+- START, IN PRICE (S-18, read by reviewer 992): THE STORED PROGRAM'S EXHAUSTION STARTS DO NOT CARRY in the program's direction: the quote leans
+  AGAINST them at every fixed mark on all three trade days, and no more than after any trade hitting the same side; under my condition they
+  stay observation. THE STARTS WHERE BOTH QUOTES GO WITH THE TRADE on all three trade days, up and down: the rules CL14 and CL17 (beyond every
+  moved-along count, and still after overlapping fires are taken out), CL04, CL07, and the second step of a trade leg. Hump starts lean with
+  the trade but hardly more than like trades. The stored best prices at a start stand BEFORE the start trade's own effect: a count is made from
+  the end of the start's own event.
+- START, BEFORE THE FIRST STEP (ST-06 MADE AGAIN from the mended program): about nine in ten of the exceptions of the quote's runs are moved by
+  nothing laid; the picture of the first stacking stands.
+- HOLD (H-16, read by reviewer 920): the line and dipole sides with the tape's speed SO FAR carry from one trade day to the others, about seven
+  in ten between the short and the long third. ST-03's stored unexplained list was made with only the first twenty pieces (ST-03 OPENED; N-19).
+- EXIT: X-04 as it stood; in price it is mixed on the program's starts.
+
+MINE TO SAY, PUT TO ME AT THE START: (1) does a steady lean AGAINST the program's starts count as carrying (the other side of its starts; no
+better than after any trade hitting that side)? (2) Are CL14 and CL17 (with CL04, CL07 and the second step of a trade leg) the starts the plan
+is built on first?
+
+THE ORDER OF THE WORK:
+1. N-20, on my answer: (a) builder: the price tables made again FROM THE END OF THE START'S OWN EVENT, both quotes together beside each alone,
+   the three move kinds each its own table, a guard that moves the starts along the tape, a line for the humps left out (reviewer 992's five
+   points; `tools/decider/research_cases.py`; a reviewer reads it; a builder's commit is made only after its checks ran clean in an earlier
+   call, and a check that does not complete is a failure); (b) CL14 and CL17 as starts: what each is at its tick, how far the quote goes and
+   for how long, a lean found on one trade day tried on the others; (c) on those starts the HOLD piece of H-16 and the EXIT state of X-04, in
+   price from the event's end. That is the first plan from start to exit that can be counted in price.
+2. THE WIRING a plan needs (scout 991's report says where the code stands; nothing is built before the plan is put to me): the opening tick
+   carried to the decider; the pieces' registers read at a start and during a hold; a column for the tape's speed so far; the platform's
+   question. Tickets 50 and 42 (42's real paced run, its token and the Pushover keys are mine).
+3. THE AGENT PLAN'S TICKETS still open (scout 967's list; do not read the ticket files again): 28 (the mark of the one file, after a reviewer
+   has read Markets `4642599`), 44 and 45 (the close of the build), 20 and 23 (one word each from me), 48 as above. SET ASIDE on my word: 10,
+   17, 29, 33, 34, 35. Held: 22, 47 (last).
+4. SET DOWN WHERE IT STANDS, from the ledger, after the plan: the stacking for the job DIRECTION made again (ST-07), the third piece, N-16,
+   N-17, N-19; the manifest entries; the OWED tables.
+
+HOLDS: no run of any kind without my go (no run of the rules, the stretch, the deciders, on paper). No Frankie, Granite, pod, swarm or token
+test. AWS is off limits. Nothing goes to the trunk without my word. Paused by me: the loop's run, Granite and Frankie. You say when it is time
+for a new chat.
+
+STILL MINE: the skip criteria and the loop's measure; where a CL rule's words and code differ; how the decider picks; when the test on
+2023-10-18 is made; ticket 42's real paced run, its token and the Pushover keys; whether more trade days are brought in.
+
+Agent groups stay on their tickets until complete and are updated by message. A reader is started as the agent type `scout` and states no
+count. Every run is audited before a box is marked (`python3 -m tools.kgraph.auditor_called`). Nothing of a builder's is pushed with a check
+unrun. A reviewer of a research program checks that the labels are right, the figures are right, nothing falls away and 2023-10-18 is refused.
+Only test what has changed or been added. A time of day is written in the record only when read from `date -u` or a commit.

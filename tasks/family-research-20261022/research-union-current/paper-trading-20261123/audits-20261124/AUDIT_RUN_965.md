@@ -6568,3 +6568,39 @@ The run's figures in its hand-backs against the transcript:
 
 Tool results marked error: 2 (two Bash reads of stored files, exit codes 2 and 1).
 Spend: 96 replies; cache read 91.8% of input; 229,991 cache read a reply; tool calls a reply {1: 83, 2: 8, 3: 4, 4: 1}; largest tool result 41,441 characters (Read of tools/decider/research_combine.py); first reply 2 s after the task message.
+
+# Performance auditor run 965
+
+## Run 992
+reviewer (claude-opus-5-6), ticket 48, agent a97112fa2d517f29a; 1 line in agent-runs.jsonl; no later start found. Launched as agent type reviewer, model claude-opus-5-6.
+How it ended: one hand-back (12:02:51Z, 19,553 characters), found word for word in reviews-20261124/REVIEW_RUN_992_TICKET_48_THE_READ_OF_THE_PRICE_TABLES.md.
+Transcript: sha256 4d6aa6aa... and bytes match its list file; 874,210 bytes, 92 lines; no earlier parts; the live file equals it; no unparsed line.
+Plan and brief: run-plans/run-0992.json and run-plans/briefs-s39-20261225/run-0992.md were added in af1f195a (11:50:24Z), before the run's task message (11:50:37Z), and are unchanged since; /home/user/out/briefs/run-0992.md is the same bytes as the brief in git. The line's started_at (11:27:08Z) is an inherited entry of the transcript and is earlier than the commit; the run itself starts at the task message.
+
+Limits, each against the figure reached:
+- max_model_calls 80: 14 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 80: 31 (the hand-back apart), within.
+- max_tokens 900,000: harness total 250,113, within. Transcript: input 28, cache written 350,883, cache read 1,629,571, output 39,827; the four together 2,020,309, past the figure by 1,120,309.
+- max_wall_clock_s 5400: 734 s from the task message to the last entry, within; the line's 2,143 s, within.
+- max_retries 0: none recorded.
+- max_graph_writes 0: none found in its commands.
+Line against transcript: replies, tool calls, hand-back and the four token figures agree.
+Tool calls by name: Bash 29, Read 2, SubagentHandback 1.
+Its own stated figures: tool calls 31 (31); "model calls ... fewer than the tool calls" (14); wall clock "about 700 s to the last count, then this report" (734 s to the end); tokens "not visible to me".
+
+LOCKS AND PEAK MEMORY:
+- research.lock only, three calls: count992.py (11:52:40Z; "real 5m50.781s", "user 0m47.699s": most of that time was not its own processor time, consistent with waiting for the lock); joint992.py (11:59:24Z; real 35.8 s, user 36.6 s); extra992.py (12:00:19Z; no time printed).
+- No lock on its other Python calls (short reads of stored files and of its own tables).
+- NO PEAK MEMORY is printed by any command; none measured it. Whether any of the three scripts passed 2 GB or 4 GB the record does not say. No call took heavy.lock.
+- No pytest run.
+
+WRITES, GIT, TRADE DAY 2023-10-18:
+- Every file it wrote is in /tmp/claude-0/s/586082708822/scratchpad/r992/ (its own scripts, its tables, run.out, and Python's __pycache__ there). The other redirects are to /dev/null. No file under /home/user/wt/b966 (outside .git) has a time of change inside the run; the working copy is clean at c10bc3f. This rests on the command texts and that file-time search, not on a trace of the file system.
+- git commands: diff only. No commit, push, fetch, pull, merge, reset, checkout or worktree.
+- The eleven files in reviews-20261124/run-992-files/ are each byte for byte the scratch file of the same name.
+- 2023-10-18: its scripts list the three days 2023-10-02, 2023-10-03 and 2023-10-17 only; no command names 20231018 in a path. The one occurrence in a tool result (12:00:19Z call) is a line of the builder's check file showing the refusal of that day.
+
+Tool results marked error: none.
+Spend: 14 replies; cache read 82.3% of input; 116,398 cache read a reply; tool calls a reply {1: 4, 2: 4, 3: 5, 5: 1}; largest tool result 25,843 characters (Bash, its own rules table); first reply 3 s after the task message.
