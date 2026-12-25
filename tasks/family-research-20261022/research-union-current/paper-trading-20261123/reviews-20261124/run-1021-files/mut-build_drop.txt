@@ -1,0 +1,33 @@
+FFFF                                                                     [100%]
+=================================== FAILURES ===================================
+E   AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+      
+      At index 18 diff: 'claim:9a00a3a530f3' != 'claim:8c2509254db9'
+      Right contains one more item: 'claim:f92f4384bdd6'
+      Use -v to get more diff)
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:110: AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+E   AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+      
+      At index 18 diff: 'claim:9a00a3a530f3' != 'claim:8c2509254db9'
+      Right contains one more item: 'claim:f92f4384bdd6'
+      Use -v to get more diff)
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:110: AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+E   AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+      
+      At index 23 diff: 'claim:d4d80026613d' != 'claim:d303956044c6'
+      Right contains one more item: 'claim:f92f4384bdd6'
+      Use -v to get more diff)
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:110: AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+E   AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+      
+      At index 23 diff: 'claim:d4d80026613d' != 'claim:d303956044c6'
+      Right contains one more item: 'claim:f92f4384bdd6'
+      Use -v to get more diff)
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:110: AssertionError: assert (['claim:0187276101f4', 'claim:01eb99356ed7', 'claim:0de7b5d48a5f', 'claim:1452ab796999', 'claim:1717a18a7419', 'claim:23d971f16e5e', ...] and ['claim:01872...1f16e5e', ...] == ['claim:01872...1f16e5e', ...]
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[event]
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[birth]
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[peak]
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[exhaustion]
+4 failed, 11 deselected in 4.66s
+PEAK wall_s=6.4 peak_mb=591 rc=1 cmd=python3 -m pytest tests/agent_program/test_stage8_trigger.py -k every_claim_reached -p mut -q -rf --tb=line -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1021-m

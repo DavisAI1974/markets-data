@@ -1,0 +1,754 @@
+=== 997f9cc
+
+diff --git a/tests/agent_program/test_ingest_decisions.py b/tests/agent_program/test_ingest_decisions.py
+index 155d0f3..65b6671 100644
+--- a/tests/agent_program/test_ingest_decisions.py
++++ b/tests/agent_program/test_ingest_decisions.py
+@@ -12,6 +12,7 @@ A case the real record does not hold is in the one separated section at the end,
+ from __future__ import annotations
+ 
+ import json
++import re
+ import shutil
+ import subprocess
+ 
+@@ -403,13 +404,29 @@ def _copy(world, tmp_path, name):
+     return g
+ 
+ 
++def _without_the_claims_own_words(text, claims, included):
++    """`text` with the quoted words taken out of each claim's own line: a claim the graph held BEFORE the two loads, written
++    in the text with its own words and its own id. Every claim of `included` has that line, exactly once. Only the words
++    go: the line's marks, id, file, speaker and date stay, so they are searched too."""
++    for cid in included:
++        own = re.compile(r"^(- (?:\([^\n]*\) )*)" + re.escape(claims[cid]["attrs"]["text"])
++                         + r"( \[c:" + re.escape(cid.split(":", 1)[1]) + r" \| [^\n]*\])$", re.M)
++        text, n = own.subn(r"\1\2", text)
++        assert n == 1, (cid, n)
++    return text
++
++
+ def test_the_session_text_names_no_afterwards_node(world, store, tmp_path):
+     from tools.kgraph import context
++    claims = {c["id"]: c for c in store.nodes("Claim")}          # read before the loads: a claim a load added is not taken out
+     _with_both_types(world, store, tmp_path)
+     ties = store.node(f"decision:{R0}:1671")["attrs"]["bears_on"]
+     for task in (None, "decider_v1 same-run skip " + ties[0]):
+-        t = context.build(store, task, 20000)["text"]
+-        assert "afterwards:" not in t and "Afterwards" not in t and R0 not in t
++        r = context.build(store, task, 20000)
++        t = r["text"]
++        assert "afterwards:" not in t and "Afterwards" not in t
++        # the run's id stands in the words of claims read out of documents; it is required in nothing else of the text
++        assert R0 not in _without_the_claims_own_words(t, claims, r["included"])
+ 
+ 
+ OTHER_RUN = "036ed57524584afdaeb0bc60be6aaa71"    # a real run of the graph at GRAPH_COMMIT: it holds 579 orders and 574 fills on the trade day of R0
+=== 872983c
+
+diff --git a/tests/agent_program/test_run_plan.py b/tests/agent_program/test_run_plan.py
+index acbebfc..45183cc 100644
+--- a/tests/agent_program/test_run_plan.py
++++ b/tests/agent_program/test_run_plan.py
+@@ -200,7 +200,7 @@ def test_every_real_plan_is_unchanged_since_it_was_added(capsys):
+     for n in nums:
+         run_plan.main(["check", "--data", str(root), "--run", str(n)])
+         out = capsys.readouterr().out
+-        if n in (CHANGED_BY_THE_DELETION, CHANGED_BEFORE_ITS_START):
++        if n in (CHANGED_BY_THE_DELETION, CHANGED_BEFORE_ITS_START, AMENDED_AROUND_ITS_START):
+             continue    # each is held exactly by its own check below
+         if "unchanged since it was added" not in out:
+             changed.append(n)
+@@ -280,6 +280,56 @@ def test_the_one_plan_changed_before_its_run_started_is_held_to_exactly_that(cap
+     assert now["amended_before_the_run_started"].endswith("the run had not started")
+ 
+ 
++# The plan of run 486 (the performance auditor of the thirty-seventh session, sent on by message) is held as it is, all eight
++# commits, on Greg's word (2026-12-25, forty-first session: "held"). It was added by e987663f; four commits before its one start
++# added runs to what it audits (task, tickets, and the one key that says so); three after it each added one amended_* key and
++# changed nothing else. No limit is different at any of the eight. A ninth commit, or any other difference, fails this.
++AMENDED_AROUND_ITS_START = 486
++HELD_486 = (    # in git's order: commit, the keys it added, the keys it changed
++    ("e987663f", None, None),
++    ("0e4f0009", ["amended_before_the_run_started"], ["task"]),
++    ("c2e37ba9", [], ["amended_before_the_run_started", "task", "tickets"]),
++    ("e6db4c83", [], ["amended_before_the_run_started", "task"]),
++    ("ee692055", [], ["amended_before_the_run_started", "task"]),
++    ("88a30f2a", ["amended_before_these_runs_started"], []),
++    ("8b509b9e", ["amended_before_these_runs_started_2"], []),
++    ("b23ae8f6", ["amended_before_these_runs_started_3"], []),
++)
++
++
++def test_the_plan_of_run_486_is_held_to_its_eight_commits(capsys):
++    root = data_root()
++    rel = f"{PAPER}/run-plans/run-0486.json"
++    git = lambda *a: subprocess.run(["git", "-C", str(root), *a], capture_output=True, check=True).stdout
++    # (a) these eight commits and no other, and the file as it stands is the eighth's
++    log = [line.split() for line in git("log", "--format=%H %cI", "--", rel).decode().splitlines()][::-1]
++    assert [h[:8] for h, _ in log] == [c for c, _, _ in HELD_486]
++    blobs = [git("show", f"{h}:{rel}") for h, _ in log]
++    assert blobs[-1] == (root / rel).read_bytes()
++    # (b) what each commit changed, and no limit different at any of them
++    plans = [json.loads(b) for b in blobs]
++    for (commit, added, changed), before, after in zip(HELD_486[1:], plans, plans[1:]):
++        assert [k for k in before if k not in after] == [], commit
++        assert sorted(k for k in after if k not in before) == added, commit
++        assert sorted(k for k in before if before[k] != after[k]) == changed, commit
++    limits = [{k: v for k, v in p.items() if k.startswith("max_")} for p in plans]
++    assert limits[0] and limits == [limits[0]] * len(HELD_486)
++    # (c) the run has one start: the add and four changes are before it, three after it
++    starts = {d["started_at"] for d in map(json.loads, (root / PAPER / "agent-runs.jsonl").read_text().splitlines())
++              if d.get("run") == AMENDED_AROUND_ITS_START}
++    assert starts == {"2026-11-30T08:55:32.326000Z"}
++    start = datetime.fromisoformat(starts.pop())
++    assert [datetime.fromisoformat(when) < start for _, when in log] == [True] * 5 + [False] * 3
++    # (d) what `check` prints: changed after it was written, with both files' own sha256; the order of the add; exit 1
++    rc = run_plan.main(["check", "--data", str(root), "--run", str(AMENDED_AROUND_ITS_START)])
++    out = capsys.readouterr().out
++    assert (f"plan in git: the plan was changed after it was written: sha256 of the file read "
++            f"{hashlib.sha256(blobs[-1]).hexdigest()}, sha256 at the add commit {hashlib.sha256(blobs[0]).hexdigest()}") in out
++    assert "unchanged since it was added" not in out
++    assert "git order: committed 2026-11-30T08:14:58+00:00 before the run began 2026-11-30T08:55:32.326000+00:00" in out
++    assert rc == 1
++
++
+ # The 32 lines run 96 wrote into the graph (the later-over-earlier links between claims) were deleted by markets-data 9a224bdb on
+ # Greg's word that nothing is ranked. So the count is 32 on the graph as it stood before that commit, and 0 on the record as it is.
+ BEFORE_THE_RANKING_WAS_DELETED = "9a224bdb^"
+=== a5d4820
+
+diff --git a/tests/agent_program/test_run_plan.py b/tests/agent_program/test_run_plan.py
+index 45183cc..635befb 100644
+--- a/tests/agent_program/test_run_plan.py
++++ b/tests/agent_program/test_run_plan.py
+@@ -784,7 +784,16 @@ def test_a_date_only_start_with_the_plan_added_inside_the_dates_span_is_not_meas
+ 
+ 
+ # ---- check takes a transcript's start and end as run_record.py does (the run's own first message) ---------------
+-@pytest.mark.parametrize("run,wall_ms", ((994, 307552), (996, 297105), (997, 311077), (999, 387014), (1000, 338808), (1001, 737569)))
+-def test_checks_reading_of_a_transcript_starts_at_the_runs_own_first_message(run, wall_ms):
+-    tr = run_plan._read_transcript(data_root() / PAPER / "transcripts" / f"run-{run:04d}.jsonl.gz")
++# A kept transcript grows when its run is sent on (run 1000's did, by b38b5717), and its end moves with it: each is read at
++# the markets-data commit named here, the one that held the wall clock given. The start does not move as the file grows.
++@pytest.mark.parametrize("run,wall_ms,kept_at", ((994, 307552, "9f2a1b40"), (996, 297105, "e3387330"), (997, 311077, "e3387330"),
++                                                 (999, 387014, "d7eee51d"), (1000, 338808, "9cc00ac2"), (1001, 737569, "ec8652b2")))
++def test_checks_reading_of_a_transcript_starts_at_the_runs_own_first_message(run, wall_ms, kept_at, tmp_path):
++    root = data_root()
++    rel = f"{PAPER}/transcripts/run-{run:04d}.jsonl.gz"
++    r = subprocess.run(["git", "-C", str(root), "show", f"{kept_at}:{rel}"], capture_output=True, check=True)
++    then = tmp_path / f"run-{run:04d}.jsonl.gz"
++    then.write_bytes(r.stdout)
++    tr = run_plan._read_transcript(then)
+     assert round(tr["wall"] * 1000) == wall_ms
++    assert run_plan._read_transcript(root / rel)["first"] == tr["first"]      # the file as it stands now starts there too
+=== fdc939a
+
+diff --git a/tests/agent_program/test_run_record.py b/tests/agent_program/test_run_record.py
+index 51cbb29..48319b1 100644
+--- a/tests/agent_program/test_run_record.py
++++ b/tests/agent_program/test_run_record.py
+@@ -1005,6 +1005,34 @@ def test_a_correcting_line_carries_the_fields_it_does_not_restate_and_names_them
+         assert new[k] == next(l[k] for l in reversed(earlier) if k in l)
+ 
+ 
++# ---- what a line says about itself is true of it (reviewer 1005): the tie note, and where the start came from -----------
++WITH_CORRECTING_LINES = "f5c89c62"      # markets-data: run 993's newest line there holds the tie note of its first line
++
++
++def test_append_drops_the_tie_note_the_brief_now_makes_false_and_says_where_the_start_came_from(tmp_path, capsys):
++    root = data_root()
++    d = tmp_path / "data" / PAPER
++    for rel in ("agent-runs.jsonl", "run-plans/run-0993.json", "transcripts/run-0993.jsonl.gz"):
++        body = subprocess.run(["git", "-C", str(root), "show", f"{WITH_CORRECTING_LINES}:{PAPER}/{rel}"], capture_output=True, check=True)
++        (d / rel).parent.mkdir(parents=True, exist_ok=True)
++        (d / rel).write_bytes(body.stdout)
++    path, t = d / "agent-runs.jsonl", d / "transcripts/run-0993.jsonl.gz"
++    before, earlier = _newest(path, 993), _lines_of(path, 993)
++    assert before["tie_note"].startswith("the brief names no run")
++    assert _figs(capsys, t)["run_named_in_brief"] == 993                    # the program reads the run in this brief
++    assert main(_append_args(tmp_path / "data", t, 993, "--corrects", "x")) == 0
++    new = _newest(path, 993)
++    assert "tie_note" not in new and "tie_note" not in new["carried_from_earlier_lines"]
++    assert new["start_taken_from"] == "the first user message" and new["started_at"] == before["started_at"]
++    assert {k for l in earlier for k in l} - {"tie_note"} <= set(new)       # nothing else an earlier line held is dropped
++    # change: the same real record with run 993's lines taken out, so that the line appended is the run's first
++    path.write_text("".join(l + "\n" for l in path.read_text().splitlines() if json.loads(l)["run"] != 993))
++    assert main(_append_args(tmp_path / "data", t, 993)) == 0
++    first = _newest(path, 993)
++    assert first["start_taken_from"] == "the first user message" and first["started_at"] == before["started_at"]
++    assert "tie_note" not in first and "corrects" not in first
++
++
+ # ---- keep takes a run that went on (a builder stays on its ticket and hands back more than once) -------
+ def _real_part(paper, n, sha):
+     """The bytes of run 244's kept part n, read from the real record and tied to the sha256 the sidecar names."""
+@@ -1176,6 +1204,7 @@ def test_t8_append_later_start_writes_one_line_to_later_starts_and_leaves_the_ru
+     assert len(lines) == 1 and lines[0]["later_start_of_the_same_run"] is True and lines[0]["earlier_agent_ids"] == [FIRST_ID]
+     for k in ("run", "agent_id", "transcript", "transcript_sha256", "transcript_bytes", "transcript_lines", "role"):
+         assert lines[0][k] == real[k], k                                                   # what the main session wrote by hand, found by the recorder
++    assert lines[0]["start_taken_from"] == "the first user message"
+     assert (d / "agent-runs.jsonl").read_bytes() == runs_before                              # the run stays one run
+     capsys.readouterr()
+     assert main(["append", "--data", str(data), "--run", "484", "--transcript", str(second), "--agent-id", LATER_ID, "--later-start", FIRST_ID, *ARGS]) == 2
+diff --git a/tools/kgraph/run_record.py b/tools/kgraph/run_record.py
+index aa031b9..c78a9ea 100644
+--- a/tools/kgraph/run_record.py
++++ b/tools/kgraph/run_record.py
+@@ -389,8 +389,8 @@ def cmd_append(a):
+         "input_tokens_cache_read": f["input_tokens_cache_read"], "output_tokens": f["output_tokens"],
+         "token_split_note": "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once",
+         "model_replies": f["model_replies"], "tool_calls": f["tool_calls"], "wall_clock_ms": f["wall_clock_ms"],
+-        "started_at": f["first"], "ended_at": f["last"], "hand_backs": f["hand_backs"],
+-        "sub_agent_calls": f["sub_agent_calls"]})
++        "started_at": f["first"], "ended_at": f["last"], "start_taken_from": f["start_taken_from"],
++        "hand_backs": f["hand_backs"], "sub_agent_calls": f["sub_agent_calls"]})
+     if plan:
+         line["budget_tokens"] = plan.get("max_tokens")
+         line["budget_note"] = f"limits written before it started in run-plans/run-{a.run:04d}.json"
+@@ -409,6 +409,9 @@ def cmd_append(a):
+         carried = []
+         for r in reversed([r for r in _records(base) if r["run"] == a.run]):
+             for k, v in r.items():
++                # a note that the brief names no run is not carried where the brief now names it: it is no longer true
++                if k == "tie_note" and v == NO_RUN_NOTE and f["brief_run_numbers"]:
++                    continue
+                 if k not in line and k != "carried_from_earlier_lines":
+                     line[k] = v
+                     carried.append(k)
+@@ -442,7 +445,8 @@ def _append_later_start(a, base: Path, raw: bytes, f: dict, later: list, agent_t
+                  "transcript": f"transcripts/{gz.name}", "transcript_sha256": sha, "transcript_bytes": len(raw), "transcript_lines": len(f["_lines"]) + len(f["_unparsed"]),
+                  "tokens_reported": a.tokens_reported, "input_tokens": f["input_tokens"], "output_tokens": f["output_tokens"],
+                  "model_replies": f["model_replies"], "tool_calls": f["tool_calls"], "wall_clock_ms": f["wall_clock_ms"],
+-                 "started_at": f["first"], "ended_at": f["last"], "hand_backs": f["hand_backs"], "agent_type": agent_type,
++                 "started_at": f["first"], "ended_at": f["last"], "start_taken_from": f["start_taken_from"],
++                 "hand_backs": f["hand_backs"], "agent_type": agent_type,
+                  "outcome": a.outcome})
+     # a later start that went on keeps its earlier bytes as `.part<n>` files beside it: each is named in the line (file, bytes, lines, sha256)
+     stem = _later_stem(a.run, a.agent_id)
+=== b01095f
+
+diff --git a/tests/agent_program/test_run_record.py b/tests/agent_program/test_run_record.py
+index 48319b1..3079507 100644
+--- a/tests/agent_program/test_run_record.py
++++ b/tests/agent_program/test_run_record.py
+@@ -493,6 +493,17 @@ def test_an_empty_outside_roster_is_refused_with_what_it_needs(scratch, paper, c
+ # stamped before the run started. The wall clocks are auditor 998's (AUDIT_RUN_998.md, 994, 996, 997) and the main
+ # session's own count on the kept transcripts (999, 1000, 1001), written here as numbers.
+ CARRIED = {994: 307552, 996: 297105, 997: 311077, 999: 387014, 1000: 338808, 1001: 737569}
++# a kept transcript grows when its run is sent on (run 1000's did, by b38b5717), and its end moves with it: the wall clock
++# of each is held on the file as markets-data held it at the commit named here
++KEPT_AT = {994: "9f2a1b40", 996: "e3387330", 997: "e3387330", 999: "d7eee51d", 1000: "9cc00ac2", 1001: "ec8652b2"}
++
++
++def _kept_then(run, dest):
++    """Run's kept transcript as it was at KEPT_AT[run], written to `dest`."""
++    r = subprocess.run(["git", "-C", str(data_root()), "show", f"{KEPT_AT[run]}:{PAPER}/transcripts/run-{run:04d}.jsonl.gz"],
++                       capture_output=True, check=True)
++    dest.write_bytes(r.stdout)
++    return dest
+ 
+ 
+ def _first_user_line(path):
+@@ -503,10 +514,12 @@ def _first_user_line(path):
+ 
+ 
+ @pytest.mark.parametrize("run", sorted(CARRIED))
+-def test_the_start_is_the_first_user_lines_stamp_not_a_carried_messages(paper, run):
+-    t = paper / f"transcripts/run-{run:04d}.jsonl.gz"
++def test_the_start_is_the_first_user_lines_stamp_not_a_carried_messages(paper, run, tmp_path):
++    t = _kept_then(run, tmp_path / f"run-{run:04d}.jsonl.gz")
+     f = run_record.figures_of(run_record._read_bytes(t))
+     assert f["wall_clock_ms"] == CARRIED[run]
++    # the file as it stands now starts at the same stamp
++    assert run_record.figures_of(run_record._read_bytes(paper / f"transcripts/run-{run:04d}.jsonl.gz"))["first"] == f["first"]
+     assert run_record._ts(f["first"]) == run_record._ts(_first_user_line(t)["timestamp"])
+     assert f["start_taken_from"] == "the first user message"
+ 
+@@ -610,6 +623,8 @@ def corrected(tmp_path_factory):
+     rec = d / PAPER / "agent-runs.jsonl"
+     rec.write_bytes(r.stdout)
+     shutil.copytree(root / PAPER / "transcripts", d / PAPER / "transcripts")
++    for n in CARRIED:
++        _kept_then(n, d / PAPER / "transcripts" / f"run-{n:04d}.jsonl.gz")
+ 
+     def run(*argv):
+         out = io.StringIO()
+=== 6e03b10
+
+diff --git a/tests/agent_program/test_stage8_trigger.py b/tests/agent_program/test_stage8_trigger.py
+index b3b3aa0..792e124 100644
+--- a/tests/agent_program/test_stage8_trigger.py
++++ b/tests/agent_program/test_stage8_trigger.py
+@@ -28,7 +28,6 @@ DAILY = Path("/home/user/out/rows/20231002")
+ FLOW_PEAK = DAILY / "calc-flow_peak-20231002-part000.parquet"
+ EVENT_ID = "dipole:dip-19632-1696206142"      # the event the packet loop's control file already names
+ PEAK_ID = "peak:2023-10-02:535"
+-CONTEXT_TOKENS = 3000
+ EIGHT = ("max_model_calls", "max_sub_agents", "max_concurrent_workers", "max_tool_calls", "max_tokens",
+          "max_wall_clock_s", "max_retries", "max_graph_writes")
+ 
+@@ -69,7 +68,7 @@ def exhaustion_row():
+ @pytest.fixture(scope="module")
+ def tasks(store, budget, exhaustion_row):
+     """One task of each kind, built once (the context of the real graph takes about a minute to build)."""
+-    return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
++    return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, 
+                             graph_commit="a0609d36", row=_case(k, exhaustion_row)[1])
+             for k in ("event", "birth", "peak", "exhaustion")}
+ 
+@@ -86,8 +85,7 @@ def test_a_task_from_one_real_stored_event_of_each_kind(kind, store, graph_dir,
+     assert task["asked"] and ref in task["asked"]
+     assert task["budget"] == budget and set(task["budget"]) == set(EIGHT)
+     sg = task["subgraph"]
+-    assert sg["graph_commit"] == "a0609d36" and sg["budget_tokens"] == CONTEXT_TOKENS
+-    assert sg["tokens_estimated"] == context.estimate_tokens(sg["text"]) <= CONTEXT_TOKENS
++    assert sg["graph_commit"] == "a0609d36" and sg["tokens_estimated"] == context.estimate_tokens(sg["text"])
+     # every edge exists in the graph at the named commit (read again, on its own)
+     again = {e["id"]: e for e in GraphStore(graph_dir.parent, graph_dir=graph_dir).edges()}
+     assert sg["edges"], "the event's own link to its trade day at least"
+@@ -100,6 +98,24 @@ def test_a_task_from_one_real_stored_event_of_each_kind(kind, store, graph_dir,
+     json.dumps(task)                                           # a plain record
+ 
+ 
++@pytest.mark.parametrize("kind", ["event", "birth", "peak", "exhaustion"])
++def test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size(kind, store, tasks):
++    """Greg: no token budget applies to the build, and the posted task is the build's text. The claims reached for the task
++    are read again from the context builder, and each written claim's own words and id must stand in the task's text and
++    its node among the task's nodes; a claim the one research file keeps is the only other kind, and the text says so."""
++    task = tasks[kind]
++    sg = task["subgraph"]
++    claims = {c["id"]: c["attrs"]["text"] for c in store.nodes("Claim")}
++    r = context.build(store, task["asked"])
++    assert r["reached"] and sorted(r["included"]) == r["reached"]
++    assert sorted(n for n in sg["nodes"] if n.startswith("claim:")) == sorted(r["included"])
++    for c in r["included"]:
++        assert f"{claims[c]} [c:{c.split(':', 1)[1]} | " in sg["text"], c
++    assert "NOT IN THIS TEXT" in sg["text"]                               # the build's foot: what it does not hold, and why
++    assert r["text"].split("\n", 2)[2] in sg["text"]                     # the build's text whole, past the line that says when
++    assert "context_cut" in sg and sg["context_cut"] == [] and "budget_tokens" not in sg
++
++
+ def test_what_is_known_afterwards_is_not_in_the_task(tasks):
+     ev, pk, bi = tasks["event"], tasks["peak"], tasks["birth"]
+     rec = ev["event"]["record"]
+@@ -124,8 +140,7 @@ def test_switch_off_writes_one_file_in_the_named_folder_and_sends_nothing(tmp_pa
+     monkeypatch.setattr(socket.socket, "connect", lambda *a, **k: sockets.append(a) or (_ for _ in ()).throw(AssertionError("network")))
+     monkeypatch.setenv("TRIGGER_POSTING", "1")                 # an environment setting is never read
+     monkeypatch.setenv("POSTING", "on")
+-    path = T.trigger("exhaustion", PEAK_ID, store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+-                     graph_commit="a0609d36", folder=folder, row=exhaustion_row)
++    path = T.trigger("exhaustion", PEAK_ID, store=store, budget=budget, graph_commit="a0609d36", folder=folder, row=exhaustion_row)
+     assert sockets == []
+     assert path.parent == folder.resolve() and sorted(p.name for p in folder.iterdir()) == [path.name]
+     assert writes and all(folder.resolve() in w.parents for w in writes), writes
+@@ -140,8 +155,7 @@ def test_switch_on_refuses_before_anything_is_built_and_writes_nothing(tmp_path,
+     monkeypatch.setattr(T.FilePoster, "post", lambda *a, **k: entered.append("post") or (_ for _ in ()).throw(
+         AssertionError("the poster was called with posting switched on")))
+     with pytest.raises(T.PostingRefused) as e:
+-        T.trigger("peak", PEAK_ID, store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+-                  graph_commit="a0609d36", folder=folder, posting=True)
++        T.trigger("peak", PEAK_ID, store=store, budget=budget, graph_commit="a0609d36", folder=folder, posting=True)
+     assert entered == []
+     assert "no real poster" in str(e.value) and "Greg" in str(e.value)
+     assert not folder.exists()
+@@ -164,20 +178,20 @@ def test_the_switch_is_off_by_default_and_never_read_from_the_environment():
+ 
+ def test_a_folder_is_required_and_an_unknown_event_is_refused(tmp_path, store, budget):
+     with pytest.raises(T.TriggerRefused):
+-        T.build_task("peak", EVENT_ID, store=store, budget=budget, context_tokens=CONTEXT_TOKENS, graph_commit="a0609d36")
++        T.build_task("peak", EVENT_ID, store=store, budget=budget, graph_commit="a0609d36")
+     with pytest.raises(T.TriggerRefused):
+-        T.build_task("event", "dipole:not-there", store=store, budget=budget, context_tokens=CONTEXT_TOKENS, graph_commit="a0609d36")
++        T.build_task("event", "dipole:not-there", store=store, budget=budget, graph_commit="a0609d36")
+     with pytest.raises(T.TriggerRefused):
+-        T.build_task("hunch", EVENT_ID, store=store, budget=budget, context_tokens=CONTEXT_TOKENS, graph_commit="a0609d36")
++        T.build_task("hunch", EVENT_ID, store=store, budget=budget, graph_commit="a0609d36")
+     with pytest.raises(T.TriggerRefused):
+-        T.build_task("exhaustion", PEAK_ID, store=store, budget=budget, context_tokens=CONTEXT_TOKENS, graph_commit="a0609d36")
++        T.build_task("exhaustion", PEAK_ID, store=store, budget=budget, graph_commit="a0609d36")
+ 
+ 
+ # ---- the one separated section: a real record with exactly the named thing changed ------------------------------
+ def test_a_budget_missing_a_figure_or_holding_a_bad_one_is_refused(store, budget):
+     short = {k: v for k, v in budget.items() if k != "max_retries"}     # change: the real plan's figures minus max_retries
+     with pytest.raises(T.TriggerRefused, match="max_retries"):
+-        T.build_task("peak", PEAK_ID, store=store, budget=short, context_tokens=CONTEXT_TOKENS, graph_commit="a0609d36")
++        T.build_task("peak", PEAK_ID, store=store, budget=short, graph_commit="a0609d36")
+     bad = {**budget, "max_tokens": None}                                # change: the real plan's figures with max_tokens None
+     with pytest.raises(T.TriggerRefused, match="max_tokens"):
+-        T.build_task("peak", PEAK_ID, store=store, budget=bad, context_tokens=CONTEXT_TOKENS, graph_commit="a0609d36")
++        T.build_task("peak", PEAK_ID, store=store, budget=bad, graph_commit="a0609d36")
+diff --git a/tools/token_test/trigger.py b/tools/token_test/trigger.py
+index cd38c45..be1e6a5 100644
+--- a/tools/token_test/trigger.py
++++ b/tools/token_test/trigger.py
+@@ -1,4 +1,4 @@
+-"""Stage 8d: Frankie's own events post a task with its subgraph and budget. BUILT SWITCHED OFF.
++"""Stage 8d: Frankie's own events post a task with its subgraph and the plan's budget. BUILT SWITCHED OFF.
+ 
+ Nothing here is run by anything. It calls no model, no API and no agent, opens no network connection, and reads no
+ environment setting. The one poster that exists, `FilePoster`, writes the task as one JSON file under a folder the
+@@ -18,11 +18,12 @@ picture, how a peak's story ended) and what Native works out later (packet.HELD_
+ deciding must not hand a decider what it could not know at the moment.
+ 
+ THE SUBGRAPH: the event's node, the nodes it is tied to, the claims `tools/kgraph/context.py` builds for the task
+-(its own budget: the context is rebuilt smaller until the whole subgraph text fits `context_tokens`), and
+-every graph link between those nodes, each with its id, type and ends as stored. Nothing
+-is invented: a link is listed only when it is in the graph. Claims the context cut are named under `context_cut`.
++(the build's text, whole: NO TOKEN BUDGET APPLIES TO THE BUILD, so nothing is cut from it and its size is only
++reported in `tokens_estimated`), and every graph link between those nodes, each with its id, type and ends as
++stored. Nothing is invented: a link is listed only when it is in the graph. What bounds the spend of a posted task
++is Greg's go: posting is off, and no real poster is built.
+ 
+-THE BUDGET is the plan's eight figures (tools/swarm/plan.py BUDGET_KEYS), all of them, from the caller; none has a
++THE PLAN'S BUDGET is the plan's eight figures (tools/swarm/plan.py BUDGET_KEYS), all of them, from the caller; none has a
+ default and none is changed here.
+ """
+ 
+@@ -102,12 +103,10 @@ def _record(kind, node, row):
+     return rec, held, day
+ 
+ 
+-def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=None) -> dict:
++def build_task(kind, ref, *, store, budget, graph_commit, row=None) -> dict:
+     if kind not in EVENT_KINDS:
+         raise TriggerRefused(f"kind {kind!r} is not one of {EVENT_KINDS}")
+     fig = _budget(budget)
+-    if not isinstance(context_tokens, int) or isinstance(context_tokens, bool) or context_tokens < 200:
+-        raise TriggerRefused("context_tokens, the subgraph's token budget, must be a whole number of at least 200")
+     node = store.node(ref)
+     want = "DipoleEvent" if kind in ("event", "birth") else "Peak"
+     if node is None or node["type"] != want:
+@@ -129,34 +128,17 @@ def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=No
+                   "RECORD: " + "; ".join(f"{k}={record[k]}" for k in record),
+                   "HELD BACK (not shown): " + "; ".join(sorted(held))]
+ 
+-    def assemble(ctx_tokens):
+-        ctx = context.build(store, asked, ctx_tokens)           # about a minute on the real graph: built as few times as it can be
+-        claims = list(ctx["included"])
+-        nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + claims
+-        held_nodes = set(nodes)
+-        edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
+-        edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
+-        text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+-        return ctx, nodes, edges, text
+-
+-    own_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in own]
+-    fixed = context.estimate_tokens("\n".join(head_lines + ["LINKS:"] + own_lines + ["CONTEXT:"]))
+-    ctx_tokens = max(1, context_tokens - fixed - context_tokens // 10)       # a first guess; the links among the claims come on top
+-    for _ in range(6):
+-        ctx, nodes, edges, text = assemble(ctx_tokens)
+-        over = context.estimate_tokens(text) - context_tokens
+-        if over <= 0:
+-            break
+-        ctx_tokens -= over + 1
+-        if ctx_tokens < 1:
+-            raise TriggerRefused("the event's own record and links do not fit the subgraph's token budget")
+-    else:
+-        raise TriggerRefused("the subgraph could not be fitted to its token budget")
++    ctx = context.build(store, asked)                       # about a minute on the real graph
++    nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + list(ctx["included"])
++    held_nodes = set(nodes)
++    edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
++    edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
++    text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+     return {
+         "made_by": "tools.token_test.trigger (stage 8d), posting switched off by default",
+         "asked": asked,
+         "event": {"kind": kind, "id": ref, "trade_day": day, "record": record, "held_back": held},
+-        "subgraph": {"graph_commit": graph_commit, "budget_tokens": context_tokens, "context_budget_used": ctx_tokens,
++        "subgraph": {"graph_commit": graph_commit,
+                      "tokens_estimated": context.estimate_tokens(text), "text": text, "nodes": nodes,
+                      "edges": [{"id": e["id"], "type": e["type"], "src": e["src"], "dst": e["dst"]} for e in edges],
+                      "context_cut": ctx["cut"]},
+@@ -180,11 +162,10 @@ class FilePoster:
+         return path
+ 
+ 
+-def trigger(kind, ref, *, store, budget, context_tokens, graph_commit, folder, row=None, posting: bool = False) -> Path:
++def trigger(kind, ref, *, store, budget, graph_commit, folder, row=None, posting: bool = False) -> Path:
+     """Build the task of one event and hand it to the poster. `posting` is the switch: off, the file poster writes
+     the task under `folder`; on, there is no real poster and this refuses before anything is built or written."""
+     if posting:
+         raise PostingRefused(NO_POSTER)
+-    task = build_task(kind, ref, store=store, budget=budget, context_tokens=context_tokens,
+-                      graph_commit=graph_commit, row=row)
++    task = build_task(kind, ref, store=store, budget=budget, graph_commit=graph_commit, row=row)
+     return FilePoster(folder).post(task)
+=== 8c0308d
+
+diff --git a/tests/agent_program/test_stage4b_extract.py b/tests/agent_program/test_stage4b_extract.py
+index 4363d36..e44f630 100644
+--- a/tests/agent_program/test_stage4b_extract.py
++++ b/tests/agent_program/test_stage4b_extract.py
+@@ -11,7 +11,7 @@ from tools.kgraph import extract, ingest_agent_runs, schema
+ from tools.kgraph.sources import says_commit_not_held
+ from tools.kgraph.store import GraphStore
+ 
+-from .realrecords import PAPER, WORK, piece_commit_held, scratch_markets_data
++from .realrecords import PAPER, WORK, data_root, piece_commit_held, scratch_markets_data
+ 
+ # markets-data commit these checks read the record at: agent-runs.jsonl, the kept reads, the handoffs and the decisions file as they stood when the
+ # five reading scouts of the thirty-seventh session were recorded (the live working copy is added to all day and is never read here)
+@@ -113,6 +113,23 @@ def test_a_read_needs_its_run_and_the_file_as_it_was_cut(loaded):
+     assert store.nodes("Claim") == []
+ 
+ 
++def test_a_file_that_was_not_yet_there_at_a_held_commit_is_not_said_to_be_a_commit_the_checkout_lacks(md):
++    """Each failure has its own reason. The file of all research did not yet exist at f9c4212ab7 of markets-data, a commit the
++    checkout holds; the refusal must say so, and `says_commit_not_held` must not read it as a missing commit."""
++    root = data_root()
++    rel = f"{WORK}/ALL_RESEARCH_IN_ONE_PLACE.md"
++    held = "f9c4212ab7"
++    assert subprocess.run(["git", "-C", str(root), "cat-file", "-e", held + "^{commit}"]).returncode == 0
++    assert subprocess.run(["git", "-C", str(root), "cat-file", "-e", f"{held}:{rel}"], capture_output=True).returncode != 0
++    with pytest.raises(schema.Refused) as e:
++        extract._prepare_piece({"markets-data": root}, {"piece": f"src:markets-data:{rel}@{held}#L1-L2"})
++    assert "holds, but the file cannot be read at it" in str(e.value) and rel in str(e.value)
++    assert not says_commit_not_held(str(e.value))
++    with pytest.raises(schema.Refused) as e:                              # a commit that never was is still the other reason
++        extract._prepare_piece({"markets-data": root}, {"piece": f"src:markets-data:{rel}@0000000000#L1-L2"})
++    assert says_commit_not_held(str(e.value))
++
++
+ def test_a_read_of_a_file_that_has_since_grown_is_checked_against_the_file_as_it_was_read(tmp_path, md):
+     """The decisions file is added to all the time. A read cut at an earlier commit still loads: each
+     quote is checked against the file as it stood at that commit, and each claim says which."""
+diff --git a/tools/kgraph/extract.py b/tools/kgraph/extract.py
+index be6e85d..cb95603 100644
+--- a/tools/kgraph/extract.py
++++ b/tools/kgraph/extract.py
+@@ -26,6 +26,7 @@ from __future__ import annotations
+ import argparse
+ import json
+ import re
++import subprocess
+ import sys
+ from pathlib import Path
+ 
+@@ -723,12 +724,22 @@ def _prepare_piece(dirs, piece) -> dict:
+         # The file has changed since the brief was cut (the decisions file is added to all the
+         # time). The read is checked against the file AS IT STOOD when it was cut, and each claim
+         # says which wording it was read from. The grounding check reads the words again later.
+-        try:
+-            read_at = git(dirs[repo], "rev-parse", "--verify", "-q", cut_at + "^{commit}")
+-            lines = git_text(dirs[repo], read_at, rel).splitlines()
+-        except RuntimeError:
++        # each failure gets its own reason: a commit the checkout lacks (git says nothing and returns 1), a commit git
++        # cannot read, and a file that cannot be read at a commit it does hold
++        r = subprocess.run(["git", "-C", str(dirs[repo]), "rev-parse", "--verify", "-q", cut_at + "^{commit}"],
++                           capture_output=True, text=True)
++        if r.returncode == 1 and not r.stderr.strip():
+             raise schema.Refused(f"the brief of {rel} was cut at commit {cut_at}, which this checkout of {repo} "
+                                  f"{CUT_AT_NOT_HELD}")
++        if r.returncode != 0:
++            raise schema.Refused(f"the brief of {rel} was cut at commit {cut_at}, which git could not read in this "
++                                 f"checkout of {repo}: {r.stderr.strip()}")
++        read_at = r.stdout.strip()
++        try:
++            lines = git_text(dirs[repo], read_at, rel).splitlines()
++        except RuntimeError as e:
++            raise schema.Refused(f"the brief of {rel} was cut at commit {cut_at}, which this checkout of {repo} holds, "
++                                 f"but the file cannot be read at it: {e}")
+     return {"piece": piece, "sid": sid, "repo": repo, "rel": rel, "first": first, "last": last,
+             "src": src, "read_at": read_at, "lines": lines}
+ 
+diff --git a/tools/kgraph/sources.py b/tools/kgraph/sources.py
+index 832c2bf..30dbe5f 100644
+--- a/tools/kgraph/sources.py
++++ b/tools/kgraph/sources.py
+@@ -94,8 +94,9 @@ def source_node(repo: str, repo_dir, rel_path: str, *, extra: dict | None = None
+ 
+ 
+ # How a refusal says that the checkout does not hold a commit it needs: the two wordings, named here once, written by the
+-# program (below, and extract._prepare_piece) and read back by `says_commit_not_held`. A file missing at a commit that IS held
+-# says "is not in <repo> (clone <dir>) at commit ..." and is neither of them.
++# program (below, and extract._prepare_piece) and read back by `says_commit_not_held`. A file that cannot be read at a commit
++# that IS held is neither of them: it says "is not in <repo> (clone <dir>) at commit ..." (below) or "holds, but the file
++# cannot be read at it" (extract._prepare_piece).
+ NOT_IN_CLONE = "is not in the clone of"
+ CUT_AT_NOT_HELD = "does not have: make the brief again"
+ 
+=== 53c1a82
+
+diff --git a/tests/agent_program/test_ingest_artifacts.py b/tests/agent_program/test_ingest_artifacts.py
+index 0626dd7..60ffe03 100644
+--- a/tests/agent_program/test_ingest_artifacts.py
++++ b/tests/agent_program/test_ingest_artifacts.py
+@@ -7,6 +7,7 @@ Expectations are stated from facts of the record (named in each check) or from g
+ 
+ import contextlib
+ import io
++import functools
+ import json
+ import os
+ import re
+@@ -206,12 +207,27 @@ def test_authoring_run_from_a_field_in_the_real_record(world):
+     assert got["authoring_run"] == "run:0114" and got["authoring_basis"].startswith("field")
+ 
+ 
++@functools.lru_cache(maxsize=None)
++def _plan_commits(root):
++    """(committer time, session of its Claude-Session line) of every markets-data commit that added a run plan, read once."""
++    out = []
++    for chunk in git(root, "log", "--diff-filter=A", "--format=%cI%x00%B%x01", "--",
++                     f"{ingest_artifacts.PAPER_REL}/run-plans/run-*.json").split("\x01"):
++        if chunk.strip():
++            t, msg = chunk.strip().split("\x00", 1)
++            ids = re.findall(r"Claude-Session:\s*\S*?(session_[A-Za-z0-9]+)", msg)
++            out.append((t, ids[-1] if ids else None))
++    return tuple(out)
++
++
+ def _expected_basis(root, runs_text, sha):
+     """From the raw record text and git alone (not from ingest_artifacts): 'main' when the commit's own
+     message ends with the Claude-Session line of a session of the record and its committer time is from that
+-    session's first start to its latest ended_at (latest started_at where no line has one), or later while no
+-    later session has a line; otherwise 'outside'."""
+-    lines = [json.loads(l) for l in runs_text.splitlines() if l.strip()]
++    session's beginning to its latest ended_at (latest started_at where no line has one), or later while no
++    later session has a line; otherwise 'outside'. Each run is read from its NEWEST line (a correcting line
++    replaces what it corrects). A session with starts begins at the earlier of its first start and its first
++    commit that added a run plan."""
++    lines = list({d["run"]: d for d in (json.loads(l) for l in runs_text.splitlines() if l.strip())}.values())
+     msg = git(root, "log", "-1", "--format=%B", sha)
+     ids = re.findall(r"Claude-Session:\s*\S*?(session_[A-Za-z0-9]+)", msg)
+     if not ids:
+@@ -228,7 +244,8 @@ def _expected_basis(root, runs_text, sha):
+     def start_of(k):
+         st = [when(d.get("started_at")) for d in sess[k] if when(d.get("started_at"))]
+         if st:
+-            return min(st)
++            plans = [when(t) for t, sid_ in _plan_commits(str(root)) if sid_ == k]
++            return min(st + plans)
+         own = [when(git(root, "log", "-1", "--format=%cI", h)) for h in
+                git(root, "log", "--format=%H", f"--grep={k}").split()]
+         return min(own) if own else None
+@@ -246,6 +263,45 @@ def _expected_basis(root, runs_text, sha):
+     return "main" if st <= t and (t <= end or not later) else "outside"
+ 
+ 
++# The fortieth session's first run plan (run 993's) was committed nine seconds before its first run started, by the newest
++# lines of the record: the lines of f5c89c62 corrected that start from 12:13:37 to 12:25:59.9. The twenty-first session's
++# first plans (runs 157 to 161) were committed by d70527a2, before its first run too; 1189bc3a is a commit of the same
++# session made before that, which added no plan.
++CORRECTED_RECORD = "f5c89c62"                # markets-data: the record with the correcting lines
++PLAN_BEFORE_THE_START = "b6c6b380"           # markets-data: the commit that added run-plans/run-0993.json
++EARLIER_PLAN, BEFORE_ANY_PLAN = "d70527a2", "1189bc3a"
++
++
++def test_a_session_plan_committed_before_its_first_run_started_is_the_main_sessions_own(world):
++    root = world["root"]
++
++    def read(rev):
++        full = git(root, "rev-parse", rev)
++        return full, ingest_artifacts.read_snapshot(root, {"markets-data": str(root)}, data_rev=full)
++
++    def of(commit, snap):
++        sha = git(root, "rev-parse", commit)
++        sid = re.findall(r"Claude-Session:\s*\S*?(session_[A-Za-z0-9]+)", git(root, "log", "-1", "--format=%B", sha))[-1]
++        stamp = git(root, "log", "-1", "--format=%cI", sha)
++        info = {sha: {"author": git(root, "log", "-1", "--format=%an", sha), "time": stamp, "session": sid}}
++        got = ingest_artifacts.authorship("markets-data", sha, snap["runs"], info, snap["sessions"])
++        first = min(ingest_artifacts._time(d["started_at"]) for _, d in snap["runs"].values()
++                    if d.get("session") == sid and d.get("started_at"))
++        return sha, sid, ingest_artifacts._time(stamp) < first, got["authoring_run"]
++
++    for rev, before_the_start in ((CORRECTED_RECORD + "^", False), (CORRECTED_RECORD, True)):
++        full, snap = read(rev)
++        record = git(root, "show", f"{full}:{RUNS_FILE}")
++        sha, sid, before, who = of(PLAN_BEFORE_THE_START, snap)
++        assert before is before_the_start      # the case: by the newest lines the first start is after the plan
++        assert who == f"the main session of {sid}" and _expected_basis(root, record, sha) == "main", rev
++    for commit, expected in ((EARLIER_PLAN, "main"), (BEFORE_ANY_PLAN, "outside")):
++        sha, sid, before, who = of(commit, snap)
++        assert before, commit
++        assert who == (f"the main session of {sid}" if expected == "main" else "none: made outside the agent runs"), commit
++        assert _expected_basis(root, record, sha) == expected, commit
++
++
+ def test_the_main_sessions_commits_and_those_outside_the_runs_hold_against_git(world):
+     runs_text = (world["root"] / RUNS_FILE).read_text(encoding="utf-8")
+     seen = {"main": 0, "outside": 0}
+@@ -266,7 +322,8 @@ def test_the_main_sessions_commits_and_those_outside_the_runs_hold_against_git(w
+     assert seen["main"] + seen["outside"] > 0
+     # the run plans of 0180 to 0185 (committed 2026-11-24T17:46:24Z, inside the span of session_017eY1WSS3...,
+     # which runs from 17:30:40Z) were made by the main session: they are no longer "outside the agent runs".
+-    # Plans 0157 to 0161 were committed at 17:28:54Z, before the session's first start: they stay outside.
++    # Plans 0157 to 0161 were committed at 17:28:54Z, before the session's first start, by the commit that added them: the
++    # main session's own too (a plan is committed before its run starts).
+     for n in (180, 181, 182, 183, 184, 185, 186, 187, 188, 189):
+         a = _node(world, "markets-data", f"{ingest_artifacts.PAPER_REL}/run-plans/run-{n:04d}.json")
+         if a:
+diff --git a/tools/kgraph/ingest_artifacts.py b/tools/kgraph/ingest_artifacts.py
+index c15e6a8..5307f3c 100644
+--- a/tools/kgraph/ingest_artifacts.py
++++ b/tools/kgraph/ingest_artifacts.py
+@@ -16,7 +16,11 @@ WHO MADE AN ARTIFACT (`authorship`): the first of these four that holds, never g
+                      characters as a whole token in its `outcome` text. A commit named in a `task`
+                      text, or by a reviewer, scout or auditor, is not authorship: they read it.
+   the main session's commits  the commit is in markets-data, carries a Claude-Session line of a
+-                     session of the record, and its committer time lies inside that session's span
++                     session of the record, and its committer time lies inside that session's span.
++                     The span is read from each run's NEWEST line (a correcting line replaces the start it
++                     corrects); it begins at the earlier of the first run's start and the first markets-data
++                     commit of the session that added a run plan (a plan is written and committed before its
++                     run starts, and that commit is the main session's own)
+   outside the agent runs      none of the above; `git_author` holds the author's name as git gives it
+ Two runs naming one commit by the same step: "not settled: runs N and M both name commit <sha7>".
+ PRODUCED from the run to the Artifact is written only for the first two.
+@@ -227,6 +231,13 @@ def read_snapshot(data_root, dirs: dict, data_rev=None) -> dict:
+                 h, t, m = chunk.strip().split("\x00", 2)
+                 found = SESSION_RE.findall(m)
+                 mdlog[h] = (t, found[-1] if found else None)
++    planned: dict = {}      # session -> the times of its own commits that added a run plan
++    if "markets-data" in dirs:
++        for h in git(dirs["markets-data"], "log", data_rev or "HEAD", "--diff-filter=A", "--format=%H", "--",
++                     f"{PAPER_REL}/run-plans/run-*.json").split():
++            t, sid = mdlog[h]
++            if sid and _time(t):
++                planned.setdefault(sid, []).append(_time(t))
+     groups: dict = {}
+     for _, d in runs.values():
+         if d.get("session"):
+@@ -243,7 +254,12 @@ def read_snapshot(data_root, dirs: dict, data_rev=None) -> dict:
+             ts = [t for t in (_time(v[0]) for v in mdlog.values() if v[1] == sid) if t]
+             how = "the first and last markets-data commits whose message ends with the session's Claude-Session line"
+         if ts:
+-            sessions[sid] = {"start": min(ts), "end": max(ts), "how": how}
++            start = min(ts)
++            if starts and sid in planned and min(planned[sid]) < start:
++                start = min(planned[sid])
++                how += ("; it begins at the session's first commit that added a run plan, made before its first run "
++                        "started")
++            sessions[sid] = {"start": start, "end": max(ts), "how": how}
+     for sid, sp in sessions.items():      # a session whose span no later session's start follows stays open
+         sp["open"] = not any(o["start"] > sp["start"] for k, o in sessions.items() if k != sid)
+         if sp["open"]:
+=== 576e4d1
+
+diff --git a/tests/agent_program/test_ingest_artifacts.py b/tests/agent_program/test_ingest_artifacts.py
+index 60ffe03..abfdb71 100644
+--- a/tests/agent_program/test_ingest_artifacts.py
++++ b/tests/agent_program/test_ingest_artifacts.py
+@@ -338,7 +338,8 @@ def test_a_commit_the_listed_log_does_not_hold_keeps_its_own_session_line(world)
+     snap = ingest_artifacts.read_snapshot(root, world["dirs"], data_rev=git(root, "rev-parse", "HEAD~1"))
+     sha = next(h["sha"] for h in snap["heads"] if h["id"] == "artifact:markets-data:working-branch")
+     ids = re.findall(r"Claude-Session:\s*\S*?(session_[A-Za-z0-9]+)", git(root, "log", "-1", "--format=%B", sha))
+-    assert snap["info"]["markets-data"][sha]["session"] == (ids[-1] if ids else None)
++    assert ids, sha      # the case needs a commit that carries a session line: without one the old reading passes too
++    assert snap["info"]["markets-data"][sha]["session"] == ids[-1]
+ 
+ 
+ EARLIER_RECORD = "b0c1f81"      # a markets-data commit: the record as it stood there, read with git
+@@ -462,7 +463,8 @@ def test_session_text_holds_every_claim_and_the_whole_block_at_any_budget(world)
+         r = context.build(world["store"], None, budget, dirs=world["dirs"])
+         assert "\n".join(block) in r["text"], budget                                # the block whole, every line, in order
+         assert r["reached"] and sorted(r["included"] + r["kept_in_the_one_file"]) == sorted(claims), budget
+-        assert not r["cut"] and not r["folded"] and not r["not_reached"], budget
++        assert not r["cut"] and not r["folded"], budget
++        assert r["not_reached"] == r["kept_in_the_one_file"], budget               # nothing else is left out, marks or none
+         if first is None:
+             first = r
+             tag = lambda c: f"[c:{c.split(':', 1)[1]} | "

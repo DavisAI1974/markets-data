@@ -1,0 +1,21 @@
+FFFF                                                                     [100%]
+=================================== FAILURES ===================================
+E   AssertionError: claim:8c2509254db9
+    assert "By Claude's reading, two lines of one shape are not proof that an entry is right; Greg's reading is that the shape shows the dipole is picked up correctly. [c:8c2509254db9 | " in 'EVENT event dipole:dip-19632-1696206142 | trade day 2023-10-02 | graph at a0609d36\nRECORD: born_eastern=2023-10-01 2...r evidence (decision "revise"). By decision: 29 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).\n\n'
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:113: AssertionError: claim:8c2509254db9
+E   AssertionError: claim:8c2509254db9
+    assert "By Claude's reading, two lines of one shape are not proof that an entry is right; Greg's reading is that the shape shows the dipole is picked up correctly. [c:8c2509254db9 | " in 'EVENT birth dipole:dip-19632-1696206142 | trade day 2023-10-02 | graph at a0609d36\nRECORD: born_eastern=2023-10-01 2...r evidence (decision "revise"). By decision: 29 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).\n\n'
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:113: AssertionError: claim:8c2509254db9
+E   AssertionError: claim:d303956044c6
+    assert "Launch is on HOLD, and it is Greg's to decide whether Frankie decides at the tick, agents change rules between runs, or both. [c:d303956044c6 | " in 'EVENT peak peak:2023-10-02:535 | trade day 2023-10-02 | graph at a0609d36\nRECORD: bought_minus_sold_at_high=1; high_...r evidence (decision "revise"). By decision: 29 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).\n\n'
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:113: AssertionError: claim:d303956044c6
+E   AssertionError: claim:d303956044c6
+    assert "Launch is on HOLD, and it is Greg's to decide whether Frankie decides at the tick, agents change rules between runs, or both. [c:d303956044c6 | " in 'EVENT exhaustion peak:2023-10-02:535 | trade day 2023-10-02 | graph at a0609d36\nRECORD: peak_side=sell; peak_size=1....r evidence (decision "revise"). By decision: 29 no decision, 53 revise. (`python3 -m tools.kgraph.grounding all`).\n\n'
+/home/user/wt/b1009/tests/agent_program/test_stage8_trigger.py:113: AssertionError: claim:d303956044c6
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[event]
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[birth]
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[peak]
+FAILED tests/agent_program/test_stage8_trigger.py::test_every_claim_reached_for_the_event_stands_in_the_posted_task_at_any_size[exhaustion]
+4 failed, 11 deselected in 4.58s
+PEAK wall_s=6.3 peak_mb=591 rc=1 cmd=python3 -m pytest tests/agent_program/test_stage8_trigger.py -k every_claim_reached -p mut -q -rf --tb=line -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1021-m
