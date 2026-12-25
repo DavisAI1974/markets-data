@@ -744,6 +744,32 @@ Open questions already written down (each stays here until a finding answers it)
   of the hold state, the end of the hump, the end of the move, the program's own end), never to a fixed count of ticks; "how long" in (b) is read
   off those ends. ADDED: (e) every piece that reads at a fixed tick (ST-02 "at the 200th tick", the marks of H-10 and H-15) is listed and read
   again where the data says.
+  (e) THE LIST IS MADE (2026-12-25, fortieth session; scout 999, locate only, nothing judged by it; word for word with every file and line:
+  `paper-trading-20261123/scout-20261124/SCOUT_RUN_999_EVERY_PIECE_THAT_READS_AT_A_FIXED_TICK_LOCATED.md`; this file read whole, the two
+  registers of pieces read whole, the 32 rule files each read whole, the rest of the decider folder by search). THE READING AGAIN IS STILL OPEN.
+  A FIXED COUNT STANDS, AS A PLACE A READING IS TAKEN OR AN END A RESULT IS COUNTED TO, IN:
+  - THE MARKS (the 50th, 100th, 200th, 400th and 800th tick after a start): entries S-18, H-07, H-08, H-10 and its correction, H-15, H-16, X-04
+    (its counts against the program's ending "at 200 ticks"), ST-02 (read at the 200th tick; "a trade that had ended by the 200th tick has no
+    place there"), N-18; in code `research_cases.py` (`MARK = 200`, the exits `mark_N`, `FROM_200`, `exit_state_from_50`), `research_combine.py`
+    and `research_exhaustion_hold.py` (`MARKS`), and the record text of two entries of the pieces' register (piece 16 hold: "at 50 ticks", "50 and
+    100 ticks"; piece 16 exit: "at 200 ticks", "at 400 ticks"; piece 17: "half the trades end by 211 to 231 ticks"). THE SAYING FUNCTIONS OF
+    THOSE PIECES SET NO COUNT: they read the state of the two lines at the tick; only their record text carries the marks.
+  - SPANS OF THE LAST N TICKS as a reading (S-16: the last 50 and 100 ticks; `research_layers.py` `TICK_SPANS`, the last 50 to 800 ticks).
+  - "THE FIRST TEN READS" of the 20-second line after a start (piece 20, H-15 (c); `research_combine.py` `early_reads=10`, written there as his
+    to change): a piece read AFTER the start over a fixed count of reads.
+  - "WITHIN 10 SECONDS" (X-03: the first tick back within 10 seconds for 335 of 534 trades).
+  - THE STORED PROGRAM'S 30-SECOND WAIT (H-02, piece 27): the program's own setting, which two of its three kinds of ending rest on.
+  NO FIXED COUNT OF TICKS, TAPE TRADES OR SECONDS STANDS IN ANY OF THE 32 RULES' OWN WORDS (each file read whole): a rule starts and ends at a
+  STEP OF THE DATA (a run's first or second step, its first step back, the end of a hump, the first breach of a quote). THREE CARRY A LIMIT ON
+  STEPS OF THE QUOTE in a key: CL02 and CL11 `max_steps` 2, CL09 `max_steps` 1 (CL14's is the run's own count); these are steps the data makes,
+  not ticks counted. The platform's give-back is a fraction of the best open result, not a count.
+  NOT A FIXED TICK TIME, LISTED APART: the 20 seconds of the exhaustion line and the 60 seconds of the dipole line (the lines' own formulas);
+  "the tick before the start" and "the read just before the first step" (a place by position, not by a number); the run clock of the platform
+  (the exchange's halt). FOUND BESIDE IT, HIS TO SAY: CL16's specification text still carries two counts from the tastytrade sandbox's
+  recordings (the sandbox's results were taken out everywhere else on his word of 2026-11-30; no rule text was touched then).
+  WHAT IS READ AGAIN WHERE THE DATA SAYS, IN THIS ORDER OF THE WORK: ST-02 (the dipole's side and the best bid's run at a place the data gives,
+  the ends of N-20 (a)), then H-10, H-15 and H-16 on that read; X-04's counts to the ends of N-20 (a) in place of "at 200 ticks"; piece 20 at a
+  place the data gives in place of ten reads. Builder 993's tables (N-20 a to d) are the first of these.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 

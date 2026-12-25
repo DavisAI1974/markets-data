@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Scout run 999 (Haiku): every piece that reads at a fixed tick, located
 
@@ -326,3 +326,287 @@ Gap: the omitted long lines (CL05, CL07, CL10, CL16 JSON lines in the -o output)
 - Graph writes: 0 (max_graph_writes 0: not used).
 
 No entry is judged. No count is set over another. Every hit above stands as found, with its date-free position in the source.
+
+## Hand-back 2 of 2
+
+# Scout run 999 (Haiku): hand-back 2, the 32 rule files read whole
+
+Every rule file below was read whole with the Read tool, so no line is shown cut. Each hit gives file:line (or the JSON key), the words as written, and what the count does in the text's own terms. Zero-sign thresholds (for example "reaches zero") are not tick, step, trade, second or read counts, so they are noted once per file and not listed as hits. Dates such as "2026-11-30" and file ids are not counts and are not listed.
+
+## CL01.json (entry, the eaten level)
+- :7 spec, "TRIGGER: a run of the best offer UP takes its second step, and every order that stood at its first level left by being FILLED." START (a second step of the run); "first level" is a level place, OTHER.
+- :7 spec, "DECIDED AT: the end of the exchange event that holds the second step. No trade if the run has already stepped back by then." START (gate on the second step); the stepped-back gate is OTHER.
+- :7 spec, "CLOSES: at the run's first step back. RIGHT if the run took a third step first, in a later exchange event; WRONG if the step back came first." EXIT (first step back; a third step counts as RIGHT).
+- :7 spec, "OPENS AGAIN: at the next run's second step." START.
+- :7 spec, "BEHIND IT: counted (the paper's finding 4)." OTHER (finding number, not a count).
+- :9 arms_on, "second_step_of_a_run_after_every_initial_order_at_the_first_level_left_by_fill" START.
+- :12 reason, "every initial order at the first level left by fill" OTHER.
+- :16 closes_when, "first_step_back_of_the_run" EXIT.
+
+## CL02.json (entry, the abandoned level)
+- :7 spec, "TRIGGER: a run of the best offer UP takes its second step, and every order that stood at its first level was PULLED, none filled." START; "first level" OTHER.
+- :7 spec, "DECIDED AT: ... No trade if the run has already stepped back or taken a third step by then." START gate (third step).
+- :7 spec, "CLOSES WHEN RIGHT: at the run's first step back." EXIT.
+- :7 spec, "CLOSES WHEN WRONG: at the run's third step." EXIT.
+- :7 spec, "OPENS AGAIN: at the next run's second step." START.
+- :7 spec, "BEHIND IT: counted (the paper's finding 4)." OTHER.
+- :9 arms_on, "second_step_of_a_run_after_every_initial_order_at_the_first_level_was_pulled" START.
+- :12 reason, "every initial order at the first level was pulled" OTHER.
+- :13 conditions, "max_steps": 2 END (a fixed count of two steps).
+- :16 closes_when, "standing_facts_lost" (no count).
+
+## CL03.json (entry, first step made by a fill)
+- :7 spec, "WHEN: the first step of a move." START.
+- :7 spec, "TRIGGER: the best offer steps UP (a run starts) because the order whose leaving moved it was FILLED, in an exchange event that holds a buy." START (first step).
+- :7 spec, "DECIDED AT: ... No trade if the run has already stepped back by then." START gate (OTHER).
+- :7 spec, "CLOSES: at the run's first step back. RIGHT if the run took a second step first, in a later exchange event; WRONG if the step back came first." EXIT (first step back; second step).
+- :7 spec, "OPENS AGAIN: at the next run's start." START.
+- :7 spec, "BEHIND IT: no count at the first step. Finding 4 carried one step earlier." OTHER.
+- :9 arms_on, "first_step_of_a_run_by_removal_of_a_filled_order" START.
+- :12 reason, "first step on removal by fill" START.
+- :16 closes_when, "standing_facts_lost" (no count).
+
+## CL04.json (entry, a level that has only been eaten)
+- :7 spec, "DECIDED AT: the end of the first exchange event in which that holds." START (the first exchange event, a timing place).
+- :7 spec, "CLOSES WHEN WRONG: before the level gives, at the first tick size is pulled, added or moved at that price, or a better quote steps in front of it." EXIT ("first tick").
+- :7 spec, "CLOSES WHEN RIGHT: the level gives (the quote steps away): the trade is HELD, and closes at that run's first step back." EXIT (first step back).
+- :7 spec, "BEHIND IT: no count. Nothing has yet been read before a first step." OTHER (reading place: before the first step).
+- :16 closes_when, "standing_level_gave" (no count).
+
+## CL05.json (entry, trade leg's first step with the exhaustion line on its side)
+- :7 spec, "WHEN: the first step of a move in the prints." START.
+- :7 spec, "TRIGGER: a trade leg makes its first step (the print that steps away), AND at that tick at least one of the two quotes is no longer where it stood at the leg's first trade ..." START (first step); "the leg's first trade" START/OTHER.
+- :7 spec, "CLOSES: at the print that ends the leg. RIGHT if the leg took a second step first; WRONG if it ended first." EXIT (second step).
+- :7 spec, "OPENS AGAIN: at the next trade leg's first step." START.
+- :7 spec, "READS: `calc-leg_peaks-facts`, `calc-research_columns` (`exhaustion_20s`), the rows." READ PLACE (the 20-second span).
+- :7 spec, "BEHIND IT: counted for the line (the paper's finding 3); it read the other way for legs up on trade day Oct 3." OTHER.
+- :9 arms_on, "first_print_step_with_quote_change_and_same_side_exhaustion" START.
+- :12 reason, "first print step with a quote change and same-side exhaustion" START.
+- :16 closes_when, "standing_facts_lost" (no count).
+
+## CL06.json (entry, both quotes stepped the same way)
+- :7 spec, "TRIGGER: since the last tick at which either quote stepped DOWN, the best bid has stepped up and the best offer has stepped up. It begins at the tick the second of the two steps." START (the second of two steps); "last tick" READ PLACE.
+- :7 spec, "DECIDED AT: the end of the exchange event in which it begins. No trade if either quote has already stepped back by then." START gate (OTHER).
+- :7 spec, "CLOSES: at the first step the other way by either quote. RIGHT if either quote stepped further the same way first; WRONG if the step the other way came first." EXIT (first step).
+- :7 spec, "OPENS AGAIN: the next time the state begins." START.
+- :7 spec, "BEHIND IT: no count." (no count).
+- :16 closes_when, "standing_facts_lost" (no count).
+
+## CL07.json (entry, fresh trading on the dipole's side)
+- :7 spec, "TRIGGER: a hump of the exhaustion line begins ON A TRADE, and the dipole line as it stood just before that trade was on the hump's side." READ PLACE ("just before that trade").
+- :7 spec, "DECIDED AT: the end of the exchange event of that trade. No trade if the hump has already ended by then." START gate (OTHER).
+- :7 spec, "CLOSES: when the hump ends (the line next stands at zero, is empty, or has crossed). RIGHT if the quote the hump was hitting stepped away first, in a later exchange event; WRONG if the hump ended first." EXIT (first; the hump's end is where the data says, no count).
+- :7 spec, "OPENS AGAIN: at the next hump that begins on a trade." START.
+- :7 spec, "READS: `research-humps`, `crypto-ng-tick-lean-60s`, `calc-research_columns`." READ PLACE (the 60-second lean span, in the file name).
+- :7 spec, "BEHIND IT: counted for humps that begin on a trade (the paper's finding 6); not yet split by the dipole's side." OTHER.
+- :16 closes_when, "hump_ended_as_prints_left_its_span" (no count).
+
+## CL08.json (entry, fresh trading against the dipole)
+- :7 spec, "TRIGGER: a hump of the exhaustion line begins ON A TRADE while the dipole line just before that trade was on the OTHER side; AND THEN the quote the hump is hitting steps away in a LATER exchange event, before the hump ends." START; READ PLACE ("just before that trade").
+- :7 spec, "DECIDED AT: the end of the exchange event of that step. No trade if the hump has already ended by then." START gate (OTHER).
+- :7 spec, "CLOSES: when the hump ends, or at that quote's first step back, whichever comes first. RIGHT if that quote took a second step first; WRONG otherwise." EXIT (first step back; second step).
+- :7 spec, "OPENS AGAIN: at the next such hump." START.
+- :7 spec, "READS: as CL07, and `calc-quote_runs-facts`." READ PLACE (inherits CL07's 60-second lean).
+- :7 spec, "BEHIND IT: no count." (no count).
+- :16 closes_when, "hump_ended_as_prints_left_its_span" (no count).
+
+## CL09.json (entry, first step made by a cancel)
+- :7 spec, "WHEN: the first step of a move." START.
+- :7 spec, "TRIGGER: the best offer steps UP (a run starts) because the order whose leaving moved it was CANCELLED, with no trade in that exchange event." START (first step).
+- :7 spec, "DECIDED AT: the end of that exchange event. No trade if the run has already stepped back or stepped again by then." START gate (OTHER; "stepped again" = a second step).
+- :7 spec, "CLOSES WHEN RIGHT: at the run's first step back." EXIT.
+- :7 spec, "CLOSES WHEN WRONG: at the run's second step." EXIT (second step).
+- :7 spec, "OPENS AGAIN: at the next run's start." START.
+- :7 spec, "BEHIND IT: no count at the first step. Finding 4 (a level only pulled leads on least often) and finding 1 (most runs end at one step), carried one step earlier." OTHER (the finding "most runs end at one step" is a stated count of steps, in the finding's own words).
+- :9 arms_on, "first_step_of_a_run_by_cancellation_without_a_trade" START.
+- :13 conditions, "max_steps": 1 END (a fixed count of one step).
+- :13 conditions, "no_trade": true (no count).
+
+## CL10.json (entry, the price runs against the dipole: with the price)
+- :7 spec, "TRIGGER: a run of the quote (either quote, either way) takes its second step while the dipole line stands on the OTHER side." START (second step); READ PLACE (dipole line).
+- :7 spec, "DECIDED AT: the end of the exchange event that holds the second step. No trade if the run has already stepped back by then." START gate.
+- :7 spec, "CLOSES: at the run's first step back. RIGHT if the run took a third step first; WRONG if the step back came first." EXIT (first step back; third step).
+- :7 spec, "OPENS AGAIN: at the next run's second step." START.
+- :7 spec, "READS: `calc-quote_runs-facts`, `calc-research_columns` (`dipole_60s`)." READ PLACE (the 60-second dipole span).
+- :7 spec, "BEHIND IT: one case by eye. No count at the second step." OTHER ("one case" is the number of cases studied).
+- :9 arms_on, "second_step_of_a_quote_run_against_the_dipole" START.
+- :12 reason, "second quote step against dipole" START.
+
+## CL11.json (entry, the price runs against the dipole: against the price)
+- :7 spec, "TRIGGER: as CL10." (refers to CL10's second step, START).
+- :7 spec, "DECIDED AT: as CL10. No trade if the run has already stepped back or taken a third step by then." START gate (third step).
+- :7 spec, "CLOSES WHEN RIGHT: at the run's first step back." EXIT.
+- :7 spec, "CLOSES WHEN WRONG: at the run's third step." EXIT (third step).
+- :7 spec, "OPENS AGAIN: at the next run's second step." START.
+- :7 spec, "READS: as CL10." READ PLACE (60-second dipole, inherited).
+- :7 spec, "BEHIND IT: no count at the second step. At the first step, runs with the dipole against them took a second step somewhat less often in twelve of sixteen cells." OTHER (the cell counts are the finding's own; "first step" READ PLACE).
+- :13 conditions, "max_steps": 2 END (a fixed count of two steps).
+- :9 arms_on, "second_step_of_a_quote_run_against_the_dipole" START.
+
+## CL12.json (entry, the reloaded level)
+- :7 spec, "TRIGGER: an order at the best offer is traded against and straight after shows the same size or more (size was put back). The FIRST time on that order." OTHER ("first time" is the first trigger on the order, a one-off).
+- :7 spec, "DECIDED AT: the end of that exchange event. No trade if that order has already left by then." START gate (OTHER).
+- :7 spec, "CLOSES WHEN RIGHT: at the first step AWAY from that level by either quote (down for a reloaded offer)." EXIT (first step).
+- :7 spec, "CLOSES WHEN WRONG: when that order leaves by fill, or the level empties and the quote steps through it." EXIT (no count).
+- :7 spec, "CLOSES, NEITHER: when that order is cancelled (the one reloading has gone)." EXIT (no count).
+- :7 spec, "OPENS AGAIN: at the first reload on another order." START (first reload).
+- :12 reason, "first same-size or larger reload" START.
+- :16 closes_when, "quote_stepped_away_from_the_reload" (no count).
+
+## CL13.json (entry, paying up through more than one level)
+- :7 spec, "TRIGGER: one exchange event holds a trade that fills through MORE THAN ONE price level, with one aggressor side." START ("more than one price level", a level count).
+- :7 spec, "DECIDED AT: the tick with that event's end mark." READ PLACE (no count).
+- :7 spec, "CLOSES: at the first step back of the quote that was swept. RIGHT if that quote stepped further first, in a later exchange event; WRONG if the step back came first." EXIT (first step back).
+- :7 spec, "OPENS AGAIN: at the next such event." START.
+- :7 spec, "BEHIND IT: no count." (no count).
+- :16 closes_when, "swept_quote_stepped_back" (no count).
+
+## CL14.json (entry, the other side arrives at the top step of a run)
+- :7 spec, "TRIGGER: the best bid has been stepping UP and has not stepped back; the FIRST sell since its latest step prints at the level that step made; and that level still stands at the end of the exchange event." START ("the FIRST sell since its latest step", a one-off first trade).
+- :7 spec, "CLOSES WHEN RIGHT: at the run's first step back." EXIT.
+- :7 spec, "CLOSES WHEN WRONG: at the run's next step the same way." EXIT (next step).
+- :7 spec, "OPENS AGAIN: at the run's next step, or the next run." START.
+- :7 spec, "BEHIND IT: counted last week in another form (a run of trades read at its last trade); not in this form." OTHER.
+- :9 arms_on, "first_opposing_print_at_the_latest_step_of_a_run" START.
+- :13 conditions, "max_steps": "$run_steps" (a variable step count, not a fixed number; OTHER).
+- :12 reason, "first opposing print at latest step" START.
+
+## CL15.json (entry, the step back and the return)
+- :7 spec, "TRIGGER: a run of the quote (either quote, either way) made two steps or more and ended; the run back made ONE step and ended; so the quote has stepped the original way again." START (two steps or more; one step back).
+- :7 spec, "DECIDED AT: the end of the exchange event of that return step. No trade if the new run has already stepped back by then." START gate (OTHER).
+- :7 spec, "CLOSES: at the new run's first step back. RIGHT if the new run took a second step first; WRONG if the step back came first." EXIT (first step back; second step).
+- :7 spec, "OPENS AGAIN: at the next such return." START.
+- :7 spec, "BEHIND IT: no count. The first step back of a run is one tick nearly every time; whether the move then comes again has not been read." OTHER (the text states "one tick" as a fact about the step back; not a rule count).
+- :12 reason, "return after one step back" START.
+- :9 arms_on, "return_after_one_step_back" START.
+
+## CL16.json (entry, a step of the quote first shown by a print with no side; reads_unsided_prints true)
+- :8 spec (the line is long; read whole): "We can make a 31 trade strategy if needed. The 30 is a jumping off point, not the limit" OTHER (trade counts in the sizing note, not ticks, steps or seconds).
+- :8 spec: "Rule 5 of \"what holds for all fifteen\" ... Rules 1 to 4 and 6 to 11 hold for them as for the fifteen." OTHER (rule numbers).
+- :8 spec: "- TRIGGER: a print with no side whose own quote shows a step of the best bid or of the best offer (that quote is not where it stood at the print before)." START (a step); "the print before" READ PLACE.
+- :8 spec: "- DECIDED AT: that print." READ PLACE.
+- :8 spec: "- CLOSES: at that quote's first step back. RIGHT if that quote stepped further the same way first; WRONG if the step back came first." EXIT (first step back).
+- :8 spec: "- OPENS AGAIN: at the next such step. The same run of the quote never opens a second trade." START; OTHER ("a second trade": a count of trades per run, stated as a rule).
+- :8 spec: "- BEHIND IT: no count. Seen on the tastytrade sandbox feed only (6 of 52 and 34 of 149 steps of the quote on the two recordings of 2026-11-23); what followed such a step has not been counted anywhere." OTHER (counts of steps in the sandbox note, reported as written; not a rule count).
+- :10 arms_on, "unsided_print_showed_a_quote_step_of_a_new_run" START.
+- :13 reason, "unsided print showed {quote} step {direction_word}" OTHER.
+- :17 closes_when, "first_step_back_of_the_quote_after_the_unsided_step" EXIT.
+
+## CL17.json (entry, the print with no side, taken at the quote it traded at; reads_unsided_prints true)
+- :8 spec, "- TRIGGER: a print with no side trades at its own best offer (mirror: at its own best bid), and it is the first print with no side there since that quote last stepped." START.
+- :8 spec, "- CLOSES: at the first step back of the quote it traded at. RIGHT if that quote stepped further away first (the offer up for a BUY, the bid down for a SELL); WRONG if the step back came first." EXIT (first step back).
+- :8 spec, "- OPENS AGAIN: at the next print with no side at that quote after it has stepped." START.
+- :8 spec, "- BEHIND IT: no count. It asks one question on its own: does a print with no side at the offer behave like a buy." OTHER ("one question" is the rule's own question, not a count).
+- :10 arms_on, "first_unsided_print_at_the_quote_since_its_last_step" START.
+- :13 reason, "first unsided print at the {quote} since its last step" START.
+- :17 closes_when, "first_step_back_of_the_quote_after_the_unsided_step" EXIT.
+
+## CX01.json (entry, enter on buying that carries into a new event)
+- :7 spec, "Manage. Keep it while the bid holds at or above q's bid and both lines stay positive. Close at the first breach." EXIT ("the first breach").
+- :7 spec, "At q. Both stay positive, the print and the bid rise, and q belongs to a different exchange event." READ PLACE (no count).
+- :7 spec, "Why. A higher print can be another piece of the same exchange event." OTHER (no count).
+- Keys: confirm_all :10-16 and close_any :19-21 hold zero thresholds only (sign tests); no tick, step, trade, read or second count.
+
+## CX02.json (entry, enter when selling moves the bid down)
+- :7 spec, "Manage. Close on the first bid above q's bid or when either line reaches zero or turns positive." EXIT ("the first bid above").
+- :7 spec, "Why. A lower print can occur without a new bid, and a print can have an unknown aggressor." OTHER (no count).
+- Keys: confirm_all :10-17 and close_any :20-22 are zero/sign thresholds only.
+
+## CX03.json (entry, re-enter upward after a pullback)
+- :7 spec, "Arm. Dipole is positive and exhaustion is zero or negative." (zero threshold only).
+- :7 spec, "Manage. Keep the recovery while both lines are positive and the offer holds at or above q's offer. Close at the first breach." EXIT ("the first breach").
+- :7 spec, "Why. The flow turn can occur away from the offer." (no count).
+- Keys: confirm_all :10-15 and close_any :18-20 are sign thresholds.
+
+## CX04.json (entry, re-enter downward after a bounce)
+- :7 spec, "Manage. Close when the offer rises above q's offer or either line reaches zero or turns positive." EXIT (zero threshold; no count).
+- :7 spec, "Why. ... This version needs the offer to stop advancing between the two prints." OTHER ("two prints": the between-prints condition, not a count of ticks).
+- Keys: confirm_all :10-16 and close_any :19-21 are sign thresholds.
+
+## CX05.json (manager, exit an upward position when the bid gives way)
+- :7 spec, "Arm. An upward paper position is open and both lines are positive." (sign thresholds only).
+- :7 spec, "At q. ... Issue an exit indication at q." READ PLACE / EXIT ("at q"; no count).
+- :7 spec, "Manage. The exit ends this position's warning. Any re-entry needs a separate entry trigger." (no count).
+- :7 spec, "Why. This catches a weakening bid before the slower line turns. The print itself can stay at the same price through the flow change." OTHER (no count).
+- Keys: close_any is empty (:16); when_confirmed "exit" (:17). No count.
+
+## CX06.json (manager, exit a downward position as the offer lifts)
+- :7 spec, "Arm. A downward paper position is open and both lines are negative." (sign thresholds only).
+- :7 spec, "At q. ... Issue an exit indication at q." READ PLACE / EXIT.
+- :7 spec, "Manage. End the warning with that exit. A new downward position and a fresh pair of prints are needed to arm it again." OTHER ("a fresh pair of prints": a re-arm needs two fresh prints; a count of prints, not a tick).
+- :7 spec, "Why. A positive exhaustion reading can accompany a falling bid. A higher offer supplies a separate reason to end the downward idea." (no count).
+- Keys: close_any empty (:16); when_confirmed "exit" (:17).
+
+## CX07.json (entry, follow a buyer to a higher offer)
+- :7 spec, "Arm. The print is at the best offer." (no count).
+- :7 spec, "At q. A reported buyer pays the new, higher best offer. The bid is unchanged between p and q. Open upward." READ PLACE ("between p and q"; no count).
+- :7 spec, "Manage. Track whether the bid follows. Close on the first offer below q's offer or bid below q's bid. A later higher bid is a distinct observation to log." EXIT ("the first offer below"; "a later higher bid", OTHER).
+- :7 spec, "Why. This isolates an offer moving first. It can be a widening market, so the stationary bid matters both at entry and afterward." OTHER ("moving first", no count).
+- Keys: confirm_all :10-14, close_any :17-18 (price comparisons only).
+
+## CX08.json (entry, follow a seller to a lower bid)
+- :7 spec, "Manage. Track whether the offer follows. Close on the first bid above q's bid or offer above q's offer." EXIT ("the first bid above").
+- :7 spec, "Why. A bid can retreat while the offer stays put. The next movement of the offer distinguishes two-sided repricing from an isolated retreat." OTHER ("the next movement", no count).
+- Keys: confirm_all :10-14, close_any :17-18.
+
+## CX09.json (entry, reverse down from a stationary offer)
+- :7 spec, "Arm. The print is at the best offer and exhaustion is positive." (sign threshold).
+- :7 spec, "At q. The offer is unchanged, the next print is lower and the bid has fallen. Open downward." READ PLACE ("the next print"; OTHER).
+- :7 spec, "Manage. Close on the first print at or above p's print or the first bid above q's bid." EXIT (two "first" conditions).
+- :7 spec, "Why. A print can drop from the offer to the bid with neither quote moving. A falling bid distinguishes this reversal proposal." (no count).
+- Keys: confirm_all :10-14, close_any :17-18.
+
+## CX10.json (entry, reverse up from a stationary bid)
+- :7 spec, "Arm. The print is at the best bid and exhaustion is negative." (sign threshold).
+- :7 spec, "At q. The bid is unchanged, the next print is higher and the offer has risen. Open upward." READ PLACE ("the next print"; OTHER).
+- :7 spec, "Manage. Close on the first print at or below p's print or the first offer below q's offer." EXIT (two "first" conditions).
+- :7 spec, "Why. A print can rise across an unchanged spread. Requiring a higher offer asks whether the book also repriced." (no count).
+- Keys: confirm_all :10-14, close_any :17-18.
+
+## CX11.json (manager, stay in an upward position when a seller tests a higher bid)
+- :7 spec, "Arm. An upward paper position is open and dipole is positive." (sign threshold).
+- :7 spec, "At q. Dipole stays positive. The bid rises, the offer is unchanged and a reported seller trades at that higher bid. Maintain the existing position." READ PLACE (no count).
+- :7 spec, "Manage. Withdraw the hold and issue an exit on the first bid below q's bid or dipole at or below zero. A fresh position can arm again." EXIT ("the first bid below"; zero threshold).
+- :7 spec, "Why. Even a lower print can be a sale into a bid that has stepped up. This manages the bid supporting the trade." (no count).
+- Keys: when_confirmed "hold" (:21); close_any :18-19 (zero threshold).
+
+## CX12.json (manager, stay in a downward position when a buyer tests a lower offer)
+- :7 spec, "Arm. A downward paper position is open and dipole is negative." (sign threshold).
+- :7 spec, "At q. Dipole stays negative. The offer falls, the bid is unchanged and a reported buyer pays that lower offer. Maintain the existing position." READ PLACE (no count).
+- :7 spec, "Manage. Withdraw the hold and issue an exit on the first offer above q's offer or dipole at or above zero. A fresh position can arm again." EXIT ("the first offer above"; zero threshold).
+- :7 spec, "Why. A higher print can still be a purchase at a lower asking price. This manages the offer capping the trade." (no count).
+- Keys: when_confirmed "hold" (:21); close_any :18-19.
+
+## CX13.json (manager, question a rise that the bid does not follow)
+- :7 spec, "Arm. An upward paper position is open and dipole is negative." (sign threshold).
+- :7 spec, "At q. A reported buyer prints above p while exhaustion is negative and the bid is flat or lower. Suspend additions to the upward position." READ PLACE (no count).
+- :7 spec, "Manage. Release the warning if the bid first rises above q's bid or exhaustion becomes nonnegative. If a later print first falls below q's print, issue an exit." RELEASE / EXIT ("the bid first rises"; "a later print first falls").
+- :7 spec, "Why. A buy can lift the print even while the trade balance leans toward selling. The bid shows whether another buyer has stepped up behind it." (no count).
+- Keys: when_confirmed "suspend additions" (:19); close_any :16-18; release_any :20-23 (zero threshold on exhaustion).
+
+## CX14.json (manager, question a decline that the offer does not follow)
+- :7 spec, "Arm. A downward paper position is open and dipole is positive." (sign threshold).
+- :7 spec, "At q. A reported seller prints below p while exhaustion is positive and the offer is flat or higher. Suspend additions to the downward position." READ PLACE (no count).
+- :7 spec, "Manage. Release the warning if the offer first falls below q's offer or exhaustion becomes nonpositive. If a later print first rises above q's print, issue an exit." RELEASE / EXIT ("first falls"; "a later print first rises").
+- :7 spec, "Why. A sale can mark the print down while buying pressure persists. The offer shows whether a seller has actually followed it down." (no count).
+- Keys: when_confirmed "suspend additions" (:19); close_any :16-18; release_any :20-23.
+
+## CX15.json (entry, enter on a pressure turn at an unchanged price)
+- :7 spec, "Arm. Exhaustion has a strict positive or negative sign." (sign threshold).
+- :7 spec, "At q. The print, bid and offer equal their respective values at p. Exhaustion now has the opposite strict sign and the reported aggressor agrees with it. Open in that new direction." READ PLACE (no count).
+- :7 spec, "Manage. For an upward indication close if exhaustion reaches zero or turns negative, or the bid falls below q's bid. For downward, close if exhaustion reaches zero or turns positive, or the offer rises above q's offer." EXIT (zero threshold; no tick, step, trade, read or second count).
+- :7 spec, "Why. The same print price can mask a moving book. Requiring both quote endpoints to match isolates the flow change visible at q." (no count).
+- Keys: directional_close :29-38 (t.exhaustion values at zero, EXIT; no tick or time count); directional_confirm :17-28 (sign tests).
+
+Summary for the 32 files: count-bearing hits were found in every CL file, and in CX01 to CX15 only as "first" and "first breach" style exit conditions. The "max_steps" keys are in CL02 (:13), CL09 (:13), CL11 (:13) and CL14 (:13, variable). No file has a fixed tick count, a fixed trade count or a fixed second count as a rule. CL01 to CL15 and CL17 have no "wait", "within", "after" or "timeout" word. No CX file has a "max_steps" key.
+
+## research_layers_moves.py, the two lines asked for
+
+- Line 244 (read at offset 240, limit 8, whole line): `HUMP_FULL_COLUMNS = ('side', 'began_received_ns', ..., 'dipole_60s_at_began', ..., 'dipole_60s_at_furthest', ..., 'dipole_60s_at_ended', ..., 'next_bid_step_position', ..., 'last_other_side_trade_received_ns')      # every stored column of research-humps but the hump's number (its whole life: known only afterwards)`. A fixed count does not stand there. The names contain a 60-second dipole reading at the began, furthest and ended places (READ PLACE, the 60-second span) and "last" and "next" step and trade columns (no number).
+- Line 1132 (read at offset 1128, limit 8, whole line): `carry_unseen_orders=unseen, book_differs_from_the_rows_totals=mismatched, hump_reads_proved_not_empty_zero_or_on_the_other_side=pr.hump_reads_proved, moves_where_the_last_hump_began_at_the_reads_own_nanosecond=same_ns, moves_where_the_read_just_before_the_first_step_is_later_than_the_tick_row=dict(differ), moves_where_the_read_just_before_the_first_step_has_no_place_on_the_tape=dict(no_place), of_them_the_hump_begins_after_the_read_in_the_lines_order=same_ns_after, humps_matched_to_runs_of_the_line=pr.humps_matched,`. A fixed count does not stand there. The read "just before the first step" is a READ PLACE defined by position, not by a number of ticks. Line 1133 is `seconds=round(time.time() - began, 1)`, a wall-clock timing, not a trade rule.
+
+## Calls for this part (by tool name)
+
+- Read: 34 calls in this part (32 rule files, plus 2 offset reads of research_layers_moves.py). The run's total is over the max_tool_calls 70 limit. Per the coordinator's instruction, the limit is reported against and the work was not stopped.
+- Grep: 0 calls in this part. Glob: 0 calls in this part.
+- Sub-agents: 0. Graph writes: 0. No files written. No stored row file, no 2023-10-18 data, no /home/user/wt/b993 or /home/user/wt/b995 opened.
