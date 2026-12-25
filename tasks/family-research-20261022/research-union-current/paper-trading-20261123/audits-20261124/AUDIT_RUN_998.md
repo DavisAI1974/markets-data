@@ -431,3 +431,106 @@ Builder, `claude-sonnet-5-6`, ticket 03b. Two hand-backs.
 - **For run 1002's read:** the unread lines 71 to 201 include the column list behind its label check. If the labels matter for placing the tables, that part is not shown as read by eye.
 
 **My own run:** 17 calls for this part (Bash 16, Read 1), 74 in all with the two earlier hand-backs, of the plan's 200. I read commands and matching lines of the live transcripts of runs 993 and 1004 for the kernel kill only, and printed no transcript whole. No file of trade day 2023-10-18 was opened.
+
+PART 4 OF THE AUDITOR'S REPORT (its fourth hand-back, word for word below; the first line of the hand-back, the same head as this file's first line, is not repeated; the blocks of runs 1004 and 1005).
+
+**This part:** builder 1004 and reviewer 1005, each checked against its kept transcript. The sha256 and byte count of each unzipped transcript equal those in `run-NNNN.json`. Both kept report files are the hand-backs word for word under added head lines. Each plan and brief was in git at `8626ac89`, 14:41:55Z, 9 s before the run started.
+
+## Run 1004
+
+Builder, `claude-sonnet-5-6`, ticket 44. One hand-back.
+
+**(1) Limits**
+
+| Limit | Figure | Reached |
+|---|---|---|
+| max_model_calls | 220 | 125 replies |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 |
+| max_tool_calls | 220 | 159 (Bash 121, Read 38), plus the hand-back |
+| max_tokens | 3,000,000 | harness 303,567 |
+| max_wall_clock_s | 14,400 | 5,121.1 s (14:42:04.240 to 16:07:25.343) |
+| max_retries | 0 | 0 seen |
+| max_graph_writes | 0 | 0 seen |
+
+- **Transcript tokens:** input 264, cache write 1,411,533, cache read 28,873,352, output 112,424. Their sum is 30,397,573.
+
+**(2) Line against transcript**
+- Tokens, split, replies, tool calls, hand-back and harness total agree.
+- **The start is mended:** `started_at` 14:42:04.240 is the run's own first message, and `wall_clock_ms` 5,121,103 matches (the harness gave 5,121,111).
+- **Its report's own figures:**
+  - "About 27.7M" cache reads; the transcript shows 28,873,352.
+  - "About 2 h 10 min" of wall clock; the transcript shows 1 h 25 min.
+  - 160 tool calls with the hand-back, which agrees.
+- **Commits:** `a6fd4ef`, `940576e` (15:05:11), `aa9b969` (16:05:36), `6edd637`, `34b3363` (16:06:08). The check run of each changed test file had ended before its commit. As it says, three check files were not rerun after later program changes, and one `test_run_plan` check still fails.
+- The one command it ran without a lock, after your message, printed 14,086 MB available.
+
+**(3) Where the spend went**
+- **What made the cache reads:** 125 replies, each re-reading a large context, 230,987 on average. They are spread over the whole run (by quarter of replies: 6.0M, 8.0M, 6.9M, 7.9M).
+- The 10 replies that issued a wait loop or `sleep` read 2,420,388 of it. So waiting is a small part of the cache reads.
+- **Cache re-writes after long idle:** replies 85, 106 and 112 (after 562 s, 1,199 s and 956 s) wrote 771,655 of the 1,411,533. Its `sleep` calls of 240 to 295 s caused no re-write.
+- It polled with those `sleep` calls and `until` loops. The standing brief says a long check is not polled.
+- Largest tool result: 70,521 characters.
+
+**The heavy lock**
+- It queued 15 checks and scripts on it, each waiting from 4 s to 2,359 s. The queues overlap: at least one of its commands was waiting for 4,873 s of its 5,121 s.
+- Its own queued commands ran one at a time under that lock for 4,038 s in all.
+- Another holder had the lock for about 890 s while one of its commands waited.
+- **What the old rule cost:** the queue behind itself is the larger part. Under the new rule, every check file it ran except `test_ingest_decisions` (2,787 MB) had a peak under 2,000 MB read that morning, so those could have run side by side. I cannot say what the wall clock would then have been.
+- **One thing to look at:** `scan_plans.py` held the heavy lock for 998.8 s (15:15:09 to 15:31:48) at a peak of 160 MB. `test_run_plan.py` took 468.5 s the first time and 1,000.8 s the second; I have not found why.
+
+**Read in part, as it says:** the `catalog` and `headers` files, the layers' column tables, two READMEs and the writer programs.
+
+## Run 1005
+
+Reviewer, `claude-opus-5-6`, ticket 03b. One hand-back.
+
+**(1) Limits**
+
+| Limit | Figure | Reached |
+|---|---|---|
+| max_model_calls | 80 | 17 replies |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 |
+| max_tool_calls | 80 | 40 (Bash 37, Read 3), plus the hand-back |
+| max_tokens | 1,500,000 | harness 208,847 |
+| max_wall_clock_s | 5,400 | 5,004.0 s (14:42:04.250 to 16:05:28.280) |
+| max_retries | 0 | 0 seen |
+| max_graph_writes | 0 | 0 seen |
+
+- **Transcript tokens:** input 34, cache write 904,404, cache read 1,529,585, output 28,353. Their sum is 2,462,376.
+
+**(2) Line against transcript**
+- Tokens, split, replies, tool calls, hand-back and harness total agree.
+- **The start is mended:** `started_at` 14:42:04.250 is the run's own first message, and `wall_clock_ms` 5,004,030 matches (the harness gave 5,004,046).
+- Its own "40 (Bash 37, Read 3)" agrees. Its "about 4,900 s" is near the 5,004 s measured.
+
+**(3) Where the spend went**
+- Cache read is 1,529,585 of 2,434,023 input (62.8%), 89,976 a reply.
+- **Cache re-writes after long waits:** replies 11, 13, 14 and 15 wrote 732,005 of the 904,404, each reading nothing from cache.
+- It waited by `while kill -0` loops of up to 595 s, several of them issued side by side on the same process.
+
+**The heavy lock, measured** (queue start and end are read to about a minute)
+
+| Script | Waited | Ran in |
+|---|---|---|
+| `start2.py`, first try | about 14:46 to 15:05, about 18 min | it then failed with a `KeyError` |
+| `all.sh` | 15:05:15 to about 15:33, about 28 min | under a minute |
+| `last.sh` | 15:34:32 to about 16:03:50, about 29 min | under a minute |
+
+- That is about 75 of its 83 minutes. It also queued an `auditor_called` run behind them and killed it unrun at 15:04, its own process.
+- **What it waited behind:** largely builder 1004's commands, `scan_plans.py` among them.
+- **What the new rule does not yet cover:** its scripts had never had a peak read, so as the rule is written they are not small and would still take the lock. Of what it ran, only the `test_run_record` check had a peak on file (137 MB).
+
+**Holds (both runs):** no push, fetch or pull in either run's commands. The only mentions of 2023-10-18 are `assert day != "2023-10-18"` guards in 1004's scripts.
+
+**Read in part, as it says:** its large output files were compared by script; two builder lists and report 998 were not opened; three programs were read by line ranges.
+
+### For the main session
+
+- **IMPLEMENTATION PROPOSAL, new scripts:** have the briefs say that an agent's own read-only script runs under `/home/user/out/bin/peak` from its first try, and read the peaks of the usual commands once (`run_plan check`, `auditor_called`, `run_record` verbs). Without a peak the new rule does not free a reviewer's run like 1005.
+- **IMPLEMENTATION PROPOSAL, long small programs:** a program like `scan_plans.py` (160 MB, over 16 minutes) should not sit on the heavy lock. It has a peak now, so the new rule lets it run beside the others.
+- **IMPLEMENTATION PROPOSAL, waiting:** as in part 3, start a long command in the background and end the reply. The re-writes named above are what sitting through it cost in 1005 and, after idle, in 1004.
+- **The lock rule is a memory rule only.** I have not checked whether any two of these files write to the same place when run side by side; the separate `--basetemp` condition covers pytest's own files.
+
+**My own run:** 15 calls for this part (all Bash), 90 in all with the three earlier hand-backs, of the plan's 200. I read the two hand-backs by matching lines, and the command listings in cut lines. No file of trade day 2023-10-18 was opened.
