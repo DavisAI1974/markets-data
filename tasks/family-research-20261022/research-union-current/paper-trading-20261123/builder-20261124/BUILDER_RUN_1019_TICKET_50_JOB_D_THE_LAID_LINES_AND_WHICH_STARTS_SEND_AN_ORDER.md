@@ -100,3 +100,33 @@ OTHER THINGS FOR YOU
 - Read in part only: I read ranges of the platform's session.py, signal_packet.py, row_deciders.py and closing_options.py.
 - Tool calls: 108 before this hand-back (Bash 83, Read 17, Grep 3, Write 3, Edit 2), against 300. Tokens and wall clock were not measured.
 - The environment notes mid-run named other working folders (b1013 and others). I ignored them and worked only in b1019.
+
+
+## Hand-back 2: stopped again, the D1 check failed a third time (a fault in the check: a place is `(received_ns, position)`)
+
+BUILDER RUN 1019, hand-back 2: I stopped again. The D1 check failed a third time, so D1 is still uncommitted, and nothing from your items 2 to 6 is done.
+
+- D1 to D4: D4 green, yes (`598aff5`). D2, yes (`ef0911d`). D3, yes (`325a17f`, tip). D1, no.
+- The D1 run: `test_wiring_job_d_laid.py` gave "1 failed, 4 passed in 23.08s", EXIT 1, peak 3821 MB (/home/user/out/b1019/d1-third.txt).
+- The failure: `TypeError: '<=' not supported between instances of 'tuple' and 'int'`. The assertion line is the same as last time.
+- The cause is in my check again. In `d.signal_log` the place is `(received_ns, position)` (`row_deciders.py` `_place`), not a position. I took it for a position without reading `_place`.
+- The fix I did not apply: in `test_wiring_job_d_laid.py`, build `closes` with `None if place is None else place[1]`. The existing "a close signal with no place" assertion then stays as written.
+- What the check has not yet reached: the line after it (no `rule_close` closes a laid start that has no rule) has never run. The other assertions before this one passed.
+- The other 4 D1 checks passed, the ends compared with the stored lines among them.
+
+The D1 code and check are in the working copy /home/user/wt/b1019 (branch b1019wiringD). Copies are /home/user/out/b1019/d1-uncommitted.diff and d1-test_wiring_job_d_laid.py. Nothing was pushed or fetched, and the platform was not changed.
+
+What I looked at for D-c before stopping, as notes for whoever takes it (nothing edited):
+- `Driver.holds` and `Driver.signals` are written only in `finish()`.
+- `Driver.rows` keeps every journal event, hold calls included. `build_packet` reads only the row kinds in `sp.ROW_FIELDS` from it.
+- The platform writes `events.jsonl` itself (`session.py:348`). Its receipt, publication and restore code read it by that name, so gzip of the journal needs a platform change. My brief names no platform working copy that is mine to edit.
+- The option texts can be taken out of the hold calls on the driver's side, because the driver supplies both `offered` and the answer's `options`.
+- Readers of the driver's own files: `after_stretch.py` (`events.jsonl`) and the checks `test_closing_options.py`, `test_row_feed_run.py` and `test_feed_rows.py` (the last reads `feed_rows`' own `ticks.jsonl`).
+- Free disk now reads 19 GB.
+
+I read reviewer 1022's hand-back whole this time. The half-hour run still must not be started, for the size reason in your D-c. My first hand-back's command, check table and measurements still stand. Since it I made about 10 more tool calls, roughly 120 of 300 in all.
+
+
+### What the main session did on it (read from `date -u`: 2026-12-25T23:45:00Z)
+
+The main session made the one-line change the builder named but did not apply, itself, in the working copy `/home/user/wt/b1019` (`tests/agent_program/test_wiring_job_d_laid.py`, the assertion at line 154: `c[2] <= ...` became `c[2][1] <= ...`, the position of the place; the assertion "a close signal with no place" stays as written), and ran the file once behind the heavy lock (output `/home/user/out/main/d1-fourth.txt`). The check that failed three times, and this change, are named to the reviewer of job D.
