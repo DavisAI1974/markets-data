@@ -1,0 +1,23 @@
+994 /home/user/markets-data rc 0
+994 /home/user/out/r1005/scratch rc 0
+check 994 same
+998 /home/user/markets-data rc 0
+998 /home/user/out/r1005/scratch rc 0
+check 998 same
+1003 /home/user/markets-data rc 0
+1003 /home/user/out/r1005/scratch rc 0
+check 1003 same
+949 /home/user/markets-data rc 0
+949 /home/user/out/r1005/scratch rc 0
+check 949 same
+/home/user/markets-data would write Counter({'AgentRun': 34, 'Source': 1}) 34 runs 19 [221, 244, 919] [992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003]
+/home/user/out/r1005/scratch RuntimeError tasks/family-research-20261022/research-union-current/paper-trading-20261123/agent-runs.jsonl has uncommitted changes in markets-data: commit it before it is a source
+SPAN session_017eY1WPiqPBmup6pbXd6qfx ['2026-12-25 09:28:37.421000+00:00', '2026-12-25 12:02:51.660000+00:00'] -> ['2026-12-25 09:38:57.736000+00:00', '2026-12-25 12:02:51.660000+00:00'] main-session commits between old and new start [('f78864e5', '2026-12-25T09:38:00+00:00', "records(markets-data): thirty-ninth session: the standing brief's section, the briefs and ")]
+SPAN session_017eY1WPWdR2YNJdoTKdkycA ['2026-12-25 12:13:37.305000+00:00', '2026-12-25 14:55:44.024000+00:00'] -> ['2026-12-25 12:25:59.914000+00:00', '2026-12-25 14:55:44.024000+00:00'] main-session commits between old and new start [('b6c6b380', '2026-12-25T12:25:50+00:00', "plan(run 993): builder 993's limits and brief, written before it starts: every kind of sta")]
+REFUSED: the transcript's brief names agent run 117, not run 116
+..kept transcripts 976: named before and the same now 200, newly named as the kept file 427, named by neither 349, any other case 0
+................kept /home/user/tmp-pytest/r1005/test_t8_a_later_start_that_wen0/data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-0484.later-start-aeeffa8dcb52e2e08.jsonl.gz (a later start of run 484, aeeffa8dcb52e2e08)
+run 484 went on: the earlier 379348 bytes kept as run-0484.later-start-aeeffa8dcb52e2e08.part1.jsonl.gz; the whole (380955 bytes) kept as run-0484.later-start-aeeffa8dcb52e2e08.jsonl.gz
+...
+21 passed, 65 deselected in 31.61s
+e3f9638eda4a7ab38c058ce0a6b292db22f4e6f58616d55154f70096c70ed7ff  /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/agent-runs.jsonl

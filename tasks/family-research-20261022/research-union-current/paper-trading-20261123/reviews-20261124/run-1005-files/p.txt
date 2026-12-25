@@ -1,0 +1,28 @@
+reading: /home/user/out/r1005/scratch
+figures: the transcript /home/user/out/r1005/scratch/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-1003.jsonl.gz
+max_model_calls: plan 70, reached 44, kept
+max_sub_agents: plan 0, reached 0, kept (at the limit, not passed)
+max_concurrent_workers: plan 1, reached -, cannot be measured here (not in a transcript)
+max_tool_calls: plan 70, reached 63, kept
+max_tokens: plan 900000, reached 351190, kept
+max_tokens is: the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it
+max_wall_clock_s: plan 5400, reached 3464.3, kept
+max_retries: plan 0, reached -, cannot be measured here (not in a transcript)
+max_graph_writes: plan 0, reached 0, kept (at the limit, not passed)
+transcript tokens: input fresh 92, cache written 1469360, cache read 9159301, output 69006
+limits that could not be measured: 2 of 8
+plan: /home/user/out/r1005/scratch/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/run-1003.json
+plan in git: unchanged since it was added (sha256 None)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 470, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 463, in main
+    return {"write": _write, "brief": _brief, "check": _check}[a.verb](a)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 409, in _check
+    elif when.astimezone(start.tzinfo) <= start:
+         ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'astimezone'

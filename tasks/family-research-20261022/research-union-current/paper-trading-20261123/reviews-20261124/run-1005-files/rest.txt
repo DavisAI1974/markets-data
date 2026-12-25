@@ -1,0 +1,223 @@
+cb414eecf43b0054809f1942424c1a1f3d91974f
+real at 3de5fd64 2026-12-25T14:56:47+00:00
+1359 /home/user/out/r1005/before.jsonl
+
+real	0m4.654s
+user	0m4.548s
+sys	0m0.104s
+COUNTS: correcting lines 265; differs for another reason, not corrected 2; no usable transcript 106; agrees, nothing to write 540; runs said 913
+aud real rc 1
+aud scr before rc 1
+rc 0
+COUNTS: correcting lines 265; differs for another reason, not corrected 2; no usable transcript 106; agrees, nothing to write 540; runs said 913
+wet equals dry
+COUNTS: correcting lines 0; differs for another reason, not corrected 2; no usable transcript 106; agrees, nothing to write 805; runs said 913
+second run same
+missing rc 0
+COUNTS: runs 913; lacking exact model 84; lacking input tokens 106; lacking output tokens 106; lacking wall clock 30; lacking outcome 0; with a kept transcript 807; lacking something 106, of which a kept transcript could fill 0 and none kept 106; complete and agreeing with a kept or live transcript: 540; complete, a figure differs: 267; complete, no transcript to compare: 0; plan or kept transcript with no line 14; live transcripts 0, of which 0 name one run and 0 name none, live transcripts with no line 0, live transcripts not kept 0; figures that differ 281
+COUNTS: runs 913; lacking exact model 84; lacking input tokens 106; lacking output tokens 106; lacking wall clock 30; lacking outcome 0; with a kept transcript 807; lacking something 106, of which a kept transcript could fill 0 and none kept 106; complete and agreeing with a kept or live transcript: 805; complete, a figure differs: 2; complete, no transcript to compare: 0; plan or kept transcript with no line 14; live transcripts 0, of which 0 name one run and 0 name none, live transcripts with no line 0, live transcripts not kept 0; figures that differ 16
+DIFFERS run 484 | input_tokens: line 4185517, transcript 12686925
+DIFFERS run 484 | input_tokens_fresh: line 86, transcript 174
+DIFFERS run 484 | input_tokens_cache_written: line 142343, transcript 234579
+DIFFERS run 484 | input_tokens_cache_read: line 4043088, transcript 12452172
+DIFFERS run 484 | output_tokens: line 53388, transcript 118444
+DIFFERS run 484 | tool_calls: line 45, transcript 87
+DIFFERS run 484 | model_replies: line 42, transcript 84
+DIFFERS run 484 | wall_clock_ms: line 844166, transcript 1604939
+DIFFERS run 916 | input_tokens: line 179383712, transcript 165437436
+DIFFERS run 916 | input_tokens_fresh: line 980, transcript 852
+DIFFERS run 916 | input_tokens_cache_written: line 5558850, transcript 2846631
+DIFFERS run 916 | input_tokens_cache_read: line 173823882, transcript 162589953
+DIFFERS run 916 | output_tokens: line 678388, transcript 602290
+DIFFERS run 916 | tool_calls: line 455, transcript 397
+DIFFERS run 916 | model_replies: line 461, transcript 401
+DIFFERS run 916 | wall_clock_ms: line 29440284, transcript 18019997
+NO LINE run 392 | has a plan and no line in agent-runs.jsonl
+NO LINE run 393 | has a plan and no line in agent-runs.jsonl
+NO LINE run 396 | has a plan and no line in agent-runs.jsonl
+NO LINE run 397 | has a plan and no line in agent-runs.jsonl
+NO LINE run 398 | has a plan and no line in agent-runs.jsonl
+NO LINE run 399 | has a plan and no line in agent-runs.jsonl
+NO LINE run 400 | has a plan and no line in agent-runs.jsonl
+NO LINE run 401 | has a plan and no line in agent-runs.jsonl
+NO LINE run 402 | has a plan and no line in agent-runs.jsonl
+NO LINE run 440 | has a plan and no line in agent-runs.jsonl
+NO LINE run 456 | has a plan and no line in agent-runs.jsonl
+NO LINE run 460 | has a plan and no line in agent-runs.jsonl
+NO LINE run 1004 | has a plan and no line in agent-runs.jsonl
+NO LINE run 1005 | has a plan and no line in agent-runs.jsonl
+aud scr after rc 1
+same-real-scratch
+same apart from wall clock
+4
+COUNTS runs=913 not_audited=2 record_only=106 with_own_row=673 outside_roster=27 auditor_runs=132 no_report=0 plan_no_line=14
+(1) NOT AUDITED: no auditor's report has a row for the run
+run 993 | builder | claude-sonnet-5-6 | limit told: plan run-plans/run-0993.json: max_mode
+run 995 | builder | claude-sonnet-5-6 | limit told: plan run-plans/run-0995.json: max_mode
+(2) AUDITED FROM THE RECORD ALONE: only an auditor's record_only list names the run
+-- check 994
+rc 0
+reading: D
+figures: the transcript D/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-0994.jsonl.gz
+max_model_calls: plan 40, reached 8, kept
+max_sub_agents: plan 0, reached 0, kept (at the limit, not passed)
+max_concurrent_workers: plan 1, reached -, cannot be measured here (not in a transcript)
+max_tool_calls: plan 40, reached 21, kept
+max_tokens: plan 600000, reached 174885, kept
+max_wall_clock_s: plan 3600, reached 307.6, kept
+max_retries: plan 0, reached -, cannot be measured here (not in a transcript)
+max_graph_writes: plan 0, reached 0, kept (at the limit, not passed)
+transcript tokens: input fresh 18, cache written 165948, cache read 645194, output 25842
+limits that could not be measured: 2 of 8
+plan in git: unchanged since it was added (sha256 96749ee62ac1fc8464ee85ce8d7b98f984f20280da4465e47f8ebab5bbf5485c)
+git order: committed 2026-12-25T12:27:05+00:00 before the run began 2026-12-25T12:27:12.697000+00:00
+-- check 994
+rc 1
+reading: D
+figures: the transcript D/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-0994.jsonl.gz
+max_model_calls: plan 40, reached 8, kept
+max_sub_agents: plan 0, reached 0, kept (at the limit, not passed)
+max_concurrent_workers: plan 1, reached -, cannot be measured here (not in a transcript)
+max_tool_calls: plan 40, reached 21, kept
+max_tokens: plan 600000, reached 174885, kept
+max_wall_clock_s: plan 3600, reached 307.6, kept
+max_retries: plan 0, reached -, cannot be measured here (not in a transcript)
+max_graph_writes: plan 0, reached 0, kept (at the limit, not passed)
+transcript tokens: input fresh 18, cache written 165948, cache read 645194, output 25842
+limits that could not be measured: 2 of 8
+plan in git: unchanged since it was added (sha256 None)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 470, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 463, in main
+    return {"write": _write, "brief": _brief, "check": _check}[a.verb](a)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 409, in _check
+    elif when.astimezone(start.tzinfo) <= start:
+         ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'astimezone'
+-- check 998
+rc 0
+reading: D
+figures: the transcript D/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-0998.jsonl.gz
+max_model_calls: plan 200, reached 52, kept
+max_sub_agents: plan 0, reached 0, kept (at the limit, not passed)
+max_concurrent_workers: plan 1, reached -, cannot be measured here (not in a transcript)
+max_tool_calls: plan 200, reached 72, kept
+max_tokens: plan 2000000, reached 370512, kept
+max_wall_clock_s: plan 14400, reached 6797.9, kept
+max_retries: plan 0, reached -, cannot be measured here (not in a transcript)
+max_graph_writes: plan 0, reached 0, kept (at the limit, not passed)
+transcript tokens: input fresh 108, cache written 815406, cache read 10378042, output 75103
+limits that could not be measured: 2 of 8
+plan in git: unchanged since it was added (sha256 e26ff075d88f0311675ab97640d1d38590aa957abc7d3b8d61a1ee3047bb83a4)
+git order: committed 2026-12-25T13:02:17+00:00 before the run began 2026-12-25T13:02:26.097000+00:00
+-- check 998
+rc 1
+reading: D
+figures: the transcript D/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-0998.jsonl.gz
+max_model_calls: plan 200, reached 52, kept
+max_sub_agents: plan 0, reached 0, kept (at the limit, not passed)
+max_concurrent_workers: plan 1, reached -, cannot be measured here (not in a transcript)
+max_tool_calls: plan 200, reached 72, kept
+max_tokens: plan 2000000, reached 370512, kept
+max_wall_clock_s: plan 14400, reached 6797.9, kept
+max_retries: plan 0, reached -, cannot be measured here (not in a transcript)
+max_graph_writes: plan 0, reached 0, kept (at the limit, not passed)
+transcript tokens: input fresh 108, cache written 815406, cache read 10378042, output 75103
+limits that could not be measured: 2 of 8
+plan in git: unchanged since it was added (sha256 None)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 470, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 463, in main
+    return {"write": _write, "brief": _brief, "check": _check}[a.verb](a)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 409, in _check
+    elif when.astimezone(start.tzinfo) <= start:
+         ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'astimezone'
+-- check 1003
+rc 0
+reading: D
+figures: the transcript D/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-1003.jsonl.gz
+max_model_calls: plan 70, reached 44, kept
+max_sub_agents: plan 0, reached 0, kept (at the limit, not passed)
+max_concurrent_workers: plan 1, reached -, cannot be measured here (not in a transcript)
+max_tool_calls: plan 70, reached 63, kept
+max_tokens: plan 900000, reached 351190, kept
+max_wall_clock_s: plan 5400, reached 3464.3, kept
+max_retries: plan 0, reached -, cannot be measured here (not in a transcript)
+max_graph_writes: plan 0, reached 0, kept (at the limit, not passed)
+transcript tokens: input fresh 92, cache written 1469360, cache read 9159301, output 69006
+limits that could not be measured: 2 of 8
+plan in git: unchanged since it was added (sha256 ed00903532362e599bfb55d6deef5f3a4b7fd3800c0153fd30aa5ccb84bed131)
+git order: committed 2026-12-25T13:40:38+00:00 before the run began 2026-12-25T13:40:46.762000+00:00
+-- check 1003
+rc 1
+reading: D
+figures: the transcript D/tasks/family-research-20261022/research-union-current/paper-trading-20261123/transcripts/run-1003.jsonl.gz
+max_model_calls: plan 70, reached 44, kept
+max_sub_agents: plan 0, reached 0, kept (at the limit, not passed)
+max_concurrent_workers: plan 1, reached -, cannot be measured here (not in a transcript)
+max_tool_calls: plan 70, reached 63, kept
+max_tokens: plan 900000, reached 351190, kept
+max_wall_clock_s: plan 5400, reached 3464.3, kept
+max_retries: plan 0, reached -, cannot be measured here (not in a transcript)
+max_graph_writes: plan 0, reached 0, kept (at the limit, not passed)
+transcript tokens: input fresh 92, cache written 1469360, cache read 9159301, output 69006
+limits that could not be measured: 2 of 8
+plan in git: unchanged since it was added (sha256 None)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 470, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 463, in main
+    return {"write": _write, "brief": _brief, "check": _check}[a.verb](a)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/user/wt/b1003/tools/kgraph/run_plan.py", line 409, in _check
+    elif when.astimezone(start.tzinfo) <= start:
+         ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'astimezone'
+e3f9638eda4a7ab38c058ce0a6b292db22f4e6f58616d55154f70096c70ed7ff  /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/agent-runs.jsonl
+real at 3de5fd64
+earlier bytes unchanged True 1359 1624
+changed fields {'wall_clock_ms': 265, 'started_at': 265, 'start_taken_from': 265, 'corrects': 265}
+odd []
+runs [730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003]
+with audits latest [(965, 4), (998, 7)] all with audits 129
+965 True True {'audits': [719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992], 'audit_report': {'repo': 'markets-data', 'path': 'tasks/family-research-20261022/research-union-current/paper-trading-20261123/audits-20261124/AUDIT_RUN_965.md', 'commit': '7a954b1b'}, 'record_only': None, 'corrects': "the line before it for run 965: the same record, with the start and the wall clock taken from the run's own first message; the line before took them from the earliest stamp of any line of the transcript, which is before the run began (started_at 2026-12-25T09:44:29.587000Z, wall_clock_ms 4872457)", 'started_at': '2026-12-25T10:38:22.085000Z', 'ended_at': '2026-12-25T11:05:42.044000Z', 'wall_clock_ms': 1639959}
+998 True True {'audits': [994, 996, 997, 999, 1000, 1001, 1002, 1003], 'audit_report': {'repo': 'markets-data', 'path': 'tasks/family-research-20261022/research-union-current/paper-trading-20261123/audits-20261124/AUDIT_RUN_998.md', 'commit': 'd93d149a1e3ff2a78da555611c36add4be4e38bc'}, 'record_only': None, 'corrects': "the line before it for run 998: the same record, with the start and the wall clock taken from the run's own first message; the line before took them from the earliest stamp of any line of the transcript, which is before the run began (started_at 2026-12-25T12:54:51.791000Z, wall_clock_ms 7252233)", 'started_at': '2026-12-25T13:02:26.097000Z', 'ended_at': '2026-12-25T14:55:44.024000Z', 'wall_clock_ms': 6797927}
+latest already corrects [(965, 'the newest line for run 965 above: the run went on to a fourth hand-back (reviewer 992); the runs it audits and its report at the commit that holds the fourth part'), (995, "the line before it for run 995: the run went on to a second hand-back (points 1, 6 to 10 and reviewer 1000's ten); this line holds the whole run"), (998, "the line before it for run 998: the same figures, with the runs its report audits and the report's place and commit named"), (999, 'the line before it for run 999: the run went on to a second hand-back (the 32 rule files read whole)'), (1003, 'the line before it for run 1003: the run went on to a second hand-back (points A to D); this line holds the whole run')]
+run field missing/started_at mended? started none in prior: [] wall none []
+wall!=end-start:
+no ended_at []
+session none [] session differs across lines []
+lacking required in earlier lines, any run: [(179, 214)]
+text fields that quote the old clock:
+484 line 808 {'agent_id': 'aa6b7580c433c3b38', 'corrects': None, 'started_at': '2026-11-30T08:15:26.363000Z', 'ended_at': '2026-11-30T08:29:30.529000Z', 'wall_clock_ms': 844166, 'model_replies': 42, 'tool_calls': 45, 'hand_backs': 1, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1025 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': None, 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T21:13:22.363000Z', 'wall_clock_ms': 1481830, 'model_replies': 60, 'tool_calls': 68, 'hand_backs': 1, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1033 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on to a third hand-back; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T21:27:08.563000Z', 'wall_clock_ms': 2308030, 'model_replies': 125, 'tool_calls': 131, 'hand_backs': 3, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1038 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:04:52.278000Z', 'wall_clock_ms': 4571745, 'model_replies': 160, 'tool_calls': 164, 'hand_backs': 5, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1039 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:08:58.477000Z', 'wall_clock_ms': 4817944, 'model_replies': 165, 'tool_calls': 168, 'hand_backs': 6, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1042 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:14:20.601000Z', 'wall_clock_ms': 5140068, 'model_replies': 171, 'tool_calls': 173, 'hand_backs': 7, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1047 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:35:00.317000Z', 'wall_clock_ms': 6379784, 'model_replies': 199, 'tool_calls': 200, 'hand_backs': 8, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1048 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 just above: its tokens were written as 0 by the main session's mistake; the harness's figure is 690,945", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:35:00.317000Z', 'wall_clock_ms': 6379784, 'model_replies': 199, 'tool_calls': 200, 'hand_backs': 8, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1050 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:41:32.448000Z', 'wall_clock_ms': 6771915, 'model_replies': 208, 'tool_calls': 208, 'hand_backs': 9, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1053 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:46:03.944000Z', 'wall_clock_ms': 7043411, 'model_replies': 218, 'tool_calls': 217, 'hand_backs': 10, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1057 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's; the harness's token figure for this hand-back is written when it arrives", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T22:54:55.689000Z', 'wall_clock_ms': 7575156, 'model_replies': 230, 'tool_calls': 228, 'hand_backs': 11, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1059 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T23:20:03.822000Z', 'wall_clock_ms': 9083289, 'model_replies': 269, 'tool_calls': 269, 'hand_backs': 12, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1060 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-01T23:30:16.125000Z', 'wall_clock_ms': 9695592, 'model_replies': 284, 'tool_calls': 282, 'hand_backs': 13, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1063 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's; the token figure is the harness's at this hand-back (lower than the last because the run's context was made shorter by the harness; the earlier line holds 846,172)", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-02T00:04:33.963000Z', 'wall_clock_ms': 11753430, 'model_replies': 329, 'tool_calls': 332, 'hand_backs': 15, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1064 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's but for one transcript line that does not parse (kept apart); the token figure is the harness's at this hand-back", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-02T01:49:00.530000Z', 'wall_clock_ms': 18019997, 'model_replies': 401, 'tool_calls': 397, 'hand_backs': 17, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1069 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's; the token figure is the harness's at this hand-back", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-02T02:58:24.539000Z', 'wall_clock_ms': 22184006, 'model_replies': 435, 'tool_calls': 431, 'hand_backs': 18, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+916 line 1082 {'agent_id': 'aaa7a9d7bc80b54b7', 'corrects': "the line for run 916 above: the run went on; the figures are the whole run's; the harness's token figure for this hand-back is written when it arrives", 'started_at': '2026-12-01T20:48:40.533000Z', 'ended_at': '2026-12-02T04:59:20.817000Z', 'wall_clock_ms': 29440284, 'model_replies': 461, 'tool_calls': 455, 'hand_backs': 20, 'carried_from_earlier_lines': None, 'token_split_note': "read from the run's own transcript: the sum of every model reply's usage record, each reply counted once", 'wall_clock_note': None}
+session spans changed: {'session_017eY1WPiqPBmup6pbXd6qfx': [('2026-12-25T09:28:37.421000+00:00', '2026-12-25T12:02:51.660000+00:00'), ('2026-12-25T09:38:57.736000+00:00', '2026-12-25T12:02:51.660000+00:00')], 'session_017eY1WPWdR2YNJdoTKdkycA': [('2026-12-25T12:13:37.305000+00:00', '2026-12-25T14:55:44.024000+00:00'), ('2026-12-25T12:25:59.914000+00:00', '2026-12-25T14:55:44.024000+00:00')]}
