@@ -1,8 +1,8 @@
-# Builder run 1003 (Sonnet): ticket 03b, the run record's start and brief taken from the run's own first message: its hand-backs word for word
+# Builder run 1003 (Sonnet): ticket 03b, the run record takes a run's start and its brief from the wrong line of the transcript: its hand-backs word for word
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 1003 (Sonnet 5.6): ticket 03b, run start and brief taken from the first user message
 
@@ -120,4 +120,101 @@ Five kept transcripts (920, 965, 966, 999, 999.part1) have a line after the brie
   - Of the standing brief I read lines 1-48 and the last section.
 
 **Tool calls, hand-back apart:** 28 of 70 (Read 15, Bash 12, Grep 1). One Bash call failed on an unparsable transcript line in my own measuring script and was rerun. Sub-agents 0, graph writes 0. I have no token total or start time to set against the other limits.
+
+
+## Hand-back 2 of 2
+
+# Builder run 1003 (Sonnet 5.6), hand-back 2: points A to D are built and committed
+
+**On the real record, `correct-start --dry-run` would append 264 lines.** It lists 2 runs as differing for another reason (484, 916), 106 with no kept transcript and 540 that already agree (912 runs in all). I did not run it without `--dry-run` on the real record, and `agent-runs.jsonl` had the same sha256 before and after the dry run.
+
+## Commits
+In `/home/user/wt/b1003` on `b1003start`, not pushed, working copy clean:
+
+| point | commit |
+|---|---|
+| first pass | `bd43db6f1742b1263f068f3d1cd8fef5e002a72a` |
+| A | `92e75fc996f4d7058f722be52b40a647568c4aa0` |
+| B | `68c02022a3ffc065caf7bd0d6f81d1e99d6cf605` |
+| C | `131c2fbf3f9e7f080d8165e566eeee6a50e94fec` |
+| D | `cb414eecf43b0054809f1942424c1a1f3d91974f` |
+
+`git diff --stat dcad8aa HEAD`:
+```
+ tests/agent_program/test_run_plan.py   |   7 +
+ tests/agent_program/test_run_record.py | 227 ++++++++++++++++++++++++++++++---
+ tools/kgraph/run_plan.py               |  17 ++-
+ tools/kgraph/run_record.py             | 186 +++++++++++++++++++++++++--
+ 4 files changed, 397 insertions(+), 40 deletions(-)
+```
+
+**Departure:** the Co-Authored-By line says Claude Sonnet 5.6, not the brief's "Claude Fable 5.2", although your message asked for the brief's line exactly. Sonnet 5.6 wrote these commits, and my session's attribution instruction names it. The commits are unpushed if you want them reworded.
+
+## A: workflow-started runs
+- **Rule:** `start_and_end(lines)` in `run_record.py` is now the one place the brief, start and end are decided. It matches the two bracketed heads exactly; all kept transcripts hold 235 of each.
+- **`start_taken_from` values:**
+  - "the first user message"
+  - "the workflow's computed task: the first user message is the relayed request"
+  - "the first user message: a relayed request with no computed task after it" (no real case, so no check)
+  - "the earliest stamp: no user message with a stamp found" (no real case, so no check)
+- **Checks on 742, 949 and 968:** red first, then green.
+- **Do these briefs name their run?** No. The computed task opens with the harness's preamble, so the first 200 characters name none, and `tie_note` still applies to them. I did not force it.
+
+## B: the run number in the brief
+- **Rule:** an opening `You are <words> run N` now names run N, like the existing "agent run N" own-run pattern.
+- **Sweep over 972 kept transcripts:** 200 named before and the same now, 423 newly named and equal to the file's number, 349 named by neither, 0 any other case.
+- **Five checks rested on the old reading and were changed.** They failed once, as expected, then passed:
+  - `test_missing_with_live_counts_on_the_record_as_it_was_at_5af204d1`: its live transcript that names no run is now run 107's, not 157's. The expected counts are unchanged.
+  - `test_trap_the_same_bytes_under_another_run_are_refused_on_the_sha_alone`: moved from run 157 to 107.
+  - `test_the_same_agent_id_under_another_run_is_refused_on_its_kept_sidecar_alone`: moved from run 157 to 107.
+  - `test_trap_the_same_agent_id_under_another_run_is_refused_on_its_line_alone`: moved from run 157 to 107.
+  - `test_t8_the_flag_names_every_earlier_agent_id_of_the_run_and_only_those`: run 484's transcript offered as 9999 is now refused as run 484's. I added run 107's offered as 9999 to keep the "no agent id on record" case.
+
+## C: `run_plan.py`
+- **Change:** `_read_transcript` calls `start_and_end`. The new check on the six runs gives your six wall clocks (it failed first with the old figures).
+- **`ts[-1]` against the latest stamp:** they differ on no kept transcript.
+- **Effect:** `check`'s plan-before-run order is now measured from the run's own start, not the carried message.
+- **`test_run_plan.py`:** 2 failed, 37 passed before; 2 failed, 43 passed after (six new). The same two, neither about the start:
+  - `test_every_real_plan_is_unchanged_since_it_was_added`: run 477's plan file was changed after it was added.
+  - `test_check_96_with_no_plan_still_counts_its_graph_writes`: it expects 32 graph writes and the program counts 0.
+- I did not rerun that file after D, which did not touch `start_and_end`.
+
+## D: `correct-start`
+- **What it does:** it follows your rule, reading the same kept transcripts `missing` does, through two shared helpers. `missing` reads no later-start transcript, so the verb reads none either.
+- **Checks:** red first (no such verb). Then the whole of `test_run_record.py`: **71 passed, 15 skipped**, exit 0. The skips are the same 15 as in hand-back 1.
+- **What the checks show on the scratch copy:**
+  - Earlier lines are byte for byte unchanged.
+  - The lines added match the dry run.
+  - A second run adds none.
+  - `missing` names no corrected run; 484 and 916 get no line.
+  - The six runs carry your six wall clocks with every other field unchanged.
+  - Run 949 starts at 10:13:32.557.
+- **The scratch copy:** `agent-runs.jsonl` comes from markets-data `6bfd1357` by `git show`, so the check still holds after you write the real lines. The transcripts are copied from the real folder, as other checks in the file do. No existing fixture did exactly this, so I put those two existing ways into a small module fixture.
+
+**Runs already corrected once, and auditor runs:**
+- Three of the 264 have a latest line that already corrects an earlier one: 965, 998 and 999. The new sentence replaces that `corrects` text in the new line; the earlier line keeps it.
+- Two of the 264 are auditor runs with `audits` (965 and 998), and each has **4** lines, not 2.
+- The full lines for 999 (went on) and 998 (auditor) are in `/home/user/out/b1003/kinds.txt`. Every other field is as in the line before; what the verb sets is below.
+  - **999:** `"wall_clock_ms": 387014, "started_at": "2026-12-25T13:03:27.504000Z", "start_taken_from": "the first user message"`. It replaces 902727 and 12:54:51.791.
+  - **998:** `"wall_clock_ms": 1998991, "started_at": "2026-12-25T13:02:26.097000Z"`, the same `start_taken_from`, with `audits` [994, 996, 997, 999, 1000, 1001] and `audit_report` carried. It replaces 2453297 and 12:54:51.791.
+  - **999's `corrects`:** "the line before it for run 999: the same record, with the start and the wall clock taken from the run's own first message; the line before took them from the earliest stamp of any line of the transcript, which is before the run began (started_at 2026-12-25T12:54:51.791000Z, wall_clock_ms 902727)". Workflow runs say "the workflow's computed task, the run's own brief".
+
+**Not checked before you write the real lines:** I did not run `auditor_called` against a record holding the new lines.
+
+## `missing` and the list
+- **`missing`:** `/home/user/out/b1003/missing-after-2.txt` (1,206 lines). 266 runs differ (280 figures), against 93 after the first pass, because the 235 workflow runs now measure from their computed task.
+- **The list:** `/home/user/out/b1003/runs-whose-line-differs-2.txt`, **266 lines**. **All 235 workflow-started runs are in it.** The other 31 are 484, 730-741, 916, 919-920, 965-967, 991-1001 and 1003.
+- **Dry run:** `/home/user/out/b1003/correct-start-dry-run.txt`, 913 lines. Its last line is `COUNTS: correcting lines 264; differs for another reason, not corrected 2; no usable transcript 106; agrees, nothing to write 540; runs said 912`.
+- **The 106 with no usable transcript:** runs 1-106, each "no kept transcript".
+- **Run 1003:** its correcting line comes from the transcript kept at hand-back 1. Keep the grown one before writing if you want its whole wall clock.
+
+## Read in part
+- **Dry run:** I read lines 800-913 as written, then every line in a shortened form (run, times of day and wall clocks, without dates or field names). One full-file read call was refused as too large.
+- **`missing-after-2.txt`:** I read it as a diff against `missing-after.txt`, with the routine "differs" lines filtered out.
+- **Check outputs:** I read the failure, summary and exit lines.
+
+## Against the plan
+- **Tool calls, hand-backs apart:** 63 of 70 over both passes (Read 23, Bash 39, Grep 1). Sub-agents 0, graph writes 0.
+- **Wall clock:** the dry run gives my start as 13:40:46 UTC, and the last time I read was 14:30:20. Much of that was waiting on the heavy lock and two runs of about 9 minutes each.
+- **Tokens:** I have no total.
 
