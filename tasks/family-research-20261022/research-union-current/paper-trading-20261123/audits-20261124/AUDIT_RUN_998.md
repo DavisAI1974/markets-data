@@ -310,3 +310,124 @@ Builder, `claude-sonnet-5-6`, ticket 50. One hand-back.
 **My own run:** 24 Bash calls for this part and one more read of the report and brief, 25 in all, before this hand-back. With part 1's 30 and its hand-back that makes 56 of the plan's 200. My quote-matching scripts and extracts are in my scratch folder only.
 
 **What I read in part:** of run 999's kept report, everything, by parts (lines 146 to 244 in the last call). Of the hand-backs of 1000 and of the graph hits for the sandbox counts, selected lines only. No file of trade day 2023-10-18 was opened.
+
+PART 3 OF THE AUDITOR'S REPORT (its third hand-back, word for word below; the first line of the hand-back, the same head as this file's first line, is not repeated; the blocks of runs 1002 and 1003).
+
+**This part:** reviewer 1002 and builder 1003, each checked against its kept transcript. The sha256 of each unzipped transcript equals the one in `run-NNNN.json`, and `run-1003.part1` is a byte prefix of the whole. Both kept report files are the hand-backs word for word under added head lines. Start times are each run's own first `user` line.
+
+## Run 1002
+
+Reviewer, `claude-opus-5-6`, ticket 48 (N-20). One hand-back.
+
+**(1) Limits**
+
+| Limit | Figure | Reached |
+|---|---|---|
+| max_model_calls | 80 | 20 replies |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 |
+| max_tool_calls | 80 | 34 (Bash 27, Read 7), plus the hand-back |
+| max_tokens | 1,200,000 | harness total 290,518 (from your message) |
+| max_wall_clock_s | 7,200 | 3,216.3 s (13:57:36.555 to 14:51:12.849) |
+| max_retries | 0 | 0 seen |
+| max_graph_writes | 0 | 0 seen |
+
+- **Transcript tokens:** input 40, cache write 1,443,057, cache read 2,673,880, output 46,955. Their sum is 4,163,932.
+- **Plan in git:** `5da91206` 13:22:57Z, before the start.
+
+**(2) Line against transcript**
+- Tokens, split, replies (20), tool calls (34) and hand-backs (1) agree.
+- **Differs:** `started_at` is 13:12:29.194 and `wall_clock_ms` 5,923,655, against 3,216,294.
+- **Differs:** the line says the harness total "was not given"; your message gives 290,518.
+- **Its report says "35 tool calls (Bash 28, Read 7)".** The transcript shows 34 (Bash 27, Read 7).
+
+**The kernel kill**
+- **The note:** it is on the result of one call, 14:39:40 to 14:49:11. That call started `run2.sh` in the background and waited for it. The note names no process.
+- **Its own processes:** every `PEAK` line it shows is between 119 and 1,299 MB. One early line has exit 1 at 119 MB, a script fault. I see no sign that one of its runs was the one killed.
+- **Other runs' live transcripts, commands and matching lines only:**
+  - Run 1004's `headers.py` ended with "Killed" (call 14:43:30 to 14:43:52), inside this window.
+  - Run 993 has the same note on a call of 14:40:42 to 14:47:33, whose own output shows a check peaking at 4,367 MB.
+- **So:** 1004's process is the likely one killed. The transcripts do not prove that the three notes are the same kill.
+- **One heavy thing at a time:** all of 1002's whole-trade-day scripts went through `research.lock`, each under 1.3 GB, within the two-lane rule. Whether the 4,367 MB run held both locks, and what lock `headers.py` held, belong to the blocks of 993 and 1004.
+
+**Holds**
+- Its writes are under `/home/user/out/r1002/`. No commit, push or fetch, no pytest, and no mention of trade day 2023-10-18 in its commands.
+- It read the builder's program and check file by commit id. It also read `root/tape.py`, `root/calcs/move_steps.py` and `research_combine.py` from the builder's working tree, and ran with that tree on `PYTHONPATH`. The builder's commits change none of `root/`.
+- At 14:16 it killed two processes (987 and 25049). By the `ps` lines, both were its own.
+
+**(3) Where the spend went**
+- Cache read is 2,673,880 of 4,116,977 input (64.9%), 133,694 a reply. Tool calls per reply: 1.7.
+- **Cache re-writes after long waits:** replies 7, 9, 14, 16 and 18 wrote 1,189,800 of the 1,443,057 cache-write tokens. Each followed a call that waited past the cache's life.
+- **Waiting calls:**
+  - 228 s, 14:00:10: queued for the lock, then failed because `/usr/bin/time` does not exist here.
+  - 601 s, 14:05:48: hit the call time limit and went to the background.
+  - 574 s, 550 s and 571 s: `sleep` loops on `nohup` scripts it started itself. The standing brief says a long check is not polled.
+  - 610 s: a second copy of the last wait, issued beside it.
+- Largest tool result shown: 53,802 characters (builder 993's report).
+- **Read in part:** the first over-size output (33,024 bytes: the READ-FIRST files and the column list) was read to line 70 of 201. I see no later command printing the rest, and its "Not read" section does not say so. The second over-size output was read whole in two parts.
+
+## Run 1003
+
+Builder, `claude-sonnet-5-6`, ticket 03b. Two hand-backs.
+
+**(1) Limits, against the plan as written for the first task**
+
+| Limit | Figure | First task | Whole run |
+|---|---|---|---|
+| max_model_calls | 70 | 16 replies | 44 replies |
+| max_sub_agents | 0 | 0 | 0 |
+| max_concurrent_workers | 1 | 1 | 1 |
+| max_tool_calls | 70 | 28 | 63 (Bash 39, Read 23, Grep 1) |
+| max_tokens | 900,000 | harness 241,360 | harness 351,190, see below |
+| max_wall_clock_s | 5,400 | 586.7 s | 3,464.3 s (13:40:46.762 to 14:38:31.073) |
+| max_retries | 0 | 0 | 0 seen |
+| max_graph_writes | 0 | 0 | 0 |
+
+- **No limit was passed**, the widening included.
+- **The harness total:** your message calls 351,190 the second part's. The line calls it the run's total. I cannot tell from the record whether it includes the 241,360. Either reading is under 900,000.
+- **Transcript tokens, whole:** input 92, cache write 1,469,360, cache read 9,159,301, output 69,006. Their sum is 10,697,759.
+- **Plan in git:** `ed4ebd94` 13:40:38Z, 8 s before the start. Messages 2 and 3 were committed before each reached the run.
+
+**What the widening cost (after hand-back 1)**
+
+| Figure | Added |
+|---|---|
+| Replies | 28 |
+| Tool calls | 35 |
+| Input tokens (of which cache write; cache read) | 8,053,504 (1,240,163; 6,813,283) |
+| Output tokens | 45,717 |
+| Wall clock, message 2 to hand-back 2 | 2,808.1 s |
+
+**(2) Line against transcript**
+- Tokens, split, replies (44), tool calls (63) and hand-backs (2) agree.
+- **Differs:** `started_at` is 13:12:29.194 and `wall_clock_ms` 5,161,879, against 3,464,311.
+- Its "28 of 70" and "63 of 70" agree.
+- The files in `/home/user/out/b1003/` hold the counts it reports: 39 passed 15 skipped; 52 and 15; 71 and 15; `test_run_plan.py` 2 failed with 37 then 43 passed; dry run 264, 2, 106, 540 of 912 runs.
+
+**Checks and commits**
+- Five commits, `bd43db6`, `92e75fc`, `68c0202`, `131c2fb`, `cb414ee`. Each check result was back before its commit.
+- For point A it cut the check file down to A's checks, ran and committed it, then restored the full file.
+- It says it did not rerun `test_run_plan.py` after point D.
+- The co-author line departs from the brief and message 2, and it says so.
+- Its only run of `correct-start` on the real record was with `--dry-run`. No push or fetch, and no other working copy in its commands.
+
+**(3) Where the spend went**
+- Cache read is 9,159,301 of 10,628,753 input (86.2%), 208,166 a reply. Tool calls per reply: 1.4.
+- **Cache re-writes after long waits:** replies 22, 33, 37 and 39 wrote 1,146,440 of the 1,469,360 cache-write tokens, each reading only 7,360 from cache.
+- **Lock waits:**
+  - The first run of the check file took 282 s for a 38 s test.
+  - A 553 s call was the new checks queued behind its own `test_run_plan.py` run (559 s), on the same lock.
+  - Point D's failing check was started at 14:09:45 and written at 14:35:41. It queued behind its own second `run_plan` run (to 14:18:12), then behind another holder. Ticket 44's page gives 14:35:41Z as the end of the main session's whole-suite lane, so that was very likely the holder.
+- It waited by `until ... sleep` loops inside calls of up to 600 s, two of which hit the time limit.
+- Largest tool result shown: 39,952 characters.
+- **Read in part, as it says:** the dry-run file was not read whole as written; lines 800 to 913 were, and the rest in a shortened form.
+
+### For the main session
+
+- **IMPLEMENTATION PROPOSAL, waits:** in both runs most cache writing came from sitting in a call past the cache's life. Have the brief say to start a locked or long command with the harness's background option and end the reply, with no `sleep` loop and no `nohup`.
+- **IMPLEMENTATION PROPOSAL, the lock queue:** while the whole suite holds `heavy.lock`, a builder's small check waits behind it. Do not start a builder that needs that lock while the suite lane is running.
+- **IMPLEMENTATION PROPOSAL, briefs:** say that this machine has no `/usr/bin/time` and name `/home/user/out/bin/peak`; run 1002 lost a 228 s wait to it.
+- **For run 1002's line:** the harness total (290,518) is missing, and its report's tool count is one high.
+- **For run 1002's read:** the unread lines 71 to 201 include the column list behind its label check. If the labels matter for placing the tables, that part is not shown as read by eye.
+
+**My own run:** 17 calls for this part (Bash 16, Read 1), 74 in all with the two earlier hand-backs, of the plan's 200. I read commands and matching lines of the live transcripts of runs 993 and 1004 for the kernel kill only, and printed no transcript whole. No file of trade day 2023-10-18 was opened.
