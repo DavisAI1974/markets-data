@@ -173,6 +173,66 @@ and the MBO messages. Where each job stands on 2026-12-01:
   often: best ask down 244 / 463 | 197 / 517 | 237 / 479; best bid up 198 / 487 | 204 / 471 | 327 / 629. Where no open story stands on the move's
   side (`calc-open_stories ... high_position` = none): best ask down 263 / 670 | 273 / 754 | 299 / 618; best bid up 261 / 681 | 273 / 687 |
   311 / 712. What these two calculations mark in the book is to be said in plain words before they are leaned on.
+- S-18 (START; DIRECTION beside it) WHAT THE QUOTE DID AFTER EVERY KIND OF START: THE FIRST COUNT OF A START'S RESULT IN PRICE (2026-12-25,
+  thirty-ninth session; builder 966's `tools/decider/research_cases.py --part price` and `--part starts`, Markets `35cfc17`; READ BY REVIEWER 992,
+  who counted every line of the seven kinds' files again from the stored rows with its own script: none differs; its report word for word and its
+  scripts and tables: `paper-trading-20261123/reviews-20261124/REVIEW_RUN_992_TICKET_48_THE_READ_OF_THE_PRICE_TABLES.md` and `run-992-files/`;
+  PROVISIONAL AND GROSS: no order, fill, spread, fee or slippage; the best bid's change and the best ask's change, in steps of price, signed with
+  the trade). Counts are with the trade / no change / against it, each trade day its own (2023-10-02; 2023-10-03; 2023-10-17). HIS CONDITION (N-18:
+  "use the exhaustion starts if the price table shows they carry") IS ANSWERED HERE.
+  (a) THE STORED PROGRAM'S EXHAUSTION STARTS DO NOT CARRY IN THE PROGRAM'S DIRECTION. From the start tick at the 200th tick, up starts, the bid:
+  187/246/455; 209/283/454; 192/207/436; the ask 211/266/411; 232/322/392; 227/218/390; down starts, the bid 231/289/386; 224/324/401;
+  204/243/390; the ask 203/274/429; 185/300/464; 189/223/425. Against at the 50th, 100th, 400th and 800th tick too, and at the end of the hold
+  state; at the program's own end (observation only) about five to one against (up, bid 110/192/586; 136/243/567; 129/174/532). The exit state
+  (X-04) is mixed (downs on the bid lean with the trade on 2023-10-02 and 2023-10-17). The builder's hand-back said "with the trade": that
+  sentence misread its own column and is wrong; the tables are right.
+  (b) WHAT A PROGRAM START IS: every `buy` starts on a SELL trade and every `sell` on a BUY trade (the program's own rule, `crypto_ng/tick.py:15`);
+  the buy starts trade at the bid 882 of 888; 942 of 946; 820 of 835. The 20-second line is still on the other side at 389; 407; 338 of the buys.
+  (c) THE START TICK'S OWN STEP. THE STORED BEST PRICES AT A START STAND BEFORE THE START TRADE'S OWN EFFECT (the order leaves and the best price
+  steps on later rows of the same exchange event, at the middle start about 145 microseconds later). From the start tick to the end of its own
+  event the quote that was hit steps against the start at 297 of 888; 281 of 946; 286 of 835 up starts and never with it. COUNTED FROM THE END OF
+  THE START'S OWN EVENT the lean against is smaller and still there at the 50th and 200th tick on all three trade days (200th, up, bid:
+  266/265/357; 283/292/371; 264/213/358; down, ask: 264/284/358; 272/319/358; 266/233/338); at the 800th it is no longer so everywhere; at the
+  exit state it does not hold on the quote that was hit. A count from the start tick uses a price that was gone by the end of the event for
+  about a third of the starts.
+  (d) THE GUARD FOR A KIND'S STARTS BY THEMSELVES (the builder's slid results cannot guard `every start`: rolled within one direction they give
+  the same counts back). The reviewer's three, each moved along the trade day by a quarter, a half and three quarters: any ticks; like ticks (the
+  same action and side with the same step of the best prices); every other trade of the same side. THE PROGRAM'S STARTS DIFFER FROM TICKS TAKEN
+  ANYWHERE BUT HARDLY FROM OTHER TRADES HITTING THE SAME SIDE (up, bid, 200th tick from the event's end, 2023-10-02: real 266/265/357; like ticks
+  270/296/322, 242/307/339, 241/313/334; every other trade of the side 4,572/5,573/6,330). With both quotes read together the lean against
+  stands beyond all three like counts at none of the four exits read, in neither direction, on none of the trade days: THE TURN OF THE LINE ADDS
+  NOTHING VISIBLE TO IT IN THIS COUNT. (The reviewer's supposition, labelled as one: the program's start waits for a trade to hit its side, and
+  that alone could give the lean against it.)
+  (e) THE OTHER KINDS, both quotes read together, at the 200th tick from the event's end. TRADE LEGS, first step: up 1,380/626/1,053;
+  1,591/739/1,124; 1,392/462/976; down 1,430/631/998; 1,497/792/1,164; 1,388/430/1,012 (mostly inside what like trades give); SECOND STEP: up
+  567/199/329; 590/252/347; 626/179/395; down 597/203/345; 528/236/374; 605/190/383 (beyond all three like counts at the 50th and 200th tick,
+  except down on 2023-10-03). HUMP STARTS (the hump of the 20-second line begun on a trade of its own side): up 606/188/403; 602/232/377;
+  597/181/374; down 596/184/349; 561/230/414; 577/136/327 (in most cells like trades give nearly the same; the quote they hit steps WITH them
+  inside the start's own event, so a count from the start tick flatters them: the main session's first read of "seven to one at the 50th tick"
+  was that). RUNS OF THE BEST BID AND OF THE BEST ASK: a quote's step TOWARD the other quote mostly goes back; a step AWAY is about even with
+  both quotes together; the two say different things and do not share a table.
+  (f) THE 32 RULES. The bid going one way whatever the direction (CL03, CL09, CL01, CL02, CL08, CL13) IS THE GAP BETWEEN BID AND ASK CLOSING,
+  not a direction (after a CL03 fire the bid rises and the ask falls; the gap narrowed in 3,123 of 4,483; 3,262 of 4,658; 2,686 of 4,029 up
+  fires); the `buy+sell` fires are 1; 5; 7 and explain nothing. BOTH QUOTES WITH THE TRADE, up and down, on all three trade days, each quote
+  alone too: CL04 (up 280/156/185; 241/96/149; 263/76/127; down 258/80/108; 334/158/185; 259/88/150), CL07 (264/92/165; 238/90/143; 255/77/177;
+  217/53/130; 230/105/180; 199/51/130), CL14 (1,375/790/836; 1,335/741/763; 1,110/503/731; 1,282/632/731; 1,441/824/838; 1,172/444/740), CL17
+  (264/141/185; 237/96/120; 472/156/249; 435/179/230; 383/148/238; 442/137/287). CL14 AND CL17 STAND BEYOND ALL SIX MOVED-ALONG COUNTS at the
+  four exits read (50th, 200th, 800th tick, the exit state), on every trade day, both directions. AGAINST THE TRADE: CL06 (1,386/895/2,055;
+  1,523/1,019/2,068; 1,619/807/1,983; down 1,466/960/1,886; 1,419/993/2,175; 1,731/789/1,989) and CL15. SAID WITH IT: 32 rules, four exits
+  and two directions were looked at to see this; most CX rules fire too seldom to say anything. CL01 and CL02 DO fire in the stored rules table
+  (CL01 257; 298; 399; CL02 359; 235; 346).
+  (g) OVERLAP. A start is not counted again while the one before it in the same direction is still open: left at the 200th tick, up | down:
+  program 844; 890; 786 | 865; 897; 790; CL14 1,830; 1,837; 1,569 | 1,675; 1,901; 1,573; CL17 481; 369; 662 | 642; 620; 676. THE LEANS HOLD ON
+  WHAT IS LEFT (CL14, both quotes: up 858/469/503; 848/493/496; 731/336/502; down 820/378/477; 871/526/504; 772/301/500; CL17 from the start
+  tick: up 230/133/118; 193/102/74; 369/140/153; down 351/153/138; 326/139/155; 378/134/164).
+  (h) KNOWN AT THE START TICK: the kind, the direction, the trade's side, both lines, the best prices and sizes BEFORE the trade's own effect.
+  ABOUT 145 MICROSECONDS LATER at the middle start: the best prices after it. ONLY AFTERWARDS: every count here, and which rules lean (a lean
+  from 2023-10-02 and 2023-10-03 is earlier in time only for 2023-10-17).
+  NOT COUNTED AGAIN BY THE REVIEWER: the cells laid on the program's starts (N-03, ST-01, ST-03 in price) and the builder's "beats the slides"
+  counts; they were made from the start tick, so the start's own event is in them: NOT QUOTED until made from the event's end. LEFT OUT WITHOUT
+  A LINE (to mend): the humps that began on no trade, 2,133; 2,163; 1,911 of 4,459; 4,579; 4,103. Starts inside the settlement window are not
+  marked (program 4; 4; 4; humps 8; 9; 16; move first steps 560; 933; 676). HIS TO SAY: whether "carry" means the program's direction only, or
+  also a steady lean against it. NEXT: N-20.
 
 ## 2. DIRECTION (which way)
 
@@ -658,9 +718,20 @@ Open questions already written down (each stays here until a finding answers it)
   AND (the same hour): "And we did new calcs that aren't based on crypto": the price table is made for EVERY KIND OF START, each its own: the
   stored program's exhaustion starts; every stored move of the natural gas calculations at its first step and at its second step (runs of the
   best bid, runs of the best ask, trade legs); the 32 rules' own openings; the beginning of each hump of the 20-second line begun on a trade.
+  ANSWERED IN PART 2026-12-25 BY S-18: the stored program's exhaustion starts do not carry in the program's direction (the quote leans against
+  them, and no more than after any trade hitting the same side); the starts where both quotes go with the trade on all three trade days are the
+  second step of a trade leg and the rules CL04, CL07, CL14 and CL17 (CL14 and CL17 beyond every moved-along count). What is next: N-20.
 - N-19 (HOLD; then all four) WHAT ST-03'S PIECES GIVE TOGETHER ON EACH TRADE (2026-12-25; reviewer 920's point): the qualifying second pieces read
   as ONE call a trade (a rule a decider can follow: any-one-piece is not one), found on one trade day and tried on the others, the trades the base
   had right that the pieces turn away counted beside the exceptions they move. After the price table (N-18).
+- N-20 (START, then EXIT and HOLD on those starts) THE STARTS THAT CARRY IN PRICE, TAKEN FURTHER (2026-12-25; from S-18 and reviewer 992's open
+  points): (a) the price tables made again FROM THE END OF THE START'S OWN EVENT, the two quotes read together beside each alone, the three
+  move kinds each its own table, a guard that moves the starts along the tape, the humps left out given a line (builder; reviewer 992's five
+  points for the program); (b) CL14 and CL17 (and CL04, CL07, the second step of a trade leg) AS STARTS: what each is at its tick (both fire on a
+  trade at a quote that has recently stepped: one mechanism or two), how far the quote goes and for how long, each trade day its own, a lean
+  found on one trade day tried on the others; (c) on those starts the HOLD pieces (H-16: the tape's speed so far) and the EXIT state (X-04)
+  counted in price from the event's end; (d) the cells of N-03, ST-01 and ST-03 on any start, in price, from the event's end. HIS TO SAY FIRST:
+  whether a steady lean AGAINST the program's starts counts as carrying.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 

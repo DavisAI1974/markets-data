@@ -1,0 +1,272 @@
+===== 20231002 ticks 819783 step 1000000 no bid 0 no ask 0 rules rows 819783
+20231002 move-first-step lines in the file 33131 starts counted by me 33131
+20231002 move-second-step lines in the file 7830 starts counted by me 7830
+20231002 hump-start lines in the file 2326 starts counted by me 2326
+20231002 rule-opening lines in the file 44221 starts counted by me 44221
+20231002 compared line x exit: {'program': 16146, 'move-first-step': 265048, 'move-second-step': 62640, 'hump-start': 18608, 'rule-opening': 353768}
+20231002 differences: {"('program', 'position')": 0, "('program', 'change')": 0, "('program', 'furthest')": 0, "('move-first-step', 'position')": 0, "('move-first-step', 'change')": 0, "('move-first-step', 'furthest')": 0, "('move-second-step', 'position')": 0, "('move-second-step', 'change')": 0, "('move-second-step', 'furthest')": 0, "('hump-start', 'position')": 0, "('hump-start', 'change')": 0, "('hump-start', 'furthest')": 0, "('rule-opening', 'position')": 0, "('rule-opening', 'change')": 0, "('rule-opening', 'furthest')": 0}
+humps began on: {'a trade was received': 2326, 'trades left the span at a moment with no tick': 2133}
+moves: {('run of the best bid', True): 2734, ('run of the best ask', True): 2856, ('trade leg', False): 3879, ('run of the best bid', False): 10598, ('run of the best ask', False): 10824, ('trade leg', True): 2240}
+rules words: {'CL01': {'none': 819526, 'sell': 135, 'buy': 122}, 'CL02': {'none': 819424, 'sell': 214, 'buy': 145}, 'CL03': {'none': 811132, 'sell': 4167, 'buy': 4484}, 'CL04': {'none': 818716, 'buy': 621, 'sell': 446}, 'CL05': {'none': 818524, 'sell': 682, 'buy': 577}, 'CL06': {'none': 811133, 'sell': 4313, 'buy': 4337}, 'CL07': {'none': 818862, 'sell': 400, 'buy': 521}, 'CL08': {'none': 819144, 'buy': 289, 'sell': 350}, 'CL09': {'none': 815665, 'buy': 2111, 'sell': 2007}, 'CL10': {'none': 817799, 'buy': 982, 'sell': 1002}, 'CL11': {'none': 817807, 'sell': 979, 'buy': 997}, 'CL12': {'none': 819495, 'sell': 104, 'buy': 184}, 'CL13': {'none': 819329, 'sell': 257, 'buy': 197}, 'CL14': {'none': 814137, 'sell': 2645, 'buy': 3001}, 'CL15': {'none': 815698, 'buy': 1986, 'sell': 2099}, 'CL16': {'none': 819172, 'buy': 320, 'sell': 290, 'buy+sell': 1}, 'CL17': {'buy': 590, 'none': 818349, 'sell': 844}, 'CX01': {'none': 819778, 'buy': 5}, 'CX02': {'none': 819781, 'sell': 2}, 'CX03': {'none': 819781, 'buy': 2}, 'CX04': {'none': 819782, 'sell': 1}, 'CX05': {'none': 819762, 'buy': 21}, 'CX06': {'none': 819762, 'sell': 21}, 'CX07': {'none': 819645, 'buy': 138}, 'CX08': {'none': 819782, 'sell': 1}, 'CX09': {'none': 819779, 'sell': 4}, 'CX10': {'none': 819776, 'buy': 7}, 'CX11': {'none': 819536, 'buy': 247}, 'CX12': {'none': 819538, 'sell': 245}, 'CX13': {'none': 819172, 'buy': 611}, 'CX14': {'none': 819269, 'sell': 514}, 'CX15': {'none': 819781, 'sell': 1, 'buy': 1}}
+rules armed ticks: {'CL01': 257, 'CL02': 363, 'CL03': 9243, 'CL04': 5000, 'CL05': 1269, 'CL06': 8768, 'CL07': 924, 'CL08': 2891, 'CL09': 4194, 'CL10': 2051, 'CL11': 2051, 'CL12': 315, 'CL13': 459, 'CL14': 11240, 'CL15': 4156, 'CL16': 611, 'CL17': 1434, 'CX01': 501, 'CX02': 537, 'CX03': 403, 'CX04': 231, 'CX05': 21, 'CX06': 21, 'CX07': 443, 'CX08': 330, 'CX09': 4, 'CX10': 7, 'CX11': 247, 'CX12': 245, 'CX13': 611, 'CX14': 514, 'CX15': 493}
+every tick, bid at + 50 up/same/down (184042, 446317, 189374)
+every tick, ask at + 50 up/same/down (188460, 440401, 190872)
+every tick, bid at + 200 up/same/down (271917, 264520, 283146)
+every tick, ask at + 200 up/same/down (274337, 264692, 280554)
+every tick, bid at + 800 up/same/down (327384, 141399, 350200)
+every tick, ask at + 800 up/same/down (328232, 139472, 351279)
+
+   ('buy', 'start trade is a', 'sell', 'at bid'): 882 
+   ('buy', 'start trade is a', 'sell', 'between'): 6 
+   ('sell', 'start trade is a', 'buy', 'at ask'): 898 
+   ('sell', 'start trade is a', 'buy', 'between'): 8
+
+   ('buy', 'line before', 'buying', 'line at', 'buying'): 463 
+   ('buy', 'line before', 'buying', 'line at', 'selling'): 12 
+   ('buy', 'line before', 'buying', 'line at', 'zero'): 36 
+   ('buy', 'line before', 'none', 'line at', 'selling'): 20 
+   ('buy', 'line before', 'selling', 'line at', 'selling'): 335 
+   ('buy', 'line before', 'zero', 'line at', 'selling'): 22 
+   ('sell', 'line before', 'buying', 'line at', 'buying'): 342 
+   ('sell', 'line before', 'none', 'line at', 'buying'): 23 
+   ('sell', 'line before', 'selling', 'line at', 'buying'): 18 
+   ('sell', 'line before', 'selling', 'line at', 'selling'): 462 
+   ('sell', 'line before', 'selling', 'line at', 'zero'): 28 
+   ('sell', 'line before', 'zero', 'line at', 'buying'): 33
+
+   ('buy', 'turn side', 'buy', 'line at furthest', 'buying', 'at mark', 'buying'): 230 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'none', 'at mark', 'buying'): 1 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'buying'): 129 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'none'): 1 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'selling'): 493 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'zero'): 21 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'zero', 'at mark', 'buying'): 13 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'buying'): 524 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'none'): 2 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'selling'): 132 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'zero'): 20 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'selling', 'at mark', 'selling'): 212 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'zero', 'at mark', 'selling'): 16
+20231002 program starts 1794 up 888 settlement window 4 tick is the last of its event 0 tick is {('T', 'B'): 906, ('T', 'A'): 888} ticks from start to event end, largest 42 distinct start ticks 1794
+20231002 first: run of the best ask starts 13680 up 6840 settlement window 197 tick is the last of its event 0 tick is {('C', 'A'): 6803, ('A', 'A'): 6220, ('M', 'A'): 657} ticks from start to event end, largest 90 distinct start ticks 13680
+20231002 second: run of the best ask starts 2856 up 1377 settlement window 15 tick is the last of its event 0 tick is {('C', 'A'): 1375, ('A', 'A'): 1322, ('M', 'A'): 159} ticks from start to event end, largest 74 distinct start ticks 2856
+20231002 first: run of the best bid starts 13332 up 6666 settlement window 167 tick is the last of its event 2 tick is {('C', 'B'): 6634, ('A', 'B'): 6425, ('M', 'B'): 273} ticks from start to event end, largest 101 distinct start ticks 13332
+20231002 second: run of the best bid starts 2734 up 1366 settlement window 16 tick is the last of its event 1 tick is {('C', 'B'): 1364, ('A', 'B'): 1300, ('M', 'B'): 70} ticks from start to event end, largest 35 distinct start ticks 2734
+20231002 first: trade leg starts 6119 up 3059 settlement window 196 tick is the last of its event 0 tick is {('T', 'B'): 2927, ('T', 'A'): 2779, ('T', 'N'): 413} ticks from start to event end, largest 195 distinct start ticks 6119
+20231002 second: trade leg starts 2240 up 1095 settlement window 37 tick is the last of its event 0 tick is {('T', 'B'): 1058, ('T', 'A'): 1056, ('T', 'N'): 126} ticks from start to event end, largest 178 distinct start ticks 2240
+20231002 hump starts 2326 up 1197 settlement window 8 tick is the last of its event 0 tick is {('T', 'B'): 1197, ('T', 'A'): 1129} ticks from start to event end, largest 195 distinct start ticks 2326
+20231002 rule CL01 starts 257 up 122 settlement window 0 tick is the last of its event 257 tick is {('N', 'N'): 257} ticks from start to event end, largest 0 distinct start ticks 257
+20231002 rule CL02 starts 359 up 145 settlement window 0 tick is the last of its event 359 tick is {('N', 'N'): 359} ticks from start to event end, largest 0 distinct start ticks 359
+20231002 rule CL03 starts 8651 up 4484 settlement window 0 tick is the last of its event 8651 tick is {('N', 'N'): 8651} ticks from start to event end, largest 0 distinct start ticks 8651
+20231002 rule CL04 starts 1067 up 621 settlement window 0 tick is the last of its event 1067 tick is {('N', 'N'): 561, ('M', 'A'): 171, ('C', 'A'): 135, ('M', 'B'): 117, ('C', 'B'): 83} ticks from start to event end, largest 0 distinct start ticks 1067
+20231002 rule CL05 starts 1259 up 577 settlement window 0 tick is the last of its event 1259 tick is {('N', 'N'): 723, ('C', 'A'): 202, ('C', 'B'): 170, ('M', 'A'): 89, ('M', 'B'): 75} ticks from start to event end, largest 0 distinct start ticks 1259
+20231002 rule CL06 starts 8650 up 4337 settlement window 0 tick is the last of its event 8650 tick is {('N', 'N'): 8650} ticks from start to event end, largest 0 distinct start ticks 8650
+20231002 rule CL07 starts 921 up 521 settlement window 0 tick is the last of its event 921 tick is {('N', 'N'): 560, ('C', 'A'): 138, ('M', 'A'): 82, ('C', 'B'): 78, ('M', 'B'): 63} ticks from start to event end, largest 0 distinct start ticks 921
+20231002 rule CL08 starts 639 up 289 settlement window 0 tick is the last of its event 639 tick is {('N', 'N'): 639} ticks from start to event end, largest 0 distinct start ticks 639
+20231002 rule CL09 starts 4118 up 2111 settlement window 0 tick is the last of its event 4118 tick is {('N', 'N'): 4118} ticks from start to event end, largest 0 distinct start ticks 4118
+20231002 rule CL10 starts 1984 up 982 settlement window 0 tick is the last of its event 1984 tick is {('N', 'N'): 1984} ticks from start to event end, largest 0 distinct start ticks 1984
+20231002 rule CL11 starts 1976 up 997 settlement window 0 tick is the last of its event 1976 tick is {('N', 'N'): 1976} ticks from start to event end, largest 0 distinct start ticks 1976
+20231002 rule CL12 starts 288 up 184 settlement window 0 tick is the last of its event 288 tick is {('M', 'B'): 118, ('N', 'N'): 98, ('M', 'A'): 70, ('C', 'A'): 2} ticks from start to event end, largest 0 distinct start ticks 288
+20231002 rule CL13 starts 454 up 197 settlement window 0 tick is the last of its event 454 tick is {('N', 'N'): 454} ticks from start to event end, largest 0 distinct start ticks 454
+20231002 rule CL14 starts 5646 up 3001 settlement window 0 tick is the last of its event 5646 tick is {('N', 'N'): 2297, ('C', 'A'): 1238, ('C', 'B'): 940, ('M', 'A'): 625, ('M', 'B'): 546} ticks from start to event end, largest 0 distinct start ticks 5646
+20231002 rule CL15 starts 4085 up 1986 settlement window 0 tick is the last of its event 4085 tick is {('N', 'N'): 4084, ('A', 'B'): 1} ticks from start to event end, largest 0 distinct start ticks 4085
+20231002 rule CL16 starts 612 up 321 settlement window 0 tick is the last of its event 0 tick is {('T', 'N'): 612} ticks from start to event end, largest 103 distinct start ticks 611
+20231002 rule CL17 starts 1434 up 590 settlement window 0 tick is the last of its event 0 tick is {('T', 'N'): 1434} ticks from start to event end, largest 103 distinct start ticks 1434
+20231002 rule CX01 starts 5 up 5 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 4, ('T', 'N'): 1} ticks from start to event end, largest 4 distinct start ticks 5
+20231002 rule CX02 starts 2 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 2} ticks from start to event end, largest 5 distinct start ticks 2
+20231002 rule CX03 starts 2 up 2 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 2} ticks from start to event end, largest 3 distinct start ticks 2
+20231002 rule CX04 starts 1 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 1} ticks from start to event end, largest 7 distinct start ticks 1
+20231002 rule CX05 starts 21 up 21 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 17, ('T', 'B'): 4} ticks from start to event end, largest 17 distinct start ticks 21
+20231002 rule CX06 starts 21 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 17, ('T', 'A'): 4} ticks from start to event end, largest 29 distinct start ticks 21
+20231002 rule CX07 starts 138 up 138 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 138} ticks from start to event end, largest 61 distinct start ticks 138
+20231002 rule CX08 starts 1 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 1} ticks from start to event end, largest 2 distinct start ticks 1
+20231002 rule CX09 starts 4 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 3, ('T', 'B'): 1} ticks from start to event end, largest 5 distinct start ticks 4
+20231002 rule CX10 starts 7 up 7 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 7} ticks from start to event end, largest 4 distinct start ticks 7
+20231002 rule CX11 starts 247 up 247 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 247} ticks from start to event end, largest 19 distinct start ticks 247
+20231002 rule CX12 starts 245 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 245} ticks from start to event end, largest 49 distinct start ticks 245
+20231002 rule CX13 starts 611 up 611 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 611} ticks from start to event end, largest 31 distinct start ticks 611
+20231002 rule CX14 starts 514 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 514} ticks from start to event end, largest 67 distinct start ticks 514
+20231002 rule CX15 starts 2 up 1 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 1, ('T', 'B'): 1} ticks from start to event end, largest 4 distinct start ticks 2
+===== 20231003 ticks 878671 step 1000000 no bid 0 no ask 0 rules rows 878671
+20231003 move-first-step lines in the file 36454 starts counted by me 36454
+20231003 move-second-step lines in the file 7929 starts counted by me 7929
+20231003 hump-start lines in the file 2416 starts counted by me 2416
+20231003 rule-opening lines in the file 46900 starts counted by me 46900
+20231003 compared line x exit: {'program': 17055, 'move-first-step': 291632, 'move-second-step': 63432, 'hump-start': 19328, 'rule-opening': 375200}
+20231003 differences: {"('program', 'position')": 0, "('program', 'change')": 0, "('program', 'furthest')": 0, "('move-first-step', 'position')": 0, "('move-first-step', 'change')": 0, "('move-first-step', 'furthest')": 0, "('move-second-step', 'position')": 0, "('move-second-step', 'change')": 0, "('move-second-step', 'furthest')": 0, "('hump-start', 'position')": 0, "('hump-start', 'change')": 0, "('hump-start', 'furthest')": 0, "('rule-opening', 'position')": 0, "('rule-opening', 'change')": 0, "('rule-opening', 'furthest')": 0}
+humps began on: {'a trade was received': 2416, 'trades left the span at a moment with no tick': 2163}
+moves: {('run of the best ask', True): 2792, ('run of the best bid', False): 11970, ('run of the best ask', False): 11975, ('trade leg', True): 2327, ('trade leg', False): 4580, ('run of the best bid', True): 2810}
+rules words: {'CL01': {'none': 878373, 'buy': 150, 'sell': 148}, 'CL02': {'none': 878436, 'sell': 105, 'buy': 130}, 'CL03': {'none': 869020, 'buy': 4658, 'sell': 4993}, 'CL04': {'none': 877510, 'sell': 675, 'buy': 484, 'buy+sell': 2}, 'CL05': {'none': 877139, 'buy': 835, 'sell': 697}, 'CL06': {'none': 869471, 'sell': 4588, 'buy': 4612}, 'CL07': {'none': 877685, 'sell': 515, 'buy': 471}, 'CL08': {'none': 878019, 'buy': 332, 'sell': 320}, 'CL09': {'none': 874422, 'buy': 1896, 'sell': 2353}, 'CL10': {'none': 876644, 'sell': 896, 'buy': 1131}, 'CL11': {'none': 876648, 'buy': 896, 'sell': 1127}, 'CL12': {'none': 878390, 'sell': 135, 'buy': 146}, 'CL13': {'none': 878172, 'buy': 275, 'sell': 224}, 'CL14': {'none': 872729, 'buy': 2839, 'sell': 3103}, 'CL15': {'none': 874405, 'buy': 2261, 'sell': 2005}, 'CL16': {'none': 878147, 'buy': 289, 'sell': 232, 'buy+sell': 3}, 'CL17': {'sell': 769, 'none': 877449, 'buy': 453}, 'CX01': {'none': 878670, 'buy': 1}, 'CX02': {'none': 878667, 'sell': 4}, 'CX03': {'none': 878669, 'buy': 2}, 'CX04': {'none': 878669, 'sell': 2}, 'CX05': {'none': 878656, 'buy': 15}, 'CX06': {'none': 878625, 'sell': 46}, 'CX07': {'none': 878646, 'buy': 25}, 'CX08': {'none': 878372, 'sell': 299}, 'CX09': {'none': 878669, 'sell': 2}, 'CX10': {'none': 878666, 'buy': 5}, 'CX11': {'none': 878399, 'buy': 272}, 'CX12': {'none': 878417, 'sell': 254}, 'CX13': {'none': 878103, 'buy': 568}, 'CX14': {'none': 878020, 'sell': 651}, 'CX15': {'none': 878670, 'sell': 1}}
+rules armed ticks: {'CL01': 299, 'CL02': 236, 'CL03': 10338, 'CL04': 5924, 'CL05': 1546, 'CL06': 9414, 'CL07': 990, 'CL08': 3127, 'CL09': 4374, 'CL10': 2104, 'CL11': 2104, 'CL12': 305, 'CL13': 507, 'CL14': 12368, 'CL15': 4371, 'CL16': 524, 'CL17': 1222, 'CX01': 453, 'CX02': 652, 'CX03': 337, 'CX04': 347, 'CX05': 15, 'CX06': 46, 'CX07': 363, 'CX08': 505, 'CX09': 2, 'CX10': 6, 'CX11': 272, 'CX12': 254, 'CX13': 568, 'CX14': 651, 'CX15': 523}
+every tick, bid at + 50 up/same/down (194467, 492274, 191880)
+every tick, ask at + 50 up/same/down (198508, 488781, 191332)
+every tick, bid at + 200 up/same/down (296589, 294434, 287448)
+every tick, ask at + 200 up/same/down (299743, 295945, 282783)
+every tick, bid at + 800 up/same/down (376240, 160097, 341534)
+every tick, ask at + 800 up/same/down (377171, 158416, 342284)
+
+   ('buy', 'start trade is a', 'sell', 'at bid'): 942 
+   ('buy', 'start trade is a', 'sell', 'between'): 4 
+   ('sell', 'start trade is a', 'buy', 'at ask'): 946 
+   ('sell', 'start trade is a', 'buy', 'between'): 3
+
+   ('buy', 'line before', 'buying', 'line at', 'buying'): 501 
+   ('buy', 'line before', 'buying', 'line at', 'selling'): 13 
+   ('buy', 'line before', 'buying', 'line at', 'zero'): 38 
+   ('buy', 'line before', 'none', 'line at', 'selling'): 13 
+   ('buy', 'line before', 'selling', 'line at', 'selling'): 352 
+   ('buy', 'line before', 'zero', 'line at', 'selling'): 29 
+   ('sell', 'line before', 'buying', 'line at', 'buying'): 376 
+   ('sell', 'line before', 'none', 'line at', 'buying'): 24 
+   ('sell', 'line before', 'selling', 'line at', 'buying'): 18 
+   ('sell', 'line before', 'selling', 'line at', 'selling'): 482 
+   ('sell', 'line before', 'selling', 'line at', 'zero'): 23 
+   ('sell', 'line before', 'zero', 'line at', 'buying'): 26
+
+   ('buy', 'turn side', 'buy', 'line at furthest', 'buying', 'at mark', 'buying'): 222 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'none', 'at mark', 'buying'): 1 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'buying'): 141 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'selling'): 544 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'zero'): 17 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'zero', 'at mark', 'buying'): 21 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'buying'): 522 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'none'): 1 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'selling'): 133 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'zero'): 10 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'selling', 'at mark', 'selling'): 264 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'zero', 'at mark', 'selling'): 19
+20231003 program starts 1895 up 946 settlement window 4 tick is the last of its event 0 tick is {('T', 'B'): 949, ('T', 'A'): 946} ticks from start to event end, largest 50 distinct start ticks 1895
+20231003 first: run of the best ask starts 14767 up 7384 settlement window 326 tick is the last of its event 1 tick is {('C', 'A'): 7355, ('A', 'A'): 7122, ('M', 'A'): 290} ticks from start to event end, largest 41 distinct start ticks 14767
+20231003 second: run of the best ask starts 2792 up 1422 settlement window 17 tick is the last of its event 0 tick is {('C', 'A'): 1419, ('A', 'A'): 1303, ('M', 'A'): 70} ticks from start to event end, largest 50 distinct start ticks 2792
+20231003 first: run of the best bid starts 14780 up 7390 settlement window 404 tick is the last of its event 0 tick is {('C', 'B'): 7357, ('A', 'B'): 6801, ('M', 'B'): 622} ticks from start to event end, largest 66 distinct start ticks 14780
+20231003 second: run of the best bid starts 2810 up 1474 settlement window 18 tick is the last of its event 0 tick is {('A', 'B'): 1362, ('C', 'B'): 1328, ('M', 'B'): 120} ticks from start to event end, largest 56 distinct start ticks 2810
+20231003 first: trade leg starts 6907 up 3454 settlement window 203 tick is the last of its event 0 tick is {('T', 'A'): 3317, ('T', 'B'): 3280, ('T', 'N'): 310} ticks from start to event end, largest 144 distinct start ticks 6907
+20231003 second: trade leg starts 2327 up 1189 settlement window 32 tick is the last of its event 0 tick is {('T', 'B'): 1144, ('T', 'A'): 1086, ('T', 'N'): 97} ticks from start to event end, largest 132 distinct start ticks 2327
+20231003 hump starts 2416 up 1211 settlement window 9 tick is the last of its event 0 tick is {('T', 'B'): 1211, ('T', 'A'): 1205} ticks from start to event end, largest 117 distinct start ticks 2416
+20231003 rule CL01 starts 298 up 150 settlement window 0 tick is the last of its event 298 tick is {('N', 'N'): 298} ticks from start to event end, largest 0 distinct start ticks 298
+20231003 rule CL02 starts 235 up 130 settlement window 0 tick is the last of its event 235 tick is {('N', 'N'): 235} ticks from start to event end, largest 0 distinct start ticks 235
+20231003 rule CL03 starts 9651 up 4658 settlement window 0 tick is the last of its event 9651 tick is {('N', 'N'): 9651} ticks from start to event end, largest 0 distinct start ticks 9651
+20231003 rule CL04 starts 1163 up 486 settlement window 0 tick is the last of its event 1163 tick is {('N', 'N'): 498, ('M', 'B'): 222, ('M', 'A'): 156, ('C', 'B'): 147, ('C', 'A'): 140} ticks from start to event end, largest 0 distinct start ticks 1161
+20231003 rule CL05 starts 1532 up 835 settlement window 0 tick is the last of its event 1532 tick is {('N', 'N'): 852, ('C', 'A'): 267, ('C', 'B'): 225, ('M', 'B'): 97, ('M', 'A'): 91} ticks from start to event end, largest 0 distinct start ticks 1532
+20231003 rule CL06 starts 9200 up 4612 settlement window 0 tick is the last of its event 9200 tick is {('N', 'N'): 9200} ticks from start to event end, largest 0 distinct start ticks 9200
+20231003 rule CL07 starts 986 up 471 settlement window 0 tick is the last of its event 986 tick is {('N', 'N'): 553, ('C', 'A'): 148, ('C', 'B'): 132, ('M', 'B'): 77, ('M', 'A'): 76} ticks from start to event end, largest 0 distinct start ticks 986
+20231003 rule CL08 starts 652 up 332 settlement window 0 tick is the last of its event 652 tick is {('N', 'N'): 652} ticks from start to event end, largest 0 distinct start ticks 652
+20231003 rule CL09 starts 4249 up 1896 settlement window 0 tick is the last of its event 4249 tick is {('N', 'N'): 4249} ticks from start to event end, largest 0 distinct start ticks 4249
+20231003 rule CL10 starts 2027 up 1131 settlement window 0 tick is the last of its event 2027 tick is {('N', 'N'): 2027} ticks from start to event end, largest 0 distinct start ticks 2027
+20231003 rule CL11 starts 2023 up 896 settlement window 0 tick is the last of its event 2023 tick is {('N', 'N'): 2023} ticks from start to event end, largest 0 distinct start ticks 2023
+20231003 rule CL12 starts 281 up 146 settlement window 0 tick is the last of its event 281 tick is {('M', 'B'): 106, ('N', 'N'): 89, ('M', 'A'): 84, ('C', 'A'): 2} ticks from start to event end, largest 0 distinct start ticks 281
+20231003 rule CL13 starts 499 up 275 settlement window 0 tick is the last of its event 499 tick is {('N', 'N'): 499} ticks from start to event end, largest 0 distinct start ticks 499
+20231003 rule CL14 starts 5942 up 2839 settlement window 0 tick is the last of its event 5942 tick is {('N', 'N'): 2266, ('C', 'A'): 1192, ('C', 'B'): 1147, ('M', 'B'): 700, ('M', 'A'): 637} ticks from start to event end, largest 0 distinct start ticks 5942
+20231003 rule CL15 starts 4266 up 2261 settlement window 0 tick is the last of its event 4266 tick is {('N', 'N'): 4265, ('A', 'A'): 1} ticks from start to event end, largest 0 distinct start ticks 4266
+20231003 rule CL16 starts 527 up 292 settlement window 0 tick is the last of its event 0 tick is {('T', 'N'): 527} ticks from start to event end, largest 40 distinct start ticks 524
+20231003 rule CL17 starts 1222 up 453 settlement window 0 tick is the last of its event 0 tick is {('T', 'N'): 1222} ticks from start to event end, largest 68 distinct start ticks 1222
+20231003 rule CX01 starts 1 up 1 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 1} ticks from start to event end, largest 2 distinct start ticks 1
+20231003 rule CX02 starts 4 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 4} ticks from start to event end, largest 2 distinct start ticks 4
+20231003 rule CX03 starts 2 up 2 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 2} ticks from start to event end, largest 3 distinct start ticks 2
+20231003 rule CX04 starts 2 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 2} ticks from start to event end, largest 5 distinct start ticks 2
+20231003 rule CX05 starts 15 up 15 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 12, ('T', 'B'): 3} ticks from start to event end, largest 23 distinct start ticks 15
+20231003 rule CX06 starts 46 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 38, ('T', 'A'): 7, ('T', 'N'): 1} ticks from start to event end, largest 117 distinct start ticks 46
+20231003 rule CX07 starts 25 up 25 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 25} ticks from start to event end, largest 15 distinct start ticks 25
+20231003 rule CX08 starts 299 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 299} ticks from start to event end, largest 36 distinct start ticks 299
+20231003 rule CX09 starts 2 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 2} ticks from start to event end, largest 3 distinct start ticks 2
+20231003 rule CX10 starts 5 up 5 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 5} ticks from start to event end, largest 13 distinct start ticks 5
+20231003 rule CX11 starts 272 up 272 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 272} ticks from start to event end, largest 19 distinct start ticks 272
+20231003 rule CX12 starts 254 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 254} ticks from start to event end, largest 13 distinct start ticks 254
+20231003 rule CX13 starts 568 up 568 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 568} ticks from start to event end, largest 54 distinct start ticks 568
+20231003 rule CX14 starts 651 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 651} ticks from start to event end, largest 42 distinct start ticks 651
+20231003 rule CX15 starts 1 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 1} ticks from start to event end, largest 5 distinct start ticks 1
+===== 20231017 ticks 845246 step 1000000 no bid 0 no ask 0 rules rows 845246
+20231017 move-first-step lines in the file 34337 starts counted by me 34337
+20231017 move-second-step lines in the file 8955 starts counted by me 8955
+20231017 hump-start lines in the file 2192 starts counted by me 2192
+20231017 rule-opening lines in the file 46153 starts counted by me 46153
+20231017 compared line x exit: {'program': 15048, 'move-first-step': 274696, 'move-second-step': 71640, 'hump-start': 17536, 'rule-opening': 369224}
+20231017 differences: {"('program', 'position')": 0, "('program', 'change')": 0, "('program', 'furthest')": 0, "('move-first-step', 'position')": 0, "('move-first-step', 'change')": 0, "('move-first-step', 'furthest')": 0, "('move-second-step', 'position')": 0, "('move-second-step', 'change')": 0, "('move-second-step', 'furthest')": 0, "('hump-start', 'position')": 0, "('hump-start', 'change')": 0, "('hump-start', 'furthest')": 0, "('rule-opening', 'position')": 0, "('rule-opening', 'change')": 0, "('rule-opening', 'furthest')": 0}
+humps began on: {'a trade was received': 2192, 'trades left the span at a moment with no tick': 1911}
+moves: {('run of the best bid', True): 3382, ('run of the best bid', False): 11431, ('trade leg', False): 3281, ('run of the best ask', True): 3194, ('run of the best ask', False): 10670, ('trade leg', True): 2379}
+rules words: {'CL01': {'none': 844847, 'sell': 172, 'buy': 227}, 'CL02': {'none': 844900, 'buy': 206, 'sell': 140}, 'CL03': {'none': 836944, 'sell': 4273, 'buy': 4029}, 'CL04': {'none': 844287, 'sell': 493, 'buy': 462, 'buy+sell': 4}, 'CL05': {'none': 843905, 'sell': 569, 'buy': 772}, 'CL06': {'none': 836327, 'sell': 4509, 'buy': 4410}, 'CL07': {'none': 844357, 'sell': 380, 'buy': 509}, 'CL08': {'none': 844630, 'buy': 297, 'sell': 319}, 'CL09': {'none': 840338, 'buy': 2551, 'sell': 2357}, 'CL10': {'none': 842773, 'buy': 971, 'sell': 1502}, 'CL11': {'none': 842779, 'sell': 970, 'buy': 1497}, 'CL12': {'none': 844986, 'buy': 142, 'sell': 118}, 'CL13': {'none': 844716, 'sell': 240, 'buy': 290}, 'CL14': {'none': 840546, 'buy': 2344, 'sell': 2356}, 'CL15': {'none': 840496, 'buy': 2305, 'sell': 2444, 'buy+sell': 1}, 'CL16': {'none': 844321, 'sell': 459, 'buy': 464, 'buy+sell': 2}, 'CL17': {'none': 843503, 'buy': 877, 'sell': 866}, 'CX01': {'none': 845243, 'buy': 3}, 'CX02': {'none': 845242, 'sell': 4}, 'CX03': {'none': 845244, 'buy': 2}, 'CX04': {'none': 845245, 'sell': 1}, 'CX05': {'none': 845216, 'buy': 30}, 'CX06': {'none': 845219, 'sell': 27}, 'CX07': {'none': 845165, 'buy': 81}, 'CX08': {'none': 845216, 'sell': 30}, 'CX09': {'none': 845239, 'sell': 7}, 'CX10': {'none': 845241, 'buy': 5}, 'CX11': {'none': 844948, 'buy': 298}, 'CX12': {'none': 845019, 'sell': 227}, 'CX13': {'none': 844907, 'buy': 339}, 'CX14': {'none': 844682, 'sell': 564}, 'CX15': {'none': 845245, 'buy': 1}}
+rules armed ticks: {'CL01': 400, 'CL02': 348, 'CL03': 9221, 'CL04': 4988, 'CL05': 1358, 'CL06': 9092, 'CL07': 898, 'CL08': 3217, 'CL09': 5021, 'CL10': 2584, 'CL11': 2584, 'CL12': 266, 'CL13': 533, 'CL14': 10667, 'CL15': 4872, 'CL16': 925, 'CL17': 1743, 'CX01': 740, 'CX02': 571, 'CX03': 377, 'CX04': 220, 'CX05': 30, 'CX06': 27, 'CX07': 296, 'CX08': 412, 'CX09': 7, 'CX10': 5, 'CX11': 298, 'CX12': 227, 'CX13': 339, 'CX14': 564, 'CX15': 382}
+every tick, bid at + 50 up/same/down (201493, 434837, 208866)
+every tick, ask at + 50 up/same/down (203320, 436145, 205731)
+every tick, bid at + 200 up/same/down (294586, 242413, 308047)
+every tick, ask at + 200 up/same/down (296828, 242519, 305699)
+every tick, bid at + 800 up/same/down (343805, 126969, 373672)
+every tick, ask at + 800 up/same/down (342665, 127485, 374296)
+
+   ('buy', 'start trade is a', 'sell', 'at bid'): 820 
+   ('buy', 'start trade is a', 'sell', 'between'): 14 
+   ('buy', 'start trade is a', 'sell', 'under bid'): 1 
+   ('sell', 'start trade is a', 'buy', 'at ask'): 821 
+   ('sell', 'start trade is a', 'buy', 'between'): 16
+
+   ('buy', 'line before', 'buying', 'line at', 'buying'): 464 
+   ('buy', 'line before', 'buying', 'line at', 'selling'): 17 
+   ('buy', 'line before', 'buying', 'line at', 'zero'): 33 
+   ('buy', 'line before', 'none', 'line at', 'selling'): 13 
+   ('buy', 'line before', 'selling', 'line at', 'selling'): 293 
+   ('buy', 'line before', 'zero', 'line at', 'selling'): 15 
+   ('sell', 'line before', 'buying', 'line at', 'buying'): 342 
+   ('sell', 'line before', 'none', 'line at', 'buying'): 20 
+   ('sell', 'line before', 'selling', 'line at', 'buying'): 19 
+   ('sell', 'line before', 'selling', 'line at', 'selling'): 404 
+   ('sell', 'line before', 'selling', 'line at', 'zero'): 24 
+   ('sell', 'line before', 'zero', 'line at', 'buying'): 28
+
+   ('buy', 'turn side', 'buy', 'line at furthest', 'buying', 'at mark', 'buying'): 245 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'none', 'at mark', 'buying'): 2 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'buying'): 121 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'none'): 2 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'selling'): 435 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'selling', 'at mark', 'zero'): 14 
+   ('buy', 'turn side', 'buy', 'line at furthest', 'zero', 'at mark', 'buying'): 16 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'buying'): 543 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'none'): 1 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'selling'): 100 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'buying', 'at mark', 'zero'): 10 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'none', 'at mark', 'selling'): 2 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'selling', 'at mark', 'selling'): 167 
+   ('sell', 'turn side', 'sell', 'line at furthest', 'zero', 'at mark', 'selling'): 14
+20231017 program starts 1672 up 835 settlement window 4 tick is the last of its event 0 tick is {('T', 'B'): 837, ('T', 'A'): 835} ticks from start to event end, largest 43 distinct start ticks 1672
+20231017 first: run of the best ask starts 13864 up 6932 settlement window 264 tick is the last of its event 0 tick is {('C', 'A'): 6907, ('A', 'A'): 6573, ('M', 'A'): 384} ticks from start to event end, largest 28 distinct start ticks 13864
+20231017 second: run of the best ask starts 3194 up 1520 settlement window 46 tick is the last of its event 0 tick is {('A', 'A'): 1580, ('C', 'A'): 1513, ('M', 'A'): 101} ticks from start to event end, largest 64 distinct start ticks 3194
+20231017 first: run of the best bid starts 14813 up 7407 settlement window 322 tick is the last of its event 1 tick is {('C', 'B'): 7335, ('A', 'B'): 7081, ('M', 'B'): 397} ticks from start to event end, largest 43 distinct start ticks 14813
+20231017 second: run of the best bid starts 3382 up 1693 settlement window 53 tick is the last of its event 0 tick is {('C', 'B'): 1676, ('A', 'B'): 1621, ('M', 'B'): 85} ticks from start to event end, largest 73 distinct start ticks 3382
+20231017 first: trade leg starts 5660 up 2830 settlement window 90 tick is the last of its event 0 tick is {('T', 'A'): 2668, ('T', 'B'): 2570, ('T', 'N'): 422} ticks from start to event end, largest 151 distinct start ticks 5660
+20231017 second: trade leg starts 2379 up 1201 settlement window 44 tick is the last of its event 0 tick is {('T', 'B'): 1126, ('T', 'A'): 1105, ('T', 'N'): 148} ticks from start to event end, largest 141 distinct start ticks 2379
+20231017 hump starts 2192 up 1152 settlement window 16 tick is the last of its event 0 tick is {('T', 'B'): 1152, ('T', 'A'): 1040} ticks from start to event end, largest 67 distinct start ticks 2192
+20231017 rule CL01 starts 399 up 227 settlement window 0 tick is the last of its event 399 tick is {('N', 'N'): 399} ticks from start to event end, largest 0 distinct start ticks 399
+20231017 rule CL02 starts 346 up 206 settlement window 0 tick is the last of its event 346 tick is {('N', 'N'): 346} ticks from start to event end, largest 0 distinct start ticks 346
+20231017 rule CL03 starts 8302 up 4029 settlement window 0 tick is the last of its event 8302 tick is {('N', 'N'): 8302} ticks from start to event end, largest 0 distinct start ticks 8302
+20231017 rule CL04 starts 963 up 466 settlement window 0 tick is the last of its event 963 tick is {('N', 'N'): 439, ('M', 'B'): 157, ('C', 'A'): 128, ('M', 'A'): 128, ('C', 'B'): 111} ticks from start to event end, largest 0 distinct start ticks 959
+20231017 rule CL05 starts 1341 up 772 settlement window 0 tick is the last of its event 1341 tick is {('N', 'N'): 840, ('C', 'A'): 214, ('C', 'B'): 182, ('M', 'B'): 58, ('M', 'A'): 47} ticks from start to event end, largest 0 distinct start ticks 1341
+20231017 rule CL06 starts 8919 up 4410 settlement window 0 tick is the last of its event 8919 tick is {('N', 'N'): 8919} ticks from start to event end, largest 0 distinct start ticks 8919
+20231017 rule CL07 starts 889 up 509 settlement window 0 tick is the last of its event 889 tick is {('N', 'N'): 600, ('C', 'A'): 117, ('C', 'B'): 68, ('M', 'B'): 56, ('M', 'A'): 48} ticks from start to event end, largest 0 distinct start ticks 889
+20231017 rule CL08 starts 616 up 297 settlement window 0 tick is the last of its event 616 tick is {('N', 'N'): 616} ticks from start to event end, largest 0 distinct start ticks 616
+20231017 rule CL09 starts 4908 up 2551 settlement window 0 tick is the last of its event 4908 tick is {('N', 'N'): 4908} ticks from start to event end, largest 0 distinct start ticks 4908
+20231017 rule CL10 starts 2473 up 971 settlement window 0 tick is the last of its event 2473 tick is {('N', 'N'): 2473} ticks from start to event end, largest 0 distinct start ticks 2473
+20231017 rule CL11 starts 2467 up 1497 settlement window 0 tick is the last of its event 2467 tick is {('N', 'N'): 2467} ticks from start to event end, largest 0 distinct start ticks 2467
+20231017 rule CL12 starts 260 up 142 settlement window 0 tick is the last of its event 260 tick is {('N', 'N'): 97, ('M', 'B'): 95, ('M', 'A'): 67, ('C', 'A'): 1} ticks from start to event end, largest 0 distinct start ticks 260
+20231017 rule CL13 starts 530 up 290 settlement window 0 tick is the last of its event 530 tick is {('N', 'N'): 530} ticks from start to event end, largest 0 distinct start ticks 530
+20231017 rule CL14 starts 4700 up 2344 settlement window 0 tick is the last of its event 4700 tick is {('N', 'N'): 1998, ('C', 'A'): 1039, ('C', 'B'): 910, ('M', 'B'): 380, ('M', 'A'): 373} ticks from start to event end, largest 0 distinct start ticks 4700
+20231017 rule CL15 starts 4751 up 2306 settlement window 0 tick is the last of its event 4751 tick is {('N', 'N'): 4750, ('A', 'B'): 1} ticks from start to event end, largest 0 distinct start ticks 4750
+20231017 rule CL16 starts 927 up 466 settlement window 0 tick is the last of its event 0 tick is {('T', 'N'): 927} ticks from start to event end, largest 74 distinct start ticks 925
+20231017 rule CL17 starts 1743 up 877 settlement window 0 tick is the last of its event 0 tick is {('T', 'N'): 1743} ticks from start to event end, largest 85 distinct start ticks 1743
+20231017 rule CX01 starts 3 up 3 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 3} ticks from start to event end, largest 9 distinct start ticks 3
+20231017 rule CX02 starts 4 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 4} ticks from start to event end, largest 9 distinct start ticks 4
+20231017 rule CX03 starts 2 up 2 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 2} ticks from start to event end, largest 4 distinct start ticks 2
+20231017 rule CX04 starts 1 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 1} ticks from start to event end, largest 5 distinct start ticks 1
+20231017 rule CX05 starts 30 up 30 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 23, ('T', 'B'): 5, ('T', 'N'): 2} ticks from start to event end, largest 23 distinct start ticks 30
+20231017 rule CX06 starts 27 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 21, ('T', 'A'): 4, ('T', 'N'): 2} ticks from start to event end, largest 28 distinct start ticks 27
+20231017 rule CX07 starts 81 up 81 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 81} ticks from start to event end, largest 29 distinct start ticks 81
+20231017 rule CX08 starts 30 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 30} ticks from start to event end, largest 33 distinct start ticks 30
+20231017 rule CX09 starts 7 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 7} ticks from start to event end, largest 15 distinct start ticks 7
+20231017 rule CX10 starts 5 up 5 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 5} ticks from start to event end, largest 5 distinct start ticks 5
+20231017 rule CX11 starts 298 up 298 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 298} ticks from start to event end, largest 23 distinct start ticks 298
+20231017 rule CX12 starts 227 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 227} ticks from start to event end, largest 66 distinct start ticks 227
+20231017 rule CX13 starts 339 up 339 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 339} ticks from start to event end, largest 59 distinct start ticks 339
+20231017 rule CX14 starts 564 up 0 settlement window 0 tick is the last of its event 0 tick is {('T', 'A'): 564} ticks from start to event end, largest 43 distinct start ticks 564
+20231017 rule CX15 starts 1 up 1 settlement window 0 tick is the last of its event 0 tick is {('T', 'B'): 1} ticks from start to event end, largest 2 distinct start ticks 1
+
+real	5m50.781s
+user	0m47.699s
+sys	0m1.924s
