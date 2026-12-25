@@ -1,0 +1,15 @@
+READ FIRST (research-cases-price). PROVISIONAL AND GROSS. Counts and one line a start; each trade day its own; nothing pooled or averaged; 2023-10-18 refused. No order, fill,
+spread, fee or slippage; no one price is chosen: the best bid's change and the best ask's change stand side by side. This is the change of the best price from the start tick to the exit tick, not
+the stored files' `the quote's next change`.
+1. STARTS: the stored program's own (its side). Ticks: the ticks of the rows gate. Changes in steps of the contract's smallest price step, read from the day's best prices (column price_step),
+   signed with the trade (plus: the quote moved the trade's way). furthest_with / furthest_against: the furthest that quote went each way from the start to the exit tick, both ends in.
+2. EXITS: mark_N the Nth tick after the start (none past the trade day's end); exit_state the first tick after the start with the 20-second line against the trade and the 60-second dipole with it
+   (X-04, piece 16's close); exit_state_from_50 the first at or after the 50th; hold_state_ends the first tick after the HOLD state (line with, dipole against) has held at which it no longer holds
+   (none where it never held); program_end the stored program's own (observation only). An exit state may come after the program's own end.
+3. ST-02's cell is known at the 200th tick: its results are counted FROM the 200th tick (from200_ columns), to exits after it.
+4. A cell's LEAN on a: more of its trades' quote moved with the trade than against (`with`), or the other way (`against`); a tie or neither is no lean. A lean of `against` is a lean too.
+   In the would-take table `with_the_lean` means: the quote moved the way the cell leans.
+5. SLIDES: the same counting on results taken from another trade of the same trade day and direction (the results rolled along in trade order by 1/4, 1/2, 3/4). pairs:
+   `slides_with_a_margin_as_large` says how many of the three give, on b, a margin in their own lean at least as large as the real one. would-take: the slid counts beside the real ones.
+6. Cells: every cell, and beside it cells of at least 15 trades on each of the two other trade days. No other floor. The floor counts the whole cell and is a choice of ours, not a finding.
+7. lean_known_in_time: `yes` where the trade day(s) the lean was found on are EARLIER than trade day b (would-take: both others, so only b = 2023-10-17); elsewhere the lean uses a later trade day.

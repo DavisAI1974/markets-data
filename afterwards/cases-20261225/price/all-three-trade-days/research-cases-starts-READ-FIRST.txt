@@ -1,0 +1,8 @@
+READ FIRST (research-cases-starts). PROVISIONAL AND GROSS. Each KIND of start its own files and its own tables, never mixed; each trade day its own; 2023-10-18 refused; no order, fill,
+spread, fee or slippage. Columns, exits, signs, leans, slides and floor as in research-cases-price-READ-FIRST.txt (no program end: these starts have none).
+1. The kinds: move-first-step, move-second-step (the START run T1's stored moves: runs of the best bid, runs of the best ask, trade legs together, each line says which), rule-opening (each of the
+   32 rules its own tables), hump-start. None is made by the crypto program's trades; the humps and lines are the natural gas line.
+2. STARTS OVERLAP: the starts of one kind stand close together (a rule can fire on tick after tick; many moves begin within one another's exits), so the counts are NOT independent trades: a plan
+   could not take them all, and a count of thousands may be a few hundred stretches. The slid results keep the order and only move it along, so they are the guard that shares this.
+3. A rule's fire that is `buy+sell` makes one line each way.
+4. Cells and leans as in the price tables; `every start` is the base with no reading (what the kind's starts do by themselves).

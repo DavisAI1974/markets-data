@@ -1,0 +1,13 @@
+READ FIRST (research-cases-plan). PROVISIONAL AND GROSS. Counts only; each trade day its own; nothing pooled, averaged or ranked; no order, fill or decision is made; 2023-10-18 is refused.
+1. A lean is found on one trade day and tried on another, never on itself. `b` may be an earlier trade day than `a` (date does not matter in research). The plan's table takes the trades of b in the cells
+   whose lean is the SAME on BOTH other trade days, so the lean does not use b.
+2. KNOWN AT THE TICK: the direction and the cell of N-03 and ST-01 so-far (at the start tick), of ST-03 (just before the start: the last read before it; `own` or `other` is against the trade's SIDE, so a plan can use it only from the start tick), of ST-02 (at 200 ticks, the base of two).
+   ONLY AFTERWARDS: ST-01's tape speed word as stored (placed among the whole trade day); every result: a trade's length and its third, ended or open, the quote's next change.
+3. RESULTS. N-03, ST-01, ST-03: the stored program's own length of the trade, in thirds among the day's trades of the direction: `with` = the third the cell leans to, `against` = the other end, the middle
+   third apart. ST-02: the program ended by twice the mark or open; its own column of lines, the quote's next change from the mark with or against the trade (`middle`: the quote had no next change).
+4. THE QUOTE'S OWN RESULT OVER A WHOLE TRADE IS NOT STORED AND IS NOT MADE. Beside each cell: the quote's next change from the start tick (best bid; best ask) and from each mark (trades still open there).
+5. A cell's lean is the side with more trades (the middle not counted); a tie is no lean. ST-03's cell `none` (no dipole side) has no lean, as in its stored base.
+6. ST-01's two forms differ only in the tape speed word (research-cases-plan-tape-speed.csv says how many trades change cell).
+7. On the ST-02 quote lines `with_the_lean` means THE CALL WAS RIGHT, not that the quote went with the trade: `taken_in_cells_leaning_first` is where the quote is called to go WITH the trade,
+   `..._second` where it is called to go against it.
+8. THE FLOOR OF 15 COUNTS THE WHOLE CELL, the middle included, and is a choice of ours (the laid program's figure), not a finding.
