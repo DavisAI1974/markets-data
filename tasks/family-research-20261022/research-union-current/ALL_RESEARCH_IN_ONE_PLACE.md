@@ -787,6 +787,22 @@ Open questions already written down (each stays here until a finding answers it)
   WHAT IS READ AGAIN WHERE THE DATA SAYS, IN THIS ORDER OF THE WORK: ST-02 (the dipole's side and the best bid's run at a place the data gives,
   the ends of N-20 (a)), then H-10, H-15 and H-16 on that read; X-04's counts to the ends of N-20 (a) in place of "at 200 ticks"; piece 20 at a
   place the data gives in place of ten reads. Builder 993's tables (N-20 a to d) are the first of these.
+  (f) THE TABLES OF (a) AND (b) ARE MADE, READ AND PLACED (2026-12-25T17:11:32Z, fortieth session; builder 993, `tools/decider/research_ends.py`, Markets `a46a1c1`;
+  reviewer 1002 counted every cell again from the stored rows with its own script: 12,182,179 | 13,025,173 | 12,684,287 cells of the starts files,
+  569,700 table cells and 1,709,100 how-long cells a trade day, NO CELL DIFFERS; every column description read to its last line, no label false).
+  WHERE THE DATA IS: the daily files, `afterwards/ends-20261225/` on each of the three research trade days' branches (`starts/` one line a start of
+  every kind for that trade day; `all-three-trade-days/tables/` the counts by end and how long, each trade day its own lines;
+  `all-three-trade-days/guard/` the same with the starts moved along the tape; `e1-two-readings.csv`; its READ-FIRST says what to read before a
+  figure is used). WHAT THE TABLES SHOW IS NOT ENTERED HERE YET: it is entered by the main session from the placed tables before it is used (the
+  plan page of the next session is made from them). KEPT WITH IT: (1) the exit state E1 is counted from the end of the start's own event (as built);
+  the reading from the start tick, with the starts whose exit tick falls before the event's end left out, is beside it in `e1-two-readings.csv`.
+  (2) The columns that place a start of ANOTHER kind among the program's trades so far read stored program figures (H-17): the starts this can
+  touch are 1 | 1 | 2 (reviewer 1002), labelled as known at the end of the start tick's nanosecond; whether they are made strict is not decided.
+  (3) The flag that a hump had ended at its start tick gives the same answer read by place and by nanosecond on every line (718 | 739 | 633 yes).
+  NOT MADE OR NOT PLACED: (c) the cells on every start in price and in how long (the program's point 5: code and checks committed, its full run
+  NOT made, its time, memory and size unmeasured); what CL14 and CL17 are at their tick (made, not yet read by a reviewer, not placed: CL17's
+  start rows are all trades at or through a best quote; CL14's on 2023-10-02 are all rows that are not trades, as builder 993 measured it; the two
+  stand on the same tick 0 times on all three trade days). (d) and (e), the reading again where the data says, are still open.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 

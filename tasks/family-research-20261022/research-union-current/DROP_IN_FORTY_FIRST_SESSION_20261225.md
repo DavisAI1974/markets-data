@@ -1,7 +1,7 @@
 #run mattpocock-skills to stay focused and finish quickly
 
 Forty-first session. THERE IS NO START PAGE. Markets, markets-data and paper-trading-platform are on branch `claude/laughing-cray-cy70xi`
-(Markets `fe68eb3` or later; markets-data its tip; paper-trading-platform `43bd591`).
+(Markets `a46a1c1` or later; markets-data its tip; paper-trading-platform `43bd591`).
 
 READ FIRST, IN THIS ORDER, AND NOTHING ELSE WHOLE (my rule of 2026-12-25, NOTHING IS DONE TWICE): (1) THE LEDGER,
 `research-union-current/WHAT_IS_DONE_AND_IS_NOT_DONE_AGAIN.md`: what is done and is not done again, where every output is kept, the next free
@@ -46,13 +46,15 @@ trading"; "Take sandbox counts out"; "Save them as soon as the reviewer is done"
 figure rule and we can make those corrections in next session"; "if we have to carry some of the list to the next session that's fine".
 
 WHERE IT STANDS AT THE CLOSE OF THE FORTIETH SESSION (PROVISIONAL AND GROSS; each trade day its own):
-- N-20, THE PRICE TABLES FROM THE END OF THE START'S OWN EVENT, COUNTED ONLY TO ENDS THE DATA GIVES: built by builder 993
-  (`tools/decider/research_ends.py`; every kind of start K1 to K7, CL14 and CL17 among them; ends: the exit state, the end of the hold state,
-  the end of the hump, the end of the move, the program's own end; both quotes together beside each alone; a guard that moves the starts along
-  the tape). Reviewer 1002 counted every cell again from the stored rows: equal, but for two faults the builder then mended (a hump under way
-  at the origin read by the nanosecond and not by its place: 8 | 6 | 0 lines; one column described as trades that is size). THE LEDGER'S LINE
-  "N-20'S TABLES" SAYS WHETHER THEY ARE ON THE DAILY FILES AND AT WHICH COMMIT, and whether builder 993's code is on the session branch.
-  NOT YET ENTERED IN THE ONE FILE: what the tables show. It is entered by the main session from the placed tables before it is used.
+- N-20, THE PRICE TABLES FROM THE END OF THE START'S OWN EVENT, COUNTED ONLY TO ENDS THE DATA GIVES: MADE, READ AND ON THE DAILY FILES
+  (`afterwards/ends-20261225/` on the three research trade days' branches; the code is Markets `a46a1c1`, `tools/decider/research_ends.py`;
+  every kind of start K1 to K7, CL14 and CL17 among them; ends: the exit state, the end of the hold state, the end of the hump, the end of the
+  move, the program's own end; both quotes together beside each alone; a guard that moves the starts along the tape). Reviewer 1002 counted
+  every cell again from the stored rows (no cell differs) and read every column description to its end. THEY ARE NOT MADE AGAIN AND NOT
+  COUNTED AGAIN. NOT YET ENTERED IN THE ONE FILE: what the tables show (N-20 (f) says where the data is); it is entered by the main session
+  from the placed tables before it is used. NOT MADE OR NOT READ: the program's point 5, the cells on every start in price and in how long
+  (code and checks only; ITS FULL RUN WAS NEVER MADE, unmeasured: both locks, read the free disk first), and its point 4, what CL14 and CL17
+  are at their tick (made in half a minute, not yet read by a reviewer, not placed). Reviewer 1002's five wording points wait for a builder.
 - H-17 (entered): "the tape's speed" of H-08, H-13, H-16 and ST-01 is THE SIZE TRADED in the last 20 seconds, not a number of trades; the
   stored figure is the line's last read of the start tick's nanosecond; a decider is handed the strict one. No figure changes.
 - THE RUN RECORD: its starts are corrected (265 lines); the mended code is on the session branch.
@@ -64,7 +66,7 @@ WHERE IT STANDS AT THE CLOSE OF THE FORTIETH SESSION (PROVISIONAL AND GROSS; eac
   (`paper-trading-20261123/builder-20261124/RUN_995_b995marks_2a84c8f..59e7561.mbox`, and `LEFT_UNCOMMITTED_RUN_995_ON_59e7561.patch`).
 
 THE ORDER OF THE WORK:
-1. THE PLAN PAGE, PUT TO ME BEFORE ANY WIRING IS BUILT (one page): from the placed tables of N-20, each kind of start against each end in
+1. THE PLAN PAGE, PUT TO ME BEFORE ANY WIRING IS BUILT (one page): from the placed tables of N-20 (first a reviewer reads the program's points 4 and 5 and point 5's run is made), each kind of start against each end in
    price, each trade day its own, a lean found on one trade day tried on the others, the HOLD piece of H-16 and the EXIT state of X-04 on
    CL14 and CL17 from the event's end; EVERY piece offered to the deciders, none held back as observation. Beside it THE WIRING LIST (scout
    991's report says where the code stands): the opening tick, the ticks held and the lines' signs carried to the decider; the PIECES and
