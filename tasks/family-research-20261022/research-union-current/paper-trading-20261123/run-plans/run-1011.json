@@ -1,0 +1,26 @@
+{
+ "run": 1011,
+ "session": "session_017eY1WPba5KkQqYBb8RvoUL",
+ "agent": "frankie-performance-auditor",
+ "model": "sonnet (the auditor's agent file)",
+ "task": "the forty-first session's runs, each its own block against its own plan: reviewer 1007 (ticket 48, N-20 points 4 and 5) at once; then by message as each hands back: builder 1008 (ticket 28), builders 1009 and 1010 (ticket 44) and the session's later runs",
+ "written_before_the_run_started": true,
+ "max_model_calls": 200,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 200,
+ "max_tokens": 2000000,
+ "max_wall_clock_s": 14400,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "inspection commands only; never prints a transcript; nothing averaged or totalled across runs; each figure is reported against and the audit goes on to its end",
+ "tickets": [
+  "03b",
+  "28",
+  "44",
+  "48"
+ ]
+}
