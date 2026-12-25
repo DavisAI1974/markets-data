@@ -24,13 +24,13 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 07 | NO RULE IS TIED TO A CLAIM. | The reads need Greg's go (3 documents, about 1.2 million tokens on Haiku) | needs Greg's go |
 | 08 | THE FIRST DECIDER'S MAIN GROUND IS NOT A CLAIM OF THE GRAPH. | The read needs Greg's go (1 document, about 200,000 tokens on Haiku) | needs Greg's go |
 | 09 | A DECIDER'S DECISIONS ARE NOT IN THE GRAPH. | 5 | blocked |
-| 10 | NO REFUTE WAVE HAS RUN ON ANYTHING (the plan: Opus, on high-stakes findings). | 1; Greg's go, with its budget told then | needs Greg's go |
+| 10 | NO REFUTE WAVE HAS RUN ON ANYTHING (the plan: Opus, on high-stakes findings). | 1; Greg's go, with its budget told then | SET ASIDE on his word of 2026-12-25 (was: needs Greg's go) |
 | 11 | Status words: the files ask for what was checked, what was observed, what remains open, and no verdict labels  | 5 | blocked |
 | 12 | THE SCOUT WAS NOT USED ONCE. | None | ready |
 | 13 | THE BUILDER DID NOT SHOW ITS DIFF FIRST. | None | ready |
 | 14 | THE REVIEWER HAS NOT READ THE FINAL DIFF. | None | ready |
 | 16 | Retiring the three `aws-*` agent files and the `aws-mcp` entry (stage 1): not done; his to say. | Greg's decision (removing files goes to him first) | needs Greg's decision |
-| 17 | The performance auditor's Granite call list for one trade day (the token test's baseline): not made. | Cannot be done: the receipts are on the Linux box, which is AWS and off limits | needs Greg's decision |
+| 17 | The performance auditor's Granite call list for one trade day (the token test's baseline): not made. | Cannot be done: the receipts are on the Linux box, which is AWS and off limits | SET ASIDE on his word of 2026-12-25 (was: needs Greg's decision) |
 | 18 | NO RUN HAD ITS BUDGET WRITTEN IN A PLAN BEFORE IT STARTED. | None | ready |
 | 19 | AGENT RUNS ARE NOT RECORDED AS THE PLAN ASKS. | None | ready |
 | 20 | THE SAVING IS NOT MEASURED. | 32 for the session start; the Frankie packet half is on HOLD | blocked |
@@ -42,13 +42,13 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 26 | NO OPEN CONFLICTS in the session context (the plan asks for them): there is no CONTRADICTS link to show. | 6 | blocked |
 | 27 | Merging names (Sonnet resolution) was not run on today's 1,547 new claims. | None; a model run, its budget told first | ready |
 | 28 | The build plan workbook and the research notes are not read into claims; 97 documents unread (needs his go). | Greg's go (about 97 reads, about 16 million tokens on Haiku) | needs Greg's go |
-| 29 | No gold set, so no measure of the readers (precision, recall), of the merges, or of the answers beyond the 15- | Greg's decision on who makes the gold set | needs Greg's decision |
+| 29 | No gold set, so no measure of the readers (precision, recall), of the merges, or of the answers beyond the 15- | Greg's decision on who makes the gold set | SET ASIDE on his word of 2026-12-25 (was: needs Greg's decision) |
 | 30 | The graph's own count of documents read is stale (its refresh waits on the Markets checkout's history), and th | 44 (the Markets checkout's history) | blocked |
 | 31 | Whether the files added to markets-data today have their MANIFEST.json entries: not checked. | None | DONE: marked 2026-11-24 with its evidence in its file (142 files named, none with an entry; read three times; the check exits 0 at markets-data `ef6f54ba`) |
 | 32 | The session start from the graph does not hold yet; the short page beside it is not written or tested. | 25 | blocked |
-| 33 | Frankie's packet from the graph: built beside the old path, never run side by side (HOLD). | HOLD | needs Greg's go |
-| 34 | The swarm: built, never run (needs his go and a model key; none exists). | Greg's go and a model key; none exists | needs Greg's go |
-| 35 | The token test: built to plan, never run; its baseline cannot be made from git. | Greg's go, a model key, and receipts that are on AWS | needs Greg's go |
+| 33 | Frankie's packet from the graph: built beside the old path, never run side by side (HOLD). | HOLD | SET ASIDE on his word of 2026-12-25 (was: needs Greg's go) |
+| 34 | The swarm: built, never run (needs his go and a model key; none exists). | Greg's go and a model key; none exists | SET ASIDE on his word of 2026-12-25 (was: needs Greg's go) |
+| 35 | The token test: built to plan, never run; its baseline cannot be made from git. | Greg's go, a model key, and receipts that are on AWS | SET ASIDE on his word of 2026-12-25 (was: needs Greg's go) |
 | 36 | Stage 8d: the trigger is to be Frankie's own state (events, births, peaks, exhaustion) "posting a task with it | Greg's decision | DONE: marked 2026-11-30 on his word, with its evidence in its file (the trigger built switched off; the check exits 0 at markets-data `698e479b`) |
 | 37 | Rule versions are not nodes of the experiment record for the own platform (the plan: each rule edit a commit,  | None | ready |
 | 38 | The packet with every data layer (ROOT's stored planes, the whole state beside the brief, the after-the-fact f | None: half done, being finished first | partly built; OPEN (418 of 458 columns not given to a decider) |
