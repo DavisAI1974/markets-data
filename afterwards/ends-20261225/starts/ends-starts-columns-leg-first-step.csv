@@ -1,0 +1,135 @@
+file,column,what,known
+ends-starts-leg-first-step-<trade day>.parquet,trade_day,the trade day,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,start_kind,the kind of start,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,move_number,"the stored move's row number (a file reference); the start is that move's step, known at the step's tick",at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,move_kind,the stored move's kind,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,direction,the plan's direction: up or down,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,side,"the plan's own side: buy for up, sell for down (not the side of the tape trade at the tick: start_row_side)",at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,start_position_on_tape,the start tick,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,origin_position_on_tape,the origin: the last row of the exchange event the start tick stands in,at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,microseconds_start_to_origin,received time of the origin less that of the start tick,at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,start_row_action,the start tick's row: action,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,start_row_side,the start tick's row: side,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,price_step,"the smallest price step, worked out from the whole trade day's best prices",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,start_tick_in_settlement_window,the row's own in_settlement_window,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,best_bid_at_start_tick,best_bid as the start tick's row holds it: on a trade row this stands BEFORE the start trade's own effect,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,best_ask_at_start_tick,best_ask as the start tick's row holds it: on a trade row this stands BEFORE the start trade's own effect,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,gap_in_price_steps_at_start_tick,gap_in_price_steps as the start tick's row holds it: on a trade row this stands BEFORE the start trade's own effect,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,best_bid_at_origin,best_bid at the end of the start's own event,at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,best_ask_at_origin,best_ask at the end of the start's own event,at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,gap_in_price_steps_at_origin,gap_in_price_steps at the end of the start's own event,at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,bid_change_start_tick_to_origin,"the best bid's change from the start tick to the origin, in price steps, plus = with the trade",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,ask_change_start_tick_to_origin,"the best ask's change from the start tick to the origin, in price steps, plus = with the trade",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,size_at_start_tick,"the larger size at the best quote on the start tick's row, against the plan's side",at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,size_at_origin,the same at the origin,at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,line_20s_at_start_tick,"the 20-second line's side at the start tick, with or against the trade",at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,dipole_60s_at_start_tick,"the 60-second dipole's side at the start tick, with or against the trade",at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,cell_n03,"N-03's cell: the 20-second line's side & the dipole's side (own = with the trade, other = against)",at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,cell_st03,ST-03's cell: the dipole's side at its last read before the start tick (own = with the trade),at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,speed_figure_at_start_tick,"the size bought and sold in the last 20 seconds (contracts traded, not a number of trades) at the line's last read at or before the start tick",at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,speed_word_among_program_so_far,"few | middle | many: placed among the stored program's trades of the trade day and direction up to this tick, by those trades' stored H-16 figures (the line's last read of each start tick's own nanosecond, which can hold trades at later tape positions of that nanosecond); the start's own figure is speed_figure_at_start_tick",at the end of the start tick's nanosecond
+ends-starts-leg-first-step-<trade day>.parquet,speed_word_among_own_kind_so_far,few | middle | many: speed_figure_at_start_tick placed among this kind's own starts of the trade day and direction so far,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,cell_st01_speed_among_program_so_far,ST-01's cell: N-03's two and the speed word placed among the program's trades so far (speed_word_among_program_so_far),at the end of the start tick's nanosecond
+ends-starts-leg-first-step-<trade day>.parquet,cell_st01_speed_among_own_kind_so_far,ST-01's cell with the speed word placed among this kind's own starts so far,at the start tick
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_status,after the origin | at the origin | before the origin | no such end on the trade day; results are filled only for `after the origin`,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_position_on_tape,the end's tick,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_ticks,"ticks from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_tape_trades,"tape trades from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_seconds,"seconds from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_bid_change,"the best bid's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_bid_furthest_with,"the furthest the best bid went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_bid_furthest_against,"the furthest the best bid went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_ask_change,"the best ask's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_ask_furthest_with,"the furthest the best ask went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_ask_furthest_against,"the furthest the best ask went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_both_change,the bid's change plus the ask's change,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_in_settlement_window,the end's tick stands in the settlement window,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_stood_at_origin,"the exit state (line against, dipole with) already held at the origin",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_status,after the origin | at the origin | before the origin | no such end on the trade day; results are filled only for `after the origin`,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_position_on_tape,the end's tick,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_ticks,"ticks from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_tape_trades,"tape trades from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_seconds,"seconds from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_bid_change,"the best bid's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_bid_furthest_with,"the furthest the best bid went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_bid_furthest_against,"the furthest the best bid went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_ask_change,"the best ask's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_ask_furthest_with,"the furthest the best ask went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_ask_furthest_against,"the furthest the best ask went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_both_change,the bid's change plus the ask's change,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,exit_state_begins_in_settlement_window,the end's tick stands in the settlement window,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_status,after the origin | at the origin | before the origin | no such end on the trade day; results are filled only for `after the origin`,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_position_on_tape,the end's tick,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_ticks,"ticks from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_tape_trades,"tape trades from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_seconds,"seconds from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_bid_change,"the best bid's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_bid_furthest_with,"the furthest the best bid went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_bid_furthest_against,"the furthest the best bid went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_ask_change,"the best ask's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_ask_furthest_with,"the furthest the best ask went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_ask_furthest_against,"the furthest the best ask went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_both_change,the bid's change plus the ask's change,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_end_in_settlement_window,the end's tick stands in the settlement window,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_stood_at_origin,"the hold state (line with, dipole against) held at the origin",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,hold_state_began_position_on_tape,"where it did not hold at the origin, the tick at which it began",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_status,after the origin | at the origin | before the origin | no such end on the trade day; results are filled only for `after the origin`,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_position_on_tape,the end's tick,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_ticks,"ticks from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_tape_trades,"tape trades from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_seconds,"seconds from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_bid_change,"the best bid's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_bid_furthest_with,"the furthest the best bid went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_bid_furthest_against,"the furthest the best bid went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_ask_change,"the best ask's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_ask_furthest_with,"the furthest the best ask went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_ask_furthest_against,"the furthest the best ask went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_both_change,the bid's change plus the ask's change,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_in_settlement_window,the end's tick stands in the settlement window,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,hump_under_way_at_origin,the hump of the 20-second line under way at the origin,at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,hump_end_side,"that hump's side, with or against the trade",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_status,after the origin | at the origin | before the origin | no such end on the trade day; results are filled only for `after the origin`,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_position_on_tape,the end's tick,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_ticks,"ticks from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_tape_trades,"tape trades from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_seconds,"seconds from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_bid_change,"the best bid's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_bid_furthest_with,"the furthest the best bid went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_bid_furthest_against,"the furthest the best bid went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_ask_change,"the best ask's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_ask_furthest_with,"the furthest the best ask went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_ask_furthest_against,"the furthest the best ask went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_both_change,the bid's change plus the ask's change,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_in_settlement_window,the end's tick stands in the settlement window,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_move_number,"the move of this kind under way at the origin (first step at or before it, end after it); for a start that is a step of a move of this kind, that move",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,leg_end_direction,"that move's direction, with or against the trade, or none under way",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_status,after the origin | at the origin | before the origin | no such end on the trade day; results are filled only for `after the origin`,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_position_on_tape,the end's tick,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_ticks,"ticks from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_tape_trades,"tape trades from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_seconds,"seconds from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_bid_change,"the best bid's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_bid_furthest_with,"the furthest the best bid went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_bid_furthest_against,"the furthest the best bid went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_ask_change,"the best ask's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_ask_furthest_with,"the furthest the best ask went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_ask_furthest_against,"the furthest the best ask went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_both_change,the bid's change plus the ask's change,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_in_settlement_window,the end's tick stands in the settlement window,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_move_number,"the move of this kind under way at the origin (first step at or before it, end after it); for a start that is a step of a move of this kind, that move",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,bid_run_end_direction,"that move's direction, with or against the trade, or none under way",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_status,after the origin | at the origin | before the origin | no such end on the trade day; results are filled only for `after the origin`,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_position_on_tape,the end's tick,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_ticks,"ticks from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_tape_trades,"tape trades from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_seconds,"seconds from the origin to the end: a result, never a rule (tape trades count both end ticks)",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_bid_change,"the best bid's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_bid_furthest_with,"the furthest the best bid went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_bid_furthest_against,"the furthest the best bid went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_ask_change,"the best ask's change from the origin to the end, price steps, plus = with the trade",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_ask_furthest_with,"the furthest the best ask went with the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_ask_furthest_against,"the furthest the best ask went against the trade on the way, both ends in",only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_both_change,the bid's change plus the ask's change,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_in_settlement_window,the end's tick stands in the settlement window,only afterwards
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_move_number,"the move of this kind under way at the origin (first step at or before it, end after it); for a start that is a step of a move of this kind, that move",at the end of the start's own event
+ends-starts-leg-first-step-<trade day>.parquet,ask_run_end_direction,"that move's direction, with or against the trade, or none under way",at the end of the start's own event
