@@ -93,3 +93,14 @@ NOT YOURS NOW: THE FIGURE RULE (the reviewer's point 2, `0669277`). It was the m
 THE LOCKS as in message 5 (your three check files are small: no lock, each its own `--basetemp`, under `timeout` and `/home/user/out/bin/peak`; you may run two side by side). FREE DISK is about 6.9 GB: write nothing large, remove your pytest folders after each run. Your plan's limits of 80 tool calls and 7,200 s are passed and are reported against, not stopped at.
 
 HAND BACK (SubagentHandback), the answer first: the commits; for each point its failing check before the code and the last line and EXIT line of your three check files whole on the LAST commit; (14)'s and (16)'s counts; the foot as it now reads on the scratch graph; `list`'s last lines on the real graph; your tool calls from the first start.
+
+
+## Message 7 (written 2026-12-25T16:31:20Z, sent after this commit)
+
+Builder 995: Greg's word just now: the corrections of message 6 are made in the next session; stop where you stand and hand back.
+
+HIS WORDS (2026-12-25): "Go with your recommendation on the figure rule and we can make those corrections in next session. I don't want to do another complete rerun in this session". What that settles: (a) THE FIGURE RULE: no result mark is written by a rule on digits at all; only the test-day claims are marked (that change to the program is next session's, not yours now). (b) Points (13) to (17) of message 6 are carried to the next session.
+
+WHAT YOU DO NOW, and nothing more: start no new point and no new check run. If a point of message 6 is already COMMITTED with its check files run clean on that commit, it stays and you name it. Anything not committed: write it as one patch file `/home/user/out/b995/left-uncommitted-on-<the tip's short id>.patch` (`git diff HEAD` with the untracked files added by `git add -N` first) and leave the working tree clean at the last commit whose checks ran. Stop any check of your own that is still running (your own process ids only). Remove your pytest folders.
+
+HAND BACK at once (SubagentHandback), the answer first: the tip commit and whether its checks ran on it; which of points (13) to (17) are committed, which are in the patch file and how far each got, which are not begun; anything you found while reading the reviewer's hand-back that the next session's builder should know; your tool calls from the first start.
