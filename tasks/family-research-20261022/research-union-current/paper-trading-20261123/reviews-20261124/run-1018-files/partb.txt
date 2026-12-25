@@ -1,0 +1,31 @@
+== 20231002
+parquet layers 260 parts with different columns [] one key from two folders ['trade-renders-index', 'after-ticks-research', 'after-ticks-research-own-choice']
+afterwards/out-only parquet layers named with their whole-day row count in the foot 205 [('ends-starts-bid-run-first-step', 13332), ('ends-starts-ask-run-second-step', 2856), ('ends-starts-rule-CL13', 454), ('ends-starts-leg-first-step', 6119), ('ends-starts-rule-CX15', 2), ('ends-starts-rule-CL11', 1976)] 1794
+step lines 45340 steps_in_all filled 0 given_back filled 0
+standing types {'list<element: int64>', 'list<element: large_string>', 'list<element: double>', 'list<element: timestamp[ns]>', 'list<element: string>'}
+list columns with a place or time looked at 188 cells later than the step (part000) {}
+run of the best bid starts in the table 13332 runs/legs started on the facts 13332 in facts not in table 0 reverse 0 direction differs 0
+run of the best ask starts in the table 13680 runs/legs started on the facts 13680 in facts not in table 0 reverse 0 direction differs 0
+trade leg starts in the table 6119 runs/legs started on the facts 6119 in facts not in table 0 reverse 0 direction differs 0
+hump-start cell_ex Counter({'own': 2326})
+== 20231003
+parquet layers 257 parts with different columns [] one key from two folders ['after-ticks-research-own-choice', 'after-ticks-research']
+afterwards/out-only parquet layers named with their whole-day row count in the foot 203 [('ends-starts-rule-CL12', 281), ('ends-starts-rule-CX05', 15), ('ends-starts-rule-CX10', 5), ('ends-starts-rule-CL14', 5942), ('ends-starts-rule-CX14', 651), ('ends-starts-leg-first-step', 6907)] 1895
+step lines 48145 steps_in_all filled 0 given_back filled 0
+standing types {'list<element: int64>', 'list<element: large_string>', 'list<element: double>', 'list<element: timestamp[ns]>', 'list<element: string>'}
+list columns with a place or time looked at 183 cells later than the step (part000) {}
+run of the best ask starts in the table 14767 runs/legs started on the facts 14767 in facts not in table 0 reverse 0 direction differs 0
+run of the best bid starts in the table 14780 runs/legs started on the facts 14780 in facts not in table 0 reverse 0 direction differs 0
+trade leg starts in the table 6907 runs/legs started on the facts 6907 in facts not in table 0 reverse 0 direction differs 0
+hump-start cell_ex Counter({'own': 2416})
+== 20231017
+parquet layers 339 parts with different columns [] one key from two folders []
+afterwards/out-only parquet layers named with their whole-day row count in the foot 284 [('ends-starts-rule-CX04', 1), ('ends-starts-rule-CX05', 30), ('ends-starts-ask-run-second-step', 3194), ('ends-starts-rule-CL04', 963), ('ends-starts-rule-CX15', 1), ('ends-starts-rule-CL10', 2473)] 1672
+step lines 48493 steps_in_all filled 0 given_back filled 0
+standing types {'list<element: int64>', 'list<element: large_string>', 'list<element: double>', 'list<element: timestamp[ns]>', 'list<element: string>'}
+list columns with a place or time looked at 188 cells later than the step (part000) {'standing.peak-lives.begin_received_time_ns': 1}
+run of the best bid starts in the table 14813 runs/legs started on the facts 14813 in facts not in table 0 reverse 0 direction differs 0
+trade leg starts in the table 5660 runs/legs started on the facts 5660 in facts not in table 0 reverse 0 direction differs 0
+run of the best ask starts in the table 13864 runs/legs started on the facts 13864 in facts not in table 0 reverse 0 direction differs 0
+hump-start cell_ex Counter({'own': 2192})
+PEAK wall_s=90.5 peak_mb=1280 rc=0 cmd=python3 /home/user/out/r1018/partb.py
