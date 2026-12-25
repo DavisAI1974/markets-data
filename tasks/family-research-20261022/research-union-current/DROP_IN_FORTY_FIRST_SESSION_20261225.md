@@ -30,12 +30,16 @@ THE MACHINE AND THE CHECKS (my word of 2026-12-25: "Run the small checks side by
 LOCKS, AMENDED): 15 GB of memory, 4 cores, about 6 GB of disk free at the close (read the free disk before anything that writes more than
 1 GB; write nothing large). A check command whose peak was read under 2,000 MB takes NO lock and runs beside the others while 6,000 MB is
 free, each with its own temporary folder, AT MOST FOUR AT ONCE (auditor 998: nine at once ran each two to three times slower). A command over
-2,000 MB or never measured (`test_ingest_decisions` 2,787 MB, `test_live_platform` 3,924 MB, `test_research_ends` 4,367 MB) runs alone through
+2,000 MB or never measured (`test_ingest_decisions` 2,787 MB, `test_live_platform` 3,924 MB, `test_research_ends` 5,087 MB) runs alone through
 the locks. EVERY BRIEF SAYS: an agent's own script runs under `/home/user/out/bin/peak` from its first try; every check and reading command
 carries `GIT_OPTIONAL_LOCKS=0` (a check's `git status` in markets-data met a commit's index lock); a long command is started in the background
 and the reply ended, never a `sleep` or `until` loop; a check is never made to pass by asserting less. A TASK WIDENED MORE THAN ONCE GOES TO A
 FRESH RUN WITH A SHORT BRIEF, not to the same agent by message (builder 995, sent on six times, passed three limits and re-wrote its whole
-context after every wait). EVERY LINE OF THE RUN RECORD IS WRITTEN WITH MARKETS AT OR AFTER `247ba58` (older code puts the old start back).
+context after every wait). A BUILDER RUNS ITS WHOLE HEAVY CHECK FILE ONCE, ON ITS TIP, BEFORE IT HANDS BACK, and only the changed checks (`-k`) before each commit
+(builder 993 ran its whole file nine times: 3,365 s running and about 4,264 s waiting on the lock, of 16,787 s); nothing is pushed with a
+check unrun all the same. EACH USUAL COMMAND'S PEAK IS READ ONCE BEFORE THE AGENTS START, so the small ones are known to be small.
+`test_run_plan.py` (468 to 1,227 s) and `test_ingest_artifacts.py` (590 to 885 s) decide when a set of checks ends: why they are slow is
+not measured yet. EVERY LINE OF THE RUN RECORD IS WRITTEN WITH MARKETS AT OR AFTER `247ba58` (older code puts the old start back).
 
 MY WORDS THAT SET THE WORK (2026-12-25): "just focus on the trades that we can already predict and get a functioning trading plan going with
 the hundreds of trades that we are good with. That and finish any tickets to get the new agent plan finish so we can start trading ASAP";
