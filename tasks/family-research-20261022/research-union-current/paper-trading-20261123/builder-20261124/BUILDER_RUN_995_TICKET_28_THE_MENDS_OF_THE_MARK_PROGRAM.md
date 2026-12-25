@@ -1,8 +1,8 @@
-# Builder run 995 (Sonnet): ticket 28, the mends of the mark program: its hand-backs word for word
+# Builder run 995 (Sonnet): ticket 28, the mends of the mark program (every hand-back)
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 995 (Sonnet): ticket 28, stopped at point (6); points (2) to (5) committed, (1) and (7) to (9) not made
 
@@ -107,7 +107,7 @@ There are no "after" lines for (1), (7) or (8), because none of them is made.
 - **Disk and processes:** my test scratch folder is removed. The `b993` and `suite-s40-graph` runs I saw are not mine and I left them alone.
 
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Builder run 995 (Sonnet): ticket 28, points (1) to (10) and reviewer 1000's ten are committed; not pushed
 
@@ -253,4 +253,100 @@ The forms overlap. The unmarked `2023-10-18` ones are left for his name or as de
 - **Sub-agents:** 0. **Graph writes:** 0 into the real graph; `git status --short` in markets-data was empty.
 - **Trade day 2023-10-18:** no file of it was opened. Claim text naming it was filtered or digit-masked in my printouts. Paths carrying the date appear in gone-path lines.
 - **Disk:** my pytest scratch folder is removed.
+
+
+## Hand-back 3 of 3
+
+# Builder run 995 (Sonnet): ticket 28, points (11) and (12) committed; not pushed
+
+**The answer first.**
+- **Two commits** in `/home/user/wt/b995` on `b995marks`, working tree clean:
+  - Point (11): `24aa241aa1031f5b24a4acd6c693a62ab56f939e`
+  - Point (12): `1c4e2fd27dcfab76af0a94481632a1ae58415125`
+- **The foot now counts claims kept out by why.** A claim that names trade day 2023-10-18 is no longer said to be a result read in the one file.
+- **319 claims name that day and stay in a text**, listed and counted, none changed.
+- `mark` was not run on the real graph.
+
+## Point (11): the foot on the scratch graph (`d83c0398`), word for word
+
+```
+- 249 claims of tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md are research results kept in ALL_RESEARCH_IN_ONE_PLACE.md and are not written here; each is addressable by its id (`python3 -m tools.kgraph.grounding claim claim:<id>` follows it to its file and line), and the result is read in the one file.
+- 1 claims of tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md name the test trade day and are kept out of every text: it carries a figure of trade day 2023-10-18, the test, which is not copied into the one file and stays unseen until Greg says; reachable by its id.
+- 159 claims of tasks/family-research-20261022/research-union-current/strategy-20261123-claude/EVIDENCE.md name the test trade day and are kept out of every text: it carries a figure of trade day 2023-10-18, the test, which is not copied into the one file and stays unseen until Greg says; reachable by its id.
+```
+
+A `kept_for` the foot does not know reads: `- N claims of <document> are kept out of this text (<kept_for>): <kept_why>.`
+
+**Checks changed**, all in `tests/agent_program/test_research_home_marks.py`:
+
+| Check | Before | After |
+|---|---|---|
+| Text of the whole graph | the one-file lines sum to every kept claim; `len(foot) == len(by_document)` | one line for each document that has results, and each document's count matches its marks; one-file plus test-day counts sum to every kept claim |
+| Same check | the first line has "each is addressable by its id" | every one-file line has it |
+| Text for a task | the one-file lines sum to the claims held back | both kinds of line sum to the claims held back |
+| Docstring | 2 command lines | 3 command lines |
+
+- **New for (11):** `test_the_foot_counts_the_claims_of_the_test_trade_day_apart_and_says_their_own_reason` and `test_a_reason_the_foot_does_not_know_is_still_counted_with_its_own_words`.
+- **The other foot check file:** `test_stage5a_context.py` was run whole and passed, unchanged.
+- **Builder 1004's two check files:** my search for the foot's kept-out words found none in them. I did not touch them.
+
+## Point (12): the verb and its counts
+
+The verb is `python3 -m tools.kgraph.research_home [--data D] [--graph-dir G] test-day`. It writes nothing to the graph.
+
+The whole output from the real graph is `/home/user/out/b995/claims-naming-the-test-day-still-in-a-text.txt`, 381 lines: 319 claim rows and 62 count lines.
+
+| By group | Claims |
+|---|---:|
+| not reached by the rules | 296 |
+| not located | 19 |
+| his (`left: said_by_greg`) | 4 |
+
+| By kind | Claims |
+|---|---:|
+| state | 111 |
+| measurement | 91 |
+| rule | 51 |
+| decision | 25 |
+| open_question | 12 |
+| definition | 11 |
+| plan | 11 |
+| slip | 7 |
+
+| Fact | Yes | No |
+|---|---:|---:|
+| (a) holds another figure | 139 | 180 |
+| (b) names a research trade day beside it | 65 | 254 |
+
+**The rule for (a), in one sentence:** it is the figure rule of point (7) (two digits or more, with dates, rule names, line references and commit ids out), with lists of trade days, "run N" and "line N" numbers and times of day taken out as well.
+
+By source document (all 50 are in the file): the decisions file has 176 and `BRIEF_STANDING_20261124.md` 14. `ALL_RESEARCH_IN_ONE_PLACE.md` itself has 4 claims that name the day.
+
+The checks are `test_the_two_facts_of_a_claim_that_names_the_test_day_are_read_from_its_real_words` and `test_the_claims_naming_the_test_day_that_stay_in_a_text_are_printed_a_line_each_with_no_word_or_figure_of_theirs`.
+
+## Output files, all in `/home/user/out/b995/`
+
+| File | What it is | Result line | Exit |
+|---|---|---|---|
+| `p11-red.txt` | (11) before the code | `3 failed, 2 passed, 22 deselected in 52.04s` | 1 |
+| `p11-marks.txt` | (11) whole marks file | `27 passed in 228.62s`, peak 1,202 MB | 0 |
+| `p11-context.txt` | (11) whole context file | `19 passed in 107.63s`, peak 1,002 MB | 0 |
+| `p12-red.txt` | my own stop of the command queued on the lock (pid 5221), and nothing else | none | 143 |
+| `p12-red2.txt` | (12) before the code | `2 failed, 1 passed, 26 deselected in 65.41s` | 1 |
+| `p12-red3.txt` | (12) facts check before the code | `1 failed, 28 deselected in 6.74s` | 1 |
+| `p12-all.txt` | (12) whole marks file, on the committed code | `29 passed in 320.94s`, peak 1,202 MB | 0 |
+
+After your word on small checks, the runs took no lock. 14.7 GB was available when the first of them was started, and each peaked under 2,000 MB.
+
+## Commit lines, figures and limits
+
+- **The two last lines of each commit:**
+  `Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>`
+  `Claude-Session: https://claude.ai/code/session_017eY1WPWdR2YNJdoTKdkycA`
+- **Tool calls from the first start:** Bash 89, Grep 1, Read 1, so 91, and 94 with the three hand-backs. **The limit of 80 is passed by 14.**
+- **Wall clock:** from about 12:31 to 16:14 UTC, roughly 13,400 s. **The limit of 7,200 s is passed by about 6,200 s**, much of it waiting on the heavy lock.
+- **Tokens and model calls:** I cannot read either from here.
+- **Sub-agents and graph writes:** 0 sub-agents, and 0 writes into the real graph.
+- **Trade day 2023-10-18:** no file of it was opened. The new list holds no claim text and no figure of a claim.
+- **Disk:** my pytest scratch folders are removed.
 
