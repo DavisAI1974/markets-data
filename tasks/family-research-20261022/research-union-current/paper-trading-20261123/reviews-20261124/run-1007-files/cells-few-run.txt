@@ -1,0 +1,62 @@
+Fri Dec 25 17:39:22 UTC 2026
+17:39:36 cells: 20231002 program counted
+17:39:40 cells: 20231002 bid-run-first-step counted
+17:39:42 cells: 20231002 rule-CL14 counted
+17:39:42 cells: 20231002 rule-CX01 counted
+17:39:42 cells: 20231002 rule-CX15 counted
+17:39:56 cells: 20231003 program counted
+17:40:01 cells: 20231003 bid-run-first-step counted
+17:40:03 cells: 20231003 rule-CL14 counted
+17:40:03 cells: 20231003 rule-CX01 counted
+17:40:03 cells: 20231003 rule-CX15 counted
+17:40:16 cells: 20231017 program counted
+17:40:21 cells: 20231017 bid-run-first-step counted
+17:40:22 cells: 20231017 rule-CL14 counted
+17:40:23 cells: 20231017 rule-CX01 counted
+17:40:23 cells: 20231017 rule-CX15 counted
+17:40:30 cells: program written
+17:40:36 cells: bid-run-first-step written
+17:40:42 cells: rule-CL14 written
+17:40:47 cells: rule-CX01 written
+17:40:51 cells: rule-CX15 written
+17:40:51 ends-cells-counts-program.parquet 44870 lines
+17:40:51 ends-cells-pairs-program.parquet 566160 lines
+17:40:51 ends-cells-would-take-program.parquet 44928 lines
+17:40:51 ends-cells-counts-bid-run-first-step.parquet 36687 lines
+17:40:51 ends-cells-pairs-bid-run-first-step.parquet 448980 lines
+17:40:51 ends-cells-would-take-bid-run-first-step.parquet 35280 lines
+17:40:51 ends-cells-counts-rule-CL14.parquet 35238 lines
+17:40:51 ends-cells-pairs-rule-CL14.parquet 435204 lines
+17:40:51 ends-cells-would-take-rule-CL14.parquet 35280 lines
+17:40:51 ends-cells-counts-rule-CX01.parquet 2450 lines
+17:40:51 ends-cells-pairs-rule-CX01.parquet 44268 lines
+17:40:51 ends-cells-would-take-rule-CX01.parquet 35280 lines
+17:40:51 ends-cells-counts-rule-CX15.parquet 1960 lines
+17:40:51 ends-cells-pairs-rule-CX15.parquet 42672 lines
+17:40:51 ends-cells-would-take-rule-CX15.parquet 35280 lines
+17:40:51 PEAK wall_s=89.0 peak_mb=1519 rc=0 cmd=python3 -m tools.decider.research_ends --part cells --kinds program,rule-CL14,bid-run-first-step,rule-CX01,rule-CX15 --out /home/user/out/r1007/cells-few
+total 288288
+drwxr-xr-x 2 root root      4096 Dec 25 17:40 .
+drwxr-xr-x 4 root root      4096 Dec 25 17:40 ..
+-rw-r--r-- 1 root root      4410 Dec 25 17:40 ends-cells-READ-FIRST.txt
+-rw-r--r-- 1 root root   1327687 Dec 25 17:40 ends-cells-counts-bid-run-first-step.parquet
+-rw-r--r-- 1 root root  13021167 Dec 25 17:40 ends-cells-counts-program.csv
+-rw-r--r-- 1 root root   1233952 Dec 25 17:40 ends-cells-counts-program.parquet
+-rw-r--r-- 1 root root  10063829 Dec 25 17:40 ends-cells-counts-rule-CL14.csv
+-rw-r--r-- 1 root root   1111182 Dec 25 17:40 ends-cells-counts-rule-CL14.parquet
+-rw-r--r-- 1 root root     38423 Dec 25 17:40 ends-cells-counts-rule-CX01.parquet
+-rw-r--r-- 1 root root     24271 Dec 25 17:40 ends-cells-counts-rule-CX15.parquet
+-rw-r--r-- 1 root root   3377547 Dec 25 17:40 ends-cells-pairs-bid-run-first-step.parquet
+-rw-r--r-- 1 root root 135240538 Dec 25 17:40 ends-cells-pairs-program.csv
+-rw-r--r-- 1 root root   3395550 Dec 25 17:40 ends-cells-pairs-program.parquet
+-rw-r--r-- 1 root root 100990488 Dec 25 17:40 ends-cells-pairs-rule-CL14.csv
+-rw-r--r-- 1 root root   3584249 Dec 25 17:40 ends-cells-pairs-rule-CL14.parquet
+-rw-r--r-- 1 root root     78009 Dec 25 17:40 ends-cells-pairs-rule-CX01.parquet
+-rw-r--r-- 1 root root     28302 Dec 25 17:40 ends-cells-pairs-rule-CX15.parquet
+-rw-r--r-- 1 root root    394138 Dec 25 17:40 ends-cells-would-take-bid-run-first-step.parquet
+-rw-r--r-- 1 root root  11505843 Dec 25 17:40 ends-cells-would-take-program.csv
+-rw-r--r-- 1 root root    392460 Dec 25 17:40 ends-cells-would-take-program.parquet
+-rw-r--r-- 1 root root   8965172 Dec 25 17:40 ends-cells-would-take-rule-CL14.csv
+-rw-r--r-- 1 root root    346259 Dec 25 17:40 ends-cells-would-take-rule-CL14.parquet
+-rw-r--r-- 1 root root     20016 Dec 25 17:40 ends-cells-would-take-rule-CX01.parquet
+-rw-r--r-- 1 root root     12912 Dec 25 17:40 ends-cells-would-take-rule-CX15.parquet

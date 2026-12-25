@@ -1,0 +1,12 @@
+cells: empty kind ok, sets 10 cells in all 0
+tables rows [0, 0, 35280] ['null', 'null', '']
+at-tick lines ok 55
+Traceback (most recent call last):
+  File "/home/user/out/r1007/empty1007.py", line 10, in <module>
+    steps={q:E.last_steps(D.price[q]) for q in ("bid","ask")}; pl={o:E.places_of(D,[]) for o in E.BESIDE}; L=E.at_tick_lines(D,"rule-CL04",[],pl,steps); print("at-tick lines ok",len(L)); E.together_rows("rule-CL04",L)
+                                                                                                                                                                                           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/user/wt/r1007/tools/decider/research_ends.py", line 683, in together_rows
+    row = dict(start_kind=kind, trade_day=lines["trade_day"][0], direction=d, other_kind=other, starts=len(mine), inside_settlement_window=len(mine) - len(group), starts_outside_window=len(group))
+                                          ~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+PEAK wall_s=14.8 peak_mb=1108 rc=0 cmd=python3 /home/user/out/r1007/empty1007.py

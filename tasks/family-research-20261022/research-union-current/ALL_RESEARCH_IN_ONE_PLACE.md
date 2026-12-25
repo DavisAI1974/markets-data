@@ -811,7 +811,7 @@ Open questions already written down (each stays here until a finding answers it)
   of the same side). "BEYOND A SET" is the main session's way of reading the guard, a choice of ours: the real with-to-against stands beyond the
   set's with-to-against in the lean's direction, compared by cross-multiplying the four counts (an order between two pairs of counts; no rate is
   written). The scripts and the whole digest: `paper-trading-20261123/main-20261225/n20_digest_1_load.py`, `n20_digest_2_lean_and_guard.py`,
-  `n20_digest.csv` (not yet counted again by a reviewer: reviewer 1007 is asked to). EVERY END IS A STATE OR A STEP OF THE DATA KNOWN AT ITS OWN
+  `n20_digest.csv` (COUNTED AGAIN BY REVIEWER 1007, 2026-12-25: all 34,560 cells of the digest, none differs; SIX SENTENCES BELOW ARE CORRECTED BY IT, in "(g) CORRECTED" after this part, and are read with it). EVERY END IS A STATE OR A STEP OF THE DATA KNOWN AT ITS OWN
   TICK (a hump's end between ticks at the next tick): the exit state and its beginning and the end of the hold state are states of the two lines;
   a move's stored end is the tick of its first step back (the stored `end_price` is the furthest price, `best_bid_at_end` the quote after the step
   back: read from the moves file's own rows), so a count to a move's end is a count to the quote AFTER the give-back.
@@ -863,6 +863,79 @@ Open questions already written down (each stays here until a finding answers it)
   (2) NOTHING HERE GATES: every kind of start and every end is a valid piece offered to the deciders; the counts are each piece's record. (3) A
   lean found on two trade days is earlier in time only for 2023-10-17. (4) The size of a change is in the tables (one step, two to four, five and
   more) and is not read here. (5) What is known at the tick and what only afterwards: S-18 (h) holds; every count here is known only afterwards.
+  (g) CORRECTED (2026-12-25, the same session; reviewer 1007's count of the digest from the placed tables with its own script: every count, triple
+  and total of (g) is right; its report word for word: `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1007_TICKET_48_N20_THE_READ_OF_POINTS_4_AND_5_BEFORE_POINT_5S_FULL_RUN.md`,
+  hand-back 2). WHAT (g) SAYS WRONGLY OR TOO SHORTLY, each sentence left above as written:
+  (1) "EACH QUOTE ALONE the lean is the same but for two lines": FOUR lines. The two more lean AGAINST on all three trade days on the one quote:
+  CL14 up, the bid, at the ask run's end 208/2,208/585; 207/2,155/477; 165/1,666/513; CL14 down, the ask, at the bid run's end 33/2,073/539;
+  49/2,428/626; 66/1,817/473: at those two ends the both-quotes lean comes only from the quote whose own run ended.
+  (2) "99 equal (kinds with no such end, or a handful of starts)": 98 of the 99 are 14 kinds and directions with NO START AT ALL on any of the three
+  trade days (CX01, CX03, CX05, CX07, CX10, CX11, CX13 down; CX02, CX04, CX06, CX08, CX09, CX12, CX14 up), seven ends each; the other is CX15
+  down at the hump's end (0/1/0; 0/1/0; 0/0/0).
+  (3) "a count to a move's end is a count to the quote AFTER the give-back": right for the two quote runs (the quote steps back on the end row in
+  every one); WRONG FOR A TRADE LEG: a leg ends on a trade row and neither quote steps on that row in any of the 6,118 | 6,906 | 5,659 ended legs,
+  so a count to the leg's end is to the quote BEFORE the ending trade's own effect.
+  (4) "CL17 reads the same way": PARTLY. The middle third holds the largest lean on 5 of the 6 lines (on 2023-10-17 up the longest does: 169/20/103
+  against the middle's 150/44/99); the shortest third ends with no change for less than half on 2023-10-03 up (62 of 150) and 2023-10-17 down (131
+  of 288); the longest third is not near even on 2023-10-17 up and is near even on 2023-10-03 down (117/24/115). And "near even" for CL14's longest
+  third, up, covers 414/102/484, 438/112/396 and 387/70/324: the first leans against, the other two with.
+  (5) "CL10 and CL11 have lines both ways on the runs' ends": NO. CL10 on the runs' ends is only AGAINST (down at the bid run's, up at the ask
+  run's); its line with is down on the leg's end. CL11 on the runs' ends is only WITH (up at the bid run's, down at the ask run's); its line against
+  is up on the leg's end.
+  (6) "The rest of the 124, by end" LEFT LINES OUT. Also among the 124: at the exit state, against: CX06 down (a handful); at the leg's end, with:
+  CL08 up, CL10 down, the ask run's second step up, the bid run's second step down; against: the bid run's first step up, the ask run's first step
+  down; at the bid run's end, with: CL11 up, CL13 up, the ask run's first step up; against: CL12 down, CL10 down; at the ask run's end, with: CL02
+  up, CL11 down, CL13 down, the bid run's first step down; against: CL10 up. CL07 up and CL09 up stand at both the exit state and its beginning
+  (CL09's quoted counts are the exit state's). Every line: `afterwards/ends-20261225/all-three-trade-days/digest/` of the daily files.
+  "BEYOND A SET" IS READ WITH THESE (the reviewer's): the nine sets of a trade day are three places along the tape for three ways of choosing
+  ticks, not nine separate tests; any margin counts, the no-change starts are left out; it is made on all starts: with overlap out on both sides
+  119 of the 124 still stand beyond every set (not: CL09 up and the leg's second step up at the exit state's beginning; CL02 up and the leg's first
+  step up at the hump's end; the ask run's first step up at the bid run's end). IT IS NOT LIKE FOR LIKE AT MORE ENDS THAN THE 8 SET APART: a hump
+  begun on a trade at the hump's end (the hump under way is with the trade for every real start, either way for a moved tick; 2 of the 124), CL14
+  at the end of the run it stands against (up at the ask run's end, down at the bid run's end; 2 of the 28 and of the 124), and every kind's
+  move-end and hump-end lines depend on which way the move or hump under way runs. THE STATE ENDS DO NOT HAVE THIS: of the 28 lines of CL14 and
+  CL17, the 12 at the exit state, its beginning and the end of the hold state are the cleaner evidence, and all 12 stay beyond all nine sets with
+  overlap out.
+  (h) POINTS 4 AND 5 ARE MADE, COUNTED AGAIN AND PLACED (2026-12-25T18:04:29Z, forty-first session; Markets `a46a1c1`; PROVISIONAL AND GROSS).
+  WHERE THE DATA IS: the daily files, `afterwards/ends-20261225/at-tick/` (this trade day's starts), `all-three-trade-days/at-tick/`,
+  `all-three-trade-days/cells/` and `READ-FIRST-ADDED-20261225-points-4-and-5.txt` on each of the three research trade days' branches (tips
+  `b89cd4ca`, `e59e2d80`, `45915816`). Point 4 was made and counted by reviewer 1007 (2,034,610 cells, none differs); point 5's full run was made
+  ONCE by the main session after the reviewer's read of the code (380 seconds, peak 1,796 MB, 142 files) and every cell counted again by the
+  reviewer: 196,759,260 cells, NONE DIFFERS.
+  WHAT CL14 AND CL17 ARE AT THEIR TICK (answers (b); the words of (b) above, "both fire on a trade at a quote that has recently stepped", are not so
+  for CL14's start row). CL14 IS A START AGAINST A QUOTE RUN'S LATEST STEP AND WITH THE SIDE OF THE TRADE THAT HAS JUST PRINTED AT IT, TAKEN AT THE
+  LAST ROW OF THAT EXCHANGE EVENT: for an up start the ask's last step was down in 3,001 of 3,001 | 2,839 of 2,839 | 2,344 of 2,344, for a down
+  start the bid's last step was up in all 2,645 | 3,103 | 2,356; all 5,646 | 5,942 | 4,700 start rows are the event's last row and none is a trade
+  (the event holds the trade); the other quote's last step is also against the trade in most (ups 2,766 | 2,587 | 2,069); the larger size at the
+  best quote is on the trade's side for 2,506 | 2,394 | 1,831 ups and 2,190 | 2,579 | 1,909 downs. CL17 IS A START WITH THE SIDE OF THE QUOTE AN
+  UNSIDED PRINT HIT, taken at the print itself (all 1,434 | 1,222 | 1,743 start rows are trades with no side; at the ask 590 | 454 | 877, at the
+  bid 844 | 768 | 866; one start on 2023-10-03 stands in a crossed book), MOST OFTEN A QUOTE THAT HAD LAST STEPPED AGAINST THAT SIDE (ups, against
+  / with: 428 / 161; 294 / 159; 599 / 278; downs 568 / 276; 546 / 222; 617 / 249). The two never stand on the same tick and share an exchange event
+  once. What they share: both take the side of a print at a quote that mostly last stepped the other way; whether that is one mechanism or two is
+  not shown by these files. CL14 stands on CL04's own tick 593 | 588 | 467 times and on CL07's 118 | 115 | 93 times, and in the same exchange
+  event as a program start 882 | 922 | 735 times; CL17 stands on a leg's first step 340 | 254 | 355 times and on its second 106 | 83 | 126 times.
+  BESIDE IT: the rules that go WITH a move's steps lean against the trade in (g) (CL06: both quotes stepped the same way; CL15: the return after
+  one step back), the ones that take a print's side at a quote that stepped the other way lean with it.
+  THE CELLS ON EVERY KIND OF START (answers (c) and (d); bases: every start; N-03's cell; ST-01's cell with the size traded placed among the
+  program's starts so far by their stored figures, and among the kind's own starts so far, and for the program's file made strictly at the tick;
+  ST-03's cell; the larger size at the best quote at the start tick and at the origin; a cell's lean found on one trade day and tried on another,
+  all six pairs; and what the cells leaning the same way on BOTH other trade days would take, with a floor of 15 starts a cell on each, a choice of
+  ours). READ SO FAR BY THE MAIN SESSION, CL14, CL17 and the program, both quotes, the real starts (with | no change | against of the starts
+  taken; each trade day its own):
+  TO THE EXIT STATE AND TO THE HUMP'S END THE CELLS DO NOT PICK OUT A BETTER GROUP OF CL14'S OR CL17'S STARTS: no cell with a lean on both other
+  trade days leans against (but for 22 to 44 of CL17's ups on 2023-10-17), and the starts taken go as the whole does: CL14 up to the exit state by
+  N-03's cells 1,222|868|825 (85 skipped); 1,272|831|684 (51); 975|675|640 (54), against every start 1,258/902/840; 1,301/846/691; 993/702/649.
+  TO THE END OF THE HOLD STATE THE DIPOLE'S SIDE JUST BEFORE THE START (ST-03) SPLITS THE UPS: dipole on the OTHER side, CL14 up 733/432/415;
+  841/401/302; 526/264/292 and CL17 up 146/71/87; 138/44/60; 201/58/94 (with on all three); dipole on the trade's OWN side, CL14 up 567/232/578;
+  643/237/364; 422/167/637 and CL17 up 88/38/143; 106/25/68; 191/46/257 (against on two of the three). For the downs both cells lean with (CL14
+  other 720/388/287; 709/472/354; 778/322/321, own 630/197/374; 660/249/605; 421/126/355). N-03's cell "own & own" reads alike (CL14 up
+  413/134/439; 462/167/288; 290/105/479). This is the HOLD finding of H-16 seen in price on other starts: the dipole against the trade before
+  the start goes with a longer hold that ends with the trade.
+  THE PROGRAM'S OWN STARTS: the cells with a lean on both other trade days lean mostly AGAINST the program's direction; taken whole to the end of
+  the hold state, against the program | no change | with it: ups 469|142|275; 386|215|343; 436|152|245; downs 372|192|337; 449|195|303;
+  351|149|335.
+  NOT READ YET: the other 38 kinds' cells, the lengths (ticks, tape trades, seconds), each quote alone, the guard's sets of the cells. KEPT WITH
+  IT (the reviewer's fifteen wording points for a builder; none is a wrong figure): the READ-FIRST placed with the files says them.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 

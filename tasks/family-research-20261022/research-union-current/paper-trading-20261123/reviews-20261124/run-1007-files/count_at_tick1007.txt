@@ -1,0 +1,17 @@
+20231002 rule-CL14 starts 5646 | row action,side {('C', 'B'): 940, ('C', 'A'): 1238, ('M', 'A'): 625, ('N', 'N'): 2297, ('M', 'B'): 546} | hit {'no trade on the row': 5646} | with rule-CL17 same tick {'no': 5646} same event {'no': 5646} []
+    trade through the quote (price beyond it) 0 bid way of last step {'against the trade': 5411, 'with the trade': 235} ask {'with the trade': 221, 'against the trade': 5425} ticks since 0: bid 0 ask 0
+20231002 rule-CL17 starts 1434 | row action,side {('T', 'N'): 1434} | hit {'ask': 590, 'bid': 844} | with rule-CL14 same tick {'no': 1434} same event {'no': 1434} []
+    trade through the quote (price beyond it) 0 bid way of last step {'no step yet on the trade day': 1, 'against the trade': 994, 'with the trade': 439} ask {'no step yet on the trade day': 1, 'with the trade': 447, 'against the trade': 986} ticks since 0: bid 0 ask 0
+20231003 rule-CL14 starts 5942 | row action,side {('C', 'A'): 1192, ('C', 'B'): 1147, ('N', 'N'): 2266, ('M', 'B'): 700, ('M', 'A'): 637} | hit {'no trade on the row': 5942} | with rule-CL17 same tick {'no': 5942} same event {'no': 5941, 'same direction': 1} [(983671, 'down', 'same direction')]
+    trade through the quote (price beyond it) 0 bid way of last step {'against the trade': 5690, 'with the trade': 252} ask {'against the trade': 5709, 'with the trade': 233} ticks since 0: bid 0 ask 0
+20231003 rule-CL17 starts 1222 | row action,side {('T', 'N'): 1222} | hit {'ask': 454, 'bid': 768} | with rule-CL14 same tick {'no': 1222} same event {'no': 1221, 'same direction': 1} [(983665, 'down', 'same direction')]
+    trade through the quote (price beyond it) 1 bid way of last step {'no step yet on the trade day': 1, 'with the trade': 388, 'against the trade': 833} ask {'no step yet on the trade day': 1, 'with the trade': 382, 'against the trade': 839} ticks since 0: bid 0 ask 0
+20231017 rule-CL14 starts 4700 | row action,side {('C', 'A'): 1039, ('C', 'B'): 910, ('N', 'N'): 1998, ('M', 'B'): 380, ('M', 'A'): 373} | hit {'no trade on the row': 4700} | with rule-CL17 same tick {'no': 4700} same event {'no': 4700} []
+    trade through the quote (price beyond it) 0 bid way of last step {'against the trade': 4425, 'with the trade': 275} ask {'against the trade': 4396, 'with the trade': 304} ticks since 0: bid 0 ask 0
+20231017 rule-CL17 starts 1743 | row action,side {('T', 'N'): 1743} | hit {'ask': 877, 'bid': 866} | with rule-CL14 same tick {'no': 1743} same event {'no': 1743} []
+    trade through the quote (price beyond it) 0 bid way of last step {'against the trade': 1200, 'with the trade': 543} ask {'against the trade': 1188, 'with the trade': 555} ticks since 0: bid 0 ask 0
+left over lines of the split files [0, 0, 0, 0] together lines 360 of 360
+COMPARED {'lines 20231002': 621940, 'together': 3960, 'split counts': 45360, 'split how-long': 136080, 'lines 20231003': 640200, 'lines 20231017': 587070} total 2034610
+DIFFERENCES 0 {}
+{}
+PEAK wall_s=19.0 peak_mb=985 rc=0 cmd=python3 /home/user/out/r1007/count_at_tick1007.py
