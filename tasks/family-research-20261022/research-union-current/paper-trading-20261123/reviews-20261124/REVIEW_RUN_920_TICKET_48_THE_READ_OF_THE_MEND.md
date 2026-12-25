@@ -1,8 +1,8 @@
-# Reviewer run 920 (Opus), ticket 48: the read of the mend of the key fields
+# Reviewer run 920 (Opus), ticket 48: the read of the mend of the key fields, then of the cases
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Reviewer run 920 (Opus): ticket 48, the read of the mend of the key fields
 
@@ -121,3 +121,122 @@ For the best bid's and best ask's DIRECTION count, A may take away few second pi
 - **Next for me:** builder 966's `afa54e3`. This hand-back ends my run, so I need a message to go on with it.
 
 **Limits.** Tool calls: Bash 30 run, 2 more refused before they started because a message came first; the hand-back is apart. Nothing else was used. My scans peaked at 2,290 MB against the 2 GB "light" figure, and one early scan was stopped at 170 seconds and made again in smaller parts. The scan and its outputs are in `/tmp/claude-0/s/586082708822/scratchpad/r920/` (`scan.py`, `an.py`, `an2.out`, `cmp5.py`) and need not be made again unless the T1 files change.
+
+## Hand-back 2 of 2
+
+# Reviewer run 920 (Opus): ticket 48, the read of builder 966's Part A (the cases)
+
+Read: commit `afa54e3`, `tools/decider/research_cases.py`, through `git show` (the working copy already holds uncommitted Part B work and I did not read that), and the outputs in `/home/user/out/cases/A/`. I measured the figures from the stored files with my own scripts, without importing `research_cases`. I did not run the check file again.
+
+## The answer
+
+- **The cases stand as counted.** Every place, cell and lean of N-03, ST-01 and ST-03, by all three lengths and both directions on the three trade days, equals my own count trade by trade: no line differs.
+- **Nothing falls away.** 1,794 | 1,895 | 1,672 lines, each trade once.
+- **The together table** equals my count for ups and downs in every row.
+- **The cause of 281 | 306 | 242 is found.** They are ANOTHER trade day's leans laid on the day, not the day's own. The day's own counts for the quote are 284 | 308 | 248. The stored marks are sound; the wording of the one file needs correcting (point 1).
+- **CX03 adds nothing at 200 ticks.** The base of three is a base of two there (point 2).
+- **To mend or say before Part B leans on the lines:** the quote column can now be filled (1); the label on ST-03's cell (3); "moved" means two different things in ST-01 and ST-03 (4); one wording at the 200-tick edge (5).
+
+## Figures I measured
+
+Left | middle | right = 2023-10-02 | 2023-10-03 | 2023-10-17, each its own.
+
+| What | Measured | Agrees with the builder |
+|---|---|---|
+| Lines, and the trades in the stored pieces and pre-birth files | 1,794, 1,895, 1,672 | yes, same trades |
+| ST-01 unexplained by ticks, up / down | 115/115, 127/108, 95/99 | yes |
+| ST-01 by tape trades | 96/106, 97/79, 92/86 | yes |
+| ST-01 by seconds | 127/135, 136/162, 112/106 | yes |
+| N-03 exceptions by ticks, up + down | 256+268 = 524, 263+165 = 428, 237+226 = 463 | yes |
+| ST-03 unexplained by ticks | 208, 230, 115 | yes |
+| ST-03 by tape trades | 86, 106, 101 | yes |
+| ST-03 by seconds | 417, 409, 353 | yes |
+| ST-02 program, ups right / wrong | 285/181, 288/214, 262/184 | yes, word by word on every line |
+| ST-02 program, downs right / wrong | 288/207, 303/221, 274/187 | yes, word by word on every line |
+| ST-02 no place, up + down | 833, 869, 765 | yes |
+
+Side, direction, ending, start position, the three lengths and the three thirds on the lines equal the stored pieces on every trade.
+
+## 1. Where 281 | 306 | 242 comes from
+
+**What the stored files say.** The files `research-combine-take-laid-from-<other day>-on-<day>.csv` hold, at depth 0, base `dipole & bid run & CX03`, mark 200, up, the quote's own next change, in the column `right_here`:
+
+| Laid on | leans from 2023-10-02 | leans from 2023-10-03 | leans from 2023-10-17 | its own leans |
+|---|---|---|---|---|
+| 2023-10-02 (of 466) | - | 282 | **281** | 284 |
+| 2023-10-03 (of 502) | **306** | - | **306** | 308 |
+| 2023-10-17 (of 446) | **242** | 245 | - | 248 |
+
+- I made the same table from the marks and got the same figures.
+- Builder 463's report, lines 292 to 295, writes them as laid figures ("Found on 2023-10-17, laid on 2023-10-02: ... Quote 281 → 246"). The decisions file (its lines 11110 and 11111) then set them beside the program's as if they were the day's own.
+- The program's figures are 285 | 288 | 262 whichever trade day's leans are used, so nothing showed the mix there.
+- Builder 966's guess (CX03 read otherwise at an earlier commit) is not the cause. Its search covered the take files and missed the take-laid ones.
+
+**What follows.**
+- ST-02 and H-10 in the one file need the correction, under "a named fault in how it was counted": own leans 284 | 308 | 248; laid from another trade day 281 or 282 | 306 or 306 | 242 or 245. Both are true and each needs its name. Both entries should also say UPS ONLY; the downs for the quote are 268 of 495, 275 of 524, 258 of 461.
+- `st02_quote_word` can now be filled from the stored marks with the day's own leans, as the program's word is. Today it says "not made" on all 961 | 1,026 | 907 trades with a place (`QUOTE_NOT_MADE`). `QUOTE_ENTRY` should carry the own-leans figures.
+- In the downs for the quote, one cell is a tie on 2023-10-03 and one on 2023-10-17 (dipole `none`, bid run `down`: 2 with, 2 against). Those 4 trades on each day take the tie word, not right or wrong.
+- The laid figures bear on whether the base carries over: for the quote it loses 2 or 3, 2, and 3 or 6 trades.
+
+## 2. CX03 at 200 ticks
+
+- Relative to the trade, CX03 reads `none` on 961 of 961, 1,026 of 1,026 and 906 of 907 trades. The one other is a down on 2023-10-17.
+- Right and wrong with CX03 and without it are the same for ups and downs, for the program and for the quote, on all three trade days.
+- At all five marks together it speaks on 2 of 4,690, 3 of 5,018 and 5 of 4,430 rows.
+- So ST-02 and H-10 should say: at 200 ticks the base is the dipole's side and the bid's run direction; CX03 is laid and is silent. This says nothing about CX03 elsewhere.
+
+## 3. When each value is known
+
+The labels in `research-cases-columns.csv` hold, with one to change.
+
+- **`st03_*_cell`, labelled "at the tick before the start".** The rule in M-09 separates the read AT that tick from the read JUST BEFORE the start. The base's dipole read falls later than the tick before the start on 101 | 99 | 105 trades. At that tick the side reads differently on 5 | 12 | 12 of them (mostly `own` that was `other`). One of these trades is an unexplained case by ticks, on 2023-10-02; none on the other two days.
+  - It is still before the start. The label should be "just before the start (the last read before it)", with the differing trades marked.
+  - The counts of ST-03 stand as made. This also answers N-15 for the 60-second dipole's base read; the other pre-birth readings are not measured.
+- **Start-tick labels** (side, direction, start position, N-03 cell): right. The start is the fill's own trade, which `crypto_ng/tick.py` decides from reads up to it.
+- **ST-01 cell "only afterwards"**: right, because the tape-speed word is placed among the whole trade day's trades.
+- **Leans and places "only afterwards"**: right.
+
+## 4. What a "case" is
+
+The definition is one an analysis can use, with four things to say beside it.
+
+- **"Moved" has two meanings.** In N-03 and ST-01 it is moved by the ONE best second piece of that trade day, direction and length. In ST-03 it is moved by ANY of the pieces that lean the same way on all six pairs. The words in the lines do say this; the together table drops it. A trade under "ST-01 and ST-03" has failed two different tests.
+- **The best piece can be a tie.** Where two or more readings move equally many exceptions, the first in the readings' order is taken. The unexplained COUNT is the same either way, but WHICH trades are listed can change:
+  - ST-01 by ticks, downs, all three trade days: 2, 2 and 3 readings tied (39, 32 and 34 moved).
+  - ST-01 by tape trades, downs, 2023-10-03: 2 tied.
+  - N-03 by ticks, downs, 2023-10-02: 2 tied.
+  - N-03 by tape trades, downs, 2023-10-03: 2 tied.
+  - This touches the ST-01 downs that Part B lays layers on. The tied readings should be written beside the best one, with the trades that would change.
+- **Some best pieces are read after the start.** "Seconds the first 10 reads took" and "the line's movement over the first 10 reads" are the best piece in many groups, and by seconds in 11 of the 12 ST-01 and N-03 groups of 2023-10-02 and 2023-10-03. A trade "explained" by one of these is not explained at its start. A column saying when the best piece is known would keep that visible.
+- **"None" in the together table is not "explained".** It holds with the lean, the middle third, moved, no lean and tie together. By ticks, ST-01 cells with no lean hold 2 | 28 | 42 trades outside the middle, and N-03's hold 4 | 232 | 10. The 232 on 2023-10-03 (downs) is most of why that day has 165 down exceptions against 268 and 226.
+
+The two kinds of case the brief asks for (short in a cell leaning long; long in a cell leaning short) can be worked out from third and lean but have no column. ST-01 unexplained by ticks, short / long:
+
+| | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---|---|---|
+| Ups | 80 / 35 | 82 / 45 | 39 / 56 |
+| Downs | 48 / 67 | 33 / 75 | 42 / 57 |
+
+The two kinds must be kept apart in Part B; joined, one can hide the other.
+
+## 5. Smaller points
+
+- **`NO_PLACE`, "ended before 200 ticks".** The rule is that the end is at or before the 200th tick after the start. The longest trade with no place has `length_ticks` 201 (both ends counted) and the shortest with a place has 202. Better words: "ended by the 200th tick after the start". No trade is misplaced.
+- **ST-02 has no length measure.** Its word is the same in the ticks, tape trades and seconds rows of the together table, so those rows are not three separate counts of it.
+
+## 6. Trade day 2023-10-18
+
+`refuse()` is called before a path is built in every opener I read: `_combine`, `prebirth_lines`, `st03_stack`, `st02_stack`, `day_lines`, `part_a`. It refuses that trade day by name and anything outside the three. This is by reading the code and the builder's shown pass (10 passed). I opened nothing of that trade day.
+
+## Speculation, not measured
+
+- The ST-01 ups lean to short trades left unexplained on 2023-10-02 and 2023-10-03 and to long ones on 2023-10-17. That could be one of the differences between trade days that N-06 looks for; I did not lay anything on it.
+
+## Open after this read
+
+1. The one file: ST-02 and H-10 corrected as in points 1 and 2; N-15 answered for the dipole's base read (point 3). Main session's to write.
+2. Builder 966: fill `st02_quote_word`; change the ST-03 cell label and the 200-tick words; add the kind of case, the tied best pieces, and when the best piece is known. The counts of Part A do not change.
+3. Not read by me: Part B, and builder 919's follow-up for A to D (I wait for the message).
+
+Tool calls for this read: Bash 17 (one ended without running my script because the research lock stayed busy, and was made again), Read 1, and this hand-back. The run so far: Bash 47, Read 1, plus 2 refused, against 50. The next short read will go past that figure. Nothing in any repository or working copy was changed; my scripts are `m966.py`, `m2.py` and `m3.py` in `/tmp/claude-0/s/586082708822/scratchpad/r920/`.
+

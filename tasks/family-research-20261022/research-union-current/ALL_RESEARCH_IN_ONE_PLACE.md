@@ -253,6 +253,19 @@ and the MBO messages. Where each job stands on 2026-12-01:
   242 for the quote; six pieces found on a trade day put 334 of 466 right there and FEWER on another trade day (found 2023-10-17, laid on 2023-10-02:
   285 down to 231; found 2023-10-03 on 2023-10-02: 285 down to 167). Owed: why the pieces beyond the base put fewer right on the other trade days
   (K-03). Record: DEC L11105-11116, L11194-11199, L11385.
+- H-10 CORRECTED, A NAMED FAULT IN HOW IT WAS COUNTED (2026-12-25, thirty-ninth session; found by builder 966, its cause by reviewer 920, who measured
+  the stored marks; the entry above stays as it was written, and THIS is what stands; ST-02 the same). (1) THE QUOTE'S 281, 306, 242 ARE NOT THE TRADE
+  DAY'S OWN COUNTS: they are ANOTHER trade day's leans laid on the trade day (builder 463's laid figures, set beside the program's as if they were the
+  day's own). The trade day's OWN counts for the quote's next change at 200 ticks, ups: 284 of 466, 308 of 502, 248 of 446. Laid from another trade
+  day (found on, laid on): on 2023-10-02 282 (from 2023-10-03) and 281 (from 2023-10-17); on 2023-10-03 306 and 306; on 2023-10-17 242 (from
+  2023-10-02) and 245 (from 2023-10-03): the base loses 2 or 3, 2, and 3 or 6 trades when its leans come from another trade day. The program's
+  285, 288, 262 are the same whichever trade day's leans are used. (2) ALL THESE COUNTS ARE OF THE UPS ONLY, and the entry did not say so. The
+  downs: for the program right 288 of 495, 303 of 524, 274 of 461; for the quote 268 of 495, 275 of 524, 258 of 461 (one cell of the quote's downs is
+  a tie on 2023-10-03 and one on 2023-10-17, 4 trades each). (3) AT 200 TICKS CX03 IS SILENT: relative to the trade it reads `none` on 961 of 961,
+  1,026 of 1,026 and 906 of 907 trades with a place, and right and wrong are the same with it and without it, ups and downs, program and quote. So
+  at 200 ticks the base is THE DIPOLE'S SIDE WITH THE BID'S RUN DIRECTION; this says nothing of CX03 elsewhere. A trade that had ended by the 200th
+  tick after its start has no place there: 833 | 869 | 765 trades. Record: the decisions file's thirty-ninth session; the reviewer's read
+  `reviews-20261124/REVIEW_RUN_920_TICKET_48_THE_READ_OF_THE_MEND.md`.
 - H-11 THE PRE-BIRTH COMBINED (2026-11-30, builder 470). 891 second pieces laid; 109 move the base's split the same way on all six pairs of trade days
   (ticks: 14 up, 17 down; tape trades: 25 up, 15 down; seconds: 21 up, 17 down; 18 of those were the base's own values read again). Exceptions by
   ticks: unexplained 208 | 230 | 115, explained 309 | 309 | 349. 1,091 cells (501 readings) hold at least fifteen trades on each trade day and move
@@ -267,6 +280,26 @@ and the MBO messages. Where each job stands on 2026-12-01:
 - H-14 FIRST LOOK AT THE LAYERS AGAINST LENGTH (2026-12-01, a scratch read; laid on raw length before the frame, so it is to be read again inside the
   states of H-03): the first five levels of the book show no lean by length; size pulled at the best in the last 20 seconds: ups with more pulled from
   the bid lean to the longest third on 2023-10-03 (113 | 109 | 133) and 2023-10-17 (125 | 124 | 149), little on 2023-10-02. Record: DEC L11429.
+- H-15 THE TRADES EACH HOLD STACK LEAVES ARE MOSTLY DIFFERENT TRADES (2026-12-25, thirty-ninth session; builder 966's `tools/decider/research_cases.py`,
+  Markets `afa54e3`, local; read by reviewer 920, who counted every place, cell and lean again trade by trade from the stored files: no line
+  differs; PROVISIONAL AND GROSS; N-17's first part). One line a historic trade (1,794 | 1,895 | 1,672) with what each stack makes of it, rebuilt
+  with the kept programs' own functions: ST-01's base and N-03's base (with the lean, in the middle, an exception moved by the best second piece, an
+  exception still unexplained), ST-03 (its stored list), ST-02 at 200 ticks (right or wrong for the program). A CASE: still unexplained (ST-01,
+  ST-03); on the wrong side for the program (ST-02). BY TICKS, both directions: a case of ALL THREE 7 | 15 | 5 trades; of ST-02 only 290 | 340 |
+  316; of ST-01 only 147 | 117 | 104; of ST-03 only 92 | 98 | 63; of ST-01 and ST-02 29 | 33 | 44; of ST-01 and ST-03 47 | 70 | 41; of ST-02 and
+  ST-03 62 | 47 | 6; of none 1,120 | 1,175 | 1,093. (By tape trades and by seconds: the builder's report holds the table whole.) ST-03's
+  still-unexplained by ticks are nearly all UPS on two trade days and not on the third (up and down 196 and 12 | 208 and 22 | 62 and 53). ST-01's
+  still-unexplained by ticks, a short trade in a cell leaning long against a long trade in a cell leaning short: ups 80 and 35 | 82 and 45 | 39
+  and 56; downs 48 and 67 | 33 and 75 | 42 and 57. N-03's still-unexplained, up and down: by ticks 85 and 94 | 86 and 50 | 71 and 65. SAID WITH
+  IT (the reviewer's four cautions): (a) "moved" is two tests: in ST-01 and N-03 by the ONE best second piece of the trade day, in ST-03 by ANY
+  piece that leans the same way on all six pairs; (b) the best piece can be a tie (the count is the same, WHICH trades are listed can change:
+  ST-01's downs by ticks on all three trade days); (c) SOME BEST PIECES ARE READ AFTER THE START (the seconds the first 10 reads took; the line's
+  movement over them): a trade explained by one of these is not explained at its start; (d) "of none" is not "explained": it holds with the lean,
+  the middle third, moved, no lean and tie together (N-03's cells with no lean hold 4 | 232 | 10 trades outside the middle by ticks). WHEN EACH IS
+  KNOWN: N-03's cell at the start tick; ST-02's at the 200th tick; ST-03's just before the start; ST-01's cell ONLY AFTERWARDS as stored (the tape's
+  speed word is placed among the whole trade day's trades); every lean, place and result only afterwards. Data: on the machine
+  (`/home/user/out/cases/A/`), to be placed in the daily files. LEFT: the layers laid on the cases (the builder's Part B: stopped unfinished on his
+  word of 2026-12-25, see N-18).
 
 ## 4. EXIT (when to get out)
 
@@ -300,6 +333,8 @@ later is written under it with the count it moved. The pieces stay entries of th
 - ST-02 (HOLD, while open, at 200 ticks) THE BASE OF THREE AND THE SIX PIECES (2026-11-30). Pieces: the dipole's side, the bid's run direction,
   CX03; then three more found on one trade day. Reaches: the base 285 of 466, 288 of 502, 262 of 446 for the program (281, 306, 242 for the quote);
   six pieces 334 of 466 on the trade day they were found on and fewer on the others (H-10). Left: why the added pieces do not carry (K-03, N-06).
+  CORRECTED 2026-12-25 (see H-10 CORRECTED): the counts are of the UPS; the quote's own counts are 284, 308, 248 (281, 306, 242 are another trade
+  day's leans laid on the day); at 200 ticks CX03 is silent, so the base is the dipole's side with the bid's run direction.
 - ST-03 (HOLD, from before the start) THE PRE-BIRTH BASE WITH A SECOND PIECE (2026-11-30). Pieces: the dipole's side at the tick before the start
   (S-08), then each of 891 second pieces. Reaches: 109 second pieces move the split the same way on all six pairs of trade days; by ticks explained
   309 | 309 | 349, unexplained 208 | 230 | 115 (H-11). Left: those unexplained, listed trade by trade (`research-prebirth-combine-unexplained.csv`).
@@ -510,6 +545,10 @@ Open questions already written down (each stays here until a finding answers it)
 - N-15 (START, HOLD) FOR THE HISTORIC TRADES OF THE STORED PROGRAM: on how many is the read taken as "the tick before the start" in the pre-birth
   work of 2026-11-30 a read made after that tick (M-09)? Counted per trade day; where it is, the entries S-08, S-09, H-11 and ST-03 are read again
   with both readings side by side (a named fault in how they were counted, written into those entries).
+  ANSWERED IN PART (2026-12-25, reviewer 920, measured): for the 60-second dipole's base read of ST-03 the read falls later than the tick before the
+  start on 101 | 99 | 105 trades, and at that tick the side reads otherwise on 5 | 12 | 12 of them (one of these is a still-unexplained case by
+  ticks, on 2023-10-02). The counts of ST-03 stand; its cell is "just before the start (the last read before it)". The other pre-birth readings
+  are not measured.
 - N-16 (START, DIRECTION) AFTER THE STACKING: (0) FIRST: the key fields of the book and MBO lines set aside by rule, the stacking made again whole, ST-06 and ST-07 written again from it, and only then the third piece; (a) each lead S-13 to S-17 read from the stacking's tables against its three slid counts, and said
   as carrying beyond chance or not; (b) THE THIRD PIECE on joint bases NAMED (put to him: the main session's lean is the joint bases made of the
   five named bases with the full-book readings that carry under no slide, DIRECTION on the trade legs first, where the reading is not built in);
@@ -524,6 +563,16 @@ Open questions already written down (each stays here until a finding answers it)
   at its tick and what came after (research may know what came after), and the other pieces and layers laid on them to find what differs:
   the full book by level, the MBO messages, the tape's speed, the trade before, the kind of trade day. None is called random; what is still
   unexplained after that is listed and said.
+  WHERE IT STANDS (2026-12-25): its first part is H-15 (the cases, one line a trade; H-10 corrected on the way). The layers laid on the cases are
+  NOT made: set down on his word of the same day (N-18), to be taken up from the ledger.
+- N-18 (all four; HIS WORD, 2026-12-25: "just focus on the trades that we can already predict and get a functioning trading plan going with the
+  hundreds of trades that we are good with. That and finish any tickets to get the new agent plan finish so we can start trading ASAP") THE TRADING
+  PLAN FIRST, ON THE TRADES THE FOUND PIECES ALREADY CALL; the trades they do not call are skipped, not researched first. UNDER WAY: the trades a
+  plan could take, from stored files (each base in a form KNOWN AT THE TICK; a lean found on one trade day and tried on another, the six pairs; the
+  trades of a trade day standing in a cell whose lean is the same on both other trade days; the quote's own result beside the program's). HIS TO
+  SAY: what "predict" is counted on (the trade's length, as the stacks were found, or the quote's own result in price); whether the stored
+  program's own starts are the plan's starts for now (nothing is found yet for the job START). SET DOWN FOR IT: N-16, N-17's second part, the
+  stacking made again (ST-06, ST-07: the mend is in, Markets `37656c1` and its follow-up; the run is not made).
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
