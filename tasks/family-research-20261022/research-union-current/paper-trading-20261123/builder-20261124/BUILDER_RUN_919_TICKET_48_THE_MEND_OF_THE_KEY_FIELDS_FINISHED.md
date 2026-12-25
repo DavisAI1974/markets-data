@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 919 (Sonnet), ticket 48: the mend of the key fields is finished and committed locally, NOT pushed
 
@@ -287,3 +287,49 @@ index cf85092..f9ace14 100644
 - **Working copy:** `/home/user/wt/b919` is kept for the push. I wrote nothing into `/home/user/markets-data`, `/home/user/Markets` or the platform, and I started no sub-agents.
 
 I stay on ticket 48.
+
+## Hand-back 2 of 2
+
+# Builder run 919, ticket 48: reviewer 920's four points are mended and committed locally, NOT pushed
+
+**Answer**
+- **Commit:** `e35d36bbdf4eb43183ef616121ff8b04068e07e4`. It sits on merge commit `adb5c57`, which joins your `08f0ecf` (CLAUDE.md only) to `37656c1`. Your later push will be a fast-forward.
+- **Checks:** the three touched files all pass.
+
+| File | Result | Wall | Peak of the largest process | Lock |
+|---|---|---|---|---|
+| test_research_layers_laid.py | 16 passed in 43.22s | 44 s | 1,575 MB | research |
+| test_research_layers_moves.py | 41 passed in 168.45s | 169 s | 3,692 MB | research |
+| test_research_layers_stack.py | 15 passed in 548.70s | 549 s | 4,711 MB | both |
+
+- **Not run, as you said:** the layers and guards files. The guards program imports `research_layers_laid`, which changed, so tell me if you want that one run.
+- **Outputs:** `/home/user/out/checks39/b919b-{laid,moves,stack}.out`.
+
+## The four points
+- **A, the two run distances.** Both are now set aside for DIRECTION only and stay laid for START. The rule's text says "every value, or the sign of every amount". It also says the value is the run before, so the other way: known at the tick and true by construction.
+- **B, the hump sentence.** Both `hump under way ... how it was decided` columns are set aside under the rule "an identifier inside a sentence". I did this in `research_layers_laid`, not only in the stacking, so **the START laying no longer lays them either**. `yes or no`, `side` and `hump before ... how it was decided` stay readings.
+- **C, the laying's listing.** `--lay-group` writes `<kind>-<day>-set-aside.json`, and `--lay-merge` writes `research-layers-start-set-aside.csv`. The one-call `--lay-start` writes the same csv, so the two ways stay equal.
+- **D, the stack's listing.** A new list, `set_aside_not_readings`, holds everything in `R.aside` that is not a key field, so `front_order_number` now has its line in the set-aside csv. The key-field list and its count are unchanged.
+
+## What the new checks assert
+- **DIRECTION names:** for all three kinds on 2023-10-02, each name is set aside for DIRECTION and laid for START. The other quote's run distance stays laid.
+- **Real files:** on all three kinds, the columns that sort up from down on all three trade days are **exactly** the named ones. It reads values, thirds and the sign of amounts, and passes in 124 s with a 455 MB peak.
+- **Its limit:** this real-file check reads the wide and hump-whole-life columns only, not the book or MBO lines. Reviewer 920's own scan covered those.
+- **Listings:** the set-aside lines equal the key fields from the schemas, plus `front_order_number` on both sides, plus the two sentences.
+
+The new checks for this round were not run failing before the code change.
+
+## Two things that went wrong on my side
+- **The new real-file check was too slow twice.** My first run ran past the 540-second timeout I gave it. I stopped the second by its process id once I saw that it re-read each file's schema for every column. Both faults were in the check, not in the program.
+- **Co-author line:** this commit says `Claude Sonnet 5.6`, the model that wrote it, following the harness's attribution rule. `37656c1` says `Claude Fable 5.2`, as the brief asked; I did not rewrite it because reviewer 920 has read that commit.
+
+## For the run
+- **Command lines:** unchanged from my first hand-back.
+- **Stacking folder:** make it in an empty one, as reviewer 920 says. The merge needs the new JSON lists and stops on older files.
+- **Bases file:** use only one written by the new merge for a third piece.
+- **Not done, listed by reviewer 920 as "may follow":** the laying's DIRECTION table still lays the direction-by-another-name readings with no mark. `messages_with_no_size` and the dropped hump-whole-life key columns still have no line.
+
+## Diff
+The full diff of this commit (5 files, 141 insertions, 11 deletions) is at `/home/user/out/checks39/b919b-diff-against-37656c1.patch`. It leaves out only the merged CLAUDE.md change.
+
+**Tool calls since your message:** Bash 16 and Read 1, so 44 in all before this hand-back. I wrote nothing outside `/home/user/wt/b919`, `/home/user/out/checks39` and my scratch and test folders.

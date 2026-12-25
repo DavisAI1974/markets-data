@@ -2,7 +2,7 @@
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Reviewer run 920 (Opus): ticket 48, the read of the mend of the key fields
 
@@ -122,7 +122,7 @@ For the best bid's and best ask's DIRECTION count, A may take away few second pi
 
 **Limits.** Tool calls: Bash 30 run, 2 more refused before they started because a message came first; the hand-back is apart. Nothing else was used. My scans peaked at 2,290 MB against the 2 GB "light" figure, and one early scan was stopped at 170 seconds and made again in smaller parts. The scan and its outputs are in `/tmp/claude-0/s/586082708822/scratchpad/r920/` (`scan.py`, `an.py`, `an2.out`, `cmp5.py`) and need not be made again unless the T1 files change.
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 # Reviewer run 920 (Opus): ticket 48, the read of builder 966's Part A (the cases)
 
@@ -239,4 +239,64 @@ The two kinds must be kept apart in Part B; joined, one can hide the other.
 3. Not read by me: Part B, and builder 919's follow-up for A to D (I wait for the message).
 
 Tool calls for this read: Bash 17 (one ended without running my script because the research lock stayed busy, and was made again), Read 1, and this hand-back. The run so far: Bash 47, Read 1, plus 2 refused, against 50. The next short read will go past that figure. Nothing in any repository or working copy was changed; my scripts are `m966.py`, `m2.py` and `m3.py` in `/tmp/claude-0/s/586082708822/scratchpad/r920/`.
+
+
+## Hand-back 3 of 3
+
+# Reviewer run 920 (Opus): ticket 48, the short read of builder 919's follow-up (`9551c6e` against `37656c1`), points A to D
+
+## The answer
+
+**A, B, C and D are mended as asked. I found nothing in this diff that the START stacking has to wait for.** Nothing is laid for START that should not be, and nothing is set aside that should be laid. Nothing falls away without a line. 2023-10-18 is still refused.
+
+**Run it in an empty folder, as already decided.** The merge now reads a field, `set_aside_not_readings`, that stacking outputs made before this commit do not have (`research_layers_stack.py:588`). Beside old outputs it would stop with a missing-key error. It would not mix them in silently.
+
+Read (2), builder 966's plan command, is **not begun**. This hand-back ends my run, so I need a message to go on with it.
+
+## Point by point
+
+**A. The run distances, for DIRECTION: mended.**
+- `bid_run_distance | at the tick` is set aside for runs of the best bid, and `ask_run_distance | at the tick` for runs of the best ask (`research_layers_stack.py:96-97`).
+- The rule only acts when the job is DIRECTION (`:292`). For START both distances stay laid, which is right: they are known at the tick and do not say whether the move goes on.
+- The other quote's run distance stays laid for DIRECTION too.
+- The rule's text now says "or the sign of every amount", and that the value is the run or leg BEFORE, so it points the other way by construction.
+- The new check reads the real files by value, by third and by sign for all three kinds of move and all three trade days. It asks that the columns found on all three days are exactly the ones the rule names. Its output shows 1 passed.
+- That check covers the wide columns and the hump-whole-life columns, not the book and MBO amounts. This bears on DIRECTION only, not START.
+
+**B. The hump sentence: mended, and it is right that the START laying no longer lays it.**
+- The sentence carries the read's number and the hump's first and last read. That makes it nearly one value a move, and the last read is known only later. It is as wrong for START as for DIRECTION, so it belongs in `research_layers_laid`, where both jobs take their readings.
+- No information is lost. Whether a hump is under way, its side, ticks, tape trades and seconds so far, furthest read, whether it is rising or falling, and how it began are all columns of their own and stay laid.
+- On the real files of 2023-10-02 the pattern takes exactly two columns of 1,781: the sentence "at the tick before" and the one "just before".
+- The neighbours stay laid: `hump before ... | how it was decided` and `... how the line's order decides it` hold fixed sentences with no number in them.
+- I also looked for any other word column of that kind. Of the 341 word columns outside the keys and the two sentences, only one has more than 60 different values: the oldest temperature reading, a time stamp. The stacking already sets it aside as a moment of the clock.
+
+**C. The START laying's list of what was set aside: mended.**
+- `lay_group_day` saves the list for each trade day and kind. `lay_merge` writes `research-layers-start-set-aside.csv` with trade day, kind of move, reading, rule and why. The one-call laying writes the same file, and the check asks that the two are equal.
+- The list is kept for each trade day on its own (`aside_by_day`), so a column that exists on only one day is not credited to the others.
+
+**D. The order number and the rest: mended.**
+- Whatever never became a reading, other than the key fields, is listed under `set_aside_not_readings` with its own rule: `front_order_number` on both sides of the book, and the two sentences.
+- The key fields keep their own list and count, and both lists go into the merged set-aside csv. The check asks for exactly these names.
+- A reason with no named rule would stop the program rather than pass unnamed (`lay.ASIDE_RULE[why]`).
+
+## Trade day 2023-10-18
+
+The diff touches none of the `refuse_unseen` calls. They still stand in `Day`, `lay_group_day`, `lay_merge`, `stack_heavy`, the stack's `merge` and its command line. This is from reading the code; I opened nothing of that trade day.
+
+## Two things to know, neither holding up the stacking
+
+1. **The START laying already made is older than B and C.** It holds lines for the two sentences and has no set-aside csv. The stacking does not read the laid tables: it builds its readings again from the T1 files, and its `--laid` option is only the list of joint bases. So the laying need not be made again. A reader of the old laid table should pass over the two `hump under way ... | how it was decided` readings, and a line in the one file or the ledger would say so.
+2. **`lay_merge` cannot be run again on the old group files.** It now needs each group's `-set-aside.json`, which they lack, and would stop with a missing-file error. This matters only if someone merges the old laying again.
+
+## What I ran, and what I took from the builder's outputs
+
+- **Mine:** the diff read whole, and one light script on the real T1 files of 2023-10-02, under the research lock (`w1.py`).
+- **Taken from the outputs, not run again:** laid 16 passed, moves 41 passed, stack 15 passed, the real-files check 1 passed, each with exit 0.
+
+## Open after this read
+
+1. Read (2): builder 966's plan command (`ab80903`) and its finding on ST-03. Not begun.
+2. The line about the two sentences in the old laying. Main session's to write.
+
+Tool calls for this read: Bash 5 (the first two ended with an error code, one from a wrong `tail` option after the diff had printed), and this hand-back. The run so far: Bash 52, Read 1, plus 2 refused, against 50: the figure is passed and I go on, as you said. Nothing in any repository or working copy was changed; my script is `/tmp/claude-0/s/586082708822/scratchpad/r920/w1.py`.
 

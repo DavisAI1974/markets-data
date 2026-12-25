@@ -573,6 +573,19 @@ Open questions already written down (each stays here until a finding answers it)
   SAY: what "predict" is counted on (the trade's length, as the stacks were found, or the quote's own result in price); whether the stored
   program's own starts are the plan's starts for now (nothing is found yet for the job START). SET DOWN FOR IT: N-16, N-17's second part, the
   stacking made again (ST-06, ST-07: the mend is in, Markets `37656c1` and its follow-up; the run is not made).
+  HIS WORDS THE SAME DAY, WHICH STAND OVER THE LINES ABOVE WHERE THEY DIFFER: "We want to know when to start a trade. That's essential. I thought we
+  had a 6 in 10 group that we know start, hold and exit times. And by predict I mean when to start it, how long to hold and when to exit"; "If we
+  can't do all those things yet, what are we missing and what do we need to do to find it?" SAID TO HIM: no group is found yet for which start,
+  hold and exit are all known; the "6 in 10" is H-10 / ST-02 (a HOLD reading at the 200th tick of a trade the stored program started). MISSING,
+  each an open question of its job: START: a reading at or before a first step (S-05, ST-06); ALL FOUR: A RESULT IN PRICE (every hold count is of
+  how long the program's trade ran; the quote's own result over a whole trade is not stored); ALL FOUR: one rule from start to exit known at the
+  tick (N-14 c); and the path in the code (the registers of the found pieces are read by no running program: scout 991's report,
+  `paper-trading-20261123/scout-20261124/SCOUT_RUN_991_THE_TRADING_PATH_AS_THE_CODE_HAS_IT_TODAY.md`). UNDER WAY: the START stacking made again
+  from the mended commit (Markets `d7fe0a7`), the tables each START lead S-13 to S-17 is read against (N-16); THE RESULT IN PRICE OF EVERY START
+  AT EVERY EXIT A PLAN COULD USE (builder 966: the 50th to 800th tick, the exit state of X-04, the end of the hold state; the bid's and the ask's
+  change each its own, no fill assumed; the readings known at the start tick on the same line; the six pairs counted in price; slid results as
+  the guard). FIRST COUNTS FOR THE PLAN, ON LENGTH ONLY (builder 966's plan tables; being read by the reviewer; not yet an entry): nearly every
+  trade stands in a cell whose lean agrees on both other trade days, and the leans are modest.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
