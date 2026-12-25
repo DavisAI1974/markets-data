@@ -1,8 +1,8 @@
-# Builder run 995 (Sonnet): ticket 28, the mends of the mark program after reviewer 994: its hand-backs word for word
+# Builder run 995 (Sonnet): ticket 28, the mends of the mark program: its hand-backs word for word
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 1
+## Hand-back 1 of 2
 
 # Builder run 995 (Sonnet): ticket 28, stopped at point (6); points (2) to (5) committed, (1) and (7) to (9) not made
 
@@ -105,4 +105,152 @@ There are no "after" lines for (1), (7) or (8), because none of them is made.
 - **Tokens (900,000) and model calls (80):** I cannot read either from here.
 - **Trade day 2023-10-18:** no file of it was opened. One path naming it (a `family-20231018` index, not there) appears in the `list` output.
 - **Disk and processes:** my test scratch folder is removed. The `b993` and `suite-s40-graph` runs I saw are not mine and I left them alone.
+
+
+## Hand-back 2 of 2
+
+# Builder run 995 (Sonnet): ticket 28, points (1) to (10) and reviewer 1000's ten are committed; not pushed
+
+**The answer first.**
+- **Committed** in `/home/user/wt/b995` on `b995marks`, last commit `78b1583648a1f2a1649df2d81a2371da8b4df1f2`. The working tree is clean. No push.
+- **The check file:** `25 passed in 251.34s`, peak 1,183 MB.
+- **On the real graph `mark` would now mark 906 claims, against 1,021 at the start.** 594 of the 906 are kept out of a text because they name trade day 2023-10-18, not because the one file holds them.
+- **No reader of the mark is on a decider's path.** Point (9) did not stop.
+- **Two limits of point (8) need your eye:** 319 claims that name that trade day still stay in a text, and `context.py`'s foot does not yet word the 594 truly.
+
+## `list` on the real graph
+
+Code from `/home/user/wt/b995`, with `--data /home/user/markets-data`. From the point (7) line on I also gave `--markets /home/user/Markets --platform /home/user/paper-trading-platform`; the first two lines were run without them.
+
+| When | Marked | Left: said_by Greg / names him / decision / kind / figure not in the one file / no figure | Not located |
+|---|---:|---|---:|
+| Before, `2a84c8f` | 1021 | 135 / 62 / 21 / 739 / - / - | 2263 |
+| After (1), `19d0d63` | 1053 | 149 / 66 / 21 / 776 / - / - | 1512 |
+| After (7), `07fa449` | 736 | 149 / 66 / 21 / 776 / 177 / 140 | 1512 |
+| After (8), `f980c0c`, which is also the final code | 906 | 149 / 66 / 21 / 770 / 44 / 109 | 1512 |
+
+The final line, word for word:
+`906 in all; left: 149 whose said_by names Greg, 66 whose text or quote names him, 21 decisions, 770 of a kind that is not a result, 44 with a figure that is not in the one file, 109 with no figure to compare; 1512 not located and left; the one file's origin pointers: 62 (DEC lines of 81ea0221)`
+
+By document: RESEARCH_PAPER 45, decisions file 265, EVIDENCE 172, EVIDENCE_COUNTS 424.
+
+The lines above it:
+- `repository not checked out  link (3 sources, 0 claims)`
+- `repository not checked out  markets-data@... (82 sources, 0 claims)`. My first hand-back said 83, which was wrong.
+- `no source  (18 claims)`
+- `outside every range ... (13707 claims)`
+- `0 documents skipped, 23 whose path is not there`: 9 are `src:markets-data:` and 14 are `src:paper-trading-platform:`. My first hand-back called the 14 Markets paths, which was wrong.
+- `trade day 2023-10-18  594 of the marked claims name it ...; 133 of them have a figure that is not in the one file`
+
+## The commits, in order
+
+Each came after a clean run of the whole check file in an earlier call.
+
+| Point | Commit | Count at it |
+|---|---|---|
+| (2) a left claim keeps why it was reached | `8362c5e8bfb90179092ed48c4d3f5992fea60796` | 11 passed |
+| (3) skipped and gone documents have lines | `a5f7192659c379365407861209134f537854635c` | 14 |
+| (4) the docstring's command order | `6b162c01ddbb4e63a4784c5a074cb99540b8dc8d` | 15 |
+| (5) the four registered claims | `0a5ea3948261a8fc780f88387ce88cf5efa771da` | 15 |
+| (1) exact search first, then white space collapsed | `19d0d6346a2ab5ccd1a3d3bb593bfc850a27ed39` | 16 |
+| (1) the reviewer's two reasons; the check moved to the file's own graph | `92e7a39e457f23de43c9ce0b50b5203595d3582e` | 16 |
+| (6) the check as reviewer 1000 gave it | `1caa65710723ae0dbfc1d3d3fa16639c98c49793` | 16 |
+| reviewer's 3: claims outside every range are counted | `ad2c30d8a64f21ac668e2e72331e5cfba48a8620` | 17 |
+| (10), with reviewer's 4 and 9 | `c73a2e4910d972bce473de9c10c5f8a429e00d1b` | 18 |
+| reviewer's 5 to 8 | `78646d148ee5cfd51ff4098de14a1a0c67944745` | 19 |
+| reviewer's 10: `re.I` | `78addc30a3babe75ef7f6f33a9b6217ee1d850d2` | 20 |
+| (7) marked only when the figures are in the one file | `066927752aed3097b54e969545f33c204ccdab39` | 22 |
+| (7) mend: date lists and times of day | `07fa4494527a292e8ad9caf372bf270a7d69e41f` | 22 |
+| (8) the test trade day | `f980c0c30165c5bfcd2179f64ed21054d47fa5a1` | 24 |
+| (9) every reader of the mark is named | `78b1583648a1f2a1649df2d81a2371da8b4df1f2` | 25 |
+
+The checks and the code are in `tests/agent_program/test_research_home_marks.py` and `tools/kgraph/research_home.py`.
+
+## Point (1)
+
+- **Figures in the check's graph (`d83c0398`):** 88 not there, 736 once, 19 more than once; inside a range 32 / 18 / 37.
+- **The wrong figures in your message 2:** nothing failed on them. My first version asserted 933 / 751 / 20 against a second fixture at `b8d37514`, and passed. I then moved the check to the file's own graph with 88 / 736 / 19, as you asked.
+- **Since point (7):** "to be marked" in that check means "passes his name and the kinds".
+
+## Point (7): against reviewer 994's figures
+
+On the decisions file's 364, counted as measurements that pass his name and the kinds:
+
+| | All there | Only some | None | No figure |
+|---|---:|---:|---:|---:|
+| Reviewer 994 | 246 | 22 | 15 | 81 |
+| Mine | 246 | 21 | 16 | 81 |
+| The 32 wrapped quotes, mine | 18 | 3 | 4 | 7 |
+
+His script is in the session scratchpad (`r994/e.py`). Running his method on the same claims gives 246 / 22 / 15 / 81 exactly. He read the claim's text only, not the quote, and did not treat `1,794` and `1794` as one. Four claims differ:
+
+| Claim | His | Mine | Why |
+|---|---|---|---|
+| `c1857980acf5` | no figure | all there | its figures are in the quote |
+| `3519ac0787e6` | only some | all there | I did not isolate which of his two rules causes it |
+| `03b5e560a14c` | all there | none there | its only figure is the time `03:54`, which the one file does not hold |
+| `eb5fe6da5e0c` | all there | no figure | his "figure" is digits inside the commit id `c5cab97` |
+
+- **The mend (`07fa449`):** my first version listed `03` as missing from dates written `2023-10-02, -03, -17`. That reason was untrue.
+- **A time of day is now one figure.** That is my choice; change it if you want otherwise.
+
+## Point (8)
+
+**Forms, counted in the claims the two rules reach:**
+
+| Form | Reached | Marked |
+|---|---:|---:|
+| `Oct 18` / `October 18` | 592 | 592 |
+| `2023-10-18` | 5 | 1 |
+| `20231018` | 1 | 1 |
+| A list ending in 18 | 5 | 5 |
+| `18 Oct`, `10-18`, `10/18` | 0 | 0 |
+
+The forms overlap. The unmarked `2023-10-18` ones are left for his name or as decisions.
+
+- **Marked: 594** (588 measurement, 3 state, 2 definition, 1 rule). The 588 matches reviewer 994.
+- **My reading of your words:** "the first three tests still come first" means the kind test does not apply, so a claim of any kind that names the day is marked. His words and decisions are not. The existing "only measurements are marked" assertion now covers only the marks without `kept_for`.
+- **Owed with no figure: 133.** Code cannot tell which figure is that trade day's, so none of these lines carries one. Some may be missing only that figure.
+- **Still in a text: 319 claims of the graph that name the day.** 296 are not reached by the rules, 19 are not located and 4 are his by `said_by`. This point does not cover them.
+
+**What `context.py`'s foot needs, for a later point.** At `tools/kgraph/context.py:288-293`, every held-back claim is worded "research results kept in ALL_RESEARCH_IN_ONE_PLACE.md ... the result is read in the one file". That is untrue of the 594.
+- `homed` (`:149`) already carries each link's `kept_for` and `kept_why`.
+- The foot needs to count `kept_for == "test_day"` apart, by document, and word it with `kept_why`.
+- The existing text check's `len(foot) == len(by_document)` assertion has to change with it.
+- **`mark` should not be run before this is in.**
+
+## Point (9)
+
+- **The check** fails when any tracked program file outside tests newly names the mark, reads `MEMBER_OF`, or calls the text builder.
+- **Readers of the mark:** `tools/kgraph/context.py:147-151` and `:291`. `research_home.py` makes it.
+- **`MEMBER_OF` elsewhere:** `platform_scope.py:70` and `store.py:285` read only the platform-scope links.
+- **Platform checkout:** no program file names the mark or `MEMBER_OF`.
+- **Callers of the text builder**, none under `tools/decider/`: `tools/ratchet/proposer.py:27`, `tools/ratchet/file_proposer.py:42` and `tools/token_test/trigger.py:133`.
+- **For your judgement:** a ratchet proposer's text would not hold the marked claims as lines, only the foot's count. It does not read the mark itself. Greg said nothing is to be held back from paper trading.
+
+## Failures on the way
+
+- **Point (6), first attempt:** two failures, the stop in my first hand-back.
+- **Point (7)'s figures check:** `KeyError: 'quote'` twice, in the check-first run (which I did not notice was the wrong failure) and after the code. My check read `quote` on a claim that has none. One fix, then it passed.
+- **Point (8):** one existing check failed after the code, because it still required every mark to pass `left_reason`. One fix, then it passed.
+- **The point (9) check** passed on its first run. It needed no code, so it was never seen failing.
+
+## Open
+
+- **The owed list** from the real graph, 177 lines (44 with their figures, 133 test-day without): `/tmp/claude-0/s/744531584472/scratchpad/b995/owed_to_the_one_file.jsonl`. It was made before nothing else changed the code, so it matches `78b1583`.
+- **Attribution:** the commit lines are left as they are, per your (E).
+
+**What code cannot hold:**
+- Whether the one file holds what a claim means; only its digits are compared.
+- Which figure of a claim is trade day 2023-10-18's.
+- Whether a claim that does not name the day or Greg carries the day's figure or his words. No owed line that does not name the day holds a run of exactly four slash-separated figures.
+
+## Tool calls and limits, from the first start
+
+- **Tool calls:** Bash 59, Grep 1, Read 0, so 60, and 62 with the two hand-backs, against 80.
+- **Wall clock:** **passed.** The first clock read was 12:34:13 UTC, a few calls after the start, and the last was 14:41:00 UTC. That is over 7,600 s against 7,200, waits between messages included.
+- **Tokens (900,000) and model calls (80):** I cannot read either from here.
+- **Sub-agents:** 0. **Graph writes:** 0 into the real graph; `git status --short` in markets-data was empty.
+- **Trade day 2023-10-18:** no file of it was opened. Claim text naming it was filtered or digit-masked in my printouts. Paths carrying the date appear in gone-path lines.
+- **Disk:** my pytest scratch folder is removed.
 
