@@ -1,0 +1,23 @@
+{
+ "run": 1014,
+ "session": "session_017eY1WPba5KkQqYBb8RvoUL",
+ "agent": "builder",
+ "model": "sonnet (the builder's agent file)",
+ "task": "job B of the wiring build plan: a root/calcs module for the tape trades counted in the last 20 seconds at every tick, each side its own column, strictly at the tick; proposed first (read by a reviewer), built on a message",
+ "written_before_the_run_started": true,
+ "max_model_calls": 200,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 200,
+ "max_tokens": 3000000,
+ "max_wall_clock_s": 10800,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "WRITTEN LATE, AFTER THE RUN'S FIRST HAND-BACK, AND SAID SO: the command that was to write this plan before the run did not reach that step (the disk filled while the working copy was being made, 2026-12-25 about 18:23 UTC; only the brief was committed, markets-data f9ac9d4c); the builder found the file missing and reported against the same figures, which its launching message gave it (200 tool calls, 3,000,000 tokens, 10,800 seconds). working copy /home/user/wt/b1014 (Markets a46a1c1, branch b1014counts, made without artifacts/); its checks read a stretch of real tape; no run over a whole trade day, nothing placed; commits in its working copy only, nothing pushed",
+ "tickets": [
+  "50"
+ ]
+}
