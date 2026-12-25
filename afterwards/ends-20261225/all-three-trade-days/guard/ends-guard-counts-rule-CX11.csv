@@ -1,0 +1,1261 @@
+start_kind,set,trade_day,direction,end,quote,starts,inside_settlement_window,starts_outside_window,with_the_trade,no_change,against_the_trade,no_such_end,end_at_or_before_the_origin,no_quote,far_with_1,far_with_2_to_4,far_with_5_and_more,far_not_at_all,far_against_1,far_against_2_to_4,far_against_5_and_more,overlap_out_starts,overlap_out_with_the_trade,overlap_out_no_change,overlap_out_against_the_trade,overlap_out_no_such_end,overlap_out_end_at_or_before_the_origin,overlap_out_no_quote,overlap_out_far_with_1,overlap_out_far_with_2_to_4,overlap_out_far_with_5_and_more,overlap_out_far_not_at_all,overlap_out_far_against_1,overlap_out_far_against_2_to_4,overlap_out_far_against_5_and_more,guard_ticks_on_the_real_tick
+rule-CX11,real,20231002,up,exit_state,bid,247,0,247,62,113,72,0,0,0,35,22,5,113,45,21,6,200,44,97,59,0,0,0,23,16,5,97,35,19,5,
+rule-CX11,real,20231002,up,exit_state,ask,247,0,247,43,116,88,0,0,0,20,20,3,116,59,23,6,200,30,99,71,0,0,0,12,15,3,99,44,22,5,
+rule-CX11,real,20231002,up,exit_state,both,247,0,247,66,85,96,0,0,0,27,21,18,85,32,51,13,200,46,76,78,0,0,0,18,13,15,76,26,40,12,
+rule-CX11,real,20231002,up,exit_state_begins,bid,247,0,247,83,76,88,0,0,0,48,28,7,76,51,26,11,191,63,57,71,0,0,0,35,21,7,57,40,22,9,
+rule-CX11,real,20231002,up,exit_state_begins,ask,247,0,247,58,84,105,0,0,0,30,23,5,84,66,28,11,191,43,65,83,0,0,0,21,17,5,65,49,25,9,
+rule-CX11,real,20231002,up,exit_state_begins,both,247,0,247,87,46,114,0,0,0,33,31,23,46,35,56,23,191,64,36,91,0,0,0,22,22,20,36,28,42,21,
+rule-CX11,real,20231002,up,hold_state_end,bid,247,0,247,78,43,126,0,0,0,32,26,20,43,33,73,20,136,45,23,68,0,0,0,18,13,14,23,20,34,14,
+rule-CX11,real,20231002,up,hold_state_end,ask,247,0,247,64,45,138,0,0,0,25,20,19,45,38,77,23,136,37,27,72,0,0,0,15,9,13,27,21,35,16,
+rule-CX11,real,20231002,up,hold_state_end,both,247,0,247,80,27,140,0,0,0,18,31,31,27,16,65,59,136,47,15,74,0,0,0,12,15,20,15,8,33,33,
+rule-CX11,real,20231002,up,hump_end,bid,247,0,247,69,88,85,5,0,0,45,21,3,88,59,21,5,206,54,74,73,5,0,0,34,17,3,74,50,20,3,
+rule-CX11,real,20231002,up,hump_end,ask,247,0,247,41,103,98,5,0,0,20,18,3,103,68,25,5,206,29,89,83,5,0,0,13,13,3,89,56,24,3,
+rule-CX11,real,20231002,up,hump_end,both,247,0,247,75,57,110,5,0,0,40,20,15,57,37,62,11,206,57,50,94,5,0,0,31,13,13,50,32,53,9,
+rule-CX11,real,20231002,up,leg_end,bid,247,0,247,48,110,89,0,0,0,41,7,0,110,63,22,4,240,46,108,86,0,0,0,39,7,0,108,60,22,4,
+rule-CX11,real,20231002,up,leg_end,ask,247,0,247,19,127,101,0,0,0,13,6,0,127,77,20,4,240,18,124,98,0,0,0,12,6,0,124,74,20,4,
+rule-CX11,real,20231002,up,leg_end,both,247,0,247,51,72,124,0,0,0,35,14,2,72,58,54,12,240,49,71,120,0,0,0,34,13,2,71,56,52,12,
+rule-CX11,real,20231002,up,bid_run_end,bid,247,0,247,89,27,131,0,0,0,87,2,0,27,126,4,1,243,89,27,127,0,0,0,87,2,0,27,122,4,1,
+rule-CX11,real,20231002,up,bid_run_end,ask,247,0,247,19,201,27,0,0,0,14,5,0,201,16,10,1,243,19,197,27,0,0,0,14,5,0,197,16,10,1,
+rule-CX11,real,20231002,up,bid_run_end,both,247,0,247,96,8,143,0,0,0,87,9,0,8,132,8,3,243,96,8,139,0,0,0,87,9,0,8,128,8,3,
+rule-CX11,real,20231002,up,ask_run_end,bid,247,0,247,22,122,103,0,0,0,17,4,1,122,98,5,0,238,22,120,96,0,0,0,17,4,1,120,91,5,0,
+rule-CX11,real,20231002,up,ask_run_end,ask,247,0,247,17,49,181,0,0,0,14,3,0,49,178,3,0,238,17,48,173,0,0,0,14,3,0,48,170,3,0,
+rule-CX11,real,20231002,up,ask_run_end,both,247,0,247,26,37,184,0,0,0,12,12,2,37,83,99,2,238,26,36,176,0,0,0,12,12,2,36,82,92,2,
+rule-CX11,real,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,exit_state,bid,247,10,237,80,88,69,0,0,0,29,43,8,88,26,26,17,165,55,69,41,0,0,0,21,29,5,69,14,20,7,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,exit_state,ask,247,10,237,79,82,76,0,0,0,32,41,6,82,32,26,18,165,53,66,46,0,0,0,20,30,3,66,18,20,8,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,exit_state,both,247,10,237,86,71,80,0,0,0,12,41,33,71,15,33,32,165,60,56,49,0,0,0,11,25,24,56,11,20,18,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,exit_state_begins,bid,247,10,237,87,70,80,0,0,0,33,46,8,70,31,32,17,160,62,50,48,0,0,0,25,32,5,50,18,23,7,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,exit_state_begins,ask,247,10,237,85,64,88,0,0,0,36,43,6,64,40,30,18,160,59,47,54,0,0,0,24,32,3,47,24,22,8,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,exit_state_begins,both,247,10,237,95,51,91,0,0,0,17,45,33,51,14,42,35,160,69,35,56,0,0,0,16,29,24,35,10,27,19,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,hold_state_end,bid,247,10,237,83,53,101,0,0,0,36,36,11,53,41,50,10,154,55,37,62,0,0,0,24,24,7,37,26,28,8,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,hold_state_end,ask,247,10,237,75,56,106,0,0,0,34,31,10,56,43,53,10,154,49,40,65,0,0,0,21,22,6,40,27,30,8,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,hold_state_end,both,247,10,237,86,39,112,0,0,0,15,40,31,39,19,56,37,154,57,27,70,0,0,0,12,24,21,27,15,30,25,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,hump_end,bid,247,10,237,49,105,70,9,4,0,29,18,2,105,42,25,3,197,39,89,56,9,4,0,22,15,2,89,37,18,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,hump_end,ask,247,10,237,47,100,77,9,4,0,28,18,1,100,45,29,3,197,37,84,63,9,4,0,20,16,1,84,40,22,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,hump_end,both,247,10,237,60,80,84,9,4,0,25,24,11,80,22,49,13,197,49,65,70,9,4,0,23,15,11,65,22,39,9,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,leg_end,bid,247,10,237,54,132,51,0,0,0,36,16,2,132,35,13,3,222,50,127,45,0,0,0,32,16,2,127,32,11,2,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,leg_end,ask,247,10,237,57,111,69,0,0,0,41,14,2,111,52,15,2,222,53,106,63,0,0,0,37,14,2,106,48,14,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,leg_end,both,247,10,237,66,95,76,0,0,0,22,37,7,95,33,33,10,222,62,90,70,0,0,0,22,33,7,90,33,28,9,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,bid_run_end,bid,247,10,237,101,62,74,0,0,0,93,8,0,62,71,2,1,225,97,57,71,0,0,0,89,8,0,57,68,2,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,bid_run_end,ask,247,10,237,87,129,21,0,0,0,77,10,0,129,15,5,1,225,81,124,20,0,0,0,71,10,0,124,14,5,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,bid_run_end,both,247,10,237,124,38,75,0,0,0,65,55,4,38,60,14,1,225,118,35,72,0,0,0,63,51,4,35,58,13,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,ask_run_end,bid,247,10,237,21,132,84,0,0,0,14,7,0,132,73,10,1,230,21,127,82,0,0,0,14,7,0,127,71,10,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,ask_run_end,ask,247,10,237,74,60,103,0,0,0,67,7,0,60,99,3,1,230,71,57,102,0,0,0,64,7,0,57,98,3,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,up,ask_run_end,both,247,10,237,81,30,126,0,0,0,68,10,3,30,66,57,3,230,78,28,124,0,0,0,65,10,3,28,65,56,3,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,exit_state,bid,247,9,238,76,77,84,1,0,0,34,34,8,77,39,29,16,165,44,61,59,1,0,0,21,18,5,61,31,20,8,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,exit_state,ask,247,9,238,62,83,92,1,0,0,25,30,7,83,43,32,17,165,37,59,68,1,0,0,19,14,4,59,36,23,9,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,exit_state,both,247,9,238,79,60,98,1,0,0,20,38,21,60,21,38,39,165,46,46,72,1,0,0,11,24,11,46,18,31,23,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,exit_state_begins,bid,247,9,238,89,55,93,1,0,0,41,40,8,55,43,33,17,153,49,39,64,1,0,0,25,19,5,39,34,22,8,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,exit_state_begins,ask,247,9,238,73,64,100,1,0,0,31,35,7,64,46,36,18,153,41,38,73,1,0,0,22,15,4,38,39,25,9,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,exit_state_begins,both,247,9,238,92,39,106,1,0,0,22,47,23,39,20,44,42,153,51,25,76,1,0,0,12,27,12,25,16,37,23,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,hold_state_end,bid,247,9,238,88,55,95,0,0,0,30,44,14,55,38,47,10,150,52,35,63,0,0,0,19,25,8,35,23,32,8,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,hold_state_end,ask,247,9,238,82,50,106,0,0,0,33,35,14,50,44,53,9,150,47,32,71,0,0,0,23,16,8,32,27,37,7,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,hold_state_end,both,247,9,238,97,32,109,0,0,0,23,46,28,32,17,57,35,150,57,20,73,0,0,0,14,27,16,20,12,37,24,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,hump_end,bid,247,9,238,54,89,88,7,0,0,34,18,2,89,48,33,7,188,39,76,66,7,0,0,25,12,2,76,38,25,3,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,hump_end,ask,247,9,238,40,86,105,7,0,0,22,16,2,86,64,35,6,188,31,68,82,7,0,0,19,10,2,68,53,26,3,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,hump_end,both,247,9,238,58,62,111,7,0,0,22,31,5,62,29,59,23,188,42,53,86,7,0,0,14,25,3,53,24,47,15,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,leg_end,bid,247,9,238,36,118,84,0,0,0,29,7,0,118,55,26,3,214,31,106,77,0,0,0,25,6,0,106,52,23,2,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,leg_end,ask,247,9,238,18,116,104,0,0,0,15,3,0,116,74,27,3,214,17,100,97,0,0,0,14,3,0,100,70,25,2,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,leg_end,both,247,9,238,39,83,116,0,0,0,24,13,2,83,44,57,15,214,34,72,108,0,0,0,20,12,2,72,42,53,13,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,bid_run_end,bid,247,9,238,78,69,91,0,0,0,75,3,0,69,82,9,0,220,72,65,83,0,0,0,69,3,0,65,75,8,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,bid_run_end,ask,247,9,238,29,154,55,0,0,0,22,7,0,154,39,16,0,220,27,142,51,0,0,0,20,7,0,142,37,14,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,bid_run_end,both,247,9,238,83,39,116,0,0,0,64,18,1,39,89,23,4,220,76,37,107,0,0,0,58,17,1,37,83,20,4,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,ask_run_end,bid,247,9,238,13,115,110,0,0,0,10,3,0,115,92,18,0,218,13,106,99,0,0,0,10,3,0,106,83,16,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,ask_run_end,ask,247,9,238,33,76,129,0,0,0,31,2,0,76,123,6,0,218,32,70,116,0,0,0,30,2,0,70,111,5,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,up,ask_run_end,both,247,9,238,35,41,162,0,0,0,23,11,1,41,85,72,5,218,34,37,147,0,0,0,22,11,1,37,79,64,4,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,exit_state,bid,247,6,241,71,78,92,0,0,0,27,37,7,78,35,43,14,155,41,60,54,0,0,0,16,20,5,60,22,26,6,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,exit_state,ask,247,6,241,66,71,104,0,0,0,28,32,6,71,45,45,14,155,38,53,64,0,0,0,15,19,4,53,31,27,6,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,exit_state,both,247,6,241,75,59,107,0,0,0,13,38,24,59,18,44,45,155,44,45,66,0,0,0,9,19,16,45,14,29,23,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,exit_state_begins,bid,247,6,241,79,62,100,0,0,0,31,41,7,62,40,45,15,149,48,43,58,0,0,0,20,23,5,43,26,25,7,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,exit_state_begins,ask,247,6,241,71,58,112,0,0,0,29,36,6,58,48,49,15,149,42,39,68,0,0,0,16,22,4,39,33,28,7,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,exit_state_begins,both,247,6,241,83,43,115,0,0,0,16,40,27,43,18,50,47,149,51,28,70,0,0,0,12,21,18,28,14,34,22,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,hold_state_end,bid,247,6,241,80,47,114,0,0,0,35,30,15,47,56,46,12,156,50,33,73,0,0,0,21,19,10,33,41,22,10,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,hold_state_end,ask,247,6,241,73,48,120,0,0,0,32,28,13,48,50,57,13,156,46,36,74,0,0,0,20,18,8,36,34,30,10,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,hold_state_end,both,247,6,241,83,34,124,0,0,0,15,37,31,34,15,62,47,156,53,25,78,0,0,0,11,22,20,25,9,42,27,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,hump_end,bid,247,6,241,57,80,95,9,0,0,35,20,2,80,50,35,10,188,47,64,68,9,0,0,29,17,1,64,40,24,4,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,hump_end,ask,247,6,241,45,80,107,9,0,0,26,17,2,80,52,46,9,188,37,67,75,9,0,0,23,13,1,67,39,34,2,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,hump_end,both,247,6,241,61,56,115,9,0,0,20,34,7,56,27,60,28,188,50,46,83,9,0,0,16,29,5,46,23,43,17,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,leg_end,bid,247,6,241,40,128,73,0,0,0,31,9,0,128,51,21,1,214,40,105,69,0,0,0,31,9,0,105,47,21,1,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,leg_end,ask,247,6,241,21,130,90,0,0,0,11,10,0,130,64,25,1,214,21,110,83,0,0,0,11,10,0,110,57,25,1,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,leg_end,both,247,6,241,41,92,108,0,0,0,22,13,6,92,52,46,10,214,41,74,99,0,0,0,22,13,6,74,45,44,10,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,bid_run_end,bid,247,6,241,89,59,93,0,0,0,87,2,0,59,85,8,0,226,82,53,91,0,0,0,80,2,0,53,84,7,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,bid_run_end,ask,247,6,241,37,163,41,0,0,0,33,4,0,163,28,13,0,226,31,157,38,0,0,0,27,4,0,157,26,12,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,bid_run_end,both,247,6,241,95,36,110,0,0,0,67,27,1,36,90,16,4,226,88,32,106,0,0,0,66,21,1,32,87,15,4,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,ask_run_end,bid,247,6,241,17,115,109,0,0,0,14,3,0,115,96,13,0,221,17,102,102,0,0,0,14,3,0,102,91,11,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,ask_run_end,ask,247,6,241,47,77,117,0,0,0,43,4,0,77,109,8,0,221,39,70,112,0,0,0,35,4,0,70,105,7,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,up,ask_run_end,both,247,6,241,51,37,153,0,0,0,37,13,1,37,81,66,6,221,43,34,144,0,0,0,29,13,1,34,75,64,5,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,exit_state,bid,247,13,234,77,69,86,2,0,0,37,32,8,69,29,36,21,158,53,55,49,1,0,0,22,24,7,55,20,21,8,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,exit_state,ask,247,13,234,71,77,84,2,0,0,31,33,7,77,25,38,21,158,49,61,47,1,0,0,18,25,6,61,19,20,8,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,exit_state,both,247,13,234,86,55,91,2,0,0,26,32,28,55,13,38,40,158,58,46,53,1,0,0,15,20,23,46,10,26,17,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,exit_state_begins,bid,247,13,234,82,61,89,2,0,0,39,35,8,61,30,38,21,155,58,45,51,1,0,0,24,27,7,45,21,22,8,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,exit_state_begins,ask,247,13,234,75,69,88,2,0,0,32,36,7,69,27,40,21,155,53,51,50,1,0,0,19,28,6,51,21,21,8,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,exit_state_begins,both,247,13,234,90,47,95,2,0,0,25,35,30,47,14,40,41,155,62,36,56,1,0,0,14,23,25,36,11,27,18,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,hold_state_end,bid,247,13,234,83,56,95,0,0,0,39,29,15,56,35,43,17,154,58,42,54,0,0,0,28,23,7,42,22,21,11,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,hold_state_end,ask,247,13,234,75,63,96,0,0,0,39,22,14,63,31,48,17,154,53,47,54,0,0,0,28,19,6,47,19,25,10,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,hold_state_end,both,247,13,234,90,41,103,0,0,0,24,38,28,41,15,39,49,154,65,30,59,0,0,0,19,27,19,30,9,23,27,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,hump_end,bid,247,13,234,56,101,66,11,0,0,38,17,1,101,39,22,5,198,50,85,52,11,0,0,33,16,1,85,32,18,2,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,hump_end,ask,247,13,234,51,98,74,11,0,0,35,15,1,98,45,24,5,198,45,86,56,11,0,0,31,13,1,86,35,19,2,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,hump_end,both,247,13,234,61,83,79,11,0,0,19,32,10,83,21,38,20,198,54,72,61,11,0,0,17,27,10,72,17,31,13,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,leg_end,bid,247,13,234,61,120,52,1,0,0,42,19,0,120,38,12,2,217,55,112,49,1,0,0,39,16,0,112,35,12,2,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,leg_end,ask,247,13,234,52,115,66,1,0,0,35,17,0,115,51,12,3,217,49,104,63,1,0,0,34,15,0,104,48,12,3,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,leg_end,both,247,13,234,71,90,72,1,0,0,29,33,9,90,27,39,6,217,65,82,69,1,0,0,26,32,7,82,27,36,6,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,bid_run_end,bid,247,13,234,113,49,72,0,0,0,108,5,0,49,65,7,0,226,110,47,69,0,0,0,105,5,0,47,62,7,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,bid_run_end,ask,247,13,234,82,124,28,0,0,0,70,11,1,124,20,7,1,226,79,119,28,0,0,0,67,11,1,119,20,7,1,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,bid_run_end,both,247,13,234,133,23,78,0,0,0,76,53,4,23,60,16,2,226,129,22,75,0,0,0,74,51,4,22,57,16,2,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,ask_run_end,bid,247,13,234,33,120,80,1,0,0,24,9,0,120,65,15,0,226,32,116,77,1,0,0,23,9,0,116,63,14,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,ask_run_end,ask,247,13,234,76,59,98,1,0,0,71,5,0,59,93,4,1,226,75,55,95,1,0,0,70,5,0,55,90,4,1,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,up,ask_run_end,both,247,13,234,83,30,120,1,0,0,59,23,1,30,63,54,3,226,81,28,116,1,0,0,57,23,1,28,61,52,3,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,exit_state,bid,247,4,243,76,93,73,1,0,0,35,30,11,93,24,35,14,168,47,75,45,1,0,0,22,15,10,75,14,23,8,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,exit_state,ask,247,4,243,59,82,101,1,0,0,26,22,11,82,45,42,14,168,34,65,68,1,0,0,15,9,10,65,32,28,8,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,exit_state,both,247,4,243,78,62,102,1,0,0,23,31,24,62,31,36,35,168,48,51,68,1,0,0,17,16,15,51,24,23,21,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,exit_state_begins,bid,247,4,243,84,70,88,1,0,0,39,34,11,70,31,39,18,162,55,51,55,1,0,0,26,19,10,51,18,26,11,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,exit_state_begins,ask,247,4,243,66,61,115,1,0,0,29,26,11,61,50,47,18,162,41,44,76,1,0,0,18,13,10,44,34,31,11,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,exit_state_begins,both,247,4,243,86,40,116,1,0,0,24,36,26,40,30,43,43,162,56,29,76,1,0,0,18,21,17,29,22,27,27,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,hold_state_end,bid,247,4,243,82,50,111,0,0,0,30,39,13,50,39,56,16,147,50,36,61,0,0,0,18,24,8,36,21,31,9,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,hold_state_end,ask,247,4,243,68,42,133,0,0,0,29,26,13,42,46,68,19,147,45,26,76,0,0,0,19,18,8,26,28,36,12,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,hold_state_end,both,247,4,243,83,26,134,0,0,0,15,37,31,26,24,49,61,147,52,18,77,0,0,0,8,25,19,18,17,27,33,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,hump_end,bid,247,4,243,68,95,75,5,0,0,40,24,4,95,42,24,9,198,52,85,56,5,0,0,33,15,4,85,34,16,6,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,hump_end,ask,247,4,243,49,82,107,5,0,0,29,16,4,82,60,40,7,198,36,73,84,5,0,0,23,9,4,73,50,30,4,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,hump_end,both,247,4,243,74,54,110,5,0,0,32,30,12,54,39,45,26,198,58,50,85,5,0,0,29,19,10,50,32,35,18,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,leg_end,bid,247,4,243,46,118,79,0,0,0,39,7,0,118,55,21,3,224,41,108,75,0,0,0,36,5,0,108,51,21,3,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,leg_end,ask,247,4,243,24,112,107,0,0,0,20,4,0,112,73,31,3,224,20,105,99,0,0,0,16,4,0,105,65,31,3,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,leg_end,both,247,4,243,48,76,119,0,0,0,26,21,1,76,52,54,13,224,43,70,111,0,0,0,25,17,1,70,48,50,13,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,bid_run_end,bid,247,4,243,111,59,73,0,0,0,109,2,0,59,69,4,0,233,106,56,71,0,0,0,104,2,0,56,67,4,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,bid_run_end,ask,247,4,243,43,151,49,0,0,0,34,8,1,151,33,16,0,233,39,147,47,0,0,0,32,6,1,147,31,16,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,bid_run_end,both,247,4,243,121,27,95,0,0,0,92,28,1,27,69,23,3,233,115,26,92,0,0,0,89,25,1,26,67,22,3,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,ask_run_end,bid,247,4,243,21,137,85,0,0,0,14,7,0,137,68,17,0,228,20,127,81,0,0,0,13,7,0,127,65,16,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,ask_run_end,ask,247,4,243,37,69,137,0,0,0,32,4,1,69,130,7,0,228,34,65,129,0,0,0,29,4,1,65,122,7,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,up,ask_run_end,both,247,4,243,41,38,164,0,0,0,23,13,5,38,105,56,3,228,38,35,155,0,0,0,21,12,5,35,99,53,3,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,exit_state,bid,247,9,238,79,81,78,0,0,0,37,29,13,81,38,25,15,167,50,61,56,0,0,0,23,20,7,61,28,16,12,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,exit_state,ask,247,9,238,71,75,92,0,0,0,32,28,11,75,47,28,17,167,46,54,67,0,0,0,21,20,5,54,36,18,13,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,exit_state,both,247,9,238,82,59,97,0,0,0,14,38,30,59,24,43,30,167,52,45,70,0,0,0,8,24,20,45,17,33,20,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,exit_state_begins,bid,247,9,238,91,64,83,0,0,0,45,32,14,64,42,25,16,163,60,43,60,0,0,0,29,23,8,43,31,16,13,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,exit_state_begins,ask,247,9,238,79,62,97,0,0,0,36,32,11,62,51,28,18,163,52,40,71,0,0,0,23,24,5,40,39,18,14,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,exit_state_begins,both,247,9,238,94,42,102,0,0,0,18,43,33,42,24,47,31,163,62,27,74,0,0,0,12,27,23,27,17,36,21,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,hold_state_end,bid,247,9,238,91,50,97,0,0,0,34,32,25,50,31,54,12,142,56,27,59,0,0,0,23,23,10,27,20,29,10,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,hold_state_end,ask,247,9,238,79,49,110,0,0,0,26,31,22,49,40,54,16,142,47,27,68,0,0,0,19,18,10,27,28,26,14,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,hold_state_end,both,247,9,238,96,30,112,0,0,0,22,31,43,30,17,50,45,142,61,11,70,0,0,0,19,17,25,11,13,30,27,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,hump_end,bid,247,9,238,63,81,86,8,0,0,33,23,7,81,57,22,7,189,54,61,66,8,0,0,33,18,3,61,46,15,5,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,hump_end,ask,247,9,238,54,75,101,8,0,0,31,17,6,75,66,28,7,189,42,60,79,8,0,0,27,13,2,60,53,21,5,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,hump_end,both,247,9,238,70,50,110,8,0,0,22,33,15,50,33,59,18,189,58,37,86,8,0,0,19,31,8,37,27,46,13,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,leg_end,bid,247,9,238,43,116,79,0,0,0,33,10,0,116,56,20,3,215,40,104,71,0,0,0,31,9,0,104,49,19,3,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,leg_end,ask,247,9,238,24,116,98,0,0,0,14,10,0,116,78,18,2,215,22,101,92,0,0,0,13,9,0,101,72,18,2,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,leg_end,both,247,9,238,47,80,111,0,0,0,27,14,6,80,45,56,10,215,43,70,102,0,0,0,24,13,6,70,41,51,10,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,bid_run_end,bid,247,9,238,97,54,87,0,0,0,95,2,0,54,83,4,0,226,96,50,80,0,0,0,94,2,0,50,76,4,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,bid_run_end,ask,247,9,238,43,150,45,0,0,0,37,6,0,150,35,10,0,226,42,141,43,0,0,0,36,6,0,141,34,9,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,bid_run_end,both,247,9,238,106,30,102,0,0,0,80,25,1,30,79,21,2,226,104,27,95,0,0,0,78,25,1,27,74,19,2,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,ask_run_end,bid,247,9,238,24,115,99,0,0,0,18,6,0,115,87,12,0,220,23,107,90,0,0,0,17,6,0,107,79,11,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,ask_run_end,ask,247,9,238,40,85,113,0,0,0,35,5,0,85,108,5,0,220,38,77,105,0,0,0,33,5,0,77,100,5,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,up,ask_run_end,both,247,9,238,47,44,147,0,0,0,31,12,4,44,83,60,4,220,44,41,135,0,0,0,28,12,4,41,76,55,4,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,exit_state,bid,247,4,243,85,80,78,0,0,0,46,30,9,80,33,31,14,167,62,58,47,0,0,0,31,23,8,58,21,19,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,exit_state,ask,247,4,243,77,81,85,0,0,0,40,28,9,81,37,33,15,167,52,65,50,0,0,0,25,19,8,65,24,18,8,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,exit_state,both,247,4,243,91,62,90,0,0,0,21,45,25,62,18,38,34,167,65,49,53,0,0,0,16,29,20,49,9,23,21,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,exit_state_begins,bid,247,4,243,90,67,86,0,0,0,49,32,9,67,39,33,14,160,65,42,53,0,0,0,33,24,8,42,26,20,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,exit_state_begins,ask,247,4,243,83,69,91,0,0,0,44,30,9,69,42,34,15,160,56,49,55,0,0,0,28,20,8,49,29,18,8,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,exit_state_begins,both,247,4,243,97,47,99,0,0,0,22,50,25,47,22,42,35,160,69,31,60,0,0,0,17,33,19,31,12,27,21,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,hold_state_end,bid,247,4,243,77,55,111,0,0,0,36,26,15,55,46,46,19,160,55,36,69,0,0,0,23,21,11,36,37,22,10,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,hold_state_end,ask,247,4,243,67,61,115,0,0,0,28,26,13,61,45,50,20,160,48,45,67,0,0,0,18,21,9,45,31,25,11,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,hold_state_end,both,247,4,243,78,41,124,0,0,0,13,40,25,41,22,57,45,160,57,27,76,0,0,0,11,27,19,27,15,41,20,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,hump_end,bid,247,4,243,64,98,73,8,0,0,44,18,2,98,43,27,3,204,54,85,57,8,0,0,34,18,2,85,33,21,3,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,hump_end,ask,247,4,243,59,99,77,8,0,0,38,19,2,99,43,31,3,204,48,88,60,8,0,0,30,16,2,88,33,24,3,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,hump_end,both,247,4,243,74,72,89,8,0,0,23,40,11,72,28,44,17,204,61,64,71,8,0,0,18,32,11,64,25,34,12,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,leg_end,bid,247,4,243,61,117,65,0,0,0,46,15,0,117,46,18,1,226,55,110,61,0,0,0,41,14,0,110,43,17,1,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,leg_end,ask,247,4,243,51,121,71,0,0,0,37,14,0,121,50,21,0,226,46,114,66,0,0,0,33,13,0,114,46,20,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,leg_end,both,247,4,243,70,89,84,0,0,0,29,35,6,89,32,43,9,226,63,85,78,0,0,0,26,31,6,85,29,41,8,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,bid_run_end,bid,247,4,243,100,64,79,0,0,0,94,6,0,64,73,6,0,235,95,62,78,0,0,0,89,6,0,62,72,6,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,bid_run_end,ask,247,4,243,68,139,36,0,0,0,61,7,0,139,25,11,0,235,65,135,35,0,0,0,58,7,0,135,25,10,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,bid_run_end,both,247,4,243,117,38,88,0,0,0,66,49,2,38,64,19,5,235,111,37,87,0,0,0,62,47,2,37,64,18,5,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,ask_run_end,bid,247,4,243,25,134,84,0,0,0,17,8,0,134,71,13,0,233,25,128,80,0,0,0,17,8,0,128,67,13,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,ask_run_end,ask,247,4,243,79,71,93,0,0,0,73,6,0,71,87,6,0,233,77,67,89,0,0,0,71,6,0,67,83,6,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,up,ask_run_end,both,247,4,243,80,37,126,0,0,0,56,22,2,37,74,50,2,233,78,35,120,0,0,0,54,22,2,35,70,48,2,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,exit_state,bid,247,6,241,66,90,85,0,0,0,31,27,8,90,35,40,10,151,42,65,44,0,0,0,20,16,6,65,19,20,5,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,exit_state,ask,247,6,241,53,87,101,0,0,0,23,25,5,87,44,46,11,151,32,65,54,0,0,0,14,15,3,65,26,22,6,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,exit_state,both,247,6,241,67,68,106,0,0,0,16,28,23,68,27,41,38,151,42,51,58,0,0,0,10,17,15,51,18,20,20,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,exit_state_begins,bid,247,6,241,78,72,91,0,0,0,37,32,9,72,39,40,12,144,52,44,48,0,0,0,25,20,7,44,21,20,7,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,exit_state_begins,ask,247,6,241,64,68,109,0,0,0,32,26,6,68,50,46,13,144,42,44,58,0,0,0,22,16,4,44,29,21,8,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,exit_state_begins,both,247,6,241,79,49,113,0,0,0,17,37,25,49,27,46,40,144,52,31,61,0,0,0,10,25,17,31,16,23,22,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,hold_state_end,bid,247,6,241,91,48,102,0,0,0,34,41,16,48,48,43,11,138,55,26,57,0,0,0,21,26,8,26,18,30,9,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,hold_state_end,ask,247,6,241,82,37,122,0,0,0,43,24,15,37,52,57,13,138,49,25,64,0,0,0,27,15,7,25,22,32,10,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,hold_state_end,both,247,6,241,93,23,125,0,0,0,13,48,32,23,26,60,39,138,57,14,67,0,0,0,10,29,18,14,13,25,29,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,hump_end,bid,247,6,241,61,90,84,6,0,0,42,19,0,90,39,40,5,192,47,79,60,6,0,0,33,14,0,79,27,29,4,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,hump_end,ask,247,6,241,45,79,111,6,0,0,31,14,0,79,59,47,5,192,35,70,81,6,0,0,23,12,0,70,44,33,4,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,hump_end,both,247,6,241,64,57,114,6,0,0,22,34,8,57,33,52,29,192,49,53,84,6,0,0,16,26,7,53,27,36,21,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,leg_end,bid,247,6,241,47,110,84,0,0,0,41,6,0,110,58,24,2,220,40,100,80,0,0,0,35,5,0,100,55,23,2,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,leg_end,ask,247,6,241,24,118,99,0,0,0,21,3,0,118,67,31,1,220,22,106,92,0,0,0,19,3,0,106,61,30,1,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,leg_end,both,247,6,241,51,80,110,0,0,0,31,18,2,80,37,60,13,220,44,73,103,0,0,0,26,16,2,73,34,56,13,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,bid_run_end,bid,247,6,241,99,49,93,0,0,0,98,1,0,49,82,11,0,227,94,46,87,0,0,0,93,1,0,46,77,10,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,bid_run_end,ask,247,6,241,32,158,51,0,0,0,28,4,0,158,31,20,0,227,30,150,47,0,0,0,26,4,0,150,30,17,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,bid_run_end,both,247,6,241,103,30,108,0,0,0,82,20,1,30,78,25,5,227,97,28,102,0,0,0,77,19,1,28,76,21,5,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,ask_run_end,bid,247,6,241,16,120,105,0,0,0,12,4,0,120,84,21,0,222,15,111,96,0,0,0,12,3,0,111,79,17,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,ask_run_end,ask,247,6,241,34,70,137,0,0,0,33,1,0,70,129,8,0,222,33,64,125,0,0,0,32,1,0,64,119,6,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,up,ask_run_end,both,247,6,241,37,42,162,0,0,0,24,13,0,42,81,76,5,222,36,37,149,0,0,0,24,12,0,37,76,70,3,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,exit_state,bid,247,8,239,54,93,92,0,0,0,29,21,4,93,35,42,15,162,39,68,55,0,0,0,22,14,3,68,22,25,8,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,exit_state,ask,247,8,239,45,81,113,0,0,0,23,20,2,81,49,49,15,162,33,61,68,0,0,0,17,14,2,61,33,27,8,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,exit_state,both,247,8,239,58,64,117,0,0,0,17,23,18,64,29,48,40,162,42,48,72,0,0,0,12,17,13,48,21,28,23,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,exit_state_begins,bid,247,8,239,58,79,102,0,0,0,31,23,4,79,40,45,17,152,42,53,57,0,0,0,24,16,2,53,23,24,10,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,exit_state_begins,ask,247,8,239,48,68,123,0,0,0,24,22,2,68,54,52,17,152,35,47,70,0,0,0,18,16,1,47,34,26,10,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,exit_state_begins,both,247,8,239,62,50,127,0,0,0,18,25,19,50,29,53,45,152,45,33,74,0,0,0,13,19,13,33,21,29,24,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,hold_state_end,bid,247,8,239,85,51,103,0,0,0,32,39,14,51,43,47,13,142,46,30,66,0,0,0,16,23,7,30,28,26,12,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,hold_state_end,ask,247,8,239,74,46,119,0,0,0,26,37,11,46,52,54,13,142,41,26,75,0,0,0,15,21,5,26,33,30,12,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,hold_state_end,both,247,8,239,88,28,123,0,0,0,16,38,34,28,24,54,45,142,48,16,78,0,0,0,8,22,18,16,15,33,30,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,hump_end,bid,247,8,239,40,104,93,2,0,0,26,14,0,104,53,35,5,186,29,82,73,2,0,0,17,12,0,82,42,28,3,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,hump_end,ask,247,8,239,34,92,111,2,0,0,21,13,0,92,69,37,5,186,27,71,86,2,0,0,17,10,0,71,54,29,3,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,hump_end,both,247,8,239,49,66,122,2,0,0,24,17,8,66,40,59,23,186,37,51,96,2,0,0,18,12,7,51,33,48,15,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,leg_end,bid,247,8,239,39,119,81,0,0,0,31,8,0,119,62,17,2,214,33,104,77,0,0,0,25,8,0,104,60,15,2,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,leg_end,ask,247,8,239,19,127,93,0,0,0,16,3,0,127,70,21,2,214,18,107,89,0,0,0,15,3,0,107,68,19,2,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,leg_end,both,247,8,239,41,87,111,0,0,0,22,17,2,87,48,55,8,214,35,73,106,0,0,0,17,16,2,73,46,53,7,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,bid_run_end,bid,247,8,239,81,81,77,0,0,0,77,4,0,81,69,8,0,213,72,69,72,0,0,0,68,4,0,69,64,8,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,bid_run_end,ask,247,8,239,35,147,57,0,0,0,32,3,0,147,39,18,0,213,30,132,51,0,0,0,28,2,0,132,34,17,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,bid_run_end,both,247,8,239,91,46,102,0,0,0,68,23,0,46,74,21,7,213,81,38,94,0,0,0,61,20,0,38,68,19,7,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,ask_run_end,bid,247,8,239,15,116,108,0,0,0,11,4,0,116,90,18,0,218,14,101,103,0,0,0,10,4,0,101,85,18,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,ask_run_end,ask,247,8,239,36,87,116,0,0,0,33,3,0,87,111,5,0,218,30,74,114,0,0,0,27,3,0,74,109,5,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,up,ask_run_end,both,247,8,239,42,35,162,0,0,0,32,9,1,35,100,61,1,218,36,27,155,0,0,0,27,8,1,27,93,61,1,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231002,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,real,20231003,up,exit_state,bid,272,0,272,82,109,81,0,0,0,39,38,5,109,54,24,3,196,50,89,57,0,0,0,24,22,4,89,36,18,3,
+rule-CX11,real,20231003,up,exit_state,ask,272,0,272,54,114,104,0,0,0,21,28,5,114,67,34,3,196,35,89,72,0,0,0,15,16,4,89,46,23,3,
+rule-CX11,real,20231003,up,exit_state,both,272,0,272,82,82,108,0,0,0,28,33,21,82,32,64,12,196,50,70,76,0,0,0,16,21,13,70,24,42,10,
+rule-CX11,real,20231003,up,exit_state_begins,bid,272,0,272,102,74,96,0,0,0,48,48,6,74,62,28,6,187,68,51,68,0,0,0,32,31,5,51,43,19,6,
+rule-CX11,real,20231003,up,exit_state_begins,ask,272,0,272,69,86,117,0,0,0,30,33,6,86,71,39,7,187,49,58,80,0,0,0,23,21,5,58,48,25,7,
+rule-CX11,real,20231003,up,exit_state_begins,both,272,0,272,102,48,122,0,0,0,33,42,27,48,32,72,18,187,68,34,85,0,0,0,20,29,19,34,23,48,14,
+rule-CX11,real,20231003,up,hold_state_end,bid,272,0,272,112,55,105,0,0,0,36,47,29,55,43,51,11,138,47,34,57,0,0,0,16,19,12,34,20,32,5,
+rule-CX11,real,20231003,up,hold_state_end,ask,272,0,272,99,48,125,0,0,0,34,37,28,48,56,53,16,138,43,27,68,0,0,0,15,18,10,27,30,31,7,
+rule-CX11,real,20231003,up,hold_state_end,both,272,0,272,115,30,127,0,0,0,20,43,52,30,25,61,41,138,50,17,71,0,0,0,10,17,23,17,17,30,24,
+rule-CX11,real,20231003,up,hump_end,bid,272,0,272,71,104,88,9,0,0,40,26,5,104,56,29,3,208,48,81,70,9,0,0,26,17,5,81,46,21,3,
+rule-CX11,real,20231003,up,hump_end,ask,272,0,272,46,112,105,9,0,0,21,21,4,112,73,29,3,208,32,87,80,9,0,0,14,14,4,87,55,22,3,
+rule-CX11,real,20231003,up,hump_end,both,272,0,272,72,72,119,9,0,0,28,29,15,72,46,58,15,208,49,56,94,9,0,0,19,18,12,56,39,42,13,
+rule-CX11,real,20231003,up,leg_end,bid,272,0,272,48,130,94,0,0,0,35,13,0,130,78,16,0,267,47,128,92,0,0,0,34,13,0,128,76,16,0,
+rule-CX11,real,20231003,up,leg_end,ask,272,0,272,28,136,108,0,0,0,19,9,0,136,88,20,0,267,27,134,106,0,0,0,18,9,0,134,86,20,0,
+rule-CX11,real,20231003,up,leg_end,both,272,0,272,54,88,130,0,0,0,31,21,2,88,59,62,9,267,52,87,128,0,0,0,29,21,2,87,59,60,9,
+rule-CX11,real,20231003,up,bid_run_end,bid,272,0,272,113,41,118,0,0,0,107,6,0,41,112,6,0,269,111,40,118,0,0,0,105,6,0,40,112,6,0,
+rule-CX11,real,20231003,up,bid_run_end,ask,272,0,272,33,202,37,0,0,0,25,8,0,202,23,13,1,269,32,200,37,0,0,0,24,8,0,200,23,13,1,
+rule-CX11,real,20231003,up,bid_run_end,both,272,0,272,124,16,132,0,0,0,108,12,4,16,114,14,4,269,121,16,132,0,0,0,105,12,4,16,114,14,4,
+rule-CX11,real,20231003,up,ask_run_end,bid,272,0,272,31,146,95,0,0,0,23,8,0,146,94,1,0,259,29,138,92,0,0,0,21,8,0,138,91,1,0,
+rule-CX11,real,20231003,up,ask_run_end,ask,272,0,272,26,49,197,0,0,0,21,5,0,49,193,4,0,259,26,45,188,0,0,0,21,5,0,45,184,4,0,
+rule-CX11,real,20231003,up,ask_run_end,both,272,0,272,35,35,202,0,0,0,13,21,1,35,109,93,0,259,33,33,193,0,0,0,11,21,1,33,103,90,0,
+rule-CX11,real,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,exit_state,bid,272,18,254,92,81,81,0,0,0,31,50,11,81,42,28,11,154,56,55,43,0,0,0,20,29,7,55,23,12,8,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,exit_state,ask,272,18,254,85,80,89,0,0,0,29,48,8,80,47,27,15,154,54,56,44,0,0,0,20,28,6,56,21,13,10,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,exit_state,both,272,18,254,97,62,95,0,0,0,16,44,37,62,20,48,27,154,61,44,49,0,0,0,11,28,22,44,11,26,12,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,exit_state_begins,bid,272,18,254,100,66,88,0,0,0,34,52,14,66,46,31,11,147,62,39,46,0,0,0,23,30,9,39,26,12,8,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,exit_state_begins,ask,272,18,254,95,65,94,0,0,0,33,52,10,65,48,31,15,147,61,41,45,0,0,0,22,31,8,41,21,14,10,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,exit_state_begins,both,272,18,254,107,46,101,0,0,0,18,47,42,46,20,52,29,147,68,28,51,0,0,0,12,30,26,28,11,27,13,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,hold_state_end,bid,272,18,254,109,79,66,0,0,0,40,55,14,79,32,27,7,160,64,52,44,0,0,0,27,30,7,52,20,18,6,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,hold_state_end,ask,272,18,254,104,67,83,0,0,0,41,51,12,67,48,29,6,160,60,46,54,0,0,0,24,29,7,46,29,20,5,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,hold_state_end,both,272,18,254,118,52,84,0,0,0,23,56,39,52,19,48,17,160,71,34,55,0,0,0,18,32,21,34,12,27,16,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,hump_end,bid,272,18,254,71,90,74,19,0,0,41,27,3,90,45,24,5,201,54,82,46,19,0,0,31,20,3,82,31,11,4,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,hump_end,ask,272,18,254,69,81,85,19,0,0,41,26,2,81,56,22,7,201,55,71,56,19,0,0,31,22,2,71,40,12,4,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,hump_end,both,272,18,254,79,63,93,19,0,0,17,47,15,63,27,49,17,201,61,58,63,19,0,0,12,36,13,58,24,34,5,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,leg_end,bid,272,18,254,66,131,57,0,0,0,47,18,1,131,43,14,0,242,64,126,52,0,0,0,45,18,1,126,38,14,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,leg_end,ask,272,18,254,53,138,63,0,0,0,36,17,0,138,47,16,0,242,52,132,58,0,0,0,35,17,0,132,42,16,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,leg_end,both,272,18,254,74,106,74,0,0,0,30,41,3,106,30,38,6,242,72,101,69,0,0,0,29,40,3,101,30,33,6,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,bid_run_end,bid,272,18,254,114,59,81,0,0,0,112,2,0,59,75,6,0,240,108,55,77,0,0,0,106,2,0,55,71,6,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,bid_run_end,ask,272,18,254,79,150,25,0,0,0,67,12,0,150,15,10,0,240,79,138,23,0,0,0,67,12,0,138,13,10,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,bid_run_end,both,272,18,254,136,31,87,0,0,0,81,54,1,31,70,16,1,240,130,28,82,0,0,0,75,54,1,28,66,15,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,ask_run_end,bid,272,18,254,41,130,83,0,0,0,32,9,0,130,75,8,0,244,41,127,76,0,0,0,32,9,0,127,68,8,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,ask_run_end,ask,272,18,254,84,61,109,0,0,0,78,6,0,61,106,3,0,244,84,56,104,0,0,0,78,6,0,56,101,3,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,up,ask_run_end,both,272,18,254,94,31,129,0,0,0,62,32,0,31,68,58,3,244,94,30,120,0,0,0,62,32,0,30,62,55,3,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,exit_state,bid,272,7,265,87,86,92,0,0,0,25,50,12,86,33,34,25,153,40,66,47,0,0,0,14,23,3,66,22,17,8,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,exit_state,ask,272,7,265,76,83,106,0,0,0,19,48,9,83,42,38,26,153,35,58,60,0,0,0,13,19,3,58,33,18,9,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,exit_state,both,272,7,265,87,71,107,0,0,0,12,34,41,71,18,42,47,153,40,51,62,0,0,0,6,18,16,51,18,25,19,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,exit_state_begins,bid,272,7,265,99,65,101,0,0,0,28,59,12,65,35,37,29,139,45,41,53,0,0,0,17,25,3,41,24,18,11,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,exit_state_begins,ask,272,7,265,87,64,114,0,0,0,23,55,9,64,43,41,30,139,39,35,65,0,0,0,16,20,3,35,34,19,12,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,exit_state_begins,both,272,7,265,100,50,115,0,0,0,15,39,46,50,17,45,53,139,46,26,67,0,0,0,9,19,18,26,17,28,22,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,hold_state_end,bid,272,7,265,86,79,100,0,0,0,34,50,2,79,47,35,18,154,51,48,55,0,0,0,23,27,1,48,25,22,8,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,hold_state_end,ask,272,7,265,75,74,116,0,0,0,28,45,2,74,57,40,19,154,44,42,68,0,0,0,18,25,1,42,33,26,9,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,hold_state_end,both,272,7,265,89,55,121,0,0,0,18,38,33,55,25,61,35,154,53,31,70,0,0,0,11,24,18,31,16,34,20,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,hump_end,bid,272,7,265,67,100,92,6,0,0,45,22,0,100,47,29,16,180,35,74,65,6,0,0,24,11,0,74,34,22,9,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,hump_end,ask,272,7,265,52,98,109,6,0,0,26,26,0,98,59,34,16,180,26,72,76,6,0,0,14,12,0,72,41,26,9,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,hump_end,both,272,7,265,67,78,114,6,0,0,16,41,10,78,28,62,24,180,36,56,82,6,0,0,11,19,6,56,23,42,17,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,leg_end,bid,272,7,265,32,147,86,0,0,0,28,4,0,147,64,22,0,233,28,129,76,0,0,0,25,3,0,129,55,21,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,leg_end,ask,272,7,265,15,152,98,0,0,0,12,3,0,152,70,28,0,233,14,131,88,0,0,0,12,2,0,131,60,28,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,leg_end,both,272,7,265,35,115,115,0,0,0,22,11,2,115,44,63,8,233,31,99,103,0,0,0,19,10,2,99,40,55,8,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,bid_run_end,bid,272,7,265,97,55,113,0,0,0,94,3,0,55,105,8,0,242,88,52,102,0,0,0,85,3,0,52,94,8,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,bid_run_end,ask,272,7,265,55,163,47,0,0,0,44,11,0,163,32,14,1,242,50,149,43,0,0,0,41,9,0,149,29,13,1,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,bid_run_end,both,272,7,265,105,32,128,0,0,0,65,39,1,32,105,17,6,242,97,30,115,0,0,0,62,34,1,30,94,15,6,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,ask_run_end,bid,272,7,265,19,129,117,0,0,0,17,2,0,129,106,11,0,245,17,123,105,0,0,0,15,2,0,123,94,11,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,ask_run_end,ask,272,7,265,49,75,141,0,0,0,46,3,0,75,136,5,0,245,44,68,133,0,0,0,41,3,0,68,128,5,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,up,ask_run_end,both,272,7,265,53,36,176,0,0,0,37,14,2,36,93,81,2,245,48,34,163,0,0,0,34,12,2,34,87,74,2,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,exit_state,bid,272,3,269,86,91,92,0,0,0,40,41,5,91,30,33,29,148,47,59,42,0,0,0,23,20,4,59,16,19,7,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,exit_state,ask,272,3,269,66,95,108,0,0,0,30,31,5,95,44,34,30,148,35,60,53,0,0,0,17,14,4,60,27,19,7,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,exit_state,both,272,3,269,88,71,110,0,0,0,24,39,25,71,20,42,48,148,49,44,55,0,0,0,16,20,13,44,15,21,19,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,exit_state_begins,bid,272,3,269,93,74,102,0,0,0,40,47,6,74,35,36,31,138,52,41,45,0,0,0,23,24,5,41,20,17,8,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,exit_state_begins,ask,272,3,269,74,78,117,0,0,0,32,36,6,78,47,38,32,138,41,42,55,0,0,0,19,17,5,42,29,18,8,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,exit_state_begins,both,272,3,269,95,55,119,0,0,0,23,41,31,55,19,47,53,138,54,27,57,0,0,0,15,21,18,27,14,24,19,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,hold_state_end,bid,272,3,269,87,78,104,0,0,0,40,42,5,78,47,45,12,153,52,49,52,0,0,0,24,23,5,49,20,25,7,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,hold_state_end,ask,272,3,269,75,77,117,0,0,0,36,34,5,77,53,51,13,153,41,48,64,0,0,0,15,21,5,48,29,27,8,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,hold_state_end,both,272,3,269,93,54,122,0,0,0,24,42,27,54,23,59,40,153,56,31,66,0,0,0,19,17,20,31,16,30,20,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,hump_end,bid,272,3,269,66,93,102,8,0,0,51,15,0,93,45,48,9,186,47,68,63,8,0,0,34,13,0,68,31,28,4,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,hump_end,ask,272,3,269,49,104,108,8,0,0,37,12,0,104,63,31,14,186,30,80,68,8,0,0,19,11,0,80,41,21,6,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,hump_end,both,272,3,269,76,69,116,8,0,0,37,30,9,69,22,60,34,186,50,54,74,8,0,0,23,18,9,54,17,35,22,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,leg_end,bid,272,3,269,30,143,96,0,0,0,25,5,0,143,67,28,1,230,27,126,77,0,0,0,22,5,0,126,57,19,1,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,leg_end,ask,272,3,269,12,138,119,0,0,0,9,3,0,138,90,28,1,230,11,122,97,0,0,0,8,3,0,122,77,19,1,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,leg_end,both,272,3,269,32,107,130,0,0,0,24,7,1,107,47,67,16,230,29,93,108,0,0,0,21,7,1,93,43,52,13,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,bid_run_end,bid,272,3,269,97,62,110,0,0,0,95,2,0,62,99,11,0,241,89,54,98,0,0,0,87,2,0,54,89,9,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,bid_run_end,ask,272,3,269,39,184,46,0,0,0,34,5,0,184,31,13,2,241,33,169,39,0,0,0,28,5,0,169,27,10,2,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,bid_run_end,both,272,3,269,106,43,120,0,0,0,81,24,1,43,89,27,4,241,96,38,107,0,0,0,74,21,1,38,81,22,4,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,ask_run_end,bid,272,3,269,17,116,136,0,0,0,12,5,0,116,109,25,2,237,13,106,118,0,0,0,8,5,0,106,97,20,1,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,ask_run_end,ask,272,3,269,37,88,144,0,0,0,33,4,0,88,131,13,0,237,36,75,126,0,0,0,32,4,0,75,117,9,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,up,ask_run_end,both,272,3,269,40,47,182,0,0,0,30,8,2,47,89,81,12,237,39,35,163,0,0,0,29,8,2,35,83,72,8,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,exit_state,bid,272,10,262,114,83,65,0,0,0,43,52,19,83,37,21,7,171,72,59,40,0,0,0,29,31,12,59,21,13,6,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,exit_state,ask,272,10,262,103,84,75,0,0,0,41,45,17,84,40,28,7,171,67,55,49,0,0,0,29,28,10,55,25,18,6,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,exit_state,both,272,10,262,118,69,75,0,0,0,21,51,46,69,12,51,12,171,77,44,50,0,0,0,16,33,28,44,12,29,9,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,exit_state_begins,bid,272,10,262,123,66,73,0,0,0,43,58,22,66,41,24,8,159,74,40,45,0,0,0,27,35,12,40,24,14,7,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,exit_state_begins,ask,272,10,262,111,68,83,0,0,0,41,51,19,68,43,32,8,159,69,37,53,0,0,0,28,30,11,37,26,20,7,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,exit_state_begins,both,272,10,262,126,52,84,0,0,0,20,54,52,52,13,55,16,159,78,26,55,0,0,0,14,35,29,26,12,31,12,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,hold_state_end,bid,272,10,262,110,69,83,0,0,0,48,51,11,69,42,36,5,168,70,47,51,0,0,0,32,30,8,47,25,23,3,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,hold_state_end,ask,272,10,262,99,79,84,0,0,0,46,44,9,79,40,39,5,168,61,59,48,0,0,0,28,27,6,59,21,23,4,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,hold_state_end,both,272,10,262,118,54,90,0,0,0,27,50,41,54,13,53,24,168,76,39,53,0,0,0,21,29,26,39,7,30,16,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,hump_end,bid,272,10,262,74,107,67,12,2,0,43,26,5,107,46,18,3,210,55,89,52,12,2,0,33,18,4,89,35,14,3,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,hump_end,ask,272,10,262,66,106,76,12,2,0,43,19,4,106,51,22,3,210,47,87,62,12,2,0,30,14,3,87,40,19,3,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,hump_end,both,272,10,262,83,83,82,12,2,0,28,44,11,83,23,44,15,210,63,67,66,12,2,0,26,27,10,67,20,32,14,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,leg_end,bid,272,10,262,73,124,65,0,0,0,49,21,3,124,51,13,1,234,63,113,58,0,0,0,44,16,3,113,45,12,1,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,leg_end,ask,272,10,262,54,136,72,0,0,0,33,19,2,136,57,13,2,234,46,122,66,0,0,0,26,18,2,122,52,12,2,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,leg_end,both,272,10,262,82,96,84,0,0,0,38,35,9,96,31,45,8,234,71,88,75,0,0,0,34,28,9,88,26,42,7,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,bid_run_end,bid,272,10,262,110,75,77,0,0,0,105,5,0,75,72,4,1,249,107,70,72,0,0,0,102,5,0,70,67,4,1,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,bid_run_end,ask,272,10,262,75,159,28,0,0,0,64,11,0,159,22,5,1,249,74,149,26,0,0,0,63,11,0,149,20,5,1,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,bid_run_end,both,272,10,262,129,49,84,0,0,0,75,51,3,49,68,14,2,249,126,45,78,0,0,0,73,50,3,45,63,13,2,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,ask_run_end,bid,272,10,262,38,136,88,0,0,0,27,10,1,136,81,6,1,242,36,127,79,0,0,0,26,9,1,127,72,6,1,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,ask_run_end,ask,272,10,262,78,68,116,0,0,0,73,5,0,68,111,4,1,242,74,65,103,0,0,0,69,5,0,65,99,3,1,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,up,ask_run_end,both,272,10,262,89,29,144,0,0,0,62,25,2,29,84,56,4,242,85,28,129,0,0,0,60,23,2,28,76,49,4,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,exit_state,bid,272,5,267,103,88,76,0,0,0,40,45,18,88,32,28,16,164,52,68,44,0,0,0,20,22,10,68,21,13,10,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,exit_state,ask,272,5,267,83,84,100,0,0,0,26,41,16,84,52,31,17,164,40,61,63,0,0,0,13,17,10,61,36,17,10,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,exit_state,both,272,5,267,102,61,104,0,0,0,20,38,44,61,31,39,34,164,51,47,66,0,0,0,12,17,22,47,24,23,19,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,exit_state_begins,bid,272,5,267,109,70,88,0,0,0,41,48,20,70,36,32,20,158,57,48,53,0,0,0,21,25,11,48,25,15,13,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,exit_state_begins,ask,272,5,267,89,65,113,0,0,0,27,44,18,65,57,35,21,158,45,41,72,0,0,0,14,20,11,41,40,19,13,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,exit_state_begins,both,272,5,267,108,43,116,0,0,0,21,40,47,43,31,47,38,158,56,28,74,0,0,0,13,19,24,28,23,31,20,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,hold_state_end,bid,272,5,267,85,78,104,0,0,0,48,30,7,78,42,49,13,166,60,44,62,0,0,0,35,19,6,44,25,29,8,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,hold_state_end,ask,272,5,267,63,78,126,0,0,0,33,22,8,78,58,51,17,166,42,51,73,0,0,0,23,12,7,51,33,29,11,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,hold_state_end,both,272,5,267,88,52,127,0,0,0,29,41,18,52,26,55,46,166,61,32,73,0,0,0,20,27,14,32,12,34,27,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,hump_end,bid,272,5,267,61,121,79,6,0,0,41,17,3,121,46,26,7,203,41,92,64,6,0,0,27,11,3,92,36,23,5,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,hump_end,ask,272,5,267,44,111,106,6,0,0,28,14,2,111,65,33,8,203,31,80,86,6,0,0,20,9,2,80,52,28,6,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,hump_end,both,272,5,267,63,87,111,6,0,0,22,33,8,87,38,55,18,203,42,65,90,6,0,0,13,22,7,65,31,43,16,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,leg_end,bid,272,5,267,41,136,90,0,0,0,34,7,0,136,61,27,2,239,39,124,76,0,0,0,32,7,0,124,52,22,2,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,leg_end,ask,272,5,267,15,130,122,0,0,0,12,3,0,130,93,27,2,239,15,118,106,0,0,0,12,3,0,118,81,23,2,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,leg_end,both,272,5,267,43,84,140,0,0,0,28,15,0,84,66,59,15,239,41,76,122,0,0,0,26,15,0,76,60,49,13,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,bid_run_end,bid,272,5,267,98,71,98,0,0,0,96,2,0,71,87,11,0,246,90,64,92,0,0,0,88,2,0,64,81,11,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,bid_run_end,ask,272,5,267,31,182,54,0,0,0,29,2,0,182,37,16,1,246,26,169,51,0,0,0,24,2,0,169,35,15,1,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,bid_run_end,both,272,5,267,104,40,123,0,0,0,84,19,1,40,99,18,6,246,95,35,116,0,0,0,78,16,1,35,93,17,6,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,ask_run_end,bid,272,5,267,17,128,122,0,0,0,14,3,0,128,106,15,1,241,14,120,107,0,0,0,11,3,0,120,92,14,1,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,ask_run_end,ask,272,5,267,26,85,156,0,0,0,23,3,0,85,146,10,0,241,24,74,143,0,0,0,21,3,0,74,134,9,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,up,ask_run_end,both,272,5,267,36,37,194,0,0,0,30,5,1,37,111,76,7,241,32,33,176,0,0,0,27,4,1,33,103,67,6,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,exit_state,bid,272,4,268,109,91,68,0,0,0,35,56,18,91,20,34,14,159,53,69,37,0,0,0,16,25,12,69,13,18,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,exit_state,ask,272,4,268,92,96,80,0,0,0,23,52,17,96,29,35,16,159,46,67,46,0,0,0,11,23,12,67,20,20,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,exit_state,both,272,4,268,112,75,81,0,0,0,21,39,52,75,14,34,33,159,55,57,47,0,0,0,9,19,27,57,11,19,17,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,exit_state_begins,bid,272,4,268,123,67,78,0,0,0,40,62,21,67,27,37,14,152,62,44,46,0,0,0,20,29,13,44,19,21,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,exit_state_begins,ask,272,4,268,103,75,90,0,0,0,26,57,20,75,36,38,16,152,53,44,55,0,0,0,14,25,14,44,26,23,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,exit_state_begins,both,272,4,268,126,50,92,0,0,0,24,42,60,50,16,42,34,152,64,31,57,0,0,0,11,21,32,31,13,26,18,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,hold_state_end,bid,272,4,268,107,65,96,0,0,0,49,40,18,65,48,39,9,166,65,45,56,0,0,0,33,24,8,45,27,23,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,hold_state_end,ask,272,4,268,88,77,103,0,0,0,33,37,18,77,52,42,9,166,49,58,59,0,0,0,17,23,9,58,28,25,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,hold_state_end,both,272,4,268,112,47,109,0,0,0,29,41,42,47,19,58,32,166,66,37,63,0,0,0,18,25,23,37,11,31,21,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,hump_end,bid,272,4,268,77,113,70,8,0,0,48,23,6,113,37,24,9,207,48,93,58,8,0,0,30,15,3,93,31,21,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,hump_end,ask,272,4,268,59,121,80,8,0,0,32,21,6,121,46,25,9,207,40,92,67,8,0,0,25,12,3,92,40,21,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,hump_end,both,272,4,268,82,86,92,8,0,0,28,35,19,86,34,44,14,207,53,69,77,8,0,0,18,24,11,69,29,39,9,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,leg_end,bid,272,4,268,55,125,88,0,0,0,41,13,1,125,60,27,1,228,42,111,75,0,0,0,32,9,1,111,54,20,1,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,leg_end,ask,272,4,268,27,133,108,0,0,0,16,9,2,133,76,31,1,228,19,118,91,0,0,0,9,8,2,118,66,24,1,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,leg_end,both,272,4,268,55,97,116,0,0,0,30,21,4,97,38,64,14,228,42,86,100,0,0,0,24,15,3,86,35,55,10,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,bid_run_end,bid,272,4,268,113,56,99,0,0,0,110,3,0,56,87,12,0,235,97,49,89,0,0,0,94,3,0,49,79,10,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,bid_run_end,ask,272,4,268,58,176,34,0,0,0,43,15,0,176,15,17,2,235,50,155,30,0,0,0,36,14,0,155,14,14,2,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,bid_run_end,both,272,4,268,129,32,107,0,0,0,84,43,2,32,82,18,7,235,113,25,97,0,0,0,76,35,2,25,76,14,7,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,ask_run_end,bid,272,4,268,24,122,122,0,0,0,16,8,0,122,108,12,2,230,20,103,107,0,0,0,13,7,0,103,95,10,2,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,ask_run_end,ask,272,4,268,50,82,136,0,0,0,44,6,0,82,126,10,0,230,40,71,119,0,0,0,35,5,0,71,111,8,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,up,ask_run_end,both,272,4,268,54,40,174,0,0,0,33,17,4,40,91,75,8,230,43,37,150,0,0,0,25,15,3,37,75,69,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,exit_state,bid,272,15,257,113,81,63,0,0,0,42,63,8,81,20,28,15,163,64,60,39,0,0,0,25,34,5,60,12,17,10,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,exit_state,ask,272,15,257,99,90,68,0,0,0,43,50,6,90,23,29,16,163,57,64,42,0,0,0,24,30,3,64,14,17,11,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,exit_state,both,272,15,257,116,69,72,0,0,0,19,66,31,69,13,30,29,163,67,51,45,0,0,0,12,39,16,51,9,17,19,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,exit_state_begins,bid,272,15,257,125,60,72,0,0,0,45,70,10,60,23,31,18,155,72,38,45,0,0,0,26,40,6,38,15,18,12,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,exit_state_begins,ask,272,15,257,112,68,77,0,0,0,48,56,8,68,27,31,19,155,67,40,48,0,0,0,28,35,4,40,17,18,13,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,exit_state_begins,both,272,15,257,129,44,84,0,0,0,20,73,36,44,19,32,33,155,76,25,54,0,0,0,12,45,19,25,15,17,22,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,hold_state_end,bid,272,15,257,106,63,88,0,0,0,53,45,8,63,39,42,7,163,65,44,54,0,0,0,29,29,7,44,23,24,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,hold_state_end,ask,272,15,257,83,78,96,0,0,0,39,38,6,78,45,45,6,163,53,50,60,0,0,0,23,24,6,50,30,24,6,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,hold_state_end,both,272,15,257,108,50,99,0,0,0,28,52,28,50,14,54,31,163,67,33,63,0,0,0,17,29,21,33,13,28,22,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,hump_end,bid,272,15,257,78,110,60,9,0,0,51,26,1,110,28,24,8,209,59,96,45,9,0,0,40,18,1,96,21,17,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,hump_end,ask,272,15,257,69,109,70,9,0,0,49,19,1,109,43,21,6,209,51,92,57,9,0,0,36,14,1,92,35,17,5,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,hump_end,both,272,15,257,92,78,78,9,0,0,36,46,10,78,26,38,14,209,69,69,62,9,0,0,27,34,8,69,22,28,12,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,leg_end,bid,272,15,257,73,116,68,0,0,0,56,15,2,116,40,27,1,234,65,107,62,0,0,0,51,13,1,107,35,26,1,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,leg_end,ask,272,15,257,57,125,75,0,0,0,46,9,2,125,51,23,1,234,49,116,69,0,0,0,40,8,1,116,46,22,1,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,leg_end,both,272,15,257,82,88,87,0,0,0,35,40,7,88,33,41,13,234,72,83,79,0,0,0,31,36,5,83,29,38,12,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,bid_run_end,bid,272,15,257,106,70,81,0,0,0,102,4,0,70,73,8,0,244,101,66,77,0,0,0,98,3,0,66,69,8,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,bid_run_end,ask,272,15,257,74,153,30,0,0,0,62,12,0,153,20,10,0,244,70,146,28,0,0,0,59,11,0,146,18,10,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,bid_run_end,both,272,15,257,128,45,84,0,0,0,77,49,2,45,59,22,3,244,122,43,79,0,0,0,75,45,2,43,55,21,3,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,ask_run_end,bid,272,15,257,32,128,97,0,0,0,24,8,0,128,78,19,0,248,31,124,93,0,0,0,23,8,0,124,74,19,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,ask_run_end,ask,272,15,257,69,69,119,0,0,0,66,3,0,69,113,6,0,248,67,66,115,0,0,0,64,3,0,66,110,5,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,up,ask_run_end,both,272,15,257,76,35,146,0,0,0,54,21,1,35,79,64,3,248,74,32,142,0,0,0,52,21,1,32,78,61,3,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,exit_state,bid,272,10,262,97,109,56,0,0,0,43,41,13,109,24,16,16,168,59,79,30,0,0,0,30,22,7,79,14,8,8,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,exit_state,ask,272,10,262,77,105,80,0,0,0,37,29,11,105,45,16,19,168,43,80,45,0,0,0,24,13,6,80,28,9,8,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,exit_state,both,272,10,262,97,85,80,0,0,0,17,55,25,85,24,30,26,168,60,62,46,0,0,0,15,33,12,62,16,18,12,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,exit_state_begins,bid,272,10,262,107,89,66,0,0,0,46,46,15,89,28,21,17,151,63,51,37,0,0,0,29,25,9,51,17,11,9,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,exit_state_begins,ask,272,10,262,89,86,87,0,0,0,46,30,13,86,47,20,20,151,50,55,46,0,0,0,29,13,8,55,25,12,9,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,exit_state_begins,both,272,10,262,109,65,88,0,0,0,19,62,28,65,23,36,29,151,65,38,48,0,0,0,14,37,14,38,12,22,14,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,hold_state_end,bid,272,10,262,111,61,90,0,0,0,64,37,10,61,44,35,11,158,71,40,47,0,0,0,41,24,6,40,22,19,6,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,hold_state_end,ask,272,10,262,85,74,103,0,0,0,43,31,11,74,45,47,11,158,52,50,56,0,0,0,26,19,7,50,23,27,6,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,hold_state_end,both,272,10,262,110,48,104,0,0,0,25,55,30,48,16,55,33,158,69,33,56,0,0,0,16,36,17,33,11,27,18,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,hump_end,bid,272,10,262,79,101,76,6,0,0,48,28,3,101,45,21,10,194,60,82,46,6,0,0,36,22,2,82,24,15,7,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,hump_end,ask,272,10,262,54,104,98,6,0,0,32,19,3,104,61,27,10,194,40,85,63,6,0,0,23,15,2,85,39,17,7,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,hump_end,both,272,10,262,80,79,97,6,0,0,26,42,12,79,21,59,17,194,62,63,63,6,0,0,22,32,8,63,18,33,12,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,leg_end,bid,272,10,262,37,130,95,0,0,0,32,5,0,130,68,26,1,226,33,115,78,0,0,0,28,5,0,115,55,22,1,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,leg_end,ask,272,10,262,18,125,119,0,0,0,14,4,0,125,83,35,1,226,16,111,99,0,0,0,12,4,0,111,69,29,1,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,leg_end,both,272,10,262,37,99,126,0,0,0,22,15,0,99,41,70,15,226,34,86,106,0,0,0,21,13,0,86,38,56,12,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,bid_run_end,bid,272,10,262,102,71,89,0,0,0,98,4,0,71,80,9,0,235,96,59,80,0,0,0,92,4,0,59,72,8,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,bid_run_end,ask,272,10,262,40,177,45,0,0,0,32,8,0,177,26,19,0,235,38,162,35,0,0,0,31,7,0,162,19,16,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,bid_run_end,both,272,10,262,109,49,104,0,0,0,82,25,2,49,80,20,4,235,105,38,92,0,0,0,80,23,2,38,73,15,4,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,ask_run_end,bid,272,10,262,16,118,128,0,0,0,14,2,0,118,117,11,0,233,16,108,109,0,0,0,14,2,0,108,98,11,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,ask_run_end,ask,272,10,262,32,90,140,0,0,0,31,1,0,90,131,9,0,233,28,74,131,0,0,0,27,1,0,74,122,9,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,up,ask_run_end,both,272,10,262,37,39,186,0,0,0,28,9,0,39,106,76,4,233,33,35,165,0,0,0,24,9,0,35,92,69,4,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,exit_state,bid,272,6,266,94,91,81,0,0,0,36,41,17,91,33,36,12,170,56,68,46,0,0,0,23,25,8,68,19,21,6,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,exit_state,ask,272,6,266,81,91,94,0,0,0,28,37,16,91,43,39,12,170,46,69,55,0,0,0,17,22,7,69,28,21,6,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,exit_state,both,272,6,266,93,76,97,0,0,0,12,36,45,76,20,47,30,170,55,58,57,0,0,0,9,23,23,58,14,28,15,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,exit_state_begins,bid,272,6,266,102,62,102,0,0,0,39,43,20,62,47,40,15,151,57,37,57,0,0,0,23,24,10,37,26,23,8,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,exit_state_begins,ask,272,6,266,91,63,112,0,0,0,33,39,19,63,52,44,16,151,49,38,64,0,0,0,18,22,9,38,32,23,9,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,exit_state_begins,both,272,6,266,102,46,118,0,0,0,12,41,49,46,23,60,35,151,57,26,68,0,0,0,9,23,25,26,16,34,18,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,hold_state_end,bid,272,6,266,89,77,100,0,0,0,42,37,10,77,46,45,9,156,51,45,60,0,0,0,27,18,6,45,26,27,7,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,hold_state_end,ask,272,6,266,70,85,111,0,0,0,24,33,13,85,52,50,9,156,38,48,70,0,0,0,15,15,8,48,32,31,7,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,hold_state_end,both,272,6,266,90,60,116,0,0,0,21,36,33,60,21,60,35,156,52,30,74,0,0,0,15,19,18,30,18,31,25,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,hump_end,bid,272,6,266,65,113,82,6,0,0,37,24,4,113,46,30,6,209,50,91,62,6,0,0,32,16,2,91,34,23,5,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,hump_end,ask,272,6,266,55,106,99,6,0,0,32,18,5,106,65,28,6,209,41,86,76,6,0,0,25,13,3,86,51,20,5,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,hump_end,both,272,6,266,70,87,103,6,0,0,21,34,15,87,26,57,20,209,54,69,80,6,0,0,18,24,12,69,23,42,15,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,leg_end,bid,272,6,266,33,144,89,0,0,0,26,7,0,144,64,25,0,232,32,123,77,0,0,0,25,7,0,123,53,24,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,leg_end,ask,272,6,266,13,156,97,0,0,0,8,5,0,156,72,25,0,232,13,135,84,0,0,0,8,5,0,135,61,23,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,leg_end,both,272,6,266,35,119,112,0,0,0,25,7,3,119,39,62,11,232,34,100,98,0,0,0,24,7,3,100,36,52,10,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,bid_run_end,bid,272,6,266,95,58,113,0,0,0,93,2,0,58,104,9,0,233,83,50,100,0,0,0,81,2,0,50,92,8,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,bid_run_end,ask,272,6,266,45,170,51,0,0,0,37,8,0,170,38,13,0,233,38,152,43,0,0,0,32,6,0,152,33,10,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,bid_run_end,both,272,6,266,100,38,128,0,0,0,65,35,0,38,101,24,3,233,87,32,114,0,0,0,58,29,0,32,93,18,3,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,ask_run_end,bid,272,6,266,16,118,132,0,0,0,11,5,0,118,113,19,0,233,15,105,113,0,0,0,10,5,0,105,96,17,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,ask_run_end,ask,272,6,266,42,84,140,0,0,0,39,3,0,84,136,4,0,233,36,71,126,0,0,0,33,3,0,71,123,3,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,up,ask_run_end,both,272,6,266,47,40,179,0,0,0,36,8,3,40,85,92,2,233,41,34,158,0,0,0,31,7,3,34,76,80,2,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231003,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,real,20231017,up,exit_state,bid,298,0,298,89,113,96,0,0,0,39,35,15,113,56,32,8,226,61,101,64,0,0,0,26,24,11,101,36,21,7,
+rule-CX11,real,20231017,up,exit_state,ask,298,0,298,70,112,116,0,0,0,26,29,15,112,61,46,9,226,46,96,84,0,0,0,15,20,11,96,44,32,8,
+rule-CX11,real,20231017,up,exit_state,both,298,0,298,89,83,126,0,0,0,21,35,33,83,42,56,28,226,60,77,89,0,0,0,15,22,23,77,32,36,21,
+rule-CX11,real,20231017,up,exit_state_begins,bid,298,0,298,111,78,109,0,0,0,51,42,18,78,59,39,11,220,81,64,75,0,0,0,38,29,14,64,37,28,10,
+rule-CX11,real,20231017,up,exit_state_begins,ask,298,0,298,88,80,130,0,0,0,35,35,18,80,66,52,12,220,62,61,97,0,0,0,23,25,14,61,48,38,11,
+rule-CX11,real,20231017,up,exit_state_begins,both,298,0,298,115,44,139,0,0,0,33,42,40,44,41,62,36,220,84,37,99,0,0,0,27,27,30,37,28,42,29,
+rule-CX11,real,20231017,up,hold_state_end,bid,298,0,298,80,39,179,0,0,0,21,29,30,39,47,81,51,146,37,21,88,0,0,0,12,10,15,21,27,45,16,
+rule-CX11,real,20231017,up,hold_state_end,ask,298,0,298,71,45,182,0,0,0,14,34,23,45,36,92,54,146,33,25,88,0,0,0,8,12,13,25,21,50,17,
+rule-CX11,real,20231017,up,hold_state_end,both,298,0,298,82,28,188,0,0,0,13,18,51,28,14,67,107,146,38,16,92,0,0,0,6,10,22,16,8,38,46,
+rule-CX11,real,20231017,up,hump_end,bid,298,0,298,90,98,101,9,0,0,45,33,12,98,62,33,6,238,68,85,76,9,0,0,36,25,7,85,47,24,5,
+rule-CX11,real,20231017,up,hump_end,ask,298,0,298,67,106,116,9,0,0,26,27,14,106,66,42,8,238,48,87,94,9,0,0,20,20,8,87,54,33,7,
+rule-CX11,real,20231017,up,hump_end,both,298,0,298,93,61,135,9,0,0,30,37,26,61,54,58,23,238,70,54,105,9,0,0,25,28,17,54,41,47,17,
+rule-CX11,real,20231017,up,leg_end,bid,298,0,298,81,140,77,0,0,0,63,17,1,140,53,20,4,285,77,135,73,0,0,0,62,14,1,135,49,20,4,
+rule-CX11,real,20231017,up,leg_end,ask,298,0,298,50,142,106,0,0,0,30,17,3,142,82,20,4,285,46,139,100,0,0,0,28,15,3,139,76,20,4,
+rule-CX11,real,20231017,up,leg_end,both,298,0,298,89,91,118,0,0,0,49,29,11,91,55,50,13,285,84,89,112,0,0,0,47,28,9,89,53,46,13,
+rule-CX11,real,20231017,up,bid_run_end,bid,298,0,298,123,49,126,0,0,0,120,3,0,49,118,7,1,296,122,48,126,0,0,0,119,3,0,48,118,7,1,
+rule-CX11,real,20231017,up,bid_run_end,ask,298,0,298,40,213,45,0,0,0,31,9,0,213,25,18,2,296,40,211,45,0,0,0,31,9,0,211,25,18,2,
+rule-CX11,real,20231017,up,bid_run_end,both,298,0,298,139,12,147,0,0,0,119,20,0,12,125,15,7,296,138,11,147,0,0,0,118,20,0,11,125,15,7,
+rule-CX11,real,20231017,up,ask_run_end,bid,298,0,298,43,159,96,0,0,0,27,16,0,159,89,7,0,287,40,154,93,0,0,0,25,15,0,154,86,7,0,
+rule-CX11,real,20231017,up,ask_run_end,ask,298,0,298,43,62,193,0,0,0,30,13,0,62,190,3,0,287,41,61,185,0,0,0,28,13,0,61,182,3,0,
+rule-CX11,real,20231017,up,ask_run_end,both,298,0,298,57,38,203,0,0,0,27,24,6,38,116,87,0,287,54,38,195,0,0,0,26,22,6,38,111,84,0,
+rule-CX11,real,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,real,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,exit_state,bid,298,6,292,120,93,79,0,0,0,38,53,29,93,35,28,16,198,70,82,46,0,0,0,24,34,12,82,22,15,9,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,exit_state,ask,298,6,292,111,95,86,0,0,0,35,49,27,95,38,30,18,198,65,80,53,0,0,0,21,32,12,80,27,15,11,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,exit_state,both,298,6,292,123,76,93,0,0,0,14,57,52,76,21,39,33,198,72,69,57,0,0,0,8,38,26,69,15,22,20,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,exit_state_begins,bid,298,6,292,139,62,91,0,0,0,45,62,32,62,39,33,19,181,84,44,53,0,0,0,30,39,15,44,25,18,10,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,exit_state_begins,ask,298,6,292,130,62,100,0,0,0,43,58,29,62,43,36,21,181,78,42,61,0,0,0,27,37,14,42,30,19,12,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,exit_state_begins,both,298,6,292,144,40,108,0,0,0,18,68,58,40,25,42,41,181,87,28,66,0,0,0,11,46,30,28,18,24,24,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,hold_state_end,bid,298,6,292,104,62,126,0,0,0,48,43,13,62,40,50,36,167,61,45,61,0,0,0,33,21,7,45,22,28,11,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,hold_state_end,ask,298,6,292,95,59,138,0,0,0,44,39,12,59,48,51,39,167,52,45,70,0,0,0,27,18,7,45,27,31,12,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,hold_state_end,both,298,6,292,112,42,138,0,0,0,25,53,34,42,12,59,67,167,65,32,70,0,0,0,17,34,14,32,9,32,29,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,hump_end,bid,298,6,292,94,104,79,14,1,0,50,39,5,104,39,30,10,234,72,92,55,14,1,0,41,28,3,92,30,20,5,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,hump_end,ask,298,6,292,85,102,90,14,1,0,45,35,5,102,47,33,10,234,66,86,67,14,1,0,40,23,3,86,38,24,5,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,hump_end,both,298,6,292,101,76,100,14,1,0,25,59,17,76,33,34,33,234,77,68,74,14,1,0,18,51,8,68,28,26,20,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,leg_end,bid,298,6,292,91,148,53,0,0,0,73,18,0,148,33,17,3,268,87,135,46,0,0,0,69,18,0,135,30,15,1,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,leg_end,ask,298,6,292,63,148,81,0,0,0,48,15,0,148,60,17,4,268,60,138,70,0,0,0,45,15,0,138,53,15,2,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,leg_end,both,298,6,292,98,105,89,0,0,0,44,47,7,105,45,28,16,268,93,97,78,0,0,0,41,45,7,97,41,25,12,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,bid_run_end,bid,298,6,292,128,87,77,0,0,0,117,11,0,87,65,12,0,279,123,83,73,0,0,0,112,11,0,83,62,11,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,bid_run_end,ask,298,6,292,85,167,40,0,0,0,69,13,3,167,23,17,0,279,82,160,37,0,0,0,66,13,3,160,22,15,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,bid_run_end,both,298,6,292,149,53,90,0,0,0,86,59,4,53,67,16,7,279,144,49,86,0,0,0,83,57,4,49,65,15,6,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,ask_run_end,bid,298,6,292,54,158,80,0,0,0,36,18,0,158,72,8,0,280,53,152,75,0,0,0,36,17,0,152,67,8,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,ask_run_end,ask,298,6,292,100,90,102,0,0,0,93,7,0,90,95,7,0,280,96,89,95,0,0,0,89,7,0,89,89,6,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,up,ask_run_end,both,298,6,292,115,50,127,0,0,0,79,32,4,50,76,46,5,280,111,49,120,0,0,0,76,31,4,49,74,41,5,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 1 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,exit_state,bid,298,4,294,95,92,107,0,0,0,41,33,21,92,40,48,19,189,57,71,61,0,0,0,26,18,13,71,23,28,10,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,exit_state,ask,298,4,294,79,87,128,0,0,0,26,35,18,87,54,51,23,189,46,69,74,0,0,0,14,22,10,69,30,32,12,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,exit_state,both,298,4,294,97,67,130,0,0,0,22,30,45,67,27,53,50,189,57,56,76,0,0,0,12,17,28,56,18,30,28,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,exit_state_begins,bid,298,4,294,116,62,116,0,0,0,46,48,22,62,43,52,21,181,74,40,67,0,0,0,29,31,14,40,25,30,12,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,exit_state_begins,ask,298,4,294,97,61,136,0,0,0,31,47,19,61,53,58,25,181,61,42,78,0,0,0,17,33,11,42,27,38,13,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,exit_state_begins,both,298,4,294,118,38,138,0,0,0,24,42,52,38,25,57,56,181,74,27,80,0,0,0,13,27,34,27,15,32,33,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,hold_state_end,bid,298,4,294,104,66,124,0,0,0,37,45,22,66,41,53,30,162,52,43,67,0,0,0,20,22,10,43,23,30,14,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,hold_state_end,ask,298,4,294,90,71,133,0,0,0,36,35,19,71,31,68,34,162,43,46,73,0,0,0,15,18,10,46,19,37,17,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,hold_state_end,both,298,4,294,110,43,141,0,0,0,25,37,48,43,23,49,69,162,55,29,78,0,0,0,15,15,25,29,17,24,37,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,hump_end,bid,298,4,294,71,108,111,4,0,0,40,25,6,108,52,56,3,230,48,88,90,4,0,0,26,16,6,88,43,44,3,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,hump_end,ask,298,4,294,56,98,136,4,0,0,30,21,5,98,62,67,7,230,38,81,107,4,0,0,19,14,5,81,46,55,6,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,hump_end,both,298,4,294,75,73,142,4,0,0,25,36,14,73,37,71,34,230,52,59,115,4,0,0,19,19,14,59,31,56,28,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,leg_end,bid,298,4,294,47,134,113,0,0,0,40,7,0,134,67,39,7,268,44,124,100,0,0,0,37,7,0,124,59,36,5,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,leg_end,ask,298,4,294,22,123,149,0,0,0,16,6,0,123,93,49,7,268,21,112,135,0,0,0,15,6,0,112,86,44,5,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,leg_end,both,298,4,294,48,83,163,0,0,0,31,15,2,83,63,70,30,268,45,76,147,0,0,0,28,15,2,76,57,64,26,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,bid_run_end,bid,298,4,294,114,78,102,0,0,0,105,9,0,78,92,10,0,275,107,70,98,0,0,0,99,8,0,70,88,10,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,bid_run_end,ask,298,4,294,44,175,75,0,0,0,36,8,0,175,52,23,0,275,40,165,70,0,0,0,32,8,0,165,47,23,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,bid_run_end,both,298,4,294,113,48,133,0,0,0,77,33,3,48,100,26,7,275,106,44,125,0,0,0,73,30,3,44,92,26,7,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,ask_run_end,bid,298,4,294,31,147,116,0,0,0,20,11,0,147,96,19,1,273,27,138,108,0,0,0,17,10,0,138,88,19,1,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,ask_run_end,ask,298,4,294,49,82,163,0,0,0,40,9,0,82,151,12,0,273,44,77,152,0,0,0,36,8,0,77,141,11,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,up,ask_run_end,both,298,4,294,56,42,196,0,0,0,38,13,5,42,116,75,5,273,51,40,182,0,0,0,35,11,5,40,107,70,5,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 1 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,exit_state,bid,298,4,294,109,91,94,0,0,0,42,50,17,91,42,27,25,184,55,78,51,0,0,0,24,22,9,78,24,15,12,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,exit_state,ask,298,4,294,93,86,115,0,0,0,37,42,14,86,51,38,26,184,48,67,69,0,0,0,21,19,8,67,35,21,13,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,exit_state,both,298,4,294,113,62,119,0,0,0,24,48,41,62,28,51,40,184,59,53,72,0,0,0,15,24,20,53,23,31,18,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,exit_state_begins,bid,298,4,294,120,63,111,0,0,0,49,53,18,63,48,35,28,170,64,45,61,0,0,0,30,24,10,45,27,21,13,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,exit_state_begins,ask,298,4,294,101,67,126,0,0,0,43,43,15,67,50,47,29,170,52,45,73,0,0,0,24,19,9,45,33,26,14,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,exit_state_begins,both,298,4,294,124,39,131,0,0,0,27,54,43,39,24,57,50,170,66,27,77,0,0,0,16,28,22,27,19,34,24,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,hold_state_end,bid,298,4,294,88,73,133,0,0,0,33,42,13,73,41,53,39,167,51,45,71,0,0,0,23,20,8,45,25,36,10,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,hold_state_end,ask,298,4,294,73,70,151,0,0,0,31,31,11,70,52,58,41,167,42,42,83,0,0,0,18,17,7,42,34,37,12,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,hold_state_end,both,298,4,294,90,53,151,0,0,0,20,38,32,53,18,55,78,167,54,29,84,0,0,0,15,21,18,29,13,34,37,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,hump_end,bid,298,4,294,82,103,100,9,0,0,40,34,8,103,50,36,14,217,54,85,69,9,0,0,31,19,4,85,35,26,8,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,hump_end,ask,298,4,294,62,106,117,9,0,0,28,26,8,106,63,39,15,217,38,85,85,9,0,0,20,14,4,85,47,29,9,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,hump_end,both,298,4,294,85,77,123,9,0,0,28,39,18,77,30,60,33,217,57,63,88,9,0,0,24,23,10,63,23,44,21,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,leg_end,bid,298,4,294,51,138,105,0,0,0,41,10,0,138,61,40,4,261,44,124,93,0,0,0,36,8,0,124,54,35,4,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,leg_end,ask,298,4,294,24,138,132,0,0,0,16,8,0,138,79,46,7,261,22,122,117,0,0,0,14,8,0,122,70,40,7,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,leg_end,both,298,4,294,54,100,140,0,0,0,34,16,4,100,43,77,20,261,47,90,124,0,0,0,30,13,4,90,39,67,18,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,bid_run_end,bid,298,4,294,122,75,97,0,0,0,119,3,0,75,88,9,0,272,111,73,88,0,0,0,108,3,0,73,79,9,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,bid_run_end,ask,298,4,294,47,184,63,0,0,0,40,7,0,184,44,19,0,272,44,171,57,0,0,0,37,7,0,171,39,18,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,bid_run_end,both,298,4,294,134,36,124,0,0,0,103,30,1,36,94,25,5,272,122,36,114,0,0,0,93,28,1,36,89,20,5,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,ask_run_end,bid,298,4,294,33,130,131,0,0,0,27,6,0,130,101,30,0,271,29,120,122,0,0,0,23,6,0,120,97,25,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,ask_run_end,ask,298,4,294,52,83,159,0,0,0,49,3,0,83,146,13,0,271,48,76,147,0,0,0,45,3,0,76,135,12,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,up,ask_run_end,both,298,4,294,60,45,189,0,0,0,36,21,3,45,88,94,7,271,55,39,177,0,0,0,34,18,3,39,85,85,7,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 1 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,exit_state,bid,298,8,290,101,104,85,0,0,0,40,37,24,104,36,33,16,210,68,87,55,0,0,0,27,26,15,87,23,24,8,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,exit_state,ask,298,8,290,95,108,87,0,0,0,35,38,22,108,32,38,17,210,64,87,59,0,0,0,24,27,13,87,24,25,10,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,exit_state,both,298,8,290,107,87,96,0,0,0,19,41,47,87,21,37,38,210,71,75,64,0,0,0,11,28,32,75,15,25,24,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,exit_state_begins,bid,298,8,290,119,71,100,0,0,0,43,46,30,71,44,38,18,198,81,51,66,0,0,0,29,34,18,51,29,27,10,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,exit_state_begins,ask,298,8,290,114,74,102,0,0,0,42,45,27,74,39,44,19,198,77,51,70,0,0,0,29,32,16,51,30,28,12,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,exit_state_begins,both,298,8,290,126,52,112,0,0,0,20,49,57,52,23,45,44,198,84,38,76,0,0,0,11,34,39,38,17,31,28,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,hold_state_end,bid,298,8,290,100,60,130,0,0,0,30,40,30,60,38,50,42,168,63,37,68,0,0,0,23,25,15,37,27,25,16,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,hold_state_end,ask,298,8,290,97,59,134,0,0,0,34,34,29,59,37,54,43,168,58,38,72,0,0,0,22,21,15,38,30,26,16,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,hold_state_end,both,298,8,290,108,44,138,0,0,0,19,40,49,44,10,52,76,168,67,26,75,0,0,0,13,25,29,26,8,35,32,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,hump_end,bid,298,8,290,89,96,93,12,0,0,53,26,10,96,47,35,11,233,70,79,72,12,0,0,42,21,7,79,41,26,5,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,hump_end,ask,298,8,290,83,103,92,12,0,0,48,25,10,103,43,37,12,233,64,84,73,12,0,0,37,20,7,84,37,30,6,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,hump_end,both,298,8,290,104,74,100,12,0,0,35,48,21,74,15,55,30,233,81,61,79,12,0,0,27,39,15,61,13,47,19,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,leg_end,bid,298,8,290,71,138,81,0,0,0,52,18,1,138,51,28,2,274,64,132,78,0,0,0,46,17,1,132,49,27,2,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,leg_end,ask,298,8,290,57,145,88,0,0,0,39,17,1,145,56,29,3,274,51,138,85,0,0,0,34,16,1,138,54,28,3,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,leg_end,both,298,8,290,77,113,100,0,0,0,26,42,9,113,30,52,18,274,70,107,97,0,0,0,25,37,8,107,30,50,17,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,bid_run_end,bid,298,8,290,122,69,99,0,0,0,116,6,0,69,90,9,0,279,116,67,96,0,0,0,110,6,0,67,87,9,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,bid_run_end,ask,298,8,290,89,162,39,0,0,0,77,12,0,162,24,15,0,279,85,156,38,0,0,0,74,11,0,156,23,15,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,bid_run_end,both,298,8,290,144,40,106,0,0,0,79,61,4,40,74,26,6,279,138,39,102,0,0,0,77,57,4,39,70,26,6,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,ask_run_end,bid,298,8,290,49,137,104,0,0,0,31,17,1,137,88,16,0,282,48,132,102,0,0,0,30,17,1,132,86,16,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,ask_run_end,ask,298,8,290,112,76,102,0,0,0,100,11,1,76,95,7,0,282,107,75,100,0,0,0,95,11,1,75,93,7,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,up,ask_run_end,both,298,8,290,122,27,141,0,0,0,81,34,7,27,77,59,5,282,117,26,139,0,0,0,77,33,7,26,77,57,5,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 2 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,exit_state,bid,298,4,294,97,83,114,0,0,0,43,35,19,83,50,40,24,193,65,64,64,0,0,0,28,26,11,64,27,24,13,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,exit_state,ask,298,4,294,72,92,130,0,0,0,26,29,17,92,58,48,24,193,49,71,73,0,0,0,19,19,11,71,33,27,13,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,exit_state,both,298,4,294,98,60,136,0,0,0,27,33,38,60,28,60,48,193,65,52,76,0,0,0,16,24,25,52,15,33,28,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,exit_state_begins,bid,298,4,294,110,59,125,0,0,0,52,37,21,59,53,47,25,185,74,36,75,0,0,0,33,28,13,36,30,31,14,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,exit_state_begins,ask,298,4,294,83,66,145,0,0,0,33,31,19,66,65,54,26,185,57,41,87,0,0,0,23,21,13,41,39,33,15,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,exit_state_begins,both,298,4,294,112,31,151,0,0,0,31,41,40,31,32,66,53,185,75,20,90,0,0,0,19,29,27,20,18,39,33,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,hold_state_end,bid,298,4,294,84,64,146,0,0,0,31,27,26,64,43,64,39,162,45,39,78,0,0,0,15,13,17,39,24,43,11,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,hold_state_end,ask,298,4,294,65,72,157,0,0,0,20,25,20,72,41,73,43,162,36,43,83,0,0,0,10,13,13,43,24,45,14,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,hold_state_end,both,298,4,294,85,49,160,0,0,0,20,33,32,49,17,57,86,162,47,29,86,0,0,0,12,14,21,29,10,33,43,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,hump_end,bid,298,4,294,81,102,104,6,1,0,49,27,5,102,46,45,13,225,62,82,74,6,1,0,37,20,5,82,33,31,10,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,hump_end,ask,298,4,294,44,114,129,6,1,0,22,17,5,114,60,54,15,225,36,90,92,6,1,0,20,11,5,90,44,37,11,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,hump_end,both,298,4,294,81,74,132,6,1,0,38,26,17,74,33,61,38,225,62,62,94,6,1,0,27,22,13,62,23,43,28,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,leg_end,bid,298,4,294,64,121,109,0,0,0,55,9,0,121,66,40,3,263,58,110,95,0,0,0,49,9,0,110,59,33,3,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,leg_end,ask,298,4,294,22,138,134,0,0,0,17,4,1,138,83,47,4,263,20,123,120,0,0,0,15,4,1,123,78,38,4,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,leg_end,both,298,4,294,65,80,149,0,0,0,46,17,2,80,54,68,27,263,58,72,133,0,0,0,40,16,2,72,51,60,22,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,bid_run_end,bid,298,4,294,123,71,100,0,0,0,120,3,0,71,88,11,1,277,117,64,96,0,0,0,114,3,0,64,84,11,1,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,bid_run_end,ask,298,4,294,34,186,74,0,0,0,26,7,1,186,49,24,1,277,30,174,73,0,0,0,22,7,1,174,48,24,1,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,bid_run_end,both,298,4,294,122,40,132,0,0,0,93,27,2,40,91,34,7,277,116,33,128,0,0,0,91,23,2,33,88,33,7,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,ask_run_end,bid,298,4,294,33,136,125,0,0,0,23,7,3,136,101,22,2,270,30,127,113,0,0,0,22,7,1,127,89,22,2,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,ask_run_end,ask,298,4,294,50,89,155,0,0,0,44,3,3,89,137,16,2,270,44,79,147,0,0,0,40,3,1,79,131,14,2,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,up,ask_run_end,both,298,4,294,56,40,198,0,0,0,35,17,4,40,120,69,9,270,50,38,182,0,0,0,31,17,2,38,109,64,9,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 2 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,exit_state,bid,298,9,289,92,99,98,0,0,0,44,35,13,99,34,49,15,171,52,67,52,0,0,0,22,21,9,67,15,28,9,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,exit_state,ask,298,9,289,69,98,122,0,0,0,28,29,12,98,52,54,16,171,41,66,64,0,0,0,16,17,8,66,25,29,10,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,exit_state,both,298,9,289,94,69,126,0,0,0,27,34,33,69,32,46,48,171,54,51,66,0,0,0,14,19,21,51,16,24,26,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,exit_state_begins,bid,298,9,289,104,73,112,0,0,0,50,41,13,73,43,54,15,162,61,37,64,0,0,0,26,26,9,37,23,32,9,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,exit_state_begins,ask,298,9,289,79,72,138,0,0,0,33,34,12,72,62,60,16,162,49,37,76,0,0,0,19,22,8,37,31,35,10,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,exit_state_begins,both,298,9,289,108,40,141,0,0,0,33,40,35,40,32,59,50,162,65,20,77,0,0,0,19,23,23,20,14,35,28,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,hold_state_end,bid,298,9,289,97,45,147,0,0,0,36,45,16,45,55,60,32,148,53,22,73,0,0,0,22,23,8,22,31,29,13,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,hold_state_end,ask,298,9,289,80,54,155,0,0,0,25,41,14,54,48,68,39,148,41,32,75,0,0,0,11,23,7,32,27,32,16,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,hold_state_end,both,298,9,289,100,29,160,0,0,0,20,41,39,29,19,67,74,148,53,17,78,0,0,0,11,21,21,17,8,36,34,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,hump_end,bid,298,9,289,77,91,115,6,0,0,48,26,3,91,54,52,9,210,53,72,79,6,0,0,30,20,3,72,37,36,6,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,hump_end,ask,298,9,289,52,104,127,6,0,0,31,19,2,104,64,46,17,210,36,78,90,6,0,0,21,13,2,78,48,30,12,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,hump_end,both,298,9,289,81,63,139,6,0,0,31,34,16,63,36,68,35,210,55,53,96,6,0,0,20,22,13,53,24,46,26,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,leg_end,bid,298,9,289,53,131,105,0,0,0,38,15,0,131,59,44,2,258,45,121,92,0,0,0,31,14,0,121,54,36,2,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,leg_end,ask,298,9,289,25,132,132,0,0,0,15,9,1,132,81,46,5,258,23,118,117,0,0,0,13,9,1,118,75,37,5,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,leg_end,both,298,9,289,55,87,147,0,0,0,32,16,7,87,55,67,25,258,47,80,131,0,0,0,26,14,7,80,51,57,23,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,bid_run_end,bid,298,9,289,113,66,110,0,0,0,112,1,0,66,96,14,0,276,109,63,104,0,0,0,108,1,0,63,91,13,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,bid_run_end,ask,298,9,289,41,186,62,0,0,0,40,1,0,186,34,26,2,276,40,179,57,0,0,0,39,1,0,179,31,24,2,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,bid_run_end,both,298,9,289,123,35,131,0,0,0,99,24,0,35,94,26,11,276,120,32,124,0,0,0,97,23,0,32,90,23,11,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,ask_run_end,bid,298,9,289,22,149,118,0,0,0,10,11,1,149,95,21,2,271,21,140,110,0,0,0,10,10,1,140,89,19,2,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,ask_run_end,ask,298,9,289,46,94,149,0,0,0,39,6,1,94,140,8,1,271,45,87,139,0,0,0,39,5,1,87,130,8,1,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,up,ask_run_end,both,298,9,289,50,55,184,0,0,0,32,14,4,55,101,75,8,271,49,51,171,0,0,0,32,13,4,51,93,70,8,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 2 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,exit_state,bid,298,17,281,110,81,90,0,0,0,42,46,22,81,41,36,13,188,70,63,55,0,0,0,25,30,15,63,25,22,8,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,exit_state,ask,298,17,281,95,93,93,0,0,0,36,38,21,93,39,42,12,188,60,74,54,0,0,0,22,23,15,74,19,28,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,exit_state,both,298,17,281,112,71,98,0,0,0,20,48,44,71,14,47,37,188,71,59,58,0,0,0,13,29,29,59,8,27,23,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,exit_state_begins,bid,298,17,281,125,55,101,0,0,0,50,52,23,55,45,41,15,185,84,37,64,0,0,0,32,36,16,37,29,26,9,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,exit_state_begins,ask,298,17,281,106,70,105,0,0,0,43,41,22,70,43,48,14,185,71,51,63,0,0,0,29,26,16,51,22,33,8,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,exit_state_begins,both,298,17,281,128,43,110,0,0,0,26,55,47,43,15,54,41,185,87,30,68,0,0,0,19,36,32,30,9,34,25,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,hold_state_end,bid,298,17,281,103,53,125,0,0,0,41,36,26,53,46,59,20,165,60,31,74,0,0,0,23,22,15,31,26,41,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,hold_state_end,ask,298,17,281,96,57,128,0,0,0,37,36,23,57,44,63,21,165,55,32,78,0,0,0,18,24,13,32,29,41,8,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,hold_state_end,both,298,17,281,113,33,135,0,0,0,27,42,44,33,17,62,56,165,66,19,80,0,0,0,17,23,26,19,8,41,31,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,hump_end,bid,298,17,281,95,91,84,10,1,0,54,32,9,91,47,32,5,227,70,78,68,10,1,0,43,20,7,78,39,25,4,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,hump_end,ask,298,17,281,72,108,90,10,1,0,41,21,10,108,51,35,4,227,49,97,70,10,1,0,30,11,8,97,39,28,3,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,hump_end,both,298,17,281,95,75,100,10,1,0,24,49,22,75,24,55,21,227,70,66,80,10,1,0,22,34,14,66,21,42,17,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,leg_end,bid,298,17,281,74,141,66,0,0,0,55,19,0,141,39,24,3,266,72,134,60,0,0,0,54,18,0,134,37,21,2,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,leg_end,ask,298,17,281,57,135,89,0,0,0,38,19,0,135,60,24,5,266,55,129,82,0,0,0,37,18,0,129,57,21,4,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,leg_end,both,298,17,281,85,103,93,0,0,0,40,35,10,103,32,44,17,266,83,97,86,0,0,0,40,33,10,97,31,41,14,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,bid_run_end,bid,298,17,281,102,77,102,0,0,0,97,5,0,77,88,12,2,271,98,74,99,0,0,0,93,5,0,74,87,11,1,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,bid_run_end,ask,298,17,281,73,151,57,0,0,0,61,11,1,151,42,13,2,271,70,149,52,0,0,0,58,11,1,149,38,13,1,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,bid_run_end,both,298,17,281,122,44,115,0,0,0,76,43,3,44,80,27,8,271,118,41,112,0,0,0,73,42,3,41,80,25,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,ask_run_end,bid,298,17,281,51,134,96,0,0,0,33,18,0,134,75,20,1,272,49,130,93,0,0,0,31,18,0,130,73,19,1,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,ask_run_end,ask,298,17,281,83,72,126,0,0,0,70,13,0,72,116,9,1,272,80,70,122,0,0,0,67,13,0,70,112,9,1,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,up,ask_run_end,both,298,17,281,94,32,155,0,0,0,55,32,7,32,89,59,7,272,91,31,150,0,0,0,54,30,7,31,86,57,7,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,any ticks moved along by 3 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,exit_state,bid,298,2,296,86,109,101,0,0,0,29,37,20,109,41,41,19,204,53,86,65,0,0,0,20,23,10,86,30,23,12,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,exit_state,ask,298,2,296,77,95,124,0,0,0,26,31,20,95,55,47,22,204,45,82,77,0,0,0,16,20,9,82,34,29,14,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,exit_state,both,298,2,296,94,73,129,0,0,0,24,27,43,73,34,45,50,204,57,67,80,0,0,0,15,16,26,67,18,35,27,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,exit_state_begins,bid,298,2,296,104,69,123,0,0,0,38,45,21,69,49,51,23,190,68,44,78,0,0,0,29,28,11,44,35,29,14,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,exit_state_begins,ask,298,2,296,93,59,144,0,0,0,34,38,21,59,59,59,26,190,58,45,87,0,0,0,22,26,10,45,34,38,15,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,exit_state_begins,both,298,2,296,112,35,149,0,0,0,26,39,47,35,32,59,58,190,72,28,90,0,0,0,17,26,29,28,15,44,31,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,hold_state_end,bid,298,2,296,105,59,132,0,0,0,44,41,20,59,49,62,21,182,57,37,88,0,0,0,24,22,11,37,34,44,10,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,hold_state_end,ask,298,2,296,86,63,147,0,0,0,36,32,18,63,54,68,25,182,44,41,97,0,0,0,16,18,10,41,35,50,12,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,hold_state_end,both,298,2,296,110,34,152,0,0,0,31,44,35,34,26,58,68,182,59,22,101,0,0,0,18,21,20,22,17,38,46,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,hump_end,bid,298,2,296,87,105,96,7,1,0,50,34,3,105,49,38,9,245,68,87,83,6,1,0,42,24,2,87,45,32,6,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,hump_end,ask,298,2,296,64,109,115,7,1,0,40,19,5,109,53,54,8,245,48,93,97,6,1,0,31,14,3,93,45,47,5,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,hump_end,both,298,2,296,93,72,123,7,1,0,35,44,14,72,37,59,27,245,72,61,105,6,1,0,28,35,9,61,31,55,19,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,leg_end,bid,298,2,296,53,141,102,0,0,0,43,10,0,141,64,36,2,270,51,132,87,0,0,0,41,10,0,132,54,31,2,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,leg_end,ask,298,2,296,20,135,141,0,0,0,16,4,0,135,92,47,2,270,19,127,124,0,0,0,15,4,0,127,81,41,2,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,leg_end,both,298,2,296,54,92,150,0,0,0,37,15,2,92,56,75,19,270,52,87,131,0,0,0,36,14,2,87,51,63,17,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,bid_run_end,bid,298,2,296,119,84,93,0,0,0,113,6,0,84,82,10,1,276,117,74,85,0,0,0,111,6,0,74,76,8,1,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,bid_run_end,ask,298,2,296,43,183,70,0,0,0,38,4,1,183,45,24,1,276,43,170,63,0,0,0,38,4,1,170,43,19,1,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,bid_run_end,both,298,2,296,119,51,126,0,0,0,87,29,3,51,96,23,7,276,118,42,116,0,0,0,86,29,3,42,92,18,6,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,ask_run_end,bid,298,2,296,36,146,114,0,0,0,23,12,1,146,99,13,2,270,33,136,101,0,0,0,22,10,1,136,88,11,2,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,ask_run_end,ask,298,2,296,49,101,146,0,0,0,41,7,1,101,136,8,2,270,46,90,134,0,0,0,39,6,1,90,125,7,2,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,up,ask_run_end,both,298,2,296,60,49,187,0,0,0,36,17,7,49,112,68,7,270,56,44,170,0,0,0,34,16,6,44,103,61,6,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks moved along by 3 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,exit_state,bid,298,7,291,102,82,107,0,0,0,42,37,23,82,49,38,20,183,60,65,58,0,0,0,30,20,10,65,27,20,11,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,exit_state,ask,298,7,291,82,88,121,0,0,0,31,31,20,88,51,47,23,183,47,65,71,0,0,0,23,16,8,65,33,25,13,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,exit_state,both,298,7,291,104,56,131,0,0,0,25,37,42,56,36,47,48,183,62,45,76,0,0,0,17,27,18,45,24,27,25,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,exit_state_begins,bid,298,7,291,106,65,120,0,0,0,43,40,23,65,52,45,23,175,61,47,67,0,0,0,29,22,10,47,28,26,13,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,exit_state_begins,ask,298,7,291,87,70,134,0,0,0,34,33,20,70,53,54,27,175,50,45,80,0,0,0,25,17,8,45,34,30,16,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,exit_state_begins,both,298,7,291,108,39,144,0,0,0,24,41,43,39,36,51,57,175,63,27,85,0,0,0,16,28,19,27,24,29,32,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,hold_state_end,bid,298,7,291,101,63,127,0,0,0,39,42,20,63,45,54,28,157,51,36,70,0,0,0,23,18,10,36,26,30,14,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,hold_state_end,ask,298,7,291,86,62,143,0,0,0,31,39,16,62,51,64,28,157,41,35,81,0,0,0,12,20,9,35,29,39,13,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,hold_state_end,both,298,7,291,104,39,148,0,0,0,22,43,39,39,26,58,64,157,53,22,82,0,0,0,14,21,18,22,12,37,33,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,hump_end,bid,298,7,291,62,105,115,9,0,0,39,18,5,105,48,53,14,218,48,87,74,9,0,0,31,13,4,87,32,32,10,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,hump_end,ask,298,7,291,40,101,141,9,0,0,17,18,5,101,64,59,18,218,32,80,97,9,0,0,15,13,4,80,47,37,13,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,hump_end,both,298,7,291,59,76,147,9,0,0,19,27,13,76,40,59,48,218,46,63,100,9,0,0,14,23,9,63,30,42,28,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,leg_end,bid,298,7,291,49,130,112,0,0,0,35,14,0,130,60,42,10,258,45,118,95,0,0,0,31,14,0,118,55,32,8,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,leg_end,ask,298,7,291,26,113,152,0,0,0,17,9,0,113,92,49,11,258,26,99,133,0,0,0,17,9,0,99,88,37,8,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,leg_end,both,298,7,291,47,82,162,0,0,0,24,19,4,82,63,64,35,258,44,71,143,0,0,0,21,19,4,71,60,56,27,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,bid_run_end,bid,298,7,291,121,66,104,0,0,0,116,5,0,66,92,11,1,274,114,65,95,0,0,0,109,5,0,65,85,9,1,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,bid_run_end,ask,298,7,291,42,177,72,0,0,0,36,6,0,177,48,23,1,274,40,168,66,0,0,0,35,5,0,168,44,21,1,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,bid_run_end,both,298,7,291,123,34,134,0,0,0,92,30,1,34,100,28,6,274,117,32,125,0,0,0,88,28,1,32,96,24,5,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,ask_run_end,bid,298,7,291,25,145,121,0,0,0,19,6,0,145,93,26,2,271,25,136,110,0,0,0,19,6,0,136,85,23,2,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,ask_run_end,ask,298,7,291,45,78,168,0,0,0,40,5,0,78,154,12,2,271,44,74,153,0,0,0,39,5,0,74,140,11,2,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,up,ask_run_end,both,298,7,291,50,46,195,0,0,0,32,14,4,46,102,83,10,271,49,44,178,0,0,0,31,14,4,44,94,75,9,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,exit_state,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,exit_state,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,exit_state,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,exit_state_begins,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,exit_state_begins,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,exit_state_begins,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,hold_state_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,hold_state_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,hold_state_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,hump_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,hump_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,hump_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,leg_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,leg_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,leg_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,bid_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,bid_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,bid_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,ask_run_end,bid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,ask_run_end,ask,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rule-CX11,like ticks with the same gap moved along by 3 of 4,20231017,down,ask_run_end,both,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,24 @@
+READ FIRST: afterwards/ends-20261225/ (N-20 of the one research file; PROVISIONAL AND GROSS; each trade day its own; nothing here is a rule and no kind is ranked)
+
+WHAT THIS IS. Every kind of start (the stored program's own starts; the first and the second step of a trade leg, a bid run and an ask run; a hump's start on a trade and with no trade; each of the 32 rules, CL14 and CL17 among them), counted in price FROM THE END OF THE START'S OWN EXCHANGE EVENT and ONLY TO ENDS THE DATA GIVES: the exit state, the exit state's beginning, the end of the hold state, the end of the hump, the end of the move (leg, bid run, ask run), the program's own end. NO FIXED COUNT of ticks, tape trades or seconds is a start, a hold or an exit anywhere in these files (Greg, 2026-12-25: "We don't want hardcoded tick times. The rule has always been letting the data decide that"). No fee, fill, slippage or other cost is in any figure.
+
+WHY IT IS UNDER afterwards/. A result counted to an end needs ticks later than the start: none of it is known at the start's tick. The starts files also hold columns that ARE known at the start tick; each column says when it is known, in the columns file of its kind. The test's feed never reads afterwards/.
+
+WHAT LIES WHERE (placed 2026-12-25T17:09:56Z).
+- starts/ : one line a start. ends-starts-<kind>-<trade day>.parquet for THIS branch's trade day (41 kinds); ends-starts-columns-<kind>.csv, one line a column (what it holds and when it is known); ends-starts-READ-FIRST.txt.
+- all-three-trade-days/tables/ : the counts by end (with the trade, no change, against; both quotes together beside each alone) and how long each took in seconds, tape trades and ticks side by side; one file a kind, the three research trade days in it, EACH TRADE DAY ITS OWN LINES (2023-10-02, 2023-10-03, 2023-10-17); ends-tables-READ-FIRST.txt. The same files lie on each of the three trade days' branches.
+- all-three-trade-days/guard/ : the same counts with the starts moved along the tape (the guard); ends-guard-READ-FIRST.txt.
+- all-three-trade-days/e1-two-readings.csv : the exit state counted two ways (from the end of the start's event, as the tables have it; and from the start tick with the starts whose exit tick falls before the event's end left out), side by side.
+- all-three-trade-days/outputs-after-the-mend.sha256 : the sha256 of every file above (332 lines), as the reviewer counted them.
+
+MADE BY. Markets `a46a1c1` (`tools/decider/research_ends.py`; builder 993's commits; its whole check file 32 passed on that code). READ BY REVIEWER 1002, who counted every cell again from the stored rows with a script of its own (12,182,179 | 13,025,173 | 12,684,287 cells of the starts files; 569,700 table cells and 1,709,100 how-long cells a trade day): NO CELL DIFFERS. Its report, word for word: markets-data, paper-trading-20261123/reviews-20261124/REVIEW_RUN_1002_*.md.
+
+READ THESE BEFORE A FIGURE IS USED (the reviewer's wording points; no value is wrong):
+1. "The tape's speed" columns hold THE SIZE TRADED in the last 20 seconds, not a number of trades (H-17 of the one research file).
+2. In a _status column, "no such end on the trade day" also stands where nothing was under way at the start (the end's side and direction columns tell the two apart; the tables' and the guard's read-first say so).
+3. The counts 1415 | 1424 | 1278 (own hump), 393 | 407 | 339 (another's) and 325 | 332 | 294 (none) in the tables' and the guard's read-first are of ALL hump-no-trade starts; the tables themselves leave out the starts inside the settlement window (3 | 6 | 15).
+4. The best prices are in billionths of a dollar and price_step is 1000000; the changes are in price steps.
+5. The two columns that place a start of another kind among the program's trades so far read STORED program figures and are labelled "at the end of the start tick's nanosecond"; the starts this can touch are 1 | 1 | 2.
+6. The starts' read-first says "the three program files were made again for this": every file was made again after the mend.
+
+NOT HERE: trade day 2023-10-18 (the test: nothing of it is fetched, opened or counted); what CL14 and CL17 are at their tick (made, not yet read by a reviewer, not placed); the cells on every start (the program's point 5: its full run is not made).
