@@ -1,8 +1,8 @@
-# Builder run 966 (Sonnet), ticket 48: the trades the stacks do not explain; then the trades a plan could take
+# Builder run 966 (Sonnet), ticket 48: the cases of the three hold stacks, the plan tables, and the result in price of every kind of start
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 2
+## Hand-back 1 of 3
 
 # Builder run 966 (Sonnet): ticket 48, job HOLD, Part A (the cases, one line a historic trade)
 
@@ -129,7 +129,7 @@ Where a figure is `a+b`, a = trades with a place at 200 ticks and b = trades tha
 If cache reads count in the harness's total, the token figure is passed by about 4.6 million. The token sums come from my transcript file, not from the harness.
 
 
-## Hand-back 2 of 2
+## Hand-back 2 of 3
 
 BUILDER 966: the plan tables are made and committed locally (no push). Part B is set down unfinished. PROVISIONAL AND GROSS. Each trade day its own. 2023-10-18 is refused and was not opened.
 
@@ -288,3 +288,73 @@ AGAINST THE LIMITS:
 - Tool calls: about 80 of 130, my own estimate.
 - Tokens: the harness figure is not visible to me. It was 289,561 at the Part A hand-back, against 1,300,000.
 - One background measure of mine was stopped. No network use, no push, nothing written to markets-data or the platform repo.
+
+## Hand-back 3 of 3
+
+BUILDER 966, price piece. PROVISIONAL AND GROSS. Trade days 10-02, 10-03, 10-17, each its own; 10-18 refused in code and in a check. Nothing pushed, nothing written into markets-data, no run of rules/decider/paper.
+
+COMMITS (worktree /home/user/wt/b966, branch b966cases, local): 4c360ea (--part price, --part starts, the three wordings), c10bc3f (check fix). Tree clean. Checks run: the price and other-kinds checks 6 passed, 1 failed on a type error in the check itself, fixed and rerun (1 passed); the plan checks 6 passed after the rewording. A and B checks not rerun.
+
+REVIEWER 920's points: done and plan outputs remade (cells 2,370, would-take 168, tape-speed 6): ST-03 "just before the start (the last read before it)", own/other against the trade's side, usable from the start tick; ST-02 `with_the_lean` = the call was right; floor 15 counts the whole cell and is our choice; six-pair tables carry lean_known_in_time (yes only where the lean's trade days are earlier than b).
+
+FILES /home/user/out/cases/price/ (46 MB, 93 files)
+(A) program starts: research-cases-price-<day>.csv (1,794 | 1,895 | 1,672 lines), -columns.csv 144, -pairs.csv 18,108, -would-take.csv 2,040, -READ-FIRST.txt.
+Other kinds (research-cases-starts-*; parquet because of size), one line a start, per day 10-02 | 10-03 | 10-17:
+- move-first-step 33,131 | 36,454 | 34,337; move-second-step 7,830 | 7,929 | 8,955 (runs of bid, ask and trade legs share a file and table; column move_kind says which. They are NOT split into separate tables.)
+- rule-opening 44,221 | 46,900 | 46,153 (one file a day; each of the 32 rules has its own pairs and would-take tables)
+- hump-start 2,326 | 2,416 | 2,192
+- 35 pairs files (105,072 lines) and 35 would-take files (42,240 lines), columns files, research-cases-starts-READ-FIRST.txt. Starts of one kind overlap heavily: their counts are not independent trades.
+Runs: price 24 s / 1.1 GB; starts 135 s / 1.2 GB.
+
+READ THIS BEFORE THE TABLE
+1. `w/0/a` is relative to the cell's LEAN, not the trade: w = quote moved the way the cell leans. The [n] is how many of the taken sit in cells leaning AGAINST the trade (there w = quote went against the trade).
+2. Program starts by themselves ("all") already have the quote going with the trade far more often than against at 200 ticks, ups and downs, all three days (e.g. 455/246/187). At the 200th tick the N-03, ST-01, ST-03 cells with a lean take nearly all starts, all or nearly all leaning with, so they add little or nothing over "all". N-03 up at 200 ticks on 10-17 is identical to all up (436/207/192). The slid results give the same margin (10-02 N-03 up, bid: real 268, slides 268, 260, 265). My check confirms the changes are the stored rows' best quote differences; I have NOT explained why program starts drift this way. I would have the reviewer read that before a plan rests on it (the program's start is on a trade, the program's settings were tuned on crypto).
+3. "Yes, use exhaustion starts if the price table shows they carry" is the main session's to judge; I make no call.
+
+GUARD (program starts; would-take rows, floor every cell, "all" and N-03+ST-01 left out; a row "beats" when its (with-against)/taken is above all three slides; rows are not independent)
+exit_state 71 of 96 beat all three (13 beat none); exit_state_from_50 65/84; hold_state_ends 40/84; mark_50 28/84; mark_100 35/84; mark_200 35/84; mark_400 25/96; mark_800 37/95; program_end 26/96. Restricted to b=10-17 (lean known in time): exit_state 20/32, mark_200 10/28, mark_400 5/32, program_end 9/32. Six-pair lines with a lean: bid, 0/1/2/3 slides as large = 3,841/3,374/3,350/3,561; ask 3,710/3,392/3,493/3,521 (about flat).
+Other kinds (same measure, all exits together): move-first-step 572 of 952 beat all three; move-second-step 447/941; hump-start 43/480 (378 beat none); rules vary widely, e.g. CL06 280/469, CL15 234/474, CL16 208/470, CL07 72/450, CX03 0/69, CX15 no row taken. Read each rule in its own file.
+
+SMALL TABLE (4), program starts, ticks-of-price counts. Each day-block is `bid | ask`, format taken[against-leaning] w/0/a; blocks `10-02 ;; 10-03 ;; 10-17` = trade day taken on (lean the same on the other two; only 10-17 is in time). {15: ...} = cells of at least 15 on each other day, shown only where it differs. "-" = nothing taken. N-03+ST-01 is identical to ST-01 (left out). Bases: size = larger size at best quote; sz = with size state. Trades with no exit tick are in taken but not in w/0/a.
+
+EXIT STATE (X-04)
+all up: 888[888] 383/279/225 | 888[888] 354/297/236 ;; 946[946] 336/308/302 | 946[946] 332/303/311 ;; 835[835] 340/269/226 | 835[835] 322/290/223
+all down: - | - ;; 949[0] 269/311/369 | - ;; - | 837[837] 300/214/323
+size up: 652[652] 296/207/148 | 652[652] 273/218/160 ;; 946[946] 336/308/302 | 946[946] 332/303/311 ;; 572[572] 239/184/149 | 572[572] 222/204/146
+size down: 906[636] 344/269/293 | 849[636] 340/253/256 ;; 902[700] 367/293/242 | 902[700] 394/273/235 ;; 791[576] 307/218/266 | 837[622] 338/214/285
+N03 up: 376[358] 184/107/85 | 376[358] 165/119/92 {15: 363[351] 181/104/78 | 363[351] 162/116/85} ;; 856[835] 335/225/296 | 723[702] 286/185/252 {15: 828[828] 319/224/285 | 695[695] 270/184/241} ;; 384[366] 168/109/107 | 478[366] 185/150/143 {15: 360[360] 155/104/101 | 454[360] 173/144/137}
+N03 down: 345[345] 137/103/105 | 345[345] 147/97/101 {15: 328[328] 134/95/99 | 328[328] 143/89/96} ;; 842[373] 330/210/302 | 495[373] 211/132/152 {15: 821[360] 324/201/296 | 474[360] 206/123/145} ;; 275[275] 101/86/88 | 615[615] 240/118/257 {15: 266[266] 99/80/87 | 606[606] 236/114/256}
+ST01 up: 374[366] 189/101/84 | 419[413] 189/128/102 {15: 352[352] 179/95/78 | 399[399] 180/122/97} ;; 722[671] 279/189/254 | 781[730] 302/207/272 {15: 709[658] 272/184/253 | 763[712] 294/200/269} ;; 458[427] 195/129/134 | 458[427] 181/147/130 {15: 449[420] 190/126/133 | 449[420] 176/144/129}
+ST01 down: 449[302] 193/121/135 | 454[340] 195/116/143 {15: 436[290] 191/113/132 | 441[328] 192/110/139} ;; 446[308] 195/116/135 | 496[363] 233/117/146 {15: 435[305] 190/115/130 | 490[360] 230/117/143} ;; 712[505] 280/155/277 | 555[450] 234/107/214 {15: 704[499] 278/151/275 | 549[444] 231/105/213}
+ST03 up: 470[470] 194/194/82 | 470[470] 174/209/87 ;; 946[946] 336/308/302 | 946[946] 332/303/311 {15: 925[925] 332/303/290 | 925[925] 328/298/299} ;; 476[476] 168/198/110 | 476[476] 157/214/105
+ST03 down: 438[438] 140/190/108 | 438[438] 150/184/104 ;; 933[494] 329/310/294 | 933[494] 346/288/299 ;; 357[357] 110/154/93 | 357[357] 122/143/92
+N03+sz up: 452[444] 218/132/102 | 373[365] 163/123/87 {15: 412[412] 205/116/91 | 341[341] 155/107/79} ;; 780[774] 308/209/263 | 790[784] 307/207/276 {15: 757[757] 297/201/259 | 757[757] 292/197/268} ;; 466[442] 200/132/134 | 401[377] 161/130/110 {15: 427[405] 181/119/127 | 362[340] 143/116/103}
+N03+sz down: 519[340] 221/127/171 | 518[347] 226/126/166 {15: 490[319] 213/118/159 | 490[319] 220/114/156} ;; 775[362] 334/188/253 | 545[362] 266/137/142 {15: 771[362] 332/186/253 | 539[362] 264/135/140} ;; 459[295] 203/109/147 | 686[527] 300/133/253 {15: 448[289] 198/107/143 | 680[521] 298/133/249}
+ST01+sz up: 465[445] 233/122/109 | 445[412] 200/132/112 {15: 437[422] 222/116/98 | 404[389] 183/122/98} ;; 693[645] 282/180/231 | 636[570] 251/161/224 {15: 645[618] 268/160/217 | 588[550] 232/143/213} ;; 517[482] 229/136/152 | 374[360] 160/119/95 {15: 481[460] 213/127/141 | 338[338] 142/111/85}
+ST01+sz down: 414[336] 183/111/120 | 432[332] 191/111/130 {15: 368[321] 161/98/109 | 388[316] 170/99/119} ;; 488[337] 216/132/140 | 436[337] 215/113/108 {15: 452[330] 202/117/133 | 389[330] 200/93/96} ;; 575[426] 235/128/212 | 477[370] 212/94/171 {15: 524[408] 215/109/200 | 429[352] 193/77/159}
+ST03+sz up: 657[657] 294/212/150 | 452[452] 172/196/84 {15: 639[639] 291/202/145 | 452[452] 172/196/84} ;; 669[669] 251/213/205 | 801[801] 281/277/243 {15: 656[656] 248/211/197 | 788[788] 278/274/236} ;; 772[684] 297/252/223 | 537[449] 180/218/139
+ST03+sz down: 589[344] 225/213/151 | 589[344] 231/207/151 {15: 576[335] 221/208/147 | 576[335] 227/202/147} ;; 933[408] 337/310/286 | 632[408] 252/236/144 ;; 499[261] 201/170/128 | 821[583] 342/212/267
+ST02 up (counted from the 200th tick): 346[0] 142/95/108 | 78[0] 32/12/34 ;; 415[126] 165/140/110 | 126[126] 33/58/35 {15: 411[126] 164/139/108 | 126[126] 33/58/35} ;; 242[0] 91/75/76 | 245[0] 78/75/92 {15: 242[0] 91/75/76 | 242[0] 77/74/91}
+ST02 down (from 200th): 245[6] 104/82/59 | 360[6] 157/105/98 {15: 239[0] 101/81/57 | 354[0] 155/102/97} ;; 520[6] 179/172/169 | 520[6] 183/176/161 {15: 514[0] 178/167/169 | 514[0] 181/172/161} ;; 239[2] 120/55/64 | 351[2] 190/70/91 {15: 237[0] 118/55/64 | 349[0] 188/70/91}
+
+AT THE 200th TICK (from the start)
+all up: 888[888] 455/246/187 | 888[888] 411/266/211 ;; 946[946] 454/283/209 | 946[946] 392/322/232 ;; 835[835] 436/207/192 | 835[835] 390/218/227
+all down: 906[906] 386/289/231 | 906[906] 429/274/203 ;; 949[949] 401/324/224 | 949[949] 464/300/185 ;; 837[837] 390/243/204 | 837[837] 425/223/189
+size up: 888[888] 455/246/187 | 842[842] 389/255/198 ;; 946[946] 454/283/209 | 946[946] 392/322/232 ;; 835[835] 436/207/192 | 785[785] 370/203/212
+size down: 849[849] 360/271/218 | 906[906] 429/274/203 ;; 747[747] 330/260/157 | 949[949] 464/300/185 ;; 576[576] 282/170/124 | 837[837] 425/223/189
+N03 up: 886[886] 455/244/187 | 880[880] 405/264/211 {15: 873[873] 445/243/185 | 873[873] 402/262/209} ;; 945[945] 454/283/208 | 935[935] 387/319/229 {15: 907[907] 433/275/199 | 907[907] 374/311/222} ;; 835[835] 436/207/192 | 835[835] 390/218/227 {15: 801[801] 417/201/183 | 801[801] 372/213/216}
+N03 down: 893[873] 379/285/229 | 873[873] 414/263/196 {15: 864[864] 370/272/222 | 864[864] 408/262/194} ;; 931[931] 395/317/219 | 940[940] 457/298/185 {15: 907[907] 386/312/209 | 916[916] 446/294/176} ;; 813[813] 382/234/197 | 813[813] 415/213/185 {15: 801[801] 378/229/194 | 801[801] 410/210/181}
+ST01 up: 876[876] 449/243/184 | 824[824] 383/250/191 {15: 839[839] 422/235/182 | 787[787] 359/240/188} ;; 932[932] 448/280/204 | 932[932] 386/320/226 {15: 891[891] 426/268/197 | 891[891] 367/305/219} ;; 822[822] 428/205/189 | 772[770] 351/203/218 {15: 786[786] 408/199/179 | 736[736] 332/199/205}
+ST01 down: 887[870] 376/281/230 | 878[876] 414/266/198 {15: 864[864] 370/272/222 | 864[864] 408/262/194} ;; 917[917] 388/313/216 | 923[923] 449/294/180 {15: 907[907] 386/312/209 | 907[907] 444/290/173} ;; 806[806] 379/232/195 | 808[808] 413/211/184 {15: 801[801] 378/229/194 | 801[801] 410/210/181}
+ST03 up: 872[872] 446/244/182 | 888[888] 411/266/211 {15: 872[872] 446/244/182 | 872[872] 403/264/205} ;; 946[946] 454/283/209 | 946[946] 392/322/232 {15: 925[925] 448/274/203 | 925[925] 386/312/227} ;; 822[822] 426/206/190 | 835[835] 390/218/227
+ST03 down: 906[906] 386/289/231 | 906[906] 429/274/203 ;; 949[949] 401/324/224 | 949[949] 464/300/185 {15: 933[933] 394/317/222 | 933[933] 455/295/183} ;; 837[837] 390/243/204 | 837[837] 425/223/189 {15: 821[821] 381/238/202 | 821[821] 416/218/187}
+N03+sz up: 859[859] 443/233/183 | 805[805] 373/245/187 {15: 824[824] 418/230/176 | 780[780] 358/238/184} ;; 891[891] 434/265/192 | 876[876] 370/297/209 {15: 834[834] 405/251/178 | 834[834] 353/282/199} ;; 792[792] 417/199/176 | 774[752] 360/202/212 {15: 733[733] 381/187/165 | 736[714] 338/197/201}
+N03+sz down: 813[725] 349/260/204 | 768[768] 373/237/158 {15: 789[715] 343/248/198 | 737[737] 352/232/153} ;; 763[702] 337/268/158 | 922[861] 452/295/175 {15: 747[686] 330/263/154 | 884[823] 433/284/167} ;; 647[576] 310/188/149 | 716[716] 379/190/147 {15: 638[567] 306/184/148 | 706[706] 374/187/145}
+ST01+sz up: 814[814] 421/225/168 | 727[724] 335/228/164 {15: 743[743] 377/211/155 | 677[677] 312/213/152} ;; 852[852] 417/249/186 | 761[761] 332/254/175 {15: 764[764] 377/225/162 | 681[681] 302/227/152} ;; 727[725] 379/187/161 | 640[625] 299/174/167 {15: 665[665] 342/173/150 | 571[571] 264/163/144}
+ST01+sz down: 752[695] 331/229/192 | 762[715] 363/230/169 {15: 690[643] 307/208/175 | 670[623] 323/199/148} ;; 838[786] 365/288/185 | 785[741] 394/247/144 {15: 722[690] 316/256/150 | 678[646] 348/212/118} ;; 695[650] 328/198/169 | 688[651] 356/184/148 {15: 658[621] 317/186/155 | 638[601] 337/168/133}
+ST03+sz up: 885[885] 452/246/187 | 840[840] 387/255/198 {15: 854[854] 438/242/174 | 827[827] 382/253/192} ;; 924[924] 446/278/200 | 911[911] 382/306/223 {15: 911[911] 441/272/198 | 911[911] 382/306/223} ;; 808[808] 424/198/186 | 772[772] 360/202/210 {15: 795[795] 414/197/184 | 772[772] 360/202/210}
+ST03+sz down: 766[766] 337/247/182 | 802[798] 388/248/166 {15: 757[757] 333/245/179 | 789[789] 383/242/164} ;; 808[808] 349/280/179 | 946[946] 463/299/184 {15: 795[795] 342/275/178 | 933[933] 455/295/183} ;; 622[596] 296/184/142 | 738[738] 386/199/153 {15: 609[583] 288/181/140 | 725[725] 377/196/152}
+
+OPEN: move kinds not split into their own tables; the other kinds' tables are not summarised here beyond the guard; why program starts drift is not looked into; the reviewer has not read this code.
+
+PROCESS: my first price check had a quadratic loop and held the research lock about 10 minutes while START stacking waited; I stopped it by its own process id and mended it. FIGURES against limits: about 122 of 180 minutes; tool calls and model calls by my own rough count are at or over 130 (not read from the harness); tokens not visible to me.
