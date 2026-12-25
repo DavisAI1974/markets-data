@@ -233,6 +233,13 @@ and the MBO messages. Where each job stands on 2026-12-01:
   A LINE (to mend): the humps that began on no trade, 2,133; 2,163; 1,911 of 4,459; 4,579; 4,103. Starts inside the settlement window are not
   marked (program 4; 4; 4; humps 8; 9; 16; move first steps 560; 933; 676). HIS TO SAY: whether "carry" means the program's direction only, or
   also a steady lean against it. NEXT: N-20.
+  HIS WORD ON THIS ENTRY (Greg, 2026-12-25, written into the entry itself): "We don't want hardcoded tick times. The rule has always been
+  letting the data decide that. And nothing is observation. We test everything in papertrades and let that be the decider" (Markets `CLAUDE.md`,
+  `2a84c8f`). SO: (1) THE FIXED MARKS HERE (the 50th to the 800th tick) ARE A RECORD OF WHAT WAS COUNTED AND ARE CARRIED INTO NOTHING: no plan, piece
+  or further table uses a fixed count of ticks; results are counted to ends the data gives (of this entry's exits those are the exit state, the
+  end of the hold state and the program's own end; the end of a hump and the end of a move are to be added). (2) NO KIND OF START HERE IS SET
+  ASIDE: "stay observation" in (a) and in N-18 no longer holds. The program's starts and its endings, the hump starts, every rule and every
+  move's step are VALID PIECES TESTED IN PAPER TRADES whichever way these counts lean; the counts stay beside them as their record, not a gate.
 
 ## 2. DIRECTION (which way)
 
@@ -732,6 +739,11 @@ Open questions already written down (each stays here until a finding answers it)
   found on one trade day tried on the others; (c) on those starts the HOLD pieces (H-16: the tape's speed so far) and the EXIT state (X-04)
   counted in price from the event's end; (d) the cells of N-03, ST-01 and ST-03 on any start, in price, from the event's end. HIS TO SAY FIRST:
   whether a steady lean AGAINST the program's starts counts as carrying.
+  AMENDED BY HIS WORD OF 2026-12-25 (S-18's last lines): the question "HIS TO SAY FIRST" is answered (nothing is observation: every kind of
+  start is tested in paper trades; none waits on a count), and (a), (b) and (c) are counted ONLY TO ENDS THE DATA GIVES (the exit state, the end
+  of the hold state, the end of the hump, the end of the move, the program's own end), never to a fixed count of ticks; "how long" in (b) is read
+  off those ends. ADDED: (e) every piece that reads at a fixed tick (ST-02 "at the 200th tick", the marks of H-10 and H-15) is listed and read
+  again where the data says.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 

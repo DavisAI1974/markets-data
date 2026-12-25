@@ -27,8 +27,8 @@ use the exhaustion starts if the price table shows they carry"; "And we did new 
 
 WHERE IT STANDS (the one file has it whole; PROVISIONAL AND GROSS; each trade day its own):
 - START, IN PRICE (S-18, read by reviewer 992): THE STORED PROGRAM'S EXHAUSTION STARTS DO NOT CARRY in the program's direction: the quote leans
-  AGAINST them at every fixed mark on all three trade days, and no more than after any trade hitting the same side; under my condition they
-  stay observation. THE STARTS WHERE BOTH QUOTES GO WITH THE TRADE on all three trade days, up and down: the rules CL14 and CL17 (beyond every
+  AGAINST them at every fixed mark on all three trade days, and no more than after any trade hitting the same side; they are
+  still a valid piece tested in paper trades (my word at the close). THE STARTS WHERE BOTH QUOTES GO WITH THE TRADE on all three trade days, up and down: the rules CL14 and CL17 (beyond every
   moved-along count, and still after overlapping fires are taken out), CL04, CL07, and the second step of a trade leg. Hump starts lean with
   the trade but hardly more than like trades. The stored best prices at a start stand BEFORE the start trade's own effect: a count is made from
   the end of the start's own event.
@@ -38,17 +38,21 @@ WHERE IT STANDS (the one file has it whole; PROVISIONAL AND GROSS; each trade da
   in ten between the short and the long third. ST-03's stored unexplained list was made with only the first twenty pieces (ST-03 OPENED; N-19).
 - EXIT: X-04 as it stood; in price it is mixed on the program's starts.
 
-MINE TO SAY, PUT TO ME AT THE START: (1) does a steady lean AGAINST the program's starts count as carrying (the other side of its starts; no
-better than after any trade hitting that side)? (2) Are CL14 and CL17 (with CL04, CL07 and the second step of a trade leg) the starts the plan
-is built on first?
+MY TWO WORDS AT THE CLOSE (2026-12-25; Markets `CLAUDE.md`, the rule NO HARDCODED TICK TIMES, AND NOTHING IS OBSERVATION): "We don't want
+hardcoded tick times. The rule has always been letting the data decide that. And nothing is observation. We test everything in papertrades and
+let that be the decider." SO: no fixed count of ticks, tape trades or seconds is a start, a hold or an exit anywhere (the 50th to 800th tick
+marks of S-18 are carried into nothing; results are counted to ends the data gives); and every piece, the program's own starts and endings
+among them, is a valid piece tested in paper trades whichever way a count leans.
 
 THE ORDER OF THE WORK:
-1. N-20, on my answer: (a) builder: the price tables made again FROM THE END OF THE START'S OWN EVENT, both quotes together beside each alone,
+1. N-20: (a) builder: the price tables made again FROM THE END OF THE START'S OWN EVENT AND COUNTED ONLY TO ENDS THE DATA GIVES (the exit
+   state, the end of the hold state, the end of the hump, the end of the move, the program's own end; no fixed tick marks), both quotes together beside each alone,
    the three move kinds each its own table, a guard that moves the starts along the tape, a line for the humps left out (reviewer 992's five
    points; `tools/decider/research_cases.py`; a reviewer reads it; a builder's commit is made only after its checks ran clean in an earlier
    call, and a check that does not complete is a failure); (b) CL14 and CL17 as starts: what each is at its tick, how far the quote goes and
    for how long, a lean found on one trade day tried on the others; (c) on those starts the HOLD piece of H-16 and the EXIT state of X-04, in
-   price from the event's end. That is the first plan from start to exit that can be counted in price.
+   price from the event's end. (d) every piece that reads at a fixed tick (ST-02's 200th tick) listed and read again where the
+   data says. That gives the pieces of a plan from start to exit, each counted in price, for the paper trades to decide between.
 2. THE WIRING a plan needs (scout 991's report says where the code stands; nothing is built before the plan is put to me): the opening tick
    carried to the decider; the pieces' registers read at a start and during a hold; a column for the tape's speed so far; the platform's
    question. Tickets 50 and 42 (42's real paced run, its token and the Pushover keys are mine).
