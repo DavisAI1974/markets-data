@@ -68,3 +68,50 @@ Its plan and brief: `run-plans/run-1015.json`, `run-plans/briefs-s41-20261225/ru
 - **Graph writes and retries:** 0 writes to the real graph. The only reruns are the ones described above.
 
 Commit trailers are the two lines the common head gave. Another reminder gave a different co-author name, and I used the common head's.
+
+
+## Hand-back 2 (the six mends after reviewer 1022 and the text cuts: eight commits `90b1bf8` to `ed53197` on `b1015wiringA`; the message it answers: `run-plans/briefs-s41-20261225/run-1015-messages-as-sent.md`)
+
+**All six mends and the text cuts are committed on `b1015wiringA` (`/home/user/wt/b1015`), tip `ed53197`, and all five check files are green.** Nothing is pushed or fetched, no run of my own, nothing of 2023-10-18 opened, `/home/user/wt/b1019` not touched. None of it has been read by the reviewer.
+
+**Commits, in the order made**
+
+| Commit | Mend | What it does |
+|---|---|---|
+| `90b1bf8` | A-b | The carried checks hand over the real journal rows of kept run 9c738b13 (read from markets-data commit `05085359`). Each changed field is marked `# change:`, and the docstring says so. |
+| `5a69a50` | A-a | A firing is only the rule's own action: `open`, or the manager file's `when_confirmed`. The other rows stay in the reading under their own names. |
+| `2537230` | A-c | The CL15 quote is now lines 844 to 845, its own figures, and the registration takes it. Both mechanisms say both directions at the end of the hump, and only "up" at the end of the hold state. |
+| `8e4b108` | A-d | A signal row with no place is refused. |
+| `b7a3ae8` | A-f | In the three pickings, an exit-state close at or before the origin is journaled with "said at or before the origin, not taken" and the trade stays. |
+| `641caaf` | A-e | The two docstrings are corrected. |
+| `45866a0` | cuts | `said[:200]` twice, `said[:80]`, `kind_note[:80]` and `problems[:3]` are given whole. |
+| `ed53197` | A-d's check | Test file only; see below. |
+
+**Checks** (under `peak`, behind the heavy lock)
+
+| File in `tests/agent_program/` | Tip | Last line | EXIT | Peak MB |
+|---|---|---|---|---|
+| `test_closing_options.py` | `45866a0` | 34 passed | 0 | 4,484 |
+| `test_closing_pieces_register_claims.py` | `45866a0` | 5 passed | 0 | 657 |
+| `test_feed_rows.py` | `45866a0` | 29 passed, 11 skipped | 0 | 3,987 |
+| `test_row_feed_run.py` | `45866a0` | 32 passed, 1 skipped, 2 warnings | 0 | 4,147 |
+| `test_decider_carried.py` | `45866a0` | 1 failed, 18 passed | 1 | 4,257 |
+| `test_decider_carried.py` | `ed53197` | 19 passed | 0 | 4,304 |
+
+- **The one failure was A-d's check, and the fault was in the check.** It put the placeless row before the trade's cursor, where no hold call reads it. It now opens the trade and then hands a real later row when no tick is in hand. It failed once and passed after one fix.
+- **The four other files were not rerun on `ed53197`,** which changes only the carried test file.
+- **Red without the mend:**
+  - Before any code changed, I ran the new checks on the old programs (4 failed, 15 passed). The A-a, A-c and A-f failures were real.
+  - A-d's failure in that run proved nothing, because of the same check fault. I reran the corrected check with the A-d lines removed from a scratch copy: `DID NOT RAISE ValueError`.
+
+**What to know**
+- **A-a, exit-kind rules (CX05, CX06):** with only a non-firing row they say "stay", the same as with no row. They never say "close". Entry and hold forms say "no reading". All 13 real rows are checked, and the real openings and CX13's "suspend additions" still behave.
+- **A-a, managers:** no kept run holds a CX05 or CX11 row, so those cases are real rows with only `rule` changed. A firing row for them is covered by `test_p9`, not by the new check.
+- **A-f, a trade with no carried opening** (a manager whose parent is unknown) has no origin to count from, so its exit-state close is taken as before. That is my choice; say if it should not close.
+- **A-f, real start:** none of the run's 217 openings has the exit state at its origin. The check therefore takes a real tick of 2023-10-02 where it does, and a real opening row with `received` set to that tick.
+- **For job D:** the marking is `co.mark_before_the_origin(entries, state)`, and only `Driver.hold` calls it, for the non-default pickings. Laid trades that call a picking function directly must call it first.
+- **A-d, risk:** the refusal raises inside the hold call. A row has no place only when no tick is in hand and none came before it, for instance after two messages in a row that are not the rows gate's. I do not expect the engine to journal a signal then, but I have not proved it.
+- **Claims:** the rule entries' texts changed again (the firing sentence, the falsifier and the uncut words). Nothing is registered in the real graph.
+- **Cuts not lifted, because the message and reviewer did not name them:** `_rule_quote` returns up to 12 words (`closing_pieces.py`), and `row_deciders.py` near line 667 keeps only the first ten difference places.
+
+**Tool calls:** about 130 for the whole run, job A included (`Bash` about 115, `Read` 12, hand-backs apart), of the 300 in `run-1015.json`. Token and wall-time totals now include this second pass, so job A's earlier over-run of the 5,000,000 token figure has grown.
