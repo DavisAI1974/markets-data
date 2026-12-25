@@ -1,0 +1,32 @@
+differences again {}
+comparer on one changed value: 1
+20231002 up bid 992's way (after the start tick, dropped before the origin) 279/228/304 | as worded (after the origin) 280/302/305 no end 1 | from the start tick, 992 base start 225/279/383
+   where 992's exit tick stands: before the origin 76 on it 0 after it 811 none 1 | after it and not the same tick as worded 0
+   moves {('none (end before the origin, or no end)', '->', 'no change'): 74, ('none (end before the origin, or no end)', '->', 'with'): 1, ('none (end before the origin, or no end)', '->', 'against'): 1}
+   of the moved: worded end is the very next tick after the origin 75 of 76 | state stood at the origin 76 | next tick's quote equals the origin's 75
+20231002 down ask 992's way (after the start tick, dropped before the origin) 338/205/278 | as worded (after the origin) 339/287/280 no end 0 | from the start tick, 992 base start 302/265/339
+   where 992's exit tick stands: before the origin 85 on it 0 after it 821 none 0 | after it and not the same tick as worded 0
+   moves {('none (end before the origin, or no end)', '->', 'no change'): 82, ('none (end before the origin, or no end)', '->', 'against'): 2, ('none (end before the origin, or no end)', '->', 'with'): 1}
+   of the moved: worded end is the very next tick after the origin 84 of 85 | state stood at the origin 85 | next tick's quote equals the origin's 83
+20231002 up ask 992's way (after the start tick, dropped before the origin) 239/224/348 | as worded (after the origin) 239/296/352 no end 1 | from the start tick, 992 base start 236/297/354
+   where 992's exit tick stands: before the origin 76 on it 0 after it 811 none 1 | after it and not the same tick as worded 0
+   moves {('none (end before the origin, or no end)', '->', 'no change'): 72, ('none (end before the origin, or no end)', '->', 'against'): 4}
+   of the moved: worded end is the very next tick after the origin 75 of 76 | state stood at the origin 76 | next tick's quote equals the origin's 72
+20231002 down bid 992's way (after the start tick, dropped before the origin) 323/185/313 | as worded (after the origin) 323/261/322 no end 0 | from the start tick, 992 base start 320/269/317
+   where 992's exit tick stands: before the origin 85 on it 0 after it 821 none 0 | after it and not the same tick as worded 0
+   moves {('none (end before the origin, or no end)', '->', 'against'): 9, ('none (end before the origin, or no end)', '->', 'no change'): 76}
+   of the moved: worded end is the very next tick after the origin 84 of 85 | state stood at the origin 85 | next tick's quote equals the origin's 76
+20231002 stood at the origin 161 first after the start tick at or before the origin 161 stood not reached (trades) [] reached not stood [] ; k==o among all 0
+e1 file lines 161 mine 161 same start ticks True Counter({('down', 'before the origin'): 85, ('up', 'before the origin'): 76})
+e1 file lines equal to mine 161
+SIGN up trade 10 start 5032 origin 5040 event 5032 next row's event 5041 | bid 2923000000 -> 2928000000 ask 2927000000 -> 2930000000 | file bid 5 ask 3 both 8
+SIGN up trade 1 start 1245 origin 1247 event 1245 next row's event 1248 | bid 2946000000 -> 2938000000 ask 2947000000 -> 2940000000 | file bid -8 ask -7 both -15
+SIGN down trade 3 start 3056 origin 3075 event 3056 next row's event 3076 | bid 2940000000 -> 2935000000 ask 2947000000 -> 2938000000 | file bid 5 ask 9 both 14
+SIGN down trade 0 start 1164 origin 1167 event 1164 next row's event 1168 | bid 2940000000 -> 2945000000 ask 2945000000 -> 2947000000 | file bid -5 ask -2 both -7
+20231002 no-trade humps ended at the start tick's own nanosecond: Counter({('a trade was received', 'end tick is the start tick'): 49})
+20231002 hump-on-trade hump_end 'no such end': no hump under way 0 under way and never ended 0 | end at the origin 6 | other-direction hump 0
+20231002 hump-no-trade hump_end 'no such end': no hump under way 325 under way and never ended 1 | end at the origin 132 | other-direction hump 273
+20231002 program hump_end 'no such end': no hump under way 62 under way and never ended 0 | end at the origin 3 | other-direction hump 807
+20231002 rule-CL14 hump_end 'no such end': no hump under way 147 under way and never ended 0 | end at the origin 2 | other-direction hump 2993
+20231002 rule-CL17 hump_end 'no such end': no hump under way 54 under way and never ended 0 | end at the origin 0 | other-direction hump 698
+PEAK: wall clock 12.1 s; peak resident memory 1226 MB; exit 0

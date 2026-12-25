@@ -1,0 +1,231 @@
+"""Checks of tools/decider/research_ends.py, on the real stored rows of the three research trade days only (no made-up number). The figures are reviewer 992's, counted from the stored rows with its own
+script (REVIEW_RUN_992_TICKET_48_THE_READ_OF_THE_PRICE_TABLES.md); each trade day its own, in the order 2023-10-02, 2023-10-03, 2023-10-17."""
+import collections
+import inspect
+import os
+import re
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+from tools.decider import research_cases as cases
+from tools.decider import research_ends as E
+
+ROWS = Path("/home/user/out/rows")
+pytestmark = pytest.mark.skipif(not (ROWS / "20231002").is_dir() or not Path(E.T1).is_dir(), reason="the stored daily files and the START run T1 are not on this machine")
+BY_DAY = dict(zip(E.DAYS, range(3)))
+RULES = [f"rule-CL{n:02d}" for n in range(1, 18)] + [f"rule-CX{n:02d}" for n in range(1, 16)]
+
+
+@pytest.fixture(scope="module")
+def built():
+    """{day: (Day, {kind: starts}, {kind: the lines as columns})}: every kind of start of the three trade days."""
+    out = {}
+    for day in E.DAYS:
+        D = E.load(ROWS, day, E.T1)
+        starts = E.kinds_of(D, E.T1)
+        out[day] = (D, starts, {k: E.lines_of(D, k, v) for k, v in starts.items() if v})
+    return out
+
+
+def test_the_test_day_is_refused_before_a_path_is_built():
+    D = E.Day.__new__(E.Day)
+    openers = [lambda: E.Day(None, "20231018"), lambda: E.Day(None, "2023-10-18"), lambda: E.load(None, "20231018", None), lambda: E.run("starts", ("20231018",), None, None, None),
+               lambda: E.run("tables", ("20231002", "20231018"), None, None, None), lambda: E.run("guard", ("20231018",), None, None, None), lambda: E.main(["20231018", "--part", "starts", "--out", "/nowhere"])]
+    for opener in openers:                                      # no path can be built from None: only the refusal can come first
+        with pytest.raises(Exception, match="2023-10-18 is the test and is refused"):
+            opener()
+    assert D is not None
+
+
+def test_no_fixed_mark_in_the_source_or_in_any_column_name(built):
+    banned = re.compile(r"\bMARKS?\b|mark_|exit_state_from|from200|from_50|_at_200\b|\.MARK", re.I)
+    source = inspect.getsource(E)
+    assert not banned.findall(source), banned.findall(source)
+    names = set()
+    for D, _starts, lines in built.values():
+        for cols in lines.values():
+            names |= set(cols)
+    D, starts, _lines = built["20231002"]
+    R = E.read_ends(D, "program", [D.tick_of(q["position"]) for q in starts["program"]], [q["direction"] for q in starts["program"]], starts["program"])
+    for rows in E.table_rows(D, "program", R, E.ends_of("program")):
+        names |= set(rows[0])
+    assert not [n for n in names if banned.search(n)]
+
+
+def test_the_lines_of_each_kind_are_the_reviewers(built):
+    for day, (_D, starts, lines) in built.items():
+        i = BY_DAY[day]
+        n = lambda *kinds: sum(len(starts[k]) for k in kinds)
+        assert n("program") == (1794, 1895, 1672)[i]
+        assert n("bid-run-first-step", "ask-run-first-step", "leg-first-step") == (33131, 36454, 34337)[i]
+        assert n("bid-run-second-step", "ask-run-second-step", "leg-second-step") == (7830, 7929, 8955)[i]
+        assert n("hump-on-trade") == (2326, 2416, 2192)[i]
+        assert n("hump-no-trade") == (2133, 2163, 1911)[i]
+        assert sum(len(v) for k, v in starts.items() if k.startswith("rule-")) == (44221, 46900, 46153)[i]
+        assert sorted(k for k in starts if k.startswith("rule-")) == RULES
+        for kind, q in starts.items():                          # every start has a line
+            if q:
+                assert all(len(v) == len(q) for v in lines[kind].values()), kind
+
+
+def test_every_column_has_its_line_in_the_columns_file(built):
+    for _D, _starts, lines in built.values():
+        for kind, cols in lines.items():
+            rows = E.column_rows(kind, list(cols))
+            assert [r["column"] for r in rows] == list(cols)
+            assert {r["known"] for r in rows} <= {"at the start tick", "at the end of the start's own event", "only afterwards"}
+
+
+def test_program_starts_from_the_start_tick_to_the_origin(built):
+    change = {("up", "bid"): ((0, 591, 297), (0, 665, 281), (0, 549, 286)), ("down", "ask"): ((0, 642, 264), (0, 648, 301), (0, 523, 314))}
+    for day, (D, _starts, lines) in built.items():
+        i, L = BY_DAY[day], lines["program"]
+        for (d, q), want in change.items():
+            v = [x for x, dd in zip(L[f"{q}_change_start_tick_to_origin"], L["direction"]) if dd == d]
+            assert (sum(x > 0 for x in v), sum(x == 0 for x in v), sum(x < 0 for x in v)) == want[i]
+        micro = sorted(L["microseconds_start_to_origin"])
+        assert (round(micro[len(micro) // 2]), round(micro[-1])) == ((145, 852), (141, 1953), (145, 1827))[i]
+
+
+def test_the_origin_is_the_last_row_of_the_start_ticks_own_event(built):
+    for _day, (D, _starts, lines) in built.items():
+        for cols in lines.values():
+            k = np.searchsorted(D.pos, cols["start_position_on_tape"])
+            o = np.searchsorted(D.pos, cols["origin_position_on_tape"])
+            assert (D.event[o] == D.event[k]).all()
+            assert ((o == len(D.pos) - 1) | (D.event[np.minimum(o + 1, len(D.pos) - 1)] != D.event[o])).all()
+
+
+def test_the_exit_state_and_the_hold_states_end_are_what_the_lines_say(built):
+    for _day, (D, _starts, lines) in built.items():
+        ex, dp = np.nan_to_num(np.sign(D.line["exhaustion_20s"])), np.nan_to_num(np.sign(D.line["dipole_60s"]))
+        L = lines["program"]
+        for i, d in enumerate(L["direction"]):
+            me = 1 if d == "up" else -1
+            o = int(np.searchsorted(D.pos, L["origin_position_on_tape"][i]))
+            exit_, hold = (ex == -me) & (dp == me), (ex == me) & (dp == -me)
+            if L["exit_state_status"][i] == "after the origin":
+                j = int(np.searchsorted(D.pos, L["exit_state_position_on_tape"][i]))
+                assert exit_[j] and not exit_[o + 1:j].any()
+            if L["exit_state_begins_status"][i] == "after the origin":
+                j = int(np.searchsorted(D.pos, L["exit_state_begins_position_on_tape"][i]))
+                assert exit_[j] and not exit_[j - 1] and j > o
+            if L["hold_state_end_status"][i] == "after the origin":
+                j = int(np.searchsorted(D.pos, L["hold_state_end_position_on_tape"][i]))
+                began = o if L["hold_state_stood_at_origin"][i] == "yes" else int(np.searchsorted(D.pos, L["hold_state_began_position_on_tape"][i]))
+                assert hold[began] and not hold[o:began].any() and not hold[j] and hold[began:j].all()
+
+
+def test_every_humps_end_tick_carries_the_quotes_the_humps_file_stores(built):
+    for _day, (D, _starts, _lines) in built.items():
+        for h, j in zip(D.humps, D.hump_end.tolist()):
+            if j >= 0:
+                assert (int(D.price["bid"][j]), int(D.price["ask"][j])) == (round(h["best_bid_at_ended"] * 1e9), round(h["best_ask_at_ended"] * 1e9)), h["hump"]
+
+
+def test_a_move_steps_own_move_is_the_end_of_its_kind_and_under_way_means_first_step_to_end(built):
+    for _day, (D, starts, lines) in built.items():
+        L = lines["leg-second-step"]
+        assert set(L["leg_end_direction"]) == {"with the trade"}
+        assert L["leg_end_move_number"] == [q["move_number"] for q in starts["leg-second-step"]]
+        P = lines["program"]
+        for i, row in enumerate(P["leg_end_move_number"]):
+            if row != "":
+                m = D.moves[row]
+                assert m["move"] == "trade leg" and m["first_step_position"] <= P["origin_position_on_tape"][i]
+                assert m["end_position"] is None or P["origin_position_on_tape"][i] < m["end_position"]
+
+
+def test_the_program_cells_are_the_stored_ones_and_the_other_kinds_way_makes_them_again(built):
+    for _day, (D, starts, lines) in built.items():
+        L = lines["program"]
+        for i, q in enumerate(starts["program"]):
+            me = 1 if q["direction"] == "up" else -1
+            k = D.tick_of(q["position"])
+            assert L["cell_n03"][i] == f"{E.word_of(D.line['exhaustion_20s'][k], me)} & {E.word_of(D.line['dipole_60s'][k], me)}" == D.stored["n03"][i]
+            assert L["cell_st03"][i] == E.word_of(D.dipole_before(k), me) == D.stored["st03"][i]
+        so_far = cases.speed_so_far(L["direction"], [D.stored["speed"][i] for i in range(len(starts["program"]))])
+        assert L["speed_word_among_program_so_far"] == so_far
+
+
+def test_the_settlement_window_starts(built):
+    for day, (_D, _starts, lines) in built.items():
+        i = BY_DAY[day]
+        n = lambda *kinds: sum(lines[k]["start_tick_in_settlement_window"].count("yes") for k in kinds if k in lines)
+        assert n("program") == (4, 4, 4)[i]
+        assert n("hump-on-trade") == (8, 9, 16)[i]
+        assert n("bid-run-first-step", "ask-run-first-step", "leg-first-step") == (560, 933, 676)[i]
+        assert n(*RULES) == 0
+
+
+def test_every_kinds_table_counts_add_up_to_its_lines(built):
+    for day, (D, starts, lines) in built.items():
+        for kind, q in starts.items():
+            if not q:
+                continue
+            R = E.read_ends(D, kind, [D.tick_of(x["position"]) for x in q], [x["direction"] for x in q], q)
+            counts, long = E.table_rows(D, kind, R, E.ends_of(kind))
+            assert len(counts) == 2 * len(E.ends_of(kind)) * 3
+            assert sum(r["starts"] for r in counts) == len(q) * len(E.ends_of(kind)) * 3
+            for r in counts:
+                assert sum(r[w] for w in E.OUTCOMES) + r["inside_settlement_window"] == r["starts"], (day, kind, r["end"])
+                assert sum(r[f"overlap_out_{w}"] for w in E.OUTCOMES) == r["overlap_out_starts"]
+                assert sum(r[f"far_{w}"] for w in cases.SIZES) == r["with_the_trade"] + r["no_change"] + r["against_the_trade"]
+            L = lines[kind]
+            for r in counts:                                    # the table's counts are the lines' own, outside the window
+                if r["quote"] != "bid":
+                    continue
+                v = [L[f"{r['end']}_bid_change"][i] for i in range(len(q)) if L["direction"][i] == r["direction"] and L["start_tick_in_settlement_window"][i] == "no"
+                     and L[f"{r['end']}_status"][i] == "after the origin"]
+                v = [x for x in v if x != ""]
+                assert (sum(x > 0 for x in v), sum(x == 0 for x in v), sum(x < 0 for x in v)) == (r["with_the_trade"], r["no_change"], r["against_the_trade"])
+            for r in long:
+                total = sum(x["starts"] for x in long if (x["direction"], x["end"], x["measure"]) == (r["direction"], r["end"], r["measure"]))
+                after = next(x for x in counts if (x["direction"], x["end"], x["quote"]) == (r["direction"], r["end"], "bid"))
+                assert total == after["starts_outside_window"] - after["no_such_end"] - after["end_at_or_before_the_origin"]
+
+
+def test_overlap_taken_out_holds_no_start_open_on_an_end_it_does_not_have(built):
+    D, starts, _lines = built["20231002"]
+    q = starts["rule-CL17"]
+    R = E.read_ends(D, "rule-CL17", [D.tick_of(x["position"]) for x in q], [x["direction"] for x in q], q)
+    for name in E.ENDS:
+        for d in ("up", "down"):
+            group = np.nonzero((R["direction"] == d) & ~R["inside"])[0]
+            keep = E.not_overlapped(R["k"], R["end"][name], R["nothing"][name], group)
+            open_to = -1
+            for i in group.tolist():
+                assert bool(keep[i]) == (R["k"][i] >= open_to), (name, d, i)
+                if keep[i]:
+                    j = int(R["end"][name][i])
+                    assert j >= 0 or R["nothing"][name][i] or name not in ("leg_end", "bid_run_end", "ask_run_end") or R["move_row"][name][i] >= 0
+                    open_to = j if j >= 0 else R["k"][i] if R["nothing"][name][i] else 2**62
+
+
+def test_the_thirds_are_the_programs_own_rule(built):
+    D, starts, _lines = built["20231002"]
+    for n in (0, 1, 2, 5, 888):
+        got = E.thirds_of(np.arange(n))
+        assert [E.rcm.THIRDS[t] for t in got] == [E.rcm.third_of(p, n) for p in range(1, n + 1)]
+
+
+def test_the_guard_moves_the_starts_and_keeps_their_number_and_their_like(built):
+    D, starts, _lines = built["20231002"]
+    k = np.array([D.tick_of(q["position"]) for q in starts["program"]], np.int64)
+    direction = np.array([q["direction"] for q in starts["program"]], object)
+    codes = E.like_codes(D)
+    sets = E.moved_sets(D, "program", k, direction, codes)
+    assert len(sets) == 1 + 3 * 3 + 1
+    gap = lambda t: (D.price["ask"][t] - D.price["bid"][t]) // D.step
+    for share in (1, 2, 3):
+        moved, ways = sets[f"any ticks moved along by {share} of 4"]
+        assert len(moved) == len(k) and (ways == direction).all() and (moved == (k + int(len(D.pos) * share / 4)) % len(D.pos)).all()
+        like = sets[f"like ticks moved along by {share} of 4"][0]
+        same = sets[f"like ticks with the same gap moved along by {share} of 4"][0]
+        assert (D.act[like] == D.act[k]).all() and (D.act[same] == D.act[k]).all() and (codes[0][like] == codes[0][k]).all() and (gap(same) == gap(k)).all()
+    others, ways = sets["every other trade of the same side"]
+    assert not set(others.tolist()) & set(k.tolist())
+    said = {way: {D.act_words[int(a)][1] for a in D.act[others[ways == way]]} for way in ("up", "down")}      # one side of the tape for each way, and not the same one
+    assert len(said["up"]) == len(said["down"]) == 1 and said["up"] != said["down"], said

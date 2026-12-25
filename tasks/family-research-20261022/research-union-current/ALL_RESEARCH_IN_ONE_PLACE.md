@@ -399,6 +399,23 @@ and the MBO messages. Where each job stands on 2026-12-01:
   trade's SIDE, so a plan can use it only from the start tick. By tape trades and by seconds, and every cell with no floor: the builder's report
   and `/home/user/out/cases/plan/` (on the machine; to be placed in the daily files).
 
+- H-17 "THE TAPE'S SPEED" OF H-08, H-13, H-16 AND ST-01 IS THE SIZE TRADED IN THE LAST 20 SECONDS, NOT A NUMBER OF TRADES: A NAMED FAULT IN HOW THE
+  PIECE WAS LABELLED, AND ITS FIGURE AS STORED IS NOT STRICTLY AT THE TICK (2026-12-25, fortieth session; found by reviewer 1002 and builder 993 while
+  the starts of N-20 were counted; PROVISIONAL AND GROSS). (1) THE LABEL: the program names the piece "trades in the last 20 seconds at the start
+  read" (`tools/decider/research_combine.py:66`), and its figure is the 20-second line's own bought plus sold at that read, which is SIZE (contracts),
+  not a count of tape trades. Reviewer 1002, against the tape-trades file on every program start: the figure equals the size bought and sold in
+  1,794 of 1,794 | 1,895 of 1,895 | 1,672 of 1,672, and equals the number of trades in only 115 | 106 | 84 (one start on 2023-10-17: figure 47,
+  5 trades, size 47). NO FIGURE OF H-08, H-13, H-16 OR ST-01 CHANGES BY THIS and no trade moves between few, middle and many: what changes is what
+  the piece is said to measure. Where those entries say "fast tape", "slow tape" or "the tape's speed", read: much or little SIZE traded in the last
+  20 seconds. A count of trades in the same 20 seconds is another piece, not yet laid (entered under N-20 as a thing to count beside it). (2) AT THE
+  TICK: the figure H-16 stored is the line's last read of the start tick's own NANOSECOND, so where more trades of that nanosecond stand at later
+  places on the tape it holds them: builder 993 found 26 | 28 | 33 program starts with such trades; made strictly at the start tick (the read at or
+  before the start's own place on the tape) the WORD few, middle or many differs on 11 | 11 | 9 of them (the builder's check and reviewer 1002's own
+  count agree). Both are kept in the starts files of N-20, each labelled as what it is (the stored one: known at the end of the start tick's
+  nanosecond; the strict one: known at the start tick); a decider is handed the strict one. H-16's own counts were made with the stored figure and
+  are not made again for 11 | 11 | 9 words: N-20's point 5 counts ST-01's cells with both, side by side. The entries above stand as written, with
+  this joined to them.
+
 ## 4. EXIT (when to get out)
 
 - X-01 THE FIRST STEP BACK OF A RUN IS ONE TICK NEARLY EVERY TIME (2026-11-23). Best offer up, two steps: 854 of 872 | 946 of 976 | 951 of 964 gave
