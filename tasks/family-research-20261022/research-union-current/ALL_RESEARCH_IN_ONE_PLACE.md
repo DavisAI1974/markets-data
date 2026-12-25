@@ -803,6 +803,66 @@ Open questions already written down (each stays here until a finding answers it)
   NOT made, its time, memory and size unmeasured); what CL14 and CL17 are at their tick (made, not yet read by a reviewer, not placed: CL17's
   start rows are all trades at or through a best quote; CL14's on 2023-10-02 are all rows that are not trades, as builder 993 measured it; the two
   stand on the same tick 0 times on all three trade days). (d) and (e), the reading again where the data says, are still open.
+  (g) WHAT THE PLACED TABLES SHOW (2026-12-25, forty-first session; read by the main session from the placed tables of (f), nothing made again;
+  PROVISIONAL AND GROSS; each trade day its own, 2023-10-02; 2023-10-03; 2023-10-17; counts are with the trade / no change / against it, BOTH QUOTES
+  TOGETHER unless said, from the end of the start's own event to the end named). HOW IT WAS READ: one line for each kind of start, direction, end and
+  quote (1,728 lines; 576 with both quotes together), saying whether with outnumbers against on each trade day, the same with overlap taken out, and
+  against how many of the guard's moved-along sets the real starts stand beyond (nine sets a trade day; ten for the program, with every other trade
+  of the same side). "BEYOND A SET" is the main session's way of reading the guard, a choice of ours: the real with-to-against stands beyond the
+  set's with-to-against in the lean's direction, compared by cross-multiplying the four counts (an order between two pairs of counts; no rate is
+  written). The scripts and the whole digest: `paper-trading-20261123/main-20261225/n20_digest_1_load.py`, `n20_digest_2_lean_and_guard.py`,
+  `n20_digest.csv` (not yet counted again by a reviewer: reviewer 1007 is asked to). EVERY END IS A STATE OR A STEP OF THE DATA KNOWN AT ITS OWN
+  TICK (a hump's end between ticks at the next tick): the exit state and its beginning and the end of the hold state are states of the two lines;
+  a move's stored end is the tick of its first step back (the stored `end_price` is the furthest price, `best_bid_at_end` the quote after the step
+  back: read from the moves file's own rows), so a count to a move's end is a count to the quote AFTER the give-back.
+  THE 576 LINES: with on all three trade days 215; against on all three 114; with and against equal on all three 99 (kinds with no such end, or a
+  handful of starts); the lean differs between trade days 148. The same lean on all three AND with overlap taken out: 313; of those, beyond EVERY
+  moved-along set on all three trade days: 132, of which 8 are a move kind's own end (with the trade by construction, the guard not like for like)
+  and 124 are not.
+  CL14 AND CL17 ARE WITH THE TRADE AT EVERY END, BOTH DIRECTIONS, ON ALL THREE TRADE DAYS, WITH OVERLAP TAKEN OUT, BEYOND ALL NINE MOVED-ALONG SETS
+  (28 lines of the 124). CL14, up: the exit state 1,258/902/840; 1,301/846/691; 993/702/649; the end of the hold state 1,313/677/1,011;
+  1,511/648/680; 960/437/947; the end of the hump 1,165/1,051/702; 1,246/994/530; 968/725/600; down: the exit state 1,323/746/576; 1,301/1,035/767;
+  1,285/567/504; the end of the hold state 1,375/597/673; 1,397/735/971; 1,218/453/685; the end of the hump 1,225/851/502; 1,268/1,115/643;
+  1,066/707/517. CL17, up: the exit state 247/167/175; 228/94/129; 406/223/248; the end of the hold state 240/112/238; 248/72/133; 408/108/361; the
+  end of the hump 226/164/176; 207/116/107; 395/209/234; down: the exit state 440/219/185; 297/232/240; 490/175/201; the end of the hold state
+  471/133/234; 347/133/288; 472/105/289; the end of the hump 412/220/183; 337/200/206; 400/160/248. WITH OVERLAP TAKEN OUT (a start not counted
+  while the one before it is open to that end), the exit state: CL14 up 272/484/152; 280/421/137; 260/419/149; down 277/404/109; 283/550/153;
+  252/310/113; CL17 up 107/118/79; 118/64/65; 168/157/100; down 155/144/69; 148/152/95; 176/121/66. EACH QUOTE ALONE the lean is the same but for
+  two lines at the end of the hold state: CL14 up on the bid on 2023-10-17 (875/537/932) and CL17 up on the ask on 2023-10-02 and 2023-10-17
+  (210/145/235; 343/181/353).
+  HOW LONG, AND WHAT THE LENGTH SAYS (the how-long tables: thirds by place among that kind's starts of the trade day and direction, known only
+  afterwards; a length is a result, never a rule). CL14 to the exit state, by seconds, up, 2023-10-02: the shortest third 0 to 16.8 s
+  256/604/140; the middle 16.8 to 60.7 s 588/196/216; the longest 60.7 to 4,683 s 414/102/484; the other trade days and down alike (the middle
+  third: 598/179/169; 425/148/209; down 573/144/166; 542/224/269; 570/94/122; the longest third: up 438/112/396; 387/70/324; down 478/95/308;
+  514/134/386; 448/71/266). THE SHORTEST THIRD MOSTLY ENDS WITH NO CHANGE, THE MIDDLE THIRD HOLDS MOST OF THE LEAN, THE LONGEST THIRD IS NEAR EVEN
+  FOR UPS AND STILL WITH FOR DOWNS. To the end of the hump the thirds end at about 7 s and 19 s (the longest runs to about 95 to 116 s); to the end of the hold state at about
+  24 s and 60 to 72 s. CL17 reads the same way (to the exit state, the middle third, up 123/25/49; 96/22/33; 150/44/99; down 176/47/59;
+  128/47/82; 210/25/55).
+  THE OTHER KINDS WITH THE SAME LEAN ON ALL THREE TRADE DAYS, OVERLAP OUT, BEYOND EVERY MOVED-ALONG SET (the rest of the 124, by end). AT THE EXIT
+  STATE OR ITS BEGINNING, with: CL07 up (271/117/131; 257/108/106; 261/116/132), CL09 up (986/299/808; 1,070/245/579; 1,234/350/967), the second
+  step of a trade leg up at the exit state's beginning (526/170/375; 623/181/369; 629/153/397). AT THE END OF THE HOLD STATE: with, CL10 up
+  (417/184/381; 521/256/354; 403/191/376); AGAINST, CL06 up (1,459/753/2,125; 1,756/965/1,889; 1,451/630/2,328) and CL15 up (722/252/1,012;
+  898/340/1,020; 767/236/1,300). AT THE END OF THE HUMP, with: a hump begun on a trade, both directions (up 614/413/163; 615/444/141; 557/423/159;
+  down 595/378/149; 573/462/166; 556/328/144), a hump begun with no trade down, the first step of a trade leg up, the second step of a trade leg
+  up, of an ask run up and of a bid run down, CL02 up, CL03, CL04, CL05, CL07, CL09 both directions, CL08 both; AGAINST: the first step of a bid
+  run up and of an ask run down, CL06 and CL15 both directions, CX06 down (a handful). AT A MOVE'S END (the quote after the give-back): with, CL01
+  down, CL03, CL04, CL05, CL07, CL09, CL13 on the leg's end, CX13 up and CX14 down on the leg's end; against, CL06 on every move's end both
+  directions, CL11 up and CL12 up on the leg's end, CL15, CL16 on a run's end. CL03 leans with on one quote's run and against on the other's
+  (S-18 (f): the gap between bid and ask closing, not a direction); CL10 and CL11 have lines both ways on the runs' ends. Every line with its
+  counts: the digest.
+  THE STORED PROGRAM'S OWN STARTS: AGAINST the program's direction on all three trade days at the end of the hold state (up 275/142/469;
+  343/215/386; 245/152/436; down 337/192/372; 303/195/449; 335/149/351), the end of the hump, each move's end and the program's own end (up
+  159/138/589; 196/182/566; 184/122/527; down 181/160/563; 163/172/612; 184/141/510); at the exit state the lean differs between trade days (up
+  289/219/377; 366/232/346; 291/199/343; down 353/207/344; 322/226/399; 382/162/291). Beyond all ten sets on all three trade days only at the ask
+  run's end for downs; at the end of the hold state for ups 9, 10 and 10 of 10. As S-18 found from the fixed marks: the program's starts do not
+  carry in the program's direction; they are valid pieces all the same and are tested in paper trades (his word of 2026-12-25).
+  A HUMP BEGUN ON A TRADE is with the trade at every end but one line (down, the bid run's end on 2023-10-03) and stands beyond every set only at
+  the hump's own end; at the exit state 613/212/364; 668/217/321; 603/196/345 (up) and 629/179/318; 635/224/342; 620/150/262 (down), beyond 8, 9
+  and 9 of 9 and 7, 9 and 7 of 9.
+  SAID WITH IT: (1) 576 lines were looked at to see these; a lean that holds on three trade days is still three trade days of one month.
+  (2) NOTHING HERE GATES: every kind of start and every end is a valid piece offered to the deciders; the counts are each piece's record. (3) A
+  lean found on two trade days is earlier in time only for 2023-10-17. (4) The size of a change is in the tables (one step, two to four, five and
+  more) and is not read here. (5) What is known at the tick and what only afterwards: S-18 (h) holds; every count here is known only afterwards.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
