@@ -26,6 +26,10 @@ and reviewer 1012's hand-back. All of it is on Markets `a46a1c1` and the platfor
    it goes on doing so. Which one the first paper test uses is his.
 3. FOR CL14 AND CL17 THE SECOND DECIDER'S SEVEN CONDITIONS DO NOT SKIP A START [m10] (job D2): that is a reading of his answer 1 ("send orders
    on CL14 and CL17 first"), built as a named program beside `decider_v2`, which stays as it is; which one the first paper test uses is his.
+ANSWERED BY HIM THE SAME DAY ("Go with your recommendations on both"): for the first paper test THE EXIT STATE ALONE CLOSES (reading ii of point 2:
+`picking_exit_state_alone`; the give-back journaled, closing nothing) and THE SEVEN CONDITIONS DO NOT SKIP a CL14 or CL17 start (point 3). Both other
+ways are still built as named options. The run program's defaults stay the old ones (the picking of run 9c738b13, `decider_v2`): the first paper
+test names the two he chose when it is set up, on his go.
 STILL HIS, AS BEFORE: the stored program's own starts are kept out of a packet by the known-at table (`known_at.py:139`), so they are not laid and
 their other side says "no reading" until he changes that entry.
 
