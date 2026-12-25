@@ -33,10 +33,10 @@ data layer (ticket 38's work), and the reviewer's read of the platform change (p
 | 17 | The performance auditor's Granite call list for one trade day (the token test's baseline): not made. | Cannot be done: the receipts are on the Linux box, which is AWS and off limits | SET ASIDE on his word of 2026-12-25 (was: needs Greg's decision) |
 | 18 | NO RUN HAD ITS BUDGET WRITTEN IN A PLAN BEFORE IT STARTED. | None | ready |
 | 19 | AGENT RUNS ARE NOT RECORDED AS THE PLAN ASKS. | None | ready |
-| 20 | THE SAVING IS NOT MEASURED. | 32 for the session start; the Frankie packet half is on HOLD | blocked |
+| 20 | THE SAVING IS NOT MEASURED. | 32 for the session start; the Frankie packet half is on HOLD | DONE: marked 2026-12-25 on his word, with its evidence in its file (the two sizes side by side; eight of ten questions answered and two in part, each named; the Frankie half held) |
 | 21 | The record's first users (the build plan workbook's Experiment Arms sheet, the experiment orchestrator's steps | None | DONE: marked 2026-11-24 with its evidence in its file (reviewer run 164; the check exits 0 at markets-data `4233bd2`) |
 | 22 | The loop has never run. | Greg's go and Greg's figure | needs Greg's go |
-| 23 | The plan's own candidate loops have no control file: the extraction prompt itself (the paper's "graph autorese | 29 for the extraction loop; Granite is on HOLD for the other | blocked |
+| 23 | The plan's own candidate loops have no control file: the extraction prompt itself (the paper's "graph autorese | 29 for the extraction loop; Granite is on HOLD for the other | DONE: marked 2026-12-25 on his word for the one control file built (the extraction-prompt loop's, loading and passing its ready check, not run); the Granite half taken out of the done-line on his word |
 | 24 | Nothing runs a loop on a GitHub runner or a pod; there is no workflow file (dispatch is on HOLD). | HOLD: dispatch is his | DONE: marked 2026-11-30 on his word, with its evidence in its file (the workflow built and not dispatched; the check exits 0 at markets-data `698e479b`) |
 | 25 | NO ARTIFACT NODES AND NO METRIC NODES. | None | ready |
 | 26 | NO OPEN CONFLICTS in the session context (the plan asks for them): there is no CONTRADICTS link to show. | 6 | blocked |
@@ -72,3 +72,5 @@ Added at the close of the twenty-fifth session, on his word: ticket 47 (an opera
 State in the twenty-sixth session (2026-11-24): THREE tickets are marked done: 03b, 21 and 31. The work is out by group, a suite of the four kinds of agent on each; `GROUPS.md` holds the order his word set (the rest of the list, then the 30 minute test without the operator coefficients, then ticket 47).
 
 State at the close of the twenty-sixth session (2026-11-24): THREE tickets are marked done (03b, 21, 31). No further box was marked: the auditor's rows for the session's last runs are owed and he said no more agents were to be started. Each worked ticket's own file ends with its state at this close; `GROUPS.md` ends with where each group stands and what comes next. The next start page is `../../NEXT_SESSION_START_20261124AD.md`.
+
+State in the fortieth session (2026-12-25): tickets 20 and 23 are marked done on his word ("Go with your recommendations on all four"), each with its evidence and what is not claimed in its own file.
