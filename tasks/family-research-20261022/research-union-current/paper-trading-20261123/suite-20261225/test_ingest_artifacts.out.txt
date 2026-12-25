@@ -1,0 +1,85 @@
+.........F.F..........FF......                                           [100%]
+=================================== FAILURES ===================================
+________________ test_codex_branch_artifact_from_the_remote_ref ________________
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f7c14fbd450>, 'fresh': <tools.kgraph.store.GraphStore object at ...kets': PosixPath('/home/user/Markets'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+
+    def test_codex_branch_artifact_from_the_remote_ref(world):
+        n = world["store"].node("artifact:paper-trading-platform:codex-branch")
+>       assert n["attrs"]["head"] == git(PLATFORM, "rev-parse", CODEX) and n["attrs"]["branch"] == CODEX
+E       AssertionError: assert ('47fa1c52f591...54f39344a3597' == 'origin/codex...d-mbo-capture'
+E         
+E         - origin/codex/strategy-trades-and-mbo-capture
+E         + 47fa1c52f5916c7fd8c44a819e554f39344a3597)
+
+tests/agent_program/test_ingest_artifacts.py:190: AssertionError
+__ test_the_main_sessions_commits_and_those_outside_the_runs_hold_against_git __
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f7c14fbd450>, 'fresh': <tools.kgraph.store.GraphStore object at ...kets': PosixPath('/home/user/Markets'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+
+    def test_the_main_sessions_commits_and_those_outside_the_runs_hold_against_git(world):
+        runs_text = (world["root"] / RUNS_FILE).read_text(encoding="utf-8")
+        seen = {"main": 0, "outside": 0}
+        for a in [n["attrs"] for n in world["store"].nodes("Artifact")]:
+            if a["repo"] != "DavisAI1974/markets-data" or "authoring_basis" not in a:
+                continue
+            msg = git("/home/user/markets-data", "log", "-1", "--format=%B", a["version"])
+            ids = re.findall(r"Claude-Session:\s*\S*?(session_[A-Za-z0-9]+)", msg)
+            tag = a["authoring_basis"].split(":")[0]
+            if tag == "the main session's commits":
+                assert ids and a["authoring_run"] == f"the main session of {ids[-1]}", a["path"]
+                assert _expected_basis(world["root"], runs_text, a["version"]) == "main", a["path"]
+                seen["main"] += 1
+            elif tag == "outside the agent runs":
+>               assert _expected_basis(world["root"], runs_text, a["version"]) == "outside", a["path"]
+E               AssertionError: (the working branch of this checkout)
+E               assert 'main' == 'outside'
+E                 
+E                 - outside
+E                 + main
+
+tests/agent_program/test_ingest_artifacts.py:260: AssertionError
+________ test_session_text_is_within_its_budget_with_the_block_counted _________
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f7c14fbd450>, 'fresh': <tools.kgraph.store.GraphStore object at ...kets': PosixPath('/home/user/Markets'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+
+    def test_session_text_is_within_its_budget_with_the_block_counted(world):
+        for budget in (2500, 3000, 4000, 6000):
+            r = context.build(world["store"], None, budget, dirs=world["dirs"])
+            assert "CURRENT VERSIONS" in r["text"]
+>           assert len(r["text"]) <= budget * context.CHARS_PER_TOKEN, budget
+E           AssertionError: 2500
+E           assert 6347842 <= (2500 * 4)
+E            +  where 6347842 = len('# Session context, built from the knowledge graph\nBuilt by code:tools.kgraph.context@2a84c8f9a9 from 35179 claims re...r evidence (decision "revise"). By decision: 3255 no decision, 90 revise. (`python3 -m tools.kgraph.grounding all`).\n')
+E            +  and   4 = context.CHARS_PER_TOKEN
+
+tests/agent_program/test_ingest_artifacts.py:386: AssertionError
+_______ test_the_block_is_counted_in_the_room_the_claims_are_chosen_from _______
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f7c14fbd450>, 'fresh': <tools.kgraph.store.GraphStore object at ...kets': PosixPath('/home/user/Markets'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f7c39fa7360>
+
+    def test_the_block_is_counted_in_the_room_the_claims_are_chosen_from(world, monkeypatch):
+        """The line that counts the block in `fixed` (context.py) decides which claims are chosen, where the claims
+        are chosen before the real text is cut and filled. Held here: with the block counted, the claims chosen at a
+        budget are those chosen with NO block at a budget smaller by exactly the block's characters (one character a
+        token, so the block's size is exact). Without the line, the first choice ignores the block and the two differ."""
+        block = ingest_artifacts.current_versions_lines(world["store"], 2500)
+        size = sum(len(l) + 1 for l in block)
+        monkeypatch.setattr(context, "CHARS_PER_TOKEN", 1)
+        for budget in (11000, 17000):                       # near the budgets (2,500 and 4,000 tokens) where the reviewer saw a difference
+            monkeypatch.setattr(context, "current_versions_lines", lambda store, b: list(block))
+            with_block = context.build(world["store"], None, budget, dirs=world["dirs"])
+            monkeypatch.setattr(context, "current_versions_lines", lambda store, b: [])
+            without = context.build(world["store"], None, budget - size, dirs=world["dirs"])
+>           assert len(str(budget)) == len(str(budget - size))      # the head prints the budget: same width
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: assert 5 == 4
+E            +  where 5 = len('11000')
+E            +    where '11000' = str(11000)
+E            +  and   4 = len('8867')
+E            +    where '8867' = str((11000 - 2133))
+
+tests/agent_program/test_ingest_artifacts.py:402: AssertionError
+4 failed, 26 passed in 272.32s (0:04:32)
+PEAK: wall clock 274.9 s; peak resident memory 1241 MB; exit 1

@@ -1,0 +1,448 @@
+EEEEE..E...                                                              [100%]
+==================================== ERRORS ====================================
+_ ERROR at setup of test_a_task_from_one_real_stored_event_of_each_kind[event] _
+
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+exhaustion_row = {'position_on_tape': 539, 'flow_bought_20s': 1.0, 'flow_sold_20s': 1.0, 'flow_no_side_20s': 2.0, ...}
+
+    @pytest.fixture(scope="module")
+    def tasks(store, budget, exhaustion_row):
+        """One task of each kind, built once (the context of the real graph takes about a minute to build)."""
+>       return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+                                graph_commit="a0609d36", row=_case(k, exhaustion_row)[1])
+                for k in ("event", "birth", "peak", "exhaustion")}
+
+tests/agent_program/test_stage8_trigger.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+kind = 'event', ref = 'dipole:dip-19632-1696206142'
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+context_tokens = 3000, graph_commit = 'a0609d36', row = None
+
+    def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=None) -> dict:
+        if kind not in EVENT_KINDS:
+            raise TriggerRefused(f"kind {kind!r} is not one of {EVENT_KINDS}")
+        fig = _budget(budget)
+        if not isinstance(context_tokens, int) or isinstance(context_tokens, bool) or context_tokens < 200:
+            raise TriggerRefused("context_tokens, the subgraph's token budget, must be a whole number of at least 200")
+        node = store.node(ref)
+        want = "DipoleEvent" if kind in ("event", "birth") else "Peak"
+        if node is None or node["type"] != want:
+            raise TriggerRefused(f"{ref} is not a {want} of the graph; a {kind} is read from one")
+        record, held, day = _record(kind, node, row)
+        held["claims_in_the_context"] = ("the claims in this task's context are not checked for the trade day they were "
+                                         "drawn from: a claim may rest on that trade day's own results")
+        asked = (f"Frankie's own state posted a {kind}: {ref}, trade day {day}. Say what the event is and what a decider "
+                 f"should look at, from the record and the subgraph below, and nothing known only afterwards.")
+    
+        all_edges = [e for e in store.edges()]
+        by_node: dict[str, list[dict]] = {}
+        for e in all_edges:
+            by_node.setdefault(e["src"], []).append(e)
+            by_node.setdefault(e["dst"], []).append(e)
+        own = by_node.get(ref, [])
+    
+        head_lines = [f"EVENT {kind} {ref} | trade day {day} | graph at {graph_commit}",
+                      "RECORD: " + "; ".join(f"{k}={record[k]}" for k in record),
+                      "HELD BACK (not shown): " + "; ".join(sorted(held))]
+    
+        def assemble(ctx_tokens):
+            ctx = context.build(store, asked, ctx_tokens)           # about a minute on the real graph: built as few times as it can be
+            claims = list(ctx["included"])
+            nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + claims
+            held_nodes = set(nodes)
+            edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
+            edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
+            text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+            return ctx, nodes, edges, text
+    
+        own_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in own]
+        fixed = context.estimate_tokens("\n".join(head_lines + ["LINKS:"] + own_lines + ["CONTEXT:"]))
+        ctx_tokens = max(1, context_tokens - fixed - context_tokens // 10)       # a first guess; the links among the claims come on top
+        for _ in range(6):
+            ctx, nodes, edges, text = assemble(ctx_tokens)
+            over = context.estimate_tokens(text) - context_tokens
+            if over <= 0:
+                break
+            ctx_tokens -= over + 1
+            if ctx_tokens < 1:
+                raise TriggerRefused("the event's own record and links do not fit the subgraph's token budget")
+        else:
+>           raise TriggerRefused("the subgraph could not be fitted to its token budget")
+E           tools.token_test.trigger.TriggerRefused: the subgraph could not be fitted to its token budget
+
+tools/token_test/trigger.py:154: TriggerRefused
+_ ERROR at setup of test_a_task_from_one_real_stored_event_of_each_kind[birth] _
+
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+exhaustion_row = {'position_on_tape': 539, 'flow_bought_20s': 1.0, 'flow_sold_20s': 1.0, 'flow_no_side_20s': 2.0, ...}
+
+    @pytest.fixture(scope="module")
+    def tasks(store, budget, exhaustion_row):
+        """One task of each kind, built once (the context of the real graph takes about a minute to build)."""
+>       return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+                                graph_commit="a0609d36", row=_case(k, exhaustion_row)[1])
+                for k in ("event", "birth", "peak", "exhaustion")}
+
+tests/agent_program/test_stage8_trigger.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+kind = 'event', ref = 'dipole:dip-19632-1696206142'
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+context_tokens = 3000, graph_commit = 'a0609d36', row = None
+
+    def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=None) -> dict:
+        if kind not in EVENT_KINDS:
+            raise TriggerRefused(f"kind {kind!r} is not one of {EVENT_KINDS}")
+        fig = _budget(budget)
+        if not isinstance(context_tokens, int) or isinstance(context_tokens, bool) or context_tokens < 200:
+            raise TriggerRefused("context_tokens, the subgraph's token budget, must be a whole number of at least 200")
+        node = store.node(ref)
+        want = "DipoleEvent" if kind in ("event", "birth") else "Peak"
+        if node is None or node["type"] != want:
+            raise TriggerRefused(f"{ref} is not a {want} of the graph; a {kind} is read from one")
+        record, held, day = _record(kind, node, row)
+        held["claims_in_the_context"] = ("the claims in this task's context are not checked for the trade day they were "
+                                         "drawn from: a claim may rest on that trade day's own results")
+        asked = (f"Frankie's own state posted a {kind}: {ref}, trade day {day}. Say what the event is and what a decider "
+                 f"should look at, from the record and the subgraph below, and nothing known only afterwards.")
+    
+        all_edges = [e for e in store.edges()]
+        by_node: dict[str, list[dict]] = {}
+        for e in all_edges:
+            by_node.setdefault(e["src"], []).append(e)
+            by_node.setdefault(e["dst"], []).append(e)
+        own = by_node.get(ref, [])
+    
+        head_lines = [f"EVENT {kind} {ref} | trade day {day} | graph at {graph_commit}",
+                      "RECORD: " + "; ".join(f"{k}={record[k]}" for k in record),
+                      "HELD BACK (not shown): " + "; ".join(sorted(held))]
+    
+        def assemble(ctx_tokens):
+            ctx = context.build(store, asked, ctx_tokens)           # about a minute on the real graph: built as few times as it can be
+            claims = list(ctx["included"])
+            nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + claims
+            held_nodes = set(nodes)
+            edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
+            edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
+            text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+            return ctx, nodes, edges, text
+    
+        own_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in own]
+        fixed = context.estimate_tokens("\n".join(head_lines + ["LINKS:"] + own_lines + ["CONTEXT:"]))
+        ctx_tokens = max(1, context_tokens - fixed - context_tokens // 10)       # a first guess; the links among the claims come on top
+        for _ in range(6):
+            ctx, nodes, edges, text = assemble(ctx_tokens)
+            over = context.estimate_tokens(text) - context_tokens
+            if over <= 0:
+                break
+            ctx_tokens -= over + 1
+            if ctx_tokens < 1:
+                raise TriggerRefused("the event's own record and links do not fit the subgraph's token budget")
+        else:
+>           raise TriggerRefused("the subgraph could not be fitted to its token budget")
+E           tools.token_test.trigger.TriggerRefused: the subgraph could not be fitted to its token budget
+
+tools/token_test/trigger.py:154: TriggerRefused
+_ ERROR at setup of test_a_task_from_one_real_stored_event_of_each_kind[peak] __
+
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+exhaustion_row = {'position_on_tape': 539, 'flow_bought_20s': 1.0, 'flow_sold_20s': 1.0, 'flow_no_side_20s': 2.0, ...}
+
+    @pytest.fixture(scope="module")
+    def tasks(store, budget, exhaustion_row):
+        """One task of each kind, built once (the context of the real graph takes about a minute to build)."""
+>       return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+                                graph_commit="a0609d36", row=_case(k, exhaustion_row)[1])
+                for k in ("event", "birth", "peak", "exhaustion")}
+
+tests/agent_program/test_stage8_trigger.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+kind = 'event', ref = 'dipole:dip-19632-1696206142'
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+context_tokens = 3000, graph_commit = 'a0609d36', row = None
+
+    def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=None) -> dict:
+        if kind not in EVENT_KINDS:
+            raise TriggerRefused(f"kind {kind!r} is not one of {EVENT_KINDS}")
+        fig = _budget(budget)
+        if not isinstance(context_tokens, int) or isinstance(context_tokens, bool) or context_tokens < 200:
+            raise TriggerRefused("context_tokens, the subgraph's token budget, must be a whole number of at least 200")
+        node = store.node(ref)
+        want = "DipoleEvent" if kind in ("event", "birth") else "Peak"
+        if node is None or node["type"] != want:
+            raise TriggerRefused(f"{ref} is not a {want} of the graph; a {kind} is read from one")
+        record, held, day = _record(kind, node, row)
+        held["claims_in_the_context"] = ("the claims in this task's context are not checked for the trade day they were "
+                                         "drawn from: a claim may rest on that trade day's own results")
+        asked = (f"Frankie's own state posted a {kind}: {ref}, trade day {day}. Say what the event is and what a decider "
+                 f"should look at, from the record and the subgraph below, and nothing known only afterwards.")
+    
+        all_edges = [e for e in store.edges()]
+        by_node: dict[str, list[dict]] = {}
+        for e in all_edges:
+            by_node.setdefault(e["src"], []).append(e)
+            by_node.setdefault(e["dst"], []).append(e)
+        own = by_node.get(ref, [])
+    
+        head_lines = [f"EVENT {kind} {ref} | trade day {day} | graph at {graph_commit}",
+                      "RECORD: " + "; ".join(f"{k}={record[k]}" for k in record),
+                      "HELD BACK (not shown): " + "; ".join(sorted(held))]
+    
+        def assemble(ctx_tokens):
+            ctx = context.build(store, asked, ctx_tokens)           # about a minute on the real graph: built as few times as it can be
+            claims = list(ctx["included"])
+            nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + claims
+            held_nodes = set(nodes)
+            edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
+            edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
+            text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+            return ctx, nodes, edges, text
+    
+        own_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in own]
+        fixed = context.estimate_tokens("\n".join(head_lines + ["LINKS:"] + own_lines + ["CONTEXT:"]))
+        ctx_tokens = max(1, context_tokens - fixed - context_tokens // 10)       # a first guess; the links among the claims come on top
+        for _ in range(6):
+            ctx, nodes, edges, text = assemble(ctx_tokens)
+            over = context.estimate_tokens(text) - context_tokens
+            if over <= 0:
+                break
+            ctx_tokens -= over + 1
+            if ctx_tokens < 1:
+                raise TriggerRefused("the event's own record and links do not fit the subgraph's token budget")
+        else:
+>           raise TriggerRefused("the subgraph could not be fitted to its token budget")
+E           tools.token_test.trigger.TriggerRefused: the subgraph could not be fitted to its token budget
+
+tools/token_test/trigger.py:154: TriggerRefused
+_ ERROR at setup of test_a_task_from_one_real_stored_event_of_each_kind[exhaustion] _
+
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+exhaustion_row = {'position_on_tape': 539, 'flow_bought_20s': 1.0, 'flow_sold_20s': 1.0, 'flow_no_side_20s': 2.0, ...}
+
+    @pytest.fixture(scope="module")
+    def tasks(store, budget, exhaustion_row):
+        """One task of each kind, built once (the context of the real graph takes about a minute to build)."""
+>       return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+                                graph_commit="a0609d36", row=_case(k, exhaustion_row)[1])
+                for k in ("event", "birth", "peak", "exhaustion")}
+
+tests/agent_program/test_stage8_trigger.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+kind = 'event', ref = 'dipole:dip-19632-1696206142'
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+context_tokens = 3000, graph_commit = 'a0609d36', row = None
+
+    def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=None) -> dict:
+        if kind not in EVENT_KINDS:
+            raise TriggerRefused(f"kind {kind!r} is not one of {EVENT_KINDS}")
+        fig = _budget(budget)
+        if not isinstance(context_tokens, int) or isinstance(context_tokens, bool) or context_tokens < 200:
+            raise TriggerRefused("context_tokens, the subgraph's token budget, must be a whole number of at least 200")
+        node = store.node(ref)
+        want = "DipoleEvent" if kind in ("event", "birth") else "Peak"
+        if node is None or node["type"] != want:
+            raise TriggerRefused(f"{ref} is not a {want} of the graph; a {kind} is read from one")
+        record, held, day = _record(kind, node, row)
+        held["claims_in_the_context"] = ("the claims in this task's context are not checked for the trade day they were "
+                                         "drawn from: a claim may rest on that trade day's own results")
+        asked = (f"Frankie's own state posted a {kind}: {ref}, trade day {day}. Say what the event is and what a decider "
+                 f"should look at, from the record and the subgraph below, and nothing known only afterwards.")
+    
+        all_edges = [e for e in store.edges()]
+        by_node: dict[str, list[dict]] = {}
+        for e in all_edges:
+            by_node.setdefault(e["src"], []).append(e)
+            by_node.setdefault(e["dst"], []).append(e)
+        own = by_node.get(ref, [])
+    
+        head_lines = [f"EVENT {kind} {ref} | trade day {day} | graph at {graph_commit}",
+                      "RECORD: " + "; ".join(f"{k}={record[k]}" for k in record),
+                      "HELD BACK (not shown): " + "; ".join(sorted(held))]
+    
+        def assemble(ctx_tokens):
+            ctx = context.build(store, asked, ctx_tokens)           # about a minute on the real graph: built as few times as it can be
+            claims = list(ctx["included"])
+            nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + claims
+            held_nodes = set(nodes)
+            edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
+            edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
+            text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+            return ctx, nodes, edges, text
+    
+        own_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in own]
+        fixed = context.estimate_tokens("\n".join(head_lines + ["LINKS:"] + own_lines + ["CONTEXT:"]))
+        ctx_tokens = max(1, context_tokens - fixed - context_tokens // 10)       # a first guess; the links among the claims come on top
+        for _ in range(6):
+            ctx, nodes, edges, text = assemble(ctx_tokens)
+            over = context.estimate_tokens(text) - context_tokens
+            if over <= 0:
+                break
+            ctx_tokens -= over + 1
+            if ctx_tokens < 1:
+                raise TriggerRefused("the event's own record and links do not fit the subgraph's token budget")
+        else:
+>           raise TriggerRefused("the subgraph could not be fitted to its token budget")
+E           tools.token_test.trigger.TriggerRefused: the subgraph could not be fitted to its token budget
+
+tools/token_test/trigger.py:154: TriggerRefused
+______ ERROR at setup of test_what_is_known_afterwards_is_not_in_the_task ______
+
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+exhaustion_row = {'position_on_tape': 539, 'flow_bought_20s': 1.0, 'flow_sold_20s': 1.0, 'flow_no_side_20s': 2.0, ...}
+
+    @pytest.fixture(scope="module")
+    def tasks(store, budget, exhaustion_row):
+        """One task of each kind, built once (the context of the real graph takes about a minute to build)."""
+>       return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+                                graph_commit="a0609d36", row=_case(k, exhaustion_row)[1])
+                for k in ("event", "birth", "peak", "exhaustion")}
+
+tests/agent_program/test_stage8_trigger.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+kind = 'event', ref = 'dipole:dip-19632-1696206142'
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+context_tokens = 3000, graph_commit = 'a0609d36', row = None
+
+    def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=None) -> dict:
+        if kind not in EVENT_KINDS:
+            raise TriggerRefused(f"kind {kind!r} is not one of {EVENT_KINDS}")
+        fig = _budget(budget)
+        if not isinstance(context_tokens, int) or isinstance(context_tokens, bool) or context_tokens < 200:
+            raise TriggerRefused("context_tokens, the subgraph's token budget, must be a whole number of at least 200")
+        node = store.node(ref)
+        want = "DipoleEvent" if kind in ("event", "birth") else "Peak"
+        if node is None or node["type"] != want:
+            raise TriggerRefused(f"{ref} is not a {want} of the graph; a {kind} is read from one")
+        record, held, day = _record(kind, node, row)
+        held["claims_in_the_context"] = ("the claims in this task's context are not checked for the trade day they were "
+                                         "drawn from: a claim may rest on that trade day's own results")
+        asked = (f"Frankie's own state posted a {kind}: {ref}, trade day {day}. Say what the event is and what a decider "
+                 f"should look at, from the record and the subgraph below, and nothing known only afterwards.")
+    
+        all_edges = [e for e in store.edges()]
+        by_node: dict[str, list[dict]] = {}
+        for e in all_edges:
+            by_node.setdefault(e["src"], []).append(e)
+            by_node.setdefault(e["dst"], []).append(e)
+        own = by_node.get(ref, [])
+    
+        head_lines = [f"EVENT {kind} {ref} | trade day {day} | graph at {graph_commit}",
+                      "RECORD: " + "; ".join(f"{k}={record[k]}" for k in record),
+                      "HELD BACK (not shown): " + "; ".join(sorted(held))]
+    
+        def assemble(ctx_tokens):
+            ctx = context.build(store, asked, ctx_tokens)           # about a minute on the real graph: built as few times as it can be
+            claims = list(ctx["included"])
+            nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + claims
+            held_nodes = set(nodes)
+            edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
+            edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
+            text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+            return ctx, nodes, edges, text
+    
+        own_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in own]
+        fixed = context.estimate_tokens("\n".join(head_lines + ["LINKS:"] + own_lines + ["CONTEXT:"]))
+        ctx_tokens = max(1, context_tokens - fixed - context_tokens // 10)       # a first guess; the links among the claims come on top
+        for _ in range(6):
+            ctx, nodes, edges, text = assemble(ctx_tokens)
+            over = context.estimate_tokens(text) - context_tokens
+            if over <= 0:
+                break
+            ctx_tokens -= over + 1
+            if ctx_tokens < 1:
+                raise TriggerRefused("the event's own record and links do not fit the subgraph's token budget")
+        else:
+>           raise TriggerRefused("the subgraph could not be fitted to its token budget")
+E           tools.token_test.trigger.TriggerRefused: the subgraph could not be fitted to its token budget
+
+tools/token_test/trigger.py:154: TriggerRefused
+_ ERROR at setup of test_every_task_says_its_claims_are_not_checked_for_the_trade_day_they_were_drawn_from _
+
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+exhaustion_row = {'position_on_tape': 539, 'flow_bought_20s': 1.0, 'flow_sold_20s': 1.0, 'flow_no_side_20s': 2.0, ...}
+
+    @pytest.fixture(scope="module")
+    def tasks(store, budget, exhaustion_row):
+        """One task of each kind, built once (the context of the real graph takes about a minute to build)."""
+>       return {k: T.build_task(k, *(_case(k, exhaustion_row)[:1]), store=store, budget=budget, context_tokens=CONTEXT_TOKENS,
+                                graph_commit="a0609d36", row=_case(k, exhaustion_row)[1])
+                for k in ("event", "birth", "peak", "exhaustion")}
+
+tests/agent_program/test_stage8_trigger.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+kind = 'event', ref = 'dipole:dip-19632-1696206142'
+store = <tools.kgraph.store.GraphStore object at 0x7f46055ce270>
+budget = {'max_model_calls': 90, 'max_sub_agents': 0, 'max_concurrent_workers': 1, 'max_tool_calls': 90, ...}
+context_tokens = 3000, graph_commit = 'a0609d36', row = None
+
+    def build_task(kind, ref, *, store, budget, context_tokens, graph_commit, row=None) -> dict:
+        if kind not in EVENT_KINDS:
+            raise TriggerRefused(f"kind {kind!r} is not one of {EVENT_KINDS}")
+        fig = _budget(budget)
+        if not isinstance(context_tokens, int) or isinstance(context_tokens, bool) or context_tokens < 200:
+            raise TriggerRefused("context_tokens, the subgraph's token budget, must be a whole number of at least 200")
+        node = store.node(ref)
+        want = "DipoleEvent" if kind in ("event", "birth") else "Peak"
+        if node is None or node["type"] != want:
+            raise TriggerRefused(f"{ref} is not a {want} of the graph; a {kind} is read from one")
+        record, held, day = _record(kind, node, row)
+        held["claims_in_the_context"] = ("the claims in this task's context are not checked for the trade day they were "
+                                         "drawn from: a claim may rest on that trade day's own results")
+        asked = (f"Frankie's own state posted a {kind}: {ref}, trade day {day}. Say what the event is and what a decider "
+                 f"should look at, from the record and the subgraph below, and nothing known only afterwards.")
+    
+        all_edges = [e for e in store.edges()]
+        by_node: dict[str, list[dict]] = {}
+        for e in all_edges:
+            by_node.setdefault(e["src"], []).append(e)
+            by_node.setdefault(e["dst"], []).append(e)
+        own = by_node.get(ref, [])
+    
+        head_lines = [f"EVENT {kind} {ref} | trade day {day} | graph at {graph_commit}",
+                      "RECORD: " + "; ".join(f"{k}={record[k]}" for k in record),
+                      "HELD BACK (not shown): " + "; ".join(sorted(held))]
+    
+        def assemble(ctx_tokens):
+            ctx = context.build(store, asked, ctx_tokens)           # about a minute on the real graph: built as few times as it can be
+            claims = list(ctx["included"])
+            nodes = [ref] + sorted({x for e in own for x in (e["src"], e["dst"]) if x != ref}) + claims
+            held_nodes = set(nodes)
+            edges = [e for e in all_edges if e["src"] in held_nodes and e["dst"] in held_nodes]
+            edge_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in sorted(edges, key=lambda e: e["id"])]
+            text = "\n".join(head_lines + ["LINKS:"] + edge_lines + ["CONTEXT:", ctx["text"]]) + "\n"
+            return ctx, nodes, edges, text
+    
+        own_lines = [f"{e['id']} {e['type']} {e['src']} -> {e['dst']}" for e in own]
+        fixed = context.estimate_tokens("\n".join(head_lines + ["LINKS:"] + own_lines + ["CONTEXT:"]))
+        ctx_tokens = max(1, context_tokens - fixed - context_tokens // 10)       # a first guess; the links among the claims come on top
+        for _ in range(6):
+            ctx, nodes, edges, text = assemble(ctx_tokens)
+            over = context.estimate_tokens(text) - context_tokens
+            if over <= 0:
+                break
+            ctx_tokens -= over + 1
+            if ctx_tokens < 1:
+                raise TriggerRefused("the event's own record and links do not fit the subgraph's token budget")
+        else:
+>           raise TriggerRefused("the subgraph could not be fitted to its token budget")
+E           tools.token_test.trigger.TriggerRefused: the subgraph could not be fitted to its token budget
+
+tools/token_test/trigger.py:154: TriggerRefused
+5 passed, 6 errors in 4.18s
+PEAK: wall clock 5.1 s; peak resident memory 601 MB; exit 1

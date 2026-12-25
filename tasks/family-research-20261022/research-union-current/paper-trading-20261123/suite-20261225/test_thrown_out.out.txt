@@ -1,0 +1,40 @@
+..F                                                                      [100%]
+=================================== FAILURES ===================================
+_ test_the_named_test_admits_only_a_quote_that_is_on_the_pieces_lines_word_for_word_and_loading_it_writes_new_claims_and_says_which_test _
+
+world = {'root': PosixPath('/home/user/markets-data'), 'g': PosixPath('/home/user/tmp-pytest/suite-s40-graph/thrown0/graph'), ... 'task:thrown-out:264adb7dd2de', 'rev': 1, ...}, ...], 'd': PosixPath('/home/user/tmp-pytest/suite-s40-graph/thrown0')}
+scratch = (<tools.kgraph.store.GraphStore object at 0x7f0d06bcb820>, {'markets-data': PosixPath('/home/user/markets-data'), 'Mar...med_test_admits_onl0/reads'), PosixPath('/home/user/tmp-pytest/suite-s40-graph/test_the_named_test_admits_onl0/graph'))
+
+    def test_the_named_test_admits_only_a_quote_that_is_on_the_pieces_lines_word_for_word_and_loading_it_writes_new_claims_and_says_which_test(world, scratch):
+        store, dirs, reads, g = scratch
+        recs = read_driver.thrown_out_records(reads, store)
+        rep = read_driver.thrown_out_report(store, dirs, recs)
+        admitted = [r for r in recs if r["test"]]
+        assert rep["would_load"]["relocated"] == len(admitted) > 0 and set(rep["tests"]) == {"relocated"}
+        for r in admitted:
+            pp = extract._prepare_piece(dirs, {"piece": r["piece"]})
+            new, name = extract.retry_claim(r["claim"], pp["lines"], pp["first"], pp["last"])
+            assert name == "relocated" and pp["first"] <= new["line_start"] <= new["line_end"] <= pp["last"] and _on_lines(new, pp["lines"])
+            assert extract.check_claim(r["claim"], pp["lines"], pp["first"], pp["last"])          # it was refused by the loader as returned
+            assert extract.check_claim(new, pp["lines"], pp["first"], pp["last"]) is None        # and passes the loader's own checks as relocated
+        # a claim refused for another reason is not admitted
+        checked = 0
+        for r in [r for r in recs if not r["test"]]:
+            try:
+                pp = extract._prepare_piece(dirs, {"piece": r["piece"]})
+            except Exception:
+                continue                                                                  # a piece cut at a commit this checkout lacks: listed, not tested here
+            assert extract.retry_claim(r["claim"], pp["lines"], pp["first"], pp["last"]) is None
+            checked += 1
+        assert checked > 0
+        n0 = len(store.nodes("Claim"))
+        lines = read_driver.retry_thrown_out(store, dirs, recs, reads)
+        skipped = [x for x in lines if x["state"] != "loaded"]
+>       assert all("does not have" in x["reason"] for x in skipped)                      # a piece cut at a commit this checkout lacks: listed with its reason
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert False
+E        +  where False = all(<generator object test_the_named_test_admits_only_a_quote_that_is_on_the_pieces_lines_word_for_word_and_loading_it_writes_new_claims_and_says_which_test.<locals>.<genexpr> at 0x7f0d06b51e50>)
+
+tests/agent_program/test_thrown_out.py:116: AssertionError
+1 failed, 2 passed in 87.44s (0:01:27)
+PEAK: wall clock 89.2 s; peak resident memory 968 MB; exit 1

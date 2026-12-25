@@ -1,0 +1,35 @@
+.F......................F..............                                  [100%]
+=================================== FAILURES ===================================
+_______ test_real_record_as_it_stands_names_no_run_whose_row_is_missing ________
+
+    def test_real_record_as_it_stands_names_no_run_whose_row_is_missing():
+        # every number an auditor line names has its row in the report that line names: independent check
+        root = data_root()
+        for d in _lines(root):
+            if "audit_report" in d and d["audit_report"].get("commit"):
+                ar = d["audit_report"]
+                text = _git_show(root, ar["commit"], ar["path"])
+>               assert all(_tokens_have_row(text, n) for n in d["audits"]), d["run"]
+E               AssertionError: 486
+E               assert False
+E                +  where False = all(<generator object test_real_record_as_it_stands_names_no_run_whose_row_is_missing.<locals>.<genexpr> at 0x7f7937b8d1c0>)
+
+tests/agent_program/test_auditor_called.py:99: AssertionError
+__ test_on_the_real_record_every_auditors_report_is_its_own_by_its_first_line __
+
+    def test_on_the_real_record_every_auditors_report_is_its_own_by_its_first_line():
+        root = data_root()
+        seen = 0
+        for d in _lines(root):
+            ar = d.get("audit_report") or {}
+            if _agent(d) == AUDITOR and ar.get("commit"):
+                first = _git_show(root, ar["commit"], ar["path"]).splitlines()[0]
+>               assert re.match(rf"# Performance auditor run {d['run']}[ (]", first), (d["run"], first)
+E               AssertionError: (293, '# Performance auditor run 293')
+E               assert None
+E                +  where None = <function match at 0x7f7938cc23e0>('# Performance auditor run 293[ (]', '# Performance auditor run 293')
+E                +    where <function match at 0x7f7938cc23e0> = re.match
+
+tests/agent_program/test_auditor_called.py:394: AssertionError
+2 failed, 37 passed in 97.43s (0:01:37)
+PEAK: wall clock 97.7 s; peak resident memory 62 MB; exit 1

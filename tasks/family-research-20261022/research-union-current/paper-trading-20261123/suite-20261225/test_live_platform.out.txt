@@ -1,0 +1,92 @@
+........F                                                                [100%]
+=================================== FAILURES ===================================
+_ test_every_column_of_the_2023_10_02_daily_sheets_is_placed_in_one_of_three_places _
+
+    def test_every_column_of_the_2023_10_02_daily_sheets_is_placed_in_one_of_three_places():
+        from tools.kgraph import packet as dp, signal_packet as sp
+        root = _root()
+        pinned, stretch = _workbook(root, PINNED), _workbook(root, STRETCH)
+        store = GraphStore(root)
+        placed = {}                                                    # (sheet, column) -> (place, reason)
+    
+        def put(sheet, col, place, why):
+            assert (sheet, col) not in placed, f"{sheet}.{col} is placed twice"
+            placed[(sheet, col)] = (place, why)
+    
+        # dipoles: packet.py's own groups. SHOWN is in the packet (dipoles section, known at the event's known second);
+        # HELD_BACK and AFTERWARDS are in afterwards_layers.json (dipole_cells_held_back_columns / _afterwards_columns).
+        for c in _headers(pinned, "dipoles 2023-10-02"):
+            if c in dp.SHOWN:
+                put("dipoles", c, "a", "dipoles section, known at the event's native known second")
+            elif c in dp.HELD_BACK:
+                put("dipoles", c, "b", "held back: " + dp.HELD_BACK[c])
+            elif c in dp.AFTERWARDS:
+                put("dipoles", c, "b", "after the event: " + dp.AFTERWARDS[c])
+            else:
+                put("dipoles", c, "x", "a column the code has no group for")
+        # peaks: every Peak is after-the-fact (the graph holds the time of a peak's high, not when it became known); the
+        # five columns are the cells of the Peak nodes' `pinned`, which the afterwards file carries whole.
+        peak_cells = set()
+        for n in store.nodes("Peak"):
+            if n["attrs"].get("trade_day") == "2023-10-02":
+                peak_cells |= set(n["attrs"]["pinned"])
+        for c in _headers(pinned, "peaks 2023-10-02"):
+            if c in peak_cells:
+                put("peaks", c, "b", "a Peak: the graph holds the time of a peak's high, not when it became known")
+            else:
+                put("peaks", c, "x", "not a cell of any Peak node of the trade day")
+        # the crypto and ng program's own trades: observation and verification only (CLAUDE.md), kept out of both
+        for c in _headers(pinned, "crypto and ng 2023-10-02"):
+            put("crypto and ng", c, "c", _crypto_ng_reason())
+        # the stored rows of the day: the packet's `rows` layer holds all 408 columns (known_at.py: placed by the row's own tick). The
+        # packet is REALLY BUILT here, for the first real opening signal, with the stored planes of the trade day; its plane source
+        # names the columns of each placed layer.
+        import os
+        from pathlib import Path
+        src = None
+        for c in (os.environ.get("MARKETS_PLANES_GIT"), str(root / ".git")):
+            if c and Path(c).exists() and sp.PlaneSource(c).commit("2023-10-02"):
+                src = sp.PlaneSource(c)
+                break
+        if src is None:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        rows = sp.journal_from_branch(root, R0)
+        seq = sp.open_sequences(rows)[0]
+        sig = next(r for r in rows if r["sequence"] == seq)
+        question = {"sequence": seq, "tape_received_ns": sig["received"], "state": None, "lines": None, "exchange_ns": None}
+>       pk = sp.build(rows, seq, 12000, store=store, platform_dir=_platform(root), question=question, planes=src)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_live_platform.py:287: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:1177: in build
+    ps = plane_state(planes, day, moment, moment_position) if use_planes else None
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:842: in plane_state
+    lay = plane_layer(src, commit, key, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:817: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:668: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:235: in split
+    for c, e in resolve(layer, columns).items():
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'calc-research_together-found-on'
+columns = ['position_on_tape', 'best_bid_run_cell', 'best_bid_run_depth1', 'best_bid_run_depth2', 'best_bid_run_depth3', 'best_bid_run_depth4', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: calc-research_together-found-on: no entry names this layer
+
+tools/kgraph/known_at.py:220: KnownAtError
+1 failed, 8 passed in 117.71s (0:01:57)
+PEAK: wall clock 136.6 s; peak resident memory 3924 MB; exit 1

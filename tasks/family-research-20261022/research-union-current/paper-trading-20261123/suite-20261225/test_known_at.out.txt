@@ -1,0 +1,420 @@
+EEEEE.EEE                                                                [100%]
+==================================== ERRORS ====================================
+_ ERROR at setup of test_every_layer_of_the_branch_has_entries_and_no_other_layer_does _
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+_ ERROR at setup of test_every_column_of_every_layer_is_in_exactly_one_place_and_none_is_in_no_place _
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+_ ERROR at setup of test_the_split_of_each_layer_and_the_three_totals_are_the_figures _
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+_ ERROR at setup of test_the_vendor_restatements_book_column_and_the_trade_legs_trades_are_placed_by_what_the_writers_say _
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+__ ERROR at setup of test_the_program_columns_out_are_the_program_trades_only __
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+_ ERROR at setup of test_a_column_no_entry_names_is_an_error_naming_the_layer_and_the_column _
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+_ ERROR at setup of test_a_column_two_entries_name_is_an_error_naming_the_layer_and_the_column _
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+___________ ERROR at setup of test_a_layer_with_no_entry_is_an_error ___________
+
+    @pytest.fixture(scope="module")
+    def footers():
+        """{layer: [column names]} from the footer of the first stored part of each layer (a jsonl layer: the keys of its lines)."""
+        pq = pytest.importorskip("pyarrow.parquet")
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        for c in cands:
+            if c and Path(c).exists():
+                src = sp.PlaneSource(c)
+                commit = src.commit(DAY)
+                if commit:
+                    break
+        else:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        out = {}
+        for key, paths in sorted(groups.items()):
+            for p in paths:
+                if p.endswith(".parquet"):
+                    cols = pq.ParquetFile(io.BytesIO(src.blob(commit, p))).schema_arrow.names
+                else:
+>                   cols = sorted({k for l in gzip.decompress(src.blob(commit, p)).decode().splitlines() for k in json.loads(l)})
+                                                                                                                  ^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/json/__init__.py:352: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/json/decoder.py:345: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <json.decoder.JSONDecoder object at 0x7fc772a18050>, s = '{', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+>           obj, end = self.scan_once(s, idx)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+E           json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+/usr/local/lib/python3.13/json/decoder.py:361: JSONDecodeError
+1 passed, 8 errors in 0.53s
+PEAK: wall clock 1.0 s; peak resident memory 191 MB; exit 1

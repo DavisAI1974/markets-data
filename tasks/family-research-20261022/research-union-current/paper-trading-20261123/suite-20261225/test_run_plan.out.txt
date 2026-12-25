@@ -1,0 +1,35 @@
+.........F.F...........................                                  [100%]
+=================================== FAILURES ===================================
+_____________ test_every_real_plan_is_unchanged_since_it_was_added _____________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x7f703197fb50>
+
+    def test_every_real_plan_is_unchanged_since_it_was_added(capsys):
+        root = data_root()
+        nums = sorted(int(re.search(r"(\d+)", p.name).group(1)) for p in (root / PAPER / "run-plans").glob("run-*.json"))
+        nums = [n for n in nums if n >= 114]
+        assert nums[0] == 114
+        for n in nums:
+            run_plan.main(["check", "--data", str(root), "--run", str(n)])
+            out = capsys.readouterr().out
+            if n == CHANGED_BY_THE_DELETION:
+                continue    # held exactly by the check below
+>           assert "unchanged since it was added" in out, n
+E           AssertionError: 477
+E           assert 'unchanged since it was added' in 'reading: /home/user/markets-data\nfigures: the transcript /home/user/markets-data/tasks/family-research-20261022/rese...fef30400ea8818\ngit order: committed 2026-11-30T07:35:32+00:00 before the run began 2026-11-30T07:55:08.126000+00:00\n'
+
+tests/agent_program/test_run_plan.py:203: AssertionError
+___________ test_check_96_with_no_plan_still_counts_its_graph_writes ___________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x7f70317c9f40>
+
+    def test_check_96_with_no_plan_still_counts_its_graph_writes(capsys):
+        rc = run_plan.main(["check", "--data", str(data_root()), "--run", "96"])
+        out = capsys.readouterr().out
+>       assert "max_graph_writes: no plan, reached 32" in out  # the reviewer counted 32 lines with written_by run:0096
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert 'max_graph_writes: no plan, reached 32' in "reading: /home/user/markets-data\nfigures: the run's own newest line in the record (no transcript)\nmax_model_calls: ...research-union-current/paper-trading-20261123/run-plans/run-0096.json: its limits were not written before it started\n"
+
+tests/agent_program/test_run_plan.py:242: AssertionError
+2 failed, 37 passed in 519.20s (0:08:39)
+PEAK: wall clock 519.6 s; peak resident memory 177 MB; exit 1

@@ -1,0 +1,45 @@
+.....F.................                                                  [100%]
+=================================== FAILURES ===================================
+____ test_one_value_is_applied_and_every_earlier_trial_is_in_the_next_brief ____
+
+tmp_path = PosixPath('/home/user/tmp-pytest/suite-s40-graph/test_one_value_is_applied_and_0')
+root = PosixPath('/home/user/markets-data')
+graph = PosixPath('/home/user/tmp-pytest/suite-s40-graph/graph0/graph')
+clone = PosixPath('/home/user/tmp-pytest/suite-s40-graph/test_one_value_is_applied_and_0/platform')
+
+    def test_one_value_is_applied_and_every_earlier_trial_is_in_the_next_brief(tmp_path, root, graph, clone):
+        mb = tmp_path / "mb"
+        answer(mb, 1, GIVE_BACK, rests_on=[CLAIM_PLAIN, CLAIM_REVISE], hypothesis="first change")
+        answer(mb, 2, {"path": ["rules", "CL01", "contracts"], "value": 2}, rests_on=[], inference="no claim names it",
+               hypothesis="second change")
+        answer(mb, 3, stop=True)
+        rep, dag = mailbox_loop(tmp_path, clone, root, graph, mb)
+        t0, t1, t2 = rep["trials"]
+>       assert rep["recorded"] == rep["trials"] and rep["stopped_because"] == "the proposer has nothing more to try"
+E       AssertionError: assert (['exp-8de821a...1099c0f2a68f'] == ['exp-8de821a...1099c0f2a68f']
+E         
+E         At index 1 diff: 'exp-1099c0f2a68f' != 'exp-a4b5348f8422'
+E         Right contains one more item: 'exp-1099c0f2a68f'
+E         Use -v to get more diff)
+
+tests/agent_program/test_stage3_proposer.py:213: AssertionError
+---------------------------- Captured stderr setup -----------------------------
+Note: switching to '65ad7b62c11d7a03a2842f5394ac30ff28defde4'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+1 failed, 22 passed in 77.67s (0:01:17)
+PEAK: wall clock 78.0 s; peak resident memory 935 MB; exit 1
