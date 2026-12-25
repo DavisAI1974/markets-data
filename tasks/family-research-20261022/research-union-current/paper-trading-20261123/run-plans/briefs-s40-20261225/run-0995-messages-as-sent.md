@@ -28,3 +28,22 @@ Builder 995, go on: the main session's word on your hand-back 1 (recorded; your 
 (D) POINT 10, NEW, from your own finds (nothing is passed over without a line): a Source whose repository is not checked out (`repo not in dirs`) gets a line: one line a repository (and one for the `markets-data@...` branch names, one for `link`), with its count of sources and its count of claims, printed by `list` and by `mark`, written into the list file and into `mark`'s result. The 23 gone paths already have theirs. Check first, on the real graph.
 
 (E) As before: a commit only after the whole check file ran clean in an earlier call, under the research lock, with `/home/user/out/bin/peak` in front; a check that does not complete is a failure; no push; leave your attribution lines as they are (the main session brings your commits onto the session's branch as one commit). Hand back when (1), (7), (8), (9), (10) are committed, or on a second failure of one check. In your hand-back: `list`'s line on the real graph before and after, and every figure against your limits (80 calls, 900,000 tokens, 7,200 s, counted from your first start).
+
+
+## Message 3, sent after reviewer 1000's hand-back (the time is this file's commit)
+
+Builder 995: reviewer 1000's word, and A CORRECTION OF MY MESSAGE 2 that you need BEFORE you run point 1's check.
+
+READ FIRST, WHOLE: /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/reviews-20261124/REVIEW_RUN_1000_TICKET_28_THE_READ_OF_BUILDER_995S_POINTS_2_TO_6.md (its section "For the builder" has ten points with file:line and the exact lines; sections 1 and 3 hold the code it ran).
+
+(1) THE CORRECTION (my fault, not yours): the figures I gave you for point 1's check, 933 / 751 / 20, are of TODAY'S graph. Your check file's `world` fixture reads the graph at markets-data d83c0398, where the same rule gives 88 not there / 736 once / 19 more than once (inside a range 32 / 18 / 37 in both). ASSERT 88 / 736 / 19 AND 32 / 18 / 37 IN THE FIXTURE; report 933 / 751 / 20 from `list` on the real graph in your hand-back, not as an assertion. If you already ran a check with 933 / 751 / 20 and it failed for that reason alone, that failure is the main session's wrong figure: it does NOT count toward your two-failure rule; say in your hand-back that it happened.
+
+(2) POINT 6 IS YOURS AGAIN: the reviewer found only the check's base claim at fault both times. Write the check exactly as its section 1 gives it (base claim:289af0302c5e, the new name `test_m1_his_words_are_never_marked_in_each_form_of_his_name_the_graph_holds`), in place of the old check. Its next run is a first run of a right check.
+
+(3) POINT 1: the reviewer's `_flat_ws` and `_place_and_count` (its "For the builder" point 2) do what I asked; use them or your own to the same figures. The two reasons as it words them. Change the existing assertion at the check file's :76-77 in the same commit. The docstring says the second way, and that "once" is said of the exact string where that is found.
+
+(4) ITS OTHER POINTS, each check first: the claims located OUTSIDE every range are counted and the count is returned by `due` and `mark`, printed by both and written as one line of the list file (its point 3: 664 claims would otherwise lose their line with none in its place); the printed line of a passed-over document names its repository (`x['source']`, its point 4: the 14 `tasty/` paths are the PLATFORM's sources, not Markets'); `except (RuntimeError, OSError)` (point 5); the docstring's sentence on a second run (point 6); the three-document condition dropped (point 7); the two label fixes (point 8); with point 10 also one line for the claims that have no source at all (point 9); `_GREG` with `re.I` (its point 10: it changes no mark today; do it, with a check on a real "GREG" and a real "greg" string of the graph).
+
+(5) RUN `list` FOR YOUR HAND-BACK FROM /home/user/Markets' own layout with `--platform /home/user/paper-trading-platform` given, and say which folder each figure came from (the count of gone paths depends on it).
+
+Everything else of message 2 stands (points 7, 8, 9, 10; the commit rule; no push). Your call limit is reported against and gone through: nothing is left out to stay under it.
