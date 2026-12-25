@@ -141,3 +141,96 @@ dict(layer='calc-trade_counts', columns='ALL', kind='tick', time=None, pos='posi
 - **Time:** the measuring command went to the background after 600 s. By its own peak line it ran 4.9 s, so I take the rest to be the wait for the heavy lock.
 
 I wait for your message, after the reviewer's read, before building.
+
+
+## Hand-back 2: job B is built (two local commits, `b2726b1` and `0791df8`, on `b1014counts`)
+
+# Builder run 1014 (Sonnet): ticket 50, job B is built
+
+**Built.** My new check file passes (14 passed), as do `test_flow_peak.py` and the one `test_tape.py` check. **Not everything else is green:** four other check files or checks fail. I see no path from my change to any of them, but I did not run them at `a46a1c1` to prove it.
+
+**Commits** (Markets, `/home/user/wt/b1014`, branch `b1014counts`, tree clean, nothing pushed):
+- `b2726b1`: `root/calcs/trade_counts.py` and `tests/root/test_trade_counts.py`.
+- `0791df8`: `root/part2.py`, the recount in `root/checks.py`, `root/run.py`'s docstring, `root/DECLARED_CONSTANTS.md`, the recount checks, and one mend to the module. I had written a bare `2` for the third column, which `test_no_hidden_numbers` forbids; the three columns are now named from `range(len(NAMES))`.
+
+All six of reviewer 1017's points are in. `playback_cuts` is unchanged.
+
+## My checks, on tip `0791df8`
+| Check | Last line | Peak |
+|---|---|---|
+| `tests/root/test_trade_counts.py`, whole (run on the content committed as `0791df8`) | 14 passed in 11.82s | 869 MB |
+| `test_tape.py -k test_calculation_code_cannot_read_the_tape_itself` (same content) | 1 passed, 9 deselected | 36 MB |
+
+## The other files naming `part2` or `checks`, each once on `0791df8`
+| File | Last line | Peak |
+|---|---|---|
+| `root/test_flow_peak` | 2 passed | 296 MB |
+| `root/test_peak_story` | 1 passed | 286 MB |
+| `root/test_exhaustion_shapes` | 11 passed | 447 MB |
+| `root/test_research_after` | 9 passed | 383 MB |
+| `root/test_store` | 4 passed in 272 s | **9,815 MB** |
+| `root/test_outside -k test_no_hidden_numbers` | **1 failed** | 38 MB |
+| `agent_program/test_research_cases` | 23 passed, 7 skipped (L1 layers not on this machine) | 1,230 MB |
+| `agent_program/test_feed_rows` | 19 passed, 11 skipped (platform at `43bd591`, checks on `de2d342`) | 3,945 MB |
+| `agent_program/test_research_exhaustion_hold` | 6 passed | 3,613 MB |
+| `agent_program/test_research_prebirth_combine` | **1 passed, 7 errors** in 2,944 s | 4,107 MB |
+| `agent_program/test_research_sheet` | 17 passed | 591 MB |
+| `agent_program/test_research_combine` | **2 failed, 27 passed** | 2,559 MB |
+| `agent_program/test_research_uncovered_fires` | 7 passed | 1,083 MB |
+| `agent_program/test_research_rules_pieces` | 5 passed | 3,832 MB |
+| `agent_program/test_research_tail_reads` | 10 passed | 218 MB |
+| `agent_program/test_research_read32` | 6 skipped (stored combine or scratch outputs absent) | 83 MB |
+| `agent_program/test_research_rules_coverage` | 5 passed | 602 MB |
+| `agent_program/test_research_prebirth` | **1 failed, 10 passed** | 3,852 MB |
+
+**The failures:**
+- **`test_no_hidden_numbers`:** it stops at `root/calcs/in_play.py:36`, a file I did not touch. I listed every offender separately (`/home/user/out/b1014/numbers.py`, output `numbers-tip.txt`): none is in `trade_counts.py` or in my recount. Because it stops at the first offender, this check cannot currently guard either of them.
+- **`test_research_prebirth_combine`:** `KeyError: 'stretch | CX01 (entry) | against it'` at `tools/decider/research_combine.py:400`.
+- **`test_research_combine`:** one failure is in the ledger already at `a46a1c1`, with the same figures (middle [111, 104, 81]). The other (line 381, 689 against 691) is not in the ledger line. That line says 5 checks were skipped there for want of `after/20231002`.
+- **`test_research_prebirth`:** line 103, the file set has two extra `...known-only-afterwards.csv` names.
+
+The last three, and the tools they test, use only `checks.need` and `checks.CheckFailed`, which I did not change, and nothing from `part2`.
+
+**One stop:** the first background run of these files hit its 7,200 s limit, mostly taken by the lock and the 49-minute file. I ran the four files not yet finished in a second command. `test_research_tail_reads` had only just begun at the stop.
+
+## Not run, and why
+- **`tests/root/test_rows.py`:** it reads all four trade days, 2023-10-18 included.
+- **`tests/root/test_research_steps.py` and `test_decider.py`:** you forbade them.
+- **`test_pin.py`, `test_book_totals.py`, `test_quote_runs.py`:** they only mention `root.run` or `root.checks` in a docstring. `test_pin.py` also holds figures for the 18th.
+- **The rest of `test_tape.py` and of `test_outside.py`:** the other tape checks open the 18th's week.
+- **Files that import a `tools/decider` program which in turn imports `checks`, without naming it themselves** (`test_research_ends.py`, for example): not searched for and not run.
+
+## For the full run
+`part2.run` has never been run end to end with `trade_counts`, since that needs a whole trade day. Its stream, compute, write, recount and playback pieces were run on the real 60,000-tick stretch.
+
+From a Markets checkout holding the two commits, once per trade day (20231002, 20231003, 20231017):
+```
+MARKETS_DATA=/home/user/markets-data flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak \
+  python3 -m root.run calc trade_counts 20231002 \
+  --tape /home/user/markets-data/data/nymex_mbo/ng_v0_oct2023 \
+  --rows /home/user/out/rows/20231002 --out <output folder>
+```
+- **Needs in `--rows`:** `rows-<day>-part*.parquet` and `calc-flow_peak-<day>-part*.parquet`.
+- **Writes:** `calc-trade_counts-<day>-part000..NNN.parquet`, one per rows file, and `CALC-trade_counts-<day>.json`.
+- **2023-10-17:** the run loads raw file 20231017, which holds the first hours of trade day 2023-10-18. The label test in `part2.gated` keeps them out of the calculation, but they are in memory. Decide this before starting it.
+- **Memory:** unmeasured for a whole day.
+
+## For the placing
+- **Order:** the known-at entry goes in before or with the files. Without it `PlaneLayer` raises and the whole packet fails.
+- **Source JSON:** the entry also goes into the markets-data known-at JSON, with a new `SOURCE_COMMIT` and `layers_counted` 64.
+- **`test_known_at.py`:** `SPLIT` gains `'calc-trade_counts': (4, 0, 0)`, `TOTALS` gains 4, and 63 layers become 64. Count again if builder 1010's entries go in first.
+- **`test_decider.py`:** `len(by_entry) == 50` becomes 51, and the layer lists gain the new layer.
+
+The entry:
+```python
+dict(layer='calc-trade_counts', columns='ALL', kind='tick', time=None, pos='position_on_tape', strict=False, via_rows=True, note='',
+     shown_by='root/calcs/trade_counts.py, TradeCounts.tick: a row counts only trades already given to it, at or before its own place on the tape; no column is filled at a later tick; tests/root/test_trade_counts.py (ticks that share a nanosecond)'),
+```
+
+## My figures against `run-plans/run-1014.json`
+- **Tool calls:** 57, hand-backs apart: Bash 29, Read 21, Grep 5, Write 2. The limit is 200.
+- **Wall time:** over the 10,800 s limit. From my first measurement file (19:11 UTC) to 23:04 UTC is about 13,900 s, mostly check runs and waiting for the heavy lock.
+- **Tokens:** I cannot see my total.
+- **Commit attribution:** Claude Sonnet 5.6, as you said.
+
+My scripts and every check's output are in `/home/user/out/b1014/`; my temp folders are removed.
