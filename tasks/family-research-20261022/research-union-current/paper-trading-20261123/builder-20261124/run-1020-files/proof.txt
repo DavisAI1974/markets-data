@@ -1,0 +1,54 @@
+2023-10-02 files on the branch not unpacked under out/rows (headers are read from planes.git) 0
+2023-10-02 commit b89cd4ca files 2004 differ from the branch 0 layers 622 columns placed once 38416 errors 0 {'afterwards': 35716, 'tick': 736, 'known': 1685, 'end': 188, 'moment': 74, 'out': 17}
+2023-10-03 files on the branch not unpacked under out/rows (headers are read from planes.git) 0
+2023-10-03 commit e59e2d80 files 2102 differ from the branch 0 layers 618 columns placed once 38323 errors 0 {'afterwards': 35643, 'tick': 736, 'known': 1665, 'end': 188, 'moment': 74, 'out': 17}
+2023-10-17 files on the branch not unpacked under out/rows (headers are read from planes.git) 0
+2023-10-17 commit 45915816 files 2202 differ from the branch 0 layers 731 columns placed once 42126 errors 0 {'afterwards': 39426, 'tick': 736, 'known': 1685, 'end': 188, 'moment': 74, 'out': 17}
+layers in the module 738 layers of the three days 738 same set True
+added lines 682 layers 675 module and file disagree on [] | replacing lines 6
+   crypto-ng-tick-program-trades packet 10 entry kind ['tick']
+   crypto-ng-tick-program-trades afterwards 6 entry kind ['afterwards']
+   crypto-ng-tick-program-trades out 5 entry kind ['out']
+   crypto-ng-tick-tape-trades packet 10 entry kind ['tick']
+   crypto-ng-tick-tape-trades afterwards 1 entry kind ['afterwards']
+   crypto-ng-tick-turns afterwards 1 entry kind ['afterwards']
+2023-10-02 price_step by layer [('research-cases-price.csv', 'afterwards'), ('research-cases-starts-hump-start', 'afterwards'), ('research-cases-starts-move-first-step', 'afterwards'), ('research-cases-starts-move-second-step', 'afterwards'), ('research-cases-starts-rule-opening', 'afterwards')]
+2023-10-02 columns out {'crypto-ng-tick-program-trades': ['program_open_px', 'program_close_px', 'program_close_maker', 'program_gross_bps', 'program_net_bps'], 'trade-renders-index': ['trade', 'side', 'turn_received_ns', 'onset_received_ns', 'end_received_ns', 'ended', 'length_seconds', 'start_price', 'end_price', 'picture_first_ns', 'picture_last_ns', 'render']}
+2023-10-03 price_step by layer [('research-cases-price.csv', 'afterwards'), ('research-cases-starts-hump-start', 'afterwards'), ('research-cases-starts-move-first-step', 'afterwards'), ('research-cases-starts-move-second-step', 'afterwards'), ('research-cases-starts-rule-opening', 'afterwards')]
+2023-10-03 columns out {'crypto-ng-tick-program-trades': ['program_open_px', 'program_close_px', 'program_close_maker', 'program_gross_bps', 'program_net_bps'], 'trade-renders-index': ['trade', 'side', 'turn_received_ns', 'onset_received_ns', 'end_received_ns', 'ended', 'length_seconds', 'start_price', 'end_price', 'picture_first_ns', 'picture_last_ns', 'render']}
+2023-10-17 price_step by layer [('research-cases-price.csv', 'afterwards'), ('research-cases-starts-hump-start', 'afterwards'), ('research-cases-starts-move-first-step', 'afterwards'), ('research-cases-starts-move-second-step', 'afterwards'), ('research-cases-starts-rule-opening', 'afterwards')]
+2023-10-17 columns out {'crypto-ng-tick-program-trades': ['program_open_px', 'program_close_px', 'program_close_maker', 'program_gross_bps', 'program_net_bps'], 'trade-renders-index': ['trade', 'side', 'turn_received_ns', 'onset_received_ns', 'end_received_ns', 'ended', 'length_seconds', 'start_price', 'end_price', 'picture_first_ns', 'picture_last_ns', 'render']}
+  2023-10-02 calc-rules_say PlaneLayer rows 819783 packet columns 114 afterwards 0 no-time rows 0 excluded rows 0
+  2023-10-02 crypto-ng-tick-program-trades PlaneLayer rows 1794 packet columns 10 afterwards 6 no-time rows 0 excluded rows 0
+  2023-10-02 crypto-ng-tick-tape-trades PlaneLayer rows 38127 packet columns 10 afterwards 1 no-time rows 0 excluded rows 0
+  2023-10-02 crypto-ng-tick-turns PlaneLayer rows 4342 packet columns 9 afterwards 2 no-time rows 0 excluded rows 0
+  2023-10-02 research-cases-price.csv in-packet entry on a file the packet does not read (not parquet)
+  2023-10-02 research-cases-starts-hump-start PlaneLayer rows 2326 packet columns 11 afterwards 81 no-time rows 0 excluded rows 0
+  2023-10-02 research-cases-starts-move-first-step PlaneLayer rows 33131 packet columns 12 afterwards 85 no-time rows 0 excluded rows 0
+  2023-10-02 research-cases-starts-move-second-step PlaneLayer rows 7830 packet columns 12 afterwards 85 no-time rows 0 excluded rows 0
+  2023-10-02 research-cases-starts-rule-opening PlaneLayer rows 44221 packet columns 12 afterwards 81 no-time rows 0 excluded rows 0
+  2023-10-02 research-cases.csv in-packet entry on a file the packet does not read (not parquet)
+  2023-10-02 research-steps PlaneLayer rows 45340 packet columns 1306 afterwards 350 no-time rows 0 excluded rows 0
+  2023-10-03 calc-rules_say PlaneLayer rows 878671 packet columns 114 afterwards 0 no-time rows 0 excluded rows 0
+  2023-10-03 crypto-ng-tick-program-trades PlaneLayer rows 1895 packet columns 10 afterwards 6 no-time rows 0 excluded rows 0
+  2023-10-03 crypto-ng-tick-tape-trades PlaneLayer rows 41410 packet columns 10 afterwards 1 no-time rows 0 excluded rows 0
+  2023-10-03 crypto-ng-tick-turns PlaneLayer rows 4446 packet columns 9 afterwards 2 no-time rows 0 excluded rows 0
+  2023-10-03 research-cases-price.csv in-packet entry on a file the packet does not read (not parquet)
+  2023-10-03 research-cases-starts-hump-start PlaneLayer rows 2416 packet columns 11 afterwards 81 no-time rows 0 excluded rows 0
+  2023-10-03 research-cases-starts-move-first-step PlaneLayer rows 36454 packet columns 12 afterwards 85 no-time rows 0 excluded rows 0
+  2023-10-03 research-cases-starts-move-second-step PlaneLayer rows 7929 packet columns 12 afterwards 85 no-time rows 0 excluded rows 0
+  2023-10-03 research-cases-starts-rule-opening PlaneLayer rows 46900 packet columns 12 afterwards 81 no-time rows 0 excluded rows 0
+  2023-10-03 research-cases.csv in-packet entry on a file the packet does not read (not parquet)
+  2023-10-03 research-steps PlaneLayer rows 48145 packet columns 1296 afterwards 348 no-time rows 0 excluded rows 0
+  2023-10-17 calc-rules_say PlaneLayer rows 845246 packet columns 114 afterwards 0 no-time rows 0 excluded rows 0
+  2023-10-17 crypto-ng-tick-program-trades PlaneLayer rows 1672 packet columns 10 afterwards 6 no-time rows 0 excluded rows 0
+  2023-10-17 crypto-ng-tick-tape-trades PlaneLayer rows 33703 packet columns 10 afterwards 1 no-time rows 0 excluded rows 0
+  2023-10-17 crypto-ng-tick-turns PlaneLayer rows 4086 packet columns 9 afterwards 2 no-time rows 0 excluded rows 0
+  2023-10-17 research-cases-price.csv in-packet entry on a file the packet does not read (not parquet)
+  2023-10-17 research-cases-starts-hump-start PlaneLayer rows 2192 packet columns 11 afterwards 81 no-time rows 0 excluded rows 0
+  2023-10-17 research-cases-starts-move-first-step PlaneLayer rows 34337 packet columns 12 afterwards 85 no-time rows 0 excluded rows 0
+  2023-10-17 research-cases-starts-move-second-step PlaneLayer rows 8955 packet columns 12 afterwards 85 no-time rows 0 excluded rows 0
+  2023-10-17 research-cases-starts-rule-opening PlaneLayer rows 46153 packet columns 12 afterwards 81 no-time rows 0 excluded rows 0
+  2023-10-17 research-cases.csv in-packet entry on a file the packet does not read (not parquet)
+  2023-10-17 research-steps PlaneLayer rows 48493 packet columns 1306 afterwards 350 no-time rows 0 excluded rows 0
+PEAK wall_s=27.0 peak_mb=425 rc=0 cmd=python3 proof.py

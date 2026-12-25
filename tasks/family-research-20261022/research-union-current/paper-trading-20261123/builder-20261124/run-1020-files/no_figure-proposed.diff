@@ -1,0 +1,12 @@
+--- a/tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py
++++ b/tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py
+@@ -139,3 +139,3 @@
+-    """`t[:ROW_CHARS]` and `t[:PLANE_ROW_CHARS]` of signal_packet.py (a row's text, said to stand whole in state.json / planes_since.json beside it) and
+-    the budgeted packet of packet.py are the decider packet's own, the Frankie packet half of ticket 20 (paused by Greg): named in the hand-back, not
++    """`t[:ROW_CHARS]` of signal_packet.py (a state row's text, said to stand whole in state.json beside it) and
++    the budgeted packet of packet.py are the decider packet's own, the Frankie packet half of ticket 20 (paused by Greg): named in the hand-back, not
+     lifted here. Nothing else of the tools cuts by a name or a variable."""
+@@ -153,2 +153,2 @@
+-    assert sorted(hits) == sorted(["grounding.py:cands[:top]", "research_home.py:text.splitlines()[:HEAD_LINES]", "signal_packet.py:t[:ROW_CHARS]", "signal_packet.py:t[:PLANE_ROW_CHARS]",
++    assert sorted(hits) == sorted(["grounding.py:cands[:top]", "research_home.py:text.splitlines()[:HEAD_LINES]", "signal_packet.py:t[:ROW_CHARS]",
+                                    "store.py:hashlib.sha256(canonical(obj).encode()).hexdigest()[:n]", "verify.py:parts[:i]"]), hits

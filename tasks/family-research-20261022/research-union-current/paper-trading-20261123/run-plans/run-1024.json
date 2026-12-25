@@ -1,0 +1,24 @@
+{
+ "run": 1024,
+ "session": "session_017eY1WPba5KkQqYBb8RvoUL",
+ "agent": "reviewer",
+ "model": "opus (the reviewer's agent file)",
+ "task": "the read of the packet mend (builder 1020's four commits F1 to F4) and of the known-at source table, before the table is placed and the commits are brought in",
+ "written_before_the_run_started": true,
+ "max_model_calls": 180,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 180,
+ "max_tokens": 3500000,
+ "max_wall_clock_s": 10800,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "read only; no check file run whole, no run of any kind; Markets 99f16fe at /home/user/wt/b1020; the source table at /home/user/out/b1020/KNOWN_AT_TABLE_38_20261129.json",
+ "tickets": [
+  "44",
+  "50"
+ ]
+}
