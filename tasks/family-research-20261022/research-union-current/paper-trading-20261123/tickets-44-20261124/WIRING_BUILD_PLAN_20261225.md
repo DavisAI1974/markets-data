@@ -225,3 +225,11 @@ E3. TICKET 42's GATE AND MAILBOX PATH ARE LARGELY BUILT AND NOT DISPATCHED (`pap
     `tools/decider/mailbox_git.py`, `.github/workflows/paced_run_decider_mailbox.yml`, the checks `test_paced_gate.py`,
     `test_paced_mailbox_workflow.py`, `test_mailbox_git.py`). NO BUILDER ON IT NOW: after C4 a scout lists, against ticket 42's page, what is
     still missing that is not his real paced run, its token or the Pushover keys; only what that list holds is built.
+
+## AMENDED BY HIS WORDS AFTER THE GO FOR THE PAPER TEST ("And we test every possibility. Nothing is observed. We will have to test the exits after we do the starts"; the record: the decisions file, "EVERY POSSIBILITY IS TESTED; THE STARTS FIRST, THEN THE EXITS")
+
+These three points stand over the jobs above where they differ.
+- JOB D2, THE DEFAULT: EVERY RULE'S STARTS SEND AN ORDER (the platform as it runs: `answers_off` empty, the managers as they are). The list of rules that send an order stays an option of the run program (and, when given, the run program sets `answers_off` to every other name, managers among them, as D2 says), but its default is every rule and the first paper test gives no list. THE PROGRAM THAT DOES NOT SKIP (D2's new named program: a start is taken wherever its packet can be read at its tick; the seven conditions read and journaled) holds for EVERY rule, not CL14 and CL17 alone.
+- JOB A5, A THIRD PICKING: `picking_one_named_exit`, given the name of ONE exit option (any of the 13 or any exit form of a piece or a rule entry, by the name it has in the options list): close when that option says close, it is the one picked; every other option "not picked" with its saying kept; a name that is not among the options is refused when the driver is set up, never at a tick. `picking_exit_state_alone` is this picking with the exit state's name and stays as its own named function. With it every exit can be THE ONE THAT CLOSES, a run each: the exits are tested after the starts.
+- JOB D1 STANDS AS IT IS: the starts the platform has no rule for are paper trades laid by the run program and written as result lines; every start, ordered or laid, is laid beside every exit.
+
