@@ -1,0 +1,23 @@
+/home/user/wt/b1015/tools/decider/row_deciders.py
+ticks 819783 reads 71220
+['exit_state_status', 'exit_state_position_on_tape', 'exit_state_ticks', 'exit_state_tape_trades', 'exit_state_seconds', 'exit_state_bid_change', 'exit_state_bid_furthest_with', 'exit_state_bid_furthest_against', 'exit_state_ask_change', 'exit_state_ask_furthest_with', 'exit_state_ask_furthest_against', 'exit_state_both_change', 'exit_state_in_settlement_window', 'exit_state_stood_at_origin', 'exit_state_begins_status', 'exit_state_begins_position_on_tape', 'exit_state_begins_ticks', 'exit_state_begins_tape_trades', 'exit_state_begins_seconds', 'exit_state_begins_bid_change', 'exit_state_begins_bid_furthest_with', 'exit_state_begins_bid_furthest_against', 'exit_state_begins_ask_change', 'exit_state_begins_ask_furthest_with', 'exit_state_begins_ask_furthest_against', 'exit_state_begins_both_change', 'exit_state_begins_in_settlement_window', 'hold_state_end_status', 'hold_state_end_position_on_tape', 'hold_state_end_ticks', 'hold_state_end_tape_trades', 'hold_state_end_seconds', 'hold_state_end_bid_change', 'hold_state_end_bid_furthest_with', 'hold_state_end_bid_furthest_against', 'hold_state_end_ask_change', 'hold_state_end_ask_furthest_with', 'hold_state_end_ask_furthest_against', 'hold_state_end_both_change', 'hold_state_end_in_settlement_window', 'hold_state_stood_at_origin', 'hold_state_began_position_on_tape', 'hump_end_status', 'hump_end_position_on_tape', 'hump_end_ticks', 'hump_end_tape_trades', 'hump_end_seconds', 'hump_end_bid_change', 'hump_end_bid_furthest_with', 'hump_end_bid_furthest_against', 'hump_end_ask_change', 'hump_end_ask_furthest_with', 'hump_end_ask_furthest_against', 'hump_end_both_change', 'hump_end_in_settlement_window', 'hump_under_way_at_origin', 'hump_end_side']
+rule-CL14 5646
+   hump {'stored tick == piece tick': 1776, 'same tick': 5498, 'no hump at the origin: piece says so': 148, 'piece one tick after stored': 3722}
+   hold {'same tick': 5646}
+   exit {'same tick': 5645, 'no such end: piece silent': 1}
+   examples {}
+   s 127
+rule-CL17 1434
+   hump {'no hump at the origin: piece says so': 53, 'piece one tick after stored': 936, 'same tick': 1381, 'stored tick == piece tick': 445}
+   hold {'same tick': 1428, 'no such end: piece silent': 6}
+   exit {'same tick': 1270, 'EARLIER': 163, 'no such end: piece silent': 1}
+   examples {'exit': [(7, 1655, ('close', 1656), ('close', 1190), 'after the origin'), (8, 1684, ('close', 1685), ('close', 1223), 'after the origin'), (9, 1741, ('close', 1742), ('close', 1276), 'after the origin'), (17, 3588, ('close', 3589), ('close', 3123), 'after the origin')]}
+   s 30
+hump-on-trade 2326
+   hump {'stored tick == piece tick': 954, 'same tick': 2326, 'piece one tick after stored': 1372}
+   hold {'same tick': 2324, 'no such end: piece silent': 2}
+   exit {'same tick': 2323, 'no such end: piece silent': 3}
+   examples {}
+   s 34
+PEAK wall_s=196.2 peak_mb=680 rc=0 cmd=python3 /home/user/out/r1022/a4.py rule-CL14 rule-CL17 hump-on-trade
+EXIT 0
