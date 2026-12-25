@@ -1,0 +1,1836 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/KALSHI_PRODUCT_RANKING_S91.md@676322de89#L1-L192",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "the fee axis, the fee table and the maker-order guidance were removed from this",
+     "text": "The fee axis, the fee table and the maker-order guidance were removed from the Kalshi product ranking survey on 2026-11-16 (Greg's edit).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "KALSHI_PRODUCT_RANKING_S91.md"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "They were bitcoin-era rules carried onto Kalshi. Kalshi rules start fresh, for Kalshi only, and",
+     "text": "The removed fee rules were bitcoin-era rules carried onto Kalshi, and Kalshi rules start fresh, for Kalshi only.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "bitcoin-era rules",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "The order of the ranking below was set with that axis in it and has not been redone.",
+     "text": "The order of the ranking below was set with the fee axis in it and has not been redone.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ranking order"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Ranked, per-cell analysis of Kalshi's currently-tradeable catalog against our two live Kalshi edges.",
+     "text": "The survey is a ranked, per-cell analysis of Kalshi's currently-tradeable catalog against the two live Kalshi edges.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KALSHI_PRODUCT_RANKING_S91.md"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "No pooled scores — every product is scored per-cell on four axes.",
+     "text": "No pooled scores are used; every product is scored per-cell on four axes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "four axes"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "All series/volume/depth/rules numbers below were pulled LIVE from the Kalshi public API",
+     "text": "All series, volume, depth and rules numbers were pulled live from the Kalshi public API.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kalshi public API"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "on 2026-07-13; external structure/liquidity claims are cited.",
+     "text": "The Kalshi API pull was made on 2026-07-13, and external structure and liquidity claims are cited.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "api.elections.kalshi.com/trade-api/v2"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "**Futures→Kalshi LAG** (`NYMEX_CANARY_NOTES_S84.md`): NYMEX/ICE moves",
+     "text": "Edge 1 is the futures-to-Kalshi lag, described in NYMEX_CANARY_NOTES_S84.md, where NYMEX/ICE moves first.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX_CANARY_NOTES_S84.md",
+      "futures-to-Kalshi lag"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "first, Kalshi reprices seconds-to-a-minute later (futures lead, Kalshi never leads — S80 19/19).",
+     "text": "Kalshi reprices seconds to a minute after the futures move; futures lead and Kalshi never leads (S80 19/19).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S80"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Direction is easy and **sharpens with move size** (0.55 at $0.05–0.10 → 0.77 at $0.40+).",
+     "text": "Direction is easy and sharpens with move size: 0.55 at $0.05 to $0.10 and 0.77 at $0.40 or more.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag direction"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Sub-minute (our Pyth / raw MBP-10 tick tape)",
+     "text": "Sub-minute data from the Pyth and raw MBP-10 tick tape is named as the input.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth",
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "turns it from rare into frequent. Needs: a liquid futures underlying we can tape",
+     "text": "Sub-minute data turns the lag from rare into frequent; it needs a liquid futures underlying we can tape and a deep intraday Kalshi book.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sub-minute"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "**Weather-distribution** (`WEATHER_BASELINE_S82.md`, `WEATHER_REGIME_FINDINGS_S84.md`, S90 handoff):",
+     "text": "Edge 2 is weather-distribution, described in WEATHER_BASELINE_S82.md, WEATHER_REGIME_FINDINGS_S84.md and the S90 handoff.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WEATHER_BASELINE_S82.md",
+      "WEATHER_REGIME_FINDINGS_S84.md"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "`KXHIGH*`/`KXLOW*` daily-temp ladders (6 mutually-exclusive ~2°F buckets, re-centered daily).",
+     "text": "The weather ladders are KXHIGH and KXLOW daily-temp series with 6 mutually-exclusive buckets of about 2°F, re-centered daily.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGH*",
+      "KXLOW*"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "OD temp forecaster hands a full residual distribution; we buy the 1–3 buckets the market centered",
+     "text": "The OD temp forecaster hands a full residual distribution, and we buy the 1 to 3 buckets the market centered away from.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD temp forecaster"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "the OD edge is **BROAD** (everyday few-degree miss — winter DJF +21%, mid-error",
+     "text": "The S90 update says the OD edge is BROAD: an everyday few-degree miss, with winter DJF at +21%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S90",
+      "winter DJF"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "2–5°F days the largest cell +21%, all leads f048–f120 +7–9%), not just frontal-transition days.",
+     "text": "Mid-error 2 to 5°F days are the largest cell at +21%, and all leads f048 to f120 are +7 to 9%, not just frontal-transition days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "f048–f120"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "Binding constraint = **thin book depth**.",
+     "text": "The binding constraint for the weather edge is thin book depth.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book depth"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "ICE WTI Aug-26 **daily settle** 14:30 ET | 75 | **111k**",
+     "text": "KXWTI settles on the ICE WTI Aug-26 daily settle at 14:30 ET, with 75 open markets and vol_24h 111k.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "**14.8k / 12.1k** | LAG |",
+     "text": "KXWTI ATM book depth is 14.8k yes and 12.1k no contracts, with edge LAG.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "**Pyth** BRENTU6 1-min candle @5PM EDT | 50 | **150k** | 85k | 13.1k / 0.7k (one-sided)",
+     "text": "KXBRENTD settles on the Pyth BRENTU6 1-min candle at 5PM EDT, with 50 open markets, vol_24h 150k, OI 85k and a one-sided ATM book of 13.1k yes and 0.7k no.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXBRENTD",
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "**Pyth** NGDQ6 1-min candle @5PM EDT | 120 | 53k | 29k | 6.3k / 7.1k",
+     "text": "KXNATGASD settles on the Pyth NGDQ6 1-min candle at 5PM EDT, with 120 open markets, vol_24h 53k, OI 29k and ATM depth 6.3k yes and 7.1k no.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNATGASD",
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "**AAA survey** (no futures) | 17 | 33k | 27k | 1.9k / 3.7k | NEITHER (no tape)",
+     "text": "KXAAAGASD settles on an AAA survey with no futures, and its edge is NEITHER because there is no tape.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXAAAGASD"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "COMEX GC | 80 | **0.58k** | 0.5k | 35 / 1 (dead) | LAG but no capacity",
+     "text": "KXGOLDH settles on COMEX GC with vol_24h about 0.58k, so the edge is LAG but there is no capacity.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXGOLDH"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "NQ future | 60 | 17.7k | 11.5k | 102k / 106k (very deep) | LAG (efficient)",
+     "text": "KXNASDAQ100 settles on the NQ future with a very deep book of 102k and 106k and an efficient LAG.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNASDAQ100"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "crypto spot/CME | 300 / 165 | **3.16M** / 104k | 1.78M / 74k | very deep | LAG (efficient) + OD toolkit",
+     "text": "KXBTCD and KXETHD have vol_24h of 3.16M and 104k, OI of 1.78M and 74k, very deep books, and LAG (efficient) plus the OD toolkit.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXBTCD",
+      "KXETHD"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Central Park (NWS Daily Climat. Report) | 12 | **116k** | 78k | transition-rich = **most room**; broad daily",
+     "text": "KXHIGHNY settles on the NWS Daily Climatological Report for Central Park, with vol_24h 116k and OI 78k; it is transition-rich with the most room.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHNY",
+      "Central Park"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "LAX | 12 | **313k** (highest) | 214k | marine-clamped = **least room** (efficient)",
+     "text": "KXHIGHLAX has the highest weather vol_24h at 313k and is marine-clamped with the least room (efficient).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHLAX"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "(verify MDW vs ORD) | 12 | 92k | 62k | frontal / transition-rich",
+     "text": "KXHIGHCHI is frontal and transition-rich, with vol_24h 92k and OI 62k; its settle station is to be verified as MDW or ORD.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHCHI",
+      "MDW",
+      "ORD"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "KXHIGHTHOU | Houston | | 12 | 39k | 27k | summer-ridge / heat-dome cell",
+     "text": "KXHIGHTHOU has vol_24h 39k and OI 27k and is a summer-ridge or heat-dome cell.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHTHOU"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "KXHIGHTPHX | Phoenix | | 12 | 26k | 20k | heat-dome cell",
+     "text": "KXHIGHTPHX has vol_24h 26k and OI 20k and is a heat-dome cell.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHTPHX"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "KXHIGHDEN | Denver | | 12 | 18k | 15k | transition-rich but **thin**",
+     "text": "KXHIGHDEN is transition-rich but thin, with vol_24h 18k and OI 15k.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHDEN"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "KXLOWTNYC | NYC low | Central Park | 12 | 19k | 19k | second surface, same forecaster",
+     "text": "KXLOWTNYC is the NYC low surface with vol_24h 19k and OI 19k, a second surface for the same forecaster.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXLOWTNYC"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "**Confirmed NOT a fit / delisted-or-dormant right now:** `KXAAAGASD` (AAA retail survey — no futures tape,",
+     "text": "KXAAAGASD is confirmed not a fit and dormant right now, because its AAA retail survey has no futures tape and the lag cannot apply.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXAAAGASD"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "`KXGOLDH` (great GC tape but vol_24h≈0 → no capacity),",
+     "text": "KXGOLDH is confirmed not a fit: a great GC tape but vol_24h near 0, so no capacity.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXGOLDH"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "(no open markets at scan time — weekly/monthly release cadence,",
+     "text": "KXNGASW, KXWTIMONTHLY, KXUSDJPYH, KXGBP, KXUSNFP and JOBLESS had no open markets at scan time, on a weekly or monthly release cadence.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNGASW",
+      "KXWTIMONTHLY",
+      "KXUSDJPYH",
+      "KXGBP",
+      "KXUSNFP",
+      "JOBLESS"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "Macro release series (`KXCPIYOY` vol_24h 154k, OI 1.13M) are large but are **news-release",
+     "text": "Macro release series such as KXCPIYOY, with vol_24h 154k and OI 1.13M, are large but are news-release events.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXCPIYOY"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "events**, not a lag or weather-distribution surface — neither of our two edges maps",
+     "text": "Macro release series are not a lag or weather-distribution surface, so neither of the two edges maps to them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "macro release series"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "The purest instance of our proven S81 result — the +91¢/26 backtest WAS on KXWTI.",
+     "text": "KXWTI is the purest instance of the proven S81 result: the +91¢/26 backtest was on KXWTI.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S81",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "ICE/NYMEX WTI front-month. We **already collect both** feeds: Databento",
+     "text": "The direct leading signal for WTI is the ICE/NYMEX WTI front-month, and both feeds are already collected.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ICE/NYMEX WTI"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "CL true-tick MBP-10 (raw year on S3) and the live Pyth WTI SSE stream (`pyth_collector.py`).",
+     "text": "The two WTI feeds already collected are Databento CL true-tick MBP-10 with a raw year on S3, and the live Pyth WTI SSE stream.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL true-tick MBP-10",
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Underlying is the Aug-26 contract; settles on the **ICE daily settle @14:30 ET**",
+     "text": "The WTI underlying is the Aug-26 contract and settles on the ICE daily settle at 14:30 ET.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Aug-26"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "~30 near-money strikes on the daily ladder reprice continuously",
+     "text": "About 30 near-money strikes on the daily WTI ladder reprice continuously.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "~5 qualifying big-move events/WTI-day at 1-min",
+     "text": "About 5 qualifying big-move events per WTI day at 1-minute resolution.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI-day"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "tick tape) multiplies both count and captured reprice** (catches the full move before the ~1¢-residual",
+     "text": "Sub-minute tick tape multiplies both the count and the captured reprice, catching the full move before the residual decay.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sub-minute tick tape"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "Highest genuine intraday opportunity count of the energy set.",
+     "text": "KXWTI has the highest genuine intraday opportunity count of the energy set.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "Deepest energy book — **14.8k yes / 12.1k no** resting on the ATM strike, OI 291k,",
+     "text": "KXWTI has the deepest energy book, 14.8k yes and 12.1k no resting on the ATM strike, with OI 291k.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "You can size the lag trade here without moving the book. Best capacity of any LAG cell.",
+     "text": "The lag trade can be sized on KXWTI without moving the book, which is the best capacity of any LAG cell.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "[botforkalshi/kalshiview](https://www.botforkalshi.com/blog/how-to-trade-oil-on-kalshi)",
+     "text": "A cited caveat source is botforkalshi.com's how-to-trade-oil-on-Kalshi article.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "botforkalshi"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "note \"no microsecond race to the *settlement* print\" — true, and irrelevant",
+     "text": "The cited note says there is no microsecond race to the settlement print, which the survey calls true and irrelevant to its edge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settlement print"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "repricing lag** (measured, seconds-to-a-minute), not the settlement race.",
+     "text": "The edge is the intraday repricing lag, measured at seconds to a minute, not the settlement race.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intraday repricing lag"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "point the S87 `lag_join.py` at the live Pyth WTI stream + the KXWTI intraday book",
+     "text": "Next build step for WTI: point the S87 lag_join.py at the live Pyth WTI stream and the KXWTI intraday book.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join.py",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "bins (`kalshi_collector.py` already watches KXWTI); run the rolling per-contract lag classifier live.",
+     "text": "Run the rolling per-contract lag classifier live on the KXWTI intraday bins, which kalshi_collector.py already watches.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_collector.py",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "Everything exists — this is a wiring + live-canary step.",
+     "text": "Everything for the WTI lag build exists; it is a wiring and live-canary step.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI lag build"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "Weather-distribution — the flagship cell. NY is the **transition-rich** book: biggest",
+     "text": "Weather-distribution is the flagship cell for KXHIGHNY; NY is the transition-rich book with the biggest room.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "naive-baseline failure = biggest room (`WEATHER_REGIME_FINDINGS_S84.md`)",
+     "text": "The naive-baseline failure is the biggest room for NY, per WEATHER_REGIME_FINDINGS_S84.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WEATHER_REGIME_FINDINGS_S84.md"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "the edge **broad/everyday**, not just frontal days.",
+     "text": "The S90 OD update makes the weather edge broad and everyday, not just frontal days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S90 OD update"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "Greg's OD temp forecaster (residual distribution per",
+     "text": "The leading signal for weather is Greg's OD temp forecaster, giving a residual distribution.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD temp forecaster"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "NWS/ASOS raw hourly feed (`nws_temp_feed.py --ingest-hourly`,",
+     "text": "The NWS/ASOS raw hourly feed is ingested by nws_temp_feed.py --ingest-hourly.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nws_temp_feed.py"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "Settles on the **NWS Daily Climatological Report for Central Park** (verified).",
+     "text": "KXHIGHNY settles on the NWS Daily Climatological Report for Central Park, verified.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY",
+      "Central Park"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "One 6-bucket ladder per day, and the edge shows in the **aggregate of ~8–20",
+     "text": "There is one 6-bucket ladder per day, and the edge shows in the aggregate of about 8 to 20 lines per day across cities.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "6-bucket ladder"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "lines/day across cities** — NY is the anchor line. Daily cadence, every day.",
+     "text": "NY is the anchor line, on a daily cadence, every day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NY"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "Good top-line liquidity (vol_24h 116k, OI 78k) but **per-strike book is",
+     "text": "KXHIGHNY has good top-line liquidity, vol_24h 116k and OI 78k, but the per-strike book is thin.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "thin** (sampled ATM strike 616 yes / 2330 no). Depth caps size; keep lines small, spread",
+     "text": "The sampled ATM strike has 616 yes and 2330 no, and depth caps size, so lines should stay small and spread out.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY ATM strike"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "across buckets/cities. This matches the S90 read exactly.",
+     "text": "Spreading across buckets and cities matches the S90 read exactly.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S90"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "wire the `(value,sigma)→bucket-prob` bridge to score tomorrow's NY ladder per-cell",
+     "text": "Next build step: wire the (value,sigma) to bucket-prob bridge to score tomorrow's NY ladder per-cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "(value,sigma) bridge"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "vs the live market (`weather_regime_score.py` drop-in), on the WHIFF/mid-error cells only;",
+     "text": "Score against the live market with weather_regime_score.py as a drop-in, on the WHIFF and mid-error cells only.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather_regime_score.py"
+     ]
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "needs a sample of the forecaster's per-day emit. Confirm the exact settlement station per city first.",
+     "text": "The build needs a sample of the forecaster's per-day emit, and the exact settlement station per city must be confirmed first.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settlement station"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "LAG **plus a second edge nobody else is positioned for** — KXNATGASD settles on **Pyth's",
+     "text": "KXNATGASD carries the LAG plus a second edge: it settles on Pyth, not CME.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD",
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "NGDQ6 1-min candle @5PM EDT**, NOT CME. Tracking CME/Databento vs Pyth in the 5PM settle window gives a",
+     "text": "Tracking CME and Databento against Pyth in the 5PM settle window gives a settlement-oracle divergence trade.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "settlement-oracle divergence"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "**settlement-oracle divergence** trade (if CME moves but Pyth's candle reads otherwise, we already know",
+     "text": "If CME moves but Pyth's candle reads otherwise, the desk already knows where Kalshi lands.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settlement-oracle divergence"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "where Kalshi lands — `NYMEX_CANARY_NOTES_S84.md` S87 section).",
+     "text": "The settlement-oracle divergence reasoning is in the S87 section of NYMEX_CANARY_NOTES_S84.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX_CANARY_NOTES_S84.md"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "we **own the full-raw MBP-10 NG tick year on",
+     "text": "The desk owns the full-raw MBP-10 NG tick year on S3, the data moat for the NG leg.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10",
+      "S3"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "S3** (every message, 10-level book, nanosecond) — the richest NG microstructure dataset on the desk.",
+     "text": "The S3 MBP-10 NG year holds every message and a 10-level book at nanosecond resolution, the richest NG microstructure dataset on the desk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S3",
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "Thu EIA Weekly NG Storage print is the biggest intraday catalyst",
+     "text": "The Thursday EIA Weekly NG Storage print is the biggest intraday catalyst.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Weekly NG Storage"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "front-loaded: 60s captures 66% of the move).",
+     "text": "event_move_baseline shows NG is front-loaded: 60 seconds captures 66% of the move.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "Daily settle + a large Thursday catalyst; ladder reprices intraday like WTI.",
+     "text": "KXNATGASD has a daily settle and a large Thursday catalyst, and its ladder reprices intraday like WTI.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "Fewer clean big-move lag events than WTI (thinner tape/book)",
+     "text": "NG has fewer clean big-move lag events than WTI because its tape and book are thinner.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 110,
+     "quote": "Moderate — 6.3k/7.1k ATM depth, vol_24h 53k, OI 29k. Two-sided (unlike Brent). Sizeable",
+     "text": "KXNATGASD capacity is moderate: ATM depth 6.3k and 7.1k, vol_24h 53k, OI 29k, two-sided unlike Brent, sizeable but below WTI.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "the Pyth NGDQ6 **live** feed is still the known-bogus id",
+     "text": "The Pyth NGDQ6 live feed is still the known-bogus id in pyth_collector.py FEEDS.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "(`pyth_collector.py` FEEDS) — **fix it** (a valid Pyth NG feed exists since Kalshi settles off it).",
+     "text": "The NGDQ6 id must be fixed, since a valid Pyth NG feed exists and Kalshi settles off it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_collector.py",
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "run the CME−Pyth 5PM-window divergence monitor + the standard lag join.",
+     "text": "Next, run the CME-minus-Pyth 5PM-window divergence monitor and the standard lag join.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CME−Pyth divergence monitor"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "build because the data + a *second* edge are already ours.",
+     "text": "The NG build is the highest-leverage because the data and a second edge are already ours.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "LAG, same mechanics as WTI; settles on **Pyth BRENTU6 1-min candle @5PM EDT** (verified)",
+     "text": "KXBRENTD has the same LAG mechanics as WTI and settles on the Pyth BRENTU6 1-min candle at 5PM EDT, verified.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD",
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "same settlement-oracle angle as NG.",
+     "text": "Brent has the same settlement-oracle angle as NG.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "ICE Brent front-month. Live Pyth BRENTU6 feed is valid;",
+     "text": "The Brent leading signal is the ICE Brent front-month, and the live Pyth BRENTU6 feed is valid.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "is the gap** (Pyth-historical 404s; needs Databento ICE dataset or Yahoo `BZ=F`)",
+     "text": "The historical Brent tick is the gap: Pyth-historical returns 404s, and it needs a Databento ICE dataset or Yahoo BZ=F.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent historical tick",
+      "BZ=F"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "Highest energy vol_24h (150k) → active intraday repricing, comparable",
+     "text": "Brent has the highest energy vol_24h at 150k, giving active intraday repricing and comparable opportunity count to WTI.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "opportunity count to WTI on the settle-window and catalyst days.",
+     "text": "Brent's opportunity count is comparable to WTI on the settle-window and catalyst days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "vol_24h 150k, OI 85k, but the sampled ATM book was **one-sided** (13.1k yes / 0.7k no)",
+     "text": "The sampled Brent ATM book was one-sided at 13.1k yes and 0.7k no, with vol_24h 150k and OI 85k.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "achievable size is direction-dependent; check both sides before sizing.",
+     "text": "Achievable Brent size is direction-dependent, so both sides must be checked before sizing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "close the Brent historical-tick gap (Databento ICE or `BZ=F`), then reuse the WTI",
+     "text": "Next build step for Brent: close the historical-tick gap via Databento ICE or BZ=F, then reuse the WTI lag-join wiring.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BZ=F",
+      "Databento ICE"
+     ]
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "lag-join wiring verbatim (Brent is a drop-in second energy cell).",
+     "text": "The WTI lag-join wiring is reused verbatim, as Brent is a drop-in second energy cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 126,
+     "line_end": 127,
+     "quote": "Lower priority than NG because NG",
+     "text": "Brent is lower priority than NG, because NG brings a data moat and a second edge.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "brings a data moat + a second edge; Brent is \"more of the WTI edge.\"",
+     "text": "Brent is described as more of the WTI edge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 130,
+     "line_end": 130,
+     "quote": "Weather-distribution breadth. The edge lives in the **aggregate of ~50–100 lines/week",
+     "text": "The weather-distribution breadth edge lives in the aggregate of about 50 to 100 lines per week across cities.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "weather breadth"
+     ]
+    },
+    {
+     "line_start": 131,
+     "line_end": 131,
+     "quote": "no single city is the trade, so #5 is the *second weather book*, anchored on",
+     "text": "No single city is the trade, so #5 is the second weather book, anchored on KXHIGHCHI.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "#5",
+      "KXHIGHCHI"
+     ]
+    },
+    {
+     "line_start": 132,
+     "line_end": 132,
+     "quote": "**KXHIGHCHI** (frontal/transition-rich, vol_24h 92k, OI 62k) and rounded out per-cell:",
+     "text": "KXHIGHCHI is frontal and transition-rich, with vol_24h 92k and OI 62k.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHCHI"
+     ]
+    },
+    {
+     "line_start": 133,
+     "line_end": 133,
+     "quote": "transition-rich, good volume → real room + capacity. Primary #5.",
+     "text": "KXHIGHCHI has real room and capacity and is the primary #5.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHCHI"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "highest edge-density (transition-rich) but **thinnest** (vol_24h 18k) → small size only.",
+     "text": "KXHIGHDEN has the highest edge density but is the thinnest, at vol_24h 18k, so small size only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHDEN"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "**heat-dome overshoot** cell (a *distinct* mode from the frontal whiff —",
+     "text": "KXHIGHTPHX and KXHIGHTHOU form a heat-dome overshoot cell, a distinct mode from the frontal whiff.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHTPHX",
+      "KXHIGHTHOU"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "sustained record highs stacking above the ladder); watch these when the OD forecaster lights up in a",
+     "text": "The heat-dome cell shows sustained record highs stacking above the ladder, so watch it when the OD forecaster lights up in a summer ridge.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "heat-dome"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "summer ridge, per the S84 caveat.",
+     "text": "The summer-ridge watch follows the S84 caveat.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S84 caveat"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "**capacity outlier / low edge:** highest weather volume on Kalshi (vol_24h 313k) but",
+     "text": "KXHIGHLAX is a capacity outlier with low edge: the highest weather volume on Kalshi at vol_24h 313k.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHLAX"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "marine-clamped and efficient → the crowd is already sharp. Deprioritize for the distribution edge;",
+     "text": "KXHIGHLAX is marine-clamped and efficient, so the crowd is already sharp and it is deprioritized for the distribution edge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHLAX"
+     ]
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "only worth a line on a rare marine-layer-break day, where its depth would actually let us size.",
+     "text": "KXHIGHLAX is worth a line only on a rare marine-layer-break day, when its depth would let us size.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHLAX"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "same OD forecaster + NWS raw hourly feed as #2 — one forecaster fans out across",
+     "text": "The leading signal for the breadth portfolio is the same OD forecaster and NWS raw hourly feed as #2, fanning out across all cities.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD forecaster",
+      "NWS raw hourly feed"
+     ]
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "all cities at zero marginal ingest cost.",
+     "text": "The one forecaster fans out to all cities at zero marginal ingest cost.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD forecaster"
+     ]
+    },
+    {
+     "line_start": 143,
+     "line_end": 143,
+     "quote": "~6-bucket ladder × ~5–8 cities daily; the breadth IS the capacity answer to",
+     "text": "The breadth portfolio is about a 6-bucket ladder across about 5 to 8 cities daily, and breadth is the capacity answer to the thin-per-book constraint.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "breadth portfolio"
+     ]
+    },
+    {
+     "line_start": 145,
+     "line_end": 145,
+     "quote": "thin per-strike everywhere except LAX; breadth-across-cities is how we get",
+     "text": "Per-strike depth is thin everywhere except LAX, and breadth across cities is how size is obtained.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-strike depth",
+      "LAX"
+     ]
+    },
+    {
+     "line_start": 147,
+     "line_end": 147,
+     "quote": "run the per-cell weather scorer across all cities in one daily pass; deploy only on",
+     "text": "Next build step: run the per-cell weather scorer across all cities in one daily pass and deploy only on the non-route-away cells.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell weather scorer"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "skip easy ≤2°F days → raw, <32°F & 50–70°F → climo, per the S90 routing);",
+     "text": "Per the S90 routing, easy days of 2°F or less go to raw, and below 32°F or 50 to 70°F go to climo.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S90 routing"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "report the edge **distribution across lines**, never a pooled Brier.",
+     "text": "The weather edge is reported as a distribution across lines, never a pooled Brier.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brier"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "Add `KXLOWT*` as a parallel surface.",
+     "text": "Add KXLOWT* as a parallel weather surface.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOWT*"
+     ]
+    },
+    {
+     "line_start": 154,
+     "line_end": 154,
+     "quote": "by far the deepest books on Kalshi (BTC vol_24h **3.16M**,",
+     "text": "KXBTCD and KXETHD have by far the deepest books on Kalshi, with BTC vol_24h 3.16M.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBTCD",
+      "KXETHD"
+     ]
+    },
+    {
+     "line_start": 155,
+     "line_end": 155,
+     "quote": "Two things make them a *future* lane rather than top-5: (1) crypto price markets",
+     "text": "Crypto daily and hourly markets are a future lane rather than top-5.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto lane"
+     ]
+    },
+    {
+     "line_start": 156,
+     "line_end": 156,
+     "quote": "are hyper-efficient and 24/7 → the lag is thinner and the competition fiercer than energy",
+     "text": "Crypto price markets are hyper-efficient and run 24/7, so the lag is thinner and the competition fiercer than energy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto price markets"
+     ]
+    },
+    {
+     "line_start": 157,
+     "line_end": 157,
+     "quote": "the right way in is the OD filter/timing split, not the raw energy-lag join.",
+     "text": "The right way into crypto is the OD filter/timing split, not the raw energy-lag join; crypto maps natively to the OD toolkit.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/info_dipole.py",
+      "OD filter/timing split"
+     ]
+    },
+    {
+     "line_start": 158,
+     "line_end": 158,
+     "quote": "Worth a dedicated probe after the energy lag is live.",
+     "text": "A dedicated crypto probe is worth doing after the energy lag is live.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto probe"
+     ]
+    },
+    {
+     "line_start": 159,
+     "line_end": 159,
+     "quote": "NQ-future underlying, **very deep book** (102k/106k), but index markets",
+     "text": "KXNASDAQ100 has an NQ-future underlying and a very deep book, but index markets are efficient.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNASDAQ100"
+     ]
+    },
+    {
+     "line_start": 160,
+     "line_end": 160,
+     "quote": "are efficient → small lag. A capacity-rich, low-edge cell",
+     "text": "KXNASDAQ100 is a capacity-rich, low-edge cell with a small lag, to be revisited only if the sub-minute tick edge proves out.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNASDAQ100"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "perfect *cadence* for the lag (hourly) and a great GC tape, but **vol_24h≈577",
+     "text": "KXGOLDH has a perfect hourly cadence for the lag and a great GC tape, but vol_24h is about 577.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDH"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "If Kalshi gold volume ever wakes up, it becomes a strong lag cell overnight; monitor.",
+     "text": "If Kalshi gold volume wakes up, KXGOLDH becomes a strong lag cell overnight; it is to be monitored.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDH"
+     ]
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "Every cell above is a hypothesis until it clears the `kalshi-backtest` gate",
+     "text": "Every cell above is a hypothesis until it clears the kalshi-backtest gate.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 167,
+     "line_end": 167,
+     "quote": "settle-window excluded, per-cell never pooled, distributions/fingerprints not means, no trade",
+     "text": "The backtest discipline requires the settle-window excluded, per-cell never pooled, distributions and fingerprints not means, and no trade cost.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 168,
+     "line_end": 168,
+     "quote": "The rankings are *fit*, not validated edge.",
+     "text": "The rankings are fit, not validated edge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rankings"
+     ]
+    },
+    {
+     "line_start": 169,
+     "line_end": 169,
+     "quote": "Weather cells share one binding constraint (**thin depth** → small lines, breadth across cities).",
+     "text": "Weather cells share one binding constraint, thin depth, so lines stay small and spread across cities.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather cells"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "capacity-complementary — energy gives depth, weather gives breadth.",
+     "text": "The two edges are capacity-complementary: energy gives depth and weather gives breadth.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "energy",
+      "weather"
+     ]
+    },
+    {
+     "line_start": 171,
+     "line_end": 171,
+     "quote": "WTI = ICE official settle @14:30 ET; NG + Brent =",
+     "text": "WTI settles on the ICE official settle at 14:30 ET, while NG and Brent settle on Pyth.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "NG",
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "the settlement-oracle second edge lives on the Pyth-settled pair",
+     "text": "The settlement-oracle second edge lives on the Pyth-settled pair.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth-settled pair"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 185,
+     "quote": "the best ADDITIONAL Kalshi series to run our two proven edges on",
+     "text": "The depth-adds ranking scope is the best additional Kalshi series to run the two proven edges on, pure trade-depth expansion.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MOST-PROFITABLE DEPTH ADDS"
+     ]
+    },
+    {
+     "line_start": 186,
+     "line_end": 186,
+     "quote": "**Excludes what we already trade** (WTI/NG energy-lag; KXHIGH* high-temp).",
+     "text": "The depth-adds ranking excludes what is already traded: WTI and NG energy-lag and KXHIGH* high-temp.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "NG",
+      "KXHIGH*"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "Ranked by **profitability × speed-to-live**, where \"profitable\" = biggest edge-per-trade",
+     "text": "The depth-adds are ranked by profitability times speed-to-live, where profitable means the biggest edge per trade on a book deep enough to size.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "profitability × speed-to-live"
+     ]
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "the honest constraint: direction is easy, the thin book is the wall",
+     "text": "The honest constraint is that direction is easy and the thin book is the wall.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "thin book"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "volume/OI/depth/rules pulled LIVE from the Kalshi public API on **2026-07-13**",
+     "text": "Volume, OI, depth and rules were pulled live from the Kalshi public API on 2026-07-13.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kalshi public API"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "**A = futures→Kalshi LAG + info-dipole** (any market repricing off a",
+     "text": "Edge A is futures-to-Kalshi LAG plus info-dipole, meaning any market repricing off a fast tapeable underlying.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "edge A",
+      "info-dipole"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "**B = weather-distribution ladder** (OD temp forecaster + NWS).",
+     "text": "Edge B is the weather-distribution ladder, from the OD temp forecaster and NWS.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "edge B",
+      "weather-distribution ladder"
+     ]
+    }
+   ]
+  }
+ ]
+}

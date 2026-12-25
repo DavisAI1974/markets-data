@@ -1,0 +1,760 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-14_S88.md@0452dadd31#L1-L45",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "S87 built P3 (lag_join) + specced the path FORECASTER; now fill the library.",
+     "text": "The S88 kickoff says S87 built P3 (lag_join) and specced the path FORECASTER, and that the library is now to be filled.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KICKOFF_2026-07-14_S88.md",
+      "P3",
+      "lag_join",
+      "FORECASTER"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Run the **`kalshi-session-start` skill FIRST** (branch check, data restore, read order).",
+     "text": "Run the kalshi-session-start skill first, covering branch check, data restore and read order, before any other work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "on a fresh harness branch cut from the STALE S70 tip `3c70ff5` -- `git log --oneline -1` to confirm, then:",
+     "text": "A fresh harness branch may be cut from the STALE S70 tip 3c70ff5; run git log --oneline -1 to confirm before continuing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3c70ff5",
+      "git log --oneline -1"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "git fetch origin claude/kalshi-s79-kickoff-ij8t9o",
+     "text": "If on the stale tip, fetch origin claude/kalshi-s79-kickoff-ij8t9o and check out a branch from origin/claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "git checkout -B <your-branch>"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Push all work to the trunk `claude/kalshi-s79-kickoff-ij8t9o`",
+     "text": "All work is pushed to the trunk claude/kalshi-s79-kickoff-ij8t9o, which is the repo default; pull or rebase before push.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "re-export **DATABENTO_API_KEY** (SECRET, `db-` prefix, not persisted",
+     "text": "DATABENTO_API_KEY must be re-exported at the start; it is a SECRET with a db- prefix and is not persisted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "(SECRET, `db-` prefix, not persisted -- I'll paste it). EIA = DEMO_KEY.",
+     "text": "The EIA key is DEMO_KEY.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA",
+      "DEMO_KEY"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "READ (in order): `SESSION_HANDOFF_2026-07-13_S87.md` -> `research/kalshi/FORECAST_AGENT_DESIGN_S87.md`",
+     "text": "The read order begins with SESSION_HANDOFF_2026-07-13_S87.md, then research/kalshi/FORECAST_AGENT_DESIGN_S87.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-13_S87.md",
+      "FORECAST_AGENT_DESIGN_S87.md"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "(Greg's forecaster spec) -> `research/kalshi/PATH_FORECAST_RESEARCH_S87.md` (cited methods)",
+     "text": "FORECAST_AGENT_DESIGN_S87.md is Greg's forecaster spec, and PATH_FORECAST_RESEARCH_S87.md holds the cited methods.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECAST_AGENT_DESIGN_S87.md",
+      "PATH_FORECAST_RESEARCH_S87.md"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "(lean) -> `KALSHI_TRADING.md` (note the FILE DISCIPLINE + forecast-workflow TODO at top)",
+     "text": "CLAUDE.md is the lean file, and KALSHI_TRADING.md has a FILE DISCIPLINE note and a forecast-workflow TODO at its top.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "`kalshi-backtest` skill before building/judging any result.",
+     "text": "Run the kalshi-backtest skill before building or judging any result.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "P3 is BUILT and pays (provisionally) -- `research/kalshi/lag_join.py`, the lag-join",
+     "text": "At end of S87, P3 is built and pays provisionally, implemented in research/kalshi/lag_join.py as the lag-join engine.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3",
+      "research/kalshi/lag_join.py"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "engine (RELEASE + `--intraday` modes): NYMEX-driven entry (sustained $-move), HOLD via a NYMEX dollar",
+     "text": "The lag_join engine has RELEASE and --intraday modes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join",
+      "RELEASE",
+      "--intraday"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "NYMEX-driven entry (sustained $-move), HOLD via a NYMEX dollar",
+     "text": "Entry in lag_join is NYMEX-driven on a sustained dollar move.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join",
+      "NYMEX"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "trailing stop (Greg's trend-hold), exit maker-best-number vs taker-floor, net-of-fee, per-cell, $/c never",
+     "text": "HOLD in lag_join uses a NYMEX dollar trailing stop, the trend-hold.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join",
+      "NYMEX",
+      "trend-hold"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "exit maker-best-number vs taker-floor, net-of-fee, per-cell, $/c never",
+     "text": "Exit in lag_join is maker-best-number versus taker-floor.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join",
+      "maker-best-number",
+      "taker-floor"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "exit maker-best-number vs taker-floor, net-of-fee, per-cell, $/c never",
+     "text": "The lag_join figures are net-of-fee, per-cell, and in $/c, never bps.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join",
+      "net-of-fee",
+      "per-cell",
+      "$/c"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "bps, tuned per contract. Intraday 06-17 the trend-hold flipped -115c->+202c maker. LEANS on the optimistic",
+     "text": "The lag_join parameters are tuned per contract.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Intraday 06-17 the trend-hold flipped -115c->+202c maker.",
+     "text": "On intraday 06-17 the trend-hold flipped from -115c to +202c with a maker fill.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "06-17",
+      "trend-hold",
+      "maker"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "maker fill; tiny-n; Apr-Jul.",
+     "text": "The intraday result leans on the optimistic maker fill and is tiny-n over Apr-Jul.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "maker fill",
+      "Apr-Jul"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Then designed the intraday NYMEX PATH FORECASTER as a stacked HOLD-LENGTH",
+     "text": "The intraday NYMEX PATH FORECASTER was designed as a stacked hold-length signal.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX PATH FORECASTER",
+      "HOLD-LENGTH"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "signal (forecast continuation/shape not price; the edge is around releases+high-vol = our setup).",
+     "text": "The forecaster forecasts continuation and shape, not price.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "the edge is around releases+high-vol = our setup).",
+     "text": "The edge is said to sit around releases and high volatility, which is the setup.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "releases",
+      "high-vol"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "**LAUNCH THE YEAR PULL FIRST** (it's the forecaster's analog library; multi-hour, needs a live session,",
+     "text": "Priority 1 is to launch the year pull first, since it is the forecaster's analog library.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "year pull",
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "resumable). Verify the May driver canary landed: `git ls-tree -r --name-only origin/data/nymex-ticks |",
+     "text": "The year pull is multi-hour, needs a live session and is resumable; the May driver canary should be verified with git ls-tree on origin/data/nymex-ticks.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "origin/data/nymex-ticks",
+      "nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "git worktree add --force /tmp/nymexdata data/nymex-ticks",
+     "text": "Add a git worktree of data/nymex-ticks at /tmp/nymexdata.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex-ticks",
+      "/tmp/nymexdata"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "DATABENTO_API_KEY=db-... python research/kalshi/pull_year_mbp10.py --start 2025-07 --end 2026-07",
+     "text": "The year pull runs pull_year_mbp10.py from 2025-07 to 2026-07 with the Databento key set.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py",
+      "2025-07",
+      "2026-07"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "~$130 (~$5 over credit), pushes per-month to `data/nymex-ticks:nymex_cont/`",
+     "text": "The year pull costs about $130, about $5 over credit.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py",
+      "data/nymex-ticks:nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "pushes per-month to `data/nymex-ticks:nymex_cont/` (gzipped, pay-once, ~400MB).",
+     "text": "The year pull pushes per-month gzipped files to data/nymex-ticks:nymex_cont/, pay-once, about 400MB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex-ticks:nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "**Build the forward-curve reader** (Databento deferreds -> backwardation/contango + prompt-vs-term",
+     "text": "Priority 2 is to build the forward-curve reader from Databento deferreds, giving backwardation/contango and a prompt-vs-term horizon map.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forward-curve reader",
+      "Databento deferreds"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "the tightness conditioning axis. Independent of the year pull.",
+     "text": "The forward-curve reader is the tightness conditioning axis and is independent of the year pull.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forward-curve reader"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "**Forecaster v1** on the year library, per FORECAST_AGENT_DESIGN_S87: the BUCKET CONTINUATION TABLE",
+     "text": "Priority 3 is Forecaster v1 on the year library, per FORECAST_AGENT_DESIGN_S87.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Forecaster v1",
+      "FORECAST_AGENT_DESIGN_S87"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "baseline first (per cell: release x surprise x coiled x imbalance -> historical forward path +",
+     "text": "The bucket continuation table is the baseline built first, per cell of release x surprise x coiled x imbalance.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket continuation table",
+      "release",
+      "surprise",
+      "coiled",
+      "imbalance"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "continuation rate), then the event-time anchor + residual-z/shape-corr TRACKING overlay wired into",
+     "text": "After the baseline, an event-time anchor and residual-z/shape-corr tracking overlay is wired into lag_join.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event-time anchor",
+      "residual-z/shape-corr",
+      "TRACKING overlay",
+      "lag_join.py"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "`lag_join.py` as the hold-length modulator. Method = blind-forecast -> compare -> rescore -> sharpen.",
+     "text": "The tracking overlay is the hold-length modulator in lag_join.py.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join.py",
+      "hold-length modulator"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Method = blind-forecast -> compare -> rescore -> sharpen.",
+     "text": "The method is blind-forecast, then compare, rescore and sharpen.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind-forecast"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "intraday-framework robustness across calm+trending days (needs the year); the forecast",
+     "text": "Standing item: check intraday-framework robustness across calm and trending days, which needs the year.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intraday-framework",
+      "calm",
+      "trending"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "WORKFLOW (5PM load / morning recalc / mid-session re-match); NGDQ6 fix; weather scoring (HANDS OFF).",
+     "text": "Standing items include the forecast WORKFLOW with 5PM load, morning recalc and mid-session re-match, and an NGDQ6 fix.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "forecast WORKFLOW"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "NGDQ6 fix; weather scoring (HANDS OFF).",
+     "text": "Weather scoring is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather scoring"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "each trade individually / per-cell / distributions not means; all movement",
+     "text": "Each trade is judged individually, per cell, on distributions rather than means.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "$/c NEVER bps; tune PER CONTRACT but never to grab one trade and lose five;",
+     "text": "All movement is measured in $/c, never bps.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "$/c"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "$/c NEVER bps; tune PER CONTRACT but never to grab one trade and lose five;",
+     "text": "Tune per contract, but never so as to grab one trade and lose five.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per contract"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "LENGTH not price; tracking overlay = risk-control (net-of-fee EV delta vs fixed-hold) not new alpha; FILE",
+     "text": "The forecast is continuation and hold-length, not price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecast"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "tracking overlay = risk-control (net-of-fee EV delta vs fixed-hold) not new alpha; FILE",
+     "text": "The tracking overlay is risk-control, measured as net-of-fee EV delta against fixed-hold, and is not new alpha.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tracking overlay",
+      "fixed-hold"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "DISCIPLINE (edit live files first, only new-file if none exists -- fold don't duplicate); leakage gate",
+     "text": "File discipline: edit live files first, make a new file only if none exists, and fold rather than duplicate.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FILE DISCIPLINE"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "before any backtest; exclude the settle window; net-of-fee maker AND taker; zero synthetic; provisional-",
+     "text": "The leakage gate runs before any backtest.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "before any backtest; exclude the settle window; net-of-fee maker AND taker; zero synthetic; provisional-",
+     "text": "The settle window is excluded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "net-of-fee maker AND taker; zero synthetic; provisional-",
+     "text": "Net-of-fee is applied at maker and at taker.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "net-of-fee",
+      "maker",
+      "taker"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "net-of-fee maker AND taker; zero synthetic; provisional-",
+     "text": "Zero synthetic data is allowed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "zero synthetic"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "until-live; NYMEX=canary, fire on Kalshi; Databento = pay-once to the git branch; weather forecaster =",
+     "text": "Results are provisional until live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "provisional-until-live"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "until-live; NYMEX=canary, fire on Kalshi; Databento = pay-once to the git branch; weather forecaster =",
+     "text": "NYMEX is the canary and the trade fires on Kalshi.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "Databento = pay-once to the git branch;",
+     "text": "Databento data is pay-once to the git branch.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento",
+      "git branch"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 45,
+     "quote": "weather forecaster =",
+     "text": "The weather forecaster is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Greg's spec HANDS OFF; DATABENTO_API_KEY is a secret.",
+     "text": "DATABENTO_API_KEY is a secret.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    }
+   ]
+  }
+ ]
+}

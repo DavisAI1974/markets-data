@@ -1,0 +1,2635 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/strategy-20261123-claude/EVIDENCE_COUNTS.md@3a947d0fcd#L1-L308",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Every stored count of the research tables, all four trade days side by side",
+     "text": "The document is titled 'Every stored count of the research tables, all four trade days side by side'.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVIDENCE_COUNTS.md"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "RESEARCH RESULTS ARE KEPT IN ONE FILE (Greg, 2026-12-01): `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md`",
+     "text": "Greg decided on 2026-12-01 that research results are kept in one file, research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-12-01",
+     "mentions": [
+      "ALL_RESEARCH_IN_ONE_PLACE.md",
+      "research-union-current"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Every table of this file is copied there (three research trade days).",
+     "text": "Every table of this file is copied into ALL_RESEARCH_IN_ONE_PLACE.md, covering three research trade days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ALL_RESEARCH_IN_ONE_PLACE.md"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "THIS DOCUMENT IS NO LONGER DRAWN FROM FOR A RESULT; it stays in git as it was written",
+     "text": "This document is no longer drawn from for a result; it stays in git as it was written, as the origin its entries there name.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-01",
+     "mentions": [
+      "EVIDENCE_COUNTS.md",
+      "ALL_RESEARCH_IN_ONE_PLACE.md"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "Copied by script from the receipt `research-threads/RESEARCH-THREADS-<trade day>.json` of each daily",
+     "text": "The counts are copied by script from the receipt research-threads/RESEARCH-THREADS-<trade day>.json of each daily branch.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RESEARCH-THREADS-<trade day>.json",
+      "root-rows branch"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "branch (its `the_counts`), unchanged.",
+     "text": "Each daily branch's receipt the_counts is copied unchanged.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "the_counts"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Each is a count of lines of that trade day alone.",
+     "text": "Each count is a count of lines of that trade day alone.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "across trade days, nothing is divided, no test of chance was made: each is a lead, not a result.",
+     "text": "Nothing is added across trade days, nothing is divided, and no test of chance was made: each count is a lead, not a result.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "means that trade day's receipt has no such row (no line was counted there).",
+     "text": "'none' means that trade day's receipt has no such row, so no line was counted there.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "`root-rows-20231002` `RESEARCH-THREADS-20231002.json` | `8d93a2aa9ec5ff76bf0e10e52fcae5fe6899388d52875fe7ee4e2ce375e31465`",
+     "text": "The receipt for trade day 2023-10-02 is root-rows-20231002 RESEARCH-THREADS-20231002.json with SHA256 8d93a2aa9ec5ff76bf0e10e52fcae5fe6899388d52875fe7ee4e2ce375e31465.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-20231002",
+      "RESEARCH-THREADS-20231002.json"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "`root-rows-20231003` `RESEARCH-THREADS-20231003.json` | `74eff53aab390a82f4df54bc680cf57131bc2bded678086b58b1ca8e08c896bf`",
+     "text": "The receipt for trade day 2023-10-03 is root-rows-20231003 RESEARCH-THREADS-20231003.json with SHA256 74eff53aab390a82f4df54bc680cf57131bc2bded678086b58b1ca8e08c896bf.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-20231003",
+      "RESEARCH-THREADS-20231003.json"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "`root-rows-20231017` `RESEARCH-THREADS-20231017.json` | `eda66ff9434efe3563b6ecacaf44de748cc2dcfc45f02e452e9413ffbb817a68`",
+     "text": "The receipt for trade day 2023-10-17 is root-rows-20231017 RESEARCH-THREADS-20231017.json with SHA256 eda66ff9434efe3563b6ecacaf44de748cc2dcfc45f02e452e9413ffbb817a68.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-20231017",
+      "RESEARCH-THREADS-20231017.json"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "`root-rows-20231018` `RESEARCH-THREADS-20231018.json` | `620aadd64aeb689da28cef1293b7ff87715fbfca1a500f1af3906e4f7c83dcb3`",
+     "text": "The receipt for trade day 2023-10-18 is root-rows-20231018 RESEARCH-THREADS-20231018.json with SHA256 620aadd64aeb689da28cef1293b7ff87715fbfca1a500f1af3906e4f7c83dcb3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-20231018",
+      "RESEARCH-THREADS-20231018.json"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "a trade was received; trades inside: one or more | 1,197 | 1,211 | 1,152 | 1,156",
+     "text": "how a hump began, buy: 'a trade was received; trades inside: one or more' counted 1,197 on Oct 2, 1,211 on Oct 3, 1,152 on Oct 17 and 1,156 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "how a hump began",
+      "buy"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "trades left the span at a moment with no tick; trades inside: none | 695 | 664 | 521 | 558",
+     "text": "how a hump began, buy: 'trades left the span at a moment with no tick; trades inside: none' counted 695 on Oct 2, 664 on Oct 3, 521 on Oct 17 and 558 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "how a hump began",
+      "buy"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "trades left the span at a moment with no tick; trades inside: one or more | 415 | 446 | 384 | 368",
+     "text": "how a hump began, buy: 'trades left the span at a moment with no tick; trades inside: one or more' counted 415 on Oct 2, 446 on Oct 3, 384 on Oct 17 and 368 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "how a hump began",
+      "buy"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "a trade was received; trades inside: one or more | 1,129 | 1,205 | 1,040 | 1,076",
+     "text": "how a hump began, sell: 'a trade was received; trades inside: one or more' counted 1,129 on Oct 2, 1,205 on Oct 3, 1,040 on Oct 17 and 1,076 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "how a hump began",
+      "sell"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "trades left the span at a moment with no tick; trades inside: none | 629 | 626 | 627 | 635",
+     "text": "how a hump began, sell: 'trades left the span at a moment with no tick; trades inside: none' counted 629 on Oct 2, 626 on Oct 3, 627 on Oct 17 and 635 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "how a hump began",
+      "sell"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "trades left the span at a moment with no tick; trades inside: one or more | 394 | 427 | 379 | 370",
+     "text": "how a hump began, sell: 'trades left the span at a moment with no tick; trades inside: one or more' counted 394 on Oct 2, 427 on Oct 3, 379 on Oct 17 and 370 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "how a hump began",
+      "sell"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "1 steps in all | 5,361 | 6,013 | 5,258 | 5,017",
+     "text": "how much of a move was left at its first step, run of the best ask down: 1 step in all counted 5,361 on Oct 2, 6,013 on Oct 3, 5,258 on Oct 17 and 5,017 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "2 steps in all | 1,024 | 1,006 | 1,177 | 1,132",
+     "text": "how much of a move was left at its first step, run of the best ask down: 2 steps in all counted 1,024 on Oct 2, 1,006 on Oct 3, 1,177 on Oct 17 and 1,132 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "3 steps in all | 312 | 258 | 331 | 323",
+     "text": "how much of a move was left at its first step, run of the best ask down: 3 steps in all counted 312 on Oct 2, 258 on Oct 3, 331 on Oct 17 and 323 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "4 steps in all | 92 | 78 | 106 | 109",
+     "text": "how much of a move was left at its first step, run of the best ask down: 4 steps in all counted 92 on Oct 2, 78 on Oct 3, 106 on Oct 17 and 109 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "5 steps in all | 34 | 19 | 38 | 29",
+     "text": "how much of a move was left at its first step, run of the best ask down: 5 steps in all counted 34 on Oct 2, 19 on Oct 3, 38 on Oct 17 and 29 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "6 steps in all | 9 | 7 | 11 | 16",
+     "text": "how much of a move was left at its first step, run of the best ask down: 6 steps in all counted 9 on Oct 2, 7 on Oct 3, 11 on Oct 17 and 16 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "7 steps in all | 4 | 1 | 6 | 4",
+     "text": "how much of a move was left at its first step, run of the best ask down: 7 steps in all counted 4 on Oct 2, 1 on Oct 3, 6 on Oct 17 and 4 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "8 steps in all | 4 | 1 | 4 | none",
+     "text": "how much of a move was left at its first step, run of the best ask down: 8 steps in all counted 4 on Oct 2, 1 on Oct 3, 4 on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "9 steps in all | none | none | 1 | 3",
+     "text": "how much of a move was left at its first step, run of the best ask down: 9 steps in all counted none on Oct 2, none on Oct 3, 1 on Oct 17 and 3 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "10 steps in all | none | none | none | 1",
+     "text": "how much of a move was left at its first step, run of the best ask down: 10 steps in all counted none on Oct 2, none on Oct 3, none on Oct 17 and 1 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "1 steps in all | 5,462 | 5,961 | 5,411 | 5,180",
+     "text": "how much of a move was left at its first step, run of the best ask up: 1 step in all counted 5,462 on Oct 2, 5,961 on Oct 3, 5,411 on Oct 17 and 5,180 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "2 steps in all | 872 | 976 | 964 | 880",
+     "text": "how much of a move was left at its first step, run of the best ask up: 2 steps in all counted 872 on Oct 2, 976 on Oct 3, 964 on Oct 17 and 880 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "3 steps in all | 341 | 302 | 337 | 336",
+     "text": "how much of a move was left at its first step, run of the best ask up: 3 steps in all counted 341 on Oct 2, 302 on Oct 3, 337 on Oct 17 and 336 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "4 steps in all | 94 | 95 | 116 | 136",
+     "text": "how much of a move was left at its first step, run of the best ask up: 4 steps in all counted 94 on Oct 2, 95 on Oct 3, 116 on Oct 17 and 136 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "5 steps in all | 42 | 30 | 69 | 57",
+     "text": "how much of a move was left at its first step, run of the best ask up: 5 steps in all counted 42 on Oct 2, 30 on Oct 3, 69 on Oct 17 and 57 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "6 steps in all | 21 | 11 | 25 | 26",
+     "text": "how much of a move was left at its first step, run of the best ask up: 6 steps in all counted 21 on Oct 2, 11 on Oct 3, 25 on Oct 17 and 26 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "7 steps in all | 4 | 6 | 5 | 10",
+     "text": "how much of a move was left at its first step, run of the best ask up: 7 steps in all counted 4 on Oct 2, 6 on Oct 3, 5 on Oct 17 and 10 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "8 steps in all | 2 | 1 | 2 | 6",
+     "text": "how much of a move was left at its first step, run of the best ask up: 8 steps in all counted 2 on Oct 2, 1 on Oct 3, 2 on Oct 17 and 6 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "9 steps in all | 1 | none | 1 | 2",
+     "text": "how much of a move was left at its first step, run of the best ask up: 9 steps in all counted 1 on Oct 2, none on Oct 3, 1 on Oct 17 and 2 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "12 steps in all | none | none | 1 | none",
+     "text": "how much of a move was left at its first step, run of the best ask up: 12 steps in all counted none on Oct 2, none on Oct 3, 1 on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "14 steps in all | none | 1 | none | none",
+     "text": "how much of a move was left at its first step, run of the best ask up: 14 steps in all counted none on Oct 2, 1 on Oct 3, none on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "1 steps in all | 5,298 | 6,054 | 5,717 | 5,321",
+     "text": "how much of a move was left at its first step, run of the best bid down: 1 step in all counted 5,298 on Oct 2, 6,054 on Oct 3, 5,717 on Oct 17 and 5,321 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "2 steps in all | 882 | 902 | 1,104 | 1,050",
+     "text": "how much of a move was left at its first step, run of the best bid down: 2 steps in all counted 882 on Oct 2, 902 on Oct 3, 1,104 on Oct 17 and 1,050 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "3 steps in all | 297 | 272 | 377 | 361",
+     "text": "how much of a move was left at its first step, run of the best bid down: 3 steps in all counted 297 on Oct 2, 272 on Oct 3, 377 on Oct 17 and 361 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "4 steps in all | 114 | 105 | 123 | 120",
+     "text": "how much of a move was left at its first step, run of the best bid down: 4 steps in all counted 114 on Oct 2, 105 on Oct 3, 123 on Oct 17 and 120 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "5 steps in all | 47 | 37 | 55 | 46",
+     "text": "how much of a move was left at its first step, run of the best bid down: 5 steps in all counted 47 on Oct 2, 37 on Oct 3, 55 on Oct 17 and 46 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "6 steps in all | 10 | 14 | 17 | 19",
+     "text": "how much of a move was left at its first step, run of the best bid down: 6 steps in all counted 10 on Oct 2, 14 on Oct 3, 17 on Oct 17 and 19 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "7 steps in all | 8 | 4 | 7 | 12",
+     "text": "how much of a move was left at its first step, run of the best bid down: 7 steps in all counted 8 on Oct 2, 4 on Oct 3, 7 on Oct 17 and 12 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "8 steps in all | 8 | 1 | 3 | 5",
+     "text": "how much of a move was left at its first step, run of the best bid down: 8 steps in all counted 8 on Oct 2, 1 on Oct 3, 3 on Oct 17 and 5 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "9 steps in all | 1 | none | 2 | 4",
+     "text": "how much of a move was left at its first step, run of the best bid down: 9 steps in all counted 1 on Oct 2, none on Oct 3, 2 on Oct 17 and 4 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "10 steps in all | none | none | 1 | none",
+     "text": "how much of a move was left at its first step, run of the best bid down: 10 steps in all counted none on Oct 2, none on Oct 3, 1 on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "12 steps in all | 1 | 1 | none | none",
+     "text": "how much of a move was left at its first step, run of the best bid down: 12 steps in all counted 1 on Oct 2, 1 on Oct 3, none on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "1 steps in all | 5,299 | 5,915 | 5,713 | 5,306",
+     "text": "how much of a move was left at its first step, run of the best bid up: 1 step in all counted 5,299 on Oct 2, 5,915 on Oct 3, 5,713 on Oct 17 and 5,306 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "2 steps in all | 938 | 1,066 | 1,187 | 1,109",
+     "text": "how much of a move was left at its first step, run of the best bid up: 2 steps in all counted 938 on Oct 2, 1,066 on Oct 3, 1,187 on Oct 17 and 1,109 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "3 steps in all | 305 | 302 | 346 | 359",
+     "text": "how much of a move was left at its first step, run of the best bid up: 3 steps in all counted 305 on Oct 2, 302 on Oct 3, 346 on Oct 17 and 359 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "4 steps in all | 77 | 79 | 107 | 99",
+     "text": "how much of a move was left at its first step, run of the best bid up: 4 steps in all counted 77 on Oct 2, 79 on Oct 3, 107 on Oct 17 and 99 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "5 steps in all | 31 | 21 | 34 | 37",
+     "text": "how much of a move was left at its first step, run of the best bid up: 5 steps in all counted 31 on Oct 2, 21 on Oct 3, 34 on Oct 17 and 37 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "6 steps in all | 9 | 4 | 13 | 24",
+     "text": "how much of a move was left at its first step, run of the best bid up: 6 steps in all counted 9 on Oct 2, 4 on Oct 3, 13 on Oct 17 and 24 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "7 steps in all | 2 | none | 6 | 4",
+     "text": "how much of a move was left at its first step, run of the best bid up: 7 steps in all counted 2 on Oct 2, none on Oct 3, 6 on Oct 17 and 4 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "8 steps in all | 2 | 1 | none | none",
+     "text": "how much of a move was left at its first step, run of the best bid up: 8 steps in all counted 2 on Oct 2, 1 on Oct 3, none on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "9 steps in all | 1 | none | none | none",
+     "text": "how much of a move was left at its first step, run of the best bid up: 9 steps in all counted 1 on Oct 2 and none on Oct 3, Oct 17 and Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "11 steps in all | 1 | none | none | none",
+     "text": "how much of a move was left at its first step, run of the best bid up: 11 steps in all counted 1 on Oct 2 and none on Oct 3, Oct 17 and Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "12 steps in all | none | 1 | none | none",
+     "text": "how much of a move was left at its first step, run of the best bid up: 12 steps in all counted none on Oct 2, 1 on Oct 3, none on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "1 steps in all | 1,914 | 2,315 | 1,652 | 1,455",
+     "text": "how much of a move was left at its first step, trade leg down: 1 step in all counted 1,914 on Oct 2, 2,315 on Oct 3, 1,652 on Oct 17 and 1,455 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "2 steps in all | 706 | 756 | 677 | 627",
+     "text": "how much of a move was left at its first step, trade leg down: 2 steps in all counted 706 on Oct 2, 756 on Oct 3, 677 on Oct 17 and 627 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "3 steps in all | 255 | 229 | 271 | 262",
+     "text": "how much of a move was left at its first step, trade leg down: 3 steps in all counted 255 on Oct 2, 229 on Oct 3, 271 on Oct 17 and 262 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "4 steps in all | 100 | 89 | 116 | 123",
+     "text": "how much of a move was left at its first step, trade leg down: 4 steps in all counted 100 on Oct 2, 89 on Oct 3, 116 on Oct 17 and 123 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "5 steps in all | 43 | 35 | 59 | 43",
+     "text": "how much of a move was left at its first step, trade leg down: 5 steps in all counted 43 on Oct 2, 35 on Oct 3, 59 on Oct 17 and 43 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "6 steps in all | 19 | 21 | 28 | 30",
+     "text": "how much of a move was left at its first step, trade leg down: 6 steps in all counted 19 on Oct 2, 21 on Oct 3, 28 on Oct 17 and 30 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "7 steps in all | 13 | 6 | 16 | 10",
+     "text": "how much of a move was left at its first step, trade leg down: 7 steps in all counted 13 on Oct 2, 6 on Oct 3, 16 on Oct 17 and 10 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "8 steps in all | 4 | 2 | 3 | 6",
+     "text": "how much of a move was left at its first step, trade leg down: 8 steps in all counted 4 on Oct 2, 2 on Oct 3, 3 on Oct 17 and 6 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "9 steps in all | 1 | none | 1 | 2",
+     "text": "how much of a move was left at its first step, trade leg down: 9 steps in all counted 1 on Oct 2, none on Oct 3, 1 on Oct 17 and 2 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "10 steps in all | 2 | none | 3 | 1",
+     "text": "how much of a move was left at its first step, trade leg down: 10 steps in all counted 2 on Oct 2, none on Oct 3, 3 on Oct 17 and 1 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "11 steps in all | none | none | 1 | 1",
+     "text": "how much of a move was left at its first step, trade leg down: 11 steps in all counted none on Oct 2, none on Oct 3, 1 on Oct 17 and 1 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "12 steps in all | 1 | none | 1 | none",
+     "text": "how much of a move was left at its first step, trade leg down: 12 steps in all counted 1 on Oct 2, none on Oct 3, 1 on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "14 steps in all | none | none | 1 | none",
+     "text": "how much of a move was left at its first step, trade leg down: 14 steps in all counted none on Oct 2, none on Oct 3, 1 on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "15 steps in all | 1 | none | none | none",
+     "text": "how much of a move was left at its first step, trade leg down: 15 steps in all counted 1 on Oct 2 and none on Oct 3, Oct 17 and Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "19 steps in all | none | none | 1 | none",
+     "text": "how much of a move was left at its first step, trade leg down: 19 steps in all counted none on Oct 2, none on Oct 3, 1 on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "1 steps in all | 1,964 | 2,265 | 1,629 | 1,465",
+     "text": "how much of a move was left at its first step, trade leg up: 1 step in all counted 1,964 on Oct 2, 2,265 on Oct 3, 1,629 on Oct 17 and 1,465 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "2 steps in all | 693 | 762 | 713 | 623",
+     "text": "how much of a move was left at its first step, trade leg up: 2 steps in all counted 693 on Oct 2, 762 on Oct 3, 713 on Oct 17 and 623 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "3 steps in all | 248 | 269 | 258 | 230",
+     "text": "how much of a move was left at its first step, trade leg up: 3 steps in all counted 248 on Oct 2, 269 on Oct 3, 258 on Oct 17 and 230 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "4 steps in all | 76 | 92 | 136 | 123",
+     "text": "how much of a move was left at its first step, trade leg up: 4 steps in all counted 76 on Oct 2, 92 on Oct 3, 136 on Oct 17 and 123 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "5 steps in all | 46 | 34 | 55 | 65",
+     "text": "how much of a move was left at its first step, trade leg up: 5 steps in all counted 46 on Oct 2, 34 on Oct 3, 55 on Oct 17 and 65 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "6 steps in all | 19 | 18 | 28 | 33",
+     "text": "how much of a move was left at its first step, trade leg up: 6 steps in all counted 19 on Oct 2, 18 on Oct 3, 28 on Oct 17 and 33 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "7 steps in all | 5 | 7 | 4 | 11",
+     "text": "how much of a move was left at its first step, trade leg up: 7 steps in all counted 5 on Oct 2, 7 on Oct 3, 4 on Oct 17 and 11 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "8 steps in all | 5 | 5 | 5 | 6",
+     "text": "how much of a move was left at its first step, trade leg up: 8 steps in all counted 5 on Oct 2, 5 on Oct 3, 5 on Oct 17 and 6 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "9 steps in all | 2 | 1 | none | 3",
+     "text": "how much of a move was left at its first step, trade leg up: 9 steps in all counted 2 on Oct 2, 1 on Oct 3, none on Oct 17 and 3 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "10 steps in all | 1 | none | 1 | none",
+     "text": "how much of a move was left at its first step, trade leg up: 10 steps in all counted 1 on Oct 2, none on Oct 3, 1 on Oct 17 and none on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "every order filled: took a third step | 84 | 70 | 82 | 69",
+     "text": "how the first level emptied by the second step, run of the best ask down: every order filled, took a third step, counted 84 on Oct 2, 70 on Oct 3, 82 on Oct 17 and 69 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "every order filled: two steps only | 222 | 193 | 210 | 189",
+     "text": "how the first level emptied by the second step, run of the best ask down: every order filled, two steps only, counted 222 on Oct 2, 193 on Oct 3, 210 on Oct 17 and 189 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "every order pulled: took a third step | 59 | 43 | 74 | 66",
+     "text": "how the first level emptied by the second step, run of the best ask down: every order pulled, took a third step, counted 59 on Oct 2, 43 on Oct 3, 74 on Oct 17 and 66 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "every order pulled: two steps only | 146 | 164 | 179 | 169",
+     "text": "how the first level emptied by the second step, run of the best ask down: every order pulled, two steps only, counted 146 on Oct 2, 164 on Oct 3, 179 on Oct 17 and 169 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "other (an order still rested or changed price): took a third step | 312 | 251 | 341 | 350",
+     "text": "how the first level emptied by the second step, run of the best ask down: other (an order still rested or changed price), took a third step, counted 312 on Oct 2, 251 on Oct 3, 341 on Oct 17 and 350 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "other (an order still rested or changed price): two steps only | 656 | 649 | 788 | 774",
+     "text": "how the first level emptied by the second step, run of the best ask down: other (an order still rested or changed price), two steps only, counted 656 on Oct 2, 649 on Oct 3, 788 on Oct 17 and 774 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 146,
+     "line_end": 146,
+     "quote": "every order filled: took a third step | 53 | 39 | 91 | 83",
+     "text": "how the first level emptied by the second step, run of the best ask up: every order filled, took a third step, counted 53 on Oct 2, 39 on Oct 3, 91 on Oct 17 and 83 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 147,
+     "line_end": 147,
+     "quote": "every order filled: two steps only | 70 | 111 | 137 | 79",
+     "text": "how the first level emptied by the second step, run of the best ask up: every order filled, two steps only, counted 70 on Oct 2, 111 on Oct 3, 137 on Oct 17 and 79 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "every order pulled: took a third step | 63 | 20 | 24 | 26",
+     "text": "how the first level emptied by the second step, run of the best ask up: every order pulled, took a third step, counted 63 on Oct 2, 20 on Oct 3, 24 on Oct 17 and 26 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "every order pulled: two steps only | 149 | 81 | 111 | 151",
+     "text": "how the first level emptied by the second step, run of the best ask up: every order pulled, two steps only, counted 149 on Oct 2, 81 on Oct 3, 111 on Oct 17 and 151 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "other (an order still rested or changed price): took a third step | 27 | 19 | 22 | 26",
+     "text": "how the first level emptied by the second step, run of the best ask up: other (an order still rested or changed price), took a third step, counted 27 on Oct 2, 19 on Oct 3, 22 on Oct 17 and 26 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 151,
+     "line_end": 151,
+     "quote": "other (an order still rested or changed price): two steps only | 56 | 53 | 38 | 53",
+     "text": "how the first level emptied by the second step, run of the best ask up: other (an order still rested or changed price), two steps only, counted 56 on Oct 2, 53 on Oct 3, 38 on Oct 17 and 53 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "some filled, some pulled: took a third step | 362 | 368 | 419 | 438",
+     "text": "how the first level emptied by the second step, run of the best ask up: some filled, some pulled, took a third step, counted 362 on Oct 2, 368 on Oct 3, 419 on Oct 17 and 438 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up",
+      "some filled, some pulled"
+     ]
+    },
+    {
+     "line_start": 153,
+     "line_end": 153,
+     "quote": "some filled, some pulled: two steps only | 597 | 731 | 678 | 597",
+     "text": "how the first level emptied by the second step, run of the best ask up: some filled, some pulled, two steps only, counted 597 on Oct 2, 731 on Oct 3, 678 on Oct 17 and 597 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best ask up",
+      "some filled, some pulled"
+     ]
+    },
+    {
+     "line_start": 159,
+     "line_end": 159,
+     "quote": "every order filled: took a third step | 60 | 51 | 60 | 74",
+     "text": "how the first level emptied by the second step, run of the best bid down: every order filled, took a third step, counted 60 on Oct 2, 51 on Oct 3, 60 on Oct 17 and 74 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 160,
+     "line_end": 160,
+     "quote": "every order filled: two steps only | 75 | 98 | 113 | 80",
+     "text": "how the first level emptied by the second step, run of the best bid down: every order filled, two steps only, counted 75 on Oct 2, 98 on Oct 3, 113 on Oct 17 and 80 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 161,
+     "line_end": 161,
+     "quote": "every order pulled: took a third step | 37 | 26 | 43 | 50",
+     "text": "how the first level emptied by the second step, run of the best bid down: every order pulled, took a third step, counted 37 on Oct 2, 26 on Oct 3, 43 on Oct 17 and 50 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "every order pulled: two steps only | 107 | 100 | 153 | 195",
+     "text": "how the first level emptied by the second step, run of the best bid down: every order pulled, two steps only, counted 107 on Oct 2, 100 on Oct 3, 153 on Oct 17 and 195 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "other (an order still rested or changed price): took a third step | 6 | 36 | 21 | 21",
+     "text": "how the first level emptied by the second step, run of the best bid down: other (an order still rested or changed price), took a third step, counted 6 on Oct 2, 36 on Oct 3, 21 on Oct 17 and 21 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "other (an order still rested or changed price): two steps only | 23 | 78 | 54 | 67",
+     "text": "how the first level emptied by the second step, run of the best bid down: other (an order still rested or changed price), two steps only, counted 23 on Oct 2, 78 on Oct 3, 54 on Oct 17 and 67 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 165,
+     "line_end": 165,
+     "quote": "some filled, some pulled: took a third step | 383 | 321 | 461 | 422",
+     "text": "how the first level emptied by the second step, run of the best bid down: some filled, some pulled, took a third step, counted 383 on Oct 2, 321 on Oct 3, 461 on Oct 17 and 422 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down",
+      "some filled, some pulled"
+     ]
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "some filled, some pulled: two steps only | 677 | 626 | 784 | 708",
+     "text": "how the first level emptied by the second step, run of the best bid down: some filled, some pulled, two steps only, counted 677 on Oct 2, 626 on Oct 3, 784 on Oct 17 and 708 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid down",
+      "some filled, some pulled"
+     ]
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "every order filled: took a third step | 76 | 89 | 84 | 60",
+     "text": "how the first level emptied by the second step, run of the best bid up: every order filled, took a third step, counted 76 on Oct 2, 89 on Oct 3, 84 on Oct 17 and 60 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "every order filled: two steps only | 187 | 229 | 177 | 141",
+     "text": "how the first level emptied by the second step, run of the best bid up: every order filled, two steps only, counted 187 on Oct 2, 229 on Oct 3, 177 on Oct 17 and 141 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "every order pulled: took a third step | 65 | 53 | 73 | 63",
+     "text": "how the first level emptied by the second step, run of the best bid up: every order pulled, took a third step, counted 65 on Oct 2, 53 on Oct 3, 73 on Oct 17 and 63 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "every order pulled: two steps only | 139 | 136 | 161 | 157",
+     "text": "how the first level emptied by the second step, run of the best bid up: every order pulled, two steps only, counted 139 on Oct 2, 136 on Oct 3, 161 on Oct 17 and 157 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 176,
+     "line_end": 176,
+     "quote": "other (an order still rested or changed price): took a third step | 287 | 266 | 349 | 400",
+     "text": "how the first level emptied by the second step, run of the best bid up: other (an order still rested or changed price), took a third step, counted 287 on Oct 2, 266 on Oct 3, 349 on Oct 17 and 400 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 177,
+     "line_end": 177,
+     "quote": "other (an order still rested or changed price): two steps only | 612 | 701 | 849 | 811",
+     "text": "how the first level emptied by the second step, run of the best bid up: other (an order still rested or changed price), two steps only, counted 612 on Oct 2, 701 on Oct 3, 849 on Oct 17 and 811 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 183,
+     "line_end": 183,
+     "quote": "the line stood at zero: one step only | 107 | 83 | 105 | 92",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line stood at zero with one step only, counted 107 on Oct 2, 83 on Oct 3, 105 on Oct 17 and 92 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 184,
+     "line_end": 184,
+     "quote": "the line stood at zero: took a second step | 35 | 23 | 45 | 35",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line stood at zero and took a second step, counted 35 on Oct 2, 23 on Oct 3, 45 on Oct 17 and 35 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 185,
+     "quote": "the line was against the move: one step only | 2,487 | 2,862 | 2,995 | 2,694",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line was against the move with one step only, counted 2,487 on Oct 2, 2,862 on Oct 3, 2,995 on Oct 17 and 2,694 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 186,
+     "line_end": 186,
+     "quote": "the line was against the move: took a second step | 694 | 617 | 916 | 828",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line was against the move and took a second step, counted 694 on Oct 2, 617 on Oct 3, 916 on Oct 17 and 828 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "the line was empty: one step only | 24 | 29 | 54 | 74",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line was empty with one step only, counted 24 on Oct 2, 29 on Oct 3, 54 on Oct 17 and 74 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "the line was empty: took a second step | 28 | 7 | 20 | 18",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line was empty and took a second step, counted 28 on Oct 2, 7 on Oct 3, 20 on Oct 17 and 18 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "the line was on the move's side: one step only | 2,743 | 3,039 | 2,104 | 2,157",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line was on the move's side with one step only, counted 2,743 on Oct 2, 3,039 on Oct 3, 2,104 on Oct 17 and 2,157 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "the line was on the move's side: took a second step | 722 | 723 | 693 | 736",
+     "text": "the dipole_60s line at the first step, run of the best ask down: the line was on the move's side and took a second step, counted 722 on Oct 2, 723 on Oct 3, 693 on Oct 17 and 736 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "the line stood at zero: one step only | 110 | 97 | 110 | 112",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line stood at zero with one step only, counted 110 on Oct 2, 97 on Oct 3, 110 on Oct 17 and 112 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "the line stood at zero: took a second step | 39 | 39 | 30 | 38",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line stood at zero and took a second step, counted 39 on Oct 2, 39 on Oct 3, 30 on Oct 17 and 38 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "the line was against the move: one step only | 2,838 | 2,969 | 2,220 | 2,271",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line was against the move with one step only, counted 2,838 on Oct 2, 2,969 on Oct 3, 2,220 on Oct 17 and 2,271 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "the line was against the move: took a second step | 621 | 730 | 584 | 607",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line was against the move and took a second step, counted 621 on Oct 2, 730 on Oct 3, 584 on Oct 17 and 607 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "the line was empty: one step only | 6 | 3 | 18 | 55",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line was empty with one step only, counted 6 on Oct 2, 3 on Oct 3, 18 on Oct 17 and 55 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "the line was empty: took a second step | 2 | 2 | 3 | 9",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line was empty and took a second step, counted 2 on Oct 2, 2 on Oct 3, 3 on Oct 17 and 9 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 202,
+     "quote": "the line was on the move's side: one step only | 2,508 | 2,892 | 3,063 | 2,742",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line was on the move's side with one step only, counted 2,508 on Oct 2, 2,892 on Oct 3, 3,063 on Oct 17 and 2,742 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 203,
+     "line_end": 203,
+     "quote": "the line was on the move's side: took a second step | 715 | 651 | 903 | 799",
+     "text": "the dipole_60s line at the first step, run of the best ask up: the line was on the move's side and took a second step, counted 715 on Oct 2, 651 on Oct 3, 903 on Oct 17 and 799 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 209,
+     "line_end": 209,
+     "quote": "the line stood at zero: one step only | 99 | 121 | 85 | 130",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line stood at zero with one step only, counted 99 on Oct 2, 121 on Oct 3, 85 on Oct 17 and 130 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 210,
+     "line_end": 210,
+     "quote": "the line stood at zero: took a second step | 39 | 24 | 44 | 38",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line stood at zero and took a second step, counted 39 on Oct 2, 24 on Oct 3, 44 on Oct 17 and 38 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 211,
+     "line_end": 211,
+     "quote": "the line was against the move: one step only | 2,554 | 2,886 | 3,303 | 2,758",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line was against the move with one step only, counted 2,554 on Oct 2, 2,886 on Oct 3, 3,303 on Oct 17 and 2,758 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 212,
+     "line_end": 212,
+     "quote": "the line was against the move: took a second step | 634 | 571 | 911 | 781",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line was against the move and took a second step, counted 634 on Oct 2, 571 on Oct 3, 911 on Oct 17 and 781 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 213,
+     "line_end": 213,
+     "quote": "the line was empty: one step only | 9 | 9 | 30 | 28",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line was empty with one step only, counted 9 on Oct 2, 9 on Oct 3, 30 on Oct 17 and 28 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 214,
+     "line_end": 214,
+     "quote": "the line was empty: took a second step | 5 | 3 | 4 | 5",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line was empty and took a second step, counted 5 on Oct 2, 3 on Oct 3, 4 on Oct 17 and 5 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 215,
+     "line_end": 215,
+     "quote": "the line was on the move's side: one step only | 2,636 | 3,038 | 2,299 | 2,405",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line was on the move's side with one step only, counted 2,636 on Oct 2, 3,038 on Oct 3, 2,299 on Oct 17 and 2,405 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 216,
+     "line_end": 216,
+     "quote": "the line was on the move's side: took a second step | 690 | 738 | 730 | 793",
+     "text": "the dipole_60s line at the first step, run of the best bid down: the line was on the move's side and took a second step, counted 690 on Oct 2, 738 on Oct 3, 730 on Oct 17 and 793 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 222,
+     "line_end": 222,
+     "quote": "the line stood at zero: one step only | 94 | 121 | 84 | 121",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line stood at zero with one step only, counted 94 on Oct 2, 121 on Oct 3, 84 on Oct 17 and 121 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 223,
+     "line_end": 223,
+     "quote": "the line stood at zero: took a second step | 36 | 33 | 38 | 46",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line stood at zero and took a second step, counted 36 on Oct 2, 33 on Oct 3, 38 on Oct 17 and 46 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 224,
+     "line_end": 224,
+     "quote": "the line was against the move: one step only | 2,623 | 2,943 | 2,339 | 2,413",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line was against the move with one step only, counted 2,623 on Oct 2, 2,943 on Oct 3, 2,339 on Oct 17 and 2,413 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 225,
+     "quote": "the line was against the move: took a second step | 639 | 771 | 665 | 732",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line was against the move and took a second step, counted 639 on Oct 2, 771 on Oct 3, 665 on Oct 17 and 732 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 226,
+     "line_end": 226,
+     "quote": "the line was empty: one step only | 13 | 19 | 40 | 44",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line was empty with one step only, counted 13 on Oct 2, 19 on Oct 3, 40 on Oct 17 and 44 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 227,
+     "line_end": 227,
+     "quote": "the line was empty: took a second step | 11 | 9 | 15 | 27",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line was empty and took a second step, counted 11 on Oct 2, 9 on Oct 3, 15 on Oct 17 and 27 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 228,
+     "line_end": 228,
+     "quote": "the line was on the move's side: one step only | 2,569 | 2,832 | 3,250 | 2,728",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line was on the move's side with one step only, counted 2,569 on Oct 2, 2,832 on Oct 3, 3,250 on Oct 17 and 2,728 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 229,
+     "line_end": 229,
+     "quote": "the line was on the move's side: took a second step | 680 | 661 | 975 | 827",
+     "text": "the dipole_60s line at the first step, run of the best bid up: the line was on the move's side and took a second step, counted 680 on Oct 2, 661 on Oct 3, 975 on Oct 17 and 827 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 235,
+     "line_end": 235,
+     "quote": "the line stood at zero: one step only | 45 | 56 | 38 | 33",
+     "text": "the dipole_60s line at the first step, trade leg down: the line stood at zero with one step only, counted 45 on Oct 2, 56 on Oct 3, 38 on Oct 17 and 33 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 236,
+     "line_end": 236,
+     "quote": "the line stood at zero: took a second step | 31 | 21 | 33 | 34",
+     "text": "the dipole_60s line at the first step, trade leg down: the line stood at zero and took a second step, counted 31 on Oct 2, 21 on Oct 3, 33 on Oct 17 and 34 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 237,
+     "line_end": 237,
+     "quote": "the line was against the move: one step only | 937 | 1,214 | 975 | 742",
+     "text": "the dipole_60s line at the first step, trade leg down: the line was against the move with one step only, counted 937 on Oct 2, 1,214 on Oct 3, 975 on Oct 17 and 742 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 238,
+     "line_end": 238,
+     "quote": "the line was against the move: took a second step | 547 | 519 | 665 | 558",
+     "text": "the dipole_60s line at the first step, trade leg down: the line was against the move and took a second step, counted 547 on Oct 2, 519 on Oct 3, 665 on Oct 17 and 558 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 239,
+     "line_end": 239,
+     "quote": "the line was empty: one step only | none | 1 | 1 | 1",
+     "text": "the dipole_60s line at the first step, trade leg down: the line was empty with one step only, counted none on Oct 2, 1 on Oct 3, 1 on Oct 17 and 1 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 240,
+     "line_end": 240,
+     "quote": "the line was empty: took a second step | 3 | none | none | 3",
+     "text": "the dipole_60s line at the first step, trade leg down: the line was empty and took a second step, counted 3 on Oct 2, none on Oct 3, none on Oct 17 and 3 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 241,
+     "line_end": 241,
+     "quote": "the line was on the move's side: one step only | 932 | 1,044 | 638 | 679",
+     "text": "the dipole_60s line at the first step, trade leg down: the line was on the move's side with one step only, counted 932 on Oct 2, 1,044 on Oct 3, 638 on Oct 17 and 679 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 242,
+     "line_end": 242,
+     "quote": "the line was on the move's side: took a second step | 564 | 598 | 480 | 510",
+     "text": "the dipole_60s line at the first step, trade leg down: the line was on the move's side and took a second step, counted 564 on Oct 2, 598 on Oct 3, 480 on Oct 17 and 510 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg down"
+     ]
+    },
+    {
+     "line_start": 248,
+     "line_end": 248,
+     "quote": "the line stood at zero: one step only | 33 | 62 | 26 | 37",
+     "text": "the dipole_60s line at the first step, trade leg up: the line stood at zero with one step only, counted 33 on Oct 2, 62 on Oct 3, 26 on Oct 17 and 37 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 249,
+     "line_end": 249,
+     "quote": "the line stood at zero: took a second step | 25 | 29 | 24 | 34",
+     "text": "the dipole_60s line at the first step, trade leg up: the line stood at zero and took a second step, counted 25 on Oct 2, 29 on Oct 3, 24 on Oct 17 and 34 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 250,
+     "line_end": 250,
+     "quote": "the line was against the move: one step only | 1,041 | 1,089 | 713 | 708",
+     "text": "the dipole_60s line at the first step, trade leg up: the line was against the move with one step only, counted 1,041 on Oct 2, 1,089 on Oct 3, 713 on Oct 17 and 708 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 251,
+     "line_end": 251,
+     "quote": "the line was against the move: took a second step | 520 | 573 | 473 | 493",
+     "text": "the dipole_60s line at the first step, trade leg up: the line was against the move and took a second step, counted 520 on Oct 2, 573 on Oct 3, 473 on Oct 17 and 493 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 252,
+     "line_end": 252,
+     "quote": "the line was empty: one step only | none | 1 | 1 | 1",
+     "text": "the dipole_60s line at the first step, trade leg up: the line was empty with one step only, counted none on Oct 2, 1 on Oct 3, 1 on Oct 17 and 1 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 253,
+     "line_end": 253,
+     "quote": "the line was empty: took a second step | 1 | none | 1 | 4",
+     "text": "the dipole_60s line at the first step, trade leg up: the line was empty and took a second step, counted 1 on Oct 2, none on Oct 3, 1 on Oct 17 and 4 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 254,
+     "line_end": 254,
+     "quote": "the line was on the move's side: one step only | 890 | 1,113 | 889 | 719",
+     "text": "the dipole_60s line at the first step, trade leg up: the line was on the move's side with one step only, counted 890 on Oct 2, 1,113 on Oct 3, 889 on Oct 17 and 719 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 255,
+     "line_end": 255,
+     "quote": "the line was on the move's side: took a second step | 549 | 586 | 702 | 563",
+     "text": "the dipole_60s line at the first step, trade leg up: the line was on the move's side and took a second step, counted 549 on Oct 2, 586 on Oct 3, 702 on Oct 17 and 563 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_60s",
+      "trade leg up"
+     ]
+    },
+    {
+     "line_start": 261,
+     "line_end": 261,
+     "quote": "the line stood at zero: one step only | 131 | 138 | 147 | 157",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line stood at zero with one step only, counted 131 on Oct 2, 138 on Oct 3, 147 on Oct 17 and 157 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 262,
+     "line_end": 262,
+     "quote": "the line stood at zero: took a second step | 44 | 42 | 50 | 60",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line stood at zero and took a second step, counted 44 on Oct 2, 42 on Oct 3, 50 on Oct 17 and 60 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 263,
+     "line_end": 263,
+     "quote": "the line was against the move: one step only | 2,464 | 2,899 | 2,783 | 2,509",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line was against the move with one step only, counted 2,464 on Oct 2, 2,899 on Oct 3, 2,783 on Oct 17 and 2,509 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 264,
+     "line_end": 264,
+     "quote": "the line was against the move: took a second step | 651 | 619 | 814 | 747",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line was against the move and took a second step, counted 651 on Oct 2, 619 on Oct 3, 814 on Oct 17 and 747 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 265,
+     "line_end": 265,
+     "quote": "the line was empty: one step only | 92 | 92 | 133 | 166",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line was empty with one step only, counted 92 on Oct 2, 92 on Oct 3, 133 on Oct 17 and 166 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 266,
+     "line_end": 266,
+     "quote": "the line was empty: took a second step | 72 | 22 | 59 | 63",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line was empty and took a second step, counted 72 on Oct 2, 22 on Oct 3, 59 on Oct 17 and 63 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 267,
+     "line_end": 267,
+     "quote": "the line was on the move's side: one step only | 2,674 | 2,884 | 2,195 | 2,185",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line was on the move's side with one step only, counted 2,674 on Oct 2, 2,884 on Oct 3, 2,195 on Oct 17 and 2,185 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 268,
+     "line_end": 268,
+     "quote": "the line was on the move's side: took a second step | 712 | 687 | 751 | 747",
+     "text": "the exhaustion_20s line at the first step, run of the best ask down: the line was on the move's side and took a second step, counted 712 on Oct 2, 687 on Oct 3, 751 on Oct 17 and 747 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask down"
+     ]
+    },
+    {
+     "line_start": 274,
+     "line_end": 274,
+     "quote": "the line stood at zero: one step only | 145 | 140 | 131 | 172",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line stood at zero with one step only, counted 145 on Oct 2, 140 on Oct 3, 131 on Oct 17 and 172 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 275,
+     "line_end": 275,
+     "quote": "the line stood at zero: took a second step | 54 | 56 | 46 | 44",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line stood at zero and took a second step, counted 54 on Oct 2, 56 on Oct 3, 46 on Oct 17 and 44 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 276,
+     "line_end": 276,
+     "quote": "the line was against the move: one step only | 2,731 | 2,788 | 2,338 | 2,256",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line was against the move with one step only, counted 2,731 on Oct 2, 2,788 on Oct 3, 2,338 on Oct 17 and 2,256 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 277,
+     "line_end": 277,
+     "quote": "the line was against the move: took a second step | 598 | 682 | 571 | 580",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line was against the move and took a second step, counted 598 on Oct 2, 682 on Oct 3, 571 on Oct 17 and 580 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 278,
+     "line_end": 278,
+     "quote": "the line was empty: one step only | 35 | 27 | 53 | 104",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line was empty with one step only, counted 35 on Oct 2, 27 on Oct 3, 53 on Oct 17 and 104 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 279,
+     "line_end": 279,
+     "quote": "the line was empty: took a second step | 9 | 3 | 10 | 29",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line was empty and took a second step, counted 9 on Oct 2, 3 on Oct 3, 10 on Oct 17 and 29 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 280,
+     "line_end": 280,
+     "quote": "the line was on the move's side: one step only | 2,551 | 3,006 | 2,889 | 2,648",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line was on the move's side with one step only, counted 2,551 on Oct 2, 3,006 on Oct 3, 2,889 on Oct 17 and 2,648 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 281,
+     "line_end": 281,
+     "quote": "the line was on the move's side: took a second step | 716 | 681 | 893 | 800",
+     "text": "the exhaustion_20s line at the first step, run of the best ask up: the line was on the move's side and took a second step, counted 716 on Oct 2, 681 on Oct 3, 893 on Oct 17 and 800 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best ask up"
+     ]
+    },
+    {
+     "line_start": 287,
+     "line_end": 287,
+     "quote": "the line stood at zero: one step only | 152 | 178 | 144 | 185",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line stood at zero with one step only, counted 152 on Oct 2, 178 on Oct 3, 144 on Oct 17 and 185 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 288,
+     "line_end": 288,
+     "quote": "the line stood at zero: took a second step | 49 | 37 | 71 | 64",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line stood at zero and took a second step, counted 49 on Oct 2, 37 on Oct 3, 71 on Oct 17 and 64 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 289,
+     "line_end": 289,
+     "quote": "the line was against the move: one step only | 2,485 | 2,826 | 2,992 | 2,569",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line was against the move with one step only, counted 2,485 on Oct 2, 2,826 on Oct 3, 2,992 on Oct 17 and 2,569 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 290,
+     "line_end": 290,
+     "quote": "the line was against the move: took a second step | 595 | 566 | 808 | 689",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line was against the move and took a second step, counted 595 on Oct 2, 566 on Oct 3, 808 on Oct 17 and 689 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 291,
+     "line_end": 291,
+     "quote": "the line was empty: one step only | 30 | 28 | 71 | 99",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line was empty with one step only, counted 30 on Oct 2, 28 on Oct 3, 71 on Oct 17 and 99 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 292,
+     "line_end": 292,
+     "quote": "the line was empty: took a second step | 16 | 9 | 16 | 15",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line was empty and took a second step, counted 16 on Oct 2, 9 on Oct 3, 16 on Oct 17 and 15 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 293,
+     "line_end": 293,
+     "quote": "the line was on the move's side: one step only | 2,631 | 3,022 | 2,510 | 2,468",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line was on the move's side with one step only, counted 2,631 on Oct 2, 3,022 on Oct 3, 2,510 on Oct 17 and 2,468 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 294,
+     "line_end": 294,
+     "quote": "the line was on the move's side: took a second step | 708 | 724 | 794 | 849",
+     "text": "the exhaustion_20s line at the first step, run of the best bid down: the line was on the move's side and took a second step, counted 708 on Oct 2, 724 on Oct 3, 794 on Oct 17 and 849 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid down"
+     ]
+    },
+    {
+     "line_start": 300,
+     "line_end": 300,
+     "quote": "the line stood at zero: one step only | 158 | 149 | 158 | 174",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line stood at zero with one step only, counted 158 on Oct 2, 149 on Oct 3, 158 on Oct 17 and 174 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 301,
+     "line_end": 301,
+     "quote": "the line stood at zero: took a second step | 39 | 45 | 48 | 46",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line stood at zero and took a second step, counted 39 on Oct 2, 45 on Oct 3, 48 on Oct 17 and 46 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 302,
+     "line_end": 302,
+     "quote": "the line was against the move: one step only | 2,559 | 2,865 | 2,535 | 2,453",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line was against the move with one step only, counted 2,559 on Oct 2, 2,865 on Oct 3, 2,535 on Oct 17 and 2,453 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 303,
+     "line_end": 303,
+     "quote": "the line was against the move: took a second step | 629 | 709 | 659 | 702",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line was against the move and took a second step, counted 629 on Oct 2, 709 on Oct 3, 659 on Oct 17 and 702 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 304,
+     "line_end": 304,
+     "quote": "the line was empty: one step only | 68 | 87 | 112 | 144",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line was empty with one step only, counted 68 on Oct 2, 87 on Oct 3, 112 on Oct 17 and 144 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 305,
+     "line_end": 305,
+     "quote": "the line was empty: took a second step | 41 | 34 | 54 | 76",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line was empty and took a second step, counted 41 on Oct 2, 34 on Oct 3, 54 on Oct 17 and 76 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 306,
+     "line_end": 306,
+     "quote": "the line was on the move's side: one step only | 2,514 | 2,814 | 2,908 | 2,535",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line was on the move's side with one step only, counted 2,514 on Oct 2, 2,814 on Oct 3, 2,908 on Oct 17 and 2,535 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    },
+    {
+     "line_start": 307,
+     "line_end": 307,
+     "quote": "the line was on the move's side: took a second step | 657 | 686 | 932 | 808",
+     "text": "the exhaustion_20s line at the first step, run of the best bid up: the line was on the move's side and took a second step, counted 657 on Oct 2, 686 on Oct 3, 932 on Oct 17 and 808 on Oct 18.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion_20s",
+      "run of the best bid up"
+     ]
+    }
+   ]
+  }
+ ]
+}

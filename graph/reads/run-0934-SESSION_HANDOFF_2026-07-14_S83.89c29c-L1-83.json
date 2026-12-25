@@ -1,0 +1,783 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-14_S83.md@0452dadd31#L1-L83",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "(= repo DEFAULT; push there). Harness again dropped the",
+     "text": "The branch claude/kalshi-s79-kickoff-ij8t9o is the repo default and everything is pushed there.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 5,
+     "quote": "at the stale **S70 tip `3c70ff5`** — diagnosed via `git ls-remote`",
+     "text": "The harness again dropped the session on a fresh branch at the stale S70 tip 3c70ff5, diagnosed via git ls-remote.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "S70 tip 3c70ff5",
+      "git ls-remote"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "the local `git branch -r` view was an incomplete fetch and MISLEADS",
+     "text": "The local git branch -r view was an incomplete fetch and misleads; ls-remote is authoritative.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "git branch -r"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Greg: everything pushes to s79 because the collector workflows live there;",
+     "text": "Greg's rule is that everything pushes to s79 because the collector workflows live there.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "s79"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "the stale harness branch is left alone.",
+     "text": "The stale harness branch is left alone.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "stale harness branch"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Greg brought two community prompts (\"audit your CLAUDE.md\" / \"audit and rebuild your skills\")",
+     "text": "Greg brought two community prompts, audit your CLAUDE.md and audit and rebuild your skills, and asked for them to be applied to the Kalshi program.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE.md",
+      "skills"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "This was deliberately a META session — none of the S83 kickoff",
+     "text": "S83 was deliberately a meta session; none of the S83 kickoff research priorities were touched and they roll intact to S84.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "S83",
+      "S84"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "The master CLAUDE.md had grown to **2,911 lines / ~254 KB**",
+     "text": "The master CLAUDE.md had grown to 2,911 lines and about 254 KB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 18,
+     "quote": "~95% of it the OD/crypto/physics",
+     "text": "About 95% of the master was the OD, crypto and physics session-by-session record.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "OD/crypto/physics record"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 19,
+     "quote": "\"bloated master a cheaper model silently half-ignores\" failure",
+     "text": "The master was the bloated-master failure mode the prompt targets, and its own header said to read the handoff, not the whole file.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "`CLAUDE_ARCHIVE_OD.md`** (NEW) = the entire pre-split master, VERBATIM",
+     "text": "CLAUDE_ARCHIVE_OD.md is the entire pre-split master, verbatim, with an archive banner.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "Nothing deleted; the OD/crypto (S20–S37) + physics (S3–S25, INFO-0xx ledger) record lives there.",
+     "text": "Nothing was deleted; the OD and crypto record S20 to S37 and the physics record S3 to S25 with the INFO-0xx ledger live in the archive.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md",
+      "INFO-0xx ledger"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 24,
+     "quote": "rewritten lean (215 lines): read-order (latest handoff → kickoff →",
+     "text": "CLAUDE.md was rewritten lean at 215 lines, with a read order of latest handoff, kickoff, KALSHI_TRADING.md and git log -1.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 26,
+     "quote": "branch/data discipline (stale-tip trap, canonical trunk, data branches), the repo map, a compressed",
+     "text": "The lean CLAUDE.md holds the load-bearing trading rules, operating discipline, the branch and data discipline, the repo map and a compressed S78+ arc.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "S78+ arc, and a keep-lean session-note workflow so it cannot re-bloat.",
+     "text": "CLAUDE.md includes a keep-lean session-note workflow so it cannot re-bloat.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 28,
+     "quote": "\"we have looked back a few times for pieces\") — every",
+     "text": "The OD toolkit stays live in CLAUDE.md, with every odcore module one-lined with its warnings, because Greg said they have looked back a few times for pieces.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "odcore/"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "`odcore/` module one-lined with its warnings (`DEPLOY_VALIDATED=False` etc.)",
+     "text": "Every odcore module is one-lined with its warnings, such as DEPLOY_VALIDATED=False, and the crypto data branches are kept for reach-backs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "DEPLOY_VALIDATED=False",
+      "odcore/"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 31,
+     "quote": "Dipole research stays LIVE in CLAUDE.md** (Greg, commit `731c413`)",
+     "text": "Dipole research stays live in CLAUDE.md at Greg's direction, commit 731c413.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "731c413",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 32,
+     "quote": "the divergence+exhaustion 2-factor read (oppose+exhaust 64% →",
+     "text": "The standing dipole section carries the S36, S36b and S37 findings, including the divergence and exhaustion two-factor read.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "S36",
+      "S36b",
+      "S37"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "with-trend+strengthen 49%), the not-a-direction-predictor discipline, the per-cell net-of-cost",
+     "text": "The dipole findings include the not-a-direction-predictor discipline and the per-cell net-of-cost verdict.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "per-cell net-of-cost verdict"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "verdict (size-vs-fee — the same finding Kalshi S81/S82 reproduced), the FILTER(dipole)/TIMING",
+     "text": "The size-vs-fee verdict is the same finding Kalshi S81 and S82 reproduced.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "S81",
+      "S82"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "(1-sec price-reversal) split + fee floor (maker ~4bps / taker ~22bps), the S37 gated-swing stack",
+     "text": "The dipole section includes the FILTER/TIMING split with a 1-sec price-reversal timing and a fee floor of maker about 4bps and taker about 22bps.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "FILTER/TIMING split",
+      "fee floor"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "(provisional, one window), the centroid-dipole lineage, and the stacking meta-rules.",
+     "text": "The S37 gated-swing stack is provisional, from one window, and the section includes the centroid-dipole lineage and the stacking meta-rules.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "S37 gated-swing stack",
+      "centroid-dipole lineage"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "The three Kalshi ritual skills (commit `b522a21`)",
+     "text": "Three Kalshi ritual skills were committed as b522a21 in .claude/skills, with harness-confirmed loading.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "b522a21",
+      ".claude/skills"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "verify accrual by NEWEST TIMESTAMP, not file existence.",
+     "text": "The kalshi-session-start skill verifies accrual by newest timestamp, not file existence.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "kalshi-session-start"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "materialize `data/kalshi-bins` + `data/pyth-ticks` locally",
+     "text": "The kalshi-session-start skill materializes data/kalshi-bins and data/pyth-ticks locally.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "kalshi-session-start",
+      "data/kalshi-bins",
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "settle-window exclusion, per-cell never pooled, distributions/fingerprints never means, net-of-fee at maker AND taker",
+     "text": "The kalshi-backtest skill encodes the leakage gate, settle-window exclusion, per-cell never pooled, distributions never means, and net-of-fee at maker and taker.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "honest-negative write-ups.",
+     "text": "The kalshi-backtest skill includes honest-negative write-ups.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "Pyth front-month roll: month codes",
+     "text": "The kalshi-roll skill covers the Pyth front-month roll: month codes, confirming Kalshi's settle contract, and the Hermes feed-id lookup.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "kalshi-roll",
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "roll boundary = separate cells, never splice.",
+     "text": "The roll boundary is kept as separate cells and never spliced; old-symbol history is kept.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "kalshi-roll"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Indexed in `KALSHI_TRADING.md` (new Skills table + CLAUDE.md row)",
+     "text": "The skills are indexed in KALSHI_TRADING.md and in CLAUDE.md's repo map.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "`data/pyth-ticks` DOES NOT EXIST yet** — zero ticks accrued.",
+     "text": "data/pyth-ticks did not exist at session close, with zero ticks accrued.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 50,
+     "quote": "The run Greg manually dispatched",
+     "text": "The run Greg manually dispatched at end-S82 pushes only at the end of its roughly 5h50m cycle and may still be mid-flight or stuck.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "end-S82 run"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "**S84 FIRST ACTION: check Actions for that run's state.**",
+     "text": "The S84 first action is to check Actions for that run's state.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S84",
+      "Actions"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "sits `queued`, it is account-level (billing/minutes/runner cap) — Greg's click territory.",
+     "text": "If the run sits queued it is an account-level issue (billing, minutes or runner cap) that is Greg's to click.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Actions"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "Priority-1 (sub-second lag) and the futures-move join stay BLOCKED until ticks exist.",
+     "text": "Priority 1, the sub-second lag, and the futures-move join stay blocked until ticks exist.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "sub-second lag",
+      "futures-move join"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "last push 2026-07-12 07:30 UTC, within the 6h cadence.",
+     "text": "data/kalshi-bins was healthy with its last push at 2026-07-12 07:30 UTC, within the 6h cadence.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "data/kalshi-bins"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "New: `CLAUDE_ARCHIVE_OD.md`, `.claude/skills/{kalshi-session-start,kalshi-backtest,kalshi-roll}/SKILL.md`,",
+     "text": "New files this session are CLAUDE_ARCHIVE_OD.md, the three SKILL.md files and the S83 handoff.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md",
+      "SKILL.md"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Rewritten: `CLAUDE.md`. Updated: `KALSHI_TRADING.md`.",
+     "text": "CLAUDE.md was rewritten and KALSHI_TRADING.md was updated this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "Commits: `0b599f6` (split) → `b522a21` (skills) → `731c413` (dipole live) → this wrap.",
+     "text": "The commits are 0b599f6 (split), b522a21 (skills), 731c413 (dipole live), then the wrap.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "0b599f6",
+      "b522a21",
+      "731c413"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 65,
+     "quote": "Verify Pyth feed** (Actions run state; does `data/pyth-ticks` exist?)",
+     "text": "S84 next step 1 is to verify the Pyth feed, then run the sub-second lag on accrued ticks, per contract and never pooled.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "per contract never pooled (the decisive test).",
+     "text": "The sub-second lag test is per contract, never pooled, and is the decisive test.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "sub-second lag"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 67,
+     "quote": "Join the Pyth futures move onto the level-hit dataset",
+     "text": "S84 step 2 joins the Pyth futures move onto the level-hit dataset as futures_move_bps and lag_seconds context columns.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "futures_move_bps",
+      "lag_seconds",
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "do big-run continuations concentrate on level-hits trailing a fresh futures move?",
+     "text": "An open question is whether big-run continuations concentrate on level-hits trailing a fresh futures move.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "level-hits"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 69,
+     "quote": "Thu 7/16 EIA natgas (14:30 UTC) LIVE",
+     "text": "S84 step 3 is the Thu 7/16 EIA natgas release at 14:30 UTC, run through release_book_signal.py on KXNATGASD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "release_book_signal.py",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "busy-day natgas lag on live NGDQ6 ticks; `consensus_poll.py` before + after.",
+     "text": "Step 3 also covers the busy-day natgas lag on live NGDQ6 ticks, with consensus_poll.py before and after.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "consensus_poll.py"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 71,
+     "quote": "Weather scoring per regime** when the OD operator emits `(value,sigma)`",
+     "text": "S84 step 4 is weather scoring per regime once the OD operator emits (value,sigma), through kalshi_score.py, Denver/NY/Chicago transition cell first.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "WEATHER_BASELINE_S82.md"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "Forecaster is Greg's spec, HANDS OFF.",
+     "text": "The forecaster is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 74,
+     "quote": "roll re-point (WTIQ6 7/21, NGDQ6 7/29, BRENTU6 7/31",
+     "text": "The standing roll re-point dates are WTIQ6 7/21, NGDQ6 7/29 and BRENTU6 7/31, using the kalshi-roll skill.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "WTIQ6",
+      "NGDQ6",
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "paper-loop RSA creds.",
+     "text": "The standing item includes paper-loop RSA creds.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "paper-loop RSA creds"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "EACH TRADE INDIVIDUALLY, never average; distributions + per-trade fingerprints not means; per-cell",
+     "text": "Rule: each trade is judged individually and never averaged; distributions and per-trade fingerprints are used, not means; per-cell always.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 79,
+     "quote": "exclude the settle window; catalyst = trigger + coarse size",
+     "text": "Rule: exclude the settle window; catalyst is trigger plus coarse size.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window",
+      "catalyst"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 80,
+     "quote": "book+flow imbalance + exhaustion",
+     "text": "Rule: book plus flow imbalance and exhaustion give direction and magnitude; herd breadth gives continuation, and whale is scalp-only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "herd breadth",
+      "whale"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 81,
+     "quote": "leakage gate before any",
+     "text": "Rule: the leakage gate comes before any backtest; zero synthetic data; provisional-until-live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "weather = Greg's spec, HANDS OFF; `--events` on",
+     "text": "Rule: weather is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather",
+      "--events"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 82,
+     "quote": "news_coupling_research = BASENAME; keep `KALSHI_TRADING.md` current;",
+     "text": "Rule: the --events flag on news_coupling_research is a basename, and KALSHI_TRADING.md is kept current.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 83,
+     "quote": "keep `CLAUDE.md` LEAN (session",
+     "text": "Rule: keep CLAUDE.md lean; session detail goes in handoffs and only the headline folds into the arc.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    }
+   ]
+  }
+ ]
+}

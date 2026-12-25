@@ -1,0 +1,1397 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/EVENT_WEIGHT_STUDY.md@0452dadd31#L94-L204",
+   "claims": [
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "We do **NOT** have historical Kalshi *contract* price bins",
+     "text": "There are no historical Kalshi contract price bins yet, because that history is not collected yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi contract price bins"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "so we study the **reaction of the underlying market** to each historical release",
+     "text": "The study therefore measures the reaction of the underlying market to each historical release, as a proxy for the Kalshi contract.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "underlying market reaction"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "a strong proxy, since Kalshi energy/macro contracts settle on these underlyings.",
+     "text": "The underlying reaction is a strong proxy because Kalshi energy and macro contracts settle on these underlyings.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi energy contracts",
+      "Kalshi macro contracts"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "Yahoo Finance 60-minute futures bars, ~730 days",
+     "text": "The intraday lens uses Yahoo Finance 60-minute futures bars covering about 730 days.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Yahoo Finance"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "10:30/8:30 fall in the 10:00/08:00 ET bar; 14:00 in the 14:00 bar",
+     "text": "The 10:30 and 8:30 releases fall in the 10:00 and 08:00 ET bars, and the 14:00 release in the 14:00 bar.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release bars"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "vs the **same ET hour on non-event weekdays** = a clean placebo that nets out time-of-day volatility.",
+     "text": "The intraday placebo is the same ET hour on non-event weekdays, which nets out time-of-day volatility.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "placebo"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "FRED close-to-close (WTI to 1986, natgas to 1997, yields to 1976)",
+     "text": "The daily lens uses FRED close-to-close data: WTI to 1986, natgas to 1997, yields to 1976.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FRED"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "**Monday close-to-close spans the weekend (mechanically inflated)**",
+     "text": "Monday close-to-close spans the weekend and is mechanically inflated; the placebo mitigates but does not remove this.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Monday close-to-close"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "No weight claim is made without it.",
+     "text": "No weight claim is made without the placebo.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "placebo"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "For each event we report N, mean signed & |move|, the placebo mean |move|",
+     "text": "For each event the study reports N, mean signed and absolute move, the placebo mean absolute move, the ratio, a Welch z on |move|, and Cohen's d.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Welch z",
+      "Cohen's d"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "Weekly energy reports have a fixed weekday (EIA petroleum = Wed, natgas storage = Thu)",
+     "text": "Weekly energy reports have a fixed weekday: EIA petroleum on Wednesday and natgas storage on Thursday.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA petroleum",
+      "natgas storage"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "FOMC uses the **exact statement dates** fetched from the Fed calendar (2021–2026, 44 meetings)",
+     "text": "FOMC uses exact statement dates fetched from the Fed calendar, 2021 to 2026, 44 meetings.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FOMC",
+      "Fed calendar"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "NFP uses the **first-Friday rule** (≈90% accurate; occasional 2nd-Friday shifts noted)",
+     "text": "NFP uses the first-Friday rule, about 90 percent accurate, with occasional second-Friday shifts noted.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NFP",
+      "first-Friday rule"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "CPI/PCE dates were not cleanly obtainable this session.",
+     "text": "CPI and PCE dates were not cleanly obtainable in this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CPI",
+      "PCE"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "(a) underlying reaction is a *proxy* for the contract move, not the contract itself",
+     "text": "The underlying reaction is a proxy for the contract move, not the contract itself.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "underlying reaction"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "N + placebo handle this *statistically*, not *causally*",
+     "text": "N and placebo handle coinciding news statistically, not causally.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "placebo"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "intraday N is modest (~19 FOMC, ~27 NFP, ~121 weekly-energy) due to the 730-day hourly window",
+     "text": "Intraday N is modest, about 19 FOMC, 27 NFP and 121 weekly-energy releases, due to the 730-day hourly window.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intraday N"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "no historical **consensus/surprise** merged yet, so these are **unconditional** event-window weights",
+     "text": "No historical consensus or surprise is merged yet, so the event-window weights are unconditional.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus",
+      "surprise"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "release-hour (10:00–11:00 ET Thu) mean |move| **1.28%** vs placebo **0.82%**",
+     "text": "Natgas storage release-hour mean absolute move is 1.28 percent versus placebo 0.82 percent on Thursday 10:00 to 11:00 ET.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Weekly Natural Gas Storage",
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "**ratio 1.57, z=5.21, d=0.63** (n=121 release hours)",
+     "text": "The natgas storage release-hour ratio is 1.57, z=5.21, Cohen's d=0.63, over n=121 release hours.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG=F",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "h10 1.57×, h11 1.32× (the surprise detonates at 10:30 and bleeds into the next hour), all other hours ≈1.0×",
+     "text": "By hour, h10 is 1.57, h11 is 1.32, and all other hours are about 1.0; the surprise detonates at 10:30 and bleeds into the next hour.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natgas storage by-hour scan"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "DHHNGSP (Henry Hub spot) Thursday ratio **0.87** — no effect.",
+     "text": "Henry Hub spot DHHNGSP shows a Thursday ratio of 0.87, meaning no effect.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DHHNGSP",
+      "Henry Hub spot"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "Mon/Fri highest (weekend + physical-market artifacts). Confirms futures-only.",
+     "text": "Monday and Friday show the highest spot effects, attributed to weekend and physical-market artifacts; this confirms futures-only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DHHNGSP"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "natgas has no high-weight private pre-release number (unlike crude's API report)",
+     "text": "Natgas has no high-weight private pre-release number, unlike crude's API report, so the EIA storage print is the weekly information event.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natgas storage",
+      "API report"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "release-hour ratio **1.12 (z=1.07)**, h11 **1.18**",
+     "text": "The crude EIA release-hour ratio is 1.12 (z=1.07) with h11 at 1.18, real but modest and diffuse across 10 to 11am.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Weekly Petroleum Status",
+      "CL=F",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "plus mild elevation pre-open (h06–08). n=122.",
+     "text": "Crude shows mild elevation pre-open at hours 06 to 08, over n=122.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crude pre-open"
+     ]
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "Wednesday |move| in WTI 1.87% vs 1.76% placebo",
+     "text": "Wednesday WTI absolute move is 1.87 percent versus 1.76 percent placebo.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "**ratio 1.06, z=2.15** over **N=2094 Wednesdays back to 1986**",
+     "text": "The Wednesday WTI ratio is 1.06, z=2.15, over N=2094 Wednesdays back to 1986, a small but statistically robust excess.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "Wednesday"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "the crude reaction is **pre-empted by the API Weekly Statistical Bulletin (~Tue 4:30pm ET)**",
+     "text": "The crude reaction is pre-empted by the API Weekly Statistical Bulletin on about Tuesday 4:30pm ET, which puts a private inventory estimate into the market a day early.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "API Weekly Statistical Bulletin"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "the EIA print often confirms rather than surprises",
+     "text": "The EIA print often confirms rather than surprises.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA print"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "This is *the* reason crude's EIA weight is far below natgas storage's.",
+     "text": "The API pre-emption is the reason crude's EIA weight is far below natgas storage's.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crude EIA weight",
+      "natgas storage"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "Daily Wednesday ratio **0.99, z=−0.35** — **no measurable EIA weight.**",
+     "text": "Brent daily Wednesday ratio is 0.99, z=−0.35, with no measurable EIA weight.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD",
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "Brent is a European/global benchmark keyed to ICE and global balances, not the US EIA weekly",
+     "text": "Brent is a European or global benchmark keyed to ICE and global balances, not the US EIA weekly.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "ICE"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "trade KXBRENTD off global/OPEC/geopolitical flow, not the Wednesday EIA print",
+     "text": "The study advises trading KXBRENTD off global, OPEC and geopolitical flow, not the Wednesday EIA print.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "**Propane weekly** (inside the petroleum report): Wed daily ratio 1.07, z=2.10",
+     "text": "Propane weekly inside the petroleum report has a Wednesday daily ratio of 1.07, z=2.10, the same modest signature as crude.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "propane",
+      "EIA Weekly Petroleum Status"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "RB=F reacts to the same Wed EIA gasoline-stocks line",
+     "text": "RB=F reacts to the same Wednesday EIA gasoline-stocks line.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RB=F",
+      "KXAAAGASD"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "retail AAA gas is a slow weekly average that lags futures by 1–2 weeks",
+     "text": "Retail AAA gas is a slow weekly average that lags futures by 1 to 2 weeks, so weight is in the futures move, not the retail print.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXAAAGASD",
+      "AAA retail gas"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "Not separately quantified this session.",
+     "text": "The RB=F and AAA retail gas weights were not separately quantified in this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RB=F",
+      "KXAAAGASD"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "ZN=F (10yr note) **ratio 5.06, z=3.85, d=3.11**",
+     "text": "ZN=F 10-year note has a 2pm-hour FOMC ratio of 5.06, z=3.85, Cohen's d=3.11.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ZN=F",
+      "KXFEDHIKE"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "ES=F (S&P) **ratio 3.03, z=3.39, d=1.65** (n=19 meetings in the 730d window)",
+     "text": "ES=F S&P has a 2pm-hour FOMC ratio of 3.03, z=3.39, Cohen's d=1.65, over n=19 meetings in the 730-day window.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ES=F",
+      "KXFEDHIKE"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "The single largest per-event reaction measured.",
+     "text": "The FOMC 2pm-hour reaction is the single largest per-event reaction measured.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FOMC"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "2yr yield |change| 7.07bps vs 4.78bps placebo → **1.48, z=2.45**",
+     "text": "The 2yr yield absolute change is 7.07 bps versus 4.78 bps placebo, a daily ratio of 1.48, z=2.45.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "2yr yield",
+      "FOMC"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "S&P500 1.33, z=1.85. (n=44 meetings 2021–2026.)",
+     "text": "The S&P500 daily FOMC ratio is 1.33, z=1.85, over n=44 meetings from 2021 to 2026.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S&P500",
+      "FOMC"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "ZN=F **ratio 3.00, z=3.77, d=1.31**; ES=F **1.86, z=2.37, d=0.69** (n=27)",
+     "text": "Nonfarm Payrolls 8:30-hour ratios are ZN=F 3.00 (z=3.77, d=1.31) and ES=F 1.86 (z=2.37, d=0.69), over n=27.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Nonfarm Payrolls",
+      "ZN=F",
+      "ES=F"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "Rate-heavy, as expected.",
+     "text": "Nonfarm Payrolls is rate-heavy, as expected.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Nonfarm Payrolls"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "SP500 1.25 (z=2.17); 2yr 1.16 (z=1.37, diluted by the full day).",
+     "text": "Nonfarm Payrolls daily SP500 ratio is 1.25 (z=2.17), and 2yr is 1.16 (z=1.37), diluted by the full day.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Nonfarm Payrolls",
+      "SP500",
+      "2yr"
+     ]
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "first-Friday-derived dates; a handful of 2nd-Friday shifts add conservative noise.",
+     "text": "Nonfarm Payrolls caveat: dates are first-Friday-derived, and a handful of second-Friday shifts add conservative noise.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Nonfarm Payrolls"
+     ]
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "CPI / PCE — GAP (see below).",
+     "text": "CPI and PCE are a gap in the event-weight study.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CPI",
+      "PCE"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "WTI (DCOILWTICO, 1986+), Brent (DCOILBRENTEU, 1987+), Henry Hub spot (DHHNGSP, 1997+)",
+     "text": "FRED CSV with no key supplies WTI from 1986, Brent from 1987 and Henry Hub spot from 1997, all deep and clean with no missing markers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DCOILWTICO",
+      "DCOILBRENTEU",
+      "DHHNGSP"
+     ]
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "daily 10y + 60-minute ~730d. The 60m data is what enabled the tight release-window isolation.",
+     "text": "Yahoo Finance chart API provides daily 10-year and 60-minute about 730-day data for CL=F, NG=F, RB=F, BZ=F, ES=F, ZN=F and ^TNX.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Yahoo Finance",
+      "60m data"
+     ]
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "(DX=F 404 — used DTWEXBGS for the dollar.)",
+     "text": "DX=F returned 404, so DTWEXBGS was used for the dollar.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DX=F",
+      "DTWEXBGS"
+     ]
+    },
+    {
+     "line_start": 151,
+     "line_end": 151,
+     "quote": "Fed FOMC calendar (federalreserve.gov, 200) — exact statement dates 2021–2026.",
+     "text": "The Fed FOMC calendar at federalreserve.gov was reached and gives exact statement dates for 2021 to 2026.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "federalreserve.gov"
+     ]
+    },
+    {
+     "line_start": 155,
+     "line_end": 155,
+     "quote": "**stooq.com** — behind a JS proof-of-work anti-bot challenge; unusable via curl.",
+     "text": "stooq.com is behind a JS proof-of-work anti-bot challenge and is unusable via curl; Yahoo was substituted for all futures.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "stooq.com"
+     ]
+    },
+    {
+     "line_start": 156,
+     "line_end": 156,
+     "quote": "**DEMO_KEY works** (rate-limited) and returns actual historical inventory values (6896 rows)",
+     "text": "The EIA API DEMO_KEY works, rate-limited, and returns 6896 rows of actual historical inventory values, usable for actuals.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA API",
+      "DEMO_KEY"
+     ]
+    },
+    {
+     "line_start": 156,
+     "line_end": 156,
+     "quote": "register a free key for production.",
+     "text": "A free EIA key should be registered for production.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA API"
+     ]
+    },
+    {
+     "line_start": 158,
+     "line_end": 158,
+     "quote": "**403 bot-blocked** through the proxy → no historical CPI/PCE release-date list this session.",
+     "text": "BLS.gov is 403 bot-blocked through the proxy, so no historical CPI or PCE release-date list was obtained this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BLS.gov",
+      "CPI",
+      "PCE"
+     ]
+    },
+    {
+     "line_start": 159,
+     "line_end": 159,
+     "quote": "investing.com, forexfactory.com HTML, ir.eia.gov/wpsr** — 403 bot-blocked.",
+     "text": "investing.com, forexfactory.com HTML and ir.eia.gov/wpsr are 403 bot-blocked.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "investing.com",
+      "forexfactory.com",
+      "ir.eia.gov/wpsr"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "returns **real historical trades (price + timestamp + size) with NO auth** on settled markets",
+     "text": "The Kalshi trades endpoint returns real historical trades with price, timestamp and size, with no auth, on settled markets.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GET /trade-api/v2/markets/trades",
+      "KXWTI-26JUL1014-T80.99"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "This unlocks **contract-level reaction studies** later.",
+     "text": "The public trades endpoint unlocks contract-level reaction studies later.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi trades endpoint"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "is **also public (no auth — returns validation errors, not 401)** but returned **empty**",
+     "text": "The candlesticks endpoint is also public with no auth, but returned empty for the test market and range.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "candlesticks endpoint"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "Trades are the reliable path today; candlesticks are reachable but need a param sweep",
+     "text": "Trades are the reliable path today; candlesticks are reachable but need a parameter sweep on an active market to confirm OHLC output.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "candlesticks",
+      "trades"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "we can pull its trade tape around the release and confirm the underlying study transfers to the contract itself",
+     "text": "Once a recurring event and a liquid settled contract are picked, the trade tape around the release can confirm whether the underlying study transfers to the contract.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade tape"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "(Not done this session — no contract-price history is stored yet",
+     "text": "The contract-level probe was not done this session, and no contract-price history is stored yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "contract-price history"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "Tiers: **RELEASE** (the number/statement that *is* the event)",
+     "text": "The source map has three tiers: RELEASE, the number or statement that is the event; CONSENSUS, what the surprise is measured against; and LEADING, what counterparties trade ahead on.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RELEASE",
+      "CONSENSUS",
+      "LEADING"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "Most-used by Kalshi counterparties\" is partly unknowable",
+     "text": "Most-used by Kalshi counterparties is partly unknowable for a small venue with no trader survey, so ranking uses canonical importance and empirical evidence.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "source map ranking"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "**EIA Natural Gas Storage** `ir.eia.gov/ngs/ngs.html` (302) / API `api.eia.gov/v2/natural-gas/stor/wkly` (DEMO_KEY 200)",
+     "text": "EIA Natural Gas Storage is a release reachable at ir.eia.gov and at the EIA API natural-gas/stor/wkly endpoint, Thursday 10:30 ET with highest load.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Natural Gas Storage",
+      "api.eia.gov/v2/natural-gas/stor/wkly"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "the *dedicated weekly-report data feeds are MISSING.*",
+     "text": "The dedicated weekly-report data feeds for EIA are missing from news_ingest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest",
+      "EIA weekly report feeds"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "**FREE, VERIFIED** carries \"Crude Oil Inventories\" forecast (−1.9M) and \"Natural Gas Storage\" forecast (60B)",
+     "text": "The ForexFactory JSON is free and verified, carrying the Crude Oil Inventories forecast of −1.9M and the Natural Gas Storage forecast of 60B.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "ForexFactory JSON"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "the free energy-surprise unlock** (current-week only; poll to accrue)",
+     "text": "The ForexFactory calendar is the free energy-surprise unlock, current week only, so it must be polled to accrue.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory JSON"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "API crude bulletin** (Tue eve, paid; hits news wires) — doubles as consensus + leading; explains crude's diffuse EIA reaction.",
+     "text": "The API crude bulletin on Tuesday evening is paid, hits news wires, doubles as consensus and leading, and explains crude's diffuse EIA reaction.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "API crude bulletin"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "**LEADING** — 1) **API crude inventory** (Tue night, news-wire) — strongest crude front-run.",
+     "text": "The API crude inventory on Tuesday night is the strongest crude front-run among leading indicators.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "API crude inventory"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "NOAA GFS/NBM `nomads.ncep.noaa.gov` (200) — natgas demand.",
+     "text": "NOAA GFS and NBM are a leading indicator for natgas demand.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NOAA GFS/NBM",
+      "nomads.ncep.noaa.gov"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "Kpler/Vortexa/Genscape flows (paid — deprioritized).",
+     "text": "Kpler, Vortexa and Genscape flows are paid and deprioritized.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kpler",
+      "Vortexa",
+      "Genscape"
+     ]
+    },
+    {
+     "line_start": 178,
+     "line_end": 178,
+     "quote": "**FOMC statement** `federalreserve.gov` (200) — heaviest macro (ZN=F 5.1×). *In news_ingest: yes (Fed Press).*",
+     "text": "FOMC statement is the heaviest macro release, reachable at federalreserve.gov, and is in news_ingest via Fed Press.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FOMC statement",
+      "federalreserve.gov",
+      "news_ingest"
+     ]
+    },
+    {
+     "line_start": 178,
+     "line_end": 178,
+     "quote": "**BLS NFP** `bls.gov/news.release/empsit` (**403 blocked**) — ZN=F 3.0×. **MISSING from news_ingest.**",
+     "text": "BLS NFP is 403 blocked, has ZN=F ratio 3.0, and is missing from news_ingest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BLS NFP",
+      "bls.gov/news.release/empsit"
+     ]
+    },
+    {
+     "line_start": 178,
+     "line_end": 178,
+     "quote": "**BLS CPI** (**403 blocked**) — marquee, MISSING. 4) BEA PCE — MISSING.",
+     "text": "BLS CPI is 403 blocked and missing, and BEA PCE is missing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BLS CPI",
+      "BEA PCE"
+     ]
+    },
+    {
+     "line_start": 179,
+     "line_end": 179,
+     "quote": "**FREE, VERIFIED** CPI/NFP/FOMC forecast+previous+exact ET timestamp. **← the free macro-surprise unlock.**",
+     "text": "ForexFactory JSON is free and verified for CPI, NFP and FOMC forecast, previous value and exact ET timestamp, the free macro-surprise unlock.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory JSON",
+      "CPI",
+      "NFP",
+      "FOMC"
+     ]
+    },
+    {
+     "line_start": 180,
+     "line_end": 180,
+     "quote": "**CME Fed Funds futures ZQ=F** (Yahoo 200) — market-implied policy path.",
+     "text": "CME Fed Funds futures ZQ=F, reached via Yahoo, is the market-implied policy path leading indicator.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ZQ=F"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "**NWS/ASOS station ob** `api.weather.gov/stations/{ID}/observations/latest` (200)",
+     "text": "NWS and ASOS station observations are reachable and the ASOS daily max is the settlement value for temperature contracts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NWS/ASOS station ob",
+      "api.weather.gov"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "**the ASOS daily max IS the settlement value.** MISSING from news_ingest (station-specific).",
+     "text": "The ASOS daily max is the settlement value for weather contracts, and it is missing from news_ingest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ASOS daily max",
+      "news_ingest"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "**NHC advisories** `nhc.noaa.gov/index-at.xml` (200) — *in news_ingest.*",
+     "text": "NHC advisories are reachable and already in news_ingest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NHC advisories",
+      "nhc.noaa.gov/index-at.xml"
+     ]
+    },
+    {
+     "line_start": 183,
+     "line_end": 183,
+     "quote": "NWS NDFD/NBM forecast `api.weather.gov/gridpoints/.../forecast` (200) — the official expected high.",
+     "text": "The NWS NDFD and NBM forecast is the consensus for weather, the official expected high.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NWS NDFD/NBM"
+     ]
+    },
+    {
+     "line_start": 184,
+     "line_end": 184,
+     "quote": "GFS/NBM runs (NOMADS 200, 4×/day); ECMWF Open Data (highest skill, free subset).",
+     "text": "GFS and NBM runs are leading indicators, four times a day; ECMWF Open Data has the highest skill and a free subset.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GFS",
+      "NBM",
+      "ECMWF Open Data"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "all **free, reachable**; RT load/price + weather drive spike probability",
+     "text": "ERCOT, PJM and MISO feeds are free and reachable, and real-time load, price and weather drive spike probability.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ERCOT",
+      "PJM",
+      "MISO"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "Best free source: the ForexFactory weekly calendar JSON. Verified live, no key, no auth.",
+     "text": "The best free source is the ForexFactory weekly calendar JSON, verified live with no key and no auth.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory weekly calendar JSON"
+     ]
+    },
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "a flat JSON array of event objects",
+     "text": "The ForexFactory calendar is a flat JSON array of event objects with title, country, date, impact, forecast and previous fields.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory JSON"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "the current-week file is **forward-looking** (only `forecast`+`previous` before release)",
+     "text": "The current-week file is forward-looking, holding only forecast and previous before release.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory current-week file"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "So the poller must **snapshot twice**",
+     "text": "The poller must snapshot twice: before release for forecast and previous, and after release for actual.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "poller"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "**Surprise = parse_num(actual) − parse_num(forecast)**",
+     "text": "Surprise is defined as parse_num of actual minus parse_num of forecast, keeping sign and stripping suffixes.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise",
+      "parse_num"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "only the **current week** is served",
+     "text": "Only the current week is served; the last-week, next-week and monthly files all return 404, so there is no deep history.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ff_calendar_lastweek",
+      "ff_calendar_nextweek"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "Recommended poller: hit the URL ~hourly, upsert events keyed by `(title, date)`",
+     "text": "The recommended poller hits the URL about hourly, upserts events keyed by title and date, and records forecast then actual.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "poller"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "`Natural Gas Storage`→KXNATGASD, `Crude Oil Inventories`→KXWTI",
+     "text": "Event-to-contract mapping: Natural Gas Storage to KXNATGASD and Crude Oil Inventories to KXWTI.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "`CPI m/m`+`CPI y/y`→KXCPIYOY, `Non-Farm Employment Change`→KXUSNFP, `Federal Funds Rate`+`FOMC Statement`→KXFEDHIKE",
+     "text": "Event-to-contract mapping: CPI m/m and CPI y/y to KXCPIYOY, Non-Farm Employment Change to KXUSNFP, and Federal Funds Rate and FOMC Statement to KXFEDHIKE.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXCPIYOY",
+      "KXUSNFP",
+      "KXFEDHIKE"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "Paid** if a deep *historical* consensus archive is needed",
+     "text": "A paid source is needed if a deep historical consensus archive is needed, since none is free for history.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Trading Economics API",
+      "Econoday",
+      "MarketWatch",
+      "Estimize"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "the **EIA API with a free key** already supplies the printed numbers",
+     "text": "The EIA API with a free key already supplies the printed actual numbers, while consensus must be accrued forward via ForexFactory.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA API",
+      "ForexFactory"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "(1) **EIA weekly report data feeds** — natgas storage",
+     "text": "Top missing release feeds to add to news_ingest include EIA weekly report data feeds for natgas storage and petroleum status.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest",
+      "EIA weekly report data feeds"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "(2) **BLS NFP + CPI** (currently 403-blocked — need a UA/mirror workaround or a keyed calendar)",
+     "text": "BLS NFP and CPI are currently 403 blocked and need a user-agent or mirror workaround or a keyed calendar.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BLS NFP",
+      "BLS CPI"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "(3) **NWS/ASOS station obs** for temperature-contract settlement; (4) **BEA PCE**.",
+     "text": "NWS and ASOS station observations for temperature-contract settlement and BEA PCE are also missing feeds.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NWS/ASOS",
+      "BEA PCE"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "Free consensus exists for BOTH energy and macro",
+     "text": "Free consensus exists for both energy and macro from the ForexFactory calendar JSON, verified live.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory calendar JSON"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "It is **current-week only** (no deep history), so the **surprise-conditioned coupling test** is unlocked",
+     "text": "Because the ForexFactory feed is current-week only, the surprise-conditioned coupling test is unlocked going forward by polling weekly.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise-conditioned coupling test"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "a historical surprise backtest still needs a consensus archive",
+     "text": "A historical surprise backtest still needs a consensus archive.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "historical surprise backtest"
+     ]
+    }
+   ]
+  }
+ ]
+}

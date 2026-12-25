@@ -1,0 +1,83 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/strategy-20261123-claude/VERSIONS.md@1151a50bee#L440-L447",
+   "claims": [
+    {
+     "line_start": 441,
+     "line_end": 441,
+     "quote": "`level_emptied`, `what_happened`, `exchange_event`); the `trade event` fact of that exchange event in",
+     "text": "The row at the tick that moved the quote carries the fields level_emptied, what_happened and exchange_event.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "best_ask_moved_from",
+      "best_ask_moved_to",
+      "level_emptied",
+      "what_happened",
+      "exchange_event"
+     ]
+    },
+    {
+     "line_start": 442,
+     "line_end": 442,
+     "quote": "`calc-sweeps-facts` (`size_bought`, `size_sold`, `best_ask_moved`, `price_levels_filled`); and in",
+     "text": "The trade event fact of the exchange event is in calc-sweeps-facts, with size_bought, size_sold, best_ask_moved and price_levels_filled.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calc-sweeps-facts",
+      "size_bought",
+      "size_sold",
+      "best_ask_moved",
+      "price_levels_filled"
+     ]
+    },
+    {
+     "line_start": 446,
+     "line_end": 446,
+     "quote": "fill\") in an event that holds a trade by the hitting side.",
+     "text": "The state made by a fill is the order whose leaving moved the quote, left by fill in an event that holds a trade by the hitting side.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "made by a fill",
+      "what_happened"
+     ]
+    },
+    {
+     "line_start": 446,
+     "line_end": 446,
+     "quote": "The other cells: \"made by a cancel\" (the order left by",
+     "text": "Another state is made by a cancel: the order left by cancel, with no trade in the event.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "made by a cancel"
+     ]
+    },
+    {
+     "line_start": 447,
+     "line_end": 447,
+     "quote": "cancel, no trade in the event) and \"made by a change of price\".",
+     "text": "The remaining state is made by a change of price.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "made by a change of price"
+     ]
+    }
+   ]
+  }
+ ]
+}

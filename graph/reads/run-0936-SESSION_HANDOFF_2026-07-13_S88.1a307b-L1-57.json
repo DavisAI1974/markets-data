@@ -1,0 +1,682 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S88.md@0452dadd31#L1-L57",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "rebased onto the s79 trunk at start. All code pushed to",
+     "text": "The branch was rebased onto the s79 trunk at start and all code was pushed to claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Historical data is RAW and we keep ALL of it",
+     "text": "Historical data is RAW and all of it is kept: every message and every column the dataset carries.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "historical data"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "The agent sifts the raw data for correlations",
+     "text": "The agent sifts the raw data for correlations (how events, weather, storage and curve move price).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "agent"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "We score the raw data; we do not reduce it on the",
+     "text": "The raw data is scored and is not reduced on the data side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "raw data"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 11,
+     "quote": "Gates live ONLY on our side, for TRADE SIGNALS",
+     "text": "Gates live only on our side, for trade signals (the execution/entry layer), never on the historical data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "trade signals",
+      "execution/entry layer"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "which had leaked trade-side pre-processing onto the data",
+     "text": "The earlier in-session framing had leaked trade-side pre-processing onto the data side and was corrected.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "in-session framing"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "The data feeds (pull, curve, temp) were already raw",
+     "text": "The data feeds (pull, curve, temp) were already raw.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull",
+      "curve",
+      "temp"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "REWRITTEN to keep ALL raw info",
+     "text": "databento_backfill._write_mbp10_df was rewritten to keep ALL raw info (S88 commit 487e633).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "databento_backfill._write_mbp10_df",
+      "487e633"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "message (trades AND book updates) + every column (all 10 price levels + sizes + counts per side,",
+     "text": "The rewritten writer keeps every MBP-10 message (trades and book updates) and every column, including all 10 price levels with sizes and counts per side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MBP-10",
+      "databento_backfill._write_mbp10_df"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Zero filtering, zero reduction, zero derived",
+     "text": "The writer applies zero filtering, zero reduction and zero derived fields.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "databento_backfill._write_mbp10_df"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "normalizes cells (Timestamp->epoch, numpy->python, NaN->None) without losing info",
+     "text": "_json_safe normalizes cells (Timestamp to epoch, numpy to python, NaN to None) without losing info.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "_json_safe"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "gas-weighted HDD/CDD + precip from the NWS ASOS network (IEM), national",
+     "text": "nws_temp_feed.py produces gas-weighted HDD/CDD and precip from the NWS ASOS network (IEM), national.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nws_temp_feed.py",
+      "NWS ASOS",
+      "IEM"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "demand-weighted stations, realized (path A) + decision-time forecast (path B)",
+     "text": "nws_temp_feed uses demand-weighted stations, with realized (path A) and decision-time forecast (path B) paths.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nws_temp_feed.py"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 23,
+     "quote": "Temp cache committed",
+     "text": "A temp cache is committed to the repository for durability.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/nws_temp/gw_degree_days.json"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "(`data/nws_temp/gw_degree_days.json`, ~378 days) for durability. Selftest PASS.",
+     "text": "The temp cache data/nws_temp/gw_degree_days.json (about 378 days) is committed for durability and its selftest passed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/nws_temp/gw_degree_days.json",
+      "nws_temp_feed.py"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "backwardation/contango + prompt-vs-term axis from Databento calendar-rank",
+     "text": "forward_curve.py builds backwardation/contango and a prompt-vs-term axis from Databento calendar-rank daily bars.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "forward_curve.py",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Ran on the year (CL backwardation, NG seasonal hump)",
+     "text": "forward_curve ran on the year and showed CL backwardation and an NG seasonal hump.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "forward_curve.py",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "daily bars. Ran on the year (CL backwardation, NG seasonal hump). Leakage-safe D-1 asof. Selftest PASS.",
+     "text": "forward_curve uses a leakage-safe D-1 asof and its selftest passed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "forward_curve.py"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Greg's forecaster spec captured (per-commodity, per-location",
+     "text": "Greg's forecaster spec was captured in FORECAST_AGENT_DIRECTIVE_S88.md (per-commodity, per-location).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "FORECAST_AGENT_DIRECTIVE_S88.md"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "deferred, temp/precip/weekday conditioning, anti-lock-in, coin-style workflow",
+     "text": "The forecaster spec has per-location deferred, temp/precip/weekday conditioning, anti-lock-in and a coin-style workflow.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "FORECAST_AGENT_DIRECTIVE_S88.md"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "language predates the raw-ingestion correction -- reconcile in S89 so the DATA stays raw",
+     "text": "The directive's cell/scoring language predates the raw-ingestion correction.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "FORECAST_AGENT_DIRECTIVE_S88.md"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "reconcile in S89 so the DATA stays raw and any cell",
+     "text": "The directive's cell/scoring language is to be reconciled in S89 so the data stays raw and any cell structure is discovered.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S89",
+      "FORECAST_AGENT_DIRECTIVE_S88.md"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "structure is DISCOVERED from the full raw tape, with gates kept on the trade side.",
+     "text": "Any cell structure is to be discovered from the full raw tape, with gates kept on the trade side.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "full raw tape"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "`month_characterize.py`, `bucket_continuation.py`, `forecaster_month_pass.workflow.js`,",
+     "text": "month_characterize.py, bucket_continuation.py and forecaster_month_pass.workflow.js are scoring/forecaster scaffolding built in session that needs rework to raw.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "month_characterize.py",
+      "bucket_continuation.py",
+      "forecaster_month_pass.workflow.js"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "the scoring/forecaster scaffolding. It proved out the tooling",
+     "text": "The scaffolding GRAPH_LEARN_FINDINGS_S88.md proved out the tooling.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "GRAPH_LEARN_FINDINGS_S88.md"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "the coin-style fan-out workflow ran end-to-end and flushed real",
+     "text": "The coin-style fan-out workflow ran end-to-end and flushed real bugs.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "forecaster_month_pass.workflow.js"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "bugs incl. a date-format leakage bug now fixed",
+     "text": "A date-format leakage bug among the real bugs is now fixed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "date-format leakage bug"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "But it pre-processes on the ingest side; per the",
+     "text": "The scaffolding pre-processes on the ingest side, which per the raw-ingestion principle moves to the trade-signal side.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "month_characterize.py",
+      "bucket_continuation.py"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "principle that pre-processing moves to the trade-signal side, and the scoring reads the FULL",
+     "text": "Under the raw-ingestion principle pre-processing moves to the trade-signal side and the scoring reads the full raw tape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "raw-ingestion principle"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Rework AFTER the ingestion workflow is landing the raw corpus.",
+     "text": "Rework of the scaffolding is to happen after the ingestion workflow is landing the raw corpus.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ingestion workflow"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "proved the pull mechanics (batch -> decode -> gzip-per-month -> push -> delete",
+     "text": "pull_year_mbp10.py proved the pull mechanics: batch, decode, gzip per month, push and delete local, resumable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "local, resumable) but needs a live session and kept dying on container restarts.",
+     "text": "pull_year_mbp10.py needs a live session and kept dying on container restarts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "build a DURABLE raw-ingestion workflow (reuse a coin durable-collector cron as template,",
+     "text": "S89 is to build a durable raw-ingestion workflow, reusing a coin durable-collector cron as template.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S89",
+      "durable raw-ingestion workflow"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "at Databento MBP-10, longer duration) -- see `KICKOFF_2026-07-14_S89.md`.",
+     "text": "The S89 durable workflow points at Databento MBP-10 with longer duration; see KICKOFF_2026-07-14_S89.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KICKOFF_2026-07-14_S89.md",
+      "Databento MBP-10"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "raw is large but gzips hard; gzip per month (or per DAY if a month's local decode exceeds the",
+     "text": "Size plan: raw is large but gzips hard; gzip per month, or per day if a month's local decode exceeds the container disk.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "size plan"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "~24GB container disk) and delete local each chunk. Branch holds the gzipped corpus, restored free.",
+     "text": "Local chunks are deleted after each pass (container disk about 24GB); the branch holds the gzipped corpus, restored free.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "container disk",
+      "gzipped corpus"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "there is NO \"reduced\" data tier -- that framing was a mistake.",
+     "text": "There is no reduced data tier; that framing was a mistake.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-14",
+     "mentions": [
+      "reduced data tier"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "data is RAW and we keep ALL of it",
+     "text": "All historical data is RAW and all of it is kept.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-14",
+     "mentions": [
+      "historical data"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "that was on the branch was simply an earlier,",
+     "text": "The nymex_cont/ folder that was on the branch was simply an earlier pull.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "written before the S88 raw writer, so it did not carry every column",
+     "text": "The nymex_cont/ pull was INCOMPLETE because it was written before the S88 raw writer and did not carry every column.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_cont/",
+      "S88 raw writer"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "is being re-pulled full-raw for all 12 months (2025-07..2026-07)",
+     "text": "The nymex_cont/ data was wiped and is being re-pulled full-raw for all 12 months (2025-07 to 2026-07) via the S89 durable workflow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_cont/",
+      "S89 durable workflow"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "read \"earlier incomplete pull\" -- the only data we store is the",
+     "text": "Wherever the handoff says reduced, read earlier incomplete pull; the only data stored is the full raw tape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-14",
+     "mentions": [
+      "full raw tape"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "historical data RAW, keep ALL info, zero gates on the data side",
+     "text": "Rule (unchanged and S88): historical data is RAW, all info is kept, with zero gates on the data side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "historical data"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "the agent sifts raw data for driver->price correlations",
+     "text": "The agent sifts raw data for driver-to-price correlations.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "agent"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "leakage gate before any scoring;",
+     "text": "A leakage gate applies before any scoring.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "exclude the settle window (trade side);",
+     "text": "The settle window is excluded on the trade side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "net-of-fee maker AND taker; zero synthetic; provisional-until-live;",
+     "text": "The handoff lists net-of-fee maker and taker, zero synthetic data, and provisional-until-live as rules.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "net-of-fee",
+      "provisional-until-live"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "NYMEX=canary, fire on Kalshi; Databento = pay-once to the git branch;",
+     "text": "NYMEX is the canary and Kalshi is fired on; Databento is pay-once to the git branch.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX",
+      "Kalshi",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 57,
+     "quote": "weather forecaster = Greg's spec",
+     "text": "The weather forecaster is Greg's spec.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "HANDS OFF; DATABENTO_API_KEY is a secret.",
+     "text": "The weather forecaster is hands off, and DATABENTO_API_KEY is a secret.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    }
+   ]
+  }
+ ]
+}

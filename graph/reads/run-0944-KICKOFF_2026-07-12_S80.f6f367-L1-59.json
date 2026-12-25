@@ -1,0 +1,726 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-12_S80.md@0452dadd31#L1-L59",
+   "claims": [
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "`claude/kalshi-s79-kickoff-ij8t9o` (all S71–S79 code present; PUSHED).",
+     "text": "The branch claude/kalshi-s79-kickoff-ij8t9o has all S71–S79 code present and is pushed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "S71–S79"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Continue on this branch (or the S80 branch if the harness assigns one",
+     "text": "Continue on the branch claude/kalshi-s79-kickoff-ij8t9o, or on the S80 branch if the harness assigns one, fast-forwarded from this tip and not cut from stale.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "S80"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Full Kalshi pipeline validated TURNKEY on live data (collector, news→tag, coupling",
+     "text": "The full Kalshi pipeline was validated turnkey on live data (collector, news to tag, coupling, score harness) at end S79.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news→tag",
+      "coupling --source kalshi",
+      "consensus_poll.py"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Consensus accrual kicked off + wired into the durable workflow. Event-weight study committed.",
+     "text": "Consensus accrual was kicked off and wired into the durable workflow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "durable workflow",
+      "consensus accrual"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "wired into the durable workflow. Event-weight study committed.",
+     "text": "The event-weight study was committed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event-weight study"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "The intellectual result that reorganized the plan (S79, load-bearing",
+     "text": "The S79 intellectual result that reorganized the plan is load-bearing: the merged signal architecture.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S79",
+      "merged signal architecture"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "news release = CATALYST + coarse size; book imbalance + dipole exhaustion",
+     "text": "The merged architecture: news release is the catalyst plus coarse size; book imbalance plus dipole exhaustion is the direction plus magnitude read.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news release",
+      "book imbalance",
+      "dipole exhaustion"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "The surprise number cannot call direction (proven null, hit 0.52); the book does.",
+     "text": "The surprise number cannot call direction (proven null, hit 0.52); the book does.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise number",
+      "book"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Build the release-triggered book signal, NOT a surprise→move regression.",
+     "text": "Build the release-triggered book signal, not a surprise-to-move regression.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release-triggered book signal",
+      "surprise→move regression"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "if present, `git fetch` it and gunzip",
+     "text": "If the data/kalshi-bins branch is present on origin, fetch it and gunzip the bins file into data/kalshi/.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins",
+      "<SERIES>_bins.jsonl.gz",
+      "data/kalshi/"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Durable run #4 was pushed at end of S79; the recurring 6h cron needs",
+     "text": "Durable run #4 was pushed at end of S79.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Durable run #4",
+      "S79"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Durable run #4 was pushed at end of S79; the recurring 6h cron needs",
+     "text": "The recurring 6h cron needs the default-branch click.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "6h cron",
+      "default branch"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "+ `consensus.jsonl.gz` into `data/kalshi/`.",
+     "text": "The consensus file consensus.jsonl.gz is fetched into data/kalshi/ with the bins.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus.jsonl.gz",
+      "data/kalshi/"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "the DEFAULT-branch click — see below.)",
+     "text": "The recurring 6h cron needs the DEFAULT-branch click (see below).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "6h cron",
+      "DEFAULT branch"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "`python research/kalshi/consensus_poll.py` (upserts `data/kalshi/consensus.jsonl`; run it near",
+     "text": "Run the consensus poll with python research/kalshi/consensus_poll.py, which upserts data/kalshi/consensus.jsonl, near releases.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/consensus_poll.py",
+      "data/kalshi/consensus.jsonl"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "before for forecast, after to join actuals from EIA/BLS",
+     "text": "Run the consensus poll before a release for the forecast and after it to join actuals from EIA/BLS.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus_poll.py",
+      "EIA",
+      "BLS"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Build the direction+magnitude reader that fires on a release",
+     "text": "Build the direction plus magnitude reader that fires on a release, on the accruing Kalshi order-book probability series.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi order-book probability series"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "via `research/shape_s71/early_signal.book_imbalance()` on the unified YES book",
+     "text": "Direction is book imbalance sign, via research/shape_s71/early_signal.book_imbalance() on the unified YES book.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/shape_s71/early_signal.book_imbalance()",
+      "unified YES book"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "the collector already folds NO→YES so early_signal consumes it unchanged",
+     "text": "The collector already folds NO to YES, so early_signal consumes it unchanged.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "collector",
+      "early_signal"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Magnitude-class + fade = book imbalance MAGNITUDE + dipole EXHAUSTION",
+     "text": "Magnitude class and fade equal book imbalance magnitude plus dipole exhaustion, via odcore/info_dipole.divergence().",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/info_dipole.divergence()"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "exhaustion = dipole collapsing toward 0.5",
+     "text": "Exhaustion is defined as the dipole collapsing toward 0.5.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole exhaustion"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 30,
+     "quote": "Lopsided un-exhausted book → big move w/ room",
+     "text": "A lopsided un-exhausted book means a big move with room.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "un-exhausted book"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "small move / fade (this is the sell-the-news catcher).",
+     "text": "An exhausting book means a small move or a fade; this is the sell-the-news catcher.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sell-the-news catcher"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Catalyst + gate = the release calendar",
+     "text": "Catalyst plus gate is the release calendar, from the consensus_poll dates.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release calendar",
+      "consensus_poll dates"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "from |surprise| (a lot/a little — a RANGE at most, no precise regression)",
+     "text": "Coarse size comes from |surprise| as a lot or a little, a range at most, with no precise regression.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "|surprise|"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "arm the signal into the release; coarse size",
+     "text": "Arm the signal into the release.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "signal"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "first-seconds spike (gap risk), then read the book on the decay.",
+     "text": "Pause new entries through the first-seconds spike (gap risk), then read the book on the decay.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAUSE_NEW_ENTRIES"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "Test (needs accrued order-book bins around a real release)",
+     "text": "The test needs accrued order-book bins around a real release.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "order-book bins"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "does exhaustion call the fade? Per-contract, placebo-baselined, provisional-until-live.",
+     "text": "The test asks whether exhaustion calls the fade, per-contract, placebo-baselined, provisional-until-live.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion",
+      "fade"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "Mandatory before wiring: `odcore/leakage.assert_no_leakage` (strictly pre-decision features).",
+     "text": "The leakage check odcore/leakage.assert_no_leakage is mandatory before wiring, on strictly pre-decision features.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.assert_no_leakage"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "Make `claude/kalshi-s79-kickoff-ij8t9o` the repo DEFAULT branch",
+     "text": "Greg's first click: make claude/kalshi-s79-kickoff-ij8t9o the repo default branch.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "This is THE unblock. (Default is",
+     "text": "Making that branch the default is THE unblock.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "default branch"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "bins + consensus (the data the book signal + coupling/score tests need).",
+     "text": "The 6h cron then gives continuous accrual of bins and consensus, the data the book signal and coupling/score tests need.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "6h cron",
+      "bins",
+      "consensus"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 41,
+     "quote": "This is THE unblock. (Default is",
+     "text": "The repo default branch is currently claude/new-session-o3vnm.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/new-session-o3vnm"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "RSA demo creds for `demo-api.elections.kalshi.com` (paper loop, later).",
+     "text": "Greg's second click: RSA demo credentials for demo-api.elections.kalshi.com, for the paper loop, later.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "demo-api.elections.kalshi.com",
+      "paper loop"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Coupling test with REAL street-consensus residual surprise (vs the seasonal proxy)",
+     "text": "A coupling test with real street-consensus residual surprise, versus the seasonal proxy, is queued.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coupling test",
+      "seasonal proxy"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 46,
+     "quote": "once consensus + bins span a",
+     "text": "The coupling test is queued once consensus and bins span a release.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "--lead-minutes"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "`kalshi_score.py` with `--lead-minutes` baselines.",
+     "text": "kalshi_score.py with --lead-minutes baselines is queued.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "--lead-minutes"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "OD-weather forecaster → `kalshi_score.py` (it IS a storage-print",
+     "text": "The OD-weather forecaster feeds kalshi_score.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD-weather forecaster",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "it IS a storage-print forecaster, R²=0.85",
+     "text": "The OD-weather forecaster is a storage-print forecaster with R² = 0.85.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD-weather forecaster",
+      "storage-print"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "any storage-NUMBER-settled contract; honest scope = beat climatology/persistence/MOS)",
+     "text": "The forecaster is a candidate direct edge on any storage-number-settled contract, with honest scope to beat climatology, persistence and MOS.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage-NUMBER-settled contract",
+      "climatology",
+      "persistence",
+      "MOS"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "AGA pre-2002 natgas storage history extension (bonus N; AGA=Wed vs EIA=Thu timing).",
+     "text": "AGA pre-2002 natgas storage history extension is a bonus item; AGA is Wed versus EIA Thu timing.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AGA",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "Score events PER BUCKET (surprise×reaction), never pooled |move|.",
+     "text": "Score events per bucket (surprise times reaction), never pooled |move|.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "|move|"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "Merged architecture: surprise = catalyst + coarse size; book imbalance + exhaustion = direction + magnitude.",
+     "text": "Merged architecture: surprise is catalyst plus coarse size; book imbalance plus exhaustion is direction plus magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "merged architecture"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "Release-day quiet→spike→decay: measure INTRADAY not daily; pre-quiet = PAUSE trigger",
+     "text": "Measure the release-day quiet, spike and decay intraday, not daily.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release-day quiet→spike→decay"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "pre-quiet = PAUSE trigger; stand aside through spike.",
+     "text": "Pre-quiet is a PAUSE trigger, and one stands aside through the spike.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAUSE trigger"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "Two-phase: underlying = event impact (prior); Kalshi bins = transfer-function calibration.",
+     "text": "Two-phase rule: underlying is the event impact (prior); Kalshi bins are the transfer-function calibration.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi bins"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Weather = ROOT signal for weather+electricity+natgas (double-humped demand);",
+     "text": "Weather is the ROOT signal for weather, electricity and natgas, given double-humped demand.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT signal",
+      "double-humped demand"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "operator/bias-correction, beat climatology+persistence+MOS, not out-forecast ECMWF.",
+     "text": "The honest scope is local operator/bias-correction: beat climatology+persistence+MOS, not out-forecast ECMWF.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ECMWF",
+      "climatology",
+      "persistence",
+      "MOS"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "Per-contract deploy; provisional-until-live; annualized-return not $/hr; never size off one window",
+     "text": "Deploy per contract; stay provisional until live; use annualized return not $/hr; never size off one window.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "annualized-return"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "never size off one window; zero synthetic.",
+     "text": "Zero synthetic data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "zero synthetic"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "`--events` is joined onto `--data-dir` → pass the BASENAME.",
+     "text": "For news_coupling_research --source kalshi, --events is joined onto --data-dir, so pass the BASENAME.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research --source kalshi",
+      "--events",
+      "--data-dir"
+     ]
+    }
+   ]
+  }
+ ]
+}

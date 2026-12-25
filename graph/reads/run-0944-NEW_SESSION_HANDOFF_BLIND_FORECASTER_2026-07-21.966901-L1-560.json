@@ -1,0 +1,1393 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:NEW_SESSION_HANDOFF_BLIND_FORECASTER_2026-07-21.md@676322de89#L1-L560",
+   "claims": [
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "Primary review target:** Blind NG forecaster build logic",
+     "text": "The primary review target of this handoff is the blind NG forecaster build logic.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-21",
+     "mentions": [
+      "Blind NG forecaster"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Use this document to start a fresh review of the natural-gas blind forecaster",
+     "text": "This document is used to start a fresh review of the natural-gas blind forecaster without losing the broader platform context.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-21",
+     "mentions": [
+      "natural-gas blind forecaster"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "Understand what DavisAI Markets is and how the live,",
+     "text": "The new session should understand what DavisAI Markets is and how the live, fundamental, signal, UI and execution layers fit together.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DavisAI Markets"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "Audit the blind forecaster for leakage, reproducibility, calibration, and seasonal logic.",
+     "text": "The new session should audit the blind forecaster for leakage, reproducibility, calibration and seasonal logic.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind forecaster"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Preserve the existing signal authority instead of creating parallel or competing forecasts.",
+     "text": "The new session should preserve the existing signal authority instead of creating parallel or competing forecasts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "signal authority"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Keep all event-contract execution in SHADOW until venue data, settlement logic and forward-live gates are complete.",
+     "text": "All event-contract execution stays in SHADOW until venue data, settlement logic and forward-live gates are complete.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SHADOW"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "DavisAI Markets is an event-driven energy trading platform centered on",
+     "text": "DavisAI Markets is an event-driven energy trading platform centred on Henry Hub natural-gas microstructure, fundamental drivers, Kalshi and CME mispricing, and a self-growing blind forecaster with a live coach.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DavisAI Markets",
+      "Henry Hub"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "A self-growing blind forecaster and live trading coach.",
+     "text": "The platform is centred on a self-growing blind forecaster and live trading coach.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind forecaster",
+      "trading coach"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "The platform is not intended to be a generic chart dashboard. Its operating sequence is:",
+     "text": "The platform is not intended to be a generic chart dashboard.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DavisAI Markets"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "Observe the underlying NYMEX Henry Hub futures market at message-level speed.",
+     "text": "Step one of the operating sequence is to observe the underlying NYMEX Henry Hub futures market at message-level speed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX Henry Hub futures"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Detect movement onset, direction, magnitude, continuation, exhaustion, and turning points.",
+     "text": "Step two is to detect movement onset, direction, magnitude, continuation, exhaustion and turning points.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "movement onset",
+      "turning points"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "Combine live microstructure with decision-time fundamental and seasonal state.",
+     "text": "Step three is to combine live microstructure with decision-time fundamental and seasonal state.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "microstructure",
+      "seasonal state"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Convert the expected underlying distribution into contract-specific settlement probabilities.",
+     "text": "Step four is to convert the expected underlying distribution into contract-specific settlement probabilities.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settlement probabilities"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "Compare fair probability with the event-contract bid/ask.",
+     "text": "Step five is to compare fair probability with the event-contract bid/ask.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event-contract bid/ask"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "Trade only when the edge survives exact-definition matching and risk gates.",
+     "text": "Trade only when the edge survives exact-definition matching and risk gates.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exact-definition matching",
+      "risk gates"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "Kalshi execution and cost rules are not written yet; they start fresh",
+     "text": "Kalshi execution and cost rules are not written yet and start fresh, for Kalshi only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Kalshi execution",
+      "cost rules"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "CME hourly and daily Henry Hub event contracts are currently SHADOW only.",
+     "text": "CME hourly and daily Henry Hub event contracts are currently SHADOW only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CME",
+      "SHADOW"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Tastytrade is the brokerage relationship for the broader trading build.",
+     "text": "Tastytrade is the brokerage relationship for the broader trading build.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Tastytrade"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "NYMEX NG options are a future direct trading vehicle.",
+     "text": "NYMEX NG options are a future direct trading vehicle.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX NG options"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "No research signal grants live execution authority by itself.",
+     "text": "No research signal grants live execution authority by itself.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research signal"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Databento `GLBX.MDP3` for Henry Hub NG futures.",
+     "text": "The underlying lane uses Databento GLBX.MDP3 for Henry Hub NG futures.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GLBX.MDP3",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "One-year L1 historical collection is currently running separately.",
+     "text": "A one-year L1 historical collection is currently running separately.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L1 historical collection"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "Historical jobs must not be restarted or duplicated without checking AWS/S3 first.",
+     "text": "Historical jobs must not be restarted or duplicated without checking AWS/S3 first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS/S3"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "EIA Lower-48 working gas and weekly change.",
+     "text": "The merged fundamental lane covers EIA Lower-48 working gas and weekly change.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Lower-48 working gas"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "EIA-930 generation by fuel, including natural gas, wind, solar, coal, and nuclear.",
+     "text": "The fundamental lane covers EIA-930 generation by fuel, including natural gas, wind, solar, coal and nuclear.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-930"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "NOAA/NWS hourly forecasts for 16 gas-demand metros.",
+     "text": "The fundamental lane covers NOAA/NWS hourly forecasts for 16 gas-demand metros.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NOAA/NWS"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "NOAA/NWS active alerts for major demand and Gulf-supply states.",
+     "text": "The fundamental lane covers NOAA/NWS active alerts for major demand and Gulf-supply states.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NOAA/NWS alerts"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "NRC daily unit-level reactor status, outages, derates, and returns.",
+     "text": "The fundamental lane covers NRC daily unit-level reactor status, outages, derates and returns.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NRC"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "Active CME `ECNG` and `ECH*` definitions and books.",
+     "text": "Active CME ECNG and ECH* definitions and books are still missing or SHADOW.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ECNG",
+      "ECH*"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "A new HTMX operations desk was built around a truthful top-stack design.",
+     "text": "A new HTMX operations desk was built around a truthful top-stack design.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HTMX operations desk"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "Latest MBO action, side, price, and size.",
+     "text": "The live NG top stack shows the latest MBO action, side, price and size.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "live NG top stack",
+      "MBO"
+     ]
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "The interface must never display unavailable data as live.",
+     "text": "The interface must never display unavailable data as live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "interface"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "Intended access is AWS SSM port forwarding.",
+     "text": "Intended access to the AWS UI service is AWS SSM port forwarding.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS SSM",
+      "HTMX desk"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "The service is designed to persist across logout and reboot.",
+     "text": "The AWS UI service is designed to persist across logout and reboot.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS UI service"
+     ]
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "Actual AWS live runtime activation has not been independently verified from this chat.",
+     "text": "Actual AWS live runtime activation has not been independently verified from this chat.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS live runtime"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "Historical L1 and previous MBP collections were deliberately left untouched.",
+     "text": "Historical L1 and previous MBP collections were deliberately left untouched.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Historical L1",
+      "MBP collections"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "Historical raw MBP-10 for NG and CL.",
+     "text": "Confirmed available: historical raw MBP-10 for NG and CL.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 232,
+     "line_end": 232,
+     "quote": "Two nuclear sources are intentionally combined.",
+     "text": "Two nuclear sources are intentionally combined.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-930",
+      "NRC"
+     ]
+    },
+    {
+     "line_start": 236,
+     "line_end": 236,
+     "quote": "Use for actual, capacity-weighted hourly nuclear generation.",
+     "text": "EIA-930 is used for actual, capacity-weighted hourly nuclear generation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-930"
+     ]
+    },
+    {
+     "line_start": 248,
+     "line_end": 248,
+     "quote": "Do not replace EIA with NRC or NRC with EIA.",
+     "text": "Do not replace EIA with NRC or NRC with EIA.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA",
+      "NRC"
+     ]
+    },
+    {
+     "line_start": 252,
+     "line_end": 252,
+     "quote": "Fleet aggregate is equal-weighted by unit, not MW-weighted.",
+     "text": "The NRC fleet aggregate is equal-weighted by unit, not MW-weighted.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NRC fleet aggregate"
+     ]
+    },
+    {
+     "line_start": 253,
+     "line_end": 253,
+     "quote": "Next enrichment should map each unit to nameplate capacity, balancing authority, and region.",
+     "text": "Next enrichment should map each NRC unit to nameplate capacity, balancing authority and region.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NRC unit",
+      "nameplate capacity"
+     ]
+    },
+    {
+     "line_start": 254,
+     "line_end": 254,
+     "quote": "Then test whether regional nuclear shortfall is actually being replaced by gas in EIA-930.",
+     "text": "Then test whether regional nuclear shortfall is actually being replaced by gas in EIA-930.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-930",
+      "regional nuclear shortfall"
+     ]
+    },
+    {
+     "line_start": 262,
+     "line_end": 262,
+     "quote": "Native load often drops sharply as the sun rises because behind-the-meter residential",
+     "text": "Greg's operator insight: native load often drops sharply as the sun rises because behind-the-meter residential and commercial solar subtracts from what the utility can see.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "native load",
+      "behind-the-meter solar"
+     ]
+    },
+    {
+     "line_start": 266,
+     "line_end": 266,
+     "quote": "reported native load = gross customer demand - behind-the-meter solar ± battery activity",
+     "text": "Reported native load equals gross customer demand minus behind-the-meter solar plus or minus battery activity.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reported native load"
+     ]
+    },
+    {
+     "line_start": 268,
+     "line_end": 268,
+     "quote": "EIA-930 solar mostly captures grid-visible utility solar.",
+     "text": "EIA-930 solar mostly captures grid-visible utility solar.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-930 solar"
+     ]
+    },
+    {
+     "line_start": 268,
+     "line_end": 268,
+     "quote": "It does not fully capture residential and small-commercial PV.",
+     "text": "EIA-930 solar does not fully capture residential and small-commercial PV.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-930 solar",
+      "residential PV"
+     ]
+    },
+    {
+     "line_start": 288,
+     "line_end": 288,
+     "quote": "PR 3: `Enrich existing NG projection with daylight load shape`",
+     "text": "Open PR 3 is titled Enrich existing NG projection with daylight load shape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PR 3",
+      "daylight load shape"
+     ]
+    },
+    {
+     "line_start": 294,
+     "line_end": 294,
+     "quote": "Do not create a parallel signal.",
+     "text": "Design rule: do not create a parallel signal.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daylight enrichment"
+     ]
+    },
+    {
+     "line_start": 296,
+     "line_end": 296,
+     "quote": "The PR adds one shared daylight module for:",
+     "text": "The PR adds one shared daylight module.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daylight module"
+     ]
+    },
+    {
+     "line_start": 306,
+     "line_end": 306,
+     "quote": "Summer long-day, winter long-dark, and shoulder regimes.",
+     "text": "The daylight module covers summer long-day, winter long-dark and shoulder regimes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daylight module"
+     ]
+    },
+    {
+     "line_start": 313,
+     "line_end": 313,
+     "quote": "PR 3 is open. Its first CI run failed during the daylight self-test.",
+     "text": "PR 3 is open and its first CI run failed during the daylight self-test.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PR 3",
+      "daylight self-test"
+     ]
+    },
+    {
+     "line_start": 315,
+     "line_end": 315,
+     "quote": "The likely review point is the solar-event ordering or event-minute handling",
+     "text": "The likely review point is the solar-event ordering or event-minute handling in research/kalshi/daylight_load_shape.py.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/daylight_load_shape.py"
+     ]
+    },
+    {
+     "line_start": 321,
+     "line_end": 321,
+     "quote": "Practical EIA-based power-sector shares of total U.S. gas demand:",
+     "text": "Practical EIA-based power-sector shares of total U.S. gas demand are given as ranges by season.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA",
+      "power-sector share"
+     ]
+    },
+    {
+     "line_start": 323,
+     "line_end": 323,
+     "quote": "Peak summer: roughly 45% to 53%.",
+     "text": "Peak summer power-sector share of U.S. gas demand is roughly 45% to 53%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "peak summer"
+     ]
+    },
+    {
+     "line_start": 324,
+     "line_end": 324,
+     "quote": "Cold winter: roughly 28% to 35%.",
+     "text": "Cold winter power-sector share of U.S. gas demand is roughly 28% to 35%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cold winter"
+     ]
+    },
+    {
+     "line_start": 325,
+     "line_end": 325,
+     "quote": "Annual average: roughly 39% to 41%.",
+     "text": "Annual average power-sector share of U.S. gas demand is roughly 39% to 41%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "annual average"
+     ]
+    },
+    {
+     "line_start": 327,
+     "line_end": 327,
+     "quote": "Summer authority should lean more heavily on",
+     "text": "Summer authority should lean more heavily on grid-load surprise, behind-the-meter solar, utility solar, wind surprise, nuclear, gas generation, and heat.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer authority"
+     ]
+    },
+    {
+     "line_start": 337,
+     "line_end": 337,
+     "quote": "Winter authority should lean more heavily on",
+     "text": "Winter authority should lean more heavily on population-weighted HDD changes, heating demand, freeze-offs, production, pipeline constraints, storage, nuclear and wind shortfalls, electric-heating load and short-day lighting shape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter authority"
+     ]
+    },
+    {
+     "line_start": 349,
+     "line_end": 349,
+     "quote": "Winter and summer intraday curves should not be pooled.",
+     "text": "Winter and summer intraday curves should not be pooled.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intraday curves"
+     ]
+    },
+    {
+     "line_start": 363,
+     "line_end": 363,
+     "quote": "signed taker buy-minus-sell flow imbalance from the pre/nascent-leg window",
+     "text": "The direction.flow_nowcast mechanism is signed taker buy-minus-sell flow imbalance from the pre/nascent-leg window.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.flow_nowcast",
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 364,
+     "line_end": 364,
+     "quote": "when `|dip_imb_level| >= 0.15`, follow its sign.",
+     "text": "The direction.flow_nowcast call: when |dip_imb_level| is at least 0.15, follow its sign.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.flow_nowcast",
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 365,
+     "line_end": 365,
+     "quote": "34/34 in a limited unseen warm-season strong-flow sample.",
+     "text": "direction.flow_nowcast has 34/34 in a limited unseen warm-season strong-flow sample.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.flow_nowcast"
+     ]
+    },
+    {
+     "line_start": 367,
+     "line_end": 367,
+     "quote": "nowcast as the leg is being born, not a from-flat prediction.",
+     "text": "The direction.flow_nowcast is a nowcast as the leg is being born, not a from-flat prediction.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.flow_nowcast"
+     ]
+    },
+    {
+     "line_start": 373,
+     "line_end": 373,
+     "quote": "when flow is flat, fade the heavy resting side; a wall may be fuel rather than support.",
+     "text": "direction.book_contrarian call: when flow is flat, fade the heavy resting side, since a wall may be fuel rather than support.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.book_contrarian"
+     ]
+    },
+    {
+     "line_start": 375,
+     "line_end": 375,
+     "quote": "flow dominates the book when they disagree.",
+     "text": "For direction.book_contrarian, flow dominates the book when they disagree.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.book_contrarian"
+     ]
+    },
+    {
+     "line_start": 391,
+     "line_end": 391,
+     "quote": "use the real-time crossing event, not the final realized peak.",
+     "text": "For ride.magnitude_staircase, use the real-time crossing event, not the final realized peak.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ride.magnitude_staircase"
+     ]
+    },
+    {
+     "line_start": 384,
+     "line_end": 388,
+     "quote": "$350: 92%.",
+     "text": "The observed continuation staircase in the limited sample runs from $50 at 43% up to $500 at 100%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ride.magnitude_staircase"
+     ]
+    },
+    {
+     "line_start": 404,
+     "line_end": 404,
+     "quote": "Stay while the far-side ladder recruits liquidity ahead of price.",
+     "text": "exit.recruitment_reversal call: stay while the far-side ladder recruits liquidity ahead of price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exit.recruitment_reversal",
+      "turn_far_thinning",
+      "turn_aligned_push",
+      "turn_exhaustion"
+     ]
+    },
+    {
+     "line_start": 405,
+     "line_end": 405,
+     "quote": "Exit when recruitment stops or flips to consumed/stalled while support collapses.",
+     "text": "exit.recruitment_reversal: exit when recruitment stops or flips to consumed/stalled while support collapses.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exit.recruitment_reversal"
+     ]
+    },
+    {
+     "line_start": 408,
+     "line_end": 408,
+     "quote": "currently measured entry-to-realized-peak; the running live version is not yet validated.",
+     "text": "The major limitation of exit.recruitment_reversal is that it is currently measured entry-to-realized-peak and the running live version is not yet validated.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exit.recruitment_reversal"
+     ]
+    },
+    {
+     "line_start": 421,
+     "line_end": 421,
+     "quote": "usable after approximately the first 60 seconds of the leg.",
+     "text": "shape.grind_vs_spike is usable after approximately the first 60 seconds of the leg.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "shape.grind_vs_spike",
+      "fast_capture",
+      "peaked_fast"
+     ]
+    },
+    {
+     "line_start": 426,
+     "line_end": 426,
+     "quote": "absolute EIA storage surprise versus seasonal proxy or consensus.",
+     "text": "daytype.surprise_magnitude reads absolute EIA storage surprise versus seasonal proxy or consensus.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.surprise_magnitude"
+     ]
+    },
+    {
+     "line_start": 430,
+     "line_end": 430,
+     "quote": "Larger surprise may imply a larger or trend day.",
+     "text": "A larger surprise may imply a larger or trend day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.surprise_magnitude"
+     ]
+    },
+    {
+     "line_start": 431,
+     "line_end": 431,
+     "quote": "Near-consensus may imply range or chop.",
+     "text": "A near-consensus surprise may imply range or chop.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.surprise_magnitude"
+     ]
+    },
+    {
+     "line_start": 434,
+     "line_end": 434,
+     "quote": "surprise sign did not reliably sort price direction.",
+     "text": "Surprise sign did not reliably sort price direction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.surprise_magnitude"
+     ]
+    },
+    {
+     "line_start": 444,
+     "line_end": 444,
+     "quote": "Wednesday: US-session up lean in the small sample.",
+     "text": "Wednesday shows a US-session up lean in the small sample.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.weekday_archetype"
+     ]
+    },
+    {
+     "line_start": 445,
+     "line_end": 445,
+     "quote": "Thursday: storage catalyst at 10:30 ET.",
+     "text": "Thursday carries the storage catalyst at 10:30 ET.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.weekday_archetype"
+     ]
+    },
+    {
+     "line_start": 446,
+     "line_end": 446,
+     "quote": "Friday: range tendency; can override surprise.",
+     "text": "Friday has a range tendency and can override surprise.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.weekday_archetype"
+     ]
+    },
+    {
+     "line_start": 447,
+     "line_end": 447,
+     "quote": "Monday: open problem due weekend-gap behavior.",
+     "text": "Monday is an open problem due to weekend-gap behavior.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.weekday_archetype"
+     ]
+    },
+    {
+     "line_start": 455,
+     "line_end": 455,
+     "quote": "Thursday EIA storage release is the main scheduled weekly catalyst.",
+     "text": "The Thursday EIA storage release is the main scheduled weekly catalyst.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA storage release"
+     ]
+    },
+    {
+     "line_start": 456,
+     "line_end": 456,
+     "quote": "The US session tends to decide the daily range; overnight is often thinner drift.",
+     "text": "The US session tends to decide the daily range, and overnight is often thinner drift.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "US session"
+     ]
+    },
+    {
+     "line_start": 457,
+     "line_end": 457,
+     "quote": "Monday can have a distinct weekend-information repricing shape.",
+     "text": "Monday can have a distinct weekend-information repricing shape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Monday"
+     ]
+    },
+    {
+     "line_start": 458,
+     "line_end": 458,
+     "quote": "Summer is cooling and power-burn led.",
+     "text": "Summer is cooling and power-burn led.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer"
+     ]
+    },
+    {
+     "line_start": 459,
+     "line_end": 459,
+     "quote": "Winter is heating, withdrawal, freeze-off, and constraint led.",
+     "text": "Winter is heating, withdrawal, freeze-off and constraint led.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter"
+     ]
+    },
+    {
+     "line_start": 460,
+     "line_end": 460,
+     "quote": "LNG feedgas, production, and pipeline constraints are real but incompletely measured.",
+     "text": "LNG feedgas, production and pipeline constraints are real but incompletely measured.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "LNG feedgas",
+      "pipeline constraints"
+     ]
+    },
+    {
+     "line_start": 466,
+     "line_end": 466,
+     "quote": "these did not provide reliable standalone lift across direction, sustain, turn, or peak",
+     "text": "In the limited warm-season multi-target pass, the listed signals did not provide reliable standalone lift across direction, sustain, turn or peak.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "limited warm-season multi-target pass"
+     ]
+    },
+    {
+     "line_start": 483,
+     "line_end": 483,
+     "quote": "Do not permanently discard them. Retest in:",
+     "text": "The ruled-out or weak signals are not permanently discarded and should be retested.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ruled-out signals"
+     ]
+    },
+    {
+     "line_start": 497,
+     "line_end": 497,
+     "quote": "Select approximately 12 previously untouched NG days.",
+     "text": "The blind forecaster loop step one is to select approximately 12 previously untouched NG days.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind forecaster loop"
+     ]
+    },
+    {
+     "line_start": 498,
+     "line_end": 498,
+     "quote": "Build a blind-safe decision-state file.",
+     "text": "The blind forecaster loop builds a blind-safe decision-state file.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "decision-state file"
+     ]
+    },
+    {
+     "line_start": 499,
+     "line_end": 499,
+     "quote": "Give the decision state and `ng_brain.json` to an agent.",
+     "text": "The decision state and ng_brain.json are given to an agent.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 500,
+     "line_end": 500,
+     "quote": "The agent forecasts the day archetype and cumulative-move trajectory.",
+     "text": "The agent forecasts the day archetype and cumulative-move trajectory.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "day archetype"
+     ]
+    },
+    {
+     "line_start": 501,
+     "line_end": 501,
+     "quote": "The agent must not read the target-day tape.",
+     "text": "The agent must not read the target-day tape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "target-day tape"
+     ]
+    },
+    {
+     "line_start": 503,
+     "line_end": 503,
+     "quote": "Distill general mechanisms and merge them into the brain.",
+     "text": "The loop distils general mechanisms and merges them into the brain.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "brain"
+     ]
+    },
+    {
+     "line_start": 505,
+     "line_end": 505,
+     "quote": "Judge skill on true holdout days and forward-live results.",
+     "text": "Skill is judged on true holdout days and forward-live results.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "holdout days"
+     ]
+    },
+    {
+     "line_start": 527,
+     "line_end": 527,
+     "quote": "This must remain one forecast authority.",
+     "text": "The enrichment must remain one forecast authority.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecast authority"
+     ]
+    },
+    {
+     "line_start": 533,
+     "line_end": 533,
+     "quote": "Is the blind wall truly clean?",
+     "text": "Open question: is the blind wall truly clean?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind wall"
+     ]
+    },
+    {
+     "line_start": 537,
+     "line_end": 537,
+     "quote": "Was it available at the decision timestamp?",
+     "text": "For every feature, was it available at the decision timestamp?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "decision timestamp"
+     ]
+    },
+    {
+     "line_start": 538,
+     "line_end": 538,
+     "quote": "Is it an archived forecast known then, or reconstructed later?",
+     "text": "For every feature, is it an archived forecast known then, or reconstructed later?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "archived forecast"
+     ]
+    },
+    {
+     "line_start": 539,
+     "line_end": 539,
+     "quote": "Does any historical weather field use realized data where an archived forecast was required?",
+     "text": "Does any historical weather field use realized data where an archived forecast was required?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "historical weather field"
+     ]
+    },
+    {
+     "line_start": 540,
+     "line_end": 540,
+     "quote": "Does any release value accidentally use a later revision?",
+     "text": "Does any release value accidentally use a later revision?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release value"
+     ]
+    },
+    {
+     "line_start": 541,
+     "line_end": 541,
+     "quote": "Does the target-day tape leak into feature construction?",
+     "text": "Does the target-day tape leak into feature construction?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "target-day tape"
+     ]
+    },
+    {
+     "line_start": 543,
+     "line_end": 543,
+     "quote": "Is the model forecasting or narrating?",
+     "text": "Open question: is the model forecasting or narrating?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind forecaster model"
+     ]
+    },
+    {
+     "line_start": 554,
+     "line_end": 554,
+     "quote": "Are winter and summer separate enough?",
+     "text": "Open question: are winter and summer separate enough?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter",
+      "summer"
+     ]
+    }
+   ]
+  }
+ ]
+}

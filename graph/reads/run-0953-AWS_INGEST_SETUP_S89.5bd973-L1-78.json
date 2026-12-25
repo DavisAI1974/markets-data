@@ -1,0 +1,693 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/AWS_INGEST_SETUP_S89.md@0452dadd31#L1-L78",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "full-raw MBP-10 year to an S3 bucket (S89)",
+     "text": "The AWS ingest setup is a runbook for the full-raw MBP-10 year to an S3 bucket, session S89.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS ingest setup",
+      "S89"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Runbook to pull the continuous full-raw MBP-10 year (CL+NG, 2025-07..2026-07) straight to an AWS S3",
+     "text": "The runbook pulls the continuous full-raw MBP-10 year, CL and NG, 2025-07 to 2026-07, straight to an AWS S3 bucket.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG",
+      "MBP-10",
+      "AWS S3"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "The driver + writer are done and pushed to the trunk `claude/kalshi-s79-kickoff-ij8t9o`.",
+     "text": "The driver and writer are done and pushed to the trunk claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "**`bento-568968024170-us-east-2-an`**, region **us-east-2**, prefix **`nymex/`**",
+     "text": "The live bucket is bento-568968024170-us-east-2-an in region us-east-2, with prefix nymex/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bento-568968024170-us-east-2-an",
+      "us-east-2",
+      "nymex/"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "(objects land at `nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz`).",
+     "text": "Objects land at nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex/nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "IAM user **`Claude`** (AmazonS3FullAccess). Its access key + secret and the `DATABENTO_API_KEY` are",
+     "text": "The IAM user Claude has AmazonS3FullAccess, and its access key, secret and the DATABENTO_API_KEY are secrets.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Claude",
+      "AmazonS3FullAccess",
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "SECRETS -- they are pasted per session and NOT stored in git. A new session needs them re-pasted.",
+     "text": "The keys are secrets, pasted per session and not stored in git, so a new session needs them re-pasted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "secrets",
+      "git"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Split in flight: my container ran **Jan-Jun 2026** to the bucket; Greg's machine runs **Jul-Dec 2025**",
+     "text": "The split in flight: the container ran Jan-Jun 2026 to the bucket, and Greg's machine runs Jul-Dec 2025 to the same bucket.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Jan-Jun 2026",
+      "Jul-Dec 2025"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "to the same bucket (disjoint months -> no double Databento charge). Resume = list the bucket, pull the",
+     "text": "The disjoint month ranges mean no double Databento charge; resume means listing the bucket and pulling the missing months.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento charge",
+      "resume"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "`research/kalshi/databento_backfill.py` — RAW MBP-10 writer, ZERO filtering (every message + every",
+     "text": "databento_backfill.py is the raw MBP-10 writer with zero filtering, keeping every message and column.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py",
+      "MBP-10 writer"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "streams row-by-row (OOM-safe on heavy 2-3M-message days).",
+     "text": "The writer streams row by row, OOM-safe on heavy days of 2-3M messages.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "`research/kalshi/pull_year_mbp10.py` — month-at-a-time batch pull, gzip each day as it lands, delete",
+     "text": "pull_year_mbp10.py is a month-at-a-time batch pull that gzips each day as it lands and deletes raw data.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "raw (local never holds > 1 day), resumable. Two destinations via `--dest`:",
+     "text": "The local scratch never holds more than one day, the pull is resumable, and it has two destinations via --dest.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py",
+      "--dest"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "(default) -> worktree of data/nymex-ticks, nymex_cont/",
+     "text": "--dest git is the default and writes to a worktree of data/nymex-ticks, nymex_cont/.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--dest git",
+      "data/nymex-ticks"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "`--dest s3://BUCKET/PREFIX` -> uploads each gz to PREFIX/nymex_cont/ (boto3; standard AWS auth)",
+     "text": "--dest s3 uploads each gz to PREFIX/nymex_cont/ using boto3 and standard AWS auth.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--dest s3",
+      "boto3"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "1. Lightsail console -> Storage -> Create bucket -> pick the $3/mo (100 GB) tier -> name it",
+     "text": "One-time setup step 1: in the Lightsail console create a bucket, pick the $3/mo (100 GB) tier, and name it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Lightsail console",
+      "Storage"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "(e.g. `davisai-nymex`). Note the REGION (e.g. us-east-1).",
+     "text": "The example bucket name is davisai-nymex, and the region is noted, for example us-east-1.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "davisai-nymex",
+      "us-east-1"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Bucket -> \"Access keys\" (or an IAM user) -> create -> copy the **Access Key ID** + **Secret**.",
+     "text": "Step 2: from the bucket, create access keys (or an IAM user) and copy the Access Key ID and Secret.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Access keys",
+      "IAM user"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "(Lightsail bucket keys are scoped to that bucket = low blast radius.)",
+     "text": "Lightsail bucket keys are scoped to that bucket, giving low blast radius.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Lightsail bucket keys"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 31,
+     "quote": "the Databento secret) - `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AWS_DEFAULT_REGION`",
+     "text": "The run needs DATABENTO_API_KEY, the Databento secret, and the AWS access key ID, secret and default region.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_DEFAULT_REGION"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "(optional) `AWS_S3_ENDPOINT` if using a custom/Lightsail endpoint; standard S3 needs none.",
+     "text": "AWS_S3_ENDPOINT is optional, needed only for a custom or Lightsail endpoint; standard S3 needs none.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS_S3_ENDPOINT"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "on a durable box (Lightsail instance etc.; keys stay local, RECOMMENDED)",
+     "text": "Option A, recommended, runs on a durable box with keys kept local.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "option A",
+      "durable box"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "sudo apt-get update && sudo apt-get install -y git python3-pip",
+     "text": "The one-time box setup runs apt-get update and installs git and python3-pip.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "apt-get",
+      "git",
+      "python3-pip"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 39,
+     "quote": "pip install databento boto3 pandas git clone <the Markets repo> Markets && cd Markets",
+     "text": "The box setup installs databento, boto3 and pandas, and clones the Markets repo.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento",
+      "boto3",
+      "pandas",
+      "Markets repo"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "git checkout claude/kalshi-s79-kickoff-ij8t9o && git pull",
+     "text": "The box checks out the trunk claude/kalshi-s79-kickoff-ij8t9o and pulls it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "creds (secrets - paste the real values)",
+     "text": "The run needs its credentials entered as secrets, with the real values pasted in.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "creds"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "resume the whole year -> the bucket (resumable; safe to re-run; skips months already in the bucket)",
+     "text": "Run the whole year to the bucket; it is resumable, safe to re-run, and skips months already there.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py",
+      "resume"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "--start 2025-07 --end 2026-07 --dest s3://bento-568968024170-us-east-2-an/nymex",
+     "text": "The command pulls 2025-07 to 2026-07 to the s3 destination bento-568968024170-us-east-2-an/nymex.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py",
+      "bento-568968024170-us-east-2-an/nymex"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "--scratch /tmp/nymex_scratch > pull.log 2>&1 &",
+     "text": "Output goes to a scratch directory and to pull.log, run in the background.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull.log",
+      "/tmp/nymex_scratch"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "The instance survives restarts, so one run finishes the year unattended.",
+     "text": "The instance survives restarts, so one run finishes the year unattended.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "durable instance"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "worktree; the repo checkout is only for the code.",
+     "text": "--dest s3 needs no git worktree; the repo checkout is only for the code.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--dest s3",
+      "git worktree"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Paste Claude the bucket keys + Databento key and have it run the SAME command.",
+     "text": "Option B: paste the keys into a new Claude session and have it run the same command.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "option B",
+      "Claude session"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "container can be reclaimed mid-run; it's resumable (re-run picks up months not yet in the bucket),",
+     "text": "The container can be reclaimed mid-run; the run is resumable and a re-run picks up months not yet in the bucket.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "container",
+      "resume"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "so that's just a restart, not lost data.",
+     "text": "A container reclaim is just a restart, not lost data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "container reclaim"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "Disjoint month ranges -> no month pulled twice -> no double Databento charge.",
+     "text": "Disjoint month ranges mean no month is pulled twice and no double Databento charge.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Disjoint month ranges",
+      "Databento charge"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "no double Databento charge. Same `--dest` bucket.",
+     "text": "Both split machines use the same --dest bucket.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--dest"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 63,
+     "quote": "--end 2026-01 - machine 2: --start 2026-01 --end 2026-07",
+     "text": "Machine 1 covers 2025-07 to 2026-01 and machine 2 covers 2026-01 to 2026-07.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "machine 1",
+      "machine 2"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Resume: the s3 run skips a month if any `{root}_{yyyymm}*.jsonl.gz` already exists under the prefix.",
+     "text": "The s3 run skips a month if any {root}_{yyyymm}*.jsonl.gz already exists under the prefix.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s3 run",
+      "resume"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "Cost: ~$7.5 per (month, contract) => ~$150 for the full CL+NG year (Databento, one-time, pre-agreed).",
+     "text": "Cost is about $7.5 per month and contract, about $150 for the full CL and NG year, one-time and pre-agreed.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento",
+      "CL+NG"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "Bucket storage ~$3/mo (year gz ~= 25 GB).",
+     "text": "Bucket storage is about $3 a month, with a year of gz about 25 GB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket storage"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "One CL day ~= 61 MB gz / ~975k-3M messages.",
+     "text": "One CL day is about 61 MB gz, with about 975k to 3M messages.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "Verify a sample: `aws s3 cp s3://bento-568968024170-us-east-2-an/nymex/nymex_cont/CL_20260514.jsonl.gz - | zcat | head -1`",
+     "text": "The sample check reads CL_20260514.jsonl.gz from the bucket and prints its first row.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL_20260514.jsonl.gz",
+      "bento-568968024170-us-east-2-an"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "-> a JSON row with all 10 bid+ask levels (bid_px_00..09, ask_*, *_sz_*, *_ct_*), action/side/depth/",
+     "text": "A correct sample is a JSON row with all 10 bid and ask levels, plus action, side and depth.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bid_px_00..09",
+      "ask_*"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "flags/sequence/ts_event/ts_recv (76 fields). That confirms full-raw.",
+     "text": "The sample row has 76 fields, and that confirms full-raw.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ts_event",
+      "ts_recv",
+      "76 fields"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "A git-branch half (Jan-Jun 2026 -> data/nymex-ticks:nymex_cont/) was running in the S89 container to",
+     "text": "A git-branch half, Jan-Jun 2026 to data/nymex-ticks:nymex_cont/, was running in the S89 container as a stopgap.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex-ticks:nymex_cont/",
+      "S89 container"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "make progress while AWS was being set up. It stops when that container is reclaimed.",
+     "text": "The git-branch half stops when that container is reclaimed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git-branch half",
+      "S89 container"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "end-state: pull ALL 12 months fresh to the bucket (uniform corpus); the couple of months the git half",
+     "text": "The simplest clean end state is to pull all 12 months fresh to the bucket, a uniform corpus.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "uniform corpus",
+      "12 months"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "may have landed can be ignored or `aws s3 cp`-migrated to the bucket later.",
+     "text": "Months the git half may have landed can be ignored or migrated to the bucket later.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git half",
+      "aws s3 cp"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 78,
+     "quote": "Do NOT run a git-dest and an s3-dest over the SAME months at once (that double-pays Databento).",
+     "text": "Do not run a git-dest and an s3-dest over the same months at once, since that double-pays Databento.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git-dest",
+      "s3-dest",
+      "Databento"
+     ]
+    }
+   ]
+  }
+ ]
+}

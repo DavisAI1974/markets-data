@@ -1,0 +1,747 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-12_S81.md@0452dadd31#L1-L57",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "**Read in order:** `SESSION_HANDOFF_2026-07-12_S80.md` → CLAUDE.md S80 delta (top) → this file.",
+     "text": "The reading order is SESSION_HANDOFF_2026-07-12_S80.md, then the CLAUDE.md S80 delta, then this file.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-12_S80.md",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "`claude/kalshi-s79-kickoff-ij8t9o` — the repo DEFAULT; push there directly (Greg, S80).",
+     "text": "Work is pushed directly to claude/kalshi-s79-kickoff-ij8t9o, the repo default, as Greg set in S80.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "it is almost certainly a STALE S70 tip (S79 and S80 both hit",
+     "text": "A fresh harness branch is almost certainly a stale S70 tip, which S79 and S80 both hit.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S70",
+      "S79",
+      "S80"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "check `git log --oneline -1` FIRST; if stale, work on s79 instead. Do NOT cut from stale.",
+     "text": "Check git log --oneline -1 first; if the branch is stale, work on s79 instead and do not cut from stale.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git log --oneline -1",
+      "s79"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 11,
+     "quote": "6h durable collector accrues order-book bins + consensus continuously;",
+     "text": "The 6-hour durable collector accrues order-book bins and consensus continuously.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "6h durable collector",
+      "consensus"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "data lands on `data/kalshi-bins` at the END of each ~6h run.",
+     "text": "Data lands on data/kalshi-bins at the end of each roughly 6-hour run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "496k real WTI trades on disk-recipe (46 daily events × top-12",
+     "text": "There are 496k real WTI trades on disk, across 46 daily events and the top-12 strikes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI",
+      "kalshi_history.py"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "strikes, signed `taker_side`) via `research/kalshi/kalshi_history.py` — store is LOCAL/gitignored, so a",
+     "text": "The historical trades are signed by taker_side and come from research/kalshi/kalshi_history.py; the store is local and gitignored.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "taker_side",
+      "kalshi_history.py"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 15,
+     "quote": "fresh container must re-pull: `python research/kalshi/kalshi_history.py --series KXWTI --all --top 12 --skip-candles`",
+     "text": "A fresh container must re-pull the WTI history with kalshi_history.py --series KXWTI --all --top 12 --skip-candles, taking about 7 minutes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_history.py",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "WTI 15/41 contracts significant {0m:6, +1m:8, +5m:1},",
+     "text": "The WTI futures-to-Kalshi lag was significant in 15 of 41 contracts, at lags 0m (6), +1m (8) and +5m (1).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "0m",
+      "+1m",
+      "+5m"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 17,
+     "quote": "Brent replicates {0,+1,+1,+2}; Kalshi NEVER leads (19/19).",
+     "text": "Brent replicates the lag with values 0, +1, +1 and +2, and Kalshi never leads (19 of 19).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 17,
+     "quote": "Futures→Kalshi LAG CONFIRMED one-directional",
+     "text": "The futures-to-Kalshi lag is confirmed as one-directional.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "futures-to-Kalshi lag"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 18,
+     "quote": "Half the liquid strikes re-price a FULL MINUTE",
+     "text": "Half the liquid strikes re-price a full minute late.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "liquid strikes"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Near-ATM: one futures level ≈ 10–25¢ probability vs ~5¢ spread+fee toll → reprice pays the toll,",
+     "text": "Near the money, one futures level is about 10 to 25 cents of probability against a roughly 5 cent spread-plus-fee toll, so a reprice pays the toll.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "spread+fee toll"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 19,
+     "quote": "1–2 more levels = profit. Two layers: futures ladder = DRIVER, Kalshi book = VEHICLE, lag = bridge.",
+     "text": "One or two more levels is profit, with the futures ladder as driver, the Kalshi book as vehicle and the lag as bridge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures ladder",
+      "Kalshi book",
+      "lag"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "EACH TRADE INDIVIDUALLY, NEVER AVERAGE (platform rule, in CLAUDE.md);",
+     "text": "Each trade is judged individually and never averaged, as a platform rule in CLAUDE.md.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 21,
+     "quote": "level-hit reframe (2.00→1.95);",
+     "text": "The level-hit reframe moved a figure from 2.00 to 1.95.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "level-hit reframe"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 22,
+     "quote": "HERD(breadth) > WHALE(persistence) for continuation — whale whipsaws/ends,",
+     "text": "For continuation, herd breadth is preferred over whale persistence, because whale whipsaws and ends.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HERD",
+      "WHALE"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "herd is steep+sustained, herd SIZE is the magnitude predictor;",
+     "text": "Herd is steep and sustained, and herd size is the magnitude predictor.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "herd size"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 23,
+     "quote": "settlement-window filter (SETTLE_UTC guard);",
+     "text": "A settlement-window filter using the SETTLE_UTC guard is a standing rule.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SETTLE_UTC"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "news categories beyond releases need per-category historical scores;",
+     "text": "News categories beyond releases need per-category historical scores.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news categories"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 24,
+     "quote": "weather = GREG'S OWN SPEC — leave the",
+     "text": "Weather is Greg's own spec and the weather build is to be left alone.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather build"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "## S81 BUILD (priority order — Greg delegated)",
+     "text": "The S81 build is in priority order, as Greg delegated it.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "S81 BUILD"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "THE PER-TRADE LEVEL-HIT DATASET** on the historical WTI tape (the each-trade-individually rebuild).",
+     "text": "Priority 1 is the per-trade level-hit dataset on the historical WTI tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level-hit dataset",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "One row per level-hit event: context = {strike moneyness (prob band), side, time-of-day, release flag,",
+     "text": "The level-hit dataset has one row per level-hit event, with context including strike moneyness, side, time-of-day and release flag.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "velocity (levels/min into the hit), herd-vs-whale fingerprint (clip-size diversity + arrival acceleration",
+     "text": "The context also includes velocity in levels per minute into the hit and a herd-versus-whale fingerprint.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "velocity",
+      "herd-vs-whale fingerprint"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "vs repeated-similar-clips persistence), exhaustion state (dipole → 0.5), far-side depth n/a historically}",
+     "text": "The context includes an exhaustion state where the dipole moves to 0.5, and far-side depth is not available historically.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion state",
+      "dipole",
+      "far-side depth"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "+ outcome = {next level hit before reversal? run length, net of THAT strike's actual spread + fee}.",
+     "text": "The outcome is the next level hit before reversal, the run length, and the net of that strike's actual spread and fee.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Output = distributions + winner fingerprints per cell, NEVER a pooled mean.",
+     "text": "The output is distributions and winner fingerprints per cell, never a pooled mean.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 32,
+     "line_end": 33,
+     "quote": "Leakage-gate the features",
+     "text": "The features are to be leakage-gated with odcore.leakage.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore.leakage"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "This is the foundation of the continuation predictor.",
+     "text": "The level-hit dataset is the foundation of the continuation predictor.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "continuation predictor"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "**THURSDAY 7/16 EIA NATGAS (14:30 UTC)** — two tests in one day, data accrues automatically:",
+     "text": "Priority 2 is the Thursday 7/16 EIA natgas release at 14:30 UTC, with two tests in one day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA natgas",
+      "7/16"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 36,
+     "quote": "(a) first LIVE release-day book test: `python research/kalshi/release_book_signal.py --test --series",
+     "text": "Test (a) is the first live release-day book test using release_book_signal.py on KXNATGASD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release_book_signal.py",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "KXNATGASD --data-dir data/kalshi --consensus data/kalshi/consensus.jsonl` after fetching + gunzipping",
+     "text": "The release book test runs against data/kalshi with the consensus file after data/kalshi-bins is fetched and gunzipped.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi",
+      "data/kalshi/consensus.jsonl"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 38,
+     "quote": "(b) the busy-day NATGAS lag measurement (release day = dense tape):",
+     "text": "Test (b) is the busy-day natgas lag measurement, since release day is a dense tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures_kalshi_lag.py",
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "`python research/kalshi/futures_kalshi_lag.py --series KXNATGASD --fetch \"NG=F\"` (pull that day's event",
+     "text": "The busy-day lag runs futures_kalshi_lag.py on KXNATGASD with NG=F, after pulling that day's event trades.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures_kalshi_lag.py",
+      "KXNATGASD",
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "Run `consensus_poll.py` BEFORE Thursday (forecast) and after (join actual via EIA —",
+     "text": "consensus_poll.py is run before Thursday for the forecast and after, joining the actual via EIA.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus_poll.py",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "`kalshi_weather_forecast.py` already fetches EIA actuals).",
+     "text": "kalshi_weather_forecast.py already fetches EIA actuals.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_weather_forecast.py",
+      "EIA actuals"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 42,
+     "quote": "Sub-minute lag resolution** on the lag-0 WTI half: Pyth (Kalshi's own settlement source) or another",
+     "text": "Priority 3 is sub-minute lag resolution on the lag-0 WTI half, using Pyth or another fine feed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth",
+      "lag-0 WTI half"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "decides whether the synchronous-looking half is also exploitable.",
+     "text": "The sub-minute resolution decides whether the synchronous-looking half is also exploitable.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "synchronous-looking half"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "News-category importance budget, move-first**: scan deep underlying history (CL=F/NG=F daily+intraday)",
+     "text": "Priority 4 is a news-category importance budget that scans deep underlying history for big moves with no release driver.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL=F",
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 45,
+     "quote": "how much of the move budget is unexplained (≈ unscheduled news:",
+     "text": "The priority-4 scan asks how much of the move budget is unexplained, which approximates unscheduled news.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "move budget"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 45,
+     "quote": "war/pipeline/capacity/sanctions/LNG/freeze-offs). News-first RSS category scoring accrues forward.",
+     "text": "Unscheduled news includes war, pipeline, capacity, sanctions, LNG and freeze-offs, and News-first RSS category scoring accrues forward.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RSS category scoring"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "Standing: paper-loop RSA demo creds (Greg); AGA pre-2002 (bonus);",
+     "text": "Standing items include paper-loop RSA demo credentials from Greg and AGA pre-2002 as a bonus.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AGA pre-2002",
+      "paper-loop RSA"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 47,
+     "quote": "OD-weather plugs into",
+     "text": "OD-weather plugs into kalshi_weather_forecast.py and kalshi_score.py once Greg's forecaster is ready.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD-weather",
+      "kalshi_weather_forecast.py",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "EACH TRADE INDIVIDUALLY — never average; distributions + per-trade fingerprints, never lead with a mean.",
+     "text": "Each trade is judged individually and never averaged; distributions and per-trade fingerprints are used, never a mean.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "Per-cell always (moneyness band × side × regime × release-flag); never pool across unlike trades.",
+     "text": "Analysis is per cell (moneyness band, side, regime, release flag) and never pools across unlike trades.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "moneyness band",
+      "regime",
+      "release-flag"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "Exclude the daily-settlement convergence window from every historical decision (SETTLE_UTC + guard).",
+     "text": "The daily-settlement convergence window is excluded from every historical decision.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SETTLE_UTC"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 54,
+     "quote": "Merged architecture: catalyst (release/news) = trigger + coarse size; book/flow imbalance + exhaustion =",
+     "text": "The merged architecture makes catalyst the trigger plus coarse size, and book or flow imbalance plus exhaustion the direction plus magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "catalyst",
+      "book/flow imbalance"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "herd breadth = continuation/size; whale signature = scalp-only, whipsaw risk.",
+     "text": "Herd breadth gives continuation and size, while the whale signature is scalp-only with whipsaw risk.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "herd breadth",
+      "whale signature"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "Hubs: KXNATGASD=Henry Hub, KXWTI=Cushing/ICE-settle, KXBRENTD=Brent; all DAILY price-settled.",
+     "text": "The hubs are KXNATGASD for Henry Hub, KXWTI for Cushing or ICE settle, and KXBRENTD for Brent, all daily price-settled.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD",
+      "KXWTI",
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Leakage gate (odcore.leakage) before any signal touches a backtest. Zero synthetic. Provisional-until-live.",
+     "text": "The leakage gate comes before any signal touches a backtest, with zero synthetic data and results provisional until live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore.leakage"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Weather build = Greg's spec, hands off.",
+     "text": "The weather build is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather build"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "`--events` on news_coupling_research = BASENAME (joined onto --data-dir).",
+     "text": "The --events option on news_coupling_research is a basename joined onto --data-dir.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research",
+      "--events",
+      "--data-dir"
+     ]
+    }
+   ]
+  }
+ ]
+}

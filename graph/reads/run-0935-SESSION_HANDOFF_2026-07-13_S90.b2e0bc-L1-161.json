@@ -1,0 +1,1775 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S90.md@0452dadd31#L1-L161",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "came up on the stale S70 tip `3c70ff5`, rebased onto the s79 trunk",
+     "text": "The session came up on the stale S70 tip 3c70ff5 and was rebased onto the s79 trunk claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "3c70ff5",
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "S70",
+      "s79"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "Work in progress - the year pull is running in the background at handoff time",
+     "text": "The year pull is running in the background at handoff time and the handoff is a living record.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "year pull",
+      "S90 handoff"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "update the handoff with your questions now so we don't forget",
+     "text": "Greg asked that the handoff be updated with the open questions now so they are not forgotten.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-13_S90.md"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "The S3 bucket was EMPTY at session start",
+     "text": "The S3 bucket was empty at session start, holding only nymex/_healthcheck.txt.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3 bucket",
+      "nymex/_healthcheck.txt"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Neither the S89 container half (Jan-Jun 2026) nor Greg's box half",
+     "text": "Neither the S89 container half (Jan-Jun 2026) nor Greg's box half (Jul-Dec 2025) had landed any data in S3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S89",
+      "Jan-Jun 2026",
+      "Jul-Dec 2025"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "had landed ANY data. The whole year was unpulled.",
+     "text": "The whole year was unpulled in S3 at session start.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Databento had already-DONE, already-PAID batch jobs that never reached the bucket",
+     "text": "Databento had already-done, already-paid batch jobs that never reached the bucket.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "CL Jan-2026 (x3), CL May-2026, NG May-2026",
+     "text": "Databento jobs for CL Jan-2026 (x3), CL May-2026 and NG May-2026 were already done.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "CL Jan-2026",
+      "CL May-2026",
+      "NG May-2026"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "the MBP-10 year ones done: CL Jul-2025 (x4), NG Jul-2025 (x2)",
+     "text": "The MBP-10 year jobs done at Databento included CL Jul-2025 (x4) and NG Jul-2025 (x2).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MBP-10",
+      "CL Jul-2025",
+      "NG Jul-2025"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "were Greg's own RANDOM TEST PULLS while iterating - NOT a runaway loop",
+     "text": "The duplicate Databento jobs were Greg's own random test pulls made while iterating, not a runaway loop.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Databento",
+      "duplicate jobs"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "~$62 spent so far, ~$35 of it on",
+     "text": "About $62 had been spent on Databento so far, about $35 of it on the duplicate re-submits.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "the resume-skip checks the bucket, which was empty, so each re-run re-charged",
+     "text": "The resume-skip checked the bucket, which was empty, so each re-run was charged again.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "resume-skip",
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "The completed batch files ARE still downloadable (verified list_files: ~29-30 per-day .dbn.zst per month)",
+     "text": "The completed Databento batch files are still downloadable, about 29-30 per-day .dbn.zst files per month (verified by list_files).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      ".dbn.zst",
+      "list_files"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "do NOT recover the old done jobs; just pull everything fresh to AWS",
+     "text": "Greg decided not to recover the old done jobs and to pull everything fresh to AWS.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "old done jobs",
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "do not use old data that isn't already on aws",
+     "text": "Greg's words: do not use old data that is not already on AWS.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Clean uniform corpus > saving ~$22",
+     "text": "A clean uniform corpus was judged worth more than saving about $22.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "corpus"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "do NOT create a new file",
+     "text": "The existing pull_year_mbp10.py is to be used with --dest s3 and no new file is to be created.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py",
+      "--dest s3://"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "python3 research/kalshi/pull_year_mbp10.py --start 2025-07 --end 2026-07",
+     "text": "The background year pull runs pull_year_mbp10.py for 2025-07 to 2026-07.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py",
+      "2025-07",
+      "2026-07"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Full year CL+NG, month-by-month batch (day-split) -> download .dbn.zst -> decode",
+     "text": "The year pull covers CL and NG month by month, with day-split batches, download, and decode.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "CL",
+      "NG",
+      ".dbn.zst"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "upload to `nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz` -> delete local (disk bounded ~1 day)",
+     "text": "Each day is gzipped, uploaded to nymex/nymex_cont under the CL/NG YYYYMMDD name, and the local copy deleted, keeping disk bounded to about one day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nymex/nymex_cont"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "Zero filtering CONFIRMED in code (not just the handoff note)",
+     "text": "Zero filtering was confirmed in the code, not only in the handoff note.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "`DBNStore.from_file(p).to_df()` (all messages/columns) -> `_write_mbp10_df` writes EVERY row",
+     "text": "The batch path reads all messages and columns with DBNStore.from_file(p).to_df() and _write_mbp10_df writes every row.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "DBNStore",
+      "_write_mbp10_df"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "keeps ALL columns verbatim (line 174), `_json_safe` only makes cells serializable",
+     "text": "The writer keeps all columns verbatim (line 174) and _json_safe only makes cells serializable.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "_json_safe",
+      "_write_mbp10_df"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "the old silent row-drop is fixed via the `_undated` fallback (lines 171-172)",
+     "text": "The old silent row-drop was fixed through the _undated fallback at lines 171-172.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "_undated",
+      "row-drop"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "if the container is reclaimed, re-run skips months already in the bucket",
+     "text": "If the container is reclaimed, re-running the pull skips months already in the bucket (resumable).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "DATABENTO_API_KEY + AWS keys (secrets, scratchpad-only, never git)",
+     "text": "The Databento and AWS keys are secrets kept scratchpad-only and never in git; Greg pastes them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS keys"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "job 1 (CL 2025-07) still `queued` at Databento; bucket still filling",
+     "text": "At handoff, job 1 (CL 2025-07) was still queued at Databento and the bucket was still filling.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "job 1",
+      "CL 2025-07"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "then VERIFY a sample day end-to-end (download gz, confirm 76 fields)",
+     "text": "When the first month lands, a sample day is to be verified end to end, confirming 76 fields.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "76 fields"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "rework scoring to read the RAW S3 tape (NOT STARTED, Greg said discuss first)",
+     "text": "JOB 2, reworking scoring to read the raw S3 tape, was not started; Greg said to discuss it first.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "JOB 2",
+      "raw S3 tape"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Four local-tape readers to point at S3 (all read",
+     "text": "Four local-tape readers were to be pointed at S3; all read the local data/nymex_cont or nymex_mbp10 today.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/nymex_cont/",
+      "nymex_mbp10/"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "`month_characterize.py` (`load_cont_full`), `lag_join.py` (`load_nymex_cont`)",
+     "text": "month_characterize.py (load_cont_full) and lag_join.py (load_nymex_cont) are two of the four local-tape readers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "month_characterize.py",
+      "lag_join.py",
+      "load_cont_full",
+      "load_nymex_cont"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "(via `event_move_baseline.load_tape`/`load_tape_depth`), `event_move_baseline.py`",
+     "text": "bucket_continuation.py reads via event_move_baseline.load_tape and load_tape_depth, which are in event_move_baseline.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bucket_continuation.py",
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "reader (stream a day's gz via boto3 + gunzip, local gz cache) behind a `--source s3|local` flag",
+     "text": "The plan is one shared S3 reader that streams a day's gz via boto3 and gunzip with a local gz cache, behind a --source s3|local flag.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "--source s3|local",
+      "boto3"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "do NOT fork (FILE DISCIPLINE)",
+     "text": "The shared S3 reader extends the live files and does not fork them (file discipline).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "FILE DISCIPLINE"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Keep leakage gates, per-cell distributions, $/c never bps",
+     "text": "Leakage gates and per-cell distributions are kept, and $/c is used, never bps.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "leakage gates",
+      "$/c"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "Greg's OD forecaster - HANDS OFF; we build scoreboard/bridge + trade side",
+     "text": "The weather forecaster is Greg's OD forecaster and is hands off; the team builds the scoreboard, bridge and trade side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "OD forecaster",
+      "scoreboard/bridge"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "Greg shared part 1 of `od_weather_discovery_knowledge.json`",
+     "text": "Greg shared part 1 of od_weather_discovery_knowledge.json.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "od_weather_discovery_knowledge.json"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "part 2 + a doc land later via another session",
+     "text": "Part 2 and a doc were to land later via another session.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "od_weather_discovery_knowledge.json"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "pushed to this trunk - a watcher is armed for it",
+     "text": "The later parts are pushed to this trunk and a watcher is armed for them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "trunk"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "OD corrects GFS 2m-temp error (`y = T_obs - T_gfs`, Day 2-5, 00Z, F)",
+     "text": "OD corrects the GFS 2m temperature error, y = T_obs - T_gfs, for Day 2-5 at 00Z in F.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "OD",
+      "GFS 2m-temp"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "gradient-boosted MOS OOS (NOT raw GFS)",
+     "text": "The bar is to beat gradient-boosted MOS out of sample, not raw GFS.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MOS",
+      "GFS"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Train 2022 / test 2023",
+     "text": "The weather model is trained on 2022 and tested on 2023.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "2022",
+      "2023"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Station KGJT (terrain) is the target",
+     "text": "Station KGJT (terrain) is the target station.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KGJT"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "KDDC (flat) is the honesty control (null as intended)",
+     "text": "KDDC (flat) is the honesty control and is null as intended.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KDDC"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "It is a FLOOR, not a ceiling (Greg)",
+     "text": "Greg says the weather result is a floor, not a ceiling.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "weather floor"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "The Day 2-5 numbers are being RE-RUN now",
+     "text": "The Day 2-5 numbers are being re-run now.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Day 2-5"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "if we did nothing else",
+     "text": "The GFS-only numbers are the phase of 'if we did nothing else' before state features.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "GFS-only",
+      "f000",
+      "ERA5"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "State features + rerun + real-city breakdown can only ADD",
+     "text": "State features, a rerun and a real-city breakdown can only add to the result.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "state features",
+      "real-city breakdown"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "OD 3.11 < GBM 3.88 overall, and per winning cell",
+     "text": "OD scores 3.11 against GBM 3.88 overall and per winning cell.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "OD",
+      "GBM"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "so it is a passing result, not a hope",
+     "text": "The floor clears the bar, so it is a passing result and not a hope.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bar"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "The edge is BROAD, and partly inverts the old S82 read (Greg corrected me)",
+     "text": "The edge is broad and partly inverts the old S82 read, as Greg corrected.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S82"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "winter DJF +21%, MID-error 2-5F days +21%",
+     "text": "where_OD_wins shows winter DJF at +21%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "where_OD_wins",
+      "DJF"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "MID-error 2-5F days +21% (n=626, the LARGEST cell)",
+     "text": "MID-error 2-5F days show +21% with n=626, the largest cell.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "where_OD_wins",
+      "MID-error 2-5F"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "(n=626, the LARGEST cell), 32-50F +20%, hot",
+     "text": "The 32-50F cell shows +20%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "32-50F"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "95-105F +10%, autumn SON +6%, ALL leads f048-f120 +7..9%",
+     "text": "The hot 95-105F cell shows +10%, autumn SON +6%, and all leads f048-f120 +7 to 9%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "95-105F",
+      "SON",
+      "f048-f120"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "Hard >5F swings are OD's SMALLEST edge (+3%)",
+     "text": "Hard swings over 5F are OD's smallest edge, at +3%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "OD",
+      ">5F swings"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "So the bread-and-butter is the everyday few-degree miss (most days)",
+     "text": "The bread-and-butter edge is the everyday few-degree miss on most days, not rare frontal blowups.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "OD"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "is narrow: easy <=2F days -> raw, <32F and 50-70F -> climo",
+     "text": "Route-away is narrow: easy days of 2F or less go to raw, and days under 32F and 50-70F go to climo.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "route-away"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "we don't know if it's tall, it only broke down like that",
+     "text": "Greg says depth and capacity are unknown: we do not know if the edge is tall, it only broke down that way.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "depth/capacity"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "cells are the lens it was sliced on, not established structure",
+     "text": "The cells are the lens the result was sliced on, not an established structure.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "cells"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "bank the SHAPE (broad, everyday), not the magnitude",
+     "text": "Bank the shape of the edge (broad, everyday), not its magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "SHAPE"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "Do NOT bank the specific values or over-build sizing",
+     "text": "Do not bank the specific values or over-build sizing on the cells.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "sizing"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "(1) DIRECT - Kalshi KXHIGH* daily-high temp markets",
+     "text": "One trading surface is DIRECT: Kalshi KXHIGH daily-high temperature markets.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH*"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "6-bucket ~2F ladder; the `(value,sigma)->bucket-prob` bridge",
+     "text": "The KXHIGH markets are a 6-bucket roughly 2F ladder, scored through the (value,sigma)->bucket-prob bridge.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kalshi_score.py",
+      "weather_regime_score.py"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "(`nws_temp_feed.py` path B) feeds the NG path forecaster's temp-conditioned cells",
+     "text": "The DRIVER surface is a better forward gas-weighted HDD/CDD from nws_temp_feed.py path B, feeding the NG path forecaster's temperature-conditioned cells.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nws_temp_feed.py",
+      "bucket_continuation.py"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "a book of many small per-(city x bucket x day) binary bets",
+     "text": "The trade distribution is an illustrative walkthrough, not a backtest: a book of many small per-(city x bucket x day) binary bets.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "trade distribution"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "you buy the 1-3 buckets the market centered away from",
+     "text": "On a mid-error day OD hands a full ladder distribution and one buys the 1-3 buckets the market centered away from.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "OD",
+      "ladder"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "books thin -> depth is the binding constraint, not fee",
+     "text": "Books are thin, so depth is the binding constraint, not fee.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "depth"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "~8-20 lines/day x ~5-8 cities",
+     "text": "The walkthrough sizes the book at about 8-20 lines a day across about 5-8 cities.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "lines/day",
+      "cities"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "the edge shows in the AGGREGATE of ~50-100 lines/week, never a single line",
+     "text": "The edge shows in the aggregate of about 50-100 lines a week, never in a single line.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "aggregate"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "Per-cell never pooled; report the edge DISTRIBUTION across lines",
+     "text": "Per-cell results are never pooled; the edge distribution across lines is reported.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "per-cell"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "Test the BTC ~1-second look-ahead on HH NG NYMEX FUTURES directly",
+     "text": "Test the BTC ~1-second look-ahead directly on Henry Hub natural gas NYMEX futures, not Kalshi.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "HH NG NYMEX FUTURES"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "fine-resolution PRICE-REVERSAL timing enters ~5-6 bps off the true turn at 1-sec vs ~9-11 at",
+     "text": "In the crypto era, fine-resolution price-reversal timing entered about 5-6 bps off the true turn at 1-second versus about 9-11 at 1-minute.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S36",
+      "S37"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "stacked with the DIPOLE divergence/exhaustion FILTER",
+     "text": "The reversal timing is stacked with the DIPOLE divergence/exhaustion filter.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/info_dipole.py",
+      "_info_dipole_gated_swing.py"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "on the ACTUAL NYMEX futures tape, not the lagged Kalshi market",
+     "text": "The test is to run on the actual NYMEX futures tape, not the lagged Kalshi market.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX futures"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "We now HAVE the raw MBP-10 NG (+CL) tick corpus on S3",
+     "text": "The raw MBP-10 NG and CL tick corpus is now held on S3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MBP-10",
+      "S3"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "Per-cell, leakage-gated, net-of-fee maker AND taker",
+     "text": "The test is to be per-cell, leakage-gated and net of fee for maker and taker.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "maker",
+      "taker"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "the STATIC divergence read (book opposes move -> reversal) did NOT transfer",
+     "text": "On the S90 quick canary (1 NG day, 2025-07-17, 34.5k trades), the static divergence read did not transfer to NG.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "S90 quick canary",
+      "2025-07-17"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "divergence reversal 0.26-0.39, slightly BELOW aligned, lift ~0 to -0.04",
+     "text": "The divergence reversal was 0.26-0.39, slightly below aligned, with lift about 0 to -0.04.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "divergence reversal"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "(opposite sign to BTC's +). NOT a refutation",
+     "text": "The NG lift sign is opposite to BTC's, and the result is not a refutation.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "BTC"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "(1) only static imb_level tested, NOT the EXHAUSTION factor",
+     "text": "Only the static imb_level was tested, not the exhaustion factor.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "imb_level",
+      "EXHAUSTION"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "one trending EIA-Thursday day (reversal base",
+     "text": "The canary used one trending EIA-Thursday day, whose reversal base rate was below 0.5.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "EIA-Thursday"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "Machinery verified (reads raw NG MBP-10 end-to-end)",
+     "text": "The canary machinery was verified to read raw NG MBP-10 end to end.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ng_dipole_canary.py",
+      "ng_exhaustion_canary.py"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "FAINT but RIGHT-SIGNED pulse at longer windows",
+     "text": "The exhaustion read showed a faint but right-signed pulse at longer windows.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "exhaustion canary"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "oppose+exhaust 0.410 vs trend+strengthen",
+     "text": "At W=60/K=30/F=60 oppose+exhaust was 0.410 against trend+strengthen 0.382, a +2.7pp difference.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "W=60",
+      "K=30",
+      "F=60"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "exhaust ~0.410 > strengthen ~0.38-0.40 regardless of side",
+     "text": "Exhaustion was about 0.410 against strengthen 0.38-0.40 regardless of side, the exhaustion factor doing the work.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "Tiny, 1 trend day, no per-cell/fee",
+     "text": "The exhaustion result is tiny, from one trend day, with no per-cell and no fee.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2025-07-17",
+     "mentions": [
+      "exhaustion canary"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "the canary binned to 1-SECOND - FAR too coarse",
+     "text": "The canary was binned to 1-second, which is far too coarse, per Greg.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "1-second binning"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 96,
+     "quote": "Our raw MBP-10 tape is NANOSECOND",
+     "text": "The raw MBP-10 tape is nanosecond resolution and 1-second binning threw away the resolution the edge lives at.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MBP-10",
+      "ts_event",
+      "ts_recv"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 100,
+     "quote": "work at NATIVE TICK / ms resolution (event-time, not binned)",
+     "text": "The real test is at native tick or millisecond resolution, event-time not binned, per-cell across the full S3 year.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3 year"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "Fees are secondary for this audience",
+     "text": "Fees are secondary for this audience; the edge is latency and microstructure.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "fees"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 102,
+     "quote": "a NYMEX-products agent - survey the NYMEX product catalog",
+     "text": "A NYMEX-products agent is to survey the product catalog, find the best fit, and test the top 5.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX-products agent"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "the Kalshi product-ranking agent already ran this session",
+     "text": "The Kalshi product-ranking agent already ran this session and its result lands asynchronously.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kalshi product-ranking agent"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 106,
+     "quote": "Small futures edges fit HIGH VOLUME + frequency",
+     "text": "Small futures edges fit high volume and frequency, the opposite capacity constraint from thin Kalshi weather books.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "~0.3-tick fee floor"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "Q1 pre-processing scope - RESOLVED",
+     "text": "Q1, the pre-processing scope, is resolved.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Q1"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 111,
+     "quote": "TRADE SELECTION (raw tape is every message; `price` is present on book-update rows too",
+     "text": "Trade selection filters action=='T' to rebuild the S85 trade-print price path, because price is also present on book-update rows.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "action=='T'",
+      "S85"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "bid_dep=sum(bid_sz_00..09)`, `ask_dep=sum(ask_sz_00..09)",
+     "text": "Ladder aggregation sets bid_dep and ask_dep as sums of the bid and ask sizes across levels 00 to 09.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bid_dep",
+      "ask_dep"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "Old reduced tapes already had these baked in at ingest",
+     "text": "Old reduced tapes already had these derivations baked in at ingest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "reduced tapes"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "Q2 weather interface - DONE",
+     "text": "Q2, the weather interface, is done.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "WEATHER_FORECAST_INTERFACE_S90.md"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 116,
+     "quote": "per-`(city x regime x lead)` residual distribution",
+     "text": "The weather interface emits a per-(city x regime x lead) residual distribution with pre-hoc regime and routing, on the real KXHIGH cities.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "WEATHER_FORECAST_INTERFACE_S90.md",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 118,
+     "quote": "Q3 sizing/EV harness - DEFERRED (Greg's call)",
+     "text": "The sizing and EV harness is deferred on Greg's call until the rerun gives real per-cell distributions.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Q3"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "daily std ~$296 fixed at 200x12",
+     "text": "Daily standard deviation is about $296 at a fixed 200x12.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "200x12"
+     ]
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "Q4 S3 reader - BUILT + self-tested",
+     "text": "Q4, the S3 reader, is built and self-tested.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "load_cont_day(root, day, source='local'|'s3', trades_only=True)",
+     "text": "load_cont_day takes source local or s3, with trades_only, streaming from S3 with a local gz cache.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "load_cont_day",
+      "normalize_mbp10_row"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "NOT yet validated against a real S3 day (bucket still filling)",
+     "text": "The S3 reader is not yet validated against a real S3 day because the bucket was still filling.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3 reader"
+     ]
+    },
+    {
+     "line_start": 124,
+     "line_end": 126,
+     "quote": "rework `bucket_continuation.py`/`event_move_baseline` RELEASE-WINDOW loaders",
+     "text": "The remaining Job 2 piece is reworking the release-window loaders to slice windows from the raw S3 continuous tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bucket_continuation.py",
+      "event_move_baseline"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "Weather scoring = SCRIPT first, workflow only for the verify pass later",
+     "text": "Weather scoring is a script first; a workflow is used only for the adversarial verify pass, later.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "weather_regime_score.py",
+      "forecaster_month_pass.workflow.js"
+     ]
+    },
+    {
+     "line_start": 133,
+     "line_end": 134,
+     "quote": "2nd trading platform (Greg this session)",
+     "text": "A second prediction-market venue will likely be needed for capacity, but deferred until live.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "2nd trading platform"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "get things set up on aws correctly for our code to live there",
+     "text": "Greg asked that things be set up on AWS correctly so the code can live there.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "deploy/aws/"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 142,
+     "quote": "setup.sh` (idempotent box setup: deps",
+     "text": "deploy/aws/ holds setup.sh, an idempotent box setup, plus systemd units for the year pull, the trunk update and the daily lifecycle.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "deploy/aws/",
+      "setup.sh",
+      "nymex-pull.service",
+      "markets-daily.service"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "timer DISABLED until the scorer exists",
+     "text": "The daily lifecycle timer is disabled until the scorer exists.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "markets-daily.timer",
+      "daily_lifecycle.sh"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "Recommends an IAM instance ROLE so the",
+     "text": "The deploy kit recommends an IAM instance role so the only on-disk secret is the Databento key.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "IAM instance ROLE",
+      "Databento key"
+     ]
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "I cannot provision compute (S3-only creds)",
+     "text": "Claude cannot provision compute because its credentials are S3-only; Greg spins up the instance.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3-only creds"
+     ]
+    },
+    {
+     "line_start": 143,
+     "line_end": 143,
+     "quote": "we want hourly ... don't roll temps up",
+     "text": "Greg wants hourly weather data, and temperatures not rolled up into one number.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "hourly weather"
+     ]
+    },
+    {
+     "line_start": 144,
+     "line_end": 145,
+     "quote": "The daily gw_degree_days rollup was",
+     "text": "The daily gw_degree_days rollup was the same reduction mistake as the reduced MBP-10 tape.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "gw_degree_days",
+      "nws_temp_feed.py"
+     ]
+    },
+    {
+     "line_start": 145,
+     "line_end": 147,
+     "quote": "fetch_asos_raw` (EVERY quantitative ASOS field",
+     "text": "fetch_asos_raw fetches every quantitative ASOS field and every observation verbatim.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "fetch_asos_raw",
+      "ingest_hourly_raw",
+      "nws_temp_feed.py"
+     ]
+    },
+    {
+     "line_start": 147,
+     "line_end": 148,
+     "quote": "resumable, zero reduction) + `--ingest-hourly` CLI",
+     "text": "ingest_hourly_raw writes gzipped jsonl per station-month to S3, resumable with zero reduction, exposed through a --ingest-hourly CLI.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ingest_hourly_raw",
+      "--ingest-hourly",
+      "weather/nws_hourly/"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "Stations = 16 gas-demand metros + KXHIGH cities",
+     "text": "The stations are 16 gas-demand metros plus the KXHIGH cities, with AUS and SAT added.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "AUS",
+      "SAT",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "Canary NYC verified (36 obs x 28 fields)",
+     "text": "The NYC canary was verified at 36 observations by 28 fields.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYC"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "Full-history pull 2024-07..2026-08 launched to",
+     "text": "A full-history pull for 2024-07 to 2026-08 was launched to S3.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "2024-07..2026-08"
+     ]
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "AGGREGATE (daily HIGH for KXHIGH, gas-weighted HDD/CDD for HH) on the TRADE side, not ingest",
+     "text": "Aggregation to daily high for KXHIGH and gas-weighted HDD/CDD for HH happens on the trade side, not at ingest.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH",
+      "HH"
+     ]
+    },
+    {
+     "line_start": 151,
+     "line_end": 152,
+     "quote": "refactor `realized_index` to aggregate FROM the raw S3 hourly",
+     "text": "A follow-on is to refactor realized_index to aggregate from the raw S3 hourly instead of re-fetching IEM.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "realized_index",
+      "IEM"
+     ]
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "CONFIRM the exact KXHIGH settlement station per market city",
+     "text": "The exact KXHIGH settlement station per market city must be confirmed before trading, e.g. KXHIGHNY is Central Park NYC.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHNY",
+      "KXHIGHCHI",
+      "Central Park NYC",
+      "Midway MDW"
+     ]
+    },
+    {
+     "line_start": 153,
+     "line_end": 154,
+     "quote": "The daily gw_degree_days.json is now an S3-synced DERIVED convenience",
+     "text": "The daily gw_degree_days.json is now a derived S3-synced convenience, not the store.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "gw_degree_days.json",
+      "weather/nws_temp/"
+     ]
+    },
+    {
+     "line_start": 155,
+     "line_end": 155,
+     "quote": "move all the bento data from git to aws",
+     "text": "Greg asked to move all the bento data from git to AWS.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bento data"
+     ]
+    },
+    {
+     "line_start": 156,
+     "line_end": 157,
+     "quote": "Copied the S85 trades tape (`nymex_tape/`, 28) + S86 depth tape (`nymex_mbp10/`, 27)",
+     "text": "The S85 trades tape (28 files) and S86 depth tape (27 files) were copied to S3, 55 files and 3.75 MB, verified.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nymex_tape/",
+      "nymex_mbp10/",
+      "data/nymex-ticks"
+     ]
+    },
+    {
+     "line_start": 158,
+     "line_end": 158,
+     "quote": "0 bento files remain on tip",
+     "text": "After removal and push, zero bento files remain on the branch tip, though history still holds old copies.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ee9f393..1634d1f"
+     ]
+    },
+    {
+     "line_start": 159,
+     "line_end": 159,
+     "quote": "Updated `kalshi-session-start` to restore these from S3",
+     "text": "The kalshi-session-start skill was updated to restore the bento data from S3 with boto3 instead of git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kalshi-session-start",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 161,
+     "line_end": 161,
+     "quote": "Net: git holds NO bento data now; the bucket is the single store",
+     "text": "Git holds no bento data now; the S3 bucket is the single store for all Databento tapes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "git",
+      "S3"
+     ]
+    }
+   ]
+  }
+ ]
+}

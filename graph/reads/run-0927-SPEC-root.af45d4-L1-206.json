@@ -1,0 +1,2116 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/SPEC-root.md@ee4da3f120#L1-L206",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Status: APPROVED by Greg, 2026-11-16 (\"Foundation is good\").",
+     "text": "The foundation spec was APPROVED by Greg on 2026-11-16 (\"Foundation is good\").",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-root.md"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "This covers the foundation of ROOT.",
+     "text": "This spec covers the foundation of ROOT.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "The calculations that are added on top of it are part 2",
+     "text": "The calculations added on top of the foundation are part 2, which is not designed yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "part 2"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Every decision in it is recorded, in Greg's words where he gave them",
+     "text": "Every decision in the spec is recorded, in Greg's words where he gave them, in ROOT_GAMEPLAN_DECISIONS.md.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "ROOT is the first set of calculations made from the tape, done once, in one place",
+     "text": "ROOT is the first set of calculations made from the tape, done once, in one place, that every later stage reads from.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "It keeps that purpose, with one addition: it first pins everything together on one timeline.",
+     "text": "ROOT keeps that purpose, with one addition: it first pins everything together on one timeline.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "we are trying to find out which pieces of data dictate what happens",
+     "text": "The rebuild is because we are trying to find out which pieces of data dictate what happens.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "the calculated data for a trade day will be shown to Frankie one tick at a time",
+     "text": "The calculated data for a trade day will be shown to Frankie one tick at a time so he learns to recognize things as they unfold.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Frankie"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "sees what else in the market is changing at the same moment, and makes connections we may have missed.",
+     "text": "Frankie sees what else in the market is changing at the same moment, and makes connections we may have missed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Frankie"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "That only works if nothing was dropped, nothing was decided ahead of time, and no row holds anything from later.",
+     "text": "The approach only works if nothing was dropped, nothing was decided ahead of time, and no row holds anything from later.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "ROOT is built to run the same way on a live feed as on the historical tape",
+     "text": "ROOT is built to run the same way on a live feed as on the historical tape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "A live connection is not part of this build, but nothing in the design may prevent it.",
+     "text": "A live connection is not part of this build, but nothing in the design may prevent it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "live connection"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Scope of this build: front-month natural gas, the four trade days Mon Oct 2, Tue Oct 3",
+     "text": "The scope is front-month natural gas, the four trade days Mon Oct 2, Tue Oct 3, Tue Oct 17 and Wed Oct 18, 2023.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Mon Oct 2",
+      "Tue Oct 3",
+      "Tue Oct 17",
+      "Wed Oct 18"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "A trade day runs 6:00 pm Eastern the evening before to 5:00 pm Eastern on the named date.",
+     "text": "A trade day runs 6:00 pm Eastern the evening before to 5:00 pm Eastern on the named date.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "A tick is one single message from the exchange.",
+     "text": "A tick is one single message from the exchange.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Each written tick is one row, in tape order.",
+     "text": "Each written tick is one row, in tape order.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "timeline"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "nothing is merged, grouped, sampled or left out.",
+     "text": "Within what is written, nothing is merged, grouped, sampled or left out.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "timeline"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Ticks that share a nanosecond stay separate rows.",
+     "text": "Ticks that share a nanosecond stay separate rows.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "timeline"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "closed by Greg, 2026-11-16). The book walks every tick of the week from the exchange's",
+     "text": "Which ticks get rows was closed by Greg on 2026-11-16; the book walks every tick of the week from the exchange's Sunday start-up.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "book"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "every tick of each of the four trade days, 6 pm to 5 pm;",
+     "text": "Rows are written for every tick of each of the four trade days, 6 pm to 5 pm.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "timeline"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "the 5 pm to 6 pm stretch just before each of those trade days opens",
+     "text": "Rows are written for the 5 pm to 6 pm stretch just before each of those trade days opens, marked as the stretch.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5 pm to 6 pm stretch"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "and the one just after it closes, each",
+     "text": "Rows are written for the 5 pm to 6 pm stretch just after each of those trade days closes, marked as the stretch.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5 pm to 6 pm stretch"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "for trade day Mon Oct 2 only, the exchange's Sunday start-up before it",
+     "text": "Rows are written for the exchange's Sunday start-up before trade day Mon Oct 2 only, marked.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Mon Oct 2",
+      "Sunday start-up"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "the clear, the re-listed orders and the",
+     "text": "The Sunday start-up consists of the clear, the re-listed orders and the orders placed before the open.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Sunday start-up"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "Ticks that belong to no built trade day are run through the book and not written",
+     "text": "Ticks that belong to no built trade day are run through the book and not written.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "warm-up"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "Monday Oct 16 and the Sunday",
+     "text": "Monday Oct 16 and the Sunday before it are warm-up, run through the book and not written.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Monday Oct 16",
+      "warm-up"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "the hours after 6 pm at the end of the Oct 3 and Oct 18 files",
+     "text": "The hours after 6 pm at the end of the Oct 3 and Oct 18 files belong to the next trade day and are shelved, not written.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Oct 3 file",
+      "Oct 18 file"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Those extra ticks exist only to complete the book",
+     "text": "The extra ticks exist only to complete the book.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extra ticks"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "trade-day sheets, are not counted there, and no calculation runs on them.",
+     "text": "The extra ticks are not rows on the four trade-day sheets, are not counted there, and no calculation runs on them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extra ticks"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 43,
+     "quote": "them it is kept completely apart, in its own output and its own workbook.",
+     "text": "If anything has to be calculated on the extra ticks, it is kept completely apart, in its own output and its own workbook.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extra ticks"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 44,
+     "quote": "position; a trade day's sheet shows the stretch before it, the trade day, and the stretch after it.",
+     "text": "The stored rows are kept once, by position; a trade day's sheet shows the stretch before it, the trade day, and the stretch after it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day sheet"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "\"Touched\" means the order or price that this tick acted on.",
+     "text": "\"Touched\" means the order or price that this tick acted on.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "touched"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Every field the tape carries: exchange time, received time, action (add, cancel, modify, trade, fill, clear, none),",
+     "text": "Section A carries every field the tape carries, including exchange time, received time and action.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section A",
+      "native tape"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "side, price, size, order number, the exchange's flags and sequence number, channel, contract number.",
+     "text": "Section A also carries side, price, size, order number, the exchange's flags and sequence number, channel and contract number.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section A"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "One of three labels, decided by exchange time: a trade day; the 5 pm to 6 pm stretch; or the exchange's Sunday",
+     "text": "Section B labels, never used in a calculation, give each row one of three labels decided by exchange time: a trade day, the 5 pm to 6 pm stretch, or the exchange's Sunday start-up before 5 pm on Sunday.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section B"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "Position on the tape, numbered fresh across the week.",
+     "text": "Position on the tape is numbered fresh across the week.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section B"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "The raw file the row came from, with that file's fingerprint.",
+     "text": "Each row carries the raw file it came from, with that file's fingerprint.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section B"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "The contract, read from the tape's own symbol record.",
+     "text": "The contract is read from the tape's own symbol record.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section B"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "The expiry date is not on the order tape; it joins when",
+     "text": "The expiry date is not on the order tape; it joins when the exchange's contract definitions are held.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "expiry date"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "The 2:28 to 2:30 pm Eastern settlement window, marked on the rows inside it.",
+     "text": "The 2:28 to 2:30 pm Eastern settlement window is marked on the rows inside it.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settlement window"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "It is the position of the event's first",
+     "text": "The exchange's event label is the position of the event's first tick, so it is known as soon as the event starts.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event label"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "The exchange's own end-of-event flag stays on the tick that",
+     "text": "The exchange's own end-of-event flag stays on the tick that carries it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "end-of-event flag"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "The touched order's size before and after.",
+     "text": "Section C records the touched order's size before and after.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Whether it joined, stayed, shrank, lost its place in line, or left; and if it left, whether by cancel or by fill.",
+     "text": "Section C records whether the order joined, stayed, shrank, lost its place in line, or left, and if it left, whether by cancel or by fill.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "How many orders and how much size were ahead of it in line just before.",
+     "text": "Section C records how many orders and how much size were ahead of the touched order in line just before.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "Which step of its life this is so far, the tick where it first entered, and the tick of its previous step.",
+     "text": "Section C records which step of its life this is so far, the tick where it first entered, and the tick of its previous step.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "the order entered during the extra ticks that are not written out, the row carries a mark saying it entered before",
+     "text": "When an order entered during the extra ticks that are not written out, the row carries a mark saying it entered before the written record.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extra ticks"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "the written record; its times are still on the row.",
+     "text": "In that case the order's times are still on the row.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extra ticks"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "When an order changes price it leaves one line and joins another.",
+     "text": "When an order changes price it leaves one line and joins another.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 72,
+     "quote": "The row carries both prices, and for each the",
+     "text": "The row carries both prices, and for each price the line's total size and number of orders just before and just after.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "When it first entered and when it last took its place in line, each on both clocks, and how long it has rested.",
+     "text": "Section C records when the order first entered and when it last took its place in line, each on both clocks, and how long it has rested.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "For an order carried over the weekend this is marked",
+     "text": "For an order carried over the weekend, the rested time is marked \"at least\".",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weekend"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "How many price levels from the best price the action happened at.",
+     "text": "Section C records how many price levels from the best price the action happened at.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section C"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "Anything irregular, on the tick where it happens: the exchange's sequence number going backwards",
+     "text": "Anything irregular is recorded on the tick where it happens, including the exchange's sequence number going backwards.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "irregular marks"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "a message for an order the book does not know, a message that could not be applied",
+     "text": "Irregular marks include a cancel for more than was resting, a message for an order the book does not know, and a message that could not be applied, with the reason.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "irregular marks"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "The sequence number itself is on every row; it is shared with other contracts on the exchange's",
+     "text": "The sequence number itself is on every row; it is shared with other contracts on the exchange's channel.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sequence number"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "channel, so jumps forward are normal and are not flagged.",
+     "text": "Jumps forward in the sequence number are normal and are not flagged.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sequence number"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "Best bid, best ask and the gap between them.",
+     "text": "Section D records the best bid, the best ask and the gap between them.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "For the bid side and the ask side: total size, number of orders, number of price levels, over the whole book.",
+     "text": "Section D records, for the bid side and the ask side, total size, number of orders and number of price levels over the whole book.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "At the best bid and at the best ask: size, number of orders, and the front order's size and times.",
+     "text": "Section D records, at the best bid and at the best ask, size, number of orders, and the front order's size and times.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "At the touched price: the full line, every order in order with its size and times",
+     "text": "Section D records, at the touched price, the full line with every order in order with its size and times.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "Measured on the seven raw files held (2026-11-16): the longest line",
+     "text": "On the seven raw files held on 2026-11-16, the longest line at one price at any tick was measured.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "raw files"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "at one price at any tick is 49 orders, the usual line is 7 to 8,",
+     "text": "The longest line at one price at any tick is 49 orders, and the usual line is 7 to 8 orders.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "and 99 of every 100 ticks have 24 or fewer.",
+     "text": "99 of every 100 ticks have 24 or fewer orders at one price.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "A line of 49 orders is about 4,500 characters, so a full line always fits in one workbook cell",
+     "text": "A line of 49 orders is about 4,500 characters, so a full line always fits in one workbook cell.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "workbook cell"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "(the limit is 32,767).",
+     "text": "The workbook cell limit is 32,767.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "workbook cell"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "When an order changes price, the full line is given at the price it joined.",
+     "text": "When an order changes price, the full line is given at the price it joined.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "Best bid moved; best ask moved (from what price to what price).",
+     "text": "Section E marks when the best bid moved and when the best ask moved, from what price to what price.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section E"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "A price level appeared; a price level emptied.",
+     "text": "Section E marks when a price level appeared and when a price level emptied.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section E"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "The order at the front of a line changed.",
+     "text": "Section E marks when the order at the front of a line changed.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section E"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "Each trade's side and size exactly as the tape gives them, and its price.",
+     "text": "Section F gives each trade's side and size exactly as the tape gives them, and its price.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section F"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "As specified in `SPEC-outside.md` (approved by Greg, 2026-11-16): the same 13 as the original files, with four",
+     "text": "The 13 outside data points are as specified in SPEC-outside.md, approved by Greg on 2026-11-16, the same 13 as the original files.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "SPEC-outside.md"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "fixes, kept simple for this first ROOT part (one forecast per trade day; the Thursday storage figure).",
+     "text": "The outside data points carry four fixes, kept simple for this first ROOT part: one forecast per trade day and the Thursday storage figure.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SPEC-outside.md",
+      "Thursday storage figure"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "Each figure is on every row.",
+     "text": "Each outside figure is on every row.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section G"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "A value holds from the moment it became known until the next one replaces it.",
+     "text": "A value holds from the moment it became known until the next one replaces it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section G"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "A value that could not be obtained is empty with its reason.",
+     "text": "A value that could not be obtained is empty with its reason.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section G"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "Nothing is estimated or filled in.",
+     "text": "Nothing is estimated or filled in.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section G"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "every price level and every order, at every trade, at the first written row of",
+     "text": "A full picture of the book holds every price level and every order, at every trade, at the first written row of each trade day's sheet.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book pictures"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "each trade day's sheet, and at its last.",
+     "text": "The full picture of the book is also taken at the last written row of each trade day's sheet.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book pictures"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "With these and the rows, the complete book at any written tick can be",
+     "text": "With the book pictures and the rows, the complete book at any written tick can be produced exactly.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book pictures"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "The last picture also shows which orders were still resting when the record ends.",
+     "text": "The last picture also shows which orders were still resting when the record ends.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book pictures"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "Each raw file opens with the vendor's own restatement of the book.",
+     "text": "Each raw file opens with the vendor's own restatement of the book.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "vendor snapshot records"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "messages from the exchange at that moment, so they are not ticks.",
+     "text": "The vendor snapshot records are not messages from the exchange at that moment, so they are not ticks.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "vendor snapshot records"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "They are kept in their own table, each compared",
+     "text": "The vendor snapshot records are kept in their own table, each compared with our carried book.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "vendor snapshot records"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "with our carried book, with the result recorded.",
+     "text": "Each snapshot record is compared with our carried book, with the result recorded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "vendor snapshot records"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "counts, fingerprints of every input and output, and the result of every check.",
+     "text": "Every run has a receipt with counts, fingerprints of every input and output, and the result of every check.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "receipt"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "One sheet per trade day, one row per tick, written from the timeline.",
+     "text": "The workbook has one sheet per trade day, one row per tick, written from the timeline.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "workbook"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "A first sheet, \"READ ME FIRST\", worded in `WORKBOOK_README_PAGE.md`, so that a reader never mistakes a repeated",
+     "text": "A first sheet, READ ME FIRST, is worded in WORKBOOK_README_PAGE.md so that a reader never mistakes a repeated value for missing data.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WORKBOOK_README_PAGE.md",
+      "READ ME FIRST"
+     ]
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "value or an empty column for missing data.",
+     "text": "The README sheet ensures a reader never mistakes an empty column for missing data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "READ ME FIRST"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "Columns that later calculations will fill are present and empty until then.",
+     "text": "Columns that later calculations will fill are present and empty until then.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "workbook"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "background documents (L001 to L026, L081, L082) are not market data for a tick",
+     "text": "Reference fields naming background documents (L001 to L026, L081, L082) are not market data for a tick and are not on these sheets.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L001 to L026",
+      "L081",
+      "L082"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "He's going to have to learn in the classroom and then apply that in rt.",
+     "text": "Greg said: He's going to have to learn in the classroom and then apply that in rt.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Frankie"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "In the classroom, a historical trade day is shown to Frankie one tick at a time",
+     "text": "In the classroom, a historical trade day is shown to Frankie one tick at a time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Frankie",
+      "classroom"
+     ]
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "out ahead of time on its rows.",
+     "text": "In the classroom, everything worked out ahead of time is on the rows shown to Frankie.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Frankie",
+      "classroom"
+     ]
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "Every column carries a mark saying whether it is shown to him.",
+     "text": "Every column carries a mark saying whether it is shown to him; the default is shown.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Frankie"
+     ]
+    },
+    {
+     "line_start": 130,
+     "line_end": 130,
+     "quote": "blind test later; none is being built now.",
+     "text": "The mark leaves room for a blind test later, and none is being built now.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind test"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "The foundation does not do these. They are part 2 or later work:",
+     "text": "The foundation does not do the following, which are part 2 or later work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "part 2"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "It does not define or find the bigger lifecycles (families, dipoles, pre-births, ramps, refill, recovery,",
+     "text": "The foundation does not define or find the bigger lifecycles (families, dipoles, pre-births, ramps, refill, recovery, turnover).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "families",
+      "dipoles",
+      "pre-births",
+      "ramps",
+      "refill",
+      "recovery",
+      "turnover"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "turnover), and it does not answer what the S fields were measuring.",
+     "text": "The foundation does not answer what the S fields were measuring.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S fields"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "Those need definitions worked out first.",
+     "text": "Those lifecycles and the S fields need definitions worked out first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S fields"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "It does not add trades up into \"flow\" over any stretch.",
+     "text": "The foundation does not add trades up into flow over any stretch.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flow"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "It does not fill the Step 1 columns or the \"legacy\" columns",
+     "text": "The foundation does not fill the Step 1 columns or the legacy columns.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Step 1 columns",
+      "legacy columns"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "(handled separately) or Frankie's outputs (blank).",
+     "text": "The legacy columns are handled separately, and Frankie's outputs are left blank.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "legacy columns",
+      "Frankie's outputs"
+     ]
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "Its own calculations use no fixed window, cap, threshold, top-N view, sample, average or rate.",
+     "text": "Its own calculations use no fixed window, cap, threshold, top-N view, sample, average or rate.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "foundation calculations"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "data points are prepared figures; the choices inside them are declared by name.",
+     "text": "The 13 outside data points are prepared figures; the choices inside them are declared by name.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside data points"
+     ]
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "No trading cost, fee or fill assumption enters anything.",
+     "text": "No trading cost, fee or fill assumption enters anything.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 146,
+     "line_end": 146,
+     "quote": "Read the raw files of the trade week in order.",
+     "text": "Step 1 of the run is to read the raw files of the trade week in order.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "raw files"
+     ]
+    },
+    {
+     "line_start": 147,
+     "line_end": 147,
+     "quote": "and pin them, and check them.",
+     "text": "The 13 outside data points are prepared, pinned and checked.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside data points"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "Walk the tape once from the exchange's Sunday start-up.",
+     "text": "Step 2 walks the tape once from the exchange's Sunday start-up.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "one pass"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "One book is kept in memory for the whole",
+     "text": "One book is kept in memory for the whole week and is never restarted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "Each tick is applied to the book.",
+     "text": "Each tick is applied to the book.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "For a written tick, its row is made in that",
+     "text": "For a written tick, its row is made in that same step as the tick is applied.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rows"
+     ]
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "same step, with everything in sections A to G taken at that tick.",
+     "text": "The row is made with everything in sections A to G taken at that tick.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sections A to G"
+     ]
+    },
+    {
+     "line_start": 151,
+     "line_end": 151,
+     "quote": "Ticks that belong to no built trade day are run through the book so that it is right when the next",
+     "text": "Warm-up ticks that belong to no built trade day are run through the book so that it is right when the next written row comes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "warm-up"
+     ]
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "Nothing is written out for them.",
+     "text": "Nothing is written out for the warm-up ticks.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "warm-up"
+     ]
+    },
+    {
+     "line_start": 153,
+     "line_end": 153,
+     "quote": "Only when every check below passes is ROOT finished for that trade day.",
+     "text": "Only when every check passes is ROOT finished for that trade day, and no later stage starts before that.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 160,
+     "line_end": 160,
+     "quote": "`calendar` | The exchange's times: trade day, the 5 pm to 6 pm stretch, the week, the settlement window.",
+     "text": "The calendar part holds the exchange's times: trade day, the 5 pm to 6 pm stretch, the week and the settlement window; it depends on none.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calendar"
+     ]
+    },
+    {
+     "line_start": 161,
+     "line_end": 161,
+     "quote": "Reads the raw files of a trade week in order, every record; separates the vendor's snapshot records",
+     "text": "The tape part reads the raw files of a trade week in order, every record, and separates the vendor's snapshot records.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tape"
+     ]
+    },
+    {
+     "line_start": 161,
+     "line_end": 161,
+     "quote": "takes the contract from the tape; refuses, naming the file, if one is missing.",
+     "text": "The tape part takes the contract from the tape and refuses, naming the file, if one is missing; it depends on calendar.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tape",
+      "calendar"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "One book per contract for the week: every order with its place in line and its times",
+     "text": "The book part keeps one book per contract for the week: every order with its place in line and its times; it depends on tape.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book",
+      "tape"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "the running whole-book figures; the front orders.",
+     "text": "The book part also keeps the running whole-book figures and the front orders.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "The one pass: builds each tick's row, sections A to F.",
+     "text": "The rows part is the one pass that builds each tick's row, sections A to F; it depends on book.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rows",
+      "book"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "Prepares the 13 outside data points and pins them onto the rows, section G.",
+     "text": "The outside part prepares the 13 outside data points and pins them onto the rows, section G; it depends on calendar and rows.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside",
+      "section G"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "It gets its own short spec, with each point's source, formula and timing, once the files can be reached.",
+     "text": "The outside part gets its own short spec, with each point's source, formula and timing, once the files can be reached.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside"
+     ]
+    },
+    {
+     "line_start": 165,
+     "line_end": 165,
+     "quote": "Writes the rows, the book pictures at every trade, the snapshot table and the receipt.",
+     "text": "The store part writes the rows, the book pictures at every trade, the snapshot table and the receipt; it depends on rows.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "store"
+     ]
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "Every check in \"Success criteria\". | all of the above |",
+     "text": "The checks part runs every check in Success criteria and depends on all of the above.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "checks"
+     ]
+    },
+    {
+     "line_start": 167,
+     "line_end": 167,
+     "quote": "Writes the workbook from the stored rows. | `store`, `checks` |",
+     "text": "The sheet part writes the workbook from the stored rows and depends on store and checks.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sheet"
+     ]
+    },
+    {
+     "line_start": 169,
+     "line_end": 169,
+     "quote": "Build order: `calendar`, `tape`, `book`, `rows`, `store` and `checks` together, then `outside`, then `sheet`.",
+     "text": "The build order is calendar, tape, book, rows, store and checks together, then outside, then sheet.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build order"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "Each part is built in small slices, tested on real tape only",
+     "text": "Each part is built in small slices, tested on real tape only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build order"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "tried on a short stretch of one trade day, then run on",
+     "text": "Each part is tried on a short stretch of one trade day, then run on all four trade days.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build order"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "ROOT is done for a trade day when all of these hold, each shown in the receipt.",
+     "text": "ROOT is done for a trade day when all of these hold, each shown in the receipt.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criteria"
+     ]
+    },
+    {
+     "line_start": 177,
+     "line_end": 177,
+     "quote": "For each raw file, records in the file = rows written + ticks run through the",
+     "text": "For each raw file, records in the file equal rows written plus ticks run through the book but not written plus vendor snapshot records.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 1"
+     ]
+    },
+    {
+     "line_start": 178,
+     "line_end": 178,
+     "quote": "book but not written (warm-up and shelved hours) + vendor snapshot records.",
+     "text": "Each of the three counts (rows, warm-up and shelved ticks, vendor snapshot records) is counted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 1"
+     ]
+    },
+    {
+     "line_start": 179,
+     "line_end": 179,
+     "quote": "file's total is counted independently of the pass.",
+     "text": "The file's total is counted independently of the pass.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 1"
+     ]
+    },
+    {
+     "line_start": 179,
+     "line_end": 179,
+     "quote": "No tick is skipped, merged or reordered.",
+     "text": "No tick is skipped, merged or reordered.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 1"
+     ]
+    },
+    {
+     "line_start": 180,
+     "line_end": 180,
+     "quote": "Rows labelled with a trade day have exchange times from 6:00 pm Eastern the evening",
+     "text": "Rows labelled with a trade day have exchange times from 6:00 pm Eastern the evening before to 5:00 pm Eastern on the named date.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 2"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "Rows from 5:00 pm to 6:00 pm carry the stretch mark, and Sunday",
+     "text": "Rows from 5:00 pm to 6:00 pm carry the stretch mark, and Sunday rows before 5:00 pm carry the start-up mark.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 2"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "rows before 5:00 pm carry the start-up mark.",
+     "text": "Sunday rows before 5:00 pm carry the start-up mark.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 2"
+     ]
+    },
+    {
+     "line_start": 183,
+     "line_end": 183,
+     "quote": "At the opening of every raw file after the first of the week, our carried book",
+     "text": "At the opening of every raw file after the first of the week, our carried book is checked against the snapshot.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 3"
+     ]
+    },
+    {
+     "line_start": 184,
+     "line_end": 184,
+     "quote": "equals the snapshot there: the same orders, sides, prices and sizes, and the same order in every line.",
+     "text": "Our carried book equals the snapshot there: the same orders, sides, prices and sizes, and the same order in every line.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 3"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 185,
+     "quote": "snapshot's time for each order equals the exchange time at which we say that order last took its place.",
+     "text": "The snapshot's time for each order equals the exchange time at which we say that order last took its place.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 3"
+     ]
+    },
+    {
+     "line_start": 186,
+     "line_end": 186,
+     "quote": "were found to hold on these files on 2026-11-16.",
+     "text": "Both book checks were found to hold on these files on 2026-11-16.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "success criterion 3"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "At every trade, and at every raw-file boundary, the running whole-book figures on the row",
+     "text": "At every trade and at every raw-file boundary, the running whole-book figures on the row are checked.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 4"
+     ]
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "equal a fresh count of the whole book.",
+     "text": "The running whole-book figures equal a fresh count of the whole book.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 4"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "Each order that enters has consecutive steps and exactly one ending row, or is",
+     "text": "Each order that enters has consecutive steps and exactly one ending row, or is still resting.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 5"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "in the last book picture as still resting.",
+     "text": "An order with no ending row is in the last book picture as still resting.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 5"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "No ending is written on any earlier row.",
+     "text": "No ending is written on any earlier row.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 5"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "The number of trade rows in each trade day equals an independent count of trade",
+     "text": "The number of trade rows in each trade day equals an independent count of trade messages.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 6"
+     ]
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "messages in the raw files for the same span.",
+     "text": "The independent count is of trade messages in the raw files for the same span.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 6"
+     ]
+    },
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "On every row, each outside value became available at or before that",
+     "text": "On every row, each outside value became available at or before that row's received time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 7"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "and it is the latest such value (for the forecast: the value for that row's hour, from the",
+     "text": "Each outside value is the latest such value available at that row's received time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 7"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "one run made before the open).",
+     "text": "For the forecast, the value is the one for that row's hour, from the one run made before the open.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecast"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "With the tape cut off at a tick, every row up to that tick is identical to the same row of",
+     "text": "With the tape cut off at a tick, every row up to that tick is identical to the same row of the full run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 8",
+      "playback"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "This is run at several cut points, including inside an exchange event, across 5 pm, across 6 pm and",
+     "text": "The playback is run at several cut points, including inside an exchange event, across 5 pm, across 6 pm and across the vendor's file boundary.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 8",
+      "playback"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "Two runs on the same inputs give byte-identical outputs.",
+     "text": "Two runs on the same inputs give byte-identical outputs.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 9"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "The test reads the ROOT source and fails on any number written into it, other than 0 and",
+     "text": "The test reads the ROOT source and fails on any number written into it, other than 0 and 1, that is not on the declared list with its reason.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 10"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "The list holds the exchange's times (5 pm, 6 pm, the",
+     "text": "The declared list holds the exchange's times (5 pm, 6 pm, the settlement window) and every choice inside the outside data points.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 10",
+      "declared list"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 202,
+     "quote": "settlement window) and every choice inside the outside data points (their assumed availability times, windows,",
+     "text": "The declared list also holds every choice inside the outside data points: their assumed availability times, windows, weights and conversions.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 10",
+      "declared list"
+     ]
+    },
+    {
+     "line_start": 204,
+     "line_end": 204,
+     "quote": "Each sheet's row count equals the stored row count for that",
+     "text": "Each sheet's row count equals the stored row count for that trade day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 11"
+     ]
+    },
+    {
+     "line_start": 205,
+     "line_end": 205,
+     "quote": "rows read back from the sheet equal the stored rows.",
+     "text": "Rows read back from the sheet equal the stored rows.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "success criterion 11"
+     ]
+    }
+   ]
+  }
+ ]
+}

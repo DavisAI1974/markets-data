@@ -1,0 +1,1032 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/WEATHER_REGIME_FINDINGS_S84.md@676322de89#L1-L117",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Scoreboard-side only (the FORECASTER is Greg's spec, HANDS OFF). Runner:",
+     "text": "The document covers the scoreboard side only; the forecaster is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/weather_regime_score.py",
+      "research/kalshi/weather_regime.json"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 5,
+     "quote": "days per city (2026-05-06 -> 07-12), Kalshi settlement API, zero synthetic.",
+     "text": "The scoreboard uses 68 settled days per city, 2026-05-06 to 2026-07-12, from the Kalshi settlement API, with zero synthetic data.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "research/kalshi/weather_regime_score.py",
+      "research/kalshi/weather_regime.json"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "(66/66 days each city — every walk-forward `(value,sigma)` proven byte-invariant to future days).",
+     "text": "The leakage gate passed, 66/66 days for each city: every walk-forward (value,sigma) was proven byte-invariant to future days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "odcore/leakage.py",
+      "(value,sigma)"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "This SHARPENS `WEATHER_BASELINE_S82.md`, which reported per-regime **means** of persistence only.",
+     "text": "This document sharpens WEATHER_BASELINE_S82.md, which reported only per-regime means of persistence.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "WEATHER_BASELINE_S82.md"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 10,
+     "quote": "Per Greg's rule (never lead with an average — even a per-cell median is an average), the headline is",
+     "text": "Per the rule (never lead with an average; even a per-cell median is an average), the headline is the per-day fingerprint.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-day fingerprint"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "the **per-DAY fingerprint**, and the cell medians are demoted to the footnote they should be.",
+     "text": "The per-day fingerprint is the headline and the cell medians are demoted to a footnote.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "per-day fingerprint",
+      "cell medians"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "The cell median blends two clusters that behave nothing alike and describes neither.",
+     "text": "The cell median blends two clusters that behave nothing alike and describes neither.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "cell median"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "The per-day Brier distribution is BIMODAL, and the split is a single mechanical structural signal:",
+     "text": "The per-day Brier distribution is bimodal, and the split is a single mechanical structural signal.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "per-day Brier distribution"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 17,
+     "quote": "did the realized high land in a wide open-ended TAIL bucket (`<=X` / `>=Y`) or a narrow 2°F INTERIOR",
+     "text": "The split is defined by whether the realized high landed in a wide open-ended tail bucket or a narrow 2°F interior bucket.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tail bucket",
+      "interior bucket"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "17/66 (26%) | **100%** | 29% | 8/66 (12%)",
+     "text": "NY: 17/66 (26%) edge days (best Brier under 0.5), tail-bucket win 100%, warm 29%; whiff days 8/66 (12%) (best over 1.5), tail-bucket win 0%, warm 75%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "KXHIGHNY"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "12/66 (18%) | **100%** | 25% | 11/66 (17%)",
+     "text": "DEN: 12/66 (18%) edge days, tail-bucket win 100%, warm 25%; whiff days 11/66 (17%), tail-bucket win 18%, warm 82%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "KXHIGHDEN"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "**100%** | 12% | 15/66 (23%) | **0%**",
+     "text": "CHI: 8/66 (12%) edge days, tail-bucket win 100%, warm 12%; whiff days 15/66 (23%), tail-bucket win 0%, warm 73%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CHI",
+      "KXHIGHCHI"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Every near-perfect day (Brier ~0) is a wide open-TAIL win.",
+     "text": "Every near-perfect day (Brier about 0) is a wide open-tail win.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "open-tail bucket"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "in an unbounded bucket for free (NY 07-05 `<=98` 0.00, 06-08 `<=87` 0.02).",
+     "text": "A diffuse forecast collects its mass in an unbounded bucket for free; NY 07-05 `<=98` scored 0.00 and NY 06-08 `<=87` scored 0.02.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "07-05",
+      "06-08"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 27,
+     "quote": "the crowd prices a wide tail just as easily. No room.",
+     "text": "The open-tail near-perfect days are nobody's edge because the crowd prices a wide tail just as easily; there is no room.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "open-tail bucket"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Every blind day (Brier ~2) is a narrow INTERIOR-bucket win, and 73-82% are WARMING.",
+     "text": "Every blind day (Brier about 2) is a narrow interior-bucket win, and 73-82% of them are warming.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "interior bucket",
+      "blind day"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "into a 2°F interior bucket the re-centered ladder under-weighted (NY 07-03 `99-100` +7°F Brier 1.82;",
+     "text": "A warm spike into a 2°F interior bucket that the re-centered ladder under-weighted: NY 07-03 `99-100` at +7°F, Brier 1.82.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "07-03",
+      "re-centered ladder"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "05-17 `80-81` +14°F; 06-12 `90-91` +9°F).",
+     "text": "Further warm-spike examples: 05-17 `80-81` at +14°F and 06-12 `90-91` at +9°F.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "05-17",
+      "06-12"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 31,
+     "quote": "\">3°F over the upper bound\" call the forecaster is built to make.",
+     "text": "The warm-spike interior bucket is the operator's room and is exactly the '>3°F over the upper bound' call the forecaster is built to make.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      ">3°F over the upper bound"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "The signal is pre-observable from the forecast's OWN predicted bucket: if it predicts a wide tail,",
+     "text": "The signal is pre-observable from the forecast's own predicted bucket.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "predicted bucket"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "the market is already there (skip); if it predicts a warm spike into an interior/near-top bucket the",
+     "text": "If the forecast predicts a wide tail, the market is already there and the trade is skipped.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "predicted bucket",
+      "wide tail"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 35,
+     "quote": "ladder centered too cool, that is the trade. Tail-vs-interior + swing is a LIVE gate, not a post-hoc",
+     "text": "If the forecast predicts a warm spike into an interior or near-top bucket the ladder centered too cool, that is the trade.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "interior/near-top bucket",
+      "ladder"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 36,
+     "quote": "Tail-vs-interior + swing is a LIVE gate, not a post-hoc",
+     "text": "Tail-vs-interior plus swing is a live gate, not a post-hoc label.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tail-vs-interior",
+      "swing"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "The whole-window fingerprint above STILL flattens across spring-frontal season -> summer ridge, two",
+     "text": "The whole-window fingerprint still flattens across spring-frontal season and summer ridge, two different synoptic worlds.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "whole-window fingerprint"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "The operator's room (whiff = interior-bucket warm-spike miss) by half-month:",
+     "text": "The operator's room, defined as whiff = interior-bucket warm-spike miss, is shown by half-month.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "whiff",
+      "half-month"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "DEN | 3 | 1 | 3 | 2 | **0**",
+     "text": "DEN whiff counts by half-month: 05a 3, 05b 1, 06a 3, 06b 2, 07a 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "half-month"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "NY | 0 | 3 | 1 | 0 | **2**",
+     "text": "NY whiff counts by half-month: 05a 0, 05b 3, 06a 1, 06b 0, 07a 2.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "half-month"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "CHI | 3 | 4 | 2 | 2 | **0**",
+     "text": "CHI whiff counts by half-month: 05a 3, 05b 4, 06a 2, 06b 2, 07a 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CHI",
+      "half-month"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 50,
+     "quote": "The room lives in the SPRING FRONTAL season (May-June) and largely DISAPPEARS in the early-July",
+     "text": "The room lives in the spring frontal season (May-June) and largely disappears in the early-July ridge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "spring frontal season",
+      "early-July ridge"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "DEN and CHI both drop to ZERO whiffs in 07a (the persistent summer ridge means persistence",
+     "text": "DEN and CHI both drop to zero whiffs in the 07a half-month.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "CHI",
+      "07a"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 51,
+     "quote": "only NY keeps some. This CORRECTS an earlier draft claim that the room",
+     "text": "Only NY keeps whiffs in early July.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "07a"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 53,
+     "quote": "(Result Discipline: I",
+     "text": "An earlier draft claim that the room rises into peak-summer heat was reversed: measured, the opposite holds for 2 of 3 cities.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "peak-summer heat",
+      "seasonal direction"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "asserted a seasonal direction without measuring; the data reversed it).",
+     "text": "The earlier claim asserted a seasonal direction without measuring it; the data reversed it.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "seasonal direction"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 55,
+     "quote": "buckets are 8-16 days, whiff counts 0-5, so the pattern is suggestive not settled; the summer fills it",
+     "text": "Caveat: buckets are 8-16 days and whiff counts 0-5, so the seasonal pattern is suggestive, not settled.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "whiff counts",
+      "buckets"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 56,
+     "quote": "frontal swing (sustained record highs stacking above the ladder vs a one-day swing) and would be its",
+     "text": "A July heat-dome is a different overshoot mode than a spring frontal swing and would be its own cell.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "July heat-dome",
+      "spring frontal swing"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "own cell — if the forecaster is lighting up mid-July, check whether it is catching a heat-dome",
+     "text": "If the forecaster lights up mid-July, check whether it is catching a heat-dome overshoot rather than the May-June frontal whiff.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "heat-dome overshoot",
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "`mkt*` (post-hoc settled last-price) is ~0.003 in every cell — a near-certain placeholder, NOT the",
+     "text": "The mkt* market baseline (post-hoc settled last-price) is about 0.003 in every cell and is a near-certain placeholder, not the real lead-time bar.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "mkt*"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 64,
+     "quote": "real lead-time bar (activates once `data/kalshi-bins` accrues across settled `KXHIGH*` events; the",
+     "text": "The real lead-time bar activates once data/kalshi-bins accrues across settled KXHIGH* events.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins",
+      "KXHIGH*"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "branch currently holds only a ~13h rolling window, 3 events/city).",
+     "text": "The data/kalshi-bins branch currently holds only a rolling window of about 13 hours and 3 events per city.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "NY | calm | 29 | 1.02 | 1.21",
+     "text": "NY calm cell (n 29): persistence median 1.02, climatology median 1.21.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "calm"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "NY | transition | 37 | 1.52 | 1.27",
+     "text": "NY transition cell (n 37): persistence median 1.52, climatology median 1.27.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "DEN | calm | 22 | 1.17 | 1.35",
+     "text": "DEN calm cell (n 22): persistence median 1.17, climatology median 1.35.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "calm"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "DEN | transition | 44 | 1.42 | 1.42",
+     "text": "DEN transition cell (n 44): persistence median 1.42, climatology median 1.42.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "CHI | calm | 24 | 1.07 | 1.43",
+     "text": "CHI calm cell (n 24): persistence median 1.07, climatology median 1.43.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CHI",
+      "calm"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "CHI | transition | 42 | 1.58 | 1.56",
+     "text": "CHI transition cell (n 42): persistence median 1.58, climatology median 1.56.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CHI",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "climatology wins NY transition 1.27 vs persistence 1.52\" is TRUE but useless",
+     "text": "Read as an average, climatology winning NY transition (1.27 vs 1.52) is true but useless.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY transition"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "is the mean of a 26% free-win cluster (Brier ~0) and a 12% blind cluster (Brier ~2).",
+     "text": "That average is the mean of a 26% free-win cluster and a 12% blind cluster.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "free-win cluster",
+      "blind cluster"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "baseline by regime (persistence=calm, climatology=transition) is real but SECONDARY: climatology only",
+     "text": "The switch of baseline by regime (persistence for calm, climatology for transition) is real but secondary.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "persistence",
+      "climatology"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "because it hedges wider and its seasonal anchor happens to sit in the cooling-tail",
+     "text": "Climatology wins transition only because it hedges wider and its seasonal anchor happens to sit in the cooling-tail buckets.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "climatology",
+      "cooling-tail buckets"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "buckets — it is not forecasting the front, and it does nothing on the warming-spike interior days that",
+     "text": "Climatology is not forecasting the front and does nothing on the warming-spike interior days that are the room.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "climatology",
+      "warming-spike interior days"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "ARE the room. Never size off these medians.",
+     "text": "Never size off these medians.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "medians"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "Score it PER DAY through this runner (drop-in: same `gaussian_over_buckets` path), and judge it on",
+     "text": "Score the forecaster per day through this runner, a drop-in using the same gaussian_over_buckets path.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "gaussian_over_buckets",
+      "weather_regime_score.py"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 86,
+     "quote": "the **WHIFF cluster** — the interior-bucket warming-spike days where the naive is blind. Beating the",
+     "text": "Judge the forecaster on the whiff cluster: the interior-bucket warming-spike days where the naive is blind.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "WHIFF cluster"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "naive on the EDGE (open-tail) days is worthless: the crowd is already there, no room.",
+     "text": "Beating the naive on the edge open-tail days is worthless because the crowd is already there.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "EDGE days",
+      "open-tail"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "The operator's tradeable cell is **interior-bucket, warming-spike days** (the",
+     "text": "The operator's tradeable cell is interior-bucket, warming-spike days (the '>3°F over the upper bound' call).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "interior-bucket, warming-spike days"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 89,
+     "quote": "the YES is cheap and pays big (S82 `KXHIGHNY-26JUN29`: realized 88, `>=86` YES, +$87).",
+     "text": "When the forecast predicts a warm spike into a bucket the ladder centered too cool, the YES is cheap and pays big.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "YES",
+      "ladder"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "the YES is cheap and pays big (S82 `KXHIGHNY-26JUN29`: realized 88, `>=86` YES, +$87).",
+     "text": "S82 KXHIGHNY-26JUN29: realized 88, >=86 YES, +$87.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY-26JUN29",
+      "S82"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "low-frequency (NY 8/66, DEN 11/66, CHI 15/66) and high-payoff, and SEASONAL",
+     "text": "The interior-bucket warming-spike cell is low-frequency (NY 8/66, DEN 11/66, CHI 15/66) and high-payoff.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "DEN",
+      "CHI"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "May-June frontal season, near-zero in the early-July ridge for DEN/CHI (see the seasonal split). A",
+     "text": "The cell is seasonal: concentrated in the May-June frontal season and near zero in the early-July ridge for DEN and CHI.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "CHI",
+      "May-June frontal season"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "July heat-dome overshoot is a separate cell to watch, not this frontal whiff.",
+     "text": "A July heat-dome overshoot is a separate cell to watch, not this frontal whiff.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "heat-dome overshoot"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "NY is the transition-rich book (biggest naive failure = biggest room); Denver is a stable July",
+     "text": "NY is the transition-rich book, with the biggest naive failure and the biggest room.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY",
+      "transition-rich book"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 94,
+     "quote": "ridge (thin). Report \"room on {interior-bucket x warming-spike}, none on {open-tail}\", never a",
+     "text": "Denver is a stable July ridge with thin room; report room on interior-bucket x warming-spike and none on open-tail, never a pooled or per-cell mean.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "interior-bucket x warming-spike",
+      "open-tail"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "Next scoreboard build (needs the forecaster's per-day output): score the",
+     "text": "The next scoreboard build needs the forecaster's per-day output.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "scoreboard build",
+      "per-day output"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 98,
+     "quote": "buy top/interior YES\" rule per-day, gross, so we see the dollar capture on the days it",
+     "text": "The next build scores the '>3°F over upper bound -> buy top/interior YES' rule per day, gross, to see dollar capture on the days it fires.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      ">3°F over upper bound rule"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "Blocked only on a sample of the forecaster's predicted highs.",
+     "text": "The next scoreboard build is blocked only on a sample of the forecaster's predicted highs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "predicted highs"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "Regime label (|realized - yesterday| > 3 degF) is POST-HOC — it characterizes the baseline's",
+     "text": "The regime label (absolute realized minus yesterday above 3 degF) is post-hoc and characterizes the baseline's failure mode.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "regime label",
+      "transition threshold 3 degF"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 103,
+     "quote": "failure mode; a LIVE signal must classify the front PRE-hoc (operator's job). No leakage in the",
+     "text": "A live signal must classify the front pre-hoc (the operator's job); there is no leakage in the baselines themselves (gate PASS).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "baselines",
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "Absolute Brier depends on the sigma calibration (SIGMA_FLOOR=1.5; persistence sigma = trailing std",
+     "text": "Absolute Brier depends on the sigma calibration (SIGMA_FLOOR=1.5; persistence sigma is trailing std of deltas, climatology sigma is trailing std of values).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "SIGMA_FLOOR=1.5",
+      "sigma calibration"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "The regime SWITCH and the hit-rate gaps are",
+     "text": "The regime switch and the hit-rate gaps are robust to the sigma calibration.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "regime switch",
+      "hit-rate gaps"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "robust to this; the absolute levels are not — do not size off the absolute numbers.",
+     "text": "The absolute levels are not robust to the sigma calibration; do not size off the absolute numbers.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "absolute levels",
+      "sigma calibration"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 108,
+     "quote": "not SUFFICIENT until the real lead-time market ladder (accruing bins) replaces it.",
+     "text": "Beating climatology on transition is necessary but not sufficient until the real lead-time market ladder replaces the placeholder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "lead-time market ladder",
+      "beat climatology on transition"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "Two regimes is the S82 minimum; the warm/cool swing split already sharpens it. Refine toward the",
+     "text": "Two regimes is the S82 minimum, and the warm/cool swing split already sharpens it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S82",
+      "warm/cool swing split"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "synoptic types (ridge / cold-frontal / warm-front / marine-clamp / post-frontal) as a pre-hoc",
+     "text": "Refine toward synoptic types (ridge, cold-frontal, warm-front, marine-clamp, post-frontal) as a pre-hoc classifier as more history allows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "synoptic types",
+      "pre-hoc classifier"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "--lookback-days 400 --clim-window 21 --transition-threshold 3 --out research/kalshi/weather_regime.json",
+     "text": "Reproduce command: weather_regime_score.py with lookback 400 days, clim window 21, transition threshold 3, writing research/kalshi/weather_regime.json.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/weather_regime_score.py",
+      "research/kalshi/weather_regime.json"
+     ]
+    }
+   ]
+  }
+ ]
+}

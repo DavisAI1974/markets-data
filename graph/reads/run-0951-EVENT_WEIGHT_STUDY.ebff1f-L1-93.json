@@ -1,0 +1,1496 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/EVENT_WEIGHT_STUDY.md@0452dadd31#L1-L93",
+   "claims": [
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Read this table as the VOLATILITY / repricing lens only",
+     "text": "The TL;DR ranked event-weight table is to be read as the volatility / repricing lens only, not as a direction lens.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_WEIGHT_STUDY.md"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "which supersedes any directional reading of these pooled numbers",
+     "text": "The per-bucket (conditional) analysis supersedes any directional reading of the pooled event-weight numbers.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PER-BUCKET (conditional) analysis"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "natgas is #3 by volatility here but its directional seasonal-surprise edge is a",
+     "text": "Natural gas ranks #3 by volatility in the event-weight table, but its directional seasonal-surprise edge is a coin flip.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natgas",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "Ranked by best-isolated (intraday release-hour) effect; cadence matters for how often that weight is paid.",
+     "text": "The event-weight table is ranked by the best-isolated (intraday release-hour) effect, and cadence matters for how often that weight is paid.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event-weight table"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "vs a **matched placebo** (same ET hour on non-event weekdays for intraday; other weekdays for daily)",
+     "text": "Weight is how much bigger the absolute move in the relevant underlying is on the release day or hour versus a matched placebo.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Weight",
+      "matched placebo"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "clearly above ~2 means the event carries real weight.",
+     "text": "A ratio above 1 with a welch_z on |move| clearly above about 2 means the event carries real weight.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "welch_z",
+      "ratio"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "Heaviest macro. Bonds move ~5×, stocks ~3× in the 2pm hour.",
+     "text": "FOMC statement (2:00pm, KXFEDHIKE, ZN=F / ES=F) is the heaviest macro event: bonds move about 5 times and stocks about 3 times in the 2pm hour.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FOMC statement",
+      "KXFEDHIKE",
+      "ZN=F",
+      "ES=F"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "ZN · 3.03 (3.39) ES | 2yr +1.48 (2.45) | 8/yr",
+     "text": "FOMC statement release-hour ratio is 3.03 for ES (z 3.39), 2yr daily ratio +1.48 (z 2.45), with cadence 8 per year.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FOMC statement",
+      "ES=F",
+      "ZN=F"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Strong, rate-heavy. Dates first-Friday-derived (~90% accurate).",
+     "text": "Nonfarm Payrolls is a strong, rate-heavy event; its dates are first-Friday-derived and about 90% accurate.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXUSNFP",
+      "Nonfarm Payrolls"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "1.86 (2.37) ES | SP500 +1.25 (2.17) | 12/yr",
+     "text": "Nonfarm Payrolls release-hour ES ratio is 1.86 (z 2.37), SP500 daily +1.25 (z 2.17), cadence 12 per year.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Nonfarm Payrolls",
+      "ES=F",
+      "SP500"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Heaviest recurring ENERGY event; highest significance of all (z=5.2).",
+     "text": "EIA Natural Gas Storage is the heaviest recurring energy event and has the highest significance of all events (z=5.2).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Natural Gas Storage",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "| 3 | **EIA Natural Gas Storage** (10:30am Thu) | KXNATGASD | NG=F",
+     "text": "EIA Natural Gas Storage releases at 10:30am Thursday, cadence 52 per year, with Kalshi contract KXNATGASD on underlying NG=F.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Natural Gas Storage",
+      "KXNATGASD",
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "spot NULL (0.87) | 52/yr",
+     "text": "The EIA Natural Gas Storage daily spot ratio is NULL at 0.87, with cadence 52 per year.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Henry Hub spot"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Real but modest/diffuse — pre-empted by API report (Tue eve).",
+     "text": "The EIA petroleum status crude effect is real but modest and diffuse, pre-empted by the API report on Tuesday evening.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI",
+      "CL=F",
+      "API report"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "1.12 (1.07); h11 1.18 | Wed +1.06 (2.15), N=2094 | 52/yr",
+     "text": "EIA crude release-hour ratio is 1.12 (z 1.07), h11 ratio 1.18; Wednesday daily +1.06 (z 2.15) with N=2094, cadence 52 per year.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL=F",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "**NULL** — European benchmark, not keyed to US EIA weekly.",
+     "text": "The EIA petroleum to Brent event is NULL because Brent is a European benchmark not keyed to the US EIA weekly release.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD",
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "0.99 (−0.35) | 52/yr",
+     "text": "Brent daily ratio is 0.99 (z −0.35), cadence 52 per year.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "no historical date list this session (see gaps). Method ready.",
+     "text": "CPI is a gap: no historical date list was built in this session, although the method is ready; CPI release-hour effect is not measured.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXCPIYOY",
+      "CPI"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "EIA Weekly Natural Gas Storage report is the dominant recurring energy catalyst.",
+     "text": "The EIA Weekly Natural Gas Storage report is the dominant recurring energy catalyst.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Weekly Natural Gas Storage report"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "mean |hourly move| 1.28% vs 0.82%, z=5.21, Cohen's d=0.63",
+     "text": "At the 10:30 ET Thursday release NG=F front-month futures show mean absolute hourly move 1.28% versus 0.82% on placebo, z=5.21, Cohen's d=0.63.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "with the effect spilling into the 11am hour (1.32×).",
+     "text": "The natural gas storage effect spills into the 11am hour with a ratio of 1.32.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG=F",
+      "11am hour"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Henry Hub SPOT (FRED DHHNGSP) shows NO Thursday effect (ratio 0.87)",
+     "text": "Henry Hub SPOT (FRED DHHNGSP) shows no Thursday effect, ratio 0.87.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Henry Hub SPOT",
+      "FRED DHHNGSP"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "must use NG=F futures, not spot.",
+     "text": "Any study or signal keyed to natgas storage must use NG=F futures, not spot.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG=F",
+      "Henry Hub spot"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "The Kalshi KXNATGASD contract settles on the futures, so the futures reaction is the right proxy.",
+     "text": "The Kalshi KXNATGASD contract settles on the futures, so the futures reaction is the right proxy.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD",
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "averages bullish-surprise→up, bearish-surprise→down, and sell-the-news reversals into one number",
+     "text": "The pooled |move| ratio averages bullish-surprise up, bearish-surprise down and sell-the-news reversals into one number, destroying the directional structure.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pooled |move|"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "5-year average change for the same ISO calendar week",
+     "text": "The energy surprise is a proxy defined as the actual weekly EIA change minus the 5-year average change for the same ISO calendar week.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA",
+      "surprise"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "build bigger than seasonal = more supply = bearish = expect price DOWN",
+     "text": "Convention: a storage build bigger than seasonal means more supply, which is bearish, so expect price down.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage build"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "P(reaction sign matches the fundamentally-implied direction)",
+     "text": "Directional hit-rate is defined as P(reaction sign matches the fundamentally-implied direction) on meaningful surprises.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "directional hit-rate"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Placebo for direction = the 50% binomial null",
+     "text": "The placebo for direction is the 50% binomial null.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "placebo for direction"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "signed NG=F/CL=F move, two lenses",
+     "text": "Reaction is the signed NG=F or CL=F move, measured through two lenses.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG=F",
+      "CL=F"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "close-to-close (Yahoo 1d, ~10y, deeper N)",
+     "text": "The release-day lens is close-to-close on Yahoo 1d data, about 10 years, with deeper N.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release-day lens"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "natgas storage 2010–2026 (521 matched releases), crude stocks 1982–2026",
+     "text": "EIA actuals cover natgas storage 2010 to 2026 with 521 matched releases, and crude stocks 1982 to 2026.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA",
+      "natgas storage",
+      "crude stocks"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Natgas = the biggest mover but the seasonal-surprise sign is a COIN FLIP",
+     "text": "Natgas is the biggest mover but its seasonal-surprise sign is a coin flip, with high |move| and no directional edge.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natgas"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "Crude = a modest mover but carries a REAL ~60% directional edge on the release DAY",
+     "text": "Crude is a modest mover but carries a real ~60% directional edge on the release day.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crude",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "**release-DAY** | 347 | **0.599 (z=3.70)** | **208 : 139**",
+     "text": "Crude KXWTI release-day row: N 347 meaningful releases, directional hit-rate 0.599 (z=3.70), confirm to counter 208 to 139.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Crude / KXWTI",
+      "release-DAY"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "minority (bull→UP 120 > bull→DOWN 74)",
+     "text": "Crude release-day sell-the-news bucket is the minority: bullish to UP 120 versus bullish to DOWN 74.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Crude / KXWTI"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "release-hour (10:30) | 83 | 0.446 (z=−0.99) | 37 : 46",
+     "text": "Crude KXWTI release-hour row: N 83, directional hit-rate 0.446 (z=−0.99), confirm to counter 37 to 46.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Crude / KXWTI",
+      "release-hour"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "0.415 → 0.476 | NONE in the 10:30 hour",
+     "text": "Crude release-hour dose-response runs 0.415 to 0.476 and the verdict is NONE in the 10:30 hour.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Crude / KXWTI"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "release-DAY | 347 | 0.516 (z=0.59) | 179 : 168",
+     "text": "Natgas KXNATGASD release-day row: N 347, directional hit-rate 0.516 (z=0.59), confirm to counter 179 to 168.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Natgas / KXNATGASD",
+      "release-DAY"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "LARGE: bull→DOWN 91 ≥ bull→UP 86",
+     "text": "Natgas release-day sell-the-news bucket is large: bullish to DOWN 91 is at least bullish to UP 86.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Natgas / KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "release-hour (10:30) | 83 | 0.518 (z=0.33) | 43 : 40",
+     "text": "Natgas KXNATGASD release-hour row: N 83, directional hit-rate 0.518 (z=0.33), confirm to counter 43 to 40.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Natgas / KXNATGASD",
+      "release-hour"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "large (23 vs 19) | 0.537 → 0.500 | NULL (coin flip)",
+     "text": "Natgas release-hour sell-the-news is 23 versus 19, dose-response 0.537 to 0.500, verdict NULL (coin flip).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Natgas / KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "When the crude build/draw beats its 5-yr seasonal norm",
+     "text": "When the crude build or draw beats its 5-year seasonal norm, CL=F closes in the fundamentally-implied direction 59.9% of the time.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL=F",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "z=3.70 over 347 meaningful releases, 2016–2026",
+     "text": "The crude directional edge is z=3.70 over 347 meaningful releases from 2016 to 2026.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "(hit-rate 0.446, coin-flip): it develops over the full session",
+     "text": "The crude edge is not in the 10:30 release hour (hit-rate 0.446, coin flip) and develops over the full session.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI",
+      "10:30 release hour"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "the instantaneous spike while the EIA confirmation plays out intraday",
+     "text": "The API report on Tuesday evening pre-empts the instantaneous spike while the EIA confirmation plays out intraday.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "API report",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "off the seasonal surprise, not a tight release-window straddle.",
+     "text": "Trade the day-settled KXWTI direction off the seasonal surprise, not a tight release-window straddle.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "high volatility, NO directional edge from the seasonal proxy (an important NULL)",
+     "text": "Natgas KXNATGASD has high volatility and no directional edge from the seasonal proxy, an important null.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "on both lenses; confirmation vs counter is",
+     "text": "Natgas hit-rate is 0.516 and 0.518 on both lenses; confirmation versus counter is about 50/50 (179:168).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "is as large as the confirmation bucket (bullish→UP, N=86)",
+     "text": "The sell-the-news bucket (bullish surprise to price down, N=91) is as large as the confirmation bucket (bullish to UP, N=86).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natgas",
+      "sell-the-news bucket"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "was pure repricing volatility, not direction.",
+     "text": "The pooled 1.57x |move| was pure repricing volatility, not direction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pooled |move|",
+      "natgas"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "corr(bull,reaction)=+0.34 vs withdrawal season −0.23",
+     "text": "Injection season corr(bull,reaction) is +0.34 versus −0.23 in withdrawal season; the opposite signs cancel in the pool.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "injection season",
+      "withdrawal season"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "the seasonal 5-yr-average is a poor expectation in",
+     "text": "The seasonal 5-year average is a poor expectation in weather-driven winter draws.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5-yr-average",
+      "weather-driven winter draws"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "(ForexFactory forward) before any directional claim; on the seasonal proxy it is untradeable directionally",
+     "text": "Natgas needs the real street storage consensus from ForexFactory forward before any directional claim; on the seasonal proxy it is untradeable directionally.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory",
+      "natgas"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "Founder correction: do not impose calendar months",
+     "text": "Founder correction: do not impose calendar months on the natgas regimes.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natgas regimes"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "thresholds from the observed humps, so warm/cold years reassign weeks automatically",
+     "text": "Regimes are discovered per-release from the actual weekly degree-days, with thresholds from the observed humps, so warm and cold years reassign weeks automatically.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "regime discovery",
+      "degree-days"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "= weekly gas-wtd HDD > 120",
+     "text": "The winter-withdrawal regime is defined as weekly gas-weighted HDD greater than 120.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter-withdrawal"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "pop-wtd CDD > 40; else",
+     "text": "The summer-withdrawal regime is defined as population-weighted CDD greater than 40; otherwise spring or fall injection by ISO week.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer-withdrawal",
+      "spring-injection",
+      "fall-injection"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "deep draws wk 46–13 (HDD 124–217), then a",
+     "text": "National median weekly change shows deep draws in weeks 46 to 13 with HDD 124 to 217, then a build minimum.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "national median weekly change"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "(+26…+35 Bcf) coincident with the CDD peak (80–88)",
+     "text": "A build minimum at weeks 28 to 31 of +26 to +35 Bcf coincides with the CDD peak of 80 to 88.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CDD peak"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "= the summer power-burn hump, then builds recover.",
+     "text": "The build minimum is the summer power-burn hump, after which builds recover.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer power-burn hump"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "Regime counts: winter 186, summer 152, spring 105, fall 78.",
+     "text": "Regime counts are winter 186, summer 152, spring 105 and fall 78.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter-withdrawal",
+      "summer-withdrawal",
+      "spring-injection",
+      "fall-injection"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "peak-heat weeks approach zero build but don't flip the aggregate negative",
+     "text": "On the national aggregate the summer CDD hump is a build minimum, not a net draw (median +52 Bcf); peak-heat weeks approach zero build but do not flip negative.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "national aggregate",
+      "summer CDD hump"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "is true at the demand-driver level and in extreme weeks",
+     "text": "Summer withdrawal is true at the demand-driver level and in extreme weeks, not on the national median.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer withdrawal"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "| 186 | **−91** | **3.44%** (biggest) | 0.528 (0.63)",
+     "text": "Winter-withdrawal regime: N 186, median change −91 Bcf, mean absolute reaction 3.44% (biggest), day directional hit-rate 0.528 (z=0.63).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter-withdrawal (HDD)"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "0.40 (−1.0) INVERTED** | 37:28 (sell-news wins)",
+     "text": "Winter-withdrawal hour directional hit-rate is 0.40 (z=−1.0), inverted, with sell-news 37 to 28 winning.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter-withdrawal (HDD)"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "summer-withdrawal (CDD) | 152 | +52 | 2.52% | 0.545 (0.90)",
+     "text": "Summer-withdrawal regime: N 152, median change +52 Bcf, mean absolute reaction 2.52%, day hit-rate 0.545 (z=0.90).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer-withdrawal (CDD)"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "0.71 (1.96) | 32:37",
+     "text": "Summer-withdrawal hour directional hit-rate is 0.71 (z=1.96), sell-news to confirm 32 to 37.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer-withdrawal (CDD)"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "spring-injection | 105 | +79 | 2.67% | 0.507 (0.12)",
+     "text": "Spring-injection regime: N 105, median change +79 Bcf, mean absolute reaction 2.67%, day hit-rate 0.507 (z=0.12).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "spring-injection"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "0.78 (2.71) | 10:10",
+     "text": "Spring-injection hour directional hit-rate is 0.78 (z=2.71), sell-news to confirm 10 to 10.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "spring-injection"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "fall-injection | 78 | +74 | 3.35% | 0.549 (0.70) | 0.27 (−1.5, N=11)",
+     "text": "Fall-injection regime: N 78, median change +74 Bcf, mean absolute reaction 3.35%, day hit-rate 0.549 (z=0.70); hour hit-rate 0.27 (z=−1.5, N=11).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fall-injection"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "the **two withdrawal humps are the biggest MOVERS**",
+     "text": "The two withdrawal humps are the biggest movers, so the winter hump is the sharp weather-demand driver for volatility.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "withdrawal humps"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "winter mean|move| 3.44% is the largest of any regime",
+     "text": "Winter mean absolute move 3.44% is the largest of any regime.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter-withdrawal"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "directionally BLINDEST exactly there",
+     "text": "The seasonal-surprise proxy is directionally blindest in winter, exactly where moves are largest.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "seasonal-surprise proxy",
+      "winter"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "winter's release-hour reaction **inverts** (hit 0.40, sell-the-news 9:4)",
+     "text": "Winter's release-hour reaction inverts (hit 0.40, sell-the-news 9:4).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter release-hour reaction"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "build/injection regimes** (spring 0.78, summer 0.71 intraday)",
+     "text": "The seasonal proxy predicts direction better in the build and injection regimes (spring 0.78, summer 0.71 intraday).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "spring-injection",
+      "summer-withdrawal"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "in winter the weather owns the storage number",
+     "text": "In winter the weather owns the storage number, so the 5-year average is a poor consensus stand-in.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage number",
+      "5-yr average"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "11–25 meaningful per regime; lead with the day lens, treat the hour lens as suggestive",
+     "text": "Intraday N is small at 11 to 25 meaningful releases per regime; lead with the day lens and treat the hour lens as suggestive.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intraday N",
+      "day lens",
+      "hour lens"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Established empirically in two links, per regime, using",
+     "text": "The weather-driver chain is established empirically in two links, per regime, using NOAA CPC gas-weighted HDD and population-weighted CDD for 2010 to 2026.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NOAA CPC",
+      "UtilityGas.Heating",
+      "Population.Cooling"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "national = equal-weight of the 9 census divisions; a proxy, flagged",
+     "text": "The national weather series is an equal-weight of the 9 census divisions and is a flagged proxy.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "national weather series"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "**winter-withdrawal** | **−0.924** | **0.854** | **0.908** | −0.03 / 0.52",
+     "text": "Winter-withdrawal chain: link A corr(w_anom, surprise) −0.924, R² 0.854, surprise-sign hit 0.908; link B corr −0.03 with day hit 0.52.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter-withdrawal",
+      "link A",
+      "link B"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "spring-injection | −0.799 | 0.638 | 0.724 | −0.02 / 0.51",
+     "text": "Spring-injection chain: link A corr −0.799, R² 0.638, surprise-sign hit 0.724; link B corr −0.02 with day hit 0.51.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "spring-injection",
+      "link A",
+      "link B"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "summer-withdrawal | −0.543 | 0.295 | 0.631 | +0.11 / 0.48",
+     "text": "Summer-withdrawal chain: link A corr −0.543, R² 0.295, surprise-sign hit 0.631; link B corr +0.11 with day hit 0.48.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer-withdrawal",
+      "link A",
+      "link B"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "fall-injection | −0.529 | 0.279 | 0.564 | +0.11 / 0.51",
+     "text": "Fall-injection chain: link A corr −0.529, R² 0.279, surprise-sign hit 0.564; link B corr +0.11 with day hit 0.51.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fall-injection",
+      "link A",
+      "link B"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "**ALL** | **−0.855** | **0.731** | **0.740** | −0.01 / 0.50",
+     "text": "Pooled ALL chain: link A corr −0.855, R² 0.731, surprise-sign hit 0.740; link B corr −0.01 with day hit 0.50.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ALL",
+      "link A",
+      "link B"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "LINK A is STRONG — weather predicts the storage number.",
+     "text": "Link A is strong: weather predicts the storage number.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "link A",
+      "storage number"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "the variance of the storage surprise (R²=0.854)",
+     "text": "In winter the weekly weather anomaly explains 85 percent of the variance of the storage surprise (R² 0.854) and calls its sign 91 percent of the time.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "winter-withdrawal",
+      "storage surprise"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "weaker in the CDD/power-burn summer hump, R²=0.30, because power burn also depends on renewables/nuclear/outages",
+     "text": "The weather to storage link is weaker in the CDD and power-burn summer hump (R² 0.30), because power burn also depends on renewables, nuclear and outages.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summer hump",
+      "power burn"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "LINK B is ~ZERO — the storage number's release-window price impact is already arbitraged.",
+     "text": "Link B is about zero: the storage number's release-window price impact is already arbitraged.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "link B",
+      "release-window"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "Neither the weather anomaly nor the storage surprise predicts the release-window price move",
+     "text": "Neither the weather anomaly nor the storage surprise predicts the release-window price move.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather anomaly",
+      "storage surprise"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "so by release time the weather-implied storage level is baked in",
+     "text": "The market prices weather continuously, so by release time the weather-implied storage level is baked in.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather-implied storage level"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "forecast is genuinely upstream of the natgas storage NUMBER** (R²=0.85 winter)",
+     "text": "A degree-day forecast is genuinely upstream of the natgas storage number (R² 0.85 in winter).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "degree-day forecast",
+      "natgas storage number"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "is a storage-print forecaster",
+     "text": "The OD-weather forecaster is a storage-print forecaster.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD-weather forecaster"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "edge on the outcome that does not get arbed** (the founder's Kalshi thesis)",
+     "text": "For a contract that settles on the storage number itself, the forecaster is a clean edge on the outcome that does not get arbed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage number contract"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "**NOT** automatically a *price*-reaction edge at the storage release",
+     "text": "Weather forecasting is not automatically a price-reaction edge at the storage release.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "price-reaction edge"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "edge requires (a) beating the **street consensus** on weather",
+     "text": "Converting weather skill into a price edge requires beating the street consensus on weather.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "street consensus"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "confirmed for the storage number, weaker than implied for the release-window price.",
+     "text": "Desk lore that weather drives natgas is confirmed for the storage number and is weaker than implied for the release-window price.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "desk lore",
+      "storage number"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "a **trend** stand-in, **not** consensus",
+     "text": "The NFP macro bucket uses a trailing-12-month trend as a stand-in for surprise, not consensus.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NFP",
+      "trailing-12-month trend"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "hit-rate 0.526 (z=0.23, n=19)** — **inconclusive**, as expected.",
+     "text": "The NFP macro phase-2 hit-rate is 0.526 (z=0.23, n=19), inconclusive as expected.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NFP",
+      "ES=F",
+      "ZN=F"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "The trailing trend is a weak consensus proxy and intraday N is tiny (~2.4 yr).",
+     "text": "The trailing trend is a weak consensus proxy and intraday N is tiny, about 2.4 years.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trailing trend",
+      "intraday N"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "require **ForexFactory forward polling** of the CPI/NFP/FOMC forecast",
+     "text": "The legitimate macro-surprise buckets require ForexFactory forward polling of the CPI, NFP and FOMC forecast.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory",
+      "CPI",
+      "NFP",
+      "FOMC"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "still carry the largest *unconditional* per-event weight",
+     "text": "FOMC and NFP still carry the largest unconditional per-event weight; their directional buckets are phase-2.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FOMC",
+      "NFP"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "The 5-yr-seasonal-average surprise is a **PROXY** for consensus",
+     "text": "The 5-year seasonal-average surprise is a proxy for consensus, capturing the seasonal component rather than the exact street number.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5-yr seasonal average surprise"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "This is legitimate for **crude** (stocks are seasonally driven and less weather-dependent",
+     "text": "The seasonal-average proxy is legitimate for crude, whose stocks are seasonally driven and less weather-dependent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crude"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "demonstrably **weak for natgas in withdrawal season** (weather-driven)",
+     "text": "The seasonal-average proxy is demonstrably weak for natgas in withdrawal season, which is weather-driven.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natgas",
+      "withdrawal season"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "verified to carry EIA crude/natgas forecasts) week by week",
+     "text": "The real consensus-conditioned version is unlocked forward by polling the ForexFactory JSON week by week, verified to carry EIA crude and natgas forecasts.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory JSON",
+      "nfs.faireconomy.media"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "Nulls and coin-flip buckets are reported as findings, not hidden.",
+     "text": "Nulls and coin-flip buckets are reported as findings, not hidden.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nulls",
+      "coin-flip buckets"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "Placebo discipline kept throughout (directional hit-rate vs the 50% binomial null).",
+     "text": "Placebo discipline is kept throughout, with directional hit-rate compared against the 50% binomial null.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "placebo discipline",
+      "directional hit-rate"
+     ]
+    }
+   ]
+  }
+ ]
+}

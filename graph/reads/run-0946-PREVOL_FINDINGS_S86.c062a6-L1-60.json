@@ -1,0 +1,627 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/PREVOL_FINDINGS_S86.md@0452dadd31#L1-L60",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "`event_move_baseline.py` now computes a leakage-safe PRE-RELEASE VOLUME read",
+     "text": "event_move_baseline.py now computes a leakage-safe pre-release volume read.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-14",
+     "mentions": [
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "before the print\" — a primed/coiled market coils, volume drying up because nobody wants to get run over on",
+     "text": "Greg's idea: a primed or coiled market goes dead before the print, volume drying up because nobody wants to get run over on a bad number.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "primed/coiled market",
+      "pre-release volume"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "Two features on the existing MBP-10 tape (no new feeds):",
+     "text": "The pre-release volume read has two features built on the existing MBP-10 tape with no new feeds.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 tape"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "**pre_vol** = traded size in [R-120s, R]",
+     "text": "pre_vol is the traded size in the window from R minus 120 seconds to R.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre_vol"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "**coiled_ratio** = late-half rate / early-half rate of that",
+     "text": "coiled_ratio is the late-half rate divided by the early-half rate of the pre_vol window.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coiled_ratio",
+      "pre_vol"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "(<1 = drying up into the release). STRICTLY pre-event -> leakage-safe -> PREDICTIVE.",
+     "text": "A coiled_ratio below 1 means drying up into the release; pre_vol is strictly pre-event, leakage-safe and PREDICTIVE.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre_vol",
+      "coiled_ratio"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "**surge_ratio** = post-release rate (0..+60s) / pre-release rate",
+     "text": "surge_ratio is the post-release rate over 0 to +60 seconds divided by the pre-release rate; it is descriptive.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surge_ratio"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Leakage gate PASS (pre_vol invariant to post-R sizes, added to the 3 existing gates).",
+     "text": "The leakage gate passed: pre_vol is invariant to post-release sizes and was added to the 3 existing gates.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-14",
+     "mentions": [
+      "pre_vol",
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Normalization is PER CELL / PER CONTRACT (Greg's rule: same scaffold, different",
+     "text": "Normalization is per cell and per contract (Greg's rule: same scaffold, different variable values per energy type).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "normalization"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "NG's normal pre_vol ~500-640, CL's ~280-370, never pooled).",
+     "text": "NG's normal pre_vol is about 500-640 and CL's is about 280-370; the two are never pooled.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL",
+      "pre_vol"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "variable values per energy type — NG's normal pre_vol ~500-640, CL's ~280-370, never pooled). 24 windows,",
+     "text": "The pre-release volume analysis covers 24 windows.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-14",
+     "mentions": [
+      "pre_vol",
+      "24 windows"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "surprise-split cells. Provisional (n=12, sub-cells n=3-5).",
+     "text": "The surprise-split cells are provisional, with n=12 overall and sub-cells of n=3-5.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise-split cells"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "NG (KXNATGASD) — quieter pre-release -> BIGGER move, consistent across all cells",
+     "text": "On NG (KXNATGASD) a quieter pre-release market is followed by a bigger move, consistent across all cells.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Spearman pre_vol vs peak_bps | quiet-half peak_bps | active-half peak_bps | surge_ratio p50",
+     "text": "The NG table's columns are cell, n, Spearman pre_vol vs peak_bps, quiet-half peak_bps, active-half peak_bps and surge_ratio p50.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG table",
+      "pre_vol",
+      "peak_bps",
+      "surge_ratio"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "miss\\|small | 5 | -0.6 | 227 | 160 | 6.5",
+     "text": "NG cell miss|small (n=5): Spearman pre_vol vs peak_bps -0.6, quiet-half peak_bps 227, active-half peak_bps 160, surge_ratio p50 6.5.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "miss|small",
+      "pre_vol",
+      "peak_bps"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "beat\\|big | 3 | -1.0 | 185 | 91 | 6.2",
+     "text": "NG cell beat|big (n=3): Spearman pre_vol vs peak_bps -1.0, quiet-half peak_bps 185, active-half peak_bps 91, surge_ratio p50 6.2.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "beat|big",
+      "pre_vol",
+      "peak_bps"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "beat\\|small | 3 | -0.5 | 145 | 108 | 6.2",
+     "text": "NG cell beat|small (n=3): Spearman pre_vol vs peak_bps -0.5, quiet-half peak_bps 145, active-half peak_bps 108, surge_ratio p50 6.2.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "beat|small",
+      "pre_vol",
+      "peak_bps"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 25,
+     "quote": "In EVERY NG cell the quiet (low pre_vol) half out-moved the active half",
+     "text": "In every NG cell the quiet (low pre_vol) half out-moved the active half.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "pre_vol"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "NEGATIVE (coiled hypothesis: a dead pre-release precedes a bigger break). Consistent sign across cells.",
+     "text": "The pre_vol vs peak_bps relation is negative in NG, consistent in sign across cells, matching the coiled hypothesis that a dead pre-release precedes a bigger break.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre_vol",
+      "peak_bps",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Because pre_vol is strictly pre-event, this is a genuine PREDICTIVE primed-detector, not a descriptive",
+     "text": "Because pre_vol is strictly pre-event, the NG result is read as a genuine predictive primed-detector rather than a descriptive outcome.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre_vol",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "outcome — the market telling us it is coiled BEFORE the print.",
+     "text": "The market signals it is coiled before the print.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coiled market"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "surge_ratio ~6x: NG explodes on the release (the spring releasing) — NG is the release-reactive contract.",
+     "text": "NG surge_ratio is about 6x: NG explodes on the release and is the release-reactive contract.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surge_ratio",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "CL (KXWTI) — weak/mixed, consistent with CL not trading the EIA number here",
+     "text": "On CL (KXWTI) the pre-release read is weak and mixed, consistent with CL not trading the EIA number in this window.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "KXWTI",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "miss\\|big | 5 | +0.1 | -0.8 | 3.4",
+     "text": "CL cell miss|big (n=5): Spearman pre_vol vs peak_bps +0.1, Spearman coiled_ratio vs peak_bps -0.8, surge_ratio p50 3.4.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "miss|big",
+      "pre_vol",
+      "coiled_ratio"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "miss\\|small | 5 | -0.1 | -0.2 | 2.6",
+     "text": "CL cell miss|small (n=5): Spearman pre_vol vs peak_bps -0.1, Spearman coiled_ratio vs peak_bps -0.2, surge_ratio p50 2.6.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "miss|small",
+      "pre_vol",
+      "coiled_ratio"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 37,
+     "quote": "The pre_vol LEVEL is near-zero predictive on CL; only the drying-up RATIO is negative, and only on the",
+     "text": "On CL the pre_vol level is near-zero predictive; only the drying-up ratio is negative, and only in the big-surprise cell.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "pre_vol",
+      "coiled_ratio"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "big-surprise cell. surge ~2.6-3.4x (smaller than NG).",
+     "text": "CL surge is about 2.6 to 3.4 times, smaller than NG.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG",
+      "surge_ratio"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "This tracks the eyeball test + P2: in this window CL was trading the 2026 Strait of Hormuz crisis, not the",
+     "text": "In this window CL was trading the 2026 Strait of Hormuz crisis, not the EIA print, per the eyeball test and P2.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "P2",
+      "Strait of Hormuz crisis",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "is a DILUTED signal for crude — the release was a secondary",
+     "text": "Quiet before the EIA release is a diluted signal for crude, because the release was a secondary event.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA release",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "the model (storage/release is one piece; on CL the latent geopolitical state was the driver).",
+     "text": "The weak CL signal is consistent with the model: storage and release are one piece, and on CL the latent geopolitical state was the driver.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_STATE model",
+      "CL",
+      "storage",
+      "release"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Spearman -1.0 at n=3 is degenerate; treat the NG consistency-of-SIGN across",
+     "text": "A Spearman of -1.0 at n=3 is degenerate; the NG consistency of sign across cells is the signal, not any single coefficient.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Spearman",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "cells as the signal, not any single coefficient. The full-year pull settles it.",
+     "text": "The full-year pull is what settles the question.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full-year pull"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "**Pre-window is only 120s** (the pulled window's --pre).",
+     "text": "The pre-window is only 120 seconds, the pulled window's --pre setting.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--pre",
+      "pre-window"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "measure the coiling better; worth widening on the full-year pull.",
+     "text": "A longer pre-window of 10 to 15 minutes would measure the coiling better and is worth widening on the full-year pull.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-window",
+      "full-year pull"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Same seasonality / prior-conditions confounds as the rest of S86 (Apr-Jul only). No generalization.",
+     "text": "Seasonality and prior-conditions confounds apply as in the rest of S86, which covers Apr-Jul only; no generalization is made.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S86",
+      "Apr-Jul"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "This is the FIRST build off the event-state model (EVENT_STATE_DESIGN_S86.md)",
+     "text": "This is the first build off the event-state model (EVENT_STATE_DESIGN_S86.md): a market-based primed detector.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_STATE_DESIGN_S86.md"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "It is a candidate GATE for P3 (fire when coiled + primed) and a",
+     "text": "The primed detector is a candidate gate for P3, firing when coiled and primed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3",
+      "primed detector"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "proxy for the latent state while the macro feeds (backwardation, news) are sourced.",
+     "text": "The primed detector is a proxy for the latent state while the macro feeds (backwardation, news) are still being sourced.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "backwardation",
+      "news",
+      "latent state"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "`pre_release_volume` / `post_release_volume` / `_prevol_scalar` /",
+     "text": "The volume read lives in event_move_baseline.py as pre_release_volume, post_release_volume and _prevol_scalar.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.py",
+      "pre_release_volume",
+      "post_release_volume",
+      "_prevol_scalar"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "reads the existing MBP-10 tape. Baselines:",
+     "text": "The volume code reads the existing MBP-10 tape and the baselines are kept as data/event_move_{NG,CL}_depth.json.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 tape",
+      "data/event_move_{NG,CL}_depth.json",
+      "_volume_summary"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "the `volume` block. `--selftest` PASS.",
+     "text": "The baseline files carry the volume block, and --selftest passes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--selftest",
+      "volume block"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Next: widen the pre-window on the full-year pull; test the coiled detector as a P3 primed-state gate;",
+     "text": "Next steps: widen the pre-window on the full-year pull and test the coiled detector as a P3 primed-state gate.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full-year pull",
+      "P3"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "add the post-release surge as the explosion-vs-relief classifier alongside herd-breadth.",
+     "text": "Also add the post-release surge as the explosion-vs-relief classifier alongside herd-breadth.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surge_ratio",
+      "herd-breadth"
+     ]
+    }
+   ]
+  }
+ ]
+}

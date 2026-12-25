@@ -1,0 +1,1117 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-12_S78.md@0452dadd31#L1-L121",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Branch **`claude/kalshi-s78-kickoff-jb5oyx`** (based on the S77 tip",
+     "text": "The branch claude/kalshi-s78-kickoff-jb5oyx was based on the S77 tip claude/book-swing-s77-kraken-meomsh.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s78-kickoff-jb5oyx",
+      "claude/book-swing-s77-kraken-meomsh"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "all S71–S77 code present). PUSHED.",
+     "text": "All S71 to S77 code was present on the S78 branch, which was pushed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S71-S77"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "Standing rules: per-contract deploy; provisional-until-live;",
+     "text": "Standing rules are per-contract deploy, provisional-until-live, git as source of truth, commit and push regularly, never size off one window, and zero synthetic.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 9,
+     "line_end": 10,
+     "quote": "a **fee-floor microstructure signal** — negative at taker, positive",
+     "text": "The crypto book-swing edge is real but is a fee-floor microstructure signal, negative at taker and positive only at 0% maker.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto book-swing"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "live check: naive MM ≈ flat)",
+     "text": "The S77 Hummingbot live check found naive market making approximately flat.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S77 Hummingbot"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 11,
+     "quote": "Crypto was the **proving ground**.",
+     "text": "Crypto was the proving ground for the work.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 11,
+     "line_end": 12,
+     "quote": "Kalshi prediction markets fit the stack",
+     "text": "Kalshi prediction markets fit the stack better than crypto.",
+     "statement_kind": "decision",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "CFTC-regulated all-50-states real API,",
+     "text": "Kalshi is CFTC-regulated with an all-50-states real API.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi",
+      "CFTC"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "wide-spread less-HFT books (a maker edge survives)",
+     "text": "Kalshi has wide-spread, less-HFT books, where a maker edge survives.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 14,
+     "quote": "Greg's energy/macro/weather domain edge is genuinely",
+     "text": "Greg's energy, macro and weather domain edge is genuinely informative on Kalshi, and it never was on BTC.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "BTC"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 15,
+     "quote": "The S25–S37 crypto work is",
+     "text": "The S25 to S37 crypto work is not discarded; it is the validated track record that sells the capability.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S25-S37"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 21,
+     "quote": "Public v2-API (`https://api.elections.kalshi.com/trade-api/v2`, no auth) snapshot collector.",
+     "text": "kalshi_collector.py is a public v2-API snapshot collector with no auth.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_collector.py"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 22,
+     "quote": "one file per SERIES so the whole strike",
+     "text": "The collector writes one JSONL file per series, so the whole strike ladder's history lives together.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi/<SERIES>_bins.jsonl"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 24,
+     "quote": "28-series watchlist**, grouped by thesis: 12 weather daily-high cities",
+     "text": "The watchlist has 28 series grouped by thesis: 12 weather daily-high cities, 7 macro prints, 4 energy and 5 electricity.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY",
+      "KXUSNFP",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "7",
+     "text": "The macro prints are KXUSNFP, KXCPIYOY, KXCPICOREA, PCECORE, KXFEDHIKE, RATECUTS and KXEFFR.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXUSNFP",
+      "KXCPIYOY",
+      "KXCPICOREA",
+      "PCECORE",
+      "KXFEDHIKE",
+      "RATECUTS",
+      "KXEFFR"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 25,
+     "quote": "KXBRENTD/",
+     "text": "The four energy series are KXWTI, KXBRENTD, KXNATGASD and KXAAAGASD.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI",
+      "KXBRENTD",
+      "KXNATGASD",
+      "KXAAAGASD"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 26,
+     "quote": "5 electricity (KXPOWERKWH live; KXUTILITYERCOT/PJMWEST/NYC/SOCAL auto-capture when",
+     "text": "The electricity series are KXPOWERKWH live, with KXUTILITYERCOT, PJMWEST, NYC and SOCAL auto-capturing when their periodic markets open.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXPOWERKWH",
+      "KXUTILITYERCOT",
+      "PJMWEST"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "Kalshi binary YES/NO → unified YES book (NO bid @q = YES ask @100−q), best-first, cents.",
+     "text": "The book transform converts Kalshi binary YES/NO into a unified YES book, with NO bid at q equal to YES ask at 100 minus q, best-first in cents.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "unified YES book"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "**Feeds `research/shape_s71/early_signal.book_imbalance()` UNCHANGED**",
+     "text": "The unified book feeds early_signal.book_imbalance() unchanged, verified with imb and ok=True.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "early_signal.book_imbalance()"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 30,
+     "quote": "the `/markets` ladder item's top-of-book + `liquidity_dollars` are NULL for",
+     "text": "The /markets ladder item's top-of-book and liquidity_dollars are NULL for weather and econ, a trap; only /orderbook has live prices.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/orderbook",
+      "liquidity_dollars"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Front-ladder selection by soonest close_time.",
+     "text": "Front-ladder selection is by soonest close_time.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "close_time"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 32,
+     "quote": "`--discover` cheap gate confirmed **clean 2-sided implied distributions** live",
+     "text": "The --discover gate confirmed clean two-sided implied distributions live.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--discover"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "NYC high: 82-83°@41%,",
+     "text": "The NYC high example shows 82-83 degrees at 41%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYC high"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Denver 93-94°@83¢; WTI/Brent deep 10/10 ladders; natgas wide 2-sided",
+     "text": "Denver 93-94 degrees is at 83 cents, WTI and Brent have deep 10/10 ladders, and natgas is wide two-sided.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Denver",
+      "WTI",
+      "Brent",
+      "natgas"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 36,
+     "quote": "Merged the domain-agnostic ingest/coupling/policy machinery from",
+     "text": "The domain-agnostic ingest, coupling and policy machinery was merged from origin/claude/run-pass-14-classifier-nTViL.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss",
+      "news_coupling_research",
+      "origin/claude/run-pass-14-classifier-nTViL"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 38,
+     "quote": "Feeds → EIA Today-in-Energy + Press, Fed Press (all + monetary), NOAA NHC Atlantic",
+     "text": "The feeds were repointed to EIA Today-in-Energy and Press, Fed Press, and NOAA NHC Atlantic.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 39,
+     "quote": "all verified live",
+     "text": "All of the repointed feeds were verified live with status 200.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "BLS CPI/employment included but **403s from datacenter IPs** (works box-side).",
+     "text": "BLS CPI and employment feeds are included but return 403 from datacenter IPs, though they work box-side.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BLS"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "`BTC_TERMS/ETH_TERMS` → **`CONTRACT_KEYWORDS`** map",
+     "text": "BTC_TERMS and ETH_TERMS were replaced by a CONTRACT_KEYWORDS map, where each series is a regex.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CONTRACT_KEYWORDS",
+      "BTC_TERMS",
+      "ETH_TERMS"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Categories crypto→macro (ENERGY/INFLATION/JOBS/MONETARY/HURRICANE/WEATHER)",
+     "text": "Categories moved from crypto to macro: ENERGY, INFLATION, JOBS, MONETARY, HURRICANE and WEATHER.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ENERGY",
+      "INFLATION",
+      "JOBS",
+      "MONETARY",
+      "HURRICANE",
+      "WEATHER"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 43,
+     "quote": "two EIA crude items tag `[KXWTI, KXBRENTD]`; a Fed release tags `KXFEDHIKE`",
+     "text": "Two EIA crude items tag KXWTI and KXBRENTD, a Fed release tags KXFEDHIKE, and the NHC outlook tags KXTROPSTORM.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI",
+      "KXBRENTD",
+      "KXFEDHIKE",
+      "KXTROPSTORM"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "the direct EIA-release→contract causal coupling the whole thesis rests on.",
+     "text": "The direct EIA-release-to-contract causal coupling is what the whole thesis rests on.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-release"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "Weather daily-high city contracts are served by the OD thread, not RSS",
+     "text": "Weather daily-high city contracts are served by the OD thread, not RSS.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Feeds Kalshi mid-probability into `news_coupling_research.py` UNCHANGED via `--source kalshi`.",
+     "text": "kalshi_coupling_adapter.py feeds Kalshi mid-probability into news_coupling_research.py unchanged via --source kalshi.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_coupling_adapter.py",
+      "news_coupling_research.py"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "Maps",
+     "text": "The adapter maps asset to SERIES, venue to MARKET (strike) and close to mid in cents.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 49,
+     "line_end": 50,
+     "quote": "Snapshots carry the BOOK not trades → buy/sell/n_trades=0",
+     "text": "Snapshots carry the book, not trades, so buy, sell and n_trades are 0 and flow columns are not applicable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "buy/sell/n_trades"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "the **signed-bps-vs-placebo decision gate is fully intact** off mid",
+     "text": "The signed-bps-versus-placebo decision gate is fully intact, computed off mid.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "signed-bps-vs-placebo"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 51,
+     "quote": "a synthetic INFLATION event tagged",
+     "text": "A synthetic INFLATION event tagged to KXCPIYOY produced 8 observations across its strike markets.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "KXCPIYOY"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 52,
+     "quote": "DEFAULT_MACRO_SERIES` = macro + energy +",
+     "text": "DEFAULT_MACRO_SERIES is macro plus energy plus electricity, with weather excluded because the OD thread serves it.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DEFAULT_MACRO_SERIES"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "Placebo baseline needs >10 snaps/market (real accrued data clears).",
+     "text": "The placebo baseline needs more than 10 snapshots per market, which real accrued data clears.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "placebo baseline"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "The \"does a forecast beat the market\" engine, and the scoreboard the ⭐ weather-via-OD forecaster plugs into.",
+     "text": "kalshi_score.py is the does-a-forecast-beat-the-market engine and the scoreboard the weather-via-OD forecaster plugs into.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 57,
+     "quote": "Fetches REALIZED settlement (ground truth) per settled market",
+     "text": "kalshi_score.py fetches realized settlement, the ground truth, per settled market, including result yes or no, strikes and expiration_value.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "expiration_value"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 59,
+     "quote": "auto-detects PARTITION ladders (weather:",
+     "text": "The harness auto-detects partition ladders, where weather mids are P(bucket), versus cumulative ladders, where energy markets are above a threshold.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PARTITION",
+      "CUMULATIVE"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 61,
+     "quote": "Proper market baseline = implied dist from accrued bins at `--lead-minutes` before close",
+     "text": "The proper market baseline is the implied distribution from accrued bins at --lead-minutes before close.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--lead-minutes",
+      "--bins-dir"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 62,
+     "quote": "Settled `last_price` is **post-hoc near-certain**",
+     "text": "Settled last_price is post-hoc near-certain, since the market knows the answer by close, and is flagged.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "last_price"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 63,
+     "quote": "This is load-bearing: a perfect forecast can't beat an already-certain",
+     "text": "A perfect forecast cannot beat an already-certain post-hoc market; edge shows only against the market's uncertain forecast hours before close.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 64,
+     "line_end": 65,
+     "quote": "Scores ANY forecast (explicit bucket dist, OR point `value+sigma` via Gaussian-over-buckets)",
+     "text": "kalshi_score.py scores any forecast, as an explicit bucket distribution or a point value plus sigma, against realized and against market.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Gaussian-over-buckets",
+      "Brier",
+      "log-loss",
+      "brier_edge_vs_market"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "Forecast keying tolerant of the ~1-day UTC close offset.",
+     "text": "Forecast keying tolerates the roughly one-day UTC close offset.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 66,
+     "line_end": 67,
+     "quote": "realized values correct (JUL03=98, JUL10=85)",
+     "text": "On real NYC settled data the realized values were correct, JUL03=98 and JUL10=85.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "JUL03",
+      "JUL10"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "perfect point forecast",
+     "text": "A perfect point forecast fc_p=0.95 and a wrong forecast gave edge=−1.997.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fc_p"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "Forecast-agnostic — OD / climatology / persistence all plug in.",
+     "text": "The scoring is forecast-agnostic, so OD, climatology and persistence all plug in.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD",
+      "climatology",
+      "persistence"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 71,
+     "quote": "Durable GHA cron (6h, ~5h50m/run) mirroring the coin collectors.",
+     "text": "The durable GitHub Actions cron runs every 6 hours, about 5h50m per run, mirroring the coin collectors.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_collectors_durable.yml"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 72,
+     "quote": "kalshi bins are **append-JSONL**",
+     "text": "Kalshi bins are append-JSONL, so each cycle restores, appends, gzips and pushes.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "Stdlib-only, no pip.",
+     "text": "The durable collector is stdlib-only with no pip.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "First run",
+     "text": "The first run was auto-triggered on push with run id 29173014938.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "29173014938"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 77,
+     "quote": "News→contract COUPLING** (macro/energy) — the KALSHI_BUILD_SCOPE thesis.",
+     "text": "News-to-contract coupling for macro and energy is the KALSHI_BUILD_SCOPE thesis, complete and proven end-to-end.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KALSHI_BUILD_SCOPE"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 78,
+     "quote": "awaiting days of accrued bins spanning real EIA/CPI/NFP/FOMC releases before the coupling result is",
+     "text": "The coupling result awaits days of accrued bins spanning real EIA, CPI, NFP and FOMC releases before it is meaningful.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research.py --source kalshi"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 81,
+     "quote": "Weather via real OD** (Greg's own spec — he is running it separately, not this session).",
+     "text": "Weather via real OD is Greg's own spec, which he is running separately from this session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "OD weather"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 83,
+     "quote": "edge on the OUTCOME, not microstructure, so",
+     "text": "The OD weather approach aims for edge on the outcome, not microstructure, so it does not get arbed away.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 84,
+     "quote": "CONVERGENCE: electricity prices are",
+     "text": "Convergence: electricity prices are weather-driven, so the OD-weather forecaster is also an electricity-price forecaster.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD-weather"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "OD's proven wins RECOVERED KNOWN laws (validation, not new physics).",
+     "text": "OD's proven wins recovered known laws, which is validation and not new physics.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 88,
+     "quote": "the defensible FIRST claim is **OD as a local operator /",
+     "text": "The defensible first claim is OD as a local operator or bias correction on the exact station settlement variable, tested to beat climatology, persistence and MOS, not out-forecasting ECMWF.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ECMWF",
+      "MOS"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "Escalate only if the modest claim clears.",
+     "text": "Escalate only if the modest claim clears.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "Per-CONTRACT deploy (the per-cell rule, applied to contracts).",
+     "text": "Deploy per contract, the per-cell rule applied to contracts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "Report \"works on {X}\", never \"failed\".",
+     "text": "Report works on X, never failed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "backtests only remove optimism; only the demo/paper loop on real books confirms fills.",
+     "text": "Backtests only remove optimism; only the demo or paper loop on real books confirms fills.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 93,
+     "line_end": 94,
+     "quote": "Capital is locked until resolution → model ANNUALIZED return on locked capital, NOT $/hr",
+     "text": "Capital is locked until resolution, so the model is annualized return on locked capital, not dollars per hour.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 94,
+     "line_end": 95,
+     "quote": "Binary settlement at 0/100¢; edge = holding a mispriced probability to",
+     "text": "Binary settlement is at 0 or 100 cents, and the edge is holding a mispriced probability to resolution, not scalping spread.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 97,
+     "quote": "Maker fees ≈ 25% of taker (some promo/zero-maker windows).",
+     "text": "Maker fees are about 25% of taker, with some promo and zero-maker windows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "maker fees",
+      "taker fees"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 97,
+     "quote": "wire `PAUSE_NEW_ENTRIES` to",
+     "text": "News-jump gap risk means PAUSE_NEW_ENTRIES should be wired to the release calendar.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAUSE_NEW_ENTRIES"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "Breadth (many contracts) not depth is Kalshi's capacity answer.",
+     "text": "Breadth, meaning many contracts rather than depth, is Kalshi's capacity answer.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 101,
+     "quote": "run #1 live on GitHub compute → will create `data/kalshi-bins` (~6h).",
+     "text": "Durable collector run 1 is live on GitHub compute and will create data/kalshi-bins in about 6 hours.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 103,
+     "quote": "Ephemeral session collector**: was accruing to `data/kalshi/` this session",
+     "text": "The ephemeral session collector accrued to data/kalshi/ this session, dies with the container, and was superseded by the durable run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi/"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 107,
+     "quote": "Let `data/kalshi-bins` accrue** days across real EIA/CPI/NFP/FOMC releases",
+     "text": "Let data/kalshi-bins accrue across real EIA, CPI, NFP and FOMC releases, then run the coupling test and kalshi_score.py with lead-minute baselines.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "THIS is the thesis test.",
+     "text": "The accrued-bins coupling test is the thesis test.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 108,
+     "line_end": 109,
+     "quote": "Greg: sync `kalshi_collectors_durable.yml` onto the DEFAULT branch",
+     "text": "Greg is asked to sync kalshi_collectors_durable.yml onto the default branch, since GHA cron fires only from default.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "kalshi_collectors_durable.yml"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 110,
+     "quote": "my token can't trigger runs — push-trigger fired run #1",
+     "text": "The session token cannot trigger runs; the push trigger fired run 1.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "Actions → Run workflow with `duration_seconds=300` → creates `data/kalshi-bins` in ~5 min.",
+     "text": "A smoke test with duration_seconds=300 via Run workflow would create data/kalshi-bins in about 5 minutes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "duration_seconds=300"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 112,
+     "quote": "Plug the OD-weather forecaster into `kalshi_score.py`** when Greg's spec finishes running",
+     "text": "Plug the OD-weather forecaster into kalshi_score.py when Greg's spec finishes running.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 114,
+     "quote": "Kalshi microstructure thread** — `early_signal` book-imbalance→turn on the probability series",
+     "text": "The Kalshi microstructure thread tests early_signal book-imbalance to turn on the probability series, where wide spreads are the maker edge crypto lost to the fee floor.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "early_signal"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "Paper loop** on `demo-api.elections.kalshi.com` (RSA-key auth) to watch real fills",
+     "text": "The paper loop on demo-api.elections.kalshi.com with RSA-key auth is planned to watch real fills.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "demo-api.elections.kalshi.com"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 119,
+     "quote": "`research/kalshi/kalshi_collector.py`, `research/kalshi/kalshi_coupling_adapter.py`,",
+     "text": "Files added this session include kalshi_collector.py, kalshi_coupling_adapter.py, kalshi_score.py and the durable workflow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_collector.py",
+      "kalshi_coupling_adapter.py",
+      "kalshi_score.py",
+      "kalshi_collectors_durable.yml"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "merged `news_ingest_rss.py` (repointed) + news pipeline; edited `news_coupling_research.py` (`--source kalshi`);",
+     "text": "news_ingest_rss.py was merged and repointed, and news_coupling_research.py was edited for --source kalshi.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss.py",
+      "news_coupling_research.py"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "Commits `a0b2862`..`c98fe1b` on `claude/kalshi-s78-kickoff-jb5oyx`.",
+     "text": "The S78 commits range from a0b2862 to c98fe1b on claude/kalshi-s78-kickoff-jb5oyx.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "a0b2862",
+      "c98fe1b"
+     ]
+    }
+   ]
+  }
+ ]
+}

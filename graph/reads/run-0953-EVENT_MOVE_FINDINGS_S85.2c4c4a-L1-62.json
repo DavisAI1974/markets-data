@@ -1,0 +1,781 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/EVENT_MOVE_FINDINGS_S85.md@676322de89#L1-L62",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "first real result on the true-tick NYMEX tape (S85)",
+     "text": "The event-move baseline gives its first real result on the true-tick NYMEX tape, session S85.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT-MOVE BASELINE",
+      "event_move_baseline.py",
+      "NYMEX tape",
+      "S85"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "on Databento `GLBX.MDP3` trades (every print, nanosecond), continuous VOLUME",
+     "text": "The baseline script runs on Databento GLBX.MDP3 trades, every print at nanosecond resolution, on the continuous volume front-month.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.py",
+      "GLBX.MDP3",
+      "NG.v.0",
+      "CL.v.0"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "12 NG (Thu) + 12 CL (Wed) EIA-release windows, Apr-Jul 2026, +/-40min",
+     "text": "The sample is 12 NG Thursday and 12 CL Wednesday EIA-release windows, April to July 2026, plus or minus 40 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL",
+      "EIA-release windows"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "around 14:30 UTC. Leakage gate PASS",
+     "text": "The release windows are centred around 14:30 UTC.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release windows"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "Leakage gate PASS (pre-release anchor invariant to post-release ticks).",
+     "text": "The leakage gate passed: the pre-release anchor is invariant to post-release ticks.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "pre-release anchor"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "POINT-IN-TIME from the `definition` schema (all 12/12 events on `definition`, not reference): NG",
+     "text": "Tick size and value were taken point-in-time from the definition schema, for all 12/12 events, not from reference.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "definition schema",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "$0.001x10000 = $10/tick, CL $0.01x1000 = $10/tick (both confirmed vs reference).",
+     "text": "NG tick value is $0.001x10000 = $10/tick, and CL is $0.01x1000 = $10/tick, both confirmed against reference.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL",
+      "tick size",
+      "tick value"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "(both confirmed vs reference). Provisional-until-live.",
+     "text": "The point-in-time tick values are provisional until live.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick value"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "these are FUTURES (canary) moves = the CEILING the Kalshi echo chases, NOT realized P&L.",
+     "text": "The moves are futures (canary) moves, the ceiling the Kalshi echo chases, not realized P&L.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FUTURES",
+      "Kalshi echo"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "it's a HOLD-TIME map, per contract (distributions, not means)",
+     "text": "The headline finding is a hold-time map per contract, shown as distributions rather than means.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "hold-time map"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "The load-bearing cut is the **fast (sub-minute) window** — the lag-scalp opportunity (Greg, S85).",
+     "text": "The load-bearing cut is the fast (sub-minute) window, the lag-scalp opportunity.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fast (sub-minute) window",
+      "lag-scalp"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "pooled median time-to-peak (NG ~12min, CL ~22min) HIDES it; the per-event fast window exposes it.",
+     "text": "The pooled median time-to-peak (NG about 12 minutes, CL about 22 minutes) hides the fast window; the per-event fast window exposes it.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "time-to-peak",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "60s captures of full peak (p50) | peaked <=60s | full peak (bps) p50",
+     "text": "The table columns give the 60-second move in bps and dollars, its capture of the full peak at p50, whether it peaked within 60 seconds, and the full peak in bps at p50.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "hold-time table"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "**NG** (KXNATGASD) | 106 / 174 / 181 | $310 / $490 / $550 | **0.66** | 2/12 | 169",
+     "text": "NG row: 60s move p50/p90/max 106/174/181 bps; 60s dollars p50/p90/max $310/$490/$550; 60s captures 0.66 of the full peak at p50; peaked within 60s 2/12; full peak p50 169 bps.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "$190 / $509 / $700 | 0.27 | 0/12 | 88 |",
+     "text": "CL row: 60s dollars p50/p90/max $190/$509/$700; 60s captures 0.27 of the full peak at p50; peaked within 60s 0/12; full peak p50 88 bps.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "both KEPT — \"works on both, different hold windows\"",
+     "text": "Both contracts are kept, as working on both with different hold windows.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "**NG is front-loaded → a ~60-SECOND hold captures ~2/3 of the whole move.**",
+     "text": "NG is front-loaded: a roughly 60-second hold captures about two thirds of the whole move.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "60-second hold"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "06-11 peaked in **1 second** (177 bps / $550),",
+     "text": "On 06-11 the NG move peaked in one second at 177 bps and $550.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "06-11",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "07-02 in 9s; 5/12 peaked within 2 minutes.",
+     "text": "On 07-02 the NG move peaked in 9 seconds, and five of twelve NG events peaked within 2 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "07-02",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "NG is the fast lag-scalp underlying.",
+     "text": "NG is the fast lag-scalp underlying.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "lag-scalp"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "~$310 median / up to $550 per NYMEX contract gross in the first 60s.",
+     "text": "NG is about $310 median and up to $550 per NYMEX contract, gross, in the first 60 seconds.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "NYMEX contract"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "**CL is slower and less front-loaded → 60s catches a real ~27%, a LONGER hold catches the rest.**",
+     "text": "CL is slower and less front-loaded: a 60-second hold catches a real ~27%, and a longer hold catches the rest.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "60s window"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "is NOT \"CL fails\" (the S85 correction — never lead with the deflationary median).",
+     "text": "The reading that CL fails is not right; the S85 correction says never to lead with the deflationary median.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "S85 correction"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "sometimes large; they just DEVELOP over ~20 min.",
+     "text": "CL moves are real and sometimes large, and they develop over about 20 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "06-17 CL caught $290 in 60s but the full move",
+     "text": "On 06-17 CL caught $290 in 60 seconds, but the full move was larger.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "06-17",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "was **$2,640 (341 bps)** built over 17 minutes.",
+     "text": "The full 06-17 CL move was $2,640 (341 bps), built over 17 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "06-17",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "So CL's lag-scalp is a LONGER scalp, and its 60s",
+     "text": "CL's lag-scalp is a longer scalp.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "lag-scalp"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "still throws p90 $509 / max $700 on the bigger days.",
+     "text": "The CL 60s window still reaches p90 $509 and max $700 on the bigger days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "60s window"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "on the bigger days. Kept, on a longer hold.",
+     "text": "CL is kept, on a longer hold.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Matches the S79 EVENT_WEIGHT_STUDY: NG=F is the heaviest, fastest energy reactor (z=5.2);",
+     "text": "The result matches the S79 EVENT_WEIGHT_STUDY, which finds NG=F the heaviest, fastest energy reactor (z=5.2).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_WEIGHT_STUDY",
+      "NG=F"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "diffuse/pre-empted by the Tuesday API report -> slower intraday development. Independent confirmation.",
+     "text": "Crude is diffuse and pre-empted by the Tuesday API report, giving slower intraday development; the S79 match is described as independent confirmation.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crude",
+      "Tuesday API report",
+      "EVENT_WEIGHT_STUDY"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "**Futures move != Kalshi P&L.** These $ are per-NYMEX-contract, the CEILING.",
+     "text": "Futures move is not Kalshi P&L; these dollars are per NYMEX contract, the ceiling.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Futures move",
+      "Kalshi P&L"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "the KALSHI echo of this move, and only the fraction Kalshi reprices in our hold",
+     "text": "The realized capture is the Kalshi echo of this move, and only the fraction Kalshi reprices within the hold counts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi echo",
+      "realized capture"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Futures $ != Kalshi $ (binary moves in probability space; the",
+     "text": "Futures dollars are not Kalshi dollars: Kalshi moves are binary, in probability space.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Futures $",
+      "Kalshi $"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "conversion depends on strike moneyness + time-to-settle; the SIZE in bps is what carries over).",
+     "text": "The conversion to Kalshi depends on strike moneyness and time-to-settle; the size in bps is what carries over.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "strike moneyness",
+      "time-to-settle"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "**surprise=unknown for all events** — the historical consensus/actual join isn't wired",
+     "text": "Surprise is unknown for all events because the historical consensus/actual join is not wired.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise",
+      "consensus/actual join"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "is forward-only). So this is the UNCONDITIONAL per-series move.",
+     "text": "The consensus file is forward-only, so this is the unconditional per-series move.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus.jsonl"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "is where CL's \"when does it fire big\" almost certainly lives",
+     "text": "The surprise-cell split is where CL's timing of big moves almost certainly lives.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise-cell split",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "the $2,640 day was surely a",
+     "text": "The $2,640 day was surely a big surprise.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "$2,640 day"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "needs historical EIA actuals + street consensus. Next build.",
+     "text": "The surprise-cell split needs historical EIA actuals and street consensus; it is the next build.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise-cell split",
+      "EIA actuals",
+      "street consensus"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "n=12 per contract, release windows only.",
+     "text": "The sample is n=12 per contract, release windows only.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "n=12"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "A first read, never sized off one window.",
+     "text": "This is a first read and is never to be sized off one window.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "first read"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "`data/pyth_ticks/{NG,CL}_2026MMDD.jsonl` (src=databento_trades), defs",
+     "text": "The tape is stored as data/pyth_ticks/{NG,CL}_2026MMDD.jsonl with src=databento_trades.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth_ticks",
+      "src=databento_trades"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "`data/pyth_ticks/{NG,CL}_definitions.jsonl`, baselines `data/event_move_{NG,CL}.json`. Persisted gzipped",
+     "text": "Definitions are at data/pyth_ticks/{NG,CL}_definitions.jsonl and baselines at data/event_move_{NG,CL}.json, persisted gzipped.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth_ticks",
+      "data/event_move_{NG,CL}.json"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "on the **`data/nymex-ticks`** branch (restored by `kalshi-session-start`).",
+     "text": "The tape is persisted gzipped on the data/nymex-ticks branch and restored by kalshi-session-start.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex-ticks",
+      "kalshi-session-start"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Cost so far: ~$0.50 of the $125 credit (24 release windows + defs).",
+     "text": "Cost so far was about $0.50 of the $125 credit, for 24 release windows plus definitions.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "$125 credit"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "**Upgrade the schema to MBP-10** (Greg's call, ~$5 over the credit for a full year of both): trades +",
+     "text": "Upgrading the schema to MBP-10 is Greg's call, about $5 over the credit for a full year of both contracts.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "top-of-book bid/offer size + 10-level resting DEPTH, ns-stamped.",
+     "text": "MBP-10 adds top-of-book bid and offer size and 10-level resting depth, ns-stamped.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10",
+      "resting depth"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "read (does a thinning book predict a longer run?).",
+     "text": "Open question: does a thinning book predict a longer run?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run-length",
+      "exhaustion read"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Needs the writer + baseline extended to consume depth.",
+     "text": "The writer and baseline need to be extended to consume depth.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "writer",
+      "baseline",
+      "depth"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "**Full-year batch pull** (NG+CL MBP-10, ~$130) -> the daily tape (KXNATGASD settles on the 5PM close",
+     "text": "Plan: a full-year batch pull of NG and CL MBP-10, about $130, for the daily tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "batch pull",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "EVERY day, not just Thu) + all ~52 releases/yr per contract for real per-cell N.",
+     "text": "KXNATGASD settles on the 5PM close every day, not just Thursday, and all about 52 releases a year per contract are wanted for real per-cell N.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD",
+      "per-cell N"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "**Historical surprise join** (EIA actuals + consensus) -> the surprise-cell split (this is where CL's",
+     "text": "Plan: a historical surprise join of EIA actuals and consensus, for the surprise-cell split.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise join",
+      "EIA actuals",
+      "consensus"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 60,
+     "quote": "(this is where CL's big-day fires show up).",
+     "text": "The surprise-cell split is where CL's big-day fires show up.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "big-day fires"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 62,
+     "quote": "Kalshi echo vs the futures move (gross), per hold-time, per",
+     "text": "Plan: the lag join measures the Kalshi echo against the futures move, gross, per hold time and per contract.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag join",
+      "Kalshi echo",
+      "futures move"
+     ]
+    }
+   ]
+  }
+ ]
+}

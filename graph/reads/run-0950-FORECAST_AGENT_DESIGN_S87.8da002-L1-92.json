@@ -1,0 +1,1055 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/FORECAST_AGENT_DESIGN_S87.md@4f6172fb96#L1-L92",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "STATUS: DESIGN SPEC (Greg S87) for the NEXT agent/session to build. Captures the job, the structure, and",
+     "text": "The document's status is a design spec by Greg (S87) for the next agent or session to build.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "FORECAST-AGENT DESIGN",
+      "S87"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "the self-improving method for turning our pieces into a per-commodity intraday trade-curve forecast. Pairs",
+     "text": "The spec captures the self-improving method for turning the pieces into a per-commodity intraday trade-curve forecast.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-commodity intraday trade-curve forecast"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "with `PATH_FORECAST_RESEARCH_S87.md` (cited methods) and `EVENT_STATE_DESIGN_S86.md` (the pieces/drivers).",
+     "text": "The design pairs with PATH_FORECAST_RESEARCH_S87.md (cited methods) and EVENT_STATE_DESIGN_S86.md (the pieces and drivers).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PATH_FORECAST_RESEARCH_S87.md",
+      "EVENT_STATE_DESIGN_S86.md"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "The forecast lives on the NYMEX canary; it is a STACKED hold-length / continuation signal, not gospel.",
+     "text": "The forecast lives on the NYMEX canary and is a stacked hold-length / continuation signal, not gospel.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX canary"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "Turn our pieces into a forecast of the intraday TRADE CURVE (the NYMEX path shape), and use RT-vs-forecast",
+     "text": "The job is to turn the pieces into a forecast of the intraday trade curve (the NYMEX path shape).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "intraday TRADE CURVE",
+      "NYMEX path shape"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "tracking as the hold-length signal (ride the long legs, cut the chop; the forecast",
+     "text": "RT-vs-forecast tracking is used as the hold-length signal: ride the long legs and cut the chop.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "RT-vs-forecast tracking",
+      "hold-length signal"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "is the selector). The agent OWNS figuring out how the pieces combine; it is not handed weights.",
+     "text": "The forecast is the selector, and the agent owns figuring out how the pieces combine; it is not handed weights.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "forecast selector"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "score SEPARATELY, never pool across type/location (Greg, load-bearing)",
+     "text": "Score separately, never pool across commodity type or location (load-bearing).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "type/location"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Each commodity (CL crude, NG gas) scores and forecasts on its OWN — the pieces",
+     "text": "Each commodity (CL crude, NG gas) scores and forecasts on its own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "weight differently per type (\"same scaffold, different values\", S86).",
+     "text": "The pieces weight differently per commodity type: same scaffold, different values (S86).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S86"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 16,
+     "quote": "NG storage/degree-days heavy; CL geopolitics/backwardation heavy; etc.",
+     "text": "NG is storage and degree-days heavy, while CL is geopolitics and backwardation heavy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL",
+      "storage",
+      "degree-days",
+      "geopolitics",
+      "backwardation"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "If we trade different locations or variants of a commodity",
+     "text": "If different locations or variants of a commodity are traded, each is scored and forecast on its own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "locations",
+      "variants"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "(WTI vs Brent crude; Henry Hub vs other gas hubs; different delivery points), EACH is scored and",
+     "text": "Examples of variants are WTI vs Brent crude, Henry Hub vs other gas hubs, and different delivery points.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "Brent",
+      "Henry Hub"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "forecasted on its own — do not assume one variant's weights transfer to another.",
+     "text": "Do not assume one variant's weights transfer to another.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "variant weights"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "The lines are HIGHLY CORRELATED -> decompose common factor + basis (Greg S87).",
+     "text": "The lines are highly correlated, so decompose them into common factor plus basis (Greg S87).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "NGI chart",
+      "common factor",
+      "basis"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "the hub lines track each other tightly: most of the move is a COMMON FACTOR = the Henry Hub / front-",
+     "text": "On the NGI chart the hub lines track each other tightly, and most of the move is a common factor: the Henry Hub / front-month level.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGI",
+      "Henry Hub",
+      "common factor"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "So (a) our rich NYMEX Henry Hub forecast CARRIES the correlated hubs —",
+     "text": "The rich NYMEX Henry Hub forecast carries the correlated hubs.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX Henry Hub forecast"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "forecast the shared level ONCE from the rich tape, don't refit each hub from scratch;",
+     "text": "The shared level is forecast once from the rich tape and each hub is not refit from scratch.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "shared level"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "tradeable per-location signal is the DIVERGENCE = the BASIS (regional − Henry Hub), which decouples on",
+     "text": "The tradeable per-location signal is the divergence, equal to the basis (regional minus Henry Hub).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DIVERGENCE",
+      "BASIS",
+      "Henry Hub"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "LOCAL drivers (regional weather, pipeline constraints, congestion — \"Henry Hub climbs, Northeast",
+     "text": "The basis decouples on local drivers such as regional weather, pipeline constraints and congestion.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "local drivers",
+      "regional weather",
+      "pipeline constraints",
+      "congestion"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Model each location as LEVEL (common, from the rich data) + BASIS (per-location, conditioned",
+     "text": "Each location is modeled as LEVEL (common, from the rich data) plus BASIS (per-location, conditioned on local drivers).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "LEVEL",
+      "BASIS"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "on local drivers); the correlation is the baseline and the correlation BREAKDOWNS are where the",
+     "text": "The correlation is the baseline, and the correlation breakdowns are where the per-location edge lives.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "correlation baseline",
+      "correlation breakdowns"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "(Same idea for crude variants: WTI level + the Brent-WTI / grade spread.)",
+     "text": "The same idea applies to crude variants: WTI level plus the Brent-WTI / grade spread.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "Brent-WTI"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Our pieces (from the event-state model + microstructure): news (3 tenses), storage level+surprise, forward",
+     "text": "The pieces come from the event-state model and microstructure, and include news in 3 tenses and storage level plus surprise.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event-state model",
+      "news (3 tenses)",
+      "storage level+surprise"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "CURVE shape/backwardation, weather (degree-days / adverse), geopolitical regime, season, book imbalance,",
+     "text": "The pieces also include forward curve shape/backwardation, weather, geopolitical regime, season and book imbalance.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forward curve",
+      "weather",
+      "geopolitical regime",
+      "season",
+      "book imbalance"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "flow exhaustion, depth run-length, pre-release/coiled volume, herd breadth.",
+     "text": "The pieces also include flow exhaustion, depth run-length, pre-release/coiled volume and herd breadth.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flow exhaustion",
+      "depth run-length",
+      "pre-release/coiled volume",
+      "herd breadth"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "price change, or direction, or momentum, or",
+     "text": "Every piece should correlate with something: price change, direction, momentum or exhaustion.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pieces"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "exhaustion — and a piece may correlate with MULTIPLE of those at once.",
+     "text": "A piece may correlate with multiple of those targets at once.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pieces"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "(redundancy / interaction) — the agent must find and handle that",
+     "text": "Pieces may correlate with each other (redundancy or interaction), and the agent must find and handle that.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "redundancy",
+      "interaction"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "(don't double-count two pieces that are the same signal; find interactions where two pieces together say",
+     "text": "Do not double-count two pieces that are the same signal; find interactions where two pieces together say more than either alone.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "interactions"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "the same piece can be a strong signal on CL and weak/opposite",
+     "text": "The same piece can be a strong signal on CL and weak or opposite on NG.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "on NG (S86 already saw this: depth run-length NG -0.17 / CL +0.52; surprise/move opposite-signed). So the",
+     "text": "S86 measured depth run-length at NG -0.17 and CL +0.52, and surprise/move was opposite-signed between NG and CL.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "depth run-length",
+      "S86",
+      "NG",
+      "CL",
+      "surprise/move"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "correlation discovery is per-commodity, never pooled.",
+     "text": "Correlation discovery is per-commodity and never pooled.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "correlation discovery"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "score the pieces WITHIN season / weather / regime",
+     "text": "Score the pieces within season, weather and regime cells, because a piece's weight is state-dependent.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "season",
+      "weather",
+      "regime"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "cells, because a piece's weight is state-dependent (a low-storage miss matters more into a cold forecast;",
+     "text": "A low-storage miss matters more going into a cold forecast, since a piece's weight is state-dependent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "low-storage miss",
+      "cold forecast"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "geopolitics matters more in a primed regime). How those conditions build the forecast is the agent's job.",
+     "text": "Geopolitics matters more in a primed regime, and how those conditions build the forecast is the agent's job.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "geopolitics",
+      "primed regime"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "(calm, trending, whipsaw, release, geopolitical, each season) from",
+     "text": "Step 1: get a diverse sample of past days (calm, trending, whipsaw, release, geopolitical, each season).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "diverse sample"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "the continuous NYMEX library (the year/2-year MBP-10 pull).",
+     "text": "The diverse sample is taken from the continuous NYMEX library (the year and 2-year MBP-10 pull).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "continuous NYMEX library",
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "an exploratory phase: look at the actual trade curves and how the pieces",
+     "text": "Step 2 is an exploratory phase: look at the actual trade curves and how the pieces lined up with them.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exploratory phase"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "lined up with them, per commodity, before modeling. Build intuition/structure first.",
+     "text": "The exploratory look is done per commodity before modeling, to build intuition and structure first.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intuition/structure"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "for held-out days, take in ALL our pieces (that day's state) and forecast, WITHOUT",
+     "text": "Step 3, build blind: for held-out days, take in all pieces for that day's state and forecast without looking at the outcome.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build blind",
+      "held-out days"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "looking at the outcome, what the trade curve SHOULD look like (shape, legs, hold-length).",
+     "text": "The blind forecast states what the trade curve should look like: shape, legs and hold-length.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind forecast"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "score the blind forecast against what really happened.",
+     "text": "Step 4: score the blind forecast against what really happened.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind forecast"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "update the piece weights / correlations / conditioning from the errors, and",
+     "text": "Step 5, rescore and sharpen: update the piece weights, correlations and conditioning from the errors.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "piece weights",
+      "correlations",
+      "conditioning"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "repeat. A self-supervised skill-sharpening loop: the agent gets better at drawing the expected curve as",
+     "text": "The loop repeats as a self-supervised skill-sharpening loop, in which the agent gets better at drawing the expected curve.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "skill-sharpening loop"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "(This is walk-forward forecast-skill learning; the blind step is the leakage guard.)",
+     "text": "The method is walk-forward forecast-skill learning, and the blind step is the leakage guard.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "walk-forward forecast-skill learning",
+      "leakage guard"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "the blind forecast uses ONLY decision-time-available state; normalize",
+     "text": "Leakage-gated under odcore/leakage.py: the blind forecast uses only decision-time-available state.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "on decision-time data only (the common silent leak).",
+     "text": "Normalize on decision-time data only, which is the common silent leak.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "normalization"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "Per-cell distributions, never a pooled mean; no trade cost in any calculation; exclude the settle window.",
+     "text": "Use per-cell distributions never a pooled mean, put no trade cost in any calculation, and exclude the settle window.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell distributions",
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "Multiple-testing honesty: many pieces x cells -> use PBO/deflated-Sharpe, report specifications tried.",
+     "text": "For multiple-testing honesty with many pieces x cells, use PBO / deflated-Sharpe and report the specifications tried.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PBO",
+      "deflated-Sharpe"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "The forecast is a HOLD-LENGTH / CONTINUATION overlay on catalyst-justified trades;",
+     "text": "The forecast is a hold-length / continuation overlay on catalyst-justified trades.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "catalyst-justified trades"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "as a gross DELTA vs a fixed-hold baseline, per cell — not claimed as standalone alpha.",
+     "text": "Its payoff is measured as a gross delta versus a fixed-hold baseline, per cell, and is not claimed as standalone alpha.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fixed-hold baseline"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "Weather forecaster stays Greg's spec (HANDS OFF); weather enters here only as a conditioning driver.",
+     "text": "The weather forecaster stays Greg's spec and is hands off; weather enters here only as a conditioning driver.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "coarser than our tick data, but tracks the pieces well",
+     "text": "Greg S87 says the reference data is coarser than the tick data but tracks the pieces well.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "reference data",
+      "S87"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "Bring in external daily reference sources as a CROSS-CHECK / validation anchor and (for gas) the",
+     "text": "External daily reference sources are brought in as a cross-check and validation anchor and, for gas, the per-location structure.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "external daily reference sources"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "NOT as the primary tick forecast (they are daily/midday, far coarser than our",
+     "text": "The reference sources are not the primary tick forecast because they are daily or midday, far coarser than the tape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daily/midday reference sources"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "Greg: \"not as rich as our data but there's pretty good tracking with these pieces.\"",
+     "text": "Greg said the reference data is not as rich as our data but there is pretty good tracking with these pieces.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "reference data"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 72,
+     "quote": "daily/weekly/monthly gas price INDEXES at 200+ hubs/locations back to 1988:",
+     "text": "NGI (Natural Gas Intelligence) publishes daily, weekly and monthly gas price indexes at 200+ hubs and locations back to 1988.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGI",
+      "naturalgasintel.com"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "200+ hubs/locations back to 1988: Henry Hub + regional avgs (Northeast, SoCal Border, S/N LA, Southeast,",
+     "text": "The NGI indexes include Henry Hub and regional averages (Northeast, SoCal Border, S/N LA, Southeast).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGI",
+      "Henry Hub",
+      "regional averages"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "named hubs (Chicago Citygate, Houston Ship Channel, PG&E Citygate, Malin). FERC-approved,",
+     "text": "NGI also covers named hubs (Chicago Citygate, Houston Ship Channel, PG&E Citygate, Malin) and is FERC-approved.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Chicago Citygate",
+      "Houston Ship Channel",
+      "PG&E Citygate",
+      "Malin"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "ICE-powered. Historical Download Tool + a **Daily Datafeed API** (paid; sales@naturalgasintel.com).",
+     "text": "NGI is ICE-powered and offers a Historical Download Tool and a paid Daily Datafeed API.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Daily Datafeed API",
+      "Historical Download Tool"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 76,
+     "quote": "This is the reference for the **per-location gas forecasting** (each hub scored separately) AND a coarse",
+     "text": "NGI is the reference for per-location gas forecasting, with each hub scored separately, and a coarse daily anchor to validate the forecast against.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGI",
+      "per-location gas forecasting"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "EIA Henry Hub daily (`eia.gov/dnav/ng`), FRED `DHHNGSP`; EIA WTI/Brent for crude.",
+     "text": "Free coarse references are EIA Henry Hub daily, FRED DHHNGSP, and EIA WTI and Brent for crude.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "eia.gov/dnav/ng",
+      "DHHNGSP"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "reference data is coarser and point-in-time-sensitive — use it for cross-check / validation /",
+     "text": "Reference data is coarser and point-in-time-sensitive, so it is used for cross-check, validation and conditioning.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reference data"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "never as the tick-level forecast; a published-after-the-fact index",
+     "text": "Reference data is never used as the tick-level forecast, and a published-after-the-fact index is a leak risk.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick-level forecast"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "leaks if used as a same-day feature (leakage-gate it like everything else).",
+     "text": "A published-after-the-fact index leaks if used as a same-day feature and must be leakage-gated like everything else.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "the crude-side locational/reference equivalents the same way.",
+     "text": "The agent should survey for the crude-side locational and reference equivalents the same way.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crude-side equivalents"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "the continuous NYMEX MBP-10 pull (year now, 2-year on AWS later).",
+     "text": "The analog library and training corpus is the continuous NYMEX MBP-10 pull: one year now, two years on AWS later.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analog library",
+      "training corpus",
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "Both the path curves AND the microstructure pieces come off that one feed.",
+     "text": "Both the path curves and the microstructure pieces come off that one feed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "path curves",
+      "microstructure pieces"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "+ the odcore flow/exhaustion tools + the S86 depth/",
+     "text": "The pieces are EVENT_STATE_DESIGN_S86.md (drivers), the odcore flow and exhaustion tools, and the S86 depth reads.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_STATE_DESIGN_S86.md",
+      "odcore flow/exhaustion tools"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "surprise/coiled reads + the forward-curve reader (to build).",
+     "text": "The pieces also include the S86 surprise and coiled reads and a forward-curve reader still to be built.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise/coiled reads",
+      "forward-curve reader"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 89,
+     "quote": "bucket-continuation baseline first, then event-time anchor + residual-z/shape-corr tracking",
+     "text": "The methods are a bucket-continuation baseline first, then event-time anchor with residual-z and shape-correlation tracking.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PATH_FORECAST_RESEARCH_S87.md",
+      "bucket-continuation baseline"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "anchor + residual-z/shape-corr tracking, GBT continuation classifier, rolling FPCA, HMM chop gate).",
+     "text": "The methods also include a GBT continuation classifier, rolling FPCA and an HMM chop gate.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GBT continuation classifier",
+      "rolling FPCA",
+      "HMM chop gate"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "the RT-vs-forecast tracking error becomes the hold-length modulator in",
+     "text": "The application: the RT-vs-forecast tracking error becomes the hold-length modulator in lag_join.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join.py",
+      "RT-vs-forecast tracking error"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 92,
+     "quote": "day before, recalc in the morning, re-match mid-session if RT stops tracking.",
+     "text": "The daily workflow is to score and load tomorrow's forecast by 5PM the day before, recalc in the morning, and re-match mid-session if RT stops tracking.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KALSHI_TRADING.md",
+      "daily forecast workflow"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2138 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/RUNNER_PLAN_20261123.md@1151a50bee#L1-L189",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "The paper runner on the tastytrade sandbox: the build plan",
+     "text": "The paper runner on the tastytrade sandbox has a build plan dated 2026-11-23, written for the reviewer before the builder.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-23",
+     "mentions": [
+      "RUNNER_PLAN_20261123.md",
+      "paper runner"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "with thin data. We won't give it a bad mark if it doesn't but maybe it will",
+     "text": "The plan opens with a quoted line: with thin data, we won't give it a bad mark if it doesn't, but maybe it will.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "paper runner"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "(the runner rules), and the rules themselves (Claude's",
+     "text": "Read beside this plan are the runner rules and the rules themselves: Claude's strategy-20261123-claude/VERSIONS.md v2.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "strategy-20261123-claude/VERSIONS.md"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "Codex's `strategy-20261123-codex/VERSIONS.md` on branch `codex/ng-blind-20261123`",
+     "text": "Codex's rules are in strategy-20261123-codex/VERSIONS.md on branch codex/ng-blind-20261123.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "strategy-20261123-codex/VERSIONS.md",
+      "codex/ng-blind-20261123"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "every file NEW; nothing existing is replaced",
+     "text": "What is built is on Markets session branch ccr-532eaea6-vgz20z; every file is new and nothing existing is replaced.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ccr-532eaea6-vgz20z",
+      "strategies/paper/"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Turns DXLink FEED_DATA into two plain events, in arrival order, each with our receive time in",
+     "text": "feed_tasty.py turns DXLink FEED_DATA into two plain events, in arrival order, each with our receive time in nanoseconds.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "feed_tasty.py",
+      "DXLink FEED_DATA"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "PRINT (TimeAndSale: feed time in ms, sequence, price, size, side",
+     "text": "A PRINT event is a TimeAndSale record with feed time in ms, sequence, price, size, side, and the print's own bid and offer.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PRINT",
+      "TimeAndSale"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "QUOTE (bid, offer, sizes; no time)",
+     "text": "A QUOTE event carries bid, offer and sizes, with no time.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "QUOTE"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "the same code path for both",
+     "text": "feed_tasty.py reads either the live socket or a 7e recording file, through the same code path for both.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "feed_tasty.py",
+      "sandbox-stream-*.jsonl"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "scrubbing of secrets and the DXLink handshake are IMPORTED from",
+     "text": "Sign-in, the recorder, the scrubbing of secrets and the DXLink handshake are imported from strategies/tasty_7e_check.py, not rewritten.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "strategies/tasty_7e_check.py"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "The two lines at each print: calls",
+     "text": "lines.py calls crypto_ng.tick.reads and crypto_ng.tick.line as they are to give the two lines at each print.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lines.py",
+      "crypto_ng.tick.reads",
+      "crypto_ng.tick.line"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "the prints that carry a side, in feed order",
+     "text": "The two lines are computed on the prints that carry a side, in feed order.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lines.py"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "in feed order (time in ms made into ns, then sequence), spans",
+     "text": "Feed order is time in ms made into ns, then sequence; the spans are tick.LINE_NS (20 s) and tick.LEAN_NS (60 s).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick.LINE_NS",
+      "tick.LEAN_NS"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Nothing else of `crypto_ng` is imported.",
+     "text": "Nothing else of crypto_ng is imported by lines.py.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto_ng",
+      "lines.py"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "the time the line stays on one side of zero",
+     "text": "A hump of the 20-second line, as root/crypto_ng_tick.py defines it, is the time the line stays on one side of zero.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root/crypto_ng_tick.py",
+      "20-second line"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "LEAVE a span has no message on this feed: it becomes known when the next print arrives",
+     "text": "A moment at which trades only leave a span has no message on this feed; it becomes known when the next print arrives.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lines.py"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "A line or hump change at such a moment opens nothing",
+     "text": "A line or hump change at such a moment opens nothing (CL rule 6).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL rule 6"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "next print and marked \"known late: no feed message at the moment\"",
+     "text": "A close that depends on a no-message moment is made at the next print and marked known late: no feed message at the moment.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "known late"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "fed the best bid and best offer",
+     "text": "quotes_live.py runs root.calcs.quote_runs.QuoteRuns as it is, fed the best bid and best offer.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "quotes_live.py",
+      "root.calcs.quote_runs.QuoteRuns"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "of every PRINT and QUOTE event in arrival order",
+     "text": "QuoteRuns is fed the best bid and best offer of every PRINT and QUOTE event in arrival order.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "QuoteRuns"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "If either class cannot be used without the stored rows, the builder STOPS and hands back",
+     "text": "If either class cannot be used without the stored rows, the builder stops and hands back; it does not write its own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root.calcs.quote_runs.QuoteRuns",
+      "root.calcs.leg_peaks.Legs"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "One small class for each of the 24 rules that run; each sees only events up to",
+     "text": "rules_cl.py and rules_cx.py hold one small class for each of the 24 rules that run, each seeing only events up to now.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules_cl.py",
+      "rules_cx.py"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "now and its own open trades, and returns OPEN (side) or CLOSE",
+     "text": "Each rule class sees only its own open trades and returns OPEN (side) or CLOSE.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules_cl.py",
+      "rules_cx.py"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "No I/O, no clock of its own",
+     "text": "The rule classes have no I/O and no clock of their own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules_cl.py",
+      "rules_cx.py"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "no knowledge of tastytrade: so another platform can reuse them",
+     "text": "The rule classes have no knowledge of tastytrade, so another platform can reuse them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules_cl.py",
+      "rules_cx.py"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "The 6 that cannot run are listed with the",
+     "text": "The 6 rules that cannot run are listed with the missing input.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "6 rules"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "missing input and never open. Each rule's text is the authority",
+     "text": "The rules that cannot run never open.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "6 rules"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Each rule's text is the authority; where a rule's wording cannot be carried on",
+     "text": "Each rule's text is the authority.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "this feed beyond S1 to S4 the builder STOPS and lists it, and makes no choice of its own",
+     "text": "Where a rule's wording cannot be carried on this feed beyond S1 to S4, the builder stops and lists it, making no choice of its own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "One line for each paper trade of each strategy, never netted across strategies",
+     "text": "ledger.py writes one line for each paper trade of each strategy, never netted across strategies.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ledger.py"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "both quotes at each end each on its own, the rule's own trigger values",
+     "text": "Each ledger line holds the events that opened and closed the trade, both quotes at each end each on its own, and the rule's own trigger values.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ledger.py"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "No result figure, no mid price, no cost.",
+     "text": "The ledger carries no result figure, no mid price and no cost.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ledger.py"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "For each OPEN or CLOSE: dry-run, then one Market Day order of 1 lot with a unique",
+     "text": "For each OPEN or CLOSE, broker_tasty.py does a dry-run, then one Market Day order of 1 lot with a unique external-identifier.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "broker_tasty.py"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "that carries the strategy and the trade; never re-sent",
+     "text": "The external-identifier carries the strategy and the trade, and an order is never re-sent.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "external-identifier",
+      "broker_tasty.py"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "an order's outcome is read from",
+     "text": "An order's outcome is read from fills by external-identifier.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "broker_tasty.py"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Arguments, none defaulted by the code",
+     "text": "runner.py is the loop; its arguments are none defaulted by the code.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runner.py"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "`--out` (a markets-data folder; refuses Markets)",
+     "text": "runner.py's --out argument is a markets-data folder and refuses Markets.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--out",
+      "runner.py"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "(how long to run), `--max-orders` (the order budget:",
+     "text": "runner.py takes --seconds (how long to run) and --max-orders (the order budget).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--seconds",
+      "--max-orders",
+      "--account",
+      "--symbol",
+      "--streamer-symbol"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "at that count it stops opening, flattens and stops",
+     "text": "At the --max-orders count the runner stops opening, flattens and stops.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--max-orders"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "(read a recording instead of the socket;",
+     "text": "--replay FILE reads a recording instead of the socket.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--replay FILE"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "without it nothing is sent to the sandbox even on the live feed",
+     "text": "Without --orders nothing is sent to the sandbox, even on the live feed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--orders"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "sends NO orders",
+     "text": "--replay sends no orders.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--replay FILE"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Start: confirms the account holds no position and no live order",
+     "text": "At start the runner confirms the account holds no position and no live order, otherwise it stops.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runner.py"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "when the feed shows 4:44 pm Eastern: flatten every",
+     "text": "The runner stops at 5.75 hours, at --seconds, at --max-orders, or when the feed shows 4:44 pm Eastern, and flattens every position.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runner.py",
+      "4:44 pm Eastern"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "flattened at the stop\" (not trade data), then a final pull of orders",
+     "text": "Closing orders at the stop are marked flattened at the stop, which is not trade data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flattened at the stop"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "No order is sent from 5 to 6 pm Eastern (the sandbox refuses futures then)",
+     "text": "No order is sent from 5 to 6 pm Eastern, because the sandbox refuses futures then.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5 to 6 pm Eastern"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "Everything is appended as it happens to JSONL in",
+     "text": "Everything is appended as it happens to JSONL in --out.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "JSONL",
+      "--out"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "with a receipt at the end, as the 7e check writes them",
+     "text": "The run ends with a receipt, as the 7e check writes them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "receipt",
+      "tasty_7e_check"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "real data only; no made-up message anywhere",
+     "text": "The checks use real data only, with no made-up message anywhere.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "checks"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "A test that cannot find them is skipped, not fed invented data",
+     "text": "A test that cannot find its recordings is skipped, not fed invented data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "checks"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "for a recording, the trades the 24 rules open and close on the recording cut at",
+     "text": "CUT EQUALS WHOLE, Greg's check: for a recording, the trades the 24 rules open and close on the recording cut at message k equal those on the whole recording up to message k.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "CUT EQUALS WHOLE"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "message k equal those on the whole recording up to message k, for every k tried",
+     "text": "The cut-equals-whole check is run for every k tried.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "CUT EQUALS WHOLE"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "LIVE EQUALS REPLAY: the lines at each print",
+     "text": "LIVE EQUALS REPLAY: the lines at each print from lines.py equal one pass of the tick functions over the whole recording.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "LIVE EQUALS REPLAY",
+      "lines.py"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "equal `tick.reads`/`tick.line` run once over the",
+     "text": "The live lines equal tick.reads and tick.line run once over the whole recording.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick.reads",
+      "tick.line"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "The receipt counts: prints, prints with no side, quote messages",
+     "text": "The receipt counts prints, prints with no side, quote messages, and for each of the 30 rules how many times it armed, opened, closed, and how many times an input was missing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "receipt"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "GitHub Actions, the live page and the phone notice",
+     "text": "GitHub Actions, the live page and the phone notice are not in this build.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GitHub Actions"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "(outside services are named to Greg first)",
+     "text": "Outside services are named to Greg first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "outside services"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Is calling `crypto_ng.tick.reads` and `tick.line` consistent with Markets",
+     "text": "Reviewer question 1: is calling crypto_ng.tick.reads and tick.line consistent with Markets CLAUDE.md?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto_ng.tick.reads",
+      "tick.line",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "Does anything here let a rule see a message later than the one it decides at?",
+     "text": "Reviewer question 2: does anything here let a rule see a message later than the one it decides at?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reviewer questions"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "Are S1 to S4 and the \"known late\" handling stated honestly",
+     "text": "Reviewer question 3: are S1 to S4 and the known late handling stated honestly, or does any of them quietly change a rule?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S1",
+      "S4",
+      "known late"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "Is anything here a trade cost, a mid price, an average, a ranking or a label?",
+     "text": "Reviewer question 4: is anything here a trade cost, a mid price, an average, a ranking or a label?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reviewer questions"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "Is the order path safe: can it send twice, send to production",
+     "text": "Reviewer question 5: is the order path safe, able to send twice, send to production, or leave a position after a stop?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "order path"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "What is missing that would make the canary's record unusable?",
+     "text": "Reviewer question 6: what is missing that would make the canary's record unusable?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "canary record"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "reviewer agent, Opus, run 9; verdict: go with changes",
+     "text": "The reviewer agent (Opus, run 9) gave the plan the verdict go with changes, and the changes replace the text above where they differ.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "run 9"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "bid changes 38 from the prints' own bid, 37",
+     "text": "On stream run 5 the reviewer measured bid changes of 38 from the prints' own bid.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "stream run 5"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "from the Quote messages, 74 when the two are interleaved",
+     "text": "On stream run 5 the bid changes number 37 from the Quote messages and 74 when the two are interleaved.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "stream run 5",
+      "Quote messages"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "42 of the 73 changes fall at a switch between the two",
+     "text": "42 of the 73 bid changes fall at a switch between the two sources.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "stream run 5"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "Feeding both into one run-follower makes steps that are not in the market",
+     "text": "Feeding both sources into one run-follower makes steps that are not in the market.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "reviewer agent",
+     "said_on": null,
+     "mentions": [
+      "run-follower"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "the rules read the quote from the PRINTS' OWN bid and offer only",
+     "text": "Claude's call: the rules read the quote from the prints' own bid and offer only, since they carry a time and an order.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "prints' own bid and offer"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "followed in a second, separate run-follower that no rule reads",
+     "text": "The Quote messages are recorded and followed in a second, separate run-follower that no rule reads.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "run-follower",
+      "Quote messages"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "Cost of it: a step of the quote is seen only",
+     "text": "The cost of this is that a step of the quote is seen only when a trade prints.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "quote"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "lines 34-35 say nothing of it is imported by a strategy",
+     "text": "crypto_ng/tick.py lines 34-35 say nothing of it is imported by a strategy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto_ng/tick.py"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "makes the lines strategy inputs and does not lift that",
+     "text": "The 2026-11-23 amendment makes the lines strategy inputs and does not lift that statement.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-23",
+     "mentions": [
+      "crypto_ng/tick.py"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "runner needs Greg's word, written down",
+     "text": "Calling tick.reads and tick.line from the runner needs Greg's word, written down.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick.reads",
+      "tick.line"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "A run that starts after the feed's 6 pm open has a wrong 60-second line for its first 60 seconds",
+     "text": "A run that starts after the feed's 6 pm open has a wrong 60-second line for its first 60 seconds.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "60-second line",
+      "6 pm open"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "cut first run of each quote and a cut first trade leg",
+     "text": "Such a run also has a cut first run of each quote and a cut first trade leg.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "QuoteRuns",
+      "Legs"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "Claude's call: those are counted as missing inputs",
+     "text": "Claude's call: those cut inputs are counted as missing inputs.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "missing inputs"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "does not open until they are whole: 60 seconds of prints for the dipole",
+     "text": "A rule that reads them does not open until they are whole: 60 seconds of prints for the dipole, 20 for the exhaustion.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dipole",
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "not a start only at the open",
+     "text": "The runner does not start only at the open.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "runner"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "COPYING, NOT IMPORTING, THE 7e STREAM AND SUBMIT CODE",
+     "text": "G4: the 7e stream and submit code is copied, not imported, because stream() and the submit in tasty_7e_check.py hand back no events.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tasty_7e_check.py",
+      "stream()"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "written inline and hand back no events, so they cannot be imported",
+     "text": "stream() and the submit in tasty_7e_check.py are written inline and hand back no events, so they cannot be imported.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tasty_7e_check.py"
+     ]
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "the 7e file is not edited",
+     "text": "Claude's call: a new module copies those parts with the source lines named; the 7e file is not edited.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "tasty_7e_check.py"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "This suppression of OPENS at such a moment is for Claude's rules only",
+     "text": "The suppression of opens at a no-message moment is for Claude's rules only (rule 6).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "rule 6"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "Codex's preamble lets trades leaving a span count, at the next print",
+     "text": "Codex's preamble lets trades leaving a span count, at the next print.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "Codex's preamble"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "the time is the feed's milliseconds made into nanoseconds exactly",
+     "text": "The time is the feed's milliseconds made into nanoseconds exactly; the sequence only orders prints that share a time.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lines"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "`until` is the latest print's time plus one",
+     "text": "until is the latest print's time plus one, as root/crypto_ng_tick.py does.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "until",
+      "root/crypto_ng_tick.py"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "a rule that reads an empty line is \"indeterminate\" (Codex) or does not open",
+     "text": "EMPTY is carried apart from zero: a rule that reads an empty line is indeterminate (Codex) or does not open (Claude's rule 5).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EMPTY",
+      "rule 5"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "A NaN bid or offer is a missing input, never a price",
+     "text": "A NaN bid or offer is a missing input, never a price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NaN"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "counted on every receipt (39 of 97 in the second recording at the time it was read",
+     "text": "Prints with no side are counted on every receipt: 39 of 97 in the second recording at the time it was read.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "prints with no side",
+      "second recording"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "9 of 107 in run 5",
+     "text": "Prints with no side number 9 of 107 in run 5.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run 5"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "A rule that needs a side does not act on such a print",
+     "text": "A rule that needs a side does not act on a print with no side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "prints with no side"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "GAPS: the feed misses prints. A gap is read from the Trade message's day volume",
+     "text": "The feed misses prints; a gap is read from the Trade message's day volume against the sizes of the prints seen.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gaps",
+      "Trade message"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "at a detected gap Codex's rules reset as their preamble says",
+     "text": "At a detected gap Codex's rules reset as their preamble says, and every rule's record carries the count.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "gaps"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "an \"exit indication\" closes that position of Codex's",
+     "text": "An exit indication closes that position of Codex's.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CX05",
+      "CX06",
+      "CX11",
+      "CX14"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "sends no order and is written on the ledger line",
+     "text": "A hold, maintain or suspend additions indication sends no order and is written on the ledger line.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "hold",
+      "maintain",
+      "suspend additions"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "Codex's rules hold one active entry for each strategy at a time",
+     "text": "Codex's rules hold one active entry for each strategy at a time; Claude's may hold several (rule 2).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rule 2"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "a fresh sign-in token before every submit",
+     "text": "Orders use a fresh sign-in token before every submit.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "broker_tasty.py"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "an uncertain submit goes to the look-up and then the flatten",
+     "text": "An uncertain submit goes to the look-up and then the flatten, never a second send.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "broker_tasty.py"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "a close is sent only after its open's fill is confirmed, and once",
+     "text": "A close is sent only after its open's fill is confirmed, and once.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "broker_tasty.py"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "the account's position is the account-level check only",
+     "text": "Outcomes are read from fills by external-identifier; the account's position is the account-level check only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "external-identifier"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "the order budget keeps back enough orders to flatten",
+     "text": "The order budget keeps back enough orders to flatten, and a kill signal runs the flatten.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "order budget"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "by the wall clock as well as the feed, whichever comes first",
+     "text": "Stops apply by the wall clock as well as the feed, whichever comes first; no opening after 4:44 pm on the feed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "4:44 pm"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "no order from 5 to 6 pm Eastern by the wall clock",
+     "text": "No order is sent from 5 to 6 pm Eastern by the wall clock.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5 to 6 pm Eastern"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 120,
+     "quote": "The refusal in that hour is",
+     "text": "The refusal in that hour is on record at 17:31 Eastern.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "17:31 Eastern"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "the cut-equals-whole check stands in for",
+     "text": "The cut-equals-whole check stands in for odcore/leakage.py on a replay, and the receipt says so.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py",
+      "cut-equals-whole"
+     ]
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "nothing here is a backtest result",
+     "text": "Nothing here is a backtest result.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "backtest"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "NOT YET TESTABLE ON REAL DATA: the 4:44 pm stop, the halt hour and the settlement window",
+     "text": "Not yet testable on real data: the 4:44 pm stop, the halt hour and the settlement window.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "4:44 pm stop",
+      "halt hour",
+      "settlement window"
+     ]
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "about 6:00 to 6:26 pm on the feed",
+     "text": "The recordings cover about 6:00 to 6:26 pm on the feed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "recordings"
+     ]
+    },
+    {
+     "line_start": 131,
+     "line_end": 131,
+     "quote": "branch `claude/tasty-runner`, folder `tasty/paper/` (not",
+     "text": "The code is in DavisAI1974/paper-trading-platform, branch claude/tasty-runner, folder tasty/paper/, not strategies/paper/ in Markets.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "DavisAI1974/paper-trading-platform",
+      "claude/tasty-runner",
+      "tasty/paper/"
+     ]
+    },
+    {
+     "line_start": 132,
+     "line_end": 132,
+     "quote": "State of the code these changes describe",
+     "text": "The code these changes describe is at commit 0d6226e.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "0d6226e"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "Can't we make both decisions at the same time? They're different events",
+     "text": "Greg asked whether both decisions can be made at the same time, since they are different events.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "point b",
+      "rule_base.both"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 138,
+     "quote": "the ledger line names both, each as its own event, and claims no \"first\"",
+     "text": "Where two things a rule orders show at one print, the ledger line names both, each as its own event, and claims no first.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "rule_base.both"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "A gap is the stream dropping and coming back",
+     "text": "A gap is the stream dropping and coming back, a print's sequence number stepping by anything but 1 or 2, or a print out of order.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "point d",
+      "gap"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "A GAP (point d): \"Only a real break\"",
+     "text": "Greg's word for the gap rule (point d): only a real break.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "point d"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "0 gaps; the day volume is ahead by 21 and 81 lots",
+     "text": "The receipt shows 0 gaps, and the day volume is ahead by 21 and 81 lots; the day volume resets nothing.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "receipt",
+      "day volume"
+     ]
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "We need to create a strategy for that amd not just a code fix",
+     "text": "Greg on the print with no side (point c): we need to create a strategy for that and not just a code fix.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "point c",
+      "print with no side"
+     ]
+    },
+    {
+     "line_start": 143,
+     "line_end": 143,
+     "quote": "The 30 is a jumping off point, not the limit",
+     "text": "Greg: the 30 is a jumping off point, not the limit; both.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "CL16",
+      "CL17"
+     ]
+    },
+    {
+     "line_start": 144,
+     "line_end": 144,
+     "quote": "CL16 and CL17 are two strategies made for it",
+     "text": "CL16 and CL17 are two strategies made for the print with no side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL16",
+      "CL17",
+      "strategy-20261123-claude/VERSIONS.md"
+     ]
+    },
+    {
+     "line_start": 144,
+     "line_end": 144,
+     "quote": "There are 32 strategies: CL01 to CL17, CX01 to CX15",
+     "text": "There are 32 strategies: CL01 to CL17 and CX01 to CX15.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL01",
+      "CL17",
+      "CX01",
+      "CX15"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "THE FIFTEEN STAY AS WRITTEN (CL01 to CL15). A print with no side is never given to them",
+     "text": "Claude's call: the fifteen CL01 to CL15 stay as written, and a print with no side is never given to them (their rule 5).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CL01",
+      "CL15",
+      "rule 5"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "the trade is closed at the next print",
+     "text": "Where a no-side print shows the step or leg end that closes one of their trades, the trade is closed at the next print that has a side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CL01",
+      "CL15"
+     ]
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "\"closed\" is the print that showed it, \"acted_at\" the print",
+     "text": "The ledger line names both prints: closed is the print that showed it, and acted_at is the print that has a side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ledger line"
+     ]
+    },
+    {
+     "line_start": 151,
+     "line_end": 151,
+     "quote": "A trigger such a print shows is counted as passed over",
+     "text": "A trigger a no-side print shows is counted as passed over.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CL01",
+      "CL15"
+     ]
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "The quote a print carries stood before its trade",
+     "text": "The quote a print carries stood before its trade.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "quote"
+     ]
+    },
+    {
+     "line_start": 153,
+     "line_end": 153,
+     "quote": "nothing opens on a print whose feed time is inside the settlement window",
+     "text": "Rule 3: nothing opens on a print whose feed time is inside the settlement window.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "rule 3",
+      "settlement window"
+     ]
+    },
+    {
+     "line_start": 154,
+     "line_end": 154,
+     "quote": "bounded as ROOT marks it (2:28:00.000 pm Eastern in, 2:30:00.000 pm out)",
+     "text": "The settlement window is bounded as ROOT marks it: 2:28:00.000 pm Eastern in, 2:30:00.000 pm out.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "settlement window",
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 154,
+     "line_end": 155,
+     "quote": "a trade open when it begins is marked",
+     "text": "Rule 4: a trade open when the settlement window begins is marked.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "rule 4"
+     ]
+    },
+    {
+     "line_start": 155,
+     "line_end": 155,
+     "quote": "not yet provable on real data",
+     "text": "The settlement-window rule is in the code (clock.py, Rule.open) and is not yet provable on real data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "clock.py",
+      "Rule.open"
+     ]
+    },
+    {
+     "line_start": 156,
+     "line_end": 156,
+     "quote": "the stop), which is the runner's",
+     "text": "The stop is the runner's.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runner"
+     ]
+    },
+    {
+     "line_start": 160,
+     "line_end": 160,
+     "quote": "Every print is one step of the engine",
+     "text": "Every print is one step of the engine; a rule says which kind it is with reads_no_side.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reads_no_side"
+     ]
+    },
+    {
+     "line_start": 161,
+     "line_end": 161,
+     "quote": "given sided prints only; facts a no-side print showed come at the next sided print",
+     "text": "Rules with reads_no_side False (CL01 to CL15) are given sided prints only; facts a no-side print showed come at the next sided print.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL01",
+      "CL15",
+      "reads_no_side"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "and name the print that showed them",
+     "text": "Those facts come with here=False and name the print that showed them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "here=False"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "CL16, CL17, and CODEX'S FIFTEEN, whose own text says the next print counts",
+     "text": "Rules with reads_no_side True are CL16, CL17 and Codex's fifteen, whose own text says the next print counts including a print whose aggressor is unknown; they are given every print.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL16",
+      "CL17",
+      "reads_no_side"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "says whether it has a side. Every fact is",
+     "text": "snap.sided says whether a print has a side, and every fact for those rules is here=True.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "snap.sided"
+     ]
+    },
+    {
+     "line_start": 165,
+     "line_end": 165,
+     "quote": "at a print with no side the two lines are",
+     "text": "For those rules, at a print with no side the two lines are read as they stand at its feed time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "snap.lines",
+      "LiveLines(every_print=True)"
+     ]
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "READ as they stand at its feed time (the print is not in them)",
+     "text": "The print with no side is not in the lines it reads.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "snap.lines"
+     ]
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "EMPTY and MISSING stay apart from zero",
+     "text": "EMPTY and MISSING stay apart from zero.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EMPTY",
+      "MISSING"
+     ]
+    },
+    {
+     "line_start": 167,
+     "line_end": 167,
+     "quote": "names the print that showed a close",
+     "text": "Rule.close(..., fact=f) names the print that showed a close.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Rule.close",
+      "snap.in_settlement"
+     ]
+    },
+    {
+     "line_start": 168,
+     "line_end": 168,
+     "quote": "A MANAGEMENT RULE (CX05, CX06, CX11 to CX14) sets",
+     "text": "A management rule (CX05, CX06, CX11 to CX14) sets manages = 'CX'.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CX05",
+      "CX06",
+      "CX11",
+      "CX14",
+      "manages"
+     ]
+    },
+    {
+     "line_start": 169,
+     "line_end": 169,
+     "quote": "trades of Codex's ENTRY rules only (never Claude's)",
+     "text": "A management rule is shown only the open trades of Codex's entry rules, never Claude's.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "snap.positions"
+     ]
+    },
+    {
+     "line_start": 169,
+     "line_end": 169,
+     "quote": "It answers with INDICATION signals naming the position and",
+     "text": "A management rule answers with INDICATION signals naming the position and a kind.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "INDICATION"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "Each is written on the ledger under the management rule's code",
+     "text": "Each indication is written on the ledger under the management rule's code and beside the position.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ledger"
+     ]
+    },
+    {
+     "line_start": 171,
+     "line_end": 171,
+     "quote": "Whether an EXIT indication also closes the position is set in ONE place",
+     "text": "Whether an EXIT indication also closes the position is set in one place in the engine.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "replay.EXIT_INDICATION_CLOSES"
+     ]
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "now as the plan of 2026-11-23 says: it does",
+     "text": "replay.EXIT_INDICATION_CLOSES is set as the plan of 2026-11-23 says: an EXIT indication does close.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-23",
+     "mentions": [
+      "replay.EXIT_INDICATION_CLOSES"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "also says an exit in one strategy's record",
+     "text": "Open with Greg: Codex's text also says an exit in one strategy's record never erases another strategy's entry.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Codex's text"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "is True at the first print a rule is given after a gap",
+     "text": "snap.gap is True at the first print a rule is given after a gap.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "snap.gap"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "The quote is still the print's own bid and offer only",
+     "text": "The quote is still the print's own bid and offer only (G1); the Quote messages are read by no rule.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "G1",
+      "Quote messages"
+     ]
+    },
+    {
+     "line_start": 176,
+     "line_end": 176,
+     "quote": "in his text is, on this feed, every print",
+     "text": "In Codex's text, every tape row is, on this feed, every print.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": null,
+     "mentions": [
+      "every tape row"
+     ]
+    },
+    {
+     "line_start": 180,
+     "line_end": 180,
+     "quote": "Cut equals whole; the lines equal one pass of",
+     "text": "The checks include cut equals whole, and the lines equal one pass of tick.reads at sided prints and at prints with no side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick.reads",
+      "cut equals whole"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "a rule's quote never comes from a Quote message",
+     "text": "A rule's quote never comes from a Quote message.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Quote message"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "CL14 opens on the first print since the",
+     "text": "CL14 opens on the first print since the step.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL14"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "the fifteen never act at a print with no side",
+     "text": "The fifteen never act at a print with no side; a close names the print that showed it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL01",
+      "CL15"
+     ]
+    },
+    {
+     "line_start": 183,
+     "line_end": 183,
+     "quote": "The last five read the raw messages, not the engine's facts",
+     "text": "The last five checks read the raw messages, not the engine's facts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL16",
+      "CL17"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 185,
+     "quote": "builder run B, 300,000 tokens declared; in two runs so the spend is read between them",
+     "text": "Builder run B is declared at 300,000 tokens, in two runs so the spend is read between them.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder run B"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "B1: `rules_cx.py`, Codex's fifteen from his",
+     "text": "B1: rules_cx.py builds Codex's fifteen from his VERSIONS.md, on the interface above.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules_cx.py",
+      "codex/ng-blind-20261123"
+     ]
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "with checks on the real recordings",
+     "text": "B1 is checked on the real recordings.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules_cx.py"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "B2: `broker_tasty.py` (the order path) and `runner.py`",
+     "text": "B2 is broker_tasty.py (the order path) and runner.py (the loop), as the plan above says.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "broker_tasty.py",
+      "runner.py"
+     ]
+    }
+   ]
+  }
+ ]
+}

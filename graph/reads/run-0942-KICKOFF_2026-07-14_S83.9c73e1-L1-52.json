@@ -1,0 +1,745 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-14_S83.md@0452dadd31#L1-L52",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "`SESSION_HANDOFF_2026-07-13_S82.md` → CLAUDE.md S82 delta (top) → `KALSHI_TRADING.md`",
+     "text": "The read order begins with SESSION_HANDOFF_2026-07-13_S82.md, then the CLAUDE.md S82 delta, then KALSHI_TRADING.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-13_S82.md",
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "`claude/kalshi-s79-kickoff-ij8t9o` — repo DEFAULT; push there. If the harness assigns a fresh",
+     "text": "The working branch is claude/kalshi-s79-kickoff-ij8t9o, the repo default, and work is pushed there.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "check `git log --oneline -1` FIRST — a **stale S70 tip `3c70ff5`** is the recurring trap.",
+     "text": "Check git log --oneline -1 first, because the stale S70 tip 3c70ff5 is the recurring trap.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3c70ff5",
+      "git log --oneline -1"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "is the recurring trap. Work on s79.",
+     "text": "Work is to be done on s79.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "s79"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "**The per-trade LEVEL-HIT dataset is BUILT** (`level_hit_dataset.py`, 200,421 events, leakage-clean).",
+     "text": "The per-trade level-hit dataset is built in level_hit_dataset.py with 200,421 events and is leakage-clean.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level_hit_dataset.py",
+      "200,421 events"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "a Result-Discipline negative that sharpens the program: level-hits **mean-revert at 1¢** (cont 0.383), **no",
+     "text": "The level-hit result is a Result-Discipline negative that sharpens the program.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level-hit"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "level-hits **mean-revert at 1¢** (cont 0.383), **no",
+     "text": "Level-hits mean-revert at 1¢, with continuation 0.383.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level-hits",
+      "1¢",
+      "cont 0.383"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "cell pays even at maker fees** (confirms S81 size-vs-fee), and the **internal order-flow context is a weak",
+     "text": "No cell pays even at maker fees, which confirms the S81 size-vs-fee finding.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "maker fees",
+      "S81 size-vs-fee"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "cell pays even at maker fees** (confirms S81 size-vs-fee), and the **internal order-flow context is a weak",
+     "text": "The internal order-flow context is a weak big-run predictor.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "internal order-flow context",
+      "big-run predictor"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "big-run predictor** (lift +0.00…+0.03). **Meta-conclusion: the edge is EXTERNAL — the futures→Kalshi lag,",
+     "text": "The internal order-flow context lift for big-run prediction is +0.00 to +0.03.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "big-run predictor",
+      "lift"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 14,
+     "quote": "**Meta-conclusion: the edge is EXTERNAL — the futures→Kalshi lag,",
+     "text": "The meta-conclusion is that the edge is external, the futures-to-Kalshi lag, not the book's own flow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures→Kalshi lag",
+      "external edge"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "The level-hit that runs is most likely the one trailing a fresh NYMEX move.",
+     "text": "The level-hit that runs is most likely the one trailing a fresh NYMEX move.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level-hit",
+      "NYMEX"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Deleted 11 legacy crypto workflows that were hogging the runners; kept the 2 Kalshi",
+     "text": "11 legacy crypto workflows that were hogging the runners were deleted.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "legacy crypto workflows"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 16,
+     "quote": "kept the 2 Kalshi",
+     "text": "The 2 Kalshi workflows were kept.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi workflows"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "The Pyth durable collector is running; `data/pyth-ticks` accrues from the Sun-eve reopen onward.",
+     "text": "The Pyth durable collector is running and data/pyth-ticks accrues from the Sun-eve reopen onward.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth durable collector",
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "**Thu 7/16 EIA natgas STAGED** — selftest leakage PASS 30/0; `--test` turnkey on accrued bins.",
+     "text": "Thursday 7/16 EIA natgas is staged.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA natgas",
+      "7/16"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "selftest leakage PASS 30/0; `--test` turnkey on accrued bins.",
+     "text": "The EIA natgas selftest leakage check passed 30/0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "selftest",
+      "leakage PASS 30/0"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "**SUB-SECOND LAG on accrued `data/pyth-ticks` (priority-1, feed now unblocked; the decisive test).**",
+     "text": "Priority 1 is the sub-second lag test on accrued data/pyth-ticks, called the decisive test.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth-ticks",
+      "score_hold"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Fetch+gunzip the `data/pyth-ticks` branch. Per Kalshi contract (never pooled): align its ms trade tape",
+     "text": "The data/pyth-ticks branch is fetched and gunzipped, and each Kalshi contract is aligned on its own, never pooled.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "vs the Pyth tick tape at 1–5s — WHICH strikes lag, by how many SECONDS, and does the whole reprice",
+     "text": "The Kalshi trade tape is compared with the Pyth tick tape at 1 to 5 seconds to see which strikes lag and by how many seconds.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth tick tape",
+      "1–5s"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "(captured before decay) clear the toll? Use `score_hold` (fire-quick-then-hold) at real resolution.",
+     "text": "The test asks whether the whole reprice, captured before decay, clears the toll, using score_hold at real resolution.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "score_hold",
+      "toll"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Distributions + winner fingerprints, no means. First check `data/pyth-ticks` actually has ticks (the",
+     "text": "Results are read as distributions and winner fingerprints, not means, and data/pyth-ticks must be checked for ticks first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "feed was only unstuck end-S82; if the reopen hadn't happened yet, ticks may be thin — verify before running).",
+     "text": "The Pyth feed was only unstuck at end of S82, so ticks may be thin if the reopen had not happened and must be verified before running.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth feed",
+      "end-S82"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "**JOIN the Pyth futures move onto the level-hit dataset (the external-driver hypothesis).** Add a",
+     "text": "Priority 2 is to join the Pyth futures move onto the level-hit dataset to test the external-driver hypothesis.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level_hit_dataset.py",
+      "external-driver hypothesis"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "`futures_move_bps` / `lag_seconds` context column to each level-hit event in `level_hit_dataset.py`:",
+     "text": "Add a futures_move_bps and lag_seconds context column to each level-hit event in level_hit_dataset.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures_move_bps",
+      "lag_seconds",
+      "level_hit_dataset.py"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "do big-run continuations concentrate on level-hits that TRAIL a fresh futures move? This is the test the",
+     "text": "Open question: do big-run continuations concentrate on level-hits that trail a fresh futures move?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "big-run continuations",
+      "level-hits"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "S82 dataset was built to set up — the internal context is weak precisely because the driver is external.",
+     "text": "The S82 level-hit dataset was built to set up this test, and the internal context is weak because the driver is external.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S82 dataset"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "**Thursday 7/16 EIA natgas (14:30 UTC) LIVE.** Re-run `release_book_signal.py --test --series KXNATGASD`",
+     "text": "Thursday 7/16 EIA natgas release at 14:30 UTC is to go live, with release_book_signal.py re-run on KXNATGASD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA natgas",
+      "14:30 UTC",
+      "release_book_signal.py",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "on the release-spanning bins once they accrue; busy-day natgas lag on live NGDQ6 Pyth ticks; run",
+     "text": "The re-run is on the release-spanning bins once they accrue, and busy-day natgas lag is checked on live NGDQ6 Pyth ticks.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "release-spanning bins"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "`consensus_poll.py` before (forecast) + after (actual via EIA).",
+     "text": "Run consensus_poll.py before the release for the forecast and after it for the actual via EIA.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus_poll.py",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "**WEATHER scoreboard (scoreboard-side; forecaster is Greg's spec, HANDS OFF).** The baseline bar is on",
+     "text": "The weather scoreboard is scoreboard-side only; the forecaster is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WEATHER scoreboard",
+      "Greg's spec"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "record in `WEATHER_BASELINE_S82.md` (per-regime, not pooled: persistence transition-cell Brier NY 1.45 /",
+     "text": "The weather baseline is on record in WEATHER_BASELINE_S82.md, per regime and not pooled, with persistence transition-cell Brier NY 1.45.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WEATHER_BASELINE_S82.md",
+      "NY 1.45"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "CHI 1.58 / DEN 1.38; the edge is the transition/frontal cell). When Greg's OD operator emits `(value,",
+     "text": "The persistence transition-cell Brier is CHI 1.58 and DEN 1.38.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CHI 1.58",
+      "DEN 1.38"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "CHI 1.58 / DEN 1.38; the edge is the transition/frontal cell). When Greg's OD operator emits `(value,",
+     "text": "The edge in the weather baseline is the transition/frontal cell.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "transition/frontal cell"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "sigma)`, score it through `kalshi_score.py` **PER REGIME** (Denver/NY/Chicago transition cell first) vs",
+     "text": "When Greg's OD operator emits (value, sigma), it is to be scored through kalshi_score.py per regime, transition cell first, against the baselines.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "OD operator"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "PER-BUCKET-NEVER-POOLED — 2 regimes is the minimum, refine toward synoptic cells. The",
+     "text": "Weather results are per bucket and never pooled; 2 regimes is the minimum, refined toward synoptic cells.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PER-BUCKET-NEVER-POOLED",
+      "synoptic cells"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "real market baseline (vs post-hoc placeholder) activates once `KXHIGH*` bins accrue over a settled event.",
+     "text": "The real market baseline activates once KXHIGH* bins accrue over a settled event, replacing the post-hoc placeholder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGH*",
+      "post-hoc placeholder"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 40,
+     "quote": "**front-month roll re-point** (WTIQ6 exp 7/21, NGDQ6 7/29, BRENTU6 7/31 — update FEEDS in",
+     "text": "The front-month roll re-point has WTIQ6 expiring 7/21, NGDQ6 7/29 and BRENTU6 7/31, with FEEDS in pyth_collector.py to be updated.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTIQ6",
+      "NGDQ6",
+      "BRENTU6",
+      "pyth_collector.py",
+      "FEEDS"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "paper-loop RSA creds",
+     "text": "Standing item: paper-loop RSA creds.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "paper-loop RSA creds"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "If the Pyth run goes `queued` again, it's account-level Actions (billing/minutes or runner cap) — check the",
+     "text": "If the Pyth run goes queued again, the cause is account-level Actions (billing, minutes or runner cap).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_collector_durable.yml",
+      "Actions"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "repo Actions settings, not the workflow. The runner-hog cause was fixed end-S82 (crypto workflows deleted).",
+     "text": "When the Pyth run is queued, check the repo Actions settings, not the workflow.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Actions settings"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "The runner-hog cause was fixed end-S82 (crypto workflows deleted).",
+     "text": "The runner-hog cause was fixed at end of S82 by deleting the crypto workflows.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "runner-hog",
+      "crypto workflows"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "`data/pyth-ticks` and `data/kalshi_hist_trades/` are LOCAL/gitignored — re-fetch/re-pull each session.",
+     "text": "data/pyth-ticks and data/kalshi_hist_trades/ are local and gitignored, so they are re-fetched or re-pulled each session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth-ticks",
+      "data/kalshi_hist_trades/"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "EACH TRADE INDIVIDUALLY — never average; distributions + per-trade fingerprints not means. Per-cell always",
+     "text": "Each trade is judged individually and never averaged; distributions and per-trade fingerprints are used, not means.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-trade fingerprints"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 49,
+     "quote": "Per-cell always",
+     "text": "Per-cell analysis is always used.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "(moneyness × side × velocity/lag-class × release). Exclude the settle window. Catalyst = trigger + coarse",
+     "text": "The cells are moneyness × side × velocity/lag-class × release.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "moneyness",
+      "side",
+      "velocity/lag-class",
+      "release"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Exclude the settle window. Catalyst = trigger + coarse",
+     "text": "The settle window is excluded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 50,
+     "quote": "Catalyst = trigger + coarse",
+     "text": "Catalyst is the trigger plus a coarse size.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Catalyst"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "size; book/flow imbalance + exhaustion = direction + magnitude; herd breadth = continuation, whale =",
+     "text": "Book or flow imbalance plus exhaustion gives direction and magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book/flow imbalance",
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "size; book/flow imbalance + exhaustion = direction + magnitude; herd breadth = continuation, whale =",
+     "text": "Herd breadth gives continuation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "herd breadth"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "scalp-only. Leakage gate before any backtest. Zero synthetic. Provisional-until-live. Weather = Greg's spec,",
+     "text": "Whale signal is scalp-only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "whale"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "scalp-only. Leakage gate before any backtest. Zero synthetic. Provisional-until-live. Weather = Greg's spec,",
+     "text": "The leakage gate comes before any backtest, zero synthetic data is used, and results are provisional until live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "provisional-until-live"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "HANDS OFF. `--events` on news_coupling_research = BASENAME. Keep `KALSHI_TRADING.md` current.",
+     "text": "The --events flag on news_coupling_research is a BASENAME, and KALSHI_TRADING.md is kept current.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--events",
+      "news_coupling_research",
+      "KALSHI_TRADING.md"
+     ]
+    }
+   ]
+  }
+ ]
+}

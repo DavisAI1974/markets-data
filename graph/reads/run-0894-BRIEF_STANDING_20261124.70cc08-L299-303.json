@@ -1,0 +1,257 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/BRIEF_STANDING_20261124.md@f78864e5b8#L299-L303",
+   "claims": [
+    {
+     "line_start": 299,
+     "line_end": 299,
+     "quote": "branches `root-rows-<day>` at `b0d4373`, `83914d9`, `50357fa`",
+     "text": "The daily files are unpacked again from branches root-rows-<day> at commits b0d4373, 83914d9 and 50357fa.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root-rows-<day>",
+      "b0d4373",
+      "83914d9",
+      "50357fa",
+      "/home/user/planes.git"
+     ]
+    },
+    {
+     "line_start": 299,
+     "line_end": 299,
+     "quote": "each now also holds `afterwards/start-run/` (the START run)",
+     "text": "Each trade day's daily files now also hold afterwards/start-run/, the START run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "afterwards/start-run/"
+     ]
+    },
+    {
+     "line_start": 299,
+     "line_end": 299,
+     "quote": "THE START RUN'S FILES as the programs read them (one folder for the three trade days)",
+     "text": "The START run's files, as the programs read them, are kept in one folder for the three trade days at /home/user/out/start/T1.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/home/user/out/start/T1"
+     ]
+    },
+    {
+     "line_start": 299,
+     "line_end": 299,
+     "quote": "NOTHING OF TRADE DAY 2023-10-18 IS FETCHED OR OPENED BY ANYONE",
+     "text": "Nothing of trade day 2023-10-18 is fetched or opened by anyone.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day 2023-10-18"
+     ]
+    },
+    {
+     "line_start": 300,
+     "line_end": 300,
+     "quote": "THE MACHINE: 15 GB of memory; about 35 GB of disk free at the start",
+     "text": "The machine has 15 GB of memory and about 35 GB of disk free at the start.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 300,
+     "line_end": 300,
+     "quote": "Read `df -h /home/user` before anything that writes more than 1 GB and stop if less than 6 GB is free",
+     "text": "Read df -h /home/user before anything that writes more than 1 GB, and stop if less than 6 GB is free.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "df -h /home/user"
+     ]
+    },
+    {
+     "line_start": 300,
+     "line_end": 300,
+     "quote": "A working copy of Markets is 4.7 GB: an agent makes ONE and removes it when its last point is pushed",
+     "text": "A working copy of Markets is 4.7 GB; an agent makes one and removes it when its last point is pushed.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets working copy"
+     ]
+    },
+    {
+     "line_start": 300,
+     "line_end": 300,
+     "quote": "hold as written above (`/home/user/tmp-pytest/heavy.lock`, `/home/user/tmp-pytest/research.lock`)",
+     "text": "The two lanes of the lock and the rule that a command peaking over 4 GB takes both locks hold as written above.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/home/user/tmp-pytest/heavy.lock",
+      "/home/user/tmp-pytest/research.lock"
+     ]
+    },
+    {
+     "line_start": 301,
+     "line_end": 301,
+     "quote": "THE BRIEFS OF THIS SESSION ARE IN GIT AS SENT",
+     "text": "The briefs of this session are in git as sent, in the run-plans briefs-s39-20261225 folder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": [
+      "run-plans/briefs-s39-20261225/"
+     ]
+    },
+    {
+     "line_start": 301,
+     "line_end": 301,
+     "quote": "the copies an agent is pointed at are under",
+     "text": "The copies an agent is pointed at are under /home/user/out/briefs/ and are byte for byte the same as the git briefs.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/home/user/out/briefs/"
+     ]
+    },
+    {
+     "line_start": 302,
+     "line_end": 302,
+     "quote": "So next session we need to dig into the 4 of 10 cases",
+     "text": "Greg said on 2026-12-02 that the next session needs to dig into the 4 of 10 cases.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-12-02",
+     "mentions": [
+      "4 of 10 cases"
+     ]
+    },
+    {
+     "line_start": 302,
+     "line_end": 302,
+     "quote": "the one file's N-17, THE TRADES THE STACKS DO NOT EXPLAIN, TRADE BY TRADE",
+     "text": "The research of this session is the one file's N-17: the trades the stacks do not explain, trade by trade.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": [
+      "N-17"
+     ]
+    },
+    {
+     "line_start": 302,
+     "line_end": 302,
+     "quote": "each on its own line with everything that stood at its tick and what came after",
+     "text": "Each such trade is on its own line with everything that stood at its tick and what came after.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": [
+      "N-17"
+     ]
+    },
+    {
+     "line_start": 302,
+     "line_end": 302,
+     "quote": "the other pieces and layers laid on them to find what differs; none is called random",
+     "text": "The other pieces and layers are laid on each such trade to find what differs, and none is called random.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": [
+      "N-17"
+     ]
+    },
+    {
+     "line_start": 303,
+     "line_end": 303,
+     "quote": "no run of any kind without his go; no Frankie, Granite, pod, swarm or token test; AWS is off limits",
+     "text": "At the start of this session Greg held: no run of any kind without his go, no Frankie, Granite, pod, swarm or token test, and AWS off limits.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-12-25",
+     "mentions": [
+      "Frankie",
+      "Granite",
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 303,
+     "line_end": 303,
+     "quote": "AWS is off limits; nothing goes to the trunk",
+     "text": "Nothing goes to the trunk.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": [
+      "trunk"
+     ]
+    },
+    {
+     "line_start": 303,
+     "line_end": 303,
+     "quote": "A reviewer of a research program checks that the labels are right, the figures are right",
+     "text": "A reviewer of a research program checks that the labels and figures are right, that nothing falls away, and that 2023-10-18 is refused.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": [
+      "2023-10-18"
+     ]
+    },
+    {
+     "line_start": 303,
+     "line_end": 303,
+     "quote": "Only what has changed or been added is tested",
+     "text": "Only what has changed or been added is tested.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": []
+    },
+    {
+     "line_start": 303,
+     "line_end": 303,
+     "quote": "Nothing of a builder's is pushed with a check unrun",
+     "text": "Nothing of a builder's is pushed with a check unrun.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-12-25",
+     "mentions": []
+    }
+   ]
+  }
+ ]
+}

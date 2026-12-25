@@ -1,0 +1,1667 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/CODEX_PIECES_READ.md@9b9d33608d#L1-L84",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "Asked for by Greg, 2026-11-16 (seventh session): \"look at what info they are giving us and does it move us forward",
+     "text": "Greg asked on 2026-11-16 (seventh session) whether the two Codex pieces give info that moves understanding of the trades forward.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Codex",
+      "CODEX_PIECES_READ.md"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "That was old data so don't lean on the findings.",
+     "text": "Greg said the old data is not to be leaned on for the findings; only the intent, whether the code accomplishes it, and whether the data is useful are to be read.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Codex"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "intent and is the code accomplishing the intent and is the data useful",
+     "text": "Greg asked whether the code accomplishes the intent and whether the data is useful.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Codex"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "But if those perspective would be good",
+     "text": "Greg said that if those perspectives would be good to use on the new data, they should be included.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "new data"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "a read-only pass over Markets commit `dd9c797a`",
+     "text": "The review was a read-only pass over Markets commit dd9c797a (729 files under artifacts/sqlite-triage/20261022/).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dd9c797a",
+      "artifacts/sqlite-triage/20261022/",
+      "420fd65^"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Nothing was run and nothing in either repository was changed.",
+     "text": "Nothing was run and nothing in either repository was changed in the review of the two Codex pieces.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets",
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 11,
+     "quote": "they carry no weight as findings",
+     "text": "Old numbers appear only where they describe what the code does, and they carry no weight as findings.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Four of its statements were checked against the code by the session",
+     "text": "Four statements of the Codex pieces were checked against the code by the session that asked for it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_family_alignment.py",
+      "build_joint_model_inputs.jl",
+      "reconstruct_dipole_event_phases.py",
+      "triage_full_sqlite_20261022.py"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "a family's start is the first place its shape is seen in the file",
+     "text": "A family's start is the first place its shape is seen in the file (checked against build_family_alignment.py).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_family_alignment.py"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "the \"is a family first seen within N seconds\" target counts the sample's own",
+     "text": "The target 'is a family first seen within N seconds' counts the sample's own family (checked against build_joint_model_inputs.jl).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_joint_model_inputs.jl"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "a dipole path ends in \"reversal\" at the third opposed second in a row",
+     "text": "A dipole path ends in 'reversal' at the third opposed second in a row, by rule (checked against reconstruct_dipole_event_phases.py).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reconstruct_dipole_event_phases.py"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 16,
+     "quote": "the SQL step lists labels that share a selection",
+     "text": "The SQL step lists labels that share a selection (checked against triage_full_sqlite_20261022.py).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "triage_full_sqlite_20261022.py"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "The rest is the reader's account and is not re-checked line by line.",
+     "text": "The rest of the document is the reader's account and was not re-checked line by line.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Claude's short verdict and what is proposed from it are in",
+     "text": "Claude's short verdict and the proposal from it are recorded in ROOT_GAMEPLAN_DECISIONS.md, seventh session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Read-only. Nothing was run, changed or written to the repository.",
+     "text": "The pass was read-only: nothing was run, changed or written to the repository.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Old numbers appear only where they describe what the code does.",
+     "text": "Old numbers appear only where they describe what the code does.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Reached: commit dd9c797a (729 files) and 420fd65^ (1,800 files",
+     "text": "The pass reached commit dd9c797a (729 files) and 420fd65^ (1,800 files: the later write-ups and the finished model run).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dd9c797a",
+      "420fd65^"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "P = artifacts/sqlite-triage/20261022 ; F = P/families",
+     "text": "Path abbreviations: P is artifacts/sqlite-triage/20261022 and F is P/families.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P",
+      "F",
+      "artifacts/sqlite-triage/20261022"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "S = F/scripts ; R = F/full-context-audit/scripts/source_reference",
+     "text": "Path abbreviations: S is F/scripts and R is F/full-context-audit/scripts/source_reference.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S",
+      "R",
+      "F/scripts"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "T = tasks/family-research-20261022 (only at 420fd65^)",
+     "text": "Path abbreviation T is tasks/family-research-20261022, reached only at 420fd65^.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "T",
+      "tasks/family-research-20261022",
+      "420fd65^"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Could not determine: the upstream function `describe_structure` that makes a family ID",
+     "text": "Could not determine the upstream function describe_structure that makes a family ID.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "describe_structure"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "the script that wrote F/family-start-candidates.json",
+     "text": "Could not determine the script that wrote F/family-start-candidates.json.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/family-start-candidates.json"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "which column-grouping rule the final model run used",
+     "text": "Could not determine which column-grouping rule the final model run used.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "None is in the saved tree.",
+     "text": "None of the three undetermined items is in the saved tree.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "means the one old, wrongly cut day of data",
+     "text": "'Tape day' in the document means the one old, wrongly cut day of data (Oct 17-18, 2023), not a trade day.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Tape day"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "a 33.8 GB catalog `cells.sqlite` left by an earlier",
+     "text": "The SQL step reads a 33.8 GB catalog cells.sqlite left by an earlier experiment search on the one tape day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cells.sqlite",
+      "P/exports/sqlite-schema.txt"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "A row of its `labels` table is one label",
+     "text": "A row of the labels table is one label, 'field = value', attached to a selection.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "labels"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "A selection is a set of observations (a mask).",
+     "text": "A selection is a set of observations (a mask).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "selection"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "A second file holds 1,594,763 \"tasks\", each pointing at one selection.",
+     "text": "A second file holds 1,594,763 tasks, each pointing at one selection.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tasks"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "Find which labels sit together on the same selections",
+     "text": "The SQL step's intent is to find which labels sit together on the same selections, so they could be read as joint conditions.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "triage_full_sqlite_20261022.py"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "Counts are label occurrences, not predictive effects or unique selections.",
+     "text": "P/queries/README.txt says counts are label occurrences, not predictive effects or unique selections.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P/queries/README.txt"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "DOES THE CODE DO THAT. It counts; it tests nothing.",
+     "text": "The SQL step's code counts and tests nothing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "triage_full_sqlite_20261022.py"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "The first program (sources/triage_full_sqlite_20261022.py) drops identifier fields",
+     "text": "The first program drops identifier fields and counts what is left per field.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sources/triage_full_sqlite_20261022.py"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "the second counts which labels share a selection",
+     "text": "The second program counts which labels share a selection.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Labels on one selection are different NAMES for the same set of rows",
+     "text": "Labels on one selection are different names for the same set of rows, not two conditions true together.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "\"labels on one selection are aliases, not proof of an explicit AND hypothesis\"",
+     "text": "The code itself says labels on one selection are aliases, not proof of an explicit AND hypothesis (triage_full_sqlite_20261022.py:38).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "triage_full_sqlite_20261022.py:38"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "\"Conjunction\" is a misnomer",
+     "text": "The word 'Conjunction' is a misnomer for the label grouping.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Conjunction"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "Three \"handle\" groups are fixed by hand in advance",
+     "text": "Three handle groups are fixed by hand in advance (conjunction_query_uncapped_20261022.py:15-24).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "conjunction_query_uncapped_20261022.py:15-24"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "Everything is counted only relative to those three.",
+     "text": "Everything is counted only relative to those three handle groups.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Field paths are cut to their last word and array positions removed",
+     "text": "Field paths are cut to their last word and array positions removed (:7).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "so the link from a label back to a record, a time or a family is lost.",
+     "text": "Because of the field-path cut, the link from a label back to a record, a time or a family is lost.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "A hand-written list drops order ids, cursors, trading day and more before counting",
+     "text": "A hand-written list drops order ids, cursors, trading day and more before counting (:5).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "\"Uncapped\" only removes an output limit of the top 1,000 rows per handle",
+     "text": "Uncapped only removes an output limit of the top 1,000 rows per handle (capped file :53 most_common(1000)).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "most_common(1000)"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "No threshold on the counts existed in either.",
+     "text": "No threshold on the counts existed in either the capped or the uncapped file.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "No. It is a tally of how often label names share a mask",
+     "text": "Is the SQL step's data useful: No. It is a tally of how often label names share a mask inside a catalog built by other code.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "It says nothing about a trade, a dipole or a time.",
+     "text": "The SQL step's output says nothing about a trade, a dipole or a time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Its only lasting use was as the list of 749 family IDs the next stage picked up.",
+     "text": "The SQL step's only lasting use was as the list of 749 family IDs the next stage picked up.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "749 family IDs"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Which facts always arrive together because they are one fact written twice?",
+     "text": "Perspective: which facts always arrive together because they are one fact written twice.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "on the new rows, list columns that are exact functions of each other",
+     "text": "Take on the new rows: list columns that are exact functions of each other so they are never counted as two pieces of evidence.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "Study the market before, at and after the",
+     "text": "The intent of the family study is to study the market before, at and after the birth of a family.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/family-audit.txt"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "What exact record and identity rule create an ow- ID?",
+     "text": "F/family-audit.txt asks what exact record and identity rule create an ow- ID.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/family-audit.txt"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "No; the object is not what the word suggests.",
+     "text": "The family code does not do what the intent says: the object is not what the word suggests.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_family_alignment.py"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "A family ID is the `candidate_family_id` stored on each message group",
+     "text": "A family ID is the candidate_family_id stored on each message group (build_family_alignment.py:54).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "candidate_family_id",
+      "build_family_alignment.py:54"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "a hash over the full structural descriptor",
+     "text": "Upstream the family ID is describe_structure(actions)[candidate_family_id], a hash over the full structural descriptor (R/native_replay_driver.py:1425-1435).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "describe_structure",
+      "R/native_replay_driver.py:1425-1435"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "a family ID IS the literal action string",
+     "text": "The saved knowledge file says a family ID is the literal action string.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "A_MEMORY_SEED_20260902.json:3267"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "So a family is the SHAPE of one burst of messages",
+     "text": "A family is the shape of one burst of messages (one add, one cancel, trade-fill-modify), not a set of related orders and not a lineage.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "\"Birth\" is the first row in the file where that shape appears",
+     "text": "Birth is the first row in the file where that shape appears (FIRST_OBSERVED_STRUCTURAL_FAMILY, :25-26).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FIRST_OBSERVED_STRUCTURAL_FAMILY"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "not a proven original order birth",
+     "text": "The notes admit the family birth is not a proven original order birth.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "445 of the 749 shapes occur exactly once",
+     "text": "445 of the 749 shapes occur exactly once (from the saved lists).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/descriptive-v1/family_master.csv"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "four shapes hold about 455,000 of the 583,127 occurrences",
+     "text": "Four shapes hold about 455,000 of the 583,127 occurrences.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/descriptive-v1/family_master.csv"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "all four are \"born\" in the first 110 rows of the tape",
+     "text": "All four of those shapes are born in the first 110 rows of the tape.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/descriptive-v1/family_master.csv"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "about twenty shapes are \"born\" in the first 30 seconds after the 18:00 ET open",
+     "text": "About twenty shapes are born in the first 30 seconds after the 18:00 ET open.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/instance-market-review-20261023/instance-by-instance.md"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "A \"birth\" is mostly where the tape starts plus the first time a rare burst shape happens.",
+     "text": "A birth is mostly where the tape starts plus the first time a rare burst shape happens.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "The 749 are the IDs that surfaced in the SQL export",
+     "text": "The 749 are the IDs that surfaced in the SQL export (family-audit.txt), not a census.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "family-audit.txt"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "561 of 583,688 groups match none of them.",
+     "text": "561 of 583,688 groups match none of the 749 IDs.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "family-audit.txt"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "A label for the shape of each burst is a real, cheap fact per tick.",
+     "text": "A label for the shape of each burst is a real, cheap fact per tick.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "\"First time seen on this tape\" is not a market event and should anchor nothing.",
+     "text": "First time seen on this tape is not a market event and should anchor nothing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "What shape is this burst and how rare is it?",
+     "text": "Perspective: what shape is this burst and how rare is it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "a direct read of the message and what it did to the book, per tick",
+     "text": "Take: a direct read of the message and what it did to the book, per tick.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "Are the rare long shapes (many fills, then cancels) the sweeps that sit at flow peaks?",
+     "text": "Open question: are the rare long shapes (many fills, then cancels) the sweeps that sit at flow peaks.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "join burst shape to each flow peak's story",
+     "text": "Take: join burst shape to each flow peak's story.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "S/run_family_clock.py and S/verify_price_clocks.py not opened",
+     "text": "S/run_family_clock.py and S/verify_price_clocks.py were not opened; the family clock part is judged from F/family-clock-results.txt.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/run_family_clock.py",
+      "S/verify_price_clocks.py",
+      "F/family-clock-results.txt"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "reconstruct and observe the market timeline around families",
+     "text": "The family-clock scope says to reconstruct and observe the market timeline around families, with no predictive model or target variable selected.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/family-clock-research-scope.txt"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "Then describe direction, continuation and reversal around each start.",
+     "text": "The descriptive work is to describe direction, continuation and reversal around each start.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "each value is taken as last known at or before a cutoff",
+     "text": "The timing discipline is there: each value is taken as last known at or before a cutoff, by receive time and cursor (run_descriptive.jl:29-34, :82-85, :133).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_descriptive.jl"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "The description does not match a per-case intent",
+     "text": "The description does not match a per-case intent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Five fixed sample points per family: 120 s before, just before, at, 600 s before, 600 s after",
+     "text": "There are five fixed sample points per family: 120 s before, just before, at, 600 s before, 600 s after (:72).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_descriptive.jl:72"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Nine fixed horizons, 1 s to 1 hour",
+     "text": "There are nine fixed horizons, 1 s to 1 hour (:104).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_descriptive.jl:104"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "\"Prior direction\" is the sign of the trade-price change over a fixed 120 s",
+     "text": "Prior direction is the sign of the trade-price change over a fixed 120 s (:78-79).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Prior direction"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Output is pooled counts and means by point x horizon x direction x quarter of the tape",
+     "text": "Output is pooled counts and means by point x horizon x direction x quarter of the tape (:148-154).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_descriptive.jl:148-154"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "a Pearson correlation across families for every measure x horizon",
+     "text": "A Pearson correlation across families is computed for every measure x horizon (summarize_descriptive.jl:72-91).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summarize_descriptive.jl:72-91"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Per-case rows are saved (elapsed_windows, nearby_price_pairs) but are only ever summarised.",
+     "text": "Per-case rows are saved (elapsed_windows, nearby_price_pairs) but are only ever summarised.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "elapsed_windows",
+      "nearby_price_pairs"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "The \"nearby control\" 600 s away is the same market with other starts inside it",
+     "text": "The nearby control 600 s away is the same market with other starts inside it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nearby control"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "the code counts them (summarize_descriptive.jl:124-128) but does not separate them",
+     "text": "The code counts those other starts (summarize_descriptive.jl:124-128) but does not separate them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summarize_descriptive.jl:124-128"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "four age limits are computed (run_descriptive.jl:149)",
+     "text": "Four price-age limits are computed (run_descriptive.jl:149).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_descriptive.jl:149"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "the headline tables use 5 s (summarize_descriptive.jl:132)",
+     "text": "The headline tables use a 5 s price-age limit (summarize_descriptive.jl:132).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "summarize_descriptive.jl:132"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "The as-of join with ages, and the same move measured in trade prices and in mid-quote, are good kinds of output.",
+     "text": "The as-of join with ages, and the same move measured in trade prices and in mid-quote, are good kinds of output.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "The pooled direction tables and the mass of pairwise correlations are not",
+     "text": "The pooled direction tables and the mass of pairwise correlations are not good kinds of output.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "they blur each case and, anchored on first-seen shapes, describe the tape more than any event.",
+     "text": "The pooled direction tables and pairwise correlations blur each case and, anchored on first-seen shapes, describe the tape more than any event.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "Is a short reversal real, or the trade bouncing between bid and ask?",
+     "text": "Perspective: is a short reversal real, or the trade bouncing between bid and ask.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "measure each move twice, in trade prices and in mid-quote",
+     "text": "Take: measure each move twice, in trade prices and in mid-quote.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "best bid and ask are on every row",
+     "text": "Best bid and ask are on every row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "How many other events sit inside this event's window?",
+     "text": "Perspective: how many other events sit inside this event's window.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "count flow peaks overlapping each peak's span",
+     "text": "Take: count flow peaks overlapping each peak's span.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "How old is each value when used?",
+     "text": "Perspective: how old is each value when used.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "an age column beside each of the 13 outside points",
+     "text": "Take: an age column beside each of the 13 outside points.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "Window: [recorded family start - 120 seconds, recorded family start)",
+     "text": "The pre-birth scope window is [recorded family start - 120 seconds, recorded family start).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/family-prebirth-scope.txt"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "A row can support a prebirth observation only when its availability time is strictly before the recorded start.",
+     "text": "A row can support a prebirth observation only when its availability time is strictly before the recorded start.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/family-prebirth-scope.txt"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "The time rule is kept (extract_prebirth_context.py:11, :40-41)",
+     "text": "The time rule is kept in extract_prebirth_context.py (:11, :40-41).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extract_prebirth_context.py"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "\"Pre-birth context\" is two snapshots: the book 120 s before",
+     "text": "Pre-birth context is two snapshots: the book 120 s before and the last book before the start (:10).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extract_prebirth_context.py:10"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "The file says \"no claim that two snapshots exhaust all dynamic patterns\" (:51). Nothing in between is walked.",
+     "text": "The file says there is no claim that two snapshots exhaust all dynamic patterns (:51), and nothing in between is walked.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "extract_prebirth_context.py:51"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "Changes are taken over fixed 120/300/600 s (compare_context_changes.jl:18)",
+     "text": "Changes are taken over fixed 120/300/600 s (compare_context_changes.jl:18).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "compare_context_changes.jl:18"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "compared with the same family 600 s earlier or later (:37-44), pooled by quarter of the tape",
+     "text": "Changes are compared with the same family 600 s earlier or later (:37-44), pooled by quarter of the tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "compare_context_changes.jl:37-44"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "before a shape was first seen on this tape",
+     "text": "Because the birth is first-seen, before the birth means before a shape was first seen on this tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "B1"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "PRIOR is structurally unreachable for a candidate defined by its own detection",
+     "text": "The upstream code says PRIOR is structurally unreachable for a candidate defined by its own detection, a deeper problem for dipole candidates (R/native_candidate_adapter.py:16-27).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "R/native_candidate_adapter.py:16-27"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "Good question, wrong anchor, and two snapshots cannot show a build-up.",
+     "text": "The pre-birth work is a good question with the wrong anchor, and two snapshots cannot show a build-up.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "What did the book and the order queue do in the run-up to a flow peak",
+     "text": "Perspective: what did the book and the order queue do in the run-up to a flow peak, tick by tick, using only what was known then.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "the rows before each peak (book totals, touched line, each order's history)",
+     "text": "Take: the rows before each peak (book totals, touched line, each order's history).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "Can the event be known before it is detected, or is the detection the event?",
+     "text": "Open question: can the event be known before it is detected, or is the detection the event.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "for each peak, the first tick at which its story could have been stated",
+     "text": "Take: for each peak, the first tick at which its story could have been stated.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "Give the models rows to learn from and things to predict",
+     "text": "The intent of the samples step is to give the models rows to learn from and things to predict, cut forward in time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_joint_model_inputs.jl",
+      "run_joint_models.jl"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "Mostly, with one built-in answer and several fixed choices.",
+     "text": "The code does its intent mostly, with one built-in answer and several fixed choices.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "3,745 samples = 749 families x the 5 fixed points",
+     "text": "There are 3,745 samples = 749 families x the 5 fixed points.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "10,486 \"contexts\" = those samples times the look-backs (0/120/300/600 s) each point gets",
+     "text": "There are 10,486 contexts: those samples times the look-backs (0/120/300/600 s) each point gets.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "they read 6,265 distinct book rows",
+     "text": "The contexts read 6,265 distinct book rows.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "signed and absolute mid-quote change at 9 horizons (build_joint_model_inputs.jl:71-80)",
+     "text": "Targets are signed and absolute mid-quote change at 9 horizons (build_joint_model_inputs.jl:71-80).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_joint_model_inputs.jl:71-80"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "\"is any family first seen within 120/300/600 s\" (:84-90)",
+     "text": "A target is whether any family is first seen within 120/300/600 s (:84-90).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_joint_model_inputs.jl:84-90"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "21 targets x 3 folds = the 63 cohorts",
+     "text": "21 targets x 3 folds make the 63 cohorts.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "the list of start times includes the sample's own family",
+     "text": "The list of start times includes the sample's own family (:60-63, :84-90 with run_descriptive.jl:73).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_descriptive.jl:73"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "the label is \"yes\" by construction: 7 of the 12 point-by-horizon cells",
+     "text": "The label is yes by construction in 7 of the 12 point-by-horizon cells.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "removes the look-back columns from these fits so the kind of row is harder to see",
+     "text": "run_joint_models.jl:32 removes the look-back columns from these fits so the kind of row is harder to see.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl:32"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "a model can score by recognising the kind of row",
+     "text": "A model can score by recognising the kind of row, because the label stays fixed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "Folds are quarters of ONE tape day by elapsed time",
+     "text": "Folds are quarters of ONE tape day by elapsed time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl:16-24"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "quarters 2, 3, 4 are tested; training is everything earlier minus 600 s",
+     "text": "Quarters 2, 3 and 4 are tested; training is everything earlier minus 600 s.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl:16-24"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "They are not separate trade days.",
+     "text": "The folds are not separate trade days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "Fixed gates: quote age at most 5 s (build_joint_model_inputs.jl:75)",
+     "text": "Fixed gate: quote age at most 5 s (build_joint_model_inputs.jl:75).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_joint_model_inputs.jl:75"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "at least 30 training and 10 test rows (run_joint_models.jl:26)",
+     "text": "Fixed gate: at least 30 training and 10 test rows (run_joint_models.jl:26).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl:26"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "Samples exist only around family starts, so every row is chosen by the thing being studied.",
+     "text": "Samples exist only around family starts, so every row is chosen by the thing being studied.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "Forward-only folds with a gap and no filling of missing values are sound habits.",
+     "text": "Forward-only folds with a gap and no filling of missing values are sound habits.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "The occurrence target is circular.",
+     "text": "The occurrence target is circular.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "Fixed-horizon end-point targets say nothing about the path.",
+     "text": "Fixed-horizon end-point targets say nothing about the path.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "Does the label already contain the answer?",
+     "text": "Perspective: does the label already contain the answer.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "for any target, test whether the row's own event sits inside its own window",
+     "text": "Take: for any target, test whether the row's own event sits inside its own window.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "Train on the past only, with a gap as long as the longest look-ahead.",
+     "text": "Perspective: train on the past only, with a gap as long as the longest look-ahead.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "cut by trade day once more than a few exist",
+     "text": "Take: cut by trade day once more than a few exist.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    }
+   ]
+  }
+ ]
+}

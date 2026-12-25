@@ -1,0 +1,513 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_S78_KALSHI.md@0452dadd31#L1-L47",
+   "claims": [
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "book-swing edge is real but a **fee-floor microstructure signal** capped by capital",
+     "text": "The crypto book-swing edge is real but is a fee-floor microstructure signal capped by capital.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book-swing edge",
+      "fee-floor microstructure signal"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "regime we don't control (Hummingbot live check: naive MM ≈ flat)",
+     "text": "The maker-fee regime is not controlled, and the Hummingbot live check found naive market making approximately flat.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Hummingbot"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Strategic pivot: **crypto was the proving",
+     "text": "Strategic pivot: crypto was the proving ground.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "Kalshi prediction markets are a better fit** for the stack we already built",
+     "text": "Kalshi prediction markets are a better fit for the stack already built.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "direct/causal on event contracts, it's CFTC-regulated all-50-states with a real API",
+     "text": "News-to-outcome coupling is direct and causal on event contracts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news→outcome coupling",
+      "event contracts"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "CFTC-regulated all-50-states with a real API, books are wide-spread /",
+     "text": "Kalshi is CFTC-regulated in all 50 states and has a real API.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi",
+      "CFTC"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "less-HFT-competed, and Greg's energy/macro/weather domain knowledge",
+     "text": "Kalshi books are described as wide-spread and less HFT-competed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi books"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Greg's energy/macro/weather domain knowledge is a genuine information edge.",
+     "text": "Greg's energy, macro and weather domain knowledge is a genuine information edge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Greg"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "the concrete 4-step plan (this session's deliverable)",
+     "text": "KALSHI_BUILD_SCOPE.md is the concrete 4-step plan and this session's deliverable.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KALSHI_BUILD_SCOPE.md"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "News pipeline to merge in: `origin/claude/run-pass-14-classifier-nTViL`",
+     "text": "The news pipeline to merge in is on origin/claude/run-pass-14-classifier-nTViL.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "origin/claude/run-pass-14-classifier-nTViL"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "mkdir research/kalshi`; write `kalshi_collector.py` against the public v2 API",
+     "text": "First action: create research/kalshi and write kalshi_collector.py against the public v2 API.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi",
+      "kalshi_collector.py"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "`https://api.elections.kalshi.com/trade-api/v2`, no auth for market data",
+     "text": "The public Kalshi v2 API is at https://api.elections.kalshi.com/trade-api/v2 and needs no auth for market data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "api.elections.kalshi.com"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "Greg has edge: EIA petroleum/nat-gas storage, CPI/PCE, FOMC, NFP, NWS temp/hurricane.",
+     "text": "The watchlist covers EIA petroleum and nat-gas storage, CPI/PCE, FOMC, NFP and NWS temp/hurricane contracts where Greg has edge.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA",
+      "CPI/PCE",
+      "FOMC",
+      "NFP",
+      "NWS"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "as the crypto collectors. Run it live a few hours → confirm real depth.",
+     "text": "The collector writes the same JSONL bin schema as the crypto collectors, is run live a few hours to confirm real depth, and is marked as a cheap gate.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "JSONL bin schema"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Merge the news pipeline files onto this branch.",
+     "text": "Step 2 is to merge the news pipeline files onto this branch.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Repoint `news_ingest_rss.py` feeds (EIA/BLS/Fed/NWS/Reuters) + per-contract keyword map.",
+     "text": "Step 3 is to repoint news_ingest_rss.py feeds (EIA, BLS, Fed, NWS, Reuters) and add a per-contract keyword map.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss.py",
+      "EIA",
+      "BLS",
+      "Fed",
+      "NWS",
+      "Reuters"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "+ per-contract keyword map. **(Surgical edit.)**",
+     "text": "Step 3 is marked as a surgical edit.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss.py"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "run `news_coupling_research.py` + `early_signal` validation. **(Thesis test.)**",
+     "text": "Once bins and events accrue, run news_coupling_research.py and early_signal validation; this step is marked as the thesis test.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research.py",
+      "early_signal"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "we can probably map the weather better than anyone if we turn the real OD toward it to find the operator.",
+     "text": "Greg's side note: we can probably map the weather better than anyone if the real OD is turned toward it to find the operator.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "OD",
+      "weather"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "This is potentially the biggest edge in the whole Kalshi thesis",
+     "text": "Weather via OD is potentially the biggest edge in the whole Kalshi thesis.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather via OD",
+      "Kalshi thesis"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "deserves its own thread, not just a data-collection footnote.",
+     "text": "The weather-OD idea deserves its own thread, not only a data-collection footnote.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather-OD"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "are priced by traders running standard NWS/ECMWF forecast models.",
+     "text": "Kalshi weather contracts are priced by traders running standard NWS and ECMWF forecast models.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi weather contracts",
+      "NWS",
+      "ECMWF"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "is turned on raw weather data to **discover the governing",
+     "text": "The plan is to turn the real OD engine on raw weather data to discover the governing operator.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "real OD engine"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "the one that recovered the LIGO inspiral chirp, GPS time-dilation coefficient, QCD running",
+     "text": "The real OD engine recovered the LIGO inspiral chirp, the GPS time-dilation coefficient and QCD running.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "real OD engine",
+      "LIGO",
+      "GPS",
+      "QCD"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "from RAW public data with no physics baked in)",
+     "text": "Those recoveries used raw public data with no physics baked in.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD engine"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "we could forecast the settlement variable off a *different, possibly better* model",
+     "text": "The idea is that the settlement variable could be forecast off a different, possibly better model than the crowd's.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settlement variable"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "a genuine edge on the OUTCOME, not the microstructure (so it does NOT get arbed away like a book signal).",
+     "text": "The weather-OD edge is on the outcome, not the microstructure, so it is not arbed away like a book signal.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather-OD"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "**Data to point OD at:** NOAA/NWS station observations (ASOS/METAR), GHCN-Daily, NOAA GFS/HRRR reanalysis",
+     "text": "The data to point OD at includes NOAA/NWS station observations (ASOS/METAR), GHCN-Daily and NOAA GFS/HRRR reanalysis grids.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NOAA/NWS",
+      "ASOS/METAR",
+      "GHCN-Daily",
+      "GFS/HRRR"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "grids, buoy + upper-air. All public, all the kind of raw multi-channel time series OD eats.",
+     "text": "The listed data sources, including buoy and upper-air data, are all public raw multi-channel time series that OD eats.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "buoy",
+      "upper-air"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "windowed operator extraction on the raw station/grid channels → find the local governing",
+     "text": "The OD move is windowed operator extraction on the raw station and grid channels to find the local governing operator, lead-lag or regime, using the machinery in odcore/.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Target: a short-horizon (1–3 day) point or",
+     "text": "The target is a short-horizon (1–3 day) point or distribution forecast.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "distribution forecast for the exact settlement variable a Kalshi contract keys on",
+     "text": "The forecast is for the exact settlement variable a Kalshi contract keys on, with NYC daily high above 90°F given as the example.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYC daily high"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "backtest the OD forecast vs (a) the realized settlement and (b) the contract's implied",
+     "text": "Validation is to backtest the OD forecast against the realized settlement and the contract's implied probability.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD forecast"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "probability at the same timestamp — edge = where OD's forecast diverges from the market AND is right.",
+     "text": "Edge is where the OD forecast diverges from the market and is right, at the same timestamp.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD forecast"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "OD is domain-agnostic law-discovery from raw data; weather is a data-rich domain with a liquid,",
+     "text": "OD is domain-agnostic law discovery from raw data, and weather is a data-rich domain.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD",
+      "weather"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "directly-settleable betting market on the exact variable. That pairing is the whole DavisAI thesis applied to",
+     "text": "Weather has a liquid, directly-settleable betting market on the exact variable, and that pairing is the whole DavisAI thesis applied to a market.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DavisAI thesis"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "a market. Greg wants to bring this up first thing S78.",
+     "text": "Greg wants to bring the weather-OD thread up first thing in S78.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather-OD",
+      "S78"
+     ]
+    }
+   ]
+  }
+ ]
+}

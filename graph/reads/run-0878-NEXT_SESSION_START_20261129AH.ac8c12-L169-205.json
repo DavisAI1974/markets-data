@@ -1,0 +1,598 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/NEXT_SESSION_START_20261129AH.md@8565bc1a97#L169-L205",
+   "claims": [
+    {
+     "line_start": 169,
+     "line_end": 169,
+     "quote": "THE AUDITOR CHECK: `python3 -m tools.kgraph.auditor_called --data /home/user/markets-data` is run at the close;",
+     "text": "The auditor check, python3 -m tools.kgraph.auditor_called --data /home/user/markets-data, is run at the close.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "It CANNOT exit 0 at this close: the eleven reads' auditors (356, 357)",
+     "text": "The auditor check cannot exit 0 at the close because the eleven reads' auditors 356 and 357 were not made.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor 356",
+      "auditor 357"
+     ]
+    },
+    {
+     "line_start": 171,
+     "line_end": 171,
+     "quote": "and builder 335's (336) were not made. That is the first thing the next session owes after the set-up.",
+     "text": "Builder 335's auditor 336 was not made either; the next session owes these first after the set-up.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder 335",
+      "auditor 336"
+     ]
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "MANIFEST ENTRIES for the files this session added to `paper-trading-20261123/` are owed if the close below does",
+     "text": "Manifest entries for the files this session added to paper-trading-20261123/ are owed if the close does not name them.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "paper-trading-20261123/"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "`python3 -m tools.kgraph.manifest_check --data <data> --range ad208ee9..HEAD` lists them",
+     "text": "The manifest_check command with --range ad208ee9..HEAD lists the files that need manifest entries.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tools.kgraph.manifest_check",
+      "ad208ee9"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 175,
+     "quote": "NOT YET, ticket 36 AFTER the test, ticket 28 a document ONLY WHEN A TICKET NEEDS IT.",
+     "text": "Greg's answers: tickets 10 and 42 are not yet; ticket 36 comes after the test; ticket 28 is a document only when a ticket needs it.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 10",
+      "ticket 42",
+      "ticket 36",
+      "ticket 28"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "his answers \"H-L. I agree with you Yes for D. E. Only when needed\"",
+     "text": "Greg answered the questions H to L with: I agree with you; Yes for D and E; Only when needed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "Still his: F (the [figure deleted]) and",
+     "text": "Still Greg's to answer: question F and Codex's two documents.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "question F",
+      "Codex"
+     ]
+    },
+    {
+     "line_start": 176,
+     "line_end": 176,
+     "quote": "Codex's two documents. Do not ask H, K, L, D or E again.",
+     "text": "Questions H, K, L, D and E are not to be asked again.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "H",
+      "K",
+      "L",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "line_start": 177,
+     "line_end": 177,
+     "quote": "(Greg, 2026-11-29, thirtieth session): the session closes here.",
+     "text": "At Greg's word Start new session on 2026-11-29 the thirtieth session closes here.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "thirtieth session"
+     ]
+    },
+    {
+     "line_start": 178,
+     "line_end": 178,
+     "quote": "THE REAL WRITE WAS NOT MADE. The check suite on the scratch copy had not finished",
+     "text": "At the last foot the real write was not made and the check suite on the scratch copy had not finished.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "scratch copy"
+     ]
+    },
+    {
+     "line_start": 179,
+     "line_end": 179,
+     "quote": "last three; none of the four long files had started) and is lost with the machine: run it whole again.",
+     "text": "The check suite had reached its last three short files, none of the four long files had started, and it is lost with the machine so must be run whole again.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "suite.sh"
+     ]
+    },
+    {
+     "line_start": 180,
+     "line_end": 180,
+     "quote": "RUN 335 HAD NOT HANDED BACK and is not recorded; Markets' head on `ccr-6fa6aea4-gjc4jo`",
+     "text": "Builder run 335 had not handed back and is not recorded at the last foot.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run 335",
+      "ccr-6fa6aea4-gjc4jo"
+     ]
+    },
+    {
+     "line_start": 180,
+     "line_end": 180,
+     "quote": "at this moment is `55812f7`",
+     "text": "Markets' head on ccr-6fa6aea4-gjc4jo at that moment is 55812f7, read from the remote.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "55812f7"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "take what is pushed as its pass so far, as the foot above says. No box was marked after",
+     "text": "The next session takes what run 335 pushed as its pass so far, as the foot above says.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run 335"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "`auditor_called` exits 1 (the line is in the decisions file).",
+     "text": "auditor_called exited 1 at the last foot; its line is in the decisions file.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor_called"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "No box was marked after",
+     "text": "No box was marked after 13, 06 and 26 at the last foot.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "13",
+      "06",
+      "26"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 185,
+     "quote": "(1) THE SCRATCH COPY'S GRAPH IS SAVED on its own branch of markets-data,",
+     "text": "The scratch copy's graph is saved on its own branch of markets-data, as asked by Greg on 2026-11-29.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "graph-scratch/first-write-20261129"
+     ]
+    },
+    {
+     "line_start": 186,
+     "line_end": 186,
+     "quote": "`graph-scratch/first-write-20261129`, one commit `4ccbc448` on top of `72506b2c`",
+     "text": "The saved branch graph-scratch/first-write-20261129 holds one commit, 4ccbc448, on top of 72506b2c.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "graph-scratch/first-write-20261129",
+      "4ccbc448",
+      "72506b2c"
+     ]
+    },
+    {
+     "line_start": 186,
+     "line_end": 187,
+     "quote": "the fourteen files of `graph/`",
+     "text": "The saved commit holds the fourteen files of graph/ as the twenty-one commands left them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "graph/"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "as the twenty-one commands left them (903 lines added).",
+     "text": "The saved graph commit adds 903 lines.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "graph-scratch/first-write-20261129"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "It is NOT the real graph and nothing reads it; it is",
+     "text": "The saved graph branch is not the real graph and nothing reads it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "there so the write is not lost with the machine. (2) THE SESSION WAS KEPT GOING for the suite: the sixteen short",
+     "text": "The saved graph exists so the write is not lost with the machine.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "(2) THE SESSION WAS KEPT GOING for the suite: the sixteen short",
+     "text": "The session was kept going so the suite could finish; the sixteen short files were then run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "suite.sh"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "files are all in on the scratch copy (fifteen clean; `test_stage8_token_test.py` its two known failures;",
+     "text": "On the scratch copy the sixteen short files are all in: fifteen clean, and test_stage8_token_test.py has its two known failures.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "test_stage8_token_test.py"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "`test_stage5a_context.py` 18 and 2 expected failures, `test_live_platform.py` 9).",
+     "text": "test_stage5a_context.py gave 18 passes and 2 expected failures, and test_live_platform.py gave 9.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "test_stage5a_context.py",
+      "test_live_platform.py"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 191,
+     "quote": "The four long files were",
+     "text": "The four long files were running when that line was written.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "running. A line below this one says whether the real write was then made",
+     "text": "A later line says whether the real write was made; if there is none, it was not.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "THE REAL WRITE WAS THEN MADE (2026-11-29, thirtieth session, the session kept going on his word)",
+     "text": "The real write was then made on 2026-11-29 in the thirtieth session, the session having kept going on Greg's word.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "IS ON THE REAL GRAPH, markets-data `9ca710bc`, all twenty-one commands exit code 0",
+     "text": "The first write is on the real graph, markets-data 9ca710bc, and all twenty-one commands exited with code 0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "9ca710bc"
+     ]
+    },
+    {
+     "line_start": 193,
+     "line_end": 194,
+     "quote": "the sixteen claims of the",
+     "text": "The sixteen claims of the second decider are registered in the real graph.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "decider_v2"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "second decider are registered; TICKET 30 IS MARKED (TWENTY-THREE of the 48: add 30 to the list at the top).",
+     "text": "Ticket 30 is marked, making twenty-three of the 48 tickets; 30 is to be added to the list at the top.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ticket 30"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "above is DONE: do NOT make the first write",
+     "text": "The first-write section is done, so the first write is not to be made again.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "first write"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "What ticket 30's commands printed and the suite's counts are at the foot of",
+     "text": "What ticket 30's commands printed and the suite's counts are recorded at the foot of tickets-44-20261124/30.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tickets-44-20261124/30.md"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "BUILDER RUN 335 HANDED BACK AND IS RECORDED (six commits, Markets `96ded7b` to `080e5d3`, each checked in git;",
+     "text": "Builder run 335 handed back and is recorded: six commits, Markets 96ded7b to 080e5d3, each checked in git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "run 335",
+      "96ded7b",
+      "080e5d3"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "its auditor 336 is owed). Markets' head: `080e5d3`.",
+     "text": "Auditor 336 is owed for builder run 335; Markets' head is 080e5d3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor 336",
+      "080e5d3"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "THE NEXT SESSION'S ORDER: (1) auditors 336, 356, 357",
+     "text": "The next session's order begins with auditors 336, 356 and 357.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor 336",
+      "auditor 356",
+      "auditor 357"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "builder for the four checks of `test_ingest_artifacts.py` that stand on a record that grew (30.md names them);",
+     "text": "Order step two: a builder for the four checks of test_ingest_artifacts.py that stand on a record that grew; 30.md names them.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "test_ingest_artifacts.py",
+      "tickets-44-20261124/30.md"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "(3) the main session's own runs on the tip for ticket 09",
+     "text": "Order step three: the main session's own runs on the tip for ticket 09, test_ingest_decisions.py and test_verify.py whole, and its box.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ticket 09",
+      "test_ingest_decisions.py",
+      "test_verify.py"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "whole) and its box; (4) the sixteen sealed briefs (`defend challenge-brief`), reviewer 325, auditor 326",
+     "text": "Order step four: the sixteen sealed briefs made by defend challenge-brief, then reviewer 325 and auditor 326.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "defend challenge-brief",
+      "reviewer 325",
+      "auditor 326"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 202,
+     "quote": "SECOND WRITE (the fourteen reads and the sixteen challenges), scratch copy and suite first; box 39.",
+     "text": "Order step five is the second write, of the fourteen reads and the sixteen challenges, with the scratch copy and suite first, then box 39.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "box 39"
+     ]
+    },
+    {
+     "line_start": 203,
+     "line_end": 203,
+     "quote": "is the scratch copy's graph of before the real write: kept,",
+     "text": "Branch graph-scratch/first-write-20261129 at 4ccbc448 is the scratch copy's graph from before the real write; it is kept and not used.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "graph-scratch/first-write-20261129",
+      "4ccbc448"
+     ]
+    },
+    {
+     "line_start": 204,
+     "line_end": 204,
+     "quote": "[R5] of builder 335: a decision line holds only the program's file name",
+     "text": "For R5 of builder 335 a decision line holds only the program's file name, so the builder finds the whole path by the line's sha256 in the commit's tree.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "builder agent",
+     "said_on": null,
+     "mentions": [
+      "R5",
+      "builder 335"
+     ]
+    },
+    {
+     "line_start": 205,
+     "line_end": 205,
+     "quote": "its reading, the main session's and his to correct",
+     "text": "The reading of the R5 whole-path method is marked as a reading, the main session's, and Greg's to correct.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "R5"
+     ]
+    }
+   ]
+  }
+ ]
+}

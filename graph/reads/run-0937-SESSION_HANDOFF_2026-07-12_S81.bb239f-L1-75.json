@@ -1,0 +1,839 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-12_S81.md@0452dadd31#L1-L75",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "(= repo DEFAULT; push there). The harness assigned a stale",
+     "text": "Branch claude/kalshi-s79-kickoff-ij8t9o is the repo default and is where to push.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "S70 branch (`claude/kalshi-s81-kickoff-qvtgbg`) — the exact trap the kickoff warned about",
+     "text": "The harness assigned a stale S70 branch, claude/kalshi-s81-kickoff-qvtgbg, which is the trap the kickoff warned about.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "claude/kalshi-s81-kickoff-qvtgbg"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "switched to s79.",
+     "text": "Claude switched the session to s79.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "s79"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "All work committed + pushed: `74bac6d` (lag backtest)",
+     "text": "All S81 work was committed and pushed, beginning with commit 74bac6d for the lag backtest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "74bac6d"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "`b44e1be` (economic gate) → `5089e72` (hold tool)",
+     "text": "Commit b44e1be added the economic gate and commit 5089e72 added the hold tool.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "b44e1be",
+      "5089e72"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "`956a2ef` (findings) → `17850e9` (Pyth collector + durable workflow)",
+     "text": "Commit 956a2ef added the findings and commit 17850e9 added the Pyth collector and durable workflow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "956a2ef",
+      "17850e9"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "\"it might be just as simple as taking advantage of the lag.\"",
+     "text": "Greg's steer: it might be just as simple as taking advantage of the lag.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "lag"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 12,
+     "quote": "Built `research/kalshi/lag_exploit_backtest.py` and worked it end to end on the 496k WTI tape",
+     "text": "Claude built lag_exploit_backtest.py and worked it end to end on the 496k WTI tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "lag_exploit_backtest.py",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Per-trade, per-cell, leakage-gated, **no averaging**.",
+     "text": "The lag backtest is per-trade, per-cell, leakage-gated, with no averaging.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "lag_exploit_backtest.py"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 16,
+     "quote": "Mode B (cross-strike, no futures feed): NULL.",
+     "text": "Mode B, cross-strike with no futures feed, is null.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Mode B"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 17,
+     "quote": "The lag is futures-vs-Kalshi ONLY — no Kalshi-only free lunch",
+     "text": "The lag exists only between futures and Kalshi; there is no Kalshi-only free lunch, so an external futures feed is required.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "futures-vs-Kalshi lag"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Mode A (futures→Kalshi): the edge is real but SIZE-vs-FEE bound, and direction is the easy part.",
+     "text": "Mode A, futures to Kalshi: the edge is real but bound by size versus fee, and direction is the easy part.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Mode A"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 20,
+     "quote": "Firing on everything (2,721 fires) = GROSS +1,856¢ but −2,147¢ after taker fees",
+     "text": "Firing on everything, 2,721 fires, gives gross +1,856 cents but −2,147 cents after taker fees.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "2,721 fires"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Firing-on-everything LOSES.",
+     "text": "Firing on everything loses.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Mode A"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 22,
+     "quote": "Direction is predictable and sharpens with move size",
+     "text": "Direction is predictable and sharpens with move size on provably-lagging contracts.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "leadlag z≥3"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "0.55 @ $0.05 → 0.64 @ $0.10 → 0.77 @ $0.40+",
+     "text": "Next-minute direction hit-rate is 0.55 at $0.05, 0.64 at $0.10 and 0.77 at $0.40 and above.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "leadlag z≥3"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 23,
+     "quote": "Greg was right:",
+     "text": "Greg was right that direction is easy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "direction"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Median 1-min reprice ≈ 1.0¢ < ~2.4¢ round-trip taker",
+     "text": "The median 1-minute reprice is about 1.0 cent, below the roughly 2.4 cent round-trip taker fee.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "1-min reprice",
+      "taker fee"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 26,
+     "quote": "lagging × ≥$0.40 move = +91¢ over",
+     "text": "Net of fee, lagging contracts with a move of at least $0.40 give +91 cents over 26 trades at 0.77 direction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "lagging",
+      "$0.40"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Real but RARE at 1-min (~26 events/5 days).",
+     "text": "The net-positive edge is real but rare at 1-minute, about 26 events in 5 days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "1-min"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 28,
+     "quote": "I over-charged the toll (full spread + 2 fees)",
+     "text": "Claude had over-charged the toll with full spread plus two fees, which was a self-corrected over-negative read.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "toll"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "fee alone is small (0.3–1.75¢/side, lower at extremes)",
+     "text": "The fee alone is small, 0.3 to 1.75 cents per side and lower at extremes, and maker exit roughly halves it.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "taker fee"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "I pooled small moves",
+     "text": "Claude had pooled small moves with synchronous contracts, which buried the edge.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "pooled small moves"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Gross reprice is POSITIVE every one of the 5 days.",
+     "text": "The gross reprice is positive on every one of the 5 days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "gross reprice"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "1-min is coarse on BOTH sides.",
+     "text": "One-minute bars are coarse on both sides.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "1-min"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 33,
+     "quote": "Yahoo's 1-min high/low was broken",
+     "text": "Yahoo's 1-minute high and low were broken, with range below the close move, so they were under-sampled.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Yahoo"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "median intra-minute range **11¢** vs 6.4¢ close-to-close (1.6× hidden)",
+     "text": "Pyth's real 1-minute OHLC shows a median intra-minute range of 11 cents against 6.4 cents close-to-close.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Pyth",
+      "1-min OHLC"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "15–23¢ ranges around the 14:30 EIA release",
+     "text": "Ranges are 15 to 23 cents around the 14:30 EIA release.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "EIA release"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "The reprice opportunity is much bigger than the 1-min close showed.",
+     "text": "The reprice opportunity is much bigger than the 1-minute close showed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "1-min close"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 36,
+     "quote": "Historical sub-minute NYMEX EXISTS",
+     "text": "Historical sub-minute NYMEX data exists: Pyth Benchmarks stores per-second history.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Pyth Benchmarks",
+      "benchmarks.pyth.network/v1/updates/price"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 37,
+     "quote": "aggressively rate-limited (~2 req/s,",
+     "text": "The Pyth Benchmarks endpoint is aggressively rate-limited, about 2 requests per second with roughly 50% success, so a dense window is slow to pull.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Pyth Benchmarks"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 39,
+     "quote": "on a +17¢ NYMEX jump (14:27), the liquid",
+     "text": "On a +17 cent NYMEX jump at 14:27 on Jul 8, the liquid strike T74.99's first reprice tick came about 7 seconds later.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-08",
+     "mentions": [
+      "T74.99",
+      "NYMEX"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "(14:27:06.958) and it kept climbing 49→53→55 over ~20s.",
+     "text": "The T74.99 strike kept climbing 49 to 53 to 55 over about 20 seconds after its first reprice tick at 14:27:06.958.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-08",
+     "mentions": [
+      "T74.99"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 41,
+     "quote": "The 1-min \"half lag a full minute\" was largely **coarse-bar aliasing**",
+     "text": "The one-minute half-lag-a-full-minute reading was largely coarse-bar aliasing.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "1-min"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 41,
+     "quote": "7–20s is a HUGE exploitable",
+     "text": "A 7 to 20 second window is a huge exploitable window, per Greg.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "7–20s window"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 43,
+     "quote": "This is a **persistent latency edge on every",
+     "text": "This is a persistent latency edge on every meaningful move, and the less-liquid strikes lag even longer.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "latency edge"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 44,
+     "quote": "this was the fastest/most-liquid strike.",
+     "text": "The T74.99 strike was the fastest and most liquid strike observed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "T74.99"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "Time-to-act is NOT the constraint",
+     "text": "Time-to-act is not the constraint; the remaining question is the reprice size versus the toll on a given move.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "toll"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "One event so far — the live feed gives the per-contract distribution of the window.",
+     "text": "There is one event so far; the live feed will give the per-contract distribution of the window.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "live feed"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "stdlib SSE stream of the front-month feeds **WTIQ6 / NGDQ6 / BRENTU6**",
+     "text": "pyth_collector.py is a stdlib SSE stream of the front-month feeds WTIQ6, NGDQ6 and BRENTU6.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "pyth_collector.py",
+      "WTIQ6",
+      "NGDQ6",
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 49,
+     "quote": "(Pyth is Kalshi's own settlement source).",
+     "text": "Pyth is Kalshi's own settlement source.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 50,
+     "quote": "dedup on advancing",
+     "text": "The Pyth collector dedups on advancing publish-time, which skips the weekend frozen price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "pyth_collector.py",
+      "data/pyth_ticks/"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Verified: connects + parses through the proxy.",
+     "text": "The Pyth collector was verified to connect and parse through the proxy.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 52,
+     "quote": "6h durable cron mirroring the bins collector → gzip + push",
+     "text": "pyth_collector_durable.yml is a 6h durable cron mirroring the bins collector, gzipping and pushing to data/pyth-ticks.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "pyth_collector_durable.yml",
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "**Run #1 live** (`29185118959`)",
+     "text": "Run #1 of the Pyth durable workflow was live, run id 29185118959.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "29185118959"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "Ticks accrue",
+     "text": "Ticks accrue when energy futures reopen, around Sunday 6 PM ET, well before Thursday's natgas release.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Pyth ticks",
+      "energy futures"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "when energy futures reopen (Sun ~6 PM ET)",
+     "text": "Energy futures reopen on Sunday at about 6 PM ET.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "energy futures"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "WTIQ6 2026-07-21, NGDQ6 2026-07-29, BRENTU6 2026-07-31.",
+     "text": "Front-month roll dates for re-pointing are WTIQ6 on 2026-07-21, NGDQ6 on 2026-07-29 and BRENTU6 on 2026-07-31.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "WTIQ6",
+      "NGDQ6",
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "New: `research/kalshi/lag_exploit_backtest.py`, `research/kalshi/pyth_collector.py`,",
+     "text": "New files this session include lag_exploit_backtest.py, pyth_collector.py, the durable workflow, LAG_EXPLOIT_FINDINGS_S81.md and KALSHI_TRADING.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "LAG_EXPLOIT_FINDINGS_S81.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Local-only: `data/pyth_ticks/`, `data/kalshi_hist_trades/`.",
+     "text": "data/pyth_ticks/ and data/kalshi_hist_trades/ are local-only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "data/pyth_ticks/",
+      "data/kalshi_hist_trades/"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 64,
+     "quote": "Sub-second lag on LIVE ticks** (once `data/pyth-ticks` accrues)",
+     "text": "Next: measure sub-second lag on live ticks, per contract in seconds, using score_hold at real resolution as the decisive tradeability test.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "score_hold",
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 64,
+     "quote": "does the reprice (whole, captured before decay) clear the toll?",
+     "text": "Open question: does the reprice, captured whole before decay, clear the toll?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "toll"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 66,
+     "quote": "Thursday 7/16 EIA natgas (14:30 UTC)** — first live release",
+     "text": "Next: the Thursday 7/16 EIA natgas release at 14:30 UTC is the first live release, to run release_book_signal.py --test.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "release_book_signal.py",
+      "consensus_poll.py"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Run `consensus_poll.py` before (forecast) + after.",
+     "text": "Run consensus_poll.py before the release for the forecast and after it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "consensus_poll.py"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 69,
+     "quote": "THE PER-TRADE LEVEL-HIT DATASET (priority-1, NOT yet started)",
+     "text": "The per-trade level-hit dataset, priority-1, was not yet started at S81; it is the continuation predictor rebuilt trade by trade on the 496k tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "level-hit dataset",
+      "496k tape"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "Standing: front-month roll re-point (Jul 21+)",
+     "text": "Standing item: front-month roll re-point from Jul 21 onward.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "roll re-point"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "paper-loop RSA creds; OD-weather → kalshi_score (Greg's spec).",
+     "text": "Standing items: paper-loop RSA credentials and OD-weather through kalshi_score, which is Greg's spec.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "paper-loop",
+      "kalshi_score"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "EACH TRADE INDIVIDUALLY, never average; per-cell always; exclude the settle window; catalyst=trigger+coarse",
+     "text": "Each trade is taken individually, never averaged; per-cell always; the settle window is excluded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "size / book+flow imbalance+exhaustion=direction+magnitude",
+     "text": "Catalyst is trigger plus coarse size; book plus flow imbalance and exhaustion give direction and magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book+flow imbalance",
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "herd breadth=continuation, whale=scalp-only;",
+     "text": "Herd breadth is continuation and whale is scalp-only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "herd breadth",
+      "whale"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "leakage gate before any backtest; zero synthetic; provisional-until-live",
+     "text": "The leakage gate comes before any backtest, with zero synthetic data and provisional-until-live results.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "weather = Greg's spec, hands off.",
+     "text": "Weather is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather"
+     ]
+    }
+   ]
+  }
+ ]
+}

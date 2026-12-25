@@ -1,0 +1,843 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-13_S87.md@0452dadd31#L1-L56",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "S86 produced the EVENT-STATE MODEL + the pre-release volume detector.",
+     "text": "The S87 kickoff records that S86 produced the EVENT-STATE MODEL and the pre-release volume detector.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KICKOFF_2026-07-13_S87.md",
+      "EVENT-STATE MODEL",
+      "pre-release volume detector"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Run the **`kalshi-session-start` skill FIRST** (branch check, data restore, read order).",
+     "text": "Run the kalshi-session-start skill first, covering branch check, data restore and read order.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "fresh harness branch cut from the STALE S70 tip `3c70ff5` -- `git log --oneline -1` to confirm, then rebase",
+     "text": "A fresh harness branch may be cut from the STALE S70 tip 3c70ff5; run git log --oneline -1 to confirm, then rebase onto the trunk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3c70ff5",
+      "git log --oneline -1"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "git fetch origin claude/kalshi-s79-kickoff-ij8t9o",
+     "text": "To rebase onto the trunk, fetch origin claude/kalshi-s79-kickoff-ij8t9o and check out a branch from origin/claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "git checkout -B <your-branch>"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "Push all work to the trunk `claude/kalshi-s79-kickoff-ij8t9o` (= repo default; collectors auto-push there;",
+     "text": "All work is pushed to the trunk claude/kalshi-s79-kickoff-ij8t9o, the repo default, where the collectors also auto-push.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "pull/rebase before push). `git ls-remote --heads origin` is the authoritative branch view.",
+     "text": "Pull or rebase before push, and git ls-remote --heads origin is the authoritative branch view.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git ls-remote --heads origin"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "session-start restores `data/nymex-ticks` -> `data/pyth_ticks/` (S85 trades tape) + `data/nymex_mbp10/`",
+     "text": "Session-start restores data/nymex-ticks into data/pyth_ticks/ (the S85 trades tape) and data/nymex_mbp10/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex-ticks",
+      "data/pyth_ticks/",
+      "data/nymex_mbp10/"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "(S86 MBP-10 depth tape, 24 windows) + the depth/surprise/volume baselines. Verify it landed. No re-pull.",
+     "text": "The restore includes the S86 MBP-10 depth tape of 24 windows plus the depth, surprise and volume baselines.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 depth tape",
+      "24 windows"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "the depth/surprise/volume baselines. Verify it landed. No re-pull.",
+     "text": "Verify the restore landed and do not re-pull.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "depth/surprise/volume baselines"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "READ (in order): `SESSION_HANDOFF_2026-07-13_S86.md` -> `research/kalshi/EVENT_STATE_DESIGN_S86.md` (the",
+     "text": "The read order begins with SESSION_HANDOFF_2026-07-13_S86.md, then research/kalshi/EVENT_STATE_DESIGN_S86.md, which is the model to be read.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-13_S86.md",
+      "EVENT_STATE_DESIGN_S86.md"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 16,
+     "quote": "the S86 findings (`DEPTH_RUNLENGTH_FINDINGS_S86.md`, `EVENT_SURPRISE_FINDINGS_S86.md`,",
+     "text": "The S86 findings files to read are DEPTH_RUNLENGTH_FINDINGS_S86.md and EVENT_SURPRISE_FINDINGS_S86.md, with PREVOL_FINDINGS_S86.md also listed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DEPTH_RUNLENGTH_FINDINGS_S86.md",
+      "EVENT_SURPRISE_FINDINGS_S86.md",
+      "PREVOL_FINDINGS_S86.md"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 17,
+     "quote": "`PREVOL_FINDINGS_S86.md`) -> `CLAUDE.md` (lean) -> `KALSHI_TRADING.md`. Run the `kalshi-backtest` skill",
+     "text": "Run the kalshi-backtest skill before building or judging any result.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest",
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "re-export **DATABENTO_API_KEY** in this session (SECRET, not persisted; needs the `db-` prefix; pass",
+     "text": "DATABENTO_API_KEY must be re-exported in this session; it is a SECRET, not persisted, and needs the db- prefix.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "inline as env var, never commit). And for EIA actuals, `DEMO_KEY` works (rate-limited).",
+     "text": "The DATABENTO_API_KEY is passed inline as an env var and never committed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "And for EIA actuals, `DEMO_KEY` works (rate-limited).",
+     "text": "For EIA actuals, DEMO_KEY works and is rate-limited.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA actuals",
+      "DEMO_KEY"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "S86's big output is a **MODEL** (`EVENT_STATE_DESIGN_S86.md`): read each energy release CONDITIONED on",
+     "text": "S86's big output is a MODEL in EVENT_STATE_DESIGN_S86.md, which reads each energy release conditioned on prior and anticipated state.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_STATE_DESIGN_S86.md",
+      "MODEL"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "prior + anticipated state. Events STACK; three pillars (news / storage / market-capacity); storage = the",
+     "text": "Events stack in the model.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_STATE_DESIGN_S86.md"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "three pillars (news / storage / market-capacity); storage = the",
+     "text": "The model has three pillars: news, storage and market-capacity.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news",
+      "storage",
+      "market-capacity"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "physical confirmation node; shared drivers with per-market/per-period weights (\"same scaffold, different",
+     "text": "In the model, storage is the physical confirmation node.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage",
+      "physical confirmation node"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 26,
+     "quote": "physical confirmation node; shared drivers with per-market/per-period weights (\"same scaffold, different",
+     "text": "Shared drivers carry per-market and per-period weights, described as same scaffold, different values.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "shared drivers",
+      "per-market/per-period weights"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "weather two-directional (NG temps-demand / CL adverse-supply); news in three tenses + the",
+     "text": "Weather is two-directional: NG temps-demand and CL adverse-supply.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "weather two-directional (NG temps-demand / CL adverse-supply); news in three tenses + the",
+     "text": "News is read in three tenses.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "persistent Ukraine/Iran geopolitical regime, weighted by time-to-impact vs the PROMPT tenor we trade; the",
+     "text": "The persistent Ukraine/Iran geopolitical regime is weighted by time-to-impact against the PROMPT tenor we trade.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Ukraine/Iran geopolitical regime",
+      "PROMPT tenor"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "human/emotion factor = the HERD RUN = order-flow footprint. Eyeball-validated (06-17 CL = the 2026 Hormuz",
+     "text": "The human/emotion factor is the HERD RUN, which is the order-flow footprint.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HERD RUN",
+      "order-flow footprint"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "Eyeball-validated (06-17 CL = the 2026 Hormuz",
+     "text": "The model was eyeball-validated: the 06-17 CL move equals the 2026 Hormuz crisis.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "06-17 CL",
+      "2026 Hormuz crisis"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Three leakage-gated builds on the 24 MBP-10 windows (~$0.42 of the $125 credit), all provisional n=12,",
+     "text": "Three leakage-gated builds were run on the 24 MBP-10 windows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 windows"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Three leakage-gated builds on the 24 MBP-10 windows (~$0.42 of the $125 credit), all provisional n=12,",
+     "text": "The three builds cost about $0.42 of the $125 credit.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "$0.42",
+      "$125 credit"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Three leakage-gated builds on the 24 MBP-10 windows (~$0.42 of the $125 credit), all provisional n=12,",
+     "text": "All three builds are provisional with n=12.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "n=12"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Apr-Jul only, logged WITHOUT mechanism: (1) depth run-length (push-book one-sidedness vs run length NG",
+     "text": "The three builds cover Apr-Jul only and are logged without mechanism.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Apr-Jul",
+      "WITHOUT mechanism"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "-0.17 / CL +0.52); (2) EIA seasonal-proxy surprise split (`eia_surprise.py`, 12/12); (3) **pre-release",
+     "text": "Depth run-length, push-book one-sidedness against run length, is NG -0.17 and CL +0.52.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "depth run-length",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "(2) EIA seasonal-proxy surprise split (`eia_surprise.py`, 12/12)",
+     "text": "The EIA seasonal-proxy surprise split is 12/12, built in eia_surprise.py.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "eia_surprise.py",
+      "EIA seasonal-proxy surprise split"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "VOLUME primed/coiled detector** (NG: quieter pre-release -> bigger move, consistent across cells; the",
+     "text": "For NG, a quieter pre-release volume gives a bigger move, consistent across cells.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-release VOLUME primed/coiled detector",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "first build off the model, NO external feeds). `event_move_baseline.py --selftest` PASS.",
+     "text": "The pre-release volume detector is the first build off the model and uses no external feeds.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-release volume detector"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "`event_move_baseline.py --selftest` PASS.",
+     "text": "event_move_baseline.py --selftest passed.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "**P3 -- the lag join** (decision-critical; gates the $130 full-year pull). We have NO Kalshi tape",
+     "text": "Priority 1 is P3, the lag join, which is decision-critical and gates the $130 full-year pull.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3",
+      "lag join"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "overlapping the Apr-Jul futures windows (bins are 1 day; `kalshi_hist_trades/` absent). But",
+     "text": "There is no Kalshi tape overlapping the Apr-Jul futures windows; bins are one day and kalshi_hist_trades/ is absent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_hist_trades/",
+      "Apr-Jul"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "`kalshi_history.py` pulls it from Kalshi's PUBLIC API (`/markets?status=settled` + `fetch_trades`;",
+     "text": "kalshi_history.py pulls the Kalshi trade tape from the public API using /markets?status=settled and fetch_trades.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_history.py",
+      "fetch_trades",
+      "/markets?status=settled"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "~46 settled WTI events, e.g. `KXWTI-26MAY06`, `KXNATGASD-26JUN2517`). So: pull the 24 release events ->",
+     "text": "There are about 46 settled WTI events, for example KXWTI-26MAY06 and KXNATGASD-26JUN2517.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXWTI-26MAY06",
+      "KXNATGASD-26JUN2517"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 41,
+     "quote": "~46 settled WTI events, e.g. `KXWTI-26MAY06`, `KXNATGASD-26JUN2517`). So: pull the 24 release events ->",
+     "text": "Plan: pull the 24 release events.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "24 release events"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "join the futures move (from `event_move_baseline`) vs the Kalshi echo move NET-OF-FEE",
+     "text": "Plan: join the futures move from event_move_baseline against the Kalshi echo move, net-of-fee.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline",
+      "Kalshi echo move"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "(`round_up(0.07*C*P*(1-P))` per leg, maker AND taker), per hold-time (NG ~60s fast; CL longer), per cell,",
+     "text": "The net-of-fee formula is round_up(0.07*C*P*(1-P)) per leg, at maker and at taker.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "round_up(0.07*C*P*(1-P))"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "per hold-time (NG ~60s fast; CL longer), per cell,",
+     "text": "Hold-time differs by contract: NG is about 60s and fast, CL is longer.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL",
+      "hold-time"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "conditioned on the surprise cell + the coiled/primed gate = realized-EV. Add the daily 5PM-settle tape.",
+     "text": "The lag join is conditioned on the surprise cell and the coiled/primed gate, giving realized-EV.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise cell",
+      "coiled/primed gate",
+      "realized-EV"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "conditioned on the surprise cell + the coiled/primed gate = realized-EV. Add the daily 5PM-settle tape.",
+     "text": "The daily 5PM-settle tape is to be added.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5PM-settle tape"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "**Backwardation pull** (greenlit S86, not done) -- Databento deferred contracts -> the tightness/curve",
+     "text": "The backwardation pull was greenlit in S86 and was not done.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Backwardation pull",
+      "Databento deferred contracts"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "axis + the where-on-the-horizon map. Small cost, cost-gate it.",
+     "text": "The backwardation pull is for the tightness/curve axis and the where-on-the-horizon map, with a small cost that is to be cost-gated.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tightness/curve axis",
+      "where-on-the-horizon map"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "**Wire the event-state axes we HAVE** (storage level+surprise, season, the coiled detector) into the",
+     "text": "Priority 3 is to wire the event-state axes already held (storage level plus surprise, season, the coiled detector) into the conditioning.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage level+surprise",
+      "season",
+      "coiled detector"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "conditioning so P3 runs stacking-aware; layer NHC archive / OVX / forward degree-days as feeds land.",
+     "text": "The conditioning is to make P3 run stacking-aware, and NHC archive, OVX and forward degree-days are to be layered as feeds land.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3",
+      "NHC archive",
+      "OVX",
+      "forward degree-days"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "**Full-year MBP-10 pull** ($130, all seasons) -- only AFTER P3 shows the echo pays; widen the pre-window",
+     "text": "The full-year MBP-10 pull costs $130 for all seasons and is to happen only after P3 shows the echo pays.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Full-year MBP-10 pull",
+      "P3"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 49,
+     "quote": "**Full-year MBP-10 pull** ($130, all seasons) -- only AFTER P3 shows the echo pays; widen the pre-window",
+     "text": "The pre-window is to be widened for a better coiled read.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-window",
+      "coiled read"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "(currently 120s) for a better coiled read.",
+     "text": "The pre-window is currently 120s.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-window",
+      "120s"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "RULES (run `kalshi-backtest`): each trade individually / per-cell / distributions not means; log",
+     "text": "Each trade is judged individually, per cell, on distributions not means.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "correlations WITHOUT mechanism (Greg S86); prior-conditions + seasonality confound everything (Apr-Jul only,",
+     "text": "Correlations are logged without mechanism, per Greg in S86.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "S86"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "prior-conditions + seasonality confound everything (Apr-Jul only,",
+     "text": "Prior-conditions and seasonality confound everything in the Apr-Jul-only data.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Apr-Jul"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "NEVER say \"X failed\" (report \"works on {X}, not {Y}\"); exclude the settle window;",
+     "text": "Never say X failed; report works on X, not Y instead.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "leakage gate before any backtest; net-of-fee at maker AND taker; zero synthetic; provisional-until-live;",
+     "text": "The leakage gate comes before any backtest, net-of-fee is applied at maker and taker, zero synthetic data is used, and results are provisional until live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "net-of-fee",
+      "provisional-until-live"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "NYMEX=canary, fire on Kalshi; weather forecaster = Greg's spec HANDS OFF; DATABENTO_API_KEY is a secret",
+     "text": "NYMEX is the canary and the trade fires on Kalshi.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "NYMEX=canary, fire on Kalshi; weather forecaster = Greg's spec HANDS OFF; DATABENTO_API_KEY is a secret",
+     "text": "The weather forecaster is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 56,
+     "quote": "NYMEX=canary, fire on Kalshi; weather forecaster = Greg's spec HANDS OFF; DATABENTO_API_KEY is a secret",
+     "text": "DATABENTO_API_KEY is a secret.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "(db- prefix); keep CLAUDE.md + KALSHI_TRADING.md lean.",
+     "text": "The DATABENTO_API_KEY has the db- prefix, and CLAUDE.md and KALSHI_TRADING.md are to be kept lean.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "db- prefix",
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    }
+   ]
+  }
+ ]
+}

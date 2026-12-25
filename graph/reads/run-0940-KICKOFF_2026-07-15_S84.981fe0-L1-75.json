@@ -1,0 +1,887 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-15_S84.md@0452dadd31#L1-L75",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "continue (the S83 research priorities, rolled forward)",
+     "text": "The S84 kickoff is to continue Kalshi work with the S83 research priorities rolled forward.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KICKOFF_2026-07-15_S84.md"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Read in order: `SESSION_HANDOFF_2026-07-14_S83.md` → `CLAUDE.md` (now LEAN",
+     "text": "The reading order is SESSION_HANDOFF_2026-07-14_S83.md, then CLAUDE.md, which is now lean.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-14_S83.md",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "~215 lines) → `KALSHI_TRADING.md` (file index).",
+     "text": "CLAUDE.md is about 215 lines, and KALSHI_TRADING.md is the file index read after it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "Or simply run the **`kalshi-session-start` skill** —",
+     "text": "The kalshi-session-start skill can be run instead of reading the files by hand.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "it encodes the branch check, read order, and data materialization.",
+     "text": "The kalshi-session-start skill encodes the branch check, the read order and data materialization.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "(= repo DEFAULT; collectors auto-push here; pull before",
+     "text": "The branch claude/kalshi-s79-kickoff-ij8t9o is the repo default, and collectors auto-push to it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "If the harness assigns a fresh branch, `git log --oneline -1` FIRST",
+     "text": "If the harness assigns a fresh branch, git log --oneline -1 must be run first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git log --oneline -1"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "`3c70ff5` is the recurring trap; `git ls-remote --heads origin` is the authoritative branch view",
+     "text": "The stale S70 tip 3c70ff5 is the recurring trap, and git ls-remote --heads origin is the authoritative branch view.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3c70ff5",
+      "git ls-remote --heads origin"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "(local `git branch -r` can be an incomplete fetch and mislead).",
+     "text": "Local git branch -r output can be an incomplete fetch and can mislead.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git branch -r"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "a META session; no research ran, S83's priorities roll here intact",
+     "text": "S83 was a meta session in which no research ran, and its priorities roll into S84 intact.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S83"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "CLAUDE.md split: lean live doc (trading rules + OD toolkit + dipole research kept LIVE) +",
+     "text": "CLAUDE.md was split into a lean live doc that keeps the trading rules, OD toolkit and dipole research live.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "`CLAUDE_ARCHIVE_OD.md` (the full verbatim OD/crypto/physics record). Three ritual skills live:",
+     "text": "CLAUDE_ARCHIVE_OD.md is the full verbatim OD, crypto and physics record, and three ritual skills are live: kalshi-session-start, kalshi-backtest and kalshi-roll.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE_ARCHIVE_OD.md",
+      "kalshi-session-start",
+      "kalshi-backtest",
+      "kalshi-roll"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "`data/pyth-ticks` did NOT exist at S83 close",
+     "text": "The data/pyth-ticks branch did not exist at S83 close.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "Pyth run pushes only at end of its ~5h50m cycle; may have landed since",
+     "text": "The manually-dispatched Pyth run pushes only at the end of its roughly 5h50m cycle.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "may have landed since, may be stuck.",
+     "text": "The data/pyth-ticks branch may have landed since S83 close or may be stuck.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "level-hits mean-revert at 1¢, NO cell pays at maker",
+     "text": "Level-hits mean-revert at 1 cent, and no cell pays at maker.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level-hits",
+      "S82"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "the edge is EXTERNAL (the futures→Kalshi lag), not the book's own flow.",
+     "text": "The S82 recap says the edge is external, the futures-to-Kalshi lag, not the book's own flow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures→Kalshi lag",
+      "S82"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "the one trailing a fresh NYMEX move — which requires the Pyth join.",
+     "text": "The level-hit that runs is the one trailing a fresh NYMEX move, which requires the Pyth join.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Pyth join"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "1. **Pyth feed verification FIRST**: does `data/pyth-ticks` exist now?",
+     "text": "Priority 1 is Pyth feed verification first: check whether data/pyth-ticks exists now.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "a `queued`/dead run is account-level (billing/minutes/runner cap) = Greg's click.",
+     "text": "A queued or dead run is an account-level issue (billing, minutes or runner cap), which is Greg's click.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "queued",
+      "Actions"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "**SUB-SECOND LAG on accrued ticks** (the decisive test): per contract, never pooled",
+     "text": "The decisive test is the sub-second lag on accrued ticks, done per contract and never pooled.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sub-second lag"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "Kalshi ms trade tape vs Pyth ticks at 1–5s; which strikes lag by how many SECONDS",
+     "text": "The sub-second test aligns the Kalshi millisecond trade tape against Pyth ticks at 1-5s to ask which strikes lag by how many seconds.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth ticks",
+      "Kalshi trade tape"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "reprice clear the toll (`score_hold` at real resolution). Distributions + winner fingerprints.",
+     "text": "The test asks whether the whole reprice clears the toll, scored by score_hold at real resolution, with distributions and winner fingerprints.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "score_hold"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "**JOIN the Pyth futures move onto the level-hit dataset** — add `futures_move_bps` / `lag_seconds`",
+     "text": "Priority 2 is to join the Pyth futures move onto the level-hit dataset by adding futures_move_bps and lag_seconds columns.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures_move_bps",
+      "lag_seconds",
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "context columns in `level_hit_dataset.py`: do big-run continuations concentrate on level-hits",
+     "text": "The open question is whether big-run continuations concentrate on level-hits trailing a fresh futures move.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "level_hit_dataset.py"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "(The external-driver hypothesis the S82 dataset was built to test.)",
+     "text": "The S82 level-hit dataset was built to test the external-driver hypothesis.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S82 dataset"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "**THURSDAY 7/16 EIA natgas (14:30 UTC) LIVE**: `release_book_signal.py --test --series KXNATGASD`",
+     "text": "Priority 3 is the Thursday 7/16 EIA natgas release at 14:30 UTC, live, run with release_book_signal.py on KXNATGASD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-16",
+     "mentions": [
+      "release_book_signal.py",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "on the release-spanning bins; busy-day natgas lag on live NGDQ6 ticks;",
+     "text": "The release test runs on the release-spanning bins and measures busy-day natgas lag on live NGDQ6 ticks.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "consensus_poll.py"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "**WEATHER (scoreboard-side; forecaster is Greg's spec, HANDS OFF)**: when the OD operator emits",
+     "text": "Weather work is scoreboard-side only, since the forecaster is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "Greg's spec"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "score through `kalshi_score.py` PER REGIME (Denver/NY/Chicago transition cell",
+     "text": "When the OD operator emits (value,sigma), it is scored through kalshi_score.py per regime, starting with the Denver/NY/Chicago transition cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "Denver",
+      "NY",
+      "Chicago"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "first) vs `WEATHER_BASELINE_S82.md`. Per-bucket-never-pooled; 2 regimes minimum.",
+     "text": "Weather scores are compared against WEATHER_BASELINE_S82.md, per bucket and never pooled, with at least 2 regimes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WEATHER_BASELINE_S82.md"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "roll re-point Pyth front-months (WTIQ6 7/21, NGDQ6 7/29, BRENTU6 7/31",
+     "text": "Standing item 5 is to re-point the Pyth front-month roll for WTIQ6 on 7/21, NGDQ6 on 7/29 and BRENTU6 on 7/31.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTIQ6",
+      "NGDQ6",
+      "BRENTU6",
+      "kalshi-roll"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "RULES: run the **`kalshi-backtest` skill** before building/judging any result",
+     "text": "Before building or judging any result, run the kalshi-backtest skill.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "INDIVIDUALLY, never average; distributions not means; per-cell always",
+     "text": "Each trade is judged individually and never averaged; distributions are used, not means; and per-cell is always used.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "×release for level-hits); regime×city×season×bucket×swing for weather); exclude the settle window;",
+     "text": "Per-cell keys are moneyness, side, velocity or lag class and release for level-hits, and regime, city, season, bucket and swing for weather; the settle window is excluded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "moneyness",
+      "velocity/lag-class",
+      "regime×city×season×bucket×swing"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "catalyst = trigger + coarse size / book+flow imbalance + exhaustion = direction + magnitude",
+     "text": "The merged signal architecture: catalyst is trigger and coarse size, and book plus flow imbalance plus exhaustion is direction and magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "catalyst",
+      "book+flow imbalance",
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "breadth = continuation, whale = scalp-only; leakage gate before any backtest; zero synthetic;",
+     "text": "Herd breadth is continuation, whale is scalp-only, a leakage gate comes before any backtest, and synthetic data is zero.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "herd breadth",
+      "whale",
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "provisional-until-live; weather forecaster = Greg's spec, HANDS OFF;",
+     "text": "Results are provisional until live, and the weather forecaster is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "news_coupling_research = BASENAME; keep `KALSHI_TRADING.md` current; keep `CLAUDE.md` lean.",
+     "text": "The --events flag on news_coupling_research is a basename, and KALSHI_TRADING.md and CLAUDE.md must be kept current and lean.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research",
+      "--events",
+      "KALSHI_TRADING.md",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "DEPLOYMENT MODEL + ESTIMATOR NOTE (Greg + Claude, S83 close — direction, not results)",
+     "text": "The deployment model and estimator note, written by Greg and Claude at S83 close, gives direction and not results.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S83"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "Capital $5k; target ~$4k AVERAGE DEPLOYED across the day;",
+     "text": "Capital is $5k, with a target of about $4k average deployed across the day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "capital"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "TWO platforms (Kalshi + the second event",
+     "text": "The model uses two platforms, Kalshi and a second event platform.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi",
+      "second event platform"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "spread across ALL energy series + weather; CONCURRENT CELLS — capital never rests while",
+     "text": "Capital is spread across all energy series and weather, with concurrent cells so capital never rests while positive-EV plays exist.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "energy series",
+      "weather"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "WEATHER CARRY (same-day settle, holds hours) is where \"resting\" capital lives; ENERGY",
+     "text": "The weather carry sleeve (same-day settle, holds hours) is where resting capital lives.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WEATHER CARRY"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "LAG SCALPS (in-trade minutes) is the fast sleeve; hold a reserve for release windows (EIA Wed crude /",
+     "text": "Energy lag scalps (in-trade minutes) are the fast sleeve, and a reserve is held for release windows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "LAG SCALPS",
+      "EIA Wed crude"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Thu natgas) when the best lag plays cluster.",
+     "text": "The release windows are EIA Wednesday crude and Thursday natgas, when the best lag plays cluster.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA Wed crude",
+      "Thu natgas"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "EV-ranked fill down the list of cells that clear the per-cell promotion gate.",
+     "text": "Fill discipline fills EV-ranked down the list of cells that clear the per-cell promotion gate.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell promotion gate"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "fee floor is the line — NEVER force a play to keep capital busy",
+     "text": "The fee floor is the line, and a play is never forced to keep capital busy.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fee floor"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "play = negative EV. Some hours the honest answer is \"no plays.\"",
+     "text": "A forced play is negative EV, and some hours the honest answer is no plays.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "ESTIMATE BANDS (estimates only; provisional-until-live; today's VALIDATED number = $0/day)",
+     "text": "Today's validated number is $0/day, and the estimate bands are estimates only, provisional until live.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ESTIMATE BANDS"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "EV ~2-4% (lag) / ~2-5% (weather transition cell) → ~1-3%/day on deployed",
+     "text": "The estimated per-turn EV is about 2-4% for lag and 2-5% for the weather transition cell, giving about 1-3% per day on deployed capital.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag",
+      "weather transition cell"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "$150-250 good days, real negative days (0.7x hit rates streak).",
+     "text": "The estimate band gives $150-250 on good days and real negative days with a 0.7x hit-rate streak.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "0.7x hit rates"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "NG + Brent MOVEMENT is likely underestimated — NG runs 3-5% intraday ranges",
+     "text": "Greg's correction at S83 is that NG and Brent movement is likely underestimated, since NG runs 3-5% intraday ranges.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "(weather-headline-driven, EIA Thursdays explosive), Brent carries geopolitical flow WTI doesn't.",
+     "text": "NG is weather-headline-driven with explosive EIA Thursdays, and Brent carries geopolitical flow that WTI does not.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "Brent",
+      "WTI",
+      "EIA Thursdays"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "event count runs 20-40/day across the 3 series, the band shifts to ~$80-200/day base.",
+     "text": "If event count runs 20-40 per day across the 3 series, the band shifts to about $80-200 per day base.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3 series"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "higher vol can cut per-event capture (NG whipsaw mid-lag-window). NOT resolvable by argument",
+     "text": "Higher volatility can cut per-event capture through NG whipsaw mid-lag-window, and this is not resolvable by argument.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG whipsaw"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "S84 per-contract test measures it directly: qualifying-events/day + capture distribution PER CONTRACT",
+     "text": "The S84 per-contract test measures qualifying events per day and the capture distribution per contract directly.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S84 per-contract test",
+      "qualifying-events/day"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "(NGDQ6/BRENTU6 on their own tapes, never extrapolated from WTI).",
+     "text": "NGDQ6 and BRENTU6 are measured on their own tapes and never extrapolated from WTI.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "BRENTU6",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "thinner fee structure than Kalshi's 0.07*P*(1-P) toll → re-run net-of-cost PER",
+     "text": "The second platform has a thinner fee structure than Kalshi's 0.07*P*(1-P) toll, so net-of-cost is to be re-run per platform.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "0.07*P*(1-P)",
+      "Kalshi toll",
+      "second platform"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "(cells that fail at Kalshi fees may clear there). Also opens the cross-platform",
+     "text": "Cells that fail at Kalshi fees may clear on the second platform, which also opens the cross-platform read.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cross-platform read"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "read: same event on two books = the existing lag machinery pointed at a new pair.",
+     "text": "A cross-platform read is the same event on two books, with the existing lag machinery pointed at a new pair.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cross-platform read"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "Build item (POST-validation, paper-loop first — RSA creds standing item): the ALLOCATOR",
+     "text": "A post-validation build item is the ALLOCATOR, built paper-loop first with RSA creds as a standing item.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ALLOCATOR",
+      "paper-loop",
+      "RSA creds"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "across concurrent cells/platforms → promotion-gate filter → EV rank → size within book depth +",
+     "text": "The allocator scans concurrent cells and platforms, applies a promotion-gate filter, ranks by EV and sizes within book depth.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ALLOCATOR"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "per-cell caps. Do not build before the S84 lag test says which cells exist.",
+     "text": "The allocator is not built before the S84 lag test says which cells exist.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ALLOCATOR",
+      "S84 lag test"
+     ]
+    }
+   ]
+  }
+ ]
+}

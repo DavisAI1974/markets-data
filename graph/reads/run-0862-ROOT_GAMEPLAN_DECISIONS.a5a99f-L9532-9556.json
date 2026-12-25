@@ -1,0 +1,84 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md@9fdc7eeafa#L9532-L9556",
+   "claims": [
+    {
+     "line_start": 9534,
+     "line_end": 9534,
+     "quote": "are data (`paper_platform/rules/CX*.json`) read by `rulebook.py`, and every event reaches them through",
+     "text": "The CX rules are data files (paper_platform/rules/CX*.json) read by rulebook.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "scout agent",
+     "said_on": null,
+     "mentions": [
+      "paper_platform/rules/CX*.json",
+      "rulebook.py",
+      "CX rules"
+     ]
+    },
+    {
+     "line_start": 9534,
+     "line_end": 9534,
+     "quote": "and every event reaches them through",
+     "text": "Every event reaches the rules through the path the scout located.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "scout agent",
+     "said_on": null,
+     "mentions": [
+      "engine.py:214",
+      "inputs.py:55",
+      "Engine.tick(message)",
+      "StrategyInputs.at(message)"
+     ]
+    },
+    {
+     "line_start": 9537,
+     "line_end": 9537,
+     "quote": "Two things it leaves for the builder's plan: `inputs.py` makes the two",
+     "text": "The scout leaves two things for the builder's plan; the first is that inputs.py makes the two natural gas lines itself as ticks pass.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "scout agent",
+     "said_on": null,
+     "mentions": [
+      "inputs.py",
+      "builder's plan",
+      "natural gas lines"
+     ]
+    },
+    {
+     "line_start": 9548,
+     "line_end": 9548,
+     "quote": "are NOT taken as answered by this:",
+     "text": "The three questions put to him in the same hour are NOT taken as answered by this.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "the three questions of the sheet",
+      "the program's 20 trade columns",
+      "known-at table"
+     ]
+    },
+    {
+     "line_start": 9548,
+     "line_end": 9548,
+     "quote": "the 20-second line among them; the wording of the done-lines of 40, 41 and 05)",
+     "text": "The wording of the done-lines of 40, 41 and 05 is among the three questions not taken as answered.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "done-lines of 40, 41 and 05",
+      "the 20-second line"
+     ]
+    }
+   ]
+  }
+ ]
+}

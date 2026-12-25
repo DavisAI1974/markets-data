@@ -1,0 +1,135 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/EVENT_WEIGHT_STUDY.md@0452dadd31#L205-L210",
+   "claims": [
+    {
+     "line_start": 206,
+     "line_end": 206,
+     "quote": "start weekly polling of the ForexFactory JSON to build (actual − forecast) for EIA crude/natgas",
+     "text": "Step 1 is to turn on the surprise test by starting weekly polling of the ForexFactory JSON to build actual minus forecast for EIA crude and natgas and CPI, NFP and FOMC.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ForexFactory JSON",
+      "EIA crude",
+      "natgas"
+     ]
+    },
+    {
+     "line_start": 206,
+     "line_end": 206,
+     "quote": "regress underlying release-window move on surprise (does bigger surprise → bigger move, and with what slope per cell)",
+     "text": "The planned surprise test regresses the underlying release-window move on surprise to ask whether a bigger surprise gives a bigger move, and with what slope per cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise test",
+      "release-window move"
+     ]
+    },
+    {
+     "line_start": 206,
+     "line_end": 206,
+     "quote": "Pair with EIA DEMO_KEY actuals for deep history.",
+     "text": "The surprise test is to be paired with EIA DEMO_KEY actuals for deep history.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA DEMO_KEY"
+     ]
+    },
+    {
+     "line_start": 207,
+     "line_end": 207,
+     "quote": "**Register a free EIA API key** and add the two weekly-report feeds to news_ingest (highest-value energy gap).",
+     "text": "Step 2 is to register a free EIA API key and add the two weekly-report feeds to news_ingest, the highest-value energy gap.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA API key",
+      "news_ingest"
+     ]
+    },
+    {
+     "line_start": 208,
+     "line_end": 208,
+     "quote": "pull the Kalshi *trades* tape around one natgas-storage Thursday for a liquid KXNATGASD contract",
+     "text": "Step 3 is an on-target confirmation: pull the Kalshi trades tape around one natgas-storage Thursday for a liquid KXNATGASD contract.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD",
+      "Kalshi trades tape"
+     ]
+    },
+    {
+     "line_start": 208,
+     "line_end": 208,
+     "quote": "show the contract-price reaction matches the NG=F 1.57× signature.",
+     "text": "The on-target confirmation should show whether the contract-price reaction matches the NG=F 1.57 signature.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG=F",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 209,
+     "line_end": 209,
+     "quote": "Close the CPI gap:** obtain a historical CPI/PCE release-date list",
+     "text": "Step 4 is to close the CPI gap by obtaining a historical CPI and PCE release-date list.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CPI",
+      "PCE"
+     ]
+    },
+    {
+     "line_start": 209,
+     "line_end": 209,
+     "quote": "expected to rank with or above NFP on rates.",
+     "text": "The identical intraday CPI study is expected to rank with or above NFP on rates.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CPI",
+      "NFP"
+     ]
+    },
+    {
+     "line_start": 210,
+     "line_end": 210,
+     "quote": "restricting placebo to single-calendar-day midweek returns.",
+     "text": "Step 5 is to fix the daily Monday-weekend artifact by restricting the placebo to single-calendar-day midweek returns in any daily-only extension.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daily placebo",
+      "Monday-weekend artifact"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1143 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/WEATHER_BASELINE_S82.md@676322de89#L1-L125",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "FORECASTER itself is Greg's spec (HANDS OFF); this records (a) the naive baseline the operator must beat,",
+     "text": "The OD-weather forecaster is Greg's spec and hands off; the document records the naive baseline the operator must beat.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGH*",
+      "OD-weather forecaster"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "and how a trade actually pays, so the \"bar to beat\" and the economics are on record for when the",
+     "text": "The document also records how a trade actually pays, so the bar to beat and the economics are on record.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bar to beat",
+      "trade economics"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "All numbers from `kalshi_score.py` on real settled Kalshi events; zero synthetic.",
+     "text": "All numbers come from kalshi_score.py on real settled Kalshi events, with zero synthetic data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "**daily high temperature** at a city's official station, listed for ~12 cities",
+     "text": "The product is the daily high temperature at a city's official station, listed for about 12 cities.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGH*"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "`KXHIGHCHI`, `KXHIGHLAX`, `KXHIGHDEN`, `KXHIGHAUS`, + `KXHIGHT*` ATL/BOS/DAL/HOU/PHX/SATX/SFO.",
+     "text": "The listed city tickers include KXHIGHCHI, KXHIGHLAX, KXHIGHDEN, KXHIGHAUS and KXHIGHT* for ATL, BOS, DAL, HOU, PHX, SATX and SFO.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHCHI",
+      "KXHIGHLAX",
+      "KXHIGHDEN",
+      "KXHIGHAUS",
+      "KXHIGHT*"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "a **partition** of ~**6 mutually-exclusive buckets, ~2°F wide**, re-centered each day around the",
+     "text": "The ladder is a partition of about 6 mutually-exclusive buckets, about 2°F wide, re-centered each day around the expected high.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ladder",
+      "partition"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "Exactly one resolves YES (100¢), rest NO (0¢). Mid-price",
+     "text": "Exactly one bucket resolves YES (100 cents) and the rest NO (0 cents); the mid-price is the market-implied probability.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "mid-price",
+      "market-implied probability"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Horizon: **same-day** (settles after the afternoon high locks). Capital locks intraday → model annualized",
+     "text": "The horizon is same-day, settling after the afternoon high locks; capital locks intraday, so the model uses annualized return.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "same-day horizon"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "return; capacity is BREADTH (12 cities × daily × 6 buckets), not depth (books are thin).",
+     "text": "Capacity is breadth (12 cities x daily x 6 buckets), not depth, because the books are thin.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "capacity",
+      "breadth"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "POOLED numbers — kept only to show the range; **the pooled mean is the WRONG lens** (see the per-regime",
+     "text": "Pooled baseline numbers are kept only to show the range; the pooled mean is the wrong lens.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pooled mean",
+      "walk-forward baseline"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "split below, which is the number that actually matters). NEVER size off these.",
+     "text": "Never size off the pooled baseline numbers.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pooled baseline"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "1.12 | 1.14 | **1.12**",
+     "text": "NY (KXHIGHNY) pooled baseline: persistence 1.12, climatology 1.14, best naive bar 1.12.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NY",
+      "KXHIGHNY"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "1.31 | 1.33 | **1.31**",
+     "text": "Chicago pooled baseline: persistence 1.31, climatology 1.33, best naive bar 1.31.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Chicago"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "1.21 | **1.11** | **1.11**",
+     "text": "Denver pooled baseline: persistence 1.21, climatology 1.11, best naive bar 1.11.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Denver"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "the ladder is a narrow ~12°F re-centered window, and NY/CHI/DEN",
+     "text": "The ladder is a narrow, about 12°F, re-centered window, and NY, CHI and DEN have big frontal-passage swings.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NY",
+      "CHI",
+      "DEN",
+      "ladder"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "have big **frontal-passage swings** (NY late-May tape: 92→66→68→57→56→73).",
+     "text": "NY late-May tape shows frontal-passage swings of 92, 66, 68, 57, 56, 73.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NY late-May tape"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "near-perfect on calm days (persistence May-24: fc 57 / realized 56 → Brier 0.07), catastrophic on",
+     "text": "Persistence is near-perfect on calm days (May-24: forecast 57, realized 56, Brier 0.07).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "persistence",
+      "May-24"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "transition days when yesterday's value falls outside today's re-centered ladder (May-21/May-25 → Brier ≈2.0).",
+     "text": "Persistence is catastrophic on transition days when yesterday's value falls outside the re-centered ladder (May-21 and May-25, Brier about 2.0).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "persistence",
+      "May-21",
+      "May-25"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "The edge lives entirely on the transition (frontal) days.",
+     "text": "The edge lives entirely on the transition (frontal) days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "transition days",
+      "frontal days"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 31,
+     "quote": "climatology are all already near-perfect — no room.",
+     "text": "On calm days the market, persistence and climatology are all already near-perfect, so there is no room.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "calm days",
+      "market",
+      "persistence",
+      "climatology"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 32,
+     "quote": "better than persistence, that is where both the Brier improvement AND the market edge concentrate.",
+     "text": "If the OD operator can call a next-day frontal swing better than persistence, that is where the Brier improvement and the market edge concentrate.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "OD operator",
+      "frontal swing",
+      "persistence"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 33,
+     "quote": "climatology beating persistence (1.11 < 1.21) fits — it mean-reverts to a hot July climatology.",
+     "text": "Denver's climatology beating persistence (1.11 against 1.21) fits, since it mean-reverts to a hot July climatology.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Denver",
+      "climatology",
+      "persistence"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Caveats (Result Discipline): the absolute Brier depends on sigma calibration; and the market baseline is",
+     "text": "The absolute Brier depends on sigma calibration, and the market baseline is still a post-hoc settled_last_price placeholder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "sigma calibration",
+      "settled_last_price"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "beating persistence/climatology is NECESSARY, not",
+     "text": "Beating persistence and climatology is necessary, not sufficient, for the market test.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "persistence",
+      "climatology"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 39,
+     "quote": "test activates once `data/kalshi-bins` accrues across live `KXHIGH*`",
+     "text": "The real beat-the-market test activates once data/kalshi-bins accrues across live KXHIGH* settled events and replaces the placeholder in kalshi_score.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/kalshi-bins",
+      "KXHIGH*",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "`deploy-signal-per-cell-not-universal` applies here in full.",
+     "text": "The per-cell, never-pooled platform rule applies to weather in full.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "deploy-signal-per-cell-not-universal",
+      "each-trade-individually-never-average"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "NOT measure a yearly or monthly Brier and call it the edge.",
+     "text": "Do not measure a yearly or monthly Brier and call it the edge.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "yearly Brier",
+      "monthly Brier"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "regimes that behave nothing alike and describes NONE of them — it manufactures a null out of real",
+     "text": "A pooled average across a season blends regimes that behave nothing alike and describes none of them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "pooled average"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "structure. Split the history into REGIME CELLS, find the edge PER CELL, and deploy only on the cells that",
+     "text": "Split the history into regime cells, find the edge per cell, and deploy only on the cells that clear.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "regime cells"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 47,
+     "quote": "The pooled baseline table above (NY 1.12, CHI 1.31, DEN 1.11) is exactly the wrong lens; here is the",
+     "text": "The pooled baseline table (NY 1.12, CHI 1.31, DEN 1.11) is exactly the wrong lens.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pooled baseline table"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "**0.73**  (n=24) | **1.45**  (n=28) | 1.12",
+     "text": "NY persistence by regime: calm (abs delta up to 3F) 0.73 with n=24; transition (abs delta over 3F) 1.45 with n=28; pooled 1.12.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NY",
+      "KXHIGHNY",
+      "calm",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "**0.91**  (n=21) | **1.58**  (n=31) | 1.31",
+     "text": "Chicago persistence by regime: calm 0.91 with n=21; transition 1.58 with n=31; pooled 1.31.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Chicago",
+      "calm",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "**0.92**  (n=19) | **1.38**  (n=33) | 1.21",
+     "text": "Denver persistence by regime: calm 0.92 with n=19; transition 1.38 with n=33; pooled 1.21.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Denver",
+      "calm",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "The pooled 1.12 describes neither the 0.73 calm regime nor the 1.45 transition regime — it is an average of",
+     "text": "The pooled 1.12 describes neither the 0.73 calm regime nor the 1.45 transition regime; it is an average of two different worlds.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NY",
+      "pooled 1.12"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Persistence's right-bucket hit-rate collapses from ~0.23–0.34 (calm) to ~0.05–0.16",
+     "text": "Persistence's right-bucket hit-rate collapses from about 0.23-0.34 in calm to about 0.05-0.16 in transition.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "persistence",
+      "right-bucket hit-rate"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "The tradeable edge lives in the transition cell**, where the naive baseline (and the market",
+     "text": "The tradeable edge lives in the transition cell, where the naive baseline and the market leaning on it are weakest, never in the pooled mean.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "transition cell"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "The weather cells (analogous to moneyness × side × velocity × release on the level-hit dataset)",
+     "text": "The weather cells are analogous to moneyness, side, velocity and release on the level-hit dataset.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "weather cells",
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "the primary split. TRADEABLE only if classified",
+     "text": "Regime, calm versus transition (frontal passage), is the primary split and is tradeable only if classified pre-hoc.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "calm vs transition",
+      "frontal passage"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "PRE-hoc: recent variance of highs, NWP/ensemble spread, a front in the forecast, or the operator's own",
+     "text": "Pre-hoc classifiers named are recent variance of highs, NWP/ensemble spread, a front in the forecast, or the operator's own predicted swing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NWP/ensemble spread",
+      "pre-hoc classifier"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "The table above splits post-hoc on |realized − yesterday| only to PROVE the pooled mean",
+     "text": "The table above splits post-hoc on the absolute realized minus yesterday only to prove the pooled mean is misleading.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "post-hoc split",
+      "pooled mean"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "a live signal must call the transition before the day resolves.",
+     "text": "A live signal must call the transition before the day resolves.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "live signal",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "never pool across cities. LAX (marine-clamped,",
+     "text": "Never pool across cities.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "city cell"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 66,
+     "quote": "are different markets; a blended Brier is meaningless.",
+     "text": "LAX (marine-clamped, about 1F, efficient) and Denver (continental, about 5F, volatile) are different markets, and a blended Brier is meaningless.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "LAX",
+      "Denver",
+      "blended Brier"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "spring/fall frontal season vs a stable summer ridge (the same per-regime logic the",
+     "text": "Synoptic season cell: spring/fall frontal season versus a stable summer ridge, using the same per-regime logic as the natgas degree-day study.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "synoptic season",
+      "natgas degree-day study"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "natgas degree-day study used; do NOT pool across the calendar).",
+     "text": "Do not pool across the calendar for synoptic season.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "calendar"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "center-of-ladder (near-ATM) vs open-ended tail bucket (`>=86`): different edge.",
+     "text": "Bucket moneyness: center-of-ladder near-ATM buckets and open-ended tail buckets carry different edge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "bucket moneyness",
+      "tail bucket"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 71,
+     "quote": "warming vs cooling transition may score differently; keep them separate until the",
+     "text": "Warming and cooling transitions may score differently and are kept separate until the data says they do not.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "swing direction",
+      "warming transition",
+      "cooling transition"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "edge on {transition × Denver × spring}, not on {calm × LAX}\", never a single yearly Brier.",
+     "text": "The reporting rule is to report edge on {transition x Denver x spring}, not on {calm x LAX}, never a single yearly Brier.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "transition x Denver x spring",
+      "calm x LAX"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "Partial coverage is not failure — a cell that clears is kept and deployed on that cell.",
+     "text": "Partial coverage is not failure: a cell that clears is kept and deployed on that cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "partial coverage"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "Two regimes is the MINIMUM, not the target (Greg S82).",
+     "text": "Two regimes is the minimum, not the target.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "calm vs transition"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 78,
+     "quote": "lumping them all into \"transition\" is itself a mild averaging that will",
+     "text": "Lumping all regimes into transition is itself a mild averaging that will blur the distinctive cells.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "transition"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 79,
+     "quote": "blur the distinctive cells. Split further as the data + a pre-hoc classifier allow, e.g.: ridge / heat-dome",
+     "text": "Split further as the data and a pre-hoc classifier allow, for example ridge or heat-dome cells.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ridge",
+      "heat-dome"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 80,
+     "quote": "(persistence over-performs, ladder tight), cold-frontal passage (sharp cooling swing), warm-front / return",
+     "text": "Candidate cells include ridge or heat-dome (persistence over-performs, ladder tight) and cold-frontal passage (sharp cooling swing).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "cold-frontal passage",
+      "heat-dome"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 81,
+     "quote": "onshore / marine-layer clamp (LAX-style), post-frontal radiational, convective /",
+     "text": "Further candidate cells include warm-front or return-flow (warming swing), onshore marine-layer clamp (LAX-style), post-frontal radiational, and convective overcast cap.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "warm-front",
+      "marine-layer clamp",
+      "post-frontal radiational",
+      "convective cap"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "Each is its own cell with its own edge and its own baseline failure mode",
+     "text": "Each candidate regime is its own cell with its own edge and its own baseline failure mode.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "regime cells"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "strictly better once we can classify the regime BEFORE the day resolves. Start at 2, refine toward these.",
+     "text": "The finer split is strictly better once the regime can be classified before the day resolves; start at 2 and refine toward these.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "regime classification"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "Real ladder that day (6 buckets): `[<=79] [79-80] [81-82] [83-84] [85-86] [>=86]`.",
+     "text": "The real ladder for KXHIGHNY-26JUN29 had 6 buckets: <=79, 79-80, 81-82, 83-84, 85-86, >=86.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY-26JUN29"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "the top bucket **`>=86` resolved YES**; the day ran hotter than the ladder was centered.",
+     "text": "For KXHIGHNY-26JUN29 the top bucket >=86 resolved YES because the day ran hotter than the ladder was centered.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY-26JUN29",
+      ">=86"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "Illustrative morning prices (¢ = implied prob) vs an OD forecast that called the hot spike:",
+     "text": "The morning price table is illustrative, comparing market-implied prices with an OD forecast that called the hot spike.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "illustrative prices"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "| bucket | market price | OD forecast fair | edge |",
+     "text": "The illustrative table compares each bucket's market price, OD forecast fair value and edge.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD forecast fair"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "≤79    | 8¢  | 2%  | —",
+     "text": "Illustrative bucket <=79: market price 8 cents, OD forecast fair 2%, no edge shown.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "<=79"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "79-80  | 12¢ | 5%  | —",
+     "text": "Illustrative bucket 79-80: market price 12 cents, OD forecast fair 5%, no edge shown.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "79-80"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "81-82  | 22¢ | 10% | —",
+     "text": "Illustrative bucket 81-82: market price 22 cents, OD forecast fair 10%, no edge shown.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "81-82"
+     ]
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "83-84  | 28¢ | 18% | —",
+     "text": "Illustrative bucket 83-84: market price 28 cents, OD forecast fair 18%, no edge shown.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "83-84"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "18¢ | 25% | +7¢ |",
+     "text": "Illustrative bucket 85-86: market price 18 cents, OD forecast fair 25%, edge +7 cents.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "85-86"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "**12¢** | **40%** | **+28¢ (underpriced)**",
+     "text": "Illustrative bucket >=86: market price 12 cents, OD forecast fair 40%, edge +28 cents, underpriced.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      ">=86"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "buy 100 contracts of the `>=86` YES at 12¢.",
+     "text": "The worked trade is to buy 100 contracts of the >=86 YES at 12 cents.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      ">=86 YES"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "Entry cost: 100 × $0.12 = **$12.00**",
+     "text": "Entry cost for the worked trade is $12.00.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "entry cost"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "each contract pays $1.00 → 100 × $1 = **$100.00**.",
+     "text": "If the worked trade wins, each contract pays $1.00, so 100 contracts pay $100.00.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "KXHIGHNY-26JUN29"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "Gross = $100.00 − $12.00 = **+$88.00** on the trade.",
+     "text": "Gross on the worked trade is +$88.00.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "gross"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "stake (max loss = stake; fully collateralized, no margin call).",
+     "text": "If the worked trade had lost, the maximum loss is the $12.00 stake; it is fully collateralized with no margin call.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "max loss"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "0.40, expected value per contract = 0.40 × $1 − $0.12 entry = **+$0.28/contract**.",
+     "text": "At fair probability 0.40, expected value per contract is +$0.28.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "expected value per contract"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 111,
+     "quote": "buying the bucket the market under-weighted because it centered the ladder too cool. This is the",
+     "text": "The edge is buying the bucket the market under-weighted because the ladder was centered too cool.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ladder",
+      "under-weighted bucket"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 112,
+     "quote": "transition-day edge from the baseline read: the market (and persistence) both under-weighted the top bucket",
+     "text": "The market and persistence both under-weighted the top bucket on a hot-spike transition day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "market",
+      "persistence",
+      "top bucket"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "on a hot-spike day; a forecaster that called the spike captures `>=86` cheaply.",
+     "text": "A forecaster that called the spike captures the >=86 bucket cheaply.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      ">=86"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "gross per contract = (settlement − entry price), ×$1.",
+     "text": "Gross per contract equals settlement minus entry price, times $1.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gross per contract"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "CFTC-regulated exchange (central limit order book); you trade against other participants/market-makers, not",
+     "text": "Kalshi is a CFTC-regulated exchange with a central limit order book, where you trade against other participants and market-makers, not the house.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi",
+      "CFTC",
+      "central limit order book"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "You can exit before settlement by selling back into the book.",
+     "text": "A trader can exit before settlement by selling back into the book.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exit before settlement"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 118,
+     "quote": "small, same-day, breadth-of-cities bets; the binding requirement is a distribution that beats the market's already-sharp",
+     "text": "Weather bets are small, same-day, breadth-of-cities bets; the binding requirement is a distribution that beats the market's already-sharp ladder on transition days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "breadth-of-cities",
+      "transition days"
+     ]
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "python research/kalshi/kalshi_score.py --series KXHIGHNY --lookback-days 40",
+     "text": "Reproduce command: kalshi_score.py on KXHIGHNY with a 40-day lookback gives the market self-calibration, a placeholder until bins accrue.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "KXHIGHNY"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "python research/kalshi/kalshi_score.py --series KXHIGHNY --lookback-days 40 --forecast fc.json",
+     "text": "Reproduce command: kalshi_score.py with --forecast fc.json scores a forecast against realized values and the market.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fc.json",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "(walk-forward persistence/climatology built the same way)",
+     "text": "The fc.json forecast file's walk-forward persistence and climatology are built the same way.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fc.json",
+      "walk-forward persistence",
+      "climatology"
+     ]
+    }
+   ]
+  }
+ ]
+}

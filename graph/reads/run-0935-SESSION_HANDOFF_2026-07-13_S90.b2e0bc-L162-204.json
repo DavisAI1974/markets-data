@@ -1,0 +1,786 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S90.md@0452dadd31#L162-L204",
+   "claims": [
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "Durable AWS box LIVE (Greg S90",
+     "text": "A durable AWS box was made live in S90, with Greg's go to do it end to end and EC2FullAccess granted.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "EC2FullAccess"
+     ]
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "After Lightsail had no",
+     "text": "Lightsail had no managed full-access policy, so EC2 was used instead.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Lightsail",
+      "EC2"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "launched `i-0017dc36072eaa6c8` (t3.large, 30GB, us-east-2,",
+     "text": "The instance i-0017dc36072eaa6c8 was launched as t3.large with 30GB in us-east-2.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "i-0017dc36072eaa6c8",
+      "t3.large",
+      "us-east-2"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "pulls code from `s3://.../deploy/markets_code.tar.gz`",
+     "text": "The boot script pulls code from s3://.../deploy/markets_code.tar.gz.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "markets_code.tar.gz"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "3.144.199.236) via a self-configuring boot script",
+     "text": "The box at 3.144.199.236 was started by a self-configuring boot script.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "3.144.199.236"
+     ]
+    },
+    {
+     "line_start": 165,
+     "line_end": 165,
+     "quote": "writes env, runs the recovery service",
+     "text": "The boot script writes the environment and runs the recovery service.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "recovery service"
+     ]
+    },
+    {
+     "line_start": 165,
+     "line_end": 165,
+     "quote": "Running `pull_year --reuse-done-jobs` = re-decode paid Jul/Aug/Jan",
+     "text": "The plan was to run pull_year --reuse-done-jobs, re-decoding the paid Jul, Aug and Jan jobs.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year --reuse-done-jobs"
+     ]
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "free + submit the rest, all with the flush fix",
+     "text": "The re-decode is free and the rest is submitted, all with the flush fix.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "flush fix"
+     ]
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "Secrets are in the box's boot config/env",
+     "text": "Secrets are in the box's boot config and environment.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "boot config",
+      "env"
+     ]
+    },
+    {
+     "line_start": 167,
+     "line_end": 167,
+     "quote": "Databento + AWS keys after the pull completes (Q5)",
+     "text": "The Databento and AWS keys are to be rotated after the pull completes (Q5).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Q5",
+      "Databento",
+      "AWS keys"
+     ]
+    },
+    {
+     "line_start": 167,
+     "line_end": 167,
+     "quote": "Box can be stopped after the year lands, or repurposed",
+     "text": "The box can be stopped after the year lands, or repurposed for the daily lifecycle.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "box"
+     ]
+    },
+    {
+     "line_start": 168,
+     "line_end": 168,
+     "quote": "EC2 launcher steps (AMI/SG/run_instances) were ad-hoc via boto3 from the session",
+     "text": "The EC2 launcher steps (AMI, SG, run_instances) were ad-hoc via boto3 from the session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "AMI",
+      "SG",
+      "run_instances",
+      "boto3"
+     ]
+    },
+    {
+     "line_start": 169,
+     "line_end": 169,
+     "quote": "the box BOOT FAILED - zero S3 output after 55+ min, July never overwritten",
+     "text": "The box boot failed: zero S3 output after 55+ minutes and July was never overwritten.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "i-0017dc36072eaa6c8",
+      "S3"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "Launched headless/keyless with NO SSH key + NO SSM role",
+     "text": "The box was launched headless and keyless with no SSH key and no SSM role.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "SSH key",
+      "SSM role"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "UN-DEBUGGABLE (console doesn't capture user-data stdout",
+     "text": "Without an SSH key or SSM role the box was undebuggable, since the console does not capture user-data stdout.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "user-data"
+     ]
+    },
+    {
+     "line_start": 171,
+     "line_end": 171,
+     "quote": "TERMINATED `i-0017dc36072eaa6c8` (dead weight, billing)",
+     "text": "The instance i-0017dc36072eaa6c8 was terminated as dead weight that was still billing.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "i-0017dc36072eaa6c8"
+     ]
+    },
+    {
+     "line_start": 171,
+     "line_end": 171,
+     "quote": "LESSON: relaunch WITH a key pair",
+     "text": "Lesson: relaunch with a key pair so the box is observable.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "key pair"
+     ]
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "AND an SSM instance-role (needs IAM perms) so the box is",
+     "text": "Relaunch also needs an SSM instance role, which needs IAM permissions, so the box is observable and debuggable.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "SSM instance-role",
+      "IAM perms"
+     ]
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "OR run the recovery in-container",
+     "text": "The alternative is to run the recovery in-container.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "in-container"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "The recovery code (`pull_year --reuse-done-jobs`) is validated locally (32.8M/32.8M)",
+     "text": "The recovery code pull_year --reuse-done-jobs is validated locally at 32.8M of 32.8M.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year --reuse-done-jobs",
+      "32.8M/32.8M"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "the failure was the box's boot/config, not the recovery logic",
+     "text": "The failure was the box's boot and config, not the recovery logic.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "boot/config",
+      "recovery logic"
+     ]
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "So at S90 close the S3 year is STILL corrupt",
+     "text": "At S90 close the S3 year is still corrupt.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3 year"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "(54 July objects, 44 stubs); JOB 1 next session = actually run the recovery",
+     "text": "At S90 close there were 54 July objects of which 44 were stubs, and JOB 1 next session is to actually run the recovery.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "July objects",
+      "stubs",
+      "JOB 1"
+     ]
+    },
+    {
+     "line_start": 176,
+     "line_end": 176,
+     "quote": "Daily cadence = a DURABLE TRIGGER, not memory (Greg S90",
+     "text": "The daily cadence is a durable trigger, not memory, per Greg's question of how to remember to run it daily.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "daily cadence"
+     ]
+    },
+    {
+     "line_start": 177,
+     "line_end": 177,
+     "quote": "The weather-distribution trade is same-day (score tomorrow's KXHIGH ladder ~5PM",
+     "text": "The weather-distribution trade is same-day: tomorrow's KXHIGH ladder is scored around 5PM.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 177,
+     "line_end": 177,
+     "quote": "recalc AM, re-check",
+     "text": "The weather trade is recalculated in the morning and re-checked intraday.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "weather trade"
+     ]
+    },
+    {
+     "line_start": 178,
+     "line_end": 178,
+     "quote": "the same daily lifecycle as the NYMEX path forecast",
+     "text": "The weather trade follows the same daily lifecycle as the NYMEX path forecast.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX path forecast",
+      "FORECAST WORKFLOW TODO"
+     ]
+    },
+    {
+     "line_start": 179,
+     "line_end": 179,
+     "quote": "Mechanism = a GitHub Actions daily cron (matches the durable collectors",
+     "text": "One mechanism is a GitHub Actions daily cron, matching the durable collectors.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "GitHub Actions"
+     ]
+    },
+    {
+     "line_start": 180,
+     "line_end": 180,
+     "quote": "a Claude Routine (create_trigger daily cron -> session)",
+     "text": "The other mechanism is a Claude Routine, a create_trigger daily cron into a session.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "create_trigger"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "recorded now, scheduled later (a trigger into an empty pipeline is",
+     "text": "The trigger is recorded now and scheduled later, since a trigger into an empty pipeline is premature.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "trigger"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "+ the per-cell scoring script exist",
+     "text": "The trigger is wired once the forecaster emit and the per-cell scoring script exist.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "forecaster emit",
+      "per-cell scoring script"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "Noted in the KALSHI_TRADING.md FORECAST WORKFLOW block",
+     "text": "The daily lifecycle is noted in the KALSHI_TRADING.md FORECAST WORKFLOW block.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 185,
+     "quote": "JOB 2 pre-processing: what SPECIFICALLY is the",
+     "text": "Open question: what specifically is the pre-processing on the ingest side to move to the trade side?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "JOB 2"
+     ]
+    },
+    {
+     "line_start": 186,
+     "line_end": 186,
+     "quote": "The scaffolding already reads raw rows + derives at scoring time",
+     "text": "The scaffolding already reads raw rows and derives at scoring time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "scaffolding"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "the data SOURCE to S3, or (b) is there a concrete derivation/reduction to relocate",
+     "text": "Open question: is JOB 2 mainly swapping the data source to S3, or is there a concrete derivation or reduction to relocate?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "JOB 2"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "the KXHIGH market needs a per-",
+     "text": "Open question on the interface: the KXHIGH market needs a per-(city x regime x lead) residual distribution.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "RESIDUAL DISTRIBUTION (value + sigma + tail), NOT MAE - MAE cannot price a 2F",
+     "text": "The residual distribution is (value + sigma + tail), not MAE, because MAE cannot price a 2F bucket.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MAE",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "the rerun should be on the ACTUAL KXHIGH cities",
+     "text": "The rerun should be on the actual KXHIGH cities.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH cities"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "(NY/CHI/LAX/DEN/AUS/ATL/BOS/DAL/HOU/PHX/",
+     "text": "The KXHIGH cities listed are NY, CHI, LAX, DEN, AUS, ATL, BOS, DAL, HOU and PHX.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NY",
+      "CHI",
+      "LAX",
+      "DEN",
+      "AUS",
+      "ATL",
+      "BOS",
+      "DAL",
+      "HOU",
+      "PHX"
+     ]
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "not KGJT/KDDC (those are the science contrast, not markets)",
+     "text": "KGJT and KDDC are not the market cities; they are the science contrast.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KGJT",
+      "KDDC"
+     ]
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "Confirm the edge holds at the",
+     "text": "Open question: confirm the edge holds at the near-term leads the contracts settle on.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "leads"
+     ]
+    },
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "near-term leads the contracts actually settle on",
+     "text": "Open question: whether the edge holds at the near-term leads the contracts actually settle on.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "leads"
+     ]
+    },
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "Should we write this interface spec down for them?",
+     "text": "Open question: whether to write the weather interface spec down for the weather session.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "interface spec"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "Trade-side sizing/EV harness (`weather_trade_book.py`-style",
+     "text": "The trade-side sizing and EV harness is a weather_trade_book.py-style build: OD (value,sigma) plus live ladder plus book depth.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "weather_trade_book.py"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "depth -> per-line edge/fee/Kelly-size + book EV/variance",
+     "text": "The sizing harness would give per-line edge, fee, Kelly size and book EV and variance.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kelly-size",
+      "book EV/variance"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "DEFERRED per Greg",
+     "text": "The sizing and EV harness is deferred per Greg.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "sizing/EV harness"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "do not build until the edge depth is known from the rerun",
+     "text": "Do not build the sizing harness until the edge depth is known from the rerun.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "rerun"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "OK to cache each downloaded day's gz locally (gitignored, ~400MB/yr)",
+     "text": "Open question: whether it is OK to cache each downloaded day's gz locally, gitignored, about 400MB a year.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3 reader",
+      "gz cache"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "so repeat scoring passes don't re-pull from S3? (Default assumption: yes.)",
+     "text": "The default assumption is yes, so repeat scoring passes do not re-pull from S3.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3 reader"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "rotate/deactivate the `Claude` IAM key once the year pull is done",
+     "text": "The Claude IAM key is to be rotated or deactivated once the year pull is done (S89 standing item).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Claude IAM key",
+      "S89"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "historical data RAW / keep-all-info / zero gates on the data side",
+     "text": "Rule, unchanged: historical data is raw, keeps all info, with zero gates on the data side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RULES"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 202,
+     "quote": "gates ONLY on trade",
+     "text": "Rule: gates apply only on trade signals.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RULES"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 202,
+     "quote": "leakage gate before any scoring; exclude settle window (trade side)",
+     "text": "Rule: a leakage gate comes before any scoring and the settle window is excluded on the trade side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 202,
+     "quote": "net-of-fee maker AND taker",
+     "text": "Rule as written: net-of-fee for maker and taker.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "maker",
+      "taker"
+     ]
+    },
+    {
+     "line_start": 203,
+     "line_end": 203,
+     "quote": "zero synthetic; provisional-until-live; NYMEX=canary/fire on Kalshi",
+     "text": "Rules: zero synthetic data, provisional until live, and NYMEX is the canary to fire on Kalshi.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 203,
+     "line_end": 203,
+     "quote": "weather forecaster = Greg's spec HANDS",
+     "text": "The weather forecaster is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 204,
+     "line_end": 204,
+     "quote": "DATABENTO_API_KEY + AWS keys are session-pasted SECRETS (never commit)",
+     "text": "The Databento and AWS keys are session-pasted secrets and must never be committed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS keys"
+     ]
+    }
+   ]
+  }
+ ]
+}

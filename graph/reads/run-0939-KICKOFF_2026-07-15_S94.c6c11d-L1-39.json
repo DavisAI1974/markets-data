@@ -1,0 +1,421 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-15_S94.md@676322de89#L1-L39",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Get the AWS coach agent's LLM invoking, then RUN THE LOOP on the box.",
+     "text": "The session goal is to get the AWS coach agent's LLM invoking, then run the loop on the box.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS coach agent",
+      "box"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Run the **`kalshi-session-start` ritual** (you'll land on the stale S70 tip -> reset onto trunk",
+     "text": "The session starts by running the kalshi-session-start ritual; it will land on the stale S70 tip and must be reset onto trunk.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start",
+      "S70"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "`claude/kalshi-s79-kickoff-ij8t9o`; push there). READ (in order): `SESSION_HANDOFF_2026-07-14_S93.md` ->",
+     "text": "The trunk is claude/kalshi-s79-kickoff-ij8t9o, and work is pushed there.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "SESSION_HANDOFF_2026-07-14_S93.md"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "SECRETS to re-paste (never git; ROTATE early — also live in",
+     "text": "Secrets are re-pasted each session, never go to git, must be rotated early, and also live in /etc/markets/coach.env on the box.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/etc/markets/coach.env"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Bedrock region = **us-east-1**; S3 region = **us-east-2**.",
+     "text": "The Bedrock region is us-east-1 and the S3 region is us-east-2.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Bedrock",
+      "S3"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "boto3 needs both set right (see handoff).",
+     "text": "boto3 needs both region settings set right.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "boto3"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "S93 built the AWS agent home; the brain did NOT advance — still s92.1",
+     "text": "S93 built the AWS agent home, but the brain did not advance and is still at s92.1.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S93",
+      "s92.1",
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "AWS access fully resolved; box `i-08cee7171c0a76a04` **Online in SSM**",
+     "text": "AWS access is fully resolved and box i-08cee7171c0a76a04 is online in SSM; it is driven via scratchpad/ssm_run.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "i-08cee7171c0a76a04",
+      "scratchpad/ssm_run.py"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "(boto3 converse OK: opus-4-1/4-5/4-6, haiku-4-5). Claude Code 2.1.197 installed",
+     "text": "Bedrock is live in us-east-1 with boto3 converse working for opus-4-1, opus-4-5, opus-4-6 and haiku-4-5, and Claude Code 2.1.197 is installed on the box.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "us-east-1",
+      "Claude Code 2.1.197"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Node 20. `/opt/markets` checkout. Data pull (PID 2541) still running",
+     "text": "Node 20 is installed, /opt/markets is checked out, and the data pull (PID 2541) is still running, about halfway with Jul-Dec 2025 done.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PID 2541",
+      "/opt/markets"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "`claude -p` currently fails on a Claude-Code model-preflight mismatch (NOT access — boto3 works)",
+     "text": "claude -p currently fails on a Claude-Code model-preflight mismatch, which is not an access problem since boto3 works.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude -p",
+      "boto3"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "enable opus-4-6 model access in us-east-1; OR set BOTH region vars to us-east-1",
+     "text": "One option is to enable opus-4-6 model access in us-east-1 or set both region variables to us-east-1.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "opus-4-6",
+      "us-east-1"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "for the `claude` process + pin S3 clients to us-east-2 in code; OR `claude --model <arn>`; OR change CC build.",
+     "text": "Options include pinning S3 clients to us-east-2 in code for the claude process, using claude --model with an arn, or changing the Claude Code build.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "us-east-2",
+      "claude --model",
+      "CC build"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Anthropic API direct (`ANTHROPIC_API_KEY`, drop Bedrock) OR **OpenAI** via a small",
+     "text": "The alternative backend is Anthropic API direct with ANTHROPIC_API_KEY and Bedrock dropped, or OpenAI via a small coach_backend.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ANTHROPIC_API_KEY",
+      "OpenAI",
+      "coach_backend.py"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "`coach_backend.py` (Greg's option — `openai` SDK, same decision-state-in/forecast-JSON-out contract).",
+     "text": "The OpenAI backend, described as Greg's option, would use the openai SDK with the same decision-state-in and forecast-JSON-out contract.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach_backend.py",
+      "openai SDK"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "GATE: a headless one-shot must return (`Reply with: COACH-ONLINE`) before touching the loop.",
+     "text": "Gate: a headless one-shot must return COACH-ONLINE before the loop is touched.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "COACH-ONLINE"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Group-2 (12 fresh warm-season NG days, staged): **20250702,20250707,20250710,20250715,20250725,20250728,",
+     "text": "Group-2 is 12 fresh warm-season NG days, staged, beginning with 20250702, 20250707, 20250710, 20250715, 20250725 and 20250728.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Group-2",
+      "20250702",
+      "20250707",
+      "20250710",
+      "20250715",
+      "20250725",
+      "20250728"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "20250730,20250818,20250820,20250826,20250828,20250829**. `data/eia_surprise.json` rebuilt",
+     "text": "Group-2 continues with 20250730, 20250818, 20250820, 20250826, 20250828 and 20250829.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Group-2",
+      "20250730",
+      "20250818",
+      "20250820",
+      "20250826",
+      "20250828",
+      "20250829"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "`data/eia_surprise.json` rebuilt (curve = unknown, ok).",
+     "text": "data/eia_surprise.json was rebuilt, with the curve marked unknown.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/eia_surprise.json"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Recipe: `forecast_harness.py decision-state --days <grp2>` -> agent BLIND-forecasts from `knowledge/ng_brain.json`",
+     "text": "The recipe runs forecast_harness.py decision-state for group 2, then the agent blind-forecasts from knowledge/ng_brain.json.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecast_harness.py",
+      "knowledge/ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "(NO tape peeking) -> `forecast_harness.py overlay` (score vs S3 tape) -> merge into brain (version bump) -> commit.",
+     "text": "The blind forecast has no tape peeking; it is then overlaid and scored against the S3 tape, merged into the brain with a version bump, and committed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecast_harness.py overlay",
+      "S3 tape"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Then next group -> walk the year -> loop back + refine.",
+     "text": "After group 2, the next group is run, the year is walked, and the loop goes back to refine.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Keep the memorization guard (true holdout + forward-live).",
+     "text": "The memorization guard is kept, as a true holdout and forward-live test.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "memorization guard"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "Once a one-shot works: `markets-coach.{service,timer}` (canary one group first, then enable).",
+     "text": "Once a one-shot works, markets-coach service and timer are deployed, canarying one group first and then enabling.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets-coach.service",
+      "markets-coach.timer"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "finish -> `--reconcile-names` -> final Monday sweep (NG 13 / CL 24 stubs); consolidate the box onto ONE role",
+     "text": "Standing hygiene: finish the box year, run --reconcile-names, run the final Monday sweep (NG 13 / CL 24 stubs), and consolidate the box onto one role.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--reconcile-names",
+      "NG 13",
+      "CL 24"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "(SSM+Bedrock+S3 instead of the separate `Ssm`/`Bedrock`/`S3` roles); ROTATE keys.",
+     "text": "The box should use one role with SSM, Bedrock and S3 instead of the separate Ssm, Bedrock and S3 roles, and keys are to be rotated.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Ssm",
+      "Bedrock",
+      "S3"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Rules: each event individually / never pool-as-final; per-cell; distributions not means; leakage + blind wall;",
+     "text": "Rules include: each event individually, never pooled as final; per-cell; distributions not means; leakage and blind wall.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "no trade cost in any calculation; exclude settle window; zero synthetic; provisional-until-live; git = CODE, S3 = ALL",
+     "text": "Rules include: no trade cost in any calculation, exclude the settle window, zero synthetic data, provisional until live, and git holds code while S3 holds all data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window",
+      "git",
+      "S3"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "DATA; NG != WTI; weather HANDS OFF; keys are SECRETS.",
+     "text": "Rules include: NG is not WTI, weather is hands off, and keys are secrets.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "WTI",
+      "weather"
+     ]
+    }
+   ]
+  }
+ ]
+}

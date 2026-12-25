@@ -1,0 +1,108 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/README.md@1151a50bee#L1-L8",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Paper trading, stage 7 of the graph engineering adoption plan (2026-11-23)",
+     "text": "The document is titled Paper trading, stage 7 of the graph engineering adoption plan, dated 2026-11-23.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-23",
+     "mentions": [
+      "stage 7",
+      "graph engineering adoption plan"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "signals from tastytrade's production quote stream, orders only to",
+     "text": "Greg directs tastytrade sandbox paper trading, with signals taken from tastytrade's production quote stream and orders sent only to the sandbox.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "tastytrade",
+      "sandbox",
+      "production quote stream"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "The code is on Markets `ccr-fffbc766-a1gxpl` (`strategies/`).",
+     "text": "The code for the paper trading stage is on Markets branch ccr-fffbc766-a1gxpl in the strategies/ folder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ccr-fffbc766-a1gxpl",
+      "strategies/",
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "Everything a run sees is written here,",
+     "text": "Everything a paper trading run sees is written to this folder, append-only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 8,
+     "quote": "one line for every agent run of the stage (role, model, task, tokens as the harness reports",
+     "text": "The file agent-runs.jsonl holds one line for every agent run of the stage, with role, model, task and tokens as the harness reports them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "them, tool calls, wall clock, outcome), as the plan's token rules ask.",
+     "text": "Each agent-runs.jsonl line also records tool calls, wall clock and outcome, as the plan's token rules ask.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl",
+      "token rules"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "Not yet in a graph: stages 2 and 4 are filed.",
+     "text": "The agent-runs record is not yet in a graph; stages 2 and 4 are filed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent-runs.jsonl",
+      "stage 2",
+      "stage 4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/GOLD_SILVER_LAG_FINDINGS_S91.md@676322de89#L1-L32",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Gold + Silver depth-add — lag validation (S91)",
+     "text": "The document is the S91 gold and silver depth-add lag validation.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GOLD_SILVER_LAG_FINDINGS_S91.md",
+      "S91"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Greg S91: expand the proven futures->Kalshi LAG edge onto more Kalshi markets (depth).",
+     "text": "Greg in S91 directed expanding the proven futures-to-Kalshi lag edge onto more Kalshi markets for depth.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "futures->Kalshi LAG",
+      "S91"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 5,
+     "quote": "lag-join + settlement-oracle pipelines reuse verbatim.",
+     "text": "KXGOLDD and KXSILVERD settle on the same Pyth 1-min candle at 5PM EDT mechanic as KXNATGASD, so the lag-join and settlement-oracle pipelines reuse verbatim.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "KXSILVERD",
+      "KXNATGASD",
+      "lag-join",
+      "settlement-oracle"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "Two edges tested, both FREE (no paid tape):",
+     "text": "Two edges were tested, both free with no paid tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cross-strike",
+      "futures->Kalshi LAG"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "WEAK on metals (an NG thing)",
+     "text": "The cross-strike edge is weak on metals and is an NG thing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cross-strike"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "5 days each, leakage PASS, real lead-lag present.",
+     "text": "The cross-strike run used 5 days each, passed the leakage gate, and showed a real lead-lag.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_exploit_backtest",
+      "crossstrike"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "were net of the spread toll, which was removed from the program",
+     "text": "The per-cell cross-strike numbers recorded in this document were net of the spread toll, which the program removed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "spread toll",
+      "cross-strike"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "(2026-11-16). They are not kept. Rerun gross if the cross-strike read is wanted again.",
+     "text": "The spread toll was removed from the program on 2026-11-16; the net per-cell cross-strike numbers are not kept and a gross rerun is needed if wanted.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-16",
+     "mentions": [
+      "spread toll",
+      "cross-strike"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "CONFIRMED on both (the real edge)",
+     "text": "The futures-to-Kalshi look-ahead LAG is confirmed on both gold and silver and is the real edge.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures_kalshi_lag.py",
+      "futures->Kalshi look-ahead LAG"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "(S19 cross-cov lead-lag + 200x time-slide null), leading feed = FREE Pyth",
+     "text": "The lag was measured with futures_kalshi_lag.py, using the S19 cross-covariance lead-lag and a 200x time-slide null, with a free Pyth leading feed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures_kalshi_lag.py",
+      "S19",
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "XAU/XAG 1-min bars (benchmarks endpoint) around each event day; settle-window excluded (settle-1800).",
+     "text": "The leading feed was XAU/XAG 1-minute bars from the benchmarks endpoint around each event day, with the settle window excluded.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "XAU/XAG",
+      "settle-1800"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "KXGOLDD | Pyth XAU/USD | 60 | 37 | FUTURES LEAD",
+     "text": "KXGOLDD had 60 contracts, 37 significant at z of at least 3, with futures leading.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "Pyth XAU/USD"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "15/37 (~40%) a full min late",
+     "text": "For KXGOLDD, 15 of 37 significant contracts (about 40%) reprice a full minute late.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "KXSILVERD | Pyth XAG/USD | 54 | 26 | FUTURES LEAD",
+     "text": "KXSILVERD had 54 contracts, 26 significant at z of at least 3, with futures leading.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXSILVERD",
+      "Pyth XAG/USD"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "5/26 (~19%) a full min late",
+     "text": "For KXSILVERD, 5 of 26 significant contracts (about 19%) reprice a full minute late.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXSILVERD"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Lag histograms: gold {0:20, +1:15, +2:1}; silver {0:18, +1:5, +2:1}.",
+     "text": "Lag histograms show gold at {0:20, +1:15, +2:1} and silver at {0:18, +1:5, +2:1}.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gold",
+      "silver",
+      "lag histogram"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 20,
+     "quote": "z up to 15.3 (gold) / 20.4 (silver),",
+     "text": "The z statistic reaches up to 15.3 for gold and 20.4 for silver.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gold",
+      "silver",
+      "z"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "cc up to 0.42-0.47. SAME structure as WTI/NG: futures move first",
+     "text": "The cc value reaches up to 0.42 to 0.47, the same structure as WTI and NG with futures moving first.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cc",
+      "WTI",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Kalshi reprices 0-1 min later.",
+     "text": "Kalshi reprices 0 to 1 minute after the futures move.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi reprice"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "1-MIN = LOWER BOUND** (CLAUDE.md: 1-min undersamples; the",
+     "text": "One-minute resolution is a lower bound because it undersamples.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "1-min",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 23,
+     "quote": "where the sub-minute lead hides). The free 1-sec Pyth (Hermes timestamp) or the paid COMEX GC/SI MBP-10",
+     "text": "The lag-0 contracts co-move within the minute where the sub-minute lead hides, and the free 1-second Pyth or the paid COMEX GC/SI MBP-10 tick tape sharpens it.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "1-sec Pyth",
+      "COMEX GC/SI MBP-10"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "PRIMARY edge (the lag) transfers cleanly from WTI/NG -> both are valid depth-adds.",
+     "text": "The gold and silver primary lag edge transfers cleanly from WTI and NG, so both are valid depth-adds.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "KXSILVERD",
+      "WTI",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "cross-strike (secondary) edge does not transfer. Remaining validation: the lag at sub-minute",
+     "text": "The secondary cross-strike edge does not transfer, and the lag at sub-minute resolution remains to be validated.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cross-strike",
+      "sub-minute lag"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "tick tape (free 1-sec Pyth first; paid COMEX GC/SI to nail it).",
+     "text": "The sub-minute validation needs tick tape: free 1-second Pyth first, then paid COMEX GC/SI to nail it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "1-sec Pyth",
+      "COMEX GC/SI"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 30,
+     "quote": "Feeds now collected: Pyth XAU/XAG live",
+     "text": "Feeds are now collected: Pyth XAU/XAG live through pyth_collector and the KXGOLDD and KXSILVERD books through kalshi_collector.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_collector",
+      "kalshi_collector",
+      "KXGOLDD",
+      "KXSILVERD"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Kalshi ladders `data/kalshi_hist_trades/KX{GOLD,SILVER}D/` (local, re-pullable).",
+     "text": "The Kalshi ladders for gold and silver are held locally under data/kalshi_hist_trades and are re-pullable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi_hist_trades",
+      "KXGOLDD",
+      "KXSILVERD"
+     ]
+    }
+   ]
+  }
+ ]
+}

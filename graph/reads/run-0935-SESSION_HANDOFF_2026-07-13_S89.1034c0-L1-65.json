@@ -1,0 +1,796 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S89.md@0452dadd31#L1-L65",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "came up on the stale S70 tip `3c70ff5`, rebased",
+     "text": "The session came up on the stale S70 tip 3c70ff5 and was rebased onto the s79 trunk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "3c70ff5",
+      "S70",
+      "s79"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "All code + docs pushed to `claude/kalshi-s79-kickoff-ij8t9o`",
+     "text": "All code and docs were pushed to claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "build the durable RAW-INGESTION workflow. DONE + running",
+     "text": "The S89 job was to build the durable RAW-INGESTION workflow, and it is done and running.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KICKOFF S89",
+      "RAW-INGESTION"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Pull the continuous full-raw MBP-10 year (CL+NG, 2025-07..2026-07)",
+     "text": "The job is to pull the continuous full-raw MBP-10 year for CL and NG, 2025-07 to 2026-07, keeping all raw data.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MBP-10",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "month-at-a-time batch; store on AWS (his account) not git",
+     "text": "Greg's in-session call was month-at-a-time batches, stored on AWS in his account and not in git.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "AWS",
+      "git"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Zero-filter raw writer (`databento_backfill._write_mbp10_df`): removed the ONE silent row-drop",
+     "text": "The zero-filter raw writer in databento_backfill._write_mbp10_df removed the one silent row-drop.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "databento_backfill._write_mbp10_df"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "a row whose ts couldn't be parsed used to be discarded",
+     "text": "Previously a row whose ts could not be parsed was discarded.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ts"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "now it always writes, to an `_undated`",
+     "text": "Now the writer always writes the row, to an _undated file if needed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "_undated"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Verified against a real CL day = **76 fields/row**, all 10 bid+ask levels",
+     "text": "Verified against a real CL day, the writer gives 76 fields per row and all 10 bid and ask levels.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "(px/sz/ct) + action/side/depth/flags/sequence/ts_event/ts_recv. Truly zero reduction",
+     "text": "Each level has px, sz and ct, plus action, side, depth, flags, sequence, ts_event and ts_recv, with truly zero reduction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ts_event",
+      "ts_recv"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "gzips each per-day JSONL AS IT LANDS and",
+     "text": "batch_pull(flush_dir=...) in databento_backfill.py gzips each per-day JSONL as it lands.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "batch_pull",
+      "flush_dir",
+      "databento_backfill.py"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "deletes the raw, so local never holds more than ONE day of raw",
+     "text": "batch_pull deletes the raw, so local storage never holds more than one day of raw, even for a whole-month batch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "batch_pull"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "a full raw month ~= 29 GB would overrun a runner; one day gz ~= 61 MB",
+     "text": "A full raw month of about 29 GB would overrun a runner, while one day gzipped is about 61 MB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "runner"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "month loop, `flush_dir`, commit-only-if-new, `--worktree`/`--scratch`",
+     "text": "pull_year_mbp10.py was reworked with a month loop, flush_dir, commit-only-if-new, and --worktree and --scratch flags.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py",
+      "flush_dir",
+      "--worktree",
+      "--scratch"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "`git` (worktree of data/nymex-ticks) OR",
+     "text": "The --dest option is either git, a worktree of data/nymex-ticks, or an s3 bucket prefix.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "--dest",
+      "data/nymex-ticks"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "boto3 upload to PREFIX/nymex_cont/, resume-skip via bucket list, standard",
+     "text": "The s3 mode uploads with boto3 to PREFIX/nymex_cont/ and resume-skips via a bucket list.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "boto3",
+      "nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "No git worktree needed in s3 mode",
+     "text": "No git worktree is needed in s3 mode.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "s3 mode"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "the runbook (bucket, IAM, run commands, split, verify)",
+     "text": "AWS_INGEST_SETUP_S89.md is the runbook for bucket, IAM, run commands, split and verify.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "AWS_INGEST_SETUP_S89.md"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "975,836 messages, 1.3 GB raw -> ~61 MB gz",
+     "text": "The one-day proof, CL 2026-05-14 full-raw, was 975,836 messages and 1.3 GB raw, compressed to about 61 MB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "CL 2026-05-14"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "100 MB/file cap), 76 fields, full ladder populated",
+     "text": "The one-day proof was under GitHub's 100 MB per-file cap, with 76 fields and a full ladder populated.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "GitHub 100 MB cap"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "This is the full new raw type -- NOT the earlier",
+     "text": "The one-day proof is the full new raw type, not the earlier incomplete format.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "raw type"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Cost ~$0.28/CL-day -> ~$7.5 per (month,contract) -> ~$150 for the CL+NG year",
+     "text": "The cost is about $0.28 per CL day, about $7.5 per month and contract, and about $150 for the CL+NG year.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "CL+NG year"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "`bento-568968024170-us-east-2-an`, region **us-east-2**, prefix `nymex/`",
+     "text": "The bucket is bento-568968024170-us-east-2-an in region us-east-2, with prefix nymex/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bento-568968024170-us-east-2-an",
+      "nymex/"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "IAM user **`Claude`** (AmazonS3FullAccess)",
+     "text": "The IAM user Claude has AmazonS3FullAccess.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Claude IAM user",
+      "AmazonS3FullAccess"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "`nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz`",
+     "text": "Objects are stored as nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nymex/nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "the IAM access key/secret + `DATABENTO_API_KEY` are pasted per",
+     "text": "The IAM access key and secret and DATABENTO_API_KEY are pasted per session and are secrets, not in git.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "IAM access key"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "A new session must have them re-pasted to monitor/resume",
+     "text": "A new session must have the credentials re-pasted to monitor or resume.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "credentials"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "this S89 container runs **Jan-Jun 2026** to the bucket",
+     "text": "The S89 container runs Jan-Jun 2026 to the bucket.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S89 container",
+      "Jan-Jun 2026"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "**Greg's machine runs Jul-Dec 2025** (`--start 2025-07 --end",
+     "text": "Greg's machine runs Jul-Dec 2025 to the same bucket.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Jul-Dec 2025",
+      "--start 2025-07"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "the first (Jan CL) batch job was still `queued` at",
+     "text": "At handoff the first Jan CL batch job was still queued at Databento.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Jan CL",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "bucket was still empty** (batch jobs take minutes-to-hours to process)",
+     "text": "At handoff the bucket was still empty, since batch jobs take minutes to hours to process.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bucket"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "The container half dies when this container is reclaimed",
+     "text": "The container half dies when its container is reclaimed, so it is resumable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "container half"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Greg's box is the durable half",
+     "text": "Greg's box is the durable half of the pull.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Greg's box"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Credential test PASSED (boto3 put/list/get to the bucket)",
+     "text": "The credential test passed: boto3 put, list and get to the bucket.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "boto3"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "`nymex/_healthcheck.txt` left in the bucket",
+     "text": "nymex/_healthcheck.txt was left in the bucket.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nymex/_healthcheck.txt"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "resume globs `{root}_{yyyymm}` so it's ignored",
+     "text": "The healthcheck file is harmless and ignored, since resume globs {root}_{yyyymm}.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "{root}_{yyyymm}"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Wiped the old incomplete `nymex_cont/` off `data/nymex-ticks` (52 files)",
+     "text": "The old incomplete nymex_cont/ was wiped off data/nymex-ticks, 52 files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nymex_cont/",
+      "data/nymex-ticks"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "`nymex_tape/` (28, S85 trades) + `nymex_mbp10/` (27, S86 depth)",
+     "text": "The release-window tapes nymex_tape (28, S85 trades) and nymex_mbp10 (27, S86 depth) were kept.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nymex_tape/",
+      "nymex_mbp10/",
+      "S85",
+      "S86"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "The full-raw year is a SUPERSET of",
+     "text": "The full-raw year is a superset of the release-window tapes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "full-raw year"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "those windows and supersedes them",
+     "text": "The full-raw year supersedes the release-window tapes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "full-raw year"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "The git-branch stopgap half (Jan CL) pushed NOTHING before being stopped",
+     "text": "The git-branch stopgap half for Jan CL pushed nothing before it was stopped.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Jan CL",
+      "stopgap"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 49,
+     "quote": "the whole corpus now goes",
+     "text": "The whole corpus now goes to S3, uniformly full-raw.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "`data/nymex-ticks:nymex_cont/` is currently EMPTY",
+     "text": "data/nymex-ticks:nymex_cont/ is currently empty.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/nymex-ticks:nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "framing from S88 handoff + S89 kickoff (Greg: it was a mistake",
+     "text": "Greg said the reduced data framing from the S88 handoff and S89 kickoff was a mistake and was struck.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S88 handoff",
+      "S89 kickoff"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "reduced tier, all data is raw",
+     "text": "There is no reduced tier; all data is raw.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "reduced tier"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "Check what months are in `nymex/nymex_cont/`; resume the missing",
+     "text": "The next step is to check which months are in nymex/nymex_cont/ and resume the missing ones.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "nymex/nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "ones (re-paste creds; `pull_year_mbp10.py --start .. --end .. --dest s3://bento-568968024170-us-east-2-an/nymex`)",
+     "text": "Resuming uses pull_year_mbp10.py with --dest on the bucket nymex prefix, after re-pasting credentials.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pull_year_mbp10.py",
+      "bento-568968024170-us-east-2-an/nymex"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Verify a sample day end-to-end (download from S3, confirm 76-field raw rows)",
+     "text": "A sample day is to be verified end to end, downloaded from S3, confirming 76-field raw rows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "76-field raw rows"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Rework the scoring to read the RAW tape from the bucket",
+     "text": "Rework the scoring to read the raw tape from the bucket, as Greg asked in S88.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "S88"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "`bucket_continuation.py`, `forecaster_month_pass.workflow.js` currently pre-process on the ingest",
+     "text": "bucket_continuation.py, forecaster_month_pass.workflow.js and month_characterize.py currently pre-process on the ingest side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bucket_continuation.py",
+      "forecaster_month_pass.workflow.js",
+      "month_characterize.py"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "move that to the trade-signal side; the scoring reads the full raw S3 tape",
+     "text": "The pre-processing is to move to the trade-signal side, so scoring reads the full raw S3 tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "trade-signal side",
+      "raw S3 tape"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Add an S3 reader",
+     "text": "An S3 reader is to be added.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S3 reader"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "rotate/deactivate the IAM key once the pull is done",
+     "text": "Standing item: rotate or deactivate the IAM key once the pull is done.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "IAM key"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "Greg not worried, but good hygiene",
+     "text": "Greg is not worried about the IAM key, but rotating it is good hygiene.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "IAM key"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "historical data RAW, keep ALL info, zero gates on the data side",
+     "text": "Rules, unchanged: historical data is raw, all info is kept, and there are zero gates on the data side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RULES"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "leakage gate before any scoring; exclude settle window (trade side)",
+     "text": "Rule: a leakage gate comes before any scoring, and the settle window is excluded on the trade side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "taker; zero synthetic; provisional-until-live; NYMEX=canary/fire on Kalshi",
+     "text": "Rules: zero synthetic data, provisional until live, and NYMEX is the canary that fires on Kalshi.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "DATABENTO_API_KEY + AWS keys are secrets (never commit)",
+     "text": "The Databento and AWS keys are secrets and must never be committed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS keys"
+     ]
+    }
+   ]
+  }
+ ]
+}

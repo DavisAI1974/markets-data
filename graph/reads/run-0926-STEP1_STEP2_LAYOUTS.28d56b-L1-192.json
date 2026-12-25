@@ -1,0 +1,1879 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/STEP1_STEP2_LAYOUTS.md@7644e23795#L1-L192",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Each calculation is laid out his way (what we want, what it did, what changes)",
+     "text": "Each calculation is laid out (what we want, what it did, what changes) and approved before it is built or run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "Nothing here is built until its status says APPROVED.",
+     "text": "Nothing here is built until its status says APPROVED.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "only the four trade days enter a calculation",
+     "text": "Only the four trade days enter a calculation, through tape.for_calculations().",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tape.for_calculations()",
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "a row holds only what was known at its tick",
+     "text": "A row holds only what was known at its tick.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "nothing is written back onto an earlier row; empty cells are never",
+     "text": "Nothing is written back onto an earlier row, and empty cells are never counted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "every trade individually; the caps and limits come off the outputs;",
+     "text": "Every trade is taken individually, and the caps and limits come off the outputs.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "trade cost is not a market condition.",
+     "text": "Trade cost is not a market condition.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "is read from the frozen programs on Markets branch",
+     "text": "What it did is read from the frozen programs on Markets branch chatgpt/ng-exhaustion-chain-phase2-20260817.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "chatgpt/ng-exhaustion-chain-phase2-20260817"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "(`1bec694`), `research/ng_exhaustion_chain_canonical_table_20260817.py` and the programs it calls.",
+     "text": "The frozen programs are at commit 1bec694, with research/ng_exhaustion_chain_canonical_table_20260817.py and the programs it calls.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "1bec694",
+      "research/ng_exhaustion_chain_canonical_table_20260817.py"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Status: APPROVED by Greg, 2026-11-16 (seventh session):",
+     "text": "Piece 1 (the flow and the exhaustion peak) was approved by Greg on 2026-11-16 in his seventh session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "\"Yes rewrite\", \"Yes\". BUILT and run on all four trade days",
+     "text": "Greg's approval words for Piece 1 were \"Yes rewrite\" and \"Yes\".",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "BUILT and run on all four trade days (Markets",
+     "text": "Piece 1 was built and run on all four trade days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root/calcs/flow_peak.py"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "`5aff999`, `root/calcs/flow_peak.py`); see \"Piece 1 as built\" below.",
+     "text": "Piece 1 was built on Markets commit 5aff999 in root/calcs/flow_peak.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5aff999",
+      "root/calcs/flow_peak.py"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "On every tick row of the four trade days: the signed trade flow",
+     "text": "Piece 1 wants, on every tick row of the four trade days, the signed trade flow as it stands at that tick.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 18,
+     "quote": "Every peak is recorded. None is held back.",
+     "text": "Every peak is recorded and none is held back.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Put every message into a one-second slot of the UTC clock day",
+     "text": "The old method put every message into a one-second slot of the UTC clock day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "UTC clock day"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "Called a trade a buy or a sell by its price against the midpoint",
+     "text": "The old method called a trade a buy or a sell by its price against the midpoint of the best bid and ask.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 22,
+     "line_end": 23,
+     "quote": "bid and ask. A trade exactly at the",
+     "text": "The old method left out a trade exactly at the midpoint.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Flow = (bought minus sold) over (bought plus sold), over the last 20 seconds.",
+     "text": "Flow is (bought minus sold) over (bought plus sold), over the last 20 seconds.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flow",
+      "20 seconds"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "above the 0.85 level of that whole UTC clock day;",
+     "text": "The old gate recorded a peak only if it was above the 0.85 level of that whole UTC clock day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "0.85 level"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "the largest reading within 5 seconds on each side;",
+     "text": "The old gate required the largest reading within 5 seconds on each side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 26,
+     "line_end": 27,
+     "quote": "and not within 45 seconds of a stronger peak, the strongest taken first",
+     "text": "The old gate required a peak not to be within 45 seconds of a stronger peak, the strongest taken first across the whole week.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Looked for no peak in the first 60 seconds after the week's first trade",
+     "text": "The old method looked for no peak in the first 60 seconds after the week's first trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "or the last 60 seconds before its last.",
+     "text": "The old method looked for no peak in the last 60 seconds before the week's last trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Read the book from the top 10 price levels on each side.",
+     "text": "The old method read the book from the top 10 price levels on each side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "The trade day, not the UTC clock day. The flow starts empty at the 6 pm open",
+     "text": "The change is to the trade day, not the UTC clock day, with the flow starting empty at the 6 pm open of each trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day",
+      "UTC clock day"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "Every tick, not one reading a second.",
+     "text": "The change is to calculate on every tick, not one reading a second.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "The 20 seconds are still measured on the clock.",
+     "text": "The 20 seconds are still measured on the clock.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "20 seconds"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "The side of a trade is the side the tape gives.",
+     "text": "The side of a trade is the side the tape gives.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "Trades at the midpoint are no longer left out.",
+     "text": "Trades at the midpoint are no longer left out.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "stays on its row and is counted on its own; it is in neither the",
+     "text": "A trade the tape gives no side for (an implied or spread trade) stays on its row and is counted on its own, in neither the bought nor the sold figure.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "bought nor the sold figure (Claude's call).",
+     "text": "Keeping the no-side trade out of the bought and sold figures was Claude's call.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "The three gates stop holding peaks back, and none of them looks ahead any more:",
+     "text": "The three gates stop holding peaks back, and none of them looks ahead any more.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "A peak is written on the row where it becomes known: the first tick",
+     "text": "A peak is written on the row where it becomes known, the first tick at which the flow has come off its high.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "The row names the tick of the high. Nothing is written back",
+     "text": "The row names the tick of the high, and nothing is written back onto the earlier row.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "The 0.85 level becomes a figure on the row: where this peak stands",
+     "text": "The 0.85 level becomes a figure on the row showing where this peak stands among the readings so far in that trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "0.85 level"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "(The old level used the whole day, later hours included.)",
+     "text": "The old level used the whole day, later hours included.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "0.85 level"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "The 5 seconds becomes a figure: how long that reading had been the highest.",
+     "text": "The 5 seconds becomes a figure: how long that reading had been the highest.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5 seconds"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "The 45 seconds becomes a figure: the time since the peak before.",
+     "text": "The 45 seconds becomes a figure: the time since the peak before.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "45 seconds"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "No peak is removed because a stronger one came later.",
+     "text": "No peak is removed because a stronger one came later.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 45,
+     "line_end": 46,
+     "quote": "CORRECTED after the build: these figures give the part of each old gate that looks backward",
+     "text": "After the build it was corrected that these figures give only the part of each old gate that looks backward.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 46,
+     "line_end": 47,
+     "quote": "is not on the peak's own row, because it is not known yet; a",
+     "text": "The forward-looking part of each old gate (nothing larger in the 5 seconds after; no stronger peak later) is not on the peak's own row, because it is not known yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "reader finds it on the rows that follow.",
+     "text": "A reader finds the forward-looking part on the rows that follow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "And the flow itself differs from the old one (the tape's side, every",
+     "text": "The flow itself differs from the old one, using the tape's side and every tick.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "tick). So the old events are not reproduced one for one.",
+     "text": "The old events are not reproduced one for one.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "What the gates threw away is there.",
+     "text": "What the gates threw away is there.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "No dead time at the start or end of a trade day.",
+     "text": "There is no dead time at the start or end of a trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "The whole book, not the top 10 levels (the row already carries it).",
+     "text": "The change is to use the whole book, not the top 10 levels, since the row already carries it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "The 20-second roll stays. It is the definition of the flow: without a span",
+     "text": "The 20-second roll stays and is the definition of the flow; without a span there is no flow, only single trades.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "20-second roll"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "trades, which are already on their own rows. CONFIRMED by Greg, 2026-11-16:",
+     "text": "The 20-second roll sits beside the single trades, which are already on their own rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "20-second roll"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "I believe that was the exception but there might be another somewhere too.",
+     "text": "Greg said: \"I believe that was the exception but there might be another somewhere too.\"",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "20-second roll"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "an addition to the individual outputs, never a replacement of them.",
+     "text": "The rule for any averaging is that it is an addition to the individual outputs, never a replacement of them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "New columns on every row (no row is added or removed): bought, sold",
+     "text": "Piece 1 writes new columns on every row, with no row added or removed: bought, sold and no-side size in the last 20 seconds, and the flow.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "and, on a row where a peak becomes known, the peak's side, size, the tick of its high,",
+     "text": "On a row where a peak becomes known, Piece 1 writes the peak's side, size, the tick of its high, its standing so far, how long it had been the highest, and the time since the peak before.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "The number of peaks. With the gates off there will be many more than the old events.",
+     "text": "The number of peaks is not promised; with the gates off there will be many more than the old events.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "number of peaks"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "The count is reported after the first trade day, and Greg hears before",
+     "text": "The count of peaks is reported after the first trade day, and Greg hears before anything is capped if it looks like running away.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "number of peaks"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "The 20 seconds are measured on the received clock (when each trade could be known).",
+     "text": "As built, the 20 seconds are measured on the received clock, when each trade could be known.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "20 seconds"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "The received time never goes backwards on these trade days; the program stops if it does.",
+     "text": "The received time never goes backwards on these trade days, and the program stops if it does.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "A trade side of B on the tape is the aggressor buying.",
+     "text": "A trade side of B on the tape is the aggressor buying.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "Checked on trade day Oct 2: of 18,534 B trades, 17,731",
+     "text": "Checked on trade day Oct 2, of 18,534 B trades, 17,731 printed at the best ask.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "trade day Oct 2"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 69,
+     "quote": "printed at the best ask and 254 above it, none at the bid;",
+     "text": "On trade day Oct 2, 254 of the B trades printed above the best ask, and none at the bid.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "trade day Oct 2"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 70,
+     "quote": "of 17,363 A trades, 16,440 at the best bid and 390",
+     "text": "On trade day Oct 2, of 17,363 A trades, 16,440 printed at the best bid and 390 below it.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "trade day Oct 2"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "below it, none at the ask.",
+     "text": "On trade day Oct 2, none of the A trades printed at the ask.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "trade day Oct 2"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 72,
+     "quote": "is a share of TIME: of the time so far in the trade day while there was a flow,",
+     "text": "Where the peak stands so far is a share of TIME: of the time so far in the trade day while there was a flow, the share during which the flow was smaller than this peak.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "where the peak stands so far"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "the share during which the flow was smaller than this peak. (The approved wording said",
+     "text": "The approved wording for where the peak stands so far said among the readings so far.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "where the peak stands so far"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "The original level was taken over one reading a second, which is time;",
+     "text": "The original level was taken over one reading a second, which is time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "0.85 level"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 74,
+     "quote": "which is time; counting ticks would weight busy",
+     "text": "Counting ticks instead would weight busy minutes more.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "is the time since the flow was last strictly larger. An equal reading does",
+     "text": "How long a reading had been the highest is the time since the flow was last strictly larger.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "how long it had been the highest"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "When it never was larger in the trade day, the figure is the time since the first trade and",
+     "text": "When the flow was never larger in the trade day, the figure is the time since the first trade, and a yes/no column says so.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "how long it had been the highest"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "A peak becomes known at the first tick where the size of the flow is lower",
+     "text": "A peak becomes known at the first tick where the size of the flow is lower than at the tick before, or the flow has gone empty.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "If the flow holds level, the high is the first tick at that level.",
+     "text": "If the flow holds level, the high is the first tick at that level.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "A high that has not come off by the last tick of the trade day (5 pm)",
+     "text": "A high that has not come off by the last tick of the trade day (5 pm) is not written as a peak.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "5 pm"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 81,
+     "quote": "inside the trade day on which it could become known. The receipt says whether one was standing.",
+     "text": "There is no row inside the trade day on which an unfinished high could become known, and the receipt says whether one was standing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "receipt"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "3 and 17 each ended with one; Oct 18 did not.",
+     "text": "Trade days Oct 2, 3 and 17 each ended with a standing high.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "trade day Oct 2",
+      "trade day Oct 3",
+      "trade day Oct 17"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "The flow starts empty at the first tick of the trade day.",
+     "text": "The flow starts empty at the first tick of the trade day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "Trades the tape gives no side for are counted in their",
+     "text": "Trades the tape gives no side for are counted in their own column.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "As first built, a high was judged on the size of the flow",
+     "text": "As first built, a high was judged on the size of the flow alone.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "When the flow changed side at an equal or larger size",
+     "text": "When the flow changed side at an equal or larger size, the high was carried across the change.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "the peak became known late, or was not recorded at all.",
+     "text": "The peak became known late, or was not recorded at all.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 1"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "found facts that came before their own peak was known, which exposed it.",
+     "text": "The recount of piece 2 found facts that came before their own peak was known, which exposed the fault.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "piece 2"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "Now a change of side ends a high, and the",
+     "text": "Now a change of side ends a high, and the flow on the new side starts its own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "All four trade days were run again and the earlier piece 1 files replaced.",
+     "text": "All four trade days were run again and the earlier piece 1 files were replaced.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "piece 1"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "Results (each in `CALC-flow_peak-<trade day>.json` on its `root-rows` branch):",
+     "text": "Each result is in CALC-flow_peak-<trade day>.json on its root-rows branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CALC-flow_peak-<trade day>.json",
+      "root-rows"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "| Trade day | Rows | Peaks | Peaks as first built | Recount | Playback |",
+     "text": "The results table gives, for each trade day, the rows, peaks, peaks as first built, the recount and the playback.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 1 results table"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "| Mon Oct 2 | 820,670 | 9,525 | 8,894 | equal on every row | equal at two cuts |",
+     "text": "Trade day Mon Oct 2 has 820,670 rows, 9,525 peaks, 8,894 peaks as first built, a recount equal on every row, and a playback equal at two cuts.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Mon Oct 2"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "| Tue Oct 3 | 879,497 | 10,577 | 9,910 | equal on every row | equal at two cuts |",
+     "text": "Trade day Tue Oct 3 has 879,497 rows, 10,577 peaks, 9,910 peaks as first built, a recount equal on every row, and a playback equal at two cuts.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Tue Oct 3"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "| Tue Oct 17 | 846,158 | 8,619 | 8,051 | equal on every row | equal at two cuts |",
+     "text": "Trade day Tue Oct 17 has 846,158 rows, 8,619 peaks, 8,051 peaks as first built, a recount equal on every row, and a playback equal at two cuts.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Tue Oct 17"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 102,
+     "quote": "The old detector recorded about 850 a UTC",
+     "text": "The old detector recorded about 850 peaks a UTC clock day.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "old detector"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "The check also caught one fault on its first run (a peak's",
+     "text": "The check also caught one fault on the first run: a peak's standing left out the stretch of flow still running at the tick it became known.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flow_peak"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "standing left out the stretch of flow still running at the tick it became known); fixed before anything was stored.",
+     "text": "The fault was fixed before anything was stored.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "Let's do the rest of the st 1 calcs plan in this next swoop so we aren't doing a piece at a time",
+     "text": "Greg said: \"Let's do the rest of the st 1 calcs plan in this next swoop so we aren't doing a piece at a time\".",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Step 1 calcs"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "piece 2 APPROVED by Greg 2026-11-16 (\"Build\"), BUILT and run on all four trade days",
+     "text": "Piece 2 was approved by Greg on 2026-11-16 (\"Build\") and built and run on all four trade days.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Piece 2"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "Piece 3 not built (his rule on labels). Piece 4 decided as B,",
+     "text": "Piece 3 is not built (his rule on labels), and Piece 4 is decided as B.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 3",
+      "Piece 4"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "is read from the same frozen detector and the programs it calls",
+     "text": "The what-it-did for the rest of Step 1 is read from the same frozen detector and the programs it calls.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "and from the lineage programs of 2026-08-17.",
+     "text": "The what-it-did is also read from the lineage programs of 2026-08-17.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-08-17",
+     "mentions": []
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "In the old work each event was one line, filled in afterwards with everything",
+     "text": "In the old work each event was one line, filled in afterwards with everything that happened in the minutes after it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "On a tick row that would be writing later facts onto an earlier row.",
+     "text": "On a tick row that would be writing later facts onto an earlier row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 116,
+     "line_end": 117,
+     "quote": "new one becomes known about every 9 seconds, and each is followed for minutes.",
+     "text": "On trade day Oct 2 a new peak becomes known about every 9 seconds, and each is followed for minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade day Oct 2"
+     ]
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "Claude's proposal, an explicit ask because it changes what is kept beside a row:",
+     "text": "Claude's proposal is an explicit ask because it changes what is kept beside a row.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "recorded at the tick where that fact becomes known, and it names its peak",
+     "text": "Under the proposal every fact about a peak is recorded at the tick where that fact becomes known, and it names its peak by the tick of the high.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "The facts are stored as their own table beside the rows, one line per fact,",
+     "text": "The facts are stored as their own table beside the rows, one line per fact, as the book pictures are.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "In the workbook each fact is shown on its tick row.",
+     "text": "In the workbook each fact is shown on its tick row.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "Several facts can become known on one tick (peaks on the same side end together",
+     "text": "Several facts can become known on one tick, since peaks on the same side end together when the flow turns.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "so no promise is made that they fit in one cell;",
+     "text": "No promise is made that several facts on one tick fit in one cell; the count is reported after the first trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "peak's story is cut short because a newer peak arrived, and Frankie sees each fact at the moment it could be known.",
+     "text": "Nothing is written back and no peak's story is cut short because a newer peak arrived; Frankie sees each fact at the moment it could be known.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Frankie"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "The halt and the open, for every figure in pieces 2 and 3.",
+     "text": "The halt and the open rules apply to every figure in pieces 2 and 3.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 2",
+      "Piece 3"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "Only ticks inside the trade day enter. A figure whose",
+     "text": "Only ticks inside the trade day enter the figures.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "stretch would run past 5 pm (the price moves after an ending late in the trade day,",
+     "text": "A figure whose stretch would run past 5 pm is empty with that reason.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5 pm"
+     ]
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "seconds 41 to 60 after a late peak, family A's second label) is empty with that reason.",
+     "text": "The seconds 41 to 60 after a late peak, family A's second label, are empty with that reason when they would run past 5 pm.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "family A"
+     ]
+    },
+    {
+     "line_start": 129,
+     "line_end": 130,
+     "quote": "empty with its reason when the peak comes inside the first 60 seconds of the trade day.",
+     "text": "A figure that needs the 60 seconds before a peak is empty with its reason when the peak comes inside the first 60 seconds of the trade day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "60 seconds"
+     ]
+    },
+    {
+     "line_start": 131,
+     "line_end": 131,
+     "quote": "seconds with no flow is filled from the reading before it, as the original did;",
+     "text": "A stretch inside those 60 seconds with no flow is filled from the reading before it, as the original did, and that is stated on the fact.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "For every peak, as it plays out: how fast the flow faded, when it ended,",
+     "text": "Piece 2 wants, for every peak as it plays out, how fast the flow faded and when it ended.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 2"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "Each fact on the row where it becomes known.",
+     "text": "Each fact goes on the row where it becomes known.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Piece 2"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "For each event, read once a second:",
+     "text": "The old method read each event once a second.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "The fade: the first second at which the flow had stayed at or below 50, 25 and 10 percent",
+     "text": "The old fade was the first second at which the flow had stayed at or below 50, 25 and 10 percent of the peak for 3 seconds in a row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "seconds in a row, and the first at which it had stayed at or below zero.",
+     "text": "The old fade also recorded the first second at which the flow had stayed at or below zero.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "the peak, so nothing later than 58 seconds could be recorded.",
+     "text": "The old fade was looked for only in the 60 seconds after the peak, so nothing later than 58 seconds could be recorded.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "58 seconds"
+     ]
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "The ending: the first time after the peak that the flow had been at or through zero",
+     "text": "The old ending was the first time after the peak that the flow had been at or through zero for 3 seconds in a row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 143,
+     "line_end": 143,
+     "quote": "Late pressure: bought minus sold over bought plus sold, in seconds 41 to 60 after the peak.",
+     "text": "Late pressure is bought minus sold over bought plus sold, in seconds 41 to 60 after the peak.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "late pressure"
+     ]
+    },
+    {
+     "line_start": 144,
+     "line_end": 144,
+     "quote": "average book imbalance of the top 10 levels over the same seconds",
+     "text": "The late book is the average book imbalance of the top 10 levels over the same seconds, with its change from the 20 seconds before the peak.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "late book"
+     ]
+    },
+    {
+     "line_start": 146,
+     "line_end": 146,
+     "quote": "The after-state: one of four fixed names, from whether the flow reached zero inside 60 seconds",
+     "text": "The old after-state is one of four fixed names, from whether the flow reached zero inside 60 seconds and the sign of the late pressure.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "after-state"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "The price after the ending: the move in ticks at 5, 10, 20, 30, 60, 120 and 300 seconds,",
+     "text": "The old price-after read the move in ticks at 5, 10, 20, 30, 60, 120 and 300 seconds after the ending.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "each called continuation, reversal or chop by a 2-tick rule.",
+     "text": "The old price-after called each move continuation, reversal or chop by a 2-tick rule.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "An event with no reading in its 121 seconds was dropped.",
+     "text": "An event with no reading in its 121 seconds was dropped.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "change this. Let the data be what it is and then we group",
+     "text": "Greg said on 2026-11-16: \"change this. Let the data be what it is and then we group after we see how they separate.\"",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Piece 2 fixed marks"
+     ]
+    },
+    {
+     "line_start": 153,
+     "line_end": 153,
+     "quote": "No fixed mark is kept. No 50, 25 and 10 percent, no 3 seconds, no seconds 41",
+     "text": "On Greg's word no fixed mark is kept: no 50, 25 and 10 percent, no 3 seconds, no seconds 41 to 60.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Piece 2 fixed marks"
+     ]
+    },
+    {
+     "line_start": 154,
+     "line_end": 154,
+     "quote": "no seven moments, no 2 ticks, no state names, no continuation, reversal or chop.",
+     "text": "On Greg's word there are no seven moments, no 2 ticks, no state names, and no continuation, reversal or chop.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "Piece 2 fixed marks"
+     ]
+    },
+    {
+     "line_start": 155,
+     "line_end": 155,
+     "quote": "recorded as it happened, and the grouping is made afterwards from what the data shows.",
+     "text": "What a peak did is recorded as it happened, and the grouping is made afterwards from what the data shows.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 157,
+     "line_end": 157,
+     "quote": "For each peak, every turn in its story is recorded at the tick it happens, naming its peak:",
+     "text": "For each peak, every turn in its story is recorded at the tick it happens, naming its peak.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 158,
+     "line_end": 158,
+     "quote": "The fade. Each time the flow sets a new low since the high: how much of the peak is left,",
+     "text": "The fade records each time the flow sets a new low since the high: how much of the peak is left, and the time since the high.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 159,
+     "line_end": 159,
+     "quote": "That is the whole way down, step by step, with no level picked in advance.",
+     "text": "The fade is the whole way down, step by step, with no level picked in advance.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 160,
+     "line_end": 160,
+     "quote": "Reaching zero. The first tick the flow is at zero, has crossed to the other side,",
+     "text": "Reaching zero is the first tick the flow is at zero, has crossed to the other side, or has gone empty, recorded as the time since the high.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "Coming back. The first tick after that at which the flow is back on the peak's side:",
+     "text": "Coming back is the first tick after reaching zero at which the flow is back on the peak's side, recorded with how long it had stayed away.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "The 3 seconds becomes a measured length, whatever it turns out to be.",
+     "text": "The 3 seconds becomes a measured length, whatever it turns out to be.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3 seconds"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "Beaten. If, before reaching zero, the flow rises above the peak's own size,",
+     "text": "Beaten is when, before reaching zero, the flow rises above the peak's own size, so the peak has been overtaken by a larger one.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 166,
+     "line_end": 166,
+     "quote": "Still open at 5 pm, if none of those has happened.",
+     "text": "A peak is still open at 5 pm if none of those has happened.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "5 pm"
+     ]
+    },
+    {
+     "line_start": 168,
+     "line_end": 168,
+     "quote": "Every one of these facts carries, at its own tick: the last trade price,",
+     "text": "Every one of these facts carries, at its own tick, the last trade price and the highest and lowest trade price since the high.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 169,
+     "line_end": 169,
+     "quote": "The move in price is whatever it was, in the tape's own prices.",
+     "text": "The move in price is whatever it was, in the tape's own prices.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "The bought, sold and book figures at that tick are already on the row the fact names.",
+     "text": "The bought, sold and book figures at that tick are already on the row the fact names.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "Where a peak's story ends (Claude's call): at \"coming back\", or at \"beaten\", or at 5 pm.",
+     "text": "Where a peak's story ends was Claude's call: at coming back, at beaten, or at 5 pm.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "5 pm"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "Without an end, every later turn of the trade day would be a fact about every earlier peak.",
+     "text": "Without an end, every later turn of the trade day would be a fact about every earlier peak.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "A peak that is never beaten and never reaches zero stays open to the end of the trade day.",
+     "text": "A peak that is never beaten and never reaches zero stays open to the end of the trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 176,
+     "line_end": 176,
+     "quote": "Also as before: read at every tick; the whole book; no peak dropped; nothing from outside the trade day;",
+     "text": "Also as before, the piece is read at every tick, uses the whole book, drops no peak, and uses nothing from outside the trade day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 177,
+     "line_end": 177,
+     "quote": "The number of facts is reported after the first trade day, and",
+     "text": "The number of facts is reported after the first trade day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "number of facts"
+     ]
+    },
+    {
+     "line_start": 178,
+     "line_end": 178,
+     "quote": "Greg hears before anything is capped.",
+     "text": "Greg hears before anything is capped.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "number of facts"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "Markets `6a468af`, `root/calcs/peak_story.py`; the runner can now keep a table beside the rows.",
+     "text": "Piece 2 as built is on Markets commit 6a468af in root/calcs/peak_story.py, and the runner can now keep a table beside the rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "6a468af",
+      "root/calcs/peak_story.py"
+     ]
+    },
+    {
+     "line_start": 183,
+     "line_end": 183,
+     "quote": "The facts are their own table, one line per fact: the tick it became known,",
+     "text": "As built, the facts are their own table with one line per fact, giving the tick it became known and the peak it is about.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "peak_story.py"
+     ]
+    },
+    {
+     "line_start": 185,
+     "line_end": 185,
+     "quote": "A column on each row gives how many facts became known at that tick.",
+     "text": "A column on each row gives how many facts became known at that tick.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 186,
+     "line_end": 186,
+     "quote": "The low a rise started from is read on the peak's own side: among the ticks after the high",
+     "text": "The low a rise started from is read on the peak's own side, among the ticks after the high of the peak before.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "the last one at which the flow on this side was lowest (no flow counts as zero).",
+     "text": "The low is the last tick at which the flow on this side was lowest, with no flow counting as zero.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "After a peak on the other side, that is where the other peak's high ended.",
+     "text": "After a peak on the other side, the low is where that other peak's high ended.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "A peak's first facts come at the tick it becomes known",
+     "text": "A peak's first facts come at the tick it becomes known, its build-up and its first step down or reaching zero.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "is the flow on the peak's side going strictly above the peak's size before it reached zero.",
+     "text": "Beaten is the flow on the peak's side going strictly above the peak's size before it reached zero.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "beaten"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "A peak whose story has not ended at the last tick of the trade day is listed in its own small file,",
+     "text": "A peak whose story has not ended at the last tick of the trade day is listed in its own small file, not on a row.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": []
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "there is no tick inside the trade day at which",
+     "text": "There is no tick inside the trade day at which still open could become known.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "still open"
+     ]
+    }
+   ]
+  }
+ ]
+}

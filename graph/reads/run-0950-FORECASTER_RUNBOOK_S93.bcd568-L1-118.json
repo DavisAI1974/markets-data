@@ -1,0 +1,1169 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/FORECASTER_RUNBOOK_S93.md@4f6172fb96#L1-L118",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Everything is BUILT and ready to run. This is the explicit \"what we want to do, why, and exactly how\" for the",
+     "text": "Everything is built and ready to run; the runbook is the explicit what, why and how for the next session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECASTER RUNBOOK",
+      "S93"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "Read `SESSION_HANDOFF_2026-07-14_S92.md` first for the state; this is the operating manual.",
+     "text": "The state is in SESSION_HANDOFF_2026-07-14_S92.md and this runbook is the operating manual.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-14_S92.md"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "Hand-coded entrance/exit/hold rules are RIGID — a coded threshold (\"ride if move > $350\") is a POOLED decision",
+     "text": "Hand-coded entrance, exit and hold rules are rigid, and a coded threshold such as ride if move > $350 is a pooled decision.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "entrance/exit/hold rules",
+      "ride if move > $350"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "applied to every situation blindly, so it clips winners and eats losers whenever the moment isn't average. We",
+     "text": "A pooled coded threshold is applied to every situation blindly, so it clips winners and eats losers whenever the moment is not average.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pooled threshold"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "an agent that has learned WHY natural gas moves (a \"brain\" of general",
+     "text": "The rigid rules are being replaced with a coach: an agent that has learned why natural gas moves, held as a brain of general patterns.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach",
+      "brain"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "patterns + mechanisms) and reads THIS instant's fingerprint to call the play for THAT moment — per-event",
+     "text": "The coach reads this instant's fingerprint to call the play for that moment, as per-event judgment and not a pooled rule.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach",
+      "fingerprint"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "The coach calls: when to enter, hang back, ride, let go, buy/sell.",
+     "text": "The coach calls when to enter, hang back, ride, let go, and buy or sell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "watches the live tape and suggests adjustments. We follow the coach.",
+     "text": "A second agent watches the live tape and suggests adjustments, and the team follows the coach.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "second agent",
+      "coach"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "forecast days BLIND from the brain, score vs actual, distill the",
+     "text": "The coach is built by a self-growing loop that forecasts days blind from the brain, scores against actual, and distills the lessons.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "self-growing loop"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "repeat over the whole year until the forecasts are near-perfect BLIND",
+     "text": "The loop repeats over the whole year until the forecasts are near-perfect blind.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "whole year"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "then that brain IS the coach.",
+     "text": "Once the forecasts are near-perfect blind, the brain is the coach.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "brain",
+      "coach"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "holds the current PLAYS (run `python research/kalshi/forecast_harness.py brain-show`):",
+     "text": "ng_brain.json holds the current plays, viewable by running forecast_harness.py brain-show.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ng_brain.json",
+      "forecast_harness.py brain-show"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "`dip_imb_level` (pre-entry order-flow imbalance) calls a",
+     "text": "The direction.flow_nowcast play uses dip_imb_level (pre-entry order-flow imbalance) to call a leg's side.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.flow_nowcast",
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "leg's SIDE: 7%/93% terciles, OOS-validated 100% on strong flow (34/34, 3 unseen days).",
+     "text": "The flow nowcast uses 7%/93% terciles and was OOS-validated at 100% on strong flow (34/34, 3 unseen days).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction.flow_nowcast",
+      "34/34"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "leg is born) — perfect for the Kalshi lag: know NG's way, fire before Kalshi reprices.",
+     "text": "The flow nowcast reads flow as the leg is born and is perfect for the Kalshi lag: know NG's way and fire before Kalshi reprices.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi lag",
+      "NOWCAST"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "the $350 crossing = a 92% \"keep riding\" event; $500 = 100%. Real-time.",
+     "text": "In ride.magnitude_staircase the $350 crossing is a 92% keep-riding event and $500 is 100%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ride.magnitude_staircase"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "a leg lives while the far-side book RECRUITS liquidity ahead of it; it tops",
+     "text": "In exit.recruitment_reversal a leg lives while the far-side book recruits liquidity ahead of it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exit.recruitment_reversal"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "when the far side stops/gets eaten (turn_far_thinning flips positive) + support collapses.",
+     "text": "A leg tops when the far side stops or gets eaten (turn_far_thinning flips positive) and support collapses.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "turn_far_thinning",
+      "exit.recruitment_reversal"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "— grind holds, front-loaded spike round-trips.",
+     "text": "In shape.grind_vs_spike a grind holds while a front-loaded spike round-trips.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "shape.grind_vs_spike"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "weekday archetype + storage-surprise-magnitude (weak day-level trend-vs-range priors).",
+     "text": "The daytype plays are a weekday archetype and storage-surprise-magnitude, giving weak day-level trend-vs-range priors.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daytype.*"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "All warm-season (12 days), per-event, exemplar-cited. NOT yet winter-tested.",
+     "text": "All the plays rest on 12 warm-season days, per-event and exemplar-cited, and are not yet winter-tested.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "12 warm-season days"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "returns every leg with the FULL fingerprint (flow/dipole, exhaustion suite, turning-point turn_*, surprise, curve, weather, outcomes).",
+     "text": "month_characterize.py characterize_day returns every leg with the full fingerprint: flow/dipole, exhaustion suite, turning-point, surprise, curve, weather and outcomes.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/month_characterize.py",
+      "characterize_day"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "This is the tape reader the whole program runs on.",
+     "text": "month_characterize is the tape reader the whole program runs on.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "month_characterize"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "the machine brain. Plays are numeric + status-tagged.",
+     "text": "ng_brain.json is the machine brain, with plays that are numeric and status-tagged.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "the executable playbook backtest (the rigid baseline the adaptive coach",
+     "text": "coach_replay.py is the executable playbook backtest, the rigid baseline the adaptive coach must beat.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/coach_replay.py"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "Applies the plays per leg, GROSS, per-event, no pooling.",
+     "text": "coach_replay applies the plays per leg, gross, per event, with no pooling.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach_replay.py"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 39,
+     "quote": "PASS. Canary-side + INDICATIVE capture proxy.",
+     "text": "coach_replay --selftest passes, and its canary-side capture proxy is indicative.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach_replay --selftest",
+      "capture proxy"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "turn-key loop helpers: `decision-state` (blind-safe state for a group),",
+     "text": "forecast_harness.py provides turn-key loop helpers, including decision-state for blind-safe group state.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/forecast_harness.py",
+      "decision-state"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "`overlay` (guess-vs-actual render), `brain-show`. `--selftest` PASS.",
+     "text": "forecast_harness.py overlay renders guess-vs-actual, brain-show shows the brain, and --selftest passes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "overlay",
+      "brain-show",
+      "--selftest"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "the next 12 blind days' decision-state, staged.",
+     "text": "scratchpad/ng_group2_decision_state.json stages the decision-state for the next 12 blind days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "scratchpad/ng_group2_decision_state.json"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Repeat this cycle, walking forward through the year; each pass the brain grows:",
+     "text": "The loop repeats the cycle walking forward through the year, and each pass the brain grows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "loop cycle"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "of ~12 NG days never used in any prior pass (learn=12, blind1=12, group2 staged).",
+     "text": "Step (a) picks a new group of about 12 NG days never used in any prior pass.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "step (a)",
+      "learn=12",
+      "blind1=12",
+      "group2"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "python research/kalshi/forecast_harness.py decision-state --days D1,D2,... --out scratchpad/grpN_state.json",
+     "text": "The decision-state command for a group is run with --days and writes scratchpad/grpN_state.json.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "decision-state",
+      "grpN_state.json"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Spawn an agent; give it `knowledge/ng_brain.json` + the group's",
+     "text": "Step (b), the blind forecast, spawns an agent given ng_brain.json and the group's decision-state JSON.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "step (b)",
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "It applies the brain to guess each day's curve (archetype + cumulative-move trajectory),",
+     "text": "The blind-forecast agent applies the brain to guess each day's curve as archetype plus cumulative-move trajectory.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind forecast agent"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "HARD RULE: it must NOT load the tape / characterize_day for these",
+     "text": "Hard rule: the blind-forecast agent must not load the tape or call characterize_day for these days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "characterize_day"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "(This is the blind wall; peeking invalidates the test.)",
+     "text": "The blind wall exists because peeking invalidates the test.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind wall"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "python research/kalshi/forecast_harness.py overlay --forecasts scratchpad/grpN_forecasts.json --out",
+     "text": "Step (c), score, runs forecast_harness.py overlay on grpN_forecasts.json to render an overlay.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "step (c)",
+      "overlay",
+      "grpN_forecasts.json"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Greg looks at the overlays (per-day, no pooling). Mark days \"DONE\" (nailed) so future passes skip them.",
+     "text": "Greg looks at the overlays per day with no pooling, and days marked DONE are skipped by future passes.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "overlays",
+      "DONE"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "The agent distills what it learned (new/refined plays, exemplars, confidence) and MERGES into",
+     "text": "Step (d), merge: the agent distills new or refined plays, exemplars and confidence and merges them into ng_brain.json.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "step (d)",
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "(bump `meta.version`, append to `NG_BEHAVIOR_KNOWLEDGE.md` growth log). Commit.",
+     "text": "The merge bumps meta.version, appends to NG_BEHAVIOR_KNOWLEDGE.md growth log, and is committed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "meta.version",
+      "NG_BEHAVIOR_KNOWLEDGE.md"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "When the year is built, LOOP BACK to the earliest/worst days and refine with the grown brain",
+     "text": "Step (e): once the year is built, the loop goes back to the earliest and worst days and refines with the grown brain.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "step (e)"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "(early forecasts are worst). Converge until near-perfect BLIND.",
+     "text": "Early forecasts are the worst, and the loop converges until near-perfect blind.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "early forecasts"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "run several agents (one group each), merge at checkpoints (a coordinator folds their",
+     "text": "Multi-agent running uses several agents, one group each, merged at checkpoints by a coordinator.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MULTI-AGENT / AWS"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "proposed additions — cleaner than live-write races). To go hands-free (Greg's phone free): a scheduled Routine",
+     "text": "Coordinator merging is cleaner than live-write races, and going hands-free would use a scheduled Routine or an EC2 box.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "scheduled Routine",
+      "EC2 box"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "or an EC2 box runs (a)-(d) autonomously — REQUIRES durable creds (the GH secrets / box config), not",
+     "text": "Hands-free running requires durable credentials (the GH secrets or box config), not session-pasted ones.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "durable creds",
+      "GH secrets"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "applies the plays leg-by-leg and reports per-event gross.",
+     "text": "coach_replay applies the plays leg-by-leg and reports per-event gross figures.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach_replay.py"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "S93 work: add the venue, Kalshi echo via the lag (`lag_join.py`) AND/OR NYMEX options (section 6).",
+     "text": "S93 work adds the venue, a Kalshi echo via the lag (lag_join.py) and/or NYMEX options.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join.py",
+      "NYMEX options"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "No fee, slippage or fill model enters the replay (Greg, 2026-11-08 and 2026-11-16).",
+     "text": "No fee, slippage or fill model enters the replay, per Greg's rule of 2026-11-08 and 2026-11-16.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "replay",
+      "2026-11-08",
+      "2026-11-16"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "cost rules are not written yet; they start fresh, for Kalshi only.",
+     "text": "Kalshi execution and cost rules are not written yet and start fresh, for Kalshi only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi cost rules"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "Blind-refine can slide into memorizing the training days (looks",
+     "text": "Blind refinement can slide into memorizing the training days, which looks perfect but is worthless live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Blind-refine"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "The brain must be patterns + mechanism + n.",
+     "text": "The brain must be patterns, mechanism and n.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "brain"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "never touched in any pass) + **forward-live** — not the training year.",
+     "text": "Skill is judged on a true holdout of days never touched in any pass, plus forward-live, not the training year.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "TRUE HOLDOUT",
+      "forward-live"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "Every play paper-trades on Kalshi demo before real",
+     "text": "Every play paper-trades on Kalshi demo before real orders (provisional until live).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi demo"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "The coach adapts WITHIN bounded risk caps (the \"rules of the game\" Greg will hand it).",
+     "text": "The coach adapts within bounded risk caps, the rules of the game Greg will hand it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "risk caps"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "An extreme rate is a LEAD; individual numbers pinpoint the WHEN.",
+     "text": "An extreme rate is a lead, and individual numbers pinpoint the when.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-event"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "Our edge is KNOWING NG's move (direction nowcast + magnitude + top). The Kalshi echo is one way to monetize it;",
+     "text": "The edge is knowing NG's move through direction nowcast, magnitude and top, and the Kalshi echo is one way to monetize it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX options"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "NYMEX options on NG futures are likely the bigger, more liquid, more direct vehicle",
+     "text": "NYMEX options on NG futures are likely the bigger, more liquid, more direct vehicle.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX options",
+      "NG futures"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "rather than a lagging binary. S93 scoping:",
+     "text": "Trading the move itself is preferred over a lagging binary contract.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lagging binary"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "We already pull the NG futures tape (Databento GLBX).",
+     "text": "The NG futures tape is already pulled from Databento GLBX.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento GLBX",
+      "NG futures tape"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "the options chain + greeks from Databento (definitions + a quotes/OPRA-equivalent schema); map our direction/",
+     "text": "The plan is to pull the NG options chain and greeks from Databento, with definitions and a quotes or OPRA-equivalent schema.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG options",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "magnitude/timing calls onto option structures (long calls/puts for direction+magnitude, spreads for defined",
+     "text": "Direction and magnitude calls map onto long calls or puts, and spreads are used for defined risk.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "option structures",
+      "spreads"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "risk, short premium into exhaustion/range days).",
+     "text": "Short premium is considered into exhaustion or range days.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "short premium"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "Why it fits the coach: the plays already speak the option language",
+     "text": "The plays already speak the option language, so they fit the coach.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach",
+      "option language"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "($350/$500 staircase = expected move = strike/expiry selection), timing (US-session concentration = intraday",
+     "text": "The $350/$500 staircase gives the expected move for strike and expiry selection, and timing gives US-session concentration.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "$350/$500 staircase",
+      "US-session concentration"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "exhaustion (when to take profit / flip). The coach calls the option play.",
+     "text": "Exhaustion gives when to take profit or flip, and the coach calls the option play.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion",
+      "option play"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "NYMEX needs an FCM/broker (data-only env can't route orders) — a go-live cost, like Kalshi",
+     "text": "NYMEX needs an FCM or broker to route orders, which is a go-live cost like Kalshi's.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "FCM/broker"
+     ]
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "needs a funded account + RSA key. Paper/analog-validate first.",
+     "text": "Kalshi needs a funded account and RSA key, and NYMEX options should be paper or analog-validated first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RSA key",
+      "Paper/analog-validate"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "a `nymex_options` survey — what NG option products exist, their liquidity/tick/fees, what",
+     "text": "The first step in S93 is a nymex_options survey of NG option products, their liquidity, tick and fees.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_options survey"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "Databento serves, and how each of our plays maps to an option structure.",
+     "text": "The survey also covers what Databento serves and how each play maps to an option structure.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "calls as option trades (was the edge tradeable net-of-premium?).",
+     "text": "Open question: was the edge tradeable net of premium when a few best historical calls are priced as option trades?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "net-of-premium"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "verify the year finished (watch `deploy/box-logs/` -> DONE; span should reach 2026-07). Then",
+     "text": "Hygiene step: verify the box year finished by watching deploy/box-logs for DONE, with span reaching 2026-07.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "deploy/box-logs/",
+      "2026-07"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "python research/kalshi/pull_year_mbp10.py --reconcile-names --start 2025-07 --end 2026-07 --dest",
+     "text": "Then run pull_year_mbp10.py with --reconcile-names over 2025-07 to 2026-07 to the S3 nymex destination.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py",
+      "bucket-568968024170-us-east-2-an"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "rename date-only -> dow + write week markers). Then a",
+     "text": "The reconcile step renames date-only files to dow and writes week markers, then a FINAL Monday sweep follows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "redownload_mondays.py",
+      "FINAL Monday sweep"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "the box minted NEW corrupt Mondays past Sep as it advanced; the runner finds all sub-5KB Mondays.",
+     "text": "The box minted new corrupt Mondays past September as it advanced, and the runner finds all sub-5KB Mondays.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "corrupt Mondays",
+      "sub-5KB Mondays"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "(now clean) -> the distinct weekend-gap shape -> add a Monday play to the brain.",
+     "text": "After Mondays are clean, characterize NG Mondays, find the distinct weekend-gap shape and add a Monday play to the brain.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG Mondays",
+      "weekend-gap shape"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "(DATABENTO_API_KEY, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY) -> enable the S3",
+     "text": "Greg is to add the three GH secrets: DATABENTO_API_KEY, AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "workflows (NYMEX-forward AFTER box+reconcile; NWS-hourly anytime). Then git data-branch pushes stop.",
+     "text": "The S3 workflows are enabled after that: NYMEX-forward after box and reconcile, NWS-hourly anytime, and git data-branch pushes then stop.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX-forward",
+      "NWS-hourly"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 108,
+     "quote": "data-branch pushes stop. - **ROTATE the keys** (standing).",
+     "text": "Rotate the keys, as a standing item.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROTATE the keys"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "Direction from-flat FORECAST (vs today's nowcast) · the LIVE running turn-track (far_thinning neg->pos as the",
+     "text": "Open frontier: a direction from-flat forecast compared with today's nowcast.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "from-flat forecast",
+      "nowcast"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "the LIVE running turn-track (far_thinning neg->pos as the",
+     "text": "Open frontier: the live running turn-track, with far_thinning going negative to positive as the exit.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "turn-track",
+      "far_thinning"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "exit) · WINTER/backwardation regime (the decisive OOS test) · direction data (forward news, real consensus,",
+     "text": "Open frontier: the WINTER/backwardation regime as the decisive OOS test, and direction data.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WINTER/backwardation regime",
+      "direction data"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "day-ahead/spot pipeline noms, overnight-lean) · the NYMEX-options vehicle (section 6).",
+     "text": "Open frontier also includes day-ahead/spot pipeline noms, overnight-lean and the NYMEX-options vehicle.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "day-ahead/spot pipeline noms",
+      "overnight-lean",
+      "NYMEX-options vehicle"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "run the loop (build the year of blind forecasts, grow the brain), prove the plays",
+     "text": "The one-line S93 plan is to run the loop, building the year of blind forecasts and growing the brain.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S93"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "(coach replay, gross), start the NYMEX-options vehicle survey — all under the guard (general rules, true holdout,",
+     "text": "The S93 plan is also to prove the plays with coach replay gross, and start the NYMEX-options survey under the guard.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach replay",
+      "NYMEX-options vehicle survey"
+     ]
+    }
+   ]
+  }
+ ]
+}

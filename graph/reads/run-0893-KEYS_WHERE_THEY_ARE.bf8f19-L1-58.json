@@ -1,0 +1,692 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/KEYS_WHERE_THEY_ARE.md@a7eca54a27#L1-L58",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Write those into something so i don't have to keep finding them for you every chat",
+     "text": "Greg asked on 2026-11-24 that the key names and places be written into something so he does not have to keep finding them for Claude every chat.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "keys and tokens never in any file, print or commit",
+     "text": "Item 32 of the platform checklist is a rule that keys and tokens are never kept in any file, print or commit.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "item 32 of the platform checklist"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "paper-trading-platform are public. So this file holds the NAMES and the PLACES",
+     "text": "The markets-data and paper-trading-platform repositories are public, so the file holds only the names and places of keys, not their values.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets-data",
+      "paper-trading-platform",
+      "KEYS_WHERE_THEY_ARE.md"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "the place by name. It does not ask Greg for a key",
+     "text": "A session checks a key's place by name and does not ask Greg for a key.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Pushover application token (application \"Paper trade alert\")",
+     "text": "The Pushover application token of the application \"Paper trade alert\" is named PUSHOVER_APP_TOKEN.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_APP_TOKEN",
+      "Paper trade alert"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "GitHub: paper-trading-platform, Settings, Secrets and variables, Actions",
+     "text": "PUSHOVER_APP_TOKEN is kept in GitHub at paper-trading-platform, Settings, Secrets and variables, Actions.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_APP_TOKEN",
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "every paper workflow and the run-end notice",
+     "text": "PUSHOVER_APP_TOKEN is read by every paper workflow and the run-end notice.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_APP_TOKEN"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Pushover user key | `PUSHOVER_USER_KEY` | the same place",
+     "text": "The Pushover user key, named PUSHOVER_USER_KEY, is kept in the same place as PUSHOVER_APP_TOKEN.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_USER_KEY",
+      "PUSHOVER_APP_TOKEN"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "The same two, for a session",
+     "text": "For a session the same two Pushover names apply.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_APP_TOKEN",
+      "PUSHOVER_USER_KEY"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "the \"Markets\" cloud environment, as environment variables",
+     "text": "For a session the two Pushover names are kept in the \"Markets\" cloud environment as environment variables.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Pushover takes them in the request body, so a network secret cannot carry them",
+     "text": "Pushover takes the two names in the request body, so a network secret cannot carry them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pushover"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "the agent budget hook; a test notice from a session",
+     "text": "The two Pushover names are read by the agent budget hook and by a test notice from a session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent budget hook"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "markets-data deploy key | `MARKETS_DATA_DEPLOY_KEY` | GitHub Actions secrets, paper-trading-platform",
+     "text": "The markets-data deploy key, named MARKETS_DATA_DEPLOY_KEY, is kept in GitHub Actions secrets of paper-trading-platform.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MARKETS_DATA_DEPLOY_KEY",
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "markets-data token | `MARKETS_DATA_TOKEN` | the same place",
+     "text": "The markets-data token, named MARKETS_DATA_TOKEN, is kept in the same place as the deploy key.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MARKETS_DATA_TOKEN",
+      "MARKETS_DATA_DEPLOY_KEY"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Capture key | `PAPER_CAPTURE_KEY` | the same place",
+     "text": "The capture key, named PAPER_CAPTURE_KEY, is kept in the same place as the deploy key.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_CAPTURE_KEY",
+      "MARKETS_DATA_DEPLOY_KEY"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "Phone page writer token | `PAPER_RELAY_TOKEN` | the same place, and on Render",
+     "text": "The phone page writer token, named PAPER_RELAY_TOKEN, is kept in the same place and on Render.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_RELAY_TOKEN",
+      "Render"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "GitHub Actions VARIABLE (not a secret)",
+     "text": "The phone page address, named PAPER_RELAY_URL, is a GitHub Actions variable and not a secret.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_RELAY_URL"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Phone page password | `PAPER_VIEW_PASSWORD` | Render only",
+     "text": "The phone page password, named PAPER_VIEW_PASSWORD, is kept on Render only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_VIEW_PASSWORD",
+      "Render"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Databento | `DATABENTO_API_KEY` | GitHub Actions secrets; in a cloud session",
+     "text": "The Databento key, named DATABENTO_API_KEY, is kept in GitHub Actions secrets.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "in a cloud session the proxy signs requests to hist.databento.com by itself",
+     "text": "In a cloud session the proxy signs requests to hist.databento.com by itself.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "hist.databento.com"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "tastytrade SANDBOX test keys | `TASTY_SANDBOX_*` | `tasty-sandbox.env`",
+     "text": "The tastytrade SANDBOX test keys, named TASTY_SANDBOX_*, are kept in tasty-sandbox.env beside this file.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "TASTY_SANDBOX_*",
+      "tasty-sandbox.env"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "on Greg's word (\"they are only test keys\")",
+     "text": "Greg's word is that the tastytrade sandbox keys are only test keys.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "TASTY_SANDBOX_*"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "sandbox only",
+     "text": "The tastytrade SANDBOX test keys are for sandbox use only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "TASTY_SANDBOX_*"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "How a session checks, without printing a value",
+     "text": "A session checks a key without printing its value.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "test -n \"$PUSHOVER_APP_TOKEN\" && echo set",
+     "text": "A session checks the Pushover app token by the command test -n \"$PUSHOVER_APP_TOKEN\" && echo set.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_APP_TOKEN"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "the two Pushover names were NOT set in the Markets environment",
+     "text": "On 2026-11-24, at the end of the twenty-second session, the two Pushover names were not set in the Markets environment.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Greg showed both values in screenshots in that chat; Claude wrote them nowhere",
+     "text": "Greg showed both Pushover values in screenshots in that chat, and Claude wrote them nowhere.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": []
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "A session cannot enter them: the environment's own rule is that the person types a secret into its settings",
+     "text": "A session cannot enter the Pushover names: the environment's own rule is that the person types a secret into its settings.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 27,
+     "line_end": 28,
+     "quote": "session; the first run's start notice shows it",
+     "text": "Whether the GitHub Actions secret PUSHOVER_APP_TOKEN holds the token of the application \"Paper trade alert\" cannot be read from a session; the first run's start notice shows it.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_APP_TOKEN",
+      "Paper trade alert"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Read from `purchased_mbo_paper.yml` and `.github/actions/markets-data/action.yml` on the platform branch",
+     "text": "The stored-tape run's needs were read from purchased_mbo_paper.yml and .github/actions/markets-data/action.yml on the platform branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "purchased_mbo_paper.yml",
+      ".github/actions/markets-data/action.yml"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "The workflow reads every one of these from GitHub by itself",
+     "text": "The stored-tape workflow reads every one of these keys from GitHub by itself.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "No session holds one, needs one, or asks Greg for one",
+     "text": "No session holds, needs, or asks Greg for any of these stored-tape keys.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "yes: it pushes the run's records",
+     "text": "MARKETS_DATA_DEPLOY_KEY is needed for the stored-tape run because it pushes the run's records.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MARKETS_DATA_DEPLOY_KEY",
+      "purchased-archive"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "set: the verification runs used it and passed",
+     "text": "MARKETS_DATA_DEPLOY_KEY is set, and the verification runs used it and passed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MARKETS_DATA_DEPLOY_KEY"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "yes: the runner refuses to start without them",
+     "text": "PUSHOVER_APP_TOKEN and PUSHOVER_USER_KEY are needed for the stored-tape run, and the runner refuses to start without them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PUSHOVER_APP_TOKEN",
+      "PUSHOVER_USER_KEY"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "recorded as set by Codex on 2026-11-23",
+     "text": "The two Pushover names were recorded as set by Codex on 2026-11-23.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": "2026-11-23",
+     "mentions": [
+      "PUSHOVER_APP_TOKEN",
+      "PUSHOVER_USER_KEY"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "yes: the runner refuses to start without the phone page",
+     "text": "PAPER_RELAY_URL and PAPER_RELAY_TOKEN are needed for the stored-tape run, and the runner refuses to start without the phone page.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_RELAY_URL",
+      "PAPER_RELAY_TOKEN"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "NOT listed when Codex looked on 2026-11-23; not seen since",
+     "text": "PAPER_RELAY_URL and PAPER_RELAY_TOKEN were NOT listed when Codex looked on 2026-11-23 and have not been seen since.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Codex",
+     "said_on": "2026-11-23",
+     "mentions": [
+      "PAPER_RELAY_URL",
+      "PAPER_RELAY_TOKEN"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "with the deploy key the push goes over SSH and the token is never read",
+     "text": "MARKETS_DATA_TOKEN is not needed for the stored-tape run, because with the deploy key the push goes over SSH and the token is never read.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MARKETS_DATA_TOKEN"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "only the `purchased-capture` and `live-capture` tapes read it",
+     "text": "PAPER_CAPTURE_KEY is not needed for the stored-tape run, because only the purchased-capture and live-capture tapes read it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_CAPTURE_KEY",
+      "purchased-capture",
+      "live-capture"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "only a live recording reads it",
+     "text": "DATABENTO_API_KEY is not needed for the stored-tape run, because only a live recording reads it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "the platform is our own; it sends no order anywhere",
+     "text": "No tastytrade or broker key is needed, because the platform is our own and sends no order anywhere.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "A session cannot list the secret names of the repository",
+     "text": "A session cannot list the secret names of the repository.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 45,
+     "line_end": 46,
+     "quote": "A name that is missing shows itself in the run's first",
+     "text": "A missing name shows itself in the run's first minute.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "minute: the runner refuses to start and says which name",
+     "text": "When a name is missing, the runner refuses to start and says which name.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "web service `ng-paper-viewer` (`srv-dc2kqjec6qcc73fbc48g`), https://ng-paper-viewer.onrender.com",
+     "text": "The phone page is the Render web service ng-paper-viewer (srv-dc2kqjec6qcc73fbc48g) in workspace My Workspace, at https://ng-paper-viewer.onrender.com.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ng-paper-viewer",
+      "srv-dc2kqjec6qcc73fbc48g",
+      "My Workspace"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "A random value made by Claude on 2026-11-24; his to change there",
+     "text": "PAPER_VIEW_PASSWORD is a random value made by Claude on 2026-11-24, and Greg may change it on Render.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "PAPER_VIEW_PASSWORD"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "that service's Environment page on Render",
+     "text": "PAPER_VIEW_PASSWORD is kept on the Environment page of that service on Render, with sign-in name greg.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_VIEW_PASSWORD",
+      "greg"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "The same value must be entered as the GitHub Actions secret",
+     "text": "The PAPER_RELAY_TOKEN value on Render must be entered as the GitHub Actions secret PAPER_RELAY_TOKEN of paper-trading-platform.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_RELAY_TOKEN",
+      "paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "GitHub Actions VARIABLE of paper-trading-platform",
+     "text": "PAPER_RELAY_URL is a GitHub Actions variable of paper-trading-platform with the value https://ng-paper-viewer.onrender.com.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER_RELAY_URL",
+      "paper-trading-platform",
+      "https://ng-paper-viewer.onrender.com"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "A session reaches Render through the Render connector on Greg's Claude account (render.com itself is blocked from",
+     "text": "A session reaches Render through the Render connector on Greg's Claude account, because render.com itself is blocked from the session's network.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "render.com"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "the service is live; the two GitHub entries are not in yet",
+     "text": "At the time of writing the Render service is live, and the two GitHub entries are not in yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ng-paper-viewer",
+      "PAPER_RELAY_URL",
+      "PAPER_RELAY_TOKEN"
+     ]
+    }
+   ]
+  }
+ ]
+}

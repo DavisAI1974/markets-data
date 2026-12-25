@@ -1,0 +1,630 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-14_S89.md@0452dadd31#L1-L50",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "ONE JOB THIS SESSION: build the RAW-DATA INGESTION WORKFLOW.",
+     "text": "The S89 session has one job: build the RAW-DATA ingestion workflow.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KICKOFF_2026-07-14_S89.md",
+      "RAW-DATA INGESTION WORKFLOW"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "(branch check, data restore, read order).",
+     "text": "The kalshi-session-start skill is to be run first, covering branch check, data restore and read order.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start skill"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "on the stale S70 tip `3c70ff5` -- `git log --oneline -1` to confirm",
+     "text": "The session will likely land on the stale S70 tip 3c70ff5 and git log --oneline -1 confirms it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3c70ff5",
+      "S70",
+      "git log --oneline -1"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "git fetch origin claude/kalshi-s79-kickoff-ij8t9o git checkout -B <your-branch>",
+     "text": "To rebase, fetch origin claude/kalshi-s79-kickoff-ij8t9o and check out a branch from origin/claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "origin/claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Push all work to the trunk `claude/kalshi-s79-kickoff-ij8t9o` (= repo default; pull/rebase before push).",
+     "text": "All work is pushed to the trunk claude/kalshi-s79-kickoff-ij8t9o, which is the repo default, and one pulls or rebases before pushing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "(SECRET, `db-` prefix, not persisted -- Greg pastes it).",
+     "text": "DATABENTO_API_KEY must be re-exported first; it is a secret with a db- prefix, is not persisted, and Greg pastes it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "READ (in order): `SESSION_HANDOFF_2026-07-13_S88.md` -> `CLAUDE.md`",
+     "text": "The reading order is SESSION_HANDOFF_2026-07-13_S88.md, then CLAUDE.md, then KALSHI_TRADING.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-13_S88.md",
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Historical data is RAW. We keep ALL of it",
+     "text": "Historical data is RAW and all of it is kept.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "historical data"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 15,
+     "quote": "paid for the full dataset; we store the full dataset.",
+     "text": "The full dataset was paid for and is stored in full.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full dataset"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "The agent sifts the raw data for correlations",
+     "text": "The agent sifts the raw data for correlations.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent",
+      "raw data"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "(how events / weather / storage / curve move price).",
+     "text": "The correlations sought are how events, weather, storage and curve move price.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "events",
+      "weather",
+      "storage",
+      "curve"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "We SCORE the raw data; we do not reduce it.",
+     "text": "The raw data is scored and is not reduced.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "raw data"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "Gates live ONLY on our side, for TRADE SIGNALS",
+     "text": "Gates live only on our side, for trade signals.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gates",
+      "TRADE SIGNALS"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "(the execution layer). Never on the historical data.",
+     "text": "Gates are never applied to the historical data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "historical data",
+      "execution layer"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "The MBP-10 writer already keeps everything raw",
+     "text": "The MBP-10 writer already keeps everything raw, at S88 commit 487e633 in databento_backfill._write_mbp10_df.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 writer",
+      "487e633",
+      "databento_backfill._write_mbp10_df"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "every message + all 10 book levels + all fields, zero reduction.",
+     "text": "The MBP-10 writer keeps every message, all 10 book levels and all fields, with zero reduction.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 writer"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "a durable RAW-INGESTION WORKFLOW (Greg S88)",
+     "text": "The job is a durable RAW-ingestion workflow, from Greg S88.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RAW-INGESTION WORKFLOW"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "GitHub Actions crons) as the template, point it at this data, and make it",
+     "text": "A coin durable-collector workflow is reused as the template, pointed at this data, and made longer in duration.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coin durable-collector workflows",
+      "GitHub Actions"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Pull the continuous MBP-10 year (CL+NG, 2025-07..2026-07) as RAW",
+     "text": "The continuous MBP-10 year for CL and NG, 2025-07 to 2026-07, is pulled as RAW.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "gzip per month into the `data/nymex-ticks:nymex_cont/` branch, delete the raw local after each",
+     "text": "The data is gzipped per month into the data/nymex-ticks:nymex_cont branch, and the raw local copy is deleted after each chunk.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex-ticks:nymex_cont"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "raw is huge but gzips hard; local only ever holds one chunk",
+     "text": "Raw is huge but gzips hard, so local storage only ever holds one chunk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "local chunk"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "decode is too big for the container disk,",
+     "text": "If a month's local decode is too big for the container disk, the data is gzipped per day so local never holds more than a day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "container disk"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Long/durable so it survives a full year pull without a live session babysitting it.",
+     "text": "The workflow is long-running and durable so it survives a full year pull without a live session.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "durable workflow"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Resumable (skip months/days already on the branch).",
+     "text": "The workflow is resumable and skips months or days already on the branch.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "branch"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Re-pull the whole year in full-raw",
+     "text": "The whole year is to be re-pulled in full-raw.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full-raw"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Greg S89: there is NO \"reduced\" tier -- that was a mistake",
+     "text": "Greg S89 says there is no reduced tier, and that a reduced tier was a mistake; all data is raw.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "reduced tier"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "The old `nymex_cont/` was an earlier INCOMPLETE pull (missing columns)",
+     "text": "The old nymex_cont was an earlier incomplete pull that was missing columns.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "(missing columns) -> WIPED; pull all",
+     "text": "The old nymex_cont was wiped.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "12 months full-raw so the corpus is uniformly the complete raw tape.",
+     "text": "All 12 months are pulled full-raw so the corpus is uniformly the complete raw tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "corpus"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "The manual `pull_year_mbp10.py` proved the pull mechanics but needs a live session",
+     "text": "The manual pull_year_mbp10.py proved the pull mechanics but needs a live session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "but needs a live session and kept dying on",
+     "text": "The manual pull kept dying on restarts.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "restarts; the durable-workflow approach is the fix.",
+     "text": "The durable-workflow approach is the fix for the restarts.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "durable-workflow approach"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "Data feeds built + validated: `nws_temp_feed.py` (gas-weighted HDD/CDD+precip),",
+     "text": "The data feed nws_temp_feed.py (gas-weighted HDD/CDD and precip) is built and validated.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nws_temp_feed.py"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "(backwardation/contango). Raw MBP-10 writer fixed to keep all info.",
+     "text": "forward_curve.py (backwardation/contango) is built and validated, and the raw MBP-10 writer is fixed to keep all info.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forward_curve.py",
+      "MBP-10 writer"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "The forecaster/scoring pieces built earlier in S88",
+     "text": "The forecaster and scoring pieces were built earlier in S88.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "month_characterize.py",
+      "bucket_continuation.py",
+      "forecaster_month_pass.workflow.js"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "are SCAFFOLDING that must be reworked to ingest the RAW tape",
+     "text": "The forecaster and scoring pieces are scaffolding that must be reworked to ingest the RAW tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecaster_month_pass.workflow.js",
+      "RAW tape"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "currently pre-process the data on the ingest side",
+     "text": "The scaffolding currently pre-processes the data on the ingest side.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ingest side"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "that belongs on the trade-signal side only). Do the",
+     "text": "Pre-processing belongs on the trade-signal side only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade-signal side"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "rework the scoring to read raw AFTER the corpus is landing.",
+     "text": "The ingestion workflow is done first, and the scoring is reworked to read raw after the corpus is landing.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ingestion workflow",
+      "scoring"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "was an earlier incomplete pull -> WIPED, re-pulling all 12 months",
+     "text": "The nymex_cont branch was an earlier incomplete pull, wiped, and all 12 months are being re-pulled.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_cont/"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "full-raw. `nymex_mbp10/` = 24 Apr-Jul release-window slices",
+     "text": "nymex_mbp10 holds 24 Apr-Jul release-window slices from earlier pulls.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_mbp10/"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "superset and supersedes them). Temp cache committed (`data/nws_temp/gw_degree_days.json`).",
+     "text": "The full-raw year is a superset that supersedes the earlier nymex_mbp10 slices, and a temp cache is committed at data/nws_temp/gw_degree_days.json.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_mbp10",
+      "data/nws_temp/gw_degree_days.json"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "git is source of truth; commit+push regularly. No emojis.",
+     "text": "Git is the source of truth; commit and push regularly, and no emojis are used.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Branch discipline (don't strand on the stale",
+     "text": "Branch discipline applies, so work is not stranded on the stale tip.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "stale tip"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "tip). DATABENTO_API_KEY is a secret.",
+     "text": "DATABENTO_API_KEY is a secret.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Weather forecaster = Greg's spec, HANDS OFF.",
+     "text": "The weather forecaster is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    }
+   ]
+  }
+ ]
+}

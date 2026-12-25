@@ -1,0 +1,926 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-14_S91.md@0452dadd31#L1-L62",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Verify the year on S3, rotate keys, finish JOB 2, spin the agents.",
+     "text": "The S91 kickoff goals are to verify the year on S3, rotate keys, finish JOB 2 and spin up the agents.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KICKOFF_2026-07-14_S91.md",
+      "S3",
+      "JOB 2"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "branch check (you'll land on the stale S70 tip",
+     "text": "The kalshi-session-start ritual begins with a branch check, and the session will land on the stale S70 tip 3c70ff5.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start",
+      "3c70ff5",
+      "S70"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "rebase onto the trunk `claude/kalshi-s79-kickoff-ij8t9o`",
+     "text": "The stale S70 tip must be rebased onto the trunk claude/kalshi-s79-kickoff-ij8t9o.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o",
+      "3c70ff5"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "the session-start skill now restores the NYMEX + weather tapes from",
+     "text": "The session-start skill now restores the NYMEX and weather tapes from S3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "session-start skill",
+      "NYMEX",
+      "weather tapes",
+      "S3"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "git holds NO bento data anymore.",
+     "text": "Git holds no bento data anymore.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bento",
+      "git"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "READ (in order): `SESSION_HANDOFF_2026-07-13_S90.md` -> `CLAUDE.md`",
+     "text": "The reading order is SESSION_HANDOFF_2026-07-13_S90.md, then CLAUDE.md, then KALSHI_TRADING.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-13_S90.md",
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "SECRETS to re-paste (not in git; Greg pastes)",
+     "text": "Secrets are not in git and are re-pasted by Greg.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SECRETS"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "DATABENTO_API_KEY` (db-...), `AWS_ACCESS_KEY_ID`",
+     "text": "The secrets to re-paste include DATABENTO_API_KEY and AWS_ACCESS_KEY_ID.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS_ACCESS_KEY_ID"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "AWS_SECRET_ACCESS_KEY` (IAM user `Claude`, now has",
+     "text": "AWS_SECRET_ACCESS_KEY is a secret to re-paste; the IAM user Claude now has EC2FullAccess.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS_SECRET_ACCESS_KEY",
+      "IAM user Claude",
+      "EC2FullAccess"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "EC2FullAccess), `AWS_DEFAULT_REGION=us-east-2`",
+     "text": "The AWS default region is us-east-2.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS_DEFAULT_REGION",
+      "us-east-2"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "(Q5) - they sat in the EC2 box's boot config this session.",
+     "text": "The secrets are to be rotated early (Q5) because they sat in the EC2 box's boot config during this session.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Q5",
+      "EC2 box"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "S90 found + fixed a CRITICAL flush bug (80% data loss",
+     "text": "S90 found and fixed a critical flush bug that caused 80% data loss.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S90",
+      "flush bug"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "non-Friday days truncated to 1-row stubs) and moved",
+     "text": "The flush bug left non-Friday days truncated to 1-row stubs.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flush bug",
+      "1-row stubs"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "EVERYTHING to AWS. A durable",
+     "text": "S90 moved everything to AWS.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "(us-east-2) is running the recovery+resume of",
+     "text": "A durable EC2 box i-0017dc36072eaa6c8 in us-east-2 is running the recovery and resume.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "EC2 box i-0017dc36072eaa6c8",
+      "us-east-2"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "the full-raw MBP-10 year to `s3://bento-568968024170-us-east-2-an/nymex/nymex_cont/` via",
+     "text": "The EC2 box is recovering the full-raw MBP-10 year to the S3 path nymex_cont.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "MBP-10",
+      "nymex_cont",
+      "bento-568968024170-us-east-2-an"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "(rebuild paid months free + submit the rest).",
+     "text": "pull_year --reuse-done-jobs rebuilds paid months free and submits the rest.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year --reuse-done-jobs"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "weather are on S3. Full detail in the S90 handoff.",
+     "text": "All bento data and raw hourly weather are on S3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bento",
+      "raw hourly weather",
+      "S3",
+      "S90 handoff"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "ACTUALLY RUN THE RECOVERY (the S90 box DIED)",
+     "text": "Job 1 is to actually run the recovery, because the S90 box died.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "JOB 1",
+      "S90 box"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "The S90 EC2 box boot FAILED (headless/keyless -> un-debuggable)",
+     "text": "The S90 EC2 box boot failed because it was headless and keyless, which made it un-debuggable.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S90 EC2 box"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "and was TERMINATED; it produced ZERO output.",
+     "text": "The S90 EC2 box was terminated and produced zero output.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S90 EC2 box"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "So the S3 year is STILL corrupt at S91 start",
+     "text": "The S3 year is still corrupt at the start of S91.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-14",
+     "mentions": [
+      "S3 year",
+      "S91"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "(54 July objects, 44 one-row stubs).",
+     "text": "The S3 year at S91 start has 54 July objects, of which 44 are one-row stubs.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-14",
+     "mentions": [
+      "July objects",
+      "one-row stubs"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "The recovery CODE is validated (32.8M/32.8M locally)",
+     "text": "The recovery code is validated at 32.8M/32.8M locally.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "recovery code"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "only the box's boot failed. So:",
+     "text": "Only the box's boot failed; the recovery code itself is fine.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "box boot"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "RUN the recovery: `python3 research/kalshi/pull_year_mbp10.py",
+     "text": "Run the recovery with pull_year_mbp10.py for 2025-07 to 2026-07.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py",
+      "2025-07",
+      "2026-07"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "--dest s3://bento-568968024170-us-east-2-an/nymex --reuse-done-jobs --scratch",
+     "text": "The recovery command writes to the S3 nymex destination, reuses done jobs, and uses a scratch directory.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--dest",
+      "--reuse-done-jobs",
+      "--scratch",
+      "/tmp/nymex_scratch"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "(rebuilds corrupt months from paid Databento jobs FREE",
+     "text": "The recovery rebuilds corrupt months from paid Databento jobs free and submits the rest, all with the flush fix.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento",
+      "flush fix"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Run it where you can WATCH it - in-container is fine (resumable)",
+     "text": "The recovery should run where it can be watched; running in-container is fine because it is resumable.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "in-container"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "OR relaunch an EC2 box but this time WITH",
+     "text": "The alternative is to relaunch an EC2 box, this time with a key pair and an SSM instance-role.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EC2 box",
+      "SSM instance-role"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "a key pair AND an SSM instance-role (needs IAM perms)",
+     "text": "An EC2 relaunch needs a key pair and an SSM instance-role, which need IAM permissions, so the run is observable.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "key pair",
+      "SSM instance-role",
+      "IAM perms"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "so it's observable. Do NOT repeat the blind box.",
+     "text": "The blind box must not be repeated.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind box"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "all 12 months CL+NG, NO 1-row stubs, days full (tens of MB).",
+     "text": "Verification requires all 12 months of CL and NG with no 1-row stubs and full days of tens of MB.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_cont",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Verify the raw hourly weather ingest completed",
+     "text": "The raw hourly weather ingest must be verified as completed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather/nws_hourly"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "`nws_temp_feed --ingest-hourly ... --dest s3://...` is resumable",
+     "text": "The nws_temp_feed --ingest-hourly command is resumable if the weather ingest is partial.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nws_temp_feed --ingest-hourly"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "finish the raw-S3 scoring rework (S90 did the continuous-tape core)",
+     "text": "Job 2 is to finish the raw-S3 scoring rework; S90 did the continuous-tape core.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "JOB 2",
+      "raw-S3 scoring rework"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "DONE S90: `event_move_baseline.load_cont_day(root, day, source=",
+     "text": "S90 finished load_cont_day with source s3 in event_move_baseline.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "event_move_baseline.load_cont_day"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 37,
+     "quote": "`normalize_mbp10_row` (trade-filter + ladder-aggregate at read time)",
+     "text": "S90 finished normalize_mbp10_row, which applies the trade filter and ladder aggregate at read time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "normalize_mbp10_row"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "month_characterize --source s3",
+     "text": "S90 finished month_characterize with the source s3 option.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "month_characterize"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 38,
+     "quote": "REMAINING: rework the RELEASE-WINDOW loaders",
+     "text": "Remaining work is to rework the release-window loaders.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket_continuation.py",
+      "event_move_baseline.load_tape",
+      "load_tape_depth"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "windows from the raw S3 continuous tape instead of the old local nymex_mbp10 tape",
+     "text": "Release windows are to be sliced from the raw S3 continuous tape instead of the old local nymex_mbp10 tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex_mbp10",
+      "raw S3 continuous tape"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "instead of the old local nymex_mbp10 tape. Then re-run scoring on",
+     "text": "After the rework, scoring is to be re-run on the full year.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full year"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "refactor `nws_temp_feed.realized_index` to aggregate daily HDD/CDD FROM the raw S3",
+     "text": "nws_temp_feed.realized_index is to be refactored to aggregate daily HDD and CDD from the raw S3 hourly data.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nws_temp_feed.realized_index",
+      "HDD",
+      "CDD"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "hourly instead of re-fetching IEM (aggregate on the trade side).",
+     "text": "Daily HDD and CDD are to be aggregated from the hourly data instead of re-fetching IEM, on the trade side.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "IEM"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "survey the NYMEX catalog (CL/NG/HO/RB/BZ futures + options + calendar spreads)",
+     "text": "The NYMEX-products agent is to survey the NYMEX catalog of futures, options and calendar spreads.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX-products agent",
+      "CL",
+      "NG",
+      "HO",
+      "RB",
+      "BZ"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "find the best fit for our system (sub-second reversal / dipole-exhaustion + the raw MBP-10 tape)",
+     "text": "The NYMEX-products agent is to find the best fit for the system and TEST the top 5.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX-products agent",
+      "MBP-10 tape"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "Small futures edges fit HIGH VOLUME + frequency (deep book, ~0.3-tick fee floor).",
+     "text": "Small futures edges fit high volume and frequency, with a deep book and a roughly 0.3-tick fee floor.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures edges"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Kalshi product-ranking agent ran in S90 - fold its result in",
+     "text": "The Kalshi product-ranking agent ran in S90 and its result is to be folded in.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kalshi product-ranking agent"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "(top-5 Kalshi products by per-day fit).",
+     "text": "The product-ranking result covers the top 5 Kalshi products by per-day fit.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi products"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "(S90 canary = faint right-signed pulse ~+2-3pp on 1 day)",
+     "text": "The S90 canary on the NG exhaustion read showed a faint right-signed pulse of about +2-3pp on one day.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NG exhaustion read",
+      "S90 canary"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 51,
+     "quote": "run it properly - per-cell",
+     "text": "The NG exhaustion read is to be run properly, per-cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG exhaustion read"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "(tod x regime x vol), full S3 year, fine-resolution reversal entry, net-of-fee maker AND taker.",
+     "text": "The NG exhaustion read is to be run per cell by tod, regime and vol, on the full S3 year, with a fine-resolution reversal entry and net-of-fee maker and taker.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG exhaustion read",
+      "tod",
+      "regime",
+      "vol"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "the OD temp forecaster rerun doc (`od_weather_discovery_knowledge.json` part 2) lands on the",
+     "text": "The OD temp forecaster rerun doc od_weather_discovery_knowledge.json part 2 lands on the trunk from another session.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "od_weather_discovery_knowledge.json"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "score per cell vs market via the S90 interface spec",
+     "text": "The weather forecaster is to be scored per cell against the market via the S90 interface spec.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WEATHER_FORECAST_INTERFACE_S90.md"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "confirm the exact KXHIGH settlement station per city.",
+     "text": "The exact KXHIGH settlement station for each city is still to be confirmed.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "Daily forecast/trade lifecycle trigger (weather + NYMEX path)",
+     "text": "A daily forecast and trade lifecycle trigger for weather and the NYMEX path is standing work.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daily forecast/trade lifecycle trigger"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "wire once the scorer exists (see the",
+     "text": "The daily trigger is to be wired once the scorer exists.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "scorer"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Historical data RAW / keep-all-info / aggregate only on the trade side",
+     "text": "Historical data is kept RAW and aggregated only on the trade side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "historical data"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "aggregate only on the trade side; leakage gate before any scoring;",
+     "text": "A leakage gate must come before any scoring.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "per-cell never pooled; distributions not means;",
+     "text": "Results are per-cell, never pooled, and distributions are used, not means.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "net-of-fee maker AND taker; exclude settle window;",
+     "text": "Net-of-fee maker and taker figures are used.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "net-of-fee maker",
+      "taker"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "net-of-fee maker AND taker; exclude settle window;",
+     "text": "The settle window is excluded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "synthetic; provisional-until-live; weather forecaster = Greg's spec HANDS OFF",
+     "text": "Zero synthetic data is used, and results stay provisional until live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "synthetic data",
+      "provisional-until-live"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "weather forecaster = Greg's spec HANDS OFF",
+     "text": "The weather forecaster is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "keys are SECRETS. git = source",
+     "text": "Keys are secrets.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "keys"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "of truth for CODE; ALL data (bento + weather) is on S3.",
+     "text": "Git is the source of truth for code, and all data including bento and weather is on S3.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git",
+      "S3",
+      "bento",
+      "weather"
+     ]
+    }
+   ]
+  }
+ ]
+}

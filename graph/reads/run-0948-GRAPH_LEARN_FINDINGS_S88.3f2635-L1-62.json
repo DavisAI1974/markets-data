@@ -1,0 +1,858 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/GRAPH_LEARN_FINDINGS_S88.md@0452dadd31#L1-L62",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "GRAPH-AND-LEARN FINDINGS — the forecaster's exploratory pass (S88)",
+     "text": "GRAPH-AND-LEARN FINDINGS is the forecaster's exploratory pass of S88.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-14",
+     "mentions": [
+      "GRAPH_LEARN_FINDINGS_S88.md",
+      "S88"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 5,
+     "quote": "The exploratory pass from `FORECAST_AGENT_DIRECTIVE_S88.md` method step 2",
+     "text": "The exploratory pass comes from method step 2 of FORECAST_AGENT_DIRECTIVE_S88.md: graph the actual NYMEX trade curves and how pre-event pieces line up with them, per commodity.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECAST_AGENT_DIRECTIVE_S88.md",
+      "bucket_continuation.py"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 5,
+     "quote": "run by a bounded subagent on the 24",
+     "text": "The exploratory pass was run by a bounded subagent on the 24 weekly MBP-10 release windows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 5,
+     "quote": "This is the empirical basis for the bucket continuation table",
+     "text": "The exploratory pass is the empirical basis for the bucket continuation table.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket_continuation.py"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "PROVISIONAL, machinery-validation + warm-season read ONLY.",
+     "text": "The findings are provisional, a machinery-validation and warm-season read only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GRAPH_LEARN_FINDINGS_S88.md"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "24 weekly MBP-10 release windows: 12 CL (EIA-crude, Wed) + 12 NG (EIA-storage, Thu), Apr-Jul 2026.",
+     "text": "The corpus is 24 weekly MBP-10 release windows: 12 CL on EIA-crude Wednesdays and 12 NG on EIA-storage Thursdays, April to July 2026.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG",
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 11,
+     "quote": "Each event joined to realized NWS gas-weighted temp regime",
+     "text": "Each event is joined to the realized NWS gas-weighted temperature regime and a leakage-safe D-1 forward-curve regime.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NWS",
+      "D-1 forward-curve"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 11,
+     "quote": "Baseline leakage gate PASS both. n=12/commodity, ONE warm season, ZERO winter analogs.",
+     "text": "The baseline leakage gate passed for both commodities, with n=12 per commodity, one warm season and zero winter analogs.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "Three axes COLLAPSE in this corpus (only the year pull fixes them)",
+     "text": "Three axes collapse in this corpus, and only the year pull fixes them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "year pull"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 14,
+     "quote": "Every event is a RELEASE day -> the whole corpus is the single storage/inventory-day cell",
+     "text": "Every event is a release day, so the whole corpus is the single storage/inventory-day cell.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage/inventory-day cell"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "weekday-type is degenerate here.",
+     "text": "Weekday-type is degenerate in this corpus.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weekday-type"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 16,
+     "quote": "CL backwardation 12/12 (Hormuz-tight); NG contango 10/12. Only the",
+     "text": "Curve-regime label is degenerate: CL is in backwardation 12/12 (Hormuz-tight) and NG in contango 10/12.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG",
+      "Hormuz"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "continuous slope depth varies.",
+     "text": "Only the continuous slope depth varies in the curve-regime label.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "slope depth"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 18,
+     "quote": "Temp, curve-depth, calendar are COLLINEAR (all the April->July ramp",
+     "text": "Temperature, curve depth and calendar are collinear across the April to July ramp.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gw_hdd",
+      "gw_cdd",
+      "CL slope1"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 18,
+     "quote": "gw_hdd 9->0, gw_cdd 0->18, CL slope1 -5.4->-0.25). Cannot separate at n=12.",
+     "text": "Temperature, curve depth and calendar cannot be separated at n=12.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gw_hdd",
+      "gw_cdd",
+      "CL slope1"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 20,
+     "quote": "The only axes ORTHOGONAL to the calendar ramp are surprise sign/magnitude and microstructure",
+     "text": "The only axes orthogonal to the calendar ramp are surprise sign and magnitude and microstructure.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise sign/magnitude",
+      "microstructure"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "(imbalance, coiled volume).** Those are where the non-confounded structure lives.",
+     "text": "The non-confounded structure lives in microstructure axes: imbalance and coiled volume.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "imbalance",
+      "coiled volume"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "peak_usd min $410 / p50 $770 / max $2640 (06-17 Hormuz).",
+     "text": "CL peak_usd is $410 minimum, $770 median and $2640 maximum, the maximum on 06-17 during Hormuz.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "peak_usd",
+      "06-17"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 24,
+     "quote": "fast_capture p50 = 0.27, peaked_fast 0/12",
+     "text": "CL fast_capture median is 0.27 and peaked_fast is 0 of 12.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "fast_capture",
+      "peaked_fast"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "confirms S85 \"CL slow-bleed.\" time_to_peak p50 ~1345s.",
+     "text": "The CL result confirms the S85 slow-bleed reading, with time_to_peak median about 1345s.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S85",
+      "CL",
+      "time_to_peak"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 25,
+     "quote": "Magnitude is a slow grind or an exogenous",
+     "text": "CL magnitude is a slow grind or an exogenous mid-window jump.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "mid-window jump (Hormuz peak at +1030s, unrelated to the print).",
+     "text": "The Hormuz peak at +1030s is a mid-window jump unrelated to the print.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Hormuz"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "EIA-crude print = weak t=0 anchor.",
+     "text": "The EIA-crude print is a weak t=0 anchor.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-crude"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Pieces (Spearman, n=12): **aligned_imb_push -> sustain_s = +0.52** (reproduces S86; cleanest non-calendar",
+     "text": "The CL piece aligned_imb_push to sustain_s has Spearman +0.52 at n=12, reproducing S86 and the cleanest non-calendar signal.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "sustain_s",
+      "S86"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 27,
+     "quote": "book supporting the push = longer run",
+     "text": "A book supporting the push means a longer run in CL.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "sustain_s"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "abs_surprise -> fast_capture = +0.50. imb_R leans the",
+     "text": "CL abs_surprise to fast_capture has Spearman +0.50.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "abs_surprise",
+      "fast_capture"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 28,
+     "quote": "imb_R leans the move only 0.3 of the time (detector, not direction).",
+     "text": "imb_R leans the move only 0.3 of the time and works as a detector, not a direction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "imb_R"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "Surprise cell near-degenerate: 10/12 miss|small on",
+     "text": "The CL surprise cell is near-degenerate, with 10 of 12 events miss or small on the seasonal proxy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise cell",
+      "seasonal proxy"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "the seasonal proxy (needs REAL consensus).",
+     "text": "The surprise cell needs real consensus data rather than the seasonal proxy.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "seasonal proxy",
+      "consensus"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "peak_usd min $290 / p50 $505 / max $900. fast_capture p50 = 0.66, peaked_fast 2/12",
+     "text": "NG peak_usd is $290 minimum, $505 median and $900 maximum, with fast_capture median 0.66 and peaked_fast 2 of 12.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "peak_usd",
+      "fast_capture",
+      "peaked_fast"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "\"NG front-loads ~66% in 60s.\" time_to_peak BIMODAL (fast-spike 2-63s vs slow-grind 1462-1781s), p50",
+     "text": "The S85 reading that NG front-loads about 66% in 60s is confirmed, and NG time_to_peak is bimodal, with fast spikes at 2 to 63s and slow grinds at 1462 to 1781s.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S85",
+      "NG",
+      "time_to_peak"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "misleading.",
+     "text": "The NG time_to_peak median is misleading because the distribution is bimodal.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "time_to_peak"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 36,
+     "quote": "surprise MAGNITUDE selects the shape.** Both fast-peak days are",
+     "text": "Surprise magnitude selects the NG shape, orthogonal to the calendar.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "surprise magnitude"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 36,
+     "quote": "Both fast-peak days are beat|big (instant spike then done)",
+     "text": "Both fast-peak NG days are beat with a big surprise, giving an instant spike and then done.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "beat|big"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "abs_surprise -> sustain_s = -0.46, signed_surprise -> fast_capture =",
+     "text": "NG abs_surprise to sustain_s has Spearman -0.46.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "abs_surprise",
+      "sustain_s"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 37,
+     "quote": "+0.46. Big surprise -> fast spike / short hold;",
+     "text": "NG signed_surprise to fast_capture has Spearman +0.46.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "signed_surprise",
+      "fast_capture"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 38,
+     "quote": "Big surprise -> fast spike / short hold; small-moderate surprise -> slower grind that SUSTAINS (the",
+     "text": "A big NG surprise gives a fast spike and short hold, while a small-moderate surprise gives a slower grind that sustains.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "leg worth holding).",
+     "text": "The small-moderate surprise grind is the leg worth holding.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 40,
+     "quote": "Coiled pre-release volume -> bigger move**, per-cell Spearman(pre_vol, peak_bps) negative in all 3 NG",
+     "text": "Coiled pre-release volume gives a bigger NG move: per-cell Spearman of pre_vol to peak_bps is negative in all 3 NG cells.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre_vol",
+      "peak_bps",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "cells (-1.0/-0.5/-0.6); reproduces S86. Pooled washes to -0.09 -> per-cell normalization load-bearing.",
+     "text": "The per-cell NG coefficients are -1.0, -0.5 and -0.6, reproducing S86.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S86",
+      "pre_vol",
+      "peak_bps"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Pooled washes to -0.09 -> per-cell normalization load-bearing.",
+     "text": "Pooled NG the coefficient washes to -0.09, so per-cell normalization is load-bearing.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pooled",
+      "per-cell normalization"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 42,
+     "quote": "gw_precip/gw_cdd -> sustain_s ~ -0.66/-0.46 (hotter/wetter -> shorter run)",
+     "text": "NG gw_precip and gw_cdd to sustain_s are about -0.66 and -0.46, meaning hotter or wetter gives a shorter run.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gw_precip",
+      "gw_cdd",
+      "sustain_s"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 42,
+     "quote": "suggestive summer cooling-load axis but calendar-confounded at n=12; carry to the year corpus.",
+     "text": "The summer cooling-load axis is suggestive but calendar-confounded at n=12 and is to be carried to the year corpus.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cooling-load axis",
+      "year corpus"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "CL carries: aligned_imb_push->sustain (+0.52), abs_surprise->fast_capture (+0.50). Else slow-bleed/exogenous.",
+     "text": "CL carries aligned_imb_push to sustain at +0.52 and abs_surprise to fast_capture at +0.50; otherwise CL is slow-bleed or exogenous.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "aligned_imb_push",
+      "abs_surprise"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "NG carries: surprise-magnitude->shape, coiled-volume->magnitude (per-cell).",
+     "text": "NG carries surprise magnitude to shape and coiled volume to magnitude, per cell.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 48,
+     "quote": "Too thin/degenerate: weekday-type, curve-regime label, temp-vs-calendar separation, CL big cells (n<=2),",
+     "text": "Too thin or degenerate: weekday-type, the curve-regime label, temp-vs-calendar separation and CL big cells with n of 2 or less.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weekday-type",
+      "curve-regime label",
+      "CL big cells"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "NG miss|big (n=1), any 4-way cell.",
+     "text": "The NG miss-big cell (n=1) and any 4-way cell are too thin.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG miss|big",
+      "4-way cell"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 52,
+     "quote": "surprise sign x magnitude (degenerate on proxy; needs real consensus)",
+     "text": "For CL the surprise sign by magnitude key is degenerate on the proxy and needs real consensus.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "bucket continuation table"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 53,
+     "quote": "primary tabulated outcome = minute-scale CONTINUATION, not 60s capture (~0.27 flat)",
+     "text": "For CL the primary tabulated outcome is minute-scale continuation, not 60s capture, which is about 0.27 flat.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "minute-scale continuation"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 53,
+     "quote": "aligned_imb_push\n  = the CL hold-length key** (+0.52)",
+     "text": "aligned_imb_push is the CL hold-length key at +0.52.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "CL hold-length key"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "geopolitical/vol regime as its OWN cell (Hormuz tail must not pool).",
+     "text": "The geopolitical or volatility regime is its own CL cell, and the Hormuz tail must not pool.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "Hormuz"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "season/curve-depth placeholder for the year. Tabulate peak_usd dist, fast_capture, retention, sustain_s.",
+     "text": "Season and curve depth are placeholders for the year, and CL tabulates peak_usd distribution, fast_capture, retention and sustain_s.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "peak_usd",
+      "fast_capture",
+      "sustain_s"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 56,
+     "quote": "surprise-MAGNITUDE {big|small} x sign = the shape/hold-length selector",
+     "text": "For NG, surprise magnitude big or small crossed with sign is the shape and hold-length selector.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "surprise magnitude"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 57,
+     "quote": "coiled pre-release volume {quiet|active} split at per-cell",
+     "text": "Coiled pre-release volume is split quiet or active at the per-cell median, with quiet giving a bigger move.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "pre-release volume"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "demand-temp regime + summer precip as CONDITIONING dims, gated, populated by",
+     "text": "Demand-temperature regime and summer precipitation are conditioning dimensions for NG, gated and populated by the year.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "conditioning dims"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "book exhaustion as secondary fade flag.",
+     "text": "Book exhaustion is a secondary fade flag for NG.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "book exhaustion"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 59,
+     "quote": "Tabulate peak_usd dist, fast_capture (~0.66),",
+     "text": "For NG tabulate the peak_usd distribution, fast_capture (about 0.66), peaked_fast fraction, retention, sustain_s and bimodal time_to_peak.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "peak_usd",
+      "fast_capture",
+      "sustain_s",
+      "time_to_peak"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 61,
+     "quote": "Cross-commodity: never pool — aligned_imb_push->sustain is CL's key but weak/negative on NG;",
+     "text": "Cross-commodity results are never pooled: aligned_imb_push to sustain is CL's key but weak or negative on NG.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "sustain",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "surprise-magnitude->shape is NG's key but CL's surprise cell is degenerate.",
+     "text": "Surprise magnitude to shape is NG's key, but CL's surprise cell is degenerate.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise-magnitude",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 62,
+     "quote": "Discovery per-commodity, per-cell. Warm-season only; the real analog library is the continuous-year MBP-10 pull.",
+     "text": "Discovery is per-commodity and per-cell, warm-season only, and the real analog library is the continuous-year MBP-10 pull.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10",
+      "analog library"
+     ]
+    }
+   ]
+  }
+ ]
+}

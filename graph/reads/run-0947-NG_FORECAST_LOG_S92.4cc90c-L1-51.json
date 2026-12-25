@@ -1,0 +1,611 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/NG_FORECAST_LOG_S92.md@0452dadd31#L1-L51",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "an agent forecast 12 unseen NG days from **decision-time state only**",
+     "text": "An agent forecast 12 unseen NG days from decision-time state only in the Phase-2 blind build.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG_FORECAST_LOG_S92.md",
+      "Phase-2 blind build"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "it never saw the actual curves). It did well for how little relevant",
+     "text": "The blind forecaster never saw the actual curves, and it did well for how little relevant info it had.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG blind forecast"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "**what data it was missing and how to get it.**",
+     "text": "The log's purpose is to record what data the blind forecaster was missing and how to get it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG_FORECAST_LOG_S92.md"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "renders/ng_learn_s92/ng_blind_overlay_12days.png",
+     "text": "The overlay render of the blind forecast is kept at renders/ng_learn_s92/ng_blind_overlay_12days.png.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "renders/ng_learn_s92/ng_blind_overlay_12days.png"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "forecasts: `renders/ng_learn_s92/ng_blind_forecasts.json`.",
+     "text": "The blind forecasts are kept at renders/ng_learn_s92/ng_blind_forecasts.json.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "renders/ng_learn_s92/ng_blind_forecasts.json"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "The big-|surprise| weeks it flagged (08-12, 08-13, 08-07,",
+     "text": "The big-surprise weeks the forecaster flagged were 08-12, 08-13, 08-07 and 08-21 (the last on the next line).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "08-12",
+      "08-13",
+      "08-07",
+      "08-21"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "WERE the genuinely big-move days; small-|surprise| days stayed comparatively rangey.",
+     "text": "The big-surprise weeks were the genuinely big-move days, and small-surprise days stayed comparatively rangey.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "big-surprise weeks",
+      "small-surprise days"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "(trend-up-grind; actual ground up) and",
+     "text": "08-13 Wed was a clean hit (magnitude and direction): a trend-up-grind with actual ground up.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "08-13 Wed"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "(quiet-then-pop-up; actual ground up +5.5c). Right call for the right reason.",
+     "text": "08-21 Thu was a clean hit: quiet-then-pop-up with actual ground up +5.5c, the right call for the right reason.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "08-21 Thu"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Friday range calls (07-18, 09-05) roughly held.",
+     "text": "The Friday range calls for 07-18 and 09-05 roughly held.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "07-18",
+      "09-05"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "|surprise| >= ~20 Bcf -> \"trendy week\" (big day);",
+     "text": "Rule 1: an absolute storage surprise of about 20 Bcf or more is called a trendy week (a big day).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage surprise",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "small |surprise| -> range/chop. (Magnitude, NOT sign.)",
+     "text": "A small absolute storage surprise is read as range or chop; the rule uses magnitude, not sign.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "storage surprise"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Tue = strongest-trend weekday; Wed = up-lean with a US-session catalyst;",
+     "text": "Weekday archetype: Tuesday is the strongest-trend weekday.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Tue"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Tue = strongest-trend weekday; Wed = up-lean with a US-session catalyst;",
+     "text": "Weekday archetype: Wednesday is an up-lean day with a US-session catalyst.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Wed",
+      "US session"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "storage catalyst AT the 10:30 ET print (the decisive move is at the print);",
+     "text": "Weekday archetype: Thursday carries the storage catalyst at the 10:30 ET print, where the decisive move is.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Thu",
+      "10:30 ET"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "OVERRIDES surprise** (its key structural bet, e.g. 08-08).",
+     "text": "Friday is range and overrides the surprise; this is the forecaster's key structural bet, e.g. 08-08.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Fri",
+      "08-08"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "A trend day = a slow US-session grind that holds (not a spike).",
+     "text": "Grind-vs-spike shape law: a trend day is a slow US-session grind that holds, not a spike.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "grind-vs-spike"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "below-consensus = bullish / above = bearish — explicitly flagged",
+     "text": "Direction is a weak lean only: below-consensus reads as bullish and above-consensus as bearish.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction lean"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "LOW-confidence (Pass 2: surprise sign does not sort direction).",
+     "text": "The direction lean is flagged LOW-confidence, and in Pass 2 the surprise sign did not sort direction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pass 2"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "= where the day's real move happens; overnight ~flat.",
+     "text": "The US-session timing (08-16 ET) is where the day's real move happens, and overnight is about flat.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "08-16 ET",
+      "US session"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "**big (>=20) -> ~$900** peak (trend);",
+     "text": "The big (>=20) surprise bucket is mapped to a magnitude prior of about $900 peak (trend).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "magnitude prior"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "**moderate (~10) -> ~$250**; **small (<=8) -> ~$55-70** (range).",
+     "text": "The moderate (~10) surprise bucket maps to about $250, and the small (<=8) bucket maps to about $55-70 (range).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "magnitude prior"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Then shaped the archetype curve to that",
+     "text": "The archetype curve was then shaped to the peak set by the surprise bucket.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "archetype curve"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "peak and set the close = a retention fraction of the peak",
+     "text": "The close is set as a retention fraction of the peak, so grind holds most and spike-fade gives most back.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "close",
+      "retention fraction"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "identical logic (big surprise + below=bullish -> up) called UP; NG fell **-19c**.",
+     "text": "08-12 Tue: identical logic called UP, but NG fell -19c.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "08-12 Tue",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "The two hits (08-13, 08-21) got direction right because the below=bullish lean happened to land;",
+     "text": "The two hits (08-13, 08-21) got direction right because the below=bullish lean happened to land.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "08-13",
+      "08-21",
+      "below=bullish lean"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "shows that lean is a coin-flip.",
+     "text": "The 08-12 miss shows that the below=bullish lean is a coin-flip.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "08-12",
+      "below=bullish lean"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "**Magnitude/trendiness it can call; direction it cannot**",
+     "text": "The forecaster can call magnitude and trendiness but cannot call direction, with the data it had.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "magnitude",
+      "trendiness",
+      "direction"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "**News / headlines** | direction + the many unexplained legs",
+     "text": "Missing signal News/headlines would unlock direction and the many unexplained legs (geopolitics, LNG, outages).",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss.py"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "forward RSS collection (`news_ingest_rss.py`) — start now; NO history exists",
+     "text": "News is obtained by forward RSS collection (news_ingest_rss.py), to start now; no history exists.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss.py"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "surprise SIGN -> direction (the proxy sign is unreliable)",
+     "text": "A real desk consensus would unlock the surprise sign for direction, because the seasonal-proxy sign is unreliable.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus",
+      "seasonal-proxy surprise"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "`consensus_poll.py` -> `consensus.jsonl` (ForexFactory, forward-only)",
+     "text": "Real desk consensus is obtained by consensus_poll.py into consensus.jsonl from ForexFactory, forward-only.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "consensus_poll.py",
+      "consensus.jsonl",
+      "ForexFactory"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "**Day-ahead vs spot / pipeline nominations** (Greg's idea)",
+     "text": "Day-ahead vs spot and pipeline nominations is an idea that would unlock intraday demand pressure for leg size and direction.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "day-ahead vs spot",
+      "pipeline nominations"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "Platts / NGI cash indices / pipeline EBB noms — NEW paid source",
+     "text": "The day-ahead and nominations data would come from Platts, NGI cash indices or pipeline EBB noms, a new paid source.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Platts",
+      "NGI",
+      "pipeline EBB noms"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "**Backwardation regime**",
+     "text": "Backwardation regime is a missing signal that would test the prompt/curve-spread signal.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "backwardation regime"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "needs a WINTER stretch in-sample — comes with the full-year tape",
+     "text": "Testing the backwardation regime needs a WINTER stretch in-sample, which comes with the full-year tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full-year tape"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "comes with the full-year tape (contango-flat all 12 warm-season days)",
+     "text": "The curve was contango-flat on all 12 warm-season days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "contango-flat",
+      "12 warm-season days"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "derivable from the tape pre-08:00 ET — a cheap add we have the data for",
+     "text": "The overnight/pre-session lean is derivable from the tape before 08:00 ET and is a cheap add the data already supports.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "overnight lean",
+      "pre-08:00 ET"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Direction we may take from here (Greg S92: fine with divergence)",
+     "text": "Greg in session S92 said that divergence is fine as a direction to take.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "divergence",
+      "S92"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "**Direction is the open problem.** The magnitude/day-type read is decent;",
+     "text": "Direction is the open problem, and the magnitude/day-type read is decent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "direction",
+      "magnitude/day-type read"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "the value is in solving up-vs-down,",
+     "text": "The value of the work is in solving up-vs-down.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "up-vs-down"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "and the table above is the data plan for it.",
+     "text": "The table of missing signals above is the data plan for direction.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data plan",
+      "direction"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "The overnight-lean add is free (we have the ticks) and is the first cheap shot at a direction anchor.",
+     "text": "The overnight-lean add is free because the ticks are already held, and is the first cheap shot at a direction anchor.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "overnight lean",
+      "direction anchor"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "The signal-hunt agent (running) is testing every signal against direction + the turning points, per-event.",
+     "text": "A signal-hunt agent is running and testing every signal against direction and the turning points, per-event.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "signal-hunt agent"
+     ]
+    }
+   ]
+  }
+ ]
+}

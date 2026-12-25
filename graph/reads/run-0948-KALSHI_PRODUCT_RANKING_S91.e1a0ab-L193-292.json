@@ -1,0 +1,1177 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/KALSHI_PRODUCT_RANKING_S91.md@676322de89#L193-L292",
+   "claims": [
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "KEY FINDING — the prior S91 pass missed the **metals-daily** surface",
+     "text": "The prior S91 pass missed the metals-daily surface.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S91",
+      "metals-daily"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "S91 above only checked `KXGOLDH` (gold **hourly**, vol≈100 = dead) and concluded",
+     "text": "The S91 section above only checked KXGOLDH (gold hourly, volume about 100, dead) and concluded there was no gold capacity.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDH",
+      "S91"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 196,
+     "quote": "the most liquid non-excluded LAG-fit on the whole board, on the",
+     "text": "The DAILY metals are the most liquid non-excluded LAG-fit on the whole board.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DAILY metals"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 196,
+     "quote": "on the *exact* settlement mechanic we already exploit on NG/Brent",
+     "text": "The DAILY metals use the exact settlement mechanic already exploited on NG and Brent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "Gold daily | **Pyth 1-min candle @5PM EDT** (same as KXNATGASD)",
+     "text": "KXGOLDD (Gold daily) settles on a Pyth 1-min candle at 5PM EDT, the same as KXNATGASD.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "COMEX **GC** (GLBX) + Pyth **XAU/USD** (free, = settle src)",
+     "text": "KXGOLDD's underlying to tape is COMEX GC (GLBX) and the free Pyth XAU/USD feed, which is the settlement source.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "GC",
+      "XAU/USD"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "COMEX **SI** (GLBX) + Pyth **XAG/USD**",
+     "text": "KXSILVERD's underlying to tape is COMEX SI (GLBX) and Pyth XAG/USD.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXSILVERD",
+      "SI",
+      "XAG/USD"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "CME **BZ** Brent-Last-Day-Financial (GLBX)",
+     "text": "KXBRENTD's underlying to tape is CME BZ Brent-Last-Day-Financial on GLBX, with a Pyth BRENTU6 candle settlement.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD",
+      "BZ",
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 202,
+     "line_end": 202,
+     "quote": "CF Benchmarks **BRTI** 60-sec avg",
+     "text": "KXBTCD settles on the CF Benchmarks BRTI 60-second average.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBTCD",
+      "BRTI"
+     ]
+    },
+    {
+     "line_start": 203,
+     "line_end": 203,
+     "quote": "NWS Central Park climat. report",
+     "text": "KXLOWTNYC (NYC daily low) settles on the NWS Central Park climatological report.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOWTNYC",
+      "NWS Central Park"
+     ]
+    },
+    {
+     "line_start": 205,
+     "line_end": 205,
+     "quote": "FX `KXEURUSD`/`KXUSDJPY` vol≈54–66 (no capacity though 6E/6J are",
+     "text": "The FX series KXEURUSD and KXUSDJPY were confirmed dead or a gap at volume about 54 to 66 on 2026-07-13.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXEURUSD",
+      "KXUSDJPY",
+      "6E",
+      "6J"
+     ]
+    },
+    {
+     "line_start": 206,
+     "line_end": 206,
+     "quote": "`KXCOPPERD` 6k (thin); platinum/grains/precip/wind — no liquid series",
+     "text": "KXCOPPERD is thin at about 6k volume, and platinum, grains, precipitation and wind have no liquid series.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXCOPPERD"
+     ]
+    },
+    {
+     "line_start": 206,
+     "line_end": 207,
+     "quote": "hourly `KXWTIH`/ `KXGOLDH` ≈0 (daily is the only live surface)",
+     "text": "The hourly KXWTIH and KXGOLDH series are about zero, so the daily series is the only live surface.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXWTIH",
+      "KXGOLDH"
+     ]
+    },
+    {
+     "line_start": 207,
+     "line_end": 208,
+     "quote": "moderate (18–29k) but efficient → thin lag (honorable mention)",
+     "text": "Index series KXINX and KXNASDAQ100 are moderate at 18 to 29k volume but efficient, giving a thin lag (honorable mention).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXINX",
+      "KXNASDAQ100"
+     ]
+    },
+    {
+     "line_start": 208,
+     "line_end": 208,
+     "quote": "Macro prints (CPI/NFP) = release events, not a lag/weather surface.",
+     "text": "Macro prints (CPI/NFP) are release events, not a lag or weather surface.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CPI",
+      "NFP"
+     ]
+    },
+    {
+     "line_start": 211,
+     "line_end": 211,
+     "quote": "vol_24h **193k**, OI **117k** — **deeper than KXWTI itself (116k)**",
+     "text": "KXGOLDD has 24-hour volume of 193k and open interest of 117k, deeper than KXWTI itself (116k).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXGOLDD",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 212,
+     "line_end": 212,
+     "quote": "non-excluded LAG book on the board; ATM depth ~200–600 contracts/side (on par with the energy cells we",
+     "text": "KXGOLDD is the richest non-excluded LAG book on the board, with ATM depth of about 200 to 600 contracts per side, on par with the energy cells already sized in.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 213,
+     "line_end": 213,
+     "quote": "Real capacity without moving the book.",
+     "text": "KXGOLDD gives real capacity without moving the book.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 214,
+     "line_end": 214,
+     "quote": "Gold binaries are re-quoted off the futures",
+     "text": "Gold binaries are re-quoted off the futures by a handful of market makers.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Gold binaries"
+     ]
+    },
+    {
+     "line_start": 215,
+     "line_end": 216,
+     "quote": "mechanic as KXNATGASD, so BOTH proven pieces reuse as-is: the",
+     "text": "KXGOLDD settles on the same mechanic as KXNATGASD, so both proven pieces reuse as-is.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 217,
+     "line_end": 217,
+     "quote": "the S81 lag-join AND the S84/S87",
+     "text": "The S81 lag-join and the S84/S87 CME minus Pyth 5PM settlement-oracle divergence monitor both reuse for KXGOLDD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S81 lag-join",
+      "S84/S87 divergence monitor"
+     ]
+    },
+    {
+     "line_start": 218,
+     "line_end": 218,
+     "quote": "already ours / free. Underlying tape = COMEX **GC** via the existing Databento GLBX machinery",
+     "text": "The KXGOLDD feed is already ours or free; the underlying tape is COMEX GC via the existing Databento GLBX machinery.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GC",
+      "Databento",
+      "GLBX"
+     ]
+    },
+    {
+     "line_start": 219,
+     "line_end": 219,
+     "quote": "(~$60–130/yr)",
+     "text": "The GC tape via Databento GLBX costs about $60 to $130 per year.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GC",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 219,
+     "line_end": 220,
+     "quote": "the settle source itself = **Pyth XAU/USD** (feed id `765d2ba9…`, free live SSE)",
+     "text": "The settlement source is the free Pyth XAU/USD feed, which can be taped live as the exact number Kalshi resolves on.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth XAU/USD",
+      "765d2ba9"
+     ]
+    },
+    {
+     "line_start": 221,
+     "line_end": 222,
+     "quote": "big-move days (gold's CPI/Fed/DXY/geopolitical days give ≥$3–5 candle moves)",
+     "text": "Gold big-move days, on CPI, Fed, DXY or geopolitical days, give candle moves of at least $3 to $5.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 222,
+     "line_end": 222,
+     "quote": "cluster on known macro catalysts = reliable, not random.",
+     "text": "Big gold move days cluster on known macro catalysts and are reliable, not random.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 223,
+     "line_end": 224,
+     "quote": "add `GC` to the GLBX pull list; point `pyth_collector.py` FEEDS at XAU/USD",
+     "text": "First build step for KXGOLDD: add GC to the GLBX pull list and point pyth_collector.py FEEDS at XAU/USD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GC",
+      "pyth_collector.py",
+      "XAU/USD"
+     ]
+    },
+    {
+     "line_start": 224,
+     "line_end": 225,
+     "quote": "KXGOLDD to the `kalshi_collector.py` watchlist; run `lag_join`",
+     "text": "KXGOLDD is to be added to the kalshi_collector.py watchlist and lag_join run against it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_collector.py",
+      "lag_join",
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 225,
+     "quote": "KXGOLDD intraday bins. Pure wiring — no new machinery.",
+     "text": "The KXGOLDD build is pure wiring with no new machinery.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 228,
+     "line_end": 228,
+     "quote": "vol_24h **121k** (≈ WTI); depth a notch below gold but sizeable.",
+     "text": "KXSILVERD has 24-hour volume of 121k, about that of WTI, with depth a notch below gold but sizeable.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXSILVERD",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 229,
+     "line_end": 229,
+     "quote": "drop-in second metal cell — same Pyth-candle-@5PM settle, same lag-join.",
+     "text": "KXSILVERD is a drop-in second metal cell with the same Pyth candle at 5PM settlement and the same lag-join.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXSILVERD"
+     ]
+    },
+    {
+     "line_start": 230,
+     "line_end": 231,
+     "quote": "volatile than gold** → bigger candle moves, at",
+     "text": "Silver is more volatile than gold, giving bigger candle moves.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Silver"
+     ]
+    },
+    {
+     "line_start": 231,
+     "line_end": 231,
+     "quote": "Au+Ag is the commodity analog of the WTI+Brent energy pair.",
+     "text": "Au plus Ag is the commodity analog of the WTI plus Brent energy pair.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Au+Ag",
+      "WTI+Brent"
+     ]
+    },
+    {
+     "line_start": 233,
+     "line_end": 233,
+     "quote": "thinner book than gold caps top-end size; higher vol means more qualifying moves.",
+     "text": "Silver's thinner book than gold caps top-end size, and higher volatility means more qualifying moves.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXSILVERD"
+     ]
+    },
+    {
+     "line_start": 234,
+     "line_end": 235,
+     "quote": "after #1 lands, add `SI` + XAG/USD to the same pull/collector lists",
+     "text": "After the gold build (#1) lands, add SI and XAG/USD to the same pull and collector lists, reusing gold's lag-join and divergence monitor verbatim.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SI",
+      "XAG/USD"
+     ]
+    },
+    {
+     "line_start": 238,
+     "line_end": 238,
+     "quote": "vol_24h **157k**, OI 91k; ATM 527/154 today but historically can go one-sided",
+     "text": "KXBRENTD has 24-hour volume of 157k and open interest of 91k, with ATM depth of 527 and 154 today but historically one-sided.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 238,
+     "line_end": 239,
+     "quote": "(13.1k/0.7k in the S91 scan)",
+     "text": "In the S91 scan the KXBRENTD book was one-sided at 13.1k and 0.7k.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD",
+      "S91 scan"
+     ]
+    },
+    {
+     "line_start": 239,
+     "line_end": 239,
+     "quote": "→ **check both sides before sizing**.",
+     "text": "Check both sides of the KXBRENTD book before sizing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 240,
+     "line_end": 241,
+     "quote": "on a correlated underlying; Pyth BRENTU6 candle @5PM = same",
+     "text": "KXBRENTD is more of the WTI edge on a correlated underlying, with a Pyth BRENTU6 candle at 5PM as the same settlement-oracle angle.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD",
+      "BRENTU6",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 241,
+     "line_end": 242,
+     "quote": "Ranks below the metals precisely because it",
+     "text": "Brent ranks below the metals because it co-moves with WTI.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 242,
+     "line_end": 242,
+     "quote": "diversification, closest to the excluded set) — but it is fast to add.",
+     "text": "Brent has little diversification and is closest to the excluded set, but it is fast to add.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 243,
+     "line_end": 243,
+     "quote": "Brent historical tick is the gap (Pyth-hist 404s).",
+     "text": "The S84 note flagged the Brent historical tick as the gap, because Pyth historical returns 404s.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S84 note",
+      "Pyth-hist"
+     ]
+    },
+    {
+     "line_start": 244,
+     "line_end": 245,
+     "quote": "which trades on **GLBX** → pullable from our existing Databento machinery, no ICE dataset licence needed.",
+     "text": "The gap is closed by using CME BZ, which trades on GLBX and is pullable from the existing Databento machinery without an ICE dataset licence.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CME BZ",
+      "GLBX",
+      "Databento",
+      "ICE"
+     ]
+    },
+    {
+     "line_start": 245,
+     "line_end": 246,
+     "quote": "Live canary = Pyth BRENTU6 (free).",
+     "text": "The live canary for Brent is the free Pyth BRENTU6 feed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth BRENTU6"
+     ]
+    },
+    {
+     "line_start": 247,
+     "line_end": 247,
+     "quote": "the one-sided book is the real watch-item.",
+     "text": "The one-sided Brent book is the real watch-item.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 248,
+     "line_end": 248,
+     "quote": "add `BZ` to the GLBX pull list, backfill a validation window, reuse WTI lag-join.",
+     "text": "First build step for Brent: add BZ to the GLBX pull list, backfill a validation window, and reuse the WTI lag-join.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BZ",
+      "GLBX",
+      "WTI lag-join"
+     ]
+    },
+    {
+     "line_start": 251,
+     "line_end": 251,
+     "quote": "BTC vol_24h **2.55M**, OI **1.54M** — by far the **deepest book on Kalshi**",
+     "text": "BTC has 24-hour volume of 2.55M and open interest of 1.54M, the deepest book on Kalshi.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXBTCD",
+      "BTC"
+     ]
+    },
+    {
+     "line_start": 251,
+     "line_end": 252,
+     "quote": "(ATM 1326/225)",
+     "text": "KXBTCD's ATM depth is 1326 and 225 contracts.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 252,
+     "line_end": 252,
+     "quote": "ETH 72k. If a per-cell edge exists, the depth means the",
+     "text": "ETH has volume of 72k, and if a per-cell edge exists the depth means the most absolute dollars of anything on the board.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ETH",
+      "KXETHD"
+     ]
+    },
+    {
+     "line_start": 253,
+     "line_end": 254,
+     "quote": "settles on CF Benchmarks **BRTI/ERTI 60-sec average** = a",
+     "text": "KXBTCD settles on the CF Benchmarks BRTI and ERTI 60-second average, a settlement-oracle endgame.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "BRTI",
+      "ERTI",
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 254,
+     "line_end": 254,
+     "quote": "settlement-oracle endgame (known final-minute convergence). Crypto is exactly what the info-dipole",
+     "text": "The crypto settlement endgame has known final-minute convergence, and crypto is what the info-dipole was built on.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "info-dipole",
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 255,
+     "line_end": 256,
+     "quote": "(dipole = which reversals are real; 1-sec price = timing) + the 60-sec-avg endgame",
+     "text": "The right entry for crypto is the OD filter/timing split (dipole decides which reversals are real, 1-sec price gives timing) plus the 60-second-average endgame.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD filter/timing split",
+      "dipole",
+      "60-sec-avg endgame"
+     ]
+    },
+    {
+     "line_start": 256,
+     "line_end": 257,
+     "quote": "the 60-sec-avg endgame — **NOT** the naive energy-lag join.",
+     "text": "The right entry for crypto is not the naive energy-lag join.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "energy-lag join",
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 258,
+     "line_end": 258,
+     "quote": "Pyth **BTC/ETH USD** (free live) + CME BTC/ETH (GLBX). No acquisition.",
+     "text": "The BTC and ETH feeds are free live Pyth plus CME BTC/ETH on GLBX, with no acquisition needed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth BTC/ETH USD",
+      "CME BTC/ETH",
+      "GLBX"
+     ]
+    },
+    {
+     "line_start": 259,
+     "line_end": 260,
+     "quote": "hyper-efficient, 24/7, bot-dense → **per-trade lag edge is thin and",
+     "text": "Crypto is hyper-efficient, 24/7 and bot-dense, so the per-trade lag edge is thin and competition fierce.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 260,
+     "line_end": 260,
+     "quote": "This is why it's #4 not #1 despite unmatched",
+     "text": "KXBTCD ranks #4 rather than #1 despite unmatched capacity.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 261,
+     "line_end": 261,
+     "quote": "the edge-per-trade is *unproven* here.",
+     "text": "The edge per trade for crypto is unproven.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 261,
+     "line_end": 262,
+     "quote": "It earns its slot only if an OD-filtered per-cell signal",
+     "text": "KXBTCD earns its slot only if an OD-filtered per-cell signal clears the kalshi-backtest gate.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest",
+      "KXBTCD"
+     ]
+    },
+    {
+     "line_start": 263,
+     "line_end": 264,
+     "quote": "re-point the `odcore` info-dipole read + leakage gate at the live Pyth",
+     "text": "First build step for crypto: re-point the odcore info-dipole read and leakage gate at the live Pyth BTC feed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore",
+      "info-dipole",
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 264,
+     "line_end": 265,
+     "quote": "for a dipole-filtered timing edge, before any raw lag join.",
+     "text": "Probe per-cell hour-of-day by side for a dipole-filtered timing edge before any raw lag join on KXBTCD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBTCD",
+      "dipole-filtered timing edge"
+     ]
+    },
+    {
+     "line_start": 268,
+     "line_end": 268,
+     "quote": "vol_24h ~19.5k NYC, OI 18.7k — **thin per-strike**",
+     "text": "KXLOWTNYC has 24-hour volume of about 19.5k and open interest of 18.7k, with thin per-strike depth.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXLOWTNYC"
+     ]
+    },
+    {
+     "line_start": 269,
+     "line_end": 269,
+     "quote": "size via breadth across cities, not per-book.",
+     "text": "Size KXLOW through breadth across cities, not per book.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOWTNYC"
+     ]
+    },
+    {
+     "line_start": 270,
+     "line_end": 271,
+     "quote": "identical 6-bucket re-centered ladder, identical machinery (OD",
+     "text": "KXLOW is the cleanest EDGE-B extension, with an identical 6-bucket re-centered ladder and identical machinery.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EDGE-B",
+      "KXLOW"
+     ]
+    },
+    {
+     "line_start": 271,
+     "line_end": 271,
+     "quote": "just the daily **low** instead of the high.",
+     "text": "KXLOW differs from the high-temperature machinery only in using the daily low instead of the high.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 272,
+     "line_end": 272,
+     "quote": "Doubles the surface the one forecaster fans out over at **zero marginal ingest**.",
+     "text": "KXLOW doubles the surface the one forecaster fans out over, at zero marginal ingest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW",
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 273,
+     "line_end": 273,
+     "quote": "already have it (NWS raw hourly `nws_temp_feed.py`; forecaster is Greg's OD spec)",
+     "text": "The KXLOW feed is already held as NWS raw hourly data through nws_temp_feed.py, and the forecaster is Greg's OD spec.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nws_temp_feed.py",
+      "NWS raw hourly"
+     ]
+    },
+    {
+     "line_start": 274,
+     "line_end": 274,
+     "quote": "overnight **lows are more persistence-dominated** than highs (less frontal",
+     "text": "Overnight lows are more persistence-dominated than highs, with less frontal transition room.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 275,
+     "line_end": 275,
+     "quote": "expect a **thinner edge than KXHIGH**",
+     "text": "Expect a thinner KXLOW edge than KXHIGH.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 275,
+     "line_end": 276,
+     "quote": "deploy only on the interior-bucket swing cells the forecaster flags, never blind.",
+     "text": "Deploy KXLOW only on the interior-bucket swing cells the forecaster flags, never blind.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW",
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 276,
+     "line_end": 276,
+     "quote": "Ranks #5 = fastest EDGE-B add but lowest $-ceiling of the five.",
+     "text": "KXLOW ranks #5 as the fastest EDGE-B add but with the lowest dollar ceiling of the five.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW"
+     ]
+    },
+    {
+     "line_start": 277,
+     "line_end": 277,
+     "quote": "run the per-cell weather scorer on KXLOW* cities in the same daily pass as KXHIGH",
+     "text": "First build step for KXLOW: run the per-cell weather scorer on KXLOW cities in the same daily pass as KXHIGH.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW*",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 278,
+     "line_end": 278,
+     "quote": "(confirm each low's settlement station first), report the edge distribution across lines.",
+     "text": "Confirm each low's settlement station first, then report the edge distribution across lines.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW"
+     ]
+    },
+    {
+     "line_start": 281,
+     "line_end": 281,
+     "quote": "It is the single highest-leverage-per-effort add",
+     "text": "KXGOLDD (Gold daily) is the top pick, the single highest-leverage-per-effort add.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 281,
+     "line_end": 282,
+     "quote": "it reuses **both** proven pieces",
+     "text": "KXGOLDD reuses both proven pieces, the S81 WTI lag-join and the S84/S87 NG Pyth-5PM settlement-oracle, verbatim.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "S81",
+      "S84/S87"
+     ]
+    },
+    {
+     "line_start": 283,
+     "line_end": 283,
+     "quote": "book on the board (193k vol, *above* WTI), with the underlying already cheaply tapeable (GC/GLBX)",
+     "text": "KXGOLDD is on the deepest non-excluded book on the board, at 193k volume above WTI, with the underlying cheaply tapeable on GC/GLBX.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXGOLDD",
+      "GC",
+      "GLBX"
+     ]
+    },
+    {
+     "line_start": 284,
+     "line_end": 284,
+     "quote": "settle source already a **free** Pyth feed we can tape exactly (XAU/USD).",
+     "text": "The settlement source for KXGOLDD is already a free Pyth feed that can be taped exactly (XAU/USD).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "XAU/USD",
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 284,
+     "line_end": 285,
+     "quote": "Same proven edge, bigger book, an",
+     "text": "KXGOLDD is the same proven edge on a bigger book with an uncorrelated macro driver.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 285,
+     "line_end": 285,
+     "quote": "no new machinery, no data acquisition, no unproven-edge risk.",
+     "text": "KXGOLDD needs no new machinery, no data acquisition and carries no unproven-edge risk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD"
+     ]
+    },
+    {
+     "line_start": 286,
+     "line_end": 286,
+     "quote": "Silver (#2) and Brent (#3) then fall out as near-zero-effort clones of the same wiring",
+     "text": "Silver (#2) and Brent (#3) then fall out as near-zero-effort clones of the same wiring.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXSILVERD",
+      "KXBRENTD"
+     ]
+    },
+    {
+     "line_start": 286,
+     "line_end": 287,
+     "quote": "crypto (#4) is the capacity ceiling",
+     "text": "Crypto (#4) is the capacity ceiling if the OD filter earns it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXBTCD",
+      "OD filter"
+     ]
+    },
+    {
+     "line_start": 287,
+     "line_end": 287,
+     "quote": "KXLOW (#5) is the free EDGE-B breadth double.",
+     "text": "KXLOW (#5) is the free EDGE-B breadth double.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXLOW",
+      "EDGE-B"
+     ]
+    },
+    {
+     "line_start": 289,
+     "line_end": 289,
+     "quote": "live Kalshi API `api.elections.kalshi.com/trade-api/v2` markets/series/rules",
+     "text": "The S91 append's sources include the live Kalshi API markets, series and rules.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "api.elections.kalshi.com/trade-api/v2"
+     ]
+    },
+    {
+     "line_start": 290,
+     "line_end": 290,
+     "quote": "Pyth Hermes `hermes.pyth.network` (XAU/USD `765d2ba9…`, XAG/USD, BTC/ETH feeds)",
+     "text": "The S91 append's sources include Pyth Hermes feeds for XAU/USD, XAG/USD and BTC/ETH.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "hermes.pyth.network",
+      "XAU/USD",
+      "XAG/USD"
+     ]
+    },
+    {
+     "line_start": 291,
+     "line_end": 292,
+     "quote": "`KALSHI_TRADING.md` (GLBX pull machinery / cost).",
+     "text": "The S91 append cites NYMEX_CANARY_NOTES_S84.md, WEATHER_REGIME_FINDINGS_S84.md and KALSHI_TRADING.md as sources.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX_CANARY_NOTES_S84.md",
+      "WEATHER_REGIME_FINDINGS_S84.md",
+      "KALSHI_TRADING.md"
+     ]
+    }
+   ]
+  }
+ ]
+}

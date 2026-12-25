@@ -1,0 +1,302 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/FORECAST_AGENT_DIRECTIVE_S88.md@4f6172fb96#L227-L250",
+   "claims": [
+    {
+     "line_start": 227,
+     "line_end": 227,
+     "quote": "CORPUS CHARACTERIZATION = a per-MONTH WORKFLOW (Greg S88, \"like the coins\").",
+     "text": "Corpus characterization is a per-month workflow, in Greg's words \"like the coins\" (session S88).",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "CORPUS CHARACTERIZATION",
+      "S88"
+     ]
+    },
+    {
+     "line_start": 228,
+     "line_end": 228,
+     "quote": "library is on the branch, fan out one agent per (commodity x month) to characterize THAT month's",
+     "text": "Once the continuous-year library is on the branch, one agent is fanned out per commodity x month to characterize that month's continuous tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "continuous-year library",
+      "commodity x month"
+     ]
+    },
+    {
+     "line_start": 229,
+     "line_end": 229,
+     "quote": "continuous tape independently (all-session move detection, event-time path shapes, the pieces, per-cell",
+     "text": "Each month's agent characterizes its continuous tape independently: all-session move detection, event-time path shapes, the pieces, and per-cell distributions.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "continuous tape",
+      "all-session move detection",
+      "event-time path shapes"
+     ]
+    },
+    {
+     "line_start": 230,
+     "line_end": 230,
+     "quote": "distributions) — blind to the other months. Then a SYNTHESIS stage accumulates into the cross-season",
+     "text": "Each per-month agent is blind to the other months.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-month agent"
+     ]
+    },
+    {
+     "line_start": 230,
+     "line_end": 230,
+     "quote": "Then a SYNTHESIS stage accumulates into the cross-season",
+     "text": "A SYNTHESIS stage then accumulates results into the cross-season bucket table.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SYNTHESIS stage",
+      "cross-season bucket table"
+     ]
+    },
+    {
+     "line_start": 231,
+     "line_end": 231,
+     "quote": "bucket table and, per the anti-lock-in rule (sec 5), explicitly separates",
+     "text": "Per the anti-lock-in rule (sec 5), the synthesis stage explicitly separates stable-across-months patterns from month-specific patterns.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "anti-lock-in rule (sec 5)",
+      "SYNTHESIS stage"
+     ]
+    },
+    {
+     "line_start": 232,
+     "line_end": 232,
+     "quote": "patterns; then an adversarial cross-month CONSISTENCY-VERIFY stage kills patterns that",
+     "text": "An adversarial cross-month CONSISTENCY-VERIFY stage kills patterns that only appear in one month.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CONSISTENCY-VERIFY stage"
+     ]
+    },
+    {
+     "line_start": 233,
+     "line_end": 233,
+     "quote": "This is the coin-era per-cell fan-out + stacking + validation shape, applied to",
+     "text": "The design is the coin-era per-cell fan-out, stacking and validation shape, applied to months as regimes.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coin-era per-cell fan-out",
+      "months-as-regimes"
+     ]
+    },
+    {
+     "line_start": 234,
+     "line_end": 234,
+     "quote": "Bounded concurrency (the engine caps it); the box has wedged big fan-outs before, so",
+     "text": "Concurrency is bounded (the engine caps it), and the box has wedged big fan-outs before.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "the engine",
+      "the box"
+     ]
+    },
+    {
+     "line_start": 235,
+     "line_end": 235,
+     "quote": "keep per-agent work self-contained and let synthesis be a single accumulation stage.",
+     "text": "Per-agent work is kept self-contained and synthesis is a single accumulation stage.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-agent work",
+      "synthesis"
+     ]
+    },
+    {
+     "line_start": 236,
+     "line_end": 236,
+     "quote": "corpus fills (do not wait for all 12 if seasonal span is already useful), re-run/extended as months land.",
+     "text": "Runs happen in waves as the corpus fills, without waiting for all 12 months if the seasonal span is already useful, and are re-run or extended as months land.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "corpus",
+      "12 months"
+     ]
+    },
+    {
+     "line_start": 237,
+     "line_end": 237,
+     "quote": "(a) the per-cell bucket continuation table; (b) a blind-vs-actual SCORECARD",
+     "text": "Artifact (a) is the per-cell bucket continuation table and artifact (b) is a blind-vs-actual SCORECARD.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell bucket continuation table",
+      "blind-vs-actual SCORECARD"
+     ]
+    },
+    {
+     "line_start": 238,
+     "line_end": 238,
+     "quote": "with the number of specifications tried; (c) a per-commodity piece-correlation matrix (piece x 4",
+     "text": "The scorecard reports the number of specifications tried.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SCORECARD"
+     ]
+    },
+    {
+     "line_start": 238,
+     "line_end": 238,
+     "quote": "(c) a per-commodity piece-correlation matrix (piece x 4",
+     "text": "Artifact (c) is a per-commodity piece-correlation matrix of piece x 4 outcome-types.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "piece-correlation matrix"
+     ]
+    },
+    {
+     "line_start": 239,
+     "line_end": 239,
+     "quote": "(d) a `FORECAST_V1_FINDINGS_S88.md` write-up; (e) the tracking overlay wired into",
+     "text": "Artifact (d) is a FORECAST_V1_FINDINGS_S88.md write-up.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECAST_V1_FINDINGS_S88.md"
+     ]
+    },
+    {
+     "line_start": 239,
+     "line_end": 240,
+     "quote": "(e) the tracking overlay wired into `lag_join.py`; (f) `KALSHI_TRADING.md` index updated.",
+     "text": "Artifact (e) is the tracking overlay wired into lag_join.py, and artifact (f) is the KALSHI_TRADING.md index updated.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join.py",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 246,
+     "line_end": 246,
+     "quote": "Per-location / per-hub BASIS (level common-factor + basis on local drivers) — needs hub data (NGI /",
+     "text": "Per-location / per-hub basis (level common-factor plus basis on local drivers) is deferred and needs hub data.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-hub basis",
+      "NGI"
+     ]
+    },
+    {
+     "line_start": 247,
+     "line_end": 247,
+     "quote": "regional feeds; crude grade spreads). Greg S88: \"different hubs later\".",
+     "text": "The hub data needed is regional feeds and crude grade spreads (NGI / regional feeds; crude grade spreads).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGI",
+      "regional feeds",
+      "crude grade spreads"
+     ]
+    },
+    {
+     "line_start": 247,
+     "line_end": 247,
+     "quote": "Greg S88: \"different hubs later\".",
+     "text": "Greg said in S88 \"different hubs later\" about per-hub basis.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "per-hub basis",
+      "S88"
+     ]
+    },
+    {
+     "line_start": 248,
+     "line_end": 248,
+     "quote": "FPCA / GBT / HMM (sec 7) — only after the bucket baseline exists and only if they beat it OOS.",
+     "text": "FPCA, GBT and HMM (sec 7) come only after the bucket baseline exists and only if they beat it out of sample.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FPCA",
+      "GBT",
+      "HMM",
+      "sec 7"
+     ]
+    },
+    {
+     "line_start": 249,
+     "line_end": 250,
+     "quote": "The daily FORECAST WORKFLOW (5PM load / morning recalc / mid-session re-match) — noted top of",
+     "text": "The daily FORECAST WORKFLOW (5PM load, morning recalc, mid-session re-match) is noted at the top of KALSHI_TRADING.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daily FORECAST WORKFLOW",
+      "KALSHI_TRADING.md"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,933 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/NYMEX_CANARY_NOTES_S84.md@0452dadd31#L1-L123",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "S87 SETTLEMENT-SOURCE VERIFICATION (queried off Kalshi /series + rules_primary) — READ",
+     "text": "The S87 settlement-source verification was queried off Kalshi series and rules_primary, stating what the daily end price number settles on.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kalshi /series",
+      "rules_primary"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "the close price of the 1-minute candlestick for natural gas using the",
+     "text": "KXNATGASD settles on the close price of the 1-minute candlestick for natural gas using the NGDQ6 contract at 5:00 PM EDT.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNATGASD",
+      "NGDQ6",
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "NGDQ6 contract** at 5:00 PM EDT\"*, settlement source = **Pyth** (`pythdata.app`).",
+     "text": "The settlement source for KXNATGASD is Pyth at pythdata.app.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNATGASD",
+      "Pyth",
+      "pythdata.app"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 8,
+     "quote": "NYMEX NG PROMPT futures (NGDQ6 = the prompt contract, rolls) — NOT the Henry Hub cash/spot index",
+     "text": "The underlying of KXNATGASD is the NYMEX NG prompt futures, NGDQ6, which rolls, and not the Henry Hub cash or spot index.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "NYMEX NG prompt futures",
+      "Henry Hub"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 9,
+     "quote": "Kalshi READS it from **Pyth**, at a **5PM-EDT 1-minute",
+     "text": "Kalshi reads the gas settlement from Pyth at a 5PM EDT 1-minute candle close, not the official CME settle.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Pyth",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 11,
+     "quote": "the daily settlement price for WTI crude oil (August 2026 contract)",
+     "text": "KXWTI settles on the daily settlement price for WTI crude oil, August 2026 contract.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXWTI",
+      "WTI crude oil"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "The official ICE futures DAILY SETTLE.",
+     "text": "The KXWTI settlement source is ICE, the official ICE futures daily settle.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXWTI",
+      "ICE"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "So the canary underlying is exchange futures (our Databento CME NG.v.0 / CL.v.0 = right leading signal),",
+     "text": "The canary underlying is exchange futures, Databento CME NG.v.0 and CL.v.0, which is the right leading signal.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG.v.0",
+      "CL.v.0",
+      "Databento CME"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "but the SETTLE READER differs: gas = Pyth @ a fixed 5PM-EDT minute; crude = ICE official daily settle.",
+     "text": "The settle reader differs: gas settles on Pyth at a fixed 5PM EDT minute, and crude settles on the ICE official daily settle.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth",
+      "ICE",
+      "settle reader"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 15,
+     "quote": "a VALID Pyth NG feed EXISTS (Kalshi settles off Pyth's NGDQ6) -> revives the",
+     "text": "A valid Pyth NG feed exists because Kalshi settles off Pyth's NGDQ6, which revives the bogus NGDQ6 id fix as a real chance.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth NG feed",
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 17,
+     "quote": "Different settle mechanics per commodity (gas 1-min candle @ a",
+     "text": "Different settle mechanics per commodity mean the forecaster's late-session read must know which clock applies.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecaster late-session read",
+      "settle mechanics"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 19,
+     "quote": "INGEST L48 dry-gas PRODUCTION (EIA)** — Greg S87: the NYMEX/HH flat-price lines track the L48 production",
+     "text": "Greg in S87 said the NYMEX and Henry Hub flat-price lines track the L48 production curve closely, so L48 dry-gas production (EIA) should be ingested.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "L48 dry-gas production",
+      "EIA",
+      "NYMEX/HH flat-price"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "it is the supply backdrop feed (measure the real correlation; the event-state capacity pillar).",
+     "text": "The L48 production feed is the supply backdrop feed, to be measured for real correlation as the event-state capacity pillar.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "L48 production feed",
+      "event-state capacity pillar"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 21,
+     "quote": "SETTLEMENT-ORACLE DIVERGENCE = a SECOND edge (Greg S87, gas).",
+     "text": "Settlement-oracle divergence is a second edge for gas, per Greg in S87.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "settlement-oracle divergence",
+      "gas"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 22,
+     "quote": "So track **Pyth RT alongside CME/Databento** and measure the **CME−Pyth divergence in the 5PM-EDT",
+     "text": "Track Pyth real-time alongside CME and Databento and measure the CME minus Pyth divergence in the 5PM EDT settle window.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Pyth RT",
+      "CME/Databento",
+      "CME−Pyth divergence"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 24,
+     "quote": "Kalshi pays off Pyth's number regardless of CME,",
+     "text": "Kalshi pays off Pyth's number regardless of CME, so if they diverge at settle it is huge.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Pyth",
+      "CME",
+      "settle"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 25,
+     "quote": "If they CONVERGE at settle -> no",
+     "text": "If CME and Pyth converge at settle there is no divergence edge, but Pyth is still the exact number to match for endgame execution.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth",
+      "CME",
+      "endgame execution"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 26,
+     "quote": "settles on ICE's official settle -> the analogous check is ICE-vs-CME, generally tight).",
+     "text": "Crude settles on ICE's official settle, so the analogous check is ICE versus CME, generally tight.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ICE",
+      "CME",
+      "crude"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 27,
+     "quote": "REQUIRES the Pyth",
+     "text": "The divergence check requires a working Pyth NG feed, so the bogus NGDQ6 id fix is doubly justified.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth NG feed",
+      "NGDQ6 id"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "`KXNATGASD` is a DAILY NG PRICE market, not an EIA-storage event.",
+     "text": "KXNATGASD is a daily NG price market, not an EIA-storage event.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNATGASD",
+      "EIA storage"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 36,
+     "quote": "So it settles",
+     "text": "KXNATGASD settles on the Henry Hub NG futures price, the front NG contract, every day.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNATGASD",
+      "Henry Hub NG futures",
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 37,
+     "quote": "The NYMEX-canary/lag model",
+     "text": "The NYMEX canary and lag model applies every day, and the Thursday EIA storage report is the biggest intraday catalyst, not the settlement basis.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX-canary/lag model",
+      "EIA storage report",
+      "Thursday"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Underlying data = NG futures (Databento `NG.c.0`; Pyth lacks NG).",
+     "text": "The underlying data is NG futures from Databento NG.c.0, since Pyth lacks NG.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG.c.0",
+      "Databento",
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 39,
+     "quote": "`KXPOWERKWH` is a MONTHLY MACRO-STAT market, not a futures.",
+     "text": "KXPOWERKWH is a monthly macro-stat market, not a futures contract.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXPOWERKWH"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 40,
+     "quote": "the average price of",
+     "text": "KXPOWERKWH resolves on the average price of electricity per kilowatt-hour in the U.S. city average for a month.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXPOWERKWH",
+      "BLS/EIA monthly retail electricity average"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 41,
+     "quote": "There is NO traded electricity futures behind it,",
+     "text": "There is no traded electricity futures behind KXPOWERKWH, no per-second tape and no NYMEX canary; it resolves on a monthly data release.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXPOWERKWH",
+      "monthly data release"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 43,
+     "quote": "It belongs to the",
+     "text": "KXPOWERKWH belongs to the release and consensus thread, like CPI and NFP, not the energy-lag or Databento thread.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXPOWERKWH",
+      "release/consensus thread",
+      "CPI",
+      "NFP"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 43,
+     "quote": "A per-second \"electric\"",
+     "text": "A per-second electric backfill does not exist to buy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-second electric backfill"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 44,
+     "quote": "(A power-futures market on an ISO hub — PJM/ERCOT — would be different",
+     "text": "A power-futures market on an ISO hub such as PJM or ERCOT would be different and is on Databento, but KXPOWERKWH is not that.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PJM",
+      "ERCOT",
+      "Databento",
+      "KXPOWERKWH"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 49,
+     "quote": "Pull TICK data (`trades` schema = every print), never daily settle / OHLC.",
+     "text": "Pull tick data, the trades schema of every print, never daily settle or OHLC, because the lag strategy needs the tick tape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "trades schema",
+      "tick tape",
+      "lag strategy"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 51,
+     "quote": "Daily settle enters ONLY as the",
+     "text": "Daily settle enters only as the settlement reference, one value read off the tape and not a reason to pull daily data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "daily settle",
+      "KXNATGASD",
+      "NGDQ6 1-min candle"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 53,
+     "quote": "Measure moves in TICKS and DOLLARS, not just bps",
+     "text": "Measure moves in ticks and dollars, not just bps, because it ties directly to P&L.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ticks",
+      "dollars",
+      "bps"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 54,
+     "quote": "Blip vs run is defined in ticks: a blip = a few ticks that",
+     "text": "A blip is a few ticks that revert and a run is many ticks sustained, with blip versus run defined in ticks.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blip",
+      "run"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 57,
+     "quote": "Tick size + value come from Databento's `definition` schema",
+     "text": "Tick size and value come from Databento's definition schema, pulled point-in-time per contract, because the exchange can change tick size.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "definition schema",
+      "min_price_increment",
+      "unit_of_measure_qty",
+      "databento_backfill.py"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 59,
+     "quote": "CL crude ~ $0.01/bbl tick, $10/tick (1,000 bbl); NG ~ $0.001/MMBtu tick, $10/tick (10,000 MMBtu).",
+     "text": "Reference values to verify against the definition, not hardcode: CL crude about $0.01 per barrel tick and $10 per tick; NG about $0.001 per MMBtu tick and $10 per tick.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG",
+      "tick value"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 65,
+     "quote": "NYMEX/ICE is the LEADER; Kalshi is the delayed FOLLOWER.",
+     "text": "NYMEX and ICE are the leader and Kalshi is the delayed follower; NYMEX data is mapped as the canary, and the lagged Kalshi echo is traded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX",
+      "ICE",
+      "Kalshi",
+      "canary"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 66,
+     "quote": "the move happens on NYMEX first and reprices onto",
+     "text": "The move happens on NYMEX first and reprices onto Kalshi seconds to a minute later.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Kalshi",
+      "S80-S81 lead-lag thread"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "futures lead, Kalshi NEVER leads",
+     "text": "Futures lead and Kalshi never leads.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S80-S81 lead-lag thread"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 70,
+     "quote": "The **signal** (what's about to happen) lives in the NYMEX tape.",
+     "text": "The signal, what is about to happen, lives in the NYMEX tape, while the trade lives on Kalshi after the lag.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX tape",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 75,
+     "quote": "1-minute is USELESS.** NYMEX moves fast; a 1-min bar smears the whole release move into one candle",
+     "text": "A 1-minute bar is useless because NYMEX moves fast and a 1-min bar smears the release move into one candle.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "1-minute bar",
+      "NYMEX"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 78,
+     "quote": "1-second is the practical floor we can get historically, and it STILL UNDERSAMPLES.",
+     "text": "One-second data is the practical historical floor and it still undersamples, missing ticks around a release.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "1-second floor",
+      "Pyth timestamp endpoint"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 80,
+     "quote": "ticks does not cost us a fill — but every readout built on 1-sec NYMEX data must be reported as a",
+     "text": "Every readout built on 1-sec NYMEX data must be reported as a lower bound on move speed or count, never as the complete tape.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "1-sec NYMEX data",
+      "lower bound"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 82,
+     "quote": "the live Pyth SSE stream is finer than 1-sec (real push ticks); the 1-sec floor is a",
+     "text": "The live Pyth SSE stream is finer than 1-second with real push ticks; the 1-second floor is a limitation of historical backfill only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Pyth SSE stream",
+      "1-sec floor"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "**WTI crude** | KXWTI | full monthly curve (WTIF6..WTIZ6) | **WORKS** (timestamp endpoint, back to at least early July)",
+     "text": "WTI crude (KXWTI) has a full monthly Pyth curve, WTIF6 to WTIZ6, and its Pyth historical timestamp endpoint works back to at least early July.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "WTI crude",
+      "KXWTI",
+      "WTIF6..WTIZ6",
+      "Pyth 1-sec backfill"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "**Brent** | (ICE) | full monthly curve, `BRENTU6` valid | **404s** (Hermes historical-retention gap)",
+     "text": "Brent has a full monthly curve with BRENTU6 valid, but its Pyth historical endpoint returns 404s due to a Hermes historical-retention gap.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Brent",
+      "BRENTU6",
+      "Hermes",
+      "Benchmarks API",
+      "Yahoo BZ=F"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "**Natural gas** | KXNATGASD | **NONE — Pyth has no Henry Hub feed at all** | n/a",
+     "text": "Pyth has no Henry Hub natural gas feed at all, so natural gas historical data comes from Yahoo NG=F, coarser at 1m over 7d and 5-15m over 60d.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Natural gas",
+      "KXNATGASD",
+      "Yahoo NG=F"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 94,
+     "quote": "Pyth carries NO natural gas. Catalog queries for \"natural gas\"/\"gas\"/\"henry\" return 0 feeds.",
+     "text": "Pyth carries no natural gas; catalog queries for natural gas, gas and henry return zero feeds.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Pyth",
+      "NGDQ6",
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 96,
+     "quote": "The collector's `NGDQ6` feed id (`3ea3adf4...`) is **BOGUS — it resolves to nothing**, so the live NG",
+     "text": "The collector's NGDQ6 feed id is bogus and resolves to nothing, so the live NG stream was never real.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NGDQ6",
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 97,
+     "quote": "cannot run on Pyth** — NG must come from Yahoo `NG=F` or a paid tick source. FIX NEEDED: drop",
+     "text": "Thursday's planned NGDQ6 lag on live Pyth ticks cannot run on Pyth; NG must come from Yahoo NG=F or a paid tick source.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Thursday",
+      "NGDQ6",
+      "Yahoo NG=F"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "or replace the bogus NG id in `pyth_collector.py` FEEDS.",
+     "text": "Fix needed: drop or replace the bogus NG id in pyth_collector.py FEEDS.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_collector.py",
+      "FEEDS"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 99,
+     "quote": "Brent** feed ids are valid/current but the Hermes historical timestamp endpoint 404s for them —",
+     "text": "Brent feed ids are valid and current, but the Hermes historical timestamp endpoint 404s for them, so Brent is live-only until a historical route is found.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "Hermes",
+      "Benchmarks API"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 101,
+     "quote": "the public Hermes endpoint returns **429 after ~8 rapid calls**",
+     "text": "The public Hermes endpoint returns 429 after about 8 rapid calls, so any per-second backfill must throttle with exponential backoff.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Hermes",
+      "rate limit",
+      "429"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "The per-second NYMEX canary + move-duration baseline is buildable NOW **on WTI** (Pyth historical).",
+     "text": "The per-second NYMEX canary and move-duration baseline is buildable now on WTI using Pyth historical data.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX canary",
+      "move-duration baseline",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 106,
+     "quote": "NG (Thursday) is data-constrained to Yahoo ~1m historically — below the useful-resolution bar; a real",
+     "text": "NG is data-constrained to Yahoo at about 1m historically, below the useful-resolution bar, and a real NG tick source is a standing need.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "Yahoo",
+      "NG tick source"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 112,
+     "quote": "`databento.com/historical` (CME Globex dataset `GLBX.MDP3`) carries **CL crude AND NG Henry Hub natural",
+     "text": "Databento on CME Globex dataset GLBX.MDP3 carries CL crude and NG Henry Hub natural gas at the trades schema of every print with nanosecond timestamps.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "databento.com/historical",
+      "GLBX.MDP3",
+      "trades schema",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 114,
+     "quote": "Natural gas coverage** — the feed Pyth does not have. Thursday's NG lag becomes real.",
+     "text": "Databento gives natural gas coverage, the feed Pyth does not have, so Thursday's NG lag becomes real.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Databento",
+      "Pyth",
+      "NG lag"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "True tick, not 1-sec** — no more undersampling / lower-bound caveat; this is the actual tape.",
+     "text": "Databento gives true tick data, not 1-second, so there is no more undersampling or lower-bound caveat.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Databento",
+      "true tick"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "Deep CME history + **continuous front-month symbology** (`CL.c.0`/`NG.c.0`) auto-handles the roll.",
+     "text": "Deep CME history and continuous front-month symbology, CL.c.0 and NG.c.0, auto-handle the roll.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL.c.0",
+      "NG.c.0",
+      "continuous front-month symbology"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 118,
+     "quote": "Cost: usage-based **$/GB, $125 free signup credit**; a release-window `trades` pull is **<$0.01**, and",
+     "text": "Databento is usage-based at $/GB with a $125 free signup credit, and a release-window trades pull costs under $0.01.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Databento",
+      "trades pull",
+      "$125 free signup credit"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 119,
+     "quote": "**batch jobs** make large multi-year pulls cheap (re-downloadable free within 30d). Every pull is gated",
+     "text": "Batch jobs make large multi-year pulls cheap, re-downloadable free within 30 days, and every pull is gated on metadata.get_cost first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "batch jobs",
+      "metadata.get_cost",
+      "databento_backfill.py --max-cost"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 122,
+     "quote": "**New source hierarchy:** Databento = PRIMARY historical (true tick, incl. NG). Pyth = free LIVE feed",
+     "text": "The new source hierarchy makes Databento the primary historical source, true tick including NG, and Pyth the free live feed for WTI going forward.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Databento",
+      "Pyth",
+      "pyth_backfill.py"
+     ]
+    },
+    {
+     "line_start": 122,
+     "line_end": 123,
+     "quote": "`pyth_backfill.py` = free WTI-only historical fallback (1-sec, undersamples).",
+     "text": "pyth_backfill.py is a free WTI-only historical fallback at 1-second that undersamples.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_backfill.py",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "Needs the `DATABENTO_API_KEY` secret to run.",
+     "text": "Running the Databento source needs the DATABENTO_API_KEY secret.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    }
+   ]
+  }
+ ]
+}

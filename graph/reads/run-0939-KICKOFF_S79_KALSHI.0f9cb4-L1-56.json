@@ -1,0 +1,522 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_S79_KALSHI.md@0452dadd31#L1-L56",
+   "claims": [
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "based on S77 tip; all code present",
+     "text": "The branch claude/kalshi-s78-kickoff-jb5oyx is based on the S77 tip and has all code present.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s78-kickoff-jb5oyx",
+      "S77"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "provisional-until-live; annualized-return not $/hr; git is source of truth",
+     "text": "Rules carried from S78: provisional until live; annualized return, not $/hr; git is the source of truth.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KICKOFF_S79_KALSHI.md"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "git is source of truth; never size off one window",
+     "text": "Rule: git is the source of truth; never size off one window.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "The full Kalshi pipeline is built, verified, and pushed",
+     "text": "At the end of S78 the full Kalshi pipeline is built, verified and pushed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S78",
+      "Kalshi pipeline"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "news ingest repointed to EIA/Fed/NHC with a per-contract keyword map",
+     "text": "The news ingest was repointed to EIA, Fed and NHC with a per-contract keyword map.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news ingest",
+      "EIA",
+      "Fed",
+      "NHC"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "settlement+scoring harness (`kalshi_score.py`), and a durable GHA collector",
+     "text": "The pipeline includes a settlement and scoring harness (kalshi_score.py) and a durable GHA collector.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "`kalshi_collectors_durable.yml`, first run live → `data/kalshi-bins`",
+     "text": "The durable GHA collector kalshi_collectors_durable.yml had its first run live, writing to data/kalshi-bins.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_collectors_durable.yml",
+      "data/kalshi-bins"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "weather-via-OD (Greg's own spec; `kalshi_score.py` is its scoreboard)",
+     "text": "Weather-via-OD is Greg's own spec, and kalshi_score.py is its scoreboard.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather-via-OD",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "Did the durable run land `data/kalshi-bins`?",
+     "text": "Open question: did the durable run land data/kalshi-bins?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "If NOT (cron not on default branch yet), ask Greg to sync the workflow onto",
+     "text": "If the bins branch did not land, because the cron is not on the default branch yet, Greg is to be asked to sync the workflow onto it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_collectors_durable.yml"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "meanwhile relaunch the collector in-session to accrue",
+     "text": "Meanwhile the collector is to be relaunched in-session to accrue data.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Run the ingest to refresh news events spanning any releases since S78:",
+     "text": "Run the ingest to refresh news events spanning any releases since S78.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news events"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "python news_ingest_rss.py --output news_events.jsonl --lookback-hours 168",
+     "text": "The ingest command is news_ingest_rss.py writing news_events.jsonl with a 168-hour lookback.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_ingest_rss.py",
+      "news_events.jsonl"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "when bins span a real EIA/CPI/NFP/FOMC release",
+     "text": "The thesis test runs when bins span a real EIA, CPI, NFP or FOMC release.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA",
+      "CPI",
+      "NFP",
+      "FOMC"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "does a tagged release move its contract's probability beyond placebo?",
+     "text": "Open question: does a tagged release move its contract's probability beyond placebo?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research.py"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "Report per-contract, per-category, per-horizon.",
+     "text": "The thesis test is to be reported per contract, per category and per horizon.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "This is the go/no-go on the news-coupling thesis.",
+     "text": "The thesis test is the go/no-go on the news-coupling thesis.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news-coupling thesis"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "when Greg's OD forecaster produces per-event distributions (or value+sigma),",
+     "text": "The weather-OD scoreboard is to run when Greg's OD forecaster produces per-event distributions or value and sigma.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "KXHIGHNY"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "write them to `forecasts.json` keyed by event ticker or forecast date",
+     "text": "Forecasts are to be written to forecasts.json keyed by event ticker or forecast date.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecasts.json"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "Edge = positive `brier_edge_vs_market` AND high",
+     "text": "Edge means a positive brier_edge_vs_market and a high forecast_p_winner on the realized bucket.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "brier_edge_vs_market",
+      "forecast_p_winner"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Use the lead-time bins baseline, not post-hoc last-price.",
+     "text": "The market baseline is the lead-time bins baseline, not post-hoc last-price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lead-time bins"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Same harness scores electricity (weather-driven) once regional ISO markets open.",
+     "text": "The same harness will score electricity, which is weather-driven, once regional ISO markets open.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "onto the mid-probability series (`--depth` bins carry the unified YES book).",
+     "text": "The book-imbalance and direction-sign readings are to be ported onto the mid-probability series.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "early_signal.book_imbalance()",
+      "fit_direction_sign()",
+      "--depth"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "whether the wide-spread Kalshi book leans into a probability turn",
+     "text": "Open question: whether the wide-spread Kalshi book leans into a probability turn the way the crypto book leans into price.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi book"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "the maker edge crypto lost to the fee floor may survive here",
+     "text": "The maker edge that crypto lost to the fee floor may survive on Kalshi.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fee floor"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "stand up `demo-api.elections.kalshi.com` with RSA-key auth (needs Greg's demo creds) to",
+     "text": "The paper loop is to stand up demo-api.elections.kalshi.com with RSA-key auth, which needs Greg's demo credentials.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "demo-api.elections.kalshi.com"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "watch real fills, exactly like the S77 Hummingbot sanity check.",
+     "text": "The paper loop is to watch real fills, exactly like the S77 Hummingbot sanity check.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S77",
+      "Hummingbot"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "add more contracts where Greg has edge (weekly/monthly WTI, jobless claims, PPI, GDP,",
+     "text": "Breadth work is to add more contracts where Greg has edge, such as weekly and monthly WTI, jobless claims, PPI and GDP.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "jobless claims",
+      "PPI",
+      "GDP"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Breadth, not depth, is Kalshi's capacity answer.",
+     "text": "Breadth, not depth, is Kalshi's capacity answer.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "GHA cron only runs from default; my token can't trigger runs",
+     "text": "GHA cron runs only from the default branch, and Claude's token cannot trigger runs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "GHA cron",
+      "kalshi_collectors_durable.yml"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "connect the Render workspace or provide AWS creds/IaC.",
+     "text": "For cloud collection beyond GHA, Greg is asked to connect the Render workspace or provide AWS credentials or IaC.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Render",
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Demo-API RSA key if you want the paper loop stood up.",
+     "text": "A demo-API RSA key is needed from Greg if he wants the paper loop stood up.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "demo-API"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "first defensible claim is OD as a **local operator / bias-correction on the exact",
+     "text": "The first defensible claim is OD as a local operator or bias-correction on the exact station settlement variable.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OD-weather"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "tested to beat climatology + persistence + MOS — not",
+     "text": "The OD-weather claim is to be tested to beat climatology, persistence and MOS, not to out-forecast ECMWF from raw observations.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "climatology",
+      "persistence",
+      "MOS",
+      "ECMWF"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "Escalate only if the modest claim clears (Result Discipline; no frame grades itself).",
+     "text": "Escalation beyond the modest claim happens only if the modest claim clears (Result Discipline; no frame grades itself).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Result Discipline"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "market baseline MUST use lead-time bins (`--lead-minutes`), never settled last-price",
+     "text": "The kalshi_score.py market baseline must use lead-time bins via --lead-minutes, never settled last-price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi_score.py",
+      "--lead-minutes"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "no trade flow in snapshots → volume/flow columns are N/A",
+     "text": "Snapshots carry no trade flow, so volume and flow columns are N/A.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "volume/flow columns"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "the signed-bps-vs-placebo gate is the",
+     "text": "The signed-bps-vs-placebo gate is the real test for coupling.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "signed-bps-vs-placebo gate"
+     ]
+    }
+   ]
+  }
+ ]
+}

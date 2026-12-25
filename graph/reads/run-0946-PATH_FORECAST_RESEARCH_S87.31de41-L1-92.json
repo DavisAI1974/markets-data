@@ -1,0 +1,916 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/PATH_FORECAST_RESEARCH_S87.md@676322de89#L1-L92",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "Cited literature survey (S87) for building an INTRADAY NYMEX-path forecast used as a STACKED hold-length /",
+     "text": "The S87 cited literature survey is for building an intraday NYMEX-path forecast used as a stacked hold-length continuation signal.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "PATH_FORECAST_RESEARCH_S87.md",
+      "NYMEX-path forecast"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "continuation signal (NOT standalone alpha; NOT gospel). The forecast lives entirely on the NYMEX canary",
+     "text": "The path forecast is a continuation signal, not standalone alpha and not gospel, and it lives entirely on the NYMEX canary.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX canary"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "The analog library + microstructure features",
+     "text": "The analog library and the microstructure features both come off the one MBP-10 feed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 feed",
+      "analog library"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 6,
+     "quote": "Kalshi is only the execution/echo side.",
+     "text": "Kalshi is only the execution and echo side of the forecast.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "must still pass `odcore/leakage.py`, exclude the settle",
+     "text": "All of this must still pass odcore/leakage.py and exclude the settle window.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py",
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 8,
+     "quote": "be scored PER CELL as distributions (never a pooled mean), with no trade cost in any",
+     "text": "The forecast must be scored per cell as distributions, never a pooled mean, with no trade cost in any calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell scoring"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "Full agent transcript is not stored; this is the synthesis.",
+     "text": "The full agent transcript is not stored; the document is the synthesis.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "PATH_FORECAST_RESEARCH_S87.md"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Intraday price LEVEL is near-unpredictable. But path SHAPE, continuation-vs-reversal, and",
+     "text": "Intraday price level is near-unpredictable, but path shape and continuation-vs-reversal carry small but repeatedly measured skill.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intraday price level",
+      "path shape"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "conditional-on-event structure carry small-but-repeatedly-measured skill. That is exactly the regime where",
+     "text": "Conditional-on-event structure carries small but repeatedly measured skill, the regime where a stacked signal is right.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "conditional-on-event structure"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 14,
+     "quote": "catalyst/flow triggers the trade (already built), the path read sizes the HOLD.",
+     "text": "Catalyst or flow triggers the trade, already built, and the path read sizes the hold.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "catalyst/flow trigger",
+      "path read"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "The forecast predicts CONTINUATION / HOLD-LENGTH, never price.",
+     "text": "The forecast predicts continuation and hold-length, never price.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecast"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "Around scheduled releases — the strongest, most-replicated result.",
+     "text": "Around scheduled releases is the strongest, most-replicated result on where the edge is.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "scheduled releases"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 18,
+     "quote": "Natgas \"announcement-day puzzle\": >50% of annual NG-futures return is earned on EIA storage-announcement days",
+     "text": "Natgas announcement-day puzzle: more than 50% of annual NG-futures return is earned on EIA storage-announcement days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG-futures",
+      "EIA storage-announcement days"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 19,
+     "quote": "not explained by the surprise itself (Prokopczuk/Wese Simen/Wichmann, 10.5547/01956574.42.2.mpro).",
+     "text": "The natgas announcement-day return is not explained by the surprise itself, per Prokopczuk, Wese Simen and Wichmann.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Prokopczuk/Wese Simen/Wichmann",
+      "10.5547/01956574.42.2.mpro"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 21,
+     "quote": "Crude: on EIA-inventory days the 3rd half-hour predicts the last half-hour",
+     "text": "For crude, on EIA-inventory days the third half-hour predicts the last half-hour, from informed traders and a liquidity dip around the print.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-inventory days",
+      "Indriawan/Lien/Wen/Xu",
+      "ssrn 3822093"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 23,
+     "quote": "First half-hour predicts last half-hour, OOS R^2 ~1.6% (2.6% w/ the",
+     "text": "The first half-hour predicts the last half-hour with out-of-sample R^2 of about 1.6 percent, or 2.6 percent with the 12th half-hour.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Gao/Han/Li/Zhou",
+      "ssrn 2552752"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 24,
+     "quote": "and STRONGER on high-vol / high-volume / macro-news days (Gao/Han/Li/Zhou, ssrn 2552752)",
+     "text": "Intraday momentum is stronger on high-volatility, high-volume and macro-news days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Gao/Han/Li/Zhou",
+      "ssrn 2552752"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "the predictability concentrates in the exact cells we trade (release days, Hormuz-vol days).",
+     "text": "The predictability concentrates in the exact cells we trade, release days and Hormuz-vol days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release days",
+      "Hormuz-vol days"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 26,
+     "quote": "OFI predicts returns over seconds-to-a-minute, decays fast — a TIMING /",
+     "text": "Order flow imbalance predicts returns over seconds to a minute and decays fast, so it is a timing or continuation feature.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OFI",
+      "arXiv 2507.22712"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 27,
+     "quote": "and much is contemporaneous not predictive (arXiv",
+     "text": "Much of order flow is contemporaneous rather than predictive.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "arXiv 2507.22712"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "Consistent with our own DEPLOY_VALIDATED=False (imbalance = detector, not direction oracle).",
+     "text": "The OFI finding is consistent with our own DEPLOY_VALIDATED=False: imbalance is a detector, not a direction oracle.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DEPLOY_VALIDATED=False"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "Mostly NOISE:** multi-minute LEVEL forecasting on ordinary non-event periods; any single-window result;",
+     "text": "Multi-minute level forecasting on ordinary non-event periods, any single-window result, and directional maps from signed flow are mostly noise.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "multi-minute level forecasting",
+      "signed flow"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 36,
+     "quote": "Per cell (release x",
+     "text": "The conditional-mean-by-analog-bucket continuation table is per cell over release, surprise-sign, pre-vol or coiled regime and imbalance-sign.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "conditional-mean-by-analog-BUCKET continuation table"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "THE honest baseline every fancier method must beat.",
+     "text": "The bucket continuation table is the honest baseline every fancier method must beat.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket continuation table"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 38,
+     "quote": "Query = realized partial path + entry-state features; match (banded",
+     "text": "The analog path matching uses the realized partial path and entry-state features as the query against the same-cell library.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analog kNN-DTW path matching"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 40,
+     "quote": "DTW classifies SHAPE well, level",
+     "text": "DTW classifies shape well but level poorly, with a big overfitting surface from warping flexibility.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DTW",
+      "Ohnishi et al.",
+      "SPINEX arXiv 2408.02159"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "poorly; big overfitting surface (warping flexibility) -> constrain the band, condition the pool on regime.",
+     "text": "The DTW band should be constrained and the pool conditioned on regime.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DTW",
+      "Sakoe-Chiba band"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 42,
+     "quote": "Register release windows to event-time (t=0 at",
+     "text": "Functional PCA registers release windows to event time with t=0 at the print.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "functional PCA",
+      "event-time"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 43,
+     "quote": "rolling FPCA handles the partial/mid-session curve",
+     "text": "Rolling FPCA handles the partial or mid-session curve.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rolling FPCA",
+      "Jasiak arXiv 2505.20508"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 44,
+     "quote": "Reported to beat ARMA/ML on the",
+     "text": "Rolling FPCA is reported to beat ARMA and ML on the sign at fixed points, and functional-GARCH gives the interval band.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "functional-GARCH",
+      "arXiv 2311.18477",
+      "10.1002/for.70127"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 46,
+     "quote": "FPC1/FPC2 ~= \"how big",
+     "text": "FPC1 and FPC2 are read as how big the move is and front-loaded versus slow-bleed, which is the S85 hold-time map.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FPC1",
+      "FPC2",
+      "S85 hold-time map"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 46,
+     "quote": "NG front-loads 66% in 60s, CL",
+     "text": "NG front-loads 66% of its move in 60 seconds and CL slow-bleeds.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NG",
+      "CL",
+      "S85 hold-time map"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "Adopt only if it beats the bucket baseline OOS.",
+     "text": "Rolling FPCA is adopted only if it beats the bucket baseline out-of-sample.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rolling FPCA",
+      "bucket baseline"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 48,
+     "quote": "Target = P(move continues >= X for >= T s); features = our",
+     "text": "The gradient-boosted continuation classifier targets the probability that a move continues by X for T seconds.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gradient-boosted CONTINUATION classifier"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 49,
+     "quote": "tick/book (OFI, depth run-length, exhaustion, pre-release volume) + exogenous (surprise, degree-days,",
+     "text": "Its features are tick and book data (OFI, depth run-length, exhaustion, pre-release volume) plus exogenous surprise, degree-days and regime.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "OFI",
+      "depth run-length",
+      "exhaustion",
+      "pre-release volume"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 50,
+     "quote": "Predict continuation/hold-length,",
+     "text": "The classifier predicts continuation and hold-length, never price, walk-forward and per cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gradient-boosted continuation classifier"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 52,
+     "quote": "The U-shape vol/volume profile is highly",
+     "text": "The U-shape vol and volume profile is highly predictable as a calendar effect, and the dynamic deviation is the uncertainty.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "intraday seasonal profile",
+      "U-shape vol/volume profile"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 53,
+     "quote": "De-seasonalize BEFORE any",
+     "text": "De-seasonalize before any z-score, because failing to biases spot-vol.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "de-seasonalize"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 54,
+     "quote": "Our pre-release-volume \"coiled\" detector is already a",
+     "text": "Our pre-release-volume coiled detector is already a deviation-from-seasonal read.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-release-volume coiled detector"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "Scales the residual-z band (arXiv 2505.08180, 1904.01412).",
+     "text": "The seasonal profile scales the residual-z band, per arXiv 2505.08180 and 1904.01412.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "arXiv 2505.08180",
+      "1904.01412"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 56,
+     "quote": "2-3 state HMM to suppress the continuation signal in chop states",
+     "text": "A 2-3 state HMM is proposed to suppress the continuation signal in chop states, as a gate only.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HMM trend-vs-chop gate",
+      "arXiv 2006.08307"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 57,
+     "quote": "Treat blog Sharpes (e.g. the \"5.9 daily\" claim) as RED FLAGS, unproven",
+     "text": "Blog Sharpe ratios, such as the 5.9 daily claim, are treated as red flags and are unproven until they clear our own walk-forward.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blog Sharpes",
+      "5.9 daily claim"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Validate as an EV gate, not standalone.",
+     "text": "The HMM is validated as an EV gate, not standalone.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HMM gate"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 59,
+     "quote": "Gaussian processes for path distributions — elegant intervals but O(n^3) and documented to DEGRADE in",
+     "text": "Gaussian processes for path distributions give elegant intervals but cost O(n^3) and are documented to degrade in volatile regimes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Gaussian processes"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Downsampled event-windows only, if at all.",
+     "text": "Gaussian processes are used on downsampled event-windows only, if at all.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Gaussian processes"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 63,
+     "quote": "Given the anchor path (#1/#3/#5) and the live realized NYMEX path, quantify divergence each tick:",
+     "text": "Given the anchor path and the live realized NYMEX path, divergence is quantified each tick.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tracking-error",
+      "NYMEX path"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 64,
+     "quote": "residual-z = (realized-expected)/sigma_expected; rolling shape-correlation of increments; or DTW distance",
+     "text": "Divergence is measured as residual-z, rolling shape-correlation of increments, or DTW distance to the matched prototype.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "residual-z",
+      "sigma_expected",
+      "DTW distance"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 66,
+     "quote": "HOLD while residual is inside the band AND shape-corr positive (the move is",
+     "text": "Hold while the residual is inside the band and shape-correlation is positive; exit on first band breach or correlation sign-flip.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tracking-error hold-vs-exit rule"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 66,
+     "quote": "EXIT on first band-breach or corr sign-flip",
+     "text": "Exit on the first band breach or a correlation sign-flip, since diverging means the analog thesis is void.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tracking-error",
+      "analog thesis"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 67,
+     "quote": "This is a FORECAST-CONDITIONED exit replacing/augmenting the fixed",
+     "text": "This is a forecast-conditioned exit that replaces or augments the fixed dollar trailing stop.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fixed dollar trailing stop"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 69,
+     "quote": "the ANCHOR carries the skill; tracking-error is a variance-reduction /",
+     "text": "The anchor carries the skill; tracking-error is a variance-reduction and risk-control overlay, not new directional alpha.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "anchor",
+      "tracking-error"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 69,
+     "quote": "measured as a gross DELTA vs a fixed-hold baseline, per cell, NOT new directional alpha.",
+     "text": "The tracking-error overlay is measured as a gross delta against a fixed-hold baseline, per cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fixed-hold baseline"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 70,
+     "quote": "(Priors, not",
+     "text": "The optimal trailing-stop control and ATR dynamic stop references are priors, not evidence.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "arXiv 1701.03960",
+      "ATR dynamic stops"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 74,
+     "quote": "Data-snooping / multiple testing:** we test many cells x features -> false positives guaranteed. Use",
+     "text": "Data-snooping and multiple testing mean false positives are guaranteed across many cells and features.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PBO/CSCV",
+      "deflated Sharpe"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "PBO/CSCV + a DEFLATED Sharpe and REPORT the number of specifications tried",
+     "text": "Use PBO/CSCV and a deflated Sharpe, and report the number of specifications tried.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PBO/CSCV",
+      "deflated Sharpe"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 76,
+     "quote": "Look-ahead in normalization/registration:** de-seasonalizing or z-scoring with full-day stats is the",
+     "text": "De-seasonalizing or z-scoring with full-day stats is the commonest silent leak.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "normalization",
+      "registration",
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "normalize on decision-time-available data only; run through `odcore/leakage.py`.",
+     "text": "Normalize on decision-time-available data only and run through odcore/leakage.py.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 78,
+     "quote": "Regime shift:** analog pools / FPCA bases fit across regimes mix incompatible dynamics; condition on",
+     "text": "Analog pools and FPCA bases fit across regimes mix incompatible dynamics, so condition on regime.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analog pools",
+      "FPCA bases"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "the 2026 Hormuz-era CL window is its own cell.",
+     "text": "The 2026 Hormuz-era CL window is its own cell.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "2026 Hormuz-era CL window"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 82,
+     "quote": "Bucket continuation table** (#1) — the honest baseline; extends our per-cell S85 hold-time map. Needs the",
+     "text": "The bucket continuation table is first in build order as the honest baseline, extending the per-cell S85 hold-time map.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket continuation table",
+      "S85 hold-time map"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "full-year MBP-10 library (the analog database).",
+     "text": "The bucket continuation table needs the full-year MBP-10 library as the analog database.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full-year MBP-10 library"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 85,
+     "quote": "Event-time registered expected-path anchor + residual-z / shape-corr tracking overlay",
+     "text": "Second in build order is the event-time registered expected-path anchor with a residual-z and shape-corr tracking overlay, measured as a gross delta vs fixed-hold per cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event-time registered anchor",
+      "residual-z",
+      "shape-corr"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "GBT continuation classifier** (#4) — nonlinear stack of tick+book+exogenous; predict continuation, not price.",
+     "text": "Third in build order is the GBT continuation classifier, a nonlinear stack of tick, book and exogenous data that predicts continuation, not price.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GBT continuation classifier"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "Rolling FPCA** (#3, Jasiak) — principled probabilistic anchor; only if it beats the bucket baseline OOS.",
+     "text": "Fourth in build order is rolling FPCA, a principled probabilistic anchor, only if it beats the bucket baseline out-of-sample.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rolling FPCA"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "HMM chop gate** (#6) — suppress the signal in chop; EV gate only.",
+     "text": "Fifth in build order is the HMM chop gate, an EV gate only.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HMM chop gate"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 92,
+     "quote": "Cross-cutting: leakage-gated, settle-excluded, per-cell distributions, no trade cost, and the",
+     "text": "Cross-cutting rules: leakage-gated, settle-excluded, per-cell distributions, no trade cost, and the whole thing is a hold-length and continuation overlay on catalyst-justified trades.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "settle window",
+      "hold-length overlay"
+     ]
+    }
+   ]
+  }
+ ]
+}

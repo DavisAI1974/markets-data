@@ -1,0 +1,1185 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-15_S84.md@0452dadd31#L1-L88",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "worked on the harness branch `claude/kalshi-s84-kickoff-ekeu57` (rebased onto the s79 trunk at",
+     "text": "Session S84 worked on the harness branch claude/kalshi-s84-kickoff-ekeu57, rebased onto the s79 trunk at session start.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s84-kickoff-ekeu57",
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "harness had cut it from the stale S70 tip `3c70ff5` again).",
+     "text": "The harness had cut the session branch from the stale S70 tip 3c70ff5 again.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3c70ff5",
+      "S70"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "canonical trunk `claude/kalshi-s79-kickoff-ij8t9o`** (default; collectors auto-push there; pull before",
+     "text": "The canonical trunk is claude/kalshi-s79-kickoff-ij8t9o, the default branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "(default; collectors auto-push there; pull before",
+     "text": "Collectors auto-push to the canonical trunk, so pull before pushing.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Commits this session: `8f6a848` (weather scoreboard) -> `db0b272` (fingerprint) -> `5904cbd`",
+     "text": "Commits this session are listed as 8f6a848 (weather scoreboard), db0b272 (fingerprint) and 5904cbd (time-bucket).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "8f6a848",
+      "db0b272",
+      "5904cbd"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "[crypto kill via branch push] -> `3a54189` (NYMEX canary + pyth_backfill) -> `f911aba`",
+     "text": "The commit list also has a crypto-kill push, then 3a54189 (NYMEX canary and pyth_backfill) and f911aba.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3a54189",
+      "f911aba",
+      "pyth_backfill"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "(databento scaffold) -> `278a4fb` (settlement-mechanics correction).",
+     "text": "Commit 278a4fb is listed as the settlement-mechanics correction.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "278a4fb"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Scoreboard-side only (forecaster = Greg's spec, HANDS OFF).",
+     "text": "The weather scoreboard is scoreboard-side only; the forecaster is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather_regime_score.py",
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Scoreboard-side only (forecaster = Greg's spec, HANDS OFF). 68 settled days/city (DEN/NY/CHI,",
+     "text": "The weather regime scoreboard covers 68 settled days per city (DEN, NY, CHI).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "NY",
+      "CHI",
+      "weather_regime_score.py"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "2026-05-06 -> 07-12), Kalshi settlement API, leakage gate PASS 66/66.",
+     "text": "The settled days run 2026-05-06 -> 07-12 and were taken from the Kalshi settlement API.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi settlement API"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "leakage gate PASS 66/66. Sharpens the S82 per-regime means.",
+     "text": "The leakage gate passed 66/66, and the scoreboard sharpens the S82 per-regime means.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "S82"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "The load-bearing finding (Greg pushed twice to break the averages down):",
+     "text": "The load-bearing finding was reached after Greg pushed twice to break the averages down.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather per-regime scoreboard"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Lead with the PER-DAY fingerprint, not cell medians.",
+     "text": "Lead with the per-day fingerprint, not cell medians.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-day fingerprint"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "The per-day Brier is BIMODAL on one",
+     "text": "The per-day Brier is bimodal on one mechanical signal.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brier"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "did the high land in a wide open-TAIL bucket or a narrow INTERIOR bucket. EDGE",
+     "text": "The mechanical signal is whether the high landed in a wide open-tail bucket or a narrow interior bucket.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "open-TAIL bucket",
+      "INTERIOR bucket"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "days (Brier ~0) = 100% open-tail wins across all 3 cities = nobody's edge (crowd prices wide tails",
+     "text": "Edge days (Brier ~0) are 100% open-tail wins across all 3 cities, which the document calls nobody's edge.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EDGE days",
+      "open-tail"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "free). WHIFF days (Brier ~2) = interior-bucket wins, 73-82% WARMING = the operator's room, and",
+     "text": "WHIFF days (Brier ~2) are interior-bucket wins, 73-82% warming, which the document calls the operator's room.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WHIFF days",
+      "operator's room"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "exactly the forecaster's \">3degF over the upper bound\" call.",
+     "text": "The WHIFF pattern matches the forecaster's call of >3degF over the upper bound.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WHIFF",
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "(time-bucketed): concentrated in the May-June frontal season, near-zero in",
+     "text": "The room is seasonal and time-bucketed, concentrated in the May-June frontal season.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "May-June frontal season"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "the early-July ridge for DEN/CHI (persistence nails a stable ridge), only NY keeps July room.",
+     "text": "In the early-July ridge the room is near zero for DEN and CHI, and only NY keeps July room.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DEN",
+      "CHI",
+      "NY"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "Corrected an earlier draft claim that it \"rises into summer\" (it reverses for 2/3 cities). Small-n",
+     "text": "An earlier draft claim that the room rises into summer was corrected, since it reverses for 2/3 cities.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "earlier draft claim"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "caveat; a July heat-dome is a separate sustained-overshoot cell.",
+     "text": "Small-n caveat: a July heat-dome is a separate sustained-overshoot cell.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "July heat-dome",
+      "sustained-overshoot cell"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "Runner is a drop-in for the operator's `(value,sigma)` (same `gaussian_over_buckets` path).",
+     "text": "The runner is a drop-in for the operator's (value,sigma) and uses the same gaussian_over_buckets path.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "gaussian_over_buckets",
+      "(value,sigma)"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "score Greg's forecaster output per-day, net-of-Kalshi-fee, on the WHIFF (interior-warm-spike) cluster",
+     "text": "Next: score Greg's forecaster output per day, net of the Kalshi fee, on the WHIFF cluster.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WHIFF (interior-warm-spike) cluster",
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "blocked only on a sample of its predicted highs.",
+     "text": "That scoring is blocked only on a sample of the forecaster's predicted highs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "NYMEX/ICE is the CANARY (leader); Kalshi is the delayed follower.",
+     "text": "NYMEX/ICE is the canary (leader) and Kalshi is the delayed follower.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "ICE",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Gather NYMEX as the leading signal, measure the lag, fire on Kalshi.",
+     "text": "Gather NYMEX as the leading signal, measure the lag, and fire on Kalshi.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "USELESS (NYMEX moves fast); 1-sec is the historical floor and STILL undersamples",
+     "text": "1-min data is useless because NYMEX moves fast; 1-sec is the historical floor and still undersamples.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "1-min",
+      "1-sec",
+      "NYMEX"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 33,
+     "quote": "is a LOWER BOUND, never the full tape.",
+     "text": "Every 1-sec readout is a lower bound, never the full tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "1-sec readout"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "is a LOWER BOUND, never the full tape. Folded into CLAUDE.md trading rules.",
+     "text": "The NYMEX canary principle was folded into the CLAUDE.md trading rules.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Settlement-mechanics corrections (verified off Kalshi `rules_primary`):",
+     "text": "Settlement-mechanics corrections were verified off the Kalshi rules_primary field.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "rules_primary"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "`KXNATGASD` = a DAILY NG-PRICE market",
+     "text": "KXNATGASD is a daily NG-price market, not an EIA-storage event.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "(settles on the NGDQ6 Henry Hub futures 1-min candle close",
+     "text": "KXNATGASD settles on the NGDQ6 Henry Hub futures 1-min candle close.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD",
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "at 5PM EDT), NOT an EIA-storage event.",
+     "text": "KXNATGASD settles at 5PM EDT and is NOT an EIA-storage event.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "The strategy is the daily NG-futures lag, traded EVERY DAY;",
+     "text": "The strategy is the daily NG-futures lag, traded every day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG futures"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "(Greg confirmed). Underlying = NG futures.",
+     "text": "Greg confirmed that EIA Thursday is just the biggest catalyst, and the underlying is NG futures.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "EIA Thursday",
+      "NG futures"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "`KXPOWERKWH` = a MONTHLY BLS/EIA retail-electricity macro stat",
+     "text": "KXPOWERKWH is a monthly BLS/EIA retail-electricity macro stat, about 21c/kWh.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXPOWERKWH"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "(~21c/kWh), NOT a futures. No tape,",
+     "text": "KXPOWERKWH is not a futures contract and has no tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXPOWERKWH"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "no NYMEX canary; it's a release-thread market like CPI.",
+     "text": "KXPOWERKWH has no NYMEX canary; it is a release-thread market like CPI.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXPOWERKWH",
+      "CPI"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 41,
+     "quote": "A per-second \"electric\" backfill does not",
+     "text": "A per-second electric backfill does not exist to buy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "electric backfill"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "has WTI (full monthly curve, historical timestamp endpoint WORKS) but",
+     "text": "Pyth has WTI with a full monthly curve and a working historical timestamp endpoint.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Pyth",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "the collector's `NGDQ6` id (`3ea3adf4...`) is BOGUS (resolves to nothing).",
+     "text": "Pyth has no natural gas feed, and the collector's NGDQ6 id 3ea3adf4... is bogus and resolves to nothing.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "pyth_collector.py",
+      "3ea3adf4..."
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "Brent feeds valid",
+     "text": "Brent feeds on Pyth are valid.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "but Hermes historical 404s. Public endpoint 429s after ~8 rapid calls.",
+     "text": "Brent historical data returns 404 on Hermes, and the public endpoint returns 429 after about 8 rapid calls.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Hermes",
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 47,
+     "quote": "Public endpoint 429s after ~8 rapid calls. TODO: fix/remove the bogus NG",
+     "text": "TODO: fix or remove the bogus NG id in pyth_collector.py FEEDS.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_collector.py",
+      "FEEDS",
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "(built + canaried): historical per-second WTI tape from Pyth's timestamp",
+     "text": "pyth_backfill.py is built and canaried, giving a historical per-second WTI tape from Pyth's timestamp endpoint.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_backfill.py"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "endpoint, throttled (429/5xx backoff), dedup, live-collector format (src=`pyth_hist_1s`). Canary on",
+     "text": "pyth_backfill throttles with 429/5xx backoff, dedups, and writes the live-collector format (src=pyth_hist_1s).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_backfill.py",
+      "pyth_hist_1s"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "EIA-crude 2026-07-08 14:30 UTC reconstructed the real move (+14.5bps into the release, 22bps span).",
+     "text": "The pyth_backfill canary on EIA-crude 2026-07-08 14:30 UTC reconstructed the real move: +14.5bps into the release, 22bps span.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-08",
+     "mentions": [
+      "pyth_backfill.py",
+      "EIA-crude"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "WTI-only, 1-sec undersamples — a free fallback.",
+     "text": "The Pyth backfill is WTI-only and 1-sec undersamples; it is a free fallback.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pyth_backfill.py",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "(scaffold, verified vs databento==0.81 API; NEEDS `DATABENTO_API_KEY`):",
+     "text": "databento_backfill.py is a scaffold, verified against the databento 0.81 API, and needs DATABENTO_API_KEY.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py",
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "the PRIMARY historical source. CME Globex `GLBX.MDP3` carries",
+     "text": "Databento is the PRIMARY historical source.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py",
+      "GLBX.MDP3"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 54,
+     "quote": "`trades` schema (every print, nanosecond) — fixes both Pyth gaps",
+     "text": "CME Globex GLBX.MDP3 carries CL crude and NG Henry Hub at the trades schema, every print at nanosecond.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GLBX.MDP3",
+      "CL",
+      "NG Henry Hub"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "fixes both Pyth gaps (NG coverage + 1-sec undersampling).",
+     "text": "The Databento trades schema fixes both Pyth gaps: NG coverage and 1-sec undersampling.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py",
+      "Pyth gaps"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "window (sync) + batch (large/cheap) modes, continuous front-month symbology",
+     "text": "databento_backfill has window (sync) and batch modes, with continuous front-month symbology CL.c.0 and NG.c.0.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py",
+      "CL.c.0",
+      "NG.c.0"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "auto-roll), `metadata.get_cost` gate on `--max-cost`.",
+     "text": "databento_backfill gates pulls with metadata.get_cost on --max-cost, and the symbology auto-rolls.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "metadata.get_cost",
+      "--max-cost"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Usage-based $/GB, $125 free credit; NG-year",
+     "text": "Databento pricing is usage-based per GB with a $125 free credit.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "`trades` ~= 1-2 GB (very likely within the credit); batch for large multi-year pulls.",
+     "text": "An NG-year trades pull is about 1-2 GB, very likely within the credit.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG trades",
+      "credit"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "batch for large multi-year pulls.",
+     "text": "Batch mode is for large multi-year pulls.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "batch mode"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "The old coin collectors (btc/eth/alt/book/kraken/bybit/perp + paper_trade) were respawning 1,400+ runs",
+     "text": "The old coin collectors (btc/eth/alt/book/kraken/bybit/perp + paper_trade) were respawning 1,400+ runs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "btc",
+      "eth",
+      "alt",
+      "book",
+      "kraken",
+      "bybit",
+      "perp",
+      "paper_trade"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "and hogging runners, holding up the live Kalshi/Pyth collectors.",
+     "text": "The old collectors were hogging runners and holding up the live Kalshi and Pyth collectors.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi collectors",
+      "Pyth collectors"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 63,
+     "quote": "stale branch, `claude/new-session-o3vnm` (the S70 tip), which GitHub's scheduler was pinned to. Deleting",
+     "text": "The old collectors scheduled from the stale branch claude/new-session-o3vnm (the S70 tip), which GitHub's scheduler was pinned to.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/new-session-o3vnm",
+      "S70"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "runs/workflows in the UI was futile (the .yml source files respawned them). FIX: pushed a commit",
+     "text": "Deleting runs and workflows in the UI was futile because the .yml source files respawned them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      ".yml source files"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 65,
+     "quote": "pushed a commit stripping all 11 workflow files off `new-session-o3vnm`",
+     "text": "The fix pushed a commit stripping all 11 workflow files off new-session-o3vnm.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "new-session-o3vnm"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "(proxy blocks branch deletion, so removed the",
+     "text": "The proxy blocks branch deletion, so the workflow files were removed instead.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "proxy"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "files instead); Greg then deleted the branch entirely.",
+     "text": "Greg then deleted the branch entirely.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "new-session-o3vnm"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Verified: sole crypto scheduler (26 of last 30",
+     "text": "Verified: the branch was the sole crypto scheduler, with 26 of the last 30 scheduled runs.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "new-session-o3vnm"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "scheduled runs), now dead, no respawn.",
+     "text": "The crypto scheduler is now dead, with no respawn.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "crypto scheduler"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 68,
+     "quote": "carry the files but are inert (never",
+     "text": "About 54 other branches still carry the files but are inert, never scheduled, and the runners were freed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "~54 branches",
+      "runners"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "(Greg to set as an env-var/secret) -> `databento_backfill.py cost` for a",
+     "text": "Greg is to set DATABENTO_API_KEY as an env-var or secret.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "databento_backfill.py"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "full-year NG `trades` (exact $ net of $125, pulls nothing)",
+     "text": "Next, run databento_backfill cost for a full-year NG trades pull, which pulls nothing and gives the exact dollar cost net of $125.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py cost",
+      "NG trades"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 74,
+     "quote": "-> batch-pull the NG year -> then WTI,",
+     "text": "After the NG year, batch-pull WTI and Brent and more years as price and credit allow.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WTI",
+      "Brent"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "fill in the others free depending on price",
+     "text": "The plan is to fill in the other contracts free depending on price.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "(NOT yet built) — the payoff: per-event move MAGNITUDE + DURATION",
+     "text": "event_move_baseline.py is not yet built; it is intended to give per-event move magnitude and duration.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "on the true-tick tape, per surprise-cell, distributions not means.",
+     "text": "event_move_baseline is to measure moves on the true-tick tape per surprise-cell, as distributions not means.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.py",
+      "surprise-cell"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "setting (\"weather head\"), not a trade-fire signal.",
+     "text": "The event-move baseline is expectation-setting (weather head), not a trade-fire signal.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "not a trade-fire signal. Sizes the energy-lag-scalp hold time.",
+     "text": "The event-move baseline sizes the energy-lag-scalp hold time.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "energy-lag-scalp"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "a send_later check is armed for **2026-07-13 01:45 UTC** (bound to the S84",
+     "text": "A send_later check is armed for 2026-07-13 01:45 UTC, bound to the S84 session, to grab the first post-reopen tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "send_later",
+      "S84 session"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "to grab the first post-reopen tape and run the P1 sub-second lag test on live WTI.",
+     "text": "The planned check is to grab the first post-reopen tape and run the P1 sub-second lag test on live WTI.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P1 sub-second lag test",
+      "WTI"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "live also need a non-Pyth source going forward.",
+     "text": "NG and Brent live data also need a non-Pyth source going forward.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "Brent",
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "Score Greg's forecaster output through `weather_regime_score.py` (per-day, net-of-fee, WHIFF",
+     "text": "Score Greg's forecaster output through weather_regime_score.py per day, net of fee, on the WHIFF cluster.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather_regime_score.py",
+      "WHIFF cluster"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "cluster) when a sample of predicted highs is available.",
+     "text": "That scoring waits until a sample of predicted highs is available.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "WHIFF cluster"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "Fix the bogus `NGDQ6` id in `pyth_collector.py`.",
+     "text": "Fix the bogus NGDQ6 id in pyth_collector.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGDQ6",
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "NYMEX is the canary (fire on Kalshi); each trade individually / per-cell /",
+     "text": "NYMEX is the canary, so fire on Kalshi; each trade is taken individually and per-cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "Kalshi"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "distributions not means; exclude the settle window; leakage gate before any backtest; zero synthetic;",
+     "text": "Use distributions not means; exclude the settle window; run the leakage gate before any backtest; use zero synthetic data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window",
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 88,
+     "quote": "provisional-until-live; weather forecaster = Greg's spec HANDS OFF; keep KALSHI_TRADING.md current;",
+     "text": "Results are provisional until live; the weather forecaster is Greg's spec and hands off; keep KALSHI_TRADING.md current and CLAUDE.md lean.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KALSHI_TRADING.md",
+      "CLAUDE.md"
+     ]
+    }
+   ]
+  }
+ ]
+}

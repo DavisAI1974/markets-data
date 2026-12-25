@@ -1,0 +1,511 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:KICKOFF_2026-07-14_S90.md@0452dadd31#L1-L41",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Finish the RAW year to S3, then rework scoring to read the raw tape.",
+     "text": "The S90 kickoff goals are to finish the RAW year to S3, then rework scoring to read the raw tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KICKOFF_2026-07-14_S90.md",
+      "S3",
+      "raw tape"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "skill FIRST (branch check, read order).",
+     "text": "The kalshi-session-start skill is to be run first, covering the branch check and read order.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-session-start skill"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "stale S70 tip `3c70ff5` -- `git log --oneline -1`, then rebase onto the trunk",
+     "text": "The session will likely land on the stale S70 tip 3c70ff5 and must check git log, then rebase onto the trunk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "3c70ff5",
+      "S70",
+      "git log --oneline -1"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "`claude/kalshi-s79-kickoff-ij8t9o` (= repo default; pull/rebase before push).",
+     "text": "The trunk is claude/kalshi-s79-kickoff-ij8t9o, which is the repo default, and one must pull or rebase before push.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 8,
+     "quote": "`SESSION_HANDOFF_2026-07-13_S89.md` -> `research/kalshi/AWS_INGEST_SETUP_S89.md` ->",
+     "text": "The read order is SESSION_HANDOFF_2026-07-13_S89.md, then research/kalshi/AWS_INGEST_SETUP_S89.md, then CLAUDE.md, then KALSHI_TRADING.md.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SESSION_HANDOFF_2026-07-13_S89.md",
+      "AWS_INGEST_SETUP_S89.md",
+      "CLAUDE.md",
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "The durable RAW-ingestion is BUILT and the full-raw MBP-10 year (CL+NG, 2025-07..2026-07) is being",
+     "text": "The durable RAW ingestion is built and the full-raw MBP-10 year for CL and NG, 2025-07 to 2026-07, is being pulled.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RAW-ingestion",
+      "MBP-10",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "pulled to an AWS S3 bucket, month-at-a-time, zero-filter.",
+     "text": "The year is pulled to an AWS S3 bucket month at a time with a zero-filter.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS S3 bucket"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "`bento-568968024170-us-east-2-an` (us-east-2), prefix `nymex/`",
+     "text": "The bucket is bento-568968024170-us-east-2-an in us-east-2 with prefix nymex/.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bento-568968024170-us-east-2-an",
+      "nymex/"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "`nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz`.",
+     "text": "Files are stored as nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex/nymex_cont/",
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "the S89 container ran Jan-Jun 2026, Greg's machine runs Jul-Dec 2025 (disjoint).",
+     "text": "The pull is split: the S89 container ran Jan-Jun 2026 and Greg's machine runs Jul-Dec 2025, disjoint, and it is resumable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S89 container",
+      "Greg's machine"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "SECRETS to re-paste (not in git)",
+     "text": "Secrets are not kept in git and must be re-pasted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SECRETS"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "DATABENTO_API_KEY` (db-...)",
+     "text": "DATABENTO_API_KEY is a secret to re-paste.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "AWS_SECRET_ACCESS_KEY` (IAM user `Claude`), `AWS_DEFAULT_REGION=us-east-2`",
+     "text": "AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY for IAM user Claude are secrets to re-paste, and AWS_DEFAULT_REGION is us-east-2.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "IAM user Claude",
+      "AWS_DEFAULT_REGION",
+      "us-east-2"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Greg pastes these. Without them you cannot monitor/resume the pull.",
+     "text": "Greg pastes the keys, and without them the pull cannot be monitored or resumed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "JOB 1 — finish + verify the year",
+     "text": "Job 1 is to finish and verify the year.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "JOB 1"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "1. `pip install databento boto3 pandas`.",
+     "text": "Job 1 begins by installing databento, boto3 and pandas.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento",
+      "boto3",
+      "pandas"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "List the bucket, see which months landed:",
+     "text": "The bucket is listed to see which months have landed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 25,
+     "quote": "print(sorted({o['Key'].split('/')[-1][:9] for o in boto3.client('s3')",
+     "text": "A boto3 listing of the nymex/nymex_cont/ prefix shows which months are present, run with AWS variables exported.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "nymex/nymex_cont/",
+      "boto3",
+      "AWS_*"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Resume any missing months: `python research/kalshi/pull_year_mbp10.py --start",
+     "text": "Any missing months are resumed with pull_year_mbp10.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "`--dest s3://bento-568968024170-us-east-2-an/nymex --scratch /tmp/nymex_scratch` (skips months already there).",
+     "text": "The resume command writes to the S3 nymex destination with a scratch directory and skips months already there.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--dest",
+      "--scratch",
+      "/tmp/nymex_scratch"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "VERIFY a sample day end-to-end: download one gz from S3, confirm 76-field raw rows",
+     "text": "Verification downloads one gz from S3 and confirms the 76-field raw rows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "AWS_INGEST_SETUP_S89.md",
+      "Verify"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "confirm 76-field raw rows (all 10 bid+ask",
+     "text": "The verified raw rows should hold all 10 bid and ask levels and the fields action, side, depth, flags, sequence, ts_event and ts_recv.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "76-field raw rows",
+      "ts_event",
+      "ts_recv"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "rework the scoring to read the RAW S3 tape (Greg S88 principle)",
+     "text": "Job 2 is to rework the scoring to read the raw S3 tape, per the Greg S88 principle.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "JOB 2",
+      "Greg S88 principle"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "`month_characterize.py`, `bucket_continuation.py`, `forecaster_month_pass.workflow.js` are SCAFFOLDING",
+     "text": "month_characterize.py, bucket_continuation.py and forecaster_month_pass.workflow.js are scaffolding.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "month_characterize.py",
+      "bucket_continuation.py",
+      "forecaster_month_pass.workflow.js"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "that pre-processes on the ingest side. Move gating/derivation to the TRADE-SIGNAL side;",
+     "text": "The scaffolding pre-processes on the ingest side and must be changed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ingest side"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "Move gating/derivation to the TRADE-SIGNAL side; the scoring reads",
+     "text": "Gating and derivation are to move to the trade-signal side, and the scoring reads the raw tape.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "TRADE-SIGNAL side"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "the FULL raw tape from the bucket. Add an S3 reader",
+     "text": "The scoring reads the full raw tape from the bucket, and an S3 reader is to be added.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S3 reader"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "), keep leakage gates, per-cell distributions,",
+     "text": "Leakage gates are kept in the rework.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gates"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "), keep leakage gates, per-cell distributions,",
+     "text": "Per-cell distributions are kept in the rework.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell distributions"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "$/c never bps. The agent sifts the raw tape for driver->price correlations.",
+     "text": "Figures are in $/c, never bps.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "$/c"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "$/c never bps. The agent sifts the raw tape for driver->price correlations.",
+     "text": "The agent is to sift the raw tape for driver-to-price correlations.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "agent",
+      "raw tape"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "git is source of truth (code/docs; NOT the tick corpus -- that's on S3 now).",
+     "text": "Git is the source of truth for code and docs, not the tick corpus, which is on S3.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git",
+      "S3",
+      "tick corpus"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "that's on S3 now). No emojis. Branch",
+     "text": "No emojis are used.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "emojis"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "discipline. DATABENTO_API_KEY + AWS keys are SECRETS.",
+     "text": "Branch discipline applies, and DATABENTO_API_KEY and the AWS keys are secrets.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS keys"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Weather forecaster = Greg's spec, HANDS OFF.",
+     "text": "The weather forecaster is Greg's spec and is hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Historical data RAW / keep-all-info / gates only on the trade side.",
+     "text": "Historical data is kept RAW, keeps all info, and gates apply only on the trade side.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "historical data"
+     ]
+    }
+   ]
+  }
+ ]
+}

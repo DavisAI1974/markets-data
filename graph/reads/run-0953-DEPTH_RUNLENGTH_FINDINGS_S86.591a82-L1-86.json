@@ -1,0 +1,1017 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/DEPTH_RUNLENGTH_FINDINGS_S86.md@676322de89#L1-L86",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "the MBP-10 book read on the NYMEX canary (S86)",
+     "text": "The depth and run-length finding is the MBP-10 book read on the NYMEX canary, session S86.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DEPTH / RUN-LENGTH",
+      "MBP-10",
+      "NYMEX canary"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "on the **MBP-10** depth tape (Databento `mbp-10`, trade events carrying",
+     "text": "The depth read runs event_move_baseline.py --depth on the MBP-10 depth tape from Databento mbp-10 trade events.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.py --depth",
+      "MBP-10",
+      "mbp-10"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "their concurrent 10-level book; `databento_backfill.py --schema mbp-10` -> `data/nymex_mbp10/`).",
+     "text": "Trade events carry their concurrent 10-level book, written by databento_backfill.py into data/nymex_mbp10/.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py",
+      "data/nymex_mbp10/"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "EIA-release windows as S85 (12 NG Thu + 12 CL Wed, Apr-Jul 2026, +/-40min around 14:30 UTC).",
+     "text": "The sample is the same 24 EIA-release windows as S85: 12 NG Thursday and 12 CL Wednesday, April to July 2026, plus or minus 40 minutes around 14:30 UTC.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA-release windows",
+      "NG",
+      "CL",
+      "S85"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "price path is byte-identical to the S85 `trades` tape (so the magnitude/duration result reproduces); the",
+     "text": "The trade price path is byte-identical to the S85 trades tape, so the magnitude and duration result reproduces.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S85 trades tape",
+      "magnitude/duration result"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "book rides along. **Leakage PASS 12/12 both contracts**",
+     "text": "The book rides along with the trade price path.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "**Leakage PASS 12/12 both contracts** — including the new pre-event book-imbalance",
+     "text": "The leakage gate passed 12/12 for both contracts, including the new pre-event book-imbalance feature.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "imb_R"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "feature (`imb_R`, gated with bid_dep/ask_dep as the corrupt-the-future channels).",
+     "text": "The imb_R feature is gated with bid_dep and ask_dep as the corrupt-the-future channels.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "imb_R",
+      "bid_dep",
+      "ask_dep"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Does a thinning book / one-sided imbalance predict a **LONGER run** (the dipole *exhaustion* read on the",
+     "text": "Greg's question is whether a thinning book or one-sided imbalance predicts a longer run, the dipole exhaustion read on the canary.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "dipole exhaustion",
+      "NYMEX canary",
+      "S86 #1"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 14,
+     "quote": "Two mechanisms, opposite predictions: - **Continuation/momentum:** a book leaning INTO the move",
+     "text": "Two mechanisms make opposite predictions for run length.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Continuation/momentum",
+      "Exhaustion"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "a book leaning INTO the move (supportive) = fuel = the move RUNS longer.",
+     "text": "Under continuation, a book leaning into the move (supportive) is fuel, so the move runs longer.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Continuation/momentum"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "**Exhaustion (the dipole collapse-toward-balance):** an over-extended one-sided push = the leader is",
+     "text": "Under exhaustion (the dipole collapse-toward-balance), an over-extended one-sided push means the leader is spent.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Exhaustion",
+      "dipole collapse-toward-balance"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 16,
+     "quote": "the leader is spent = REVERSAL = shorter run.",
+     "text": "Exhaustion predicts a reversal and a shorter run.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Exhaustion",
+      "REVERSAL"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Features, measured R -> the **initial push** (fast-window peak, NOT the 30-min global peak that book",
+     "text": "Features are measured at R, at the initial push, which is the fast-window peak and not the 30-minute global peak that book recovery would dominate.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "initial push",
+      "fast-window peak"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "`aligned_imb_push` = book imbalance x move-direction at the push (>0 = book",
+     "text": "aligned_imb_push is book imbalance times move direction at the push; above zero means the book supports the move.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "`exhaustion` = aligned_imb_R - aligned_imb_push (>0 = support collapsed);",
+     "text": "exhaustion is aligned_imb_R minus aligned_imb_push; above zero means support collapsed.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "exhaustion",
+      "aligned_imb_R",
+      "aligned_imb_push"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 21,
+     "quote": "`far_thinning` = consumed-side depth eaten.",
+     "text": "far_thinning is the consumed-side depth eaten.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "far_thinning"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Tested against `sustain_s` (run length) and `retention` (run vs blip).",
+     "text": "The features are tested against sustain_s, the run length, and retention, run versus blip.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sustain_s",
+      "retention"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "NG and CL carry opposite-signed correlations (Apr-Jul window only)",
+     "text": "Per cell, NG and CL carry opposite-signed correlations within the Apr-Jul window only.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "aligned_imb_push vs sustain | exhaustion vs retention | long-run push-book | short-run push-book",
+     "text": "The table columns are aligned_imb_push vs sustain, exhaustion vs retention, and the long-run and short-run push-book.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "exhaustion",
+      "retention"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "**NG** (KXNATGASD) | **-0.17** | **-0.40** | balanced (0.02) | one-sided (0.12) |",
+     "text": "NG row: aligned_imb_push vs sustain -0.17; exhaustion vs retention -0.40; long-run push-book balanced (0.02); short-run push-book one-sided (0.12).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "**+0.52** | +0.32 | one-sided (0.12) | anti (-0.09) |",
+     "text": "CL row: aligned_imb_push vs sustain +0.52; exhaustion vs retention +0.32; long-run push-book one-sided (0.12); short-run push-book anti (-0.09).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "(Spearman rank-sign, n=12 each. `far_thinning` NG -0.43 / CL +0.13 — same-signed split, but it is",
+     "text": "The correlations are Spearman rank-sign with n=12 each; far_thinning is NG -0.43 and CL +0.13, a same-signed split.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "far_thinning",
+      "Spearman rank-sign"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "CONFOUNDED, see caveat; lean on `aligned_imb_push`.)",
+     "text": "far_thinning is confounded, so lean on aligned_imb_push.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "far_thinning",
+      "aligned_imb_push"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "Read (per-cell, log only — no mechanism claimed)",
+     "text": "The read is per-cell and logged only, with no mechanism claimed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell log"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "in this window, a more one-sided book at the initial push co-occurs with a SHORTER run",
+     "text": "For NG, in this window a more one-sided book at the initial push co-occurs with a shorter run.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "aligned_imb_push"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "exhaustion vs retention -0.40; long-run aligned_imb_push 0.02 vs",
+     "text": "NG exhaustion vs retention is -0.40, and long-run aligned_imb_push is 0.02.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "exhaustion",
+      "retention"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Observed correlation, sign as logged — not a claim about why.",
+     "text": "The NG result is an observed correlation, sign as logged, not a claim about why.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "opposite sign — a more one-sided book at the push co-occurs with a LONGER run",
+     "text": "For CL the sign is opposite: a more one-sided book at the push co-occurs with a longer run.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "aligned_imb_push"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "vs sustain +0.52, the largest |rho| here; long-run push-book 0.12 vs short-run -0.09).",
+     "text": "CL aligned_imb_push vs sustain is +0.52, the largest absolute rho here; long-run push-book 0.12 vs short-run -0.09.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "aligned_imb_push",
+      "sustain"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "**The two contracts carry opposite-signed correlations.** Logged per-cell and kept per-cell; no single",
+     "text": "The two contracts carry opposite-signed correlations, logged and kept per-cell.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "cross-contract rule is asserted.",
+     "text": "No single cross-contract rule is asserted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cross-contract rule"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 42,
+     "quote": "Whether this is a stable per-contract property or an artifact of this",
+     "text": "Open question: whether the opposite signs are a stable per-contract property or an artifact of this window.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-contract property",
+      "window"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "window is exactly what more data decides (see caveats).",
+     "text": "More data decides whether the opposite-signed correlations hold, per the caveats.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "caveats"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "book imbalance AT the release leans the eventual move 0.58 (NG) / 0.33 (CL) of",
+     "text": "Pre-event imb_R, the book imbalance at the release, leans the eventual move 0.58 of the time for NG and 0.33 for CL.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "imb_R",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "near/below coin-flip at n=12. Logged; not used as a direction predictor here.",
+     "text": "At n=12 the pre-event imb_R is near or below coin-flip; it is logged and not used as a direction predictor here.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "imb_R"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "Honest caveats (provisional — do not generalize)",
+     "text": "The caveats are provisional and must not be generalized.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "caveats"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "**Prior conditions / event-stacking (load-bearing, Greg).** Events are not independent",
+     "text": "Prior conditions and event-stacking are load-bearing, per Greg: events are not independent.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "event-stacking",
+      "prior conditions"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "lands on a market state carrying prior events' lasting effects, and the book behavior stacks on that",
+     "text": "Each release lands on a market state carrying prior events' lasting effects, and book behavior stacks on that state.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "release",
+      "event-stacking"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "These per-window correlations are UNCONDITIONED; building the running event-state",
+     "text": "The per-window correlations are unconditioned; building the running event-state context is what conditions them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-window correlations",
+      "event-state context"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "context (see EVENT_SURPRISE_FINDINGS_S86.md Next) is what conditions them.",
+     "text": "The running event-state context, see EVENT_SURPRISE_FINDINGS_S86.md Next, is the plan that conditions the correlations.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EVENT_SURPRISE_FINDINGS_S86.md"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "**Time-of-year confound.** These 24 windows are Apr-Jul 2026 only — one seasonal slice (NG",
+     "text": "Time-of-year confound: the 24 windows are Apr-Jul 2026 only, one seasonal slice.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "24 windows",
+      "Apr-Jul 2026"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "The book-behavior correlations may be season-specific; NONE of",
+     "text": "The book-behavior correlations may be season-specific.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book-behavior correlations"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "NONE of this generalizes to other months on this data.",
+     "text": "None of this generalizes to other months on this data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "other months"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "A full-year pull spanning all seasons is required before any per-contract property is asserted.",
+     "text": "A full-year pull spanning all seasons is required before any per-contract property is asserted.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full-year pull",
+      "per-contract property"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "Spearman |0.17-0.52|; none is individually significant at",
+     "text": "The Spearman values range over |0.17-0.52|; none is individually significant at n=12.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Spearman"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "n=12 (CL +0.52 ~ p0.08). The signs are internally consistent",
+     "text": "CL +0.52 is about p0.08 at n=12, and the signs are internally consistent.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "p0.08"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "agree within each contract), but this is a LOG of an observed correlation, not a validated edge.",
+     "text": "The median-split and rank-correlation agree within each contract, but this is a log of an observed correlation, not a validated edge.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "median-split",
+      "rank-correlation"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "full-year MBP-10 pull (~52 releases/contract + the daily settle tape) is what confirms/refutes it.",
+     "text": "The full-year MBP-10 pull, about 52 releases per contract plus the daily settle tape, is what confirms or refutes it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10",
+      "daily settle tape"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "**`far_thinning` is confounded** by the release-instant liquidity vacuum: at 14:30 UTC quotes get pulled,",
+     "text": "far_thinning is confounded by the release-instant liquidity vacuum, since at 14:30 UTC quotes get pulled.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "far_thinning",
+      "liquidity vacuum"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "so the book at R is unusually thin and \"thins\" negatively (thickens) into the push as depth returns",
+     "text": "The book at R is unusually thin, and it thickens into the push as depth returns.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book at R",
+      "far_thinning"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "strongest on NG (thin p50 -0.50) which is the thinnest/fastest book.",
+     "text": "The confound is strongest on NG, with thin p50 -0.50, the thinnest and fastest book.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "thin p50"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 63,
+     "quote": "It carries the same NG/CL sign but do not lean on its magnitude.",
+     "text": "far_thinning carries the same NG/CL sign.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "far_thinning",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "`aligned_imb_push` (a normalized ratio at the push) is the clean feature.",
+     "text": "aligned_imb_push, a normalized ratio at the push, is the clean feature; do not lean on far_thinning's magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "far_thinning"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "**These are descriptive** except `imb_R`. `aligned_imb_push` is measured AT the initial push",
+     "text": "These are descriptive except imb_R; aligned_imb_push is measured at the initial push.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "imb_R",
+      "aligned_imb_push"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "seconds in, not a pre-move predictor of the full move); in this window it correlates with the remaining",
+     "text": "aligned_imb_push is observable seconds in, not a pre-move predictor of the full move; in this window it correlates with the remaining run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "run, so it is a CANDIDATE hold-time signal for the lag join (S86 #3) to test, not an established one.",
+     "text": "aligned_imb_push is a candidate hold-time signal for the lag join to test, not an established one.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "lag join",
+      "S86 #3"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "Futures book != Kalshi book. This is the canary's own microstructure; the Kalshi echo is measured next.",
+     "text": "The futures book is not the Kalshi book; this is the canary's own microstructure, and the Kalshi echo is measured next.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "futures book",
+      "Kalshi book",
+      "Kalshi echo"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "`data/nymex_mbp10/{NG,CL}_2026MMDD.jsonl` (24 windows, ~28MB raw; trade+book rows,",
+     "text": "The depth tape is data/nymex_mbp10/{NG,CL}_2026MMDD.jsonl, 24 windows, about 28MB raw, with trade and book rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex_mbp10/"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "Baselines: `data/event_move_{NG,CL}_depth.json`.",
+     "text": "Baselines are at data/event_move_{NG,CL}_depth.json.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/event_move_{NG,CL}_depth.json"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "Cost: ~$0.42 of the $125 credit",
+     "text": "The MBP-10 cost was about $0.42 of the $125 credit for all 24 windows.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "$125 credit",
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "for all 24 MBP-10 windows (NG ~$0.02, CL ~$0.045 each).",
+     "text": "NG cost about $0.02 and CL about $0.045 per window.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "Raw re-downloadable free within 30d.",
+     "text": "The raw data is re-downloadable free within 30 days.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "raw data"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "`databento_backfill.py --schema mbp-10` (`_write_mbp10_df`), `event_move_baseline.py --depth`",
+     "text": "The tools are databento_backfill.py with schema mbp-10 and event_move_baseline.py with --depth.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "databento_backfill.py",
+      "_write_mbp10_df",
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "(`load_tape_depth` / `depth_features` / `_depth_summary`).",
+     "text": "The depth code is in load_tape_depth, depth_features and _depth_summary.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "load_tape_depth",
+      "depth_features",
+      "_depth_summary"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "`--selftest` PASS (depth math + depth leakage).",
+     "text": "The --selftest passed for depth math and depth leakage.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--selftest"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "**Full-year MBP-10 pull** (~$130, NG+CL, all seasons) to take n from 12 -> ~52/contract and test whether",
+     "text": "Next: a full-year MBP-10 pull, about $130 for NG and CL across all seasons, to take n from 12 to about 52 per contract.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10 pull",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "the logged per-contract correlations are stable or a seasonal artifact (gate on `metadata.get_cost`,",
+     "text": "The full-year pull tests whether the logged per-contract correlations are stable or a seasonal artifact.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-contract correlations",
+      "metadata.get_cost"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 81,
+     "quote": "gate on `metadata.get_cost`, watch disk).",
+     "text": "The pull is gated on metadata.get_cost and watched for disk.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "metadata.get_cost"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "Deferred in Plan A until the lag join proves the Kalshi echo pays.",
+     "text": "The full-year pull is deferred in Plan A until the lag join proves the Kalshi echo pays.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Plan A",
+      "lag join",
+      "Kalshi echo"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "**Surprise-cell split** (S86 #2, done): does the book correlation differ by beat/miss x big/small?",
+     "text": "The surprise-cell split, S86 #2, is done, and it asks whether the book correlation differs by beat/miss and big/small.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Surprise-cell split",
+      "S86 #2",
+      "EVENT_SURPRISE_FINDINGS_S86.md"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 85,
+     "quote": "as a candidate hold-time signal into the Kalshi echo measurement, per cell",
+     "text": "Next: feed aligned_imb_push as a candidate hold-time signal into the Kalshi echo measurement, per cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Lag join",
+      "S86 #3",
+      "aligned_imb_push"
+     ]
+    }
+   ]
+  }
+ ]
+}

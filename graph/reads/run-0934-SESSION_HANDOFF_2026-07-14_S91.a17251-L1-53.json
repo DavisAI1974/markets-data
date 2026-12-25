@@ -1,0 +1,1110 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-14_S91.md@0452dadd31#L1-L53",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "came up on stale S70 tip, rebased onto trunk",
+     "text": "The session came up on stale S70 tip and was rebased onto trunk claude/kalshi-s79-kickoff-ij8t9o, with all work pushed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S70",
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "JOB 1 (the year data) — root-caused + rebuilt.",
+     "text": "JOB 1, the year data, was root-caused and rebuilt.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "JOB 1"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "The S90 EC2 box had FAILED: only July 2025 on S3, and it was corrupt 1-row stubs",
+     "text": "The S90 EC2 box had failed: only July 2025 was on S3, and it was corrupt 1-row stubs.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S90 EC2 box"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "The box died blind (30GB disk starvation + zero observability)",
+     "text": "The box died blind, from 30GB disk starvation and zero observability.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "30GB disk"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Fixed the whole approach and it is now running on a **durable, observable box**.",
+     "text": "The whole approach was fixed and the year pull now runs on a durable, observable box.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "durable observable box"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "GOLD + SILVER depth-add VALIDATED (free).",
+     "text": "GOLD and SILVER depth-add was validated using free data.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "GOLD_SILVER depth-add"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Greg's call to expand the futures->Kalshi LAG onto more Kalshi markets",
+     "text": "Greg's call was to expand the futures-to-Kalshi lag onto more Kalshi markets.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "futures->Kalshi LAG"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "the look-ahead lag is CONFIRMED on both KXGOLDD + KXSILVERD using free Pyth XAU/XAG",
+     "text": "The look-ahead lag is confirmed on both KXGOLDD and KXSILVERD using free Pyth XAU/XAG.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "KXSILVERD",
+      "Pyth XAU/XAG"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "same structure as WTI/NG. See `research/kalshi/GOLD_SILVER_LAG_FINDINGS_S91.md`.",
+     "text": "The gold and silver lag has the same structure as WTI and NG; see GOLD_SILVER_LAG_FINDINGS_S91.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "GOLD_SILVER_LAG_FINDINGS_S91.md"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "is running the full-year weekly pull to `s3://bento-568968024170-us-east-2-an/nymex/nymex_cont/`",
+     "text": "Durable box i-08cee7171c0a76a04 (t3.xlarge, 200GB gp3, us-east-2) is running the full-year weekly pull to the nymex_cont S3 prefix.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "i-08cee7171c0a76a04",
+      "nymex_cont"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Launched ~2026-07-13 20:07Z; confirmed ALIVE",
+     "text": "The box was launched around 2026-07-13 20:07Z and confirmed alive.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "i-08cee7171c0a76a04"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "heartbeat disk=191G, pull.log streaming).",
+     "text": "The heartbeat showed disk=191G and pull.log was streaming.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "heartbeat",
+      "pull.log"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "the box streams `pull.log` + `heartbeat` (+ `mkt-boot.log`) to",
+     "text": "The box streams pull.log, heartbeat and mkt-boot.log to deploy/box-logs/ every 30s.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "pull.log",
+      "heartbeat",
+      "mkt-boot.log",
+      "deploy/box-logs/"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "The box **auto-stops** (InstanceInitiatedShutdownBehavior=stop) when the pull completes",
+     "text": "The box auto-stops when the pull completes and writes deploy/box-logs/DONE.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "InstanceInitiatedShutdownBehavior=stop",
+      "deploy/box-logs/DONE"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "v1 (`i-0e56896a51243edb2`) FAILED silently",
+     "text": "The v1 box i-0e56896a51243edb2 failed silently.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "i-0e56896a51243edb2"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "its boot script used the `aws` CLI for the code-download + log-streaming",
+     "text": "Its boot script used the aws CLI for code download and log streaming, and awscli did not install.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "aws CLI",
+      "boot script"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "v2 is **boto3-only** (no awscli) with early boot markers -> booted clean.",
+     "text": "v2 is boto3-only with no awscli and early boot markers, and it booted clean.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "v2",
+      "boto3"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "v1 is stopped (kill it in S92).",
+     "text": "v1 is stopped and was to be killed in S92.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "v1"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "week-at-a-time — 53 fresh per-week Databento batch jobs, per-week S3 publish",
+     "text": "pull_year_mbp10.py --weekly runs week at a time with 53 fresh per-week Databento batch jobs and per-week S3 publish.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "pull_year_mbp10.py --weekly"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "**marker-based resume** (`nymex_cont/_done/{root}_{ws}.done` written ONLY on a clean upload)",
+     "text": "It uses marker-based resume, with done markers written only on a clean upload.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "nymex_cont/_done"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "The pace-setter is Databento's batch queue**, not our compute",
+     "text": "The pace-setter is Databento's batch queue, not our compute.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Databento batch queue"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "`_s3_month_present` now treats any month with a sub-5KB stub or <15 days as ABSENT",
+     "text": "_s3_month_present now treats any month with a sub-5KB stub or fewer than 15 days as absent, so it is re-pulled.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "_s3_month_present"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "watch `deploy/box-logs/` until DONE; confirm ~53 weeks x CL+NG markers",
+     "text": "Verification in S92: watch deploy/box-logs until DONE and confirm about 53 weeks of CL and NG markers.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "deploy/box-logs/"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Cost: fresh weekly year ~= full ~$130 (clean uniform corpus, Greg's preference over reuse).",
+     "text": "A fresh weekly year costs about $130 in full, a clean uniform corpus that is Greg's preference over reuse.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "$130"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "If the box stopped early, relaunch (boto3 boot script in scratchpad `box_userdata2.sh`)",
+     "text": "If the box stopped early it is to be relaunched with the boto3 boot script box_userdata2.sh.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "box_userdata2.sh"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "we ALREADY use the canonical `batch.submit_job(split_duration=\"day\")` + `batch.download`",
+     "text": "We already use the canonical Databento batch.submit_job with split_duration day and batch.download.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "batch.submit_job",
+      "batch.download"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "The flush bug was our downstream UTC-re-bin, now fixed.",
+     "text": "The flush bug was our downstream UTC re-bin, and it is now fixed.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "UTC re-bin"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "store the native `.dbn.zst` day files as-is + decode at READ time",
+     "text": "S92 optimization: store the native .dbn.zst day files as-is and decode at read time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      ".dbn.zst"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "makes the flush-bug class impossible.",
+     "text": "Storing native day files as-is would make the flush-bug class impossible.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "flush-bug class"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "KXGOLDD/KXSILVERD added to `kalshi_collector.py` (books, ed778ac)",
+     "text": "KXGOLDD and KXSILVERD were added to kalshi_collector.py (books, ed778ac).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "kalshi_collector.py",
+      "ed778ac"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Pyth XAU/XAG spot feeds added to `pyth_collector.py` (6dd118d)",
+     "text": "Pyth XAU and XAG spot feeds were added to pyth_collector.py (6dd118d).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "pyth_collector.py",
+      "6dd118d"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Both live; next 6h cron accrues them.",
+     "text": "Both are live and the next 6h cron accrues them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "6h cron"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "`Commodities.NGDQ6/USD` exists in Pyth with the EXACT id already in our collector",
+     "text": "Commodities.NGDQ6/USD exists in Pyth with the exact id already in our collector.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Commodities.NGDQ6/USD"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "the S84 \"bogus NGDQ6\" note was WRONG.",
+     "text": "The S84 bogus NGDQ6 note was wrong.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S84",
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "HH daily-close feed is correctly configured (settle-matching + oracle-divergence ready).",
+     "text": "The HH daily-close feed is correctly configured, settle-matching and oracle-divergence ready.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "HH daily-close feed"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "KXGOLDD/KXSILVERD settle on the 1-min candle @5PM EDT of **XAU/XAG spot**",
+     "text": "KXGOLDD and KXSILVERD settle on the 1-min candle at 5PM EDT of XAU/XAG spot.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "KXSILVERD"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Gold/silver futures = **COMEX GC/SI** (same GLBX/Databento machinery; ~$200 tick tape DEFERRED).",
+     "text": "Gold and silver futures are COMEX GC/SI, same GLBX/Databento machinery; the about $200 tick tape is deferred.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "COMEX GC/SI",
+      "GLBX"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "STRONG on NG (down-triggered ITM/ATM pay +1.6..+3.3c, 51-64% win, 5 days, leakage PASS)",
+     "text": "Cross-strike is strong on NG: down-triggered ITM/ATM pay +1.6 to +3.3c, 51-64% win over 5 days, leakage PASS.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "cross-strike",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "WEAK on metals (only deepITM|dn marginally +, low win). Cross-strike is an NG thing.",
+     "text": "Cross-strike is weak on metals; only deepITM|dn is marginally positive with low win, so it is an NG thing.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "cross-strike",
+      "metals"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "Look-ahead LAG (the real edge) — CONFIRMED both:",
+     "text": "The look-ahead lag, the real edge, is confirmed for both gold and silver.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "futures_kalshi_lag.py"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "Gold 37/60 sig z>=3 futures-lead ({0:20,+1:15}); Silver 26/54 sig z>=3 ({0:18,+1:5})",
+     "text": "Gold shows 37/60 significant z>=3 futures-lead and silver 26/54 significant z>=3.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Gold",
+      "Silver"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "z up to 15-20. Same as WTI/NG. **1-min = LOWER BOUND**",
+     "text": "z reaches up to 15-20, the same as WTI and NG; 1-min is a lower bound.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "1-min"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "(sub-min lead hides in the lag-0 bucket). Remaining: net-of-fee at SIZE at sub-minute",
+     "text": "A sub-minute lead hides in the lag-0 bucket; the remaining work is net-of-fee at size at sub-minute.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "lag-0 bucket"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "-> free 1-sec Pyth first, paid GC/SI to nail it.",
+     "text": "The plan is free 1-sec Pyth first, then paid GC/SI to nail it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "1-sec Pyth",
+      "GC/SI"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "NG/CL best fit (own tape); HO finest tick;",
+     "text": "The NYMEX-products survey finds NG and CL the best fit with their own tape, and HO the finest tick.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NYMEX_PRODUCTS_SURVEY_S91.md"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "**CME energy has NO maker rebate** (symmetric fees -> \"maker\" = spread capture",
+     "text": "CME energy has no maker rebate; fees are symmetric and maker means spread capture.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CME energy"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "fill-prob is the binding risk",
+     "text": "Fill probability is the binding risk.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "fill probability"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "#1 = **KXGOLDD** (deeper book than KXWTI, identical settle mechanic, reuses both pipelines)",
+     "text": "The Kalshi product ranking puts KXGOLDD first: deeper book than KXWTI, identical settle mechanic, reuses both pipelines.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "KXGOLDD",
+      "KXWTI",
+      "KALSHI_PRODUCT_RANKING_S91.md"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "Also silver, Brent (CME BZ closes the ICE gap), crypto (deepest book",
+     "text": "The ranking also lists silver, Brent (CME BZ closes the ICE gap), crypto (deepest book, OD-native but efficient) and KXLOW weather.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Brent",
+      "KXLOW"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "No prior execution plan existed. Kalshi trading API IS the plan;",
+     "text": "No prior execution plan existed; the Kalshi trading API is the plan.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Kalshi trading API"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "**deferred to LAST** (\"sounds easy\").",
+     "text": "Execution was deferred to last, described as sounding easy.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "execution"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Paper-trade first on Kalshi's **demo** environment (demo.kalshi.co, play money) for a few days before real orders.",
+     "text": "Paper trading first on the Kalshi demo environment, play money, for a few days before real orders.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "demo.kalshi.co"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Can trade FROM KALSHI here (signed HTTPS to the trading API, proxy allows it)",
+     "text": "Trading from Kalshi is possible here via signed HTTPS to the trading API, as the proxy allows it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Kalshi trading API"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Cannot trade NYMEX** (data-only env; needs an FCM/broker)",
+     "text": "NYMEX trading is not possible here; the environment is data-only and needs an FCM or broker.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NYMEX"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Kalshi books `data/kalshi-bins` + Pyth ticks `data/pyth-ticks`, both 6h crons, fresh.",
+     "text": "Kalshi books in data/kalshi-bins and Pyth ticks in data/pyth-ticks are running on 6h crons and are fresh, on git branches to be migrated.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "data/kalshi-bins",
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "`weather/nws_hourly/` COMPLETE on S3 (450 files).",
+     "text": "weather/nws_hourly is complete on S3 with 450 files.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "weather/nws_hourly/"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "NO durable FORWARD collector for NWS hourly (gap).",
+     "text": "There is no durable forward collector for NWS hourly, which is a gap.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NWS hourly"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "NYMEX-forward workflow FAILS every run** (7/7 today)",
+     "text": "The NYMEX-forward workflow fails every run, 7 of 7 today, so it is not collecting.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX-forward workflow"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "that's why the manual box pull is needed. Gap to fix.",
+     "text": "That is why the manual box pull is needed; the gap is to be fixed.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "manual box pull"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "VERIFY the box finished the clean year",
+     "text": "Priority 1 for S92 is to verify the box finished the clean year.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "box"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "Kill the stopped v1 box `i-0e56896a51243edb2`.",
+     "text": "The stopped v1 box i-0e56896a51243edb2 is to be killed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "i-0e56896a51243edb2"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "(they're in the box boot config; standing item).",
+     "text": "The AWS and Databento keys are to be rotated early as a standing item; they sit in the box boot config.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "AWS key",
+      "Databento key"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "Greg re-pastes fresh, rotate early.",
+     "text": "Greg re-pastes fresh keys and they are rotated early.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "keys"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "move kalshi-bins/pyth-ticks to S3 + add `--dest s3://` to the collectors",
+     "text": "Migrate live data from git to S3: move kalshi-bins and pyth-ticks to S3 and add --dest s3:// to the collectors.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "kalshi-bins",
+      "pyth-ticks",
+      "task #9"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "Then stop git data-branch pushes.",
+     "text": "After the migration, git data-branch pushes are to stop.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "git data-branch"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 44,
+     "quote": "NG/WTI lag is ALREADY TESTED (S81 existence + S81/S87 provisional",
+     "text": "The NG and WTI lag is already tested: S81 existence and S81/S87 provisional net-of-toll, CL and NG positive gated.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S81",
+      "S87"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "net-of-toll, CL/NG positive gated) — do NOT re-test it.",
+     "text": "The NG and WTI lag must not be re-tested.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "CL/NG"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 45,
+     "quote": "Open: (a) gold/silver's first net-of-fee-AT-SIZE read",
+     "text": "Open item (a) is gold and silver's first net-of-fee-at-size read; lag existence was done in S91.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "gold/silver"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 46,
+     "quote": "(b) sub-minute DEEPENING across markets (sharpen the size-vs-fee margin at 1-sec/tick",
+     "text": "Open item (b) is sub-minute deepening across markets, sharpening the size-vs-fee margin at 1-sec and tick on the clean year tape plus free 1-sec Pyth.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "sub-minute deepening",
+      "1-sec Pyth"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "that is sharpening, not re-testing the lag.",
+     "text": "This is sharpening, not re-testing the lag.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "lag"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Fix the NYMEX-forward workflow (needs the DATABENTO GH secret or a Routine).",
+     "text": "Fix the NYMEX-forward workflow, which needs the DATABENTO GH secret or a Routine.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NYMEX-forward workflow",
+      "DATABENTO GH secret"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "Wire NWS-hourly forward** collector.",
+     "text": "Wire the NWS-hourly forward collector.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NWS-hourly forward"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "Greg added the AmazonSSMManagedInstanceCore role, BUT my IAM user lacks ssm:*",
+     "text": "Greg added the AmazonSSMManagedInstanceCore role, but the IAM user lacks ssm actions, so SSM cannot be driven.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "AmazonSSMManagedInstanceCore",
+      "ssm:*"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "S3-log-streaming is the observability path unless my user gets ssm perms.",
+     "text": "S3 log streaming is the observability path unless the user gets ssm permissions.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S3 log streaming"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "SSM's real payoff = the durable DAILY box (no on-disk keys).",
+     "text": "SSM's real payoff is the durable daily box with no on-disk keys.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "SSM"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Databento native-zst optimization (store zst, decode at read)",
+     "text": "Databento native-zst optimization (store zst, decode at read) is an open item.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "native-zst"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Kalshi execution module + demo paper-trade (deferred to last).",
+     "text": "The Kalshi execution module and demo paper-trade are deferred to last.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Kalshi execution module"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "AWS_ACCESS_KEY_ID/SECRET (IAM user Claude, EC2FullAccess, NO iam/ssm)",
+     "text": "The AWS access keys belong to the IAM user Claude with EC2FullAccess and no iam or ssm permissions; the secrets are session-pasted and never in git.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "AWS_ACCESS_KEY_ID",
+      "IAM user Claude"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "ROTATE early (in box boot config).",
+     "text": "The keys are to be rotated early because they sit in the box boot config.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "box boot config"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "data RAW / aggregate only on trade side; leakage gate; per-cell never pooled",
+     "text": "Rule: data is raw and aggregated only on the trade side; the leakage gate applies; per-cell is never pooled.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "distributions not means; net-of-fee maker AND taker; exclude settle window; zero synthetic",
+     "text": "Rule: distributions not means; net-of-fee for maker and taker; exclude the settle window; zero synthetic data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "weather forecaster = Greg's spec HANDS OFF; git = CODE, S3 = ALL DATA.",
+     "text": "Rule: the weather forecaster is Greg's spec, hands off; git holds code and S3 holds all data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster",
+      "git",
+      "S3"
+     ]
+    }
+   ]
+  }
+ ]
+}

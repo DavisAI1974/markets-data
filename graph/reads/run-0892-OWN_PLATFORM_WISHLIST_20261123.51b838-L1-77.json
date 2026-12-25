@@ -1,0 +1,706 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/OWN_PLATFORM_WISHLIST_20261123.md@1151a50bee#L1-L77",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "Our own paper trading platform: what we want (2026-11-23)",
+     "text": "The document is titled Our own paper trading platform: what we want, dated 2026-11-23.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-23",
+     "mentions": [
+      "OWN_PLATFORM_WISHLIST_20261123.md"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "Asked by Greg for pasting into a chat session. Source: Greg's decisions in ROOT_GAMEPLAN_DECISIONS.md",
+     "text": "The wishlist was asked for by Greg for pasting into a chat session, and its source is Greg's decisions in ROOT_GAMEPLAN_DECISIONS.md.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ROOT_GAMEPLAN_DECISIONS.md"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 5,
+     "quote": "Items marked DECIDED are Greg's words. Items marked OPEN wait on his word.",
+     "text": "Items marked DECIDED are Greg's words, and items marked OPEN wait on his word.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DECIDED",
+      "OPEN"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "Items marked SUGGESTED are Claude's and are his to strike.",
+     "text": "Items marked SUGGESTED are Claude's suggestions and are Greg's to strike.",
+     "statement_kind": "definition",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "SUGGESTED"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "Paper trades natural gas futures (and their options later) on a live feed.",
+     "text": "The platform paper trades natural gas futures, and their options later, on a live feed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "natural gas futures"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "No real money, no real orders.",
+     "text": "The platform uses no real money and sends no real orders.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "All 30 strategies run (Claude's CL01 to CL15, Codex's CX01 to CX15), each on its own, never mixed.",
+     "text": "All 30 strategies run, Claude's CL01 to CL15 and Codex's CX01 to CX15, each on its own and never mixed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "CL01",
+      "CL15",
+      "CX01",
+      "CX15"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "A strategy is a rule that opens and closes a trade.",
+     "text": "A strategy is a rule that opens and closes a trade.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "strategy"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Each rule is a file in git; each change is a commit.",
+     "text": "Each rule is a file in git and each change to it is a commit.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "git"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "Our own, open source, changed to fit.",
+     "text": "The platform is to be our own, open source, changed to fit.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 13,
+     "line_end": 14,
+     "quote": "NautilusTrader is the candidate (reads Databento order-by-order data and",
+     "text": "NautilusTrader is the candidate platform: it reads Databento order-by-order data and has a paper sandbox.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NautilusTrader",
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "Order-by-order feed: every single order with its id, every trade with its buy/sell side, nanosecond times.",
+     "text": "The feed is order-by-order: every single order with its id, every trade with its buy/sell side, at nanosecond times.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "order-by-order feed"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "The exact order book kept for the whole week, seated at the exchange's Sunday start-up, carried straight through.",
+     "text": "The exact order book is kept for the whole week, seated at the exchange's Sunday start-up and carried straight through.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "order book",
+      "Sunday start-up"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Never restarted at midnight UTC. DECIDED",
+     "text": "The order book is never restarted at midnight UTC.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "order book"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Everything the feed sends is recorded whole, as it arrives, with our receive time in nanoseconds.",
+     "text": "Everything the feed sends is recorded whole, as it arrives, with our receive time in nanoseconds, nothing dropped.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "feed",
+      "receive time"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "Real data only. No made-up numbers, not even to test code.",
+     "text": "Only real data is used; no made-up numbers, not even to test code.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "A SECOND VERSION OF ROOT does the live calculations.",
+     "text": "A second version of ROOT does the live calculations.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "It sits beside ROOT, never replaces it, and uses ROOT's own",
+     "text": "The second version of ROOT sits beside ROOT, never replaces it, and uses ROOT's own calculation code.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "calculation code so live and historical numbers come from the same math.",
+     "text": "Live and historical numbers come from the same math because the live ROOT uses ROOT's calculation code.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 28,
+     "quote": "Dipole and exhaustion are the crypto formulas on the natural gas tape (60 and 20 seconds), read at the",
+     "text": "Dipole and exhaustion are the crypto formulas applied to the natural gas tape, over 60 and 20 seconds, read at the nanosecond.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "dipole",
+      "exhaustion",
+      "natural gas tape"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "Every rule sees only what is known at that tick.",
+     "text": "Every rule sees only what is known at that tick.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 29,
+     "line_end": 30,
+     "quote": "Check built in: the trades opened on a tape cut at a tick",
+     "text": "A built-in check requires that the trades opened on a tape cut at a tick equal the trades opened on the whole tape up to that tick.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "tape"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "Replay mode: the same platform runs a stored trade day's tape, tick by tick, with the same code as live.",
+     "text": "Replay mode would run a stored trade day's tape tick by tick with the same platform code as live.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "replay mode",
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "A TRADE DAY is 6 pm Eastern the evening before to 5 pm Eastern on the named date.",
+     "text": "A trade day runs from 6 pm Eastern the evening before to 5 pm Eastern on the named date.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 36,
+     "quote": "marked stretch: no trades, messages kept. Never a bare \"day\" or date.",
+     "text": "The 5 to 6 pm hour is its own marked stretch with no trades and messages kept.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "5 to 6 pm stretch"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "Never a bare \"day\" or date.",
+     "text": "A bare day or date is never to be written; only trade day or the date with the trade day rule.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "trade day"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "14. NO MID PRICE anywhere. DECIDED",
+     "text": "No mid price is used anywhere.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "mid price"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "NO TRADE COST in any research figure: no fee, slippage, or fill assumption.",
+     "text": "No trade cost is in any research figure: no fee, slippage or fill assumption.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "trade cost"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "NO AVERAGING, pooling, ranking or labels. Each trade is its own line.",
+     "text": "There is no averaging, pooling, ranking or labels; each trade is its own line.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "How a paper fill is priced: OPEN, Greg's word.",
+     "text": "How a paper fill is priced is open and waits on Greg's word.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "paper fill"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 41,
+     "quote": "Until then each paper trade carries both quotes (bid and ask) at",
+     "text": "Until the fill price is decided, each paper trade carries both quotes, bid and ask, at its entry and its exit, and no result figure.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "paper trade",
+      "bid",
+      "ask"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 43,
+     "quote": "that rule's trades are marked \"not scored: the feed lacks <what>\" and stay",
+     "text": "If the feed lacks what a rule needs, that rule's trades are marked not scored and stay out of all scoring.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "not scored"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "Runs on GitHub Actions. No AWS. DECIDED",
+     "text": "Runs happen on GitHub Actions and not on AWS.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "GitHub Actions",
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "A run STOPS ITSELF AT 5.75 HOURS, flattens every position, and marks each closing order",
+     "text": "A run stops itself at 5.75 hours and flattens every position.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "5.75-hour stop"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 48,
+     "quote": "flattens every position, and marks each closing order \"flattened at the",
+     "text": "Each closing order from the 5.75-hour stop is marked flattened at the 5.75-hour stop, which is not trade data.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "5.75-hour stop"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Each run starts over new. Nothing carries over. DECIDED",
+     "text": "Each run starts over new and nothing carries over.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "run"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Nothing starts without Greg's go. DECIDED",
+     "text": "Nothing starts without Greg's go.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 51,
+     "line_end": 52,
+     "quote": "A BUDGET: the moment any budget is reached everything stops and Greg is notified on his phone at once. Holds for",
+     "text": "When any budget is reached everything stops and Greg is notified on his phone at once, and this holds for agent runs too.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "budget",
+      "agent runs"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 56,
+     "quote": "REAL TIME: every signal, order, fill and status the moment it happens, on one page that reads well on a phone.",
+     "text": "Greg sees every signal, order, fill and status in real time, the moment it happens, on one page that reads well on a phone.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "real time page"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "The same events appended to the git record in markets-data, pushed every minute and at once on every order and",
+     "text": "The same events are appended to the git record in markets-data, pushed every minute and at once on every order and fill.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "A phone notice for: a budget stop, a run stop, a failure.",
+     "text": "A phone notice is wanted for a budget stop, a run stop, and a failure.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "phone notice"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 60,
+     "quote": "The live store and the notice service are named to",
+     "text": "The live store and the notice service are open and must be named to Greg before anything is set up.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "live store",
+      "notice service"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "Per strategy, a plain list of its trades: time in, time out, both quotes at each end, why it opened, why it",
+     "text": "Per strategy, a plain list of its trades would show time in, time out, both quotes at each end, why it opened and why it closed.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "per strategy trade list"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "No summary number until Greg sets one.",
+     "text": "No summary number is shown until Greg sets one.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "summary number"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "Append-only: every signal, order, fill and status change, each with its time in nanoseconds, the rule version",
+     "text": "The record is append-only: every signal, order, fill and status change, each with its time in nanoseconds and the rule version.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "append-only record"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "(git commit) that made it, and the feed messages it was made from. DECIDED",
+     "text": "Each record carries the git commit that made it and the feed messages it was made from.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "git commit",
+      "feed messages"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "A receipt for every run: code commit, inputs, constants used, files written with their fingerprints.",
+     "text": "Every run has a receipt: code commit, inputs, constants used, and files written with their fingerprints.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "run receipt"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "Every order is traceable back: fill to order to rule version to the finding the rule rests on.",
+     "text": "Every order is traceable back from fill to order to rule version to the finding the rule rests on.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "plan 7d"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "An order is never sent twice. Each carries its own unique tag.",
+     "text": "An order is never sent twice, and each carries its own unique tag.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "order tag"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "Keys and tokens never in any file, print or commit. DECIDED",
+     "text": "Keys and tokens are never in any file, print or commit.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "keys",
+      "tokens"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "Output goes only to markets-data, never to the Markets code repository.",
+     "text": "Output goes only to markets-data, never to the Markets code repository.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "markets-data",
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "Replace no existing file or layout. ROOT, its four-trade-day gate and its tests stay as they are.",
+     "text": "No existing file or layout is replaced; ROOT, its four-trade-day gate and its tests stay as they are.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ROOT",
+      "four-trade-day gate"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "Codex does the first build. Claude checks it after and makes the adjustments needed.",
+     "text": "Codex does the first build and Claude checks it after and makes the adjustments needed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Codex",
+      "Claude"
+     ]
+    }
+   ]
+  }
+ ]
+}

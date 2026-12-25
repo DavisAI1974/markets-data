@@ -1,0 +1,1774 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-14_S92.md@0452dadd31#L1-L142",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "came up on the stale S70 tip, reset onto trunk",
+     "text": "The session came up on the stale S70 tip and was reset onto trunk claude/kalshi-s79-kickoff-ij8t9o, with all work pushed there.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S70",
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "The NG intraday FORECASTER program is the session's main arc",
+     "text": "The NG intraday FORECASTER program is the session's main arc.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG intraday FORECASTER program"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "`dip_imb_level` (pre-entry order-flow imbalance) CALLS leg direction",
+     "text": "dip_imb_level (pre-entry order-flow imbalance) was found to call leg direction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "7% up / HIGH 93% up, monotone in flow strength",
+     "text": "dip_imb_level: LOW tercile 7% up, HIGH tercile 93% up, monotone in flow strength.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "OOS-validated 100% on strong-flow (34/34) across 3 unseen",
+     "text": "Direction signal OOS-validated at 100% on strong flow (34/34) across 3 unseen days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "It's a NOWCAST (flow as the leg is born)",
+     "text": "The direction signal is a NOWCAST (flow as the leg is born).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "(know NG's way before Kalshi reprices)",
+     "text": "The nowcast is ideal for the Kalshi lag because it lets one know NG's way before Kalshi reprices.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Kalshi lag"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "machine playbook (versioned plays + mechanisms + frontier) agents load and apply.",
+     "text": "The coach brain ng_brain.json is the machine playbook of versioned plays, mechanisms and frontier that agents load and apply.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/knowledge/ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "forecast a group of days BLIND -> score vs actual -> merge learnings back",
+     "text": "The brain loop: load brain, forecast a group of days blind, score vs actual, merge learnings back.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 15,
+     "quote": "refine -> converge -> the agent",
+     "text": "The loop continues with refine and converge steps, after which the agent becomes the coach.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "becomes the COACH calling plays live (enter/ride/exit), replacing rigid coded gates.",
+     "text": "The agent becomes the COACH calling plays live (enter/ride/exit), replacing rigid coded gates.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "COACH"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "replacing rigid coded gates. **RUN THE LOOP = S93.**",
+     "text": "Running the loop is the S93 step.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S93"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "every Monday was corrupt — root-caused + fixed + re-downloaded",
+     "text": "Every Monday was corrupt; the cause was root-caused, fixed and the Mondays re-downloaded.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Monday"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "now exposes the FULL toolbox per leg",
+     "text": "month_characterize.py now exposes the full toolbox per leg, all committed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "month_characterize.py"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "entry book (`aligned_imb`,",
+     "text": "The per-leg toolbox includes the entry book, with aligned_imb among its measures.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "aligned_imb"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "`pre_vol`), **exhaustion suite** (`aligned_imb_push`, `exhaustion`, `far_thinning`",
+     "text": "The per-leg toolbox includes an exhaustion suite: aligned_imb_push, exhaustion, far_thinning, spread_ratio, imb_R, and pre_vol in the entry book.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "aligned_imb_push",
+      "exhaustion",
+      "far_thinning",
+      "spread_ratio",
+      "imb_R",
+      "pre_vol"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "`dip_imb_level`, `dip_aligned_flow`, `dip_mi_flow`), **turning-point fingerprint** measured",
+     "text": "The per-leg toolbox includes dipole measures dip_imb_level, dip_aligned_flow and dip_mi_flow, and a turning-point fingerprint.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dip_imb_level",
+      "dip_aligned_flow",
+      "dip_mi_flow"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "entry->peak (`turn_exhaustion`, `turn_far_thinning`, `turn_spread_ratio`, `turn_aligned_push`)",
+     "text": "The turning-point fingerprint is measured from entry to peak with turn_exhaustion, turn_far_thinning, turn_spread_ratio and turn_aligned_push.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "turn_exhaustion",
+      "turn_far_thinning",
+      "turn_spread_ratio",
+      "turn_aligned_push"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "via `eia_surprise.json`), **curve** (now live via `forward_curve`",
+     "text": "The toolbox includes storage-surprise (stor_surprise, via eia_surprise.json) and the curve, now live via the forward_curve cache.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "stor_surprise",
+      "eia_surprise.json",
+      "forward_curve"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "cache), weather, + shape OUTCOMES (`peak_usd`, `sustain_s`, `retention`",
+     "text": "The toolbox includes weather and shape outcomes peak_usd, sustain_s and retention.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "peak_usd",
+      "sustain_s",
+      "retention"
+     ]
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "`fast_capture`, `continuation`, `dir`)",
+     "text": "The shape outcomes also include fast_capture, continuation and dir.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "fast_capture",
+      "continuation",
+      "dir"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Reuses `event_move_baseline.depth_features` + `odcore.info_dipole.signed_flow_features` (no recreated math).",
+     "text": "The characterizer reuses event_move_baseline.depth_features and odcore.info_dipole.signed_flow_features with no recreated math.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline.depth_features",
+      "odcore.info_dipole.signed_flow_features"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 26,
+     "quote": "Findings (12 warm-season NG days, per-event, exemplar-cited, NEVER pooled-as-final):",
+     "text": "The findings are from 12 warm-season NG days, per-event, exemplar-cited, never pooled as final.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "a leg that gets big HOLDS — $350->0.92 (n38), $500->1.00 (n11)",
+     "text": "Magnitude law (stable): a leg that gets big holds; $350 gives 0.92 (n38) and $500 gives 1.00 (n11).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Magnitude law",
+      "$350",
+      "$500"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "The real-time $350 CROSSING is a 92%",
+     "text": "The real-time $350 crossing is a 92% ride-it event.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "$350"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "(The pooled 94% survived averaging = real.)",
+     "text": "The pooled 94% figure survived averaging and is recorded as real.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "pooled 94%"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "slow grind holds, front-loaded spike round-trips (1/111 held legs spiked fast)",
+     "text": "Grind-vs-spike (stable): slow grind holds, a front-loaded spike round-trips; 1 of 111 held legs spiked fast.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Grind-vs-spike"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "(above; OOS 100% strong-flow). `imb_R` = a weaker",
+     "text": "Direction (provisional) is the dip_imb_level flow nowcast, OOS 100% on strong flow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dip_imb_level"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "CONTRARIAN tilt (fade the resting wall); flow beats book 89% on disagreement.",
+     "text": "imb_R is a weaker CONTRARIAN tilt (fade the resting wall), and flow beats book 89% on disagreement.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "imb_R"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Turning point = far-side liquidity RECRUITMENT, not consumption.",
+     "text": "The turning point is far-side liquidity recruitment, not consumption (provisional, mechanism).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "turning point"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "GROW the far ladder by the top (`turn_far_thinning` med -0.156)",
+     "text": "Held big legs grow the far ladder by the top; turn_far_thinning median is -0.156.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "turn_far_thinning"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "reversed tops eat/stall it. Reframed n=3",
+     "text": "Reversed tops eat or stall the far ladder; the finding was reframed from n=3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "turn_far_thinning"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "Second orthogonal marker: `turn_aligned_push` (support at the top).",
+     "text": "turn_aligned_push is a second orthogonal marker (support at the top); reversal is when both fire.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "turn_aligned_push"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "-> n=101. Second orthogonal marker",
+     "text": "The turning-point finding was reframed from n=3 to n=101.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "turn_far_thinning"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Ruled NOISE across all 4 targets (warm-season only): aligned_imb, exhaustion, spread_ratio, pre_vol,",
+     "text": "aligned_imb, exhaustion, spread_ratio and pre_vol are ruled noise across all 4 targets, warm-season only.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "aligned_imb",
+      "exhaustion",
+      "spread_ratio",
+      "pre_vol"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "dip_aligned_flow, dip_mi_flow, depth, weather, curve(contango-flat). Storage-surprise->day-type WEAKENED",
+     "text": "dip_aligned_flow, dip_mi_flow, depth, weather and curve are ruled noise; storage-surprise to day-type is WEAKENED.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "dip_aligned_flow",
+      "dip_mi_flow",
+      "depth",
+      "weather",
+      "curve"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "didn't reproduce on continuation-rate; a weak day-level trend prior only",
+     "text": "The storage-surprise day-type link did not reproduce on continuation rate and is only a weak day-level trend prior.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "storage-surprise"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "The blind-build loop ran once (group 1, 12 unseen days)",
+     "text": "The blind-build loop ran once on group 1, 12 unseen days.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "blind-build loop"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "agent forecast each day's curve from",
+     "text": "The agent forecast each day's curve from decision-time state.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "blind-build loop"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "decision-time state only, overlaid vs actual",
+     "text": "The forecasts were built from decision-time state only and overlaid against actual curves.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ng_blind_overlay_12days.png"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "DIRECTION weak at the OPEN (it's an intraday nowcast, not a from-flat forecast)",
+     "text": "Direction was weak at the open; the signal is an intraday nowcast, not a from-flat forecast.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DIRECTION"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "the lesson (called up, fell -19c). This is WHY direction lives intraday",
+     "text": "On 08-12 the agent called up and the curve fell 19c, which is the lesson that direction lives intraday.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "08-12"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "This is WHY direction lives intraday, not in the day-open forecast.",
+     "text": "Direction lives intraday, not in the day-open forecast.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "day-open forecast"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "`NG_BEHAVIOR_KNOWLEDGE.md` (living, status-tagged, grows each pass)",
+     "text": "NG_BEHAVIOR_KNOWLEDGE.md is a living, status-tagged document that grows each pass.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG_BEHAVIOR_KNOWLEDGE.md"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "`knowledge/README.md` (the machine brain + the loop + the memorization guard)",
+     "text": "knowledge/README.md documents the machine brain, the loop and the memorization guard.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "knowledge/README.md",
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "`NG_FORECAST_LOG_S92.md` (the forecaster's reasoning + magnitude-scaling + the data-gap plan)",
+     "text": "NG_FORECAST_LOG_S92.md records the forecaster's reasoning, magnitude scaling and the data-gap plan.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG_FORECAST_LOG_S92.md"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "(12 learn-day curves grid + 12 individual PNGs + the blind overlay + forecasts JSON)",
+     "text": "renders/ng_learn_s92 holds 12 learn-day curves grid, 12 individual PNGs, the blind overlay and forecasts JSON.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "renders/ng_learn_s92/"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "general rules + mechanism + n, NEVER memorized days",
+     "text": "The guard: general rules, mechanism and n are kept; days are never memorized.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "memorization guard"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "judged on days never touched in any pass (TRUE HOLDOUT)",
+     "text": "The skill is judged on days never touched in any pass (true holdout) plus forward-live.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "true holdout"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 48,
+     "quote": "provisional-until-live (size-vs-fee +",
+     "text": "Findings stay provisional until live, judged with size-vs-fee and Kalshi-demo paper.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Kalshi-demo paper"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "A hand-coded threshold IS a pooled decision (rigid)",
+     "text": "A hand-coded threshold is a pooled decision and is rigid.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "hand-coded threshold"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "fingerprint (per-event) — that's the whole point.",
+     "text": "The coach reads each instant's fingerprint per event; that is the whole point.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coach"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "the VERBOSE operating manual (read this to run S93)",
+     "text": "research/kalshi/FORECASTER_RUNBOOK_S93.md is the verbose operating manual for running S93.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "research/kalshi/FORECASTER_RUNBOOK_S93.md"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "the vision, the plays, the machinery, the exact loop commands",
+     "text": "The runbook covers the vision, the plays, the machinery and the exact loop commands.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "FORECASTER_RUNBOOK_S93.md"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "JOB 2 (net-of-fee), the guard, the NYMEX-OPTIONS",
+     "text": "The runbook also covers JOB 2 (net-of-fee), the guard and the NYMEX-OPTIONS survey.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "JOB 2",
+      "NYMEX-OPTIONS"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "the ng_brain playbook as EXECUTABLE strategy code",
+     "text": "coach_replay.py is the ng_brain playbook as executable strategy code.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "coach_replay.py",
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "the adaptive coach must beat): applies direction-nowcast -> $350-ride -> recruitment-exit per leg, net-of-fee,",
+     "text": "coach_replay.py is the rigid baseline the adaptive coach must beat; it applies direction-nowcast, $350-ride and recruitment-exit per leg, net-of-fee.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "coach_replay.py"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "`--selftest` PASS; dry-run NG 07-15 = 14/14 correct direction.",
+     "text": "coach_replay --selftest passes; dry-run on NG 07-15 gives 14/14 correct direction.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "coach_replay.py",
+      "NG 07-15"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "capture proxy for now -> real fill model + Kalshi/NYMEX-option venue is S93.",
+     "text": "The canary-side and indicative capture proxy is used for now; a real fill model and Kalshi/NYMEX-option venue is the S93 step.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S93"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "turn-key loop helpers: `decision-state` (blind-safe group state),",
+     "text": "research/kalshi/forecast_harness.py provides turn-key loop helpers including decision-state (blind-safe group state).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "forecast_harness.py",
+      "decision-state"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "`overlay` (guess-vs-actual render), `brain-show`. `--selftest` PASS.",
+     "text": "forecast_harness overlay (guess-vs-actual render) and brain-show helpers exist; --selftest passes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "forecast_harness.py",
+      "overlay",
+      "brain-show"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "committed home of the Monday re-download tool (final sweep).",
+     "text": "research/kalshi/redownload_mondays.py is the committed home of the Monday re-download tool for the final sweep.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "redownload_mondays.py"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "look at nymex options for actual trading very soon",
+     "text": "Greg said to look at NYMEX options for actual trading very soon.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "NYMEX options"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "Our edge is KNOWING NG's move; NG options trade it directly",
+     "text": "The edge is knowing NG's move, and NG options trade that move directly.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG options"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "liquid than the Kalshi echo) and the plays already speak option language",
+     "text": "NG options are bigger and more liquid than the Kalshi echo, and the plays already speak option language.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Kalshi echo"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "US-session=intraday/0DTE, exhaustion=take-profit/flip). S93 first step = an options",
+     "text": "The plays map to option structures: direction=which way, $350/$500 staircase=strike/expiry, US-session=intraday/0DTE, exhaustion=take-profit/flip.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S93"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "survey (products/liquidity/fees/Databento coverage + map each play to a structure)",
+     "text": "The S93 first step is an options survey of products, liquidity, fees and Databento coverage, mapping each play to a structure.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "S93"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "Needs an FCM/broker to route (go-live cost); paper/analog-validate first.",
+     "text": "Routing the option trades needs an FCM/broker (a go-live cost); paper or analog validation comes first.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "FCM/broker"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "(t3.xlarge, 200GB) running `pull_year_mbp10 --weekly` to",
+     "text": "Box i-08cee7171c0a76a04 (t3.xlarge, 200GB) runs pull_year_mbp10 --weekly to the S3 nymex_cont prefix.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "i-08cee7171c0a76a04",
+      "pull_year_mbp10"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "At handoff: span **2025-06-30..2025-10-20** (~3.5 of",
+     "text": "At handoff the year pull spanned 2025-06-30 to 2025-10-20, about 3.5 of 12 months.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "2025-06-30..2025-10-20"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "12 months), alive, disk 186G, heartbeat fresh.",
+     "text": "At handoff the box was alive with 186G disk and a fresh heartbeat.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "disk 186G"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "~8 more months to 2026-07; Databento-queue-paced.",
+     "text": "About 8 more months remain to 2026-07, paced by the Databento queue.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Databento"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "every Monday was a 455-byte corrupt stub",
+     "text": "Every Monday was a 455-byte corrupt stub.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Monday"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 74,
+     "quote": "Root cause: week spans run Tue->Tue, so",
+     "text": "Root cause: week spans run Tue to Tue, so Monday is the last day of every weekly batch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "week spans"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "used `'wb'` (overwrite) — a later",
+     "text": "databento_backfill._flush used 'wb' (overwrite), so a later straggler could overwrite the full file.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "databento_backfill._flush"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "re-created a 1-row Monday jsonl and the final",
+     "text": "An out-of-order straggler re-created a 1-row Monday jsonl and the final 'wb' flush clobbered the full gz.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Monday jsonl"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "_flush` now APPENDS (`'ab'`)",
+     "text": "_flush was fixed to append ('ab'); concatenated gzip members decompress as one.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "_flush"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "Committed.",
+     "text": "The _flush fix is committed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "_flush"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "files now `{ROOT}_{YYYYMMDD}_{dow}.jsonl.gz`;",
+     "text": "Files are now named ROOT_YYYYMMDD_dow.jsonl.gz (DOW naming), committed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DOW naming"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 80,
+     "quote": "treat weekends + CME full-closure holidays as legit-tiny",
+     "text": "Calendar-aware markers treat weekends and CME full-closure holidays as legit-tiny, not corruption.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "_expected_full",
+      "_s3_month_present"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "renames the box's date-only output + writes",
+     "text": "--reconcile-names renames the box's date-only output and writes week markers; run after the box is DONE.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "--reconcile-names"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "reads dow-name with legacy fallback.",
+     "text": "The reader event_move_baseline._s3_fetch_cont_gz reads the dow-name with a legacy fallback.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "event_move_baseline._s3_fetch_cont_gz"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "re-pulls each corrupt Monday as a 2-day",
+     "text": "The Monday re-download re-pulls each corrupt Monday as a 2-day batch and uploads it clean over the stub.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "redownload_mondays.py"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "**NG Mondays: 14 clean.** CL: in progress.",
+     "text": "14 NG Mondays are clean; CL is in progress.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG Mondays",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "the box (old code) keeps minting NEW corrupt Mondays as it advances",
+     "text": "The box running old code keeps minting new corrupt Mondays as it advances.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "box"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "a FINAL Monday sweep is needed after the box finishes",
+     "text": "A final Monday sweep is needed after the box finishes; it finds all sub-5KB Mondays dynamically.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "redownload_mondays.py"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "v1 dead box `i-0e56896a51243edb2` terminated.",
+     "text": "The v1 dead box i-0e56896a51243edb2 was terminated.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "i-0e56896a51243edb2"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "rewritten git->S3 + `--weekly` (was failing 7/7",
+     "text": "nymex_mbp10_ingest_durable.yml was rewritten from git to S3 with --weekly; it was failing 7/7.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "nymex_mbp10_ingest_durable.yml"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "secret + targeted the retired git branch",
+     "text": "The failure was a missing DATABENTO secret and targeting of the retired git branch; the workflow rolls forward via a dynamic end month.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DATABENTO secret"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "RT hourly NWS collector (historical is already complete on S3:",
+     "text": "nws_hourly_collector_durable.yml is a new real-time hourly NWS collector; historical data is complete on S3.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "nws_hourly_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "25 months, raw hour-by-hour WITH precip). Re-ingests the trailing 2 months",
+     "text": "The S3 historical NWS data covers 25 months, raw hour-by-hour with precip; the collector re-ingests the trailing 2 months.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NWS"
+     ]
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "BOTH need Greg to add repo secrets",
+     "text": "Both S3 workflows need Greg to add repo secrets: DATABENTO_API_KEY, AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "Claude's tools can't create secrets. **SEQUENCING:** keep the",
+     "text": "Claude's tools cannot create secrets; the NYMEX workflow is kept disabled as sequencing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "SEQUENCING"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "NYMEX workflow DISABLED until the box finishes",
+     "text": "The NYMEX workflow stays DISABLED until the box finishes and --reconcile-names writes markers.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "nymex workflow",
+      "--reconcile-names"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "generated (DEMO_KEY; NG+CL storage surprise back to 2013)",
+     "text": "eia_surprise.json was generated with NG and CL storage surprise back to 2013.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "eia_surprise.json"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 99,
+     "quote": "`forward_curve` cache built",
+     "text": "A forward_curve cache was built for the learn window.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "forward_curve"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "HH Pyth close is NOT available historically",
+     "text": "HH Pyth close is not available historically.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "HH Pyth close"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "Pyth serves ZERO natural-gas history (benchmarks has only",
+     "text": "Pyth serves zero natural-gas history; benchmarks has only UKOIL, USOIL and WTI.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Pyth",
+      "benchmarks"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "Greg's call: use the **Databento NG settle** for historical",
+     "text": "Greg decided to use the Databento NG settle for historical HH.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Databento NG settle",
+      "HH"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "live NGDQ6 404s historically",
+     "text": "The live NGDQ6 feed returns 404 historically.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NGDQ6"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "Pyth NGDQ6 accumulates forward for oracle-match.",
+     "text": "Pyth NGDQ6 accumulates forward for oracle-match.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Pyth NGDQ6"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "RSS forward-only) — a known gap; forward collection only.",
+     "text": "News has no history; RSS is forward-only, a known gap with forward collection only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NEWS",
+      "RSS"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "revisit only on a big build-vs-actual miss",
+     "text": "News is deferred and to be revisited only on a big build-vs-actual miss.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "residual-explainer"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "forward news, real desk consensus (vs seasonal-proxy),",
+     "text": "The direction data plan includes forward news and real desk consensus versus the seasonal proxy.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG_FORECAST_LOG_S92.md"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "day-ahead/spot pipeline noms (Greg's idea; Platts/NGI",
+     "text": "The direction data plan includes day-ahead/spot pipeline noms, Greg's idea, from Platts/NGI; overnight-lean is free from the ticks.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Platts/NGI",
+      "overnight-lean"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "(the decisive out-of-regime test — all 12 days were contango).",
+     "text": "The winter/backwardation tape is the decisive out-of-regime test; all 12 days were contango.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "WINTER/backwardation tape"
+     ]
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "**ROTATE early (standing item).** They sit in",
+     "text": "The session-pasted keys are to be rotated early as a standing item; they sit in the box boot config and the Monday re-download runner.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "key rotation"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "the box boot config + the Monday re-download runner.",
+     "text": "The session-pasted keys sit in the box boot config and the Monday re-download runner.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "box boot config",
+      "redownload runner"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "Year box pulling (~Oct 2025; ~8 months to go).",
+     "text": "At handoff the year box was pulling, around Oct 2025 with about 8 months to go.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Year box"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "Monday re-download (CL still processing).",
+     "text": "The Monday re-download was still processing CL at handoff.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Monday re-download"
+     ]
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "the machinery is BUILT + tested; it has the exact",
+     "text": "The machinery is built and tested, and FORECASTER_RUNBOOK_S93.md has the exact commands for the work below.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "FORECASTER_RUNBOOK_S93.md"
+     ]
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "RUN THE LOOP (Greg's #1).** brain (`knowledge/ng_brain.json`) -> forecast a NEW group BLIND",
+     "text": "Greg's number one priority is to run the loop: brain, forecast a new group blind.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "guess-vs-actual -> distill + MERGE back into the brain (version bump)",
+     "text": "The loop continues with overlay guess-vs-actual, distill and merge back into the brain with a version bump.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "ng_brain.json"
+     ]
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "Group-2 decision state is staged: `scratchpad/ng_group2_decision_state.json`",
+     "text": "The group-2 decision state is staged at scratchpad/ng_group2_decision_state.json.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "scratchpad/ng_group2_decision_state.json"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "days, none seen). Keep the memorization guard (true holdout + forward-live).",
+     "text": "Group 2 has 12 fresh days, none seen; keep the memorization guard with a true holdout and forward-live.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "group 2"
+     ]
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "apply the playbook LEG-BY-LEG on new days net-of-fee",
+     "text": "The intraday coach replay applies the playbook leg by leg on new days, net of fee.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "coach replay"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "the real tradeable-edge test (vs the day-open shape forecast).",
+     "text": "The coach replay is the real tradeable-edge test, compared against the day-open shape forecast.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "coach replay"
+     ]
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "the distinct weekend-gap shape -> brain (`[OPEN]` item).",
+     "text": "Characterizing NG Mondays should yield the distinct weekend-gap shape for the brain as an OPEN item.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NG Mondays"
+     ]
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "`--reconcile-names` (rename + markers) -> **final Monday sweep** (re-run",
+     "text": "Verify the year box is done, then run --reconcile-names and a final Monday sweep.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "--reconcile-names",
+      "final Monday sweep"
+     ]
+    },
+    {
+     "line_start": 130,
+     "line_end": 130,
+     "quote": "the box minted new corrupt Mondays past Sep",
+     "text": "The box minted new corrupt Mondays past September, so the final sweep is needed.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "box"
+     ]
+    },
+    {
+     "line_start": 131,
+     "line_end": 131,
+     "quote": "enable the S3 workflows (NYMEX after box+reconcile; NWS anytime).",
+     "text": "After Greg adds the 3 GH secrets, enable the S3 workflows: NYMEX after box and reconcile, NWS anytime.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NYMEX workflow",
+      "NWS workflow"
+     ]
+    },
+    {
+     "line_start": 133,
+     "line_end": 133,
+     "quote": "for the loop (needs DURABLE creds first — the GH secrets or box config).",
+     "text": "An AWS/Routine autonomous agent for the loop needs durable credentials first, from the GH secrets or box config.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "AWS/Routine autonomous agent"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "= the out-of-regime test for direction + everything ruled out warm-season.",
+     "text": "The winter/full-year tape is the out-of-regime test for direction and for everything ruled out in warm-season.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Winter/full-year tape"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "the real trading vehicle for our NG-move edge: products/",
+     "text": "The NYMEX options survey is the real trading vehicle for the NG-move edge.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NYMEX OPTIONS survey"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "liquidity/fees/Databento coverage, map each play to an option structure",
+     "text": "The options survey covers liquidity, fees, Databento coverage, and maps each play to an option structure.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "NYMEX OPTIONS survey"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "Needs an FCM/broker to go live.",
+     "text": "Going live with option trades needs an FCM/broker.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "FCM/broker"
+     ]
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "EACH EVENT INDIVIDUALLY, NEVER pool/average as the final word",
+     "text": "Each event is judged individually and never pooled or averaged as the final word.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-event rule"
+     ]
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "an extreme rate is a LEAD, individual numbers pinpoint the WHEN",
+     "text": "An extreme rate is a lead; individual numbers pinpoint the when.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-event rule"
+     ]
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "per-cell never pool; distributions/",
+     "text": "Per-cell results are never pooled.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "per-cell"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "leakage gate + blind wall; net-of-fee maker AND taker",
+     "text": "Rules: leakage gate and blind wall; net-of-fee for maker and taker.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate",
+      "blind wall"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "exclude settle window; zero",
+     "text": "The settle window is excluded and synthetic data is zero.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "git = CODE, S3 = ALL DATA; NG and WTI kept SEPARATE.",
+     "text": "git holds code, S3 holds all data, and NG and WTI are kept separate.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git",
+      "S3",
+      "NG",
+      "WTI"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1269 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S82.md@0452dadd31#L1-L108",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "(= repo DEFAULT; push there). Harness dropped me on a fresh",
+     "text": "Branch claude/kalshi-s79-kickoff-ij8t9o is the repo default and is the branch to push to.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "Harness dropped me on a fresh",
+     "text": "The harness started the session on a fresh branch at the stale S70 tip 3c70ff5.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S70 tip 3c70ff5"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "recurring trap the kickoff warns about",
+     "text": "The stale S70 tip is the recurring trap the kickoff warns about.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S70 tip 3c70ff5",
+      "kickoff"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "s79 tip `816f621`. All work committed + pushed to s79.",
+     "text": "Claude switched to the s79 tip 816f621.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "s79",
+      "816f621"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "All work committed + pushed to s79.",
+     "text": "All work of the session was committed and pushed to s79.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "s79"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "Read the 4 kickoff files, checked branch, and probed live data state",
+     "text": "Claude read the four kickoff files, checked the branch and probed the live data state at the session start.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kickoff files"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "is BLOCKED on data that does not exist.",
+     "text": "Priority #1, the sub-second Pyth lag, is blocked on data that does not exist.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 10,
+     "line_end": 10,
+     "quote": "branch does not exist, zero ticks.",
+     "text": "The data/pyth-ticks branch did not exist and held zero ticks.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/pyth-ticks",
+      "pyth_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "energy futures reopen only ~Sun 22:00 UTC, so there'd",
+     "text": "Energy futures reopen only around Sunday 22:00 UTC.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "energy futures"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "be nothing but the frozen weekend price (deduped out) until then.",
+     "text": "Until the reopen there would be nothing but the frozen weekend price, which is deduped out.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "frozen weekend price"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 13,
+     "quote": "Greg must click \"Run workflow\" on",
+     "text": "Greg must click Run workflow on pyth_collector_durable.yml, because Claude's token cannot.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pyth_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "likely jammed behind the 6h kalshi collector",
+     "text": "The Pyth run is likely jammed behind the 6h kalshi collector.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pyth_collector_durable.yml",
+      "kalshi collector"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "build the per-trade level-hit dataset (priority-1 for 3 sessions,",
+     "text": "Greg chose both: build the per-trade level-hit dataset (#3) and then stage #2.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hit dataset",
+      "stage #2"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "kalshi_history.py --series KXWTI --all --top 12",
+     "text": "The full WTI tape of 496,306 trades was re-pulled.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kalshi_history.py",
+      "KXWTI"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "one row per 1¢ price transition on a",
+     "text": "The level-hit dataset has one row per 1-cent price transition on a strike's trade tape.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "Built **200,421 level-hit events**: one row per 1¢",
+     "text": "The build produced 200,421 level-hit events.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level_hit_dataset.py",
+      "level-hit events"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 21,
+     "quote": "with strictly-PRE-hit context (leakage-gated closure over the last 20 trades)",
+     "text": "Level-hit context is strictly pre-hit, a leakage-gated closure over the last 20 trades.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "forward trailing-exit outcome (bounded by the daily-settle exclusion)",
+     "text": "Each level-hit has a forward trailing-exit outcome bounded by the daily-settle exclusion.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "daily-settle exclusion"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "Per-cell (moneyness × side × velocity-regime × release), distributions not means, zero synthetic.",
+     "text": "The level-hit analysis is per-cell over moneyness, side, velocity-regime and release, with distributions not means and zero synthetic data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hit dataset"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 22,
+     "quote": "Output `data/level_hits_KXWTI.json`",
+     "text": "The level-hit output is data/level_hits_KXWTI.json, local and gitignored.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/level_hits_KXWTI.json",
+      "LEVEL_HIT_FINDINGS_S82.md"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "Full findings: `research/kalshi/LEVEL_HIT_FINDINGS_S82.md`.",
+     "text": "The full level-hit findings are in research/kalshi/LEVEL_HIT_FINDINGS_S82.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "LEVEL_HIT_FINDINGS_S82.md"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "The context closure is invariant to future trades.",
+     "text": "The leakage gate passed with 0 fails; the context closure is invariant to future trades.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "Level-hits MEAN-REVERT at the 1¢ scale",
+     "text": "Level-hits mean-revert at the 1-cent scale.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hits"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "median 0. The bid/ask bounce dominates a 1-cent level.",
+     "text": "The bid/ask bounce dominates a 1-cent level, with run median 0.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bid/ask bounce"
+     ]
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "NO cell pays on average, even at MAKER fees",
+     "text": "No cell pays on average, even at maker fees.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hits"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "best cell maker-mean −0.63¢; cross-cell aggregate",
+     "text": "The best cell's maker-mean is −0.63 cents.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hits"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Trading level-hits blindly loses in all 60 cells.",
+     "text": "Trading level-hits blindly loses in all 60 cells.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hits"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "This confirms S81 (edge is SIZE-vs-FEE, direction is the easy part)",
+     "text": "The result confirms S81: the edge is size-versus-fee and direction is the easy part, at per-trade granularity.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S81"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "release≈non-release (−1.45 each; rel continues slightly LESS",
+     "text": "Release and non-release cells both net −1.45 cents, and release continues slightly less.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "release",
+      "non-release"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "spike already spent), fast≈slow, deep-moneyness loses least",
+     "text": "Release continues less because the spike is already spent.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "release"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "deep-moneyness loses least (tiny fee) but continues least (0.33).",
+     "text": "Deep-moneyness loses least, with a tiny fee, but continues least at 0.33.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "deep-moneyness"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "Winner cells = deep-moneyness × release (smallest fee × catalyst).",
+     "text": "The winner cells are deep-moneyness by release, the smallest fee times a catalyst.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "deep-moneyness",
+      "release"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "The pre-hit ORDER-FLOW context is a WEAK big-run predictor",
+     "text": "The pre-hit order-flow context is a weak big-run predictor.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "order-flow context"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "is +0.00…+0.03 for herd/whale, dipole exhaustion, expect.",
+     "text": "Winner-fingerprint lift for herd, whale, dipole exhaustion and expect is +0.00 to +0.03.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "herd",
+      "whale",
+      "dipole exhaustion",
+      "expect"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "trade, +0.05) but it is near-tautological with",
+     "text": "The strongest single feature is aggr, the aggressor of the hitting trade at +0.05, but it is near-tautological with dir.",
+     "statement_kind": "measurement",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "aggr",
+      "dir"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "the Kalshi-INTERNAL continuation predictor is weak",
+     "text": "The Kalshi-internal continuation predictor is weak and fee-bound.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kalshi-internal continuation predictor"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "futures→Kalshi LAG (S80/S81), not the book's own flow.",
+     "text": "The tradeable edge is external: the futures-to-Kalshi lag, not the book's own flow.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "S80",
+      "S81",
+      "futures-to-Kalshi lag"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "most plausibly the one TRAILING a fresh NYMEX/ICE move",
+     "text": "The level-hit that becomes a run is most plausibly the one trailing a fresh NYMEX/ICE move.",
+     "statement_kind": "open_question",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NYMEX",
+      "ICE"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "The natural upgrade: join the Pyth",
+     "text": "The natural upgrade is to join the Pyth futures_move_bps and lag_seconds onto each level-hit event.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "futures_move_bps",
+      "lag_seconds",
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "the internal context is weak precisely because the driver is external",
+     "text": "The internal context is weak because the driver is external, so the join would turn this scaffold into the real continuation predictor.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "turns this scaffold into the real continuation predictor.",
+     "text": "The Pyth join would turn the level-hit scaffold into the real continuation predictor.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hit scaffold"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "Natural Gas Storage → KXNATGASD (prev 61B;",
+     "text": "consensus_poll.py confirms the Thursday 2026-07-16 14:30 UTC Natural Gas Storage release maps to KXNATGASD.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "consensus_poll.py",
+      "KXNATGASD",
+      "2026-07-16"
+     ]
+    },
+    {
+     "line_start": 49,
+     "line_end": 49,
+     "quote": "Wed 7/15 EIA crude → KXWTI. Consensus persisted to",
+     "text": "The Wednesday 7/15 EIA crude release maps to KXWTI, and consensus is persisted to data/kalshi/consensus.jsonl.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXWTI",
+      "data/kalshi/consensus.jsonl"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Materialized accrued `data/kalshi-bins` → `data/kalshi/KXNATGASD_bins.jsonl` (5,740 bins, current to 7/13).",
+     "text": "Accrued data/kalshi-bins was materialized to data/kalshi/KXNATGASD_bins.jsonl with 5,740 bins, current to 7/13.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/kalshi-bins",
+      "KXNATGASD_bins.jsonl"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "leakage PASS 30/0",
+     "text": "release_book_signal.py --selftest passed the leakage gate 30/0.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "release_book_signal.py",
+      "--selftest"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "only because the release-spanning window hasn't accrued yet",
+     "text": "The KXNATGASD release test shows rel=0 and event=None only because the release-spanning window has not accrued yet.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXNATGASD",
+      "release_book_signal.py"
+     ]
+    },
+    {
+     "line_start": 54,
+     "line_end": 54,
+     "quote": "busy-day natgas lag on live NGDQ6 Pyth",
+     "text": "Thursday to-do: re-run the test on the release-spanning bins and run the busy-day natgas lag on live NGDQ6 Pyth ticks if the feed is unstuck.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NGDQ6",
+      "release_book_signal.py"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "before (forecast) + after (actual via EIA).",
+     "text": "Run consensus_poll.py before the release for the forecast and after it for the actual via EIA.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "consensus_poll.py"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "(header + S82 delta), `.gitignore` (level_hits_*.json, pyth_ticks/).",
+     "text": "Session S82 updated KALSHI_TRADING.md, CLAUDE.md and .gitignore, the last to ignore level_hits_*.json and pyth_ticks/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KALSHI_TRADING.md",
+      "CLAUDE.md",
+      ".gitignore"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Local-only: `data/kalshi_hist_trades/KXWTI/` (496k tape), `data/level_hits_KXWTI.json`, `data/kalshi/*_bins.jsonl`.",
+     "text": "The local-only data is the 496k KXWTI tape, data/level_hits_KXWTI.json and the data/kalshi bins files.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/kalshi_hist_trades/KXWTI/",
+      "data/level_hits_KXWTI.json",
+      "data/kalshi/*_bins.jsonl"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "the FORECASTER is Greg's; this is",
+     "text": "The forecaster is Greg's own work; the session's weather work is scoreboard-only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "WEATHER_BASELINE_S82.md",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "partition ladder, re-centered daily** around the",
+     "text": "The daily-high KXHIGH product is a 6-bucket roughly 2°F partition ladder, re-centered daily around the expected high.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "expected high, same-day settle. Also a seasonal tier exists",
+     "text": "The KXHIGH ladder settles same-day, and a seasonal tier also exists.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH",
+      "KXTROPSTORM"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "No live medium-range (3–15 day) temp ladder.",
+     "text": "There is no live medium-range 3 to 15 day temperature ladder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "medium-range temp ladder"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "walk-forward persistence/climatology via `kalshi_score.py`, 52 events",
+     "text": "The walk-forward baseline uses persistence and climatology via kalshi_score.py over 52 events.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "NY 1.12 / CHI 1.31 / DEN 1.11",
+     "text": "The pooled Brier scores are NY 1.12, CHI 1.31 and DEN 1.11.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NY",
+      "CHI",
+      "DEN",
+      "Brier"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "but pooled is the WRONG lens.",
+     "text": "Pooled Brier is the wrong lens for the weather baseline.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pooled Brier"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "persistence calm vs transition = NY 0.73/1.45",
+     "text": "Per-regime Brier for persistence in calm versus transition is NY 0.73 and 1.45.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "NY",
+      "persistence",
+      "calm",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "DEN 0.92/1.38; right-bucket hit collapses 0.23–0.34 (calm)",
+     "text": "Right-bucket hit rate falls from 0.23 to 0.34 in calm regimes to 0.05 to 0.16 in transition.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "right-bucket hit",
+      "calm",
+      "transition"
+     ]
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "lives in the TRANSITION (frontal) cell",
+     "text": "The tradeable weather edge lives in the transition (frontal) cell, where the naive baseline is weakest.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "transition cell"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "LAX is marine-clamped (|Δ|~1°F) → efficient, skip.",
+     "text": "LAX is marine-clamped and efficient, so it is skipped.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "LAX"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "(cells = regime × city × synoptic season × bucket-moneyness",
+     "text": "Weather cells are regime × city × synoptic season × bucket-moneyness × swing-dir, and per-bucket-never-pooled applies to weather.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "PER-BUCKET-NEVER-POOLED"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "2 regimes is the MINIMUM** — refine toward",
+     "text": "Two regimes is the minimum for weather cells.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "regime classifier"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "refine toward synoptic cells (ridge/cold-frontal/warm-front/",
+     "text": "Weather cells should be refined toward synoptic cells: ridge, cold-frontal, warm-front.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "ridge",
+      "cold-frontal",
+      "warm-front"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "as a PRE-hoc regime classifier allows",
+     "text": "Refinement toward synoptic cells is to be done as a pre-hoc regime classifier allows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "regime classifier"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "a live signal must call the transition BEFORE the day resolves",
+     "text": "A live signal must call the transition before the day resolves.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "transition"
+     ]
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "is still the post-hoc `settled_last_price` placeholder",
+     "text": "The market baseline is still the post-hoc settled_last_price placeholder.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "settled_last_price",
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "activates once `KXHIGH*` bins accrue over a settled event",
+     "text": "The real beat-the-market test activates once KXHIGH bins accrue over a settled event.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "realized 88°F → `>=86` bucket won,",
+     "text": "The worked example is KXHIGHNY-26JUN29, realized 88°F, and the >=86 bucket won.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHNY-26JUN29"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "+$87.26 on the win / +$0.27/contract EV",
+     "text": "The worked example gives +$87.26 on the win and +$0.27 per contract EV.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "KXHIGHNY-26JUN29"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "the Kalshi fee (`round_up(0.07·C·P·(1−P))`)",
+     "text": "The Kalshi fee formula is round_up(0.07·C·P·(1−P)).",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Kalshi fee"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "PER REGIME (Denver/NY/Chicago transition cell first)",
+     "text": "Next for weather: score the OD operator output per regime, Denver, NY and Chicago transition cell first, against the baselines.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "WEATHER_BASELINE_S82.md",
+      "kalshi_score.py"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "never executed because **11 legacy crypto collector workflows",
+     "text": "The Pyth durable run sat queued and never executed because 11 legacy crypto collector workflows were hogging the runners.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pyth_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "worst offender `bybit_perp_history_durable` (every 15 min),",
+     "text": "The worst offender was bybit_perp_history_durable, every 15 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "bybit_perp_history_durable"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "plus 8 coin/book collectors on 6h crons",
+     "text": "Eight coin/book collectors ran on 6h crons.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "coin/book collectors"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "Greg manually dispatched the Pyth",
+     "text": "Greg manually dispatched the Pyth run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pyth_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "DELETED all 11 crypto workflows on the default branch",
+     "text": "Claude deleted all 11 crypto workflows on the default branch, recoverable via git history.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "11 crypto workflows"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "keeping only `kalshi_collectors_durable.yml` + `pyth_collector_durable.yml`",
+     "text": "Only kalshi_collectors_durable.yml and pyth_collector_durable.yml were kept on the default branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kalshi_collectors_durable.yml",
+      "pyth_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "Real Pyth ticks accrue once energy futures reopen",
+     "text": "Real Pyth ticks accrue once energy futures reopen, around Sunday 22:00 UTC.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Pyth ticks",
+      "energy futures"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "should fill tonight, well before Thu natgas.",
+     "text": "data/pyth-ticks should fill the night of the reopen, well before Thursday natgas.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "No queued/stuck runs remain. (If the Pyth run goes",
+     "text": "No queued or stuck runs remain after the cleanup.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Actions runs"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "after this, it's an account-level Actions issue",
+     "text": "If the Pyth run goes queued again, it is likely an account-level Actions issue, not the workflow.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "pyth_collector_durable.yml"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 97,
+     "quote": "continuations concentrate on level-hits trailing a fresh futures move?",
+     "text": "Open question: do big-run continuations concentrate on level-hits trailing a fresh futures move?",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "level-hits",
+      "data/pyth-ticks"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "once Greg unsticks the Pyth workflow + ticks accrue.",
+     "text": "Next: sub-second lag on accrued ticks, once Greg unsticks the Pyth workflow and ticks accrue.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "sub-second lag",
+      "Pyth workflow"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "re-run the release book test on release-spanning bins + join actual via EIA.",
+     "text": "Next: re-run the release book test on the release-spanning bins and join the actual via EIA.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "Thu natgas"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "front-month roll re-point (WTIQ6 7/21, NGDQ6 7/29, BRENTU6 7/31)",
+     "text": "Standing item: front-month roll re-point for WTIQ6 on 7/21, NGDQ6 on 7/29 and BRENTU6 on 7/31.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "WTIQ6",
+      "NGDQ6",
+      "BRENTU6"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 101,
+     "quote": "paper-loop RSA creds;",
+     "text": "Standing item: paper-loop RSA credentials.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-13",
+     "mentions": [
+      "paper-loop"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "OD-weather → `kalshi_score.py` (Greg's spec, hands off).",
+     "text": "Standing item: OD-weather through kalshi_score.py, which is Greg's spec and hands off.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-13",
+     "mentions": [
+      "kalshi_score.py",
+      "OD-weather"
+     ]
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "EACH TRADE INDIVIDUALLY, never average; distributions + per-trade fingerprints not means",
+     "text": "Each trade is taken individually, never averaged; distributions and per-trade fingerprints, not means.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "exclude the settle window; catalyst = trigger + coarse",
+     "text": "Exclude the settle window; catalyst is trigger plus coarse size.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "book+flow imbalance + exhaustion = direction + magnitude",
+     "text": "Book plus flow imbalance and exhaustion give direction and magnitude.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "book+flow imbalance",
+      "exhaustion"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "leakage gate before any backtest; zero synthetic; provisional-until-live",
+     "text": "The leakage gate comes before any backtest, with zero synthetic data and provisional-until-live results.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "HANDS OFF; `--events` on news_coupling_research = BASENAME",
+     "text": "Weather is Greg's spec and hands off; --events on news_coupling_research is a basename.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "news_coupling_research",
+      "--events"
+     ]
+    }
+   ]
+  }
+ ]
+}

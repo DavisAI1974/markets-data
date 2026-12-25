@@ -1,0 +1,894 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:SESSION_HANDOFF_2026-07-12_S85.md@0452dadd31#L1-L75",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 4,
+     "quote": "rebased onto the s79 trunk at start;",
+     "text": "The S85 work was done on harness branch claude/kalshi-s85-kickoff-p5i61k, rebased onto the s79 trunk at start.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "claude/kalshi-s85-kickoff-p5i61k",
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "harness cut it from the stale S70 tip `3c70ff5` again",
+     "text": "The harness cut the session branch from the stale S70 tip 3c70ff5 again.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "3c70ff5"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 5,
+     "quote": "All work pushed to the canonical trunk",
+     "text": "All S85 work was pushed to the canonical trunk claude/kalshi-s79-kickoff-ij8t9o, the default branch where collectors auto-push.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "claude/kalshi-s79-kickoff-ij8t9o"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "`8af3709` (event_move_baseline + databento defs mode) -> `5395b93` (volume roll)",
+     "text": "Commit 8af3709 added event_move_baseline and databento defs mode.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "8af3709",
+      "event_move_baseline",
+      "databento defs mode"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 7,
+     "quote": "`5395b93` (volume roll) -> `05c7bc1` (retry)",
+     "text": "Commit 5395b93 added the volume roll, and commit 05c7bc1 added retry.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "5395b93",
+      "05c7bc1"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "`8b0aa1f` (tick_source aggregate) -> `d3c9bcf` (fast-60s metric)",
+     "text": "Commit 8b0aa1f added tick_source aggregate and commit d3c9bcf added the fast-60s metric.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "8b0aa1f",
+      "d3c9bcf"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 8,
+     "quote": "Data on the new",
+     "text": "The S85 data was put on the new data/nymex-ticks branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "data/nymex-ticks"
+     ]
+    },
+    {
+     "line_start": 12,
+     "line_end": 12,
+     "quote": "Greg set `DATABENTO_API_KEY` (a SECRET — never commit; pass inline as env var).",
+     "text": "Greg set DATABENTO_API_KEY, a secret that is never committed and is passed inline as an env var.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "DATABENTO_API_KEY"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "0.81.0 (the version the tool was written against)",
+     "text": "The databento package installed is version 0.81.0, the version the tool was written against.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "databento",
+      "0.81.0"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 14,
+     "quote": "The whole chain now works against the real API:",
+     "text": "The whole chain now works against the real API: cost gate, pull, definition schema, baseline.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "databento pipeline"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "all free `metadata.get_cost`, zero data",
+     "text": "The cost map was built from free metadata.get_cost calls with zero data pulled.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "metadata.get_cost"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "trades 1yr | $15.80 | $32.38 | ~$48",
+     "text": "The trades 1yr pull costs $15.80 for NG, $32.38 for CL and about $48 for NG plus CL.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "trades 1yr",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "trades 2yr | $31.61 | $64.32 | ~$96",
+     "text": "The trades 2yr pull costs $31.61 for NG, $64.32 for CL and about $96 for both.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "trades 2yr",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "tbbo 1yr | $26.33 | $53.97 | ~$80",
+     "text": "The tbbo 1yr pull costs $26.33 for NG, $53.97 for CL and about $80 for both.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "tbbo 1yr",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "mbp-10 1yr** | **$38.98** | **$90.68** | **~$130**",
+     "text": "The mbp-10 1yr pull costs $38.98 for NG, $90.68 for CL and about $130 for both.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "mbp-10 1yr",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "definition | ~$0 | ~$0 | ~$0",
+     "text": "The definition schema costs about $0 for NG, CL and both.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "definition schema"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "$125 credit (6mo, one/team).",
+     "text": "The Databento credit is $125 over 6 months, one per team.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Databento credit"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Schema decision (Greg): MBP-10",
+     "text": "Greg decided the schema is MBP-10.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "\"a few bucks over for a better view.\"",
+     "text": "Greg's words on the schema: a few bucks over for a better view.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 26,
+     "line_end": 27,
+     "quote": "MBP-10 is a superset (trades + top-of-book + 10-level DEPTH, ns-stamped)",
+     "text": "MBP-10 is a superset of trades, top-of-book and 10-level depth, ns-stamped.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 27,
+     "line_end": 27,
+     "quote": "~$5 over the credit for a full year of both.",
+     "text": "MBP-10 is about $5 over the credit for a full year of both NG and CL.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "MBP-10",
+      "credit"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "MBO (L3) stays OFF — 50-100GB/yr, disk/overkill, not money.",
+     "text": "MBO (L3) stays off: 50-100GB a year, disk overkill, not a money matter.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "MBO (L3)"
+     ]
+    },
+    {
+     "line_start": 28,
+     "line_end": 29,
+     "quote": "Live subscription NOT bought",
+     "text": "The live subscription was not bought; research is pay-as-you-go historical.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "live subscription"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "live is $179/mo + CME passthrough, a go-live-era cost",
+     "text": "Live data is $179 a month plus CME passthrough, a go-live-era cost.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "live subscription"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "event_move_baseline.py — BUILT and RUN on real ticks",
+     "text": "event_move_baseline.py was built and run on real ticks.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "event_move_baseline.py",
+      "EVENT_MOVE_FINDINGS_S85.md"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 34,
+     "quote": "Tick size POINT-IN-TIME from the `definition` schema",
+     "text": "Tick size is taken point-in-time from the definition schema.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "definition schema",
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 35,
+     "quote": "NG/CL both confirmed",
+     "text": "NG and CL both confirmed $10 per tick against reference.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "12 NG + 12 CL EIA-release windows, leakage PASS 12/12 on `definition` ticks.",
+     "text": "There are 12 NG and 12 CL EIA-release windows, with leakage PASS 12/12 on definition ticks.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "NG",
+      "CL",
+      "EIA-release windows"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "The headline is a HOLD-TIME map (the S85 fast-window metric):",
+     "text": "The headline result is a hold-time map from the S85 fast-window metric.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "hold-time map",
+      "fast-window metric"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "NG front-loaded**: 60s move 106bps p50 ($310, up to $550/contract)",
+     "text": "NG is front-loaded: its 60s move is 106 bps at p50 ($310, up to $550 per contract).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "NG",
+      "60s move"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 39,
+     "quote": "captures 66% of the full peak",
+     "text": "NG captures 66% of the full peak in the first minute.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "(06-11 peaked in 1 SECOND). NG = the ~60s fast scalp.",
+     "text": "On 06-11 the NG move peaked in 1 second, and NG is the roughly 60s fast scalp.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "NG",
+      "06-11"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "60s 23bps p50 ($190, p90 $509, max $700), captures 27%",
+     "text": "CL is slower: its 60s move is 23 bps at p50 ($190, p90 $509, max $700) and captures 27%.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CL",
+      "60s move"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "06-17 CL: $290 in 60s but $2,640/341bps full move over 17min",
+     "text": "On 06-17 CL made $290 in 60s but a $2,640, 341 bps full move over 17 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CL",
+      "06-17"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 42,
+     "quote": "NOT \"CL fails\" (Greg corrected the",
+     "text": "The reading is not that CL fails; Greg corrected the deflationary framing.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "CL is KEPT on a longer hold; frequency isn't the gate, EV-net-of-fee is.",
+     "text": "CL is kept on a longer hold; frequency is not the gate, EV-net-of-fee is.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "Both kept, different hold windows.",
+     "text": "Both NG and CL are kept, with different hold windows.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "Matches EVENT_WEIGHT_STUDY (NG fast/heaviest z=5.2; crude diffuse).",
+     "text": "The result matches EVENT_WEIGHT_STUDY: NG is fast and heaviest at z=5.2, crude is diffuse.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "EVENT_WEIGHT_STUDY"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 46,
+     "quote": "futures move = the CEILING, not Kalshi P&L",
+     "text": "The futures move is the ceiling, not Kalshi P&L; the lag join measures the real echo net of fee next.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "lag join"
+     ]
+    },
+    {
+     "line_start": 46,
+     "line_end": 47,
+     "quote": "surprise=unknown for all (historical consensus/actual not wired",
+     "text": "Surprise is unknown for all events because historical consensus and actuals are not wired.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "surprise"
+     ]
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "n=12, windows only, provisional.",
+     "text": "The sample is n=12 windows only and is provisional.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "added `defs` mode + definition-schema writer",
+     "text": "databento_backfill.py gained a defs mode and a definition-schema writer.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "databento_backfill.py",
+      "defs mode"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "default continuous roll = **VOLUME** (`.v.0`",
+     "text": "The default continuous roll is VOLUME, the .v.0 roll, the liquid front Kalshi reprices off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "databento_backfill.py",
+      "--roll"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 54,
+     "quote": "_retry() exp-backoff on transient proxy resets",
+     "text": "_retry() adds exponential backoff on transient proxy resets, so a multi-window pull survives ConnectionResetError 104.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "_retry()",
+      "ConnectionResetError"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "fast-window (60s) metric (`--fast`)",
+     "text": "event_move_baseline.py gained a fast-window 60s metric, run with --fast.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "event_move_baseline.py",
+      "--fast"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 56,
+     "quote": "an event before the def window falls back to reference",
+     "text": "An event before the definition window falls back to reference; it was previously mislabeled as events[0].",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "tick_source",
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "Data PERSISTED: gzipped tape+defs+baselines on **`data/nymex-ticks`** (1.6MB)",
+     "text": "Gzipped tape, defs and baselines are persisted on data/nymex-ticks, 1.6MB.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "data/nymex-ticks"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 58,
+     "quote": "`kalshi-session-start`",
+     "text": "The kalshi-session-start skill was updated to restore the tape into data/pyth_ticks/, so the next session restores rather than re-pulls.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "kalshi-session-start",
+      "data/pyth_ticks/"
+     ]
+    },
+    {
+     "line_start": 61,
+     "line_end": 61,
+     "quote": "this is a clean checkpoint before the heavy pull",
+     "text": "The S85 state is a clean checkpoint before the heavy pull.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "S86"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 63,
+     "quote": "Extend the writer + baseline to consume MBP-10 DEPTH",
+     "text": "Next: extend the writer and baseline to consume MBP-10 depth, then batch-pull the full-year MBP-10 for NG and CL, about $130.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "MBP-10",
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 64,
+     "quote": "KXNATGASD settles 5PM close EVERY day",
+     "text": "KXNATGASD settles at the 5PM close every day, and there are about 52 releases a year per contract.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "KXNATGASD"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "Watch container DISK (multi-GB -> batch/compressed).",
+     "text": "Container disk must be watched because the multi-GB tape needs batching or compression.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "container disk"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 66,
+     "quote": "Historical surprise join** (EIA actuals + street consensus)",
+     "text": "Next: a historical surprise join of EIA actuals and street consensus for the surprise-cell split.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "EIA actuals",
+      "street consensus"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "where CL's big-day fires show up; NG/CL both need it",
+     "text": "The surprise split is where CL's big-day fires show up, and NG and CL both need it to move past surprise=unknown.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CL",
+      "NG",
+      "surprise"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 68,
+     "quote": "The lag join** — Kalshi echo net-of-fee vs the futures move",
+     "text": "Next: the lag join of Kalshi echo net of fee against the futures move, per hold-time and per contract.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "lag join",
+      "Kalshi echo"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "The S82 level-hit dataset was built to receive this `futures_move` context.",
+     "text": "The S82 level-hit dataset was built to receive the futures_move context.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "level-hit dataset",
+      "futures_move"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "fix bogus `NGDQ6` in `pyth_collector.py`",
+     "text": "Standing item: fix the bogus NGDQ6 in pyth_collector.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": "2026-07-12",
+     "mentions": [
+      "NGDQ6",
+      "pyth_collector.py"
+     ]
+    },
+    {
+     "line_start": 69,
+     "line_end": 70,
+     "quote": "score Greg's weather forecaster per-day net-of-fee",
+     "text": "Standing item: score Greg's weather forecaster per day, net of fee.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "Pyth live sub-second lag when a post-reopen tape lands.",
+     "text": "Standing item: Pyth live sub-second lag, once a post-reopen tape lands.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "Pyth"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 73,
+     "quote": "NYMEX is the canary (fire on Kalshi)",
+     "text": "NYMEX is the canary; fire on Kalshi.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX"
+     ]
+    },
+    {
+     "line_start": 72,
+     "line_end": 73,
+     "quote": "each trade individually / per-cell /",
+     "text": "Each trade is taken individually and per-cell, with distributions not means.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 73,
+     "line_end": 74,
+     "quote": "NEVER lead with the deflationary median or say \"X failed\" (S85: CL)",
+     "text": "Never lead with the deflationary median or say X failed; this applies to CL in S85.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-07-12",
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "exclude the settle window; leakage gate before any backtest; zero synthetic",
+     "text": "Exclude the settle window; run the leakage gate before any backtest; use zero synthetic data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window",
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 75,
+     "quote": "provisional-until-live; weather",
+     "text": "Results are provisional until live; the weather forecaster is Greg's spec and hands off.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "DATABENTO_API_KEY is a secret.",
+     "text": "DATABENTO_API_KEY is a secret.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "DATABENTO_API_KEY",
+      "KALSHI_TRADING.md",
+      "CLAUDE.md"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/EVENT_STATE_DESIGN_S86.md@0452dadd31#L180-L201",
+   "claims": [
+    {
+     "line_start": 180,
+     "line_end": 180,
+     "quote": "accumulate the state over time (a rolling per-market record)",
+     "text": "The running memory accumulates the state over time as a rolling per-market record.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "running memory",
+      "per-market record"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "is read in the context the prior events + current forecasts created — the stacking.",
+     "text": "Each new event is read in the context that the prior events and current forecasts created, which is the stacking.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "running memory",
+      "stacking"
+     ]
+    },
+    {
+     "line_start": 182,
+     "line_end": 182,
+     "quote": "Weather stays Greg's spec (HANDS OFF the forecaster); weather enters here as a DRIVER/conditioning axis",
+     "text": "Weather stays Greg's spec, hands off the forecaster, and enters here as a driver or conditioning axis.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "weather",
+      "forecaster"
+     ]
+    },
+    {
+     "line_start": 183,
+     "line_end": 183,
+     "quote": "(degree-days for NG, adverse-weather/NHC for CL), scored through the existing scoreboard, not re-built.",
+     "text": "Weather enters as degree-days for NG and adverse-weather or NHC for CL, scored through the existing scoreboard and not rebuilt.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "degree-days",
+      "NHC",
+      "scoreboard"
+     ]
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "confirm it = absorptive slack (storage %-full + util/spare + backwardation)",
+     "text": "Open item: confirm that market capacity equals absorptive slack, made of storage percent full, utilization and spare, plus backwardation.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Market capacity framing",
+      "absorptive slack"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "backwardation from Databento deferreds is the cheap price-based start; add",
+     "text": "The first capacity feed is backwardation from Databento deferreds, the cheap price-based start.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "backwardation",
+      "Databento deferreds"
+     ]
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "fundamental capacity (%-full, refinery util) after.",
+     "text": "Fundamental capacity, percent full and refinery utilization, is added after the first feed.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fundamental capacity",
+      "refinery util"
+     ]
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "NHC advisory archive for CL adverse-weather is the high-value, sourceable",
+     "text": "The NHC advisory archive for CL adverse-weather is the high-value, sourceable first cut for historical news depth.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NHC advisory archive",
+      "CL adverse-weather"
+     ]
+    },
+    {
+     "line_start": 192,
+     "line_end": 192,
+     "quote": "first cut; how far to chase general/geopolitical news history.",
+     "text": "Open item: how far to chase general and geopolitical news history beyond the first cut.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "general/geopolitical news history"
+     ]
+    },
+    {
+     "line_start": 193,
+     "line_end": 193,
+     "quote": "build the state axes we already HAVE (storage level+surprise, season, degree-days) into",
+     "text": "Sequence against P3: build the state axes already held (storage level and surprise, season, degree-days) into the conditioning first.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3",
+      "storage level+surprise",
+      "season",
+      "degree-days"
+     ]
+    },
+    {
+     "line_start": 194,
+     "line_end": 194,
+     "quote": "the conditioning first, then layer capacity + news as feeds land",
+     "text": "Capacity and news are layered on as their feeds land, so P3 can run stacking-aware on the axes in hand.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3",
+      "capacity",
+      "news"
+     ]
+    },
+    {
+     "line_start": 195,
+     "line_end": 195,
+     "quote": "axes in hand without waiting for the full set.",
+     "text": "P3 can run on the axes in hand without waiting for the full set.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3"
+     ]
+    },
+    {
+     "line_start": 196,
+     "line_end": 196,
+     "quote": "FIRST buildable piece (no new feeds): the pre-release volume signature.",
+     "text": "The first buildable piece, needing no new feeds, is the pre-release volume signature.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-release volume signature"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "anomaly (coiled/dead detector) + post-release surge ratio (explosion-vs-relief) are leakage-safe and",
+     "text": "The pre-release volume anomaly and the post-release surge ratio are leakage-safe.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "pre-release volume anomaly",
+      "post-release surge ratio"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "computable on the 24 MBP-10 windows we ALREADY have",
+     "text": "The pre-release volume features are computable on the 24 MBP-10 windows already held.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "24 MBP-10 windows"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "a market-based proxy for \"primed\" that needs none",
+     "text": "The pre-release volume signature is a market-based proxy for primed that needs none of the external feeds.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "primed proxy"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "Highest value-per-effort next step: extend `anchor_at` (which already does",
+     "text": "The highest value-per-effort next step is to extend anchor_at, which already does pre-release volatility, to pre-release volume.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "anchor_at"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "pre-release vol) to pre-release VOLUME, test the coiled->move relation on the 24 windows",
+     "text": "The plan is to test the coiled-to-move relation on the 24 windows and feed it to P3 as a primed-state gate.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "coiled->move relation",
+      "24 windows",
+      "P3"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "P3 as a primed-state gate. Do this before/alongside the macro-feed sourcing.",
+     "text": "Build the pre-release volume piece before or alongside the macro-feed sourcing.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P3",
+      "primed-state gate",
+      "macro-feed sourcing"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1792 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/CODEX_PIECES_READ.md@9b9d33608d#L85-L165",
+   "claims": [
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "use \"ALL available depth behind the 99 planes",
+     "text": "The intent of the joint models is to use all available depth behind the 99 planes and all 13 historical concepts, then rerun all models (F/family-full-context-analysis-handoff.txt).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/family-full-context-analysis-handoff.txt"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "to see whether the layers together predict direction, size of move, or the next family",
+     "text": "The joint models are meant to see whether the layers together predict direction, size of move, or the next family.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "It runs what it lists: ridge, boosted trees (two depths, median loss, 10% and 90% tails)",
+     "text": "The joint model code runs ridge, boosted trees (two depths, median loss, 10% and 90% tails), and neural nets as listed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl",
+      "run_neural_models.jl"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "three neural nets at a fixed 25 rounds (run_neural_models.jl:49)",
+     "text": "Three neural nets are run at a fixed 25 rounds (run_neural_models.jl:49).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_neural_models.jl:49"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "refits with one block of columns removed (run_joint_models.jl:41-52)",
+     "text": "Refits are made with one block of columns removed (run_joint_models.jl:41-52).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl:41-52"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "12 principal components plus k-means fitted on the first quarter (:103-116)",
+     "text": "The code makes 12 principal components plus k-means fitted on the first quarter (:103-116).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl:103-116"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "the final matrix is 1,154,928 columns for 3,745 rows",
+     "text": "The final matrix is 1,154,928 columns for 3,745 rows (build_expanded_candidate.jl:109-111).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_expanded_candidate.jl:109-111"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "the write-up gives training cohorts of 110 to 1,376 rows",
+     "text": "The write-up gives training cohorts of 110 to 1,376 rows.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "Each value appears four times (now, and its change over 120/300/600 s)",
+     "text": "Each value appears four times: now, and its change over 120/300/600 s.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "every text category becomes its own yes/no column (:31, :48)",
+     "text": "Every text category becomes its own yes/no column (:31, :48).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_expanded_candidate.jl:31",
+      "build_expanded_candidate.jl:48"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "whether the run used another: could not determine",
+     "text": "Whether the run used another block rule: could not determine.",
+     "statement_kind": "open_question",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "420fd65^"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "Block removal rests on a name-matching rule whose last line sends anything unrecognised",
+     "text": "Block removal rests on a name-matching rule whose last line sends anything unrecognised to native_timing_measurements (model_rules.jl:41-61).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "model_rules.jl:41-61",
+      "native_timing_measurements"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "The expanded columns are named \"v4....\" (build_expanded_candidate.jl:27)",
+     "text": "The expanded columns are named v4 (build_expanded_candidate.jl:27).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "build_expanded_candidate.jl:27"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "under the saved rule the deep-book columns would be removed as \"timing\"",
+     "text": "Under the saved rule the deep-book columns would be removed as timing.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "startswith(n,\"native.book\")"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "do not let new features default to a misleading timing block",
+     "text": "The handoff warned: do not let new features default to a misleading timing block.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "The same rule is the only one saved at 420fd65^",
+     "text": "The same block rule is the only one saved at 420fd65^.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "420fd65^"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "Outside series barely change inside one tape day, so a tree can use them as a clock",
+     "text": "Outside series barely change inside one tape day, so a tree can use them as a clock.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "The notes say so (\"can proxy the day's evolution\")",
+     "text": "The notes say outside series can proxy the day's evolution.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "the top 5 column pairs by training gain, cut at training quartiles, needing 10 cases per corner",
+     "text": "Interactions are the top 5 column pairs by training gain, cut at training quartiles, needing 10 cases per corner (analyze_joint_interactions.jl:50, :54, :69-70).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_joint_interactions.jl"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "The model picks the pairs; the test is pooled means.",
+     "text": "The model picks the pairs and the test is pooled means.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "re-cuts those pairs by sample point, prior direction and half-hour",
+     "text": "Layer review re-cuts those pairs by sample point, prior direction and half-hour (review_saved_layers.jl:67-77).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "review_saved_layers.jl:67-77"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "\"post-hoc, not a new validation\"",
+     "text": "The layer review is labelled post-hoc, not a new validation.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "The contradiction registry (flag_research_contradictions.py) lists every place two answers disagree and keeps both.",
+     "text": "The contradiction registry (flag_research_contradictions.py) lists every place two answers disagree and keeps both.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "flag_research_contradictions.py"
+     ]
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "Honest bookkeeping of the same pooled model outputs; no new measurement.",
+     "text": "The layer review is honest bookkeeping of the same pooled model outputs, with no new measurement.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "The \"quote crossing\" score acts only when the forecast exceeds the spread and charges the spread",
+     "text": "The quote crossing score acts only when the forecast exceeds the spread and charges the spread (run_joint_models.jl:88-89).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_joint_models.jl:88-89"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "an execution assumption inside a research score, against the standing rule",
+     "text": "This is an execution assumption inside a research score, against the standing rule.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "Everything is scored as pooled error per cohort",
+     "text": "Everything is scored as pooled error per cohort.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "Nothing is per case until the later instance cards (B9)",
+     "text": "Nothing is per case until the later instance cards (B9).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "Model scores on first-seen shapes, one tape day, a million columns and a built-in answer cannot inform a trade",
+     "text": "Model scores on first-seen shapes, one tape day, a million columns and a built-in answer cannot inform a trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "analyze_observed_price_paths.jl:19-29 measures, per case, range, distance travelled, net change",
+     "text": "analyze_observed_price_paths.jl:19-29 measures, per case, range, distance travelled, net change, their ratio, and largest run up and down.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_observed_price_paths.jl:19-29"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "How far did price travel compared with where it ended?",
+     "text": "Perspective: how far did price travel compared with where it ended.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "per peak, from tick rows: range, distance travelled, largest move for and against, and when",
+     "text": "Take: per peak, from tick rows, range, distance travelled, largest move for and against, and when.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "Is the size of a move knowable when its direction is not?",
+     "text": "Perspective: is the size of a move knowable when its direction is not.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "two separate facts per peak, never merged",
+     "text": "Take: two separate facts per peak, never merged.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "If a whole kind of information is taken away, does the reading of a case change?",
+     "text": "Perspective: if a whole kind of information is taken away, does the reading of a case change.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "read the same peaks with and without that kind of column",
+     "text": "Take: read the same peaks with and without that kind of column.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "Is an outside series doing anything, or only telling the time?",
+     "text": "Perspective: is an outside series doing anything, or only telling the time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "compare the same clock time across trade days",
+     "text": "Take: compare the same clock time across trade days.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "Where do two honest answers disagree?",
+     "text": "Perspective: where do two honest answers disagree.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "a kept list of disagreeing cases, both sides",
+     "text": "Take: a kept list of disagreeing cases, both sides.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "The old numerical inputs stopped at ten levels on each side",
+     "text": "The old numerical inputs stopped at ten levels on each side (full-depth-input-findings.md).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full-depth-input-findings.md"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "recover every level and the order queue at each",
+     "text": "The full-depth intent is to recover every level and the order queue at each.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/full_context_measurements.py",
+      "S/augment_full_depth_inputs.py"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "For every level and every queue position it takes size, volume ahead and time at that priority",
+     "text": "For every level and every queue position the code takes size, volume ahead and time at that priority.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "full_context_measurements.py:72-83"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "per level it adds how concentrated the queue is in a few orders and the size-weighted age",
+     "text": "Per level it adds how concentrated the queue is in a few orders and the size-weighted age (augment_full_depth_inputs.py:54-56).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "augment_full_depth_inputs.py:54-56"
+     ]
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "rank and queue position are column names, so the same price or order moves between columns",
+     "text": "Rank and queue position are column names, so the same price or order moves between columns as the book shifts.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "it was all poured into the model matrix",
+     "text": "All of it was poured into the model matrix.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "Yes as measurements, no as model columns.",
+     "text": "The full-depth inputs are useful yes as measurements and no as model columns.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "At the touched price: how much is ahead of each order, how old is the queue, is it one big order or many small?",
+     "text": "Perspective: at the touched price, how much is ahead of each order, how old is the queue, is it one big order or many small.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "the full line at the touched price plus each order's history, keyed by price and order, not by rank",
+     "text": "Take: the full line at the touched price plus each order's history, keyed by price and order, not by rank.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "Check the stored dipole paths against their own rules and clocks",
+     "text": "The intent of the dipole audits is to check the stored dipole paths against their own rules and clocks.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_book_clock_audit.py:1"
+     ]
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "Compare retained stage books, caller-assigned groups and strictly past books.",
+     "text": "The audit's own docstring says: compare retained stage books, caller-assigned groups and strictly past books.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_book_clock_audit.py:1"
+     ]
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "Yes. What it exposes about the upstream dipole code:",
+     "text": "The dipole audit code does its intent and exposes facts about the upstream dipole code.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "the book attached is \"the first complete group in a later receive second\"",
+     "text": "Each dipole stage carries a whole-second label, but the book attached is the first complete group in a later receive second (:63, :70).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_book_clock_audit.py:63",
+      "dipole_book_clock_audit.py:70"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "flags every stage where they differ (:96-100)",
+     "text": "The audit flags every stage where the attached book and the last book known at or before the label differ (:96-100).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_book_clock_audit.py:96-100"
+     ]
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "The stored book is later than its label by rule.",
+     "text": "The stored book is later than its label by rule.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "stage zero is BIRTH; the first non-opposed second starts PERSISTENCE",
+     "text": "Stage zero is BIRTH and the first non-opposed second starts PERSISTENCE (reconstruct_dipole_event_phases.py:11-23).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reconstruct_dipole_event_phases.py:11-23"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "\"the third consecutive opposed completed second is REVERSAL and terminates\"",
+     "text": "The third consecutive opposed completed second is REVERSAL and terminates (reconstruct_dipole_event_phases.py:59).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reconstruct_dipole_event_phases.py:59"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "A path is complete only when that happens, otherwise censored (:41-42)",
+     "text": "A path is complete only when a reversal happens, otherwise it is censored (:41-42).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reconstruct_dipole_event_phases.py:41-42"
+     ]
+    },
+    {
+     "line_start": 108,
+     "line_end": 108,
+     "quote": "\"Every complete path ends in reversal\" is therefore the definition of complete",
+     "text": "Every complete path ends in reversal is therefore the definition of complete, decided by a fixed count of 3 seconds.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "A candidate is born at its own detection and stamped on the event second while knowable only later",
+     "text": "A candidate is born at its own detection and stamped on the event second while knowable only later.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "episode_path_checks.py"
+     ]
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "stage zero event stamp precedes candidate availability",
+     "text": "The audit flags: stage zero event stamp precedes candidate availability (episode_path_checks.py:96-105, :121-124).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "episode_path_checks.py:96-105",
+      "episode_path_checks.py:121-124"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "asserts that stored fields equal their own formulas: bookkeeping, not meaning",
+     "text": "The rest of episode_path_checks.py:28-52 asserts that stored fields equal their own formulas: bookkeeping, not meaning.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "episode_path_checks.py:28-52"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "The 171-pair check among the 19 dipole columns uses first-versus-last value over the tape",
+     "text": "The 171-pair check among the 19 dipole columns uses first-versus-last value over the tape (dipole_pair_math.jl:5-15, :27, :31-43).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_pair_math.jl"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "a Pearson needing 8 points, and step counts that skip over missing rows unless told not to",
+     "text": "The pair check uses a Pearson needing 8 points, and step counts that skip over missing rows unless told not to.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_pair_math.jl"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "\"Reproduced\" means the arithmetic was replayed.",
+     "text": "Reproduced means the arithmetic was replayed.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "Yes as a kind of check: beside each stage, the book it was given, the book that was really known, and the time gap",
+     "text": "The dipole audit is useful as a kind of check: beside each stage, the book it was given, the book really known, and the time gap.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 112,
+     "line_end": 112,
+     "quote": "The pair tables are not useful.",
+     "text": "The pair tables are not useful.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "Is the book attached to a dipole stage one that was known then, and how different is the last truly known book?",
+     "text": "Perspective: is the book attached to a dipole stage one that was known then, and how different is the last truly known book.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "for each stage, the last tick row at or before its stamp",
+     "text": "Take: for each stage, the last tick row at or before its stamp.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "Does every path end the same way, or only by the rule that ends it?",
+     "text": "Perspective: does every path end the same way, or only by the rule that ends it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "record each peak's ending as a fact with the rule that ended it, and keep unfinished ones",
+     "text": "Take: record each peak's ending as a fact with the rule that ended it, and keep unfinished ones.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "When was each fact first knowable?",
+     "text": "Perspective: when was each fact first knowable.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "two times on every peak fact: happened, first visible",
+     "text": "Take: two times on every peak fact, happened and first visible.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "Does a path's price change survive when measured from known books only?",
+     "text": "Perspective: does a path's price change survive when measured from known books only.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "Export actual consecutive completed MBO books around one retained family",
+     "text": "The intent is to export actual consecutive completed MBO books around one retained family, with no sampling, interpolation or tick fill (export_timestamped_mbo_window.py:1).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "export_timestamped_mbo_window.py:1"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "one window only, the 375th family by time, 120 s before to 600 s after",
+     "text": "The export has one window only: the 375th family by time, 120 s before to 600 s after (:21-22), chosen without looking at the outcome.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "export_timestamped_mbo_window.py:21-22"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "books are states at the close of each message group, \"not partial intra-group states\" (:56)",
+     "text": "Books are states at the close of each message group, not partial intra-group states (:56).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "export_timestamped_mbo_window.py:56"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "each level carries size, order count, front-order age, median and 90th-percentile queue age, largest-order share",
+     "text": "Each level carries size, order count, front-order age, median and 90th-percentile queue age, largest-order share (:26).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "export_timestamped_mbo_window.py:26"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "The all-contexts export is snapshots at the sample points, not a continuous run.",
+     "text": "The all-contexts export is snapshots at the sample points, not a continuous run.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "A continuous, exactly timed ladder with queue ages around one moment lets a person watch a trade form",
+     "text": "A continuous, exactly timed ladder with queue ages around one moment lets a person watch a trade form.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "The new rows already give it everywhere.",
+     "text": "The new rows already give it everywhere.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "Follow one PRICE, not one rank.",
+     "text": "Perspective: follow one PRICE, not one rank.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "Does the near book lean the opposite way from the whole book?",
+     "text": "Perspective: does the near book lean the opposite way from the whole book.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "How old is the front order when a level breaks?",
+     "text": "Perspective: how old is the front order when a level breaks.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "each order's history at the tick the level empties",
+     "text": "Take: each order's history at the tick the level empties.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "Frankie's 13 historical data points beside the 19 Dipole columns",
+     "text": "The upstream docstring says: put Frankie's 13 historical data points beside the 19 Dipole columns and state how each outside series moved relative to each dipole column.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "R/dipole_classroom_external.py"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "It reproduces them. What they measure is weak",
+     "text": "The external classroom code reproduces the statements, and what they measure is weak.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "Each outside series is held at its last published value on every one of 771,787 tick rows",
+     "text": "Each outside series is held at its last published value on every one of 771,787 tick rows (external_classroom_math.jl:2-19).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "external_classroom_math.jl:2-19"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "A series' \"direction\" is its last present value against its first over the whole tape",
+     "text": "A series direction is its last present value against its first over the whole tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_pair_math.jl:5-18"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "a pair is \"same\", \"opposite\" or \"unresolved\" from those two signs alone",
+     "text": "A pair is same, opposite or unresolved from those two signs alone (dipole_pair_math.jl:5-18).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipole_pair_math.jl:5-18"
+     ]
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "Pearson is taken across tick rows (:29)",
+     "text": "Pearson is taken across tick rows (:29).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "a series that steps a few times is correlated against thousands of repeats of itself",
+     "text": "A series that steps a few times is correlated against thousands of repeats of itself.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "2,040 pairs = 48 series x 19 dipole columns plus every pair of the 48",
+     "text": "There are 2,040 pairs: 48 series x 19 dipole columns plus every pair of the 48 (run_external_classroom_checks.jl:44-45).",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_external_classroom_checks.jl:44-45"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "\"441 of 441 reproduced\" (:46-47) is an arithmetic replay, not support.",
+     "text": "441 of 441 reproduced (:46-47) is an arithmetic replay, not support.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "run_external_classroom_checks.jl:46-47"
+     ]
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "No. Two end points of one tape day cannot relate weather or positioning to order flow.",
+     "text": "The external classroom is not useful: two end points of one tape day cannot relate weather or positioning to order flow.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "The as-of alignment underneath is sound.",
+     "text": "The as-of alignment underneath is sound.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "What was the latest value of each outside point actually published before this tick, and how old?",
+     "text": "Perspective: what was the latest value of each outside point actually published before this tick, and how old.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "the 13 points per row plus an age",
+     "text": "Take: the 13 points per row plus an age.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "Did the book or flow change at the moment an outside value was published?",
+     "text": "Perspective: did the book or flow change at the moment an outside value was published.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 129,
+     "line_end": 129,
+     "quote": "the tick rows around each publication time, case by case",
+     "text": "Take: the tick rows around each publication time, case by case.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 132,
+     "line_end": 132,
+     "quote": "After the owner said averages are not a signal, the unit became one event, then one trade",
+     "text": "After the owner said averages are not a signal, the unit became one event, then one trade.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/trade-lifecycle-targeted-v1/README.md"
+     ]
+    },
+    {
+     "line_start": 132,
+     "line_end": 132,
+     "quote": "All 30,739 recorded market trades remain the primary population",
+     "text": "The trade lifecycle README says all 30,739 recorded market trades remain the primary population.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/trade-lifecycle-targeted-v1/README.md"
+     ]
+    },
+    {
+     "line_start": 132,
+     "line_end": 132,
+     "quote": "Families and dipoles supply supporting context.",
+     "text": "Families and dipoles supply supporting context.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/trade-lifecycle-targeted-v1/README.md"
+     ]
+    },
+    {
+     "line_start": 133,
+     "line_end": 133,
+     "quote": "Yes in kind, on small hand-picked stretches",
+     "text": "The later work is yes in kind, on small hand-picked stretches.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "one page per family start with what was seen before, each model's forecast and what followed",
+     "text": "Instance cards: one page per family start with what was seen before, each model's forecast and what followed.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/instance-market-review-20261023"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "Still anchored on first-seen shapes.",
+     "text": "The instance cards are still anchored on first-seen shapes.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "for trades 118 to 149 only, hard-coded (analyze_quote_order_gapfill.py:33, :94)",
+     "text": "The trade-by-trade reading covers trades 118 to 149 only, hard-coded (analyze_quote_order_gapfill.py:33, :94).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_quote_order_gapfill.py:33",
+      "analyze_quote_order_gapfill.py:94"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "calls a cancel \"clean-up\" when it carries the same order id as a fill (:113)",
+     "text": "The code calls a cancel clean-up when it carries the same order id as a fill (:113).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_quote_order_gapfill.py:113"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "whole-book lean against first-ten-levels lean against touch lean (analyze_local_liquidity.py:159-165)",
+     "text": "Local liquidity compares whole-book lean, first-ten-levels lean and touch lean (analyze_local_liquidity.py:159-165).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_local_liquidity.py:159-165"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "\"near\" is fixed at ten levels (:52-53)",
+     "text": "Near is fixed at ten levels (:52-53).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_local_liquidity.py:52-53"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "the code asserts the one saved window's exact row counts (:202), so it runs on that window only",
+     "text": "The code asserts the one saved window's exact row counts (:202), so it runs on that window only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_local_liquidity.py:202"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "\"never infer action causes from deltas\" (:1)",
+     "text": "The code refuses to name causes: never infer action causes from deltas (:1).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analyze_local_liquidity.py:1"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "entry fixed 1 ms after the signal (replay_local_liquidity.py:15)",
+     "text": "The paper replay's entry is fixed 1 ms after the signal (replay_local_liquidity.py:15).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "replay_local_liquidity.py:15"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "exits fixed at 1, 5, 30 s (:64), result charged the spread (:70-71)",
+     "text": "The paper replay's exits are fixed at 1, 5, 30 s (:64) and its result charges the spread (:70-71).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "replay_local_liquidity.py:64",
+      "replay_local_liquidity.py:70-71"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "tested on the same window that suggested the rules",
+     "text": "The paper replay is tested on the same window that suggested the rules.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "Fixed marks and a cost assumption decide the outcome",
+     "text": "Fixed marks and a cost assumption decide the outcome of the paper replay.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "Yes for the trade-by-trade reading and the fixed-price liquidity tables",
+     "text": "The trade-by-trade reading and fixed-price liquidity tables are useful: they explain individual trades from recorded orders.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "No for the paper replay as built.",
+     "text": "The paper replay as built is not useful.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "For each trade: which resting order was hit, was it the last at its price, did the quote move, what replaced it?",
+     "text": "Perspective: for each trade, which resting order was hit, was it the last at its price, did the quote move, what replaced it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "each order's history and the touched line at the trade's tick",
+     "text": "Take: each order's history and the touched line at the trade's tick.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "Was a cancel after a fill clean-up or a real withdrawal?",
+     "text": "Perspective: was a cancel after a fill clean-up or a real withdrawal.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "same order id on the fill and the cancel",
+     "text": "Take: same order id on the fill and the cancel.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "Did the print change while the quote did not?",
+     "text": "Perspective: did the print change while the quote did not.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "trade price against best bid and ask on consecutive rows",
+     "text": "Take: trade price against best bid and ask on consecutive rows.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "Had price and queue already given way before the flow turned?",
+     "text": "Perspective: had price and queue already given way before the flow turned.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "for each flow peak, the tick of the first quote retreat against the tick the peak's story turns",
+     "text": "Take: for each flow peak, the tick of the first quote retreat against the tick the peak's story turns.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "about 40 scripts in F/full-context-audit/scripts (resume_*, multibox_*, family_reuse_*, family_save_stop*)",
+     "text": "About 40 scripts in F/full-context-audit/scripts are machine-running and bookkeeping, not research.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "F/full-context-audit/scripts"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "most handoff files are machine-running and bookkeeping",
+     "text": "Most handoff files are machine-running and bookkeeping.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "No market question in them.",
+     "text": "No market question is in them.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 144,
+     "line_end": 144,
+     "quote": "Stage-book check: given book against last truly known book, per stage.",
+     "text": "Piece worth keeping: stage-book check, given book against last truly known book, per stage (S/dipole_book_clock_audit.py).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/dipole_book_clock_audit.py"
+     ]
+    },
+    {
+     "line_start": 145,
+     "line_end": 145,
+     "quote": "As-of joining on receive time plus cursor, with an age on every value.",
+     "text": "Piece worth keeping: as-of joining on receive time plus cursor, with an age on every value.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/run_descriptive.jl:29-34",
+      "S/external_classroom_math.jl"
+     ]
+    },
+    {
+     "line_start": 146,
+     "line_end": 146,
+     "quote": "Per-case path measures: range, distance travelled, net change, largest run for and against.",
+     "text": "Piece worth keeping: per-case path measures of range, distance travelled, net change, largest run for and against.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/analyze_observed_price_paths.jl:19-29"
+     ]
+    },
+    {
+     "line_start": 147,
+     "line_end": 147,
+     "quote": "The same move in trade prices and in mid-quote.",
+     "text": "Piece worth keeping: the same move in trade prices and in mid-quote.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/report_quote_comparison.jl"
+     ]
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "Per-order queue measures: volume ahead, time at priority, concentration.",
+     "text": "Piece worth keeping: per-order queue measures of volume ahead, time at priority, concentration.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/full_context_measurements.py:72-83",
+      "S/augment_full_depth_inputs.py:54-56"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "Continuous full ladder around a moment.",
+     "text": "Piece worth keeping: continuous full ladder around a moment.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/export_timestamped_mbo_window.py"
+     ]
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "Trade-by-trade order reading; fixed-price size tracking; near lean against whole lean.",
+     "text": "Piece worth keeping: trade-by-trade order reading, fixed-price size tracking, and near lean against whole lean.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "T/analyze_quote_order_gapfill.py",
+      "T/analyze_local_liquidity.py"
+     ]
+    },
+    {
+     "line_start": 151,
+     "line_end": 151,
+     "quote": "Count of events overlapping each other's windows.",
+     "text": "Piece worth keeping: count of events overlapping each other's windows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/summarize_descriptive.jl:124-128"
+     ]
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "Forward folds with a gap; preparation fitted on training rows only; no filling of missing values.",
+     "text": "Piece worth keeping: forward folds with a gap, preparation fitted on training rows only, no filling of missing values.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/run_joint_models.jl:24",
+      "S/model_rules.jl:15-39"
+     ]
+    },
+    {
+     "line_start": 155,
+     "line_end": 155,
+     "quote": "The whole SQL label tally.",
+     "text": "Piece to drop: the whole SQL label tally (P/sources/conjunction_query*.py, P/queries/).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "P/sources/conjunction_query*.py",
+      "P/queries/"
+     ]
+    },
+    {
+     "line_start": 156,
+     "line_end": 156,
+     "quote": "\"Family birth\" as an event, and the 749 as a population.",
+     "text": "Piece to drop: family birth as an event, and the 749 as a population (S/build_family_alignment.py:25-26).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/build_family_alignment.py:25-26"
+     ]
+    },
+    {
+     "line_start": 157,
+     "line_end": 157,
+     "quote": "The occurrence target.",
+     "text": "Piece to drop: the occurrence target (S/build_joint_model_inputs.jl:84-90).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/build_joint_model_inputs.jl:84-90"
+     ]
+    },
+    {
+     "line_start": 158,
+     "line_end": 158,
+     "quote": "The million-column matrix and every model score, block-removal table and clustering built on it.",
+     "text": "Piece to drop: the million-column matrix and every model score, block-removal table and clustering built on it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/build_expanded_candidate.jl",
+      "S/run_joint_models.jl",
+      "S/run_neural_models.jl"
+     ]
+    },
+    {
+     "line_start": 159,
+     "line_end": 159,
+     "quote": "The first-versus-last \"same/opposite\" pair tables, native and external.",
+     "text": "Piece to drop: the first-versus-last same/opposite pair tables, native and external.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/dipole_pair_math.jl",
+      "S/run_external_classroom_checks.jl"
+     ]
+    },
+    {
+     "line_start": 160,
+     "line_end": 160,
+     "quote": "The mass of marginal correlations and pooled direction tables.",
+     "text": "Piece to drop: the mass of marginal correlations and pooled direction tables.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/summarize_descriptive.jl:72-91",
+      "S/run_descriptive.jl:148-154"
+     ]
+    },
+    {
+     "line_start": 161,
+     "line_end": 161,
+     "quote": "Spread-charging scores.",
+     "text": "Piece to drop: spread-charging scores (S/run_joint_models.jl:88-89, T/replay_local_liquidity.py:70-71).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/run_joint_models.jl:88-89",
+      "T/replay_local_liquidity.py:70-71"
+     ]
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "What happens before an event forms: anchored on first-seen burst shapes and two snapshots.",
+     "text": "Good idea done the wrong way: what happens before an event forms, anchored on first-seen burst shapes and two snapshots (S/extract_prebirth_context.py).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/extract_prebirth_context.py"
+     ]
+    },
+    {
+     "line_start": 165,
+     "line_end": 165,
+     "quote": "Burst shape as a fact: misused as a lineage with a birth.",
+     "text": "Good idea done the wrong way: burst shape as a fact, misused as a lineage with a birth (S/build_family_alignment.py:54).",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S/build_family_alignment.py:54"
+     ]
+    }
+   ]
+  }
+ ]
+}
