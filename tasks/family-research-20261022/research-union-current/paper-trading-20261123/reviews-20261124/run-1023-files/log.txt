@@ -1,0 +1,559 @@
+commit b2726b1866fef9cbb6acce76facf3df029d4596c
+Author: Claude <noreply@anthropic.com>
+Date:   Fri Dec 25 20:48:19 2026 +0000
+
+    PROPOSED, NOT YET READ BY THE REVIEWER: calculation trade_counts, the tape trades counted in the last 20 seconds at every tick, each side its own column, with its checks on real tape and stored rows (wiring build plan job B, H-17) [skip ci]
+    
+    Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_017eY1WPba5KkQqYBb8RvoUL
+
+diff --git a/root/calcs/trade_counts.py b/root/calcs/trade_counts.py
+new file mode 100644
+index 0000000..ec9a46e
+--- /dev/null
++++ b/root/calcs/trade_counts.py
+@@ -0,0 +1,70 @@
++"""ROOT part 2, calculation `trade_counts`: the tape trades counted in the last 20 seconds, at every tick.
++
++The wiring build plan, job B (markets-data WIRING_BUILD_PLAN_20261225.md; H-17). `flow_peak` holds the SIZE bought,
++sold and with no side in those 20 seconds; this holds the COUNT of tape trades, each side its own column, none left
++out, and nothing else: no level, no average, no cost.
++
++Read strictly at the tick: a row counts the trades given to the calculation up to and including that tick, so never
++one at a later place of the same nanosecond, and of those the ones received less than 20 seconds before it, by
++`flow_peak`'s own rule (a trade exactly 20 seconds old is out). The span and the tape's codes are `flow_peak`'s. The
++count starts at zero at the open of each trade day; one `TradeCounts` is one trade day. Ticks reach it only through
++`tape.for_calculations()`.
++"""
++from __future__ import annotations
++
++import collections
++
++from root.calcs import flow_peak
++
++COLUMNS = [
++    ('trades_bought_20s', 'Tape trades bought by aggressors in the last 20 seconds, this tick included. A count, not a '
++     'size.'),
++    ('trades_sold_20s', 'Tape trades sold by aggressors in the last 20 seconds, this tick included. A count, not a '
++     'size.'),
++    ('trades_no_side_20s', 'Tape trades of the last 20 seconds that the tape gives no side for. In neither count '
++     'above.'),
++]
++NAMES = [name for name, _ in COLUMNS]
++TEXT = set()
++YES_NO = set()
++DECIMALS = set()
++TABLES = {}                                            # this calculation keeps no table beside the rows
++
++
++class TradeCounts:
++    """One trade day, forward only. `tick()` takes the next tick and gives that tick's values in NAMES order."""
++
++    def __init__(self):
++        self.window = collections.deque()              # the trades of the last 20 seconds: (received, column)
++        self.held = [0] * len(NAMES)
++        self.last_received = None
++        self.counts = collections.Counter()
++
++    def tick(self, position: int, received: int, action, side) -> tuple:
++        if self.last_received is not None and received < self.last_received:
++            raise ValueError(f'the received time goes backwards at position {position}: the 20 seconds cannot be '
++                             f'measured on it')
++        self.last_received = received
++        while self.window and self.window[0][0] + flow_peak.FLOW_SPAN_NS <= received:
++            self.held[self.window.popleft()[1]] -= 1
++        if action == flow_peak.TRADE:
++            column = 0 if side == flow_peak.BUY else 1 if side == flow_peak.SELL else 2
++            self.window.append((received, column))
++            self.held[column] += 1
++            self.counts['trades'] += 1
++        self.counts['ticks'] += 1
++        return tuple(self.held)
++
++    def result(self) -> dict:
++        return dict(self.counts)
++
++
++def calculate(ticks, counts: dict | None = None, tables: dict | None = None):
++    """(position, values in NAMES order) for every tick of ONE trade day. `ticks` gives (position, record) in tape
++    order and must come from `tape.for_calculations()`. `counts`, when given, receives the counts of the run. This
++    calculation keeps no table beside the rows, so `tables` is left as it is."""
++    calc = TradeCounts()
++    for position, record in ticks:
++        yield position, calc.tick(position, int(record['ts_recv']), bytes(record['action']), bytes(record['side']))
++    if counts is not None:
++        counts.update(calc.result())
+diff --git a/tests/root/test_trade_counts.py b/tests/root/test_trade_counts.py
+new file mode 100644
+index 0000000..ed18981
+--- /dev/null
++++ b/tests/root/test_trade_counts.py
+@@ -0,0 +1,208 @@
++"""The calculation `trade_counts`: the tape trades counted in the last 20 seconds, at every tick. Real tape and real
++stored rows only; nothing of trade day 2023-10-18 is read. The raw tape is read for the week of 2023-10-02 alone; the
++other two research trade days are read from their stored rows, through the rows gate of `root/tape.py`.
++
++MARKETS_DATA is the markets-data checkout (the raw tape); ROOT_ROWS is the folder that holds the stored files of each
++trade day, in `<yyyymmdd>/` or `rows-<yyyymmdd>/`. A missing file fails the check; nothing is skipped."""
++import bisect
++import datetime as dt
++import itertools
++import os
++from pathlib import Path
++
++import pytest
++
++from root import part2, tape
++from root.calcs import flow_peak as F
++from root.calcs import trade_counts as C
++
++REPO = Path(__file__).resolve().parents[2]
++TAPE = Path(os.environ.get('MARKETS_DATA', REPO.parent / 'markets-data')) / 'data' / 'nymex_mbo' / 'ng_v0_oct2023'
++ROWS = Path(os.environ.get('ROOT_ROWS', REPO.parent))
++DAY = dt.date(2023, 10, 2)
++DAYS = [dt.date(2023, 10, d) for d in (2, 3, 17)]
++STRETCH = 60000                  # the first ticks of trade day Oct 2, as tests/root/test_flow_peak.py reads them
++FURTHER_BACK_NS = 2 * F.FLOW_SPAN_NS          # a counter started at a later tick is fed from this far back
++# program starts with a later trade of their own nanosecond (builder 993, and counted again here)
++STARTS_WITH_LATER_TRADES = {DAYS[0]: 26, DAYS[1]: 28, DAYS[2]: 33}
++
++
++def day_folder(day):
++    name = f'{day:%Y%m%d}'
++    return ROWS / name if (ROWS / name).is_dir() else ROWS / f'rows-{name}'
++
++
++class Ticks:
++    """Real ticks in tape order, (position, received, action, side), with a count of their trades made straight from
++    them: by the place on the tape, or with every trade of the tick's own nanosecond."""
++
++    def __init__(self, ticks):
++        self.ticks = ticks
++        self.received = [t[1] for t in ticks]
++        self.trade_index, self.trade_received, self.before = [], [], [(0, 0, 0)]
++        for k, (_, received, action, side) in enumerate(ticks):
++            if action == F.TRADE:
++                which = (side == F.BUY, side == F.SELL, side not in (F.BUY, F.SELL))
++                self.trade_index.append(k)
++                self.trade_received.append(received)
++                self.before.append(tuple(a + int(b) for a, b in zip(self.before[-1], which)))
++
++    def _between(self, k, high, span):
++        low = bisect.bisect_right(self.trade_received, self.received[k] - span)
++        return tuple(a - b for a, b in zip(self.before[high], self.before[low]))
++
++    def by_place(self, k, span=F.FLOW_SPAN_NS):
++        return self._between(k, bisect.bisect_right(self.trade_index, k), span)
++
++    def whole_nanosecond(self, k):
++        return self._between(k, bisect.bisect_right(self.trade_received, self.received[k]), F.FLOW_SPAN_NS)
++
++    def later_trades(self, k):
++        """The trades at later places of tick k's own nanosecond, each side."""
++        later = [0, 0, 0]
++        for i in self.trade_index[bisect.bisect_right(self.trade_index, k):]:
++            if self.ticks[i][1] != self.received[k]:
++                break
++            side = self.ticks[i][3]
++            later[0 if side == F.BUY else 1 if side == F.SELL else 2] += 1
++        return tuple(later)
++
++    def fed_from(self, k, back_ns):
++        """A fresh counter fed only the ticks received within `back_ns` up to tick k's place."""
++        calc, values = C.TradeCounts(), None
++        first = bisect.bisect_left(self.received, self.received[k] - back_ns)
++        for position, received, action, side in self.ticks[first:k + 1]:
++            values = calc.tick(position, received, action, side)
++        return values, calc
++
++
++@pytest.fixture(scope='module')
++def week():
++    return tape.read_week(TAPE, DAY)
++
++
++@pytest.fixture(scope='module')
++def stretch(week):
++    records = list(itertools.islice(part2.gated(week, DAY), STRETCH))
++    ticks = Ticks([(p, int(r['ts_recv']), bytes(r['action']), bytes(r['side'])) for p, r in records])
++    return records, ticks, list(C.calculate(iter(records)))
++
++
++@pytest.fixture(scope='module')
++def stored():
++    """The stored rows of each research trade day, through the rows gate. The rows hold `action` and `side` as text;
++    the calculation reads the tape's bytes."""
++    held = {}
++
++    def of(day):
++        if day not in held:
++            gate = tape.rows_for_calculations(day_folder(day), day, ['received_time_ns', 'action', 'side'])
++            held[day] = Ticks([(p, r, a.encode(), s.encode()) for p, (r, a, s) in gate])
++        return held[day]
++    return of
++
++
++def beside(name, day, columns):
++    import pyarrow.parquet as pq
++    files = sorted(day_folder(day).glob(f'{name}-{day:%Y%m%d}-part*.parquet'))
++    assert files, f'no {name} of {day} under {day_folder(day)}'
++    out = {}
++    for path in files:
++        table = pq.read_table(path, columns=['position_on_tape'] + columns)
++        out.update(zip(table.column(0).to_pylist(), zip(*(table.column(c).to_pylist() for c in columns))))
++    return out
++
++
++def test_a_count_is_zero_exactly_where_the_size_is_zero_and_never_above_it(stretch):
++    records, _, out = stretch
++    sizes = ['flow_bought_20s', 'flow_sold_20s', 'flow_no_side_20s']
++    kept = beside('calc-flow_peak', DAY, sizes)
++    at = [F.NAMES.index(name) for name in sizes]
++    seen = [set(), set(), set()]
++    assert C.NAMES == ['trades_bought_20s', 'trades_sold_20s', 'trades_no_side_20s']
++    assert len(out) == len(records) == STRETCH
++    for (position, counts), (again, flow) in zip(out, F.calculate(iter(records))):
++        assert position == again
++        for side, (count, size, stored_size) in enumerate(zip(counts, (flow[k] for k in at), kept[position])):
++            assert size == stored_size
++            assert (count == 0) == (size == 0), (position, side, count, size)
++            assert 0 <= count <= size, (position, side, count, size)
++            seen[side].add(count > 0)
++    assert seen == [{True, False}] * 3                  # each side is met both at zero and above it
++
++
++def test_the_counts_are_the_stretchs_own_trades_counted_straight_at_every_tick(stretch):
++    _, ticks, out = stretch
++    assert [position for position, _ in out] == [t[0] for t in ticks.ticks]
++    for k, (position, counts) in enumerate(out):
++        assert counts == ticks.by_place(k), position
++
++
++def test_a_row_holds_no_trade_at_a_later_place_of_its_own_nanosecond(stretch):
++    _, ticks, out = stretch
++    shared = 0
++    for k, (position, counts) in enumerate(out):
++        later = ticks.later_trades(k)
++        if any(later):
++            shared += 1
++            assert counts == ticks.by_place(k), position
++            assert tuple(a - b for a, b in zip(ticks.whole_nanosecond(k), counts)) == later, position
++    assert shared == 293
++
++
++@pytest.mark.parametrize('day', DAYS, ids=str)
++def test_every_program_start_with_later_trades_of_its_nanosecond_is_counted_strictly(day, stored, stretch):
++    import pyarrow.parquet as pq
++    program = day_folder(day) / 'crypto-ng-tick' / f'crypto-ng-tick-program-trades-{day:%Y%m%d}.parquet'
++    starts = pq.read_table(program, columns=['onset_position_on_tape']).column(0).to_pylist()
++    ticks = stored(day)
++    index = {t[0]: k for k, t in enumerate(ticks.ticks)}
++    forward = dict(stretch[2]) if day == DAY else {}
++    checked = left_behind = in_the_stretch = 0
++    for position in starts:
++        k = index[position]
++        later = ticks.later_trades(k)
++        if not any(later):
++            continue
++        checked += 1
++        counts, calc = ticks.fed_from(k, FURTHER_BACK_NS)
++        assert counts == ticks.by_place(k), position
++        assert tuple(a - b for a, b in zip(ticks.whole_nanosecond(k), counts)) == later, position
++        left_behind += calc.counts['trades'] - sum(counts)
++        if position in forward:
++            in_the_stretch += 1
++            assert counts == forward[position], position
++    assert checked == STARTS_WITH_LATER_TRADES[day]
++    assert left_behind > 0                              # trades left the 20 seconds as well as entered
++    assert in_the_stretch == (8 if day == DAY else 0)
++
++
++@pytest.mark.parametrize('day', DAYS, ids=str)
++def test_a_trade_exactly_the_span_old_is_out(day, stored, monkeypatch):
++    """At 20 seconds no real tick falls exactly on the edge on the three research trade days (0, 0, 0). The edge is
++    checked with the span set to a real gap between two real records; the trades and ticks are unchanged."""
++    ticks = stored(day)
++    trade = ticks.trade_index[bisect.bisect_left(ticks.trade_index, 1000)]
++    k = next(n for n in range(trade + 500, len(ticks.ticks)) if ticks.received[n] > ticks.received[trade])
++    gap = ticks.received[k] - ticks.received[trade]
++    monkeypatch.setattr(F, 'FLOW_SPAN_NS', gap)
++    counts, _ = ticks.fed_from(k, 2 * gap)
++    closed = ticks.by_place(k, gap + 1)                 # the edge held in: every trade received at now - gap or later
++    assert counts == ticks.by_place(k, gap)
++    assert sum(closed) > sum(counts)
++
++
++def test_a_cut_between_two_trades_of_one_nanosecond_changes_nothing_before_it(stretch):
++    records, ticks, out = stretch
++    pairs = [i for i, j in zip(ticks.trade_index, ticks.trade_index[1:]) if ticks.received[i] == ticks.received[j]]
++    cut = pairs[len(pairs) // 2] + 1
++    assert list(C.calculate(iter(records[:cut]))) == out[:cut]
++
++
++def test_a_received_time_that_goes_backwards_is_refused(stretch):
++    _, ticks, _ = stretch
++    calc = C.TradeCounts()
++    first, later = ticks.ticks[0], next(t for t in ticks.ticks if t[1] > ticks.ticks[0][1])
++    calc.tick(*later)
++    with pytest.raises(ValueError, match='goes backwards'):
++        calc.tick(*first)                               # change: two real ticks, given in the wrong order
+
+commit 0791df8f04f6f8944f32e704fac8cf9cc207b6f2
+Author: Claude <noreply@anthropic.com>
+Date:   Fri Dec 25 20:50:14 2026 +0000
+
+    PROPOSED, NOT YET READ BY THE REVIEWER: trade_counts named in the runner, its whole-column recount against the stored rows and flow_peak's sizes, its declared-constants section; the three columns named, so no number is written into the module [skip ci]
+    
+    Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_017eY1WPba5KkQqYBb8RvoUL
+
+diff --git a/root/DECLARED_CONSTANTS.md b/root/DECLARED_CONSTANTS.md
+index 8b1c0ea..62d019b 100644
+--- a/root/DECLARED_CONSTANTS.md
++++ b/root/DECLARED_CONSTANTS.md
+@@ -27,6 +27,11 @@ the end.
+ | `TRADE`, `BUY`, `SELL` | T, B, A | The tape's own codes for a trade and for the side of the aggressor. |
+ | `BUY_TEXT`, `SELL_TEXT` | buy, sell | How a peak's side is written. |
+ 
++## `root/calcs/trade_counts.py` (the wiring build plan, job B; H-17)
++
++No number is written into it. The span of the 20 seconds and the tape's codes for a trade and for its side are
++`root/calcs/flow_peak.py`'s own, imported, so they cannot drift apart.
++
+ ## `root/calcs/peak_story.py` (part 2, piece 2; laid out and approved in markets-data `STEP1_STEP2_LAYOUTS.md`)
+ 
+ No number is written into it: Greg ruled no fixed marks. Its named values are words only.
+diff --git a/root/calcs/trade_counts.py b/root/calcs/trade_counts.py
+index ec9a46e..99950f1 100644
+--- a/root/calcs/trade_counts.py
++++ b/root/calcs/trade_counts.py
+@@ -29,6 +29,7 @@ TEXT = set()
+ YES_NO = set()
+ DECIMALS = set()
+ TABLES = {}                                            # this calculation keeps no table beside the rows
++BOUGHT, SOLD, NO_SIDE = range(len(NAMES))              # which column a trade is counted in
+ 
+ 
+ class TradeCounts:
+@@ -48,7 +49,7 @@ class TradeCounts:
+         while self.window and self.window[0][0] + flow_peak.FLOW_SPAN_NS <= received:
+             self.held[self.window.popleft()[1]] -= 1
+         if action == flow_peak.TRADE:
+-            column = 0 if side == flow_peak.BUY else 1 if side == flow_peak.SELL else 2
++            column = BOUGHT if side == flow_peak.BUY else SOLD if side == flow_peak.SELL else NO_SIDE
+             self.window.append((received, column))
+             self.held[column] += 1
+             self.counts['trades'] += 1
+diff --git a/root/checks.py b/root/checks.py
+index fbf52cc..e49f6c8 100644
+--- a/root/checks.py
++++ b/root/checks.py
+@@ -1949,12 +1949,63 @@ def move_steps(row_files, calc_files, trade_day: dt.date, table_files=None, rows
+                        'tick-by-tick calculation')
+ 
+ 
++def trade_counts(row_files, calc_files, trade_day: dt.date, table_files=None, rows_folder=None) -> dict:
++    """The check of the calculation `trade_counts`: every count worked out again from the stored rows, as a running
++    count of the trades less the running count at the last row 20 seconds old or older, and compared on every row; then
++    held against the sizes `flow_peak` stored beside the rows: a side's count is zero exactly where its size is zero,
++    and is never above the size. Rows of no trade day must hold empty cells."""
++    import numpy as np
++    import pyarrow as pa
++    import pyarrow.parquet as pq
++    from root.calcs import flow_peak as F
++    from root.calcs import trade_counts as C
++    from root.calendar import TRADE_DAY
++    rows = pa.concat_tables([pq.read_table(f, columns=['position_on_tape', 'received_time_ns', 'action', 'side',
++                                                       'row_label', 'trade_day']) for f in row_files])
++    calc = pa.concat_tables([pq.read_table(f) for f in calc_files])
++    need(rows.num_rows == calc.num_rows, 'the calculation files and the row files hold different numbers of rows')
++    need(rows.column('position_on_tape').equals(calc.column('position_on_tape')), 'positions differ from the rows')
++    text = lambda name: np.array(rows.column(name).to_pylist(), dtype=object)
++    in_day = (text('row_label') == TRADE_DAY) & (text('trade_day') == trade_day.isoformat())
++    got = {name: np.array(calc.column(name).to_pylist(), dtype=object) for name in C.NAMES}
++    for name in C.NAMES:
++        need(all(v is None for v in got[name][~in_day]), f'{name} is filled on a row of no trade day')
++    d = np.flatnonzero(in_day)
++    r = rows.column('received_time_ns').to_numpy()[d]
++    need(bool(np.all(np.diff(r) >= 0)), 'the received time goes backwards inside the trade day')
++    trade = text('action')[d] == F.TRADE.decode()
++    side = text('side')[d]
++    bought, sold = side == F.BUY.decode(), side == F.SELL.decode()
++    first_inside = np.searchsorted(r, r - F.FLOW_SPAN_NS, side='right')
++    for name, mask in zip(C.NAMES, (trade & bought, trade & sold, trade & ~bought & ~sold)):
++        running = np.cumsum(mask.astype(np.int64))
++        expected = running - np.concatenate(([0], running))[first_inside]
++        need(got[name][d].tolist() == expected.tolist(), f'{name} differs from the recount')
++
++    day = f'{trade_day:%Y%m%d}'
++    flow_files = sorted(Path(rows_folder).glob(f'calc-flow_peak-{day}-part*.parquet'))
++    need(flow_files, 'the stored flow columns (calculation flow_peak) are not beside the rows')
++    flow = pa.concat_tables([pq.read_table(f) for f in flow_files])
++    need(rows.column('position_on_tape').equals(flow.column('position_on_tape')),
++         'the positions of the stored flow columns differ from the rows')
++    for name, size_name in zip(C.NAMES, ('flow_bought_20s', 'flow_sold_20s', 'flow_no_side_20s')):
++        count = np.array(got[name][d].tolist(), dtype=np.int64)
++        size = np.array(np.array(flow.column(size_name).to_pylist(), dtype=object)[d].tolist(), dtype=np.int64)
++        need(bool(np.all((count == 0) == (size == 0))), f'{name} is not zero exactly where {size_name} is zero')
++        need(bool(np.all(count <= size)), f'{name} is above {size_name}')
++    return dict(passed=True, rows_compared=int(rows.num_rows), trade_day_rows=int(len(d)),
++                rows_of_no_trade_day_all_empty=int((~in_day).sum()),
++                method='whole-column recount from the stored rows; shares no code with the tick-by-tick calculation; '
++                       'and the counts held against the stored sizes of flow_peak')
++
++
+ KNOWN_AT_A_TICK = {'facts', 'before', 'ahead'}            # the tables whose lines each carry the tick at which they became known
+ CALC_CHECKS = {'flow_peak': flow_peak, 'peak_story': peak_story, 'book_totals': book_totals,
+                'quote_runs': quote_runs, 'peak_links': peak_links, 'open_stories': open_stories,
+                'refills': refills, 'sweeps': sweeps, 'chain_peaks': chain_peaks,
+                'quote_peaks': quote_peaks, 'outside_changes': outside_changes, 'together': together,
+-               'leg_peaks': leg_peaks, 'resting': resting, 'turn_peaks': turn_peaks, 'move_steps': move_steps}
++               'leg_peaks': leg_peaks, 'resting': resting, 'turn_peaks': turn_peaks, 'move_steps': move_steps,
++               'trade_counts': trade_counts}
+ 
+ 
+ def playback_cuts(name: str, full: list, tables: dict) -> dict:
+diff --git a/root/part2.py b/root/part2.py
+index 4f6af0b..0b8be28 100644
+--- a/root/part2.py
++++ b/root/part2.py
+@@ -28,13 +28,14 @@ from pathlib import Path
+ from root import checks, store, tape
+ from root.calcs import (book_totals, chain_peaks, flow_peak, leg_peaks, move_steps, open_stories, outside_changes,
+                         peak_links, peak_story, quote_peaks, quote_runs, refills, resting, sweeps, together,
+-                        turn_peaks)
++                        trade_counts, turn_peaks)
+ from root.calendar import label
+ 
+ CALCS = {'flow_peak': flow_peak, 'peak_story': peak_story, 'book_totals': book_totals, 'quote_runs': quote_runs,
+          'peak_links': peak_links, 'open_stories': open_stories, 'refills': refills, 'sweeps': sweeps,
+          'chain_peaks': chain_peaks, 'quote_peaks': quote_peaks, 'outside_changes': outside_changes,
+-         'together': together, 'leg_peaks': leg_peaks, 'resting': resting, 'turn_peaks': turn_peaks, 'move_steps': move_steps}
++         'together': together, 'leg_peaks': leg_peaks, 'resting': resting, 'turn_peaks': turn_peaks, 'move_steps': move_steps,
++         'trade_counts': trade_counts}
+ LAID_OUT = {'flow_peak': 'markets-data STEP1_STEP2_LAYOUTS.md, piece 1 (Greg, 2026-11-16)',
+             'peak_story': 'markets-data STEP1_STEP2_LAYOUTS.md, piece 2 as revised (Greg, 2026-11-16)',
+             'book_totals': 'markets-data STEP2_PLAN.md, piece C (Greg, 2026-11-16)',
+@@ -54,7 +55,11 @@ LAID_OUT = {'flow_peak': 'markets-data STEP1_STEP2_LAYOUTS.md, piece 1 (Greg, 20
+             'turn_peaks': 'Greg, 2026-11-17: "We need to calc this without the window and find the peak number"; '
+                           '"do that extra along with the others"',
+             'move_steps': 'Greg, 2026-11-17: "I\'ll let you pick one other calc ... that you feel will have the biggest '
+-                          'impact for your strategies"; Claude\'s pick, stated to him'}
++                          'impact for your strategies"; Claude\'s pick, stated to him',
++            'trade_counts': 'the wiring build plan (markets-data paper-trading-20261123/tickets-44-20261124/'
++                            'WIRING_BUILD_PLAN_20261225.md, job B); Greg, 2026-12-25, forty-first session: \'Go with '
++                            'your recommendations on all six\' (the plan page\'s wiring item 4: the trades counted in '
++                            'the last 20 seconds, H-17)'}
+ POSITION = 'position_on_tape'
+ 
+ 
+diff --git a/root/run.py b/root/run.py
+index 40d0e4f..6273ffb 100644
+--- a/root/run.py
++++ b/root/run.py
+@@ -6,7 +6,7 @@
+     python3 -m root.run playback 20231002 [--tape ...] [--out <dir>]
+     python3 -m root.run calc flow_peak 20231002 --rows <stored rows folder> --out <markets-data folder> [--tape ...]
+         (calculations: flow_peak, peak_story, book_totals, quote_runs, peak_links, open_stories, refills, sweeps,
+-         chain_peaks, quote_peaks, outside_changes, together)
++         chain_peaks, quote_peaks, outside_changes, together, trade_counts)
+ """
+ from __future__ import annotations
+ 
+diff --git a/tests/root/test_trade_counts.py b/tests/root/test_trade_counts.py
+index ed18981..0cca55d 100644
+--- a/tests/root/test_trade_counts.py
++++ b/tests/root/test_trade_counts.py
+@@ -12,7 +12,7 @@ from pathlib import Path
+ 
+ import pytest
+ 
+-from root import part2, tape
++from root import checks, part2, store, tape
+ from root.calcs import flow_peak as F
+ from root.calcs import trade_counts as C
+ 
+@@ -206,3 +206,83 @@ def test_a_received_time_that_goes_backwards_is_refused(stretch):
+     calc.tick(*later)
+     with pytest.raises(ValueError, match='goes backwards'):
+         calc.tick(*first)                               # change: two real ticks, given in the wrong order
++
++
++# ---- the runner and the recount --------------------------------------------------------------------------------------
++
++@pytest.fixture(scope='module')
++def real_slice(week, tmp_path_factory):
++    """The runner's own pieces on the stretch: the calculation as `part2` streams it, and its output written beside the
++    head of the real stored rows (and of the real stored `calc-flow_peak`) up to the stretch's last tick."""
++    import pyarrow as pa
++    import pyarrow.compute as pc
++    import pyarrow.parquet as pq
++    calc = part2.CALCS['trade_counts']
++    full, _, tables = part2.compute(calc, itertools.islice(part2.stream(calc, week, DAY, None), STRETCH))
++    folder = tmp_path_factory.mktemp('slice')
++
++    def head(name, columns=None):
++        file = f'{name}-{DAY:%Y%m%d}-part000.parquet'
++        table = pq.read_table(day_folder(DAY) / file, columns=columns)
++        table = table.filter(pc.less_equal(table.column('position_on_tape'), full[-1][0]))
++        pq.write_table(table, folder / file)
++        return folder / file, table
++
++    rows_file, rows = head('rows', ['position_on_tape', 'exchange_time_ns', 'received_time_ns', 'action', 'side',
++                                    'size', 'row_label', 'trade_day'])
++    head('calc-flow_peak')
++    values = dict(full)
++    empty = tuple(None for _ in calc.NAMES)
++    positions = rows.column('position_on_tape').to_pylist()
++    columns = [positions] + [list(c) for c in zip(*(values.get(p, empty) for p in positions))]
++    schema = store.schema([part2.POSITION] + calc.NAMES, calc.TEXT, calc.YES_NO, calc.DECIMALS)
++    name = f'calc-trade_counts-{DAY:%Y%m%d}-part000.parquet'
++    part2.write(folder, name, schema, columns)
++    return folder, rows_file, folder / name, full, tables
++
++
++def recount(folder, rows_file, calc_file):
++    return checks.CALC_CHECKS['trade_counts']([rows_file], [calc_file], DAY, {}, folder)
++
++
++def one_cell_changed(path, column, tick, value):
++    """The real file with one named cell replaced."""
++    import pyarrow as pa
++    import pyarrow.parquet as pq
++    table = pq.read_table(path)
++    values = table.column(column).to_pylist()
++    values[table.column('position_on_tape').to_pylist().index(tick)] = value
++    k = table.schema.get_field_index(column)
++    pq.write_table(table.set_column(k, table.schema.field(k), pa.array(values, table.schema.field(k).type)), path)
++
++
++def test_the_runner_names_it_and_the_recount_and_the_playback_pass_the_real_stretch(week, real_slice, stretch):
++    folder, rows_file, calc_file, full, tables = real_slice
++    assert part2.CALCS['trade_counts'] is C
++    assert 'WIRING_BUILD_PLAN_20261225.md, job B' in part2.LAID_OUT['trade_counts']
++    assert full == stretch[2]
++    result = recount(folder, rows_file, calc_file)
++    assert result['passed'] and result['trade_day_rows'] == STRETCH
++    assert result['rows_of_no_trade_day_all_empty'] > 0
++    assert checks.playback_cuts('trade_counts', full, tables) == {}
++    assert [c['cut_at'] for c in part2.playback('trade_counts', week, DAY, full, tables)] == ['the middle tick']
++
++
++def test_the_recount_refuses_a_real_slice_with_one_count_changed(real_slice, tmp_path):
++    folder, rows_file, calc_file, full, _ = real_slice
++    position, counts = next((p, v) for p, v in full if v[0])
++    changed = tmp_path / calc_file.name
++    changed.write_bytes(calc_file.read_bytes())
++    one_cell_changed(changed, 'trades_bought_20s', position, counts[0] + 1)      # change: one count, one more
++    with pytest.raises(checks.CheckFailed, match='trades_bought_20s differs'):
++        recount(folder, rows_file, changed)
++
++
++def test_the_recount_refuses_a_count_where_flow_peak_holds_no_size(real_slice, tmp_path):
++    folder, rows_file, calc_file, full, _ = real_slice
++    position = next(p for p, v in full if v[1])
++    flow = f'calc-flow_peak-{DAY:%Y%m%d}-part000.parquet'
++    (tmp_path / flow).write_bytes((folder / flow).read_bytes())
++    one_cell_changed(tmp_path / flow, 'flow_sold_20s', position, 0)              # change: one stored size made zero
++    with pytest.raises(checks.CheckFailed, match='flow_sold_20s'):
++        recount(tmp_path, rows_file, calc_file)
