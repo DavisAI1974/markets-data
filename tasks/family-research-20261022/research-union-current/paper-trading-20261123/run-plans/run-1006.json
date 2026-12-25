@@ -1,0 +1,23 @@
+{
+ "run": 1006,
+ "session": "session_017eY1WPWdR2YNJdoTKdkycA",
+ "agent": "reviewer",
+ "model": "opus (the reviewer's agent file)",
+ "task": "ticket 44: the read of builder 1004's five commits (the failing checks of the whole suite's first lane brought right, cause by cause) before they are brought onto the session branch, and of the known-at entries it proposes (nothing of them is placed); its first line: may the five commits be brought in as they stand",
+ "written_before_the_run_started": true,
+ "max_model_calls": 80,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 80,
+ "max_tokens": 1500000,
+ "max_wall_clock_s": 5400,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the figure is reported against and the work goes on to its end (Greg, 2026-11-30: a limit is gone through, not stopped at)",
+ "note": "read-only; reads /home/user/wt/b1004 by commit id (cb414ee..34b3363) and runs its check files there; its own scripts under /home/user/out/r1006/; small checks side by side without a lock, anything over 2,000 MB or never measured through the heavy lock; it writes nothing into /home/user/markets-data; nothing of trade day 2023-10-18 is fetched or opened",
+ "tickets": [
+  "44"
+ ]
+}
