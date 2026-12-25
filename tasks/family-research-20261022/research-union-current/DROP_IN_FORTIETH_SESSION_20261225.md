@@ -6,7 +6,7 @@ markets-data its tip); paper-trading-platform is unchanged on `ccr-b719bb19-vz3u
 READ FIRST, IN THIS ORDER, AND NOTHING ELSE WHOLE (my rule of 2026-12-25, NOTHING IS DONE TWICE): (1) THE LEDGER,
 `research-union-current/WHAT_IS_DONE_AND_IS_NOT_DONE_AGAIN.md`: what is done and is not done again, where every output is kept, the next free
 run number (993). (2) This page. (3) Markets `CLAUDE.md`, the standing rules of the research: THE FOUR JOBS, THE TRADING PLAN FIRST, NOTHING
-IS DONE TWICE, and the amendment of 2026-12-25 on the program's starts. (4) Of `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md` (THE ONLY
+IS DONE TWICE, and NO HARDCODED TICK TIMES, AND NOTHING IS OBSERVATION. (4) Of `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md` (THE ONLY
 FILE USED FOR RESEARCH RESULTS) only the entries of the job at hand: S-18, N-18, N-20, H-16, ST-06 MADE AGAIN, X-04, and ST-03 OPENED with
 N-19. (5) `root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Thirty-ninth session", only from my word "just focus on the trades that we
 can already predict" to its end.
@@ -32,8 +32,8 @@ read the free disk before anything that writes more than 1 GB; commit records at
 
 MY WORDS THAT SET THE WORK (2026-12-25): "just focus on the trades that we can already predict and get a functioning trading plan going with
 the hundreds of trades that we are good with. That and finish any tickets to get the new agent plan finish so we can start trading ASAP";
-"We want to know when to start a trade. That's essential ... by predict I mean when to start it, how long to hold and when to exit"; "Yes,
-use the exhaustion starts if the price table shows they carry"; "And we did new calcs that aren't based on crypto".
+"We want to know when to start a trade. That's essential ... by predict I mean when to start it, how long to hold and when to exit"; "And
+we did new calcs that aren't based on crypto".
 
 WHERE IT STANDS (the one file has it whole; PROVISIONAL AND GROSS; each trade day its own):
 - START, IN PRICE (S-18, read by reviewer 992): THE STORED PROGRAM'S EXHAUSTION STARTS DO NOT CARRY in the program's direction: the quote leans
