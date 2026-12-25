@@ -589,6 +589,9 @@ Open questions already written down (each stays here until a finding answers it)
   HIS WORD ON THE STARTS (2026-12-25): "Yes, use the exhaustion starts if the price table shows they carry": the stored program's own starts
   may be the plan's starts ON THAT CONDITION (Markets `CLAUDE.md`, the rule of 2026-11-23 amended); its own endings, its price and result figures
   and its fee marks stay observation only.
+  AND (the same hour): "And we did new calcs that aren't based on crypto": the price table is made for EVERY KIND OF START, each its own: the
+  stored program's exhaustion starts; every stored move of the natural gas calculations at its first step and at its second step (runs of the
+  best bid, runs of the best ask, trade legs); the 32 rules' own openings; the beginning of each hump of the 20-second line begun on a trade.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
