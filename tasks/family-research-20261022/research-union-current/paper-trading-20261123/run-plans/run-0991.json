@@ -1,0 +1,24 @@
+{
+ "run": 991,
+ "session": "session_017eY1WPiqPBmup6pbXd6qfx",
+ "agent": "scout",
+ "model": "haiku (the scout's agent file)",
+ "task": "the trading path as the code has it today (Greg, 2026-12-25: a functioning trading plan on the trades we can already call, so trading can start): where a strategy's entry, hold and exit pieces are registered and handed to a decider, what the engine and the paper runner read, what a skip is, and where each found piece's reading is or is not made at the tick; locate and quote only, nothing judged",
+ "written_before_the_run_started": true,
+ "max_model_calls": 90,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 90,
+ "max_tokens": 2500000,
+ "max_wall_clock_s": 5400,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the harness's total for the run when it ends (input and output together); the transcript's sum is recorded beside it",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "locate mode; only Read and Grep; each figure is reported against and the scout goes on to the end of its list",
+ "tickets": [
+  "50",
+  "42"
+ ]
+}
