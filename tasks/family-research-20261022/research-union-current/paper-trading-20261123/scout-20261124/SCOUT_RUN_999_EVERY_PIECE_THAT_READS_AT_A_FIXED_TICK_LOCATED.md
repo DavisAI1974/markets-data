@@ -254,7 +254,7 @@ Platform checkout: /home/user/paper-trading-platform/paper_platform/
 - CL09.json:13 "max_steps": 1 and "no_trade": true. END.
 - CL11.json:13 "max_steps": 2. END.
 - CL14.json:13 "max_steps": "$run_steps". END (run's step count; not a fixed number).
-- CL16.json:8 spec text: "We can make a 31 trade strategy if needed. The 30 is a jumping off point, not the limit" and "6 of 52 and 34 of 149 steps of the quote on the two recordings of 2026-11-23". OTHER (counts in the spec text).
+- CL16.json:8 spec text: "We can make a 31 trade strategy if needed. The 30 is a jumping off point, not the limit" and "N of N and N of N [the two figures of the tastytrade sandbox's recordings, written by the scout as it found them, taken out of this report by the main session on Greg's word of 2026-12-25, "Take sandbox counts out"] steps of the quote on the two recordings of 2026-11-23". OTHER (counts in the spec text).
 - CL16.json:5 and CL17.json:5: "reads_unsided_prints": true. READ PLACE (reads a print with no side; not a time).
 - CL05.json:7: spec text mentions "exhaustion_20s" (the 20-second line) and "the rows". READ PLACE.
 - CL01.json:16 and the other CL01-CL15 files: closes_when lines (for example "first_step_back_of_the_run", "standing_facts_lost", "reloaded_order_left_the_book", "swept_quote_stepped_back"). EXIT (no count).
@@ -487,7 +487,7 @@ Every rule file below was read whole with the Read tool, so no line is shown cut
 - :8 spec: "- DECIDED AT: that print." READ PLACE.
 - :8 spec: "- CLOSES: at that quote's first step back. RIGHT if that quote stepped further the same way first; WRONG if the step back came first." EXIT (first step back).
 - :8 spec: "- OPENS AGAIN: at the next such step. The same run of the quote never opens a second trade." START; OTHER ("a second trade": a count of trades per run, stated as a rule).
-- :8 spec: "- BEHIND IT: no count. Seen on the tastytrade sandbox feed only (6 of 52 and 34 of 149 steps of the quote on the two recordings of 2026-11-23); what followed such a step has not been counted anywhere." OTHER (counts of steps in the sandbox note, reported as written; not a rule count).
+- :8 spec: "- BEHIND IT: no count. Seen on the tastytrade sandbox feed only (N of N and N of N [the two figures of the tastytrade sandbox's recordings, written by the scout as it found them, taken out of this report by the main session on Greg's word of 2026-12-25, "Take sandbox counts out"] steps of the quote on the two recordings of 2026-11-23); what followed such a step has not been counted anywhere." OTHER (counts of steps in the sandbox note, reported as written; not a rule count).
 - :10 arms_on, "unsided_print_showed_a_quote_step_of_a_new_run" START.
 - :13 reason, "unsided print showed {quote} step {direction_word}" OTHER.
 - :17 closes_when, "first_step_back_of_the_quote_after_the_unsided_step" EXIT.
