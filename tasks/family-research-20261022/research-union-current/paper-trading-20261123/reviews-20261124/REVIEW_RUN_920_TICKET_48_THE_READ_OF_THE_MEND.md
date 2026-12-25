@@ -1,8 +1,8 @@
-# Reviewer run 920 (Opus), ticket 48: the read of the mend of the key fields, then of the cases
+# Reviewer run 920 (Opus), ticket 48: the read of the mend of the key fields, then of the cases, of the mend's follow-up and of the plan tables
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1 of 3
+## Hand-back 1 of 4
 
 # Reviewer run 920 (Opus): ticket 48, the read of the mend of the key fields
 
@@ -122,7 +122,7 @@ For the best bid's and best ask's DIRECTION count, A may take away few second pi
 
 **Limits.** Tool calls: Bash 30 run, 2 more refused before they started because a message came first; the hand-back is apart. Nothing else was used. My scans peaked at 2,290 MB against the 2 GB "light" figure, and one early scan was stopped at 170 seconds and made again in smaller parts. The scan and its outputs are in `/tmp/claude-0/s/586082708822/scratchpad/r920/` (`scan.py`, `an.py`, `an2.out`, `cmp5.py`) and need not be made again unless the T1 files change.
 
-## Hand-back 2 of 3
+## Hand-back 2 of 4
 
 # Reviewer run 920 (Opus): ticket 48, the read of builder 966's Part A (the cases)
 
@@ -241,7 +241,7 @@ The two kinds must be kept apart in Part B; joined, one can hide the other.
 Tool calls for this read: Bash 17 (one ended without running my script because the research lock stayed busy, and was made again), Read 1, and this hand-back. The run so far: Bash 47, Read 1, plus 2 refused, against 50. The next short read will go past that figure. Nothing in any repository or working copy was changed; my scripts are `m966.py`, `m2.py` and `m3.py` in `/tmp/claude-0/s/586082708822/scratchpad/r920/`.
 
 
-## Hand-back 3 of 3
+## Hand-back 3 of 4
 
 # Reviewer run 920 (Opus): ticket 48, the short read of builder 919's follow-up (`9551c6e` against `37656c1`), points A to D
 
@@ -299,4 +299,118 @@ The diff touches none of the `refuse_unseen` calls. They still stand in `Day`, `
 2. The line about the two sentences in the old laying. Main session's to write.
 
 Tool calls for this read: Bash 5 (the first two ended with an error code, one from a wrong `tail` option after the diff had printed), and this hand-back. The run so far: Bash 52, Read 1, plus 2 refused, against 50: the figure is passed and I go on, as you said. Nothing in any repository or working copy was changed; my script is `/tmp/claude-0/s/586082708822/scratchpad/r920/w1.py`.
+
+
+## Hand-back 4 of 4
+
+# Reviewer run 920 (Opus): ticket 48, read (2): builder 966's plan command (`ab80903`) and its finding on ST-03
+
+## The answer
+
+- **The plan table's figures stand.** I counted all 168 lines of the small table again with my own script: none differs. No trade falls away, and 2023-10-18 is refused.
+- **The "known at the tick" labels hold**, with one wording to mend and one limit to say (section 2).
+- **What the table calls is HOLD, not START.** Every trade in it starts where the stored program started it, on the side the program took. The table does not say when to start or which way, and it gives no exit moment. This bears on Greg's question.
+- **The ST-03 finding is so.** 208 | 230 | 115 was made with only each day's first twenty pieces and the 32 block laid. With every reading laid it is 6 | 16 | 18 by ticks. That is a named fault, and the entry can be opened.
+- **But 6 | 16 | 18 must not be read as "explained".** The same pieces also turn away about nine in ten of the trades the base already had right (section 4).
+
+## 1. The figures
+
+- **Small table:** cells taken, trades taken, with, against, the split by lean, and trades skipped match on 168 of 168 lines, at both floors.
+- **Large table:** for every pair, base, direction and measure, the cells add up to all the trades of the direction, or for ST-02 to all the trades open at 200 ticks.
+- **The quote's next change from the start tick:** all 106 N-03 lines by ticks match the stored `after` files, bid and ask.
+- **Tape speed so far:** my own count of the words that change is the same: up 240 | 262 | 183, down 241 | 274 | 179.
+
+What the table says by ticks, floor 15, for the forms known at the tick. "With" is the end third the cell leans to, "against" the other end.
+
+| Base | Direction | 2023-10-02 with / middle / against (taken of all) | 2023-10-03 | 2023-10-17 |
+|---|---|---|---|---|
+| N-03 | up | 331/286/256 (873 of 888) | 343/309/255 (907 of 946) | 300/269/232 (801 of 835) |
+| N-03 | down | 196/188/152 (536 of 906) | 335/304/277 (916 of 949) | 217/178/140 (535 of 837) |
+| ST-01, speed so far | up | 374/247/151 (772 of 888) | 375/288/177 (840 of 946) | 355/236/131 (722 of 835) |
+| ST-01, speed so far | down | 412/287/165 (864 of 906) | 417/293/158 (868 of 949) | 375/247/124 (746 of 837) |
+| ST-03 | up | 334/290/248 (872 of 888) | 353/309/263 (925 of 946) | 307/274/241 (822 of 835) |
+| ST-03 | down | 323/300/269 (892 of 906) | 344/313/276 (933 of 949) | 323/275/223 (821 of 837) |
+
+ST-02 at 200 ticks, right / wrong (nothing in the middle):
+
+| Result | Direction | 2023-10-02 | 2023-10-03 | 2023-10-17 |
+|---|---|---|---|---|
+| Program | up | 278/179 | 282/214 | 257/181 |
+| Program | down | 279/210 | 240/166 | 228/158 |
+| Quote | up | 278/179 | 303/193 | 241/197 |
+| Quote | down | 118/98 | 195/187 | 169/180 |
+
+How to read it:
+- **ST-01 with the speed so far carries.** Between the two ends about seven in ten go with the lean, on every trade day and both directions, with leans that do not use the day itself. Counting the middle third, that is a little under half of the trades taken.
+- **N-03 and ST-03 alone lean modestly.** With no reading at all, each third holds a third of the trades.
+- **ST-02 against the quote, downs, is about even**, and below even on 2023-10-17. The ups lean on all three trade days.
+- **Hardly anything is skipped** by most bases, so this rule does not pick out a small group of good trades.
+
+## 2. The labels
+
+**They hold.**
+- `speed_so_far` places a trade among the trades of its direction started so far, itself included. My own count uses no later trade and gives the same words.
+- The speed as stored is rightly labelled "only afterwards", and its lines are kept apart. By ticks and tape trades it puts fewer trades against the lean than the so-far form in every line, so the as-stored figures must not be quoted for a plan.
+- The first few trades of a trade day are placed among very few. The first two of each direction always read `middle`.
+
+**To mend or say:**
+1. **ST-03 "the tick before the start"** should read "just before the start", as in my read of Part A. Its cell is said own or other against the trade's SIDE, so the plan can use it only from the start tick, when the side is known.
+2. **The lean is known in time only for 2023-10-17.** For 2023-10-02 both leans come from later trade days, and for 2023-10-03 one does. That is allowed in research and READ-FIRST point 1 says so. But only the 2023-10-17 lines are what a plan could have done on the day.
+3. **`with_the_lean` on the ST-02 quote lines means "the call was right", not "the quote went with the trade".** `taken_in_cells_leaning_first` is where the quote is called to go WITH the trade. READ-FIRST should say so.
+4. **The floor of 15 counts the whole cell, the middle included.** The floor is a choice of ours, not Greg's figure.
+
+## 3. What the table does not hold, for the trading plan
+
+- **START and DIRECTION:** the start tick and the side are the stored program's. Its start rule reads the same 60-second line. CLAUDE.md keeps the program's own trades as observation, not a strategy input, unless Greg says. A plan built on these cells takes that start as given, and that is his to say.
+- **HOLD:** a third is a place among the whole trade day's trades. "Longest third" is no number of ticks a plan can act on until it is turned into one from other trade days.
+- **EXIT:** nothing here says when to get out. The length measured is the program's own ending.
+- **Result:** no line says what a trade gained. The quote's result over a whole trade is not stored and not made (READ-FIRST point 4 says so).
+
+So the "six in ten" and "seven in ten" groups are about how long a trade lasts once it has started. They are not a group whose start, hold and exit are all known.
+
+## 4. ST-03's unexplained list
+
+**The fault is as builder 966 says.**
+- The stored order files hold no `ordered_cells`, only `first_twenty` (20) and `block_32` (32).
+- Laying only those, my own count gives exactly the stored 208 | 230 | 115, 86 | 106 | 101 and 417 | 409 | 353, and the same number of all-six-pairs pieces (109 of the stored 891 lines).
+- The program was changed to lay every reading in `02a4f95` (2026-12-01), after ST-03 was made (2026-11-30). The stored output was not made again.
+
+**Laying every reading (183 for each measure and direction):**
+
+| Measure | stored | every reading | exceptions |
+|---|---|---|---|
+| Ticks | 208, 230, 115 | 6, 16, 18 | 517, 539, 464 |
+| Tape trades | 86, 106, 101 | 4, 16, 12 | 538, 559, 466 |
+| Seconds | 417, 409, 353 | 385, 407, 317 | 463, 434, 375 |
+
+Pieces leaning the same way on all six pairs, up / down: ticks 44/41 (stored 14/17), tape trades 47/38 (25/15), seconds 24/18 (21/17). None that qualified before is lost.
+
+**Is it chance?** Builder 966 left this open. I slid the readings against the results by a quarter, a half and three quarters of the trade day and counted the same way:
+- **By ticks** 2 to 14 pieces qualify when slid, against 41 to 44, and 307 to 535 exceptions stay unexplained. By tape trades it is 4 to 10 pieces and 283 to 496 exceptions. The fall is not mostly chance.
+- **By seconds** the slid counts (399 to 460 | 394 to 410 | 370 to 375) lie close to the real ones on the first two trade days. Little is shown there.
+
+**Why "explained" is too strong.** An exception counts as moved when ANY one qualifying piece moves it, and with over 40 pieces almost every exception meets one. I counted the other side, which the program does not write: the trades the base has RIGHT that at least one qualifying piece turns the wrong way.
+
+| Ticks | base right | turned away, stored pieces | turned away, every reading |
+|---|---|---|---|
+| 2023-10-02 | 657 | 277 | 590 |
+| 2023-10-03 | 697 | 265 | 622 |
+| 2023-10-17 | 630 | 299 | 535 |
+
+Tape trades are alike: 588 of 640 | 593 of 673 | 536 of 627. So 6 | 16 | 18 means "some piece leans the right way for it", not "the stack calls it". What the pieces give TOGETHER is not counted yet.
+
+**What was missed is useful for START's pre-birth readings.** H-11's record says none of the 20-second exhaustion line's readings is among the 109. With every reading laid, several are: its side and change at the tick before the start and at the hump the trade began in (ticks, up), and its change at the end of the trade before (ticks and tape trades). Also new: the bid and ask run directions, the 20-second flow, how the trade before ended, and the gap since it. They still speak to how LONG a trade lasts, not to when one starts.
+
+## 5. Trade day 2023-10-18
+
+`plan` refuses each day by name before anything is opened, and takes only the three trade days together. Builder 966 reports its 6 plan checks passed, the refusal among them. I did not run them again, and I opened nothing of that trade day.
+
+## Open after this read
+
+1. **The one file, main session's to write:** ST-03 and H-11 opened under the named fault, with both counts, the turned-away counts beside them, and the exhaustion-line sentence corrected. Part A's ST-03 places rest on the stored list and should say so.
+2. **Builder 966:** the three wordings of section 2 (points 1 to 3). No figure changes.
+3. **Before ST-03's pieces are used in a plan:** a count of what they do together on each trade, found on one trade day and tried on the others. Any-one-piece is not a rule a decider can follow.
+4. **For Greg:** whether the plan may take the stored program's start and side as its own start. The tables rest on that.
+
+Part B was not read. Tool calls for this read: Bash 8, and this hand-back. The run so far: Bash 60, Read 1, plus 2 refused, against 50. Nothing in any repository or working copy was changed; my scripts are `p1.py`, `p2.py` and `p3.py` in `/tmp/claude-0/s/586082708822/scratchpad/r920/`.
 
