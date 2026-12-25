@@ -1,6 +1,6 @@
 #run mattpocock-skills to stay focused and finish quickly
 
-Fortieth session. THERE IS NO START PAGE. Markets and markets-data are on branch `claude/sharp-franklin-ym3kc7` (Markets `35cfc17` or later;
+Fortieth session. THERE IS NO START PAGE. Markets and markets-data are on branch `claude/sharp-franklin-ym3kc7` (Markets `2a84c8f` or later;
 markets-data its tip); paper-trading-platform is unchanged on `ccr-b719bb19-vz3udq` (`65ad7b6`).
 
 READ FIRST, IN THIS ORDER, AND NOTHING ELSE WHOLE (my rule of 2026-12-25, NOTHING IS DONE TWICE): (1) THE LEDGER,
