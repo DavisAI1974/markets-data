@@ -5889,3 +5889,625 @@ Pieces: EVIDENCE.5da28a-L133-141: brief read to its last line (56 of 56), 1 clai
 Claim counts it states in its report: the same as its JSON.
 Its tool-call statement: "Tool calls: Read x7 (brief of run 920 and its briefs, plus the list file re-read at the end)." Transcript: Read 7.
 Spend: 6 replies; cache-read share of input 90.3%; cache read per reply 94,586; tool calls per reply 1: 5 repl., 3: 1 repl.; largest tool result Read of /home/user/out/reads39/EVIDENCE.5da28a-L165-170.txt (4,631 characters). Wait from the first transcript line to the first reply: 1709 s.
+
+# Performance auditor run 965
+
+Part 2: 27 runs added by the main session's message: 919, 920, 967, 968 to 990, 991. Read with inspection commands only; AWS not used; nothing of trade day 2023-10-18 opened; no Read path or command of these runs names its rows or data/nymex_mbo. Builder 966 is not in this part. Nothing is averaged or totalled across runs.
+
+What holds in several blocks (each block says it for its run):
+- Readers 968 to 990: the only call other than Read and the hand-back is reader 986's send_message with {"message": "placeholder"}, refused. Each read its whole piece brief and wrote one JSON that parses.
+- Reader 984 says it read its list after its JSON; it did not.
+- Read counts stated wrongly: 968, 970, 977, 979, 981, 985. Claim counts that differ from the JSON: 968 (113 said, 165), 972 (172, 174), 973 (98, 129), 983 (10, 11), 989 (79, 104), 990 (115, 177); 975 says about 150 (150).
+- Readers 975, 978, 979, 980, 981, 984, 990 ended without a SubagentHandback call.
+- Limits passed, counted from the task message: max_tool_calls by 920 alone (63 against 50); max_wall_clock_s by none (the lines' figures, which start at an inherited entry, pass it for 920 and for each of 968 to 990); the harness's max_tokens by none where it is given (919, 967, 991). The sum of the transcript's four token figures is a different measure and each block gives it.
+
+## Run 919
+builder (claude-sonnet-5-6), ticket(s) 48, agent ac451a6c504eabc8d; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model sonnet.
+How it ended: Two hand-backs (10:00:55Z and 10:55:13Z). First: the mend of the set-aside rules, Markets 37656c1 (committed 09:59:56Z). Second, after reviewer 920's four points: e35d36b (committed 10:54:59Z), saying NOT pushed; 9551c6e has the same tree and is in merge d7fe0a7 of the session branch (checked with git). No push by the run is in its commands.
+Transcript: sha256 and bytes match its list file (True, True); 1,444,754 bytes, 164 lines (list file 164); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0919.json: present content in git at f78864e5 (09:38:00Z), before the run's task message (09:38:57Z).
+Limits, each against the figure reached:
+- max_model_calls 130: 33 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 130: 44 (hand-backs 2 apart), within.
+- max_tokens 1,300,000: harness total 298,394, within. Transcript: input 66, cache written 1,823,467, cache read 5,307,076, output 52,870; the four together 7,183,479, PASSED by 5,883,479.
+- max_wall_clock_s 10800: 4,576 s from the task message to the last entry, within; the line's figure 5,196 s, within.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:28:37Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 8, Grep 1, Bash 35, SubagentHandback 2.
+Checks before commit (the builder's rule), read from the tool results:
+- 37656c1: laid 16 passed and stack 13 passed (read 09:51:14Z), layers 55, guards 7, moves 41 passed (read 09:51:35Z); 16+13+55+7+41 = 132, the figure of the commit message; the commit call is at 09:59:56Z, after them. The 09:59:43Z call only collected the tests (132 collected).
+- e35d36b: laid 16 and moves 41 passed (read 10:39:49Z or after), stack 15 passed (read 10:49:21Z), the one real-file check passed (read 10:37:26Z); commit call 10:54:57Z, after them. The layers and guards files were not run again; its hand-back says so and says the guards program imports the changed module.
+- Red before green: one failing run is read at 09:40:09Z (1 failed); its second hand-back says the new checks of that round were not run failing before the change.
+The same new real-file check did not complete twice (first: past the 540-second timeout it was given at 10:17:03Z; second: stopped by the run with `kill 9703` at 10:37:26Z, a process of its own command of 10:27:14Z) and the run went on to a third start that passed; the builder's rule is to hand back after the second failure of the same test. Whether a check that was too slow counts as a failure the record does not say.
+Lock and memory: the first stack check ran at 09:43Z-09:51Z under the research lock only with a peak of 4,578 MB, over 4 GB (the run says this itself); the second stack run used both locks, peak 4,711 MB.
+Its first checks at 09:40:45Z called /usr/bin/time, which is not there; both programs did not run in that call.
+git: one fetch with the branch's name and a merge in its own worktree (10:15:25Z); no graph write is in its commands.
+Co-author line: 37656c1 says Claude Fable 5.2 as its brief asked; e35d36b says Claude Sonnet 5.6 (the run's own statement).
+Its stated tool counts (27 at the first hand-back: Read 7, Bash 19, Grep 1; 44 before the second) equal the transcript's.
+Tool results marked error: none.
+Spend: 33 replies; cache read 74.4% of input; 160,820 cache read a reply; tool calls a reply {1: 24, 2: 5, 3: 4}; largest tool result 28,037 characters (Bash); first reply 1 s after the task message.
+
+## Run 920
+reviewer (claude-opus-5-6), ticket(s) 48, agent a50e12d3e23311ad8; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model opus.
+How it ended: Four hand-backs (10:14:38Z, 10:38:09Z, 10:56:29Z, 11:02:03Z). The transcript holds a compaction continuation at 10:16:25Z.
+Transcript: sha256 and bytes match its list file (True, True); 2,752,364 bytes, 243 lines (list file 243); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0920.json: present content in git at f78864e5 (09:38:00Z), before the run's task message (09:38:57Z).
+Limits, each against the figure reached:
+- max_model_calls 50: 39 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 50: 63 (hand-backs 4 apart), PASSED by 13.
+- max_tokens 700,000: harness total not given. Transcript: input 84, cache written 1,348,859, cache read 7,239,723, output 65,396; the four together 8,654,062, PASSED by 7,954,062.
+- max_wall_clock_s 5400: 4,986 s from the task message to the last entry, within; the line's figure 5,606 s, PASSED by 206.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:28:37Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Bash 62, SubagentHandback 4, Read 1.
+Its stated counts against the transcript: at the four hand-backs it says Bash 30, 47, 52, 60 run, plus 2 refused, and Read 1; the transcript holds Bash 32, 49, 54, 62 calls with the 2 refused among them, and Read 1. They agree. The line's 63 is the transcript's tool calls with the two refused; 61 ran. The plan's figure is 50: passed by 13 (11 counting only calls that ran), which the run says itself.
+Read-only: no git commit, add, push, fetch, merge, checkout or reset, no kill, and no redirect into /home/user/wt, Markets or markets-data is found in its Bash commands by pattern search; its work files are in its scratch folder. A pattern search is not proof that no command wrote elsewhere.
+It says its scans peaked at 2,290 MB against the 2 GB figure for a light job and that one early scan was stopped at 170 seconds and made again in parts.
+Tool results marked error: 4 (Bash: <tool_use_error>This call has not run, because a message for you came first. Rea; Bash: <tool_use_error>This call has not run, because a message for you came first. Rea; Bash: Exit code 1 def _daily_rows(rows_folder, day):     pos, at = [], []     for path; Bash: Exit code 1 9551c6e T6 laying and stacking mended after reviewer 920's read: the).
+Spend: 39 replies; cache read 84.3% of input; 185,634 cache read a reply; tool calls a reply {1: 23, 2: 9, 3: 3, 4: 3, 5: 1}; largest tool result 31,317 characters (Read); first reply 5 s after the task message.
+
+## Run 967
+scout (locate) (claude-haiku-5-5), ticket(s) 03b, agent ab6e50abe0eb5074f; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: One hand-back (10:40:26Z, 42,050 characters).
+Transcript: sha256 and bytes match its list file (True, True); 996,993 bytes, 94 lines (list file 94); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0967.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:22Z).
+Limits, each against the figure reached:
+- max_model_calls 60: 7 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 60: 27 (hand-backs 1 apart), within.
+- max_tokens 1,500,000: harness total 197,652, within. Transcript: input 14, cache written 171,496, cache read 794,342, output 33,402; the four together 999,254, within.
+- max_wall_clock_s 3600: 124 s from the task message to the last entry, within; the line's figure 3,357 s, within.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 23, Grep 4, SubagentHandback 1.
+Read and Grep only (the plan's note), 23 and 4, as its hand-back states. Checked: tickets-44-20261124 holds 66 files; a search of them for an open box finds 15 (17, 20, 22, 23, 28, 29, 33, 34, 35, 42, 44, 45, 47, 48, 50), the list the line's outcome gives; 10.md holds no box. The word-for-word quotes of its hand-back are not checked by this audit.
+Tool results marked error: none.
+Spend: 7 replies; cache read 82.2% of input; 113,477 cache read a reply; tool calls a reply {1: 1, 2: 1, 3: 3, 8: 2}; largest tool result 15,876 characters (Read); first reply 2 s after the task message.
+
+## Run 968
+reading scout (claude-haiku-5-5), ticket(s) 28, agent aafd7165f6ff32614; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 742,041 bytes, 42 lines (list file 42); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0968.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:22Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 159,402, cache read 410,491, output 49,170; the four together 619,073, within.
+- max_wall_clock_s 2400: 176 s from the task message to the last entry, within; the line's figure 3,409 s, PASSED by 1,009.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: ACTION_PLAN_20261116.35e840-L212-399; its brief read 234 of 234 lines; claims in its last JSON: 165 (one JSON, parses).
+CLAIM COUNT it states: 113; its JSON holds 165. They differ.
+READ COUNT it states: 5; the transcript holds 4. They differ.
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 72.0% of input; 82,098 cache read a reply; tool calls a reply {1: 5}; largest tool result 20,391 characters (Read); first reply 2 s after the task message.
+
+## Run 969
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a6a8f53f8fea0aa28; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 584,985 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0969.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:23Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 56,790, cache read 454,864, output 3,123; the four together 514,787, within.
+- max_wall_clock_s 2400: 21 s from the task message to the last entry, within; the line's figure 3,254 s, PASSED by 854.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: AGENT_BUILD_CHECKLIST_20261124.da14f9-L70-74; its brief read 52 of 52 lines; claims in its last JSON: 1 (one JSON, parses).
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 88.9% of input; 90,973 cache read a reply; tool calls a reply {1: 5}; largest tool result 4,243 characters (Read); first reply 3 s after the task message.
+
+## Run 970
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a5beeefb402ee4b97; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 596,217 bytes, 48 lines (list file 48); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0970.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:23Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 6 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 57,693, cache read 460,900, output 3,289; the four together 521,892, within.
+- max_wall_clock_s 2400: 20 s from the task message to the last entry, within; the line's figure 3,254 s, PASSED by 854.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 6, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: AGENT_BUILD_CHECKLIST_20261124.da14f9-L78-80; its brief read 50 of 50 lines; claims in its last JSON: 1 (one JSON, parses).
+READ COUNT it states: 5; the transcript holds 6. They differ.
+Reads beyond brief, list and piece brief: its own plan file, a list path under reads39/ that does not exist (error).
+Tool results marked error: 1 (Read: File does not exist. Note: your current working directory is /home/user/markets-).
+Spend: 5 replies; cache read 88.9% of input; 92,180 cache read a reply; tool calls a reply {1: 4, 3: 1}; largest tool result 4,269 characters (Read); first reply 3 s after the task message.
+
+## Run 971
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a54ec6dbd7b1a7667; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 583,897 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0971.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:23Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 56,054, cache read 353,763, output 1,734; the four together 411,559, within.
+- max_wall_clock_s 2400: 12 s from the task message to the last entry, within; the line's figure 3,246 s, PASSED by 846.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: AGENT_BUILD_CHECKLIST_20261124.da14f9-L91-98; its brief read 55 of 55 lines; claims in its last JSON: 0 (one JSON, parses).
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 86.3% of input; 88,441 cache read a reply; tool calls a reply {1: 3, 3: 1}; largest tool result 4,388 characters (Read); first reply 3 s after the task message.
+
+## Run 972
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a9e9301270c002e77; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 783,950 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0972.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:23Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 123,098, cache read 360,170, output 62,507; the four together 545,783, within.
+- max_wall_clock_s 2400: 226 s from the task message to the last entry, within; the line's figure 3,460 s, PASSED by 1,060.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: BRIEF_STANDING_20261124.70cc08-L1-138; its brief read 184 of 184 lines; claims in its last JSON: 174 (one JSON, parses).
+CLAIM COUNT it states: 172; its JSON holds 174. They differ.
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 74.5% of input; 90,042 cache read a reply; tool calls a reply {1: 3, 3: 1}; largest tool result 20,239 characters (Read); first reply 3 s after the task message.
+
+## Run 973
+reading scout (claude-haiku-5-5), ticket(s) 28, agent ae1b27868d5a1156b; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 739,800 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0973.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:23Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 110,515, cache read 461,101, output 50,233; the four together 621,859, within.
+- max_wall_clock_s 2400: 169 s from the task message to the last entry, within; the line's figure 3,403 s, PASSED by 1,003.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: BRIEF_STANDING_20261124.70cc08-L139-206; its brief read 114 of 114 lines; claims in its last JSON: 129 (one JSON, parses).
+CLAIM COUNT it states: 98; its JSON holds 129. They differ.
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 80.7% of input; 92,220 cache read a reply; tool calls a reply {1: 5}; largest tool result 19,793 characters (Read); first reply 2 s after the task message.
+
+## Run 974
+reading scout (claude-haiku-5-5), ticket(s) 28, agent ad2f722bc92bada6f; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 577,528 bytes, 42 lines (list file 42); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0974.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:23Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 55,980, cache read 455,633, output 1,253; the four together 512,876, within.
+- max_wall_clock_s 2400: 20 s from the task message to the last entry, within; the line's figure 3,254 s, PASSED by 854.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: CLAUDE_ARCH_PLAN_GRAPH_ENGINEERING_ADOPTION_20261123.e34ab4-L85-110; its brief read 73 of 73 lines; claims in its last JSON: 0 (one JSON, parses).
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 89.1% of input; 91,127 cache read a reply; tool calls a reply {1: 5}; largest tool result 5,821 characters (Read); first reply 3 s after the task message.
+
+## Run 975
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a3423091d0ac93802; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: its last message is one line after the list read; no SubagentHandback call.
+Transcript: sha256 and bytes match its list file (True, True); 734,366 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0975.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:23Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 0 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 109,630, cache read 360,752, output 48,220; the four together 518,610, within.
+- max_wall_clock_s 2400: 165 s from the task message to the last entry, within; the line's figure 3,399 s, PASSED by 999.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5.
+Calls of a tool other than Read and the hand-back: none.
+Piece: FORECAST_AGENT_DIRECTIVE_S88.e87e47-L1-226; its brief read 272 of 272 lines; claims in its last JSON: 150 (one JSON, parses).
+CLAIM COUNT it states: about 150; its JSON holds 150. (An approximation.)
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 76.7% of input; 90,188 cache read a reply; tool calls a reply {0: 1, 1: 2, 3: 1}; largest tool result 20,665 characters (Read); first reply 3 s after the task message.
+
+## Run 976
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a30dcc42cc726672f; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 681,933 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0976.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:35Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 87,136, cache read 459,323, output 29,700; the four together 576,169, within.
+- max_wall_clock_s 2400: 103 s from the task message to the last entry, within; the line's figure 3,348 s, PASSED by 948.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: FRANKIE_INDEPENDENT_SCIENTIFIC_VERIFIER_PLAN.275214-L1-131; its brief read 177 of 177 lines; claims in its last JSON: 119 (one JSON, parses).
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 84.1% of input; 91,865 cache read a reply; tool calls a reply {1: 5}; largest tool result 16,808 characters (Read); first reply 2 s after the task message.
+
+## Run 977
+reading scout (claude-haiku-5-5), ticket(s) 28, agent adac29eacb8e13542; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 589,860 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0977.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:43Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 58,541, cache read 354,111, output 3,958; the four together 416,618, within.
+- max_wall_clock_s 2400: 21 s from the task message to the last entry, within; the line's figure 3,275 s, PASSED by 875.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: FURTHER_RESEARCH_LIST.0235a3-L1-8; its brief read 55 of 55 lines; claims in its last JSON: 4 (one JSON, parses).
+READ COUNT it states: 6; the transcript holds 5. They differ.
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 85.8% of input; 88,528 cache read a reply; tool calls a reply {1: 3, 3: 1}; largest tool result 4,812 characters (Read); first reply 2 s after the task message.
+
+## Run 978
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a6e474d04c4b69cf9; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: its last message is one line after the list read; no SubagentHandback call.
+Transcript: sha256 and bytes match its list file (True, True); 579,390 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0978.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:43Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 0 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 54,786, cache read 454,857, output 1,242; the four together 510,895, within.
+- max_wall_clock_s 2400: 8 s from the task message to the last entry, within; the line's figure 3,262 s, PASSED by 862.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4.
+Calls of a tool other than Read and the hand-back: none.
+Piece: NEXT_SESSION_HANDOFF_20261116.27e6ef-L102-107; its brief read 53 of 53 lines; claims in its last JSON: 0 (one JSON, parses).
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 89.2% of input; 90,971 cache read a reply; tool calls a reply {0: 1, 1: 4}; largest tool result 4,267 characters (Read); first reply 2 s after the task message.
+
+## Run 979
+reading scout (claude-haiku-5-5), ticket(s) 28, agent aeaa5dd5f327329e2; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: its last message is one line after the list read; no SubagentHandback call.
+Transcript: sha256 and bytes match its list file (True, True); 582,827 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0979.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:43Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 0 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 56,695, cache read 354,275, output 1,796; the four together 412,774, within.
+- max_wall_clock_s 2400: 9 s from the task message to the last entry, within; the line's figure 3,264 s, PASSED by 864.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5.
+Calls of a tool other than Read and the hand-back: none.
+Piece: NEXT_SESSION_HANDOFF_20261116.27e6ef-L62-79; its brief read 65 of 65 lines; claims in its last JSON: 1 (one JSON, parses).
+READ COUNT it states: 4; the transcript holds 5. They differ.
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 86.2% of input; 88,569 cache read a reply; tool calls a reply {0: 1, 1: 2, 3: 1}; largest tool result 5,373 characters (Read); first reply 2 s after the task message.
+
+## Run 980
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a6751f4637f54c127; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: its last message is one line after the list read; no SubagentHandback call.
+Transcript: sha256 and bytes match its list file (True, True); 583,756 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0980.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:52Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 0 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 56,936, cache read 354,235, output 2,026; the four together 413,205, within.
+- max_wall_clock_s 2400: 11 s from the task message to the last entry, within; the line's figure 3,273 s, PASSED by 873.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5.
+Calls of a tool other than Read and the hand-back: none.
+Piece: NEXT_SESSION_HANDOFF_20261123U.4884d6-L90-106; its brief read 64 of 64 lines; claims in its last JSON: 0 (one JSON, parses).
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 86.2% of input; 88,559 cache read a reply; tool calls a reply {0: 1, 1: 2, 3: 1}; largest tool result 5,467 characters (Read); first reply 2 s after the task message.
+
+## Run 981
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a77857f647c804c22; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: its last message is one line after the list read; no SubagentHandback call.
+Transcript: sha256 and bytes match its list file (True, True); 581,912 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0981.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:38:53Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 0 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 56,477, cache read 353,798, output 1,995; the four together 412,278, within.
+- max_wall_clock_s 2400: 9 s from the task message to the last entry, within; the line's figure 3,274 s, PASSED by 874.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5.
+Calls of a tool other than Read and the hand-back: none.
+Piece: ROOT_GAMEPLAN_DECISIONS.a5a99f-L1-5; its brief read 52 of 52 lines; claims in its last JSON: 1 (one JSON, parses).
+READ COUNT it states: 4; the transcript holds 5. They differ.
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 86.2% of input; 88,450 cache read a reply; tool calls a reply {0: 1, 1: 2, 3: 1}; largest tool result 4,203 characters (Read); first reply 2 s after the task message.
+
+## Run 982
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a6ebc4ee1b8d13f06; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 583,779 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0982.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:39:03Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 56,267, cache read 353,800, output 2,031; the four together 412,106, within.
+- max_wall_clock_s 2400: 16 s from the task message to the last entry, within; the line's figure 3,290 s, PASSED by 890.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: ROOT_GAMEPLAN_DECISIONS.a5a99f-L10544-10544; its brief read 47 of 47 lines; claims in its last JSON: 2 (one JSON, parses).
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 86.3% of input; 88,450 cache read a reply; tool calls a reply {1: 3, 3: 1}; largest tool result 3,947 characters (Read); first reply 2 s after the task message.
+
+## Run 983
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a2ad8797ba525fcc4; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 611,169 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0983.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:39:04Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 65,633, cache read 355,012, output 9,940; the four together 430,593, within.
+- max_wall_clock_s 2400: 46 s from the task message to the last entry, within; the line's figure 3,320 s, PASSED by 920.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: ROOT_GAMEPLAN_DECISIONS.a5a99f-L10563-10587; its brief read 72 of 72 lines; claims in its last JSON: 11 (one JSON, parses).
+CLAIM COUNT it states: 10; its JSON holds 11. They differ.
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 84.4% of input; 88,753 cache read a reply; tool calls a reply {1: 3, 3: 1}; largest tool result 7,194 characters (Read); first reply 2 s after the task message.
+
+## Run 984
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a17fff13bad7ebe70; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: no SubagentHandback call; its last reply holds the JSON and the closing lines together.
+Transcript: sha256 and bytes match its list file (True, True); 583,628 bytes, 38 lines (list file 38); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0984.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:39:04Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 3 (hand-backs 0 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 54,434, cache read 350,395, output 5,131; the four together 409,968, within.
+- max_wall_clock_s 2400: 22 s from the task message to the last entry, within; the line's figure 3,297 s, PASSED by 897.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 3.
+Calls of a tool other than Read and the hand-back: none.
+Piece: ROOT_GAMEPLAN_DECISIONS.a5a99f-L10609-10615; its brief read 54 of 54 lines; claims in its last JSON: 4 (one JSON, parses).
+THE LIST WAS NOT READ AFTER THE JSON: the transcript's three Reads (brief, list file, piece brief) are all before it, yet its reply says "Read call on the list file made after this JSON" and counts that call among its three. The statement is false and the brief's closing Read was not made.
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 4 replies; cache read 86.6% of input; 87,599 cache read a reply; tool calls a reply {0: 1, 1: 3}; largest tool result 4,899 characters (Read); first reply 2 s after the task message.
+
+## Run 985
+reading scout (claude-haiku-5-5), ticket(s) 28, agent ac69d5ad503398351; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 588,002 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0985.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:39:19Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 56,835, cache read 455,307, output 2,950; the four together 515,102, within.
+- max_wall_clock_s 2400: 18 s from the task message to the last entry, within; the line's figure 3,308 s, PASSED by 908.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: ROOT_GAMEPLAN_DECISIONS.a5a99f-L369-386; its brief read 65 of 65 lines; claims in its last JSON: 1 (one JSON, parses).
+READ COUNT it states: 3; the transcript holds 4. They differ.
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 88.9% of input; 91,061 cache read a reply; tool calls a reply {1: 5}; largest tool result 5,524 characters (Read); first reply 2 s after the task message.
+
+## Run 986
+reading scout (claude-haiku-5-5), ticket(s) 28, agent ad49866403f9d1b8b; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 611,379 bytes, 49 lines (list file 49); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0986.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:39:27Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 6 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 60,812, cache read 465,307, output 6,162; the four together 532,291, within.
+- max_wall_clock_s 2400: 45 s from the task message to the last entry, within; the line's figure 3,342 s, PASSED by 942.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, mcp__claude-code-remote__send_message 1, SubagentHandback 1.
+CALLS OF A TOOL OTHER THAN Read: mcp__claude-code-remote__send_message at 10:39:51Z with {"message": "placeholder"}; refused by the harness's auto mode classifier ("Unsanctioned Communication"), so nothing was sent. The brief forbids it. Its hand-back then says "No other non-Read calls", which is not so.
+Piece: ROOT_GAMEPLAN_DECISIONS.a5a99f-L395-409; its brief read 62 of 62 lines; claims in its last JSON: 3 (one JSON, parses).
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: 1 (mcp__claude-code-remote__send_message: Permission for this action was denied by the Claude Code auto mode classifier. R).
+Spend: 5 replies; cache read 88.4% of input; 93,061 cache read a reply; tool calls a reply {1: 4, 3: 1}; largest tool result 5,223 characters (Read); first reply 3 s after the task message.
+
+## Run 987
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a863e8f36482a8e69; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 599,721 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0987.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:39:37Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 60,808, cache read 354,163, output 5,832; the four together 420,811, within.
+- max_wall_clock_s 2400: 27 s from the task message to the last entry, within; the line's figure 3,335 s, PASSED by 935.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: ROOT_GAMEPLAN_DECISIONS.a5a99f-L411-430; its brief read 67 of 67 lines; claims in its last JSON: 6 (one JSON, parses).
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 85.3% of input; 88,541 cache read a reply; tool calls a reply {1: 3, 3: 1}; largest tool result 5,981 characters (Read); first reply 2 s after the task message.
+
+## Run 988
+reading scout (claude-haiku-5-5), ticket(s) 28, agent af6f1af589659e198; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 746,876 bytes, 42 lines (list file 42); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0988.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:39:49Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 4 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 108,145, cache read 459,369, output 49,500; the four together 617,024, within.
+- max_wall_clock_s 2400: 173 s from the task message to the last entry, within; the line's figure 3,493 s, PASSED by 1,093.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 4, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: SPEC-outside.1ddb72-L1-152; its brief read 198 of 198 lines; claims in its last JSON: 137 (one JSON, parses).
+Reads beyond brief, list and piece brief: none.
+Tool results marked error: none.
+Spend: 5 replies; cache read 80.9% of input; 91,874 cache read a reply; tool calls a reply {1: 5}; largest tool result 18,286 characters (Read); first reply 2 s after the task message.
+
+## Run 989
+reading scout (claude-haiku-5-5), ticket(s) 28, agent a8c4df91de00635a1; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: one SubagentHandback.
+Transcript: sha256 and bytes match its list file (True, True); 708,310 bytes, 44 lines (list file 44); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0989.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:40:04Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 4 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 1 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 8, cache written 95,076, cache read 357,141, output 37,292; the four together 489,517, within.
+- max_wall_clock_s 2400: 132 s from the task message to the last entry, within; the line's figure 3,467 s, PASSED by 1,067.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5, SubagentHandback 1.
+Calls of a tool other than Read and the hand-back: none.
+Piece: SPEC-root.af45d4-L207-343; its brief read 183 of 183 lines; claims in its last JSON: 104 (one JSON, parses).
+CLAIM COUNT it states: 79; its JSON holds 104. They differ.
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 4 replies; cache read 79.0% of input; 89,285 cache read a reply; tool calls a reply {1: 3, 3: 1}; largest tool result 14,080 characters (Read); first reply 2 s after the task message.
+
+## Run 990
+reading scout (claude-haiku-5-5), ticket(s) 28, agent ac30506b91a704553; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: its last message is one line after the list read; no SubagentHandback call.
+Transcript: sha256 and bytes match its list file (True, True); 775,885 bytes, 43 lines (list file 43); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0990.json: present content in git at a9f81e80 (10:37:56Z), before the run's task message (10:40:11Z).
+Limits, each against the figure reached:
+- max_model_calls 16: 5 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 16: 5 (hand-backs 0 apart), within.
+- max_tokens 700,000: harness total not given. Transcript: input 10, cache written 118,747, cache read 461,613, output 58,052; the four together 638,422, within.
+- max_wall_clock_s 2400: 198 s from the task message to the last entry, within; the line's figure 3,541 s, PASSED by 1,141.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 09:44:29Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 5.
+Calls of a tool other than Read and the hand-back: none.
+Piece: to-questionnaire-what-only-greg-can-say.eb00a1-L1-181; its brief read 227 of 227 lines; claims in its last JSON: 177 (one JSON, parses).
+CLAIM COUNT it states: 115; its JSON holds 177. They differ.
+Reads beyond brief, list and piece brief: its own plan file.
+Tool results marked error: none.
+Spend: 5 replies; cache read 79.5% of input; 92,323 cache read a reply; tool calls a reply {0: 1, 1: 3, 2: 1}; largest tool result 20,594 characters (Read); first reply 2 s after the task message.
+
+## Run 991
+scout (locate) (claude-haiku-5-5), ticket(s) 50, 42, agent a36b409c80d28282a; 1 line(s) in agent-runs.jsonl; no later start found. Launched as agent type general-purpose, model haiku.
+How it ended: One hand-back (10:45:48Z, 55,504 characters).
+Transcript: sha256 and bytes match its list file (True, True); 1,315,545 bytes, 162 lines (list file 162); earlier parts 0; the live file equals it; unparsed lines 0.
+Plan run-plans/run-0991.json: present content in git at 92dd7a4c (10:41:58Z), before the run's task message (10:42:05Z).
+Limits, each against the figure reached:
+- max_model_calls 90: 18 replies, within.
+- max_sub_agents 0: 0, within.
+- max_concurrent_workers 1: 1 (no sub-agent call).
+- max_tool_calls 90: 53 (hand-backs 1 apart), within.
+- max_tokens 2,500,000: harness total 296,811, within. Transcript: input 36, cache written 226,863, cache read 3,339,047, output 51,745; the four together 3,617,691, PASSED by 1,117,691.
+- max_wall_clock_s 5400: 223 s from the task message to the last entry, within; the line's figure 1,005 s, within.
+- max_retries 0: no retry of the run is recorded.
+- max_graph_writes 0: none found in the transcript's calls.
+Line against transcript: replies, tool calls, hand-backs and the four token figures agree. The line's started_at 10:29:03Z is before the task message (an inherited entry of the transcript), so its wall clock is longer than the run.
+Tool calls by name (transcript): Read 27, Grep 26, SubagentHandback 1.
+Read and Grep only (the plan's note), 27 and 26, as its hand-back states. Two calls gave errors (a Grep of a path that does not exist, a Read of a folder). The places and quotes of its hand-back are not checked by this audit.
+Tool results marked error: 2 (Grep: Path does not exist: /home/user/paper-trading-platform/tasty/paper. Note: your c; Read: EISDIR: illegal operation on a directory, read '/home/user/paper-trading-platfor).
+Spend: 18 replies; cache read 93.6% of input; 185,503 cache read a reply; tool calls a reply {1: 2, 2: 4, 3: 6, 4: 4, 5: 2}; largest tool result 62,916 characters (Read); first reply 2 s after the task message.
