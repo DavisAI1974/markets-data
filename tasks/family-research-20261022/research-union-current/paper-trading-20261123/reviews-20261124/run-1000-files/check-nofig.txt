@@ -1,0 +1,34 @@
+Mem:           16087        5615        5004          16        5813       10471
+.F.                                                                      [100%]
+=================================== FAILURES ===================================
+____ test_r30_every_loop_that_stops_early_is_named_with_why_it_cuts_no_data ____
+
+    def test_r30_every_loop_that_stops_early_is_named_with_why_it_cuts_no_data():
+        found = set()
+        for f in sorted(KGRAPH.glob("*.py")):
+            tree = ast.parse(f.read_text(encoding="utf-8"))
+    
+            class V(ast.NodeVisitor):
+                def __init__(s):
+                    s.fn = []
+    
+                def visit_FunctionDef(s, n):
+                    s.fn.append(n.name)
+                    s.generic_visit(n)
+                    s.fn.pop()
+    
+                def visit_Break(s, n):
+                    found.add((f.name, s.fn[-1] if s.fn else "-"))
+            V().visit(tree)
+>       assert sorted(found - set(BREAKS)) == [], "a loop that stops early and is not named: does it cut data? (verify.open_conflicts_lines' budget break was lifted: R29)"
+E       AssertionError: a loop that stops early and is not named: does it cut data? (verify.open_conflicts_lines' budget break was lifted: R29)
+E       assert [('research_h... '_place_of')] == []
+E         
+E         Left contains one more item: ('research_home.py', '_place_of')
+E         Use -v to get more diff
+
+tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py:135: AssertionError
+1 failed, 2 passed in 0.66s
+PEAK: wall clock 0.9 s; peak resident memory 46 MB; exit 1
+EXIT 1
+Fri Dec 25 16:23:51 UTC 2026

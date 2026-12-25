@@ -1,0 +1,37 @@
+one file: lines 1823 different figures 1362 two-digit integers held 90 of 90; three-digit 638 of 900
+all figures of a result mark within 1 consecutive lines 190 of 312
+all figures of a result mark within 3 consecutive lines 221 of 312
+all figures of a result mark within 10 consecutive lines 242 of 312
+all figures of a result mark within 30 consecutive lines 259 of 312
+all figures of a result mark within 100 consecutive lines 282 of 312
+blocks 147 sections 19 no one block holds all 49 no one section holds all 30
+not within 100 lines 30 ['claim:002e9e22bd7c', 'claim:010e0476c19c', 'claim:0305a1ad79c0', 'claim:0dee59f5e83b', 'claim:1002a53733c6', 'claim:13eea400c030', 'claim:2507a973d61d', 'claim:2578f8301b7a', 'claim:2691c9c99d08', 'claim:3817988256c1', 'claim:3b79506625cf', 'claim:448ef9c02954', 'claim:44b2db2294f8', 'claim:45320d4c7495', 'claim:5ea91eb74c9b', 'claim:5efa09351098', 'claim:61ff76f5c0fe', 'claim:775e6b37f01b', 'claim:77ddc7dd0da2', 'claim:82b8bbb3bd2e', 'claim:8e435183e2fa', 'claim:a8a8daa99d63', 'claim:aacefc034f95', 'claim:b05ba56ba410', 'claim:c0577beb50ca', 'claim:cee0a96965da', 'claim:d47fd3d68322', 'claim:da1878b8beb2', 'claim:ea70fc7d8c9d', 'claim:edd45b29c0c8']
+null: every figure moved by 1 -> still all in the one file 232 of 312
+null: every figure moved by 2 -> still all in the one file 224 of 312
+null: every figure moved by 3 -> still all in the one file 226 of 312
+null: every figure moved by -1 -> still all in the one file 212 of 312
+null: every figure moved by -2 -> still all in the one file 193 of 312
+rule anywhere in the file (the rule as built) | real 312 | moved by 1/2/3/-1/-2 [232, 224, 226, 212, 193] of 312
+rule one section | real 282 | moved by 1/2/3/-1/-2 [177, 173, 171, 155, 144] of 312
+rule one block | real 263 | moved by 1/2/3/-1/-2 [155, 152, 157, 140, 128] of 312
+rule 10 lines | real 242 | moved by 1/2/3/-1/-2 [116, 111, 110, 108, 97] of 312
+rule 3 lines | real 221 | moved by 1/2/3/-1/-2 [102, 96, 97, 92, 82] of 312
+rule one line | real 190 | moved by 1/2/3/-1/-2 [89, 86, 83, 84, 68] of 312
+figures a claim [(1, 78), (2, 61), (3, 49), (4, 30), (5, 17), (6, 30), (7, 7), (8, 3), (9, 6), (10, 2), (11, 4), (12, 10), (13, 5), (14, 1), (15, 5), (16, 1), (17, 3)]
+null2: measurements of other documents with a figure 1052 pass the figure rule 456
+result marks by document Counter({'ROOT_GAMEPLAN_DECISIONS.md': 264, 'EVIDENCE_COUNTS.md': 47, 'RESEARCH_PAPER_20261123.md': 1}) test-day by document Counter({'EVIDENCE_COUNTS.md': 377, 'EVIDENCE.md': 172, 'RESEARCH_PAPER_20261123.md': 44, 'ROOT_GAMEPLAN_DECISIONS.md': 1})
+--- forms missed by their pattern: the form only
+claim:4305b714e447 ['the 18th', 'the 18th'] state ROOT_GAMEPLAN_DECISIONS.md 54 False
+claim:b65c326f103f ['the 18th'] state ROOT_GAMEPLAN_DECISIONS.md 55 False
+Counter({'the four trade days': 368, '20..-..-18': 101, '17 or 18': 3, '18th': 3, 'test trade day': 2})
+name it by another word, not caught 4 Counter({'not reached': 3, 'reached': 1}) with a figure 1 ['claim:4305b714e447', 'claim:b65c326f103f', 'claim:3b3e688d587b', 'claim:67298b121616']
+--- the claim does not name the day but the lines it stands on do
+{'line': 108, 'table head': 77} not readable 4537
+line [(('ROOT_GAMEPLAN_DECISIONS.md', 'not reached'), 58), (('ROOT_GAMEPLAN_DECISIONS.md', 'reached, left'), 36), (('BRIEF_STANDING_20261124.md', 'not reached'), 4), (('to-questionnaire-what-only-greg-can-say.md', 'not reached'), 3), (('NEXT_SESSION_START_20261130AM.md', 'not reached'), 2), (('ROOT_GAMEPLAN_DECISIONS.md', 'marked'), 1), (('NEXT_SESSION_HANDOFF_20261116G.md', 'not reached'), 1), (('NEXT_SESSION_HANDOFF_20261123S.md', 'not reached'), 1), (('DROP_IN_THIRTY_NINTH_SESSION_20261202.md', 'not reached'), 1), (('ACTION_PLAN_20261116.md', 'not reached'), 1)]
+table head [(('EVIDENCE_COUNTS.md', 'marked'), 47), (('NEXT_SESSION_HANDOFF_20261118Q.md', 'not reached'), 30)]
+head-line documents, reached and not kept for the day 356 with four figures in a row by any separator 15 [('claim:c4c1720c0c10', True, 'EVIDENCE_COUNTS.md', 558), ('claim:02949d79e209', True, 'EVIDENCE_COUNTS.md', 567), ('claim:f3562c358987', True, 'EVIDENCE_COUNTS.md', 579), ('claim:be3c5e7b91e4', True, 'EVIDENCE_COUNTS.md', 570), ('claim:4c4a19d27737', True, 'EVIDENCE_COUNTS.md', 566), ('claim:28ee056783a0', True, 'EVIDENCE_COUNTS.md', 555), ('claim:c78f6999d531', True, 'EVIDENCE_COUNTS.md', 569), ('claim:596707d1c140', True, 'EVIDENCE_COUNTS.md', 554), ('claim:46df4bc574a7', True, 'EVIDENCE_COUNTS.md', 563), ('claim:1b200ed17984', True, 'EVIDENCE_COUNTS.md', 577), ('claim:fc02257cfc87', True, 'EVIDENCE_COUNTS.md', 553), ('claim:104ab0e84350', True, 'EVIDENCE_COUNTS.md', 572), ('claim:31196bb50c17', True, 'EVIDENCE_COUNTS.md', 562), ('claim:eb2fbc21f22d', True, 'EVIDENCE_COUNTS.md', 559), ('claim:46886e4c7ca9', True, 'EVIDENCE_COUNTS.md', 564)]
+the 12: [('claim:0c8804c760be', 'measurement', 'ACTION_PLAN_20261116.md', 85, False), ('claim:11afec360e87', 'measurement', 'ACTION_PLAN_20261116.md', 85, False), ('claim:135b869b9965', 'measurement', 'STEP1_STEP2_LAYOUTS.md', 364, False), ('claim:1742137d26e8', 'measurement', 'STEP1_STEP2_LAYOUTS.md', 365, False), ('claim:3a851721136d', 'measurement', 'STEP1_STEP2_LAYOUTS.md', 364, False), ('claim:49b3464b6f7d', 'measurement', 'ROOT_GAMEPLAN_DECISIONS.md', 2738, True), ('claim:55dfe5588f79', 'plan', 'ROOT_GAMEPLAN_DECISIONS.md', 353, False), ('claim:7f7b73586b15', 'measurement', 'STEP1_STEP2_LAYOUTS.md', 363, False), ('claim:98e9271f0fd1', 'measurement', 'CODEX_PIECES_READ.md', 76, False), ('claim:a190acaab385', 'measurement', 'AGENT_BUILD_CHECKLIST_20261124.md', 49, False), ('claim:c540cf6aa50b', 'measurement', 'STEP1_STEP2_LAYOUTS.md', 365, False), ('claim:fdb074478451', 'measurement', 'STEP1_STEP2_LAYOUTS.md', 363, False)]
+--- 4 finer
+the day the only date of a sentence with a figure 97 | in that sentence four figures in a row by any separator 13 | either 97
+kinds of only|lst Counter({'measurement': 70, 'state': 11, 'decision': 10, 'rule': 3, 'definition': 2, 'plan': 1}) said by Counter({None: 72, 'Claude': 16, 'Greg': 9})
+PEAK: wall clock 8.8 s; peak resident memory 126 MB; exit 0
