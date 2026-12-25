@@ -1,0 +1,44 @@
+START 2026-12-25T16:10:17Z tip 34b3363 markets-data 01ba425a available 11688 MB
+.........F.F...................                                          [100%]
+=================================== FAILURES ===================================
+________________ test_codex_branch_artifact_from_the_remote_ref ________________
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f2667b29a90>, 'fresh': <tools.kgraph.store.GraphStore object at ...ets': PosixPath('/home/user/wt/b1004'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+
+    def test_codex_branch_artifact_from_the_remote_ref(world):
+        tip = git(PLATFORM, "rev-parse", "--verify", "-q", CODEX)
+>       assert tip, (f"the platform checkout {PLATFORM} holds no ref {CODEX}: this check compares the Codex-branch node's head with "
+                     "that ref's tip, and needs the ref to be there (fetched by whoever may fetch)")
+E       AssertionError: the platform checkout /home/user/paper-trading-platform holds no ref origin/codex/strategy-trades-and-mbo-capture: this check compares the Codex-branch node's head with that ref's tip, and needs the ref to be there (fetched by whoever may fetch)
+E       assert ''
+
+tests/agent_program/test_ingest_artifacts.py:190: AssertionError
+__ test_the_main_sessions_commits_and_those_outside_the_runs_hold_against_git __
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7f2667b29a90>, 'fresh': <tools.kgraph.store.GraphStore object at ...ets': PosixPath('/home/user/wt/b1004'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+
+    def test_the_main_sessions_commits_and_those_outside_the_runs_hold_against_git(world):
+        runs_text = (world["root"] / RUNS_FILE).read_text(encoding="utf-8")
+        seen = {"main": 0, "outside": 0}
+        for a in [n["attrs"] for n in world["store"].nodes("Artifact")]:
+            if a["repo"] != "DavisAI1974/markets-data" or "authoring_basis" not in a:
+                continue
+            msg = git("/home/user/markets-data", "log", "-1", "--format=%B", a["version"])
+            ids = re.findall(r"Claude-Session:\s*\S*?(session_[A-Za-z0-9]+)", msg)
+            tag = a["authoring_basis"].split(":")[0]
+            if tag == "the main session's commits":
+                assert ids and a["authoring_run"] == f"the main session of {ids[-1]}", a["path"]
+                assert _expected_basis(world["root"], runs_text, a["version"]) == "main", a["path"]
+                seen["main"] += 1
+            elif tag == "outside the agent runs":
+>               assert _expected_basis(world["root"], runs_text, a["version"]) == "outside", a["path"]
+E               AssertionError: tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/run-0993.json
+E               assert 'main' == 'outside'
+E                 
+E                 - outside
+E                 + main
+
+tests/agent_program/test_ingest_artifacts.py:263: AssertionError
+2 failed, 29 passed in 884.89s (0:14:44)
+PEAK: wall clock 885.4 s; peak resident memory 1295 MB; exit 1
+EXIT 1

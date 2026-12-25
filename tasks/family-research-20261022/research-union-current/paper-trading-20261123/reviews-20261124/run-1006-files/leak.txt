@@ -1,0 +1,192 @@
+114 ('calc-rules_say', 'beside the rows: known at tick (WAITS ON HIS WORD: kept under afterwar') ['position_on_tape', 'received_time_ns', 'CL01__armed', 'CL01__fires', 'CL01__closes', 'CL02__armed']
+11 ('research-cases-price.csv', "beside: known at the line's tick (start_position_on_tape); the file is") ['trade_day', 'trade', 'side', 'direction', 'start_position_on_tape', 'price_step']
+12 ('research-cases-starts-hump-start', "beside: known at the line's tick (start_position_on_tape); the file is") ['trade_day', 'start_kind', 'hump', 'direction', 'start_position_on_tape', 'price_step']
+13 ('research-cases-starts-move-first-step', "beside: known at the line's tick (start_position_on_tape); the file is") ['trade_day', 'start_kind', 'move_number', 'move_kind', 'direction', 'start_position_on_tape']
+13 ('research-cases-starts-move-second-step', "beside: known at the line's tick (start_position_on_tape); the file is") ['trade_day', 'start_kind', 'move_number', 'move_kind', 'direction', 'start_position_on_tape']
+13 ('research-cases-starts-rule-opening', "beside: known at the line's tick (start_position_on_tape); the file is") ['trade_day', 'start_kind', 'rule', 'rule_said', 'direction', 'start_position_on_tape']
+11 ('research-cases.csv', "beside: known at the line's tick (onset_position_on_tape); the file is") ['trade_day', 'trade', 'side', 'direction', 'onset_position_on_tape', 'n03_ticks_cell']
+1125 ('research-combine-marks', "beside: known at the line's tick (mark_position_on_tape); the file is ") ['trade', 'side', 'direction', 'onset_position_on_tape', 'start_row', 'mark']
+1070 ('research-combine-pieces', "beside: known at the line's tick (onset_position_on_tape); the file is") ['trade', 'side', 'direction', 'onset_position_on_tape', 'rows.action', 'rows.side']
+1658 ('research-layers', "beside: known at the line's tick (tick_position_on_tape); the file is ") ['trade', 'onset_position_on_tape', 'trade_side', 'tick_position_on_tape', 'tick_received_ns', 'tick_exchange_ns']
+5 ('research-layers-book', "beside: known at the line's tick (tick_position_on_tape); the file is ") ['trade_day', 'trade', 'onset_position_on_tape', 'trade_side', 'tick_position_on_tape']
+5 ('research-layers-mbo', "beside: known at the line's tick (tick_position_on_tape); the file is ") ['trade_day', 'trade', 'onset_position_on_tape', 'trade_side', 'tick_position_on_tape']
+17 ('research-layers-moves', "beside: known at the line's tick (onset_position_on_tape); the file is") ['trade', 'onset_position_on_tape', 'trade_side', 'calc-quote_runs.bid_run_direction | at the tick, own or other', 'calc-quote_runs.ask_run_direction | at the tick, own or other', 'calc-turn_peaks.run_side | at the tick, own or other']
+1762 ('research-layers-moves', "beside: known at the line's tick (tick_position_on_tape); the file is ") ['tick_position_on_tape', 'tick_received_ns', 'tick_exchange_ns', 'tick_is_trade_day_row', 'trade_before_had_ended_by_the_tick', 'book_picture_place_used']
+5 ('research-layers-moves-book', "beside: known at the line's tick (onset_position_on_tape); the file is") ['trade', 'onset_position_on_tape', 'trade_side', 'move', 'move_direction']
+32 ('research-layers-moves-book', "beside: known at the line's tick (tick_position_on_tape); the file is ") ['trade_day', 'tick_position_on_tape', 'side', 'level', 'price', 'price_from_best']
+5 ('research-layers-moves-mbo', "beside: known at the line's tick (onset_position_on_tape); the file is") ['trade', 'onset_position_on_tape', 'trade_side', 'move', 'move_direction']
+10 ('research-layers-moves-mbo', "beside: known at the line's tick (tick_position_on_tape); the file is ") ['trade_day', 'tick_position_on_tape', 'span', 'action', 'side', 'where']
+1306 ('research-steps', "beside: known at the step line's known tick") ['step_line.known_position', 'step_line.known_received_time_ns', 'step_line.move', 'step_line.fact', 'step_line.move_start_position', 'step_line.direction']
+
+== research-steps against the module's own entries
+13 ('book-pictures', "['tick']")
+25 ('calc-book_totals', "['tick']")
+3 ('calc-chain_peaks', "['tick']")
+7 ('calc-chain_peaks-before', "['known']")
+23 ('calc-chain_peaks-facts', "['known']")
+12 ('calc-flow_peak', "['tick']")
+8 ('calc-leg_peaks', "['tick']")
+23 ('calc-leg_peaks-facts', "['known']")
+2 ('calc-move_steps', "['tick']")
+32 ('calc-move_steps-facts', "['known']")
+11 ('calc-open_stories', "['tick']")
+2 ('calc-outside_changes', "['tick']")
+28 ('calc-outside_changes-facts', "['known']")
+2 ('calc-peak_links', "['tick']")
+20 ('calc-peak_links-facts', "['known']")
+2 ('calc-peak_story', "['tick']")
+19 ('calc-peak_story-facts', "['known']")
+2 ('calc-quote_peaks', "['tick']")
+14 ('calc-quote_peaks-facts', "['known']")
+14 ('calc-quote_runs', "['tick']")
+17 ('calc-quote_runs-facts', "['known']")
+2 ('calc-refills', "['tick']")
+18 ('calc-refills-facts', "['known']")
+12 ('calc-research_columns', "['tick']")
+3 ('calc-resting', "['tick']")
+12 ('calc-resting-ahead', "['known']")
+61 ('calc-resting-facts', "['known']")
+2 ('calc-sweeps', "['tick']")
+34 ('calc-sweeps-facts', "['known']")
+2 ('calc-together', "['tick']")
+16 ('calc-together-facts', "['known']")
+7 ('calc-turn_peaks', "['tick']")
+22 ('calc-turn_peaks-facts', "['known']")
+19 ('crypto-ng-tick-humps', "['end']")
+9 ('crypto-ng-tick-lean-60s', "['moment']")
+9 ('crypto-ng-tick-line-20s', "['moment']")
+8 ('crypto-ng-tick-tape-trades', "['tick']")
+9 ('crypto-ng-tick-turns', "['end']")
+2 ('dipole-peaks', "['tick']")
+23 ('dipole-peaks-facts', "['known']")
+56 ('info-measure', "['moment']")
+14 ('leg-renders-index', "['end']")
+19 ('native-episodes', "['end']")
+91 ('no such layer', 'standing')
+32 ('no such layer', 'step_line')
+22 ('peak-lives', "['end']")
+43 ('research-humps', "['end']")
+37 ('research-moves', "['end']")
+13 ('research-trace-first-steps', "['end']")
+408 ('rows', "['tick']")
+10 ('trade-legs-6pm-to-8pm-trades', "['known']")
+12 ('vendor-restatements', "['end']")
+step_line ['step_line.known_position', 'step_line.known_received_time_ns', 'step_line.move', 'step_line.fact', 'step_line.move_start_position', 'step_line.direction', 'step_line.step', 'step_line.price', 'step_line.steps_in_all', 'step_line.given_back', 'step_line.flow_bought_20s', 'step_line.flow_sold_20s', 'step_line.run_side', 'step_line.run_size', 'step_line.run_trades', 'step_line.best_bid', 'step_line.best_ask', 'step_line.best_bid_size', 'step_line.best_ask_size', 'step_line.best_bid_orders', 'step_line.best_ask_orders', 'step_line.bid_total_size', 'step_line.ask_total_size', 'step_line.buy_peak_high_position', 'step_line.buy_peak_since_high_ns', 'step_line.buy_peak_story', 'step_line.sell_peak_high_position', 'step_line.sell_peak_since_high_ns', 'step_line.sell_peak_story', 'step_line.rise_side', 'step_line.rise_high_position', 'step_line.rise_since_high_ns']
+standing ['standing.calc-move_steps-facts.known_position', 'standing.calc-move_steps-facts.known_received_time_ns', 'standing.calc-move_steps-facts.move', 'standing.calc-move_steps-facts.fact', 'standing.calc-move_steps-facts.move_start_position', 'standing.calc-move_steps-facts.direction', 'standing.calc-move_steps-facts.step', 'standing.calc-move_steps-facts.price', 'standing.calc-move_steps-facts.steps_in_all', 'standing.calc-move_steps-facts.given_back', 'standing.calc-move_steps-facts.flow_bought_20s', 'standing.calc-move_steps-facts.flow_sold_20s', 'standing.calc-move_steps-facts.run_side', 'standing.calc-move_steps-facts.run_size', 'standing.calc-move_steps-facts.run_trades', 'standing.calc-move_steps-facts.best_bid', 'standing.calc-move_steps-facts.best_ask', 'standing.calc-move_steps-facts.best_bid_size', 'standing.calc-move_steps-facts.best_ask_size', 'standing.calc-move_steps-facts.best_bid_orders', 'standing.calc-move_steps-facts.best_ask_orders', 'standing.calc-move_steps-facts.bid_total_size', 'standing.calc-move_steps-facts.ask_total_size', 'standing.calc-move_steps-facts.buy_peak_high_position', 'standing.calc-move_steps-facts.buy_peak_since_high_ns', 'standing.calc-move_steps-facts.buy_peak_story', 'standing.calc-move_steps-facts.sell_peak_high_position', 'standing.calc-move_steps-facts.sell_peak_since_high_ns', 'standing.calc-move_steps-facts.sell_peak_story', 'standing.calc-move_steps-facts.rise_side', 'standing.calc-move_steps-facts.rise_high_position', 'standing.calc-move_steps-facts.rise_since_high_ns', 'standing.calc-leg_peaks-facts.known_position', 'standing.calc-leg_peaks-facts.known_received_time_ns', 'standing.calc-leg_peaks-facts.fact', 'standing.calc-leg_peaks-facts.leg_number', 'standing.calc-leg_peaks-facts.direction', 'standing.calc-leg_peaks-facts.leg_first_trade_position', 'standing.calc-leg_peaks-facts.leg_first_trade_received_time_ns', 'standing.calc-leg_peaks-facts.leg_start_price']
+step_line cols ['step_line.known_position', 'step_line.known_received_time_ns', 'step_line.move', 'step_line.fact', 'step_line.move_start_position', 'step_line.direction', 'step_line.step', 'step_line.price', 'step_line.steps_in_all', 'step_line.given_back', 'step_line.flow_bought_20s', 'step_line.flow_sold_20s', 'step_line.run_side', 'step_line.run_size', 'step_line.run_trades', 'step_line.best_bid', 'step_line.best_ask', 'step_line.best_bid_size', 'step_line.best_ask_size', 'step_line.best_bid_orders', 'step_line.best_ask_orders', 'step_line.bid_total_size', 'step_line.ask_total_size', 'step_line.buy_peak_high_position', 'step_line.buy_peak_since_high_ns', 'step_line.buy_peak_story', 'step_line.sell_peak_high_position', 'step_line.sell_peak_since_high_ns', 'step_line.sell_peak_story', 'step_line.rise_side', 'step_line.rise_high_position', 'step_line.rise_since_high_ns']
+
+== lines whose label says LATER than the tick proposed
+research-layers | trade | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers | onset_position_on_tape | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers | trade_side | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers | calc-quote_runs.bid_run_direction | at the tick, own or other | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers | calc-quote_runs.ask_run_direction | at the tick, own or other | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers | calc-turn_peaks.run_side | at the tick, own or other | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers | trade_day | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers | outside once | x01_nymex_known_from_ns | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x01_nymex_report_date | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x01_nymex_funds_long | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x01_nymex_funds_short | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x01_nymex_funds_net | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x03_nymex_net_change_on_week | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x08_ice_known_from_ns | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x08_ice_report_date | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x08_ice_funds_long | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x08_ice_funds_short | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x08_ice_funds_net | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x11_storage_known_from_ns | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x11_storage_week_ending | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x11_storage_level_first_print_bcf | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x11_storage_change_bcf | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x12_estimate_known_from_ns | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x12_estimate_week_ending | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x12_street_estimate_bcf | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x12_actual_change_bcf | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x12_surprise_bcf | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x12_estimate_missing_reason | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_known_from_ns | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_front_symbol | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_next_symbol | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_front | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_next | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_far | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_far_rank | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_slope_to_next | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_slope_to_far | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_curvature | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_front_minus_next | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_regime | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x13_curve_settled_months_priced | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x06_known_from_ns | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x06_sessions_since_front_expiry | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x06_last_expired_symbol | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers | outside once | x06_last_expiry_date | from the moment it became known (its own known_from column); read at the tick before the start; known by the start tick
+research-layers-book | trade_day | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-book | trade | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-book | onset_position_on_tape | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-book | trade_side | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-mbo | trade_day | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-mbo | trade | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-mbo | onset_position_on_tape | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-mbo | trade_side | known at the start tick: it names the trade or its side (not known at the tick before)
+research-layers-moves | prebirth | dipole 60s | just before the first step | value | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | side | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | side in the tape's words | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | change since the read before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | change since the read before in the tape's words | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | value 20 seconds before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | value 60 seconds before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | read moment ns | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | just before the first step | read place on the tape | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | value | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | side | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | side in the tape's words | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | change since the read before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | change since the read before in the tape's words | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | value 20 seconds before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | value 60 seconds before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | 20s flow bought | just before the first step | value | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | 20s flow bought | just before the first step | change since the read before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | 20s flow sold | just before the first step | value | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | 20s flow sold | just before the first step | change since the read before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | 20s flow sum | just before the first step | value | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | 20s flow sum | just before the first step | change since the read before | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | read moment ns | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | just before the first step | read place on the tape | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | yes or no | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | how it was decided | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | hump number | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | read number | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | side | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | side in the tape's words | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | ticks so far | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | tape trades so far | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | began after the tick row | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | seconds so far | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | furthest read so far | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | rising or falling over its last reads | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | how it began | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump under way just before the first step | began on | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | the last hump began at the read's own nanosecond just before the first step | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | the last hump began at the read's own nanosecond just before the first step | how the line's order decides it | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump before just before the first step | side | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump before just before the first step | side in the tape's words | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump before just before the first step | length seconds | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump before just before the first step | furthest flow | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump before just before the first step | how it ended | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump before just before the first step | how it began | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | hump before just before the first step | how it was decided | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | since_trade_before_ended | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | last_20s | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | last_60s | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | last_50_ticks | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | last_100_ticks | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | last_200_ticks | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | last_400_ticks | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | shape | crossings of zero just before the first step | last_800_ticks | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | the two reads are the same read | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | the read just before the first step is later than the tick row | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | dipole 60s | the read just before the first step has no place on the tape | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | the two reads are the same read | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | the read just before the first step is later than the tick row | known before the first step; later than the tick before it on the moves marked
+research-layers-moves | prebirth | exhaustion 20s | the read just before the first step has no place on the tape | known before the first step; later than the tick before it on the moves marked

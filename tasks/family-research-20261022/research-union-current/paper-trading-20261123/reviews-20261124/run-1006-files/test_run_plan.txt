@@ -1,0 +1,42 @@
+START 2026-12-25T16:09:47Z tip 34b3363 markets-data 01ba425a available 12770 MB
+.........F..................................F.                           [100%]
+=================================== FAILURES ===================================
+_____________ test_every_real_plan_is_unchanged_since_it_was_added _____________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x7fc052c13e50>
+
+    def test_every_real_plan_is_unchanged_since_it_was_added(capsys):
+        root = data_root()
+        nums = sorted(int(re.search(r"(\d+)", p.name).group(1)) for p in (root / PAPER / "run-plans").glob("run-*.json"))
+        nums = [n for n in nums if n >= 114]
+        assert nums[0] == 114
+        changed = []    # every plan is read and every one that fails is named, not the first only
+        for n in nums:
+            run_plan.main(["check", "--data", str(root), "--run", str(n)])
+            out = capsys.readouterr().out
+            if n in (CHANGED_BY_THE_DELETION, CHANGED_BEFORE_ITS_START):
+                continue    # each is held exactly by its own check below
+            if "unchanged since it was added" not in out:
+                changed.append(n)
+>       assert changed == []
+E       assert [486] == []
+E         
+E         Left contains one more item: 486
+E         Use -v to get more diff
+
+tests/agent_program/test_run_plan.py:207: AssertionError
+_ test_checks_reading_of_a_transcript_starts_at_the_runs_own_first_message[1000-338808] _
+
+run = 1000, wall_ms = 338808
+
+    @pytest.mark.parametrize("run,wall_ms", ((994, 307552), (996, 297105), (997, 311077), (999, 387014), (1000, 338808), (1001, 737569)))
+    def test_checks_reading_of_a_transcript_starts_at_the_runs_own_first_message(run, wall_ms):
+        tr = run_plan._read_transcript(data_root() / PAPER / "transcripts" / f"run-{run:04d}.jsonl.gz")
+>       assert round(tr["wall"] * 1000) == wall_ms
+E       assert 12130847 == 338808
+E        +  where 12130847 = round((12130.847 * 1000))
+
+tests/agent_program/test_run_plan.py:740: AssertionError
+2 failed, 44 passed in 1226.77s (0:20:26)
+PEAK: wall clock 1227.1 s; peak resident memory 270 MB; exit 1
+EXIT 1

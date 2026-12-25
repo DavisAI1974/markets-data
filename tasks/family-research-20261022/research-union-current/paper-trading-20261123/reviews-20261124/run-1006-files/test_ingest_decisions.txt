@@ -1,0 +1,36 @@
+START 2026-12-25T16:09:47Z tip 34b3363 markets-data 01ba425a available 12754 MB
+..................F.....                                                 [100%]
+=================================== FAILURES ===================================
+________________ test_the_session_text_names_no_afterwards_node ________________
+
+world = {'root': PosixPath('/home/user/markets-data'), 'd': PosixPath('/home/user/tmp-pytest/r1006-test_ingest_decisions/ingde...s/ingdec0/graph'), 'journal': PosixPath('/home/user/tmp-pytest/r1006-test_ingest_decisions/ingdec0/events.jsonl'), ...}
+store = <tools.kgraph.store.GraphStore object at 0x7f844557ccd0>
+tmp_path = PosixPath('/home/user/tmp-pytest/r1006-test_ingest_decisions/test_the_session_text_names_no0')
+
+    def test_the_session_text_names_no_afterwards_node(world, store, tmp_path):
+        from tools.kgraph import context
+        _with_both_types(world, store, tmp_path)
+        ties = store.node(f"decision:{R0}:1671")["attrs"]["bears_on"]
+        for task in (None, "decider_v1 same-run skip " + ties[0]):
+            t = context.build(store, task, 20000)["text"]
+>           assert "afterwards:" not in t and "Afterwards" not in t and R0 not in t
+E           AssertionError: assert ('afterwards:' not in '# Session c...ing all`).\n'
+E             
+E             'afterwards:' is contained here:
+E               ing all`). and 'Afterwards' not in '# Session c...ing all`).\n'
+E             
+E             'Afterwards' is contained here:
+E               ing all`). and '0f33fec49f8...12912077d439' not in '# Session c...ing all`).\n'
+E             
+E             '0f33fec49f8c4905b6c212912077d439' is contained here:
+E               loads run 0f33fec49f8c4905b6c212912077d439, the last run of the night, with tools.kgraph.ingest_platform. [c:e89aaa1cfe0d | NEXT_SESSION_HANDOFF_20261124AA.md:43 | - | doc 2026-11-24]
+E             ?           ++++++++++++++++++++++++++++++++
+E               - Step 7 is to settle the two lines of run 47 in agent-runs.jsonl with Greg. [c:646b41e68661 | NEXT_SESSION_HANDOFF_20261124AA.md:44 | - | doc 2026-11-24]
+E               - Whether Frankie decides at the tick (stage 8d) is still Greg's to say before it is built. [c:da53cd2389d9 | NEXT_SESSION_HANDOFF_20261...
+E             
+E             ...Full output truncated (2311 lines hidden), use '-vv' to show)
+
+tests/agent_program/test_ingest_decisions.py:412: AssertionError
+1 failed, 23 passed in 184.70s (0:03:04)
+PEAK: wall clock 193.6 s; peak resident memory 2787 MB; exit 1
+EXIT 1
