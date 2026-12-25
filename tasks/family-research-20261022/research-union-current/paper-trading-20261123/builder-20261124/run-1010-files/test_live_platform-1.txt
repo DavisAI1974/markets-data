@@ -1,0 +1,335 @@
+........F                                                                [100%]
+=================================== FAILURES ===================================
+_ test_every_column_of_the_2023_10_02_daily_sheets_is_placed_in_one_of_three_places _
+
+    def test_every_column_of_the_2023_10_02_daily_sheets_is_placed_in_one_of_three_places():
+        from tools.kgraph import packet as dp, signal_packet as sp
+        root = _root()
+        pinned, stretch = _workbook(root, PINNED), _workbook(root, STRETCH)
+        store = GraphStore(root)
+        placed = {}                                                    # (sheet, column) -> (place, reason)
+    
+        def put(sheet, col, place, why):
+            assert (sheet, col) not in placed, f"{sheet}.{col} is placed twice"
+            placed[(sheet, col)] = (place, why)
+    
+        # dipoles: packet.py's own groups. SHOWN is in the packet (dipoles section, known at the event's known second);
+        # HELD_BACK and AFTERWARDS are in afterwards_layers.json (dipole_cells_held_back_columns / _afterwards_columns).
+        for c in _headers(pinned, "dipoles 2023-10-02"):
+            if c in dp.SHOWN:
+                put("dipoles", c, "a", "dipoles section, known at the event's native known second")
+            elif c in dp.HELD_BACK:
+                put("dipoles", c, "b", "held back: " + dp.HELD_BACK[c])
+            elif c in dp.AFTERWARDS:
+                put("dipoles", c, "b", "after the event: " + dp.AFTERWARDS[c])
+            else:
+                put("dipoles", c, "x", "a column the code has no group for")
+        # peaks: every Peak is after-the-fact (the graph holds the time of a peak's high, not when it became known); the
+        # five columns are the cells of the Peak nodes' `pinned`, which the afterwards file carries whole.
+        peak_cells = set()
+        for n in store.nodes("Peak"):
+            if n["attrs"].get("trade_day") == "2023-10-02":
+                peak_cells |= set(n["attrs"]["pinned"])
+        for c in _headers(pinned, "peaks 2023-10-02"):
+            if c in peak_cells:
+                put("peaks", c, "b", "a Peak: the graph holds the time of a peak's high, not when it became known")
+            else:
+                put("peaks", c, "x", "not a cell of any Peak node of the trade day")
+        # the crypto and ng program's own trades: observation and verification only (CLAUDE.md), kept out of both
+        for c in _headers(pinned, "crypto and ng 2023-10-02"):
+            put("crypto and ng", c, "c", _crypto_ng_reason())
+        # the stored rows of the day: the packet's `rows` layer holds all 408 columns (known_at.py: placed by the row's own tick). The
+        # packet is REALLY BUILT here, for the first real opening signal, with the stored planes of the trade day; its plane source
+        # names the columns of each placed layer.
+        import os
+        from pathlib import Path
+        src = None
+        for c in (os.environ.get("MARKETS_PLANES_GIT"), str(root / ".git")):
+            if c and Path(c).exists() and sp.PlaneSource(c).commit("2023-10-02"):
+                src = sp.PlaneSource(c)
+                break
+        if src is None:
+            pytest.skip("no git dir holds the record branch root-rows-20231002 (set MARKETS_PLANES_GIT)")
+        rows = sp.journal_from_branch(root, R0)
+        seq = sp.open_sequences(rows)[0]
+        sig = next(r for r in rows if r["sequence"] == seq)
+        question = {"sequence": seq, "tape_received_ns": sig["received"], "state": None, "lines": None, "exchange_ns": None}
+>       pk = sp.build(rows, seq, 12000, store=store, platform_dir=_platform(root), question=question, planes=src)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_live_platform.py:287: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+journal_rows = [{'run': '0f33fec49f8c4905b6c212912077d439', 'market': 'nymex-ng', 'sequence': 0, 'kind': 'status', ...}, {'run': '0f3...der', ...}, {'run': '0f33fec49f8c4905b6c212912077d439', 'market': 'nymex-ng', 'sequence': 5, 'kind': 'fill', ...}, ...]
+sequence = 1, budget = 12000
+store = <tools.kgraph.store.GraphStore object at 0x7f87b031bd40>
+platform_dir = '/home/user/paper-trading-platform', trials = None
+question = {'sequence': 1, 'tape_received_ns': 1696199400005347961, 'state': None, 'lines': None, ...}
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7f8759a5bed0>
+
+    def build(journal_rows, sequence, budget, *, store, platform_dir=None, trials=None, question=None, planes=None) -> dict:
+        budget_chars = budget * dp.CHARS_PER_TOKEN
+        prior = [r for r in journal_rows if r["sequence"] < sequence]          # nothing at or after is read
+        sig = next((r for r in journal_rows if r["sequence"] == sequence), None)
+        if sig is None or sig["kind"] != "signal" or sig.get("action") != "open":
+            raise ValueError(f"journal sequence {sequence} is not an opening signal")
+        moment, run, rule = sig["received"], sig["run"], sig["rule"]
+        moment_position = sig.get("position") if isinstance(sig.get("position"), int) else None   # the signal's own place on the tape
+        day = trade_day_of(moment)
+        first_recorded = min((r["recorded_ns"] for r in prior + [sig] if r.get("recorded_ns") is not None), default=None)
+    
+        use_planes = question is not None and planes is not None      # `planes`: a PlaneSource (the branch of the trade day)
+        qsections = QUESTION_SECTIONS + (("planes",) if use_planes else ())
+        sections = (qsections + SECTIONS) if question is not None else SECTIONS
+        variable = (qsections + VARIABLE) if question is not None else VARIABLE
+        lines = {s: [] for s in sections}
+        sl = row_line(sig, run)
+        sl.update(section="signal")
+        lines["signal"].append(sl)
+        rl, why_no_rule = (None, "the signal row names no rule_commit")
+        if sig.get("rule_commit") and first_recorded is not None:
+            rl, why_no_rule = rule_line(rule, sig["rule_commit"], platform_dir, first_recorded)
+        if rl:
+            lines["rule"].append(rl)
+    
+        known, later_known, other_kinds = [], [], {}
+        for r in prior:
+            if r["kind"] not in ROW_FIELDS:
+                if r["kind"] != "question":                       # question rows have their own section (earlier_q); any other kind is counted in the foot
+                    other_kinds[r["kind"]] = other_kinds.get(r["kind"], 0) + 1
+                continue
+            k = known_at(r)
+            (known if k is not None and k <= moment else later_known).append(r)
+        open_profit_rows = sum(1 for r in prior if any(x in r for x in LEFT_OUT))
+        cand = {"same_rule": [], "other_rules": []}
+        for r in sorted(known, key=lambda r: (known_at(r), r["sequence"]), reverse=True):
+            ln = row_line(r, run)
+            sec = "same_rule" if r.get("rule") == rule else "other_rules"
+            ln["section"] = sec
+            cand[sec].append(ln)
+        q_meta, q_later, slayers, plane_out, ps = None, 0, [], [], None
+        if question is not None:
+            st = question.get("state")
+            cand["data_at_signal"], q_meta = state_lines(question, moment) if isinstance(st, dict) else ([], None)
+            cand["earlier_q"] = []
+            for r in sorted((r for r in prior if r["kind"] == "question"), key=lambda r: (r.get("received") or 0,
+                                                                                      r["sequence"]), reverse=True):
+                if r.get("received") is not None and r["received"] <= moment and r.get("signal_sequence") is not None \
+                        and r["signal_sequence"] < sequence:
+                    cand["earlier_q"].append(q_line(r))
+                else:
+                    q_later += 1
+            if isinstance(st, dict):
+                for name, value in state_layer_list(st):
+                    slayers.append({"name": f"state.{name}", "key": name, "value": value,
+                                    "count": sum(1 for _ in _leaves(value))})
+            ps = plane_state(planes, day, moment, moment_position) if use_planes else None
+            if use_planes and ps is None:
+                use_planes = False
+                raise ValueError(f"the planes source holds no record branch root-rows-{day.replace('-', '')}")
+            if ps is not None:
+                cand["planes"] = plane_lines(planes, day, moment, ps)
+                plane_out = list(ps["not_placed"]) + reads_unmatched(platform_dir, ps)
+                # every calculation and read the graph names for the trade day is placed or named: a name that is neither a
+                # placed layer nor already named above is named here with its own reason (a .parquet file is always named)
+                have = set(ps["layers"]) | {x[0] for x in plane_out}
+                plane_out += [(p, None, RECEIPT_WHY) for p in ps["receipt_paths"]]
+                plane_out += [x for x in planes_named(store, day, platform_dir) if x[0].endswith(".parquet") or x[0] not in have]
+            else:
+                plane_out = planes_named(store, day, platform_dir)
+        # closed trades
+        trades = {}
+        for r in sorted(known, key=lambda r: r["sequence"]):
+            if r["kind"] == "fill" and r.get("trade_id"):
+                trades.setdefault((r["rule"], r["trade_id"]), []).append(r)
+        closed = []
+        for (trule, tid), fills in trades.items():
+            held = sum(int(f["quantity"]) if f["side"] == "buy" else -int(f["quantity"]) for f in fills)
+            if held == 0:
+                ka = max(known_at(f) for f in fills)
+                body = "; ".join(f"fill#{f['sequence']} {f['action']} {f['side']} qty={f['quantity']} "
+                                 f"fill_price={f['fill_price']} bid={f.get('bid')} ask={f.get('ask')} at={known_at(f)}"
+                                 for f in fills)
+                src = "journal#" + ",".join(str(f["sequence"]) for f in fills)
+                closed.append({"section": "trades", "source": src, "sequence": max(f["sequence"] for f in fills),
+                               "sequences": [f["sequence"] for f in fills], "run": run, "known_at_ns": ka,
+                               "basis": "tape receive time", "row_kind": "trade",
+                               "text": f"{src} | trade rule={trule}; trade_id={tid} | {body}"})
+        closed.sort(key=lambda l: (l["known_at_ns"], l["sequence"]), reverse=True)
+        cand["trades"] = closed
+        # dipoles of the trade day, through packet.py's own functions
+        of_day, before = _day_dipoles(store, day)
+        earlier = [n for n in of_day if dp._known_ns(n) < moment and dp._birth_ns(n) + dp.NS_PER_SECOND <= moment]
+        earlier.sort(key=lambda n: (dp._known_ns(n), n["id"]), reverse=True)
+        cand["dipoles"] = [{"section": "dipoles", "source": n["id"], "sequence": None, "run": None,
+                            "known_at_ns": dp._known_ns(n), "basis": "native known second",
+                            "row_kind": "dipole", "text": dp._line(n, before, moment)} for n in earlier]
+        columns = sorted({c for n in of_day for c in n["attrs"]["pinned"]})
+        held = [c for c in columns if c in dp.HELD_BACK]
+        after = [c for c in columns if c in dp.AFTERWARDS]
+        unplaced = [c for c in columns if c not in dp.SHOWN and c not in dp.HELD_BACK and c not in dp.AFTERWARDS]
+        n_later_dipoles = len([n for n in of_day if n not in earlier])
+    
+        runs = _order_runs(store)
+        others = {r: v for r, v in runs.items() if r != run and day in v["days"]}
+        claim_ns = _claim_known_ns(store)
+        claims_out = sum(1 for k in claim_ns if k is None or k > moment)
+        claims_in = len(claim_ns) - claims_out
+        tl = trials if trials is not None else _trials(store)
+        on_tape = sum(1 for t in tl if (t.get("environment") or {}).get("trade_day") == day)
+        no_day = sum(1 for t in tl if not (t.get("environment") or {}).get("trade_day"))
+    
+        aw_cache = {}
+    
+        def foot(cut: dict) -> list[str]:
+            out = ["NOT IN THIS PACKET:"]
+            out.append("- cut for want of budget (the oldest first): " + ", ".join(f"{k} {cut[k]}" for k in variable) + ".")
+            if question is not None:
+                if q_meta is None:
+                    out.append("- the data at the signal: the question carried no state, so none is shown; the "
+                               "platform said: " + _v(question.get("state_left_out")) + ".")
+                else:
+                    shown = [l["source"] for l in lines["data_at_signal"]]
+                    nb = {s: sum(1 for x in shown if x.startswith(f"state:book:{s}:")) for s in ("bid", "ask")}
+                    out.append(f"- book levels not shown in the text (cut for want of budget): bid "
+                               f"{cut.get('book_bid', q_meta['book_bid'] - nb['bid'])} of {q_meta['book_bid']}, ask "
+                               f"{cut.get('book_ask', q_meta['book_ask'] - nb['ask'])} of {q_meta['book_ask']}; all of them, "
+                               "with the queue at each level, are in state.json"
+                               + ("." if q_meta["book_given"] else "; the platform gave no book at this tick."))
+                    names = [str(n) for n in q_meta["left_out"]]
+                    out.append(f"- named by the platform as left out of the state ({len(names)}): "
+                               + ", ".join(names)
+                               + ".")
+                parts = []
+                for s in sections:
+                    if s in ("state_layers", "planes"):
+                        continue
+                    n = len(cand[s]) if s in cand else len(lines[s])
+                    parts.append(f"{s} {n - cut.get(s, 0)} of {n}")
+                out.append("- layers held whole in layers.json (lines shown here of lines in all): " + ", ".join(parts)
+                           + ". The state's own layers are listed above with their counts; their whole is in state.json.")
+                out.append(f"- earlier question rows of this run with no usable time or later than the moment: {q_later}.")
+                groups = {}
+                for name, rows, why in plane_out:
+                    groups.setdefault(why, []).append(f"{name}" + (f" ({rows} rows)" if rows else ""))
+                if RECEIPT_WHY in groups:      # each path once: its folder said once, then each file name of that folder
+                    by_dir = {}
+                    for pth in groups[RECEIPT_WHY]:
+                        d, _, f = pth.rpartition("/")
+                        by_dir.setdefault(d, []).append(f)
+                    groups[RECEIPT_WHY] = [(d + "/" if d else "") + "{" + ", ".join(fs) + "}" for d, fs in by_dir.items()]
+                if "aw" not in aw_cache:
+                    aw_cache["aw"] = afterwards_layers(store, day, moment)
+                aw = aw_cache["aw"]
+                out.append("- kept apart for learning after the fact, and never given to a decider: "
+                           f"{len(aw['dipole_cells_afterwards_columns'])} AFTERWARDS cells and "
+                           f"{len(aw['dipole_cells_held_back_columns'])} HELD_BACK cells of the trade day's dipole events, "
+                           f"{len(aw['dipole_events_made_known_at_or_after_the_moment'])} dipole events made known at or after the "
+                           f"moment, {len(aw['peaks'])} peaks; " + (
+                               "the rows of each stored plane later than the moment are kept in the afterwards file for learning, "
+                               "by reference, with the plane columns kept out by rule." if ps else
+                               "the rows of each stored plane later than the moment are not split (no planes source was given)."))
+                if ps:
+                    out.append(f"- ROOT's stored planes of trade day {day}, in the sheet's order (the stored rows, "
+                               f"sections {row_sections_text()} columns; then each calculation; then the lines): {len(ps['layers'])} layers are placed "
+                               "above, one line each, its count the rows placed. Each is placed as tools/kgraph/known_at.py says, at or "
+                               "before the signal's own tick (its time first, its tape position breaking a tie; a group that ended "
+                               "is placed only strictly before the signal's nanosecond). Every column of the rows made known "
+                               "since the previous question is in planes_since.json (its earlier files are named in it); a "
+                               "decision may name any id plane:<layer>:<row number> of a placed row.")
+                    kept = [f"{k} ({len(i['columns_afterwards'])}+{len(i['columns_out'])})"
+                            for k, i in ps["layers"].items() if i["columns_afterwards"] or i["columns_out"]]
+                    out.append("- columns of a placed layer not in this packet (afterwards columns + the program's own): the afterwards "
+                               "group is kept whole in the afterwards file and joined to every decision, the program's own are in "
+                               "neither: "
+                               + (", ".join(kept) or "none") + ".")
+                    stretched = [k for k, i in ps["layers"].items() if i["excluded_rows"]]
+                    out.append(f"- {PLANE_STRETCH_WHY}: " + (", ".join(stretched) or "none") + ".")
+                    out.append(f"- not placed, each for its reason ({len(plane_out)}); the afterwards ones are in the afterwards "
+                               "file, and none is read into this packet:")
+                else:
+                    out.append(f"- ROOT's stored planes of trade day {day}: none is placed in this packet, each for the reason "
+                               "given and none read:")
+                for why, names in groups.items():
+                    out.append(f"  - {why}: " + ", ".join(names) + ".")
+                out.append("- from the planes, never in a packet whatever the file: AFTERWARDS columns (what happened after "
+                           "an event) and the HELD_BACK columns named below, and every Peak (counted above).")
+            if not rl:
+                out.append(f"- the rule's text: {why_no_rule}.")
+            out.append(f"- every other run of the same tape: {len(others)} runs hold "
+                       f"{sum(v['orders'] for v in others.values())} orders and {sum(v['fills'] for v in others.values())} "
+                       "fills of this stretch, which may hold its future.")
+            out.append(f"- peaks: {_peaks_of(store, day)} of this trade day; the graph does not hold the time a peak "
+                       "became known.")
+            out.append(f"- claims: {claims_out} are out (their source files were written after the moment, or the date "
+                       f"is not known); {claims_in} are known by the moment; none is shown (claims are not a section "
+                       "of this packet yet).")
+            out.append(f"- trials of the experiment record on this tape: {on_tape} name this trade day, "
+                       f"{no_day} name none; none is shown.")
+            out.append(f"- open_profit and highest_open_profit: on {open_profit_rows} earlier rows and shown on none; "
+                       "later rows are not read.")
+            out.append(f"- rows of lower sequence known after the moment: {len(later_known)}.")
+            if other_kinds:
+                out.append("- earlier rows of a kind the packet carries no fields for, not shown: " + ", ".join(f"{n} of kind {k}" for k, n in sorted(other_kinds.items())) + ".")
+            out.append(f"- dipole events made known at or after the moment: {n_later_dipoles}.")
+            out.append("- held back until Greg says which reading governs: " + ", ".join(held) + ".")
+            out.append("- what happened afterwards, the answer key: " + ", ".join(after) + ".")
+            if unplaced:
+                out.append("- columns nobody has placed yet, hidden until someone does: " + ", ".join(unplaced) + ".")
+            return out
+    
+        head = [f"PACKET {PATH_NAME} | run {run} | signal sequence {sequence} | rule {rule} | trade day {day} | "
+                f"moment {moment} ns (tape receive time of the signal). Each line: source | fields. "
+                "Every line was known at or before the moment."]
+        fixed = list(head)
+        for s in ("signal", "rule"):
+            fixed += [HEADINGS[s]] + [l["text"] for l in lines[s]]
+        for s in variable:
+            fixed.append(HEADINGS[s])
+        layered = question is not None
+        forced = {}
+        if layered:
+            # no layer is reduced to nothing: the first line of each (the dipole and the exhaustion line of the data at
+            # the signal) are in the text before any share is given out
+            for s in variable:
+                if s != "state_layers" and cand[s]:
+                    forced[s] = len(cand[s]) if s == "planes" else 2 if s == "data_at_signal" else 1
+                    lines[s] += cand[s][:forced[s]]
+                    fixed += [l["text"] for l in lines[s]]
+            gens = []
+            for L in slayers:
+                known = {"known_at_ns": state_known_at(question.get("state")), "basis": STATE_BASIS, "row_kind": "state",
+                         "sequence": None, "run": None, "section": "state_layers", "layer": L["name"]}
+                hdr = dict(known, source=f"layer:{L['name']}",
+                           text=f"layer:{L['name']} | {L['count']} lines in all; the head is shown here and the whole is in "
+                                f"state.json under {' > '.join(L['key'].split('.'))}")
+                it = _leaves(L["value"])
+                first = next(it, None)
+                lines["state_layers"].append(hdr)
+                fixed.append(hdr["text"])
+                rows = []
+                if first is not None:
+                    ln = dict(known, source=state_row_id(L["key"], first[0]),
+                              text=state_row_text(L["key"], first[0], first[1]))
+                    lines["state_layers"].append(ln)
+                    fixed.append(ln["text"])
+                gens.append((L, it, known))
+        full = {k: len(cand[k]) for k in variable if k != "state_layers"}
+        full["state_layers"] = sum(max(L["count"] - 1, 0) for L in slayers)
+        if use_planes:
+            full["planes"] = 0
+        if q_meta is not None:
+            full.update(book_bid=q_meta["book_bid"], book_ask=q_meta["book_ask"])
+        fixed += foot(full)
+        # the foot's "N of M" per section prints the shown count, 0 here and up to M in the end: reserve its width
+        shown_width = sum(_digits(len(cand[s]) if s in cand else len(lines[s])) - 1
+                          for s in sections if s not in ("state_layers", "planes"))
+        left = budget_chars - len("\n".join(fixed)) - shown_width - 2
+        if left < 0:
+>           raise ValueError(f"budget {budget} tokens is below the fixed part of the packet ({-left} characters short)")
+E           ValueError: budget 12000 tokens is below the fixed part of the packet (47633 characters short)
+
+tools/kgraph/signal_packet.py:1380: ValueError
+1 failed, 8 passed in 107.12s (0:01:47)
+PEAK wall_s=121.3 peak_mb=6670 rc=1 cmd=python3 -m pytest tests/agent_program/test_live_platform.py -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1010-test_live_platform
+EXIT 1

@@ -1,0 +1,22 @@
+2023-10-02 commit b89cd4ca tape trades 38127 program trades 1794
+  starts stored 1794 walked forward 1794 differ 0
+  ends stored 1695 walked forward 1695 differ 0
+  start columns against the program-trades row: onset rows 1794 of 1794
+  program_trade_under_way: sided tape trades where the stored value is not what was decided by that row: 27 (walked forward holds a trade, stored holds one): {(True, False): 27}
+  how trades ended: {'the next turn was filled: that fill ended this trade and started the next': 1329, 'the next turn was not filled and the wait ran out: 30 seconds after the turn, at no tick': 99, 'the next turn was not filled; a trade on the other side came within the 30-second wait': 366}
+  ended by the wait running out: 99 | decided later than the stored end time: 33 | with no later turn mark: 0 | longest ns between the stored end and the deciding turn mark: 107718034819
+2023-10-03 commit e59e2d80 tape trades 41410 program trades 1895
+  starts stored 1895 walked forward 1895 differ 0
+  ends stored 1779 walked forward 1779 differ 0
+  start columns against the program-trades row: onset rows 1895 of 1895
+  program_trade_under_way: sided tape trades where the stored value is not what was decided by that row: 24 (walked forward holds a trade, stored holds one): {(True, False): 24}
+  how trades ended: {'the next turn was not filled; a trade on the other side came within the 30-second wait': 375, 'the next turn was not filled and the wait ran out: 30 seconds after the turn, at no tick': 116, 'the next turn was filled: that fill ended this trade and started the next': 1404}
+  ended by the wait running out: 116 | decided later than the stored end time: 31 | with no later turn mark: 0 | longest ns between the stored end and the deciding turn mark: 66977990835
+2023-10-17 commit 45915816 tape trades 33703 program trades 1672
+  starts stored 1672 walked forward 1672 differ 0
+  ends stored 1543 walked forward 1543 differ 0
+  start columns against the program-trades row: onset rows 1672 of 1672
+  program_trade_under_way: sided tape trades where the stored value is not what was decided by that row: 8 (walked forward holds a trade, stored holds one): {(True, False): 8}
+  how trades ended: {'the next turn was filled: that fill ended this trade and started the next': 1213, 'the next turn was not filled; a trade on the other side came within the 30-second wait': 330, 'the next turn was not filled and the wait ran out: 30 seconds after the turn, at no tick': 129}
+  ended by the wait running out: 129 | decided later than the stored end time: 33 | with no later turn mark: 0 | longest ns between the stored end and the deciding turn mark: 70979231020
+PEAK wall_s=1.0 peak_mb=269 rc=0 cmd=python3 /home/user/out/b1010/program_known_at.py

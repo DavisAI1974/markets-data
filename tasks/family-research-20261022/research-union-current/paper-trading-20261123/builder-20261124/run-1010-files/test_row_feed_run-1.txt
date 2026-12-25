@@ -1,0 +1,16 @@
+s..........................                                              [100%]
+=============================== warnings summary ===============================
+tests/agent_program/test_row_feed_run.py::test_with_a_publish_url_the_traded_prices_and_the_journal_reach_the_page_in_last_times_form
+  /usr/local/lib/python3.13/site-packages/starlette/formparsers.py:12: PendingDeprecationWarning: Please use `import python_multipart` instead.
+    import multipart
+
+tests/agent_program/test_row_feed_run.py::test_with_a_publish_url_the_traded_prices_and_the_journal_reach_the_page_in_last_times_form
+  /usr/local/lib/python3.13/site-packages/starlette/testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/agent_program/test_row_feed_run.py:68: last time's kept record /home/user/out/paper-run-ea4c1d2e is not on this machine
+26 passed, 1 skipped, 2 warnings in 88.28s (0:01:28)
+PEAK wall_s=89.0 peak_mb=3925 rc=0 cmd=python3 -m pytest tests/agent_program/test_row_feed_run.py -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1010-test_row_feed_run
+EXIT 0

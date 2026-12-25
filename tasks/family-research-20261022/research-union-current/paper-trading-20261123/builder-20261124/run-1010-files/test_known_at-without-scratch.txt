@@ -1,0 +1,30 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________ test_the_table_is_the_one_of_the_markets_data_commit_it_names _________
+
+    def test_the_table_is_the_one_of_the_markets_data_commit_it_names():
+        """MARKETS_KNOWN_AT_SCRATCH names a copy of the source file with lines not yet committed in markets-data; it is read in the place
+        of the file at SOURCE_COMMIT. Without it the file at SOURCE_COMMIT is read."""
+        import subprocess
+        root = Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data"))
+        scratch = os.environ.get("MARKETS_KNOWN_AT_SCRATCH")
+        if scratch:
+            doc = json.loads(Path(scratch).read_text())
+        else:
+            r = subprocess.run(["git", "-C", str(root), "show", f"{ka.SOURCE_COMMIT}:{ka.SOURCE_FILE}"], capture_output=True)
+            if r.returncode:
+                pytest.skip(f"the commit {ka.SOURCE_COMMIT[:8]} is not in {root}")
+            doc = json.loads(r.stdout)
+        later = [c for c in doc["changes"] if c["date"] >= "2026-12-25"]
+        added = {c["layer"] for c in later}                  # each line of 2026-12-25 names one layer by its whole name
+        # every layer the file names has an entry, and every one of this module's layers is a layer the file names
+        named = {e["layer"] for e in doc["entries"]} | {l.strip() for c in doc["changes"] if c not in later for l in c["layer"].split(",")}
+        first = set(ka.layers()) - added
+>       assert doc["layers_counted"] == 63 and len(first) == 63 and len(set(ka.layers())) == 63 + 510 and len(added) == 510
+E       AssertionError: assert (63 == 63 and 573 == 63)
+E        +  where 573 = len({'READ-FIRST.txt', 'RESEARCH-STEPS.json.gz', 'RESEARCH_READ_DISPOSITIONS_20231002_WHOLE_TRADE_DAY.csv', 'RESEARCH_READ..., 'RESEARCH_READ_DISPOSITIONS_20231017_WHOLE_TRADE_DAY.csv', 'RESEARCH_READ_LAID_20231002_WHOLE_TRADE_DAY.csv.gz', ...})
+
+tests/agent_program/test_known_at.py:367: AssertionError
+1 failed, 9 deselected in 0.05s
+PEAK wall_s=0.4 peak_mb=39 rc=1 cmd=python3 -m pytest tests/agent_program/test_known_at.py -k table_is_the_one -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1010-red
+EXIT 1

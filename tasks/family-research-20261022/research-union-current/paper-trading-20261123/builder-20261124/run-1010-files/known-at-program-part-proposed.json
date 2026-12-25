@@ -1,0 +1,122 @@
+{
+ "what": "PROPOSED, NOT PLACED, NOT YET READ BY THE REVIEWER (builder run 1010): the program's columns; each entry REPLACES the `out` entry of its columns",
+ "entries": [
+  {
+   "layer": "crypto-ng-tick-program-trades",
+   "columns": {
+    "names": [
+     "trade",
+     "side",
+     "turn",
+     "turn_received_ns",
+     "onset_position_on_tape",
+     "onset_received_ns",
+     "onset_read_20s",
+     "program_dive_depth",
+     "program_lean_flip",
+     "seconds_from_the_open_to_the_onset"
+    ]
+   },
+   "kind": "tick",
+   "time": "onset_received_ns",
+   "pos": "onset_position_on_tape",
+   "strict": false,
+   "via_rows": false,
+   "note": "",
+   "shown_by": "crypto_ng/tick.py:133-155, :196-209, :234-238; root/crypto_ng_tick.py:447-455"
+  },
+  {
+   "layer": "crypto-ng-tick-program-trades",
+   "columns": {
+    "names": [
+     "ended",
+     "end_position_on_tape",
+     "end_received_ns",
+     "length_seconds",
+     "program_swing_bps",
+     "program_lean_close"
+    ]
+   },
+   "kind": "afterwards",
+   "time": null,
+   "pos": null,
+   "strict": false,
+   "via_rows": false,
+   "note": "",
+   "shown_by": "crypto_ng/tick.py:180-185, :214-229, :239-244: made at the trade's end, later than the onset the row is placed by"
+  },
+  {
+   "layer": "crypto-ng-tick-program-trades",
+   "columns": {
+    "names": [
+     "program_open_px",
+     "program_close_px",
+     "program_close_maker",
+     "program_gross_bps",
+     "program_net_bps"
+    ]
+   },
+   "kind": "out",
+   "time": null,
+   "pos": null,
+   "strict": false,
+   "via_rows": false,
+   "note": "",
+   "shown_by": "the fill rule and the fees: crypto_ng/tick.py:105-111, :179-184, :200, :215, :223-227; root/crypto_ng_tick.py:402"
+  },
+  {
+   "layer": "crypto-ng-tick-tape-trades",
+   "columns": {
+    "names": [
+     "position_on_tape",
+     "received_time_ns",
+     "side",
+     "size",
+     "price",
+     "read_20s",
+     "flow_20s_before",
+     "flow_20s_at",
+     "starts_program_trade",
+     "ends_program_trade"
+    ]
+   },
+   "kind": "tick",
+   "time": "received_time_ns",
+   "pos": "position_on_tape",
+   "strict": false,
+   "via_rows": false,
+   "note": "",
+   "shown_by": "root/crypto_ng_tick.py:463-464, :476-490; crypto_ng/tick.py:202-229: each known at that row"
+  },
+  {
+   "layer": "crypto-ng-tick-tape-trades",
+   "columns": {
+    "names": [
+     "program_trade_under_way"
+    ]
+   },
+   "kind": "afterwards",
+   "time": null,
+   "pos": null,
+   "strict": false,
+   "via_rows": false,
+   "note": "",
+   "shown_by": "root/crypto_ng_tick.py:465-473 with crypto_ng/tick.py:217-227: at some rows set by a turn mark that comes later"
+  },
+  {
+   "layer": "crypto-ng-tick-turns",
+   "columns": {
+    "names": [
+     "program_trade"
+    ]
+   },
+   "kind": "afterwards",
+   "time": null,
+   "pos": null,
+   "strict": false,
+   "via_rows": false,
+   "note": "",
+   "shown_by": "root/crypto_ng_tick.py:434, :439: the trade the turn started, known at its onset, later than the mark the row is placed by"
+  }
+ ]
+}
