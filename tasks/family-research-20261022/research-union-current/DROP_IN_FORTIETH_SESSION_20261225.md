@@ -11,6 +11,16 @@ FILE USED FOR RESEARCH RESULTS) only the entries of the job at hand: S-18, N-18,
 N-19. (5) `root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Thirty-ninth session", only from my word "just focus on the trades that we
 can already predict" to its end.
 
+NOTHING TESTED IN THE THIRTY-NINTH SESSION IS TESTED AGAIN UNLESS IT CHANGES (my word at its close: "nothing is retested that we already
+tested in this session unless it changes"). Every check, reading, run and count of that session is in THE LEDGER with the commit it was made
+on: it is NOT run, read or counted again. Whether something changed is read from git in one command (`git diff <the ledger's commit>..HEAD --
+<the file>`), never by doing the thing again to see; when it did change, only the changed part is done again. THAT COVERS, AS THEY STAND: the
+five layers check files and `test_research_cases.py` (30 passed at Markets `c10bc3f`, the same two files as `35cfc17`); the graph's readers
+(all 672 pieces loaded) and the graph's check; the START run, the layers of the historic trades, the stacking for START (made from `d7fe0a7`),
+the cases, the plan tables and the price tables (all on the daily files); reviewers 920's and 992's reads and their counts; every audit of
+auditor 965; scouts 967's and 991's reports. A count already in the one file (S-18, H-16, ST-06 MADE AGAIN, ST-03 OPENED) is not counted again:
+new work is laid on it.
+
 SET UP: put this session's branches on top of the branches named above. THE ONLY GIT COMMANDS THAT TOUCH A REMOTE: `git fetch -q origin <the
 one named branch>` and `git push origin HEAD:<this session's branch>`; a file placed on the daily files is one new commit on a
 `root-rows-<trade day>` branch pushed by its name without force, on my word of 2026-12-02 and of the thirty-ninth drop-in. NEVER a fetch or a

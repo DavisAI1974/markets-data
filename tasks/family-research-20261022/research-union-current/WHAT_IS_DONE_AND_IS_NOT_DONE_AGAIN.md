@@ -11,6 +11,7 @@ To see whether one must be run again: `git -C <Markets> diff --stat <the commit 
 | check files (Markets `tests/agent_program/`) | passed at Markets | result | stands on |
 |---|---|---|---|
 | `test_research_layers.py`, `test_research_layers_laid.py`, `test_research_layers_guards.py`, `test_research_layers_moves.py`, `test_research_layers_stack.py` | `37656c1` (builder 919's mend of the key fields; local until reviewer 920's read) | 55, 16, 7, 41, 13 passed; 132 in all, none failed, none skipped | `tools/decider/research_layers*.py` and these five check files |
+| `test_research_cases.py` (the cases, the plan tables, the price tables) | `c10bc3f` (the same two files on the session's branch as `35cfc17`) | 30 passed in 375 seconds, the whole file, run by the main session under the research lock (2026-12-25) | `tools/decider/research_cases.py`, the check file itself, the daily files |
 | the same five, before the mend | `1a96302` | 131 passed (thirty-eighth session) | the same |
 
 - The stack check file peaks at 4.6 GB: it takes BOTH locks (`flock /home/user/tmp-pytest/heavy.lock flock /home/user/tmp-pytest/research.lock`), about 7 minutes; the moves file about 4 minutes at 3.7 GB.
