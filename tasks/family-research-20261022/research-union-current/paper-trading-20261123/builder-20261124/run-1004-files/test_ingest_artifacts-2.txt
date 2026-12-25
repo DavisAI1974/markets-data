@@ -1,0 +1,17 @@
+.........F.....................                                          [100%]
+=================================== FAILURES ===================================
+________________ test_codex_branch_artifact_from_the_remote_ref ________________
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7fe889a31950>, 'fresh': <tools.kgraph.store.GraphStore object at ...ets': PosixPath('/home/user/wt/b1004'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+
+    def test_codex_branch_artifact_from_the_remote_ref(world):
+        tip = git(PLATFORM, "rev-parse", "--verify", "-q", CODEX)
+>       assert tip, (f"the platform checkout {PLATFORM} holds no ref {CODEX}: this check compares the Codex-branch node's head with "
+                     "that ref's tip, and needs the ref to be there (fetched by whoever may fetch)")
+E       AssertionError: the platform checkout /home/user/paper-trading-platform holds no ref origin/codex/strategy-trades-and-mbo-capture: this check compares the Codex-branch node's head with that ref's tip, and needs the ref to be there (fetched by whoever may fetch)
+E       assert ''
+
+tests/agent_program/test_ingest_artifacts.py:190: AssertionError
+1 failed, 30 passed in 646.71s (0:10:46)
+PEAK: wall clock 647.0 s; peak resident memory 1293 MB; exit 1
+EXIT 1

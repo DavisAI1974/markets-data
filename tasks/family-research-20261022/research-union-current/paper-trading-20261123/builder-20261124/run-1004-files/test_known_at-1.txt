@@ -1,0 +1,96 @@
+FFF.F....                                                                [100%]
+=================================== FAILURES ===================================
+______ test_every_layer_of_the_branch_has_entries_and_no_other_layer_does ______
+
+footers = {'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'file...AY.csv.gz': ['line', 'known_received_time_ns', 'known_position', 'kind', 'direction', 'move_start_position', ...], ...}
+
+    def test_every_layer_of_the_branch_has_entries_and_no_other_layer_does(footers):
+>       assert len(footers) == 63 and set(footers) == set(ka.layers()) == set(SPLIT)
+E       AssertionError: assert (205 == 63)
+E        +  where 205 = len({'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'file...AY.csv.gz': ['line', 'known_received_time_ns', 'known_position', 'kind', 'direction', 'move_start_position', ...], ...})
+
+tests/agent_program/test_known_at.py:148: AssertionError
+_ test_every_column_of_every_layer_is_in_exactly_one_place_and_none_is_in_no_place _
+
+footers = {'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'file...AY.csv.gz': ['line', 'known_received_time_ns', 'known_position', 'kind', 'direction', 'move_start_position', ...], ...}
+
+    def test_every_column_of_every_layer_is_in_exactly_one_place_and_none_is_in_no_place(footers):
+        in_no_place = []
+        for layer, cols in footers.items():
+>           got = ka.resolve(layer, cols)               # raises, naming the layer and the column, for none or for two
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:154: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'RESEARCH-STEPS.json.gz'
+columns = ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'files', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: RESEARCH-STEPS.json.gz: no entry names this layer
+
+tools/kgraph/known_at.py:220: KnownAtError
+______ test_the_split_of_each_layer_and_the_three_totals_are_the_figures _______
+
+footers = {'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'file...AY.csv.gz': ['line', 'known_received_time_ns', 'known_position', 'kind', 'direction', 'move_start_position', ...], ...}
+
+    def test_the_split_of_each_layer_and_the_three_totals_are_the_figures(footers):
+        got = {}
+        for layer, cols in footers.items():
+>           by = ka.split(layer, cols)
+                 ^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:164: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/known_at.py:235: in split
+    for c, e in resolve(layer, columns).items():
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'RESEARCH-STEPS.json.gz'
+columns = ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'files', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: RESEARCH-STEPS.json.gz: no entry names this layer
+
+tools/kgraph/known_at.py:220: KnownAtError
+___________ test_the_program_columns_out_are_the_program_trades_only ___________
+
+footers = {'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'file...AY.csv.gz': ['line', 'known_received_time_ns', 'known_position', 'kind', 'direction', 'move_start_position', ...], ...}
+
+    def test_the_program_columns_out_are_the_program_trades_only(footers):
+>       out = {l: ka.split(l, c)["out"] for l, c in footers.items() if ka.split(l, c)["out"]}
+                                                                       ^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/known_at.py:235: in split
+    for c, e in resolve(layer, columns).items():
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'RESEARCH-STEPS.json.gz'
+columns = ['afterwards_columns', 'afterwards_kept', 'code_commit', 'columns_written', 'counts', 'files', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: RESEARCH-STEPS.json.gz: no entry names this layer
+
+tools/kgraph/known_at.py:220: KnownAtError
+4 failed, 5 passed in 12.17s
+PEAK: wall clock 12.5 s; peak resident memory 224 MB; exit 1
+EXIT 1

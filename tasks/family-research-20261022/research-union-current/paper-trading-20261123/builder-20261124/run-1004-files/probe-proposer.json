@@ -1,0 +1,50 @@
+{
+ "summary": [
+  {
+   "n": 0,
+   "id": "exp-9c1ce5e4e4b9",
+   "commit": "65ad7b62c11d7a03a2842f5394ac30ff28defde4",
+   "status": "recorded",
+   "figures": {
+    "rules_in_plan": 32
+   },
+   "parent": null,
+   "note": null
+  },
+  {
+   "n": 1,
+   "id": "exp-095259bf8b96",
+   "commit": "65ad7b62c11d7a03a2842f5394ac30ff28defde4",
+   "status": "crash",
+   "figures": {},
+   "parent": "exp-9c1ce5e4e4b9",
+   "note": "crash: claim:e760a503259a is not a claim of the graph"
+  },
+  {
+   "n": 2,
+   "id": "exp-8b456e754f26",
+   "commit": "21f251c69827eb1c59ff79cba00da86006efe5a9",
+   "status": "recorded",
+   "figures": {
+    "rules_in_plan": 32
+   },
+   "parent": "exp-9c1ce5e4e4b9",
+   "note": null
+  }
+ ],
+ "stopped_because": "the proposer has nothing more to try",
+ "unresolved": [],
+ "escalations": [],
+ "recorded": [
+  "exp-9c1ce5e4e4b9",
+  "exp-8b456e754f26"
+ ],
+ "crashed": [
+  "exp-095259bf8b96"
+ ],
+ "trials": [
+  "exp-9c1ce5e4e4b9",
+  "exp-095259bf8b96",
+  "exp-8b456e754f26"
+ ]
+}

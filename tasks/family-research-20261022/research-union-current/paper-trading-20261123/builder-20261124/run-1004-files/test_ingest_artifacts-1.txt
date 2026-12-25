@@ -1,0 +1,18 @@
+.........F....................                                           [100%]
+=================================== FAILURES ===================================
+________________ test_codex_branch_artifact_from_the_remote_ref ________________
+
+world = {'store': <tools.kgraph.store.GraphStore object at 0x7fba8d7896d0>, 'fresh': <tools.kgraph.store.GraphStore object at ...ets': PosixPath('/home/user/wt/b1004'), 'paper-trading-platform': PosixPath('/home/user/paper-trading-platform')}, ...}
+
+    def test_codex_branch_artifact_from_the_remote_ref(world):
+        n = world["store"].node("artifact:paper-trading-platform:codex-branch")
+>       assert n["attrs"]["head"] == git(PLATFORM, "rev-parse", CODEX) and n["attrs"]["branch"] == CODEX
+E       AssertionError: assert ('47fa1c52f591...54f39344a3597' == 'origin/codex...d-mbo-capture'
+E         
+E         - origin/codex/strategy-trades-and-mbo-capture
+E         + 47fa1c52f5916c7fd8c44a819e554f39344a3597)
+
+tests/agent_program/test_ingest_artifacts.py:190: AssertionError
+1 failed, 29 passed in 590.18s (0:09:50)
+PEAK: wall clock 590.4 s; peak resident memory 1292 MB; exit 1
+EXIT 1

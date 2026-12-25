@@ -1,0 +1,18 @@
+F...................                                                     [100%]
+=================================== FAILURES ===================================
+_ test_h13_every_slice_by_a_figure_is_named_here_with_its_class_and_none_that_is_not_named_stands _
+
+    def test_h13_every_slice_by_a_figure_is_named_here_with_its_class_and_none_that_is_not_named_stands():
+        found = {(name, seg.replace("\n", " ")) for name, line, seg, rest_of in figure_slices()}
+        assert len(found) > 40
+>       assert sorted(found - set(ALLOWED)) == [], "a slice by a figure that is not named (lift it, or name it with its class)"
+E       AssertionError: a slice by a figure that is not named (lift it, or name it with its class)
+E       assert [('run_record... 'users[1:]')] == []
+E         
+E         Left contains one more item: ('run_record.py', 'users[1:]')
+E         Use -v to get more diff
+
+tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py:103: AssertionError
+1 failed, 19 passed in 1.58s
+PEAK: wall clock 1.9 s; peak resident memory 49 MB; exit 1
+EXIT 1

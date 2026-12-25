@@ -1,0 +1,29 @@
+.........F....................................                           [100%]
+=================================== FAILURES ===================================
+_____________ test_every_real_plan_is_unchanged_since_it_was_added _____________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x7f751ad8fb50>
+
+    def test_every_real_plan_is_unchanged_since_it_was_added(capsys):
+        root = data_root()
+        nums = sorted(int(re.search(r"(\d+)", p.name).group(1)) for p in (root / PAPER / "run-plans").glob("run-*.json"))
+        nums = [n for n in nums if n >= 114]
+        assert nums[0] == 114
+        changed = []    # every plan is read and every one that fails is named, not the first only
+        for n in nums:
+            run_plan.main(["check", "--data", str(root), "--run", str(n)])
+            out = capsys.readouterr().out
+            if n in (CHANGED_BY_THE_DELETION, CHANGED_BEFORE_ITS_START):
+                continue    # each is held exactly by its own check below
+            if "unchanged since it was added" not in out:
+                changed.append(n)
+>       assert changed == []
+E       assert [486] == []
+E         
+E         Left contains one more item: 486
+E         Use -v to get more diff
+
+tests/agent_program/test_run_plan.py:207: AssertionError
+1 failed, 45 passed in 1000.50s (0:16:40)
+PEAK: wall clock 1000.8 s; peak resident memory 270 MB; exit 1
+EXIT 1
