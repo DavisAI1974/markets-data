@@ -1,0 +1,17 @@
+READ FIRST (research_ends, starts). PROVISIONAL AND GROSS. Counts and one line a start; each trade day its own; nothing pooled, averaged or ranked; no rule, option, order, fill, spread,
+fee or slippage; NOTHING HERE IS A RULE. Trade day 2023-10-18 is refused.
+THE ORIGIN. Every price result is counted from the ORIGIN: the last row of the exchange event the start tick stands in (known at the end of the start's own event). WITH THE TRADE: the quote moved
+up for an up start and down for a down start; AGAINST THE TRADE: the other way; NO CHANGE: the same price at the end as at the origin. Changes are in price steps.
+THE ENDS, each its own, none combined, none picked: exit_state (the first tick after the origin at which the 20-second line is against the trade and the 60-second dipole with it: X-04);
+exit_state_begins (the first tick after the origin at which that state begins); hold_state_end (the first tick at or after the origin at which the line is with and the dipole against, then the first
+tick after it at which that no longer holds); hump_end (the end of the hump of the 20-second line under way at the origin, as the humps file stores it: the trade's own tick, or for an end between
+ticks the last tick at or before it, known at the next tick); leg_end, bid_run_end, ask_run_end (the end of the stored move of that kind under way at the origin: first step at or before it, end
+after it; for a start that is a step of a move, that move's own end is the end of its kind); program_end (the stored program's own, program starts only). An end at or before the origin is said as
+such and has no result. No fixed count of ticks, tape trades or seconds is used anywhere; how long is a result, known only afterwards.
+THE KINDS, never mixed: program; bid-run, ask-run and leg, each first-step and second-step; rule-<name> (each rule its own; a buy+sell fire is one line each way); hump-on-trade (the trade on which a
+hump began); hump-no-trade (a hump that began at a moment with no tick: its start tick is the FIRST TICK at or after that moment, the first at which it can be read; many of them had already ended by
+then and say so). The hump-no-trade starts were left out of the older tables (research_cases.hump_starts takes only humps that began on a trade, and a hump with no trade has no began_position).
+FILES. ends-starts-<kind>-<trade day>.parquet: one line a start (those inside the settlement window stay, marked). ends-starts-columns-<kind>.csv: every column, what it is, when known.
+THE PROGRAM'S TAPE SPEED, BOTH READINGS (the three program files were made again for this): speed_word_among_program_so_far and its cell are as H-16 stored them, known at the end of the start tick's
+nanosecond and NOT at the tick (for 26 | 28 | 33 program trades of 2023-10-02 | 03 | 17 the figure holds trades at later tape positions of that nanosecond); the columns ending _at_the_tick beside them
+are made strictly at the tick. In the other kinds' files the among-program columns place the start among the program trades' stored figures and are labelled known at the end of the nanosecond.
