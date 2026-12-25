@@ -1,0 +1,149 @@
+{
+ "run": 933,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-14_S93.md@676322de89#L1-L87",
+ "read_file": "run-0933-SESSION_HANDOFF_2026-07-14_S93.a31c34-L1-87.json",
+ "thrown_out": [
+  {
+   "index": 13,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 16,
+    "line_end": 16,
+    "quote": "**`AmazonSSMFullAccess`**, **`AmazonBedrockFullAccess`**,",
+    "text": "AmazonSSMFullAccess and AmazonBedrockFullAccess are attached to the Claude IAM user.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "AmazonSSMFullAccess",
+     "AmazonBedrockFullAccess"
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 24,
+    "line_end": 25,
+    "quote": "S3=us-east-2** (fine, tested together).",
+    "text": "The coach is cross-region: Bedrock in us-east-1 and S3 in us-east-2, tested together.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "coach",
+     "Bedrock",
+     "S3"
+    ]
+   }
+  },
+  {
+   "index": 34,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 33,
+    "line_end": 34,
+    "quote": "Jul-Dec 2025 complete; crossing into",
+    "text": "The Jul-Dec 2025 pull is complete and the pull is crossing into 2026.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-14",
+    "mentions": [
+     "pull_year_mbp10"
+    ]
+   }
+  },
+  {
+   "index": 41,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 38,
+    "line_end": 38,
+    "quote": "`AWS_DEFAULT_REGION=us-east-2`, `ANTHROPIC_MODEL=us.anthropic.claude-opus-4-1-20250805-v1:0`,",
+    "text": "coach.env sets AWS_DEFAULT_REGION to us-east-2 and ANTHROPIC_MODEL to us.anthropic.claude-opus-4-1-20250805-v1:0.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "AWS_DEFAULT_REGION",
+     "ANTHROPIC_MODEL",
+     "coach.env"
+    ]
+   }
+  },
+  {
+   "index": 55,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 50,
+    "line_end": 50,
+    "quote": "(iii) pin `claude --model <exact-arn>`;",
+    "text": "Fix (iii): pin claude --model to the exact ARN.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "claude --model"
+    ]
+   }
+  },
+  {
+   "index": 60,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 55,
+    "line_end": 56,
+    "quote": "only the *forecast* and *merge*",
+    "text": "Only the forecast and merge steps need an LLM.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "forecast step",
+     "merge step"
+    ]
+   }
+  },
+  {
+   "index": 71,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 66,
+    "line_end": 67,
+    "quote": "Curve field stays",
+    "text": "The curve field stays unknown.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "curve field"
+    ]
+   }
+  },
+  {
+   "index": 78,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 72,
+    "line_end": 72,
+    "quote": "provisional-until-live;",
+    "text": "Results remain provisional until live.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "provisional-until-live"
+    ]
+   }
+  }
+ ]
+}

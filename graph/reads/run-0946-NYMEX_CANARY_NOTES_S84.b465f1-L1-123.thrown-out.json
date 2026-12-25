@@ -1,0 +1,135 @@
+{
+ "run": 946,
+ "piece": "src:Markets:research/kalshi/NYMEX_CANARY_NOTES_S84.md@0452dadd31#L1-L123",
+ "read_file": "run-0946-NYMEX_CANARY_NOTES_S84.b465f1-L1-123.json",
+ "thrown_out": [
+  {
+   "index": 18,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 26,
+    "line_end": 27,
+    "quote": "REQUIRES the Pyth",
+    "text": "The divergence check requires a working Pyth NG feed, so the bogus NGDQ6 id fix is doubly justified.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "Pyth NG feed",
+     "NGDQ6 id"
+    ]
+   }
+  },
+  {
+   "index": 20,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 34,
+    "line_end": 36,
+    "quote": "So it settles",
+    "text": "KXNATGASD settles on the Henry Hub NG futures price, the front NG contract, every day.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "KXNATGASD",
+     "Henry Hub NG futures",
+     "NGDQ6"
+    ]
+   }
+  },
+  {
+   "index": 21,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 35,
+    "line_end": 37,
+    "quote": "The NYMEX-canary/lag model",
+    "text": "The NYMEX canary and lag model applies every day, and the Thursday EIA storage report is the biggest intraday catalyst, not the settlement basis.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "NYMEX-canary/lag model",
+     "EIA storage report",
+     "Thursday"
+    ]
+   }
+  },
+  {
+   "index": 24,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 39,
+    "line_end": 40,
+    "quote": "the average price of",
+    "text": "KXPOWERKWH resolves on the average price of electricity per kilowatt-hour in the U.S. city average for a month.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "KXPOWERKWH",
+     "BLS/EIA monthly retail electricity average"
+    ]
+   }
+  },
+  {
+   "index": 26,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 41,
+    "line_end": 43,
+    "quote": "It belongs to the",
+    "text": "KXPOWERKWH belongs to the release and consensus thread, like CPI and NFP, not the energy-lag or Databento thread.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "KXPOWERKWH",
+     "release/consensus thread",
+     "CPI",
+     "NFP"
+    ]
+   }
+  },
+  {
+   "index": 27,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 42,
+    "line_end": 43,
+    "quote": "A per-second \"electric\"",
+    "text": "A per-second electric backfill does not exist to buy.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "per-second electric backfill"
+    ]
+   }
+  },
+  {
+   "index": 37,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 66,
+    "line_end": 66,
+    "quote": "futures lead, Kalshi NEVER leads",
+    "text": "Futures lead and Kalshi never leads.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "S80-S81 lead-lag thread"
+    ]
+   }
+  }
+ ]
+}

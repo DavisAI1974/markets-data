@@ -1,0 +1,235 @@
+{
+ "run": 937,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-12_S85.md@0452dadd31#L1-L75",
+ "read_file": "run-0937-SESSION_HANDOFF_2026-07-12_S85.b8b786-L1-75.json",
+ "thrown_out": [
+  {
+   "index": 6,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 7,
+    "line_end": 8,
+    "quote": "Data on the new",
+    "text": "The S85 data was put on the new data/nymex-ticks branch.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "data/nymex-ticks"
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 16,
+    "line_end": 16,
+    "quote": "all free `metadata.get_cost`, zero data",
+    "text": "The cost map was built from free metadata.get_cost calls with zero data pulled.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "metadata.get_cost"
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 25,
+    "line_end": 25,
+    "quote": "$125 credit (6mo, one/team).",
+    "text": "The Databento credit is $125 over 6 months, one per team.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-12",
+    "mentions": [
+     "Databento credit"
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 25,
+    "line_end": 25,
+    "quote": "Schema decision (Greg): MBP-10",
+    "text": "Greg decided the schema is MBP-10.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": "Greg",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "MBP-10"
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 28,
+    "line_end": 29,
+    "quote": "Live subscription NOT bought",
+    "text": "The live subscription was not bought; research is pay-as-you-go historical.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "live subscription"
+    ]
+   }
+  },
+  {
+   "index": 26,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 34,
+    "line_end": 35,
+    "quote": "NG/CL both confirmed",
+    "text": "NG and CL both confirmed $10 per tick against reference.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "NG",
+     "CL"
+    ]
+   }
+  },
+  {
+   "index": 36,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 43,
+    "line_end": 43,
+    "quote": "Both kept, different hold windows.",
+    "text": "Both NG and CL are kept, with different hold windows.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "NG",
+     "CL"
+    ]
+   }
+  },
+  {
+   "index": 40,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 47,
+    "line_end": 47,
+    "quote": "n=12, windows only, provisional.",
+    "text": "The sample is n=12 windows only and is provisional.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "event_move_baseline.py"
+    ]
+   }
+  },
+  {
+   "index": 44,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 55,
+    "line_end": 55,
+    "quote": "fast-window (60s) metric (`--fast`)",
+    "text": "event_move_baseline.py gained a fast-window 60s metric, run with --fast.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "event_move_baseline.py",
+     "--fast"
+    ]
+   }
+  },
+  {
+   "index": 47,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 57,
+    "line_end": 58,
+    "quote": "`kalshi-session-start`",
+    "text": "The kalshi-session-start skill was updated to restore the tape into data/pyth_ticks/, so the next session restores rather than re-pulls.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "kalshi-session-start",
+     "data/pyth_ticks/"
+    ]
+   }
+  },
+  {
+   "index": 56,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 69,
+    "line_end": 69,
+    "quote": "fix bogus `NGDQ6` in `pyth_collector.py`",
+    "text": "Standing item: fix the bogus NGDQ6 in pyth_collector.py.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "NGDQ6",
+     "pyth_collector.py"
+    ]
+   }
+  },
+  {
+   "index": 63,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 74,
+    "line_end": 75,
+    "quote": "provisional-until-live; weather",
+    "text": "Results are provisional until live; the weather forecaster is Greg's spec and hands off.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "weather forecaster"
+    ]
+   }
+  },
+  {
+   "index": 64,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 75,
+    "line_end": 75,
+    "quote": "DATABENTO_API_KEY is a secret.",
+    "text": "DATABENTO_API_KEY is a secret.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "DATABENTO_API_KEY",
+     "KALSHI_TRADING.md",
+     "CLAUDE.md"
+    ]
+   }
+  }
+ ]
+}

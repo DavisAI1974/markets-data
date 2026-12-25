@@ -1,0 +1,183 @@
+{
+ "run": 935,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S89.md@0452dadd31#L1-L65",
+ "read_file": "run-0935-SESSION_HANDOFF_2026-07-13_S89.1034c0-L1-65.json",
+ "thrown_out": [
+  {
+   "index": 13,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 19,
+    "line_end": 19,
+    "quote": "month loop, `flush_dir`, commit-only-if-new, `--worktree`/`--scratch`",
+    "text": "pull_year_mbp10.py was reworked with a month loop, flush_dir, commit-only-if-new, and --worktree and --scratch flags.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "pull_year_mbp10.py",
+     "flush_dir",
+     "--worktree",
+     "--scratch"
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 20,
+    "line_end": 20,
+    "quote": "`git` (worktree of data/nymex-ticks) OR",
+    "text": "The --dest option is either git, a worktree of data/nymex-ticks, or an s3 bucket prefix.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "--dest",
+     "data/nymex-ticks"
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 31,
+    "line_end": 31,
+    "quote": "`bento-568968024170-us-east-2-an`, region **us-east-2**, prefix `nymex/`",
+    "text": "The bucket is bento-568968024170-us-east-2-an in region us-east-2, with prefix nymex/.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "bento-568968024170-us-east-2-an",
+     "nymex/"
+    ]
+   }
+  },
+  {
+   "index": 23,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 32,
+    "line_end": 32,
+    "quote": "IAM user **`Claude`** (AmazonS3FullAccess)",
+    "text": "The IAM user Claude has AmazonS3FullAccess.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "Claude IAM user",
+     "AmazonS3FullAccess"
+    ]
+   }
+  },
+  {
+   "index": 24,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 32,
+    "line_end": 32,
+    "quote": "`nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz`",
+    "text": "Objects are stored as nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "nymex/nymex_cont/"
+    ]
+   }
+  },
+  {
+   "index": 34,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 41,
+    "line_end": 41,
+    "quote": "`nymex/_healthcheck.txt` left in the bucket",
+    "text": "nymex/_healthcheck.txt was left in the bucket.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "nymex/_healthcheck.txt"
+    ]
+   }
+  },
+  {
+   "index": 39,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 47,
+    "line_end": 47,
+    "quote": "those windows and supersedes them",
+    "text": "The full-raw year supersedes the release-window tapes.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "full-raw year"
+    ]
+   }
+  },
+  {
+   "index": 41,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 48,
+    "line_end": 49,
+    "quote": "the whole corpus now goes",
+    "text": "The whole corpus now goes to S3, uniformly full-raw.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "S3"
+    ]
+   }
+  },
+  {
+   "index": 42,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 49,
+    "line_end": 49,
+    "quote": "`data/nymex-ticks:nymex_cont/` is currently EMPTY",
+    "text": "data/nymex-ticks:nymex_cont/ is currently empty.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "data/nymex-ticks:nymex_cont/"
+    ]
+   }
+  },
+  {
+   "index": 51,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 59,
+    "line_end": 59,
+    "quote": "Add an S3 reader",
+    "text": "An S3 reader is to be added.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "S3 reader"
+    ]
+   }
+  }
+ ]
+}

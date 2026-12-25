@@ -1,0 +1,320 @@
+{
+ "run": 937,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-12_S81.md@0452dadd31#L1-L75",
+ "read_file": "run-0937-SESSION_HANDOFF_2026-07-12_S81.bb239f-L1-75.json",
+ "thrown_out": [
+  {
+   "index": 2,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 4,
+    "line_end": 4,
+    "quote": "switched to s79.",
+    "text": "Claude switched the session to s79.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "s79"
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 12,
+    "line_end": 12,
+    "quote": "Per-trade, per-cell, leakage-gated, **no averaging**.",
+    "text": "The lag backtest is per-trade, per-cell, leakage-gated, with no averaging.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "lag_exploit_backtest.py"
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 20,
+    "line_end": 20,
+    "quote": "Firing-on-everything LOSES.",
+    "text": "Firing on everything loses.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "Mode A"
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 22,
+    "line_end": 23,
+    "quote": "Greg was right:",
+    "text": "Greg was right that direction is easy.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "direction"
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 29,
+    "line_end": 29,
+    "quote": "I pooled small moves",
+    "text": "Claude had pooled small moves with synchronous contracts, which buried the edge.",
+    "statement_kind": "slip",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "pooled small moves"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 32,
+    "line_end": 33,
+    "quote": "Yahoo's 1-min high/low was broken",
+    "text": "Yahoo's 1-minute high and low were broken, with range below the close move, so they were under-sampled.",
+    "statement_kind": "slip",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "Yahoo"
+    ]
+   }
+  },
+  {
+   "index": 29,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 35,
+    "line_end": 36,
+    "quote": "Historical sub-minute NYMEX EXISTS",
+    "text": "Historical sub-minute NYMEX data exists: Pyth Benchmarks stores per-second history.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "Pyth Benchmarks",
+     "benchmarks.pyth.network/v1/updates/price"
+    ]
+   }
+  },
+  {
+   "index": 30,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 36,
+    "line_end": 37,
+    "quote": "aggressively rate-limited (~2 req/s,",
+    "text": "The Pyth Benchmarks endpoint is aggressively rate-limited, about 2 requests per second with roughly 50% success, so a dense window is slow to pull.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "Pyth Benchmarks"
+    ]
+   }
+  },
+  {
+   "index": 34,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 40,
+    "line_end": 41,
+    "quote": "7–20s is a HUGE exploitable",
+    "text": "A 7 to 20 second window is a huge exploitable window, per Greg.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": "Greg",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "7–20s window"
+    ]
+   }
+  },
+  {
+   "index": 36,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 43,
+    "line_end": 44,
+    "quote": "this was the fastest/most-liquid strike.",
+    "text": "The T74.99 strike was the fastest and most liquid strike observed.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "T74.99"
+    ]
+   }
+  },
+  {
+   "index": 37,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 44,
+    "line_end": 44,
+    "quote": "Time-to-act is NOT the constraint",
+    "text": "Time-to-act is not the constraint; the remaining question is the reprice size versus the toll on a given move.",
+    "statement_kind": "open_question",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "toll"
+    ]
+   }
+  },
+  {
+   "index": 41,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 49,
+    "line_end": 50,
+    "quote": "dedup on advancing",
+    "text": "The Pyth collector dedups on advancing publish-time, which skips the weekend frozen price.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "pyth_collector.py",
+     "data/pyth_ticks/"
+    ]
+   }
+  },
+  {
+   "index": 44,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 52,
+    "line_end": 52,
+    "quote": "**Run #1 live** (`29185118959`)",
+    "text": "Run #1 of the Pyth durable workflow was live, run id 29185118959.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "29185118959"
+    ]
+   }
+  },
+  {
+   "index": 45,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 53,
+    "line_end": 53,
+    "quote": "Ticks accrue",
+    "text": "Ticks accrue when energy futures reopen, around Sunday 6 PM ET, well before Thursday's natgas release.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "Pyth ticks",
+     "energy futures"
+    ]
+   }
+  },
+  {
+   "index": 48,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 57,
+    "line_end": 58,
+    "quote": "New: `research/kalshi/lag_exploit_backtest.py`, `research/kalshi/pyth_collector.py`,",
+    "text": "New files this session include lag_exploit_backtest.py, pyth_collector.py, the durable workflow, LAG_EXPLOIT_FINDINGS_S81.md and KALSHI_TRADING.md.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "LAG_EXPLOIT_FINDINGS_S81.md",
+     "KALSHI_TRADING.md"
+    ]
+   }
+  },
+  {
+   "index": 49,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 59,
+    "line_end": 59,
+    "quote": "Local-only: `data/pyth_ticks/`, `data/kalshi_hist_trades/`.",
+    "text": "data/pyth_ticks/ and data/kalshi_hist_trades/ are local-only.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "data/pyth_ticks/",
+     "data/kalshi_hist_trades/"
+    ]
+   }
+  },
+  {
+   "index": 58,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 74,
+    "line_end": 74,
+    "quote": "size / book+flow imbalance+exhaustion=direction+magnitude",
+    "text": "Catalyst is trigger plus coarse size; book plus flow imbalance and exhaustion give direction and magnitude.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "book+flow imbalance",
+     "exhaustion"
+    ]
+   }
+  },
+  {
+   "index": 59,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 74,
+    "line_end": 74,
+    "quote": "herd breadth=continuation, whale=scalp-only;",
+    "text": "Herd breadth is continuation and whale is scalp-only.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "herd breadth",
+     "whale"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "run": 944,
+ "piece": "src:Markets:KICKOFF_2026-07-12_S80.md@0452dadd31#L1-L59",
+ "read_file": "run-0944-KICKOFF_2026-07-12_S80.f6f367-L1-59.json",
+ "thrown_out": [
+  {
+   "index": 12,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 19,
+    "line_end": 19,
+    "quote": "+ `consensus.jsonl.gz` into `data/kalshi/`.",
+    "text": "The consensus file consensus.jsonl.gz is fetched into data/kalshi/ with the bins.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "consensus.jsonl.gz",
+     "data/kalshi/"
+    ]
+   }
+  },
+  {
+   "index": 37,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 46,
+    "line_end": 46,
+    "quote": "`kalshi_score.py` with `--lead-minutes` baselines.",
+    "text": "kalshi_score.py with --lead-minutes baselines is queued.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "kalshi_score.py",
+     "--lead-minutes"
+    ]
+   }
+  }
+ ]
+}

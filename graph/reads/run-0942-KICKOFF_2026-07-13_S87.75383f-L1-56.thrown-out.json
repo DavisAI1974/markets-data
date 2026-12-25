@@ -1,0 +1,61 @@
+{
+ "run": 942,
+ "piece": "src:Markets:KICKOFF_2026-07-13_S87.md@0452dadd31#L1-L56",
+ "read_file": "run-0942-KICKOFF_2026-07-13_S87.75383f-L1-56.json",
+ "thrown_out": [
+  {
+   "index": 3,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 6,
+    "line_end": 7,
+    "quote": "git fetch origin claude/kalshi-s79-kickoff-ij8t9o",
+    "text": "To rebase onto the trunk, fetch origin claude/kalshi-s79-kickoff-ij8t9o and check out a branch from origin/claude/kalshi-s79-kickoff-ij8t9o.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "claude/kalshi-s79-kickoff-ij8t9o",
+     "git checkout -B <your-branch>"
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 15,
+    "line_end": 16,
+    "quote": "the S86 findings (`DEPTH_RUNLENGTH_FINDINGS_S86.md`, `EVENT_SURPRISE_FINDINGS_S86.md`,",
+    "text": "The S86 findings files to read are DEPTH_RUNLENGTH_FINDINGS_S86.md and EVENT_SURPRISE_FINDINGS_S86.md, with PREVOL_FINDINGS_S86.md also listed.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "DEPTH_RUNLENGTH_FINDINGS_S86.md",
+     "EVENT_SURPRISE_FINDINGS_S86.md",
+     "PREVOL_FINDINGS_S86.md"
+    ]
+   }
+  },
+  {
+   "index": 33,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 34,
+    "line_end": 34,
+    "quote": "`event_move_baseline.py --selftest` PASS.",
+    "text": "event_move_baseline.py --selftest passed.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "event_move_baseline.py"
+    ]
+   }
+  }
+ ]
+}

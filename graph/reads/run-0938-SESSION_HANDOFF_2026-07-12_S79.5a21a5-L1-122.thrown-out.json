@@ -1,0 +1,346 @@
+{
+ "run": 938,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-12_S79.md@0452dadd31#L1-L122",
+ "read_file": "run-0938-SESSION_HANDOFF_2026-07-12_S79.5a21a5-L1-122.json",
+ "thrown_out": [
+  {
+   "index": 3,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 5,
+    "line_end": 6,
+    "quote": "Standing rules unchanged: per-contract deploy;",
+    "text": "Standing rules are unchanged: per-contract deploy, provisional-until-live, annualized-return not $/hr, never size off one window, zero synthetic, git is source of truth.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 11,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 18,
+    "line_end": 19,
+    "quote": "realized values exact (JUL03=98,",
+    "text": "The score harness kalshi_score.py was validated on real settled NYC data, with realized values exact (JUL03=98, JUL10=85).",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "kalshi_score.py",
+     "JUL03",
+     "JUL10"
+    ]
+   }
+  },
+  {
+   "index": 27,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 36,
+    "line_end": 36,
+    "quote": "Retargeted CODE_REF / checkout /",
+    "text": "The workflow's CODE_REF, checkout and push trigger were retargeted to the s79 branch.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "CODE_REF",
+     "s79"
+    ]
+   }
+  },
+  {
+   "index": 29,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 41,
+    "line_end": 41,
+    "quote": "`research/kalshi/EVENT_WEIGHT_STUDY.md`, `event_weight_study.json`, `source_map.json`, `hist/` scripts.",
+    "text": "The event-weight study deliverables are EVENT_WEIGHT_STUDY.md, event_weight_study.json, source_map.json and the hist scripts.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "EVENT_WEIGHT_STUDY.md",
+     "event_weight_study.json",
+     "source_map.json"
+    ]
+   }
+  },
+  {
+   "index": 32,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 44,
+    "line_end": 44,
+    "quote": "winter-withdrawal (HDD hump, N=186),",
+    "text": "Winter-withdrawal regime has an HDD hump with N=186.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "winter-withdrawal"
+    ]
+   }
+  },
+  {
+   "index": 34,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 44,
+    "line_end": 45,
+    "quote": "Double-hump demand",
+    "text": "Double-hump demand is confirmed.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 37,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 46,
+    "line_end": 48,
+    "quote": "The OD-weather",
+    "text": "The OD-weather forecaster is a storage-print forecaster, a real non-arbed edge on any contract that settles on the storage number.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "OD-weather"
+    ]
+   }
+  },
+  {
+   "index": 39,
+   "reason": "statement_kind 'inference' is not one of the kinds",
+   "claim": {
+    "line_start": 50,
+    "line_end": 51,
+    "quote": "the number is so weather-predictable that it's",
+    "text": "The storage number is so weather-predictable that it is priced by release.",
+    "statement_kind": "inference",
+    "inference": true,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "5yr-seasonal proxy"
+    ]
+   }
+  },
+  {
+   "index": 40,
+   "reason": "statement_kind 'inference' is not one of the kinds",
+   "claim": {
+    "line_start": 51,
+    "line_end": 52,
+    "quote": "the 5yr-seasonal proxy is a poor consensus stand-in (esp. winter).",
+    "text": "The 5yr-seasonal proxy is a poor consensus stand-in, especially in winter.",
+    "statement_kind": "inference",
+    "inference": true,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "5yr-seasonal proxy"
+    ]
+   }
+  },
+  {
+   "index": 41,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 52,
+    "line_end": 52,
+    "quote": "The genuine tradeable",
+    "text": "The genuine tradeable surprise is the residual versus street consensus, which the consensus poller isolates going forward.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "consensus poller"
+    ]
+   }
+  },
+  {
+   "index": 43,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 53,
+    "line_end": 54,
+    "quote": "weak for crude",
+    "text": "The intraday spike is weak for crude at 1.12 times on CL=F, so daily bars wash it out and intraday is where to measure and trade.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "CL=F"
+    ]
+   }
+  },
+  {
+   "index": 46,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 61,
+    "line_end": 62,
+    "quote": "Let the buckets self-distinguish;",
+    "text": "Let the buckets self-distinguish and do not force a fixed grid.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "buckets"
+    ]
+   }
+  },
+  {
+   "index": 51,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 67,
+    "line_end": 68,
+    "quote": "also",
+    "text": "The pause through the first seconds is also a gate.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": "Greg",
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 59,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 75,
+    "line_end": 76,
+    "quote": "the signal",
+    "text": "The signal work is book imbalance plus exhaustion on the accruing Kalshi order-book series around releases.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "Kalshi order-book series"
+    ]
+   }
+  },
+  {
+   "index": 62,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 80,
+    "line_end": 81,
+    "quote": "measure INTRADAY not daily (daily",
+    "text": "Measure intraday, not daily, because daily averages the quiet and spike and cancels the signal.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": "Greg",
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 65,
+   "reason": "statement_kind 'inference' is not one of the kinds",
+   "claim": {
+    "line_start": 83,
+    "line_end": 84,
+    "quote": "the decay/overshoot is a possible mean-reversion window.",
+    "text": "The decay or overshoot is a possible mean-reversion window.",
+    "statement_kind": "inference",
+    "inference": true,
+    "said_by": "Greg",
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 72,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 95,
+    "line_end": 95,
+    "quote": "Demand-vs-temperature is",
+    "text": "Demand versus temperature is double-humped: cold drives heating, hot drives power burn, and mild shoulders are low.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "demand"
+    ]
+   }
+  },
+  {
+   "index": 73,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 95,
+    "line_end": 97,
+    "quote": "OD-weather's",
+    "text": "OD-weather's defensible first claim is a local operator or bias correction on the exact station settlement variable, tested to beat climatology, persistence and MOS, not out-forecasting ECMWF.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "OD-weather",
+     "MOS",
+     "ECMWF"
+    ]
+   }
+  },
+  {
+   "index": 76,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 103,
+    "line_end": 103,
+    "quote": "(Current default is `claude/new-session-o3vnm`, unintended.)",
+    "text": "The current default branch is claude/new-session-o3vnm, which was unintended.",
+    "statement_kind": "slip",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "claude/new-session-o3vnm"
+    ]
+   }
+  },
+  {
+   "index": 83,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 118,
+    "line_end": 119,
+    "quote": "New: `research/kalshi/consensus_poll.py`, `research/kalshi/EVENT_WEIGHT_STUDY.md`, `event_weight_study.json`,",
+    "text": "New files this session include consensus_poll.py, EVENT_WEIGHT_STUDY.md and event_weight_study.json.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "consensus_poll.py",
+     "EVENT_WEIGHT_STUDY.md",
+     "event_weight_study.json"
+    ]
+   }
+  }
+ ]
+}

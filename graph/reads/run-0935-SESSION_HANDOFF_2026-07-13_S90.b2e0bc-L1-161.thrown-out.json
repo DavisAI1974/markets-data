@@ -1,0 +1,298 @@
+{
+ "run": 935,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S90.md@0452dadd31#L1-L161",
+ "read_file": "run-0935-SESSION_HANDOFF_2026-07-13_S90.b2e0bc-L1-161.json",
+ "thrown_out": [
+  {
+   "index": 30,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 38,
+    "line_end": 38,
+    "quote": "`month_characterize.py` (`load_cont_full`), `lag_join.py` (`load_nymex_cont`)",
+    "text": "month_characterize.py (load_cont_full) and lag_join.py (load_nymex_cont) are two of the four local-tape readers.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "month_characterize.py",
+     "lag_join.py",
+     "load_cont_full",
+     "load_nymex_cont"
+    ]
+   }
+  },
+  {
+   "index": 31,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 39,
+    "line_end": 39,
+    "quote": "(via `event_move_baseline.load_tape`/`load_tape_depth`), `event_move_baseline.py`",
+    "text": "bucket_continuation.py reads via event_move_baseline.load_tape and load_tape_depth, which are in event_move_baseline.py.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "bucket_continuation.py",
+     "event_move_baseline.py"
+    ]
+   }
+  },
+  {
+   "index": 33,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 41,
+    "line_end": 41,
+    "quote": "do NOT fork (FILE DISCIPLINE)",
+    "text": "The shared S3 reader extends the live files and does not fork them (file discipline).",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "FILE DISCIPLINE"
+    ]
+   }
+  },
+  {
+   "index": 41,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 47,
+    "line_end": 47,
+    "quote": "Train 2022 / test 2023",
+    "text": "The weather model is trained on 2022 and tested on 2023.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "2022",
+     "2023"
+    ]
+   }
+  },
+  {
+   "index": 46,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 50,
+    "line_end": 50,
+    "quote": "if we did nothing else",
+    "text": "The GFS-only numbers are the phase of 'if we did nothing else' before state features.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Greg",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "GFS-only",
+     "f000",
+     "ERA5"
+    ]
+   }
+  },
+  {
+   "index": 68,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 68,
+    "line_end": 68,
+    "quote": "~8-20 lines/day x ~5-8 cities",
+    "text": "The walkthrough sizes the book at about 8-20 lines a day across about 5-8 cities.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "lines/day",
+     "cities"
+    ]
+   }
+  },
+  {
+   "index": 84,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 89,
+    "line_end": 89,
+    "quote": "oppose+exhaust 0.410 vs trend+strengthen",
+    "text": "At W=60/K=30/F=60 oppose+exhaust was 0.410 against trend+strengthen 0.382, a +2.7pp difference.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2025-07-17",
+    "mentions": [
+     "W=60",
+     "K=30",
+     "F=60"
+    ]
+   }
+  },
+  {
+   "index": 94,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 109,
+    "line_end": 109,
+    "quote": "Q1 pre-processing scope - RESOLVED",
+    "text": "Q1, the pre-processing scope, is resolved.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "Q1"
+    ]
+   }
+  },
+  {
+   "index": 96,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 112,
+    "line_end": 112,
+    "quote": "bid_dep=sum(bid_sz_00..09)`, `ask_dep=sum(ask_sz_00..09)",
+    "text": "Ladder aggregation sets bid_dep and ask_dep as sums of the bid and ask sizes across levels 00 to 09.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "bid_dep",
+     "ask_dep"
+    ]
+   }
+  },
+  {
+   "index": 98,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 114,
+    "line_end": 114,
+    "quote": "Q2 weather interface - DONE",
+    "text": "Q2, the weather interface, is done.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "WEATHER_FORECAST_INTERFACE_S90.md"
+    ]
+   }
+  },
+  {
+   "index": 103,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 120,
+    "line_end": 120,
+    "quote": "load_cont_day(root, day, source='local'|'s3', trades_only=True)",
+    "text": "load_cont_day takes source local or s3, with trades_only, streaming from S3 with a local gz cache.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "load_cont_day",
+     "normalize_mbp10_row"
+    ]
+   }
+  },
+  {
+   "index": 105,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 124,
+    "line_end": 126,
+    "quote": "rework `bucket_continuation.py`/`event_move_baseline` RELEASE-WINDOW loaders",
+    "text": "The remaining Job 2 piece is reworking the release-window loaders to slice windows from the raw S3 continuous tape.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "bucket_continuation.py",
+     "event_move_baseline"
+    ]
+   }
+  },
+  {
+   "index": 109,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 136,
+    "line_end": 142,
+    "quote": "setup.sh` (idempotent box setup: deps",
+    "text": "deploy/aws/ holds setup.sh, an idempotent box setup, plus systemd units for the year pull, the trunk update and the daily lifecycle.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "deploy/aws/",
+     "setup.sh",
+     "nymex-pull.service",
+     "markets-daily.service"
+    ]
+   }
+  },
+  {
+   "index": 114,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 144,
+    "line_end": 145,
+    "quote": "The daily gw_degree_days rollup was",
+    "text": "The daily gw_degree_days rollup was the same reduction mistake as the reduced MBP-10 tape.",
+    "statement_kind": "slip",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "gw_degree_days",
+     "nws_temp_feed.py"
+    ]
+   }
+  },
+  {
+   "index": 115,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 145,
+    "line_end": 147,
+    "quote": "fetch_asos_raw` (EVERY quantitative ASOS field",
+    "text": "fetch_asos_raw fetches every quantitative ASOS field and every observation verbatim.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "fetch_asos_raw",
+     "ingest_hourly_raw",
+     "nws_temp_feed.py"
+    ]
+   }
+  },
+  {
+   "index": 119,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 149,
+    "line_end": 149,
+    "quote": "Full-history pull 2024-07..2026-08 launched to",
+    "text": "A full-history pull for 2024-07 to 2026-08 was launched to S3.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "2024-07..2026-08"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "run": 953,
+ "piece": "src:Markets:research/kalshi/EVENT_MOVE_FINDINGS_S85.md@676322de89#L1-L62",
+ "read_file": "run-0953-EVENT_MOVE_FINDINGS_S85.2c4c4a-L1-62.json",
+ "thrown_out": [
+  {
+   "index": 7,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 7,
+    "line_end": 7,
+    "quote": "(both confirmed vs reference). Provisional-until-live.",
+    "text": "The point-in-time tick values are provisional until live.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "tick value"
+    ]
+   }
+  },
+  {
+   "index": 42,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 47,
+    "line_end": 47,
+    "quote": "`data/pyth_ticks/{NG,CL}_2026MMDD.jsonl` (src=databento_trades), defs",
+    "text": "The tape is stored as data/pyth_ticks/{NG,CL}_2026MMDD.jsonl with src=databento_trades.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "data/pyth_ticks",
+     "src=databento_trades"
+    ]
+   }
+  },
+  {
+   "index": 43,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 48,
+    "line_end": 48,
+    "quote": "`data/pyth_ticks/{NG,CL}_definitions.jsonl`, baselines `data/event_move_{NG,CL}.json`. Persisted gzipped",
+    "text": "Definitions are at data/pyth_ticks/{NG,CL}_definitions.jsonl and baselines at data/event_move_{NG,CL}.json, persisted gzipped.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "data/pyth_ticks",
+     "data/event_move_{NG,CL}.json"
+    ]
+   }
+  }
+ ]
+}

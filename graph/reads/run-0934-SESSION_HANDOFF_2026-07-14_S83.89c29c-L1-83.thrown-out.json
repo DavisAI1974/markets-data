@@ -1,0 +1,200 @@
+{
+ "run": 934,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-14_S83.md@0452dadd31#L1-L83",
+ "read_file": "run-0934-SESSION_HANDOFF_2026-07-14_S83.89c29c-L1-83.json",
+ "thrown_out": [
+  {
+   "index": 8,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 17,
+    "line_end": 18,
+    "quote": "~95% of it the OD/crypto/physics",
+    "text": "About 95% of the master was the OD, crypto and physics session-by-session record.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "OD/crypto/physics record"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 41,
+    "line_end": 41,
+    "quote": "materialize `data/kalshi-bins` + `data/pyth-ticks` locally",
+    "text": "The kalshi-session-start skill materializes data/kalshi-bins and data/pyth-ticks locally.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "kalshi-session-start",
+     "data/kalshi-bins",
+     "data/pyth-ticks"
+    ]
+   }
+  },
+  {
+   "index": 27,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 42,
+    "line_end": 42,
+    "quote": "honest-negative write-ups.",
+    "text": "The kalshi-backtest skill includes honest-negative write-ups.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "kalshi-backtest"
+    ]
+   }
+  },
+  {
+   "index": 28,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 43,
+    "line_end": 43,
+    "quote": "Pyth front-month roll: month codes",
+    "text": "The kalshi-roll skill covers the Pyth front-month roll: month codes, confirming Kalshi's settle contract, and the Hermes feed-id lookup.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "kalshi-roll",
+     "pyth_collector.py"
+    ]
+   }
+  },
+  {
+   "index": 32,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 49,
+    "line_end": 50,
+    "quote": "The run Greg manually dispatched",
+    "text": "The run Greg manually dispatched at end-S82 pushes only at the end of its roughly 5h50m cycle and may still be mid-flight or stuck.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "end-S82 run"
+    ]
+   }
+  },
+  {
+   "index": 37,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 58,
+    "line_end": 58,
+    "quote": "New: `CLAUDE_ARCHIVE_OD.md`, `.claude/skills/{kalshi-session-start,kalshi-backtest,kalshi-roll}/SKILL.md`,",
+    "text": "New files this session are CLAUDE_ARCHIVE_OD.md, the three SKILL.md files and the S83 handoff.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "CLAUDE_ARCHIVE_OD.md",
+     "SKILL.md"
+    ]
+   }
+  },
+  {
+   "index": 38,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 59,
+    "line_end": 59,
+    "quote": "Rewritten: `CLAUDE.md`. Updated: `KALSHI_TRADING.md`.",
+    "text": "CLAUDE.md was rewritten and KALSHI_TRADING.md was updated this session.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-12",
+    "mentions": [
+     "CLAUDE.md",
+     "KALSHI_TRADING.md"
+    ]
+   }
+  },
+  {
+   "index": 49,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 74,
+    "line_end": 74,
+    "quote": "paper-loop RSA creds.",
+    "text": "The standing item includes paper-loop RSA creds.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "paper-loop RSA creds"
+    ]
+   }
+  },
+  {
+   "index": 52,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 79,
+    "line_end": 80,
+    "quote": "book+flow imbalance + exhaustion",
+    "text": "Rule: book plus flow imbalance and exhaustion give direction and magnitude; herd breadth gives continuation, and whale is scalp-only.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "herd breadth",
+     "whale"
+    ]
+   }
+  },
+  {
+   "index": 53,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 80,
+    "line_end": 81,
+    "quote": "leakage gate before any",
+    "text": "Rule: the leakage gate comes before any backtest; zero synthetic data; provisional-until-live.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "leakage gate"
+    ]
+   }
+  },
+  {
+   "index": 56,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 82,
+    "line_end": 83,
+    "quote": "keep `CLAUDE.md` LEAN (session",
+    "text": "Rule: keep CLAUDE.md lean; session detail goes in handoffs and only the headline folds into the arc.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "CLAUDE.md"
+    ]
+   }
+  }
+ ]
+}

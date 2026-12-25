@@ -1,0 +1,168 @@
+{
+ "run": 952,
+ "piece": "src:Markets:research/kalshi/EVENT_SURPRISE_FINDINGS_S86.md@676322de89#L1-L87",
+ "read_file": "run-0952-EVENT_SURPRISE_FINDINGS_S86.b80e26-L1-87.json",
+ "thrown_out": [
+  {
+   "index": 3,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 5,
+    "line_end": 5,
+    "quote": "Proxy (established, `eia_bucket_study.py` / EVENT_WEIGHT_STUDY",
+    "text": "The seasonal proxy is established in eia_bucket_study.py and EVENT_WEIGHT_STUDY.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "eia_bucket_study.py",
+     "EVENT_WEIGHT_STUDY"
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 9,
+    "line_end": 9,
+    "quote": "consumes it (tagged `surprise_source=seasonal_proxy`; real",
+    "text": "event_move_baseline.py consumes the surprise file and tags its source as seasonal_proxy.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "event_move_baseline.py",
+     "--surprise-file",
+     "surprise_source=seasonal_proxy"
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 14,
+    "line_end": 14,
+    "quote": "opposite-signed between NG and CL",
+    "text": "In the Apr-Jul window the surprise/move relation is opposite-signed between NG and CL.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "NG (KXNATGASD)",
+     "CL (KXWTI)"
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 17,
+    "line_end": 17,
+    "quote": "(Bcf). Cells:",
+    "text": "The NG big-surprise threshold for the cell split is 15 Bcf.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "--big-surprise 15",
+     "NG"
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 21,
+    "line_end": 21,
+    "quote": "7.4s (short) | $510 |",
+    "text": "NG beat|big cell: peak_usd p50 is $510.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "beat|big",
+     "peak_usd p50"
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 26,
+    "line_end": 26,
+    "quote": "short sustain (7s). n=3.",
+    "text": "The NG beat|big cell shows a short sustain of 7s with n=3.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "beat|big",
+     "sustain"
+    ]
+   }
+  },
+  {
+   "index": 27,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 36,
+    "line_end": 36,
+    "quote": "**$2,640 (341 bps)** |",
+    "text": "The CL 2026-06-17 peak move is $2,640 (341 bps).",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-06-17",
+    "mentions": [
+     "CL",
+     "2026-06-17"
+    ]
+   }
+  },
+  {
+   "index": 60,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 74,
+    "line_end": 74,
+    "quote": "restored by kalshi-session-start.",
+    "text": "kalshi-session-start restores the persisted surprise data.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "kalshi-session-start"
+    ]
+   }
+  },
+  {
+   "index": 65,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 82,
+    "line_end": 82,
+    "quote": "history to build it against.",
+    "text": "The full-year pull supplies the history to build the running event-state context against.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "full-year pull"
+    ]
+   }
+  }
+ ]
+}

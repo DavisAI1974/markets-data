@@ -1,0 +1,78 @@
+{
+ "run": 933,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-15_S84.md@0452dadd31#L1-L88",
+ "read_file": "run-0933-SESSION_HANDOFF_2026-07-15_S84.8c44d2-L1-88.json",
+ "thrown_out": [
+  {
+   "index": 42,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 45,
+    "line_end": 45,
+    "quote": "Brent feeds valid",
+    "text": "Brent feeds on Pyth are valid.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "Brent",
+     "Pyth"
+    ]
+   }
+  },
+  {
+   "index": 54,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 56,
+    "line_end": 56,
+    "quote": "auto-roll), `metadata.get_cost` gate on `--max-cost`.",
+    "text": "databento_backfill gates pulls with metadata.get_cost on --max-cost, and the symbology auto-rolls.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "metadata.get_cost",
+     "--max-cost"
+    ]
+   }
+  },
+  {
+   "index": 57,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 57,
+    "line_end": 57,
+    "quote": "batch for large multi-year pulls.",
+    "text": "Batch mode is for large multi-year pulls.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "batch mode"
+    ]
+   }
+  },
+  {
+   "index": 79,
+   "reason": "the quote is not on those lines word for word (whole words, in a row)",
+   "claim": {
+    "line_start": 81,
+    "line_end": 81,
+    "quote": "Score Greg's forecaster output through `weather_regime_score.py` (per-day, net-of-fee, WHIFF",
+    "text": "Score Greg's forecaster output through weather_regime_score.py per day, net of fee, on the WHIFF cluster.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "weather_regime_score.py",
+     "WHIFF cluster"
+    ]
+   }
+  }
+ ]
+}

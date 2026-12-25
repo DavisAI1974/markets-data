@@ -1,0 +1,62 @@
+{
+ "run": 893,
+ "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/KEYS_WHERE_THEY_ARE.md@a7eca54a27#L1-L58",
+ "read_file": "run-0893-KEYS_WHERE_THEY_ARE.bf8f19-L1-58.json",
+ "thrown_out": [
+  {
+   "index": 22,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 20,
+    "line_end": 20,
+    "quote": "sandbox only",
+    "text": "The tastytrade SANDBOX test keys are for sandbox use only.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "TASTY_SANDBOX_*"
+    ]
+   }
+  },
+  {
+   "index": 45,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 52,
+    "line_end": 52,
+    "quote": "web service `ng-paper-viewer` (`srv-dc2kqjec6qcc73fbc48g`), https://ng-paper-viewer.onrender.com",
+    "text": "The phone page is the Render web service ng-paper-viewer (srv-dc2kqjec6qcc73fbc48g) in workspace My Workspace, at https://ng-paper-viewer.onrender.com.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "ng-paper-viewer",
+     "srv-dc2kqjec6qcc73fbc48g",
+     "My Workspace"
+    ]
+   }
+  },
+  {
+   "index": 49,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 55,
+    "line_end": 55,
+    "quote": "GitHub Actions VARIABLE of paper-trading-platform",
+    "text": "PAPER_RELAY_URL is a GitHub Actions variable of paper-trading-platform with the value https://ng-paper-viewer.onrender.com.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "PAPER_RELAY_URL",
+     "paper-trading-platform",
+     "https://ng-paper-viewer.onrender.com"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "run": 945,
+ "piece": "src:Markets:research/kalshi/WEATHER_BASELINE_S82.md@676322de89#L1-L125",
+ "read_file": "run-0945-WEATHER_BASELINE_S82.6d5eca-L1-125.json",
+ "thrown_out": [
+  {
+   "index": 1,
+   "reason": "the quote is not on those lines word for word (whole words, in a row)",
+   "claim": {
+    "line_start": 5,
+    "line_end": 5,
+    "quote": "and how a trade actually pays, so the \"bar to beat\" and the economics are on record for when the",
+    "text": "The document also records how a trade actually pays, so the bar to beat and the economics are on record.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "bar to beat",
+     "trade economics"
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 22,
+    "line_end": 22,
+    "quote": "1.12 | 1.14 | **1.12**",
+    "text": "NY (KXHIGHNY) pooled baseline: persistence 1.12, climatology 1.14, best naive bar 1.12.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "NY",
+     "KXHIGHNY"
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 23,
+    "line_end": 23,
+    "quote": "1.31 | 1.33 | **1.31**",
+    "text": "Chicago pooled baseline: persistence 1.31, climatology 1.33, best naive bar 1.31.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "Chicago"
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 24,
+    "line_end": 24,
+    "quote": "1.21 | **1.11** | **1.11**",
+    "text": "Denver pooled baseline: persistence 1.21, climatology 1.11, best naive bar 1.11.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "Denver"
+    ]
+   }
+  },
+  {
+   "index": 23,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 36,
+    "line_end": 36,
+    "quote": "beating persistence/climatology is NECESSARY, not",
+    "text": "Beating persistence and climatology is necessary, not sufficient, for the market test.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "persistence",
+     "climatology"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 42,
+    "line_end": 42,
+    "quote": "`deploy-signal-per-cell-not-universal` applies here in full.",
+    "text": "The per-cell, never-pooled platform rule applies to weather in full.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "deploy-signal-per-cell-not-universal",
+     "each-trade-individually-never-average"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "run": 938,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-12_S80.md@0452dadd31#L1-L106",
+ "read_file": "run-0938-SESSION_HANDOFF_2026-07-12_S80.d2b59e-L1-106.json",
+ "thrown_out": [
+  {
+   "index": 11,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 16,
+    "line_end": 16,
+    "quote": "candlesticks (5000/req cap). Pulled: all",
+    "text": "Candlesticks are available with a cap of 5000 per request.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "candlesticks"
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 18,
+    "line_end": 18,
+    "quote": "store `data/kalshi_hist_trades/` (LOCAL, gitignored)",
+    "text": "The historical trades store is local and gitignored.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "data/kalshi_hist_trades/"
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 19,
+    "line_end": 19,
+    "quote": "Brent ~0.1-0.5M ×37; Fed ~1M",
+    "text": "Settled liquidity: Brent about 0.1-0.5M across 37 events and Fed about 1M.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "Brent",
+     "Fed"
+    ]
+   }
+  },
+  {
+   "index": 19,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 23,
+    "line_end": 23,
+    "quote": "(ICE daily settlement ~2:30PM ET);",
+    "text": "KXWTI settles on Cushing WTI at the ICE daily settlement, about 2:30PM ET.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "KXWTI"
+    ]
+   }
+  },
+  {
+   "index": 24,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 27,
+    "line_end": 27,
+    "quote": "(`research/kalshi/futures_kalshi_lag.py`, turnkey `--fetch CL=F`)",
+    "text": "The futures-to-Kalshi lag is confirmed as one-directional, measured by futures_kalshi_lag.py with --fetch CL=F.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "research/kalshi/futures_kalshi_lag.py",
+     "--fetch CL=F"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 28,
+    "line_end": 28,
+    "quote": "Per-contract (never pooled) cross-cov-over-lag",
+    "text": "The lag analysis is per contract, never pooled, using cross-covariance over lag on 1-min diffs.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "odcore.leadlag"
+    ]
+   }
+  },
+  {
+   "index": 33,
+   "reason": "statement_kind 'inference' is not one of the kinds",
+   "claim": {
+    "line_start": 34,
+    "line_end": 34,
+    "quote": "about the tape, not lag-absence (first-try-not-only-try).",
+    "text": "The zero natgas result is read as evidence about the tape, not evidence of lag absence.",
+    "statement_kind": "inference",
+    "inference": true,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "Natgas"
+    ]
+   }
+  },
+  {
+   "index": 36,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 35,
+    "line_end": 35,
+    "quote": "One-way causality: NYMEX/ICE → Kalshi,",
+    "text": "The causality is one-way, from NYMEX/ICE to Kalshi.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "NYMEX",
+     "ICE",
+     "Kalshi"
+    ]
+   }
+  },
+  {
+   "index": 38,
+   "reason": "statement_kind 'inference' is not one of the kinds",
+   "claim": {
+    "line_start": 36,
+    "line_end": 36,
+    "quote": "Lag-0 half may still lag sub-minute (1m bars can't see it).",
+    "text": "The lag-0 half may still lag at sub-minute scale, which 1-minute bars cannot see.",
+    "statement_kind": "inference",
+    "inference": true,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "1m bars"
+    ]
+   }
+  },
+  {
+   "index": 40,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 37,
+    "line_end": 37,
+    "quote": "near-ATM the binary transfer function",
+    "text": "Near the money the binary transfer function is steep.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "binary transfer function"
+    ]
+   }
+  },
+  {
+   "index": 42,
+   "reason": "statement_kind 'inference' is not one of the kinds",
+   "claim": {
+    "line_start": 38,
+    "line_end": 38,
+    "quote": "The stale-quote reprice can pay the toll",
+    "text": "The stale-quote reprice can pay the toll alone.",
+    "statement_kind": "inference",
+    "inference": true,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "stale-quote reprice"
+    ]
+   }
+  },
+  {
+   "index": 43,
+   "reason": "statement_kind 'inference' is not one of the kinds",
+   "claim": {
+    "line_start": 39,
+    "line_end": 39,
+    "quote": "1-2 more levels in-direction = profit.",
+    "text": "One to two more levels in the same direction would be profit.",
+    "statement_kind": "inference",
+    "inference": true,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 51,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 48,
+    "line_end": 48,
+    "quote": "filtering it moved placebo 0.443→0.470",
+    "text": "Filtering the settlement-convergence contamination moved placebo from 0.443 to 0.470.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": "Claude",
+    "said_on": null,
+    "mentions": [
+     "placebo"
+    ]
+   }
+  },
+  {
+   "index": 52,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 48,
+    "line_end": 48,
+    "quote": "Per-series SETTLE_UTC",
+    "text": "A per-series SETTLE_UTC guard is now in the harness.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "SETTLE_UTC"
+    ]
+   }
+  },
+  {
+   "index": 63,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 61,
+    "line_end": 61,
+    "quote": "Evaluate per",
+    "text": "Evaluate per trade, conditioned on that trade's own context.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 69,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 66,
+    "line_end": 66,
+    "quote": "Two-stage output: (1) next-level",
+    "text": "The output has two stages: next-level hit, then continuation and size class.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 72,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 68,
+    "line_end": 68,
+    "quote": "WHALE = one decision-maker, finite",
+    "text": "A whale is one decision-maker with finite inventory.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "WHALE"
+    ]
+   }
+  },
+  {
+   "index": 78,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 72,
+    "line_end": 72,
+    "quote": "Kalshi tape has",
+    "text": "The Kalshi tape has sizes and aggressor, so breadth is inferable.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "Kalshi tape"
+    ]
+   }
+  },
+  {
+   "index": 94,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 85,
+    "line_end": 85,
+    "quote": "depth-imbalance + fills only",
+    "text": "Depth-imbalance and fills accrue only live.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": []
+   }
+  },
+  {
+   "index": 107,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 103,
+    "line_end": 103,
+    "quote": "New: `research/kalshi/release_book_signal.py`, `kalshi_weather_forecast.py`, `kalshi_history.py`,",
+    "text": "New files created this session include release_book_signal.py, kalshi_weather_forecast.py and kalshi_history.py.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "release_book_signal.py",
+     "kalshi_weather_forecast.py",
+     "kalshi_history.py"
+    ]
+   }
+  },
+  {
+   "index": 108,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 104,
+    "line_end": 104,
+    "quote": "`release_signal_history.py`, `futures_kalshi_lag.py`. Edited:",
+    "text": "New files also include release_signal_history.py and futures_kalshi_lag.py.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "release_signal_history.py",
+     "futures_kalshi_lag.py"
+    ]
+   }
+  },
+  {
+   "index": 109,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 104,
+    "line_end": 104,
+    "quote": "Edited: `.gitignore` (+`data/kalshi_hist_trades/`)",
+    "text": ".gitignore was edited to add data/kalshi_hist_trades/.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     ".gitignore"
+    ]
+   }
+  },
+  {
+   "index": 110,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 105,
+    "line_end": 105,
+    "quote": "`CLAUDE.md` (+S80 platform rule). Local-only:",
+    "text": "CLAUDE.md was edited to add the S80 platform rule.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "CLAUDE.md"
+    ]
+   }
+  },
+  {
+   "index": 112,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 106,
+    "line_end": 106,
+    "quote": "data/kalshi/consensus.jsonl` + `weather_forecasts.json`.",
+    "text": "Local-only files also include data/kalshi/consensus.jsonl and weather_forecasts.json.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "data/kalshi/consensus.jsonl",
+     "weather_forecasts.json"
+    ]
+   }
+  }
+ ]
+}

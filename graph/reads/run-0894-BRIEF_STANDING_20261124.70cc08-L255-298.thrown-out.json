@@ -1,0 +1,75 @@
+{
+ "run": 894,
+ "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/BRIEF_STANDING_20261124.md@f78864e5b8#L255-L298",
+ "read_file": "run-0894-BRIEF_STANDING_20261124.70cc08-L255-298.json",
+ "thrown_out": [
+  {
+   "index": 65,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 280,
+    "line_end": 280,
+    "quote": "NO AGENT OPENS `data/nymex_mbo/`",
+    "text": "No agent opens data/nymex_mbo/.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "data/nymex_mbo/"
+    ]
+   }
+  },
+  {
+   "index": 125,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 298,
+    "line_end": 298,
+    "quote": "Markets `1a96302`, the platform `65ad7b6`",
+    "text": "Markets is at commit 1a96302 and the platform at commit 65ad7b6 on this session's branch.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-12-25",
+    "mentions": [
+     "1a96302",
+     "65ad7b6"
+    ]
+   }
+  },
+  {
+   "index": 128,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 298,
+    "line_end": 298,
+    "quote": "never `--filter=blob:none` on markets-data",
+    "text": "Never use --filter=blob:none on markets-data.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-12-25",
+    "mentions": [
+     "markets-data",
+     "--filter=blob:none"
+    ]
+   }
+  },
+  {
+   "index": 129,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 298,
+    "line_end": 298,
+    "quote": "Nothing goes to the trunk.",
+    "text": "Nothing goes to the trunk.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-12-25",
+    "mentions": []
+   }
+  }
+ ]
+}

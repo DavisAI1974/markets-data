@@ -1,0 +1,43 @@
+{
+ "run": 946,
+ "piece": "src:Markets:research/kalshi/PREVOL_FINDINGS_S86.md@0452dadd31#L1-L60",
+ "read_file": "run-0946-PREVOL_FINDINGS_S86.c062a6-L1-60.json",
+ "thrown_out": [
+  {
+   "index": 1,
+   "reason": "the quote is not on those lines word for word (whole words, in a row)",
+   "claim": {
+    "line_start": 4,
+    "line_end": 4,
+    "quote": "before the print\" — a primed/coiled market coils, volume drying up because nobody wants to get run over on",
+    "text": "Greg's idea: a primed or coiled market goes dead before the print, volume drying up because nobody wants to get run over on a bad number.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": "Greg",
+    "said_on": null,
+    "mentions": [
+     "primed/coiled market",
+     "pre-release volume"
+    ]
+   }
+  },
+  {
+   "index": 40,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 58,
+    "line_end": 58,
+    "quote": "the `volume` block. `--selftest` PASS.",
+    "text": "The baseline files carry the volume block, and --selftest passes.",
+    "statement_kind": "measurement",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "--selftest",
+     "volume block"
+    ]
+   }
+  }
+ ]
+}

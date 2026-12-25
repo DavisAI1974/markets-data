@@ -1,0 +1,43 @@
+{
+ "run": 948,
+ "piece": "src:Markets:research/kalshi/GOLD_SILVER_LAG_FINDINGS_S91.md@676322de89#L1-L32",
+ "read_file": "run-0948-GOLD_SILVER_LAG_FINDINGS_S91.e416fb-L1-32.json",
+ "thrown_out": [
+  {
+   "index": 18,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 20,
+    "line_end": 20,
+    "quote": "Kalshi reprices 0-1 min later.",
+    "text": "Kalshi reprices 0 to 1 minute after the futures move.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "Kalshi reprice"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 32,
+    "line_end": 32,
+    "quote": "Kalshi ladders `data/kalshi_hist_trades/KX{GOLD,SILVER}D/` (local, re-pullable).",
+    "text": "The Kalshi ladders for gold and silver are held locally under data/kalshi_hist_trades and are re-pullable.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "data/kalshi_hist_trades",
+     "KXGOLDD",
+     "KXSILVERD"
+    ]
+   }
+  }
+ ]
+}

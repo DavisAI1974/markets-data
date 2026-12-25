@@ -1,0 +1,207 @@
+{
+ "run": 935,
+ "piece": "src:Markets:SESSION_HANDOFF_2026-07-13_S90.md@0452dadd31#L162-L204",
+ "read_file": "run-0935-SESSION_HANDOFF_2026-07-13_S90.b2e0bc-L162-204.json",
+ "thrown_out": [
+  {
+   "index": 1,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 162,
+    "line_end": 162,
+    "quote": "After Lightsail had no",
+    "text": "Lightsail had no managed full-access policy, so EC2 was used instead.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "Lightsail",
+     "EC2"
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 163,
+    "line_end": 163,
+    "quote": "launched `i-0017dc36072eaa6c8` (t3.large, 30GB, us-east-2,",
+    "text": "The instance i-0017dc36072eaa6c8 was launched as t3.large with 30GB in us-east-2.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "i-0017dc36072eaa6c8",
+     "t3.large",
+     "us-east-2"
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 164,
+    "line_end": 164,
+    "quote": "pulls code from `s3://.../deploy/markets_code.tar.gz`",
+    "text": "The boot script pulls code from s3://.../deploy/markets_code.tar.gz.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "markets_code.tar.gz"
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 171,
+    "line_end": 171,
+    "quote": "TERMINATED `i-0017dc36072eaa6c8` (dead weight, billing)",
+    "text": "The instance i-0017dc36072eaa6c8 was terminated as dead weight that was still billing.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "i-0017dc36072eaa6c8"
+    ]
+   }
+  },
+  {
+   "index": 18,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 172,
+    "line_end": 172,
+    "quote": "OR run the recovery in-container",
+    "text": "The alternative is to run the recovery in-container.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "in-container"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 177,
+    "line_end": 177,
+    "quote": "recalc AM, re-check",
+    "text": "The weather trade is recalculated in the morning and re-checked intraday.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "weather trade"
+    ]
+   }
+  },
+  {
+   "index": 38,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 191,
+    "line_end": 191,
+    "quote": "(NY/CHI/LAX/DEN/AUS/ATL/BOS/DAL/HOU/PHX/",
+    "text": "The KXHIGH cities listed are NY, CHI, LAX, DEN, AUS, ATL, BOS, DAL, HOU and PHX.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "NY",
+     "CHI",
+     "LAX",
+     "DEN",
+     "AUS",
+     "ATL",
+     "BOS",
+     "DAL",
+     "HOU",
+     "PHX"
+    ]
+   }
+  },
+  {
+   "index": 43,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 194,
+    "line_end": 194,
+    "quote": "Trade-side sizing/EV harness (`weather_trade_book.py`-style",
+    "text": "The trade-side sizing and EV harness is a weather_trade_book.py-style build: OD (value,sigma) plus live ladder plus book depth.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "weather_trade_book.py"
+    ]
+   }
+  },
+  {
+   "index": 45,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 195,
+    "line_end": 195,
+    "quote": "DEFERRED per Greg",
+    "text": "The sizing and EV harness is deferred per Greg.",
+    "statement_kind": "decision",
+    "inference": false,
+    "said_by": "Greg",
+    "said_on": "2026-07-13",
+    "mentions": [
+     "sizing/EV harness"
+    ]
+   }
+  },
+  {
+   "index": 51,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 201,
+    "line_end": 202,
+    "quote": "gates ONLY on trade",
+    "text": "Rule: gates apply only on trade signals.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "RULES"
+    ]
+   }
+  },
+  {
+   "index": 53,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 202,
+    "line_end": 202,
+    "quote": "net-of-fee maker AND taker",
+    "text": "Rule as written: net-of-fee for maker and taker.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "maker",
+     "taker"
+    ]
+   }
+  }
+ ]
+}

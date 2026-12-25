@@ -1,0 +1,140 @@
+{
+ "run": 941,
+ "piece": "src:Markets:KICKOFF_2026-07-14_S90.md@0452dadd31#L1-L41",
+ "read_file": "run-0941-KICKOFF_2026-07-14_S90.0f7ddf-L1-41.json",
+ "thrown_out": [
+  {
+   "index": 4,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 7,
+    "line_end": 8,
+    "quote": "`SESSION_HANDOFF_2026-07-13_S89.md` -> `research/kalshi/AWS_INGEST_SETUP_S89.md` ->",
+    "text": "The read order is SESSION_HANDOFF_2026-07-13_S89.md, then research/kalshi/AWS_INGEST_SETUP_S89.md, then CLAUDE.md, then KALSHI_TRADING.md.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "SESSION_HANDOFF_2026-07-13_S89.md",
+     "AWS_INGEST_SETUP_S89.md",
+     "CLAUDE.md",
+     "KALSHI_TRADING.md"
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 13,
+    "line_end": 13,
+    "quote": "`bento-568968024170-us-east-2-an` (us-east-2), prefix `nymex/`",
+    "text": "The bucket is bento-568968024170-us-east-2-an in us-east-2 with prefix nymex/.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "bento-568968024170-us-east-2-an",
+     "nymex/"
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 13,
+    "line_end": 13,
+    "quote": "`nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz`.",
+    "text": "Files are stored as nymex/nymex_cont/{CL,NG}_YYYYMMDD.jsonl.gz.",
+    "statement_kind": "definition",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "nymex/nymex_cont/",
+     "CL",
+     "NG"
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 17,
+    "line_end": 17,
+    "quote": "DATABENTO_API_KEY` (db-...)",
+    "text": "DATABENTO_API_KEY is a secret to re-paste.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "DATABENTO_API_KEY"
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 18,
+    "line_end": 18,
+    "quote": "AWS_SECRET_ACCESS_KEY` (IAM user `Claude`), `AWS_DEFAULT_REGION=us-east-2`",
+    "text": "AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY for IAM user Claude are secrets to re-paste, and AWS_DEFAULT_REGION is us-east-2.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "AWS_ACCESS_KEY_ID",
+     "AWS_SECRET_ACCESS_KEY",
+     "IAM user Claude",
+     "AWS_DEFAULT_REGION",
+     "us-east-2"
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 24,
+    "line_end": 25,
+    "quote": "print(sorted({o['Key'].split('/')[-1][:9] for o in boto3.client('s3')",
+    "text": "A boto3 listing of the nymex/nymex_cont/ prefix shows which months are present, run with AWS variables exported.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "nymex/nymex_cont/",
+     "boto3",
+     "AWS_*"
+    ]
+   }
+  },
+  {
+   "index": 23,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 32,
+    "line_end": 32,
+    "quote": "`month_characterize.py`, `bucket_continuation.py`, `forecaster_month_pass.workflow.js` are SCAFFOLDING",
+    "text": "month_characterize.py, bucket_continuation.py and forecaster_month_pass.workflow.js are scaffolding.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "month_characterize.py",
+     "bucket_continuation.py",
+     "forecaster_month_pass.workflow.js"
+    ]
+   }
+  }
+ ]
+}

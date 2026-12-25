@@ -1,0 +1,187 @@
+{
+ "run": 941,
+ "piece": "src:Markets:KICKOFF_2026-07-14_S91.md@0452dadd31#L1-L62",
+ "read_file": "run-0941-KICKOFF_2026-07-14_S91.d0b809-L1-62.json",
+ "thrown_out": [
+  {
+   "index": 2,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 4,
+    "line_end": 4,
+    "quote": "rebase onto the trunk `claude/kalshi-s79-kickoff-ij8t9o`",
+    "text": "The stale S70 tip must be rebased onto the trunk claude/kalshi-s79-kickoff-ij8t9o.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "claude/kalshi-s79-kickoff-ij8t9o",
+     "3c70ff5"
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 11,
+    "line_end": 11,
+    "quote": "DATABENTO_API_KEY` (db-...), `AWS_ACCESS_KEY_ID`",
+    "text": "The secrets to re-paste include DATABENTO_API_KEY and AWS_ACCESS_KEY_ID.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "DATABENTO_API_KEY",
+     "AWS_ACCESS_KEY_ID"
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 12,
+    "line_end": 12,
+    "quote": "EC2FullAccess), `AWS_DEFAULT_REGION=us-east-2`",
+    "text": "The AWS default region is us-east-2.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "AWS_DEFAULT_REGION",
+     "us-east-2"
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 17,
+    "line_end": 17,
+    "quote": "EVERYTHING to AWS. A durable",
+    "text": "S90 moved everything to AWS.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "AWS"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 26,
+    "line_end": 26,
+    "quote": "RUN the recovery: `python3 research/kalshi/pull_year_mbp10.py",
+    "text": "Run the recovery with pull_year_mbp10.py for 2025-07 to 2026-07.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "pull_year_mbp10.py",
+     "2025-07",
+     "2026-07"
+    ]
+   }
+  },
+  {
+   "index": 26,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 27,
+    "line_end": 27,
+    "quote": "--dest s3://bento-568968024170-us-east-2-an/nymex --reuse-done-jobs --scratch",
+    "text": "The recovery command writes to the S3 nymex destination, reuses done jobs, and uses a scratch directory.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "--dest",
+     "--reuse-done-jobs",
+     "--scratch",
+     "/tmp/nymex_scratch"
+    ]
+   }
+  },
+  {
+   "index": 36,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 36,
+    "line_end": 36,
+    "quote": "DONE S90: `event_move_baseline.load_cont_day(root, day, source=",
+    "text": "S90 finished load_cont_day with source s3 in event_move_baseline.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "event_move_baseline.load_cont_day"
+    ]
+   }
+  },
+  {
+   "index": 38,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 37,
+    "line_end": 37,
+    "quote": "month_characterize --source s3",
+    "text": "S90 finished month_characterize with the source s3 option.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": "2026-07-13",
+    "mentions": [
+     "month_characterize"
+    ]
+   }
+  },
+  {
+   "index": 39,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 37,
+    "line_end": 38,
+    "quote": "REMAINING: rework the RELEASE-WINDOW loaders",
+    "text": "Remaining work is to rework the release-window loaders.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "bucket_continuation.py",
+     "event_move_baseline.load_tape",
+     "load_tape_depth"
+    ]
+   }
+  },
+  {
+   "index": 50,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 50,
+    "line_end": 51,
+    "quote": "run it properly - per-cell",
+    "text": "The NG exhaustion read is to be run properly, per-cell.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "NG exhaustion read"
+    ]
+   }
+  }
+ ]
+}

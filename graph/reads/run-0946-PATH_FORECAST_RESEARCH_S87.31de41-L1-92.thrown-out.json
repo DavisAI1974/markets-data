@@ -1,0 +1,114 @@
+{
+ "run": 946,
+ "piece": "src:Markets:research/kalshi/PATH_FORECAST_RESEARCH_S87.md@676322de89#L1-L92",
+ "read_file": "run-0946-PATH_FORECAST_RESEARCH_S87.31de41-L1-92.json",
+ "thrown_out": [
+  {
+   "index": 22,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 33,
+    "line_end": 36,
+    "quote": "Per cell (release x",
+    "text": "The conditional-mean-by-analog-bucket continuation table is per cell over release, surprise-sign, pre-vol or coiled regime and imbalance-sign.",
+    "statement_kind": "plan",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "conditional-mean-by-analog-BUCKET continuation table"
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 39,
+    "line_end": 40,
+    "quote": "DTW classifies SHAPE well, level",
+    "text": "DTW classifies shape well but level poorly, with a big overfitting surface from warping flexibility.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "DTW",
+     "Ohnishi et al.",
+     "SPINEX arXiv 2408.02159"
+    ]
+   }
+  },
+  {
+   "index": 30,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 44,
+    "line_end": 46,
+    "quote": "FPC1/FPC2 ~= \"how big",
+    "text": "FPC1 and FPC2 are read as how big the move is and front-loaded versus slow-bleed, which is the S85 hold-time map.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "FPC1",
+     "FPC2",
+     "S85 hold-time map"
+    ]
+   }
+  },
+  {
+   "index": 35,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 49,
+    "line_end": 50,
+    "quote": "Predict continuation/hold-length,",
+    "text": "The classifier predicts continuation and hold-length, never price, walk-forward and per cell.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "gradient-boosted continuation classifier"
+    ]
+   }
+  },
+  {
+   "index": 37,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 52,
+    "line_end": 53,
+    "quote": "De-seasonalize BEFORE any",
+    "text": "De-seasonalize before any z-score, because failing to biases spot-vol.",
+    "statement_kind": "rule",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "de-seasonalize"
+    ]
+   }
+  },
+  {
+   "index": 52,
+   "reason": "no quote, or a quote of fewer than 6 words",
+   "claim": {
+    "line_start": 69,
+    "line_end": 70,
+    "quote": "(Priors, not",
+    "text": "The optimal trailing-stop control and ATR dynamic stop references are priors, not evidence.",
+    "statement_kind": "state",
+    "inference": false,
+    "said_by": null,
+    "said_on": null,
+    "mentions": [
+     "arXiv 1701.03960",
+     "ATR dynamic stops"
+    ]
+   }
+  }
+ ]
+}
