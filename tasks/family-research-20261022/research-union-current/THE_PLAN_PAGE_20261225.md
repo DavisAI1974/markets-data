@@ -71,6 +71,9 @@ until he answers it; no run of any kind without his go.
    question carries the levels and the MBO window.
 9. CL01 AND CL02 CANNOT ARM FROM STORED ROWS: they arm on the orders at a best level a tick moved, and no stored column holds those order numbers;
    a run from stored rows is a run of 30 rules, not 32.
+   CORRECTED 2026-12-25 BY REVIEWER 1012's READ, counted again by the main session: THIS IS TRUE OF `feed_rows.py` ALONE. `paper_from_rows.py` puts
+   each stored row through the platform's own book, which makes the orders at a level: the kept run from stored rows `9c738b13` journaled 5 openings
+   of CL01 and 12 of CL02. A PAPER RUN FROM STORED ROWS IS A RUN OF ALL 32 RULES; nothing is to be built for it.
 10. AFTER THESE (step 4 of the order of the work): the record text of pieces 16 and 17 that still names the 50th to the 400th tick, read again
    where the data says.
 THEN tickets 50 and 42 on the platform's `43bd591` (42's real paced run, its token and the Pushover keys are his).
@@ -86,6 +89,18 @@ THEN tickets 50 and 42 on the platform's `43bd591` (42's real paced run, its tok
    own, its claim registered with its mechanism before any outcome is seen.
 4. CL01 AND CL02 FROM STORED ROWS: I would say plainly that a run from stored rows is 30 rules and build no column now (the live platform arms
    them from the MBO messages itself).
+   CORRECTED (as item 9 above): the premise was wrong for a paper run from stored rows, which is a run of all 32 rules. His answer to this point
+   rested on it; the correction is put to him and nothing is built.
 5. `paper_from_rows.py` WITH NO GO FILE: I would have it refuse every row (not 50), and refuse trade day 2023-10-18 in its own code.
 6. HIS GO TO BUILD THE WIRING LIST in the order written (items 1 to 4 and 7 to 9 in Markets, each read by a reviewer where it touches what is
    known at a tick; items 5 and 6 on the platform with tickets 50 and 42). No run of any kind is in that go.
+
+## 5. After his answer ("Go with your recommendations on all six"): the build plan, and what a reviewer's read of it sent back to him
+
+THE BUILD PLAN: `paper-trading-20261123/tickets-44-20261124/WIRING_BUILD_PLAN_20261225.md` (read by reviewer 1012 before any builder started; its
+16 mends are in). THREE THINGS GO BACK TO HIM, none of which stops the building: (1) the correction to point 4 above; (2) his answer 2 has two
+readings, the exit state OR the give-back closes, or the exit state alone closes with the give-back's saying journaled: both are built as named
+pickings and which one the first paper test uses is his; (3) for CL14 and CL17 the second decider's seven conditions are read and journaled and do
+not skip a start: built as a named program beside the second decider, which one the first paper test uses is his. ALSO FOUND: the size traded in the
+last 20 seconds is already a column at every tick (`calc-flow_peak`), strict, none of 2.5 million ticks differing from the line's own figure, so
+wiring item 4 is only the COUNT of trades; the hold question already carries every further reading on the platform (wiring item 5 is built).
