@@ -665,3 +665,102 @@ Only what changed (16:15:38.857 to 16:27:34.255).
 - **For the record:** 995 passed its model-call limit too (102 of 80). Run 1000's part-2 report gives its call count 3 low.
 
 **My own run:** 26 calls for this part (Bash 25, Read 1), 117 in all with the four earlier hand-backs, of the plan's 200. I read hand-backs and command listings by matching and cut lines. I read message 1 to 7 of run 995 in cut lines, and brief 1006 to its first 4,500 characters. No file of trade day 2023-10-18 was opened.
+
+PART 6 OF THE AUDITOR'S REPORT (its sixth hand-back, word for word below; the first line of the hand-back, the same head as this file's first line, is not repeated; the block of run 993 and of run 1002's second part).
+
+**This part:** builder 993 and the second part of reviewer 1002, checked against their kept transcripts. Byte counts and sha256 match `run-NNNN.json`, and the first parts are byte prefixes of the wholes.
+
+## Run 993
+
+Builder, `claude-sonnet-5-6`, ticket 48. Two hand-backs. Plan and brief were in git at `b6c6b380`, 12:25:50Z, 9 s before the start.
+
+**(1) Limits**
+
+| Limit | Figure | Reached |
+|---|---|---|
+| max_model_calls | 220 | 114 replies |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 |
+| max_tool_calls | 220 | 117 (Bash 102, Read 11, Grep 2, Write 2), plus 2 hand-backs |
+| max_tokens | 2,000,000 | harness 322,004 at the last hand-back |
+| max_wall_clock_s | 18,000 | 16,787.4 s (12:25:59.914 to 17:05:47.348) |
+| max_retries | 0 | 0 seen; one stopped check command was started again |
+| max_graph_writes | 0 | 0 seen |
+
+- **Transcript tokens:** input 27,452,442 less than you might read at a glance: the line's figure is 27,252,442 (cache write 5,904,056, cache read 21,348,126), output 213,957. The line agrees with the transcript.
+- **Hand-back 1's harness total** is not on the record.
+
+**(2) Line against transcript**
+- Tokens, replies, tool calls, hand-backs, start and wall clock agree.
+- **Its report:** "117 … this makes 118" counts one hand-back and has Bash 101. The transcript shows 117 tools (Bash 102) and 2 hand-backs.
+- **It lists ten whole-check-file peaks.** I find nine finished whole runs on disk and in the transcript (one 4,294 more in its list than I can match).
+
+**(3) Where the wall clock went**
+- **Whole check file:** nine finished runs, 3,365 s of running in all, peaks 4,258 to 5,087 MB. About 1,635 s more went on earlier and part-file runs.
+- **Waiting on a lock,** about 4,264 s, in these runs:
+
+| Run | Waited |
+|---|---|
+| check 5 | about 43 s |
+| check 6 | about 1,284 s |
+| check 7 | about 1,768 s, then stopped at the 30-minute background limit |
+| check 8 | about 1,121 s |
+| check 9 | about 48 s |
+
+- Checks 10 to 14 did not wait.
+- **Check 7:** it was stopped at 15:47:11, the second builder 1004's `test_run_plan` got the lock. So it very likely held the heavy lock for its last two minutes while running. That is an inference; its output file is empty.
+- **The kernel's kill at about 14:43** cost this run nothing: check 5 ran to exit 0. That run was 4,367 MB under the research lock alone, against the two-lock rule. From 14:47:44 it took both locks, before your message.
+- **The remake** of starts, tables, guard and at-tick, with the reviewer's script on three trade days, took about 380 s (16:58:51 to 17:05:11), with no lock wait. The guess was 20 to 40 minutes.
+
+| Step | Seconds |
+|---|---|
+| starts | 85.7 |
+| tables | 36.7 |
+| guard | 101.1 |
+| at-tick | 31.7 |
+| reviewer's script, each trade day | 40.6, 42.8, 40.8 |
+
+**What widening by message cost**
+
+| Stretch | Replies | Tool calls | Input tokens | Output | Time |
+|---|---|---|---|---|---|
+| to hand-back 1 | 43 | 57 | 8,688,877 | 125,279 | 5,470 s |
+| after it | 71 | 60 | 18,563,565 | 88,678 | 11,240 s |
+
+- Of the 11,240 s, about 4,264 s were lock waits.
+- The context ran out at 13:59, just after the second message; it went on from a summary and read its program, check file and `research_cases.py` again.
+- Input per reply went from about 202,000 to about 261,000.
+- 23 large cache re-writes hold 5,528,185 of the 5,904,056 cache-write tokens.
+- What a fresh run would have cost I cannot measure.
+
+**Point 5's full run**
+- No full `cells` run was started. It says the code is committed and checked, that it "goes on after your message", that time, memory and size are unmeasured, and that 6.5 GB of disk was free.
+- The message with reviewer 1002's points put the fixes first and asked for starts, tables and guard to be made again. It does not name `cells`.
+- I find no line that orders it not to run.
+
+## Run 1002, its second part
+
+Only what changed (17:07:02 to 17:09:13).
+
+| Figure | Part 1 | Part 2 | Both | Plan |
+|---|---|---|---|---|
+| Tool calls, hand-backs apart | 34 | 8 | 42 | 80 |
+| Replies | 20 | 4 | 24 | 80 |
+| Input tokens | 4,116,977 | 1,254,721 | 5,371,698 | |
+| Harness tokens | 290,518 | 335,946 | | 1,200,000 |
+| Working time | 3,216 s | 131 s | 3,347 s | 7,200 s |
+
+- **Line:** `wall_clock_ms` 11,497,044 includes about 8,150 s idle between the parts.
+- **Side by side:** one foreground call ran the three counts together, no lock: 43.7, 46.6 and 42.9 s at 1,220, 1,289 and 1,119 MB, each with 0 differences. The call took about 62 s. It names this as a departure from "background".
+
+**My own run:** 132 tool calls of 200, the five earlier hand-backs included. **My plan's 14,400 s of wall clock is passed:** 15,077 s from my first message at 13:02:26 to 17:13:43, most of it idle between parts. I read hand-backs and command listings by matching and cut lines. No file of trade day 2023-10-18 was opened.
+
+### For the main session
+
+The three changes for the next session's briefs. Each figure is from one run and is not a promised saving.
+
+1. **Have each usual command's peak read once, before the agents start.** The new lock rule only frees commands with a peak on file. Figure: run 1005 waited on the heavy lock for about 75 of its 83 minutes.
+2. **Make `test_research_ends.py` small (under 2,000 MB), and run it whole once a hand-back, not once a commit.** In the meantime use `-k`. Figure: run 993 ran it whole nine times, 3,365 s of running and about 4,264 s queued, out of 16,787 s. One wait hit the 30-minute limit.
+3. **Look at why `test_run_plan.py` and `test_ingest_artifacts.py` are slow (MEASUREMENT NEEDED).** They decide when a set of checks ends. Figure: in run 1006, `test_run_plan.py` took 1,227 s of a 1,341 s run; earlier it took 468 s and 1,001 s. `test_ingest_artifacts.py` took 590 to 885 s.
+
+Change 2 moves a standing rule (the whole check file before each commit), so it needs your word or Greg's before a brief says it.

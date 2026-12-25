@@ -66,13 +66,15 @@ WHERE IT STANDS AT THE CLOSE OF THE FORTIETH SESSION (PROVISIONAL AND GROSS; eac
   (`paper-trading-20261123/builder-20261124/RUN_995_b995marks_2a84c8f..59e7561.mbox`, and `LEFT_UNCOMMITTED_RUN_995_ON_59e7561.patch`).
 
 THE ORDER OF THE WORK:
-1. THE PLAN PAGE, PUT TO ME BEFORE ANY WIRING IS BUILT (one page): from the placed tables of N-20 (first a reviewer reads the program's points 4 and 5 and point 5's run is made), each kind of start against each end in
+1. THE PLAN PAGE, PUT TO ME BEFORE ANY WIRING IS BUILT (one page): from the placed tables of N-20, each kind of start against each end in
    price, each trade day its own, a lean found on one trade day tried on the others, the HOLD piece of H-16 and the EXIT state of X-04 on
    CL14 and CL17 from the event's end; EVERY piece offered to the deciders, none held back as observation. Beside it THE WIRING LIST (scout
    991's report says where the code stands): the opening tick, the ticks held and the lines' signs carried to the decider; the PIECES and
    RULES registers handed to the decider at a start and during a hold; a column for the tape's speed so far at every tick (H-17: it is size
    traded; the strict one); the platform's question beyond `rule_close` and `give_back`; the state-hash fault (ticket 42); the refusal of
    2023-10-18 and the 50 rows without my go in `paper_from_rows.py`; the row feed's missing book; CL01 and CL02 cannot arm from stored rows.
+   ITS FIRST STEP: the cells with a lean are the program's point 5, whose full run was never made: a reviewer reads points 4 and 5
+   (Markets `7b710e4`, `a146d9e`), then that run is made once, measured, and placed beside the tables.
    Then tickets 50 and 42 on top of the platform's `43bd591` (42's real paced run, its token and the Pushover keys are mine).
 2. TICKET 28, by a FRESH builder with a short brief, from the patches: the program changed to mark ONLY the test-day claims; reviewer 1000's
    points (its report's "## Hand-back 2 of 2": a table row under a head that names the day is a test-day claim, 47 and 4 claims, 30 rows more
