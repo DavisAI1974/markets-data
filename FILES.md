@@ -882,3 +882,14 @@ and the made outside tables in markets-data branch `ccr-349e2ffe-07p8od`. Nothin
 | `afterwards/stack-start/stack-slid-run_of_the_best_ask-20231002-start-slice0of1.csv` | 2675678 | `6aa21fb1759f348be5198feb866a295e575e476cba89f7e3d17f10dd500ee685` |
 | `afterwards/stack-start/stack-slid-run_of_the_best_bid-20231002-start-slice0of1.csv` | 2679099 | `84e6872145065494ee302c8ad80746578c9473a7ed8a2c1f9b38bec32596425f` |
 | `afterwards/stack-start/stack-slid-trade_leg-20231002-start-slice0of1.csv` | 3230717 | `106799918611278eae24fe297b4f4d8079910139b034baffef13e55e9fc00c67` |
+| `afterwards/layers-L1/research-layers-20231002-book.parquet` | 40014394 | `85cd2fa32b61546d6299cdf989c9f9392503ed756495368621c3b303ed58fde0` |
+| `afterwards/layers-L1/research-layers-20231002-mbo.parquet` | 717513 | `0102addf3acf0662120f9d143ae2caf35d98fb2585f1a5eab992705b207101bd` |
+| `afterwards/layers-L1/research-layers-20231002-receipt.json` | 3681 | `106d5e03acb56cb4e9488fb6c2ffea8374ec5e88b3abbc9be2ed65fddcbbc905` |
+| `afterwards/layers-L1/research-layers-20231002.parquet` | 2552111 | `488b75e20375b740201764722b0ad4a5b10e18d713944769aac9461ac3269f06` |
+| `afterwards/layers-L1/research-layers-columns.csv` | 528612 | `297464b1667bbcecc7badea3b947b53eec1dd9ebbc25bab269c222d643dc36ac` |
+| `afterwards/cases-20261225/A/research-cases-20231002.csv` | 1485519 | `c6da35a2a00ab64cf8f94bdc5ffda492737215f00373b3ba21be1499168137ee` |
+| `afterwards/cases-20261225/price/research-cases-price-20231002.csv` | 1042932 | `377a913f529024d341f239a113bc2b2167cb606d8d3368da5d9390e1e3ee4ece` |
+| `afterwards/cases-20261225/price/research-cases-starts-hump-start-20231002.parquet` | 354425 | `4c3c64ffdd40b61cefc6fb0102cf8184b0cbf550f21f42f1799b4a13e67de533` |
+| `afterwards/cases-20261225/price/research-cases-starts-move-first-step-20231002.parquet` | 4442700 | `19ecca7a8cbba6225af97edb20079e434997afb36931896d4944e2c3c1d25d5d` |
+| `afterwards/cases-20261225/price/research-cases-starts-move-second-step-20231002.parquet` | 1098978 | `5af05a791634a2c67f3f44c128dc57181081674ead7f9a93d5b05ecc2118e987` |
+| `afterwards/cases-20261225/price/research-cases-starts-rule-opening-20231002.parquet` | 5468284 | `278c27efe8e4879a2388df08b640403ce608549968733cf902b53fd1ca92bb63` |
