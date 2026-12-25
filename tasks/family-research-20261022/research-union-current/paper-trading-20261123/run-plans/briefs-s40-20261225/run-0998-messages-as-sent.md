@@ -1,0 +1,10 @@
+# Messages sent to auditor run 998 after its start, as sent (fortieth session)
+
+Messages 1 and 2 (parts 1 and 2) were sent before this file was begun; their words are in the run's kept transcript.
+
+## Message 3, part 3: runs 1002 and 1003 (the time is this file's commit)
+
+Auditor 998: PART 3. Two runs have ended and have their lines and kept transcripts; audit each as its own block (`## Run 1002`, `## Run 1003`), in the same form as your parts 1 and 2, against the limits written before each started.
+- RUN 1002 (reviewer, Opus): plan `.../paper-trading-20261123/run-plans/run-1002.json`, brief `run-plans/briefs-s40-20261225/run-1002.md`, transcript `transcripts/run-1002.jsonl.gz`, its report `reviews-20261124/REVIEW_RUN_1002_TICKET_48_THE_READ_OF_BUILDER_993S_POINTS_1_TO_3_BEFORE_THE_TABLES_ARE_PLACED.md`; the harness gave 290,518 tokens, 34 tool uses, 3,216,303 ms. It says one of its waits saw the kernel kill a process for lack of memory: say what the transcript shows of it (which command, what peak), and whether one heavy thing at a time was kept.
+- RUN 1003 (builder, Sonnet): plan `run-plans/run-1003.json`, brief `run-1003.md` and the two messages in `run-1003-messages-as-sent.md` (messages 2 and 3 widened its task: points A to D), transcripts `transcripts/run-1003.part1.jsonl.gz` and `run-1003.jsonl.gz` (the whole), its report `builder-20261124/BUILDER_RUN_1003_TICKET_03B_THE_RUN_RECORDS_START_AND_BRIEF.md`; the harness gave 351,190 tokens and 2,808,118 ms for its second part. Its plan's figures were written for the first task (70 calls, 5,400 s): report against them as they stand and say what the widening by message cost.
+The record's `started_at` and `wall_clock_ms` for both are still from the old rule (the correcting lines are not written yet: reviewer 1005 is reading the verb): measure from the run's own first user message, as you did in part 2. Hand back part 3 as before, the blocks first, then "For the main session". Runs 993, 995, 1004 and 1005 are still working and come to you when they end.
