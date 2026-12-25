@@ -1,0 +1,2121 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/paper-trading-20261123/BRIEF_STANDING_20261124.md@f78864e5b8#L1-L138",
+   "claims": [
+    {
+     "line_start": 1,
+     "line_end": 1,
+     "quote": "What every agent of the ticket build is held to (2026-11-24, twenty-sixth session)",
+     "text": "The brief is dated 2026-11-24, twenty-sixth session, and covers what every agent of the ticket build is held to.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-24",
+     "mentions": [
+      "BRIEF_STANDING_20261124.md"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "A brief points here instead of repeating it.",
+     "text": "A brief points to this document instead of repeating it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER"
+     ]
+    },
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "PAPER is this folder; SUB is the session's folder of live transcripts,",
+     "text": "PAPER is this folder and SUB is the session's folder of live transcripts.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER",
+      "SUB"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "it is gone when the session ends:",
+     "text": "The SUB folder of live transcripts is gone when the session ends.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SUB"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "the kept copies are in `PAPER/transcripts/`).",
+     "text": "The kept copies of the transcripts are in PAPER/transcripts/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER/transcripts/"
+     ]
+    },
+    {
+     "line_start": 8,
+     "line_end": 8,
+     "quote": "written before you started. Count your own tool calls,",
+     "text": "Each agent's limits are in its plan, written before it started, and it counts its own tool calls.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER/run-plans/run-NNNN.json"
+     ]
+    },
+    {
+     "line_start": 9,
+     "line_end": 9,
+     "quote": "every one, by name, the hand-back apart, and report the true count.",
+     "text": "Every tool call is counted by name, the hand-back apart, and the true count is reported.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 9,
+     "line_end": 10,
+     "quote": "On reaching a limit: stop and return what is",
+     "text": "On reaching a limit the original rule was to stop and return what is done, what is open and why.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 11,
+     "line_end": 11,
+     "quote": "Bundle: several commands in one Bash call, several tool calls in one reply.",
+     "text": "Several commands go in one Bash call and several tool calls in one reply.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 11,
+     "line_end": 12,
+     "quote": "You do not search for what your brief",
+     "text": "An agent does not search for what its brief gives by file and line.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "Report what you read and measured, each figure with the command it came from.",
+     "text": "Report what was read and measured, each figure with the command it came from.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "No verdict words, no pass or fail.",
+     "text": "Reports carry no verdict words and no pass or fail.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "Speculation in its own section, labelled.",
+     "text": "Speculation goes in its own labelled section of a report.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "Nothing is written into `/home/user/markets-data` or `/home/user/paper-trading-platform`, and nothing into the real",
+     "text": "Nothing is written into the markets-data or paper-trading-platform checkouts by an agent.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/home/user/markets-data",
+      "/home/user/paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 16,
+     "line_end": 16,
+     "quote": "graph by anyone but the main session.",
+     "text": "Nothing is written into the real graph by anyone but the main session.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "graph"
+     ]
+    },
+    {
+     "line_start": 17,
+     "line_end": 17,
+     "quote": "and `defend challenge` write: on a scratch copy only.",
+     "text": "The kgraph extract coverage and ingest commands and defend register and defend challenge write, so they run on a scratch copy only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tools.kgraph.extract coverage",
+      "ingest_*",
+      "defend register",
+      "defend challenge"
+     ]
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Checks: `MARKETS_DATA=/home/user/markets-data python3 -m pytest <files> -q -rs -p no:cacheprovider",
+     "text": "The check command is MARKETS_DATA=/home/user/markets-data python3 -m pytest with -q -rs -p no:cacheprovider.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MARKETS_DATA",
+      "pytest"
+     ]
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "The scratch folder stays OUTSIDE every git repository and is deleted",
+     "text": "The scratch folder stays outside every git repository and is deleted after every run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "scratch folder"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "Slow files (about five minutes): test_defend.py with test_outcome.py;",
+     "text": "Slow files of about five minutes include test_defend.py and test_outcome.py.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "test_defend.py",
+      "test_outcome.py"
+     ]
+    },
+    {
+     "line_start": 20,
+     "line_end": 21,
+     "quote": "(about four); select with `-k` while working.",
+     "text": "test_ingest_artifacts.py is a slow file of about four minutes; select with -k while working.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "test_ingest_artifacts.py"
+     ]
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "A check that needs an earlier machine's live transcripts is skipped",
+     "text": "A check that needs an earlier machine's live transcripts is skipped here.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "here: name it, with its reason.",
+     "text": "A skipped check must be named, with its reason.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "No made-up data: a check reads real records at a named commit;",
+     "text": "No made-up data: a check reads real records at a named commit.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 23,
+     "line_end": 24,
+     "quote": "a case the real record does not hold goes in the",
+     "text": "A case the real record does not hold goes in the one separated section of its check file.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 24,
+     "line_end": 24,
+     "quote": "one separated section of its check file, as a real record with exactly the named thing changed",
+     "text": "Such a case is a real record with exactly the named thing changed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "comment that names everything changed. Never loosen a check.",
+     "text": "The change comment names everything changed; a check is never loosened.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 28,
+     "line_end": 28,
+     "quote": "THE BRIEF IS THE GO. The failing check first, then only enough code; one point at a time.",
+     "text": "For a builder the brief is the go: the failing check first, then only enough code, one point at a time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder"
+     ]
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "The checks run clean in a tool call BEFORE the call that commits.",
+     "text": "The checks must run clean in a tool call before the call that commits.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 29,
+     "line_end": 29,
+     "quote": "One commit for each point, subject beginning",
+     "text": "One commit is made for each point, with its subject beginning as stated.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 30,
+     "line_end": 30,
+     "quote": "\"PROPOSED, NOT YET READ BY THE REVIEWER: \" and ending \" [skip ci]\", no emojis.",
+     "text": "The commit subject begins PROPOSED, NOT YET READ BY THE REVIEWER and ends [skip ci], with no emojis.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "[skip ci]"
+     ]
+    },
+    {
+     "line_start": 31,
+     "line_end": 31,
+     "quote": "`git push origin <your branch>:ccr-144315dd-pta2ze`; if refused:",
+     "text": "A builder pushes to branch ccr-144315dd-pta2ze and, if refused, fetches and merges it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ccr-144315dd-pta2ze"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 33,
+     "quote": "Never force, never rebase. Push each point as it stands:",
+     "text": "Never force or rebase; each point is pushed as it stands.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "stopped at any moment and what is not pushed is lost.",
+     "text": "A run can be stopped at any moment, and what is not pushed is lost.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "If the same check fails a second time after one fix, stop and hand back the output,",
+     "text": "If the same check fails a second time after one fix, the builder stops and hands back (later amended at lines 98-99).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "# Builder run N (Sonnet): <tickets>, <what>",
+     "text": "A builder report's first line has the form '# Builder run N (Sonnet): <tickets>, <what>'.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "builder report"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "point by point the check's name, the lines changed,",
+     "text": "A builder report gives point by point the check's name and the lines changed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "the counts of each check file; what is open; what code cannot hold; your tool calls by name.",
+     "text": "A builder report also gives the counts of each check file, what is open, what code cannot hold, and tool calls by name.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "We keep moving around creating read after read after read",
+     "text": "Greg said: we keep moving around creating read after read after read.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "AGAINST READ AFTER READ"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "ONE REVIEWER READ FOR A TICKET, then one builder pass on what it finds,",
+     "text": "One reviewer read is made for a ticket, then one builder pass on what it finds.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reviewer",
+      "builder"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "A second read only where the same check has failed twice.",
+     "text": "A second reviewer read happens only where the same check has failed twice.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "A reviewer measures a change against TWO things only:",
+     "text": "A reviewer measures a change against two things only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reviewer"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "the ticket's own \"shown done by\" line, and the standing",
+     "text": "The first of the two things is the ticket's own 'shown done by' line.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "shown done by"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "rules by name (no data layer dropped; after-the-fact kept out of what a decider reads;",
+     "text": "The second thing is the standing rules by name, including no data layer dropped and after-the-fact kept out of what a decider reads.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 43,
+     "line_end": 43,
+     "quote": "capped or ranked; trade day; no made-up data; nothing replaced, only added).",
+     "text": "The standing rules also include nothing averaged, pooled, capped or ranked, trade day, no made-up data, and nothing replaced, only added.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 44,
+     "line_end": 44,
+     "quote": "a point for the builder: it is one line under",
+     "text": "A point that breaks neither standard is one line under 'beyond the ticket', not a point for the builder.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "beyond the ticket"
+     ]
+    },
+    {
+     "line_start": 45,
+     "line_end": 45,
+     "quote": "A HAND-BACK IS 500 WORDS AT MOST (a scout's pointers: 900).",
+     "text": "A hand-back is 500 words at most, or 900 for a scout's pointers.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 46,
+     "line_end": 46,
+     "quote": "of what you ran; the transcript holds that.",
+     "text": "A hand-back gives no narration of what was run, since the transcript holds that.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 47,
+     "line_end": 47,
+     "quote": "STAY UNDER 10 REPLIES: do the reading in one call,",
+     "text": "An agent stays under 10 replies, doing the reading in one call, the checks in one call and the put-backs in one call.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "Read-only. Put one line back to see whether a check notices;",
+     "text": "A reviewer is read-only and puts one line back to see whether a check notices.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reviewer"
+     ]
+    },
+    {
+     "line_start": 50,
+     "line_end": 50,
+     "quote": "`git checkout -- .` after each, and say so.",
+     "text": "After each put-back the reviewer runs git checkout -- . and says so.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git checkout -- ."
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "# Reviewer run N (Opus): <tickets>, <which read>",
+     "text": "A reviewer report's first line has the form '# Reviewer run N (Opus): <tickets>, <which read>'.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "reviewer report"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "file:line, what the code does, what the ticket",
+     "text": "A reviewer report gives file:line, what the code does and what the ticket says.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "for the builder (each with file:line),",
+     "text": "A reviewer report ends with an open-after-this-read section for the builder, each with file:line.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Open after this read"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "If nothing is left for the builder, say so in those words.",
+     "text": "If nothing is left for the builder, the reviewer says so in those words.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "EVERY RUN IS AUDITED (Greg's rule; said again 2026-11-24:",
+     "text": "Greg's rule, said again on 2026-11-24, is that every run is audited.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "performance auditor"
+     ]
+    },
+    {
+     "line_start": 56,
+     "line_end": 56,
+     "quote": "So why no auditor for every ticket?",
+     "text": "Greg asked: so why no auditor for every ticket?",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "performance auditor"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "audited by that group's own auditor run before any box of the group is marked.",
+     "text": "A group's runs are audited by that group's own auditor run before any box of the group is marked.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "There is no \"one auditor at the close\".",
+     "text": "There is no single auditor at the close of a session.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "Inspection commands only (`git status/log/show/diff`, `rg`, `ls`, `stat`, `head`, `tail`, `wc`, `cat`, `jq`, `awk`).",
+     "text": "An auditor uses inspection commands only, listed in the line.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git status",
+      "rg",
+      "jq",
+      "awk"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "THE FIRST LINE OF YOUR REPORT IS EXACTLY `# Performance auditor run N`;",
+     "text": "The first line of an auditor report is exactly '# Performance auditor run N'.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "# Performance auditor run N"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "no other heading begins with \"## Run\".",
+     "text": "No other heading begins with '## Run'; each audited run's block starts with that heading at column 0.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "## Run NNN"
+     ]
+    },
+    {
+     "line_start": 60,
+     "line_end": 60,
+     "quote": "Nothing is averaged or totalled across runs.",
+     "text": "Nothing is averaged or totalled across auditor runs.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 60,
+     "line_end": 61,
+     "quote": "The whole report is inside your hand-back.",
+     "text": "The whole auditor report is inside the hand-back.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "A run's transcript: SUB/agent-<id>.jsonl (never print it).",
+     "text": "A run's transcript is SUB/agent-<id>.jsonl and is never printed.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SUB/agent-<id>.jsonl"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "A model reply carries `message.id`, `message.model`,",
+     "text": "A model reply carries message.id and message.model fields.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "message.id",
+      "message.model"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "`message.usage` (input_tokens, cache_creation_input_tokens, cache_read_input_tokens, output_tokens); lines sharing",
+     "text": "A model reply's message.usage holds the four token figures input, cache creation, cache read and output.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "message.usage"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "a `message.id` count once for usage",
+     "text": "Lines sharing a message.id count once for usage.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "message.id"
+     ]
+    },
+    {
+     "line_start": 65,
+     "line_end": 65,
+     "quote": "the hand-back is a tool call named `SubagentHandback` that the run's",
+     "text": "The hand-back is a tool call named SubagentHandback, which the run's line does not count.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SubagentHandback"
+     ]
+    },
+    {
+     "line_start": 66,
+     "line_end": 66,
+     "quote": "Its line: the NEWEST line for the run in PAPER/agent-runs.jsonl.",
+     "text": "A run's line is the newest line for that run in PAPER/agent-runs.jsonl.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER/agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 67,
+     "line_end": 67,
+     "quote": "PAPER/run-plans/run-NNNN.json; `git -C /home/user/markets-data log --diff-filter=A",
+     "text": "A run's plan is PAPER/run-plans/run-NNNN.json, checked against its git add date.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER/run-plans/run-NNNN.json"
+     ]
+    },
+    {
+     "line_start": 68,
+     "line_end": 68,
+     "quote": "against the transcript's first timestamp.",
+     "text": "The auditor compares the plan's git add date against the transcript's first timestamp.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 69,
+     "line_end": 69,
+     "quote": "Under each run's heading: (1) each of the eight limits against the figure reached",
+     "text": "Under each run's heading the auditor reports each of the eight limits against the figure reached.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "the harness total on the line where there is one, and the transcript's four token figures separately; tool calls;",
+     "text": "The auditor reports the harness total where there is one and the transcript's four token figures separately, with tool calls.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 71,
+     "line_end": 71,
+     "quote": "model replies; wall clock; sub-agents; and whether the plan was in git before the first timestamp.",
+     "text": "The auditor also reports model replies, wall clock, sub-agents, and whether the plan was in git before the first timestamp.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 72,
+     "line_end": 72,
+     "quote": "against the transcript, any difference exactly; whether the transcript holds a hand-back;",
+     "text": "The auditor compares the line against the transcript, noting any difference and whether a hand-back is held.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "report states against the transcript's count by name.",
+     "text": "Each count the run's own report states is set against the transcript's count by name.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "(3) where the spend went: replies; cache-read share and",
+     "text": "The auditor reports where the spend went: replies, cache-read share and related figures.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "cache-read per reply; tool calls per reply and by kind; the largest tool result (tool, target, characters);",
+     "text": "The spend report also gives cache-read per reply, tool calls per reply by kind, and the largest tool result.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "stopped run, what its last reply was doing; for a builder, whether the checks ran in a call before the call that",
+     "text": "For a stopped run the auditor says what its last reply was doing; for a builder it says whether checks ran before the committing call.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "committed, and how many commits it made.",
+     "text": "For a builder the auditor also reports how many commits it made.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "Everything above holds, with these four things read in place of what the head and the builder's section name:",
+     "text": "On 2026-11-29 (twenty-seventh session) the above holds with four things read in place of the earlier head and builder section names.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "SUB, for a run of THIS session: `/root/.claude/projects/-home-user/817e7d07-c01c-591f-88d1-fe3dfacc7632/subagents`.",
+     "text": "For a run of the 27th session, SUB is the folder ending 817e7d07-c01c-591f-88d1-fe3dfacc7632/subagents.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "SUB",
+      "817e7d07-c01c-591f-88d1-fe3dfacc7632"
+     ]
+    },
+    {
+     "line_start": 82,
+     "line_end": 82,
+     "quote": "A run of an EARLIER session (run 214 and below) has no file in SUB.",
+     "text": "A run of an earlier session (run 214 and below) has no file in SUB.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SUB"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "the file byte for byte, gzipped; read it with",
+     "text": "The kept copy PAPER/transcripts/run-NNNN.jsonl.gz is the transcript file byte for byte, gzipped.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER/transcripts/run-NNNN.jsonl.gz"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "`PAPER/transcripts/run-NNNN.json` beside it names its agent id, bytes, lines and sha256.",
+     "text": "The file PAPER/transcripts/run-NNNN.json beside the kept copy names its agent id, bytes, lines and sha256.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER/transcripts/run-NNNN.json"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "A builder pushes to `ccr-90468471-cjaqem` (`git push origin <your branch>:ccr-90468471-cjaqem`; if refused,",
+     "text": "A builder pushes to branch ccr-90468471-cjaqem.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ccr-90468471-cjaqem"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "`git fetch origin ccr-90468471-cjaqem && git merge --no-edit FETCH_HEAD`, push again).",
+     "text": "If the builder's push is refused it fetches and merges ccr-90468471-cjaqem, then pushes again.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ccr-90468471-cjaqem"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "`/home/user/paper-trading-platform` is detached at `28d4dbb` for the checks;",
+     "text": "The paper-trading-platform checkout is detached at 28d4dbb for the checks.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/home/user/paper-trading-platform",
+      "28d4dbb"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "nothing is written into it by an agent.",
+     "text": "No agent writes into the paper-trading-platform checkout.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "/home/user/paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "THE AUDITOR GOES OUT WITH ITS SUITE (Greg, 2026-11-24:",
+     "text": "The auditor goes out with its suite, per Greg's words of 2026-11-24.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "auditor"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "Make fixing him.jon 1 in next chst",
+     "text": "Greg wrote: Make fixing him.jon 1 in next chst.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-24",
+     "mentions": [
+      "him.jon"
+     ]
+    },
+    {
+     "line_start": 90,
+     "line_end": 90,
+     "quote": "when a group's scout, builder or reviewer run is given its plan, the group's auditor plan is written",
+     "text": "When a group's scout, builder or reviewer run is given its plan, the group's auditor plan is written in the same commit.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "auditor plan"
+     ]
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "in the same commit, naming that run.",
+     "text": "The auditor plan is written in the same commit and names that run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 91,
+     "line_end": 91,
+     "quote": "The auditor is started as soon as the last of the runs it names has handed back",
+     "text": "The auditor starts as soon as the last run it names has handed back or been stopped.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "before the main session reads the group's box.",
+     "text": "The auditor starts before the main session reads the group's box.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 92,
+     "line_end": 92,
+     "quote": "A stopped run is audited at its stop.",
+     "text": "A stopped run is audited at its stop.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "is run after each auditor's row is recorded;",
+     "text": "The auditor_called command is run after each auditor's row is recorded.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tools.kgraph.auditor_called"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "only when `--ticket NN` exits 0 for each of its tickets.",
+     "text": "A group's box is looked at only when --ticket NN exits 0 for each of its tickets.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "--ticket NN"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "If they need more to complete the jobs then give it to them.",
+     "text": "Greg said: if they need more to complete the jobs, give it to them.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ADDED 2026-11-29, later"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "We don't want to stop just because of the limits",
+     "text": "Greg said: we don't want to stop just because of the limits.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "And the builders should stay on the tickets/groups until it's completed",
+     "text": "Greg said: the builders should stay on the tickets or groups until it is completed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-29",
+     "mentions": [
+      "tickets/groups"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "These two replace, for every run from here on,",
+     "text": "The two 2026-11-29 later rules replace, for every run from then on, the earlier stop rules.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "\"On reaching a limit: stop\" above and",
+     "text": "The earlier rule to stop on reaching a limit is replaced.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "A LIMIT IS A FIGURE YOU REPORT AGAINST, NOT A STOP.",
+     "text": "A limit is a figure the agent reports against, not a stop.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 100,
+     "line_end": 100,
+     "quote": "Your plan's limits are what was told to Greg before you",
+     "text": "A plan's limits are what was told to Greg before the run started.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "If the job needs more, go on until your",
+     "text": "If the job needs more, the agent goes on until its done-when is met.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "\"done when\" is met, and say in your report which limit you",
+     "text": "The report says which limit was passed, by how much and on what.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "passed, by how much and on what.",
+     "text": "The report states the limit passed, by how much and on what.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "Still count your tool calls by name and report the true count.",
+     "text": "Tool calls are still counted by name and the true count is reported.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "A BUILDER STAYS ON ITS TICKET OR GROUP UNTIL IT IS COMPLETE.",
+     "text": "A builder stays on its ticket or group until it is complete.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "builder"
+     ]
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "Your hand-back says what is done and what is open.",
+     "text": "The builder's hand-back says what is done and what is open.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "The main session answers by message to you, the same builder,",
+     "text": "The main session answers a builder by message with what it asked for.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 104,
+     "line_end": 104,
+     "quote": "with what you asked for (a package, a decision, a",
+     "text": "What is sent back may be a package, a decision or a file.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 105,
+     "line_end": 105,
+     "quote": "or with the next points of the same ticket or group,",
+     "text": "The main session may also send the next points of the same ticket or group.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "over and you do not re-read what you already hold.",
+     "text": "The builder goes on from where it is and does not start over or re-read what it holds.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 106,
+     "line_end": 106,
+     "quote": "When something only the main session can give stands in your",
+     "text": "A builder hands back only when something only the main session can give stands in its way.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 107,
+     "line_end": 107,
+     "quote": "hand back naming exactly that one thing; do not hand back for anything you can settle from the ticket,",
+     "text": "The hand-back names exactly that one thing; nothing settled from the ticket, plan or code is handed back.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "What does not change: nothing through the engine or the tape;",
+     "text": "Nothing goes through the engine or the tape, and that does not change.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "no made-up data; never loosen a check; the failing",
+     "text": "No made-up data, no loosened checks, and the failing check comes first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "check first; each point pushed as it stands; the true counts in your report.",
+     "text": "Each point is pushed as it stands and the true counts are reported.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "A CHECK THAT STANDS ON A REAL RECORD NAMES THE COMMIT IT READS IT AT.",
+     "text": "A check on a real record names the commit it reads the record at.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "fails the first time the record grows (three such failures on 2026-11-29).",
+     "text": "A check that reads whatever is there now fails the first time the record grows; three such failures happened on 2026-11-29.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "agent-runs.jsonl"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "read the real data from git at a named markets-data commit into the check's own scratch folder",
+     "text": "The real data is read from git at a named markets-data commit into the check's own scratch folder.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets-data"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "as `test_decider_loop.py` does since Markets `f7b801f`",
+     "text": "test_decider_loop.py has read real data at a named commit since Markets f7b801f.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "test_decider_loop.py",
+      "f7b801f"
+     ]
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "or assert only what stays true as the record is added to.",
+     "text": "Alternatively a check asserts only what stays true as the record is added to.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "A named commit that is not in the checkout is a SKIP that says so, never a pass.",
+     "text": "A named commit not in the checkout is a SKIP that says so, never a pass.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "never a pass. Still no made-up data.",
+     "text": "Still no made-up data is allowed in the check.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "A WORKING COPY UNDER `/home/user/wt/` finds the platform through the link",
+     "text": "A working copy under /home/user/wt/ finds the platform through the link /home/user/wt/paper-trading-platform.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "/home/user/wt/",
+      "/home/user/wt/paper-trading-platform"
+     ]
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "Without it 63 checks of `test_defend.py` fail for a reason that is not the code's.",
+     "text": "Without the link 63 checks of test_defend.py fail for a reason that is not the code's.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_defend.py"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "THE LONG CHECK FILES, measured today, each run alone: `test_outcome.py` about 11 minutes;",
+     "text": "Measured on 2026-11-29 each run alone, test_outcome.py takes about 11 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_outcome.py"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "`test_stage3_proposer.py` 10 to 20 minutes; `test_ingest_artifacts.py` 6 to 9 minutes;",
+     "text": "test_stage3_proposer.py takes 10 to 20 minutes and test_ingest_artifacts.py 6 to 9 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_stage3_proposer.py",
+      "test_ingest_artifacts.py"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "6 to 9 minutes; `test_decider_loop.py` 3 to 6 minutes; Start such",
+     "text": "test_decider_loop.py takes 3 to 6 minutes.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_decider_loop.py"
+     ]
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "Start such a file ONCE, in the background, with its output to a file and a time limit above its run time;",
+     "text": "A long check file is started once, in the background, with output to a file and a time limit above its run time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "do not start a second heavy file beside it (runs side by side have been killed for memory, exit 137).",
+     "text": "Do not start a second heavy file beside a running one; side-by-side runs have been killed for memory (exit 137).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "exit 137"
+     ]
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "A WORKFLOW CHANGE NAMES NO SECRET YOU HAVE NOT SEEN IN USE",
+     "text": "A workflow change names no secret that has not been seen in use on the default branch's copy of that workflow.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "GitHub run 9 failed on a token that is empty in the repository.",
+     "text": "GitHub run 9 failed on a token that is empty in the repository.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "GitHub run 9"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "Everything above holds, with these read in place of what earlier sections name:",
+     "text": "On 2026-11-29 (twenty-eighth session) the above holds with these read in place of earlier section names.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "A run of an earlier session (run 285 and below) has only its kept copy",
+     "text": "A run of an earlier session (run 285 and below) has only its kept copy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "PAPER/transcripts/run-NNNN.jsonl.gz"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "A builder pushes to `ccr-c5bddb47-56g29o` (`git push origin <your branch>:ccr-c5bddb47-56g29o`; if refused,",
+     "text": "A builder pushes to branch ccr-c5bddb47-56g29o.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ccr-c5bddb47-56g29o"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "`git fetch origin ccr-c5bddb47-56g29o && git merge --no-edit FETCH_HEAD`, push again).",
+     "text": "If refused, a builder fetches and merges ccr-c5bddb47-56g29o, then pushes again.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ccr-c5bddb47-56g29o"
+     ]
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "is on its branch tip (`ccr-c5bddb47-56g29o`, `de2d342`); nothing is written into it by an agent.",
+     "text": "The paper-trading-platform checkout is on its branch tip de2d342 and no agent writes into it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "de2d342",
+      "ccr-c5bddb47-56g29o"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "A LONG CHECK IS STARTED ONCE AND WAITED FOR, NEVER POLLED",
+     "text": "A long check is started once and waited for, never polled.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "five auditors' reports of 2026-11-29: 60 to 75 percent of a builder's wall clock went on calls that only waited",
+     "text": "Five auditors' reports of 2026-11-29 found 60 to 75 percent of a builder's wall clock went on calls that only waited.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "Start it in the background with its output to a file,",
+     "text": "Start the long check in the background with its output to a file.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "or end the reply; you are woken when it ends.",
+     "text": "The agent may go on with other work or end the reply, and is woken when the check ends.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "`test_decider.py` whole has been killed for memory three times:",
+     "text": "test_decider.py run whole has been killed for memory three times.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_decider.py"
+     ]
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "run it in slices of seven checks, one slice at a time",
+     "text": "test_decider.py is run in slices of seven checks, one slice at a time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "test_decider.py"
+     ]
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "MEMORY: the machine has 15 GB.",
+     "text": "The machine has 15 GB of memory.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "ONE heavy check file at a time over the WHOLE machine, other agents included:",
+     "text": "Only one heavy check file runs at a time over the whole machine, other agents included.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 126,
+     "line_end": 126,
+     "quote": "if another is running, do other work first.",
+     "text": "If another pytest is running, the agent does other work first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "pgrep -af pytest"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "THE DISK (found 2026-11-29, twenty-eighth session: the machine ran out of room with nine working copies)",
+     "text": "On 2026-11-29 the machine ran out of disk room with nine working copies.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "/home/user/wt/"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "ONE working copy of Markets is 4.7 GB.",
+     "text": "One working copy of Markets is 4.7 GB.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "Markets"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "A builder or reviewer removes its own working copy when its last point is pushed and its `git status --short` is empty",
+     "text": "A builder or reviewer removes its own working copy when its last point is pushed and git status --short is empty.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "git status --short"
+     ]
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "The main session removes a finished agent's copy after checking nothing in it is unpushed.",
+     "text": "The main session removes a finished agent's working copy after checking nothing in it is unpushed.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "Before a new working copy: `df -h /home/user`; under 8 GB free, say so and do not add one.",
+     "text": "Before a new working copy, check df -h /home/user; under 8 GB free, say so and do not add one.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "df -h /home/user"
+     ]
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "A COMMIT ID IN A REPORT IS READ FROM GIT, NEVER WRITTEN FROM MEMORY",
+     "text": "A commit id in a report is read from git, never written from memory.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "a builder's hand-back named seven commit ids that do not exist",
+     "text": "On 2026-11-29 a builder's hand-back named seven commit ids that do not exist.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "Before the hand-back: `git log --oneline --no-merges <where you started>..HEAD`, and copy the ids from its output.",
+     "text": "Before the hand-back, the commit ids are copied from git log --oneline --no-merges output.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git log --oneline --no-merges"
+     ]
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "The main session checks every id of a hand-back with",
+     "text": "The main session checks every id of a hand-back with git cat-file -e before writing it into a ticket file.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "git cat-file -e"
+     ]
+    },
+    {
+     "line_start": 132,
+     "line_end": 132,
+     "quote": "Everything above holds, with these read in place of what earlier sections name:",
+     "text": "On 2026-11-29 (twenty-ninth session) the above holds with these read in place of earlier section names.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 133,
+     "line_end": 133,
+     "quote": "A run of an earlier session (run 309 and below) has only its kept copy",
+     "text": "A run of an earlier session (run 309 and below) has only its kept copy.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "PAPER/transcripts/run-NNNN.jsonl.gz"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "A builder pushes to `ccr-588c1e7c-mzmdb6` (`git push origin <your branch>:ccr-588c1e7c-mzmdb6`; if refused,",
+     "text": "A builder pushes to branch ccr-588c1e7c-mzmdb6.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ccr-588c1e7c-mzmdb6"
+     ]
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "`git fetch origin ccr-588c1e7c-mzmdb6 && git merge --no-edit FETCH_HEAD`, push again).",
+     "text": "If refused, a builder fetches and merges ccr-588c1e7c-mzmdb6, then pushes again.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ccr-588c1e7c-mzmdb6"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "is on its branch tip (`ccr-588c1e7c-mzmdb6`, `de2d342`); nothing is written into it by an agent.",
+     "text": "The paper-trading-platform checkout is on its branch tip de2d342 and no agent writes into it.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "de2d342",
+      "ccr-588c1e7c-mzmdb6"
+     ]
+    },
+    {
+     "line_start": 135,
+     "line_end": 135,
+     "quote": "Its branches `codex/strategy-trades-and-mbo-capture` and `claude/tasty-runner` are fetched by name.",
+     "text": "The branches codex/strategy-trades-and-mbo-capture and claude/tasty-runner are fetched by name.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "codex/strategy-trades-and-mbo-capture",
+      "claude/tasty-runner"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "A builder or a reviewer works in its OWN working copy, made by itself:",
+     "text": "A builder or reviewer works in its own working copy, made by itself.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "after `df -h /home/user` (a builder then `git switch -c <name>` in it).",
+     "text": "The working copy is made after df -h /home/user, and a builder then runs git switch -c <name> in it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "git worktree add --detach"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "Nothing is edited in `/home/user/Markets` itself.",
+     "text": "Nothing is edited in /home/user/Markets itself.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "/home/user/Markets"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "The follower's graph of ticket 43's run stays on its branch",
+     "text": "The follower's graph of ticket 43's run stays on its branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 43"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "it is not in the real graph and no agent brings it in.",
+     "text": "The follower's graph of ticket 43 is not in the real graph and no agent brings it in.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "ticket 43"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "THERE IS NO FOLDER NAMED PAPER (found 2026-11-29, twenty-ninth session: scouts 311, 315 and 317 each spent calls on paths with a literal `PAPER/` in them;",
+     "text": "On 2026-11-29 scouts 311, 315 and 317 each spent calls on paths with a literal PAPER/ in them, as there is no folder named PAPER.",
+     "statement_kind": "slip",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "PAPER/"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "auditor run 316 counted 8 such misses in one run",
+     "text": "Auditor run 316 counted 8 such misses in one run.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": [
+      "auditor run 316"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "PAPER in this page is shorthand for",
+     "text": "PAPER in this page is shorthand for the research-union paper-trading-20261123 folder.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PAPER"
+     ]
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "A brief from here on gives every path whole.",
+     "text": "A brief from here on gives every path whole.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": "2026-11-29",
+     "mentions": []
+    }
+   ]
+  }
+ ]
+}

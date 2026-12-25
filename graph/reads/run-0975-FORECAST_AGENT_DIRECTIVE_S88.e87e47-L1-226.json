@@ -1,0 +1,1911 @@
+{
+ "pieces": [
+  {
+   "piece": "src:Markets:research/kalshi/FORECAST_AGENT_DIRECTIVE_S88.md@4f6172fb96#L1-L226",
+   "claims": [
+    {
+     "line_start": 3,
+     "line_end": 3,
+     "quote": "STATUS: DIRECTIVE (Greg + Claude, S88). This is the OPERATIONAL brief for the agent/session that builds",
+     "text": "The document is a DIRECTIVE dated S88 by Greg and Claude, the operational brief for the agent that builds the intraday NYMEX path forecaster.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECAST_AGENT_DIRECTIVE_S88.md",
+      "S88",
+      "NYMEX path forecaster"
+     ]
+    },
+    {
+     "line_start": 4,
+     "line_end": 4,
+     "quote": "It OPERATIONALIZES `FORECAST_AGENT_DESIGN_S87.md` (Greg's spec) and",
+     "text": "The directive operationalizes FORECAST_AGENT_DESIGN_S87.md, which is Greg's spec.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECAST_AGENT_DESIGN_S87.md"
+     ]
+    },
+    {
+     "line_start": 5,
+     "line_end": 5,
+     "quote": "`PATH_FORECAST_RESEARCH_S87.md` (cited methods) into scoped, un-foolable marching orders.",
+     "text": "The directive also operationalizes PATH_FORECAST_RESEARCH_S87.md, the document of cited methods, into scoped marching orders.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PATH_FORECAST_RESEARCH_S87.md"
+     ]
+    },
+    {
+     "line_start": 6,
+     "line_end": 6,
+     "quote": "Where this doc and the S87 design differ, the design is the intent and this is the how.",
+     "text": "Where the directive and the S87 design differ, the S87 design is the intent and the directive is the how.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECAST_AGENT_DESIGN_S87.md"
+     ]
+    },
+    {
+     "line_start": 7,
+     "line_end": 7,
+     "quote": "Nothing here overrides the `kalshi-backtest` discipline or CLAUDE.md rules",
+     "text": "Nothing in the directive overrides the kalshi-backtest discipline or the CLAUDE.md rules; it inherits them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kalshi-backtest",
+      "CLAUDE.md"
+     ]
+    },
+    {
+     "line_start": 13,
+     "line_end": 13,
+     "quote": "Turn our pieces into a forecast of the intraday NYMEX (canary) TRADE-CURVE shape, per commodity",
+     "text": "The job is to turn our pieces into a forecast of the intraday NYMEX (canary) trade-curve shape, per commodity.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX",
+      "trade-curve"
+     ]
+    },
+    {
+     "line_start": 14,
+     "line_end": 14,
+     "quote": "real-time-vs-forecast tracking as the HOLD-LENGTH signal (ride the long legs, cut the chop; the forecast",
+     "text": "Real-time-vs-forecast tracking is to be used as the HOLD-LENGTH signal: ride the long legs, cut the chop, with the forecast as the selector.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HOLD-LENGTH"
+     ]
+    },
+    {
+     "line_start": 15,
+     "line_end": 15,
+     "quote": "The agent OWNS figuring out how the pieces combine; it is not",
+     "text": "The agent owns working out how the pieces combine; it is not handed weights.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 18,
+     "line_end": 18,
+     "quote": "Get a DIVERSE sample of past days (calm, trending, whipsaw, release, geopolitical, each season)",
+     "text": "Step 1 is to get a diverse sample of past days: calm, trending, whipsaw, release, geopolitical, each season.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 19,
+     "line_end": 19,
+     "quote": "GRAPH it and LEARN from it — exploratory, per commodity, before modeling.",
+     "text": "Step 2 is to graph and learn from the sample, exploratory and per commodity, before modeling.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 20,
+     "line_end": 20,
+     "quote": "BUILD BLIND — for held-out days, take ALL our pieces (that day's decision-time state) and forecast,",
+     "text": "Step 3 is to build blind: for held-out days, take all pieces at that day's decision-time state and forecast.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 21,
+     "line_end": 21,
+     "quote": "without looking at the outcome, what the trade curve SHOULD look like (shape, legs, hold-length).",
+     "text": "The blind forecast is made without looking at the outcome and states what the trade curve should look like: shape, legs, hold-length.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 22,
+     "line_end": 22,
+     "quote": "COMPARE to the actual curve; score the blind forecast.",
+     "text": "Step 4 is to compare the blind forecast to the actual curve and score it.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 23,
+     "line_end": 23,
+     "quote": "RESCORE and SHARPEN — update piece weights / correlations / conditioning from the errors; repeat.",
+     "text": "Step 5 is to rescore and sharpen piece weights, correlations and conditioning from the errors, and repeat.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 25,
+     "line_end": 25,
+     "quote": "Self-supervised forecast-skill learning. The blind step is the leakage guard (see 3-below for what",
+     "text": "The method is self-supervised forecast-skill learning, and the blind step is the leakage guard.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage guard"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Commodities: CL crude + NG natgas only.",
+     "text": "Scope for v1: commodities are CL crude and NG natgas only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 32,
+     "line_end": 32,
+     "quote": "Scored and forecast SEPARATELY (same scaffold, different",
+     "text": "CL and NG are scored and forecast separately, with the same scaffold and different values.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 33,
+     "line_end": 33,
+     "quote": "values — S86). Never pool across commodity.",
+     "text": "Commodities are never pooled (S86).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S86"
+     ]
+    },
+    {
+     "line_start": 34,
+     "line_end": 34,
+     "quote": "Level only, one line per commodity: NYMEX WTI (CL) and Henry Hub front-month (NG).",
+     "text": "Scope is level only, one line per commodity: NYMEX WTI (CL) and Henry Hub front-month (NG).",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX WTI",
+      "Henry Hub"
+     ]
+    },
+    {
+     "line_start": 35,
+     "line_end": 35,
+     "quote": "PER-HUB basis is DEFERRED to a later stack (Greg S88:",
+     "text": "Per-location and per-hub basis is deferred to a later stack, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "PER-HUB basis"
+     ]
+    },
+    {
+     "line_start": 36,
+     "line_end": 36,
+     "quote": "tick data — the NGI/regional feeds are coarse daily and un-ingested.",
+     "text": "There is no hub tick data yet; the NGI/regional feeds are coarse daily and un-ingested.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NGI",
+      "hub tick data"
+     ]
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "Do not stall trying to score locations we have no data for.",
+     "text": "Do not stall trying to score locations with no data.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 37,
+     "line_end": 37,
+     "quote": "The deferred design (level = common factor + basis = regional − Henry Hub",
+     "text": "The deferred design is level equal to common factor plus basis, where basis is regional minus Henry Hub.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Henry Hub"
+     ]
+    },
+    {
+     "line_start": 38,
+     "line_end": 38,
+     "quote": "on local drivers) stays as written in `FORECAST_AGENT_DESIGN_S87.md` sec 2.",
+     "text": "The deferred design stays as written in FORECAST_AGENT_DESIGN_S87.md section 2, on local drivers.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FORECAST_AGENT_DESIGN_S87.md"
+     ]
+    },
+    {
+     "line_start": 39,
+     "line_end": 39,
+     "quote": "Method #1 (bucket continuation table) FIRST. It is the honest baseline.",
+     "text": "Method 1, the bucket continuation table, comes first and is the honest baseline.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Method #1",
+      "bucket continuation table"
+     ]
+    },
+    {
+     "line_start": 40,
+     "line_end": 40,
+     "quote": "kNN-DTW, FPCA, GBT continuation classifier, HMM chop gate) is a NAMED LATER STACK and is kept only if it",
+     "text": "Analog kNN-DTW, FPCA, GBT continuation classifier and HMM chop gate are a named later stack, kept only if they beat the bucket table.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "kNN-DTW",
+      "FPCA",
+      "GBT",
+      "HMM"
+     ]
+    },
+    {
+     "line_start": 41,
+     "line_end": 41,
+     "quote": "beats the bucket table OUT-OF-SAMPLE, per cell. See sec 7.",
+     "text": "Each fancier method is kept only if it beats the bucket table out-of-sample, per cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket table"
+     ]
+    },
+    {
+     "line_start": 42,
+     "line_end": 42,
+     "quote": "Output = a HOLD-LENGTH overlay, not standalone alpha. See sec 8.",
+     "text": "The output is a HOLD-LENGTH overlay, not standalone alpha.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HOLD-LENGTH overlay"
+     ]
+    },
+    {
+     "line_start": 48,
+     "line_end": 48,
+     "quote": "The target is NOT price level (near-unpredictable — the honest verdict in the research)",
+     "text": "The forecast target is not price level, which the research calls near-unpredictable.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "price level"
+     ]
+    },
+    {
+     "line_start": 51,
+     "line_end": 51,
+     "quote": "Magnitude — how far the move gets (in $/contract, never bps), per horizon.",
+     "text": "Target component (a) is magnitude: how far the move gets, in dollars per contract and never bps, per horizon.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "magnitude"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "front-loaded vs slow-bleed. This is literally the S85 hold-time map (NG front-loads ~66%",
+     "text": "Target component (b) is shape, front-loaded versus slow-bleed, which is literally the S85 hold-time map.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S85 hold-time map"
+     ]
+    },
+    {
+     "line_start": 52,
+     "line_end": 52,
+     "quote": "This is literally the S85 hold-time map (NG front-loads ~66%",
+     "text": "NG front-loads about 66 percent of its move in 60 seconds, per the S85 hold-time map.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "S85"
+     ]
+    },
+    {
+     "line_start": 53,
+     "line_end": 53,
+     "quote": "of the move in 60s; CL slow-bleeds, 60s ~27%). FPC1/FPC2 in the FPCA stack",
+     "text": "CL slow-bleeds with about 27 percent of its move in 60 seconds, and FPC1/FPC2 in the FPCA stack carry how big and front-loaded versus slow-bleed.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "FPC1",
+      "FPC2",
+      "FPCA"
+     ]
+    },
+    {
+     "line_start": 55,
+     "line_end": 55,
+     "quote": "Continuation probability — P(move continues >= X for >= T seconds) at horizons.",
+     "text": "Target component (c) is continuation probability: P(move continues at least X for at least T seconds) at horizons.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "continuation probability"
+     ]
+    },
+    {
+     "line_start": 57,
+     "line_end": 57,
+     "quote": "shape-correlation of increments + residual-z calibration + continuation hit-rate, per cell",
+     "text": "Scoring is shape-correlation of increments, residual-z calibration and continuation hit-rate, per cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "shape-correlation",
+      "residual-z"
+     ]
+    },
+    {
+     "line_start": 58,
+     "line_end": 58,
+     "quote": "as DISTRIBUTIONS not means. NEVER RMSE-on-level.",
+     "text": "Scoring is done as distributions, not means, and never as RMSE on level.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "RMSE"
+     ]
+    },
+    {
+     "line_start": 59,
+     "line_end": 59,
+     "quote": "Register every window to EVENT TIME (t=0 at the catalyst,",
+     "text": "Every window is registered to event time, with t=0 at the catalyst.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event time"
+     ]
+    },
+    {
+     "line_start": 62,
+     "line_end": 62,
+     "quote": "For forecasting day D: every analog pool, fitted weight, correlation, and normalization uses ONLY days strictly BEFORE D.",
+     "text": "Blind means a chronological date-cut: for day D, every analog pool, weight, correlation and normalization uses only days strictly before D.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "blind"
+     ]
+    },
+    {
+     "line_start": 63,
+     "line_end": 63,
+     "quote": "De-seasonalizing or z-scoring with full-sample stats is the commonest silent leak (research doc)",
+     "text": "De-seasonalizing or z-scoring with full-sample statistics is the commonest silent leak, per the research doc.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research doc"
+     ]
+    },
+    {
+     "line_start": 64,
+     "line_end": 64,
+     "quote": "normalize on decision-time-available data only, and run the whole closure through `odcore/leakage.py`.",
+     "text": "Normalize only on decision-time-available data and run the whole closure through odcore/leakage.py.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 70,
+     "line_end": 70,
+     "quote": "A 60F day cannot be the forecast for a 30F day.",
+     "text": "A 60F day cannot be the forecast for a 30F day; the analog pool is gated on regime.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "60F",
+      "30F"
+     ]
+    },
+    {
+     "line_start": 73,
+     "line_end": 73,
+     "quote": "bucket on gas-weighted degree-days (HDD/CDD), the demand-relevant aggregate,",
+     "text": "NG demand-temp regime buckets on gas-weighted degree-days (HDD/CDD), the demand-relevant aggregate, not a single city.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HDD",
+      "CDD"
+     ]
+    },
+    {
+     "line_start": 74,
+     "line_end": 74,
+     "quote": "NOT a single city (see sec 6 for the data). This is the PRIMARY constraint — temp is dominant for NG.",
+     "text": "Demand-temp is the PRIMARY NG constraint: temperature is dominant for NG.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 75,
+     "line_end": 75,
+     "quote": "Calendar proximity: +/- 2 WEEKS of the target day's calendar position",
+     "text": "NG calendar proximity is plus or minus 2 weeks of the target day's calendar position.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calendar proximity"
+     ]
+    },
+    {
+     "line_start": 76,
+     "line_end": 76,
+     "quote": "Widen by a week or two ONLY if the agent DEMONSTRATES the wider pool improves out-of-sample",
+     "text": "The calendar window widens by a week or two only if the agent demonstrates the wider pool improves out-of-sample skill.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 77,
+     "line_end": 77,
+     "quote": "he might prove me wrong and add a week or two but that's it",
+     "text": "Greg says the window should never widen beyond a week or two.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "calendar proximity"
+     ]
+    },
+    {
+     "line_start": 78,
+     "line_end": 78,
+     "quote": "Weekday-type — `Mon | Tue-Thu (ex-storage) | Storage-day | Fri`:",
+     "text": "The NG weekday-type cells are Mon, Tue-Thu excluding storage, Storage-day, and Fri.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Storage-day"
+     ]
+    },
+    {
+     "line_start": 79,
+     "line_end": 79,
+     "quote": "(normally Thu 10:30 ET EIA natgas storage) is its OWN cell",
+     "text": "The storage day, normally Thursday 10:30 ET EIA natgas storage, is its own cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Storage-day",
+      "EIA"
+     ]
+    },
+    {
+     "line_start": 80,
+     "line_end": 80,
+     "quote": "catalyst (>50% of annual NG return is earned on storage-announcement days; research doc).",
+     "text": "More than 50 percent of annual NG return is earned on storage-announcement days, per the research doc.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG",
+      "research doc"
+     ]
+    },
+    {
+     "line_start": 81,
+     "line_end": 81,
+     "quote": "Tue-Thu grouped EXCEPT the storage day (Greg S88).",
+     "text": "Tuesday to Thursday are grouped together except the storage day, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Tue-Thu"
+     ]
+    },
+    {
+     "line_start": 83,
+     "line_end": 83,
+     "quote": "Sat/Sun are NOT their own trade-curve cells (Greg S88: if we can't trade weekends it probably",
+     "text": "Saturday and Sunday are not their own trade-curve cells, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "Sat/Sun"
+     ]
+    },
+    {
+     "line_start": 84,
+     "line_end": 84,
+     "quote": "NYMEX NG has no Saturday session (Sun electronic reopen ~18:00 ET), so we do not",
+     "text": "NYMEX NG has no Saturday session; Sunday electronic reopen is about 18:00 ET, so weekend intraday curves are not forecast.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NYMEX NG"
+     ]
+    },
+    {
+     "line_start": 85,
+     "line_end": 85,
+     "quote": "forecast weekend intraday curves. Weekend weather/demand enters ONLY as CONDITIONING carried into",
+     "text": "Weekend weather and demand enter only as conditioning carried into Monday's open.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Monday open"
+     ]
+    },
+    {
+     "line_start": 86,
+     "line_end": 86,
+     "quote": "Monday's open (weekend HDD/CDD + precip on the Mon cell).",
+     "text": "Weekend HDD/CDD and precipitation go on the Monday cell as conditioning.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HDD",
+      "CDD"
+     ]
+    },
+    {
+     "line_start": 87,
+     "line_end": 87,
+     "quote": "Summer rain / precipitation (Greg S88) — in the cooling season, rain feeds NG demand (cooling load).",
+     "text": "Per Greg in S88, summer rain and precipitation feed NG demand through cooling load in the cooling season.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "precipitation",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 88,
+     "line_end": 88,
+     "quote": "Add precipitation as a conditioning axis on the summer/CDD cells (see sec 6-C).",
+     "text": "Precipitation is to be added as a conditioning axis on the summer and CDD cells.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CDD"
+     ]
+    },
+    {
+     "line_start": 89,
+     "line_end": 89,
+     "quote": "Plus the standing state axes: surprise-sign (beat/miss), pre-release/coiled volume regime,",
+     "text": "NG cells also carry the standing state axes: surprise-sign, pre-release or coiled volume regime, book-imbalance sign and geopolitical or vol regime.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "surprise-sign",
+      "coiled volume"
+     ]
+    },
+    {
+     "line_start": 93,
+     "line_end": 93,
+     "quote": "Time-of-year / season (Greg S88: time of year definitely important in oil) — a LOOSER calendar",
+     "text": "CL cells use time-of-year and season with a looser calendar window than NG, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 94,
+     "line_end": 94,
+     "quote": "window than NG; temperature is NOT a primary CL driver.",
+     "text": "Temperature is not a primary CL driver.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL"
+     ]
+    },
+    {
+     "line_start": 95,
+     "line_end": 95,
+     "quote": "probably NOT a strong CL axis (no storage-degree-day load structure); the agent MAY test it",
+     "text": "Weekday-type is probably not a strong CL axis, since CL has no storage-degree-day load structure; the agent may test it but should not assume it.",
+     "statement_kind": "rule",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "weekday-type"
+     ]
+    },
+    {
+     "line_start": 96,
+     "line_end": 96,
+     "quote": "CL's own catalyst is the EIA crude-inventory day (normally Wed 10:30 ET)",
+     "text": "CL's own catalyst is the EIA crude-inventory day, normally Wednesday 10:30 ET.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "EIA crude-inventory"
+     ]
+    },
+    {
+     "line_start": 97,
+     "line_end": 97,
+     "quote": "own cell, same logic as NG storage-day.",
+     "text": "The CL inventory day is its own cell, with the same logic as the NG storage-day.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG storage-day"
+     ]
+    },
+    {
+     "line_start": 98,
+     "line_end": 98,
+     "quote": "Plus the standing state axes: geopolitical regime (the 2026 Hormuz-era window is ITS OWN cell —",
+     "text": "CL cells carry the standing state axes, and the 2026 Hormuz-era geopolitical window is its own cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Hormuz",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 99,
+     "line_end": 99,
+     "quote": "never pool it with calm regimes), surprise-sign, coiled volume, book-imbalance sign.",
+     "text": "The Hormuz-era window is never pooled with calm regimes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Hormuz"
+     ]
+    },
+    {
+     "line_start": 101,
+     "line_end": 101,
+     "quote": "Cell-thinning honesty: many cells x tiny corpus = tiny-n. Enforce a minimum-n floor per cell; report n",
+     "text": "Many cells against a tiny corpus means tiny-n; a minimum-n floor is enforced per cell and n is reported on every cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tiny-n"
+     ]
+    },
+    {
+     "line_start": 102,
+     "line_end": 102,
+     "quote": "on every cell; a signal surviving on a SUBSET of cells is KEPT for those cells (partial coverage is not",
+     "text": "A signal surviving on a subset of cells is kept for those cells; partial coverage is not failure.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 103,
+     "line_end": 103,
+     "quote": "failure). Never widen a cell to grab n at the cost of mixing regimes.",
+     "text": "A cell is never widened to gain n at the cost of mixing regimes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 109,
+     "line_end": 109,
+     "quote": "Our pieces (event-state model + microstructure): news (3 tenses), storage level+surprise, forward-curve",
+     "text": "Our pieces include news in three tenses, storage level and surprise, and forward-curve shape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "event-state model",
+      "storage level+surprise"
+     ]
+    },
+    {
+     "line_start": 110,
+     "line_end": 110,
+     "quote": "shape/backwardation, weather (degree-days / adverse), geopolitical regime, season, weekday-type, book",
+     "text": "Our pieces also include backwardation, weather as degree-days or adverse, geopolitical regime, season, and weekday-type.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "backwardation",
+      "weather"
+     ]
+    },
+    {
+     "line_start": 111,
+     "line_end": 111,
+     "quote": "imbalance, flow exhaustion, depth run-length, pre-release/coiled volume, herd breadth.",
+     "text": "Our pieces also include book imbalance, flow exhaustion, depth run-length, pre-release or coiled volume and herd breadth.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "depth run-length",
+      "herd breadth"
+     ]
+    },
+    {
+     "line_start": 113,
+     "line_end": 113,
+     "quote": "Score each piece against FOUR outcome types: {price-change, direction, momentum/continuation,",
+     "text": "Each piece is scored against four outcome types: price-change, direction, momentum or continuation, and exhaustion or reversal.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 114,
+     "line_end": 114,
+     "quote": "exhaustion/reversal}. A piece may hit MULTIPLE at once (Greg).",
+     "text": "A piece may hit multiple outcome types at once, per Greg.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 115,
+     "line_end": 115,
+     "quote": "Pieces may correlate WITH EACH OTHER — find and handle redundancy",
+     "text": "Pieces may correlate with each other, so redundancy must be found and handled to avoid double counting.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 116,
+     "line_end": 116,
+     "quote": "are the same signal) and interaction (two pieces together say more than either alone).",
+     "text": "Interaction between pieces, where two together say more than either alone, is also to be found.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 117,
+     "line_end": 117,
+     "quote": "Correlations DIFFER PER COMMODITY — same piece strong on CL, weak/opposite on NG (S86: depth",
+     "text": "Correlations differ per commodity: the same piece can be strong on CL and weak or opposite on NG.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CL",
+      "NG"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "run-length NG -0.17 / CL +0.52; surprise/move opposite-signed). Discovery is per-commodity, never pooled.",
+     "text": "Depth run-length correlates at NG -0.17 and CL +0.52 (S86), and surprise over move is opposite-signed; discovery is per-commodity, never pooled.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S86",
+      "depth run-length"
+     ]
+    },
+    {
+     "line_start": 118,
+     "line_end": 118,
+     "quote": "run-length NG -0.17 / CL +0.52",
+     "text": "Depth run-length correlation is NG -0.17 and CL +0.52.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "depth run-length"
+     ]
+    },
+    {
+     "line_start": 119,
+     "line_end": 119,
+     "quote": "ONLY if it survives OUT-OF-SAMPLE on held-out days.",
+     "text": "A correlation counts as found only if it survives out-of-sample on held-out days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 120,
+     "line_end": 120,
+     "quote": "Many pieces x cells x 4 outcome-types => false positives guaranteed. Use PBO/CSCV + a DEFLATED Sharpe",
+     "text": "Many pieces times cells times four outcome types guarantee false positives; use PBO/CSCV and a deflated Sharpe.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "PBO/CSCV",
+      "DEFLATED Sharpe"
+     ]
+    },
+    {
+     "line_start": 121,
+     "line_end": 121,
+     "quote": "specifications tried (Bailey/Lopez de Prado). An in-sample correlation is a hypothesis, not a finding.",
+     "text": "The number of specifications tried must be reported, and an in-sample correlation is a hypothesis, not a finding.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Bailey",
+      "Lopez de Prado"
+     ]
+    },
+    {
+     "line_start": 122,
+     "line_end": 122,
+     "quote": "WHAT WORKED FOR ONE MONTH MAY NOT WORK FOR ANOTHER — do NOT lock onto one pattern (Greg S88,",
+     "text": "What worked for one month may not work for another; do not lock onto one pattern, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "S88"
+     ]
+    },
+    {
+     "line_start": 123,
+     "line_end": 123,
+     "quote": "The winning pieces/weights differ MONTH TO MONTH because the regime differs (season,",
+     "text": "The winning pieces and weights differ month to month because the regime differs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 124,
+     "line_end": 124,
+     "quote": "geopolitics, vol, curve depth, demand-temp). Characterize each month/regime on its OWN; a pattern found",
+     "text": "Each month or regime is characterized on its own, since season, geopolitics, vol, curve depth and demand-temp differ.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 125,
+     "line_end": 125,
+     "quote": "in one month is a per-regime cell, NOT a global rule, until it RECURS across months of the same regime.",
+     "text": "A pattern found in one month is a per-regime cell, not a global rule, until it recurs across months of the same regime.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 127,
+     "line_end": 127,
+     "quote": "patterns as their own cells (never pool a June pattern onto a January day). This is the temporal form of",
+     "text": "Month-specific patterns are kept as their own cells and never pooled onto other months.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 128,
+     "line_end": 128,
+     "quote": "the per-cell rule and the no-tent-widening rule: the corpus is a sequence of regimes, not one population.",
+     "text": "The corpus is a sequence of regimes, not one population.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 134,
+     "line_end": 134,
+     "quote": "Build a gas-demand temperature feed as a piece AND the NG conditioning axis.",
+     "text": "Build a gas-demand temperature feed as both a piece and the NG conditioning axis.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 136,
+     "line_end": 136,
+     "quote": "HISTORICAL hourly temps for EVERY corpus day (Greg S88, load-bearing) — the SCORING input.",
+     "text": "Historical hourly temperatures for every corpus day are the scoring input, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "hourly temps"
+     ]
+    },
+    {
+     "line_start": 137,
+     "line_end": 137,
+     "quote": "To build and score the historical forecast curves, the agent needs the realized hourly temperature record",
+     "text": "To build and score historical forecast curves, the agent needs the realized hourly temperature record for each past day.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 138,
+     "line_end": 138,
+     "quote": "for each past day in the corpus (the 24 weeks now, the year later).",
+     "text": "The realized temperature record is needed for each corpus day: the 24 weeks now and the year later.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 139,
+     "line_end": 139,
+     "quote": "This is what characterizes each historical day's demand regime, assigns it to a temp cell, and populates the analog buckets the blind",
+     "text": "Historical temperatures characterize each day's demand regime, assign it a temp cell and populate the analog buckets.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 140,
+     "line_end": 140,
+     "quote": "forecast scores against. Without it, NG analog matching cannot respect the temp regime (no 60F-forecasts-",
+     "text": "Without the historical temperature feed, NG analog matching cannot respect the temperature regime.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 141,
+     "line_end": 141,
+     "quote": "for-30F-days guard) and the curves cannot be scored.",
+     "text": "Without it the curves cannot be scored.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 142,
+     "line_end": 142,
+     "quote": "(B) DECISION-TIME temp forecast — the conditioning input at forecast time.",
+     "text": "A decision-time temperature forecast is the conditioning input at forecast time.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 143,
+     "line_end": 143,
+     "quote": "When forecasting a held-out day, the temp feature must be what was knowable that morning.",
+     "text": "For a held-out day, the temperature feature must be what was knowable that morning.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 144,
+     "line_end": 144,
+     "quote": "PRECIPITATION / rain (Greg S88) — a SUMMER conditioning axis.",
+     "text": "Precipitation and rain are a summer conditioning axis, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "precipitation"
+     ]
+    },
+    {
+     "line_start": 145,
+     "line_end": 145,
+     "quote": "In the cooling season rain feeds NG demand (cooling load / mild-vs-hot).",
+     "text": "In the cooling season rain feeds NG demand through cooling load and mild-versus-hot.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 146,
+     "line_end": 146,
+     "quote": "Pull hourly precip from the SAME historical record; add it as a piece and a summer/CDD-cell",
+     "text": "Hourly precipitation is pulled from the same historical record and added as a piece and a summer or CDD-cell conditioning driver for NG.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CDD"
+     ]
+    },
+    {
+     "line_start": 147,
+     "line_end": 147,
+     "quote": "The agent DISCOVERS its weight like every piece (heaviest in the cooling season; likely negligible in winter).",
+     "text": "The agent discovers the precipitation weight like every piece; it is heaviest in the cooling season and likely negligible in winter.",
+     "statement_kind": "plan",
+     "inference": true,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 148,
+     "line_end": 148,
+     "quote": "Aggregate: population/gas-weighted HDD/CDD across the key US consuming regions — the demand-relevant",
+     "text": "The aggregate is population or gas-weighted HDD/CDD across key US consuming regions, the demand-relevant number, not a single city high.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HDD",
+      "CDD"
+     ]
+    },
+    {
+     "line_start": 149,
+     "line_end": 149,
+     "quote": "number, NOT a single city high. Build the weighting once (a fixed set of demand-region stations x gas-",
+     "text": "The weighting is built once over a fixed set of demand-region stations and gas-consumption weights.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 150,
+     "line_end": 150,
+     "quote": "consumption weights); apply to both (A) and (B). Carry precip on the same station set.",
+     "text": "The same weighting applies to both (A) and (B), and precipitation is carried on the same station set.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 151,
+     "line_end": 151,
+     "quote": "Source: NWS HISTORICAL DATA (Greg S88).",
+     "text": "The temperature source is NWS historical data, per Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "NWS"
+     ]
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "Use the NWS/NOAA historical hourly observation record for (A) the realized historical hourly temps + precip",
+     "text": "Use the NWS/NOAA historical hourly observation record for (A) realized historical temperatures and precipitation.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NWS/NOAA"
+     ]
+    },
+    {
+     "line_start": 152,
+     "line_end": 152,
+     "quote": "and the NWS forecast API",
+     "text": "The NWS forecast API is used for (B), the decision-time forecast.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NWS forecast API"
+     ]
+    },
+    {
+     "line_start": 153,
+     "line_end": 153,
+     "quote": "for (B) the decision-time forecast. One source, one station set, one weighting.",
+     "text": "One source, one station set and one weighting serve both historical and decision-time data.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 154,
+     "line_end": 154,
+     "quote": "Leakage rule (the (A)/(B) split IS the leakage boundary):",
+     "text": "The leakage rule holds that the (A)/(B) split is the leakage boundary.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage boundary"
+     ]
+    },
+    {
+     "line_start": 155,
+     "line_end": 155,
+     "quote": "Labeling / bucketing a past day (A) => realized historical hourly temp is fine and correct",
+     "text": "Labeling or bucketing a past day with realized historical hourly temperature is fine and correct.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 157,
+     "line_end": 157,
+     "quote": "Conditioning a forecast at decision time (B) => use the FORECAST available that morning",
+     "text": "Conditioning a forecast at decision time must use the forecast available that morning.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 158,
+     "line_end": 158,
+     "quote": "expected degree-days the market is pricing — also what the Kalshi `KXHIGH*` markets price). Realized",
+     "text": "The expected degree-days are what the market prices, including the Kalshi KXHIGH markets.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KXHIGH"
+     ]
+    },
+    {
+     "line_start": 159,
+     "line_end": 159,
+     "quote": "same-day temp as a decision-time feature is LOOK-AHEAD; forbidden. Where archived hourly forecasts are",
+     "text": "Realized same-day temperature as a decision-time feature is look-ahead and is forbidden.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "look-ahead"
+     ]
+    },
+    {
+     "line_start": 160,
+     "line_end": 160,
+     "quote": "unavailable, the broad HDD regime is highly forecastable a day ahead — a realized-as-proxy-for-forecast",
+     "text": "Where archived hourly forecasts are unavailable, the broad HDD regime is stated to be highly forecastable a day ahead.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HDD"
+     ]
+    },
+    {
+     "line_start": 161,
+     "line_end": 161,
+     "quote": "is permissible ONLY if the small leak is flagged and the feature is coarsened to the forecastable",
+     "text": "A realized value as proxy for forecast is permissible only if the small leak is flagged and the feature is coarsened to the forecastable regime.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 162,
+     "line_end": 162,
+     "quote": "regime bucket (not the exact realized value); run it through `odcore/leakage.py`.",
+     "text": "The coarsened regime bucket, not the exact realized value, is run through odcore/leakage.py.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 163,
+     "line_end": 163,
+     "quote": "Build it NOW so it is ready the moment winter days enter the corpus (see sec 9",
+     "text": "The temperature feed is to be built now so it is ready when winter days enter the corpus.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 164,
+     "line_end": 164,
+     "quote": "warm-season, so temp differentiation bites hardest once the year lands).",
+     "text": "The 24-week corpus is warm-season, so temperature differentiation bites hardest once the year lands.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "24-week corpus"
+     ]
+    },
+    {
+     "line_start": 170,
+     "line_end": 170,
+     "quote": "Bucket continuation table (#1) — per cell (sec 4), tabulate the historical forward path + magnitude",
+     "text": "Build step 1 is the bucket continuation table: per cell, tabulate the historical forward path, magnitude, shape and continuation rate.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket continuation table"
+     ]
+    },
+    {
+     "line_start": 171,
+     "line_end": 171,
+     "quote": "the cell's realized forward distribution. THE baseline.",
+     "text": "The forecast in the bucket table is the cell's realized forward distribution, and it is the baseline.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "bucket continuation table"
+     ]
+    },
+    {
+     "line_start": 172,
+     "line_end": 172,
+     "quote": "Event-time anchor + residual-z / shape-corr tracking overlay (#3+#5+tracking) — operationalize the",
+     "text": "Build step 2 is an event-time anchor with a residual-z and shape-correlation tracking overlay, operationalizing the hold-time map.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "residual-z",
+      "shape-corr"
+     ]
+    },
+    {
+     "line_start": 173,
+     "line_end": 173,
+     "quote": "hold-time map as the hold-vs-exit rule (HOLD while residual inside band AND shape-corr positive; EXIT on",
+     "text": "The hold-vs-exit rule is HOLD while the residual is inside the band and shape-correlation is positive; EXIT on band breach or correlation sign-flip.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 174,
+     "line_end": 174,
+     "quote": "first band-breach or corr sign-flip). Measured as a gross DELTA vs fixed-hold, per cell.",
+     "text": "The overlay is measured as a gross delta versus fixed-hold, per cell.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fixed-hold"
+     ]
+    },
+    {
+     "line_start": 175,
+     "line_end": 175,
+     "quote": "GBT continuation classifier (#4) — nonlinear stack of tick+book+exogenous; target = P(continuation),",
+     "text": "Build step 3 is a GBT continuation classifier, a nonlinear stack of tick, book and exogenous inputs, with target P(continuation).",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "GBT"
+     ]
+    },
+    {
+     "line_start": 176,
+     "line_end": 176,
+     "quote": "NEVER price. Feature importances for falsification.",
+     "text": "The classifier target is never price; feature importances are used for falsification.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 177,
+     "line_end": 177,
+     "quote": "Rolling FPCA (#3, Jasiak) — principled probabilistic anchor; adopt ONLY if it beats the bucket",
+     "text": "Build step 4 is rolling FPCA, adopted only if it beats the bucket baseline out-of-sample.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "FPCA",
+      "Jasiak"
+     ]
+    },
+    {
+     "line_start": 179,
+     "line_end": 179,
+     "quote": "HMM trend-vs-chop gate (#6) — suppress the continuation signal in chop; EV gate only, not standalone.",
+     "text": "Build step 5 is an HMM trend-vs-chop gate used as an EV gate only, not standalone.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "HMM"
+     ]
+    },
+    {
+     "line_start": 181,
+     "line_end": 181,
+     "quote": "Each fancier method must beat the bucket table OOS per cell or it is not kept.",
+     "text": "Each fancier method must beat the bucket table out-of-sample per cell or it is not kept.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 187,
+     "line_end": 187,
+     "quote": "The RT-vs-forecast tracking error becomes the HOLD-LENGTH modulator in `research/kalshi/lag_join.py`",
+     "text": "The real-time-vs-forecast tracking error becomes the HOLD-LENGTH modulator in research/kalshi/lag_join.py.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join.py"
+     ]
+    },
+    {
+     "line_start": 188,
+     "line_end": 188,
+     "quote": "(the S87 trade engine). It replaces/augments the fixed dollar trailing stop.",
+     "text": "The modulator replaces or augments the fixed dollar trailing stop in the S87 trade engine.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S87"
+     ]
+    },
+    {
+     "line_start": 189,
+     "line_end": 189,
+     "quote": "Payoff is measured as a gross DELTA vs the fixed-hold baseline, per cell.",
+     "text": "Payoff is measured as a gross delta versus the fixed-hold baseline, per cell.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 190,
+     "line_end": 190,
+     "quote": "NOT claimed as standalone directional alpha. The anchor carries the skill; tracking-error is",
+     "text": "The payoff is not claimed as standalone directional alpha; the anchor carries the skill.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 191,
+     "line_end": 191,
+     "quote": "variance-reduction / risk-control (fewer round-trips held into reversals).",
+     "text": "Tracking error is a variance-reduction and risk-control tool that means fewer round-trips held into reversals.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "The 24 weekly MBP-10 windows first (Apr-Jul, ~12 NG + 12 CL).",
+     "text": "Sequence step 1 is the 24 weekly MBP-10 windows, Apr-Jul, about 12 NG and 12 CL.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "MBP-10",
+      "NG",
+      "CL"
+     ]
+    },
+    {
+     "line_start": 197,
+     "line_end": 197,
+     "quote": "Build the machinery, wire the leakage gate, validate the discipline.",
+     "text": "The first windows are used to build the machinery, wire the leakage gate and validate the discipline.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "leakage gate"
+     ]
+    },
+    {
+     "line_start": 198,
+     "line_end": 198,
+     "quote": "HONESTY: this is ONE warm season — it contains ZERO cold-demand winter",
+     "text": "The 24-week set is one warm season and contains zero cold-demand winter analogs.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "24-week"
+     ]
+    },
+    {
+     "line_start": 199,
+     "line_end": 199,
+     "quote": "a NG day has only a handful of same-regime neighbors",
+     "text": "Within the plus or minus 2-week NG temperature constraint, an NG day has only a handful of same-regime neighbors.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "NG"
+     ]
+    },
+    {
+     "line_start": 200,
+     "line_end": 200,
+     "quote": "(no cold days to match). The 24-week NG result is machinery-validation + a warm-season-only read, NOT tradeable and NOT a failure.",
+     "text": "The 24-week NG result is machinery validation and a warm-season-only read; it is not tradeable and not a failure.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "24-week NG"
+     ]
+    },
+    {
+     "line_start": 201,
+     "line_end": 201,
+     "quote": "precisely why the year library is load-bearing, not nice-to-have.",
+     "text": "This is why the year library is load-bearing, not nice-to-have.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "year library"
+     ]
+    },
+    {
+     "line_start": 203,
+     "line_end": 203,
+     "quote": "The continuous YEAR MBP-10 library (`data/nymex-ticks:nymex_cont/`, the pay-once pull) — the real",
+     "text": "Sequence step 2 is the continuous year MBP-10 library in data/nymex-ticks:nymex_cont/, from the pay-once pull.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex-ticks:nymex_cont/",
+      "MBP-10"
+     ]
+    },
+    {
+     "line_start": 204,
+     "line_end": 204,
+     "quote": "diverse cross-season analog corpus. Real forecasting skill switches on here.",
+     "text": "The year library is the real diverse cross-season analog corpus, where real forecasting skill switches on.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 205,
+     "line_end": 205,
+     "quote": "2-year to S3 at go-live (AWS live env).",
+     "text": "Sequence step 3 is moving the 2-year data to S3 at go-live in the AWS live environment.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "S3",
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 211,
+     "line_end": 211,
+     "quote": "Leakage-gated (`odcore/leakage.py`) before anything runs; blind = chronological date-cut (sec 3).",
+     "text": "Everything is leakage-gated through odcore/leakage.py before it runs, and blind means a chronological date-cut.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "odcore/leakage.py"
+     ]
+    },
+    {
+     "line_start": 212,
+     "line_end": 212,
+     "quote": "Exclude the settle window; forward outcomes bounded by the daily-settle exclusion.",
+     "text": "The settle window is excluded, and forward outcomes are bounded by the daily-settle exclusion.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "settle window"
+     ]
+    },
+    {
+     "line_start": 213,
+     "line_end": 213,
+     "quote": "Per-cell distributions + per-trade fingerprints, NEVER a pooled mean. A pooled number is a footnote only.",
+     "text": "Results are per-cell distributions and per-trade fingerprints, never a pooled mean; a pooled number is a footnote only.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 214,
+     "line_end": 214,
+     "quote": "No trade cost in any calculation: no fee, slippage, maker or taker assumption, or fill model.",
+     "text": "No trade cost enters any calculation: no fee, slippage, maker or taker assumption, or fill model.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 216,
+     "line_end": 216,
+     "quote": "FILE DISCIPLINE — extend live files (e.g. `lag_join.py`, `event_move_baseline.py`) with a flag/mode; only",
+     "text": "File discipline: extend live files such as lag_join.py and event_move_baseline.py with a flag or mode.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "lag_join.py",
+      "event_move_baseline.py"
+     ]
+    },
+    {
+     "line_start": 217,
+     "line_end": 217,
+     "quote": "new-file if none exists. Check `KALSHI_TRADING.md` before creating any file.",
+     "text": "A new file is created only if none exists; check KALSHI_TRADING.md before creating any file.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "KALSHI_TRADING.md"
+     ]
+    },
+    {
+     "line_start": 218,
+     "line_end": 218,
+     "quote": "Weather FORECASTER = Greg's spec, HANDS OFF; weather enters here only as a conditioning driver.",
+     "text": "The weather forecaster is Greg's spec and is hands off; weather enters here only as a conditioning driver.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "weather forecaster"
+     ]
+    },
+    {
+     "line_start": 224,
+     "line_end": 224,
+     "quote": "Build via direct edits in-session with Greg in the loop + a canary",
+     "text": "The build is done via direct edits in-session with Greg in the loop and a canary.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "canary"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 225,
+     "quote": "Use a BOUNDED analysis subagent for the exploratory",
+     "text": "A bounded analysis subagent is used for the exploratory graph of a diverse day-sample step.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": []
+    },
+    {
+     "line_start": 226,
+     "line_end": 226,
+     "quote": "The wiring into `lag_join.py` stays in-session. (Approved Greg S88.)",
+     "text": "The wiring into lag_join.py stays in-session, approved by Greg in S88.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "lag_join.py",
+      "S88"
+     ]
+    }
+   ]
+  }
+ ]
+}

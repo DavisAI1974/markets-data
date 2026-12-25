@@ -1,0 +1,1394 @@
+{
+ "pieces": [
+  {
+   "piece": "src:markets-data:tasks/family-research-20261022/research-union-current/root-redesign-20261116/SPEC-root.md@ee4da3f120#L207-L343",
+   "claims": [
+    {
+     "line_start": 209,
+     "line_end": 209,
+     "quote": "These are Claude's calls. Correct any that are wrong.",
+     "text": "The assumptions in this section are Claude's calls, to be corrected where wrong.",
+     "statement_kind": "state",
+     "inference": true,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Assumptions"
+     ]
+    },
+    {
+     "line_start": 211,
+     "line_end": 211,
+     "quote": "The trade-day label is decided by exchange time. The received time is on the row beside it.",
+     "text": "The trade-day label is decided by exchange time, and the received time is on the row beside it.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "trade-day label",
+      "received time"
+     ]
+    },
+    {
+     "line_start": 212,
+     "line_end": 212,
+     "quote": "The rows are stored in data files (Parquet) as the exact record, and the workbook is written from them.",
+     "text": "The rows are stored in Parquet data files as the exact record, and the workbook is written from them.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Parquet",
+      "workbook"
+     ]
+    },
+    {
+     "line_start": 213,
+     "line_end": 213,
+     "quote": "A workbook alone could not hold the book pictures or be checked byte for byte.",
+     "text": "A workbook alone could not hold the book pictures or be checked byte for byte.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "book pictures"
+     ]
+    },
+    {
+     "line_start": 214,
+     "line_end": 214,
+     "quote": "The rule that applies each message to the book is the exchange's own priority rule",
+     "text": "The rule that applies each message to the book is the exchange's own priority rule.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "exchange priority rule"
+     ]
+    },
+    {
+     "line_start": 214,
+     "line_end": 214,
+     "quote": "a cancel reduces an order in",
+     "text": "Under the priority rule, a cancel reduces an order in place.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "cancel"
+     ]
+    },
+    {
+     "line_start": 215,
+     "line_end": 215,
+     "quote": "a modify that changes price or raises size sends the order to the back of the line",
+     "text": "Under the priority rule, a modify that changes price or raises size sends the order to the back of the line.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "modify"
+     ]
+    },
+    {
+     "line_start": 215,
+     "line_end": 215,
+     "quote": "trade and fill messages change nothing by themselves",
+     "text": "Trade and fill messages change nothing by themselves under the priority rule.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "trade",
+      "fill"
+     ]
+    },
+    {
+     "line_start": 216,
+     "line_end": 216,
+     "quote": "It is written fresh in the new code, and its test is the exchange's",
+     "text": "The priority rule is written fresh in the new code.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "new code"
+     ]
+    },
+    {
+     "line_start": 216,
+     "line_end": 217,
+     "quote": "snapshot (criterion 3), not any earlier program.",
+     "text": "The priority rule's test is the exchange's snapshot (criterion 3), not any earlier program.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "criterion 3",
+      "exchange snapshot"
+     ]
+    },
+    {
+     "line_start": 218,
+     "line_end": 218,
+     "quote": "Yesterday's stand-in scripts (`trade-day-rebuild-20261116/scripts/`) and the 143,979 book pictures built with them",
+     "text": "Yesterday's stand-in scripts and the 143,979 book pictures built with them exist.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "trade-day-rebuild-20261116/scripts/",
+      "143,979 book pictures"
+     ]
+    },
+    {
+     "line_start": 219,
+     "line_end": 219,
+     "quote": "are replaced by this build and deleted in the same change",
+     "text": "The stand-in scripts and their 143,979 book pictures are replaced by this build and deleted in the same change that brings in the replacement.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "trade-day-rebuild-20261116/scripts/"
+     ]
+    },
+    {
+     "line_start": 220,
+     "line_end": 220,
+     "quote": "Runs are tried on a short stretch in the session first",
+     "text": "Runs are tried on a short stretch in the session first.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "short stretch"
+     ]
+    },
+    {
+     "line_start": 221,
+     "line_end": 221,
+     "quote": "Runpod CPU pods, and Greg sees the pod type and price before anything starts.",
+     "text": "If a full trade day does not fit the session, it runs on Runpod CPU pods, and Greg sees the pod type and price before anything starts.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Claude",
+     "said_on": null,
+     "mentions": [
+      "Runpod CPU pods"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 225,
+     "quote": "Python 3.12 or later. `databento` to read the raw files,",
+     "text": "The stack requires Python 3.12 or later, with databento to read the raw files.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Python 3.12",
+      "databento"
+     ]
+    },
+    {
+     "line_start": 225,
+     "line_end": 225,
+     "quote": "`databento` to read the raw files, `numpy`, `pyarrow` for the stored rows",
+     "text": "numpy and pyarrow are used, with pyarrow for the stored rows.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "numpy",
+      "pyarrow"
+     ]
+    },
+    {
+     "line_start": 226,
+     "line_end": 226,
+     "quote": "workbook writer is chosen at the planning step. No other dependency without asking.",
+     "text": "A streaming workbook writer is chosen at the planning step, and no other dependency is added without asking.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "streaming workbook writer"
+     ]
+    },
+    {
+     "line_start": 231,
+     "line_end": 231,
+     "quote": "# files present, fingerprints, record counts",
+     "text": "The check-week command reports files present, fingerprints and record counts for a trade day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "python3 -m root.run check-week 20231002"
+     ]
+    },
+    {
+     "line_start": 232,
+     "line_end": 232,
+     "quote": "one trade day: rows, book pictures, snapshot table, receipt",
+     "text": "The build command produces for one trade day: rows, book pictures, snapshot table, and receipt.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "python3 -m root.run build"
+     ]
+    },
+    {
+     "line_start": 233,
+     "line_end": 233,
+     "quote": "python3 -m root.run playback 20231002 --cuts <n>",
+     "text": "The playback command runs the playback check for a trade day with a cut count.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "python3 -m root.run playback"
+     ]
+    },
+    {
+     "line_start": 234,
+     "line_end": 234,
+     "quote": "python3 -m root.sheet 20231002 --rows <dir>",
+     "text": "The sheet command builds the workbook sheet for one trade day from its rows directory.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "python3 -m root.sheet"
+     ]
+    },
+    {
+     "line_start": 234,
+     "line_end": 234,
+     "quote": "the workbook sheet for one trade day",
+     "text": "The sheet command produces the workbook sheet for one trade day.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root.sheet"
+     ]
+    },
+    {
+     "line_start": 235,
+     "line_end": 235,
+     "quote": "all checks, on the held tape",
+     "text": "The pytest command runs all checks under tests/root on the held tape.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "python3 -m pytest tests/root"
+     ]
+    },
+    {
+     "line_start": 241,
+     "line_end": 241,
+     "quote": "Markets repository, on the building session's own branch",
+     "text": "The ROOT code lives in the Markets repository, on the building session's own branch.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "Markets repository"
+     ]
+    },
+    {
+     "line_start": 242,
+     "line_end": 243,
+     "quote": "the new ROOT: calendar.py, tape.py, book.py, rows.py, outside.py, store.py, checks.py,",
+     "text": "The root/ folder holds the new ROOT modules calendar.py, tape.py, book.py, rows.py, outside.py, store.py and checks.py.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "root/",
+      "calendar.py",
+      "tape.py",
+      "book.py",
+      "rows.py",
+      "outside.py",
+      "store.py",
+      "checks.py"
+     ]
+    },
+    {
+     "line_start": 243,
+     "line_end": 243,
+     "quote": "sheet.py, run.py, DECLARED_CONSTANTS.md",
+     "text": "The root/ folder also holds sheet.py, run.py and DECLARED_CONSTANTS.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sheet.py",
+      "run.py",
+      "DECLARED_CONSTANTS.md"
+     ]
+    },
+    {
+     "line_start": 244,
+     "line_end": 244,
+     "quote": "tests, real tape only",
+     "text": "The tests/root folder holds tests run on real tape only.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tests/root/"
+     ]
+    },
+    {
+     "line_start": 246,
+     "line_end": 246,
+     "quote": "markets-data repository, branch ccr-349e2ffe-07p8od",
+     "text": "The markets-data repository is on branch ccr-349e2ffe-07p8od.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "markets-data",
+      "ccr-349e2ffe-07p8od"
+     ]
+    },
+    {
+     "line_start": 247,
+     "line_end": 247,
+     "quote": "the raw MBO files (input)",
+     "text": "The raw MBO files are the input, held in data/nymex_mbo/ng_v0_oct2023/.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "data/nymex_mbo/ng_v0_oct2023/"
+     ]
+    },
+    {
+     "line_start": 249,
+     "line_end": 249,
+     "quote": "SPEC-root.md, ROOT_GAMEPLAN_DECISIONS.md, WORKBOOK_README_PAGE.md",
+     "text": "The root-redesign-20261116 folder holds SPEC-root.md, ROOT_GAMEPLAN_DECISIONS.md and WORKBOOK_README_PAGE.md.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SPEC-root.md",
+      "ROOT_GAMEPLAN_DECISIONS.md",
+      "WORKBOOK_README_PAGE.md"
+     ]
+    },
+    {
+     "line_start": 251,
+     "line_end": 251,
+     "quote": "stored rows and book pictures",
+     "text": "Stored rows and book pictures live on their own branches, one per trade day, with a file list.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "stored rows",
+      "book pictures"
+     ]
+    },
+    {
+     "line_start": 256,
+     "line_end": 256,
+     "quote": "Small functions with one job; one generator for the pass",
+     "text": "Code style: small functions with one job and one generator for the pass.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "code style"
+     ]
+    },
+    {
+     "line_start": 257,
+     "line_end": 257,
+     "quote": "every constant declared in one place with its reason.",
+     "text": "Every constant is declared in one place with its reason.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "constants"
+     ]
+    },
+    {
+     "line_start": 261,
+     "line_end": 261,
+     "quote": "Exchange-time span of a trade day in UTC nanoseconds: 6 pm Eastern the evening before to 5 pm Eastern.",
+     "text": "trade_day_bounds gives the exchange-time span of a trade day in UTC nanoseconds, from 6 pm Eastern the evening before to 5 pm Eastern.",
+     "statement_kind": "definition",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade_day_bounds"
+     ]
+    },
+    {
+     "line_start": 269,
+     "line_end": 269,
+     "quote": "Real tape only. No made-up message, order, price or outside value, ever.",
+     "text": "Testing uses real tape only, with no made-up message, order, price or outside value.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "testing strategy"
+     ]
+    },
+    {
+     "line_start": 270,
+     "line_end": 270,
+     "quote": "Tests run on the seven raw files held and assert the success criteria directly.",
+     "text": "Tests run on the seven raw files held and assert the success criteria directly.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "seven raw files"
+     ]
+    },
+    {
+     "line_start": 271,
+     "line_end": 271,
+     "quote": "Each refusal has a test that makes it fire on real files",
+     "text": "Each refusal has a test that makes it fire on real files.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "refusal"
+     ]
+    },
+    {
+     "line_start": 272,
+     "line_end": 272,
+     "quote": "held tape never triggers is listed in the receipt as never exercised",
+     "text": "A path the held tape never triggers is listed in the receipt as never exercised, not tested with made-up input.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "receipt"
+     ]
+    },
+    {
+     "line_start": 273,
+     "line_end": 273,
+     "quote": "Calendar functions are tested on real dates.",
+     "text": "Calendar functions are tested on real dates.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calendar.py"
+     ]
+    },
+    {
+     "line_start": 274,
+     "line_end": 274,
+     "quote": "A part is not called done until its checks pass on a short stretch and then on all four trade days.",
+     "text": "A part is not called done until its checks pass on a short stretch and then on all four trade days.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "four trade days"
+     ]
+    },
+    {
+     "line_start": 278,
+     "line_end": 278,
+     "quote": "stop with the reason when a check fails; write a receipt for every run",
+     "text": "Always stop with the reason when a check fails, and write a receipt for every run.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "receipt"
+     ]
+    },
+    {
+     "line_start": 279,
+     "line_end": 279,
+     "quote": "both clocks; delete what a change replaces in that same change.",
+     "text": "Always keep both clocks, and delete what a change replaces in that same change.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "clocks"
+     ]
+    },
+    {
+     "line_start": 280,
+     "line_end": 280,
+     "quote": "any paid download; any pod; any new dependency; any change to what a row holds",
+     "text": "Ask first before any paid download, any pod, any new dependency, or any change to what a row holds.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "row"
+     ]
+    },
+    {
+     "line_start": 281,
+     "line_end": 281,
+     "quote": "research folder or of old ROOT code (Greg signs off the file list and the lineage list first).",
+     "text": "Ask first before any deletion from the research folder or of old ROOT code; Greg signs off the file list and the lineage list first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "research folder",
+      "old ROOT code"
+     ]
+    },
+    {
+     "line_start": 282,
+     "line_end": 282,
+     "quote": "drop, merge, sample or reorder a tick; restart the book inside the week",
+     "text": "Never drop, merge, sample or reorder a tick, or restart the book inside the week.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "tick",
+      "book"
+     ]
+    },
+    {
+     "line_start": 283,
+     "line_end": 283,
+     "quote": "apply a vendor snapshot after the week's start",
+     "text": "Never apply a vendor snapshot after the week's start.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "vendor snapshot"
+     ]
+    },
+    {
+     "line_start": 284,
+     "line_end": 284,
+     "quote": "reading as a value in a formula (they tell things apart and find things;",
+     "text": "An order number, trade number, position or clock reading is never used as a value in a formula; such numbers only tell things apart and find things.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "order number",
+      "trade number",
+      "clock reading"
+     ]
+    },
+    {
+     "line_start": 285,
+     "line_end": 285,
+     "quote": "order has rested, is a measured quantity and is allowed); put a cost or fee into anything",
+     "text": "A length of time, such as how long an order has rested, is a measured quantity and is allowed; no cost or fee may go into anything.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "resting time"
+     ]
+    },
+    {
+     "line_start": 286,
+     "line_end": 286,
+     "quote": "old ROOT, its outputs or the old sheet as a source or as a test.",
+     "text": "Never use the old ROOT, its outputs or the old sheet as a source or as a test.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "old ROOT",
+      "old sheet"
+     ]
+    },
+    {
+     "line_start": 290,
+     "line_end": 290,
+     "quote": "Which ticks outside the 6-to-5 trade day get rows.",
+     "text": "Open question 1, which ticks outside the 6-to-5 trade day get rows, was closed by Greg as proposed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "6-to-5 trade day"
+     ]
+    },
+    {
+     "line_start": 291,
+     "line_end": 291,
+     "quote": "the extra ticks kept completely apart from the four trade days.",
+     "text": "The extra ticks are kept completely apart from the four trade days.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "four trade days"
+     ]
+    },
+    {
+     "line_start": 292,
+     "line_end": 292,
+     "quote": "Answered by Greg: it does not wait.",
+     "text": "Open question 2, the outside data while AWS cannot be reached, was answered by Greg: it does not wait.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "AWS"
+     ]
+    },
+    {
+     "line_start": 293,
+     "line_end": 293,
+     "quote": "fetched from the original sources and saved to git, and `SPEC-outside.md` is approved.",
+     "text": "The source files were fetched from the original sources and saved to git, and SPEC-outside.md is approved.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SPEC-outside.md"
+     ]
+    },
+    {
+     "line_start": 294,
+     "line_end": 294,
+     "quote": "What goes on the sheet was already closed in the third session",
+     "text": "Open question 3, how large the workbook will be: what goes on the sheet was already closed in the third session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "workbook"
+     ]
+    },
+    {
+     "line_start": 295,
+     "line_end": 295,
+     "quote": "Yes, 1 row per tick, nothing ever collapsed",
+     "text": "Greg decided: one row per tick, nothing ever collapsed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "row per tick"
+     ]
+    },
+    {
+     "line_start": 295,
+     "line_end": 295,
+     "quote": "one sheet per trade day, the whole book not on every row",
+     "text": "The sheet holds one sheet per trade day, and the whole book is not on every row.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "sheet",
+      "whole book"
+     ]
+    },
+    {
+     "line_start": 296,
+     "line_end": 296,
+     "quote": "Option 2 if it's going to have the book in memory",
+     "text": "Greg chose option 2 if the sheet is going to have the book in memory.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "option 2",
+      "book in memory"
+     ]
+    },
+    {
+     "line_start": 296,
+     "line_end": 296,
+     "quote": "the full line at the touched price on the row",
+     "text": "The full line at the touched price is on the row.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "touched price"
+     ]
+    },
+    {
+     "line_start": 297,
+     "line_end": 297,
+     "quote": "is closed as long as it holds all raw data that wasn't calculated",
+     "text": "Group 3 is closed as long as it holds all raw data that was not calculated.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "group 3"
+     ]
+    },
+    {
+     "line_start": 297,
+     "line_end": 297,
+     "quote": "The cell limit is settled by measurement: a",
+     "text": "The cell limit is settled by measurement.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "cell limit"
+     ]
+    },
+    {
+     "line_start": 298,
+     "line_end": 298,
+     "quote": "full line always fits (section D).",
+     "text": "A full line always fits the cell limit, per section D.",
+     "statement_kind": "measurement",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "section D"
+     ]
+    },
+    {
+     "line_start": 298,
+     "line_end": 298,
+     "quote": "What is left is a step of the build, not a decision",
+     "text": "What is left about the workbook size is a step of the build, not a decision.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "workbook"
+     ]
+    },
+    {
+     "line_start": 299,
+     "line_end": 299,
+     "quote": "the first sheet written is a short stretch, its size is measured",
+     "text": "The first sheet written is a short stretch, its size is measured, and the numbers are reported before the full workbook is written.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "first sheet"
+     ]
+    },
+    {
+     "line_start": 300,
+     "line_end": 300,
+     "quote": "Answered by Greg in the first session of 2026-11-16",
+     "text": "Open question 4, where the stored rows live, was answered by Greg in the first session of 2026-11-16.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "stored rows"
+     ]
+    },
+    {
+     "line_start": 301,
+     "line_end": 301,
+     "quote": "you save things to as long as it's to git and not the e drive",
+     "text": "Greg said the rows may be saved anywhere as long as it is git and not the e drive.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "git",
+      "e drive"
+     ]
+    },
+    {
+     "line_start": 301,
+     "line_end": 301,
+     "quote": "and that saving on your old branch isn't going to",
+     "text": "Greg said saving on an old branch must not let old work bleed into new work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "old branch"
+     ]
+    },
+    {
+     "line_start": 302,
+     "line_end": 302,
+     "quote": "have old work bleed over into new work.",
+     "text": "Old work must not bleed over into new work.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "old work"
+     ]
+    },
+    {
+     "line_start": 302,
+     "line_end": 302,
+     "quote": "So: git, on fresh branches made for this build, one per trade day with a",
+     "text": "The stored rows go to git, on fresh branches made for this build, one per trade day with a file list.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "fresh branches"
+     ]
+    },
+    {
+     "line_start": 303,
+     "line_end": 303,
+     "quote": "No branch that holds old work is reused.",
+     "text": "No branch that holds old work is reused.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "branch"
+     ]
+    },
+    {
+     "line_start": 304,
+     "line_end": 304,
+     "quote": "What a row holds was closed piece by piece in the third session",
+     "text": "Open question 5, the exact column list: what a row holds was closed piece by piece in the third session.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "column list"
+     ]
+    },
+    {
+     "line_start": 305,
+     "line_end": 305,
+     "quote": "add any additional columns as needed",
+     "text": "Greg's standing word is to add any additional columns as needed.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "COLUMNS sheet"
+     ]
+    },
+    {
+     "line_start": 305,
+     "line_end": 305,
+     "quote": "So the column list is kept by the build, in the COLUMNS sheet of",
+     "text": "The column list is kept by the build, in the COLUMNS sheet of the workbook.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "COLUMNS sheet"
+     ]
+    },
+    {
+     "line_start": 306,
+     "line_end": 306,
+     "quote": "a change to what a row HOLDS still comes to Greg first.",
+     "text": "A change to what a row holds still comes to Greg first.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "row"
+     ]
+    },
+    {
+     "line_start": 306,
+     "line_end": 306,
+     "quote": "Additions made on that word since the",
+     "text": "Additions were made on that word since the draft.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "draft"
+     ]
+    },
+    {
+     "line_start": 307,
+     "line_end": 307,
+     "quote": "the second price and its line figures when an order changes price",
+     "text": "An addition: the second price and its line figures when an order changes price.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "second price"
+     ]
+    },
+    {
+     "line_start": 307,
+     "line_end": 307,
+     "quote": "the mark for an order that entered",
+     "text": "An addition: the mark for an order that entered before the written record.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "entry mark"
+     ]
+    },
+    {
+     "line_start": 308,
+     "line_end": 308,
+     "quote": "the full set of outside figures from `SPEC-outside.md` in place of one column per",
+     "text": "An addition: the full set of outside figures from SPEC-outside.md, in place of one column per point.",
+     "statement_kind": "state",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SPEC-outside.md"
+     ]
+    },
+    {
+     "line_start": 309,
+     "line_end": 309,
+     "quote": "An empty cell is explained by rule on the README page",
+     "text": "An empty cell is explained by rule on the README page.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "README page"
+     ]
+    },
+    {
+     "line_start": 309,
+     "line_end": 309,
+     "quote": "a value missing by exception carries its reason on",
+     "text": "A value missing by exception carries its reason on the row.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "row"
+     ]
+    },
+    {
+     "line_start": 310,
+     "line_end": 310,
+     "quote": "The old names on the part 2 placeholder columns are settled with part 2, not here.",
+     "text": "The old names on the part 2 placeholder columns are settled with part 2, not here.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "part 2"
+     ]
+    },
+    {
+     "line_start": 314,
+     "line_end": 314,
+     "quote": "I think we should figure out all of the calcs we're wanting to do",
+     "text": "Greg said we should figure out all of the calculations we want to do, in root.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "root"
+     ]
+    },
+    {
+     "line_start": 316,
+     "line_end": 316,
+     "quote": "steps are just analysis, pattern matching and logic.",
+     "text": "Greg said that way the other steps are just analysis, pattern matching and logic.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "other steps"
+     ]
+    },
+    {
+     "line_start": 318,
+     "line_end": 318,
+     "quote": "Yes that's the shape I want for part 2",
+     "text": "Greg confirmed the shape of part 2.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": "2026-11-16",
+     "mentions": [
+      "part 2"
+     ]
+    },
+    {
+     "line_start": 319,
+     "line_end": 319,
+     "quote": "ROOT is the foundation plus calculations added on top, one at a time.",
+     "text": "ROOT is the foundation plus calculations added on top, one at a time.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT"
+     ]
+    },
+    {
+     "line_start": 319,
+     "line_end": 319,
+     "quote": "Each calculation is named, runs over the",
+     "text": "Each calculation is named and runs over the timeline tick by tick.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calculation"
+     ]
+    },
+    {
+     "line_start": 320,
+     "line_end": 320,
+     "quote": "pins its own columns and passes its own checks, the playback check included.",
+     "text": "Each calculation pins its own columns and passes its own checks, the playback check included.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "playback check"
+     ]
+    },
+    {
+     "line_start": 321,
+     "line_end": 321,
+     "quote": "later does not redo the others.",
+     "text": "Adding one calculation later does not redo the others.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calculation"
+     ]
+    },
+    {
+     "line_start": 322,
+     "line_end": 322,
+     "quote": "The test for where something belongs: if it puts a value on a tick, it is a ROOT calculation.",
+     "text": "If a thing puts a value on a tick, it is a ROOT calculation.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "ROOT calculation"
+     ]
+    },
+    {
+     "line_start": 323,
+     "line_end": 323,
+     "quote": "If it reads rows and draws a conclusion, it is analysis.",
+     "text": "If it reads rows and draws a conclusion, it is analysis.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "analysis"
+     ]
+    },
+    {
+     "line_start": 324,
+     "line_end": 324,
+     "quote": "A calculation adds columns. It never removes, hides or filters a row.",
+     "text": "A calculation adds columns and never removes, hides or filters a row.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calculation"
+     ]
+    },
+    {
+     "line_start": 327,
+     "line_end": 327,
+     "quote": "Where a new column already answers what an old column was for",
+     "text": "Nothing is stated twice: where a new column already answers what an old column was for, the old column does not get a column of its own.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "COLUMNS sheet"
+     ]
+    },
+    {
+     "line_start": 328,
+     "line_end": 328,
+     "quote": "not get a column of its own. The COLUMNS sheet says which new column answers it.",
+     "text": "The COLUMNS sheet says which new column answers the old one.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "COLUMNS sheet"
+     ]
+    },
+    {
+     "line_start": 329,
+     "line_end": 329,
+     "quote": "Every calculation is looked at before it is run,",
+     "text": "Every calculation is looked at before it is run, to make sure it adds what we want and is relevant.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "calculation"
+     ]
+    },
+    {
+     "line_start": 330,
+     "line_end": 330,
+     "quote": "It is laid out Greg's way (what we want it to calculate",
+     "text": "A calculation is laid out Greg's way: what we want it to calculate, what is calculated today, and what changes; he says yes before it runs.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "calculation"
+     ]
+    },
+    {
+     "line_start": 330,
+     "line_end": 330,
+     "quote": "what we want it to calculate, what is calculated today, what changes",
+     "text": "The calculation layout covers what we want it to calculate, what is calculated today, and what changes.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "calculation layout"
+     ]
+    },
+    {
+     "line_start": 332,
+     "line_end": 332,
+     "quote": "we might eliminate columns but for the time being everything is kept",
+     "text": "Greg said we might eliminate columns, but for the time being everything is kept.",
+     "statement_kind": "decision",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "columns"
+     ]
+    },
+    {
+     "line_start": 333,
+     "line_end": 333,
+     "quote": "Taking a column out is Greg's decision. Until he makes it, every column is kept.",
+     "text": "Taking a column out is Greg's decision, and until he makes it every column is kept.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": "Greg",
+     "said_on": null,
+     "mentions": [
+      "columns"
+     ]
+    },
+    {
+     "line_start": 335,
+     "line_end": 335,
+     "quote": "Working out which calculations we want is the calculation inventory",
+     "text": "Working out which calculations we want is the calculation inventory.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "calculation inventory"
+     ]
+    },
+    {
+     "line_start": 335,
+     "line_end": 335,
+     "quote": "the old ROOT sections, the SQL step, the other",
+     "text": "The calculation inventory covers the old ROOT sections, the SQL step and the other workflow step.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SQL step",
+      "old ROOT sections"
+     ]
+    },
+    {
+     "line_start": 336,
+     "line_end": 336,
+     "quote": "workflow step, the dipoles and the S fields.",
+     "text": "The calculation inventory also covers the dipoles and the S fields.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "dipoles",
+      "S fields"
+     ]
+    },
+    {
+     "line_start": 340,
+     "line_end": 340,
+     "quote": "Replaced and deleted in the same change as their replacement",
+     "text": "CAPABILITY_MAP.md and SPEC-tape-stream.md are replaced and deleted in the same change as their replacement.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "CAPABILITY_MAP.md",
+      "SPEC-tape-stream.md"
+     ]
+    },
+    {
+     "line_start": 340,
+     "line_end": 340,
+     "quote": "when Greg approves this spec",
+     "text": "CAPABILITY_MAP.md and SPEC-tape-stream.md are replaced when Greg approves this spec.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "SPEC-tape-stream.md"
+     ]
+    },
+    {
+     "line_start": 341,
+     "line_end": 341,
+     "quote": "trade-day-rebuild-20261116/scripts/` and the `trade-day-book-*` branches",
+     "text": "The trade-day-rebuild-20261116/scripts/ folder and the trade-day-book-* branches are replaced and deleted when tape, book and store pass their checks.",
+     "statement_kind": "plan",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "trade-day-rebuild-20261116/scripts/",
+      "trade-day-book-*"
+     ]
+    },
+    {
+     "line_start": 342,
+     "line_end": 342,
+     "quote": "Old ROOT code and old outputs are deleted only after Greg signs off the file list and",
+     "text": "Old ROOT code and old outputs are deleted only after Greg signs off the file list and the lineage list.",
+     "statement_kind": "rule",
+     "inference": false,
+     "said_by": null,
+     "said_on": null,
+     "mentions": [
+      "old ROOT code",
+      "lineage list"
+     ]
+    }
+   ]
+  }
+ ]
+}
