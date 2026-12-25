@@ -586,6 +586,9 @@ Open questions already written down (each stays here until a finding answers it)
   change each its own, no fill assumed; the readings known at the start tick on the same line; the six pairs counted in price; slid results as
   the guard). FIRST COUNTS FOR THE PLAN, ON LENGTH ONLY (builder 966's plan tables; being read by the reviewer; not yet an entry): nearly every
   trade stands in a cell whose lean agrees on both other trade days, and the leans are modest.
+  HIS WORD ON THE STARTS (2026-12-25): "Yes, use the exhaustion starts if the price table shows they carry": the stored program's own starts
+  may be the plan's starts ON THAT CONDITION (Markets `CLAUDE.md`, the rule of 2026-11-23 amended); its own endings, its price and result figures
+  and its fee marks stay observation only.
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
