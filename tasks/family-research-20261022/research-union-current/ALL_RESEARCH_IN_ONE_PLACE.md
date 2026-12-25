@@ -406,6 +406,23 @@ later is written under it with the count it moved. The pieces stay entries of th
   START are what chance gives, and the leads S-13 to S-17 are to be read against the slid counts one by one before any is leaned on (N-16). The
   largest family among the carrying second pieces is THE FULL BOOK BY LEVEL (537 of 762 distinct readings for the trade legs, 1,830 of 3,034 for
   the best bid), then the MBO messages of the stretch before and the outside columns. Data: on the machine, `/home/user/out/start/STACK` (3.8 GB).
+- ST-06 MADE AGAIN FROM THE MENDED PROGRAM (2026-12-25, thirty-ninth session; Markets `d7fe0a7`: the key fields of the lines never laid as readings,
+  the two hump sentences set aside, reviewer 920's points A to D; nine heavy steps and three merges, each alone, every one exit 0, 48 minutes of the
+  machine's clock with the waits; the main session's read of the merge's own tables,
+  `reasons-20261201/scratch-first-look/stacking_start_read_20261225.out`; PROVISIONAL AND GROSS). THE SAME PICTURE AS THE FIRST, a little thinner
+  (14,732 to 17,081 readings a trade day laid, 136 set aside by rule, 23 key fields set aside): EXCEPTIONS | MOVED BY NO READING: trade legs
+  17,322 | 8,592, 17,586 | 13,660, 18,726 | 3,523 (as before); runs of the best bid 17,840 | 15,632, 17,970 | 17,178, 21,924 | 20,266; runs of the
+  best ask 18,803 | 15,973, 17,608 | 16,815, 20,660 | 18,965. THE GUARD: second pieces leaning the same way on all six pairs, real against the
+  three slid: trade legs 1,203 against 715, 721, 558; best bid 6,426 against 2,577, 1,528, 1,025; best ask 2,166 against 2,230, 736, 885. SO FOR
+  START IT STANDS AS WRITTEN: about nine exceptions in ten of the quote's runs are moved by nothing laid, and for the best ask's runs the real
+  results carry no more second pieces than one slid result does. WHERE THE REAL COUNT STANDS WELL CLEAR OF ALL THREE SLID ONES, by base (the
+  comparison: took a second step against over at its first step): RUNS OF THE BEST BID on the base THE LARGER SIZE AT THE BEST QUOTE 1,135
+  against 271, 181, 65, and on the base THE BEST ASK'S RUN THE SAME WAY 3,886 against 1,190, 457, 181; TRADE LEGS on the base the best ask's run
+  289 against 104, 84, 96, the larger size 49 against 10, 19, 22, the 20-second line's side 46 against 15, 20, 20. Where it does not: the best
+  ask's runs on every base but the dipole's side (195 against 46, 41, 103); trade legs on the best bid's run (229 against 297, 175, 117); "took a
+  third step against stopped at two" for the quote's runs. NOT YET READ: which readings those second pieces are, each START lead S-13 to S-17
+  against its own slid counts (N-16), the third piece. Data: ON THE DAILY FILES (see the ledger for the branch tips) and on the machine,
+  `/home/user/out/start/STACK` (2.3 GB). THE DIRECTION HALF (ST-07) IS NOT MADE AGAIN YET.
 - ST-07 (DIRECTION) THE SAME STACKING FOR THE JOB DIRECTION: THE READINGS AT THE TICK DO SORT UP FROM DOWN, FAR BEYOND WHAT THE SLID RESULTS GIVE
   (2026-12-02, the same run and first read). Second pieces leaning the same way on all six pairs, real against the three slid: trade legs 3,331
   against 201, 1,752, 206; best bid 2,913 against 1,090, 517, 161; best ask 3,767 against 154, 308, 2,835. By base for the trade legs: on the
