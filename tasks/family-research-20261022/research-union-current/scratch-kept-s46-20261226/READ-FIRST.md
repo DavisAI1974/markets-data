@@ -41,3 +41,4 @@ files. Reviewer runs 1057 and 1058 deleted their own scratch scripts and outputs
 is left of any run's scratch folder on that machine is said in the ledger's closing line of the session.
 NO SCRATCHPAD AND NO SCRATCH COPY OF THE GRAPH WAS USED IN THE FORTY-SIXTH SESSION.
 - `reviewer-1056/schema.py`: the one script reviewer run 1056 left in its scratch folder (it read stored tables' column names and sizes; no result).
+- `auditor-1059/`: the 16 scripts performance auditor run 1059 wrote to count and search the three reviewers' transcripts (it printed no transcript).

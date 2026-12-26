@@ -154,7 +154,19 @@ RESEARCH FIGURE; no mid price):
   the three research trade days before it was written.
 - THE AGENT RUNS OF THE FORTY-SIXTH SESSION: reviewer 1056 (the page before the build), reviewer 1057 (the two-table program), reviewer 1058 (the
   counts program and the mends), each hand-back word for word in `paper-trading-20261123/reviews-20261124/`, each transcript kept; performance
-  auditor run 1059 audited the three. THE AUDIT'S LINES ARE NOT IN YET.
+  auditor run 1059 audited the three. WHAT RUN 1059 SAYS (its report word for word: `paper-trading-20261123/audits-20261124/AUDIT_RUN_1059.md`): each of the three runs stood
+  inside all eight of its limits; each plan and brief was in git before its agent started; none edited, committed, pushed, fetched or pulled,
+  called an outside tool, opened anything of trade day 2023-10-18, or used a sleep or a poll; `python3 -m tools.kgraph.auditor_called` gave
+  not_audited=0 at the session's close. ITS NINE LINES FOR THE NEXT BRIEFS: (1) a reviewer's script that would queue behind a long heavy run is
+  not started then: batch the trials or end the read first (runs 1057 and 1058 each rewrote 170,000 to 284,000 tokens of cache after waits of 7
+  to 9 minutes for scripts that ran 0 to 13 s); (2) the main session does not launch a reviewer that needs a script while its own long run holds
+  the heavy lock, or gives it the measured figure so a small script takes no lock; (3) when a brief is brought up to date, the sentences the
+  update makes false are changed in the same commit (run 1058's brief kept "the main session has not read any result count" after the first
+  look); (4) a check output that a commit message cites is kept under a name of its own before a rerun overwrites it (`d7a2179`'s 126.3 s run
+  cannot be shown); (5) check outputs are copied with their times kept, or carry an end time in the file, so the order of a check and a commit
+  can be shown; (6) the kept hand-back's added first line is added even when the hand-back has its own heading; (7) an empty or throwaway inline
+  `python3 -` is not sent at all; (8) a review names the `head` cuts on its searches along with its character cuts; (9) a run deletes its pytest
+  scratch folder at its end.
 - UNCHANGED FROM THE FORTY-FIFTH SESSION'S CLOSE: the six steps of the bigger swings (BS-01 to BS-07) and the look-ahead (D-08) are built,
   checked, read, placed and entered; the fourteen claims of step 6, part 2, are registered and none has an independent challenge yet; THE GRAPH
   IS BEHIND THE RESEARCH FILE (PT-01, PT-02, BS-01 to BS-07, D-08, N-21 to N-27 are in the file and not in the graph: ticket 28); the two mends
