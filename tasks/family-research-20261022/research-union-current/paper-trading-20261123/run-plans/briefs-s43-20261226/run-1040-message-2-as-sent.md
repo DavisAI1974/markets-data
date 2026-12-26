@@ -1,0 +1,22 @@
+Reviewer run 1040, a SECOND SHORT READ: the mend of step 5 after your hand-back, Markets `6bfe94d` (the tip of `/home/user/Markets`).
+
+The same rules as your brief and its head (read only; `export GIT_OPTIONAL_LOCKS=0` first in every command; your scripts under `/home/user/out/bin/peak` in `/home/user/out/r1040`; nothing of trade day 2023-10-18; no AWS tool; no sub-agents). Read ONLY the diff: `git -C /home/user/Markets diff 9dc8a24 6bfe94d -- root/swing_bails.py tests/root/test_swing_bails.py`, and of the two files only the lines around what the diff touches (say which lines you saw).
+
+WHAT WAS MENDED, against your points:
+- Point 1 (MUST): `candidate_line` now carries `A_KEY` ("only when the trade day is over ... a key to step 3's table, never a reading").
+- Point 7 (MUST): `by_best_steps_to_the_end` has the groups "no print after the entry" and "not back to the entry"; the check holds that the groups add up to the cell's `candidates`.
+- Point 3: the head and the receipt (`bail_2_and_3_in_a_later_stay`) say a bail can fire in a later stay; NEW COLUMN `bail2_in_the_first_stay`, `bail3_in_the_first_stay` (true where it fired before price first printed back at or above the low after bail 1), marked known at the bail's own tick, counted by the plain walk (`been_back`) and by the cut tape; the receipt counts `bail<n>_fired_in_the_first_stay` and `..._in_a_later_stay`. `run` now stops where a stored read of a line lies outside the trade day.
+- Point 5: `AT_THE_BAIL` says only `bail<n>_fired` says whether it fired; `BOOK_BEFORE` is in the words of the quote columns and in the receipt (`the_quote_at_a_bail`); the receipt says every `steps` column is from print to print (`steps_are_from_print_to_print`). NEW COLUMNS, AT THE QUOTE: `entry_best_bid`, `entry_best_ask` (the row that stood at the entry, read as at a bail) and for each bail `bail<n>_bid_steps_from_the_entry`, `bail<n>_ask_steps_from_the_entry` (the bid's change and the ask's, each its own, the trade's way counted up; no fill assumed), held by the check against the gate's rows.
+- Point 6: the words of `before_it_went_on` say what holds where no print rose above the stay's deepest print.
+- Point 7 (should): `how_the_counts_are_named` in the receipt; `kept_through` is now `not_closed_by_the_print_it_went_on_to`; "THE COUNT THAT SETTLES IT" is gone; `distinct_first_breaks` a cell and `lines_whose_low_broke` / `distinct_first_breaks_each_way` in the receipt (16,467 on 4,579 | 17,229 on 4,581 | 15,942 on 4,960: your figures).
+- Point 9: the cut tape is also cut at a bail 1 and at a bail 3 (eight cuts); the line that did nothing is gone; the check was shown red on three more deliberate mistakes: a print AT the price of the print before counted as a bounce (the plain walk of bail 3: 1 failed), the first-stay mark one place too far (the plain walk: 1 failed), the bid's change counted against the trade's way (the quote test: 1 failed).
+NOT MENDED, left as notes for the entry and the READ-FIRST: plain pandas rounds the three `received_ns` columns (READ-FIRST will say so); "best", "worst" and "cost or gave" stay as words for highest, lowest and an amount.
+
+MADE AGAIN from `6bfe94d` (NOT yet placed): `/home/user/out/main-s43/bails/<day>/`, 16,850 | 17,730 | 16,286 lines, 112 columns. The first making is kept beside it at `/home/user/out/main-s43/bails-at-9dc8a24/<day>/`: none of its 102 columns differs in the new tables (compared column by column with pyarrow by the main session; ten columns are added). The check: 7 passed on each of the three trade days at `6bfe94d` (31 to 35 s, 642 MB at most, no lock).
+
+SAY, each with file and line, and one of MUST BE MENDED BEFORE THE TABLES ARE PLACED / should be mended / a note:
+A. Is each of your two MUST points truly mended, and each should-point as said above? Anything said mended that is not?
+B. THE NEW COLUMNS: is `bail<n>_in_the_first_stay` right (`back`, `back_place`, a bail made by trades leaving) and truly known at the bail's own tick? Are the entry's quote and the bid's and ask's change right for both ways, for an entry by trades leaving, and where a quote was empty; does "no fill assumed" hold, or does any word of them say more than was counted?
+C. Did the mend change anything it should not have: compare, by your own script on ONE trade day, the 102 columns of the first making with the new table.
+D. Your own spot count of the TEN new columns on ten lines of one trade day (some where a bail fired in a later stay; one entry by trades leaving).
+HAND BACK short, as before.
