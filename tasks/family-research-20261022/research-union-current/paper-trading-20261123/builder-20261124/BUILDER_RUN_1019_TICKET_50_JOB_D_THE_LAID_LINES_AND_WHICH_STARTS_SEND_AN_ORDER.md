@@ -225,3 +225,85 @@ python3 -m tools.decider.paper_from_rows --rows /home/user/out/rows/20231002 --p
 For one named exit use `--picking picking_one_named_exit --picked-exit "<name>"`.
 
 Tool calls: 175 before this one (Bash 148, Read 17, Grep 3, Write 3, Edit 2, two earlier hand-backs), against 300. Tokens and wall clock not measured. The environment notes mid-run named other working folders; I ignored them.
+
+
+## Hand-back 4 (F-a to F-e and G-1 to G-4 committed, `c05d39c` to `aec7496`; the final checks on `aec7496`)
+
+**F-a to F-e and G-1 to G-4 are all built, committed and green.** The final tip is `aec7496` in `/home/user/wt/b1019`; the tree is clean and nothing is pushed. No run of any kind, and nothing of trade day 2023-10-18. Three things fall short of what you might assume: G-3 does not shorten the programs' asks, G-1 is shown on one real firing only, and the figures up to G-4 were not measured on the gzip journal.
+
+**Commits since `237392e`** (each after its own check ended green in an earlier call):
+- F-a `c05d39c`: the placeless-row check now uses a driver that has seen no tick.
+- F-b `1fec6c2`: small whole-number text ids and compact record files.
+- F-c `3ec307f`: the header says ideas begin at the stretch and counts laid rule starts by kind.
+- F-d `299b6bc`: the header gives the number of opening records and their bytes. Records of managers' trades that share their parent's opening are counted apart.
+- F-e `d98b426`: `tools/decider/count_for_planning.py`.
+- G-2 `6b0ebf8`: the count includes the managers' trades. It went in before G-1, because after G-1 the old count would have taken manager firings as ordering starts. It now needs `--platform`, and takes `--plan`.
+- G-1 `04c8165`: manager firings are laid as `rule-CXnn`, and a journaled firing that is not laid now fails the check.
+- G-3 `b212833`: the earlier lines of a packet are made once and extended as rows arrive.
+- G-4 `aec7496`: the size check on the platform's gzip journal.
+
+**Final checks, each once on `aec7496`**, with `PLATFORM_DIR=/home/user/wt/p1019`, behind both locks. All EXIT 0; output in `/home/user/out/b1019/final3.txt`.
+
+| Check file | Last line | Peak MB |
+|---|---|---|
+| `test_wiring_job_d.py` | 18 passed | 4235 |
+| `test_wiring_job_d_laid.py` | 8 passed | 3831 |
+| `test_row_feed_run.py` | 32 passed, 1 skipped (last time's kept record is not on this machine) | 4106 |
+| `test_closing_options.py` | 34 passed | 4475 |
+| `test_decider_carried.py` | 21 passed | 4322 |
+| `test_feed_rows.py` | 50 passed, 11 skipped | 3959 |
+| `test_no_figure_cuts_a_message_in_the_graph_tools.py` | 3 passed | 46 |
+
+The platform was not touched after `7cf28a1`, so its own checks were not rerun.
+
+**Bytes a hold call (248 calls, raw / gzip)**
+
+| Measured how | Journal | `holds.jsonl.gz` |
+|---|---|---|
+| Before F-b (plain journal, packed afterwards) | 39,781 / 5,960 | 32,381 / 6,340 |
+| After F-b (plain journal, packed afterwards) | 33,887 / 1,214 | 26,542 / 500 |
+| G-4: gzip journal as written, whole file | 33,887 / 1,082 | 26,542 / 506 |
+| G-4: hold-call rows alone | 32,490 / 949 | |
+
+- F-b's figures, and mine before G-4, came from the unchanged platform's plain journal. My lock script set no `PLATFORM_DIR`.
+- The as-written file is not larger than the packed one here. The check confirms one flushed piece per row.
+
+**Time and memory on the 50-row check**
+- On `p1019` the mean whole hold call ran 3.3 to 4.6 ms and the mean tick 18.3 to 24.8 ms, at about 3.8 GB peak RSS.
+- On the unchanged platform they ran 2.6 to 2.8 ms and 14.8 to 16 ms.
+- The runs vary too much for me to say the gzip journal causes the gap. It was not isolated.
+
+**G-3, ms a call** (kept run's real rows; handed lines and every program's answer identical byte for byte)
+
+| Earlier rows | Building the packet, before | After | The three asks, unchanged |
+|---|---|---|---|
+| 50 | 0.21 | 0.006 | 1.6 |
+| 400 | 1.67 | 0.011 | 12.6 |
+| 2,607 | 13.1 | 0.026 | 98 |
+
+**The asks still grow with the run.** `decider_v2` and `closing_options.py` parse every earlier line again at each call, and neither file is mine. So a hold call at 2,607 earlier rows still costs about 100 ms. Fixing that means editing those files, or caching the line parse from outside. Both are your call; I did neither.
+
+**G-1 on the half hour**
+- Only one manager fired: CX13 "suspend additions", buy, at place 8811. It is now laid.
+- CX05, CX06, CX11, CX12 and CX14 did not fire in the engine walk, so no real firing of theirs has been through the code.
+- CX13 was released 4 ticks later and journaled no `exit`. **A manager's own ending closing a laid start is therefore not shown by real rows.**
+- My first G-1 check failed because it expected such a closed line. I replaced that assertion with an exact one: each laid manager start is closed where the journal holds its `exit`, and open where it does not.
+
+**The count** (`picking_exit_state_alone`, every start assumed filled at its own tick)
+
+| Figure | Count |
+|---|---|
+| Trades | **868** |
+| Trade-ticks | **470,840** |
+| Most open at once | **404** |
+| Rules' own starts | 217 |
+| Rules' own trade-ticks | 117,710 |
+
+**Laid lines for the half hour** with the managers in: 22,308 (507 starts and 21,801 results). That is the engine-only walk, where CL01 and CL02 cannot arm; a session run adds theirs. Laid lines come only from a walk or a run, as there is no command that makes them alone.
+
+**Still open for you**
+- `closing_pieces.py:74` cites `row_deciders.py:314` for `run.origin_tick`, and the line has moved. That file is not mine.
+- The claim for `decider_take_where_readable` is still not registered.
+- Your reviewer's points on `--first 50`, the go file and the 100 MB journal limit are untouched.
+
+About 225 tool calls of the 300 reported against.

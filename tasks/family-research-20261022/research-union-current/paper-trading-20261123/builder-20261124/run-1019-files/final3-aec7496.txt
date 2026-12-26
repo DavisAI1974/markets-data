@@ -1,0 +1,47 @@
+== wiring_job_d
+MEASURED a hold call, file bytes over 248 calls (raw, gzip): journal (33887, 1082) holds (26542, 506)
+MEASURED the whole hold call: mean ms 4.634 over 248 trade-ticks; mean ms a tick of the stretch 24.828 ; peak RSS MB 3824
+MEASURED 50 ticks of the stretch: laid ns a tick mean 79036 most 268830 ; whole tick ns mean 24827825 ; decider ns a hold call 17462 ; max rss kb 3915828
+18 passed in 74.57s (0:01:14)
+PEAK wall_s=75.2 peak_mb=4235 rc=0 cmd=python3 -m pytest tests/agent_program/test_wiring_job_d.py -s -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1019-fin2-wiring_job_d
+EXIT 0
+== wiring_job_d_laid
+MEASURED managers' laid starts by kind: {'rule-CX13': 1} | their own endings: {'CX13': {'open at the end of the stretch': 1}} | all laid lines: 22308 starts 507 results 21801
+MEASURED G-3: {'earlier_rows': 400, 'build_ms_before': 1.674, 'build_ms_after': 0.011, 'three_asks_ms': 12.571}
+MEASURED G-3: {'earlier_rows': 2607, 'build_ms_before': 13.074, 'build_ms_after': 0.026, 'three_asks_ms': 98.27}
+8 passed in 27.00s
+PEAK wall_s=27.5 peak_mb=3831 rc=0 cmd=python3 -m pytest tests/agent_program/test_wiring_job_d_laid.py -s -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1019-fin2-wiring_job_d_laid
+EXIT 0
+== row_feed_run
+SKIPPED [1] tests/agent_program/test_row_feed_run.py:71: last time's kept record /home/user/out/paper-run-ea4c1d2e is not on this machine
+32 passed, 1 skipped, 2 warnings in 121.91s (0:02:01)
+PEAK wall_s=122.6 peak_mb=4106 rc=0 cmd=python3 -m pytest tests/agent_program/test_row_feed_run.py -s -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1019-fin2-row_feed_run
+EXIT 0
+== closing_options
+34 passed in 65.26s (0:01:05)
+PEAK wall_s=65.9 peak_mb=4475 rc=0 cmd=python3 -m pytest tests/agent_program/test_closing_options.py -s -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1019-fin2-closing_options
+EXIT 0
+== decider_carried
+21 passed in 18.77s
+PEAK wall_s=19.3 peak_mb=4322 rc=0 cmd=python3 -m pytest tests/agent_program/test_decider_carried.py -s -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1019-fin2-decider_carried
+EXIT 0
+== feed_rows
+SKIPPED [1] tests/agent_program/test_feed_rows.py:213: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:285: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:300: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:308: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:317: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:341: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:361: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:479: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:523: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:533: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+SKIPPED [1] tests/agent_program/test_feed_rows.py:552: the platform at /home/user/wt/p1019 is at 7cf28a1, the checks stand on de2d342
+50 passed, 11 skipped in 51.94s
+PEAK wall_s=52.4 peak_mb=3959 rc=0 cmd=python3 -m pytest tests/agent_program/test_feed_rows.py -s -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1019-fin2-feed_rows
+EXIT 0
+== no_figure_cuts_a_message_in_the_graph_tools
+3 passed in 0.68s
+PEAK wall_s=1.0 peak_mb=46 rc=0 cmd=python3 -m pytest tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py -s -q -rs -p no:cacheprovider --basetemp=/home/user/tmp-pytest/1019-fin2-no_figure_cuts_a_message_in_the_graph
+EXIT 0
+ALLDONE
