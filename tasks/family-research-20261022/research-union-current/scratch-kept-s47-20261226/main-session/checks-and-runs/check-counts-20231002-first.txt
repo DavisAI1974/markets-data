@@ -1,0 +1,47 @@
+.
+members whose groups were made again: {'third': 175, 'words': 77, 'sign': 288, 'standings by their third': 35}
+.
+rows of the first lays counted again: {'rows whose second slide was built among the readable lines': 5825, 'rows whose slid counts were built': 6101, 'starts: A': 10758, 'the ten': 2444, 'rows where the side says nothing, case 5': 324, 'rows where the side says nothing, case 2': 348, "rows that hold a line closed by the end of the later tick's own event": 297, 'the ten, read from a later tick': 360, 'rows where the side says nothing, case 1': 15406, 'the count turning': 654, 'the first of a way out and the count turning': 6588, 'bail 2, the way back in, then the count turning': 366, 'one way out less another, line by line': 7798, 'starts: B': 3174, 'rows where the side says nothing, case 2, 4': 12, 'starts: C': 337, 'against the exit state, line by line': 76, 'rows where the side says nothing, case 3': 10, 'what came after the first going back': 10, 'rows where the side says nothing, case 4, 5': 13, 'rows where the side says nothing, case 4': 2, 'calls: A': 1879, 'calls: B': 2109, 'calls: C': 39}
+.F
+sets whose profile was made again: 604
+..
+=================================== FAILURES ===================================
+____ test_every_lay_of_a_b_and_c_is_there_with_every_line_of_its_cell_in_it ____
+
+made = {'receipt': {'trade_day': '20231002', 'page': 'markets-data tasks/family-research-20261022/research-union-current/the-...e first read', 'zero or empty', 'the other side', 'zero or empty', 'the other side', 'zero or empty', ...], ...}}, ...}
+
+    @there
+    def test_every_lay_of_a_b_and_c_is_there_with_every_line_of_its_cell_in_it(made):
+        """Reviewer run 1058's own comparison, as a test: the whole list of lays is built from the receipt's members, stacks and
+        claim sets, and held against the files: none missing, none more, and the groups of each lay hold every line it is laid on."""
+        import pyarrow as pa
+        import pyarrow.parquet as pq
+        keys = ["cell", "lay", "members", "by", "way_out", "read_from"]
+        for name, D in made["D"].items():
+            t, cells = made["receipt"]["tables"][name], made["cells"][name]
+            files = sorted(made["out"].glob(f"research-fitting-counts-{name}-{DAY}-part*.parquet"))
+>           found = pa.concat_tables([pq.read_table(p, columns=keys + ["lines", "lines_of_the_cell_laid"]) for p in files]).group_by(keys).aggregate(
+                [("lines", "sum"), ("lines_of_the_cell_laid", "min"), ("lines_of_the_cell_laid", "max")]).to_pylist()
+
+tests/root/test_fitting_counts.py:673: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyarrow/table.pxi:6618: in pyarrow.lib.TableGroupBy.aggregate
+    ???
+/usr/local/lib/python3.13/site-packages/pyarrow/acero.py:419: in _group_by
+    return decl.to_table(use_threads=use_threads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pyarrow/_acero.pyx:635: in pyarrow._acero.Declaration.to_table
+    ???
+pyarrow/error.pxi:152: in pyarrow.lib.pyarrow_internal_check_status
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+>   ???
+E   pyarrow.lib.ArrowNotImplementedError: Unifying differing dictionaries
+
+pyarrow/error.pxi:89: ArrowNotImplementedError
+=========================== short test summary info ============================
+FAILED tests/root/test_fitting_counts.py::test_every_lay_of_a_b_and_c_is_there_with_every_line_of_its_cell_in_it
+1 failed, 5 passed in 293.17s (0:04:53)
+PEAK seconds=293.7 mb=5062 rc=1
+EXIT=1 ended 2026-12-26T21:24:10Z
