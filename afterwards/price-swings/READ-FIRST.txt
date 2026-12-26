@@ -1,0 +1,12 @@
+THE BIGGER SWINGS, steps 1 and 1b (forty-second session, 2026-12-26). PROVISIONAL AND GROSS. KNOWN ONLY AFTERWARDS: never handed to a decider.
+Made by Markets root/price_swings.py at 72d77a0 (python3 -m root.price_swings <trade day> --rows <the daily files> --out <a folder outside them> --pictures 6);
+its check tests/root/test_price_swings.py, 11 passed on this trade day's real tape. Read by reviewer run 1035 at 5bd231c; its points mended in 72d77a0.
+research-price-swings-<trade day>.parquet: FOR EVERY LOW of the trade prints, how far price rose before it traded below that low; the same for every high,
+turned over; no least size; each swing its own line. A LINE IS NOT A TURN: a low price came back to without breaking it has a line each time (touch 1, 2, ...);
+a count of turns takes touch 1. Beside how far a swing went stands how far price CAME into its origin. No line exists at its origin's own tick: that a price
+was a low is known only at the print that leaves it (left_received_ns).
+PRICE-SWINGS-<trade day>.json: the receipt: every column, what it holds and when it is known; counts; the pictures by name.
+price-swing-*.png: the first look Greg read (36 a trade day: up and down; the farthest turns, the middle of the farthest third, the middle of the list, laid by
+the smaller of a turn's two sides). Three frames: the whole swing, the origin close up, the furthest print close up; the trade prints with the best bid and
+ask above, the stored 20-second and 60-second lines below. His words: the top row is the one he reads; nothing is dropped because of it.
+The entry in the one research file: BS-01.
