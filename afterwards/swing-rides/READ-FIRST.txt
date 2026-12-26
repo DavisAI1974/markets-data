@@ -1,0 +1,32 @@
+afterwards/swing-rides/ : THE BIGGER SWINGS, STEP 4: THE RIDE (forty-second session, 2026-12-26)
+
+What it is: one line for every print at a new price inside every swing's whole LIFE, on the way up and on the way back. A swing
+is one of step 1's list (afterwards/price-swings/), read from its low side; a swing down is mirrored (for it "low", "high",
+"higher", "lower", "dip" mean high, low, lower, higher, bounce). The life runs from the last print at the swing's low to the
+print that breaks that low, or the trade day's end. The RIDE is the part up to the first print at the furthest price: THE PEAK.
+  a HIGHER print   where one who rides the swing asks: is this the peak?
+  a LOWER print    where one asks: is this a dip inside the ride, or is the high so far the peak?
+
+How it is read (Greg, 2026-12-26): there is no right or wrong in it, only why and how. Nothing is counted right or wrong and no
+line is drawn. A ride that goes further is BETTER. The work on it is to find what EXPLAINS each group.
+
+LINES ARE NOT PRINTS. Every size of swing is kept and the small swings sit inside the big ones, so one print has a line in
+every swing it is inside. Count by distinct print (and say for which swing) before reading a share; the receipt gives the
+swings, the lines, the distinct prints and the distinct peak prints of every cell.
+
+Files:
+  research-swing-rides-<trade day>.parquet   one line a print and a swing, 29 columns
+  SWING-RIDES-<trade day>.json               what every column is and when it is known, whose it is, and the counts
+
+WHAT STOOD AT EACH PRINT is not copied here: it is the line of the same print in afterwards/swing-candidates/ (step 3), joined
+by `print_position_on_tape`, with `candidate` "a new price" and step 3's `direction` equal to this table's `step_3_direction`.
+
+When a column is known: the columns marked for the rider hold nothing of the tape later than the print, to one who took this
+low as his start. The low is known as a low only from the first print away from it; many unbroken lows stand at once and
+nothing at the tick says which is the bigger swing's. The other columns are known only afterwards, at the moment each one's
+text says. After the peak `steps_still_to_come` is EMPTY (the ride went no further): keep those lines in any count. The
+test's feed never reads afterwards/, and nothing of this table is handed to a decider as it is.
+
+Made by: Markets root/swing_rides.py (the commit is in the ledger's line and in the research file's entry BS-04).
+Provisional and gross: no fee, fill, slippage or other cost is in any figure. Each trade day its own; nothing is averaged,
+pooled or ranked.

@@ -1,0 +1,1106 @@
+{
+ "what": "the bigger swings, step 3: every candidate for a turn, with everything that stood at its tick beside how far price then went",
+ "how_it_is_read": "nothing is counted right or wrong and no line is drawn: what stood, what came, and what explains each group; further is better (Greg, 2026-12-26)",
+ "trade_day": "20231002",
+ "source": "root.swing_candidates over the stored tape trades, the stored 20-second and 60-second lines, step 2's humps (root.swing_turns) and every stored per-tick layer of the daily files",
+ "place": "afterwards/swing-candidates/",
+ "why_there": "the table holds what came after each candidate beside what stood at it; what came is known only afterwards",
+ "provisional_and_gross": true,
+ "trades_read": 38127,
+ "stored_rows": 820670,
+ "files": {
+  "research-swing-candidates-20231002.parquet": {
+   "lines": 16850,
+   "columns": 703,
+   "sha256": "0b73c7fb593677541768fbd3a6035d0a41359f173589849f2216c0c8a872231c"
+  }
+ },
+ "columns": [
+  {
+   "name": "trade_day",
+   "what": "the trade day",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "candidate",
+   "what": "the kind of candidate: 'a new price' or 'a line came over'",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "direction",
+   "what": "up: a candidate for a turn up (read from the low side); down: for a turn down (mirrored)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line",
+   "what": "for 'a line came over': which line (line20 the 20-second exhaustion line, line60 the 60-second dipole line)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "hump",
+   "what": "for 'a line came over': the hump's number in step 2's table",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "began_received_ns",
+   "what": "the candidate's moment: its print's received time, or the moment trades left the line's span",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "began_by",
+   "what": "'a trade' or 'trades leaving' (a line came over with no tick of its own)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "print_position_on_tape",
+   "what": "the print standing at the candidate: its own print, or the last before trades leaving",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "print_price",
+   "what": "that print's price",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "row_position_on_tape",
+   "what": "the stored row that stood (see the head of the program)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "row_received_ns",
+   "what": "that row's received time",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "row_shares_the_moment",
+   "what": "for 'trades leaving': true where that row was received in the very nanosecond of the moment",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "low_price",
+   "what": "the low the candidate stands on: for 'a new price' its own price; for 'a line came over' the low of the stretch the line was off this side (step 2)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "low_position_on_tape",
+   "what": "the last print at that low up to the candidate",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "steps_from_the_low",
+   "what": "price steps from that low to the candidate's print (0 for 'a new price')",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "seconds_from_the_low",
+   "what": "seconds from that low's print to the candidate",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "tape_trades_from_the_low",
+   "what": "prints from that low's print to the candidate's",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "price_last_at_or_below",
+   "what": "where price last printed at or below the candidate's price before the way in: 'at this price' (the price is one it came away from before), 'below it', or 'not on this trade day'; empty where the print before was already at or below it",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "fell_from_price",
+   "what": "the high of the way in: the highest print since price last printed at or below the candidate's price",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "fell_from_position_on_tape",
+   "what": "the last print at that high",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "steps_fell",
+   "what": "price steps from that high down to the candidate's print",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "seconds_fell",
+   "what": "seconds from that high's print to the candidate",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "tape_trades_fell",
+   "what": "prints from that high's print to the candidate's",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_value_at",
+   "what": "exhaustion (line20): the line's value at the candidate (the last read up to it by place on the tape)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_stands",
+   "what": "exhaustion (line20): where the line stands at the candidate: on this side (the candidate's), on the other side, at zero or empty",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_stood_so_since_received_ns",
+   "what": "exhaustion (line20): the first read of the line's present stay (the same side of zero, or zero or empty)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_seconds_stood_so",
+   "what": "exhaustion (line20): seconds from that read to the candidate",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_off_this_side_since_received_ns",
+   "what": "exhaustion (line20): the first read since the line was last on the candidate's side: where the line stands off it, the beginning of that stretch; for a hump's own line, of the stretch before it came over; empty where the line stood on this side without that",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_seconds_off_this_side",
+   "what": "exhaustion (line20): seconds from that read to the candidate",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_off_since_the_days_first_read",
+   "what": "exhaustion (line20): true where that stretch begins at the line's first read of the trade day: the line had not stood on the candidate's side before on this trade day",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line20_most_one_sided_off_this_side",
+   "what": "exhaustion (line20): the line's value furthest from zero on the other side inside that stretch (empty where it never stood on the other side in it)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_value_at",
+   "what": "dipole (line60): the line's value at the candidate (the last read up to it by place on the tape)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_stands",
+   "what": "dipole (line60): where the line stands at the candidate: on this side (the candidate's), on the other side, at zero or empty",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_stood_so_since_received_ns",
+   "what": "dipole (line60): the first read of the line's present stay (the same side of zero, or zero or empty)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_seconds_stood_so",
+   "what": "dipole (line60): seconds from that read to the candidate",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_off_this_side_since_received_ns",
+   "what": "dipole (line60): the first read since the line was last on the candidate's side: where the line stands off it, the beginning of that stretch; for a hump's own line, of the stretch before it came over; empty where the line stood on this side without that",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_seconds_off_this_side",
+   "what": "dipole (line60): seconds from that read to the candidate",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_off_since_the_days_first_read",
+   "what": "dipole (line60): true where that stretch begins at the line's first read of the trade day: the line had not stood on the candidate's side before on this trade day",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line60_most_one_sided_off_this_side",
+   "what": "dipole (line60): the line's value furthest from zero on the other side inside that stretch (empty where it never stood on the other side in it)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.seconds",
+   "what": "over the 20 seconds up to the candidate: the stretch's length in seconds",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bought",
+   "what": "over the 20 seconds up to the candidate: size bought on the tape in the stretch (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.sold",
+   "what": "over the 20 seconds up to the candidate: size sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.no_side",
+   "what": "over the 20 seconds up to the candidate: size printed with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.prints_bought",
+   "what": "over the 20 seconds up to the candidate: prints bought (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.prints_sold",
+   "what": "over the 20 seconds up to the candidate: prints sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.prints_no_side",
+   "what": "over the 20 seconds up to the candidate: prints with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.steps_moved",
+   "what": "over the 20 seconds up to the candidate: price steps from the print standing before the stretch to the candidate's print, the candidate's way counted up (below zero: price moved against the candidate's way over the stretch) (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.steps_above_the_low_inside",
+   "what": "over the 20 seconds up to the candidate: price steps from the lowest print inside the stretch to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.steps_below_the_high_inside",
+   "what": "over the 20 seconds up to the candidate: price steps from the highest print inside the stretch down to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_added",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_pulled",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_filled",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_moved",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_added_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_pulled_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_filled_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_moved_from_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_moved_to_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_refilled",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_refilled_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.bid_filled_no_side",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `bid_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_added",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_pulled",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_filled",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_moved",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_added_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_pulled_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_filled_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_moved_from_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_moved_to_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_refilled",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_refilled_at_best",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.20s.ask_filled_no_side",
+   "what": "over the 20 seconds up to the candidate: the change of the stored book total `ask_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.seconds",
+   "what": "over the 60 seconds up to the candidate: the stretch's length in seconds",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bought",
+   "what": "over the 60 seconds up to the candidate: size bought on the tape in the stretch (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.sold",
+   "what": "over the 60 seconds up to the candidate: size sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.no_side",
+   "what": "over the 60 seconds up to the candidate: size printed with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.prints_bought",
+   "what": "over the 60 seconds up to the candidate: prints bought (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.prints_sold",
+   "what": "over the 60 seconds up to the candidate: prints sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.prints_no_side",
+   "what": "over the 60 seconds up to the candidate: prints with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.steps_moved",
+   "what": "over the 60 seconds up to the candidate: price steps from the print standing before the stretch to the candidate's print, the candidate's way counted up (below zero: price moved against the candidate's way over the stretch) (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.steps_above_the_low_inside",
+   "what": "over the 60 seconds up to the candidate: price steps from the lowest print inside the stretch to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.steps_below_the_high_inside",
+   "what": "over the 60 seconds up to the candidate: price steps from the highest print inside the stretch down to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_added",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_pulled",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_filled",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_moved",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_added_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_pulled_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_filled_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_moved_from_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_moved_to_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_refilled",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_refilled_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.bid_filled_no_side",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `bid_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_added",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_pulled",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_filled",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_moved",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_added_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_pulled_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_filled_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_moved_from_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_moved_to_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_refilled",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_refilled_at_best",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.60s.ask_filled_no_side",
+   "what": "over the 60 seconds up to the candidate: the change of the stored book total `ask_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.seconds",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the stretch's length in seconds",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bought",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: size bought on the tape in the stretch (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.sold",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: size sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.no_side",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: size printed with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.prints_bought",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: prints bought (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.prints_sold",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: prints sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.prints_no_side",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: prints with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.steps_moved",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: price steps from the print standing before the stretch to the candidate's print, the candidate's way counted up (below zero: price moved against the candidate's way over the stretch) (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.steps_above_the_low_inside",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: price steps from the lowest print inside the stretch to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.steps_below_the_high_inside",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: price steps from the highest print inside the stretch down to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_added",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_pulled",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_filled",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_moved",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_added_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_pulled_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_filled_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_moved_from_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_moved_to_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_refilled",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_refilled_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.bid_filled_no_side",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_added",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_pulled",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_filled",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_moved",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_added_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_pulled_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_filled_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_moved_from_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_moved_to_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_refilled",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_refilled_at_best",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off20.ask_filled_no_side",
+   "what": "since the 20-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.seconds",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the stretch's length in seconds",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bought",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: size bought on the tape in the stretch (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.sold",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: size sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.no_side",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: size printed with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.prints_bought",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: prints bought (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.prints_sold",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: prints sold (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.prints_no_side",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: prints with no side (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.steps_moved",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: price steps from the print standing before the stretch to the candidate's print, the candidate's way counted up (below zero: price moved against the candidate's way over the stretch) (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.steps_above_the_low_inside",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: price steps from the lowest print inside the stretch to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.steps_below_the_high_inside",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: price steps from the highest print inside the stretch down to the candidate's print (where the stretch reaches back before the trade day's first tick: only what printed since that tick, though `seconds` still says the whole span)",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_added",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_pulled",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_filled",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_moved",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_added_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_pulled_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_filled_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_moved_from_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_moved_to_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_refilled",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_refilled_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.bid_filled_no_side",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `bid_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_added",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_added` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_pulled",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_pulled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_filled",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_filled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_moved",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_moved` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_added_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_added_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_pulled_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_pulled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_filled_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_filled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_moved_from_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_moved_from_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_moved_to_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_moved_to_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_refilled",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_refilled` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_refilled_at_best",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_refilled_at_best` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "over.off60.ask_filled_no_side",
+   "what": "since the 60-second line was last on the candidate's side, up to the candidate: the change of the stored book total `ask_filled_no_side` (calc-book_totals: a fill is counted on the row where the book shows it, after its trade's own row, so the fills of the candidate's own trade are not yet in it and those of the trades just before the stretch can be); empty where the stretch reaches back before the trade day's first tick",
+   "known": "at the candidate's tick: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "steps_still_to_go",
+   "what": "price steps from the candidate's print to the furthest price went its way before printing beyond the low (0: it went no further). FURTHER IS BETTER",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "furthest_position_on_tape",
+   "what": "the first print at that furthest price",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "seconds_to_the_furthest",
+   "what": "seconds from the candidate to that print (below zero where a line came over as trades left and price went no further: the furthest print is then the one already standing)",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "steps_dipped_first",
+   "what": "price steps price went back toward the low after the candidate before that furthest print",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_broken",
+   "what": "true where price printed beyond the low before the trade day ended",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "seconds_to_the_break",
+   "what": "seconds from the candidate to the first print beyond the low",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_is_swing",
+   "what": "the swing of step 1's list (root.price_swings) whose origin this low is, where it is one: for 'a new price', the swing whose origin stay holds the candidate's print",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_swing_touch",
+   "what": "that swing's touch of its low",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_swing_steps",
+   "what": "that swing's size in price steps",
+   "known": "only afterwards: once price has printed beyond the low or the trade day has ended"
+  }
+ ],
+ "at_columns": "at.<layer>.<column>: the column of that stored per-tick layer on the candidate's row; known at the candidate's tick: nothing of the tape later than the candidate is in it (the known-at table, tools/kgraph/known_at.py, kind tick, but the one column named in not_laid_in_this_step as filled when the next row arrives); what each column is: the layer's own CALC file and FILES.md of the daily files",
+ "layers_laid": [
+  {
+   "layer": "rows",
+   "columns": 408
+  },
+  {
+   "layer": "calc-book_totals",
+   "columns": 25
+  },
+  {
+   "layer": "calc-chain_peaks",
+   "columns": 3
+  },
+  {
+   "layer": "calc-flow_peak",
+   "columns": 12
+  },
+  {
+   "layer": "calc-leg_peaks",
+   "columns": 8
+  },
+  {
+   "layer": "calc-move_steps",
+   "columns": 2
+  },
+  {
+   "layer": "calc-open_stories",
+   "columns": 11
+  },
+  {
+   "layer": "calc-outside_changes",
+   "columns": 2
+  },
+  {
+   "layer": "calc-peak_links",
+   "columns": 2
+  },
+  {
+   "layer": "calc-peak_story",
+   "columns": 2
+  },
+  {
+   "layer": "calc-quote_peaks",
+   "columns": 2
+  },
+  {
+   "layer": "calc-quote_runs",
+   "columns": 14
+  },
+  {
+   "layer": "calc-refills",
+   "columns": 2
+  },
+  {
+   "layer": "calc-resting",
+   "columns": 3
+  },
+  {
+   "layer": "calc-sweeps",
+   "columns": 2
+  },
+  {
+   "layer": "calc-together",
+   "columns": 2
+  },
+  {
+   "layer": "calc-turn_peaks",
+   "columns": 7
+  },
+  {
+   "layer": "calc-research_columns",
+   "columns": 11
+  },
+  {
+   "layer": "dipole-peaks",
+   "columns": 1
+  }
+ ],
+ "not_laid_in_this_step": {
+  "the facts layers (calc-*-facts, calc-chain_peaks-before, calc-resting-ahead, dipole-peaks-facts)": "each holds lines known at their own moments, not one line a tick. The per-tick count of each calc facts layer (how many of its lines are known at the row) IS laid; of dipole-peaks only the place is (its four count columns are placed afterwards by the known-at table). The lines themselves are laid on the candidates in a later pass and are gone back to",
+  "book-pictures (every level of the book)": "made at trades, 47 million lines a trade day: the best quote, its sizes and orders, the totals of each side and the level columns of the stored rows ARE laid; the deeper levels are laid in a later pass and are gone back to",
+  "the columns of calc-research_columns that begin leg__, bid_run__, ask_run__, hump__, hump_between_ticks__": "the known-at table places them afterwards (they are filled when a later thing is known), so they are not laid as standing at the tick",
+  "calc-research_columns.humps_begun_between_ticks": "its own writer counts the humps begun AFTER this tick and BEFORE THE NEXT (root/research_columns.py): on the row of a tick it is settled only when the next row arrives, so it is NOT laid as standing at the tick. The known-at table's entry for it is to be changed to afterwards (a builder's job, before any run)",
+  "the calc-*-open-at-the-end tables": "each holds what was still open when the trade day ended: known only then",
+  "info-measure (the twenty bought and twenty sold pieces and their counts)": "not one line a tick; the measure's own columns (info_*) of calc-research_columns ARE laid. Gone back to",
+  "crypto-ng-tick-humps, research-threads, research-trace": "lines of humps and moves, each known when its hump or move is over; the two lines themselves are laid as they stood (line20_*, line60_*). Gone back to in a later pass",
+  "native-episodes, vendor-restatements, the trade-legs-6pm-to-8pm tables, the desktop files, the picture folders": "not one line a tick, or pictures: not laid in this step; gone back to where a piece needs them",
+  "everything under afterwards/": "known only afterwards: never laid as standing at a tick",
+  "the crypto and ng program's own trades and turns": "made with its fill rule and fee settings: not laid"
+ },
+ "how_far_they_went": {
+  "a new price | - | up": {
+   "candidates": 5000,
+   "steps_still_to_go": {
+    "0": 1941,
+    "1": 1156,
+    "2 to 4": 1083,
+    "5 to 9": 405,
+    "10 to 19": 246,
+    "20 or more": 169
+   },
+   "low_broken": 4983
+  },
+  "a new price | - | down": {
+   "candidates": 4845,
+   "steps_still_to_go": {
+    "0": 1786,
+    "1": 1062,
+    "2 to 4": 1109,
+    "5 to 9": 422,
+    "10 to 19": 210,
+    "20 or more": 256
+   },
+   "low_broken": 4694
+  },
+  "a line came over | line20 | down": {
+   "candidates": 2152,
+   "steps_still_to_go": {
+    "0": 900,
+    "1": 401,
+    "2 to 4": 377,
+    "5 to 9": 174,
+    "10 to 19": 162,
+    "20 or more": 138
+   },
+   "low_broken": 2039
+  },
+  "a line came over | line20 | up": {
+   "candidates": 2307,
+   "steps_still_to_go": {
+    "0": 970,
+    "1": 412,
+    "2 to 4": 463,
+    "5 to 9": 236,
+    "10 to 19": 114,
+    "20 or more": 112
+   },
+   "low_broken": 2296
+  },
+  "a line came over | line60 | down": {
+   "candidates": 1235,
+   "steps_still_to_go": {
+    "0": 485,
+    "1": 228,
+    "2 to 4": 202,
+    "5 to 9": 112,
+    "10 to 19": 102,
+    "20 or more": 106
+   },
+   "low_broken": 1153
+  },
+  "a line came over | line60 | up": {
+   "candidates": 1311,
+   "steps_still_to_go": {
+    "0": 546,
+    "1": 234,
+    "2 to 4": 258,
+    "5 to 9": 132,
+    "10 to 19": 67,
+    "20 or more": 74
+   },
+   "low_broken": 1302
+  }
+ },
+ "seconds": 15.5
+}

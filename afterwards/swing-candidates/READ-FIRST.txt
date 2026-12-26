@@ -1,0 +1,36 @@
+afterwards/swing-candidates/ : THE BIGGER SWINGS, STEP 3 (forty-second session, 2026-12-26)
+
+What it is: one line for every CANDIDATE FOR A TURN of the trade day, with everything that stood at its tick beside how far
+price then went. Two kinds of candidate, both ways: "a new price" (every first print at a price below the print before it is a
+candidate for a turn up; above it, for a turn down) and "a line came over" (every hump of the stored 20-second line and of the
+stored 60-second line at its first read: step 2's table, afterwards/swing-turns/).
+
+How it is read (Greg, 2026-12-26): there is no right or wrong in it, only why and how. Nothing in the table is counted right or
+wrong and no line is drawn. How far price went is the amount it is: a candidate that goes further is BETTER. The work on it is
+to find what EXPLAINS each group, a piece at a time, a piece that explains one case kept as that.
+
+Files:
+  research-swing-candidates-<trade day>.parquet   one line a candidate, 703 columns
+  SWING-CANDIDATES-<trade day>.json               what every column is, when it is known, the layers laid and the ones not
+                                                  laid yet (and why), and how many candidates of each kind went how far
+
+Columns: the candidate and its own readings (the low it stands on, the way in, each stored line as it stood, what was traded
+and what was done to the book over four stretches that end at it), then `at.<layer>.<column>`: every column of every stored
+per-tick layer on the stored row that stood at the candidate. All of those are KNOWN AT THE CANDIDATE'S TICK. The last nine
+(`steps_still_to_go` to `low_swing_steps`) are known ONLY AFTERWARDS: that is why the table lies here, under afterwards/.
+The test's feed never reads afterwards/.
+
+Made by: Markets root/swing_candidates.py (the commit is in the ledger's line and in the research file's entry BS-03).
+Provisional and gross: no fee, fill, slippage or other cost is in any figure. Each trade day its own; nothing is averaged,
+pooled or ranked. The dipole is the stored 60-second line and the exhaustion the stored 20-second line; no line is made here.
+
+Read before using a column (reviewer runs 1038 and 1039; said whole in the receipt):
+  - THE ROW OF A TRADE SHOWS THE BOOK BEFORE THE TRADE TOOK FROM IT: the fills of the same exchange event are counted on the rows
+    that follow. At a new low the best bid and its size are those the trade met where the print is AT the best bid
+    (`print_price` against `at.rows.best_bid` tells which).
+  - ONE COLUMN the known-at table places at the tick is NOT laid: calc-research_columns.humps_begun_between_ticks is filled only
+    when the next row arrives.
+  - A stretch that reaches back before the trade day's first tick has empty book cells, and its tape sums hold only what
+    printed since that tick.
+  - What is not laid yet (the lines of the facts layers, the deeper levels of the book, tables known only at a hump's or a
+    move's end) is listed with its reason under `not_laid_in_this_step`.
