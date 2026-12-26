@@ -185,12 +185,12 @@ THE WORK, IN ORDER:
    names it). Then the checks green on ALL THREE trade days before the commit; ONE reviewer read of the mends (plan and brief committed first);
    the counts made again on the three trade days and PLACED in `afterwards/swing-fitting/` with their lines added to READ-FIRST. Code work:
    ordinary thinking is enough for it.
-   (b) THE ARCHITECT'S OWN STACKS LAID ON OUR TABLES. Before a count of them is read: write, as a dated note on the page, EACH OF HIS STACKS AS HE
+   (b) THE ARCHITECT'S OWN STACKS LAID ON OUR TABLES (TELL ME TO TURN MY THINKING UP BEFORE THIS: this is where). Before a count of them is read: write, as a dated note on the page, EACH OF HIS STACKS AS HE
    BUILT IT, in our columns (which form of the count is nearest his "big flips" and why no one form is chosen: all 51 stand; his higher low as
    our kind of start; his bail 2 as our b2; his four layers of addendum 5; the first second apart), each with its claim and what would show it
    does not hold on a cell, and what in his definition our tables do not hold. A reviewer reads that note before it is counted. Then each is
    laid by the counts program's own function (one lay, one way of counting), under every way out, each trade day and way its own.
-   (c) THE READING, ON ALL THREE TRADE DAYS (TELL ME TO TURN MY THINKING UP BEFORE THIS: this is where). Begin from his stacks as laid in (b) and
+   (c) THE READING, ON ALL THREE TRADE DAYS (my thinking stays up). Begin from his stacks as laid in (b) and
    ADJUST PIECE BY PIECE: what each of our pieces adds, what fills a hole, what each bail takes from the count, where the look-ahead is the last
    layer on a start already called, where the flip alone stands when no stack applies. S1 to S10 and THE FLIP ALONE are read beside. HOW IT IS
    READ: no right or wrong, only why and how; start with the ones that went our way and set them aside; stack, add and caveat on the rest; what
