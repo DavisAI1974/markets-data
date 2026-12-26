@@ -1011,6 +1011,9 @@ later is written under it with the count it moved. The pieces stay entries of th
   stands on came from all four trade days of the rebuilt data, and 2023-10-18 was the first trade day the full analysis ran on, before it was set apart as the test. THIS
   SCOPE IS WRITTEN BESIDE THE TEST'S RESULT WHENEVER THE TEST IS MADE. A trade day nobody has opened is ALSO to be brought in for the test of the fitted strategy: which
   day, and when, is his, decided when the fitted strategy is ready to test (the series named first: contract, how it was chosen, the dates; the architect's U8).
+  [2026-12-26, forty-sixth session, his word ("Go with your recommendations on all three"): THE ARCHITECT BUILT AND LOOKED AT TRADE DAY 2023-10-16 HIMSELF (his addendum 4), so it
+  is no longer a trade day nobody has opened and cannot be the never-opened trade day of this entry; his option D9 (fetch and build trade days 2023-10-04 to 2023-10-13) IS NOT TAKEN
+  NOW: whether and which trade days are brought in is decided with answer 5, once the fitting is designed. Nothing was fetched or built.]
 
 ## 8. WHAT IS NEXT (open questions, planned research, directions; each under the job it serves)
 
@@ -2285,6 +2288,12 @@ Open questions already written down (each stays here until a finding answers it)
   because the program changes); THE COLUMNS KNOWN AT A TICK BUT STORED UNDER `afterwards/` (8,448) are taken up BY NEED: those the design names get a checked known-at
   entry and are handed, the rest wait; THE STORED PROGRAM'S ENDING BY ITS OWN 30-SECOND WAIT IS OFFERED AS AN EXIT PIECE, named as what it is, with what the two lines
   stood at when the wait ran out beside it (the 30 seconds is carried into no other piece).
+  [2026-12-26, forty-sixth session: THE DESIGN IS WRITTEN AND PUT TO HIM, `the-fitting-s46/THE_FITTING_DESIGN_20261226.md`; nothing of it is built. HIS WORDS FOR IT: "Go with your recommendations on all three. And I want us to start spending time to see how we can stack tjings together and use all of pieces of his research or your 6 steps to make extremely strong strategies. And keep them apart also for when the stack doesn't apply. Have it both ways. Also dipole is great at knowing the flip. Let's see if we can pair that with the look ahead and other pieces that make sense to you to see what we can come up with. Like I said before, this isn't a contest or a this or that thing, it's a this and that thing. His dipole flip alone strategy had some holes, maybe you can fill those or add the dipole flip to your things. Just don't eliminate or rank or discount because something is only part of the picture".
+  WHAT THE DESIGN ADDS TO THE PLAN ABOVE: every piece stays an entry of its own and every stack is one more entry that names its members (both ways); the architect's flip is laid
+  on our lines and our starts, bails, holds and ways out on his calls (his "call" is step 3's candidate "a line came over" for the 60-second line; his "old push's furthest price" is
+  a low of step 6): A READING OF DEFINITIONS BY THE MAIN SESSION, NOT A COUNT; nine stacks to look at, each also laid member by member; two tables to be built on his word (the starts
+  with the flip's, the look-ahead's and the trade day's readings at the origin and the holds on the trade's life; every call on its own line with the ten ways out, so the flip alone
+  is kept as a start of its own). No finding is entered from it: it is a plan.]
 
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
