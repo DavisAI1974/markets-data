@@ -157,3 +157,98 @@ The outputs are only in `/home/user/out/b1034/pt02/` on this machine. The line s
 - A brief that says "once on your final tip" should say whether a commit that changes only a check calls for the program to be run again.
 - Plans say which token figure their limit is on; 1027's (harness total) and this session's (transcript sum) differ by a large factor, so a figure is never compared across them.
 
+
+---
+
+The second hand-back of this same run (2026-12-26, after the main session's message of one ended run: `run-plans/briefs-s42-20261226/run-1036-messages-as-sent.md`, message 1), word for word below its first line `# Performance auditor run 1036`:
+
+The second hand-back of this run holds one new block, reviewer 1035.
+
+My own conduct in this part: python3 ran under `/home/user/out/bin/peak`; some shell commands still lack `GIT_OPTIONAL_LOCKS=0`. I wrote scratch scripts under `/tmp/claude-0/s/174445064314/scratchpad/a1036/`. No AWS tool.
+
+## Run 1035
+
+Reviewer, `claude-opus-5-6`, session_017eY1WNwGDbgQdZsVc5Ta68, tickets 50 and 48. One hand-back. The kept `transcripts/run-1035.jsonl.gz` unpacks to sha256 `733919e6...34c7`, as `run-1035.json` says (79 lines, 741,774 bytes).
+
+### The eight limits (`run-plans/run-1035.json`)
+
+| Limit | Plan | Reached |
+|---|---|---|
+| max_model_calls | 80 | 14 |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 agent; two of its processes ran side by side (the background pass and `marks.py`) |
+| max_tool_calls | 80 | 22 (Bash 20, Read 2), plus 1 hand-back |
+| max_tokens (transcript sum) | 9,000,000 | 1,779,251 (input 28, cache written 167,688, cache read 1,576,182, output 35,353); harness total on the line 165,878 |
+| max_wall_clock_s | 7,200 | 441.9 (08:03:54.163 to 08:11:16.088) |
+| max_retries | 0 | 0 |
+| max_graph_writes | 0 | 0 |
+
+- **Plan and brief before the start:** both are in `1ee8f7d2`, 08:03:29Z; the first message is at 08:03:54.163Z.
+
+### The line against the transcript
+The line agrees on replies 14, tool calls 22, the four token figures, their input total 1,743,898, wall 441,925 ms and one hand-back.
+
+One difference is in the hand-back: it says "24 tool calls against 80". The transcript holds 22, or 23 with the hand-back.
+
+### Edits, remote, the kept run, the test day
+- **Edited, committed, pushed, fetched, pulled:** none. `/home/user/wt/b1034` was clean at `1648761` at its last look, and `git status` in Markets shows nothing.
+- **The main session's program run again:** `PS.run(..., pictures=0)` wrote to `/home/user/out/r1035/again/` (the parquet and the JSON, 08:06:44). The kept `/home/user/out/swings/20231002/` has no file newer than the run's start.
+- **One file it may or may not have caused:** `/home/user/Markets/tests/root/__pycache__/test_price_swings.cpython-313.pyc` is stamped 08:04:37, during the run. No command in the transcript imports that file at that time (`marks.py` loads it later, with bytecode writing off). Who wrote it is not shown; git ignores it.
+- **The kept run's folder:** nothing newer than the run's start.
+- **Trade day 2023-10-18:** nothing of it opened. The copied check file names the date in its refusal test, which the reviewer did not run.
+
+### Scripts, memory, locks, waits
+- **`peak`:** its scripts and inline python3 ran under `/home/user/out/bin/peak`.
+- **Heaviest command:** `redproof.py`, 533 MB, 119.9 s, `EXIT=0`.
+- **Other peaks:** `marks.py` 228 MB, `swingcount.py` 174, `after.py` 120, the streamed pass 116 (173.4 s), `s.py` 113.
+- **Lock:** none taken. Every peak is under 2,000 MB. But the scripts were new and unmeasured when started, and the head says a never-measured command takes the heavy lock. The one the brief exempted was the copied check, on the builder's 415 MB.
+- **Free memory:** `free -m` was read once (line 47, 08:07:49), not before the background starts.
+- **Sleep or `until` loop:** none; the "while" hits are Python loops inside its scripts.
+- **Looking at unfinished background output:** the head says "no polling".
+  - The streamed pass (started 08:04:57, ended 08:08:16): its output file was read at lines 44, 47 and 50 before the end. Line 47 also tailed the harness's task file. Line 54 read it after the end.
+  - `redproof.py`: read at lines 59 and 64 before the end. It then ended its reply and was woken by the notice.
+- **`GIT_OPTIONAL_LOCKS=0`:** 9 of the 20 Bash calls lack the literal (lines 12, 18, 20, 38, 47, 50, 54, 59, 64); none of those runs git.
+- **One tool error:** line 47 ended with exit 1 because `pass.pkl` was not there yet.
+
+### Checks run
+- **No check file was run whole, and pytest was not run.**
+- **The copied exits check:** its functions were executed once in `redproof.py`: the second method once, the three table tests on seven table sets, and test (c) once. The brief allowed at most twice.
+- **The swing check:** five of its test functions were called on eight lists (the control and seven in-memory changes).
+
+### Its counts against its own outputs
+Its scripts' outputs, read from the transcript and from `/home/user/out/r1035/`, agree with these:
+- **Part one:**
+  - 290 agreed, 0 differed.
+  - 496 and 349.
+  - 217 parent starts (194 of four, 23 of three).
+  - 190 and 219 distinct pairs; up to 20 sharing one.
+  - 13, 13 and 12 ticks.
+  - 448 and 173.
+  - 179 of 179; 217 trades of CX05 and CX06.
+  - 155 and 21.
+  - The seven rows of the doctored-table results.
+- **Part two:**
+  - 3,059 and 3,060 origins.
+  - 1,331 (418 groups, up to 27) and 1,454 (463, up to 20).
+  - 316 and 191.
+  - 734 of 1,100 and 643 of 914.
+  - 588 and 661; 217.
+  - 2,230 prints with no side.
+  - Swings 2769 and 2792.
+  - The mutation table (four caught, three not).
+  - 340 agreed, 0 differed.
+  - The list's sha256 `78a67567...` equal to the kept one.
+- **One thing its own output shows that the hand-back does not say:** its text-cutting spot count picked up 92 name-and-word pairs a call, against 58 entries a row (the 58 was counted separately on all 460,981 rows). Its pattern also matched lists after `entries`. The 290 lines still agreed.
+
+I did not compare every figure in point 5 with an output line.
+
+### Where the spend went
+- **Cache read:** 1,576,182 of 1,779,251. Per reply it rose from 0 to 166,805.
+- **Calls per reply:** 1 to 4.
+- **Largest tool results:** 29,008 characters (Read of `root/price_swings.py`), 27,993 (the gameplan and the decisions section), 26,662 (the first hold row and the run's headers), 25,822 (the pass's output).
+
+## WHAT CHANGES HOW WE WORK
+- "No polling" should also say: do not read a background command's output file before its completion notice; 1035 read two unfinished ones, five times in all.
+- A brief that exempts one measured check from the lock should say that the agent's own new scripts are still "never measured", or set a figure for them; 1035 ran all of its own without a lock.
+- A spot count that cuts text should cut only the list it names and print how many items it took, beside the number the row holds.
+
