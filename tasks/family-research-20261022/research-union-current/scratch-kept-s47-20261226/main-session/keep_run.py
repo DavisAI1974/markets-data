@@ -24,5 +24,5 @@ figs["hand_back_in_the_main_sessions_record_equals_the_transcripts"] = (a == b)
 if a != b:
     la, lb = a.split("\n"), b.split("\n")
     figs["differing_lines"] = sum(1 for x, y in zip(la, lb) if x != y) + abs(len(la) - len(lb))
-(PAPER / out).write_text(added.rstrip("\n") + "\n\n" + b)
+(PAPER / out).write_text(b if added == "-" else added.rstrip("\n") + "\n\n" + b)   # "-": an audit is kept with no added line (its first line is its own heading)
 print(json.dumps(figs))

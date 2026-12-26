@@ -1,0 +1,114 @@
+afterwards/swing-fitting/ : THE BIGGER SWINGS, THE FITTING (entry N-27): THE CALLS OF THE TWO STORED LINES AND, BESIDE EVERY START
+OF THE JOIN TABLE, THE PIECES LAID AS LAYERS (forty-sixth session, 2026-12-26)
+
+What it is: two research tables on the stored files of one trade day, so that the pieces found so far can be laid TOGETHER and
+APART. IT IS NOT A PIECE AND NOT A RUN: nothing is registered from it, no order is in it, no paper run was made. Greg's words
+(2026-12-26): "I want us to start spending time to see how we can stack things together and use all of pieces of his research or
+your 6 steps to make extremely strong strategies. And keep them apart also for when the stack doesn't apply. Have it both ways";
+"this isn't a contest or a this or that thing, it's a this and that thing"; "Just don't eliminate or rank or discount because
+something is only part of the picture"; his go: "Yes to all three, you have my go and I'll raise your thinking". What is built was
+said exactly, before any result existed, on one page in markets-data (its claims with their mechanisms are in it):
+tasks/family-research-20261022/research-union-current/the-fitting-s46/THE_OPTIONS_OF_THE_FITTING_SAID_EXACTLY_20261226.md
+(second writing, with its dated notes of 2026-12-26, six of them; the tables were built from it as it stood at markets-data
+ea4afde5).
+
+How it is read (Greg): there is no right or wrong in it, only why and how; "We want explains it"; nothing dropped or ranked;
+"Anything that goes further is better". Nothing is counted right or wrong and no line is drawn: every piece is an option with its
+record, never a gate. A STANDING IS A NUMBER, NEVER A CUT-OFF (his choice 1: no size of "big" is chosen). Each trade day its own.
+Gross: no fee, fill, slippage or cost, and no mid price: each quote's change is its own, no fill is assumed.
+
+Everything is said for a BUY AT A LOW; a SELL AT A HIGH is the same turned over (in a sell's line "the low" is the trade day's high).
+
+THE FILES
+  research-fitting-calls-<trade day>.parquet    ONE LINE FOR EVERY CALL of the two stored lines (line20: the 20-second exhaustion
+      line; line60: the 60-second dipole): every hump's first read. Whether it is A FLIP (the line stood on the other side since it
+      was last on this one); how it began; its old stretch and where its four figures STAND among the flips of the line before it
+      (0 to 1); THE COUNT OF FLIPS SO FAR in 51 forms (every flip; at every tenth of each of five standings; weighted by each);
+      its low (the call's bail level); its tick and its ORIGIN (the last row of the tick's own exchange event); the join table's
+      TEN WAYS OUT read from that origin with every column the join table holds for them; THE COUNT TURNING in every form; the
+      holds on its life; the first going back of its own line. `origin_last_call_line` is the key to THE COUNT AT THE ORIGIN.
+  research-fitting-starts-<trade day>.parquet   ONE LINE FOR EVERY LINE OF THE JOIN TABLE (afterwards/swing-trades/), in its order
+      (`trade_line`): the last and the next call of each line; the counts at the origin; THE LOOK-AHEAD's twelve readings at the
+      origin (afterwards/look-ahead/, entry D-08) with how long each had stood; the trade day so far; the holds on the trade's own
+      life (H1, H2); the dipole's first going back; the way back in after bail 2; the count turning of each line.
+  FITTING-<trade day>.json                      the receipt: every column's name, what it is and WHEN IT IS KNOWN; the placed
+      tables read, each by its sha256; the program's own text by its sha256; how many lines of each kind.
+
+THE COUNTS OF THE FITTING (placed 2026-12-26, forty-seventh session; made by root.fitting_counts, Markets 65471b4)
+  research-fitting-groups-<table>-<trade day>.parquet        every line's GROUP in every laid member (its word, its sign or its
+      third) and its TENTH, made among the lines of the line's own cell (starts: way x kind; calls: way x line x flip).
+  research-fitting-counts-<table>-<trade day>-partNN.parquet THE FIRST LAYS, one row for a group under a way out. `lay` is A (every
+      member alone, every line of the cell), "B, <stack>" (a stack's sets of two) or "C, <stack>" (a stack's claim sets as the page
+      wrote them before any count was seen). `n_00` ... `n_14` count the group's lines by what came (the fifteen words of the
+      receipt's `categories`, in their order: above, unchanged, below, open, ... , apart). `slid` holds the same count made 20
+      times with the groups slid round the cell's own order; `side_above|unchanged|below` says where the count stands beside them.
+      `spread_...` are values at every tenth, never a mean. Read the parts of one table together.
+  research-fitting-sets-<table>-<trade day>.parquet          THE PROFILE: for every set of two or more members of a stack, how
+      many groups it makes and how many lines each holds (no result in it).
+  FITTING-COUNTS-<trade day>.json                            the receipt: every member laid (how, and when its value is known),
+      every column not laid with why, the stacks and their claim sets, the ways out, the words below.
+
+HOW A ROW OF THE COUNTS IS READ. A count is a piece's RECORD, never a gate: nothing is ranked, pooled across trade days or ways
+out, averaged or costed; a tenth or a third is a place among the lines of the cell on that trade day (known only at the trade
+day's end), never a cut-off. `way_out` is one of the join table's ten, "the count turning", "the first of <way out> and the count
+turning", "bail 2, the way back in, then the count turning", or one way out LESS another, LINE BY LINE (the same line under two
+ways out, only where both closed with a quote). `read_from` says from which tick the way out is read (the origin, or a later
+tick at which a member became known: lines closed by the end of that tick's own exchange event are then counted apart).
+
+WHERE THE SIDE BESIDE THE SLID COUNTS IS NOT READ. Beside a way out that itself depends on the member laid, `side_...` says
+nothing. The column `the_way_out_depends_on_the_member_laid` names the case by its number (1: a form of the count under a way out
+made with its own turning; 2: a member known at a later tick, read from that tick; 3: a member of the first going back under what
+came after it; 4: a member made from the way out's own columns; 5, weaker: a next call read from the origin). THE SECOND SLIDE
+(`slid_among_the_readable`, `side_among_the_readable_...`) is the same slide among the lines that can be read under the way out;
+it is the fair one for cases 2 and 3 and for a TENTH of the count in case 1; it is stored EMPTY where every line can be read (it
+is then the first slide). For the count's SIGN in case 1 no slide is fair: read the line-by-line rows. For case 4 none: read the
+member under the OTHER ways out. Where a row says two cases, case 4 is the one that holds.
+  AN EMPTY CELL IN THAT COLUMN DOES NOT SAY THE SIDE CAN BE READ ON THESE ROWS (reviewer run 1060, W1; they are read as case 4):
+    `life_at_the_quote` and `the_quote_bail_at_the_origin_or_the_first_event` under x3q (the guard is never below the bail
+      level, so a line with no life at the quote is closed at the origin there, every time);
+    `origin_own_quote_steps_from_the_bail_level` under bq and under x3q, starts and calls ("below zero" IS "no life at the quote");
+    `the_exit_state_closed_at_the_next_tick` under j1 and under j2 (a line that says "true" closes there at x1's own tick).
+  Members of the first going back read FROM THE ORIGIN are read as case 5 (the grouping partly decides the reading), and
+  `back_in_is` under j1 and j2 leans the same way. The second slide does not help on these rows.
+
+S8'S NEXT-CALL ROWS UNDER "LESS x1" ARE NOT S8'S RECORD (reviewer run 1060, W2). The page reads S8's next call "where the dipole
+was not with the trade at the origin, read from that call's event's end". The rows of the next call's standing under "<way out>
+less x1, line by line" are laid on EVERY start and from the ORIGIN: each is true to its own label, but it is not the page's
+reading. S8's claim is read from the rows of the last call WITH the trade.
+
+FIVE THINGS A READER OF THE LINE-BY-LINE ROWS IS TOLD (reviewer run 1060). "Unchanged" is mostly ONE CLOSE, not a tie: where the
+turning came first both ways closed at one tick and the difference is 0; S10 asks "lower" against "higher": read those two beside
+each other and "unchanged" apart. S10's longest-held lines are in no comparison (where the count never turned by the trade day's
+end the row says open, even if the bail had closed). S10 under bq and x3q leaves out the lines closed at the origin (what the
+bail cost there is not in it). How long, in such a row, is a DIFFERENCE and can be below zero. Distinct closing ticks are the
+FIRST way's.
+
+ALSO SAID. Beside the three tables the counts program reads the stored prints file (crypto-ng-tick/) for ONE thing: the trade
+day's own net way in the receipt (its last stored print against its first); it is in no count and no group. On the calls,
+`value_at_the_beginning` and `other_side_most_one_sided_value` stand on one side of zero in every cell (the cell fixes the way),
+so their sign lay says nothing beyond zero and empty; their tenths are there. Two members of one stack can make the same
+grouping twice (a new word made of whole old words): two such rows are not two findings. No lay holds a form of the count
+together with a member known at a later tick, so no way out made with a turning is read from a later tick in these files.
+
+A COLUMN THAT IS EMPTY ON EVERY LINE OF A TRADE DAY IS STORED WITH NO TYPE OF ITS OWN in the starts table (2023-10-02: none;
+2023-10-03: 7 columns; 2023-10-17: 35; all of them the count turning at one tenth of one standing: on that trade day no start had
+that count on its side and saw it turn). The same column is a number on another trade day. Read such a column as empty, and where
+the three trade days are joined, let the join take the number type.
+
+WHEN A COLUMN IS KNOWN is written beside every column in the receipt. Nothing known only later than a tick may be handed to a
+decider at that tick: this folder is under afterwards/ because where a way out closed, what followed a hold and when the next
+call came are known only later than the start. The test's feed never reads afterwards/.
+
+A CALL NOT SEEN AT ITS TICK (`seen_at_its_tick` false) still enters the count of flips and can be a start's last call; a decider
+asked only at ticks never saw it, and the count turning may fall at such a call.
+
+Made by root.swing_fitting (Markets 558ff91), checked by tests/root/test_swing_fitting.py: 12 checks, each a recount by a second
+method on these stored files, passed on this trade day before the files were placed. Read after the build by reviewer run 1057
+(four musts, mended before placing) and the mends read by reviewer run 1058 (sound; no existing column's value changed by them).
+THE COUNTS: made by root.fitting_counts (Markets 65471b4), checked by tests/root/test_fitting_counts.py: 6 tests by a second method
+on these stored files (every line's group made again; one row in every 401 counted again line by line with both slides; every lay
+of A, B and C there with every line of its cell), passed on this trade day before placing. Reviewer run 1058 left six musts on
+the counts program; they are mended and the mends were read by reviewer run 1060 (nothing in the program or the counts to mend;
+two things to be SAID, said above). All hand-backs, word for word, in markets-data
+tasks/family-research-20261022/research-union-current/paper-trading-20261123/reviews-20261124/.
+Provisional until live. Trade day 2023-10-18 is the test: the programs refuse it and nothing of it is here.
