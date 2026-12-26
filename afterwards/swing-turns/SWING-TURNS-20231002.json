@@ -1,0 +1,1789 @@
+{
+ "what": "the bigger swings, step 2: for every turn of the swing list, when each line came over to the swing's side; and for every hump of each line, the low it came out of and what came",
+ "trade_day": "20231002",
+ "source": "root.swing_turns over the swing list of root.price_swings, the stored 20-second and 60-second lines and the stored rows' best bid and ask",
+ "place": "afterwards/swing-turns/",
+ "why_there": "a swing, and what came after a hump began, are known only when they are over",
+ "provisional_and_gross": true,
+ "trades_read": 38127,
+ "files": {
+  "research-swing-turns-20231002.parquet": {
+   "lines": 6119,
+   "sha256": "4045365cd4070d1e61ce053f7961e881e15b2e2e890b11a90ec175d9b599c230"
+  },
+  "research-line-humps-and-price-20231002.parquet": {
+   "lines": 7005,
+   "sha256": "4aba9bf231e141e74b1ebd0089f45f6a486ca8be07be3e2e1454a6981e253895"
+  }
+ },
+ "turn_columns": [
+  {
+   "name": "trade_day",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "direction",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "swing",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "touch",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "touches",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "first_touch_swing",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "origin_price",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "origin_first_position_on_tape",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "origin_first_received_ns",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "left_received_ns",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "furthest_price",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "furthest_received_ns",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "steps",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "steps_into_the_origin",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "seconds_to_the_furthest",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "broken",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "break_received_ns",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "far_end_read_back",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "line20_value_before_the_origin",
+   "what": "exhaustion (line20): the line just before the origin's first print (empty where nothing had traded in its span)"
+  },
+  {
+   "name": "line20_value_at_the_origin",
+   "what": "exhaustion (line20): the line at the origin's first print, that print counted"
+  },
+  {
+   "name": "line20_value_at_the_leaving",
+   "what": "exhaustion (line20): the line at the print that leaves the origin (when the origin is first known to be a low or a high)"
+  },
+  {
+   "name": "line20_side_at_the_origin",
+   "what": "exhaustion (line20): with: the line is on the swing's side at the origin's first print; against: on the other side; neither: at zero or empty"
+  },
+  {
+   "name": "line20_with_began_received_ns",
+   "what": "exhaustion (line20): when the line CAME OVER to the swing's side: the beginning of the hump on the swing's side standing at the origin's first print (before the price turned), else of the first such hump after it (empty where none by the last read)"
+  },
+  {
+   "name": "line20_with_seconds_from_the_origin",
+   "what": "exhaustion (line20): seconds from the origin's first print to that moment: below zero, the line came over BEFORE the price's turn"
+  },
+  {
+   "name": "line20_with_tape_trades_from_the_origin",
+   "what": "exhaustion (line20): tape trades from the origin's first print to the last print at or before that moment (below zero: before)"
+  },
+  {
+   "name": "line20_with_ticks_from_the_origin",
+   "what": "exhaustion (line20): places on the tape between those two prints (below zero: before)"
+  },
+  {
+   "name": "line20_with_steps_from_the_origin",
+   "what": "exhaustion (line20): how far price stood from the origin at that moment, price steps in the swing's direction (below zero: beyond the origin)"
+  },
+  {
+   "name": "line20_with_came_after_the_furthest",
+   "what": "exhaustion (line20): true: the line came over only after the swing's furthest print"
+  },
+  {
+   "name": "line20_with_came_after_the_break",
+   "what": "exhaustion (line20): true: the line came over only after price had traded beyond the origin"
+  },
+  {
+   "name": "line20_against_began_received_ns",
+   "what": "exhaustion (line20): where the line is AGAINST the swing at the origin's first print: when that hump began"
+  },
+  {
+   "name": "line20_against_seconds_before_the_origin",
+   "what": "exhaustion (line20): seconds from that beginning to the origin's first print"
+  },
+  {
+   "name": "line20_against_most_one_sided_value",
+   "what": "exhaustion (line20): that hump's most one-sided value up to the origin's first print"
+  },
+  {
+   "name": "line20_against_most_one_sided_seconds_before_the_origin",
+   "what": "exhaustion (line20): seconds from that value's moment to the origin's first print (0: the line was at its most one-sided at the turn)"
+  },
+  {
+   "name": "line60_value_before_the_origin",
+   "what": "dipole (line60): the line just before the origin's first print (empty where nothing had traded in its span)"
+  },
+  {
+   "name": "line60_value_at_the_origin",
+   "what": "dipole (line60): the line at the origin's first print, that print counted"
+  },
+  {
+   "name": "line60_value_at_the_leaving",
+   "what": "dipole (line60): the line at the print that leaves the origin (when the origin is first known to be a low or a high)"
+  },
+  {
+   "name": "line60_side_at_the_origin",
+   "what": "dipole (line60): with: the line is on the swing's side at the origin's first print; against: on the other side; neither: at zero or empty"
+  },
+  {
+   "name": "line60_with_began_received_ns",
+   "what": "dipole (line60): when the line CAME OVER to the swing's side: the beginning of the hump on the swing's side standing at the origin's first print (before the price turned), else of the first such hump after it (empty where none by the last read)"
+  },
+  {
+   "name": "line60_with_seconds_from_the_origin",
+   "what": "dipole (line60): seconds from the origin's first print to that moment: below zero, the line came over BEFORE the price's turn"
+  },
+  {
+   "name": "line60_with_tape_trades_from_the_origin",
+   "what": "dipole (line60): tape trades from the origin's first print to the last print at or before that moment (below zero: before)"
+  },
+  {
+   "name": "line60_with_ticks_from_the_origin",
+   "what": "dipole (line60): places on the tape between those two prints (below zero: before)"
+  },
+  {
+   "name": "line60_with_steps_from_the_origin",
+   "what": "dipole (line60): how far price stood from the origin at that moment, price steps in the swing's direction (below zero: beyond the origin)"
+  },
+  {
+   "name": "line60_with_came_after_the_furthest",
+   "what": "dipole (line60): true: the line came over only after the swing's furthest print"
+  },
+  {
+   "name": "line60_with_came_after_the_break",
+   "what": "dipole (line60): true: the line came over only after price had traded beyond the origin"
+  },
+  {
+   "name": "line60_against_began_received_ns",
+   "what": "dipole (line60): where the line is AGAINST the swing at the origin's first print: when that hump began"
+  },
+  {
+   "name": "line60_against_seconds_before_the_origin",
+   "what": "dipole (line60): seconds from that beginning to the origin's first print"
+  },
+  {
+   "name": "line60_against_most_one_sided_value",
+   "what": "dipole (line60): that hump's most one-sided value up to the origin's first print"
+  },
+  {
+   "name": "line60_against_most_one_sided_seconds_before_the_origin",
+   "what": "dipole (line60): seconds from that value's moment to the origin's first print (0: the line was at its most one-sided at the turn)"
+  }
+ ],
+ "hump_columns": [
+  {
+   "name": "trade_day",
+   "what": "the trade day, YYYYMMDD",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "line",
+   "what": "line20: the stored 20-second line (exhaustion); line60: the stored 60-second line (dipole)",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "hump",
+   "what": "the hump's number among that line's humps of the trade day, in time order",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "side",
+   "what": "buy: the line stands above zero; sell: below",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "direction",
+   "what": "the swing direction the hump is with: up for a buying hump, down for a selling hump",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "began_received_ns",
+   "what": "the moment of the first read on this side: the line CAME OVER here",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "came_from",
+   "what": "the other side: the read before was on the other side of zero; zero or empty: it was at zero or nothing had traded in the span; the first read: the trade day's first read",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "not_on_this_side_since_received_ns",
+   "what": "the first read of the stretch, directly before, in which the line was not on this side",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "seconds_not_on_this_side",
+   "what": "the length of that stretch, seconds",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "other_side_most_one_sided_value",
+   "what": "the most one-sided value on the other side in that stretch (empty where it never stood there)",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "other_side_most_one_sided_received_ns",
+   "what": "and its moment",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "value_at_the_beginning",
+   "what": "the line at the hump's first read",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "print_position_on_tape",
+   "what": "the last trade print at or before the hump's beginning: its place on the tape",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "print_price",
+   "what": "its price, dollars",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "best_bid",
+   "what": "the best bid standing at the hump's beginning, dollars",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "best_ask",
+   "what": "the best ask standing at the hump's beginning, dollars",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "low_price",
+   "what": "THE LOW IT CAME OUT OF (a high for a selling hump): the lowest print since the line was last on this side, up to the hump's beginning, dollars",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "low_position_on_tape",
+   "what": "the last print at that price in that stretch: its place on the tape",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "low_received_ns",
+   "what": "and the moment it was received",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "seconds_from_the_low",
+   "what": "from that print to the hump's beginning, seconds",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "tape_trades_from_the_low",
+   "what": "tape trades from that print to the print at the hump's beginning",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "steps_from_the_low",
+   "what": "how far price had already come from the low at the hump's beginning, price steps",
+   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+  },
+  {
+   "name": "ended_received_ns",
+   "what": "the first read no longer on this side (empty where the hump still stood at the last read)",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "length_seconds",
+   "what": "from the beginning to that read, seconds",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "most_one_sided_value",
+   "what": "the hump's own most one-sided value",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_is_swing",
+   "what": "the number, in the swing list, of the swing of this direction whose origin that low is (empty where it is not an origin there)",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_swing_touch",
+   "what": "that swing's touch (1: the first time price stood at that low unbroken)",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_swing_steps",
+   "what": "how far that swing went from the low, price steps",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_swing_steps_into_the_origin",
+   "what": "how far price had come into that low, price steps",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "steps_still_to_go",
+   "what": "WHAT CAME: how far price went on in the hump's direction from the print at its beginning before it traded beyond the low (or by the last print), price steps",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "furthest_position_on_tape",
+   "what": "the first print at that furthest price: its place on the tape",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "seconds_to_the_furthest",
+   "what": "from the hump's beginning to that print, seconds",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "steps_dipped_first",
+   "what": "how far price stood back, at its worst, between the hump's beginning and that furthest print, price steps (never beyond the low)",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "low_broken",
+   "what": "true: price traded beyond the low by the trade day's last print",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  },
+  {
+   "name": "seconds_to_the_break",
+   "what": "from the hump's beginning to the first print beyond the low, seconds (empty where not broken)",
+   "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
+  }
+ ],
+ "the_turns_are_known": "only afterwards, every column: a line of the swing list exists only once its swing is over",
+ "counts": {
+  "turns": {
+   "up": {
+    "lines_in_the_list": 3059,
+    "first_touches": 1161,
+    "by_the_smaller_side_in_price_steps": {
+     "line20": {
+      "1": {
+       "turns": 824,
+       "before or at the origin's first print": 494,
+       "after the origin, by the furthest print": 162,
+       "after the furthest print, before any break": 66,
+       "only after the break": 102,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 494,
+        "against": 306,
+        "neither": 24
+       }
+      },
+      "2": {
+       "turns": 175,
+       "before or at the origin's first print": 70,
+       "after the origin, by the furthest print": 65,
+       "after the furthest print, before any break": 20,
+       "only after the break": 20,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 70,
+        "against": 97,
+        "neither": 8
+       }
+      },
+      "3": {
+       "turns": 51,
+       "before or at the origin's first print": 16,
+       "after the origin, by the furthest print": 26,
+       "after the furthest print, before any break": 6,
+       "only after the break": 3,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 16,
+        "against": 35,
+        "neither": 0
+       }
+      },
+      "4": {
+       "turns": 36,
+       "before or at the origin's first print": 5,
+       "after the origin, by the furthest print": 28,
+       "after the furthest print, before any break": 2,
+       "only after the break": 1,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 5,
+        "against": 29,
+        "neither": 2
+       }
+      },
+      "5": {
+       "turns": 24,
+       "before or at the origin's first print": 5,
+       "after the origin, by the furthest print": 14,
+       "after the furthest print, before any break": 2,
+       "only after the break": 3,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 5,
+        "against": 19,
+        "neither": 0
+       }
+      },
+      "6": {
+       "turns": 9,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 8,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 8,
+        "neither": 0
+       }
+      },
+      "7": {
+       "turns": 8,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 6,
+       "after the furthest print, before any break": 1,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 7,
+        "neither": 0
+       }
+      },
+      "8": {
+       "turns": 5,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 5,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 5,
+        "neither": 0
+       }
+      },
+      "9": {
+       "turns": 6,
+       "before or at the origin's first print": 2,
+       "after the origin, by the furthest print": 4,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 2,
+        "against": 4,
+        "neither": 0
+       }
+      },
+      "10": {
+       "turns": 6,
+       "before or at the origin's first print": 2,
+       "after the origin, by the furthest print": 4,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 2,
+        "against": 4,
+        "neither": 0
+       }
+      },
+      "11": {
+       "turns": 3,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "12": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      },
+      "13": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "14": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "15": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "19": {
+       "turns": 3,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "20": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "22": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      },
+      "24": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 1,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "37": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "40": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "47": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "56": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      }
+     },
+     "line60": {
+      "1": {
+       "turns": 824,
+       "before or at the origin's first print": 482,
+       "after the origin, by the furthest print": 130,
+       "after the furthest print, before any break": 69,
+       "only after the break": 143,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 482,
+        "against": 328,
+        "neither": 14
+       }
+      },
+      "2": {
+       "turns": 175,
+       "before or at the origin's first print": 86,
+       "after the origin, by the furthest print": 43,
+       "after the furthest print, before any break": 15,
+       "only after the break": 31,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 86,
+        "against": 83,
+        "neither": 6
+       }
+      },
+      "3": {
+       "turns": 51,
+       "before or at the origin's first print": 17,
+       "after the origin, by the furthest print": 23,
+       "after the furthest print, before any break": 5,
+       "only after the break": 6,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 17,
+        "against": 33,
+        "neither": 1
+       }
+      },
+      "4": {
+       "turns": 36,
+       "before or at the origin's first print": 11,
+       "after the origin, by the furthest print": 19,
+       "after the furthest print, before any break": 3,
+       "only after the break": 3,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 11,
+        "against": 24,
+        "neither": 1
+       }
+      },
+      "5": {
+       "turns": 24,
+       "before or at the origin's first print": 5,
+       "after the origin, by the furthest print": 13,
+       "after the furthest print, before any break": 1,
+       "only after the break": 5,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 5,
+        "against": 19,
+        "neither": 0
+       }
+      },
+      "6": {
+       "turns": 9,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 6,
+       "after the furthest print, before any break": 2,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 8,
+        "neither": 0
+       }
+      },
+      "7": {
+       "turns": 8,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 6,
+       "after the furthest print, before any break": 1,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 6,
+        "neither": 1
+       }
+      },
+      "8": {
+       "turns": 5,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 5,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 5,
+        "neither": 0
+       }
+      },
+      "9": {
+       "turns": 6,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 4,
+       "after the furthest print, before any break": 0,
+       "only after the break": 1,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 5,
+        "neither": 0
+       }
+      },
+      "10": {
+       "turns": 6,
+       "before or at the origin's first print": 3,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 3,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "11": {
+       "turns": 3,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "12": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "13": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "14": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "15": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "19": {
+       "turns": 3,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "20": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "22": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      },
+      "24": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 1,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "37": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "40": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "47": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "56": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      }
+     }
+    }
+   },
+   "down": {
+    "lines_in_the_list": 3060,
+    "first_touches": 1165,
+    "by_the_smaller_side_in_price_steps": {
+     "line20": {
+      "1": {
+       "turns": 823,
+       "before or at the origin's first print": 500,
+       "after the origin, by the furthest print": 157,
+       "after the furthest print, before any break": 51,
+       "only after the break": 114,
+       "never by the last read": 1,
+       "side_at_the_origin": {
+        "with": 500,
+        "against": 299,
+        "neither": 24
+       }
+      },
+      "2": {
+       "turns": 187,
+       "before or at the origin's first print": 77,
+       "after the origin, by the furthest print": 75,
+       "after the furthest print, before any break": 19,
+       "only after the break": 16,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 77,
+        "against": 101,
+        "neither": 9
+       }
+      },
+      "3": {
+       "turns": 54,
+       "before or at the origin's first print": 24,
+       "after the origin, by the furthest print": 27,
+       "after the furthest print, before any break": 1,
+       "only after the break": 2,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 24,
+        "against": 29,
+        "neither": 1
+       }
+      },
+      "4": {
+       "turns": 37,
+       "before or at the origin's first print": 6,
+       "after the origin, by the furthest print": 28,
+       "after the furthest print, before any break": 3,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 6,
+        "against": 30,
+        "neither": 1
+       }
+      },
+      "5": {
+       "turns": 20,
+       "before or at the origin's first print": 8,
+       "after the origin, by the furthest print": 10,
+       "after the furthest print, before any break": 2,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 8,
+        "against": 11,
+        "neither": 1
+       }
+      },
+      "6": {
+       "turns": 9,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 9,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 9,
+        "neither": 0
+       }
+      },
+      "7": {
+       "turns": 9,
+       "before or at the origin's first print": 2,
+       "after the origin, by the furthest print": 7,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 2,
+        "against": 6,
+        "neither": 1
+       }
+      },
+      "8": {
+       "turns": 4,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "9": {
+       "turns": 3,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "10": {
+       "turns": 4,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 4,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 3,
+        "neither": 1
+       }
+      },
+      "11": {
+       "turns": 6,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 6,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 6,
+        "neither": 0
+       }
+      },
+      "12": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      },
+      "15": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      },
+      "19": {
+       "turns": 2,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "21": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "24": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 0,
+        "neither": 1
+       }
+      },
+      "37": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "47": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "123": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 0,
+        "neither": 1
+       }
+      }
+     },
+     "line60": {
+      "1": {
+       "turns": 823,
+       "before or at the origin's first print": 479,
+       "after the origin, by the furthest print": 136,
+       "after the furthest print, before any break": 60,
+       "only after the break": 148,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 479,
+        "against": 328,
+        "neither": 16
+       }
+      },
+      "2": {
+       "turns": 187,
+       "before or at the origin's first print": 89,
+       "after the origin, by the furthest print": 54,
+       "after the furthest print, before any break": 19,
+       "only after the break": 25,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 89,
+        "against": 95,
+        "neither": 3
+       }
+      },
+      "3": {
+       "turns": 54,
+       "before or at the origin's first print": 26,
+       "after the origin, by the furthest print": 23,
+       "after the furthest print, before any break": 3,
+       "only after the break": 2,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 26,
+        "against": 28,
+        "neither": 0
+       }
+      },
+      "4": {
+       "turns": 37,
+       "before or at the origin's first print": 11,
+       "after the origin, by the furthest print": 20,
+       "after the furthest print, before any break": 5,
+       "only after the break": 1,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 11,
+        "against": 25,
+        "neither": 1
+       }
+      },
+      "5": {
+       "turns": 20,
+       "before or at the origin's first print": 11,
+       "after the origin, by the furthest print": 8,
+       "after the furthest print, before any break": 1,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 11,
+        "against": 9,
+        "neither": 0
+       }
+      },
+      "6": {
+       "turns": 9,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 8,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 7,
+        "neither": 1
+       }
+      },
+      "7": {
+       "turns": 9,
+       "before or at the origin's first print": 3,
+       "after the origin, by the furthest print": 5,
+       "after the furthest print, before any break": 1,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 3,
+        "against": 5,
+        "neither": 1
+       }
+      },
+      "8": {
+       "turns": 4,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 4,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 4,
+        "neither": 0
+       }
+      },
+      "9": {
+       "turns": 3,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 2,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 2,
+        "neither": 0
+       }
+      },
+      "10": {
+       "turns": 4,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 3,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 3,
+        "neither": 0
+       }
+      },
+      "11": {
+       "turns": 6,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 5,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 5,
+        "neither": 0
+       }
+      },
+      "12": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "15": {
+       "turns": 1,
+       "before or at the origin's first print": 1,
+       "after the origin, by the furthest print": 0,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 1,
+        "against": 0,
+        "neither": 0
+       }
+      },
+      "19": {
+       "turns": 2,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 2,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 2,
+        "neither": 0
+       }
+      },
+      "21": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "24": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 0,
+        "neither": 1
+       }
+      },
+      "37": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "47": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 1,
+        "neither": 0
+       }
+      },
+      "123": {
+       "turns": 1,
+       "before or at the origin's first print": 0,
+       "after the origin, by the furthest print": 1,
+       "after the furthest print, before any break": 0,
+       "only after the break": 0,
+       "never by the last read": 0,
+       "side_at_the_origin": {
+        "with": 0,
+        "against": 0,
+        "neither": 1
+       }
+      }
+     }
+    }
+   }
+  },
+  "humps": {
+   "line20 up": {
+    "humps": 2307,
+    "came_from": {
+     "the other side": 899,
+     "zero or empty": 1408
+    },
+    "the_low_is_an_origin_in_the_list": 1195,
+    "low_broken": 2296,
+    "by_steps_still_to_go": {
+     "0": 984,
+     "1": 402,
+     "2": 226,
+     "3": 141,
+     "4": 95,
+     "5": 64,
+     "6": 53,
+     "7": 45,
+     "8": 49,
+     "9": 23,
+     "10": 28,
+     "11": 15,
+     "12": 13,
+     "13": 12,
+     "14": 6,
+     "15": 6,
+     "16": 7,
+     "17": 9,
+     "18": 13,
+     "19": 4,
+     "20": 14,
+     "21": 13,
+     "22": 3,
+     "23": 3,
+     "24": 9,
+     "25": 8,
+     "27": 1,
+     "28": 5,
+     "29": 4,
+     "30": 5,
+     "31": 3,
+     "32": 3,
+     "33": 4,
+     "34": 3,
+     "35": 6,
+     "36": 1,
+     "37": 1,
+     "38": 3,
+     "39": 3,
+     "40": 2,
+     "41": 5,
+     "42": 2,
+     "43": 3,
+     "45": 1,
+     "51": 1,
+     "53": 1,
+     "54": 2,
+     "55": 2,
+     "56": 1
+    }
+   },
+   "line20 down": {
+    "humps": 2152,
+    "came_from": {
+     "the first read": 1,
+     "the other side": 867,
+     "zero or empty": 1284
+    },
+    "the_low_is_an_origin_in_the_list": 1121,
+    "low_broken": 2040,
+    "by_steps_still_to_go": {
+     "0": 918,
+     "1": 391,
+     "2": 170,
+     "3": 117,
+     "4": 83,
+     "5": 55,
+     "6": 42,
+     "7": 36,
+     "8": 22,
+     "9": 20,
+     "10": 22,
+     "11": 13,
+     "12": 24,
+     "13": 13,
+     "14": 20,
+     "15": 23,
+     "16": 17,
+     "17": 9,
+     "18": 9,
+     "19": 11,
+     "20": 4,
+     "21": 7,
+     "22": 4,
+     "23": 12,
+     "24": 5,
+     "25": 6,
+     "26": 3,
+     "27": 6,
+     "28": 4,
+     "29": 5,
+     "30": 3,
+     "31": 1,
+     "32": 3,
+     "33": 3,
+     "34": 1,
+     "35": 2,
+     "36": 4,
+     "37": 2,
+     "38": 4,
+     "39": 1,
+     "40": 3,
+     "41": 1,
+     "43": 1,
+     "44": 1,
+     "46": 1,
+     "47": 3,
+     "48": 2,
+     "50": 1,
+     "53": 2,
+     "56": 1,
+     "71": 3,
+     "72": 3,
+     "74": 1,
+     "77": 1,
+     "78": 1,
+     "79": 1,
+     "80": 1,
+     "81": 1,
+     "82": 1,
+     "88": 2,
+     "89": 3,
+     "90": 1,
+     "91": 1,
+     "92": 1,
+     "93": 1,
+     "99": 1,
+     "100": 1,
+     "102": 2,
+     "103": 1,
+     "105": 3,
+     "106": 3,
+     "107": 1,
+     "108": 2,
+     "109": 4,
+     "117": 1
+    }
+   },
+   "line60 up": {
+    "humps": 1311,
+    "came_from": {
+     "the other side": 566,
+     "zero or empty": 745
+    },
+    "the_low_is_an_origin_in_the_list": 728,
+    "low_broken": 1302,
+    "by_steps_still_to_go": {
+     "0": 554,
+     "1": 227,
+     "2": 134,
+     "3": 71,
+     "4": 54,
+     "5": 29,
+     "6": 38,
+     "7": 20,
+     "8": 23,
+     "9": 20,
+     "10": 19,
+     "11": 10,
+     "12": 7,
+     "13": 4,
+     "14": 3,
+     "15": 1,
+     "16": 5,
+     "17": 4,
+     "18": 5,
+     "19": 9,
+     "20": 9,
+     "21": 3,
+     "22": 4,
+     "23": 2,
+     "24": 7,
+     "25": 3,
+     "26": 2,
+     "27": 3,
+     "28": 3,
+     "29": 2,
+     "30": 2,
+     "31": 6,
+     "32": 1,
+     "33": 3,
+     "34": 5,
+     "35": 4,
+     "37": 1,
+     "38": 2,
+     "39": 1,
+     "41": 2,
+     "42": 3,
+     "45": 1,
+     "51": 1,
+     "53": 1,
+     "55": 1,
+     "56": 2
+    }
+   },
+   "line60 down": {
+    "humps": 1235,
+    "came_from": {
+     "the first read": 1,
+     "the other side": 550,
+     "zero or empty": 684
+    },
+    "the_low_is_an_origin_in_the_list": 708,
+    "low_broken": 1154,
+    "by_steps_still_to_go": {
+     "0": 495,
+     "1": 221,
+     "2": 101,
+     "3": 55,
+     "4": 46,
+     "5": 25,
+     "6": 27,
+     "7": 32,
+     "8": 15,
+     "9": 12,
+     "10": 17,
+     "11": 7,
+     "12": 12,
+     "13": 11,
+     "14": 9,
+     "15": 13,
+     "16": 14,
+     "17": 2,
+     "18": 8,
+     "19": 8,
+     "20": 5,
+     "21": 5,
+     "22": 3,
+     "23": 8,
+     "24": 3,
+     "25": 2,
+     "26": 3,
+     "27": 4,
+     "28": 4,
+     "29": 6,
+     "30": 1,
+     "32": 5,
+     "33": 3,
+     "35": 2,
+     "36": 3,
+     "37": 3,
+     "38": 2,
+     "39": 1,
+     "40": 2,
+     "43": 1,
+     "46": 1,
+     "52": 1,
+     "53": 1,
+     "70": 2,
+     "72": 4,
+     "73": 1,
+     "75": 1,
+     "77": 1,
+     "78": 4,
+     "81": 1,
+     "82": 1,
+     "88": 1,
+     "89": 3,
+     "90": 1,
+     "91": 1,
+     "102": 1,
+     "103": 1,
+     "105": 2,
+     "106": 2,
+     "108": 1,
+     "109": 4,
+     "110": 3,
+     "117": 1
+    }
+   }
+  }
+ },
+ "seconds": 4.8
+}
