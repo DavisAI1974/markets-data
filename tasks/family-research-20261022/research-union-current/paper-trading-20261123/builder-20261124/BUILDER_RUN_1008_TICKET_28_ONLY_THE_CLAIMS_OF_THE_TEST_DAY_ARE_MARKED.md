@@ -250,3 +250,83 @@ The whole-file runs on the tip (`research_home_marks`, `stage5a_context`, `defen
 ## Run notes
 - **Lock rule:** two selected-check runs peaked at 2041 MB without the heavy lock.
 - **Figures:** this pass took 57 tool calls and about 12.8M transcript tokens including cache reads, in about 38 minutes. Over the whole run that is 181 calls and about 39.4M tokens, against limits of 250 and 4M.
+
+## Hand-back 4 (G-d committed `b5478c8`; 30 whole check files on the tip: 27 green, two with one failure each, one not finished; a check program opened a workbook that holds sheets of trade day 2023-10-18)
+
+All of msg-1008-4 is built and committed at `b5478c8` (worktree `/home/user/wt/b1008`, nothing pushed). Of 30 whole check files, 27 are green, two have one failure each that my commits did not cause as far as traced (below), and one did not finish. That one, `test_live_platform`, I should not have run.
+
+**Trade day 2023-10-18, please read**
+I added `test_live_platform.py` to the chain from memory. It names no program changed this pass. Its seventh check, `test_the_four_days_carry_the_same_columns_in_the_same_order_on_every_kind_of_sheet`, opens `ROOT_dipoles_pinned.xlsx` and compares the header rows of all four trade days, 2023-10-18 among them.
+- The two-hour background limit killed the chain while that check was running (6 earlier checks of the file had passed).
+- So the test program opened a workbook holding test-day sheets. I do not know whether it had reached that day's header row.
+- Nothing of it was printed, read by me or written.
+- I did not run it again. It counts as one check that did not complete.
+
+**The points of msg-1008-4**
+1. The 21 ranges and bounds stay listed.
+2. The check now refuses a colon only before a digit. That accounts for all 12 ids: an id-only diagnosis gave 0 due but not named and 0 named but not due.
+3. `claim:9fd301995c2f` is checked as present, unmarked, unstaying and unlisted. The check's number-list forms no longer match where "N / N" stands on either side.
+4. `verify._disposition` and `falsifier_checks.build` now ask the mark, each with a check. I also mended a third printer, `verify._check`: its refusals quoted stored falsifier words, and the refusal is also kept as a Task. My pass-3 list had filed it wrongly under "nothing is printed". The same list also said `_disposition` copies words into an Evaluation; it actually put them in a refusal message.
+5. The walk now also sees a node handed back, printed or written whole. It added six places: two internal getters and four that handle other kinds of node. None needed a mend.
+6. G-d is one commit: `b5478c8`. The mends and the list that holds them fail on either half alone.
+
+**One thing for you to decide**
+A check line has to carry the falsifier's words, and `verify.check` refuses any other. So `falsifier_checks` now writes no check lines at all for a marked claim, and returns a row `{"claim": id, "kept_out": ...}` instead.
+
+**G-d checks**
+- Red first: 3 failed, 1 passed, as expected.
+- Next run: 2 failed, 42 passed. I had left out your point 3; this was also the check that failed twice in pass 3.
+- After adding it: 44 passed.
+
+**Whole files on `b5478c8`** (each once, behind the heavy lock; last line, EXIT, peak MB; logs in `/home/user/out/b1008/full-<name>.txt`)
+
+| file (`test_`…) | result | EXIT | peak MB |
+|---|---|---|---|
+| research_home_marks | 42 passed | 0 | 2961 |
+| stage5a_context | 19 passed | 0 | 1002 |
+| verify | 53 passed | 0 | 1574 |
+| stage6_swarm | 21 passed, 3 skipped | 0 | 1474 |
+| stage4c_grounding | 11 passed | 0 | 527 |
+| stage3_proposer | 23 passed | 0 | 880 |
+| stage4b_det | 6 passed, 2 skipped | 0 | 205 |
+| stage7d_platform | 5 passed, 1 skipped | 0 | 381 |
+| stage7f_rule_versions | **1 failed, 3 passed** | 1 | 148 |
+| defend | 89 passed | 0 | 844 |
+| rule_ties | 32 passed, 4 skipped | 0 | 1796 |
+| decider_loop | 30 passed | 0 | 3897 |
+| falsifier_checks | 8 passed | 0 | 1384 |
+| build_reads_the_links_once | 2 passed | 0 | 958 |
+| context_differ_group_in_document_order | 1 passed | 0 | 656 |
+| context_parts_with_a_large_head | 1 passed | 0 | 738 |
+| grounding_document_order_and_context_words | 3 passed | 0 | 494 |
+| no_ranking | 4 passed | 0 | 499 |
+| platform_scope | 6 passed | 0 | 539 |
+| no_figure_cuts_a_message_in_the_graph_tools | 3 passed | 0 | 46 |
+| ingest_decisions | **1 failed, 23 passed** | 1 | 2776 |
+| outcome | 20 passed | 0 | 847 |
+| read_driver | 8 passed | 0 | 1071 |
+| stage4b_resolve | 4 passed, 1 skipped | 0 | 588 |
+| take_points_r18_to_r22 | 9 passed | 0 | 42 |
+| thrown_out | 3 passed | 0 | 1004 |
+| thrown_out_records_every_one | 5 passed | 0 | 717 |
+| unread_documents_read_at_current_commit | 1 passed | 0 | 707 |
+| unread_short_lines_dispositions | 4 passed | 0 | 1026 |
+| live_platform | **did not finish** | none | none |
+
+- `ingest_decisions`: `test_the_session_text_names_no_afterwards_node` fails at line 412. It fails at the same line on `a46a1c1`, the commit before my first one, so it was already failing. I did not look for its cause.
+- `stage7f_rule_versions`: the same count as in pass 2, where I traced it to platform commit `ff20103`. I did not trace it again.
+
+**Counts on a scratch copy of the real graph** (removed afterwards; the real graph is unchanged)
+- `mark` as the copy stands is **refused**: `ALL_RESEARCH_IN_ONE_PLACE.md` has not been read into the graph at its current commit (`a85ec8c7bb`). It has to be read in before a real `mark`.
+- Due: 1055 marks (690 own words, 81 table head, 284 list by id). 206 stay, 68 sources are unread, 0 listed ids are missing from the graph.
+- With the refusal lifted on the copy: 1055 new; a second `mark` writes 0.
+
+**The list of 284 by wording**
+- 55: "a total over the four trade days: the test day's figure is in it"
+- 21: "a figure taken across the four trade days: the test day's is in it"
+- The other 208: 4 in words, 153 from reviewer 1016, 51 from reviewer 1026.
+
+**Figures against my limits**
+- About 220 tool calls (limit 250).
+- About 44.3M tokens in total, of which 253k output (limit 4M).
+- About 9.5 h from first start to now, including waits between passes and on the lock (limit 14,400 s).

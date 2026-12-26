@@ -317,3 +317,66 @@ The layer is on none of the three branches yet. Put the entry and the files in t
 - **Locks:** the sweep ran behind both and peaked at 4,466 | 6,363 | 5,335 MB. My other scripts peaked at 1,070 MB or less.
 - **Rules I broke:** four small inline `python3` commands ran without `peak`, and two waits were a plain `sleep 45` and a wait on the sweep's process.
 - I ran no check file and no run. Nothing of 2023-10-18 was opened. No AWS tool was called. I changed nothing in the repositories.
+
+
+## The third part of the same run (2026-12-26, by message: only the three commits `fdff253..655baef`), word for word
+
+# Reviewer run 1024 (Opus), third part: `bf4dc2b`, `1e80dc8`, `655baef` and the table written again
+
+Tip read: `655baef`, clean. Table sha256 `b663ea9b...eb9d`: matches. Counts read 2023-10-02 | 2023-10-03 | 2023-10-17. My script is `/home/user/out/r1024/ka.py`.
+
+## The answer: YES
+
+**The table may be placed, and all of `d061abb..655baef` may be brought in.** I have nothing left for a builder to change first. The merge itself is Greg's. The checks listed at the end have not run on this tip yet; if one goes red, it comes back before anything is built on it.
+
+## 1. K-a, the rounded times
+- **Widest gap: 256 ns** between any two instants that compare equal as doubles at this size.
+- **For these two columns it is 128 ns.** Every stored begin and end time is already a double (a multiple of 256, no exception on the three trade days), so it can stand at most 128 ns after a moment it equals. Anything later by more is refused.
+- **Can a truly later value pass?** By the time alone, yes, within 128 ns. For a peak's end, two other things stop it: the row is placed by `end_position`, and the leak check refuses an `end_position` after the signal's tick. Neither uses the rounded time.
+- **On all placed peaks, each at its own tick:** 4,739 | 5,277 | 4,355 stored times stand after the tick, at most 128 ns. Refused now: 0 | 0 | 0. The one more on 2023-10-17 is the begin time I named before.
+- **Is a check without the door enough? Yes.** The door calls these same two functions: `leakage_check`, which runs `plane_leak` (`serve.py:338`), and `plane_since_rows_check` (`serve.py:390`). The check runs both at the nanosecond of one of the three real questions, and it failed before the change. The other two questions have the same cause, which the count above covers.
+
+## 2. K-b, the 36 columns
+- The table's line names the 22 and the 14, and the module agrees.
+- **Totals, by the module and by the table file's own words, 0 columns differing:** (2646, 35753, 17) | (2626, 35680, 17) | (2646, 39463, 17).
+- No `standing.peak-lives` column is left in the packet's list.
+
+## 3. K-c, the two checks
+Both assert what they did before.
+- **The signal's own tick:** the row is found by its place, exactly one row must have it, and its time must be the signal's. Nothing after it may be placed, as before.
+- **The question's folder:** the row is read through `lay.stored`, and the cells are still compared with pyarrow's own read of the file.
+
+The builder's record shows each passing alone, at 4,213 and 5,434 MB.
+
+## 4. Anything else in the three commits
+- Nothing cut, fixed, ranked or costed, and no new dependency.
+- **One small thing, not a condition:** `test_packet_by_place.py:337` calls `late_cells` without the `rounded` columns. It passes at the four ticks it uses, but could raise a false alarm if someone adds ticks. Pass the entry's `rounded` there when the file is next opened.
+
+## The list
+
+**A builder's:** only line 337 above, when convenient.
+
+**The main session's, in order:**
+1. Place the table with its MANIFEST entry, and set `SOURCE_COMMIT`.
+2. Bring in the commits, and run `test_known_at.py` without the scratch variable.
+3. Run in `test_decider.py`, one `-k` at a time behind both locks:
+   - `test_stored_planes_hold_only_rows_known`
+   - `"names_nothing_of_afterwards and 2023-10-03"`, then `2023-10-17`, then `2023-10-02`
+   - `test_the_door_writes_planes`
+   - `test_a_real_row_known_just_after`
+4. Then the five still owed from my first report:
+   - `test_a_program_is_handed_each_plane`
+   - `test_a_row_of_the_research_trace_first_steps`
+   - `test_a_row_exactly_at_the_previous_moment`
+   - `test_no_text_or_file_a_decider_is_handed`
+   - `test_a_receipt_beside_the_rows`
+5. Run `tests/root/test_research_steps.py` alone. I have seen no run of it on these commits, and `459adcb` changed `root/research_steps.py`.
+6. Then `calc-trade_counts` with its files, and the plan for the standing peaks and the remaking of `research-steps`.
+
+**Greg's:** the merge. Nothing else new.
+
+## What I read
+- **Whole:** the three commits' diff and the builder's third hand-back.
+- **By search only:** `serve.py`, and the callers of the changed functions.
+- **Tool calls:** 6 Bash and this hand-back. My scripts peaked at 321 MB or less, all under `peak`, with no sleep.
+- I ran no check file and no run. Nothing of 2023-10-18 was opened, no AWS tool was called, and I changed nothing in the repositories.
