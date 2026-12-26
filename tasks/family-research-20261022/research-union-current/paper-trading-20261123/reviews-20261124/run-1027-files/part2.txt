@@ -1,0 +1,23 @@
+kept rows 2607 openings 217 Counter({'flow line': 2271, 'paper order': 1090, 'fill': 1068, 'signal': 449, 'question': 217, 'decider reading': 217, 'answer': 217, 'order status': 135, 'status': 2})
+kept manager rows Counter({('CX13', 'suspend additions'): 1, ('CX13', 'release warning'): 1, ('CX13', 'price response unresolved'): 1})
+walk lines 22308 managers laid [('rule-CX13', 8811)]
+followers same in both plans True
+COUNT {'exit_that_closes': 'line_against_the_trade_once_the_dipole_is_with (exit)', 'ticks_of_the_stretch': 2271, 'assumes': 'every start is filled at its own tick', 'not_counted': [], 'from_the_laid_lines': {'starts_that_send_an_order': 200, 'trade_ticks': 107159, 'open_at_the_end': 83, 'trades': 800, 'trade_ticks_with_the_managers': 428636}, 'from_the_stored_lines': {'starts_that_send_an_order': 17, 'trade_ticks': 10551, 'open_at_the_end': 6, 'trades': 68, 'trade_ticks_with_the_managers': 42204}, 'most_open_at_once': 404, 'starts_that_send_an_order': 217, 'trade_ticks': 117710, 'open_at_the_end': 89, 'trades': 868, 'trade_ticks_with_the_managers': 470840}
+G-3 own comparison: packets 568 differ 0
+asks compared at every kept opening 217 | parse kept: differ 0 | speaking lines only: differ 0 {'None': 139, 'g1 stay': 217, 'g2 stay': 216, '[divergence-at-tick]': 39, '[book-against]': 16, '[dipole-against]': 21, '[crossed-quote]': 1, '[same-run]': 1, 'g2 close': 1}
+earlier rows 0 asks ms: now, parse kept, speaking lines [0.126, 0.082, 0.114] | the search for the opening, none found, ms 0.0
+earlier rows 50 asks ms: now, parse kept, speaking lines [1.652, 0.142, 0.113] | the search for the opening, none found, ms 0.003
+earlier rows 200 asks ms: now, parse kept, speaking lines [6.178, 0.335, 0.299] | the search for the opening, none found, ms 0.011
+earlier rows 400 asks ms: now, parse kept, speaking lines [12.663, 0.628, 0.385] | the search for the opening, none found, ms 0.02
+earlier rows 800 asks ms: now, parse kept, speaking lines [27.166, 1.537, 0.85] | the search for the opening, none found, ms 0.041
+earlier rows 1600 asks ms: now, parse kept, speaking lines [60.397, 4.476, 1.479] | the search for the opening, none found, ms 0.094
+earlier rows 2600 asks ms: now, parse kept, speaking lines [97.314, 7.153, 1.893] | the search for the opening, none found, ms 0.163
+walk's journal signals 411 own trades 217
+own trade-ticks 117710 earlier rows at an opening: least, middle, most 1 1628 3163 | row-ticks 169978684 mean rows a trade-tick (for arithmetic only) 1444 | asks hours 1.753
+journal rows kept at the end 3171
+rows walked by the managers' searches 725347671
+kept signal rows placed 443 of 449
+rule-CX13 up 8811 own: ('open at the end of the stretch', None) rule_close: ('open at the end of the stretch', None) journal: [('suspend additions', 8811), ('release warning', 8815), ('price response unresolved', 8815)]
+rss MB 3826
+PEAK wall_s=39.4 peak_mb=3827 rc=0 cmd=python3 /home/user/out/r1027/part2.py
+EXIT 0

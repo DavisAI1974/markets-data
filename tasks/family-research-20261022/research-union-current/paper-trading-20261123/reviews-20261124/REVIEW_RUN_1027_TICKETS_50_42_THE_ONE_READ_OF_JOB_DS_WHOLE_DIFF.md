@@ -197,3 +197,132 @@ This assumes every start is filled at its own tick.
 - **Not as the brief asks:** three short inline `python3` readings were not under `peak`, many read commands were not either, and I used one 20-second `sleep`.
 - Nothing of trade day 2023-10-18 was opened, no AWS tool was called, and nothing was edited, committed or fetched.
 - **Against `run-1027.json`:** about 54 tool calls of 180 (about 47 Bash, 7 Read), this hand-back apart. Last clock reading 02:23:30Z, about 20 minutes of the 180. I cannot see my token total.
+
+## The second part of the same run (2026-12-26, by message: the short read of the nine later commits `237392e..aec7496`), word for word
+
+REVIEWER RUN 1027, PART 2 (tickets 50 and 42). Read to `aec7496` in /home/user/wt/b1019 (tree clean) and platform `7cf28a1` in /home/user/wt/p1019. First clock 2026-12-26T03:11:26Z, last 03:18:11Z.
+
+## Two answers
+
+**(I) May job D with job A under it be brought in: YES.**
+- A trial three-way merge of `f343305` and `aec7496` gives one conflict, `tools/decider/paper_from_rows.py`, one hunk, the `build_session` signature. Keep `gzip_journal=False` in the signature and the `go is None` refusal under it.
+- `tests/agent_program/test_feed_rows.py` and `tools/decider/feed_rows.py` merge by themselves.
+- Markets changed `tools/kgraph/signal_packet.py` heavily since the split, but `row_line`, `_fmt` and `known_at`, which the shared lines rest on, hash the same on both sides.
+- Markets also changed how `feed_rows.Walk` places fact rows (`placing_columns`, `_known`). No check has run on the two together, so the check files need one run on the merged tip.
+
+**(II) May the short run be made on that tip: NO.** Two things change first:
+- **a. The parse of the earlier lines is kept (point 7).** By arithmetic the run as it stands takes about 2.1 to 2.5 hours, past the two hours at which a background command is stopped. With the parse kept it is about 0.5 to 0.8 hours.
+- **b. The claim of `decider_take_where_readable` is registered before any outcome is seen.** The builder says it is not registered. A search of `/home/user/markets-data/graph` for its name found nothing.
+
+With both done I have no other change to ask for. The options as you list them are right: no `--first`, no `rows_at_most`. It stays on Greg's go.
+
+## The eight points
+
+**1. G-1, the managers' firings.**
+- *By reading, the path is right.* `_signal` lays the firing under (rule, trade_id). `_closes` (row_deciders.py:289) takes an `exit` under the same key, and `_evaluate` closes what waits on it. `trade_data: False` rows are left out. A manager that fires with `exit` (CX05, CX06) cannot be closed by its own firing: it gets "no written close" or `BEFORE_ORIGIN`.
+- *One case to know.* `engine.manage` (engine.py:97-101) lets a manager fire again after a `release warning`, under the same trade_id. Two laid starts then wait on one key, and a later `exit` closes both, the released one too. It did not happen in this half hour.
+- *On real rows.* I put 443 of the kept run 9c738b13's 449 signal rows through a fresh driver at their ticks (the other 6 have no tick of the stretch). CX13 at place 8811 is laid and stays open. Its journal rows are `suspend additions` 8811, then `release warning` and `price response unresolved` 8815. That journal holds no manager `exit` either, so the closing path is still unshown on real rows.
+- *The replaced assertion.* It is exact in form, but only its "open" side runs on this data. If managers' closes were lost, it would still pass. The earlier assertion was never green, so nothing that held was given up.
+- *`_reason`.* It is not a hole: `assert not unlaid` fails for any journaled firing or opening that is not laid.
+
+**2. G-2 and F-e, the count.**
+- 217 starts, 117,710 own trade-ticks, 868 trades, 470,840 trade-ticks, 404 most open at once, 89 starts open at the end: the same as my own count. CL01 and CL02 are 17 starts, 68 trades, 42,204 trade-ticks.
+- The default plan is the give-back one, not the decider-call one. I compared them: the managers beside each start are the same in both.
+- It opens the laid lines, the stored CL01 and CL02 ends, the received times through the rows gate, and the platform's rule and plan files. The stored ends are known only afterwards; that is right for planning, and no program of the run reads them.
+- The refusal of 2023-10-18 is in `main` only. `count()` and `stretch_places()` called from Python do not refuse it.
+
+**3. G-3, the shared earlier lines.**
+- My own comparison: the kept journal's 2,607 rows arriving in uneven steps, with openings old and new asked in mixed order at random ticks. 568 packets, 0 differ.
+- A later row cannot change an earlier line. A line is made from its own row alone, the list is only appended to, and a sequence that goes back raises `AlignmentError`. By reading, the session does not write to a row after handing it over, and the programs do not write to a line. I found no writer to a row's `conditions` in the engine, session or execution files.
+
+**4. F-b and G-4, the readers.**
+- `read_record("holds.jsonl")` and `read_events` give a hold call's `options` and `question.offered` back whole.
+- **Two kinds of row do not come back whole from `read_events` (row_deciders.py:169-179):** the closing "paper order" row's `options` (one for each trade closed by a hold call), and a refused call's `answer.options`. Both still hold the small id. `hold_call_read` on that order row is an empty list. Nothing is lost, since `join_entry` restores the entries from the ids. This was my part 1 point; it does not hold the merge or the run.
+- `iter_events` never joins, by design, and neither of the run program's uses of it reads the options.
+- Sizes at 470,840 calls, from G-4's bytes a call: journal about 509 MB gzip (16.0 GB unpacked), `holds.jsonl.gz` about 238 MB (12.5 GB unpacked). The disk has 14 GB free. Both files are past GitHub's 100 MB a file, so they must be cut in parts to be kept.
+
+**5. F-a, F-c, F-d: as written.**
+- F-a checks the refusal on a driver that has seen no tick, and also asserts the real-ticks case; it asserts more than before.
+- F-c: the count by kind comes from the laid starts themselves.
+- F-d is a figure only; nothing is released.
+- **Stale words after F-b:** paper_from_rows.py:224 (`record_files` in the header) and the comment at row_deciders.py:85 still say an entry names "the sha256 of its fixed text". It is now a small whole number, so the run's own header would say something untrue.
+
+**6. How long the short run takes.**
+- *A correction to my part 1:* the earlier lines are cut at the trade's OPENING, so their count is fixed for a trade and does not grow while it is held. A manager's trade has no opening line and is not asked these at all.
+- *The count of earlier rows* comes from the walk's 411 signals, plus 4 orders and 4 fills at each start and the same at each close, every start filled at its own tick. At an opening: least 1, middle 1,628, most 3,163. At the end: 3,171. The kept run journaled 449 signals, so this is slightly low.
+- *Measured today*, ms for the three asks at one hold call:
+
+| Earlier rows | Now | Parse kept | Only the lines that can speak |
+|---|---|---|---|
+| 50 | 1.7 | 0.14 | 0.11 |
+| 400 | 12.7 | 0.63 | 0.39 |
+| 800 | 27.2 | 1.5 | 0.85 |
+| 1,600 | 60.4 | 4.5 | 1.5 |
+| 2,600 | 97.3 | 7.2 | 1.9 |
+
+- *Hours*, each trade at its own count of rows:
+
+| Part | Hours |
+|---|---|
+| The asks, 117,710 own trade-ticks | 1.75 |
+| The rest of a hold call, 470,840 at about 2.6 to 4.2 ms (the builder's 50-row timings) | 0.34 to 0.55 |
+| The managers' search for an opening they do not have (725 million rows walked) | about 0.01 |
+| The start, and two passes over the 16 GB journal at the end | about 0.05 to 0.2, an estimate, not measured |
+| **All** | **about 2.1 to 2.5** |
+
+- With the parse kept, the asks fall to about 0.13 hours and the whole to about 0.5 to 0.8.
+- *Memory:* expect about 3.5 to 4.2 GB, so both locks. The kept run's high water was 3.4 GB and the 50-row check's 3.8 GB. What grows with the run is small beside the loaded day. This is an estimate.
+
+**7. What makes the asks not grow, for a builder.**
+- *Where the lines are parsed:*
+  - `decider_v2._fields`, called for every signal, paper order and fill line in `_decide` (decider_v2.py:121).
+  - It is reached from `closing_options.py` three times a call: `_g1` through `_ground(prior="all")`; `_g2` through `_ground(prior="not_suspend")`, where line 199 parses every line once and `decide` parses them again; and `compare_with_whole` through `whole_packet` (line 427).
+  - The other grounds hand no earlier lines.
+- *The mend:*
+  - Keep one parse per journal line, keyed by the line's whole text, in `closing_options.py`. It holds only `journal#`, `porder:` and `pfill:` lines; state lines and the carried signal line change every tick and are not kept. Line 199 uses it.
+  - `decide` is asked through one helper that has `decider_v2._fields` read the kept parse for that call and puts the plain one back in a `finally`. `decider_v2.py` stays byte for byte. By reading, `decide` only reads the mappings it gets.
+- *Proof I ran:* at all 217 openings of the kept journal, each at another tick, the answers of `_g1`, `_g2`, `compare_with_whole` and `decide` on the whole packet. **0 differ.** The answers include `[same-run]`, `[crossed-quote]`, `[divergence-at-tick]`, `[dipole-against]` and `[book-against]`. **`[suspended-additions]` never says close on these rows**, so that branch was compared only on its "stay".
+- *The check to write:*
+  - That same comparison, byte for byte.
+  - The packet's bytes unchanged after the asks, and `_fields` back to the plain one after a raise.
+  - The kept parses no more than the journal rows.
+  - The ms at 50, 400 and 2,607 rows printed, not asserted.
+- *What a decider is handed does not change.* The faster way in the last column hands `decide` fewer lines. It gave the same answers too (0 of 217 differ), but it changes what the "whole packet" of the comparison holds, so I do not propose it.
+- What growth remains with the parse kept is the walk over the lines, about 7 ms at 2,600 rows.
+
+**8. Checks and rules.**
+- No check asserts less, apart from the G-1 limit in point 1. `test_dc` moves from (name, sha256) to id and name, and the new read-back check compares every entry with the entry as made.
+- As in part 1, a rule's lost close is not caught: with CL09's closes lost, the tests passed on `237392e`, and the new check covers managers only.
+- I found nothing cut, ranked, pooled or costed, and no fixed count of ticks used as a start, a hold or an exit. The walk's figures pinned in `test_fe` are a check's expected counts. No AWS or new outside dependency.
+
+## One list
+
+**A builder's, before the run**
+1. The parse kept per journal line in `closing_options.py`, with the check of point 7.
+2. The stale words at paper_from_rows.py:224 and row_deciders.py:85.
+
+**A builder's, not holding the merge or the run**
+
+3. `read_events` joins the "paper order" rows' `options` and a refused call's `answer.options`.
+4. `count()` and `stretch_places()` refuse 2023-10-18 themselves.
+5. The line cited at closing_pieces.py:74 for `run.origin_tick` has moved.
+6. A check of a manager's own `exit` closing a laid start, on a stretch where a real one is journaled; and what a released manager's first laid start should do when the same trade_id fires again.
+7. A check that fails when a rule's own closes are lost.
+
+**The main session's**
+
+8. The merge as in (I), then each check file once on the merged tip, behind both locks.
+9. Register the claim before the run.
+10. The go file without `rows_at_most`, its `given_by` not beginning "a check"; no `--first`.
+11. The run behind both locks. The journal and `holds.jsonl.gz` cut in parts to be kept.
+12. The performance auditor's row for this run.
+
+**Greg's**
+
+13. The merge.
+14. The go for the short run.
+
+## What I read only in part, and my calls
+- **Read whole:** the nine commits (tools and tests), hand-back 4, your message. **In part:** `row_deciders.py`, `closing_options.py`, `decider_v2.py`, `after_stretch.py`, `paper_from_rows.py`, and the platform's `engine.py`, `session.py`, `paper_execution.py`. **Of Markets since the split:** the whole diff of `feed_rows.py` and `paper_from_rows.py`; for `signal_packet.py` only its changed names and the hash of three functions.
+- **Tool calls in part 2:** 22, and this hand-back. One script, `/home/user/out/r1027/part2.py`, run twice behind both locks: the first stopped on a fault of my own in sorting; the second ended 0 at 3,827 MB. Its output is `/home/user/out/r1027/part2.txt`. I ran no check file, no run and no order, and opened nothing of 2023-10-18.
+- **One thing to disclose:** the trial merge (`git merge-tree --write-tree`) wrote loose objects into the Markets object store. No branch, index or file changed.
