@@ -150,3 +150,89 @@ The other ten also name the loader, and all exit 0:
 | Sub-agents, graph writes | 0 | 0 |
 
 The count of 17 above is the right one; the "16 files" line leaves out the closing-pieces file. Nothing of trade day 2023-10-18 was opened and no AWS tool was used.
+
+## Hand-back 3 (after the third message: H-5 committed `7620efa`, and `b7117b7` for a check its H-3 had left red)
+
+H-5 is done and the check on the platform's rule files is green on the real record. Tip `b7117b7` on `b1009suite` in `/home/user/wt/b1009`, tree clean, nothing pushed.
+
+**One fault of mine first:** my H-3 commit (`38a4431`), which you have already taken, left a check red that I had not run in the second pass. It was `test_no_figure_cuts_a_message_in_the_graph_tools.py`: the `break` in `ingest_agent_runs._not_standing` was not in its named list. `b7117b7` adds that one line with its reason (the search for an id's first line not yet standing; that line and every later one are given, so no data is cut). It adds an entry to the check's list and removes no assertion. Bring it in with H-5.
+
+**Commits**
+- `7620efa` (H-5): `_claimed_tokens` credits a commit only where `Markets`, `markets-data`, `paper-trading-platform` or `platform` stands directly before it or before its list. A list goes on over ",", "and", "then" and "to", each commit with or without a note in brackets. `CLAIM_WORDS` ("committed", "pushed") is gone. It also adds two checks to `test_ingest_artifacts.py`, one of which names every token that falls away, run by run (`FALLS_AWAY`, the old program at `b157f32` against the new one on record `fa6d6962`).
+- `b7117b7`: the named `break` above.
+
+**Effect on who made what:** of 909 listed artifacts and heads, 5 change, and I judge all 5 right.
+
+| Artifact | Before | After |
+|---|---|---|
+| `paper_platform/rules/CL16.json` | run 1009 | outside the agent runs |
+| platform working-branch head `43bd591` | not settled (runs 1009 and 1013) | outside |
+| `run-plans/run-0190.json`, `0191.json`, `0192.json` (commit `a3b0687`) | run 192 | main session (the commit is older than the run) |
+
+**What falls away** (old rule 188 run-and-token credits, new rule 112, so 76 gone)
+- 7 of the 76 are still credited by the line's own fields.
+- 24 are not commits (dates such as `20261124`, branch ids, a paper run id).
+- 45 are commits that no field holds. None of them other than the 5 cases above is a listed artifact or head today.
+
+**Please look at this.** 25 of the 45 read to me as the run's own work. The rule you gave drops them because the repository word is not directly before them. If any of them is later listed as an artifact, it will read "made outside the agent runs". I kept your rule because I could judge each one.
+
+| Run (record line) | Commits | Why it falls away |
+|---|---|---|
+| 77 (L80) | `9637393` | "Committed before the stop: …", no repository word |
+| 80 (L92) | `53d46c9` | "Markets a5b0242, the manual commit, …", other words break the list |
+| 114 (L256) | `ef55c31` | "(…; ef55c31 on the way)", inside the note |
+| 194 (L243) | `f9b1920` | listed behind "for points a to e together" |
+| 212 (L273) | `3336512`, `6d8a1d9` | each given as "point N … (hash)" |
+| 213 (L276) | `d2715be` | same form |
+| 242 (L319) | `9313f7f`, `db94e6f`, `7a0230c`, `7abbc2e`, `dcbf7dd`, `dca205b` | "the platform's branch X (…)" |
+| 287 (L457) | `23444fd` | "the fix … (23444fd)" |
+| 294 (L433) | `fbe40a3` | "Markets tip fbe40a3" |
+| 327 (L508) | `a20374e`, `c19f5b3`, `9e56eca`, `3947029`, `7484932`, `2e522b3`, `e2910a0` | "(a20374e)" and "points [1] to [7] (…)" |
+| 491 (L1020) | `bdb2c55` | "; bdb2c55: context.py …" |
+| 916 (L1082) | `1a96302` | "committed in its working copy on 1a96302" (the time is during the run) |
+| 918 (L1034) | `11cb895` | "N12 (11cb895)" |
+
+13 are merge commits, named as "merge X", "merged head X", "tip X" or "under merge X":
+
+| Run (record line) | Commit |
+|---|---|
+| 128 (L165) | `cd9c7fd` |
+| 130 (L177) | `74006f2` |
+| 137 (L180) | `931b2b3` |
+| 147 (L172) | `b12d8ef` |
+| 194 (L243) | `8715471` |
+| 195 (L242) | `0abcb7d` |
+| 221 (L381) | `a6a4213` |
+| 321 (L473) | `9ac0ea5` |
+| 468 (L773) | `c5cab97` |
+| 470 (L807) | `ce6deb7` |
+| 491 (L1020) | `8920669` |
+| 560 (L1019) | `6549e44` |
+| 919 (L1541) | `d7fe0a7` |
+
+7 are only mentioned, so they are rightly gone:
+
+| Run (record line) | Commits | What they are |
+|---|---|---|
+| 192 (L228) | `557a3b0`, `a3b0687` | a range it checked |
+| 213 (L276) | `4f0757c` | the base of a kept patch |
+| 995 (L1632) | `2a84c8f` | the base of its branch |
+| 1009 (L1645) | `43bd591`, `ff20103` | platform commits it reported on |
+| 1013 (L1646) | `43bd591` | platform commit it reported on |
+
+**Checks** (outputs in `/home/user/out/b1009/`)
+
+| Check file | Ran on | Last line | EXIT | Peak MB |
+|---|---|---|---|---|
+| `test_ingest_artifacts.py`, whole | `7620efa` | 35 passed in 937.67s | 0 | 1,294 |
+| `test_ingest_decisions.py`, whole, heavy lock | `7620efa` | 24 passed in 132.47s | 0 | 2,778 |
+| `test_no_figure_cuts_a_message_in_the_graph_tools.py` | `7620efa` | 1 failed, 2 passed | 1 | 47 |
+| same, after the named line | what became `b7117b7` | 3 passed in 0.68s | 0 | 47 |
+| `test_no_ranking.py` | `b7117b7` | 4 passed in 6.05s | 0 | 500 |
+| `test_no_sandbox_results.py` | `b7117b7` | 3 passed in 3.44s | 0 | 253 |
+
+The one red run was its first failure, and it passed after one fix. `b7117b7` changes only that check file, so the two long results still stand for the tip. `7620efa` was committed after a selection of 8 checks in `test_ingest_artifacts.py` ended green in an earlier call; the whole file ran after the commit.
+
+**Read only in part:** I read each dropped credit's sentence, cut to a short stretch around the commit, not the whole run lines.
+
+**Count against plan:** about 142 tool calls of 250 and about 125 model calls of 250. Tokens, cache reads included, were about 29.4 million at 01:42 UTC, past the 4,000,000 plan. Wall clock is past 14,400 s (run started 17:20 on 2026-12-25; last read 01:43 on 2026-12-26). The commit trailer is the one the common head gives (`Claude Fable 5.2`).
