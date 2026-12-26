@@ -523,3 +523,36 @@ for what it says, and none has been read for that.
 **ONE RULE OF THE COUNTS SAID EXACTLY (the counts' own check found the two methods apart on it).** Under "the first of a way out and the count
 turning", a line counted apart (not with the trade at the origin; no start) HAS NO CLOSING TICK, as under the count turning alone; a line closed at
 the origin or with no life at the quote closes at the way out's own tick.
+
+## THIRD NOTE OF 2026-12-26 (forty-sixth session): WHAT THE COUNTS PROGRAM'S OWN RUNS AND CHECK ADDED, AND A FIRST LOOK TAKEN ON HIS ASK
+
+**(1) THE COUNT AT THE ORIGIN IS A MEMBER ON THE CALLS** (the second note's F1 carried through): `count_at_the_origin_with_less_against_<form>`, the
+count on the line `origin_last_call_line` names, turned to the call's way, in each of the 51 forms; the ways out with the count turning are laid on
+it and not on the count at the call's own place (which is laid under the ten). The calls so lay 242 members on each trade day (the starts 294).
+
+**(2) ONE RULE FOR A CLOSING TICK, everywhere in the counts:** only a line that closed has one (above, unchanged, below, no own-side quote, closed at
+the origin, no life at the quote); a line open or counted apart has none. Beside the distinct closing ticks stand THE DISTINCT ORIGINS.
+
+**(3) A COLUMN EMPTY ON EVERY LINE OF A TRADE DAY** is stored in the starts table with no type of its own (2023-10-03: 7 columns; 2023-10-17: 35; all
+of the count turning at one tenth of one standing: on that trade day no start had that count on its side and saw it turn). The counts program reads
+it as empty: every line stands in its group "empty".
+
+**(4) THE CHECK OF THE COUNTS** (5 tests on the real stored files: every line's group made again by a plain sort and exact fractions; rows of the
+first lays counted again line by line, the slid counts and spreads with them; the profile; the receipt) passed on all three research trade days. It
+stopped the program four times before that, each said in reviewer run 1058's brief.
+
+**(5) A FAULT OF SECTION 5 SEEN IN THE FIRST LOOK:** beside a way out that itself depends on the member laid (the count turning and "the first of a
+way out and the count turning", laid by the count's own sign; a later-known member read from its own tick) THE SLID COUNT SAYS NOTHING: a slid line
+is counted apart about half the time, so the count stands outside its slid counts by construction. Such a row's side is not read. What comparison is
+fair there is put to reviewer run 1058 and is said here when it is settled.
+
+**(6) A FIRST LOOK WAS TAKEN BEFORE THE REVIEWER'S READ OF THE COUNTS PROGRAM, ON GREG'S ASK** ("So what did it find on the one trade day"): trade day
+2023-10-02 only; S10, S1, the look-ahead, and (laid later by the same function, on his word "pair that with the look ahead") the size at the best
+quote beside one form of the count. It is on its own page, `FIRST_LOOK_AT_20231002_NOT_A_FINDING_20261226.md`, and is not a finding. So from here on
+the main session HAS SEEN results of 2023-10-02 for those stacks; the claims of section 5 were in git before any table existed and are not changed.
+One of them read the wrong way round on that trade day (S3: no life at the quote stood more often where the size leaned WITH the trade): it stays as
+written, with that beside it.
+
+**(7) WHERE THE READING BEGINS (Greg, the same day):** "start with Desktops initial research stacks and make adjustments from there instead of
+reinventing the wheel": the architect's own stacks as he built them, laid on these tables by the one function that lays a count, then adjusted piece
+by piece; S1 to S10 stand beside. None of his figures is entered.

@@ -1,0 +1,277 @@
+{
+ "files": {
+  "research-fitting-calls-20231017.parquet": {
+   "lines": 6413,
+   "columns": 786,
+   "sha256": "b88652367c289af556ddf3d332403be5168abc13b97d8fe860dec64cff69b5d2"
+  },
+  "research-fitting-starts-20231017.parquet": {
+   "lines": 22180,
+   "columns": 1029,
+   "sha256": "41c9ca97c42cfc8bfbc3a9068a3796b2e8cc39215d18f7af31a965f6e154ad0d"
+  }
+ },
+ "counts": {
+  "calls": {
+   "line20, up": {
+    "lines": 2057,
+    "flips": 1537,
+    "came_from": {
+     "the other side": 831,
+     "zero or empty": 1226
+    },
+    "began_by": {
+     "a trade": 1152,
+     "trades leaving": 905
+    },
+    "seen_at_its_tick": 1811,
+    "no_way_out_read": {
+     "no start: its level broke inside the start's own event": 16,
+     "not seen at its tick: the line had left the call's side by then": 246,
+     "the ways out are read": 1795
+    },
+    "low_is": {
+     "in the old stretch": 1082,
+     "the call's own print": 633,
+     "the print standing before the stretch": 342
+    },
+    "with_a_line_of_the_lows_table": 1375,
+    "with_no_start_standing": 0
+   },
+   "line20, down": {
+    "lines": 2046,
+    "flips": 1536,
+    "came_from": {
+     "the first read": 1,
+     "the other side": 830,
+     "zero or empty": 1215
+    },
+    "began_by": {
+     "a trade": 1040,
+     "trades leaving": 1006
+    },
+    "seen_at_its_tick": 1760,
+    "no_way_out_read": {
+     "no start: its level broke inside the start's own event": 12,
+     "not seen at its tick: the line had left the call's side by then": 286,
+     "the ways out are read": 1748
+    },
+    "low_is": {
+     "in the old stretch": 1186,
+     "the call's own print": 552,
+     "the print standing before the stretch": 308
+    },
+    "with_a_line_of_the_lows_table": 1336,
+    "with_no_start_standing": 1
+   },
+   "line60, up": {
+    "lines": 1168,
+    "flips": 889,
+    "came_from": {
+     "the other side": 509,
+     "zero or empty": 659
+    },
+    "began_by": {
+     "a trade": 612,
+     "trades leaving": 556
+    },
+    "seen_at_its_tick": 1039,
+    "no_way_out_read": {
+     "no start: its level broke inside the start's own event": 6,
+     "not seen at its tick: the line had left the call's side by then": 129,
+     "the ways out are read": 1033
+    },
+    "low_is": {
+     "in the old stretch": 671,
+     "the call's own print": 291,
+     "the print standing before the stretch": 206
+    },
+    "with_a_line_of_the_lows_table": 816,
+    "with_no_start_standing": 1
+   },
+   "line60, down": {
+    "lines": 1142,
+    "flips": 889,
+    "came_from": {
+     "the first read": 1,
+     "the other side": 502,
+     "zero or empty": 639
+    },
+    "began_by": {
+     "a trade": 539,
+     "trades leaving": 603
+    },
+    "seen_at_its_tick": 985,
+    "no_way_out_read": {
+     "no start: its level broke inside the start's own event": 4,
+     "not seen at its tick: the line had left the call's side by then": 157,
+     "the ways out are read": 981
+    },
+    "low_is": {
+     "in the old stretch": 724,
+     "the call's own print": 229,
+     "the print standing before the stretch": 189
+    },
+    "with_a_line_of_the_lows_table": 781,
+    "with_no_start_standing": 1
+   }
+  },
+  "starts": {
+   "at the low, up": {
+    "lines": 4977,
+    "no_start": 162,
+    "with_a_last_call_of_the_dipole": 4977,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 4976,
+    "with_a_first_going_back": 4815,
+    "the_way_back_in": {
+     "after bail 2 closed": 3228,
+     "bail 2 never closed": 8,
+     "before bail 2 closed": 1406,
+     "none": 335
+    },
+    "a_back_start_after": {
+     "none": 4977
+    }
+   },
+   "at the low, down": {
+    "lines": 4896,
+    "no_start": 187,
+    "with_a_last_call_of_the_dipole": 4896,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 4895,
+    "with_a_first_going_back": 4707,
+    "the_way_back_in": {
+     "after bail 2 closed": 3744,
+     "bail 2 never closed": 34,
+     "before bail 2 closed": 801,
+     "none": 317
+    },
+    "a_back_start_after": {
+     "none": 4896
+    }
+   },
+   "above, up": {
+    "lines": 2830,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 2830,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 2829,
+    "with_a_first_going_back": 2829,
+    "the_way_back_in": {
+     "after bail 2 closed": 1923,
+     "bail 2 never closed": 1,
+     "before bail 2 closed": 768,
+     "none": 138
+    },
+    "a_back_start_after": {
+     "none": 2830
+    }
+   },
+   "above, down": {
+    "lines": 2829,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 2829,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 2829,
+    "with_a_first_going_back": 2828,
+    "the_way_back_in": {
+     "after bail 2 closed": 2298,
+     "bail 2 never closed": 16,
+     "before bail 2 closed": 402,
+     "none": 113
+    },
+    "a_back_start_after": {
+     "none": 2829
+    }
+   },
+   "higher, under the low, up": {
+    "lines": 614,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 614,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 614,
+    "with_a_first_going_back": 614,
+    "the_way_back_in": {
+     "after bail 2 closed": 479,
+     "before bail 2 closed": 93,
+     "none": 42
+    },
+    "a_back_start_after": {
+     "none": 614
+    }
+   },
+   "higher, under the low, down": {
+    "lines": 622,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 622,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 622,
+    "with_a_first_going_back": 622,
+    "the_way_back_in": {
+     "after bail 2 closed": 516,
+     "before bail 2 closed": 41,
+     "none": 65
+    },
+    "a_back_start_after": {
+     "none": 622
+    }
+   },
+   "higher, under the higher low, up": {
+    "lines": 583,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 583,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 583,
+    "with_a_first_going_back": 583,
+    "the_way_back_in": {
+     "none": 583
+    },
+    "a_back_start_after": {
+     "none": 583
+    }
+   },
+   "higher, under the higher low, down": {
+    "lines": 586,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 586,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 586,
+    "with_a_first_going_back": 586,
+    "the_way_back_in": {
+     "none": 586
+    },
+    "a_back_start_after": {
+     "none": 586
+    }
+   },
+   "back, up": {
+    "lines": 2142,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 2142,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 2142,
+    "with_a_first_going_back": 2142,
+    "the_way_back_in": {
+     "none": 2142
+    },
+    "a_back_start_after": {
+     "bail 2 of its low's start at the low had closed before": 1376,
+     "it had not closed": 674,
+     "it never closed": 7,
+     "that start is no start": 85
+    }
+   },
+   "back, down": {
+    "lines": 2101,
+    "no_start": 0,
+    "with_a_last_call_of_the_dipole": 2101,
+    "with_a_next_call_of_the_dipole_to_the_trades_side": 2101,
+    "with_a_first_going_back": 2100,
+    "the_way_back_in": {
+     "none": 2101
+    },
+    "a_back_start_after": {
+     "bail 2 of its low's start at the low had closed before": 1570,
+     "it had not closed": 420,
+     "it never closed": 19,
+     "that start is no start": 92
+    }
+   }
+  }
+ },
+ "seconds": 55.2
+}
+PEAK seconds=55.7 mb=2019 rc=0
+EXIT=0

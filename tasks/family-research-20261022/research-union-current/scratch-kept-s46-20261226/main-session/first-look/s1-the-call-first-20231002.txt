@@ -1,0 +1,182 @@
+20231002 starts C, S1 | way out: x1 | read from: end of the exchange event | each tenth: above/below (slid side of above, a=above every slid count, b=below, i=inside), then [distinct closing ticks]
+
+next_call_with_or_the_level_broke_first & next_call_with_prints_standing
+  down | above                         the call came, the level never broke     1/0i[1]  8/0a[6]  3/0i[4]  3/0i[7]  7/0i[6]  7/0a[2]  6/1i[4]  -  5/2i[3]  4/12i[3]
+  down | above                         the call first                           2/6i[8]  24/13i[31]  12/9i[23]  29/19i[49]  35/32b[56]  52/32i[57]  44/18i[35]  37/28i[21]  47/19i[25]  26/42i[10]
+  down | above                         the level broke first                    1/14i[5]  6/2i[4]  1/0i[2]  3/1i[6]  9/25i[16]  21/9i[21]  24/13i[25]  54/24a[15]  63/29i[23]  89/100i[12]
+  down | at the low                    at one tick                              -  0/1i[1]  -  -  -  -  -  -  -  -
+  down | at the low                    empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0b[0]  0/0b[0]
+  down | at the low                    the call came, the level never broke     2/0i[1]  5/0i[5]  3/1i[6]  5/0i[8]  8/0i[6]  7/0a[2]  6/1i[4]  5/0i[2]  0/2i[1]  4/13i[3]
+  down | at the low                    the call first                           4/8i[12]  39/28i[55]  22/19i[44]  33/25i[57]  41/37i[60]  50/35i[54]  48/19i[36]  38/30i[23]  47/20i[22]  28/42i[10]
+  down | at the low                    the level broke first                    2/30b[10]  18/5i[9]  4/12i[12]  17/8b[24]  42/73i[45]  70/38i[42]  68/28i[31]  123/45i[22]  114/63i[22]  160/185i[12]
+  down | back                          the call came, the level never broke     1/0i[1]  3/0i[3]  1/0i[4]  2/1i[7]  4/0i[4]  8/0i[3]  6/3i[5]  3/0i[1]  3/5i[3]  5/9i[3]
+  down | back                          the call first                           2/7i[8]  18/10i[19]  8/4i[11]  14/10i[27]  14/26b[41]  31/23i[47]  25/16b[30]  26/17i[27]  33/20i[25]  23/23i[9]
+  down | back                          the level broke first                    1/4i[3]  2/0i[3]  -  1/1i[5]  3/17i[10]  16/3a[15]  5/7i[14]  42/8i[18]  31/17i[23]  42/53i[12]
+  down | higher, under the higher low  the call came, the level never broke     -  -  3/0i[2]  1/0i[1]  1/0i[1]  0/0i[0]  1/0i[2]  1/0i[1]  1/0i[1]  1/3i[3]
+  down | higher, under the higher low  the call first                           0/2i[1]  0/2i[3]  0/0i[3]  0/0i[3]  4/3i[6]  3/3i[6]  8/4i[14]  11/5i[17]  5/4i[8]  9/9i[12]
+  down | higher, under the higher low  the level broke first                    0/2i[1]  -  -  -  0/0i[1]  0/5i[2]  -  0/1i[1]  4/1i[4]  7/7i[9]
+  down | higher, under the low         the call came, the level never broke     -  0/0i[1]  3/0i[2]  1/0i[1]  1/0i[1]  0/0i[0]  2/0i[3]  2/1i[3]  1/1i[2]  1/4i[3]
+  down | higher, under the low         the call first                           0/5i[1]  0/2i[3]  0/0i[3]  0/0i[3]  5/2i[7]  3/3i[6]  8/5i[12]  10/5i[17]  6/5i[10]  12/10i[13]
+  down | higher, under the low         the level broke first                    0/1i[1]  -  -  -  -  0/5i[1]  -  -  3/0i[3]  4/5i[7]
+  up | above                           at one tick                              -  -  -  1/0i[1]  -  -  -  -  -  -
+  up | above                           the call came, the level never broke     -  -  -  2/0i[1]  0/1i[1]  1/0i[1]  -  -  -  -
+  up | above                           the call first                           8/0i[5]  7/26i[21]  19/13i[35]  22/36i[55]  36/32i[60]  27/27i[36]  35/23i[38]  74/42a[28]  40/21i[18]  0/36b[6]
+  up | above                           the level broke first                    13/0i[4]  0/3i[3]  4/1i[5]  0/19i[6]  10/5i[14]  19/9i[15]  17/12i[23]  36/43i[24]  57/18i[17]  0/183b[6]
+  up | at the low                      at one tick                              -  0/0i[0]  1/0i[1]  0/0i[0]  -  -  -  -  -  -
+  up | at the low                      empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0b[0]
+  up | at the low                      the call came, the level never broke     -  2/0i[2]  -  1/0i[1]  -  1/0i[1]  -  -  -  -
+  up | at the low                      the call first                           8/13i[10]  22/33i[44]  27/32i[58]  32/55i[72]  42/33i[63]  38/28i[41]  34/27i[36]  74/43a[26]  40/22i[16]  0/38b[7]
+  up | at the low                      the level broke first                    26/2a[6]  12/14i[9]  5/9i[17]  10/41i[25]  33/19a[38]  61/29a[39]  42/34i[32]  98/94a[25]  115/48i[16]  0/281b[7]
+  up | back                            at one tick                              -  -  -  0/0i[0]  -  -  -  -  -  -
+  up | back                            the call came, the level never broke     -  -  -  0/0i[0]  0/1i[1]  1/0i[1]  -  -  -  -
+  up | back                            the call first                           7/3i[8]  6/12i[12]  13/7i[21]  15/21i[36]  29/21i[46]  20/16i[35]  28/26i[36]  30/31i[29]  28/24i[22]  0/16b[8]
+  up | back                            the level broke first                    6/0i[3]  1/3i[4]  0/2i[3]  0/6i[4]  2/4i[7]  10/2i[13]  10/11i[18]  14/10i[19]  46/22a[19]  0/90b[8]
+  up | higher, under the higher low    the call first                           0/0i[2]  0/0i[0]  0/1i[2]  3/0a[3]  2/3i[5]  4/5i[9]  0/3i[3]  6/2i[7]  8/8a[11]  1/6b[10]
+  up | higher, under the higher low    the level broke first                    1/0i[1]  0/1i[1]  0/0i[0]  -  0/2i[2]  -  0/0i[1]  1/0i[2]  2/2i[5]  1/12i[6]
+  up | higher, under the low           the call first                           1/0i[3]  0/2i[1]  0/1i[2]  4/0i[3]  2/4i[7]  4/5i[9]  0/3i[3]  7/2a[8]  8/11i[12]  1/7b[10]
+  up | higher, under the low           the level broke first                    -  -  0/0i[0]  -  0/1i[1]  -  -  1/0i[1]  2/1i[3]  1/11i[6]
+
+next_call_with_or_the_level_broke_first & next_call_with_contracts_its_way_standing
+  down | above                         the call came, the level never broke     7/2i[3]  7/0i[7]  3/0i[3]  3/0i[4]  1/0i[3]  6/0i[5]  2/1i[2]  11/0a[5]  0/4i[2]  4/8i[3]
+  down | above                         the call first                           39/27i[35]  29/17i[41]  14/15i[23]  16/16b[32]  15/10b[28]  20/29b[43]  42/31i[39]  55/30i[38]  57/22i[26]  21/21i[12]
+  down | above                         the level broke first                    11/31i[11]  17/7i[8]  3/16i[6]  1/2b[8]  0/0i[1]  8/5i[12]  12/18i[18]  56/15i[27]  78/33a[25]  85/90i[14]
+  down | at the low                    at one tick                              -  -  -  -  0/1i[1]  -  -  -  -  -
+  down | at the low                    empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0i[0]  0/0b[0]
+  down | at the low                    the call came, the level never broke     7/2i[3]  5/0i[6]  2/0i[1]  5/0i[7]  1/0i[5]  8/0i[4]  2/2i[3]  11/0i[5]  0/5i[2]  4/8i[3]
+  down | at the low                    the call first                           33/33i[33]  32/26i[43]  16/13i[25]  26/28b[47]  23/17b[48]  45/45i[58]  41/32i[45]  55/28i[36]  55/22a[25]  24/19i[10]
+  down | at the low                    the level broke first                    28/73i[20]  37/17i[17]  9/31i[12]  5/11b[17]  11/12b[21]  41/29i[29]  67/45i[35]  119/44i[36]  156/86a[26]  145/139i[12]
+  down | back                          the call came, the level never broke     6/5i[4]  3/0i[5]  1/0i[2]  1/1i[3]  1/0i[2]  4/1i[5]  3/2i[3]  9/0i[5]  3/4i[3]  5/5i[3]
+  down | back                          the call first                           20/17i[28]  18/15i[25]  10/13i[16]  9/7i[22]  12/7i[21]  16/20b[30]  22/19i[34]  29/22i[34]  36/22i[26]  22/14i[12]
+  down | back                          the level broke first                    4/18i[8]  7/1i[5]  2/4i[4]  2/1i[5]  0/1i[1]  5/1i[8]  9/8i[14]  34/7i[21]  30/24i[24]  50/45i[15]
+  down | higher, under the higher low  the call came, the level never broke     1/0i[1]  1/0i[1]  1/0i[1]  -  2/0i[1]  0/0i[1]  1/0i[1]  -  2/0i[2]  1/3i[3]
+  down | higher, under the higher low  the call first                           6/0i[8]  4/2i[8]  1/1i[4]  1/2i[2]  2/5i[4]  0/2i[3]  1/4i[9]  9/4i[13]  8/4i[11]  8/8i[11]
+  down | higher, under the higher low  the level broke first                    0/5i[1]  -  0/0i[0]  0/2i[1]  -  -  0/0i[1]  0/0i[1]  2/0i[2]  9/9i[12]
+  down | higher, under the low         the call came, the level never broke     2/1i[3]  1/0i[1]  1/0i[2]  -  2/0i[1]  0/0i[1]  1/0i[1]  0/1i[1]  3/0a[3]  1/4i[3]
+  down | higher, under the low         the call first                           6/0i[7]  4/1i[7]  1/1i[4]  1/5i[2]  2/5i[4]  0/1i[2]  1/5b[11]  8/4i[12]  8/4i[11]  13/11i[16]
+  down | higher, under the low         the level broke first                    0/5i[1]  -  -  0/1i[1]  -  -  -  -  2/0i[2]  5/5i[8]
+  up | above                           at one tick                              -  -  -  1/0i[1]  -  -  0/0i[0]  -  -  -
+  up | above                           the call came, the level never broke     -  -  -  2/0i[1]  -  -  0/1i[1]  1/0i[1]  -  -
+  up | above                           the call first                           54/23a[41]  23/35i[43]  15/8i[16]  14/41i[34]  23/31i[39]  34/25i[43]  20/24i[30]  46/8a[24]  20/30i[22]  19/31i[10]
+  up | above                           the level broke first                    6/5i[7]  1/22i[6]  13/2i[6]  6/9i[8]  11/8i[11]  6/4i[13]  6/20i[16]  41/5a[20]  30/53b[21]  36/165i[10]
+  up | at the low                      at one tick                              -  -  -  1/0i[1]  -  -  0/0i[0]  -  -  -
+  up | at the low                      empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0b[0]  0/0b[0]
+  up | at the low                      the call came, the level never broke     -  -  -  2/0i[2]  1/0i[1]  0/0i[0]  -  1/0i[1]  -  -
+  up | at the low                      the call first                           58/36a[44]  27/36i[45]  23/32i[35]  29/52i[57]  26/40i[54]  42/24i[50]  34/29i[37]  38/12a[22]  26/30i[19]  14/33i[9]
+  up | at the low                      the level broke first                    13/24i[18]  25/26i[15]  17/11i[14]  29/44i[25]  26/21i[31]  25/15i[31]  62/45i[31]  73/23i[22]  58/122i[18]  74/240i[9]
+  up | back                            at one tick                              -  -  -  -  -  -  0/0i[0]  -  -  -
+  up | back                            the call came, the level never broke     -  -  -  -  -  -  0/1i[1]  1/0i[1]  -  -
+  up | back                            the call first                           28/17a[32]  13/15i[26]  7/4i[9]  12/31i[30]  19/20i[32]  16/23i[33]  20/20i[33]  31/6a[25]  15/25i[20]  15/16i[13]
+  up | back                            the level broke first                    2/5i[4]  0/4i[4]  6/2i[5]  1/5i[7]  12/3i[10]  2/3i[8]  3/7i[11]  23/6a[19]  18/41i[16]  22/74i[13]
+  up | higher, under the higher low    the call first                           4/5i[8]  8/3a[9]  2/0i[3]  0/0i[2]  0/1i[2]  2/7i[8]  0/4i[3]  1/2i[3]  2/0i[3]  5/6i[11]
+  up | higher, under the higher low    the level broke first                    -  0/2i[1]  0/1i[2]  1/0i[1]  -  0/0i[1]  -  1/1i[3]  1/0i[1]  2/13i[9]
+  up | higher, under the low           the call first                           4/6i[8]  9/4a[11]  2/2i[4]  1/0i[3]  0/1i[2]  3/7i[8]  0/4i[3]  1/3i[4]  2/0i[3]  5/8i[12]
+  up | higher, under the low           the level broke first                    -  0/1i[1]  -  -  -  -  -  1/0i[1]  1/0i[1]  2/12i[8]
+
+next_call_with_or_the_level_broke_first & next_call_with_print_steps_its_way_standing
+  down | above                         the call came, the level never broke     9/2i[4]  9/0i[10]  6/0i[2]  2/0i[3]  1/1i[2]  4/0i[4]  2/0i[2]  5/0i[5]  6/0a[2]  0/12i[3]
+  down | above                         the call first                           63/39i[42]  45/24i[54]  22/18i[33]  16/9i[20]  15/15i[20]  29/25i[20]  30/17b[50]  29/29i[36]  22/23i[26]  37/19a[16]
+  down | above                         the level broke first                    27/10i[10]  7/2i[4]  4/12i[9]  8/7i[10]  3/18b[7]  22/17i[9]  4/4b[17]  22/35i[24]  77/17i[23]  97/95i[18]
+  down | at the low                    at one tick                              -  -  -  -  -  -  -  0/1i[1]  -  -
+  down | at the low                    empty                                    0/0b[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0b[0]
+  down | at the low                    the call came, the level never broke     11/2i[5]  6/0i[5]  4/0i[4]  0/0i[0]  3/1i[3]  3/0i[5]  11/1i[10]  0/0i[1]  7/0i[3]  0/13i[3]
+  down | at the low                    the call first                           66/42i[43]  26/17i[33]  34/20i[38]  10/13i[16]  33/26i[24]  48/41i[73]  40/30b[56]  31/41i[39]  24/23i[25]  38/10a[14]
+  down | at the low                    the level broke first                    57/31i[21]  24/14i[13]  23/27i[22]  6/28b[8]  27/24i[12]  28/26b[31]  41/59i[37]  69/66i[38]  133/110i[28]  210/102a[16]
+  down | back                          the call came, the level never broke     12/6i[9]  4/1i[6]  3/0i[1]  2/0i[3]  1/2i[2]  4/0i[3]  2/0i[2]  2/0i[4]  6/0i[2]  0/9i[3]
+  down | back                          the call first                           30/17i[34]  22/20i[31]  15/17i[23]  10/7i[11]  10/14i[15]  19/15i[27]  16/13b[36]  25/20i[32]  17/26i[25]  30/7a[14]
+  down | back                          the level broke first                    8/3i[6]  4/3i[4]  2/2i[7]  4/2i[5]  3/7i[6]  11/4i[11]  2/2b[11]  11/24i[18]  40/25i[22]  58/38i[16]
+  down | higher, under the higher low  the call came, the level never broke     1/0i[1]  3/0i[2]  1/0i[2]  1/0i[1]  1/0i[1]  -  -  1/0i[1]  -  1/3i[3]
+  down | higher, under the higher low  the call first                           19/8a[20]  7/10i[15]  4/2i[8]  2/2i[7]  1/0i[1]  0/2b[3]  2/2i[4]  0/0i[1]  3/1i[6]  2/5i[7]
+  down | higher, under the higher low  the level broke first                    0/0i[0]  2/0i[1]  -  -  -  0/2i[1]  -  0/1i[2]  0/5i[1]  9/8i[13]
+  down | higher, under the low         the call came, the level never broke     3/1i[4]  3/0a[2]  1/0i[3]  1/0i[1]  1/0i[1]  0/0i[0]  0/1i[1]  1/0i[1]  -  1/4i[3]
+  down | higher, under the low         the call first                           18/7i[18]  8/10i[15]  5/2i[8]  2/3i[7]  1/0i[1]  0/5b[3]  2/1i[3]  0/1i[2]  3/1i[7]  5/7i[11]
+  down | higher, under the low         the level broke first                    -  1/0i[1]  -  -  -  0/1i[1]  -  -  0/5i[1]  6/5i[9]
+  up | above                           at one tick                              -  1/0i[1]  -  -  -  0/0i[0]  -  -  -  -
+  up | above                           the call came, the level never broke     0/1i[1]  2/0i[1]  -  -  -  0/0i[0]  -  -  1/0i[1]  -
+  up | above                           the call first                           47/56i[50]  37/20i[45]  24/27i[33]  13/10i[17]  28/26i[22]  37/17i[40]  17/12i[23]  25/23i[37]  24/42i[21]  16/23i[15]
+  up | above                           the level broke first                    16/10i[11]  5/2i[7]  11/1i[6]  1/0i[4]  2/14i[6]  18/2a[8]  19/25i[15]  12/13i[22]  51/108i[21]  21/118b[17]
+  up | at the low                      at one tick                              -  1/0i[1]  -  -  0/0i[0]  0/0i[0]  -  -  -  -
+  up | at the low                      empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0b[0]
+  up | at the low                      the call came, the level never broke     1/0i[1]  -  -  -  0/0i[0]  -  2/0i[2]  1/0i[1]  -  -
+  up | at the low                      the call first                           52/58i[47]  33/28i[38]  28/22i[26]  7/16i[25]  70/54a[61]  25/16i[37]  36/41i[65]  26/38i[37]  27/26i[23]  13/25i[11]
+  up | at the low                      the level broke first                    32/29i[24]  24/10i[18]  32/13i[13]  4/10i[11]  21/26i[24]  41/10i[15]  30/46i[43]  63/99i[36]  98/97i[23]  57/231i[11]
+  up | back                            at one tick                              -  -  -  -  -  0/0i[0]  -  -  -  -
+  up | back                            the call came, the level never broke     0/1i[1]  -  -  -  -  0/0i[0]  -  1/0i[1]  -  -
+  up | back                            the call first                           29/45i[36]  28/21i[37]  18/7i[21]  12/10i[12]  6/16i[21]  25/9i[34]  15/12i[28]  13/18i[34]  21/16a[22]  9/23i[12]
+  up | back                            the level broke first                    5/4i[6]  4/2i[7]  2/0i[2]  6/1i[2]  0/6i[6]  4/2i[6]  12/5a[14]  6/14b[21]  30/44i[20]  20/72i[13]
+  up | higher, under the higher low    the call first                           9/16i[16]  8/2i[12]  3/0i[6]  1/2i[3]  -  0/3i[5]  1/0i[1]  0/0i[1]  0/2i[2]  2/3i[6]
+  up | higher, under the higher low    the level broke first                    0/1i[2]  1/0i[2]  -  1/1i[2]  -  -  1/0i[1]  0/0i[1]  0/3i[3]  2/12i[7]
+  up | higher, under the low           the call first                           9/18i[16]  9/2i[13]  3/0i[5]  1/4i[4]  -  0/3i[5]  3/0a[2]  0/0i[2]  0/4i[4]  2/4i[7]
+  up | higher, under the low           the level broke first                    0/0i[1]  1/0i[1]  -  1/0i[1]  -  -  -  -  0/2i[2]  2/11i[6]
+
+next_call_with_or_the_level_broke_first & next_call_with_fall_into_the_low_steps_standing
+  down | above                         the call came, the level never broke     5/0i[3]  2/0i[2]  5/0i[5]  1/0i[2]  11/0i[9]  1/0i[2]  6/1i[4]  9/2i[5]  4/0i[2]  0/12i[2]
+  down | above                         the call first                           19/11i[32]  6/8i[15]  35/16i[36]  23/15b[30]  44/22i[45]  22/21i[28]  60/30i[51]  32/50b[37]  34/28i[25]  33/17i[13]
+  down | above                         the level broke first                    2/2i[4]  1/14i[3]  5/0i[4]  0/0i[1]  10/3i[9]  5/35i[16]  29/15i[26]  35/28i[29]  89/32i[25]  95/88i[14]
+  down | at the low                    at one tick                              -  -  -  -  -  -  0/1i[1]  -  -  -
+  down | at the low                    empty                                    0/0i[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0b[0]  0/0b[0]  0/0b[0]
+  down | at the low                    the call came, the level never broke     4/0i[2]  -  3/0i[5]  10/0i[5]  8/1i[11]  2/0i[2]  4/1i[4]  9/2i[4]  5/0i[3]  0/13i[2]
+  down | at the low                    the call first                           10/8i[16]  3/3i[7]  65/38i[73]  38/16i[40]  38/41i[61]  47/27i[39]  54/64i[48]  31/27i[35]  32/22i[22]  32/17a[11]
+  down | at the low                    the level broke first                    11/14i[12]  4/19i[4]  11/7i[12]  14/0i[2]  22/62i[36]  31/23i[36]  86/75i[51]  96/73i[36]  183/53a[25]  160/161i[12]
+  down | back                          the call came, the level never broke     4/0i[5]  0/0i[1]  1/1i[2]  1/0i[2]  9/1i[8]  6/0i[5]  3/2i[3]  7/5i[5]  5/0i[2]  0/9i[2]
+  down | back                          the call first                           15/9i[18]  3/6i[10]  17/10i[25]  7/9b[20]  21/10i[28]  23/17b[37]  27/36i[49]  28/21i[28]  26/28i[23]  27/10a[12]
+  down | back                          the level broke first                    2/0i[3]  0/4i[2]  1/0i[2]  0/0i[1]  4/15i[6]  4/3i[10]  16/11i[23]  17/13i[24]  42/14i[21]  57/50i[14]
+  down | higher, under the higher low  the call came, the level never broke     -  -  1/0i[1]  1/0i[1]  2/0i[1]  0/0i[1]  2/0i[2]  1/0i[1]  1/0i[1]  1/3i[3]
+  down | higher, under the higher low  the call first                           3/3i[7]  0/0b[5]  1/2i[4]  4/4i[9]  6/4i[7]  2/1i[5]  4/1i[2]  9/1i[9]  6/8i[14]  5/8i[10]
+  down | higher, under the higher low  the level broke first                    -  -  0/2i[1]  -  0/0i[1]  0/0i[0]  0/5i[1]  0/0i[0]  2/1i[3]  9/8i[12]
+  down | higher, under the low         the call came, the level never broke     -  -  1/0i[1]  0/0i[1]  3/0i[2]  1/0i[2]  2/0i[2]  2/0i[2]  1/2i[3]  1/4i[3]
+  down | higher, under the low         the call first                           4/3i[7]  0/0b[6]  1/5i[3]  4/4i[9]  6/4i[8]  2/1i[4]  4/1i[2]  5/1i[8]  9/8i[15]  9/10i[13]
+  down | higher, under the low         the level broke first                    -  -  0/1i[1]  -  -  -  0/5i[1]  -  -  7/5i[10]
+  up | above                           at one tick                              -  -  -  0/0i[0]  1/0i[1]  -  -  -  -  -
+  up | above                           the call came, the level never broke     -  -  2/1i[2]  -  -  0/0i[0]  -  1/0i[1]  -  -
+  up | above                           the call first                           13/21i[23]  11/4i[20]  7/20i[20]  21/39i[46]  64/36a[52]  43/26i[40]  29/25i[31]  44/27i[35]  32/29i[25]  4/29i[8]
+  up | above                           the level broke first                    7/3i[5]  0/0i[3]  7/1i[3]  0/6i[4]  5/16i[6]  14/3i[16]  20/22i[20]  43/23a[28]  49/53i[25]  11/166b[8]
+  up | at the low                      at one tick                              -  -  0/0i[0]  0/0i[0]  1/0i[1]  -  -  -  -  -
+  up | at the low                      empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0b[0]  0/0b[0]  0/0b[0]
+  up | at the low                      the call came, the level never broke     -  -  1/0i[1]  -  2/0i[2]  0/0i[0]  1/0i[1]  -  -  -
+  up | at the low                      the call first                           13/19i[19]  4/2i[7]  33/73i[56]  21/41i[60]  91/43a[78]  49/34i[37]  33/31i[40]  42/25i[29]  27/28i[21]  4/28i[5]
+  up | at the low                      the level broke first                    23/13i[11]  1/0i[4]  12/17i[9]  1/27b[8]  34/26i[47]  33/23i[34]  71/51i[40]  96/52a[29]  106/102i[21]  25/260b[5]
+  up | back                            at one tick                              -  -  -  0/0i[0]  -  -  -  -  -  -
+  up | back                            the call came, the level never broke     -  -  0/1i[1]  -  -  0/0i[0]  -  1/0i[1]  -  -
+  up | back                            the call first                           10/14i[14]  10/1i[11]  12/7i[17]  9/28b[25]  28/27i[44]  23/26i[40]  23/22i[38]  39/18a[30]  19/22i[21]  3/12b[7]
+  up | back                            the level broke first                    0/3i[3]  6/1i[2]  0/1i[3]  0/5i[3]  2/4i[6]  4/0i[6]  15/12i[25]  23/10a[22]  25/28i[20]  14/86i[7]
+  up | higher, under the higher low    the call first                           0/0i[1]  0/1i[1]  1/2i[5]  1/2i[3]  7/7i[11]  3/3i[5]  3/5i[7]  1/2i[6]  5/2i[4]  3/4i[9]
+  up | higher, under the higher low    the level broke first                    -  0/1i[1]  -  1/0i[1]  0/1i[1]  0/2i[1]  -  0/0i[3]  1/1i[4]  3/12i[7]
+  up | higher, under the low           the call first                           0/0i[1]  0/3i[2]  1/2i[5]  1/2i[3]  10/9i[12]  3/4i[6]  3/5i[7]  1/2i[7]  5/2i[5]  3/6i[10]
+  up | higher, under the low           the level broke first                    -  0/0i[0]  -  -  -  0/1i[1]  -  0/0i[1]  1/1i[2]  3/11i[7]
+
+next_call_with_or_the_level_broke_first & next_call_with_standing_mean_of_the_four
+  down | above                         the call came, the level never broke     9/0a[7]  2/0i[2]  6/0i[4]  1/0i[1]  2/2i[4]  5/0i[5]  9/1i[6]  4/0i[3]  2/0i[2]  4/12i[3]
+  down | above                         the call first                           16/13i[27]  17/8i[26]  36/12i[36]  22/14i[27]  19/26b[37]  42/39b[44]  45/38i[44]  44/22i[43]  40/27i[32]  27/19i[10]
+  down | above                         the level broke first                    2/16i[5]  5/0i[3]  10/0i[5]  0/4i[2]  7/8i[12]  2/36b[12]  42/18i[22]  27/15i[24]  84/25a[33]  92/95i[12]
+  down | at the low                    at one tick                              -  -  -  -  -  0/1i[1]  -  -  -  -
+  down | at the low                    empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0b[0]  0/0b[0]  0/0i[0]  0/0b[0]
+  down | at the low                    the call came, the level never broke     4/0i[2]  3/0i[3]  7/0i[5]  3/2i[5]  3/0i[5]  7/1i[6]  9/1i[5]  3/0i[3]  2/0i[2]  4/13i[3]
+  down | at the low                    the call first                           11/10i[16]  27/9i[32]  37/15i[42]  25/26i[44]  39/60b[70]  60/50i[59]  49/23i[37]  43/29i[45]  30/24i[25]  29/17a[9]
+  down | at the low                    the level broke first                    12/33i[13]  8/2i[5]  23/1i[12]  8/17i[12]  16/66i[19]  39/49i[46]  94/39i[36]  84/52i[48]  164/67a[27]  170/161i[11]
+  down | back                          the call came, the level never broke     4/0i[6]  -  5/0i[4]  1/6i[3]  4/1i[4]  7/0i[6]  4/2i[4]  5/0i[3]  1/0i[2]  5/9i[3]
+  down | back                          the call first                           9/13i[15]  10/7i[16]  21/7i[28]  11/10i[17]  15/13i[28]  25/23i[41]  22/34b[33]  25/18i[37]  31/18i[29]  25/13i[10]
+  down | back                          the level broke first                    2/4i[4]  1/0i[1]  4/0i[3]  0/2i[3]  2/17b[7]  2/2i[8]  18/10i[16]  16/8i[23]  49/14i[27]  49/53i[13]
+  down | higher, under the higher low  the call came, the level never broke     -  1/0i[1]  3/0i[2]  1/0i[1]  -  -  1/0i[2]  1/0i[1]  1/0i[1]  1/3i[3]
+  down | higher, under the higher low  the call first                           2/1i[6]  1/2i[3]  1/4b[9]  7/0i[7]  4/1i[5]  0/5b[4]  1/3i[7]  12/7i[11]  9/3a[11]  3/6i[11]
+  down | higher, under the higher low  the level broke first                    -  0/2i[1]  -  0/0i[0]  -  -  0/5i[1]  0/0i[1]  2/1i[3]  9/8i[12]
+  down | higher, under the low         the call came, the level never broke     0/0i[1]  1/0i[1]  3/0i[2]  2/0i[2]  -  0/1i[1]  1/0i[2]  2/0i[2]  1/1i[2]  1/4i[3]
+  down | higher, under the low         the call first                           3/1i[6]  1/5i[3]  1/3i[8]  6/1i[7]  4/1i[5]  0/4i[3]  1/3i[7]  12/3i[11]  10/8i[13]  6/8i[14]
+  down | higher, under the low         the level broke first                    -  0/1i[1]  -  -  -  -  0/5i[1]  -  1/0i[1]  6/5i[9]
+  up | above                           at one tick                              -  -  -  1/0i[1]  -  0/0i[0]  -  -  -  -
+  up | above                           the call came, the level never broke     -  -  2/0i[1]  0/1i[1]  -  0/0i[0]  -  1/0i[1]  -  -
+  up | above                           the call first                           16/14i[30]  12/18i[21]  18/30i[39]  53/19a[39]  25/37i[38]  20/46b[45]  54/20a[39]  29/10i[31]  31/30i[23]  10/32i[8]
+  up | above                           the level broke first                    8/2i[4]  6/1i[4]  0/1i[2]  7/12i[7]  3/16i[10]  2/17b[11]  38/9a[25]  33/7i[23]  46/63i[24]  13/165b[8]
+  up | at the low                      at one tick                              -  -  0/0i[0]  1/0i[1]  -  0/0i[0]  -  -  -  -
+  up | at the low                      empty                                    0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0b[0]  0/0i[0]  0/0b[0]
+  up | at the low                      the call came, the level never broke     -  -  1/0i[1]  2/0i[2]  -  0/0i[0]  -  1/0i[1]  -  -
+  up | at the low                      the call first                           12/14i[16]  15/23i[24]  45/41i[58]  44/61i[65]  42/44i[60]  46/50i[57]  39/15i[36]  37/15i[33]  26/33i[21]  11/28i[6]
+  up | at the low                      the level broke first                    24/7i[8]  12/11i[10]  5/3i[7]  7/29i[15]  18/37i[33]  44/61i[48]  61/17i[34]  109/21a[33]  86/125i[21]  36/260i[6]
+  up | back                            at one tick                              -  -  -  -  -  0/0i[0]  -  -  -  -
+  up | back                            the call came, the level never broke     -  -  -  0/1i[1]  -  0/0i[0]  -  1/0i[1]  -  -
+  up | back                            the call first                           10/6i[16]  13/11i[14]  18/13i[28]  15/24i[27]  16/21i[29]  15/40b[38]  38/15a[37]  24/8i[31]  21/23i[21]  6/16i[9]
+  up | back                            the level broke first                    0/1i[1]  6/3i[5]  0/1i[2]  1/2i[2]  3/7i[10]  1/7i[7]  16/4i[18]  23/3a[23]  28/32i[20]  11/90b[9]
+  up | higher, under the higher low    the call first                           0/0i[1]  0/1i[4]  4/0i[5]  7/6a[8]  2/6i[7]  2/3i[4]  1/4i[6]  5/3i[7]  1/1i[2]  2/4i[8]
+  up | higher, under the higher low    the level broke first                    0/0i[0]  0/1i[1]  1/0i[1]  -  0/2i[1]  -  0/1i[3]  1/0i[2]  1/0i[3]  2/13i[7]
+  up | higher, under the low           the call first                           0/0i[1]  0/3i[5]  5/0a[6]  8/7i[8]  2/7i[8]  3/3i[4]  1/5i[6]  5/3i[8]  1/1i[4]  2/6i[8]
+  up | higher, under the low           the level broke first                    0/0i[0]  -  -  -  0/1i[1]  -  -  1/0i[2]  1/0i[1]  2/12i[7]
+PEAK seconds=2.4 mb=2224 rc=0
