@@ -86,11 +86,12 @@ SESSION: `tests/root/test_look_ahead.py` (120 to 133 s, 2,334 to 2,408 MB: THE H
 `python3 -m root.look_ahead` (38 to 40 s, 953 to 1,041 MB, no lock); `tests/root/test_swing_trades.py` (89 to 147 s, 1,391 to 1,711 MB, no
 lock); `python3 -m root.swing_trades` (15 s, 987 to 1,245 MB, no lock); a registration or a check of the graph (3 to 6 s, about 800 MB, no
 lock). The earlier sessions' measures are as the forty-fifth session's page lists them. EVERY BRIEF SAYS what the common head
-`paper-trading-20261123/run-plans/briefs-s45-20261226/head.md` holds AND THE SEVEN LINES OF AUDITOR RUN 1053 (the ledger's closing line of the
+`paper-trading-20261123/run-plans/briefs-s45-20261226/head.md` holds AND THE TEN LINES OF AUDITOR RUNS 1053 AND 1055 (the ledger's closing line of the
 forty-fifth session holds them: an inline `python3 -` is a script and takes `peak` and the lock; a run that would wait more than five minutes
 ends its read first or batches its trials; the first line on the short reads too; a run deletes its pytest scratch folder at its end; a run
 counts its tool calls, never "about"; a file still being written is not looked at; the main session commits after ALL the trade days' checks
-it means have ended). A LONG JOB IS SEVERAL SHORT RUNS. A RUN WHOSE TRANSCRIPT IS KEPT IS NOT RESUMED. A PLAN'S TOKEN LIMIT IS ON THE
+it means have ended; the run record is loaded again after a line is corrected; a commit that registers claims and loads the run record says both;
+the graph check's output is kept beside the register output). A LONG JOB IS SEVERAL SHORT RUNS. A RUN WHOSE TRANSCRIPT IS KEPT IS NOT RESUMED. A PLAN'S TOKEN LIMIT IS ON THE
 TRANSCRIPT'S SUM. NEVER MORE THAN FOUR AGENTS AT ONCE. A plan and a brief are committed before an agent starts. The next free run number is in
 the ledger's closing line. THE NEXT AUDIT IS A NEW AUDITOR RUN. A LINE WRITTEN FOR THE MAIN SESSION'S OWN WORK (run 1054 was one) NEEDS AN
 AUDITOR'S ROW TOO.
@@ -147,7 +148,7 @@ THE WORK, IN ORDER:
    bail before the dipole has come over and the exit state after (the handover) with a hold between; the look-ahead as the last layer on a
    start already called; where two pieces say different things on one trade, what the other pieces show there (the combining process). What
    the pieces together still do not explain is written as the conditions not to trade in or to leave fast. THE ADDENDUM AND THE TWO ZIP FILES are read
-   into this design when it is there. Nothing is built, registered or run from the page until I say.
+   into this design BEFORE it is put to me. Nothing is built, registered or run from the page until I say.
 1. THE CHECKED COUNTS THE FITTING NEEDS (after the design; short runs): THE TWO HOLDS GIVEN COLUMNS ON THE TRADES in the join table, in the form
    the design says (answer 7); then ONE reviewer's read of that change with the mend `8cdb7ef`, and of the look-ahead's mend `9a114ad`; then N-25
    (the look-ahead laid on every start) and of N-26 what the design uses (the distinct closes beside every count, the starts with no life at the
