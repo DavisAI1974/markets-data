@@ -1006,6 +1006,11 @@ later is written under it with the count it moved. The pieces stay entries of th
   made with the same "last read before" and may be of the second kind on some trades; how many is not measured yet (N-15). Inside one nanosecond
   the stored line is in tape order: 486 | 555 | 592 nanoseconds hold several reads, in none do reads with a place fall out of tape order, and none
   mixes reads with a place and reads without.
+- M-10 WHAT "UNSEEN" COVERS FOR TRADE DAY 2023-10-18, SAID AS IT IS (2026-12-26, forty-fifth session; his word "Go with your recommendations on all seven", the architect's
+  point M1). The bigger swings (BS-01 to BS-07), the look-ahead (D-08) and every paper run have not touched trade day 2023-10-18. BUT the early definitions this work
+  stands on came from all four trade days of the rebuilt data, and 2023-10-18 was the first trade day the full analysis ran on, before it was set apart as the test. THIS
+  SCOPE IS WRITTEN BESIDE THE TEST'S RESULT WHENEVER THE TEST IS MADE. A trade day nobody has opened is ALSO to be brought in for the test of the fitted strategy: which
+  day, and when, is his, decided when the fitted strategy is ready to test (the series named first: contract, how it was chosen, the dates; the architect's U8).
 
 ## 8. WHAT IS NEXT (open questions, planned research, directions; each under the job it serves)
 
@@ -2275,6 +2280,11 @@ Open questions already written down (each stays here until a finding answers it)
   it; whether that is two pieces covering each other's gaps is to be counted by a checked count, with the cautions of BS-07 (5) laid in (shared closes, no life at the
   quote, past the gap). What the pieces together still leave is written as the conditions not to trade in or to leave fast. A stack is entered in section 4b when it is
   laid. THE ARCHITECT'S NEXT ADDENDUM (he will send it from Desktop) is read into this design when it is there. NOT A CONTEST: no table of this work names a best piece.
+  ANSWERED BY HIM THE SAME DAY ("Go with your recommendations on all seven"), what bears on this entry: THE TWO HOLDS ARE GIVEN COLUMNS ON THE TRADES in the join table
+  (the design says the exact form first; one reviewer read then covers that change and the unread mend, Markets `8cdb7ef`, together; the join tables are made again then,
+  because the program changes); THE COLUMNS KNOWN AT A TICK BUT STORED UNDER `afterwards/` (8,448) are taken up BY NEED: those the design names get a checked known-at
+  entry and are handed, the rest wait; THE STORED PROGRAM'S ENDING BY ITS OWN 30-SECOND WAIT IS OFFERED AS AN EXIT PIECE, named as what it is, with what the two lines
+  stood at when the wait ran out beside it (the 30 seconds is carried into no other piece).
 
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 

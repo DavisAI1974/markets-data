@@ -14,11 +14,16 @@ ITS END, sorted under the four jobs. A table that lays one start beside another,
 CARRIES, never a contest: the question asked of it is which piece covers what the other leaves, and how they join. No report to me sets one
 piece over another or names a best one.
 
-AN ADDENDUM FROM DESKTOP IS COMING: I will be adding another addendum from Desktop (the architect's; addendum 2). WHEN IT COMES: it is kept as I
-send it in `research-union-current/architect-options-20261226/` beside addendum 1, with a line in that folder's `READ-FIRST.md`; an archive is
-unpacked in a new empty folder of its own and none of its programs is run without my word; it is read as the first page and addendum 1 are
-read: OPTIONS with their reasons, never answers, nothing ranked, his figures his own. What of it bears on the job at hand is taken into the
-design; the rest is put to me. IF IT HAS NOT COME when the reading is done, say so and go on.
+AN ADDENDUM FROM DESKTOP AND TWO ZIP FILES ARE COMING, AND ALL OF IT IS READ BEFORE ANYTHING IS BUILT (my words of 2026-12-26: "I will be adding
+another addendum from Desktop"; "I'll be attaching 2 zip files that have to be read also before we start building in new session"). WHEN THEY COME:
+each is kept as I send it in `research-union-current/architect-options-20261226/` beside addendum 1, with a line in that folder's `READ-FIRST.md`
+that says what it holds and what was done with it. EACH ZIP is unpacked in a new empty folder of its own, its list of files is said to me, and
+EVERY FILE IN IT IS READ TO ITS END (a long file by its parts; a table by its head, its columns and its counts, never printed whole); none of its
+programs is run without my word, and they are read as text. Search every file for trade day 2023-10-18 BEFORE opening any table: a table that holds
+it is not opened, and I am told. It is all read as the first page and addendum 1 are read: OPTIONS with their reasons, never answers, nothing
+ranked, his figures his own. What bears on the job at hand is taken into the design; the rest is put to me. NOTHING IS BUILT UNTIL THE ADDENDUM AND
+BOTH ZIP FILES HAVE BEEN READ: if they have not come when the rest of the reading is done, STOP AND ASK ME FOR THEM; the reading and the talk go
+on, the building waits.
 
 READ FIRST, IN THIS ORDER, AND NOTHING ELSE WHOLE (my rule of 2026-12-25, NOTHING IS DONE TWICE): (1) THE LEDGER,
 `research-union-current/WHAT_IS_DONE_AND_IS_NOT_DONE_AGAIN.md`, from the line "THE FORTY-FIFTH SESSION'S MACHINE IS SET UP" to its end. (2) This
@@ -30,7 +35,7 @@ TOGETHER: BS-01, BS-02b, BS-03, BS-04, BS-05, BS-06, BS-07, then D-08, N-25, N-2
 ST-01 to ST-03, and X-04, H-03, H-07, D-01, PT-01, PT-02 (sections G, H and I hold the whole counts of BS-06, D-08 and BS-07: read them by the
 cell you need, not whole). (7) `research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, the lines of the forty-second to
 the forty-fifth session: HOW THIS RESEARCH IS READ and what I decided, in my words. (8)
-`research-union-current/architect-options-20261226/READ-FIRST.md`, the architect's page, addendum 1 and THE NEW ADDENDUM when it is there. (9)
+`research-union-current/architect-options-20261226/READ-FIRST.md`, the architect's page, addendum 1, THE NEW ADDENDUM AND THE TWO ZIP FILES I attach. (9)
 THE AGENT BUILD DOCUMENTS, named in the next paragraph: BEFORE ANYTHING IS BUILT.
 
 THE AGENT BUILD DOCUMENTS ARE READ BEFORE ANYTHING IS BUILT (my word of 2026-12-26). Read them for THEIR PURPOSE AND ADVANTAGES, not their build
@@ -50,6 +55,8 @@ on the rest toward 10 of 10; what cannot be explained becomes the conditions not
 better". A report to me says what stood and what came; it is never a verdict. THE AGENT SYSTEM: "Nothing gets dropped or ranked in it.
 Everything is there to select from and they pick the best option". MY WORDS THAT STILL HOLD: "We don't need to leave room for the bail. We
 want to get in as low or high as possible." (the start AT THE LOW or the high stays; a start that waits is laid beside it as an option).
+TWO RULES FROM MY ANSWER 6: a value is carried forward only, never back (the last known value with its age, or empty); rare kinds stay as cases, each whole,
+with no general rule stated from the group.
 
 NO SCRATCH COPIES OF THE GRAPH (my word of 2026-12-26: "No scratch copies, just register it to the graphs"): what is to be registered is
 registered in the real graph, once. AND NOTHING LIVES ONLY ON A MACHINE ("Have we lost anything in the past few sessions that didn't get
@@ -126,6 +133,9 @@ COST IS IN ANY RESEARCH FIGURE):
 - STILL OWED FROM BEFORE: the first looks of BS-04 and BS-05 and the steps of the way in made again by a checked program (N-21 (g)); the hold
   reading of the older natural gas work on our trade days (N-23 (g)); N-21 (a), the known-at entry of
   `calc-research_columns.humps_begun_between_ticks`, before any run; a record of the two holds ON THE TRADES (none exists: BS-07 (7)(c)).
+- WHAT "UNSEEN" COVERS (entry M-10; my answer 5): the bigger swings and the paper runs never touched trade day 2023-10-18, but the early
+  definitions came from all four trade days and the first full analysis ran on it; that scope is written beside the test's result, and a trade day
+  nobody has opened is also brought in when the fitted strategy is ready (which day, and when, is mine).
 
 THE WORK, IN ORDER:
 0. THE FITTING: HOW THE SIX STEPS AND THE LAYERS GO TOGETHER (N-27). DESIGN, PUT TO ME BEFORE ANYTHING IS BUILT (RAISE THE THINKING: this is
@@ -136,30 +146,49 @@ THE WORK, IN ORDER:
    LOOK AT, each an option with its reason and none set over another: a way out chosen BY THE KIND OF START and by what stood at its origin; a
    bail before the dipole has come over and the exit state after (the handover) with a hold between; the look-ahead as the last layer on a
    start already called; where two pieces say different things on one trade, what the other pieces show there (the combining process). What
-   the pieces together still do not explain is written as the conditions not to trade in or to leave fast. THE ADDENDUM FROM DESKTOP is read
+   the pieces together still do not explain is written as the conditions not to trade in or to leave fast. THE ADDENDUM AND THE TWO ZIP FILES are read
    into this design when it is there. Nothing is built, registered or run from the page until I say.
-1. THE CHECKED COUNTS THE FITTING NEEDS (after the design; short runs): N-25 (the look-ahead laid on every start) and of N-26 what the design
-   uses (the distinct closes beside every count, the starts with no life at the quote laid apart, "above" past the gap, the holds on the
-   trades). FIRST a reviewer's read of the two mends (`9a114ad`, `8cdb7ef`).
+1. THE CHECKED COUNTS THE FITTING NEEDS (after the design; short runs): THE TWO HOLDS GIVEN COLUMNS ON THE TRADES in the join table, in the form
+   the design says (answer 7); then ONE reviewer's read of that change with the mend `8cdb7ef`, and of the look-ahead's mend `9a114ad`; then N-25
+   (the look-ahead laid on every start) and of N-26 what the design uses (the distinct closes beside every count, the starts with no life at the
+   quote laid apart, "above" past the gap). THE COLUMNS THE DESIGN NAMES among the 8,448 get their known-at entries here (answer 4), with U2 and
+   U3.
 2. TICKET 28 TO ITS BOX: the new entries (PT-01, PT-02, BS-01 to BS-07, D-08, N-21 to N-27) read into the REAL graph (no scratch copy), the
    thrown-out claims, the auditor's rows; and an independent challenge of each of the fourteen claims by a reviewer.
 3. BEFORE THE NEXT RUN, A BUILDER'S (short runs): N-21 (a), the known-at entry; the stored program's own starts and their other side laid
-   (`row_deciders.PROGRAM_NOT_LAID`); the four journal rows "not scored: the feed lacks t.exhaustion"; reviewer 1027's open points.
-4. THE NEXT RUNS, EACH ON A GO FILE OF ITS OWN WITH MY WORDS (a whole trade day does not fit as built: the architect's R1 to R9 are the
-   options; what has to change is put to me before anything is built).
+   (`row_deciders.PROGRAM_NOT_LAID`) and ITS ENDING BY ITS OWN WAIT OFFERED AS AN EXIT PIECE (answer 3); the four journal rows "not scored: the
+   feed lacks t.exhaustion"; reviewer 1027's open points; THE TRADE COUNT OF 2023-10-17 FROM THE STORED ROWS ALONE (answer 1); the check that a
+   load of the run record adds no repeat line for run 244 (answer 2); U1, U5 and U6 of addendum 1 (answer 6).
+4. THE NEXT RUNS, EACH ON A GO FILE OF ITS OWN WITH MY WORDS. A whole trade day does not fit as built. BY MY ANSWER 5: MEASURE FIRST (one hold call
+   taken apart, early and late in the kept half hour; how many trades stand open through a whole trade day with the starts and the picking piece
+   only), then R4 and R3, then R1 and R2, each shown old against new on the kept half hour to lose nothing before it is used; R9 is not taken. Each
+   measure and each change is a short run of its own; no paper run without my go.
 5. TICKET 44'S LEFTOVERS, THE PACKET MEND'S LEFTOVERS, tickets 50, 42, 45, 48 as the ledger has them.
 LATER, NAMED IN N-21 TO N-23 AND NOT STARTED: the book at the low and the MBO messages of the break (the size pulled against the size added);
 the facts layers, the deeper book and the outside figures laid on the candidates; the flow over 300 seconds beside the 60-second line; what a
 decider can know at the tick of which way the trade day is going.
 
-PUT TO ME AND NOT YET ANSWERED: (1) may the trade-count calculation for trade day 2023-10-17 be made as the runner stands, with the ticks of
-2023-10-18 loaded into memory and kept out; (2) whether run 244's repeated revisions stay in the graph; (3) the program's ending by its own
-30-second wait offered as an exit piece; (4) the 8,448 columns known at a tick but stored under `afterwards/`: when they are taken up; (5) the
-architect's M1 (what "unseen" covers for 2023-10-18) and R1 to R9 (how a whole trade day is made to fit a paper run); (6) addendum 1, Part 2
-(U1 to U8: the kinds of "no reading" told apart, a coverage table a trade day, the age of every slow figure, values carried forward only, an
-open trade keeps the version it started under, four words for how a trade's record ends, rare kinds kept as cases, research from other trade
-days names its series first): which are taken up and when; (7) whether the two holds are given columns on the trades in the join table (they
-have a record only on the rides).
+MY SEVEN ANSWERS OF 2026-12-26 ("Go with your recommendations on all seven"; the record: the decisions file, the last line of the forty-fifth
+session). NOTHING OF THEM IS BUILT YET. (1) THE TRADE COUNT FOR TRADE DAY 2023-10-17 is made FROM THE STORED ROWS ALONE: the raw file of 2023-10-17
+holds 16,885 ticks of trade day 2023-10-18 and is not loaded; a builder makes the change reviewer run 1023 names; for this calculation on this
+trade day the runner's proof of the two gates is replaced by: the positions equal those of the stored `calc-flow_peak`, which came through the tape
+gate (an exception written in the decisions file with its reason). (2) RUN 244'S REPEATED LINES STAY in the graph, marked as repeats; a builder
+confirms by a check that a load adds no more. (3) THE STORED PROGRAM'S ENDING BY ITS OWN 30-SECOND WAIT IS OFFERED AS AN EXIT PIECE, named as what
+it is, with what the two lines stood at when the wait ran out beside it; the 30 seconds is carried into no other piece. (4) THE 8,448 COLUMNS known
+at a tick but stored under `afterwards/` are taken up BY NEED: those the fitting's design names get a checked known-at entry, a reviewer's read,
+and are handed; the rest wait. (5) THE ARCHITECT'S M1: BOTH: the scope is said (entry M-10 of the one research file: the bigger swings and the
+paper runs never touched 2023-10-18, but the early definitions came from all four trade days and the first full analysis ran on it) and is written
+beside the test's result; and a trade day nobody has opened is brought in for the test of the fitted strategy, which day and when being mine. HIS
+R1 TO R9: MEASURE FIRST (one hold call taken apart, early and late; how many trades stand open through a whole trade day), then R4 and R3, then R1
+and R2, each shown old against new on the kept half hour to lose nothing; R9 is NOT taken (it drops options); R5 to R8 stay options; all of it
+AFTER the fitting. (6) ADDENDUM 1, PART 2: before the next run U1 (the kinds of "no reading" told apart by a field the piece sets), U5 (an open
+trade keeps the version it started under) and U6 (four words for how a trade's record ends); RULES FROM NOW: U4 (a value is carried forward only,
+never back) and U7 (rare kinds stay as cases); with the columns of (4): U2 and U3; when more trade days come in: U8. (7) THE TWO HOLDS ARE GIVEN
+COLUMNS ON THE TRADES in the join table: the design says the form first; one reviewer read covers that change and the unread mend `8cdb7ef`
+together; the join tables are made again then, because the program changes.
+
+NOTHING IS PUT TO ME AND UNANSWERED AT THIS PAGE'S WRITING. A new question is put to me in plain words, with what it is, why it is mine, and your
+recommendation.
 
 Stop after reading so we can discuss. I want to make sure we stay focused and efficient. The first job is design: if my thinking is not already
 turned up when you stop, tell me to turn it up before you put the design to me.
