@@ -1,0 +1,3984 @@
+{
+ "what": "the bigger swings, the fitting: THE WALK of a trade day, one trade at a time: a line for every stack walked and a line for every trade it takes",
+ "how_it_is_read": "a trade day's sum is a stack's record on that trade day: a fact laid beside the others, never a gate; no stack and no piece is ranked or named over another; every piece keeps its own record (`alone_...`, and the placed counts of the fitting); a stack reached by changing an earlier one after its sums were seen has been fitted to these trade days; all of it is provisional until paper trades",
+ "trade_day": "20231003",
+ "name": "first-lays",
+ "page": "markets-data tasks/family-research-20261022/research-union-current/the-fitting-s46/THE_OPTIONS_OF_THE_FITTING_SAID_EXACTLY_20261226.md (second writing, with its dated notes of 2026-12-26; read at markets-data ea4afde5), seventh and eighth notes",
+ "place": "afterwards/swing-fitting/",
+ "provisional_and_gross": true,
+ "the_program": {
+  "file": "root/fitting_walk.py",
+  "sha256": "4a823fd312cf7193d9c9dc5b97908b2188ce5083e324ec68e7d60dbabd4ca912"
+ },
+ "the_counts_program": {
+  "file": "root/fitting_counts.py",
+  "sha256": "28b137ee479dbb2bc9d36e22e9ecf7caf57d2cf8472937990a5f118089b09659"
+ },
+ "the_tables_read": {
+  "join": {
+   "file": "research-swing-trades-20231003.parquet",
+   "sha256": "49741974b0d22b3ebe1c27d727a6af6123ad5f620b76902fae3f3dc3e0763e88"
+  },
+  "starts": {
+   "file": "research-fitting-starts-20231003.parquet",
+   "sha256": "e8224f5e09623479edc24ee0db8f282b8401c2b4e4017d358afe8f67f0ddc0fe"
+  },
+  "calls": {
+   "file": "research-fitting-calls-20231003.parquet",
+   "sha256": "9f536f63b3b9a02077bb128b5bbd5045f9b1d33cfd0ff7f673ec8ed48f3643ba"
+  }
+ },
+ "stored_rows_read": 878671,
+ "exchange_events_read": 653851,
+ "the_trade_days_last_event_end_with_both_quotes": {
+  "position_on_tape": 1699340,
+  "best_bid_steps": 2941.0,
+  "best_ask_steps": 2944.0
+ },
+ "the_trade_days_own_net_way": {
+  "way": "up",
+  "the_first_print": 2.842,
+  "the_last_print": 2.943,
+  "prints": 41410,
+  "read_from": {
+   "file": "crypto-ng-tick-tape-trades-20231003.parquet",
+   "sha256": "f368972c26e934e459dfb412ef80293ee1383a64ff87ebbf7887f520ef8625fd"
+  },
+  "said": "the last stored print of the trade day against its first; it is in no count and no group"
+ },
+ "lines": {
+  "starts": 23501,
+  "calls": 7158
+ },
+ "counted_apart": {
+  "a_start_under_a_way_out_with_one_of_the_ten": {
+   "at the low": 10293,
+   "above": 6904,
+   "higher, under the low": 1204,
+   "higher, under the higher low": 1122,
+   "back": 3695,
+   "the flips of line20": 2973,
+   "the flips of line60": 1720,
+   "the calls of line20 that are not flips": 977,
+   "the calls of line60 that are not flips": 546
+  },
+  "a_start_under_a_way_out_with_none_of_the_ten": {
+   "at the low": 10293,
+   "above": 6904,
+   "higher, under the low": 1204,
+   "higher, under the higher low": 1122,
+   "back": 3695,
+   "the flips of line20": 2981,
+   "the flips of line60": 1731,
+   "the calls of line20 that are not flips": 979,
+   "the calls of line60 that are not flips": 553
+  },
+  "starts_with_a_quote_missing_at_the_origin": {
+   "at the low": 0,
+   "above": 0,
+   "higher, under the low": 0,
+   "higher, under the higher low": 0,
+   "back": 0,
+   "the flips of line20": 0,
+   "the flips of line60": 0,
+   "the calls of line20 that are not flips": 0,
+   "the calls of line60 that are not flips": 0
+  },
+  "starts_whose_origin_line60_is_at_zero_or_empty": {
+   "at the low": 224,
+   "above": 168,
+   "higher, under the low": 16,
+   "higher, under the higher low": 16,
+   "back": 80,
+   "the flips of line20": 127,
+   "the flips of line60": 0,
+   "the calls of line20 that are not flips": 26,
+   "the calls of line60 that are not flips": 0
+  },
+  "calls_by_no_way_out_read": {
+   "the ways out are read": 6216,
+   "no start: its level broke inside the start's own event": 28,
+   "not seen at its tick: the line had left the call's side by then": 914
+  },
+  "calls_seen_at_their_tick": 6244,
+  "calls": 7158,
+  "the_coming_overs_of_the_architects_count": {
+   "above zero": {
+    "coming-overs": 12,
+    "a start under every way out": 11,
+    "a start only where none of the ten is in the way out (no low, or its level broke in its own event)": 0,
+    "not seen at its tick: no start": 1,
+    "of the starts, undone by the origin (the count is no longer the call's there)": 0
+   },
+   "its last side, kept through zero": {
+    "coming-overs": 9,
+    "a start under every way out": 8,
+    "a start only where none of the ten is in the way out (no low, or its level broke in its own event)": 0,
+    "not seen at its tick: no start": 1,
+    "of the starts, undone by the origin (the count is no longer the call's there)": 0
+   }
+  }
+ },
+ "the_two_readings_of_a_trade": {
+  "neither_is_named_its_result": true,
+  "own": "`sum_own`, `own_steps`: the own-side quote at the close less the own-side quote at the origin (bid to bid for a buy, ask to ask for a sell), price steps, the trade's way counted up. It is not what a trade makes",
+  "across": "`sum_across`, `across_steps`: the own-side quote at the close less the OTHER-side quote at the origin (`own` less `gap_steps`): what the trade would stand at if both orders crossed at once. THAT CROSSING IS AN ASSUMPTION GREG'S RULE KEEPS OUT OF A RESEARCH FIGURE: it is written apart, for his choice, and no claim and no next stack rests on it until he says. A trade day's sum in it is the sum in `own` less one gap for every trade",
+  "the_open_mark": "a trade its way out never closes is marked at the trade day's last event's end that holds both quotes (`open_mark_own`, `open_mark_across`). EVERY SUM IS WRITTEN TWICE: over the closed trades (`sum_own`, `sum_across`) and with that mark added (`..._with_the_open_mark`); the counts of above, unchanged and below, the smallest, the largest and the falls are over the closed trades",
+  "no_quote": "a line with no own-side or no other-side quote at its origin is not taken (`passing_with_a_quote_missing_at_the_origin`); a trade with no own-side quote at its close has no result: counted in `closed_with_no_own_side_quote`, in no sum, and the walk goes on from its close"
+ },
+ "the_counts_two_readings": {
+  "above zero": "the count is with the trade where it stands above zero at the origin; it turns at the first call after the origin after which it is no longer above zero (the fitting's stored columns, made again here for every line of both tables)",
+  "its last side, kept through zero": "the architect's: the count's last side, a count back at zero keeping the side it had, is the trade's; it turns at the first call after the origin on which the count stands on the other side of zero"
+ },
+ "a_way_out": "the first of its parts (one of the ten; the count turning; the next flip at or above, against the trade; the print across the trade day's first print): the one whose closing tick's exchange event ends first; where two fall in one exchange event the quote is the same and the trade is said to be closed by the part that is not one of the ten",
+ "one_trade_at_a_time": "the lines offered (the stack's starts that are a start under its way out), both ways together, in the order of their origins on the tape, then starts before calls, then the line's number. A line is taken where it passes every layer, both quotes stand at its origin, a trade can be taken on it (its way out does not close it at the origin, and under bq it has life at the quote) and its origin lies at or after the end of the exchange event the trade taken before it closed in, and after that trade's own origin",
+ "a_start": "under a way out that holds one of the ten: a line with a start (the join table's `no_start` empty; a call's `no_way_out_read` empty). Under a way out that holds none of the ten a call seen at its tick is a start also where it has no low or its level broke in its own event (the bail's reasons; there is no bail)",
+ "prove": "the architect's rule of the run: after a trade closed by its one of the ten (and not by another part in the same exchange event), every line on that side is passed over until one whose other-side quote at its origin stands strictly beyond, the trade's way, the other-side quote at that trade's origin; a trade taken on the other side lifts it (`passed_over_by_prove`)",
+ "the_slid_walks": {
+  "how": "the offered lines that are not slid away stand in the walk's order, n of them; for slide k = 1 ... 20 line i passes where line i + (k times n over 21, rounded) passes, going round; walked the same way. `slid_sum_<figure>`, `slid_trades`: slide after slide (empty, and -1 trades, where a slide was not made: `slides_made`); `slid_<figure>_above`, `_equal`, `_below`: how many slid sums stand above, at and below the stack's own",
+  "what_is_slid": "`what_is_slid` on each line. Under a way out made with the count's turning the count's own layer is NOT slid",
+  "what_it_holds": "the lines, each line's own close and how many lines pass. NOT the share of buys and sells, the time of the trade day (the shift is in lines) nor how many trades are taken. Where the count is among the slid layers the true layer picks one side for a long stretch and the slid one lets buys and sells through mixed: a stack above its slid sums may be saying only 'one side at a time'",
+  "not_a_verdict": "the side beside the slid sums is not a verdict and names no cause; any reading that leans with the trade day's own way makes more on a trade day that went one way: the stack of the trade day's own net way stands beside for that"
+ },
+ "alone": "`alone_...`: every start alone: the lines that pass the layers and hold both quotes at the origin, with no line left out for another being open. The piece's own record on this page; NOT a trade day's profit (lines that close in one exchange event are one happening: `alone_distinct_closing_events`); its open lines, its lines closed at the origin and its lines with no own-side quote at the close are counted apart and are in no sum of it",
+ "the_fall": "`fall_own`, `fall_across`: the deepest fall of the running sum from its own best so far (the best begins at zero), read at the closes in the order the trades were taken; what a trade stood at while it was open is not in it",
+ "the_file_of_trades": {
+  "closed_by": {
+   "0": "one of the ten ways out",
+   "1": "the count turning",
+   "2": "open at the end of the trade day",
+   "3": "the next flip at or above, against the trade",
+   "4": "the print across the trade day's first print"
+  },
+  "kind": {
+   "0": "at the low",
+   "1": "above",
+   "2": "higher, under the low",
+   "3": "higher, under the higher low",
+   "4": "back",
+   "5": "the flips of line20",
+   "6": "the flips of line60",
+   "7": "the calls of line20 that are not flips",
+   "8": "the calls of line60 that are not flips"
+  },
+  "table": {
+   "0": "the join table's lines (`key` is `trade_line`)",
+   "1": "the table of calls (`key` is `call_line`)"
+  },
+  "side": "1 buying, -1 selling",
+  "an_open_trade": "`close_event_end_position_on_tape` is -1 and `own_steps`, `across_steps` are its mark",
+  "parts": [
+   "research-fitting-walk-trades-first-lays-20231003-part00.parquet"
+  ]
+ },
+ "members_known_at_the_origin": {
+  "back_of_is_at_the_origin": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "back_of_other_quote_steps_from_bail_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "back_of_own_quote_steps_from_bail_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "began_by": {
+   "laid_by": "words",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "came_from": {
+   "laid_by": "words",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "contract_figure_with_less_against": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_contracts_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_every_flip": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_fall_into_the_low_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_print_steps_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_prints_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_at_the_origin_with_less_against_the_mean_of_the_four_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_contracts_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_every_flip": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_fall_into_the_low_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_print_steps_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_prints_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "count_with_less_against_the_mean_of_the_four_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "dipole_with_at_the_origin": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "first_flip_so_far": {
+   "laid_by": "words",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_contracts_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_every_flip": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_fall_into_the_low_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_print_steps_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_prints_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "flips_buying_less_selling_the_mean_of_the_four_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "later_extreme_so_far": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the start print's own tick: nothing of the tape later than the start print is in it",
+    "calls": "at the call's tick: nothing of the tape later than that row is in it"
+   }
+  },
+  "life_at_the_quote": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_began_by": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_came_from": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_in_four_words": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_is": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_is_a_flip": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_low_steps_from_the_bail_level": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_seen_at_its_tick": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line20_last_call_still_stands": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_began_by": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_came_from": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_in_four_words": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_is": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_is_a_flip": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_low_steps_from_the_bail_level": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_seen_at_its_tick": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "line60_last_call_still_stands": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "low_is": {
+   "laid_by": "words",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "low_level_at_the_event_end": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "old_stretch_contracts_its_way": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "old_stretch_print_steps_its_way": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "origin_flow_300s_side": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_flow_300s_turn": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_hold_state": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_first_flip_is": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_contracts_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_every_flip": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_fall_into_the_low_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_print_steps_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_prints_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_flips_with_less_against_the_mean_of_the_four_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line20_steps_a_contract_moved_price_with_less_against": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_first_flip_is": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_contracts_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_every_flip": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_fall_into_the_low_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_print_steps_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_prints_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_1": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_2": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_3": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_4": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_5": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_6": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_7": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_8": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_9": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_flips_with_less_against_the_mean_of_the_four_weighted": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line60_steps_a_contract_moved_price_with_less_against": {
+   "laid_by": "sign",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line_20s_side": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line_20s_turn": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line_60s_side": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_line_60s_turn": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_other_quote_steps_from_the_bail_level": {
+   "laid_by": "sign",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_own_quote_steps_from_the_bail_level": {
+   "laid_by": "sign",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_size_at_the_best_quote": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_size_of_the_best_10_levels": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_size_of_the_best_2_levels": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_size_of_the_best_3_levels": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_size_of_the_best_5_levels": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "origin_size_of_the_whole_book": {
+   "laid_by": "words",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "calls": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "other_kinds_at_this_print_side_and_bail_level": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the start print's own tick: nothing of the tape later than the start print is in it"
+   }
+  },
+  "other_side_most_one_sided_value": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "seen_at_its_tick": {
+   "laid_by": "words",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's tick: nothing of the tape later than that row is in it"
+   }
+  },
+  "start_place_in_the_trade_days_range_so_far": {
+   "laid_by": "sign",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the start print's own tick: nothing of the tape later than the start print is in it",
+    "calls": "at the call's tick: nothing of the tape later than that row is in it"
+   }
+  },
+  "start_steps_above_the_trade_days_low_so_far": {
+   "laid_by": "sign",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the start print's own tick: nothing of the tape later than the start print is in it",
+    "calls": "at the call's tick: nothing of the tape later than that row is in it"
+   }
+  },
+  "start_steps_from_the_bail_level": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's tick: nothing of the tape later than that row is in it"
+   }
+  },
+  "start_steps_from_the_trade_days_first_print": {
+   "laid_by": "sign",
+   "on": [
+    "calls",
+    "starts"
+   ],
+   "known": {
+    "starts": "at the start print's own tick: nothing of the tape later than the start print is in it",
+    "calls": "at the call's tick: nothing of the tape later than that row is in it"
+   }
+  },
+  "steps_a_contract_moved_price_buying_less_selling": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "the_first_second_after_the_open": {
+   "laid_by": "words",
+   "on": [
+    "starts"
+   ],
+   "known": {
+    "starts": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+   }
+  },
+  "value_at_the_beginning": {
+   "laid_by": "sign",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  },
+  "why_no_low_line": {
+   "laid_by": "words",
+   "on": [
+    "calls"
+   ],
+   "known": {
+    "calls": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+   }
+  }
+ },
+ "stacks_laid": 5679,
+ "stacks_walked": 5567,
+ "not_walked": [
+  {
+   "stack": 311,
+   "said": "\"[[\\\"at the low\\\", \\\"above\\\", \\\"higher, under the low\\\", \\\"higher, under the higher low\\\", \\\"back\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [], [\\\"turning\\\"], true]\"",
+   "laid_as": [
+    "E1 (f) his hole: prove",
+    "E2 one change from [the five kinds with the count, held to its turning]: (g) the rule of the run 'prove'"
+   ],
+   "why": "the rule 'prove' asks nothing where the way out holds none of the ten: no proof is ever asked (the page, eighth note, E2 (g))"
+  },
+  {
+   "stack": 4361,
+   "said": "\"[[\\\"at the low\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4362,
+   "said": "\"[[\\\"above\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4363,
+   "said": "\"[[\\\"higher, under the low\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4364,
+   "said": "\"[[\\\"higher, under the higher low\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4365,
+   "said": "\"[[\\\"back\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4366,
+   "said": "\"[[\\\"at the low\\\", \\\"above\\\", \\\"higher, under the low\\\", \\\"higher, under the higher low\\\", \\\"back\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4367,
+   "said": "\"[[\\\"the flips of line20\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4368,
+   "said": "\"[[\\\"at the low\\\", \\\"above\\\", \\\"higher, under the low\\\", \\\"higher, under the higher low\\\", \\\"back\\\", \\\"the flips of line60\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (a) the starts"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4369,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"every_flip\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4370,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"every_flip\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4371,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_1\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4372,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_1\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4373,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_2\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4374,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_2\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4375,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_3\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4376,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_3\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4377,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_4\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4378,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_4\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4379,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_5\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4380,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_5\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4381,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_6\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4382,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_6\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4383,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_7\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4384,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_7\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4385,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_8\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4386,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_8\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4387,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_9\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4388,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4389,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_weighted\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4390,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"prints_weighted\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4391,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_1\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4392,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_1\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4393,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_2\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4394,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_2\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4395,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_3\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4396,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_3\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4397,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_4\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4398,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_4\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4399,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_5\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4400,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_5\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4401,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_6\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4402,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_6\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4403,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_7\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4404,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_7\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4405,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_8\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4406,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_8\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4407,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_9\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4408,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4409,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_weighted\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4410,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"contracts_weighted\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4411,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_1\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4412,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_1\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4413,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_2\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4414,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_2\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4415,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_3\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4416,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_3\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4417,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_4\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4418,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_4\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4419,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_5\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4420,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_5\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4421,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_6\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4422,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_6\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4423,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_7\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4424,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_7\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4425,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_8\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4426,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_8\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4427,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_9\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4428,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4429,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_weighted\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4430,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"print_steps_weighted\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4431,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_1\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4432,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_1\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4433,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_2\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4434,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_2\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4435,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_3\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4436,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_3\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4437,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_4\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4438,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_4\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4439,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_5\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4440,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_5\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4441,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_6\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4442,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_6\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4443,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_7\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4444,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_7\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4445,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_8\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4446,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_8\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4447,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_9\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4448,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4449,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_weighted\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4450,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"fall_into_the_low_weighted\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4451,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_1\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4452,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_1\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4453,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_2\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4454,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_2\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4455,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_3\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4456,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_3\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4457,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_4\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4458,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_4\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4459,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_5\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4460,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_5\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4461,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_6\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4462,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_6\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4463,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_7\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4464,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_7\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4465,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_8\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4466,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_8\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4467,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4468,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4469,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_weighted\\\", \\\"above zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 4470,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line20\\\", \\\"the_mean_of_the_four_weighted\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], false]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (b) the count"
+   ],
+   "why": "'the count came over at this call' is read on a call's own line: its starts must be calls of the count's own line"
+  },
+  {
+   "stack": 5502,
+   "said": "\"[[\\\"the flips of line60\\\"], [\\\"line60\\\", \\\"the_mean_of_the_four_at_0_9\\\", \\\"its last side, kept through zero\\\"], [[\\\"came over\\\"]], [\\\"turning\\\"], true]\"",
+   "laid_as": [
+    "E2 one change from [the count alone, held]: (g) the rule of the run 'prove'"
+   ],
+   "why": "the rule 'prove' asks nothing where the way out holds none of the ten: no proof is ever asked (the page, eighth note, E2 (g))"
+  }
+ ],
+ "lines_of_trades": 187015,
+ "files": {
+  "research-fitting-walk-stacks-first-lays-20231003.parquet": {
+   "sha256": "75d093447906e0c253af19d828fdee2ca008765fa6cb023b4fef399b1c0f6879",
+   "bytes": 772663
+  },
+  "research-fitting-walk-trades-first-lays-20231003-part00.parquet": {
+   "sha256": "30371d5131e363a83dfaf322fd4d4457b75f78fdd22b64d6e23e25eb60b55510",
+   "bytes": 1182411
+  }
+ },
+ "seconds": 31.5
+}

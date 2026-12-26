@@ -102,6 +102,89 @@ call came are known only later than the start. The test's feed never reads after
 A CALL NOT SEEN AT ITS TICK (`seen_at_its_tick` false) still enters the count of flips and can be a start's last call; a decider
 asked only at ticks never saw it, and the count turning may fall at such a call.
 
+THE WALK OF A TRADE DAY, ONE TRADE AT A TIME (forty-seventh session, 2026-12-26; the page's SEVENTH and EIGHTH notes)
+
+Greg's words: "start with the work that Desktop already did and use it as a base to start from. Tweak it, change it, swap pieces in
+and out to fill gaps"; "Our goal is to maximize the profits for the day. That's all"; "But we also want to have the individual
+pieces available for the times that the stacks aren't the best answer". ("Desktop" is the architect: his stacks are OPTIONS written
+in our columns, never answers; none of his figures is here and none of his programs was run.)
+
+  research-fitting-walk-stacks-first-lays-<trade day>.parquet        ONE LINE FOR EVERY STACK WALKED. A stack is: ITS STARTS (kinds
+      of the join table's lines; the flips, or the calls that are not flips, of a stored line), ITS LAYERS (each a test that can be
+      made at the origin), ITS WAY OUT (the first of: one of the ten ways out; the count turning; the next flip at or above, against
+      the trade; the print across the trade day's first print) and, where named, the rule `prove`. `said` is the stack in words,
+      `laid_as` why it was laid (a base of the architect's; one change from a base; a yardstick beside a stack), `key` the same as
+      a list a program can read.
+  research-fitting-walk-trades-first-lays-<trade day>-partNN.parquet ONE LINE FOR EVERY TRADE A STACK TAKES, in the order taken.
+  FITTING-WALK-first-lays-<trade day>.json                           the receipt: every rule in words, what could not be walked
+      and why (`not_walked`), the lines counted apart, the members a layer may read with when each is known.
+
+HOW A STACK IS WALKED. Its lines stand in the order of their origins on the tape, both sides together. A line is TAKEN where it
+passes every layer, both quotes stand at its origin, and its origin lies at or after the end of the exchange event the trade taken
+before it closed in. One trade at a time: a start that comes while a trade is open is not taken (`passing_while_a_trade_was_open`).
+
+TWO READINGS OF A TRADE, NEITHER NAMED ITS RESULT (price steps, the trade's way counted up):
+  `own`     the own-side quote at the close less the own-side quote at the origin (bid to bid for a buy, ask to ask for a sell).
+            The figure every count of the fitting uses. It is not what a trade makes.
+  `across`  the own-side quote at the close less the OTHER-side quote at the origin: `own` less the gap at the origin. It assumes
+            both orders cross at once: AN ASSUMPTION GREG'S RULE KEEPS OUT OF A RESEARCH FIGURE. It is written apart FOR HIS
+            CHOICE; no claim and no next stack rests on it until he says. A trade day's sum in it is the sum in `own` less one gap
+            for every trade, so a stack of many trades and a stack of few can stand in opposite places in the two readings.
+EVERY SUM IS WRITTEN TWICE: over the closed trades (`sum_own`, `sum_across`) and with the open trade's mark added
+(`..._with_the_open_mark`: a trade its way out never closes is marked at the trade day's last exchange event's end that holds both
+quotes). No fee, fill, slippage, delay, size or place in line is in any of it, and no mid price.
+
+THE COUNT HAS TWO READINGS, both laid: `above zero` (ours: with the trade where the count stands above zero; it turns when it is no
+longer above zero) and `its last side, kept through zero` (the architect's: a count back at zero keeps the side it had; it turns
+only when the count stands on the other side).
+
+BESIDE EVERY STACK, so that no stack is read alone:
+  `alone_...`   EVERY START ALONE: every line that passes the layers, none left out for another being open. THE PIECE'S OWN RECORD.
+                It is not a trade day's profit (lines that close in one exchange event are one happening).
+  `slid_...`    THE SAME WALK WITH THE LAYERS SLID, twenty times. It keeps the lines, each line's own close and how many pass; it
+                does NOT keep the share of buys and sells or the time of the trade day. A stack above its slid sums may be saying
+                only "one side at a time". It is not a verdict and names no cause.
+  the stacks whose `laid_as` begins `beside:`   the same starts and way out with NO LAYER, and with THE TRADE DAY'S OWN NET WAY
+                (`known_only_afterwards` true: a yardstick, never a stack: nobody knows it at the tick).
+
+WHAT A READER IS TOLD. (1) A trade day's sum is a stack's RECORD on that trade day, never a gate; no stack and no piece is ranked or
+named over another; each trade day its own. (2) Thousands of stacks were walked on each trade day: a stack that stands far from the
+others has been picked out of that many, and a stack reached by changing an earlier one after its sums were seen has been FITTED to
+these trade days. (3) Every layer reads only what is known at the line's origin; a member laid by a third or a tenth of the whole
+trade day is refused as a layer. (4) The count of flips and a flip's standing are made among the calls BEFORE it that trade day.
+(5) All of it is provisional until paper trades.
+
+WHAT REVIEWER RUN 1063 SAYS A READER MUST ALSO BE TOLD (it read the program and its check after the run and before any sum was read;
+its hand-back is in git word for word; it found nothing that must be mended before these files are read; the counts below are of
+lines and stacks, in the order 2023-10-02 | 2023-10-03 | 2023-10-17):
+(6) THE STACKS WALKED ARE NOT THAT MANY DIFFERENT THINGS. Of the 5,774 | 5,567 | 5,559 stacks, 1,266 | 911 | 1,054 take no trade (a
+    sum of 0 there is not a result), 1,575 | 1,096 | 1,988 take one to five trades, and the stacks that trade hold 2,965 | 2,959 |
+    2,534 different lists of trades.
+(7) "THE COUNT ALONE, HELD" IS 3 | 8 | 3 TRADES. Its one-change neighbours that add a layer divide those few; about 1,030 stacks a
+    trade day carry its layer.
+(8) THE SLID SUMS say what the lines and closes would give if the layers were laid on other lines. They cannot show a cause.
+    `slides_made` 0 beside "every layer" means the layers passed every line or none.
+(9) UNDER THE COUNT'S TURNING ALONE NOTHING STANDS BESIDE A STACK: no walk with no layer and no net way is made for it (2,089 |
+    2,087 | 2,090 stacks). The receipt's sentence that the net way "stands beside for that" is not true of those stacks.
+(10) MORE THAN HALF THE STACKS END THE TRADE DAY WITH A TRADE OPEN (3,248 | 3,816 | 3,419). The counts of above and below, the
+    smallest, the largest and the falls leave the open trade out; the sums with the open mark hold it.
+(11) A TIE IN ONE EXCHANGE EVENT is given here to the part that is not one of the ten ways out; the placed counts of the fitting
+    (`research-fitting-counts-...`) give the same tie to the one of the ten. The quote is the same; only `closed_by` and its counts
+    differ. Such ties: 17 | 33 | 33 trades.
+(12) NOT LAID IN THE FIRST LAYS, and not said in the receipt: the architect's flip stack with the layer "the count came over at this
+    call" (the second named reading of the last flip); "the count taken out" on the two bases the turning alone closes (no way out
+    would be left). On a stack with the rule `prove`, the walk with no layer beside it keeps `prove`, so it is not "with nothing
+    read".
+(13) `a_yardstick` is false on a no-layer stack that the architect's own lattice also laid; it is the same yardstick all the same.
+    In the receipt, `said` of a stack not walked is its key as text, not words.
+(14) NEVER REACHED ON THESE THREE TRADE DAYS, so no run has shown them: a start with a quote missing at its origin; a close with no
+    own-side quote; under `prove`, a bail and the turning in one exchange event.
+(15) WHAT THE CHECK HOLDS AND DOES NOT. Held on every stack: its line made again from its trades; the counts of lines; every reading
+    of the count; the ten ways' closes. Held trade by trade by a second walk only on the named stacks (184 | 181 | 182), none of
+    them under the ways out `b1`, `x1`, `x3p` or `j1`. The reviewer's own third walk held, on EVERY stack, the trades taken, each
+    one's side, origin and place of its close (0 differences in 545,846 trades); it did not read a trade's `own_steps` or
+    `closed_by`, a sum, or a slid figure.
+
 Made by root.swing_fitting (Markets 558ff91), checked by tests/root/test_swing_fitting.py: 12 checks, each a recount by a second
 method on these stored files, passed on this trade day before the files were placed. Read after the build by reviewer run 1057
 (four musts, mended before placing) and the mends read by reviewer run 1058 (sound; no existing column's value changed by them).
@@ -111,4 +194,10 @@ of A, B and C there with every line of its cell), passed on this trade day befor
 the counts program; they are mended and the mends were read by reviewer run 1060 (nothing in the program or the counts to mend;
 two things to be SAID, said above). All hand-backs, word for word, in markets-data
 tasks/family-research-20261022/research-union-current/paper-trading-20261123/reviews-20261124/.
+THE WALK: made by root.fitting_walk (Markets 4e9eb27), checked by tests/root/test_fitting_walk.py: 8 tests by second methods on these
+stored files (a second walk made line by line for the architect's named stacks, every stack with the rule `prove` and one stack in
+61; every stack's line made again from the file of trades; every reading of the count by a plain search and held to the fitting's
+stored columns), passed on this trade day before placing. The walk's rules were read before it was built (reviewer run 1062:
+fourteen musts, each taken in the page's eighth note) and the program and its check after (reviewer run 1063: nothing to mend
+before these files are read; four notes for the next lay and the next run of the check).
 Provisional until live. Trade day 2023-10-18 is the test: the programs refuse it and nothing of it is here.
