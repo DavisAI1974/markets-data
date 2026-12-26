@@ -68,11 +68,41 @@ ride (step 4) it is the first piece to try. The look-ahead before the turn itsel
   THEIR OWN. The S92 direction read also used 300 seconds of flow where ours uses 60.
 - From the short run (PT-01): the exit state never speaks when the dipole never comes over to the trade, so a wrong valley needs its own way out.
 
+## THE EXHAUSTION LINE BESIDE THE TRADE: SHORT, MIDDLE AND LONG, UP AND DOWN (Greg, 2026-12-26)
+
+His words: "And when we lay the exhaustion render next to a trade leg we can see how the trade functions. We have done this repeatedly. Look back a few
+weeks ago at our research into the short, med and long duration trades for up and down direction".
+
+THIS IS THE RIGHT WAY IN, AND IT IS ALREADY DONE ON OUR OWN REBUILT DATA (2026-11-30, the thirty-sixth session): entries H-01 to H-09 and H-16 of the one
+research file; his words and each count at `ROOT_GAMEPLAN_DECISIONS.md`, search "THE EXHAUSTION ARCS READ". PICTURES: `afterwards/exhaustion-shapes/` of each
+research trade day's daily files (295, 300 and 300, one a trade; its `README.md` lays them out by group) and the table of EVERY trade's arc beside them.
+
+What a trade that lasts looks like (a down trade is the same turned over; each statement holds on all three trade days):
+1. AT ITS START the line and the dipole are still on the OTHER side: an up trade starts while the sellers have had it. Both against the trade, ups, shortest |
+   middle | longest third by seconds: 82 | 103 | 121; 73 | 102 | 146; 58 | 75 | 119. Both already WITH it goes to the shortest: 142 | 121 | 88; 158 | 117 | 83;
+   156 | 126 | 78 (H-03).
+2. THEN THE LINE CROSSES ZERO AND HUMPS ON THE TRADE'S SIDE. The longest third outlasts the hump it began in, the shortest does not: ups of the longest,
+   ended inside it / later, 12 / 272; 25 / 277; 19 / 248; of the shortest 204 / 80; 201 / 101; 189 / 78 (H-05).
+3. WHILE IT RIDES the line is with the trade and the dipole is still against: the hold state (H-07).
+4. AT ITS END the line comes back through zero with the dipole now on the trade's side: the exit state (X-04).
+That is the valley, the ride and the peak as he described them. Early movement of the line sharpens it (H-04); with the tape's speed the count goes to about
+seven in ten between the short and the long end (H-08, H-16; what "speed" measures is corrected in H-17).
+
+WHAT IS MISSING, AND IS THE NEXT PIECE OF WORK:
+- THE PRICE IS NOT ON THOSE PICTURES, and "long" there is long in TIME, not far in price. The 25 longest of each direction last about one to two and a half minutes.
+- The trades are the STORED PROGRAM'S, started and ended by its own rule on turns of the same line, so part of the shape is that rule seen from inside.
+- Its starts are not valleys: counted in price at the quote, price went on against them more often than with them (S-18 (a), (b)).
+- The shortest end is trades of a few thousandths of a second, ended by the next fill: their pictures are nearly all lead-in. "Short" for a swing is to be taken elsewhere.
+SO: THE SAME GROUPS, ON PRICE'S OWN SWINGS. Up and down, short, middle and long, from valley to peak and peak to valley, with price above and the 20-second and
+60-second lines below on one clock, one picture a swing, each swing its own. Then look, then count what is seen on every swing.
+
 ## The plan (START, DIRECTION and EXIT in one piece: a peak is a valley turned over)
 
 1. LIST THE SWINGS WITH NO FIXED SIZE. For every low, how far price rose before it traded below that low, and how long that took; the same for
    every high turned over. Small swings sit inside big ones and all are kept with their own size. The bigger ones are then taken from the
    extremes, as Greg did with the trades (up and down, each apart). This list is known only afterwards: it is for research, never handed to a decider.
+1b. DRAW THEM BESIDE THE LINE, IN HIS GROUPS (the section above): up and down; short, middle, long; price above, the two lines below, one clock. LOOK FIRST,
+   then count on every swing what the pictures show. Both stand beside how far each swing went, not only how long it took.
 2. DOES THE DIPOLE TURN BEFORE THE PRICE? At each bigger turn: the tick where the dipole (60 seconds) and the exhaustion line (20 seconds) first
    turned, before or after the price's own turn, and by how much. BESIDE IT, every other time the lines did the same and no turn came. This is the
    direct test of the look-ahead. Each trade day its own, each turn its own.

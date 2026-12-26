@@ -15,7 +15,7 @@ THE GAMEPLAN WE TALKED THROUGH AT THE END OF THE FORTY-FIRST SESSION: `research-
 RIGHT AFTER THIS PAGE. We want THE BIGGER SWINGS: buy the valley, ride to the peak, out before it flips; the opposite for a short. It holds my
 words, where every older dipole flip and look-ahead finding is, THE CALCULATED NATURAL GAS LOOK-AHEAD of August 2026 among them (already looked up:
 DO NOT SEARCH FOR THEM AGAIN), what our own file says for and
-against, the six steps, and four questions that are mine. Start the talk there. If my answers are written in it, follow them; whether it comes
+against, THE EXHAUSTION LINE BESIDE THE TRADE for the short, middle and long trades up and down (that is the way in), the steps, and four questions that are mine. Start the talk there. If my answers are written in it, follow them; whether it comes
 ahead of job 1 below is the third of those questions.
 
 NOTHING TESTED IN THE FORTY-FIRST SESSION IS TESTED AGAIN UNLESS IT CHANGES. Whether something changed is read from git in one command (`git
