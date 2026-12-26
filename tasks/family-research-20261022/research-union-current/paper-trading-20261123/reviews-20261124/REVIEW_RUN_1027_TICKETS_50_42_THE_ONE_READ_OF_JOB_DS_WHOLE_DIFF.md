@@ -326,3 +326,95 @@ With both done I have no other change to ask for. The options as you list them a
 - **Read whole:** the nine commits (tools and tests), hand-back 4, your message. **In part:** `row_deciders.py`, `closing_options.py`, `decider_v2.py`, `after_stretch.py`, `paper_from_rows.py`, and the platform's `engine.py`, `session.py`, `paper_execution.py`. **Of Markets since the split:** the whole diff of `feed_rows.py` and `paper_from_rows.py`; for `signal_packet.py` only its changed names and the hash of three functions.
 - **Tool calls in part 2:** 22, and this hand-back. One script, `/home/user/out/r1027/part2.py`, run twice behind both locks: the first stopped on a fault of my own in sorting; the second ended 0 at 3,827 MB. Its output is `/home/user/out/r1027/part2.txt`. I ran no check file, no run and no order, and opened nothing of 2023-10-18.
 - **One thing to disclose:** the trial merge (`git merge-tree --write-tree`) wrote loose objects into the Markets object store. No branch, index or file changed.
+## The third part of the same run (2026-12-26, by message 2: the short read of builder 1033's four commits `0ce8605..6f16d0d`, the parse kept), word for word
+
+REVIEWER RUN 1027, PART 3 (tickets 50 and 42). Read to `6f16d0d` in /home/user/wt/chk (tree clean). First clock 2026-12-26T03:55:26Z.
+
+## The answer
+
+**May the short run be made on `6f16d0d`: YES**, once the claims are registered from that tip as you say, and on Greg's go. The options stay as you wrote them. I would add only: no `--publish-url`. The page's feeder opens the plain `events.jsonl`, the platform's publication refuses the gzip journal, and unsent rows would be held in memory.
+
+## The seven points
+
+**1. The answers: byte for byte the same.**
+- *The builder's check:* 217 openings, 0 differ. It was shown red once: 1 of 217 differed when the kept parse lost `conditions`.
+- *My own:* 1,511 hold calls on the kept journal's own trades, asked in mixed order with one shared set of kept parses. For each trade I took the tick after its opening, the last two ticks of the half hour and four random ticks between. The most lines in one packet was 1,925. I compared all seven grounds and `compare_with_whole`: **0 differ, and 0 packets changed.**
+- *Calls where a ground says close, among those:*
+
+| Ground | Calls saying close |
+|---|---|
+| Same run | 7 |
+| 20-second line against the trade | 171 |
+| Leader weakening | 1 |
+| Dipole against the trade | 192 |
+| First level against the trade | 334 |
+| Crossed quote | 0 |
+| Suspended additions | 0 |
+
+- *`[suspended-additions]` on its close branch,* which no one had compared. I took the real rows up to the real CX13 row and asked the 123 real buy openings as if each stood right after it. It says close on all 123, and **0 differ**. The rows are real; only the place of the opening is moved, for the check.
+- *What a decider is handed does not change.* `decider_v2.py` has the same blob, `0b922715`, at `237392e`, `0ce8605` and `6f16d0d`. The program asked at an opening does not go through the new code.
+
+**2. Stale or spoiled: no.**
+- `_fields` reads the text and nothing else, so one text has one parse. All 2,607 journal rows also have different texts, since each carries its sequence.
+- By reading, `decide` and `_ground` only read a kept parse. After all my calls, 1,918 were kept and 0 differed from a fresh parse.
+- 1,918 is right: exactly 1,918 rows stand before the last opening, and later rows are never an earlier line.
+
+**3. The swap.**
+- *A raise:* the `finally` puts the plain one back. The step before the swap that fills the kept parses can raise only while the plain one is still in place.
+- *A generator left half read:* there is none, because `decide` returns a finished mapping.
+- *A second entry inside the first:* it does not happen, because `decide` never calls back into `closing_options`. If it did, each entry would restore what it found.
+- *Two threads:* in the files I searched, the run's only other thread is the phone page's, made only with `--publish-url`. It posts rows and never asks a decider.
+
+**4. Memory and time.**
+- *Memory added:* 3.8 MB for 1,918 parses, so about 6 MB for the 3,171 journal rows I count for the half hour. The peak I expect is unchanged, about 3.5 to 4.2 GB. Both locks.
+- *Time:*
+
+| Part | Hours |
+|---|---|
+| The asks, 117,710 own trade-ticks, each at its trade's own count of earlier rows | 0.27 on my timings today; about 0.14 at the builder's |
+| The rest of a hold call, 470,840 of them | 0.34 to 0.55 |
+| The start, the search for an opening, and the journal read twice at the end (an estimate, not measured) | 0.05 to 0.2 |
+| **All** | **about 0.5 to 1.0** |
+
+- My asks took about twice the builder's time (15.7 ms at 2,600 rows against his 8.1 at 2,607), and I did not find out why. If everything ran at half his speed, the whole would be about 1.6 hours, still inside two.
+
+**5. P-3: enough.**
+- The refusal is the first statement of both functions. The check asks for its exact words on paths that do not exist. An earlier open would have raised `FileNotFoundError` and failed the check, and `stored_row_files` raises the same when it finds no files.
+- One narrow gap: the test is `day == SEALED`, so a day given as text or as a datetime would pass it. `main` always gives a date. `feed_rows.refuse_the_test_day` already handles all three.
+
+**6. P-2 and P-4: as written.**
+- The header's words are now true.
+- `row_deciders.py:843` is the line that sets the opening's origin from the stored flag.
+- The citation goes only into `columns_made_by`, and `exact_claim` is made from the columns read, the saying and the prediction. No claim's words change. The file's sha256 does, so register from this tip.
+
+**7. Checks and rules.**
+- No check asserts less; the two changed files only add. I found nothing cut, ranked, pooled or costed, and no new outside dependency.
+- `_PARSED` has no limit and drops nothing, which is right here.
+- The final checks ran on `1a283ab`. It differs from `6f16d0d` only in `tests/root/test_research_steps.py`, so they hold for this tip.
+- `test_feed_rows.py` and `test_gate_on_rows.py` are not in that list, and I did not find their results on the merged tree. This does not hold the run: the other check files that use the same walk are green on it.
+
+## One list
+
+**A builder's, none holding the run**
+1. `count_for_planning` refuses through `feed_rows.refuse_the_test_day`, so a day given as text or a datetime is refused too.
+2. The standing-suspension case of point 1 added to `test_parse_kept.py`.
+3. Still open from my part 2, its list numbers 3, 6 and 7: `read_events` and the "paper order" rows; a manager's own `exit` on real rows, with the released manager that fires again; a check that fails when a rule's closes are lost.
+
+**The main session's**
+
+4. Register the claim of `decider_take_where_readable` and the 82 entries' claims from `6f16d0d`, before any outcome.
+5. The go file without `rows_at_most`, its `given_by` not beginning "a check"; no `--first`, no `--publish-url`.
+6. The run behind both locks, with the full two hours allowed.
+7. `test_feed_rows.py` and `test_gate_on_rows.py` once on the merged tree, if that is not done.
+8. The journal (about 509 MB) and `holds.jsonl.gz` (about 238 MB) cut in parts to be kept.
+9. The performance auditor's row for this run and for builder run 1033.
+
+**Greg's**
+
+10. The merge.
+11. The go for the short run.
+
+## What I read only in part, and my calls
+- **Read whole:** the four commits, the builder's hand-back, its `final.txt`, your message. **In part:** the commit map (its lines cut at 600 characters), `closing_pieces.py`, `paper_from_rows.py`, `session.py`, `root/tape.py`, and the tail of `red.txt`.
+- **Checked myself:** the trees of `893e4d3` and `aec7496`, and of `990dcae` and `20b2bf2`, are the same.
+- **Tool calls in this part:** 6, and this hand-back. One script, `/home/user/out/r1027/part3.py`, run once behind both locks: exit 0, 2,988 MB, output in `/home/user/out/r1027/part3.txt`. I ran no check file, no run and no order. Nothing of 2023-10-18 was opened, and I wrote only under `/home/user/out/r1027/`.
