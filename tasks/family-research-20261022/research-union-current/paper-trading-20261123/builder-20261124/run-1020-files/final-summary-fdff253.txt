@@ -1,0 +1,46 @@
+fdff25353e214d455239d4c6df49dcee55da89b9
+== f-known_at
+12 passed in 62.68s (0:01:02)
+PEAK wall_s=63.0 peak_mb=255 rc=0 cmd=python3 -m pytest tests/agent_program/test_known_at.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-known_at
+EXIT 0
+== f-state_hash
+2 passed in 7.34s
+PEAK wall_s=7.9 peak_mb=289 rc=0 cmd=python3 -m pytest tests/agent_program/test_signal_packet_state_hash.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-state_hash
+EXIT 0
+== f-names
+1 passed in 0.08s
+PEAK wall_s=0.7 peak_mb=37 rc=0 cmd=python3 -m pytest tests/agent_program/test_packet_names_what_it_cannot_read.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-names
+EXIT 0
+== f-figure
+3 passed in 1.03s
+PEAK wall_s=1.3 peak_mb=47 rc=0 cmd=python3 -m pytest tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-figure
+EXIT 0
+== f-stage5b
+9 passed in 1.21s
+PEAK wall_s=1.6 peak_mb=82 rc=0 cmd=python3 -m pytest tests/agent_program/test_stage5b_packet.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-stage5b
+EXIT 0
+== f-layers
+78 passed in 114.20s (0:01:54)
+PEAK wall_s=114.7 peak_mb=1952 rc=0 cmd=python3 -m pytest tests/agent_program/test_research_layers.py tests/agent_program/test_research_layers_guards.py tests/agent_program/test_research_layers_laid.py -q -rs -s -p no:ca
+EXIT 0
+== f-moves
+41 passed in 219.42s (0:03:39)
+PEAK wall_s=220.1 peak_mb=3716 rc=0 cmd=python3 -m pytest tests/agent_program/test_research_layers_moves.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-moves
+EXIT 0
+== f-stack
+15 passed in 605.39s (0:10:05)
+PEAK wall_s=605.9 peak_mb=4740 rc=0 cmd=python3 -m pytest tests/agent_program/test_research_layers_stack.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-stack
+EXIT 0
+== f-feed
+29 passed, 11 skipped in 67.54s (0:01:07)
+PEAK wall_s=68.0 peak_mb=3986 rc=0 cmd=python3 -m pytest tests/agent_program/test_feed_rows.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-feed
+EXIT 0
+== f-by_place
+21 passed in 217.48s (0:03:37)
+PEAK wall_s=221.0 peak_mb=4780 rc=0 cmd=python3 -m pytest tests/agent_program/test_packet_by_place.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-by_place
+EXIT 0
+== f-live
+9 passed, 1 deselected in 158.93s (0:02:38)
+PEAK wall_s=178.8 peak_mb=8316 rc=0 cmd=python3 -m pytest tests/agent_program/test_live_platform.py -k not four_days -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-f-live
+EXIT 0
+DONE

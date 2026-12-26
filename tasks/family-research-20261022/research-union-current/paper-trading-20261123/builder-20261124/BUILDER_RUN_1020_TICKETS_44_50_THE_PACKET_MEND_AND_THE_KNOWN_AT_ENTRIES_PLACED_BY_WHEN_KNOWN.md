@@ -138,3 +138,88 @@ Each ran under `peak`; logs are in `/home/user/out/b1020/`.
 - About 137 tool calls of the 300 (Read 40, Grep 10, Bash about 86), plus this hand-back. I have no figure for tokens.
 - Read only in part: `test_decider.py`, `test_ingest_decisions.py`, `feed_rows.py`, `replay_questions.py`.
 - A late environment notice named `/home/user/wt/b1013` as the working directory. That is not my copy, and I changed nothing there.
+
+
+## Hand-back 2 (reviewer 1024's ten points committed, `99f16fe..fdff253`; the table rewritten, 713 changes)
+
+All ten points are built and committed on `b1020packet` (tip fdff253, working tree clean, nothing pushed). Every listed check passed once on that tip. `test_decider.py` was not run, so `KNOWN_LATE = []` is not yet proven by the check that carries it.
+
+COMMITS (in /home/user/wt/b1020, on top of 99f16fe)
+1. 459adcb, dipole facts placed by the later recognition. Counted on the stored files as you gave: 0 | 2 | 2 rows change moment, 11,007 | 12,241 | 10,099 placed at the last tick.
+2. b608d7a, `dipole_peak_facts_known` to afterwards.
+3. 276ece7, `peak-lives` placed by the later of its two places. I changed `test_feed_rows.py` in its `_key` and placing assertions (new helper `_is_known`), because they read `entry["time"]` as one or two time names.
+4. d98436b, the 22 `peak-lives.*` columns of `research-steps` to afterwards.
+5. 331842f, `KNOWN_LATE = []` and the wording about reviewer 1018. The four dated lines are in the table file. Six program lines still say "read by reviewer run 1018, section 3"; they are not among the 682.
+6. f0f3615, rows numbered by the order known. The afterwards file holds `stored_rows` as [row number, stored row, run length]. `plane_leak` fails a layer whose placed rows are not 0 to count-1.
+7. abfc587, numbered receipts hidden. The check looks for three digits in a row, apart from the code's pattern.
+8. a66ce07, the leak checks read lists, structs and place columns (name says `position`, not `count` or `kept`). New function `late_cells`. Text instants are still not read.
+9. 5cd7b65, cuts lifted. Details:
+   - The foot line now reads "every other run of the same tape: their orders and fills of this stretch may hold its future; none is shown or counted here."
+   - The afterwards file gives `number_of_runs_of_this_tape`. This counts all runs of the tape, the packet's own included if it has orders.
+   - In `test_ingest_decisions.py` only line 454 changed, to `assert "every other run of the same tape: their orders and fills" in json.dumps(a) and "5 runs hold" not in json.dumps(a)`. That test's docstring still mentions `others`.
+   - The same commit rewrites a slice `mask[:real]` that my point 6 had added. `test_no_figure` catches it, so that check is red at commits f0f3615 to a66ce07 (it was already red before them on the `PLANE_ROW_CHARS` expectation).
+10. fdff253, the stale comment.
+
+TOTALS (packet, afterwards, out)
+- 10-02: (2660, 35739, 17)
+- 10-03: (2640, 35666, 17)
+- 10-17: (2660, 39449, 17)
+
+These match the reviewer's arithmetic, by the module and by his `tab.py`, with 0 columns where table and module differ.
+
+SOURCE TABLE
+- File: /home/user/out/b1020/KNOWN_AT_TABLE_38_20261129.json, 713 changes.
+- sha256: 5ac62adbca056fe9fe4e795fb49a881b8427fe4a7760b4cfc1753ec21a0328e0
+- `proof.py` was run again (output /home/user/out/b1020/proof.txt): 0 errors, every column placed once. I changed its replacing-lines printout to read columns through `ka.resolve`.
+- `SOURCE_COMMIT` is unchanged. `test_known_at.py` passes only with `MARKETS_KNOWN_AT_SCRATCH` until you place the table and set it.
+
+CHECKS ON fdff253 (all EXIT 0; summary in /home/user/out/b1020/final-summary.txt)
+
+| Check | Last line | Peak MB |
+|---|---|---|
+| `test_known_at` | 12 passed | 255 |
+| `test_signal_packet_state_hash` | 2 passed | 289 |
+| `test_packet_names_what_it_cannot_read` | 1 passed | 37 |
+| `test_no_figure_cuts_a_message` | 3 passed | 47 |
+| `test_stage5b_packet` | 9 passed | 82 |
+| `test_research_layers` + `_guards` + `_laid` | 78 passed | 1,952 |
+| `test_research_layers_moves` | 41 passed | 3,716 |
+| `test_research_layers_stack` | 15 passed | 4,740 |
+| `test_feed_rows` | 29 passed, 11 skipped | 3,986 |
+| `test_packet_by_place` (new) | 21 passed | 4,780 |
+| `test_live_platform -k "not four_days"` (both locks) | 9 passed, 1 deselected | 8,316 |
+
+`test_ingest_decisions.py` was not on your list. I ran only the tests matched by `-k "per_run_counts or another_run or runs_of_this or nodes_of"`: 2 passed. Its whole-file failure from the first pass also happens on the base commit.
+
+LIMIT I BROKE
+While building point 6, two runs of my new test file passed 6,000 MB, at 13,136 and 10,420 MB. Both finished. I then had the file drop its cached layers after each check and narrowed its afterwards-file check. Its final peak is 4,780 MB.
+
+`test_decider.py`, `-k` NAMES WHOSE SUBJECT MY NEW COMMITS CHANGE
+The only edit to the file in this pass is `KNOWN_LATE`, in `names_nothing_of_the_afterwards` (full name `test_the_packet_names_nothing_of_afterwards_and_no_whole_day_count_at_any_tick`). The behavior behind these also changed (row numbers, leak checks, receipt names, state rows):
+- `stored_planes_hold_only_rows_known`
+- `a_plane_row_one_after_the_moment`
+- `within_256_ns`
+- `whole_day_row_count`
+- `every_calculation_and_read`
+- `a_receipt_beside_the_rows`
+- `the_door_refuses` (two checks)
+- `an_earlier_planes_since_file`
+- `the_door_writes_planes`
+- `handed_each_plane_by_count`
+- `signals_own_nanosecond` (two checks)
+- `every_column_of_every_row_made_known`
+- `every_group_the_table_sends`
+- `known_just_after_a_real_signals_tick`
+- `strict_layer_is_in_the_next_delta`
+
+WHAT CITES AN OLD PLANE ID (no kept record changed)
+- **markets-data records:**
+  - `builder-20261124/BUILDER_RUN_298_TICKET_38_THE_ONE_PASS.md`
+  - `builder-20261124/BUILDER_RUN_1020_..._PLACED_BY_WHEN_KNOWN.md`
+  - `builder-20261124/run-1010-files/diag_budget.txt`
+- **Kept transcripts** (`transcripts/run-*.jsonl.gz`): runs 0109, 0169, 0170, 0182, 0204, 0212, 0222, 0298, 0319, 0436, 1010, 1018, 1020, 1024.
+- **Code:** `tools/decider/programs/README.md:35` has an example id, `plane:calc-resting-facts:12`. `test_decider.py:1217` cites `afterwards:plane:dipoles-pinned:0`; that layer has no placing entry, so its number is unchanged.
+- **None found** in markets-data `graph/` or on the paper-runs branches (text search).
+
+FURTHER FINDING, NOT CHANGED
+`root/research_steps.py:326`, the standing layer for `peak-lives`, still closes a peak by `('end_received_time_ns', 'end_position')`. That is the same rounded end time as the point 3 fault, so a peak can leave the standing set a few places early.
