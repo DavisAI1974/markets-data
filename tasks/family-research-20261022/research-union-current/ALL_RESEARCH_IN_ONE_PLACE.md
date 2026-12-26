@@ -939,6 +939,43 @@ Open questions already written down (each stays here until a finding answers it)
 - N-13 STILL HIS: the skip criteria and the loop's measure, after the research; how the decider picks; when the test on 2023-10-18 is made; whether
   more trade days are brought in; the many-columns runs wait for the end of the research.
 
+- PT-01 (ALL FOUR JOBS; PAPER) THE SHORT RUN OF THE FIRST PAPER TEST, MADE ONCE ON HIS GO (2026-12-26, forty-first session; his words of
+  2026-12-25: "You have my go for paper test"; "And we test every possibility. Nothing is observed. We will have to test the exits after we
+  do the starts"). PROVISIONAL AND GROSS; one half hour of one trade day; nothing here is a finding about a rule yet, it is the first paper
+  record and it is kept so the next runs are laid beside it. WHAT WAS RUN: `tools.decider.paper_from_rows` from the stored rows over 18:30 to
+  19:00 Eastern of trade day 2023-10-02 (2,271 rows), every rule's starts sending an order, the program `decider_take_where_readable` (it skips
+  nothing it can read), THE EXIT STATE ALONE (X-04) CLOSING AN ORDER'S TRADE, every other exit journaled at every tick of every open trade,
+  every kind of start laid beside every exit. Markets `d2d5c6a`, the platform `7cf28a1`; the claims of the 82 entries and of the program
+  registered before it (markets-data `fb984a89`). WHERE IT IS: markets-data `paper-trading/13dd4a06e157480988cb1aa6a07a76b2/` (the journal and
+  the hold calls in parts, `FILES.json` their sha256; `program-header.json` the run's own counts); the two tables made from it by the main
+  session: `readings-s41/order-trades-each-its-own.csv` (each order's trade its own) and
+  `readings-s41/laid-counts-by-start-kind-direction-and-exit.csv` (the laid lines counted by kind of start, direction and exit; the bid's
+  change and the ask's each its own).
+  (a) THE MECHANICS HELD: the count said before the run was 217 starts and 868 trades (the platform lays three managers' trades beside every
+  start); the run asked 217 questions, answered take 217 times, kept 868 opening records; the row-for-row comparison of the packets differs
+  nowhere; 34 minutes, 3,361 MB.
+  (b) THE ORDERS: 868 opening orders, 845 filled, 23 cancelled unfilled (CL09 13, CL02 4, CL03 3, CL06 2, CX01 1). Of the 845 trades THE
+  EXIT STATE CLOSED 496; 349 were still open at the half hour's end and were closed by the platform at the end of its input.
+  (c) THE EXIT STATE ALONE IS NOT A WAY OUT OF A TRADE THE DIPOLE NEVER COMES WITH (EXIT; joined to X-04): EVERY SELL of the half hour was
+  closed by the exit state (none open at its end); OF THE BUYS the exit state closed 32 of the rules' own and LEFT 82 OPEN TO THE END (the
+  managers' buys: 102 closed, 267 left open), and a buy left open stood as far as 9 price steps against at the end (a manager's as far as
+  29). The exit state says close only once the dipole is with the trade and the line is back against it: where the dipole never comes with
+  the trade it never speaks. This is one half hour; it is what the EXITS runs (each exit piece in turn the one that closes) are for.
+  (d) AN ORDER'S RESULT BETWEEN ITS TWO FILLS CARRIES THE PAPER VENUE'S OWN FILL: 1,664 of the 1,690 fills took the far quote (an opening
+  buy at the ask, its close at the bid), and the spread at the fills was 1 to 7 price steps (2 steps most often, 4 next). So between its two
+  fills nearly every order's trade ends against: the rules' own trades the exit state closed: buys 32, all against; sells 80: 6 with, 9 no
+  change, 65 against. THAT IS THE VENUE'S FILL, NOT A GROSS COUNT AT THE QUOTE, and by the standing rule no fill enters a research figure:
+  the gross lines of this run are the LAID lines (the bid's change and the ask's, each its own, from the origin to the exit). WHICH OF THE
+  TWO A PAPER RESULT IS READ BY IS HIS TO SAY (put to him 2026-12-26).
+  (e) THE LAID LINES: 524 starts laid, 22,532 result lines (3,129 closed, 2,041 open at the half hour's end, the rest no reading with its
+  reason on the line). Counted by kind of start, direction and exit in the table; no kind leans one way at every exit in one half hour, and
+  the counts are small (the largest kind, the first step of a run of the ask, 96 starts). Not ranked, not summed across kinds.
+  (f) NOT IN THIS RUN: THE STORED PROGRAM'S OWN STARTS AND THEIR OTHER SIDE WERE NOT LAID (the run's header still says the known-at table
+  keeps the program's trades out; the table was changed on his word, the laying of those starts was not yet built to follow it): a
+  builder's, before the next run. Four journal rows say "not scored: the feed lacks t.exhaustion" (the first start, CX01, and its three
+  managers): to be read. TO BE READ FROM THE KEPT JOURNAL, NOT RUN AGAIN: every other exit at every tick of every open trade (which exit
+  would have closed each trade, and where), which is the first reading for THE EXITS.
+
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
 By his rule of 2026-11-30 strategies and rules come only from three sources (the agent building, the list of 32, what was found from 2026-11-30 on),
