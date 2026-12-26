@@ -1117,6 +1117,128 @@ Open questions already written down (each stays here until a finding answers it)
   group, a piece at a time; a piece that explains one hump is kept as that.
   WHERE: `afterwards/swing-turns/` of each research trade day's daily files, placed again from Markets `d0cf01b` (the branch tips are in the ledger's line for this entry).
 
+- BS-03 (START, DIRECTION; THE BIGGER SWINGS) STEP 3: EVERY CANDIDATE FOR A TURN, WITH EVERYTHING THAT STOOD AT ITS TICK BESIDE HOW FAR PRICE THEN WENT. WHAT STOOD
+  WHERE PRICE CAME AWAY AT ALL LEANS THE SAME WAY ON ALL THREE TRADE DAYS; NOTHING LAID SO FAR SPEAKS TO HOW FAR IT THEN GOES (2026-12-26, forty-second session; his
+  words: "Go ahead with step 3", then, after the agent build documents were read on his directive, "Yes go ahead with step 3"). READ HIS WAY (the decisions file, the same
+  session): nothing here is right or wrong and nothing is an answer; it says what stood and what came; further is better. PROVISIONAL AND GROSS; price is the trade
+  prints; each trade day and each way its own; the lines are the stored 20-second (exhaustion) and 60-second (dipole).
+  THE TABLE (Markets `root/swing_candidates.py`, `876e5a2`; built at `18e0ab8`, extended `d89d3c6`, mended `5c614dd` and `876e5a2` after reviewer runs 1038 and 1039, both
+  kept word for word in `paper-trading-20261123/reviews-20261124/`). ONE LINE A CANDIDATE, two kinds, both ways, none left out: "a new price" (every first print at a
+  price different from the print before: a lower one is a candidate for a turn up, a higher one for a turn down) and "a line came over" (every hump of step 2's table at
+  its own first read). 16,850 | 17,730 | 16,286 lines on 2023-10-02 | 2023-10-03 | 2023-10-17, 703 columns: the candidate's own (the way in: how far, how long, how many
+  prints; each line as it stood and how long it had stood so; what was traded and what was done to the book over the last 20 and 60 seconds and since each line left the
+  candidate's side) and, as `at.<layer>.<column>`, EVERY column of every stored per-tick layer that the known-at table places at the row's own tick (19 layers), on the
+  row that stood. Beside them, marked afterwards: how far price went before it printed beyond the candidate, whether it did, the swing of step 1 it stands on.
+  THE CHECK (11 tests on the real tape, each a recount by a second method: plain walks print by print, a merged walk of reads and prints, the stored per-tick columns
+  `exhaustion_20s`, `dipole_60s` and the 20-second sizes of `calc-flow_peak`, all 24 book columns of all four stretches against the stored totals): 11 passed on each of the
+  three research trade days at `876e5a2` (31 to 33 s, 2,236 MB at most: it takes the heavy lock); shown red once (3 failed) on two deliberate mistakes.
+  FOUND BY THE READS AND MENDED: (a) reviewer 1038, A: ONE COLUMN THE KNOWN-AT TABLE PLACES AT THE TICK IS FILLED ONLY WHEN THE NEXT ROW ARRIVES
+  (`calc-research_columns.humps_begun_between_ticks`: its writer counts humps begun after this tick and before the next). It is not laid; `LATER_THAN_ITS_TICK` names
+  it. THE KNOWN-AT TABLE ITSELF IS NOT YET CHANGED: that is owed by a builder BEFORE ANY RUN, with a look at whether the column reaches a decider's packet by a
+  whole-layer path (entered under "what is next"). (b) THE ROW OF A TRADE SHOWS THE BOOK BEFORE THE TRADE TOOK FROM IT (the fills of the same exchange event are counted
+  on the rows that follow, thousandths of a second later): at a new low the best bid, its size and orders are those the trade met where the print is at the best bid
+  (4,374 of 5,000 up candidates on 2023-10-02; the others print below it, at the ask or between). (c) a stretch that reaches back before the trade day's first tick has
+  empty book cells and tape sums of what printed since that tick only. (d) what is NOT laid is said whole in the receipt (`not_laid_in_this_step`): the lines of the
+  facts layers, the deeper levels of the book, the tables known only at a hump's or a move's end, everything under `afterwards/`, the crypto and ng program's own
+  trades. THOSE ARE GONE BACK TO in a later pass.
+  HOW FAR PRICE WENT FROM "A NEW PRICE" CANDIDATES before printing beyond the candidate (price steps: 0 | 1 | 2 to 4 | 5 to 9 | 10 to 19 | 20 or more):
+  2023-10-02 up 5,000: 1,941 | 1,156 | 1,083 | 405 | 246 | 169. down 4,845: 1,786 | 1,062 | 1,109 | 422 | 210 | 256.
+  2023-10-03 up 5,229: 1,776 | 1,243 | 1,223 | 440 | 257 | 290. down 5,343: 1,890 | 1,371 | 1,160 | 509 | 295 | 118.
+  2023-10-17 up 4,977: 2,147 | 936 | 999 | 425 | 191 | 279. down 4,896: 2,067 | 1,013 | 949 | 368 | 232 | 267.
+  (the same rows for the two lines coming over are in each receipt, `how_far_they_went`.)
+  A FIRST LOOK, BY SCRATCH SCRIPTS OF THE MAIN SESSION, NOT COUNTED A SECOND WAY AND NOT READ BY A REVIEWER (it is a look to see where to lay pieces, on the tables as
+  they were at `d89d3c6`; the columns it uses are unchanged since). "A new price" candidates; "went no further" is 0 steps; in 100, in the order 2023-10-02 up, down,
+  2023-10-03 up, down, 2023-10-17 up, down:
+  (1) THE SIZE AT THE BEST QUOTE UNDER THE CANDIDATE (the bid at a low, the ask at a high), three equal groups by the amount: went no further, the least third 49, 48,
+  42, 44, 49, 46; the middle third 39, 36, 34, 35, 44, 43; the most third 29, 27, 25, 27, 36, 38. The same order in all six. This is D-01 (the larger size at the best
+  quote against the quote's next change) seen at a candidate.
+  (2) THE SECONDS OF THE WAY IN (from the print price fell from to the candidate), three equal groups: went no further, the fastest third 31, 29, 27, 29, 36, 36; the
+  middle 42, 40, 35, 38, 45, 45; the slowest 43, 42, 40, 39, 48, 46. The same order in all six. The STEPS of the way in show no steady order (40, 39, 36, 38, 44, 44
+  against 39, 37, 35, 36, 46, 43).
+  (3) STACKED: both lines on the candidate's side and the larger size under it: 676, 749, 928, 677, 741, 548 candidates, of them went no further 31, 25, 25, 31, 32, 32
+  in 100. Both lines against the candidate and the larger size ahead of it: 1,195, 1,048, 971, 1,301, 986, 1,192 candidates, went no further 46, 45, 44, 38, 47, 50.
+  (4) HOW FAR, ONCE IT CAME AWAY: the share that went 5 steps or more is 14 to 24 in 100 in every group of (1), (2) and (3) on every trade day and way, in no steady
+  order (in (3): 21, 23, 21, 22, 24, 22 against 14, 16, 16, 13, 16, 16: a lean, small). NOTHING LAID SO FAR TELLS A CANDIDATE THAT GOES ONE STEP FROM ONE THAT GOES
+  TWENTY. That is the group still to be explained, and it is where step 4 and the things not yet laid come in.
+  WHAT THIS SETS ASIDE, HIS WAY: the pieces of (1), (2), (3) explain part of WHETHER price comes away from a candidate at all; they are kept as pieces (options for the
+  register, each with its counts as its record, never a gate). THE REST IS TAKEN UP: how far; the candidates with both lines against and the larger size ahead that
+  came away all the same (about half of them); the facts layers, the deeper book and the outside figures laid on; and what happens after the first step (BS-04).
+  WHERE: `afterwards/swing-candidates/` of each research trade day's daily files: `root-rows-20231002` `1e0ce88`, `root-rows-20231003` `69bb5a3`, `root-rows-20231017`
+  `1cd0887` (the table, its receipt with every column's text and when it is known, READ-FIRST.txt). The first look's scripts and tables: this machine only
+  (`/home/user/out/swings/look/`), not kept: a look is made again from the placed table in a minute.
+
+- BS-04 (HOLD, EXIT; THE BIGGER SWINGS) STEP 4, THE RIDE: EVERY PRINT AT A NEW PRICE THROUGH EVERY SWING'S WHOLE LIFE, ON THE WAY UP AND ON THE WAY BACK. A NEW HIGH MADE
+  WHILE BOTH LINES STILL STAND AGAINST THE RIDE IS SELDOM THE PEAK; ON THE WAY BACK, A NEW HIGH IS STILL TO COME MORE OFTEN WHERE THE 20-SECOND LINE IS STILL WITH THE
+  RIDE AND WHERE PRICE HAS COME BACK HALF OR LESS OF THE WAY UP; ALL OF IT ON ALL THREE TRADE DAYS AND BOTH WAYS (2026-12-26, forty-second session; his word: "Go ahead
+  with step 4"). READ HIS WAY: what stood and what came, no right or wrong; further is better. PROVISIONAL AND GROSS; price is the trade prints; each trade day and way
+  its own. IT STANDS ON WHAT IS FOUND FOR HOLD AND EXIT (H-03: line and dipole against the trade at its start, longer; H-07: the hold state; X-04: the line back
+  against the trade once the dipole is with it) and reads the same two lines at the prints of price's own swings instead of at the stored program's trades.
+  THE TABLE (Markets `root/swing_rides.py`, `c8800f4`; first built at `5c614dd` with lines up to the peak only, extended `876e5a2`). A swing of step 1's list (BS-01) is read from its low
+  side, a swing down mirrored. Its LIFE runs from the last print at its low to the print that breaks that low (or the trade day's end); its RIDE is the part up to the
+  first print at the furthest price: THE PEAK. ONE LINE for every print inside the life whose price differs from the print before: a HIGHER print (is this the peak?)
+  and a LOWER print (is this a dip inside the ride, or is the high so far the peak?). 1,145,076 | 1,507,530 | 927,436 lines on 2023-10-02 | 2023-10-03 | 2023-10-17, 29
+  columns. EVERY SIZE OF SWING IS KEPT and the small ones sit inside the big ones, so ONE PRINT HAS A LINE IN EVERY SWING IT IS INSIDE: lines are not prints (the
+  receipt gives, cell by cell, the swings, the lines, the distinct prints and the distinct peak prints; on 2023-10-02 the 169 up swings of 20 steps or more hold 143,236
+  lines on 7,552 distinct prints and end at 9 distinct peak prints). WHAT STOOD AT EACH PRINT IS NOT COPIED: it is step 3's line of the same print (BS-03), joined by
+  `print_position_on_tape`, candidate "a new price" and `step_3_direction`; reviewer 1039 counted that join on all three trade days for the first table (every line
+  finds exactly one, and the dip that followed equals step 3's own figure on every line).
+  WHEN A COLUMN IS KNOWN: to one who took this low as his start, the columns marked so (how far the ride has come, how long, whether this print is a new high of the
+  ride, how far below the high so far, how many new highs before, the deepest dip so far) hold nothing later than the print; the low is known as a low from the first
+  print away from it, never at the low itself; many unbroken lows stand at once and NOTHING AT THE TICK SAYS WHICH IS THE BIGGER SWING'S. Afterwards, at three moments
+  said column by column: when the swing is over (which swing, its size, the peak, how far it still went), when price has printed above the print (what followed it),
+  whichever comes first (whether that went below the low). The table lies in `afterwards/` and is never handed to a decider as it is.
+  THE CHECK (8 tests on the real tape): every line of every swing's life by a plain walk print by print; what followed each print by a plain walk forward; the dip
+  after a higher print held to step 1's own swing list; THE TAPE CUT AT 41 PRINTS, each a print at a new price (the program's own making on the cut tape gives, for every print up to the cut, the
+  very lines and rider's columns of the whole table: neither that a line is there nor a rider's column uses a later print); each cell of the receipt's counts. 8 passed
+  on each of the three research trade days at `c8800f4` (51 to 74 s, 2,696 MB at most: it takes the heavy lock); shown red once (2 failed) on two deliberate mistakes. FOUND BY
+  REVIEWER 1039 ON THE FIRST TABLE AND SETTLED BY THE SECOND: cut at the peak, a print below the high so far had a line only where the ride later went higher, so "it
+  stands below its high" would have seemed to say "the ride goes on" every time; now every print to the low's break has its line.
+  A FIRST LOOK, BY A SCRATCH SCRIPT OF THE MAIN SESSION ON THE TABLE, NOT COUNTED A SECOND WAY AND NOT READ BY A REVIEWER. Swings of 5 steps or more; COUNTED BY DISTINCT
+  PRINT, each print once a way, for the swing whose low is nearest; in the order 2023-10-02 up, down, 2023-10-03 up, down, 2023-10-17 up, down.
+  (1) AT A NEW HIGH OF THE RIDE: WAS IT THE PEAK (peaks of the prints; in 1,000)?
+  the 20-second line with the ride: 84 of 1,384 (61), 75 of 1,587 (47), 71 of 1,556 (46), 100 of 1,417 (71), 108 of 1,788 (60), 94 of 1,539 (61).
+  the 20-second line against the ride: 18 of 664 (27), 14 of 660 (21), 20 of 791 (25), 3 of 687 (4), 4 of 594 (7), 21 of 862 (24).
+  both lines against the ride: 11 of 495 (22), 7 of 486 (14), 9 of 603 (15), 3 of 496 (6), 0 of 414 (0), 17 of 705 (24).
+  both lines with the ride: 72 of 1,116 (65), 64 of 1,302 (49), 59 of 1,203 (49), 87 of 1,181 (74), 99 of 1,504 (66), 75 of 1,109 (68).
+  the larger size at the best quote AHEAD of the ride: 51 of 884 (58), 52 of 966 (54), 49 of 960 (51), 60 of 1,089 (55), 57 of 1,056 (54), 58 of 930 (62).
+  the larger size BEHIND the ride: 49 of 1,077 (45), 30 of 1,193 (25), 38 of 1,296 (29), 34 of 955 (36), 45 of 1,179 (38), 52 of 1,377 (38).
+  stacked, both lines against and the larger size behind: 2 of 248, 1 of 231, 2 of 336, 2 of 216, 0 of 198, 7 of 395 (14 peaks of 1,624 new highs on the three trade days).
+  stacked, both lines with and the larger size ahead: 32 of 462 (69), 35 of 514 (68), 25 of 473 (53), 50 of 579 (86), 49 of 634 (77), 42 of 429 (98).
+  WHAT STANDS: a new high made while both lines are still against the ride (the ride is young: the lines have not come over yet) is the peak in 0 to 24 of 1,000, and
+  with the larger size behind it almost never; where both lines are with the ride it is the peak in 49 to 74 of 1,000. The same order in all six for each piece. This
+  is H-03 seen from price's own swings. AND WHAT IT DOES NOT SAY: where both lines are with the ride and the larger size is ahead, 902 to 947 of 1,000 new highs are
+  STILL not the peak: nothing laid yet tells the peak from the other new highs there.
+  (2) AT A LOWER PRINT (THE WAY BACK): WAS A NEW HIGH OF THE RIDE STILL TO COME (in 100)?
+  the 20-second line still with the ride: 1,080 of 1,837 (59), 1,347 of 1,991 (68), 1,477 of 2,218 (67), 1,149 of 2,026 (57), 1,253 of 2,137 (59), 1,021 of 1,622 (63).
+  the 20-second line against the ride: 847 of 2,619 (32), 1,168 of 2,702 (43), 1,195 of 2,774 (43), 1,047 of 2,728 (38), 858 of 2,427 (35), 1,224 of 3,099 (39).
+  both lines with: 61, 72, 69, 60, 60, 65. both against: 29, 39, 39, 36, 34, 38. (20-second against, 60-second with: 44, 57, 57, 44, 39, 46; 20-second with,
+  60-second against: 53, 55, 57, 45, 54, 60.)
+  price has come back HALF OR LESS of the way up from the low: 1,212 of 1,797 (67), 1,552 of 2,054 (76), 1,655 of 2,299 (72), 1,305 of 1,881 (69), 1,285 of 1,850
+  (69), 1,411 of 2,075 (68). MORE THAN HALF: 784 of 2,820 (28), 1,052 of 2,791 (38), 1,096 of 2,840 (39), 969 of 3,023 (32), 901 of 2,897 (31), 910 of 2,790 (33).
+  stacked: back half or less, whatever the lines: 58 to 81 in every one of the 24 cells (both against 59, 72, 67, 73, 71, 68; both with 71, 79, 74, 68, 69, 69).
+  back more than half and both lines against: 21, 29, 30, 26, 25, 28. back more than half and both lines with: 42, 57, 60, 46, 45, 52.
+  the larger size at the best quote behind the ride against ahead of it: 46, 57, 53, 49, 51, 50 against 41, 51, 53, 45, 42, 46 (the same way in five, equal in one).
+  WHAT STANDS: on the way back the line having come over against the ride goes with fewer new highs to come (the exit state X-04, seen at price's own swings), and how
+  far back price has come says more than the lines do while it is half or less; once price is back more than half, the lines part the cases (21 to 30 against 42 to
+  60). SAID PLAINLY: "back more than half" is nearer the low, so part of that is the distance itself and not a reading of the market; and it is a share of the ride's
+  own way up, read from the data, not a fixed count. THE GROUPS STILL TO BE EXPLAINED: the deep ways back with both lines against that made a new high all the same
+  (21 to 30 in 100); the shallow ways back that were the end (19 to 42 in 100); and at the new highs, which one is the peak.
+  THE PIECES THIS GIVES (options for the register, each with these counts as its record, never a gate; valid, not proven; tested in paper trades): HOLD: both lines
+  still against the trade at a new high: stay. HOLD: on a way back, the 20-second line still with the trade and price back half or less: stay. EXIT (to be tried
+  beside X-04): on a way back, both lines against the trade and price back more than half of the way up. None is coded; no cut-off is made from these counts.
+  WHERE: `afterwards/swing-rides/` of each research trade day's daily files: `root-rows-20231002` `1e0ce88`, `root-rows-20231003` `69bb5a3`, `root-rows-20231017` `1cd0887`
+  (the table, its receipt, READ-FIRST.txt). The look's script: this machine only (`/home/user/out/swings/look/ride_table_look.py`).
+
+- N-21 (START, DIRECTION, HOLD, EXIT; THE BIGGER SWINGS) WHAT STEPS 3 AND 4 LEAVE TO BE EXPLAINED, AND WHAT IS OWED FROM THEIR READS (2026-12-26, forty-second session;
+  from BS-03 and BS-04; nothing here is started). (a) OWED BY A BUILDER BEFORE ANY RUN: the known-at table (`tools/kgraph/known_at.py`) places
+  `calc-research_columns.humps_begun_between_ticks` at the tick, and its writer fills it only when the next row arrives (reviewer 1038, A): give it its own afterwards
+  entry, with a look at whether it reaches a decider's packet by a whole-layer path (`signal_packet.py`, `feed_rows.py`, `row_deciders.py`). (b) HOW FAR a candidate goes
+  once it comes away (BS-03 (4)): nothing laid yet speaks to it. (c) WHICH NEW HIGH IS THE PEAK where both lines are already with the ride (BS-04 (1)). (d) THE DEEP WAYS
+  BACK with both lines against that made a new high all the same, and the shallow ways back that were the end (BS-04 (2)). (e) LAID ON NEXT, each named in the step 3
+  receipt as not laid: the lines of the facts layers, the deeper levels of the book, the outside figures for why a trade day differs. (f) THE GAMEPLAN'S STEP 5 (the way
+  out when wrong) and STEP 6 (a start piece and an exit piece for paper trades, their claims registered before any result is seen): on his word. (g) A LOOK'S COUNTS
+  ARE NOT A SECOND-METHOD COUNT: the figures under "a first look" in BS-03 and BS-04 are made again by a checked program before a piece is registered from them.
+
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
 By his rule of 2026-11-30 strategies and rules come only from three sources (the agent building, the list of 32, what was found from 2026-11-30 on),
