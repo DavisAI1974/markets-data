@@ -1229,6 +1229,91 @@ Open questions already written down (each stays here until a finding answers it)
   WHERE: `afterwards/swing-rides/` of each research trade day's daily files: `root-rows-20231002` `1e0ce88`, `root-rows-20231003` `69bb5a3`, `root-rows-20231017` `1cd0887`
   (the table, its receipt, READ-FIRST.txt). The look's script: this machine only (`/home/user/out/swings/look/ride_table_look.py`).
 
+- BS-05 (EXIT, HOLD; THE BIGGER SWINGS) STEP 5, THE WAY OUT WHEN WRONG: FOR EVERY CANDIDATE OF STEP 3, WHERE EACH OF THREE BAILS WOULD HAVE CLOSED ITS TRADE, WHAT STOOD
+  THERE AND WHAT CAME. ALMOST EVERY LOW IS BROKEN BEFORE THE TRADE DAY ENDS, OFTEN LONG AFTER PRICE HAD GONE THE TRADE'S WAY; AT A NEW PRICE THE LOW IS THE ENTRY, SO THE BREAK
+  IS ONE STEP AGAINST; THE SELLERS ARE BACK AT THE BREAK'S OWN PRINT ON MORE THAN HALF; BAIL 3 NEVER CLOSES LESS THAN 2 STEPS AGAINST; WHERE PRICE THEN WENT ON, BAIL 2 HAD
+  MOSTLY ALREADY FIRED AND BAIL 3 MOSTLY HAD NOT; NEITHER THE TWO LINES AT THE BREAK NOR THE DEPTH AND LENGTH OF THE STAY BELOW THE LOW TELLS THE BREAK THAT GOES ON FROM THE
+  ONE THAT DOES NOT; ALL OF IT ON ALL THREE TRADE DAYS AND BOTH WAYS (2026-12-26, forty-third session; his word: "Yes go ahead with step 5"). READ HIS WAY: what stood and
+  what came, no right or wrong, no line drawn; THE THREE BAILS ARE THREE OPTIONS, each with its record, never a gate; a trade that goes further is better. PROVISIONAL AND
+  GROSS (no fee, fill, slippage or other cost in any figure); each trade day and way its own. IT STANDS ON X-04 (the line back against the trade once the dipole is with
+  it), H-03 and H-07 (the two lines against the trade and the hold state) and on BS-03 and BS-04, and reads the same two lines at the break of price's own low instead of
+  at the stored program's trades.
+  THE TABLE (Markets `root/swing_bails.py`, `db2f831`; built `9dc8a24`, mended `6bfe94d`, words `db2f831`). ONE LINE FOR EVERY CANDIDATE OF STEP 3'S TABLE, LINE FOR LINE
+  (16,850 | 17,730 | 16,286 lines on 2023-10-02 | 2023-10-03 | 2023-10-17, 112 columns). The trade: bought at the candidate; THE LOW WE BOUGHT is the candidate's
+  `low_price` (for a first print at a new price the low is the print before, so the entry stands one step from it or is the turn itself; for a line coming over it is the
+  lowest print of the hump's stretch). A candidate for a turn down is the same trade turned over. THE THREE BAILS (WHERE WE BAIL: Greg, 2026-12-26, the forty-second
+  session's page): BAIL 1 the low breaks (the first print after the entry below the low). BAIL 2 the low breaks AND THE SELLERS ARE BACK: the first place on the tape
+  where the print standing is below the low while the 20-second line is below zero and the 60-second dipole is not above zero (below, at zero or empty), read at every
+  print and at every moment trades leave a line's span: THIS ONE CLOSES THE TRADE. BAIL 3 a second lower low: after bail 1 a print above the lowest print so far (a bounce
+  of any size, its size carried), then a print below that lowest print: THE BACKSTOP. A dip that stays at or above the low is never a bail. ALL THREE ARE WRITTEN DOWN ON
+  EVERY TRADE; `closed_by` is his rule (bail 2 or bail 3, whichever fires first on the tape). Beside each bail: its place on the tape, its print, the best bid and ask
+  standing there and the bid's and the ask's change from the entry (each its own; the row of a trade shows the book before that trade took from it; no fill is assumed, so
+  neither change is a trade's result at the quote), how far price had gone and how far against before it, the seconds and the tape trades from the entry, each line's
+  value and side there, whether it fired in the first stay below the low or a later one, and AFTERWARDS how far price came back, the first stay below the low (its end,
+  length, deepest print, each line's most with and most against in it) and how far price then went on past the entry before a print below that deepest print.
+  WHEN A COLUMN IS KNOWN: everything of a bail but `bail<n>_steps_came_back` and `bail<n>_before_it_went_on` holds nothing later than the place where the bail fires (the
+  check cuts the tape at eight bails and the program's own making on the cut tape gives the same columns); that a bail did NOT fire is known only at the trade day's end.
+  The table lies in `afterwards/swing-bails/` of each research trade day's daily files (`root-rows-20231002` `403cea2`, `root-rows-20231003` `13545e0`,
+  `root-rows-20231017` `ccea3b7`, each with READ-FIRST.txt and its receipt) and is never handed to a decider as it is.
+  THE CHECK (7 tests on the real tape): the table is step 3's placed table line for line; the three bails by a plain walk from each entry over the stored reads of the
+  two lines; the first stay and how far price went on by a plain walk; the quote at the entry and at each bail through the rows gate; every column says when it is known
+  and every count of the receipt recounted; the tape cut at eight bails. 7 passed on each of the three research trade days at `db2f831` (31 to 35 s, 642 MB at most: no
+  lock); shown red on SIX deliberate mistakes, none committed. READ TWICE BY REVIEWER 1040 (kept word for word, `reviews-20261124/REVIEW_RUN_1040_*.md`): no wrong figure
+  found in the tables (its own count from the stored rows: 2,040 figures of 20 lines agreed, then 100 of the ten new columns, 0 differed); its two must-mend points were
+  both in the receipt (a key marked known at the entry; lines falling out of one group of counts) and were mended; its second read: nothing must be mended.
+  LINES ARE NOT SEPARATE TRADES: many candidates stand on one low and share what came after it. The lines whose low broke stand on far fewer distinct first breaks:
+  16,467 on 4,579 | 17,229 on 4,581 | 15,942 on 4,960 on the three trade days. Every count below is of LINES, cell by cell; the receipt gives each cell's distinct first breaks.
+  WHAT THE RECEIPT HOLDS (counted by the program and counted again by the check). CANDIDATES AT A NEW PRICE, in the order 2023-10-02 up, down, 2023-10-03 up, down, 2023-10-17 up, down.
+  (1) THE LOW NEVER BROKE BEFORE THE TRADE DAY'S END on 17, 151, 188, 50, 74, 97 of 5,000, 4,845, 5,229, 5,343, 4,977, 4,896 candidates; it broke on all the others. HOW FAR PRICE HAD
+  GONE THE TRADE'S WAY BEFORE THE LOW BROKE (lines): no print between the entry and the break 508, 450, 418, 457, 629, 608; 0 steps 1,432, 1,336, 1,358, 1,432, 1,518, 1,458; 1 step
+  1,156, 1,061, 1,243, 1,371, 936, 1,013; 2 to 4 1,078, 1,109, 1,221, 1,157, 994, 947; 5 to 9 404, 410, 432, 504, 425, 362; 10 to 19 243, 193, 257, 276, 181, 218; 20 or more
+  162, 135, 112, 96, 220, 193. So a bail alone does not describe a trade: the low of a trade that went 20 steps is broken too, later; the way out when right and the
+  bail are read together (step 6).
+  (2) BAIL 2 fired AT BAIL 1'S OWN PRINT on 3,134, 3,056, 3,261, 3,141, 2,665, 3,347 lines; in the first stay below the low (that print among them) on
+  3,836, 3,601, 3,780, 3,994, 3,468, 3,946; only in a later stay, after price had been back at or above the low, on 1,139, 1,048, 1,229, 1,281, 1,427, 814; never on
+  8, 45, 32, 18, 8, 39.
+  (3) BAIL 3 fired in the first stay on 836, 769, 747, 957, 992, 1,010; only in a later stay on 4,108, 3,695, 3,937, 4,259, 3,833, 3,628; never on
+  39, 230, 357, 77, 78, 161.
+  (4) HIS RULE: closed by bail 2 4,526, 4,212, 4,502, 4,653, 4,105, 4,342; by bail 3 416, 393, 483, 596, 723, 395; by both at one print 33, 44, 29, 26, 67, 31; by
+  neither before the trade day's end 8, 45, 27, 18, 8, 31.
+  (5) WHAT CAME AFTER THE FIRST STAY BELOW THE LOW: how far price then went on past the entry before a print below the stay's deepest print; for each group the lines,
+  and in brackets (bail 2 had fired before that print; bail 3 had; neither had). Not back to the entry before that lower print: 121 (121; 121; 0), 2 (2; 2; 0), 17 (17; 17; 0), 136 (136; 133; 0), 102 (102; 102; 0), 33 (32; 32; 1).
+  0 steps: 1,556 (1,210; 139; 346), 1,381 (1,035; 91; 343), 1,415 (1,043; 53; 371), 1,693 (1,270; 76; 423), 1,283 (851; 95; 426), 1,340 (1,052; 126; 285). 1 step: 801 (591; 85; 209), 734 (575; 63; 159), 809 (571; 70; 238), 841 (654; 117; 180), 793 (560; 57; 225), 689 (535; 95; 153). 2 to 4: 1,111 (902; 144; 209), 954 (797; 97; 154), 1,008 (779; 123; 224), 1,136 (921; 185; 208), 1,065 (763; 180; 300), 1,005 (811; 133; 192). 5 to 9: 631 (547; 89; 77), 471 (392; 120; 79), 635 (543; 86; 92), 638 (536; 189; 102), 605 (457; 121; 134), 506 (463; 146; 43). 10 to 19:
+  390 (354; 112; 36), 439 (391; 142; 48), 357 (269; 56; 84), 602 (462; 180; 134), 422 (337; 156; 83), 450 (432; 113; 18). 20 or more: 373 (317; 146; 56), 713 (608; 254; 99), 800 (739; 342; 60), 247 (212; 77; 35), 633 (541; 281; 86), 776 (703; 365; 64). So where price went on 5 steps or more, bail 2 had fired before on most lines and
+  bail 3 on the smaller part; and where price went on 0 to 4 steps, bail 2 had fired before on most lines as well.
+  THE SAME FIVE COUNTS FOR THE TWO OTHER KINDS OF CANDIDATE (the 20-second line came over; the dipole came over) are in THE FULL COUNT TABLES, section E, whole. They
+  lean the same way on every trade day and way; for a line coming over the low is the hump's lowest print, so its break is not always one step from the entry.
+  A FIRST LOOK, BY SCRATCH SCRIPTS OF THE MAIN SESSION ON THE TABLES, NOT COUNTED A SECOND WAY AND NOT READ BY A REVIEWER (the scripts and their whole output are kept:
+  `the-bigger-swings-step-5-first-look-s43/`; N-21 (g) holds for them). Candidates at a new price, in the order 2023-10-02 up, down, 2023-10-03 up, down, 2023-10-17 up, down; the two other kinds in section E.
+  (6) WHERE EACH OPTION CLOSES, in steps against the entry, print to print, as 1 | 2 | 3 to 4 | 5 to 9 | 10 or more. Bail 1: 4,933 | 44 | 6 | 0 | 0, 4,602 | 85 | 7 | 0 | 0, 4,987 | 53 | 1 | 0 | 0, 5,266 | 27 | 0 | 0 | 0, 4,800 | 84 | 19 | 0 | 0, 4,743 | 54 | 2 | 0 | 0. Bail 2:
+  4,381 | 357 | 192 | 44 | 1, 4,075 | 333 | 192 | 48 | 1, 4,497 | 263 | 206 | 43 | 0, 4,466 | 372 | 320 | 117 | 0, 3,860 | 505 | 333 | 182 | 15, 4,217 | 289 | 182 | 70 | 2. Bail 3: 0 | 3,037 | 1,540 | 349 | 18, 0 | 2,701 | 1,433 | 322 | 8, 0 | 3,026 | 1,427 | 231 | 0, 0 | 3,355 | 1,527 | 334 | 0, 0 | 2,606 | 1,667 | 508 | 44, 0 | 2,661 | 1,621 | 351 | 5. His rule: 4,243 | 558 | 159 | 15 | 0, 3,946 | 491 | 182 | 29 | 1, 4,267 | 565 | 179 | 3 | 0, 4,322 | 690 | 240 | 23 | 0, 3,636 | 845 | 354 | 59 | 1, 4,125 | 471 | 147 | 25 | 0.
+  (7) AFTER EACH OPTION'S OWN CLOSE, the lines on which price went 5 steps or more past the entry before a print below the close, of the lines it fired on. Bail 1:
+  701 of 4,983, 740 of 4,694, 819 of 5,041, 741 of 5,293, 717 of 4,903, 732 of 4,799. Bail 2: 649 of 4,975, 682 of 4,649, 773 of 5,009, 607 of 5,275, 563 of 4,895, 724 of 4,760. Bail 3: 544 of 4,944, 574 of 4,464, 644 of 4,684, 607 of 5,216, 588 of 4,825, 587 of 4,638.
+  His rule: 648 of 4,975, 712 of 4,649, 730 of 5,014, 606 of 5,275, 642 of 4,895, 725 of 4,768. And the lines on which price did not come back to the entry before a print below the
+  close. Bail 1: 1,880, 1,769, 1,780, 1,873, 2,158, 2,012. Bail 2: 2,137, 1,887, 2,044, 2,216, 2,567, 2,282. Bail 3:
+  3,311, 2,935, 3,024, 3,457, 3,321, 3,162. His rule: 2,108, 1,910, 2,086, 2,212, 2,473, 2,265.
+  (8) WAITING FROM BAIL 1 TO A LATER BAIL 2 (the lines where the sellers were not back at the break's own print), as bail 2 closed at the same price as bail 1 | lower |
+  higher: 1,290 | 550 | 1, 1,053 | 519 | 21, 1,270 | 470 | 8, 1,341 | 790 | 3, 1,261 | 952 | 17, 914 | 494 | 5.
+  (9) WHAT STOOD AT THE BREAK, AND THE LINES ON WHICH PRICE THEN WENT ON 5 STEPS OR MORE (of the lines in that state):
+  the sellers back at the break's own print (bail 2 there): 851 of 3,134, 1,028 of 3,056, 1,185 of 3,261, 779 of 3,141, 945 of 2,665, 1,242 of 3,347.
+  the 20-second line against the trade and the dipole with it: 163 of 652, 204 of 563, 231 of 577, 258 of 795, 285 of 820, 183 of 528.
+  the 20-second line with the trade and the dipole against it: 78 of 280, 64 of 197, 56 of 247, 116 of 333, 49 of 205, 106 of 287.
+  both lines with the trade: 258 of 779, 284 of 718, 273 of 841, 280 of 885, 317 of 1,010, 153 of 513.
+  In every state, on every trade day and way, between about a quarter and four tenths of the lines went on, and no state stands apart the same way on all six: THE
+  SIDE OF THE TWO LINES AT THE BREAK DOES NOT SORT WHAT CAME.
+  (10) THE DIP ITSELF. Lines that then went on 5 steps or more: n and the deepest print below the low as 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps:
+  1,394: 698 | 233 | 185 | 82 | 196, 1,623: 724 | 253 | 188 | 239 | 219, 1,792: 812 | 293 | 263 | 242 | 182, 1,487: 735 | 203 | 188 | 191 | 170, 1,660: 692 | 222 | 228 | 218 | 300, 1,732: 725 | 241 | 256 | 226 | 284. Lines that went on 0 to 4 steps: 3,468: 2,385 | 508 | 306 | 198 | 71, 3,069: 2,149 | 460 | 305 | 103 | 52, 3,232: 2,413 | 398 | 286 | 107 | 28, 3,670: 2,669 | 453 | 291 | 152 | 105, 3,141: 2,005 | 532 | 340 | 193 | 71, 3,034: 2,039 | 454 | 280 | 186 | 75. A break of ONE STEP
+  is the commonest in both groups; the deep stays (5 steps or more) are a larger part of the group that went on. How long the stay lasted and whether either line was
+  ever with the trade inside it are in section E: a stay under one second is the commonest in both groups.
+  CAUTIONS THAT GO WITH EVERY READING OF IT. (a) Lines share lows (above). (b) Every steps figure is print to print; the quote is beside it, not in it; reviewer 1040
+  counted that at bail 1 the print stands beyond the closing side's quote in 1,791 | 1,797 | 1,542 lines and inside it in 424 | 264 | 451. (c) Bail 3's bounce is of ANY
+  size: it was one step in 5,732 | 6,387 | 5,578 lines and reached the low in 13,086 of 15,994 | 13,532 of 16,463 | 12,078 of 15,532 (reviewer 1040, on `9dc8a24`). (d) A
+  bail in a later stay comes after price had been back at or above the low: `bail<n>_in_the_first_stay` tells which. (e) "Went on" is counted to the first print below the
+  stay's deepest print, not to the trade day's end: of the 1,243 | 1,266 | 1,104 lines "not back to the entry" by that count, 921 | 918 | 835 did print at or beyond the
+  entry later in the trade day (reviewer 1040). (f) The three `bail<n>_received_ns` columns hold empty cells: plain pandas rounds them; read them with pyarrow.
+  WHAT EACH BAIL IS, AS A PIECE (all valid, each an option with this record, tested in paper trades; none registered yet: that is step 6, on his word). Bail 1 closes
+  soonest and nearest (one step at a new price) and closes the lines that then went on as readily as the others. Bail 2 waits for the two lines; where it waited it mostly
+  closed at bail 1's price or lower. Bail 3 closes 2 steps or more against, and on the lines that went on it had mostly not fired. WHAT IS LEFT UNEXPLAINED is entry N-22.
 - N-21 (START, DIRECTION, HOLD, EXIT; THE BIGGER SWINGS) WHAT STEPS 3 AND 4 LEAVE TO BE EXPLAINED, AND WHAT IS OWED FROM THEIR READS (2026-12-26, forty-second session;
   from BS-03 and BS-04; nothing here is started). (a) OWED BY A BUILDER BEFORE ANY RUN: the known-at table (`tools/kgraph/known_at.py`) places
   `calc-research_columns.humps_begun_between_ticks` at the tick, and its writer fills it only when the next row arrives (reviewer 1038, A): give it its own afterwards
@@ -1238,7 +1323,17 @@ Open questions already written down (each stays here until a finding answers it)
   receipt as not laid: the lines of the facts layers, the deeper levels of the book, the outside figures for why a trade day differs. (f) THE GAMEPLAN'S STEP 5 (the way
   out when wrong) and STEP 6 (a start piece and an exit piece for paper trades, their claims registered before any result is seen): on his word. (g) A LOOK'S COUNTS
   ARE NOT A SECOND-METHOD COUNT: the figures under "a first look" in BS-03 and BS-04 are made again by a checked program before a piece is registered from them.
-
+  [2026-12-26, forty-third session: (f)'s STEP 5 IS ANSWERED BY ENTRY BS-05; what it leaves is N-22. Step 6 stays on his word.]
+- N-22 (START, HOLD, EXIT; THE BIGGER SWINGS) WHAT STEP 5 LEAVES TO BE EXPLAINED (2026-12-26, forty-third session; from BS-05; nothing here is started). (a) WHICH BREAK
+  OF THE LOW GOES ON: the side of the two lines at the break (BS-05 (9)) and the depth and length of the stay (BS-05 (10)) do not sort it. TO BE LAID ON THE BREAKS NEXT,
+  each known at the break's tick: the book at the low (the size resting there and deeper, and whether it was pulled or taken), the MBO messages of the break (the size of
+  the breaking print, how many orders it took, what was added behind it), the tape's speed, the larger size at the best quote (D-01), and the columns step 3 already
+  carries on the candidate's line. (b) THE LOW AND THE ENTRY AT ONE PRICE: at a new price the bail is one step from the entry, so every one-step dip closes the trade. A
+  start that leaves room (an entry that waits for a line to come over, or for a higher low) is a question of step 6's design. (c) THE BAIL AND THE EXIT WHEN RIGHT AS ONE
+  WAY OUT: almost every low is broken later in the trade day, so a bail is read only beside where the trade would have been taken off (BS-04). (d) BAIL 3'S BOUNCE OF ANY
+  SIZE: a one-step bounce is the commonest; what a bounce must be before the second low says something is not laid. (e) THE FIRST LOOK'S COUNTS (BS-05 (6) to (10)) are
+  made again by a checked program before a piece is registered from them (N-21 (g)). (f) THE SAME READING AT THE QUOTE: the table carries the bid's and the ask's change
+  beside every bail; no count has been made on them yet.
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
 By his rule of 2026-11-30 strategies and rules come only from three sources (the agent building, the list of 32, what was found from 2026-11-30 on),
@@ -2263,6 +2358,821 @@ The historic trades by how many fires fall in their run:
 | 1 to 3 | 231 | 240 | 215 |
 | 4 or more | 1,536 | 1,623 | 1,431 |
 | historic trades in all | 1,794 | 1,895 | 1,672 |
+
+### E. The whole counts of step 5 of the bigger swings (entry BS-05; three research trade days)
+
+Part 1: the receipt's counts (checked) and the first look's counts (scratch scripts; not counted a second way), for all three kinds of candidate, in the order 2023-10-02 up, down, 2023-10-03 up, down, 2023-10-17 up, down.
+
+```
+RECEIPT (checked)
+lines whose low broke on distinct first breaks: 16,467 on 4,579 | 17,229 on 4,581 | 15,942 on 4,960
+
+[a new price]
+candidates: 5,000, 4,845, 5,229, 5,343, 4,977, 4,896
+the low never broke: 17, 151, 188, 50, 74, 97
+the low broke (on distinct first breaks): 4,983 (2,013), 4,694 (1,850), 5,041 (1,843), 5,293 (1,973), 4,903 (2,212), 4,799 (2,150)
+bail 2 at bail 1's own print: 3,134, 3,056, 3,261, 3,141, 2,665, 3,347
+bail 2 fired in the first stay (bail 1's own print among them): 3,836, 3,601, 3,780, 3,994, 3,468, 3,946
+bail 2 fired in a later stay: 1,139, 1,048, 1,229, 1,281, 1,427, 814
+bail 2 never fired: 8, 45, 32, 18, 8, 39
+bail 3 fired in the first stay: 836, 769, 747, 957, 992, 1,010
+bail 3 fired in a later stay: 4,108, 3,695, 3,937, 4,259, 3,833, 3,628
+bail 3 never fired: 39, 230, 357, 77, 78, 161
+closed by bail 2: 4,526, 4,212, 4,502, 4,653, 4,105, 4,342
+closed by bail 3: 416, 393, 483, 596, 723, 395
+closed by bail 2 and bail 3 at the same print: 33, 44, 29, 26, 67, 31
+closed by neither by the trade day's end: 8, 45, 27, 18, 8, 31
+then went on not back to the entry: lines (bail 2 before; bail 3 before; neither by that print): 121 (121; 121; 0), 2 (2; 2; 0), 17 (17; 17; 0), 136 (136; 133; 0), 102 (102; 102; 0), 33 (32; 32; 1)
+then went on 0: lines (bail 2 before; bail 3 before; neither by that print): 1,556 (1,210; 139; 346), 1,381 (1,035; 91; 343), 1,415 (1,043; 53; 371), 1,693 (1,270; 76; 423), 1,283 (851; 95; 426), 1,340 (1,052; 126; 285)
+then went on 1: lines (bail 2 before; bail 3 before; neither by that print): 801 (591; 85; 209), 734 (575; 63; 159), 809 (571; 70; 238), 841 (654; 117; 180), 793 (560; 57; 225), 689 (535; 95; 153)
+then went on 2 to 4: lines (bail 2 before; bail 3 before; neither by that print): 1,111 (902; 144; 209), 954 (797; 97; 154), 1,008 (779; 123; 224), 1,136 (921; 185; 208), 1,065 (763; 180; 300), 1,005 (811; 133; 192)
+then went on 5 to 9: lines (bail 2 before; bail 3 before; neither by that print): 631 (547; 89; 77), 471 (392; 120; 79), 635 (543; 86; 92), 638 (536; 189; 102), 605 (457; 121; 134), 506 (463; 146; 43)
+then went on 10 to 19: lines (bail 2 before; bail 3 before; neither by that print): 390 (354; 112; 36), 439 (391; 142; 48), 357 (269; 56; 84), 602 (462; 180; 134), 422 (337; 156; 83), 450 (432; 113; 18)
+then went on 20 or more: lines (bail 2 before; bail 3 before; neither by that print): 373 (317; 146; 56), 713 (608; 254; 99), 800 (739; 342; 60), 247 (212; 77; 35), 633 (541; 281; 86), 776 (703; 365; 64)
+had gone no print between before the low broke: 508, 450, 418, 457, 629, 608
+had gone never above the entry before the low broke: 0, 0, 0, 0, 0, 0
+had gone 0 before the low broke: 1,432, 1,336, 1,358, 1,432, 1,518, 1,458
+had gone 1 before the low broke: 1,156, 1,061, 1,243, 1,371, 936, 1,013
+had gone 2 to 4 before the low broke: 1,078, 1,109, 1,221, 1,157, 994, 947
+had gone 5 to 9 before the low broke: 404, 410, 432, 504, 425, 362
+had gone 10 to 19 before the low broke: 243, 193, 257, 276, 181, 218
+had gone 20 or more before the low broke: 162, 135, 112, 96, 220, 193
+
+[the 20-second line came over]
+candidates: 2,307, 2,152, 2,321, 2,258, 2,057, 2,046
+the low never broke: 11, 113, 123, 40, 42, 70
+the low broke (on distinct first breaks): 2,296 (1,237), 2,039 (1,097), 2,198 (1,153), 2,218 (1,167), 2,015 (1,119), 1,976 (1,125)
+bail 2 at bail 1's own print: 1,284, 1,243, 1,399, 1,232, 1,058, 1,350
+bail 2 fired in the first stay (bail 1's own print among them): 1,823, 1,635, 1,765, 1,701, 1,542, 1,718
+bail 2 fired in a later stay: 471, 381, 421, 507, 469, 255
+bail 2 never fired: 2, 23, 12, 10, 4, 3
+bail 3 fired in the first stay: 425, 378, 354, 430, 465, 447
+bail 3 fired in a later stay: 1,847, 1,556, 1,662, 1,743, 1,507, 1,463
+bail 3 never fired: 24, 105, 182, 45, 43, 66
+closed by bail 2: 2,155, 1,903, 2,072, 2,036, 1,800, 1,903
+closed by bail 3: 126, 95, 100, 157, 178, 52
+closed by bail 2 and bail 3 at the same print: 13, 18, 14, 15, 33, 18
+closed by neither by the trade day's end: 2, 23, 12, 10, 4, 3
+then went on not back to the entry: lines (bail 2 before; bail 3 before; neither by that print): 373 (336; 88; 37), 291 (252; 32; 38), 305 (261; 29; 44), 382 (340; 78; 41), 292 (240; 67; 51), 282 (258; 52; 24)
+then went on 0: lines (bail 2 before; bail 3 before; neither by that print): 509 (386; 46; 123), 447 (339; 28; 108), 492 (376; 36; 116), 528 (377; 36; 151), 457 (323; 30; 133), 393 (327; 52; 66)
+then went on 1: lines (bail 2 before; bail 3 before; neither by that print): 299 (226; 47; 73), 245 (187; 30; 57), 292 (233; 19; 59), 251 (188; 31; 59), 253 (185; 35; 68), 232 (189; 30; 43)
+then went on 2 to 4: lines (bail 2 before; bail 3 before; neither by that print): 443 (372; 51; 71), 349 (312; 58; 37), 404 (340; 43; 63), 453 (365; 83; 85), 370 (295; 71; 75), 322 (267; 43; 55)
+then went on 5 to 9: lines (bail 2 before; bail 3 before; neither by that print): 282 (245; 40; 37), 191 (175; 43; 16), 191 (168; 28; 23), 243 (222; 82; 21), 219 (181; 45; 38), 213 (194; 68; 19)
+then went on 10 to 19: lines (bail 2 before; bail 3 before; neither by that print): 166 (149; 62; 17), 219 (195; 74; 20), 152 (125; 43; 27), 241 (192; 71; 49), 151 (138; 71; 13), 191 (184; 53; 7)
+then went on 20 or more: lines (bail 2 before; bail 3 before; neither by that print): 224 (200; 91; 24), 297 (265; 113; 32), 362 (344; 156; 18), 120 (109; 49; 11), 273 (259; 146; 14), 343 (324; 149; 19)
+had gone no print between before the low broke: 326, 286, 286, 334, 299, 270
+had gone never above the entry before the low broke: 63, 71, 60, 56, 89, 67
+had gone 0 before the low broke: 580, 543, 596, 631, 465, 497
+had gone 1 before the low broke: 410, 401, 437, 403, 344, 317
+had gone 2 to 4 before the low broke: 463, 375, 439, 421, 389, 389
+had gone 5 to 9 before the low broke: 236, 164, 186, 183, 213, 189
+had gone 10 to 19 before the low broke: 109, 133, 135, 132, 110, 120
+had gone 20 or more before the low broke: 109, 66, 59, 58, 106, 127
+
+[the dipole came over]
+candidates: 1,311, 1,235, 1,269, 1,310, 1,168, 1,142
+the low never broke: 9, 82, 76, 24, 18, 43
+the low broke (on distinct first breaks): 1,302 (754), 1,153 (699), 1,193 (702), 1,286 (720), 1,150 (710), 1,099 (676)
+bail 2 at bail 1's own print: 787, 768, 817, 798, 686, 787
+bail 2 fired in the first stay (bail 1's own print among them): 1,072, 951, 987, 1,045, 951, 962
+bail 2 fired in a later stay: 229, 188, 200, 235, 197, 135
+bail 2 never fired: 1, 14, 6, 6, 2, 2
+bail 3 fired in the first stay: 261, 239, 190, 253, 284, 256
+bail 3 fired in a later stay: 1,031, 849, 919, 1,012, 842, 805
+bail 3 never fired: 10, 65, 84, 21, 24, 38
+closed by bail 2: 1,231, 1,083, 1,142, 1,199, 1,066, 1,065
+closed by bail 3: 64, 48, 36, 76, 72, 26
+closed by bail 2 and bail 3 at the same print: 6, 8, 9, 5, 10, 6
+closed by neither by the trade day's end: 1, 14, 6, 6, 2, 2
+then went on not back to the entry: lines (bail 2 before; bail 3 before; neither by that print): 251 (228; 57; 23), 205 (175; 23; 29), 204 (180; 19; 24), 222 (209; 45; 13), 190 (165; 42; 24), 205 (185; 29; 20)
+then went on 0: lines (bail 2 before; bail 3 before; neither by that print): 283 (215; 28; 68), 218 (168; 19; 50), 252 (204; 16; 48), 287 (230; 20; 57), 217 (167; 22; 50), 211 (177; 21; 34)
+then went on 1: lines (bail 2 before; bail 3 before; neither by that print): 167 (142; 33; 25), 116 (93; 8; 23), 152 (114; 10; 38), 172 (133; 25; 33), 148 (120; 14; 28), 118 (103; 24; 15)
+then went on 2 to 4: lines (bail 2 before; bail 3 before; neither by that print): 261 (229; 39; 32), 204 (181; 35; 23), 206 (178; 15; 28), 262 (218; 43; 43), 198 (168; 36; 30), 173 (140; 30; 33)
+then went on 5 to 9: lines (bail 2 before; bail 3 before; neither by that print): 152 (141; 21; 11), 95 (90; 22; 5), 96 (87; 17; 9), 136 (128; 44; 8), 124 (104; 27; 20), 96 (85; 26; 11)
+then went on 10 to 19: lines (bail 2 before; bail 3 before; neither by that print): 77 (72; 29; 5), 133 (120; 44; 9), 98 (84; 23; 14), 136 (106; 47; 28), 101 (97; 49; 4), 102 (94; 32; 8)
+then went on 20 or more: lines (bail 2 before; bail 3 before; neither by that print): 111 (97; 54; 14), 182 (161; 88; 21), 185 (180; 90; 5), 71 (65; 29; 6), 172 (167; 94; 5), 194 (190; 94; 4)
+had gone no print between before the low broke: 187, 153, 150, 179, 173, 118
+had gone never above the entry before the low broke: 35, 29, 35, 33, 36, 33
+had gone 0 before the low broke: 323, 303, 293, 344, 261, 264
+had gone 1 before the low broke: 233, 228, 269, 231, 170, 180
+had gone 2 to 4 before the low broke: 258, 202, 238, 275, 263, 233
+had gone 5 to 9 before the low broke: 131, 106, 104, 115, 113, 110
+had gone 10 to 19 before the low broke: 63, 86, 68, 76, 62, 74
+had gone 20 or more before the low broke: 72, 46, 36, 33, 72, 87
+
+
+A FIRST LOOK (scratch scripts on the tables)
+
+[a new price]
+bail 1 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 4,933 | 44 | 6 | 0 | 0, 4,602 | 85 | 7 | 0 | 0, 4,987 | 53 | 1 | 0 | 0, 5,266 | 27 | 0 | 0 | 0, 4,800 | 84 | 19 | 0 | 0, 4,743 | 54 | 2 | 0 | 0
+bail 1: after its close price went 5 steps or more past the entry before a print below the close / of fired: 701 of 4,983, 740 of 4,694, 819 of 5,041, 741 of 5,293, 717 of 4,903, 732 of 4,799
+bail 1: after its close price did not come back to the entry before a print below the close: 1,880, 1,769, 1,780, 1,873, 2,158, 2,012
+bail 2 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 4,381 | 357 | 192 | 44 | 1, 4,075 | 333 | 192 | 48 | 1, 4,497 | 263 | 206 | 43 | 0, 4,466 | 372 | 320 | 117 | 0, 3,860 | 505 | 333 | 182 | 15, 4,217 | 289 | 182 | 70 | 2
+bail 2: after its close price went 5 steps or more past the entry before a print below the close / of fired: 649 of 4,975, 682 of 4,649, 773 of 5,009, 607 of 5,275, 563 of 4,895, 724 of 4,760
+bail 2: after its close price did not come back to the entry before a print below the close: 2,137, 1,887, 2,044, 2,216, 2,567, 2,282
+bail 3 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 0 | 3,037 | 1,540 | 349 | 18, 0 | 2,701 | 1,433 | 322 | 8, 0 | 3,026 | 1,427 | 231 | 0, 0 | 3,355 | 1,527 | 334 | 0, 0 | 2,606 | 1,667 | 508 | 44, 0 | 2,661 | 1,621 | 351 | 5
+bail 3: after its close price went 5 steps or more past the entry before a print below the close / of fired: 544 of 4,944, 574 of 4,464, 644 of 4,684, 607 of 5,216, 588 of 4,825, 587 of 4,638
+bail 3: after its close price did not come back to the entry before a print below the close: 3,311, 2,935, 3,024, 3,457, 3,321, 3,162
+his rule (2, backstop 3) closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 4,243 | 558 | 159 | 15 | 0, 3,946 | 491 | 182 | 29 | 1, 4,267 | 565 | 179 | 3 | 0, 4,322 | 690 | 240 | 23 | 0, 3,636 | 845 | 354 | 59 | 1, 4,125 | 471 | 147 | 25 | 0
+his rule (2, backstop 3): after its close price went 5 steps or more past the entry before a print below the close / of fired: 648 of 4,975, 712 of 4,649, 730 of 5,014, 606 of 5,275, 642 of 4,895, 725 of 4,768
+his rule (2, backstop 3): after its close price did not come back to the entry before a print below the close: 2,108, 1,910, 2,086, 2,212, 2,473, 2,265
+THE DIP, lines that went on 5 steps or more past the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 1,394: 698 | 233 | 185 | 82 | 196, 1,623: 724 | 253 | 188 | 239 | 219, 1,792: 812 | 293 | 263 | 242 | 182, 1,487: 735 | 203 | 188 | 191 | 170, 1,660: 692 | 222 | 228 | 218 | 300, 1,732: 725 | 241 | 256 | 226 | 284
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 407 | 283 | 322 | 214 | 168 | 0, 431 | 313 | 326 | 323 | 230 | 0, 565 | 374 | 365 | 353 | 135 | 0, 458 | 323 | 258 | 294 | 154 | 0, 421 | 321 | 329 | 350 | 239 | 0, 367 | 398 | 401 | 356 | 210 | 0
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 775; 770; 499, 975; 968; 508, 958; 900; 696, 893; 874; 416, 1,055; 1,052; 451, 956; 855; 683
+THE DIP, lines that went on 0 to 4 steps past the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 3,468: 2,385 | 508 | 306 | 198 | 71, 3,069: 2,149 | 460 | 305 | 103 | 52, 3,232: 2,413 | 398 | 286 | 107 | 28, 3,670: 2,669 | 453 | 291 | 152 | 105, 3,141: 2,005 | 532 | 340 | 193 | 71, 3,034: 2,039 | 454 | 280 | 186 | 75
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 1,647 | 855 | 515 | 391 | 60 | 0, 1,353 | 783 | 630 | 260 | 43 | 0, 1,525 | 877 | 530 | 274 | 26 | 0, 1,769 | 884 | 569 | 340 | 108 | 0, 1,342 | 850 | 568 | 334 | 47 | 0, 1,289 | 860 | 570 | 253 | 62 | 0
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 1,357; 1,436; 1,709, 1,115; 1,106; 1,612, 1,235; 1,240; 1,662, 1,390; 1,465; 1,872, 1,438; 1,592; 1,305, 1,127; 1,045; 1,633
+THE DIP, lines that did not come back to the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 121: 0 | 0 | 1 | 1 | 119, 2: 0 | 0 | 0 | 0 | 2, 17: 0 | 0 | 0 | 0 | 17, 136: 2 | 1 | 0 | 1 | 132, 102: 0 | 0 | 0 | 16 | 86, 33: 1 | 0 | 0 | 0 | 32
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 0 | 0 | 0 | 0 | 0 | 121, 0 | 0 | 0 | 0 | 0 | 2, 0 | 0 | 0 | 0 | 0 | 17, 0 | 0 | 0 | 0 | 0 | 136, 0 | 0 | 0 | 0 | 0 | 102, 0 | 0 | 0 | 0 | 0 | 33
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 121; 121; 0, 2; 2; 0, 17; 17; 0, 133; 134; 2, 102; 102; 0, 32; 33; 0
+
+[the 20-second line came over]
+bail 1 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 1,423 | 611 | 234 | 26 | 2, 1,171 | 592 | 255 | 21 | 0, 1,285 | 662 | 234 | 17 | 0, 1,318 | 658 | 221 | 21 | 0, 1,177 | 568 | 246 | 24 | 0, 1,123 | 565 | 254 | 33 | 1
+bail 1: after its close price went 5 steps or more past the entry before a print below the close / of fired: 319 of 2,296, 321 of 2,039, 309 of 2,198, 280 of 2,218, 242 of 2,015, 312 of 1,976
+bail 1: after its close price did not come back to the entry before a print below the close: 1,184, 1,038, 1,046, 1,105, 1,126, 1,042
+bail 2 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 1,230 | 689 | 330 | 43 | 2, 1,025 | 644 | 317 | 30 | 0, 1,145 | 710 | 294 | 37 | 0, 1,103 | 719 | 319 | 67 | 0, 927 | 622 | 363 | 94 | 5, 1,022 | 599 | 307 | 44 | 1
+bail 2: after its close price went 5 steps or more past the entry before a print below the close / of fired: 279 of 2,294, 299 of 2,016, 278 of 2,186, 246 of 2,208, 211 of 2,011, 303 of 1,973
+bail 2: after its close price did not come back to the entry before a print below the close: 1,281, 1,101, 1,136, 1,227, 1,237, 1,132
+bail 3 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 0 | 783 | 1,091 | 392 | 6, 0 | 645 | 945 | 334 | 10, 0 | 749 | 977 | 288 | 2, 0 | 780 | 1,063 | 324 | 6, 0 | 579 | 986 | 389 | 18, 0 | 587 | 958 | 359 | 6
+bail 3: after its close price went 5 steps or more past the entry before a print below the close / of fired: 215 of 2,272, 227 of 1,934, 224 of 2,016, 206 of 2,173, 202 of 1,972, 261 of 1,910
+bail 3: after its close price did not come back to the entry before a print below the close: 1,632, 1,395, 1,440, 1,568, 1,443, 1,378
+his rule (2, backstop 3) closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 1,203 | 718 | 336 | 35 | 2, 1,008 | 654 | 320 | 34 | 0, 1,123 | 729 | 304 | 30 | 0, 1,072 | 774 | 321 | 41 | 0, 907 | 664 | 366 | 74 | 0, 1,014 | 612 | 309 | 37 | 1
+his rule (2, backstop 3): after its close price went 5 steps or more past the entry before a print below the close / of fired: 284 of 2,294, 311 of 2,016, 271 of 2,186, 239 of 2,208, 216 of 2,011, 306 of 1,973
+his rule (2, backstop 3): after its close price did not come back to the entry before a print below the close: 1,256, 1,100, 1,151, 1,225, 1,216, 1,132
+THE DIP, lines that went on 5 steps or more past the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 672: 310 | 115 | 88 | 54 | 105, 707: 309 | 117 | 74 | 116 | 91, 705: 305 | 107 | 88 | 112 | 93, 604: 275 | 81 | 77 | 92 | 79, 643: 224 | 81 | 96 | 105 | 137, 747: 302 | 122 | 88 | 115 | 120
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 142 | 131 | 169 | 128 | 102 | 0, 145 | 129 | 153 | 164 | 116 | 0, 168 | 137 | 116 | 190 | 94 | 0, 118 | 118 | 109 | 172 | 87 | 0, 102 | 101 | 121 | 189 | 130 | 0, 125 | 140 | 177 | 191 | 114 | 0
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 398; 410; 205, 461; 424; 198, 412; 388; 248, 404; 382; 133, 454; 441; 142, 428; 423; 259
+THE DIP, lines that went on 0 to 4 steps past the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 1,251: 785 | 203 | 157 | 88 | 18, 1,041: 666 | 169 | 121 | 57 | 28, 1,188: 815 | 195 | 126 | 44 | 8, 1,232: 817 | 189 | 109 | 62 | 55, 1,080: 629 | 225 | 132 | 64 | 30, 947: 612 | 145 | 85 | 65 | 40
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 421 | 288 | 254 | 255 | 33 | 0, 325 | 257 | 273 | 159 | 27 | 0, 410 | 293 | 292 | 172 | 21 | 0, 414 | 295 | 282 | 181 | 60 | 0, 341 | 276 | 254 | 163 | 46 | 0, 266 | 269 | 248 | 125 | 39 | 0
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 650; 689; 453, 489; 468; 426, 532; 528; 508, 588; 623; 466, 582; 629; 345, 423; 390; 428
+THE DIP, lines that did not come back to the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 373: 227 | 39 | 23 | 18 | 66, 291: 201 | 40 | 35 | 7 | 8, 305: 222 | 40 | 16 | 13 | 14, 382: 242 | 43 | 25 | 8 | 64, 292: 173 | 31 | 28 | 28 | 32, 282: 184 | 39 | 21 | 21 | 17
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 143 | 83 | 35 | 49 | 4 | 59, 128 | 74 | 62 | 18 | 6 | 3, 133 | 86 | 42 | 24 | 6 | 14, 161 | 76 | 49 | 33 | 4 | 59, 122 | 57 | 39 | 29 | 2 | 43, 121 | 74 | 40 | 27 | 5 | 15
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 160; 174; 183, 84; 61; 194, 87; 78; 201, 148; 144; 205, 128; 144; 130, 86; 75; 181
+
+[the dipole came over]
+bail 1 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 743 | 334 | 183 | 40 | 2, 618 | 313 | 185 | 36 | 1, 665 | 310 | 174 | 42 | 2, 737 | 364 | 147 | 37 | 1, 642 | 309 | 159 | 38 | 2, 577 | 258 | 206 | 55 | 3
+bail 1: after its close price went 5 steps or more past the entry before a print below the close / of fired: 158 of 1,302, 158 of 1,153, 143 of 1,193, 157 of 1,286, 141 of 1,150, 156 of 1,099
+bail 1: after its close price did not come back to the entry before a print below the close: 702, 666, 598, 640, 697, 627
+bail 2 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 649 | 364 | 238 | 48 | 2, 551 | 338 | 207 | 42 | 1, 619 | 322 | 193 | 50 | 3, 651 | 383 | 191 | 53 | 2, 509 | 337 | 238 | 59 | 5, 528 | 275 | 232 | 58 | 4
+bail 2: after its close price went 5 steps or more past the entry before a print below the close / of fired: 143 of 1,301, 155 of 1,139, 126 of 1,187, 142 of 1,280, 127 of 1,148, 149 of 1,097
+bail 2: after its close price did not come back to the entry before a print below the close: 765, 678, 658, 696, 723, 663
+bail 3 closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 0 | 413 | 593 | 277 | 9, 0 | 303 | 550 | 230 | 5, 0 | 386 | 518 | 200 | 5, 0 | 440 | 614 | 199 | 12, 0 | 281 | 556 | 271 | 18, 0 | 283 | 514 | 255 | 9
+bail 3: after its close price went 5 steps or more past the entry before a print below the close / of fired: 136 of 1,292, 140 of 1,088, 136 of 1,109, 141 of 1,265, 119 of 1,126, 155 of 1,061
+bail 3: after its close price did not come back to the entry before a print below the close: 938, 761, 767, 870, 853, 764
+his rule (2, backstop 3) closes 1 | 2 | 3 to 4 | 5 to 9 | 10 or more steps against the entry (print to print): 637 | 376 | 242 | 44 | 2, 541 | 343 | 205 | 49 | 1, 611 | 330 | 196 | 48 | 2, 633 | 404 | 197 | 44 | 2, 505 | 345 | 241 | 55 | 2, 526 | 281 | 230 | 56 | 4
+his rule (2, backstop 3): after its close price went 5 steps or more past the entry before a print below the close / of fired: 148 of 1,301, 164 of 1,139, 124 of 1,187, 138 of 1,280, 131 of 1,148, 152 of 1,097
+his rule (2, backstop 3): after its close price did not come back to the entry before a print below the close: 759, 674, 660, 697, 718, 663
+THE DIP, lines that went on 5 steps or more past the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 340: 156 | 56 | 40 | 33 | 55, 410: 149 | 78 | 54 | 64 | 65, 379: 141 | 69 | 63 | 51 | 55, 343: 153 | 44 | 48 | 52 | 46, 397: 127 | 54 | 58 | 62 | 96, 392: 152 | 66 | 57 | 48 | 69
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 58 | 67 | 101 | 58 | 56 | 0, 65 | 70 | 97 | 94 | 84 | 0, 86 | 72 | 69 | 101 | 51 | 0, 73 | 64 | 61 | 93 | 52 | 0, 56 | 56 | 81 | 112 | 92 | 0, 64 | 69 | 102 | 86 | 71 | 0
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 191; 208; 116, 282; 250; 106, 225; 200; 135, 223; 219; 86, 289; 268; 85, 230; 234; 134
+THE DIP, lines that went on 0 to 4 steps past the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 711: 436 | 116 | 83 | 65 | 11, 538: 324 | 114 | 62 | 27 | 11, 610: 442 | 88 | 54 | 23 | 3, 721: 477 | 112 | 71 | 35 | 26, 563: 306 | 138 | 73 | 37 | 9, 502: 311 | 87 | 45 | 36 | 23
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 218 | 150 | 158 | 161 | 24 | 0, 157 | 131 | 153 | 84 | 13 | 0, 229 | 149 | 119 | 102 | 11 | 0, 243 | 145 | 182 | 119 | 32 | 0, 148 | 152 | 144 | 99 | 20 | 0, 156 | 126 | 121 | 70 | 29 | 0
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 372; 402; 250, 246; 228; 231, 255; 275; 284, 333; 328; 307, 284; 309; 211, 213; 212; 233
+THE DIP, lines that did not come back to the entry: n; deepest below the low 1 | 2 | 3 to 4 | 5 to 9 | 10 or more: 251: 154 | 26 | 18 | 11 | 42, 205: 132 | 37 | 27 | 3 | 6, 204: 152 | 22 | 16 | 6 | 8, 222: 136 | 29 | 15 | 6 | 36, 190: 106 | 24 | 23 | 20 | 17, 205: 145 | 27 | 14 | 11 | 8
+   the stay lasted under 1 s | 1 to 10 s | 10 to 60 s | 1 to 10 min | over 10 min | not back by the end: 103 | 52 | 20 | 36 | 5 | 35, 91 | 47 | 43 | 18 | 5 | 1, 84 | 61 | 31 | 17 | 3 | 8, 95 | 39 | 24 | 28 | 2 | 34, 73 | 38 | 32 | 23 | 0 | 24, 93 | 55 | 32 | 15 | 4 | 6
+   in the stay the 20-second line was ever with the trade; the dipole; neither: 104; 110; 132, 61; 49; 131, 60; 54; 134, 78; 72; 132, 88; 93; 86, 60; 50; 131
+PEAK seconds=0 mb=14 rc=0
+```
+
+Part 2: a first look (scratch script): what stood at the break and how far price then went on, every state of the two lines, each trade day, kind and way its own; the lines where price had gone 2 steps or more before the break apart from those where the break came first; under each state where bail 2 came later, what waiting for it gave or cost in steps.
+
+```
+
+== 20231002 | a new price | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1411         0       452       213       284       129       130       203
+   B at the break: 20s line against the trade, dipole with the trade                176         0        39        30        39        20         7        41
+      bail 2 fired later 176, never 0; where later, waiting past bail 1: gave 0, same 127, cost 49 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               22         0        12         4         1         1         2         2
+      bail 2 fired later 22, never 0; where later, waiting past bail 1: gave 0, same 20, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 9         0         7         0         0         0         0         2
+      bail 2 fired later 9, never 0; where later, waiting past bail 1: gave 0, same 8, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  29         0        17         8         0         0         4         0
+      bail 2 fired later 20, never 9; where later, waiting past bail 1: gave 1, same 13, cost 6 (from -2 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 41         0        11         2        14         2         2        10
+      bail 2 fired later 37, never 4; where later, waiting past bail 1: gave 0, same 35, cost 2 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   7         0         7         0         0         0         0         0
+      bail 2 fired later 7, never 0; where later, waiting past bail 1: gave 0, same 7, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   152         0        31        26        22        14        26        33
+      bail 2 fired later 148, never 4; where later, waiting past bail 1: gave 5, same 86, cost 57 (from -4 to 1 steps)
+
+== 20231002 | a new price | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1645         2       473       271       333       185       154       227
+   B at the break: 20s line against the trade, dipole with the trade                387         0        80        68       103        39        31        66
+      bail 2 fired later 382, never 5; where later, waiting past bail 1: gave 2, same 250, cost 130 (from -4 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               34         0         8         2        12         6         5         1
+      bail 2 fired later 34, never 0; where later, waiting past bail 1: gave 0, same 29, cost 5 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                18         0         6         1         3         1         1         6
+      bail 2 fired later 18, never 0; where later, waiting past bail 1: gave 2, same 14, cost 2 (from -1 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  31         0         7        13         2         1         6         2
+      bail 2 fired later 30, never 1; where later, waiting past bail 1: gave 1, same 10, cost 19 (from -2 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                156         0        48        25        33        11        15        24
+      bail 2 fired later 152, never 4; where later, waiting past bail 1: gave 0, same 134, cost 18 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  10         0         4         3         0         0         2         1
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 7, cost 3 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   566         0       179        68       108        62        54        95
+      bail 2 fired later 548, never 18; where later, waiting past bail 1: gave 10, same 313, cost 225 (from -9 to 2 steps)
+
+== 20231002 | a new price | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1329        40       441       193       286       164       112        93
+   B at the break: 20s line against the trade, dipole with the trade                244        11        81        31        76        15         6        24
+      bail 2 fired later 244, never 0; where later, waiting past bail 1: gave 0, same 177, cost 67 (from -8 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               14         0         7         2         2         3         0         0
+      bail 2 fired later 14, never 0; where later, waiting past bail 1: gave 0, same 12, cost 2 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 4         0         0         1         0         2         0         1
+      bail 2 fired later 4, never 0; where later, waiting past bail 1: gave 0, same 3, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  14         0         0         4         4         3         0         3
+      bail 2 fired later 14, never 0; where later, waiting past bail 1: gave 0, same 10, cost 4 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 80         0        27         7        22        17         5         2
+      bail 2 fired later 80, never 0; where later, waiting past bail 1: gave 0, same 70, cost 10 (from -4 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  11         0         5         0         4         0         0         2
+      bail 2 fired later 11, never 0; where later, waiting past bail 1: gave 0, same 7, cost 4 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   191         0        59        53        29        28         3        19
+      bail 2 fired later 184, never 7; where later, waiting past bail 1: gave 0, same 129, cost 55 (from -4 to 0 steps)
+
+== 20231002 | a new price | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1805        51       565       291       416       210       153       119
+   B at the break: 20s line against the trade, dipole with the trade                408        14       116        67        93        54        30        34
+      bail 2 fired later 408, never 0; where later, waiting past bail 1: gave 1, same 293, cost 114 (from -8 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               36         1        15         4         4         5         3         4
+      bail 2 fired later 36, never 0; where later, waiting past bail 1: gave 0, same 34, cost 2 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                10         0         5         1         0         3         0         1
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 8, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  37         0        10         7         8         4         4         4
+      bail 2 fired later 37, never 0; where later, waiting past bail 1: gave 0, same 28, cost 9 (from -6 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                200         0        61        31        54        24        19        11
+      bail 2 fired later 200, never 0; where later, waiting past bail 1: gave 0, same 142, cost 58 (from -4 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  12         0         2         2         6         0         1         1
+      bail 2 fired later 12, never 0; where later, waiting past bail 1: gave 0, same 8, cost 4 (from -5 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   588         4       162       107       107        99        54        55
+      bail 2 fired later 587, never 1; where later, waiting past bail 1: gave 0, same 369, cost 218 (from -9 to 0 steps)
+
+== 20231002 | line20 | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       585       125       114        55       103        51        68        69
+   B at the break: 20s line against the trade, dipole with the trade                 38         3         9         7        10         2         1         6
+      bail 2 fired later 38, never 0; where later, waiting past bail 1: gave 1, same 26, cost 11 (from -2 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                8         3         1         0         0         2         2         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 5, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 8         3         3         0         0         0         0         2
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 6, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  11         1         4         3         0         0         3         0
+      bail 2 fired later 9, never 2; where later, waiting past bail 1: gave 2, same 4, cost 3 (from -2 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 26         2         6         1         4         1         2        10
+      bail 2 fired later 23, never 3; where later, waiting past bail 1: gave 0, same 22, cost 1 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   3         3         0         0         0         0         0         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 3, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    59        10        10        13         4         4        12         6
+      bail 2 fired later 59, never 0; where later, waiting past bail 1: gave 2, same 34, cost 23 (from -4 to 1 steps)
+
+== 20231002 | line20 | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       658       105       120        79       121        70        50       113
+   B at the break: 20s line against the trade, dipole with the trade                178         5        43        22        39        16        20        33
+      bail 2 fired later 171, never 7; where later, waiting past bail 1: gave 1, same 121, cost 49 (from -3 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               55         8        15         8        14         6         3         1
+      bail 2 fired later 55, never 0; where later, waiting past bail 1: gave 0, same 48, cost 7 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                19         3         5         1         2         2         2         4
+      bail 2 fired later 19, never 0; where later, waiting past bail 1: gave 1, same 17, cost 1 (from -1 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  57         5        18         9         6         6         8         5
+      bail 2 fired later 54, never 3; where later, waiting past bail 1: gave 2, same 30, cost 22 (from -2 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                118         6        42        14        19         7         9        21
+      bail 2 fired later 114, never 4; where later, waiting past bail 1: gave 0, same 106, cost 8 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   7         0         2         3         0         1         1         0
+      bail 2 fired later 7, never 0; where later, waiting past bail 1: gave 0, same 5, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   209         9        55        30        27        23        38        27
+      bail 2 fired later 205, never 4; where later, waiting past bail 1: gave 7, same 148, cost 50 (from -5 to 1 steps)
+
+== 20231002 | line20 | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       644       169       140        65       116        66        37        51
+   B at the break: 20s line against the trade, dipole with the trade                119        15        31        11        36        10         4        12
+      bail 2 fired later 119, never 0; where later, waiting past bail 1: gave 0, same 92, cost 27 (from -6 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               13         2         2         2         5         1         0         1
+      bail 2 fired later 13, never 0; where later, waiting past bail 1: gave 0, same 8, cost 5 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 3         0         1         0         0         2         0         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 2, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  22         0         0         5        12         3         0         2
+      bail 2 fired later 22, never 0; where later, waiting past bail 1: gave 0, same 17, cost 5 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 33         5         8         3         6         8         0         3
+      bail 2 fired later 33, never 0; where later, waiting past bail 1: gave 0, same 30, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   1         0         1         0         0         0         0         0
+      bail 2 fired later 1, never 0; where later, waiting past bail 1: gave 0, same 1, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    82         6        20        16        11        17         4         8
+      bail 2 fired later 80, never 2; where later, waiting past bail 1: gave 0, same 57, cost 23 (from -2 to 0 steps)
+
+== 20231002 | line20 | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       640       113       118        73       139        77        52        68
+   B at the break: 20s line against the trade, dipole with the trade                225        27        44        38        33        30        29        24
+      bail 2 fired later 225, never 0; where later, waiting past bail 1: gave 0, same 163, cost 62 (from -8 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               45         4        11         6         6         6         2        10
+      bail 2 fired later 45, never 0; where later, waiting past bail 1: gave 0, same 43, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                22         0         8         5         2         4         0         3
+      bail 2 fired later 22, never 0; where later, waiting past bail 1: gave 0, same 18, cost 4 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  54         2        15         8        14         5         5         5
+      bail 2 fired later 54, never 0; where later, waiting past bail 1: gave 1, same 40, cost 13 (from -5 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                106         3        27        18        20        16        15         7
+      bail 2 fired later 106, never 0; where later, waiting past bail 1: gave 0, same 89, cost 17 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  12         1         7         2         2         0         0         0
+      bail 2 fired later 12, never 0; where later, waiting past bail 1: gave 0, same 11, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   275        26        76        47        41        37        18        30
+      bail 2 fired later 275, never 0; where later, waiting past bail 1: gave 5, same 175, cost 95 (from -5 to 1 steps)
+
+== 20231002 | line60 | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       350        92        58        30        53        33        36        48
+   B at the break: 20s line against the trade, dipole with the trade                 25         1         6         6         5         1         1         5
+      bail 2 fired later 25, never 0; where later, waiting past bail 1: gave 0, same 20, cost 5 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                6         2         1         0         0         1         2         0
+      bail 2 fired later 6, never 0; where later, waiting past bail 1: gave 0, same 4, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 7         2         4         0         0         0         0         1
+      bail 2 fired later 7, never 0; where later, waiting past bail 1: gave 0, same 5, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   5         1         1         3         0         0         0         0
+      bail 2 fired later 5, never 0; where later, waiting past bail 1: gave 1, same 1, cost 3 (from -2 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 21         1         4         1         2         0         2        11
+      bail 2 fired later 16, never 5; where later, waiting past bail 1: gave 0, same 16, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   1         1         0         0         0         0         0         0
+      bail 2 fired later 1, never 0; where later, waiting past bail 1: gave 0, same 1, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    25         4         4         2         1         3         6         5
+      bail 2 fired later 25, never 0; where later, waiting past bail 1: gave 0, same 17, cost 8 (from -3 to 0 steps)
+
+== 20231002 | line60 | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       418        71        70        43        88        39        41        66
+   B at the break: 20s line against the trade, dipole with the trade                 72         8        17         7        20         5         3        12
+      bail 2 fired later 71, never 1; where later, waiting past bail 1: gave 2, same 50, cost 19 (from -2 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               10         4         1         1         1         2         1         0
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 7, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                15         3         6         0         2         0         2         2
+      bail 2 fired later 15, never 0; where later, waiting past bail 1: gave 1, same 13, cost 1 (from -1 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  21         4         5         2         3         1         3         3
+      bail 2 fired later 18, never 3; where later, waiting past bail 1: gave 1, same 14, cost 3 (from -1 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 41         3        12         2         8         2         7         7
+      bail 2 fired later 40, never 1; where later, waiting past bail 1: gave 0, same 34, cost 6 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  13         0         3         2         1         0         3         4
+      bail 2 fired later 13, never 0; where later, waiting past bail 1: gave 0, same 8, cost 5 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   123         8        26        17        20         8        26        18
+      bail 2 fired later 119, never 4; where later, waiting past bail 1: gave 4, same 77, cost 38 (from -3 to 1 steps)
+
+== 20231002 | line60 | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       382       122        77        37        63        43        20        20
+   B at the break: 20s line against the trade, dipole with the trade                 59        11        10        10        19         4         2         3
+      bail 2 fired later 59, never 0; where later, waiting past bail 1: gave 0, same 48, cost 11 (from -5 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                6         0         1         2         1         1         0         1
+      bail 2 fired later 6, never 0; where later, waiting past bail 1: gave 0, same 5, cost 1 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 3         0         1         0         0         2         0         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 2, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  11         0         0         0         7         2         0         2
+      bail 2 fired later 11, never 0; where later, waiting past bail 1: gave 0, same 5, cost 6 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 18         3         4         1         5         3         1         1
+      bail 2 fired later 18, never 0; where later, waiting past bail 1: gave 0, same 15, cost 3 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    45         6         8        14         3         9         2         3
+      bail 2 fired later 44, never 1; where later, waiting past bail 1: gave 0, same 29, cost 15 (from -2 to 0 steps)
+
+== 20231002 | line60 | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       405        67        89        43        93        43        29        41
+   B at the break: 20s line against the trade, dipole with the trade                119        16        21        12        25        21         8        16
+      bail 2 fired later 119, never 0; where later, waiting past bail 1: gave 0, same 102, cost 17 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                7         1         2         2         2         0         0         0
+      bail 2 fired later 7, never 0; where later, waiting past bail 1: gave 0, same 6, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                14         0         5         3         2         2         0         2
+      bail 2 fired later 14, never 0; where later, waiting past bail 1: gave 0, same 9, cost 5 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  22         2         9         2         7         0         0         2
+      bail 2 fired later 22, never 0; where later, waiting past bail 1: gave 0, same 19, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 37         3         2        11         9         2         7         3
+      bail 2 fired later 37, never 0; where later, waiting past bail 1: gave 0, same 25, cost 12 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  13         1         5         2         4         0         0         1
+      bail 2 fired later 13, never 0; where later, waiting past bail 1: gave 0, same 11, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   161        19        49        28        21        20         8        16
+      bail 2 fired later 161, never 0; where later, waiting past bail 1: gave 0, same 106, cost 55 (from -3 to 0 steps)
+
+== 20231003 | a new price | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1366        25       526       226       260       141       132        56
+   B at the break: 20s line against the trade, dipole with the trade                299        33        75        28        74        35        34        20
+      bail 2 fired later 292, never 7; where later, waiting past bail 1: gave 0, same 177, cost 115 (from -4 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               13         0         0         2         5         6         0         0
+      bail 2 fired later 13, never 0; where later, waiting past bail 1: gave 0, same 13, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 3         0         0         2         1         0         0         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 3, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  15         0         0         0         4         8         3         0
+      bail 2 fired later 15, never 0; where later, waiting past bail 1: gave 0, same 11, cost 4 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                116         0        57        11        15        16        10         7
+      bail 2 fired later 116, never 0; where later, waiting past bail 1: gave 0, same 103, cost 13 (from -4 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  15         0         0         0         7         0         8         0
+      bail 2 fired later 15, never 0; where later, waiting past bail 1: gave 0, same 13, cost 2 (from -5 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   206         8        56        23        52        28        29        10
+      bail 2 fired later 206, never 0; where later, waiting past bail 1: gave 0, same 111, cost 95 (from -6 to 0 steps)
+
+== 20231003 | a new price | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1775        36       574       326       389       206       165        79
+   B at the break: 20s line against the trade, dipole with the trade                496        11       121        84       111        78        62        29
+      bail 2 fired later 489, never 7; where later, waiting past bail 1: gave 0, same 315, cost 174 (from -7 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               37         0        13         2        11        11         0         0
+      bail 2 fired later 37, never 0; where later, waiting past bail 1: gave 0, same 35, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                10         0         2         3         3         2         0         0
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 10, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  34         4         7         2        10         6         5         0
+      bail 2 fired later 34, never 0; where later, waiting past bail 1: gave 0, same 30, cost 4 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                217         1        63        37        33        15        52        16
+      bail 2 fired later 217, never 0; where later, waiting past bail 1: gave 1, same 169, cost 47 (from -7 to 1 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  12         0         0         3         4         0         5         0
+      bail 2 fired later 12, never 0; where later, waiting past bail 1: gave 0, same 8, cost 4 (from -5 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   679        18       199        92       157        86        97        30
+      bail 2 fired later 675, never 4; where later, waiting past bail 1: gave 2, same 343, cost 330 (from -8 to 1 steps)
+
+== 20231003 | a new price | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1520         9       470       203       304       189        96       249
+   B at the break: 20s line against the trade, dipole with the trade                232         0        50        33        47        47        23        32
+      bail 2 fired later 229, never 3; where later, waiting past bail 1: gave 2, same 177, cost 50 (from -2 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                9         0         4         2         2         0         1         0
+      bail 2 fired later 9, never 0; where later, waiting past bail 1: gave 0, same 8, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                12         0         1         1         0         8         0         2
+      bail 2 fired later 12, never 0; where later, waiting past bail 1: gave 0, same 12, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   8         0         2         0         4         0         2         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 7, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 59         0        22         7        19         1         4         6
+      bail 2 fired later 59, never 0; where later, waiting past bail 1: gave 0, same 58, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   4         0         0         0         3         1         0         0
+      bail 2 fired later 4, never 0; where later, waiting past bail 1: gave 0, same 2, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   178         0        43        30        32        29        16        28
+      bail 2 fired later 177, never 1; where later, waiting past bail 1: gave 1, same 107, cost 69 (from -6 to 1 steps)
+
+== 20231003 | a new price | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1741         8       484       274       324       205       125       321
+   B at the break: 20s line against the trade, dipole with the trade                345         0        79        62        75        42        28        59
+      bail 2 fired later 339, never 6; where later, waiting past bail 1: gave 3, same 255, cost 81 (from -5 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               41         0        12         7         3         1         8        10
+      bail 2 fired later 41, never 0; where later, waiting past bail 1: gave 0, same 39, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 7         0         4         1         0         1         0         1
+      bail 2 fired later 7, never 0; where later, waiting past bail 1: gave 0, same 7, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  26         0        13         3         3         4         3         0
+      bail 2 fired later 24, never 2; where later, waiting past bail 1: gave 0, same 17, cost 7 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                188         0        73        30        40        12         7        26
+      bail 2 fired later 186, never 2; where later, waiting past bail 1: gave 0, same 149, cost 37 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   8         0         0         1         2         5         0         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 1, same 7, cost 0 (from 0 to 1 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   663         0       158       155       150        90        44        66
+      bail 2 fired later 645, never 18; where later, waiting past bail 1: gave 1, same 425, cost 219 (from -6 to 1 steps)
+
+== 20231003 | line20 | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       568       156       142        57        81        45        61        26
+   B at the break: 20s line against the trade, dipole with the trade                117        27        20        11        33         3        13        10
+      bail 2 fired later 114, never 3; where later, waiting past bail 1: gave 0, same 70, cost 44 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                9         0         1         2         3         3         0         0
+      bail 2 fired later 9, never 0; where later, waiting past bail 1: gave 0, same 9, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   8         0         0         0         1         4         3         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 8, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 23         9         2         3         2         1         3         3
+      bail 2 fired later 23, never 0; where later, waiting past bail 1: gave 1, same 19, cost 3 (from -1 to 1 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   6         0         0         0         4         0         2         0
+      bail 2 fired later 6, never 0; where later, waiting past bail 1: gave 0, same 5, cost 1 (from -5 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    63        12         8        10        18         3        10         2
+      bail 2 fired later 63, never 0; where later, waiting past bail 1: gave 0, same 38, cost 25 (from -6 to 0 steps)
+
+== 20231003 | line20 | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       664       122       148        76       136        96        49        37
+   B at the break: 20s line against the trade, dipole with the trade                244        29        56        28        61        23        31        16
+      bail 2 fired later 239, never 5; where later, waiting past bail 1: gave 0, same 141, cost 98 (from -5 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               30         0         6         3        15         5         0         1
+      bail 2 fired later 30, never 0; where later, waiting past bail 1: gave 0, same 29, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                34         1        15         7         4         7         0         0
+      bail 2 fired later 34, never 0; where later, waiting past bail 1: gave 0, same 33, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  61         2        14        10        11        14         8         2
+      bail 2 fired later 61, never 0; where later, waiting past bail 1: gave 1, same 49, cost 11 (from -3 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                144         9        44        12        25        14        28        12
+      bail 2 fired later 144, never 0; where later, waiting past bail 1: gave 0, same 116, cost 28 (from -7 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   7         0         2         1         2         0         1         1
+      bail 2 fired later 7, never 0; where later, waiting past bail 1: gave 0, same 6, cost 1 (from -5 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   240        15        70        31        57        25        32        10
+      bail 2 fired later 238, never 2; where later, waiting past bail 1: gave 1, same 157, cost 80 (from -7 to 1 steps)
+
+== 20231003 | line20 | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       672       132       128        77       127        61        38       109
+   B at the break: 20s line against the trade, dipole with the trade                 65         7         8         6        13        14         3        14
+      bail 2 fired later 64, never 1; where later, waiting past bail 1: gave 1, same 43, cost 20 (from -3 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                3         1         0         0         2         0         0         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 3, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 2         0         1         0         0         1         0         0
+      bail 2 fired later 2, never 0; where later, waiting past bail 1: gave 0, same 2, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   3         1         2         0         0         0         0         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 0, cost 3 (from -1 to -1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 21         7         6         1         3         0         0         4
+      bail 2 fired later 21, never 0; where later, waiting past bail 1: gave 0, same 21, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   1         0         0         0         1         0         0         0
+      bail 2 fired later 1, never 0; where later, waiting past bail 1: gave 0, same 0, cost 1 (from -1 to -1 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    52        10         4         3        14         8         2        11
+      bail 2 fired later 52, never 0; where later, waiting past bail 1: gave 0, same 26, cost 26 (from -3 to 0 steps)
+
+== 20231003 | line20 | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       727       109       157        98       113        54        54       142
+   B at the break: 20s line against the trade, dipole with the trade                166        12        33        30        30        14        19        28
+      bail 2 fired later 164, never 2; where later, waiting past bail 1: gave 1, same 132, cost 31 (from -5 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               46         2        17         7         3         0        13         4
+      bail 2 fired later 46, never 0; where later, waiting past bail 1: gave 0, same 44, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                29         1        16         2         6         3         0         1
+      bail 2 fired later 29, never 0; where later, waiting past bail 1: gave 0, same 28, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  46         1        21         9        11         2         2         0
+      bail 2 fired later 44, never 2; where later, waiting past bail 1: gave 2, same 31, cost 11 (from -2 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                118        10        40        17        28         2         4        17
+      bail 2 fired later 118, never 0; where later, waiting past bail 1: gave 1, same 96, cost 21 (from -3 to 1 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   5         0         0         0         4         1         0         0
+      bail 2 fired later 5, never 0; where later, waiting past bail 1: gave 0, same 5, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   242        12        59        42        49        31        17        32
+      bail 2 fired later 235, never 7; where later, waiting past bail 1: gave 6, same 162, cost 67 (from -6 to 1 steps)
+
+== 20231003 | line60 | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       372       107        81        44        54        29        42        15
+   B at the break: 20s line against the trade, dipole with the trade                 66        14         4        13        12         5         7        11
+      bail 2 fired later 64, never 2; where later, waiting past bail 1: gave 0, same 30, cost 34 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                4         0         1         0         2         1         0         0
+      bail 2 fired later 4, never 0; where later, waiting past bail 1: gave 0, same 4, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   5         0         0         0         2         3         0         0
+      bail 2 fired later 5, never 0; where later, waiting past bail 1: gave 0, same 3, cost 2 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 17         8         6         1         0         0         1         1
+      bail 2 fired later 17, never 0; where later, waiting past bail 1: gave 1, same 16, cost 0 (from 0 to 1 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   4         0         0         0         2         0         2         0
+      bail 2 fired later 4, never 0; where later, waiting past bail 1: gave 0, same 3, cost 1 (from -5 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    31         2         2         5        11         1         9         1
+      bail 2 fired later 31, never 0; where later, waiting past bail 1: gave 0, same 17, cost 14 (from -5 to 0 steps)
+
+== 20231003 | line60 | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       426        69       103        53        78        62        36        25
+   B at the break: 20s line against the trade, dipole with the trade                 90         9        16        15        22         7        13         8
+      bail 2 fired later 88, never 2; where later, waiting past bail 1: gave 0, same 62, cost 26 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               16         0         1         3        11         1         0         0
+      bail 2 fired later 16, never 0; where later, waiting past bail 1: gave 0, same 16, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                29         0        11         6         5         5         1         1
+      bail 2 fired later 29, never 0; where later, waiting past bail 1: gave 1, same 28, cost 0 (from 0 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  11         0         3         0         5         1         2         0
+      bail 2 fired later 11, never 0; where later, waiting past bail 1: gave 0, same 11, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 57         5        19         7        12         5         6         3
+      bail 2 fired later 57, never 0; where later, waiting past bail 1: gave 0, same 44, cost 13 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  10         0         5         0         4         0         1         0
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 8, cost 2 (from -5 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   148         8        35        25        42        16        16         6
+      bail 2 fired later 146, never 2; where later, waiting past bail 1: gave 0, same 114, cost 32 (from -6 to 0 steps)
+
+== 20231003 | line60 | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       367        85        59        42        67        28        23        63
+   B at the break: 20s line against the trade, dipole with the trade                 38         6         5         5         6         6         2         8
+      bail 2 fired later 36, never 2; where later, waiting past bail 1: gave 0, same 29, cost 7 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                3         1         0         1         0         0         1         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 2, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 2         0         0         0         0         2         0         0
+      bail 2 fired later 2, never 0; where later, waiting past bail 1: gave 0, same 2, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   1         1         0         0         0         0         0         0
+      bail 2 fired later 1, never 0; where later, waiting past bail 1: gave 0, same 0, cost 1 (from -1 to -1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                  8         3         0         4         0         0         0         1
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 8, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   1         0         0         0         1         0         0         0
+      bail 2 fired later 1, never 0; where later, waiting past bail 1: gave 0, same 0, cost 1 (from -1 to -1 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    26         4         2         5        10         4         1         0
+      bail 2 fired later 26, never 0; where later, waiting past bail 1: gave 0, same 14, cost 12 (from -3 to 0 steps)
+
+== 20231003 | line60 | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       450        80        95        49        64        34        42        86
+   B at the break: 20s line against the trade, dipole with the trade                 84         6        24        17        15         5         9         8
+      bail 2 fired later 84, never 0; where later, waiting past bail 1: gave 1, same 72, cost 11 (from -2 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               13         1         7         0         1         0         4         0
+      bail 2 fired later 13, never 0; where later, waiting past bail 1: gave 0, same 12, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                16         0         6         3         3         1         0         3
+      bail 2 fired later 16, never 0; where later, waiting past bail 1: gave 0, same 16, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   8         0         4         0         4         0         0         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 5, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 42         6        17         1         7         2         4         5
+      bail 2 fired later 41, never 1; where later, waiting past bail 1: gave 0, same 37, cost 4 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   8         0         1         1         4         1         1         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 8, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   126        11        32        24        24        13        11        11
+      bail 2 fired later 123, never 3; where later, waiting past bail 1: gave 1, same 92, cost 30 (from -5 to 1 steps)
+
+== 20231017 | a new price | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1363         5       396       187       290       151       123       211
+   B at the break: 20s line against the trade, dipole with the trade                158         5        42        10        39        17        18        27
+      bail 2 fired later 157, never 1; where later, waiting past bail 1: gave 0, same 87, cost 70 (from -8 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               28         0         9         0         3         1        10         5
+      bail 2 fired later 28, never 0; where later, waiting past bail 1: gave 0, same 28, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 3         0         0         0         1         0         2         0
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 3, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   3         0         1         0         0         0         0         2
+      bail 2 fired later 3, never 0; where later, waiting past bail 1: gave 0, same 1, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 88         0        22        17        15         3        12        19
+      bail 2 fired later 84, never 4; where later, waiting past bail 1: gave 0, same 71, cost 13 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    77         0        21        19        24         4         0         9
+      bail 2 fired later 74, never 3; where later, waiting past bail 1: gave 0, same 35, cost 39 (from -5 to 0 steps)
+
+== 20231017 | a new price | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1984        11       527       281       408       240       202       315
+   B at the break: 20s line against the trade, dipole with the trade                370         7       103        58        81        34        27        60
+      bail 2 fired later 360, never 10; where later, waiting past bail 1: gave 0, same 228, cost 132 (from -9 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               46         0        11         6        14         8         5         2
+      bail 2 fired later 46, never 0; where later, waiting past bail 1: gave 0, same 40, cost 6 (from -3 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 8         0         1         0         3         0         4         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 8, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  24         1         6         4         4         2         1         6
+      bail 2 fired later 23, never 1; where later, waiting past bail 1: gave 0, same 19, cost 4 (from -4 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                199         0        56        36        35        17        14        41
+      bail 2 fired later 197, never 2; where later, waiting past bail 1: gave 0, same 148, cost 49 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  12         0         5         4         3         0         0         0
+      bail 2 fired later 12, never 0; where later, waiting past bail 1: gave 0, same 11, cost 1 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   436         4       140        67        85        29        32        79
+      bail 2 fired later 418, never 18; where later, waiting past bail 1: gave 5, same 235, cost 178 (from -7 to 1 steps)
+
+== 20231017 | a new price | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1155        30       305       193       240       150        97       140
+   B at the break: 20s line against the trade, dipole with the trade                296        12        63        38        78        33        27        45
+      bail 2 fired later 295, never 1; where later, waiting past bail 1: gave 2, same 156, cost 137 (from -7 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               37         0         6         7        13         4         1         6
+      bail 2 fired later 37, never 0; where later, waiting past bail 1: gave 0, same 36, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                12         0        11         0         1         0         0         0
+      bail 2 fired later 12, never 0; where later, waiting past bail 1: gave 0, same 2, cost 10 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  17         0         9         2         5         1         0         0
+      bail 2 fired later 17, never 0; where later, waiting past bail 1: gave 0, same 12, cost 5 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 54         1        15        12        10         1         3        12
+      bail 2 fired later 54, never 0; where later, waiting past bail 1: gave 1, same 27, cost 26 (from -11 to 1 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   4         0         1         0         0         0         0         3
+      bail 2 fired later 4, never 0; where later, waiting past bail 1: gave 0, same 3, cost 1 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   245         3        76        41        59        27        14        25
+      bail 2 fired later 245, never 0; where later, waiting past bail 1: gave 3, same 120, cost 122 (from -9 to 1 steps)
+
+== 20231017 | a new price | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                      1510        23       393       248       288       196       125       237
+   B at the break: 20s line against the trade, dipole with the trade                524        15       116        89       124        71        56        53
+      bail 2 fired later 521, never 3; where later, waiting past bail 1: gave 4, same 304, cost 213 (from -7 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               55         0        13         5        16        13         2         6
+      bail 2 fired later 55, never 0; where later, waiting past bail 1: gave 0, same 44, cost 11 (from -9 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                14         0         5         1         3         1         3         1
+      bail 2 fired later 14, never 0; where later, waiting past bail 1: gave 0, same 11, cost 3 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  54         0        15        10        13         4         5         7
+      bail 2 fired later 54, never 0; where later, waiting past bail 1: gave 1, same 34, cost 19 (from -3 to 1 steps)
+   B at the break: 20s line with the trade, dipole against the trade                151         4        41        29        44        14         6        13
+      bail 2 fired later 151, never 0; where later, waiting past bail 1: gave 1, same 105, cost 45 (from -11 to 1 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  10         0         2         0         1         0         0         7
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 7, cost 3 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   765        14       212       118       170        90        83        78
+      bail 2 fired later 761, never 4; where later, waiting past bail 1: gave 5, same 400, cost 356 (from -10 to 1 steps)
+
+== 20231017 | line20 | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       722       144       134       101       114        68        39       122
+   B at the break: 20s line against the trade, dipole with the trade                 48         5         4         7        18         7         0         7
+      bail 2 fired later 47, never 1; where later, waiting past bail 1: gave 0, same 33, cost 14 (from -8 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               20         5         4         2         0         4         2         3
+      bail 2 fired later 20, never 0; where later, waiting past bail 1: gave 0, same 17, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                 1         0         1         0         0         0         0         0
+      bail 2 fired later 1, never 0; where later, waiting past bail 1: gave 0, same 1, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   2         0         0         1         0         0         1         0
+      bail 2 fired later 2, never 0; where later, waiting past bail 1: gave 0, same 2, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 20         5         2         1         1         1         8         2
+      bail 2 fired later 20, never 0; where later, waiting past bail 1: gave 0, same 18, cost 2 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    12         4         0         2         2         2         1         1
+      bail 2 fired later 12, never 0; where later, waiting past bail 1: gave 0, same 8, cost 4 (from -4 to 0 steps)
+
+== 20231017 | line20 | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       628        86       115        60        85        77        91       114
+   B at the break: 20s line against the trade, dipole with the trade                164        13        31        14        30        25        22        29
+      bail 2 fired later 163, never 1; where later, waiting past bail 1: gave 2, same 117, cost 44 (from -4 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               37         3         9         5        12         2         2         4
+      bail 2 fired later 37, never 0; where later, waiting past bail 1: gave 0, same 34, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                18         0         2         1         9         1         4         1
+      bail 2 fired later 18, never 0; where later, waiting past bail 1: gave 1, same 16, cost 1 (from -1 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  42         1        16         2        13         3         1         6
+      bail 2 fired later 42, never 0; where later, waiting past bail 1: gave 0, same 35, cost 7 (from -4 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                105         6        29        19        10        10        10        21
+      bail 2 fired later 105, never 0; where later, waiting past bail 1: gave 0, same 79, cost 26 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   7         2         3         0         1         1         0         0
+      bail 2 fired later 6, never 1; where later, waiting past bail 1: gave 0, same 6, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   150         8        43        17        27        12        10        33
+      bail 2 fired later 150, never 0; where later, waiting past bail 1: gave 0, same 112, cost 38 (from -6 to 0 steps)
+
+== 20231017 | line20 | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       568       110       108        71        96        62        44        77
+   B at the break: 20s line against the trade, dipole with the trade                110        15        23        15        19        15        11        12
+      bail 2 fired later 109, never 1; where later, waiting past bail 1: gave 4, same 49, cost 56 (from -5 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               17         2         1         3         6         1         0         4
+      bail 2 fired later 17, never 0; where later, waiting past bail 1: gave 0, same 16, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                10         5         5         0         0         0         0         0
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 5, cost 5 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  13         1         5         0         7         0         0         0
+      bail 2 fired later 13, never 0; where later, waiting past bail 1: gave 0, same 13, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 32         6         9         3         3         1         1         9
+      bail 2 fired later 32, never 0; where later, waiting past bail 1: gave 0, same 16, cost 16 (from -11 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   2         0         0         0         0         0         0         2
+      bail 2 fired later 2, never 0; where later, waiting past bail 1: gave 0, same 1, cost 1 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    66        12        15         7        19         6         4         3
+      bail 2 fired later 66, never 0; where later, waiting past bail 1: gave 0, same 30, cost 36 (from -8 to 0 steps)
+
+== 20231017 | line20 | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       490        81       105        52        78        60        37        77
+   B at the break: 20s line against the trade, dipole with the trade                210        27        44        30        41        19        23        26
+      bail 2 fired later 210, never 0; where later, waiting past bail 1: gave 1, same 112, cost 97 (from -6 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               51         6        10         8        15        10         0         2
+      bail 2 fired later 51, never 0; where later, waiting past bail 1: gave 0, same 44, cost 7 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                30         3         7         1         6         5         4         4
+      bail 2 fired later 30, never 0; where later, waiting past bail 1: gave 2, same 21, cost 7 (from -2 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  74         4        21        14        14         7         0        14
+      bail 2 fired later 73, never 1; where later, waiting past bail 1: gave 0, same 51, cost 22 (from -6 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 78         2        36        12         9         5         4        10
+      bail 2 fired later 78, never 0; where later, waiting past bail 1: gave 1, same 60, cost 17 (from -4 to 1 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   9         1         1         1         2         0         0         4
+      bail 2 fired later 9, never 0; where later, waiting past bail 1: gave 0, same 6, cost 3 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   255        17        67        36        55        28        23        29
+      bail 2 fired later 253, never 2; where later, waiting past bail 1: gave 3, same 139, cost 111 (from -10 to 1 steps)
+
+== 20231017 | line60 | down | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       430       117        72        48        55        34        34        70
+   B at the break: 20s line against the trade, dipole with the trade                 36         3         7         6         7         7         0         6
+      bail 2 fired later 36, never 0; where later, waiting past bail 1: gave 0, same 21, cost 15 (from -2 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade               16         6         2         2         1         3         0         2
+      bail 2 fired later 16, never 0; where later, waiting past bail 1: gave 0, same 13, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   2         0         0         1         0         0         1         0
+      bail 2 fired later 2, never 0; where later, waiting past bail 1: gave 0, same 2, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 10         3         2         0         2         1         1         1
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 10, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                   2         0         2         0         0         0         0         0
+      bail 2 fired later 2, never 0; where later, waiting past bail 1: gave 0, same 2, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                     8         2         0         1         2         3         0         0
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 5, cost 3 (from -2 to 0 steps)
+
+== 20231017 | line60 | down | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       357        53        77        39        41        29        45        73
+   B at the break: 20s line against the trade, dipole with the trade                 86        11        17         7        23        12         7         9
+      bail 2 fired later 86, never 0; where later, waiting past bail 1: gave 0, same 68, cost 18 (from -4 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                9         0         3         0         3         0         1         2
+      bail 2 fired later 9, never 0; where later, waiting past bail 1: gave 0, same 7, cost 2 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                19         0         2         1        10         0         5         1
+      bail 2 fired later 19, never 0; where later, waiting past bail 1: gave 1, same 17, cost 1 (from -1 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  18         1         4         0         6         0         1         6
+      bail 2 fired later 17, never 1; where later, waiting past bail 1: gave 0, same 14, cost 3 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 23         2         3         1         8         1         2         6
+      bail 2 fired later 23, never 0; where later, waiting past bail 1: gave 0, same 18, cost 5 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  11         2         2         2         3         1         0         1
+      bail 2 fired later 10, never 1; where later, waiting past bail 1: gave 0, same 9, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    72         5        18        10        12         5         5        17
+      bail 2 fired later 72, never 0; where later, waiting past bail 1: gave 0, same 53, cost 19 (from -4 to 0 steps)
+
+== 20231017 | line60 | up | price had gone 2 steps or more before the break
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       355        84        64        43        52        35        18        59
+   B at the break: 20s line against the trade, dipole with the trade                 79        15        12         8        14        14        12         4
+      bail 2 fired later 79, never 0; where later, waiting past bail 1: gave 0, same 35, cost 44 (from -7 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                6         1         2         0         1         1         0         1
+      bail 2 fired later 6, never 0; where later, waiting past bail 1: gave 0, same 5, cost 1 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                10         4         5         1         0         0         0         0
+      bail 2 fired later 10, never 0; where later, waiting past bail 1: gave 0, same 3, cost 7 (from -1 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                   7         1         3         0         3         0         0         0
+      bail 2 fired later 7, never 0; where later, waiting past bail 1: gave 0, same 5, cost 2 (from -3 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 20         3         5         1         0         1         3         7
+      bail 2 fired later 20, never 0; where later, waiting past bail 1: gave 0, same 8, cost 12 (from -10 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                    33         8         5         3         9         3         1         4
+      bail 2 fired later 33, never 0; where later, waiting past bail 1: gave 1, same 18, cost 14 (from -7 to 1 steps)
+
+== 20231017 | line60 | up | the break came first (no print above the entry by 2 steps before it)
+                                                                                      n not back          0         1    2 to 4    5 to 9  10 to 19 20 or mor
+   A sellers back at the break (bail 2 at bail 1's own print)                       331        50        41        49        69        36        33        53
+   B at the break: 20s line against the trade, dipole with the trade                 85         9        24        14        12         8         9         9
+      bail 2 fired later 84, never 1; where later, waiting past bail 1: gave 0, same 46, cost 38 (from -4 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole against the trade                8         1         0         1         4         1         0         1
+      bail 2 fired later 8, never 0; where later, waiting past bail 1: gave 0, same 8, cost 0 (from 0 to 0 steps)
+   B at the break: 20s line at zero or empty, dipole at zero or empty                29         2         5         2         7         5         5         3
+      bail 2 fired later 29, never 0; where later, waiting past bail 1: gave 2, same 21, cost 6 (from -2 to 1 steps)
+   B at the break: 20s line at zero or empty, dipole with the trade                  11         1         5         1         1         1         1         1
+      bail 2 fired later 11, never 0; where later, waiting past bail 1: gave 0, same 7, cost 4 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole against the trade                 25         0         7         3         5         5         4         1
+      bail 2 fired later 25, never 0; where later, waiting past bail 1: gave 0, same 13, cost 12 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole at zero or empty                  18         1         2         4         1         0         0        10
+      bail 2 fired later 18, never 0; where later, waiting past bail 1: gave 0, same 14, cost 4 (from -2 to 0 steps)
+   B at the break: 20s line with the trade, dipole with the trade                   133        10        37        18        20        14        15        19
+      bail 2 fired later 132, never 1; where later, waiting past bail 1: gave 1, same 71, cost 60 (from -9 to 1 steps)
+PEAK seconds=1 mb=292 rc=0
+```
 
 ## OWED (what is still to be copied into this file so that no other file is read for a result)
 
