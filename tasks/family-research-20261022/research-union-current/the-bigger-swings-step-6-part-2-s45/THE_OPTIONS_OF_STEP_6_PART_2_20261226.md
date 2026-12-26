@@ -1,4 +1,4 @@
-# The bigger swings, step 6, part 2: the options, said exactly (forty-fifth session, 2026-12-26; second writing)
+# The bigger swings, step 6, part 2: the options, said exactly (forty-fifth session, 2026-12-26; third writing)
 
 WHAT THIS PAGE IS. The design of step 6, part 2, as it was put to Greg and as he took it ("Take recommendations and you have my go"), with every
 start, bail, hold and way out said exactly enough to be built ONE way only. IT IS WRITTEN AND COMMITTED BEFORE ANY JOINED RESULT EXISTS: no
@@ -10,6 +10,11 @@ before the join table is built (its hand-back, word for word: `paper-trading-202
 below where each is mended), and (2) the four options for step 6 of the architect's addendum 1, which Greg sent on 2026-12-26 ("Part of it is
 step 6 part isn't. Focus on the step 6 stuff first"): A8, B8, C6 and D7 (`architect-options-20261226/ARCHITECT_OPTIONS_ADDENDUM_1.md`). No joined
 result existed when either writing was committed.
+
+THE THIRD WRITING (the second is markets-data `ada92f6b`; git keeps it). Reviewer run 1049 read the mend (its hand-back, word for word:
+`paper-trading-20261123/reviews-20261124/REVIEW_RUN_1049_...md`): eleven of the twelve stood, and three things in words were left, marked R1 to
+R3 below where each is mended (the guard at the origin; what the holds' record holds; "at or after" in the handover's claim), with its notes
+(which "first seen" for S4; the addendum's A8 said one way; which line of step 3; the sides of step 3 at a higher print). Still no joined result.
 
 HOW IT IS READ (his words, 2026-12-26): there is no right or wrong, only why and how; a count says what stood and what came; a piece may explain
 one case only; nothing is dropped or ranked; everything is there to select from and the deciders pick; anything that goes further is better.
@@ -69,7 +74,8 @@ above, below, lower, ask, sellers.
   (the print back over a low at 99 after a print at 98 is S4 of the low at 99 and S2 of the low at 98, both with the bail level 98) are two
   lines, and each names the other.
 - TWO TIMES ON EVERY START (the addendum's B8): FIRST SEEN and KNOWN. First seen is where the last piece of its pattern first stood on the tape:
-  the low's print for S1 and S2, the higher low's print for S3, the deepest print of the stay below for S4. Known is the start print. THE START'S
+  the low's print for S1 and S2, the higher low's print for S3, and for S4 the first print at the deepest price of the stay below OF THE EARLIEST
+  LOW THE START STANDS FOR (two lows of one start can each have their own stay below). Known is the start print. THE START'S
   TIME IS ALWAYS THE SECOND, and the trade begins at its origin. No reading on a start's line is taken from before it is known as read there:
   the level's word "still standing" is known only when the low's own event has ended (for S1 that is the origin).
 - THE VALLEY OF A TRADE (M2) IS ITS OWN BAIL LEVEL'S PRICE: the low for S1, S2 and S3 under the low; the higher low for S3 under the higher low;
@@ -82,12 +88,21 @@ above, below, lower, ask, sellers.
 - WHAT STOOD AT THE START rides on every line as a reading, never a gate. Known at the origin: the own-side and the other-side quote and THE SIZE
   ON EACH SIDE at the best quote; the two lines' sides; the seconds left in the trade day; the tape's speed (the count of prints in the 20 and in
   the 60 seconds up to the start print, the two lines' own spans; the addendum's C6); and the addendum's A8, two readings with no count of ticks
-  or seconds in them: HOW MANY EARLIER LOWS STILL STAND UNBROKEN BENEATH (lows of the lows table printed before the start under whose price no
-  print has yet come, the trade's own lows not counted; the distinct prices among them beside) and HOW FAR PRICE STANDS ABOVE THE TRADE DAY'S LOW
-  SO FAR (in steps; its place in the trade day's range so far beside). Known at the end of the low's own event: the level's word (five words:
+  or seconds in them, each said ONE way, the architect's own (his program `active2.py`), at the PRINT STANDING where it is read (the start
+  print at the start; the print standing at a bail's place):
+  HOW MANY EARLIER LOWS STILL STAND UNBROKEN: the lows of the lows table, of the trade's way, printed BEFORE the print standing, under whose
+  price no print has come up to and including it. Each of them stands at or below that print's price; two lows at one price are two, and the
+  distinct prices are written beside. At the start, how many of them are THE TRADE'S OWN (the lows the line stands for, and the low at its bail
+  level: the higher low of S3, the deepest print of S4) is written beside, so "beneath the trade" is the one less the other.
+  HOW FAR PRICE STANDS ABOVE THE TRADE DAY'S LOW SO FAR: the print standing less the lowest print of the trade day BEFORE it, in steps (so at a
+  print that is itself a new low of the trade day the figure is below zero, as in his program); its place in the trade day's range so far (the
+  same figure over the highest less the lowest print before it) beside.
+  HIS OWN LIMITS RIDE WITH THEM: the two are mostly one reading; a trade day has only one low, so they rest on few separate stretches; a lead,
+  with no mechanism offered yet. Known at the end of the low's own event: the level's word (five words:
   broke inside the event, still standing, level gone, no own-side level at the print, no own-side quote) and the size at the low's price before
-  and after. Through step 3's line of the same print: the seconds and the steps of the way in and every column the known-at table places at the
-  tick.
+  and after. Through step 3's line OF THE EARLIEST LOW THE START STANDS FOR (the low's own candidate line, whose direction is the trade's way;
+  for S2, S3 and S4 the start print's own line in step 3 is a candidate of the opposite way and is not the one meant): the seconds and the
+  steps of the way in and every column the known-at table places at the low's tick.
 
 ## 3. The bails (four; each is carried the trade's own bail level)
 
@@ -118,8 +133,10 @@ above, below, lower, ask, sellers.
   TWO FORMS, EACH ITS OWN OPTION (M8):
   - X3P, THE PRINT FORM: the first print after the origin below the guard as it stood before that print.
   - X3Q, THE QUOTE FORM: the first event's end, the origin included, where the own-side quote stands below the guard as it stands after every
-    print up to that event's end (a guard moved by a print of an event holds at that event's own end). At the origin the guard is the bail level,
-    so where the own-side quote already stands below it the trade has no life at the quote, exactly as under BQ.
+    print up to that event's end (a guard moved by a print of an event holds at that event's own end). AT THE ORIGIN (R1) the guard is as it stands after
+    the prints of the start's own event from the start print on: mostly the bail level, and higher where that event itself printed a dip and
+    then a new high. Where the own-side quote stands below the guard at the origin, X3Q closes there (its result is "unchanged" by what it is,
+    and the line says "closed at the origin"); where the guard there is still the bail level, that is BQ's "no life at the quote".
 - H1, A HOLD: at a print after the origin above the trade's highest print (a new high of the ride) at which both lines are against the trade:
   stay. "Still against" is read at that print only.
 - H2, A HOLD: at a print after the origin below the trade's highest print, where that highest print stands above the valley, the 20-second line
@@ -162,7 +179,23 @@ THREE JOINED WAYS OUT ARE NAMED, each an option:
   counted on the stored table of step 4 (`afterwards/swing-rides/`: one line for every print at a new price inside every swing's life, with
   whether it is a new high of the ride, how far the ride has come and come back, and whether the high so far was the peak), joined to step 3's
   line of the same print for the two lines' sides. ONCE FOR EACH SWING AND PRINT: a print inside several swings is counted in each. Three things
-  can follow a print there, each its own group: a new high of the ride came; the low broke first; neither by the trade day's end.
+  can follow a print there, each its own group, read from two columns: a new high of the ride came (`after_the_peak` false); the low broke
+  first (`after_the_peak` true and `seconds_to_the_low_breaking` filled); neither by the trade day's end (true and empty).
+  WHAT THAT RECORD HOLDS AND DOES NOT (R2): the table holds the prints AT A NEW PRICE (a price other than the print before) INSIDE A SWING'S
+  LIFE (from its low to the print before the low breaks). X2 also speaks at a print at the same price as the print before and at a print
+  below the valley, and H2 at a print at the same price: those are on the trades' own lines (the join table) and are NOT in this count. It is
+  a record of RIDES, not of trades: a swing is a low's ride whether or not a start was taken there (the prints before S2's, S3's and S4's
+  starts are in it), and two touches of one low are two swings. X2 and H2 are counted at EVERY print of the record below the ride's high so
+  far, the higher prints among them (BS-04's first look counted the lower prints only; that count is written beside). For H1, "the peak" is
+  the table's own (`the_peak`: the last new high of a swing whose low never broke is its peak by the trade day's end); the count with those
+  swings apart is written beside.
+  THE SIDES OF THE TWO LINES THERE: step 3's `line20_stands` and `line60_stands` are said of THE CANDIDATE'S OWN DIRECTION, and the rides table
+  joins a higher print to step 3's line of the OTHER way (`step_3_direction`). So at a higher print "on this side" means AGAINST the ride and
+  at a lower print it means WITH it. The program that counts the record turns each to with / against the ride before anything is counted.
+  HOW LONG, THERE TOO (the addendum's C6): the record is read in seconds, in prints and in steps side by side (the table holds the seconds
+  riding, the prints riding and the steps still to come), with the tape's speed at each print (the prints in the 20 and in the 60 seconds up
+  to it) laid beside. His pointer is kept: H-03 on the ups leans more by seconds than by ticks; S-08, H-03 and H-07 are worth reading beside
+  the tape's speed.
 
 ## 7. Which figure a result is read by (his open question 1, answered by "Take recommendations")
 
