@@ -995,7 +995,9 @@ Open questions already written down (each stays here until a finding answers it)
   info from other graphs because of those". WHERE: `afterwards/price-swings/` of each research trade day's daily files (`root-rows-20231002` `dcd68ae`,
   `root-rows-20231003` `dee7959`, `root-rows-20231017` `5431690`): the list, the receipt (every column, what it holds, when it is known), the pictures.
 
-- BS-02 (START, DIRECTION, EXIT; THE BIGGER SWINGS) STEP 2: AT THE BIGGER TURNS THE TWO LINES DO NOT TURN BEFORE THE PRICE; THEY COME OVER AFTER IT, SOON, WITH
+- BS-02 [CORRECTED BY BS-02b BELOW (2026-12-26): its tables took the last trade of a nanosecond where several share one, and four of its sentences said more than
+  their figures (reviewer run 1037, points 3a, 1a, 7a to 7d). It stays as it was written; its figures are not drawn from.]
+  (START, DIRECTION, EXIT; THE BIGGER SWINGS) STEP 2: AT THE BIGGER TURNS THE TWO LINES DO NOT TURN BEFORE THE PRICE; THEY COME OVER AFTER IT, SOON, WITH
   LITTLE OF THE SWING GONE; AND A LINE COMING OVER IS, FAR MORE OFTEN THAN NOT, NOT A TURN (2026-12-26, forty-second session; his word: "Go ahead with step 2").
   PROVISIONAL AND GROSS; three research trade days, each its own; price is the trade prints; NOT YET READ BY A REVIEWER (Markets `root/swing_turns.py`, `3c66bb6`;
   its check 9 passed on each trade day's real tape: both tables counted again read by read and print by print, the 20-second humps equal to the stored humps table
@@ -1053,6 +1055,67 @@ Open questions already written down (each stays here until a finding answers it)
   WHERE: `afterwards/swing-turns/` of each research trade day's daily files (the same three commits as BS-01): the turns, the humps, the receipt (every column;
   for the humps, whether each is known at the hump's beginning or only afterwards; the counts by every size). NOT YET: a reviewer's read; step 3; the same
   counted at the quote; the 300-second flow he allowed beside the 60-second line ("You can try for #2").
+
+- BS-02b (START, DIRECTION, EXIT; THE BIGGER SWINGS) STEP 2 MADE AGAIN AFTER THE REVIEWER'S READ: WHERE EACH LINE STOOD AT EVERY TURN, AND WHAT CAME EVERY TIME A LINE CAME
+  OVER (2026-12-26, forty-second session). IT CORRECTS BS-02, which stays above as it was written. WHAT CHANGED: reviewer run 1037 (its read word for word:
+  `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1037_THE_BIGGER_SWINGS_STEP_2_ONE_SHORT_READ.md`) found that where several trades are received in one
+  nanosecond BS-02's tables took the last of them, which can stand later on the tape than the read of the line it was laid beside (357 of 20,576 humps; the value of a
+  line "at the origin" on 14 to 25 turns a trade day). Now every read is laid among the prints BY ITS PLACE ON THE TAPE (Markets `d0cf01b`, `root/swing_turns.py`; the check
+  makes that order by a walk of its own and holds the 20-second line at every origin against the stored tape table's own columns: 11 passed on each of the three research
+  trade days, shown red once with the old choice put back). The reviewer also found four sentences of BS-02 that said more than their figures; they are not repeated here.
+  HIS WORDS ON HOW THIS IS READ (Greg, 2026-12-26): "There is no right or wrong answers in this portion. There is only why and how"; "we don't want to count anything
+  'right' or 'wrong'. We want explains it. That's it. And something might only explain 1 of them." So this entry says WHAT STOOD, each way it stood, with its count; no way is
+  an answer and none is set aside. PROVISIONAL AND GROSS; price is the trade prints; each trade day its own; the lines are the stored 20-second (exhaustion) and 60-second (dipole).
+  (1) THE TURNS, first touches only, by the smaller of a turn's two sides in price steps (rows joined here for reading; the receipt holds every size its own row; the trade
+  day's first stay has one side only and is sized by it). Turns | the line had come over to the swing's side BY the turn's first print (by place on the tape) | it came over
+  AFTER that print and by the furthest print | after the furthest print, before any break | only after the break || at the turn's first print the line stood WITH | AGAINST | NEITHER:
+  2023-10-02 up, 20-second line. 1: 824 | 494 | 162 | 66 | 102 || 494 | 306 | 24. 2 to 4: 262 | 91 | 119 | 28 | 24 || 91 | 161 | 10. 5 to 9: 52 | 9 | 37 | 3 | 3 || 9 | 43 | 0. 10 to 19: 16 | 3 | 13 | 0 | 0 || 3 | 13 | 0. 20 or more: 7 | 2 | 4 | 1 | 0 || 2 | 5 | 0.
+  2023-10-02 up, 60-second line. 1: 824 | 482 | 130 | 69 | 143 || 482 | 328 | 14. 2 to 4: 262 | 114 | 85 | 23 | 40 || 114 | 140 | 8. 5 to 9: 52 | 8 | 34 | 4 | 6 || 8 | 43 | 1. 10 to 19: 16 | 3 | 13 | 0 | 0 || 3 | 13 | 0. 20 or more: 7 | 2 | 4 | 1 | 0 || 2 | 5 | 0.
+  2023-10-02 down, 20-second line. 1: 823 | 499 | 158 | 51 | 114 (never: 1) || 499 | 299 | 25. 2 to 4: 278 | 107 | 130 | 23 | 18 || 107 | 160 | 11. 5 to 9: 45 | 11 | 32 | 2 | 0 || 11 | 32 | 2. 10 to 19: 14 | 3 | 11 | 0 | 0 || 3 | 10 | 1. 20 or more: 5 | 0 | 5 | 0 | 0 || 0 | 3 | 2.
+  2023-10-02 down, 60-second line. 1: 823 | 479 | 136 | 60 | 148 || 479 | 328 | 16. 2 to 4: 278 | 126 | 97 | 27 | 28 || 126 | 148 | 4. 5 to 9: 45 | 16 | 27 | 2 | 0 || 16 | 27 | 2. 10 to 19: 14 | 3 | 11 | 0 | 0 || 3 | 11 | 0. 20 or more: 5 | 0 | 5 | 0 | 0 || 0 | 3 | 2.
+  2023-10-03 up, 20-second line. 1: 921 | 555 | 197 | 65 | 104 || 555 | 341 | 25. 2 to 4: 246 | 102 | 104 | 28 | 12 || 102 | 135 | 9. 5 to 9: 31 | 1 | 30 | 0 | 0 || 1 | 29 | 1. 10 to 19: 10 | 0 | 10 | 0 | 0 || 0 | 10 | 0. 20 or more: 7 | 0 | 7 | 0 | 0 || 0 | 7 | 0.
+  2023-10-03 up, 60-second line. 1: 921 | 524 | 160 | 78 | 159 || 524 | 373 | 24. 2 to 4: 246 | 115 | 70 | 24 | 37 || 115 | 123 | 8. 5 to 9: 31 | 5 | 25 | 1 | 0 || 5 | 26 | 0. 10 to 19: 10 | 0 | 10 | 0 | 0 || 0 | 10 | 0. 20 or more: 7 | 0 | 7 | 0 | 0 || 0 | 6 | 1.
+  2023-10-03 down, 20-second line. 1: 876 | 486 | 190 | 76 | 124 || 486 | 361 | 29. 2 to 4: 259 | 102 | 102 | 30 | 24 (never: 1) || 102 | 147 | 10. 5 to 9: 40 | 5 | 32 | 3 | 0 || 5 | 34 | 1. 10 to 19: 10 | 1 | 9 | 0 | 0 || 1 | 9 | 0. 20 or more: 8 | 2 | 6 | 0 | 0 || 2 | 6 | 0.
+  2023-10-03 down, 60-second line. 1: 876 | 504 | 126 | 75 | 171 || 504 | 350 | 22. 2 to 4: 259 | 125 | 62 | 33 | 39 || 125 | 126 | 8. 5 to 9: 40 | 12 | 21 | 4 | 3 || 12 | 28 | 0. 10 to 19: 10 | 0 | 10 | 0 | 0 || 0 | 9 | 1. 20 or more: 8 | 2 | 6 | 0 | 0 || 2 | 6 | 0.
+  2023-10-17 up, 20-second line. 1: 816 | 535 | 129 | 55 | 97 || 535 | 255 | 26. 2 to 4: 321 | 140 | 136 | 25 | 20 || 140 | 170 | 11. 5 to 9: 55 | 9 | 46 | 0 | 0 || 9 | 45 | 1. 10 to 19: 12 | 1 | 11 | 0 | 0 || 1 | 11 | 0. 20 or more: 6 | 0 | 6 | 0 | 0 || 0 | 6 | 0.
+  2023-10-17 up, 60-second line. 1: 816 | 548 | 113 | 41 | 114 || 548 | 254 | 14. 2 to 4: 321 | 166 | 91 | 27 | 37 || 166 | 150 | 5. 5 to 9: 55 | 17 | 35 | 1 | 2 || 17 | 37 | 1. 10 to 19: 12 | 2 | 10 | 0 | 0 || 2 | 9 | 1. 20 or more: 6 | 0 | 6 | 0 | 0 || 0 | 6 | 0.
+  2023-10-17 down, 20-second line. 1: 853 | 440 | 173 | 95 | 145 || 440 | 386 | 27. 2 to 4: 327 | 108 | 157 | 30 | 32 || 108 | 207 | 12. 5 to 9: 53 | 4 | 44 | 4 | 1 || 4 | 49 | 0. 10 to 19: 12 | 2 | 10 | 0 | 0 || 2 | 9 | 1. 20 or more: 5 | 0 | 5 | 0 | 0 || 0 | 5 | 0.
+  2023-10-17 down, 60-second line. 1: 853 | 412 | 154 | 78 | 209 || 412 | 424 | 17. 2 to 4: 327 | 127 | 111 | 28 | 61 || 127 | 193 | 7. 5 to 9: 53 | 5 | 38 | 4 | 6 || 5 | 48 | 0. 10 to 19: 12 | 0 | 12 | 0 | 0 || 0 | 12 | 0. 20 or more: 5 | 0 | 5 | 0 | 0 || 0 | 5 | 0.
+  WHAT STANDS IN THOSE ROWS: at the one-step turns the line was already on the new side in more than half of eleven of the twelve rows (not 2023-10-17 down, 60-second
+  line). At the turns of 5 steps or more the line stood AGAINST the new swing at the turn's first print in most and came over during the swing; in a smaller number it had
+  already come over. BOTH KINDS ARE KEPT: the turns where the line was already over are their own group to be explained, as are the ones where it came over late. THIS IS
+  ONE MEASURE (which side of zero, at the FIRST print of the FIRST touch). Reviewer 1037 laid two more beside it on the tables before the mend: of 198 turn-and-line cases of
+  10 steps or more where the line was not yet with the swing at the first print, it came over before price left that low for the LAST time in 127; and in 183 of the 198 the
+  line had already come over at least once on the way in and gone back. So "before or after the price" depends on which touch of the low is meant; that is a piece to lay
+  on, not settled here.
+  (2) HOW SOON AND HOW MUCH WAS GONE, at the turns whose smaller side is 10 steps or more where the line came over after the first print and by the furthest print. Turns of
+  that size | of them so | seconds from the turn's first print: least, the middle one, most | of them at exactly the line's own span to the nanosecond | price steps gone when
+  it came over: least to most, the middle one | steps of the swing still left then: least, the middle one:
+  2023-10-02. up, 20-second: 23 | 17 | 0.1, 18.7, 31.0 | 1 | 0 to 10, 2 | 5, 17. up, 60-second: 23 | 17 | 0.0, 22.5, 71.0 | 1 | 0 to 12, 2 | 3, 13. down, 20-second: 19 | 16 | 0.0, 17.0, 35.6 | 1 | 0 to 25, 2.5 | 7, 26. down, 60-second: 19 | 16 | 0.1, 47.8, 111.6 | 2 | 0 to 25, 3 | 7, 25.
+  2023-10-03. up, 20-second: 17 | 17 | 0.0, 20.0, 56.8 | 4 | 1 to 6, 3 | 6, 36. up, 60-second: 17 | 17 | 0.0, 43.0, 195.6 | 2 | 1 to 9, 3 | 1, 34. down, 20-second: 18 | 15 | 0.3, 20.0, 27.8 | 3 | 0 to 6, 2 | 9, 16. down, 60-second: 18 | 16 | 3.3, 59.8, 132.7 | 0 | 0 to 9, 2.5 | 4, 14.
+  2023-10-17. up, 20-second: 18 | 17 | 0.0, 18.8, 39.4 | 2 | 1 to 6, 2 | 8, 38. up, 60-second: 18 | 16 | 0.3, 36.9, 78.6 | 0 | 1 to 9, 4.5 | 2, 36.5. down, 20-second: 17 | 15 | 0.0, 14.7, 66.9 | 3 | 0 to 3, 1 | 9, 23. down, 60-second: 17 | 17 | 4.4, 40.5, 109.5 | 1 | 0 to 11, 2 | 6, 16.
+  A middle one is named only to say where the lines of the table lie; every turn has its own line in the placed table. Where the seconds are exactly the span, the read that
+  brought the line over was made as a trade of the turn's own moment left the 20 (60) seconds: the formula at work. (His answer of 2026-12-26 on timing: "It's totally fine to
+  get in a little after.")
+  (3) THE LINE AGAINST THE SWING AT THE TURN: at the turns of 10 steps or more where the line stood against the new swing at the first print, its most one-sided value was AT
+  that print | earlier (the line had already faded some):
+  2023-10-02. up, 20-second: 6 | 12. up, 60-second: 7 | 11. down, 20-second: 2 | 11. down, 60-second: 4 | 10.
+  2023-10-03. up, 20-second: 6 | 11. up, 60-second: 7 | 9. down, 20-second: 4 | 11. down, 60-second: 3 | 12.
+  2023-10-17. up, 20-second: 5 | 12. up, 60-second: 3 | 12. down, 20-second: 5 | 9. down, 60-second: 5 | 12.
+  Both kinds occur on every trade day. NOT YET LAID BESIDE IT: the same reading at the lows price went on through (step 3).
+  (4) THE HUMPS: EVERY TIME A LINE CAME OVER. For every hump of each line: the low it came out of (the lowest print since the line was last on that side) and how far price
+  went on, from the print that made the hump's first read, before it traded beyond that low (or by the last print). Humps | of them the low is an origin of the swing list |
+  nothing had printed in the stretch (the low is then the one print standing before it) || price went on 0 steps | 1 | 2 to 4 | 5 to 9 | 10 to 19 | 20 or more:
+  2023-10-02. 20-second, buying humps: 2,307 | 1,195 | 397 || 970 | 412 | 463 | 236 | 114 | 112. 20-second, selling humps: 2,152 | 1,122 | 368 || 900 | 401 | 377 | 174 | 162 | 138. 60-second, buying humps: 1,311 | 728 | 249 || 546 | 234 | 258 | 132 | 67 | 74. 60-second, selling humps: 1,235 | 709 | 219 || 485 | 228 | 202 | 112 | 102 | 106.
+  2023-10-03. 20-second, buying humps: 2,321 | 1,228 | 397 || 942 | 437 | 441 | 190 | 135 | 176. 20-second, selling humps: 2,258 | 1,212 | 380 || 1021 | 403 | 422 | 189 | 150 | 73. 60-second, buying humps: 1,269 | 732 | 232 || 478 | 270 | 241 | 104 | 68 | 108. 60-second, selling humps: 1,310 | 759 | 240 || 556 | 232 | 275 | 120 | 83 | 44.
+  2023-10-17. 20-second, buying humps: 2,057 | 1,062 | 342 || 854 | 344 | 392 | 213 | 121 | 133. 20-second, selling humps: 2,046 | 1,070 | 308 || 834 | 317 | 391 | 195 | 131 | 178. 60-second, buying humps: 1,168 | 635 | 206 || 471 | 170 | 263 | 113 | 66 | 85. 60-second, selling humps: 1,142 | 639 | 189 || 415 | 180 | 235 | 114 | 78 | 120.
+  WHAT STANDS IN THOSE ROWS: a line comes over thousands of times a trade day; price went on by every amount from nothing to more than 20 steps, and each amount is a
+  group of its own. THE HUMPS ARE NOT SEPARATE MOMENTS: inside one long rise a line comes over many times, each out of a small dip the rise never breaks, so many humps
+  share the rest of one rise. The humps with 10 or more steps still to go end at few different furthest prints (2023-10-02: 875 humps, 42 furthest prints; 2023-10-03: 837 humps, 46 furthest prints; 2023-10-17: 912 humps, 56 furthest prints).
+  WHAT THIS GIVES STEP 3: every hump's line holds what was known at its beginning (how long and how one-sided the other side had been, how far price had come from the low,
+  the best bid and ask on that tick's own row, whether anything had printed) beside what came. Step 3 lays on it what else stood at the tick and looks for what EXPLAINS each
+  group, a piece at a time; a piece that explains one hump is kept as that.
+  WHERE: `afterwards/swing-turns/` of each research trade day's daily files, placed again from Markets `d0cf01b` (the branch tips are in the ledger's line for this entry).
 
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
