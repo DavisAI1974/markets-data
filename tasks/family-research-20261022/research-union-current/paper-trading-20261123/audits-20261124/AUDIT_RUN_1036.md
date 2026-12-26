@@ -252,3 +252,171 @@ I did not compare every figure in point 5 with an output line.
 - A brief that exempts one measured check from the lock should say that the agent's own new scripts are still "never measured", or set a figure for them; 1035 ran all of its own without a lock.
 - A spot count that cuts text should cut only the list it names and print how many items it took, beside the number the row holds.
 
+
+---
+
+The third hand-back of this same run (2026-12-26, after the main session's message of three ended runs: `run-plans/briefs-s42-20261226/run-1036-messages-as-sent.md`, message 2), word for word below its first line `# Performance auditor run 1036`. Its last part, after its own line `---`, the auditor marked "not part of the text to append": it is kept all the same, so that nothing of a hand-back is dropped:
+
+The third hand-back of this run holds reviewers 1037, 1038 and 1039, and a short block on the main session. Each block is read from its kept transcript. Each transcript unpacks to the sha256 and size in its `run-NNNN.json`.
+
+## Run 1037
+
+Reviewer, `claude-opus-5-6`, session_017eY1WNwGDbgQdZsVc5Ta68, ticket 48. Read to Markets `3c66bb6`. One hand-back. Transcript 49 lines, sha256 `386cf5ba...2924`.
+
+### The eight limits (`run-plans/run-1037.json`)
+
+| Limit | Plan | Reached |
+|---|---|---|
+| max_model_calls | 60 | 8 |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 |
+| max_tool_calls | 60 | 14 (Bash 11, Read 3), plus 1 hand-back |
+| max_tokens (transcript sum) | 7,000,000 | 889,247 (input 16, cache written 165,344, cache read 689,202, output 34,685) |
+| max_wall_clock_s | 5,400 | 308.2 (first stamp 08:25:27.948 to last 08:30:36.127) |
+| max_retries | 0 | 0 |
+| max_graph_writes | 0 | 0 |
+
+- **Plan and brief before the start:** `38c40df1`, 08:25:21Z, about 7 s before.
+
+### Departures from the head, by transcript line
+- **Heavy lock not taken for a never-measured script:**
+  - line 34, `look.py` (193 MB);
+  - line 44, `one.py` (190 MB).
+  - `words.py`, `ties.py` (652 MB, the heaviest), `spot.py`, `more.py` and `red.py` ran behind the heavy lock.
+- **`GIT_OPTIONAL_LOCKS=0` missing:** lines 11, 19 and 30, of 11 Bash calls. None of them runs git.
+- **`peak`:** every script and inline python3 ran under it.
+- **Sleep, loop or poll:** none. No background command; no foreground call over a minute.
+- **Writes outside its folders:** none found (`/home/user/out/r1037`, `/home/user/tmp-pytest/r1037`).
+- **Edit, commit, fetch, push:** none.
+- **Large outputs:** three were cut to a preview, and each saved file was then read with Read (lines 24, 26, 28).
+
+### The hand-back
+- The text in `reviews-20261124/` holds the transcript's hand-back word for word.
+- "15 tool calls of 60, this hand-back among them" agrees.
+- Its two unlocked scripts and their peaks agree. It does not mention the three calls without the literal.
+
+### Where the spend went
+- **Cache read:** 689,202 of 889,247.
+- **Calls per reply:** 1 to 4.
+- **Largest results:** the three Reads of saved outputs (42,024, 40,529 and 31,710 characters).
+
+## Run 1038
+
+Reviewer, `claude-opus-5-6`, same session, ticket 48. Read to `d89d3c6`. One hand-back. Transcript 70 lines, sha256 `8129f00d...8587`.
+
+### The eight limits (`run-plans/run-1038.json`)
+
+| Limit | Plan | Reached |
+|---|---|---|
+| max_model_calls | 60 | 9 |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 |
+| max_tool_calls | 60 | 22 (Bash 21, Read 1), plus 1 hand-back |
+| max_tokens (transcript sum) | 7,000,000 | 1,083,077 (input 18, cache written 176,314, cache read 879,518, output 27,227) |
+| max_wall_clock_s | 5,400 | 251.1 from the first message (09:08:13.199 to 09:12:24.342); 1,465.2 from the transcript's first stamp |
+| max_retries | 0 | 0 |
+| max_graph_writes | 0 | 0 |
+
+- **The two wall figures:** the first stamp (08:47:59.152) belongs to the user's messages to the main session, carried in as attachments. The run's line records 251,143 ms.
+- **Plan and brief before the start:** `340f6820`, 09:08:03Z, about 10 s before.
+
+### Departures from the head, by transcript line
+- **Inline python3 without `peak` and without the heavy lock, never measured:** lines 52 and 58.
+- **`GIT_OPTIONAL_LOCKS=0` missing:** 14 of 21 Bash calls (lines 13, 25, 26, 27, 37, 38, 39, 44, 45, 46, 51, 52, 58, 64). None of them runs git.
+- **Lock otherwise:**
+  - `a.py`, `b.py`, `c.py` (1,642 MB, the heaviest) and `d.py` ran behind the heavy lock.
+  - Line 63 ran the main session's program again without it, on the brief's measured 1,487 MB. It peaked at 1,416 MB.
+- **A script of its own failed:** `a.py`, line 33, rc=1. This was not a rerun of the agent.
+- **Sleep, loop or poll:** none. No background command; no foreground call over a minute.
+- **Writes outside its folders:** none found. The rerun of the program wrote to `/home/user/out/r1038/again/`.
+- **Edit, commit, fetch, push:** none.
+- **Large outputs not read to their end:**
+  - Line 27 (`cat` of `tools/kgraph/known_at.py`, 128.6 KB) showed only a preview, and the saved file was not opened. Line ranges of the file were printed later.
+  - Lines 37 and 45 (98.1 KB and 137 KB) were not opened either.
+  - The hand-back does not say it read any of these in part. Its finding A rests on `known_at.py`.
+
+### The hand-back
+- Word for word the transcript's own.
+- "23 of 60, this hand-back included" agrees.
+- Its slips agree: the two inline reads, and `a.py`'s rc=1. "Several" reads without the literal were 14 of 21 Bash calls.
+
+### Where the spend went
+- **Cache read:** 879,518 of 1,083,077.
+- **Calls per reply:** 1 to 4.
+- **Largest results shown:** 33,864 characters (Read of `root/swing_candidates.py`), then 28,854 and 27,067.
+
+## Run 1039
+
+Reviewer, `claude-opus-5-6`, same session, ticket 48. Two reads, to `5c614dd` and then `876e5a2`. Two hand-backs. Transcript 79 lines, sha256 `1d7a31ca...64f3`.
+
+### The eight limits (`run-plans/run-1039.json`)
+
+| Limit | Plan | Reached |
+|---|---|---|
+| max_model_calls | 60 | 11 |
+| max_sub_agents | 0 | 0 |
+| max_concurrent_workers | 1 | 1 |
+| max_tool_calls | 60 | 25 (Bash 22, Read 3), plus 2 hand-backs |
+| max_tokens (transcript sum) | 7,000,000 | 1,288,000 (input 24, cache written 286,732, cache read 968,757, output 32,487) |
+| max_wall_clock_s | 5,400 | 1,110.6 (09:19:28.679 to 09:37:59.262) |
+| max_retries | 0 | 0 |
+| max_graph_writes | 0 | 0 |
+
+- **Wait inside the wall clock:** from the first hand-back (09:25:09.890) to the second message (09:36:29.155) it was idle.
+- **Plan and brief before the start:** `777ef9c3`, 09:19:10Z, about 19 s before.
+
+### Departures from the head and its brief, by transcript line
+- **Over a minute in the foreground:**
+  - line 49, 67 s (`c.py`, 59.9 s);
+  - line 50, about 95 s (09:22:39 to 09:24:14). It ran both checks, and waited about 48 s for the heavy lock in between.
+- **`peak`:** every script, inline python3 and check ran under it. Its brief asked for every command; small shell steps (`cd`, `mkdir`, writing its scripts, a `cat`) ran outside it on lines 20, 45, 49, 50, 51, 69 and 74.
+- **Lock:**
+  - Each new script's first run was behind the heavy lock.
+  - The rides check ran without it, on the brief's 1,263 MB (measured 1,244).
+  - The candidates check ran behind it: 2,234 MB, the heaviest.
+  - `c.py` peaked at 1,995 MB.
+- **`GIT_OPTIONAL_LOCKS=0`:** on all 22 Bash calls.
+- **Output read before its notice:** none. `e.py` and `f.py` started in the background at line 69, the notice came at line 73, and the read was line 74.
+- **Sleep, loop or poll:** none.
+- **Writes outside its folders:** none found (`/home/user/out/r1039`, `/home/user/tmp-pytest/r1039`).
+- **Edit, commit, fetch, push:** none.
+- **Large outputs:** lines 21 and 23 were cut to a preview. The parts were printed again by ranges, except `root/price_swings.py` lines 216 to 458, which the first read did not print. The hand-back does not say so.
+
+### The hand-backs
+- Both are in the review file word for word.
+- "20" and then "7" (27 of 60, hand-backs included) agrees with 25 plus 2.
+- The scripts' times and peaks agree with their output.
+- Its two slips agree. It does not name line 50's time in the foreground.
+
+### Where the spend went
+- **Cache read:** 968,757 of 1,288,000. One reply after the wait read nothing from cache.
+- **Calls per reply:** 1 to 6.
+- **Largest results shown:** 23,173, 21,944 and 18,843 characters.
+
+## The main session, between the runs
+
+This is only what git, the files on disk and the three transcripts show. The main session's own transcript was not read.
+
+- **Plans and briefs:** each was committed before its run started (the times above).
+- **Commits:** the seven Markets commits from `3c66bb6` (08:20:58) to `c8800f4` (09:42:11) each carry a `gpgsig` header. Whether each followed a green check in an earlier call is not visible from these sources.
+- **The unlocked first full run of `root.swing_candidates`:** stated by the main session; not visible here. `/home/user/out/swings/cand-first.parquet` is stamped 08:57:12, before the first commit of that program (09:03:22). No lock is recorded with it.
+- **The edit script chained to a check, and the stale file read twice:** stated by the main session; not visible here.
+- **The two check files over 2,000 MB:** the output files show it.
+  - Candidates: 2,135, 2,236 and 2,169 MB (`check-cand3-*`, 09:32 to 09:34).
+  - Rides: 2,080, 2,696 and 1,727 MB, at 58, 74 and 51 s (`check-rides-*`, 09:39 to 09:42).
+  - The output files do not say whether these ran behind the heavy lock or in the background.
+- **The lock during 1039:** some other process held the heavy lock for part of 09:22:52 to 09:23:41. Which one is not shown.
+
+## WHAT CHANGES HOW WE WORK
+- The rides check now measures up to 2,696 MB: a brief must stop quoting 1,263 MB and no lock for it.
+- A brief that sets a heavy-lock check beside a script should start both in the background; 1039's lock wait alone pushed a foreground call past a minute.
+- A review that cites a file whose output was cut to a preview should say which lines it saw.
+- "Every command carries `GIT_OPTIONAL_LOCKS=0`" is still broken on reads (1037 and 1038); an `export` as the first line of each command, as 1039 did, held it on every call.
+
+---
+
+**My own calls in this part, against my limit** (not part of the text to append):
+- 19 tool calls (Bash 16, Read 3), plus this hand-back.
+- Over the whole run: 58 tool calls plus 3 hand-backs, against 160. I cannot measure my own tokens or wall clock.
+- My Bash calls carried `GIT_OPTIONAL_LOCKS=0` and ran their main commands under `peak`. Small shell steps (`cd`, `mkdir`, writing a script, an `ls`, a `wc`) ran outside it, against your instruction.
+- Scratch files are under `/tmp/claude-0/s/174445064314/scratchpad/a1036b/`.
