@@ -1,7 +1,10 @@
 THE BIGGER SWINGS, step 2: DO THE LINES TURN BEFORE THE PRICE? (forty-second session, 2026-12-26). PROVISIONAL AND GROSS. KNOWN ONLY AFTERWARDS as a whole.
-Made by Markets root/swing_turns.py at 3c66bb6 (python3 -m root.swing_turns <trade day> --rows <the daily files> --out <a folder outside them>); its check
-tests/root/test_swing_turns.py, 9 passed on this trade day's real tape (both tables counted again read by read and print by print; the 20-second humps
-held against the stored humps table line for line; shown red once). NOT YET READ BY A REVIEWER when placed.
+Made by Markets root/swing_turns.py at d0cf01b (made again after reviewer run 1037's read: every read is laid among the prints by its place
+on the tape, not only its nanosecond; the tables first placed here from 3c66bb6 are replaced by these)
+with (python3 -m root.swing_turns <trade day> --rows <the daily files> --out <a folder outside them>); its check
+tests/root/test_swing_turns.py, 11 passed on this trade day's real tape (both tables counted again by a merged walk of the prints and the reads; the
+20-second humps held against the stored humps table and the 20-second line at every origin against the stored tape table; shown red once).
+Read by reviewer run 1037 at 3c66bb6; its points mended in d0cf01b.
 research-swing-turns-<trade day>.parquet: THE TURNS, one line for every line of the swing list: each stored line's value before, at and on leaving the
 origin; when it came over to the swing's side (seconds, tape trades, ticks from the origin's first print; below zero is before the price turned), how far
 price stood from the origin then; the hump against the swing at the turn and its most one-sided value up to it.
@@ -10,4 +13,5 @@ came over, turn or no turn): the low it came out of, which swing of the list tha
 on before it traded beyond that low, how far it dipped first, whether the low broke. The receipt says for every column whether it is known at the hump's
 beginning or only afterwards.
 SWING-TURNS-<trade day>.json: the receipt: every column; counts by every size of the smaller side (first touches only), each direction and each line its own.
-The entry in the one research file: BS-02.
+The entry in the one research file: BS-02b (it corrects BS-02).
+HOW IT IS READ (Greg, 2026-12-26): no way a line stood is right or wrong; each is a group to be explained; a swing that goes further is better.

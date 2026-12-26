@@ -9,11 +9,11 @@
  "files": {
   "research-swing-turns-20231002.parquet": {
    "lines": 6119,
-   "sha256": "4045365cd4070d1e61ce053f7961e881e15b2e2e890b11a90ec175d9b599c230"
+   "sha256": "cc043935a4851d498aa4bad03b49ef8327de5a33eea38a236861737e42a7738c"
   },
   "research-line-humps-and-price-20231002.parquet": {
    "lines": 7005,
-   "sha256": "4aba9bf231e141e74b1ebd0089f45f6a486ca8be07be3e2e1454a6981e253895"
+   "sha256": "318ef0158400d6900a9091cb76c112b032cebadfde1613ea41651772bb4999cc"
   }
  },
  "turn_columns": [
@@ -54,11 +54,19 @@
    "what": "as in the swing list of root.price_swings"
   },
   {
+   "name": "left_position_on_tape",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
    "name": "left_received_ns",
    "what": "as in the swing list of root.price_swings"
   },
   {
    "name": "furthest_price",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
+   "name": "furthest_position_on_tape",
    "what": "as in the swing list of root.price_swings"
   },
   {
@@ -82,6 +90,10 @@
    "what": "as in the swing list of root.price_swings"
   },
   {
+   "name": "break_position_on_tape",
+   "what": "as in the swing list of root.price_swings"
+  },
+  {
    "name": "break_received_ns",
    "what": "as in the swing list of root.price_swings"
   },
@@ -91,23 +103,27 @@
   },
   {
    "name": "line20_value_before_the_origin",
-   "what": "exhaustion (line20): the line just before the origin's first print (empty where nothing had traded in its span)"
+   "what": "exhaustion (line20): the line just before the origin's first print: the last read standing before that print on the tape (empty where nothing had traded in its span, or no read had been made yet)"
   },
   {
    "name": "line20_value_at_the_origin",
-   "what": "exhaustion (line20): the line at the origin's first print, that print counted"
+   "what": "exhaustion (line20): the line at the origin's first print: the read made by that print, no later print of the same nanosecond counted; where that print has no side it makes no read, and this is the last read before it"
   },
   {
    "name": "line20_value_at_the_leaving",
-   "what": "exhaustion (line20): the line at the print that leaves the origin (when the origin is first known to be a low or a high)"
+   "what": "exhaustion (line20): the line at the print that leaves the origin (when the origin is first known to be a low or a high), read the same way"
   },
   {
    "name": "line20_side_at_the_origin",
-   "what": "exhaustion (line20): with: the line is on the swing's side at the origin's first print; against: on the other side; neither: at zero or empty"
+   "what": "exhaustion (line20): with: the line is on the swing's side at the origin's first print; against: on the other side; neither: at zero or empty (the trade day's first print has no read before it)"
   },
   {
    "name": "line20_with_began_received_ns",
    "what": "exhaustion (line20): when the line CAME OVER to the swing's side: the beginning of the hump on the swing's side standing at the origin's first print (before the price turned), else of the first such hump after it (empty where none by the last read)"
+  },
+  {
+   "name": "line20_with_came_by_the_origin",
+   "what": "exhaustion (line20): true: the line had come over by the origin's first print, by place on the tape (that print's own read counted); false: only after it, even where in the same nanosecond"
   },
   {
    "name": "line20_with_seconds_from_the_origin",
@@ -115,7 +131,7 @@
   },
   {
    "name": "line20_with_tape_trades_from_the_origin",
-   "what": "exhaustion (line20): tape trades from the origin's first print to the last print at or before that moment (below zero: before)"
+   "what": "exhaustion (line20): tape trades from the origin's first print to the print standing when the line came over: the print that made that read, or the last print before a read of trades leaving (below zero: before)"
   },
   {
    "name": "line20_with_ticks_from_the_origin",
@@ -127,11 +143,11 @@
   },
   {
    "name": "line20_with_came_after_the_furthest",
-   "what": "exhaustion (line20): true: the line came over only after the swing's furthest print"
+   "what": "exhaustion (line20): true: the line came over only after the swing's furthest print, by place on the tape (a read made by the furthest print itself is by it, not after it)"
   },
   {
    "name": "line20_with_came_after_the_break",
-   "what": "exhaustion (line20): true: the line came over only after price had traded beyond the origin"
+   "what": "exhaustion (line20): true: the line came over only after price had traded beyond the origin, by place on the tape (a read made by the breaking print itself is not after it)"
   },
   {
    "name": "line20_against_began_received_ns",
@@ -151,23 +167,27 @@
   },
   {
    "name": "line60_value_before_the_origin",
-   "what": "dipole (line60): the line just before the origin's first print (empty where nothing had traded in its span)"
+   "what": "dipole (line60): the line just before the origin's first print: the last read standing before that print on the tape (empty where nothing had traded in its span, or no read had been made yet)"
   },
   {
    "name": "line60_value_at_the_origin",
-   "what": "dipole (line60): the line at the origin's first print, that print counted"
+   "what": "dipole (line60): the line at the origin's first print: the read made by that print, no later print of the same nanosecond counted; where that print has no side it makes no read, and this is the last read before it"
   },
   {
    "name": "line60_value_at_the_leaving",
-   "what": "dipole (line60): the line at the print that leaves the origin (when the origin is first known to be a low or a high)"
+   "what": "dipole (line60): the line at the print that leaves the origin (when the origin is first known to be a low or a high), read the same way"
   },
   {
    "name": "line60_side_at_the_origin",
-   "what": "dipole (line60): with: the line is on the swing's side at the origin's first print; against: on the other side; neither: at zero or empty"
+   "what": "dipole (line60): with: the line is on the swing's side at the origin's first print; against: on the other side; neither: at zero or empty (the trade day's first print has no read before it)"
   },
   {
    "name": "line60_with_began_received_ns",
    "what": "dipole (line60): when the line CAME OVER to the swing's side: the beginning of the hump on the swing's side standing at the origin's first print (before the price turned), else of the first such hump after it (empty where none by the last read)"
+  },
+  {
+   "name": "line60_with_came_by_the_origin",
+   "what": "dipole (line60): true: the line had come over by the origin's first print, by place on the tape (that print's own read counted); false: only after it, even where in the same nanosecond"
   },
   {
    "name": "line60_with_seconds_from_the_origin",
@@ -175,7 +195,7 @@
   },
   {
    "name": "line60_with_tape_trades_from_the_origin",
-   "what": "dipole (line60): tape trades from the origin's first print to the last print at or before that moment (below zero: before)"
+   "what": "dipole (line60): tape trades from the origin's first print to the print standing when the line came over: the print that made that read, or the last print before a read of trades leaving (below zero: before)"
   },
   {
    "name": "line60_with_ticks_from_the_origin",
@@ -187,11 +207,11 @@
   },
   {
    "name": "line60_with_came_after_the_furthest",
-   "what": "dipole (line60): true: the line came over only after the swing's furthest print"
+   "what": "dipole (line60): true: the line came over only after the swing's furthest print, by place on the tape (a read made by the furthest print itself is by it, not after it)"
   },
   {
    "name": "line60_with_came_after_the_break",
-   "what": "dipole (line60): true: the line came over only after price had traded beyond the origin"
+   "what": "dipole (line60): true: the line came over only after price had traded beyond the origin, by place on the tape (a read made by the breaking print itself is not after it)"
   },
   {
    "name": "line60_against_began_received_ns",
@@ -214,112 +234,122 @@
   {
    "name": "trade_day",
    "what": "the trade day, YYYYMMDD",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "line",
    "what": "line20: the stored 20-second line (exhaustion); line60: the stored 60-second line (dipole)",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "hump",
    "what": "the hump's number among that line's humps of the trade day, in time order",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "side",
    "what": "buy: the line stands above zero; sell: below",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "direction",
    "what": "the swing direction the hump is with: up for a buying hump, down for a selling hump",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "began_received_ns",
    "what": "the moment of the first read on this side: the line CAME OVER here",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "came_from",
    "what": "the other side: the read before was on the other side of zero; zero or empty: it was at zero or nothing had traded in the span; the first read: the trade day's first read",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "not_on_this_side_since_received_ns",
    "what": "the first read of the stretch, directly before, in which the line was not on this side",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "seconds_not_on_this_side",
    "what": "the length of that stretch, seconds",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "other_side_most_one_sided_value",
    "what": "the most one-sided value on the other side in that stretch (empty where it never stood there)",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "other_side_most_one_sided_received_ns",
    "what": "and its moment",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "value_at_the_beginning",
    "what": "the line at the hump's first read",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
+  },
+  {
+   "name": "began_by",
+   "what": "a trade: the hump's first read was made by a trade print; trades leaving: by trades leaving the span at a moment with no tick",
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "print_position_on_tape",
-   "what": "the last trade print at or before the hump's beginning: its place on the tape",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "what": "THE PRINT AT THE BEGINNING: the trade print that made the hump's first read, or, where trades leaving made it, the last print received before that moment: its place on the tape",
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "print_price",
    "what": "its price, dollars",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "best_bid",
-   "what": "the best bid standing at the hump's beginning, dollars",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "what": "the best bid on the stored row of the tick at the hump's beginning (the row of the print that made the first read; for trades leaving, the last row received by that moment), held from the last row that had one, dollars",
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "best_ask",
-   "what": "the best ask standing at the hump's beginning, dollars",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "what": "the best ask, read the same way, dollars",
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
+  },
+  {
+   "name": "nothing_printed_in_the_stretch",
+   "what": "true: no trade printed between the line's last read on this side and the hump's beginning; the low is then the one print standing before the stretch, steps_from_the_low is 0 by construction and seconds_from_the_low reaches back before the stretch",
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "low_price",
-   "what": "THE LOW IT CAME OUT OF (a high for a selling hump): the lowest print since the line was last on this side, up to the hump's beginning, dollars",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "what": "THE LOW IT CAME OUT OF (a high for a selling hump): the lowest print since the line was last on this side (from the trade day's first print where it never stood on this side before), up to the print at the beginning, dollars",
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "low_position_on_tape",
    "what": "the last print at that price in that stretch: its place on the tape",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "low_received_ns",
    "what": "and the moment it was received",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "seconds_from_the_low",
    "what": "from that print to the hump's beginning, seconds",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "tape_trades_from_the_low",
    "what": "tape trades from that print to the print at the hump's beginning",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "steps_from_the_low",
    "what": "how far price had already come from the low at the hump's beginning, price steps",
-   "known": "at the hump's beginning (began_received_ns): it uses nothing received after it"
+   "known": "at the hump's beginning: it uses nothing that stands after the hump's first read on the tape (no later print, read or tick, not even of the same nanosecond)"
   },
   {
    "name": "ended_received_ns",
@@ -368,7 +398,7 @@
   },
   {
    "name": "seconds_to_the_furthest",
-   "what": "from the hump's beginning to that print, seconds",
+   "what": "from the hump's beginning to that print, seconds (zero or below where price went no further: the furthest print is then the print at the beginning itself, received at or before the first read)",
    "known": "only afterwards: when the hump is over, or when price has traded beyond the low or the trade day has ended"
   },
   {
@@ -388,6 +418,8 @@
   }
  ],
  "the_turns_are_known": "only afterwards, every column: a line of the swing list exists only once its swing is over",
+ "the_counts_of_turns": "take FIRST TOUCHES only (touch 1); the later touches of a low have their lines in the table and are counted here only as lines_in_the_list beside first_touches. A turn is sized by the smaller of its two sides; the trade day's first stay has one side only (nothing shows how far price came into it) and is sized by that side",
+ "by_place_on_the_tape": "every read is laid among the prints by the place on the tape of the trade that made it, not only by its nanosecond (reviewer run 1037, point 3a)",
  "counts": {
   "turns": {
    "up": {
@@ -1005,15 +1037,15 @@
      "line20": {
       "1": {
        "turns": 823,
-       "before or at the origin's first print": 500,
-       "after the origin, by the furthest print": 157,
+       "before or at the origin's first print": 499,
+       "after the origin, by the furthest print": 158,
        "after the furthest print, before any break": 51,
        "only after the break": 114,
        "never by the last read": 1,
        "side_at_the_origin": {
-        "with": 500,
+        "with": 499,
         "against": 299,
-        "neither": 24
+        "neither": 25
        }
       },
       "2": {
@@ -1510,21 +1542,26 @@
      "the other side": 899,
      "zero or empty": 1408
     },
+    "began_by": {
+     "a trade": 1197,
+     "trades leaving": 1110
+    },
+    "nothing_printed_in_the_stretch": 397,
     "the_low_is_an_origin_in_the_list": 1195,
     "low_broken": 2296,
     "by_steps_still_to_go": {
-     "0": 984,
-     "1": 402,
-     "2": 226,
-     "3": 141,
-     "4": 95,
-     "5": 64,
-     "6": 53,
-     "7": 45,
+     "0": 970,
+     "1": 412,
+     "2": 227,
+     "3": 143,
+     "4": 93,
+     "5": 67,
+     "6": 52,
+     "7": 46,
      "8": 49,
-     "9": 23,
+     "9": 22,
      "10": 28,
-     "11": 15,
+     "11": 16,
      "12": 13,
      "13": 12,
      "14": 6,
@@ -1533,15 +1570,15 @@
      "17": 9,
      "18": 13,
      "19": 4,
-     "20": 14,
-     "21": 13,
+     "20": 13,
+     "21": 14,
      "22": 3,
      "23": 3,
      "24": 9,
      "25": 8,
      "27": 1,
-     "28": 5,
-     "29": 4,
+     "28": 4,
+     "29": 5,
      "30": 5,
      "31": 3,
      "32": 3,
@@ -1571,56 +1608,63 @@
      "the other side": 867,
      "zero or empty": 1284
     },
-    "the_low_is_an_origin_in_the_list": 1121,
-    "low_broken": 2040,
+    "began_by": {
+     "a trade": 1129,
+     "trades leaving": 1023
+    },
+    "nothing_printed_in_the_stretch": 368,
+    "the_low_is_an_origin_in_the_list": 1122,
+    "low_broken": 2039,
     "by_steps_still_to_go": {
-     "0": 918,
-     "1": 391,
-     "2": 170,
-     "3": 117,
-     "4": 83,
+     "0": 900,
+     "1": 401,
+     "2": 175,
+     "3": 118,
+     "4": 84,
      "5": 55,
-     "6": 42,
-     "7": 36,
+     "6": 41,
+     "7": 37,
      "8": 22,
-     "9": 20,
-     "10": 22,
-     "11": 13,
-     "12": 24,
+     "9": 19,
+     "10": 21,
+     "11": 15,
+     "12": 23,
      "13": 13,
-     "14": 20,
+     "14": 21,
      "15": 23,
      "16": 17,
      "17": 9,
      "18": 9,
      "19": 11,
      "20": 4,
-     "21": 7,
-     "22": 4,
+     "21": 6,
+     "22": 5,
      "23": 12,
      "24": 5,
-     "25": 6,
-     "26": 3,
-     "27": 6,
+     "25": 5,
+     "26": 4,
+     "27": 5,
      "28": 4,
      "29": 5,
-     "30": 3,
+     "30": 4,
      "31": 1,
      "32": 3,
-     "33": 3,
+     "33": 2,
      "34": 1,
      "35": 2,
      "36": 4,
      "37": 2,
-     "38": 4,
+     "38": 5,
      "39": 1,
-     "40": 3,
+     "40": 2,
      "41": 1,
+     "42": 1,
      "43": 1,
      "44": 1,
      "46": 1,
      "47": 3,
-     "48": 2,
+     "48": 1,
+     "49": 1,
      "50": 1,
      "53": 2,
      "56": 1,
@@ -1639,6 +1683,7 @@
      "91": 1,
      "92": 1,
      "93": 1,
+     "98": 1,
      "99": 1,
      "100": 1,
      "102": 2,
@@ -1657,17 +1702,22 @@
      "the other side": 566,
      "zero or empty": 745
     },
+    "began_by": {
+     "a trade": 656,
+     "trades leaving": 655
+    },
+    "nothing_printed_in_the_stretch": 249,
     "the_low_is_an_origin_in_the_list": 728,
     "low_broken": 1302,
     "by_steps_still_to_go": {
-     "0": 554,
-     "1": 227,
-     "2": 134,
+     "0": 546,
+     "1": 234,
+     "2": 132,
      "3": 71,
-     "4": 54,
-     "5": 29,
+     "4": 55,
+     "5": 30,
      "6": 38,
-     "7": 20,
+     "7": 21,
      "8": 23,
      "9": 20,
      "10": 19,
@@ -1680,8 +1730,8 @@
      "17": 4,
      "18": 5,
      "19": 9,
-     "20": 9,
-     "21": 3,
+     "20": 8,
+     "21": 4,
      "22": 4,
      "23": 2,
      "24": 7,
@@ -1715,21 +1765,26 @@
      "the other side": 550,
      "zero or empty": 684
     },
-    "the_low_is_an_origin_in_the_list": 708,
-    "low_broken": 1154,
+    "began_by": {
+     "a trade": 613,
+     "trades leaving": 622
+    },
+    "nothing_printed_in_the_stretch": 219,
+    "the_low_is_an_origin_in_the_list": 709,
+    "low_broken": 1153,
     "by_steps_still_to_go": {
-     "0": 495,
-     "1": 221,
+     "0": 485,
+     "1": 228,
      "2": 101,
-     "3": 55,
-     "4": 46,
-     "5": 25,
-     "6": 27,
-     "7": 32,
-     "8": 15,
-     "9": 12,
+     "3": 56,
+     "4": 45,
+     "5": 27,
+     "6": 26,
+     "7": 31,
+     "8": 17,
+     "9": 11,
      "10": 17,
-     "11": 7,
+     "11": 8,
      "12": 12,
      "13": 11,
      "14": 9,
@@ -1750,13 +1805,15 @@
      "29": 6,
      "30": 1,
      "32": 5,
-     "33": 3,
+     "33": 1,
+     "34": 1,
      "35": 2,
-     "36": 3,
+     "36": 4,
      "37": 3,
      "38": 2,
      "39": 1,
-     "40": 2,
+     "40": 1,
+     "42": 1,
      "43": 1,
      "46": 1,
      "52": 1,
@@ -1773,6 +1830,7 @@
      "89": 3,
      "90": 1,
      "91": 1,
+     "98": 1,
      "102": 1,
      "103": 1,
      "105": 2,
