@@ -1,0 +1,52 @@
+FAULT 0: a tie in one exchange event goes to the one of the ten
+   changed: parts = sorted(parts, key=lambda p: (p["code"] == BY_TEN, p["code"]))  ->  parts = sorted(parts, key=lambda p: (p["code"] != BY_TEN, p["code"]))
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 1: prove lets through a start that stands AT the last start's quote
+   changed: if prove and side == sd[i] and (here[i] - ref) * sd[i] <= 0:  ->  if prove and side == sd[i] and (here[i] - ref) * sd[i] < 0:
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 2: the architect's reading of the count turns at zero
+   changed: turned = np.flatnonzero(way * sign <= 0 if reading == OURS else way * sign < 0)  ->  turned = np.flatnonzero(way * sign <= 0)
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 3: reading (ii) adds the gap
+   changed: self.across = self.own - U["gap"][offered]  ->  self.across = self.own + U["gap"][offered]
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 4: the open trade's mark is in the closed sum
+   changed: sum_own=float(own.sum()), sum_own_with_the_open_mark  ->  sum_own=float(own.sum()) + mark_own, sum_own_with_the_open_mark
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 5: a call with no low is no start under a way out with none of the ten
+   changed: free = ~((T["seen_at_its_tick"] == "true") & np.isin(T["no_way_out_read"], (E,) + THE_BAILS_REASONS) & ~np.isnan(T["tick_position_on_tape"]))  ->  free = X["apart"].copy()
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 6: the slide goes round the other way
+   changed: passes[where] = np.roll(m, -s)  ->  passes[where] = np.roll(m, s)
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 7: the count at the origin misses a call at the origin's own row
+   changed: i0 = np.searchsorted(c["ticks"], np.where(U["there"], U["origin"], -1), "right") - 1  ->  i0 = np.searchsorted(c["ticks"], np.where(U["there"], U["origin"], -1), "left") - 1
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 8: a close is read at its tick's own row, not at the end of its exchange event
+   changed: sd, e = U["sd"][has], end[has]  ->  sd, e = U["sd"][has], row[has]
+   the check: CAUGHT (rc=2, 2 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+FAULT 9: a start at the very end of the event a trade closed in is refused
+   changed: i = bisect_left(o, max(c[i], o[i] + 1), i + 1)  ->  i = bisect_left(o, max(c[i] + 1, o[i] + 1), i + 1)
+   the check: CAUGHT (rc=2, 1 s)
+   ERROR tests/root/test_fitting_walk.py
+   E   ModuleNotFoundError: No module named 'crypto_ng'
+faults: 10; caught: 10; not caught: 0
+EXIT=0 ended 2026-12-26T23:19:37Z

@@ -1,0 +1,80 @@
+FAULT 0: a tie in one exchange event goes to the one of the ten
+   changed: parts = sorted(parts, key=lambda p: (p["code"] == BY_TEN, p["code"]))  ->  parts = sorted(parts, key=lambda p: (p["code"] != BY_TEN, p["code"]))
+   the check: NOT CAUGHT (rc=0, 93 s)
+   4 passed, 4 deselected in 78.73s (0:01:18)
+   
+   
+FAULT 1: prove lets through a start that stands AT the last start's quote
+   changed: if prove and side == sd[i] and (here[i] - ref) * sd[i] <= 0:  ->  if prove and side == sd[i] and (here[i] - ref) * sd[i] < 0:
+   the check: CAUGHT (rc=1, 89 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 58.37s
+   E           AssertionError: higher, under the low | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, kept through zero) | the first of b2 and the count turning | after a trade closed by its one of the ten, a start on that side must first stand beyond that trade's start
+   tests/root/test_fitting_walk.py:504: AssertionError
+FAULT 2: the architect's reading of the count turns at zero
+   changed: turned = np.flatnonzero(way * sign <= 0 if reading == OURS else way * sign < 0)  ->  turned = np.flatnonzero(way * sign <= 0)
+   the check: CAUGHT (rc=1, 41 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 39.50s
+   E                   AssertionError: ("the flips of line60 | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, ke... side stands at or above 0.9 in `the_mean_of_the_four` | the first of b2 and the count turning", 'sum_own', -25.0, -34)
+   tests/root/test_fitting_walk.py:512: AssertionError
+FAULT 3: reading (ii) adds the gap
+   changed: self.across = self.own - U["gap"][offered]  ->  self.across = self.own + U["gap"][offered]
+   the check: CAUGHT (rc=1, 40 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 38.61s
+   E                   AssertionError: ("the flips of line60 | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, ke...ide stands at or above 0.9 in `the_mean_of_the_four` | the first of b2 and the count turning", 'sum_across', -3.0, -65)
+   tests/root/test_fitting_walk.py:512: AssertionError
+FAULT 4: the open trade's mark is in the closed sum
+   changed: sum_own=float(own.sum()), sum_own_with_the_open_mark  ->  sum_own=float(own.sum()) + mark_own, sum_own_with_the_open_mark
+   the check: CAUGHT (rc=1, 39 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 38.21s
+   E                   AssertionError: ("the flips of line60 | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, ke... the trade's side stands at or above 0.9 in `the_mean_of_the_four` | the first of b2 and the count turning", 12, 'own')
+   tests/root/test_fitting_walk.py:554: AssertionError
+FAULT 5: a call with no low is no start under a way out with none of the ten
+   changed: free = ~((T["seen_at_its_tick"] == "true") & np.isin(T["no_way_out_read"], (E,) + THE_BAILS_REASONS) & ~np.isnan(T["tick_position_on_tape"]))  ->  free = X["apart"].copy()
+   the check: CAUGHT (rc=1, 39 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 38.09s
+   E           AssertionError: the flips of line60 | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, kept through zero); the count came over to the call's side at this call | the count turning
+   tests/root/test_fitting_walk.py:503: AssertionError
+FAULT 6: the slide goes round the other way
+   changed: passes[where] = np.roll(m, -s)  ->  passes[where] = np.roll(m, s)
+   the check: CAUGHT (rc=1, 40 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 38.38s
+   E               AssertionError: ("the flips of line60 | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, ke...ine60 to the trade's side stands at or above 0.9 in `the_mean_of_the_four` | the first of b2 and the count turning", 1)
+   tests/root/test_fitting_walk.py:552: AssertionError
+FAULT 7: the count at the origin misses a call at the origin's own row
+   changed: i0 = np.searchsorted(c["ticks"], np.where(U["there"], U["origin"], -1), "right") - 1  ->  i0 = np.searchsorted(c["ticks"], np.where(U["there"], U["origin"], -1), "left") - 1
+   the check: CAUGHT (rc=1, 39 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 38.15s
+   E                   AssertionError: ("the flips of line60 | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, ke...o the trade's side stands at or above 0.9 in `the_mean_of_the_four` | the first of b2 and the count turning", 1, 'own')
+   tests/root/test_fitting_walk.py:554: AssertionError
+FAULT 8: a close is read at its tick's own row, not at the end of its exchange event
+   changed: sd, e = U["sd"][has], end[has]  ->  sd, e = U["sd"][has], row[has]
+   the check: CAUGHT (rc=1, 39 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 38.26s
+   E                   AssertionError: ("the flips of line60 | the count is with the trade (line60, `the_mean_of_the_four_at_0_9`, read as: its last side, ke...o the trade's side stands at or above 0.9 in `the_mean_of_the_four` | the first of b2 and the count turning", 3, 'own')
+   tests/root/test_fitting_walk.py:554: AssertionError
+FAULT 9: a start at the very end of the event a trade closed in is refused
+   changed: i = bisect_left(o, max(c[i], o[i] + 1), i + 1)  ->  i = bisect_left(o, max(c[i] + 1, o[i] + 1), i + 1)
+   the check: CAUGHT (rc=1, 39 s)
+           seen_layers, seen_parts, walked = set(), set(), dict(trades=0, slides=0, passed_over_by_prove=0, closed_in_one_event_with_the_ten=0)
+   FAILED tests/root/test_fitting_walk.py::test_the_second_walk_of_the_named_stacks_and_one_in_every_so_many
+   1 failed, 4 deselected in 37.70s
+   E           AssertionError: the flips of line60 | no layer | b2
+   tests/root/test_fitting_walk.py:504: AssertionError
+faults: 10; caught: 9; not caught: 1
+EXIT=1 ended 2026-12-26T23:28:18Z
