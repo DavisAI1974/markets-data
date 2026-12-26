@@ -1,0 +1,23 @@
+{
+ "run": 1039,
+ "session": "session_017eY1WNwGDbgQdZsVc5Ta68",
+ "agent": "reviewer",
+ "model": "opus (the reviewer's agent file)",
+ "task": "one short read of the main session's Markets commit 5c614dd: root/swing_rides.py with its check (the bigger swings, step 4: every high inside every swing's ride beside the dip that followed it), and the mend of root/swing_candidates.py after reviewer run 1038 (points A to G), before the tables of the two steps are placed on the daily files and before anything is entered from them",
+ "written_before_the_run_started": true,
+ "max_model_calls": 60,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 60,
+ "max_tokens": 7000000,
+ "max_wall_clock_s": 5400,
+ "max_retries": 0,
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the transcript's sum (every model reply's usage record, cache reads included), by the rule of the forty-first session's audit",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "read only: no edit, no commit; its own small scripts on stored files under /home/user/out/r1039 only, each under the heavy lock the first time it runs; no check file run whole more than once; says which commit it read to; each figure is reported against and the read goes on to its end",
+ "tickets": [
+  "48"
+ ]
+}
