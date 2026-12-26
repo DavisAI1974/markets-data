@@ -1,0 +1,45 @@
+{
+ "claim_key": "ticket50:decider:take_where_readable",
+ "hypothesis": "A decider that takes every start whose packet can be read at its tick sends each start to paper, so that each start's own result is seen.",
+ "exact_claim": "The program decider_take_where_readable answers take for every signal whose packet holds the signal line with a buy or sell side and the state at the signal's tick, and the cannot-read skip otherwise; the seven conditions of decider_v2 are read and journaled beside each start and skip nothing.",
+ "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17; paper only, on Greg's go; gross; PROVISIONAL",
+ "mechanism": "the second decider's seven conditions have not been tested as skips; a paper test that skips on them cannot tell what the starts they would have skipped did",
+ "alternatives": [
+  "the orders' results are set by the exit and not by the start, so that taking every start tells nothing of the conditions",
+  "the paper venue's own order handling changes what a start's result is, whatever the decider answers"
+ ],
+ "falsifiers": [
+  {
+   "observation": "a start whose packet holds the signal line with a side and the state at its tick is answered anything but take",
+   "record": "the decision journal's answer rows of a paper run on Greg's go, and tests/agent_program/test_wiring_job_d.py"
+  },
+  {
+   "observation": "a condition of the seven changes the program's answer",
+   "record": "tests/agent_program/test_wiring_job_d.py"
+  }
+ ],
+ "artifact_repo": "Markets",
+ "artifact_path": "tools/decider/programs/decider_take_where_readable.py",
+ "code_commit": "d2d5c6a583fb69bec6bc0b36886f63c6eed1959e",
+ "artifact_sha256": "62523adcb6d9e8c848dcd8271ef337096ad7e9de71373b7394d24a59667c940f",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself"
+ },
+ "outcome_visibility": {
+  "outcome_seen": false,
+  "what": "no paper outcome of this program has been seen; none exists"
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 11615,
+   "line_end": 11615,
+   "quote": "And we test every possibility. Nothing is observed.",
+   "said_by": "Greg"
+  }
+ ],
+ "proposer": "builder run 1019"
+}

@@ -1,0 +1,269 @@
+[
+ {
+  "entry": "hump_of_the_line_has_ended",
+  "reads": [
+   "crypto-ng-tick-line-20s.flow",
+   "crypto-ng-tick-line-20s.moment_received_ns",
+   "rows.ends_exchange_event",
+   "run.opening_tick",
+   "run.origin_tick"
+  ],
+  "claim": {
+   "claim_key": "ticket50:entry:hump_of_the_line_has_ended",
+   "hypothesis": "The entry hump_of_the_line_has_ended (N-20 hump_end, kind exit) gives, at a tick, the saying its columns call for.",
+   "exact_claim": "The entry hump_of_the_line_has_ended reads crypto-ng-tick-line-20s.flow, crypto-ng-tick-line-20s.moment_received_ns, rows.ends_exchange_event, run.opening_tick, run.origin_tick at the tick, and says: close where the hump under way at the origin has ended, stay where it goes on, no reading before the origin or with no hump under way at the origin. a trade closed where the hump it began in ends is closed while the move it stood in is over.",
+   "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+   "mechanism": "the hump of the 20-second line under way at the start's origin (the last row of the start's own exchange event) is the run of one side the start stood in; a read of the line on another side, zero and an empty read included, ends it, and a hump begun again on the same side is another hump. Read from the line's own reads, because a hump often ends between two ticks, when a trade leaves the 20 seconds. N-20 already counted the ends on the three research trade days, so the claim is new only for the paper test.",
+   "alternatives": [
+    "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+    "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+   ],
+   "falsifiers": [
+    {
+     "observation": "the quote goes on the trade's way after the hump under way at the origin has ended as often as against it",
+     "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+    },
+    {
+     "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+     "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+    }
+   ],
+   "artifact_repo": "Markets",
+   "artifact_path": "tools/decider/closing_pieces.py",
+   "code_commit": "d2d5c6a583fb69bec6bc0b36886f63c6eed1959e",
+   "artifact_sha256": "8951cd9a8faf6ec57020277818fe8eb71f74da9b203b0349bbade0b20b275de7",
+   "data_manifest_hashes": {
+    "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+   },
+   "outcome_visibility": {
+    "outcome_seen": true,
+    "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+   },
+   "inference": false,
+   "rests_on": [
+    {
+     "kind": "cited",
+     "repo": "markets-data",
+     "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+     "line_start": 845,
+     "line_end": 845,
+     "quote": "AT THE END OF THE HUMP, with: a hump begun on a trade",
+     "said_by": "the main session"
+    }
+   ],
+   "proposer": "builder run 1015"
+  }
+ },
+ {
+  "entry": "hold_state_has_ended",
+  "reads": [
+   "calc-research_columns.exhaustion_20s",
+   "calc-research_columns.dipole_60s",
+   "rows.ends_exchange_event",
+   "run.opening_tick",
+   "run.origin_tick"
+  ],
+  "claim": {
+   "claim_key": "ticket50:entry:hold_state_has_ended",
+   "hypothesis": "The entry hold_state_has_ended (N-20 hold_state_end, kind exit) gives, at a tick, the saying its columns call for.",
+   "exact_claim": "The entry hold_state_has_ended reads calc-research_columns.exhaustion_20s, calc-research_columns.dipole_60s, rows.ends_exchange_event, run.opening_tick, run.origin_tick at the tick, and says: close where the hold state has held at a tick since the origin and does not hold at this tick, stay where it holds or has not held, no reading before the origin. a trade closed where the hold state ends is closed near the end of the move.",
+   "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+   "mechanism": "the hold state of piece 16 (the 20-second line with the trade while the 60-second dipole is against it) is what goes with a trade that goes on; once it has held since the start's origin and no longer holds, that reason to hold has gone. N-20 already counted the ends on the three research trade days, so the claim is new only for the paper test.",
+   "alternatives": [
+    "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+    "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+   ],
+   "falsifiers": [
+    {
+     "observation": "the quote goes on the trade's way after the hold state has ended as often as against it",
+     "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+    },
+    {
+     "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+     "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+    }
+   ],
+   "artifact_repo": "Markets",
+   "artifact_path": "tools/decider/closing_pieces.py",
+   "code_commit": "d2d5c6a583fb69bec6bc0b36886f63c6eed1959e",
+   "artifact_sha256": "8951cd9a8faf6ec57020277818fe8eb71f74da9b203b0349bbade0b20b275de7",
+   "data_manifest_hashes": {
+    "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+   },
+   "outcome_visibility": {
+    "outcome_seen": true,
+    "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+   },
+   "inference": false,
+   "rests_on": [
+    {
+     "kind": "cited",
+     "repo": "markets-data",
+     "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+     "line_start": 843,
+     "line_end": 843,
+     "quote": "AT THE END OF THE HOLD STATE: with, CL10 up",
+     "said_by": "the main session"
+    }
+   ],
+   "proposer": "builder run 1015"
+  }
+ },
+ {
+  "entry": "other_side_of_CL06_start",
+  "reads": [
+   "journal.signal.rule",
+   "journal.signal.action",
+   "journal.signal.side"
+  ],
+  "claim": {
+   "claim_key": "ticket50:entry:other_side_of_CL06_start",
+   "hypothesis": "The entry other_side_of_CL06_start (the other side of CL06's start, kind entry) gives, at a tick, the saying its columns call for.",
+   "exact_claim": "The entry other_side_of_CL06_start reads journal.signal.rule, journal.signal.action, journal.signal.side at the tick, and says: up where a CL06 start among the signals is a sell, down where it is a buy, no reading with no such start or with both sides. the quote goes the way opposite to CL06's start to the ends N-20 counted.",
+   "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+   "mechanism": "N-20 (g): CL06's starts lean against their own direction: in both directions at the end of the hump; at the end of the hold state only up is on record. where a start leans against on all three research trade days, the other side of it is a start of its own, offered to the deciders and tested in paper trades. N-20 already counted the ends on the three research trade days, so the claim is new only for the paper test.",
+   "alternatives": [
+    "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+    "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+   ],
+   "falsifiers": [
+    {
+     "observation": "the quote goes CL06's own way after its start as often as the other",
+     "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+    },
+    {
+     "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+     "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+    }
+   ],
+   "artifact_repo": "Markets",
+   "artifact_path": "tools/decider/closing_pieces.py",
+   "code_commit": "d2d5c6a583fb69bec6bc0b36886f63c6eed1959e",
+   "artifact_sha256": "8951cd9a8faf6ec57020277818fe8eb71f74da9b203b0349bbade0b20b275de7",
+   "data_manifest_hashes": {
+    "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+   },
+   "outcome_visibility": {
+    "outcome_seen": true,
+    "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+   },
+   "inference": false,
+   "rests_on": [
+    {
+     "kind": "cited",
+     "repo": "markets-data",
+     "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+     "line_start": 844,
+     "line_end": 844,
+     "quote": "AGAINST, CL06 up (1,459/753/2,125; 1,756/965/1,889; 1,451/630/2,328)",
+     "said_by": "the main session"
+    }
+   ],
+   "proposer": "builder run 1015"
+  }
+ },
+ {
+  "entry": "other_side_of_CL15_start",
+  "reads": [
+   "journal.signal.rule",
+   "journal.signal.action",
+   "journal.signal.side"
+  ],
+  "claim": {
+   "claim_key": "ticket50:entry:other_side_of_CL15_start",
+   "hypothesis": "The entry other_side_of_CL15_start (the other side of CL15's start, kind entry) gives, at a tick, the saying its columns call for.",
+   "exact_claim": "The entry other_side_of_CL15_start reads journal.signal.rule, journal.signal.action, journal.signal.side at the tick, and says: up where a CL15 start among the signals is a sell, down where it is a buy, no reading with no such start or with both sides. the quote goes the way opposite to CL15's start to the ends N-20 counted.",
+   "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+   "mechanism": "N-20 (g): CL15's starts lean against their own direction: in both directions at the end of the hump; at the end of the hold state only up is on record. where a start leans against on all three research trade days, the other side of it is a start of its own, offered to the deciders and tested in paper trades. N-20 already counted the ends on the three research trade days, so the claim is new only for the paper test.",
+   "alternatives": [
+    "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+    "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+   ],
+   "falsifiers": [
+    {
+     "observation": "the quote goes CL15's own way after its start as often as the other",
+     "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+    },
+    {
+     "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+     "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+    }
+   ],
+   "artifact_repo": "Markets",
+   "artifact_path": "tools/decider/closing_pieces.py",
+   "code_commit": "d2d5c6a583fb69bec6bc0b36886f63c6eed1959e",
+   "artifact_sha256": "8951cd9a8faf6ec57020277818fe8eb71f74da9b203b0349bbade0b20b275de7",
+   "data_manifest_hashes": {
+    "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+   },
+   "outcome_visibility": {
+    "outcome_seen": true,
+    "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+   },
+   "inference": false,
+   "rests_on": [
+    {
+     "kind": "cited",
+     "repo": "markets-data",
+     "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+     "line_start": 844,
+     "line_end": 845,
+     "quote": "and CL15 up (722/252/1,012; 898/340/1,020; 767/236/1,300)",
+     "said_by": "the main session"
+    }
+   ],
+   "proposer": "builder run 1015"
+  }
+ },
+ {
+  "entry": "other_side_of_the_programs_start",
+  "reads": [
+   "run.known_at_entry_of_the_programs_trades"
+  ],
+  "claim": {
+   "claim_key": "ticket50:entry:other_side_of_the_programs_start",
+   "hypothesis": "The entry other_side_of_the_programs_start (the other side of the stored program's start, kind entry) gives, at a tick, the saying its columns call for.",
+   "exact_claim": "The entry other_side_of_the_programs_start reads run.known_at_entry_of_the_programs_trades at the tick, and says: no reading: the program's own trades are kept out of a packet by the known-at table. once its start may be handed at its tick, the quote goes the way opposite to it.",
+   "scope": "the natural gas tape, trade days 2023-10-02, 2023-10-03 and 2023-10-17 as the research read them; gross; PROVISIONAL; the entry is offered to the deciders, paper trading is where it is tested, and no count of the record is a gate",
+   "mechanism": "N-20 (g): the stored program's own starts lean against its direction at the end of the hold state, of the hump, of each move and of its own trade; its trades are kept out of a packet by the known-at table, so the entry says no reading until that entry is changed, which is Greg's. where a start leans against on all three research trade days, the other side of it is a start of its own, offered to the deciders and tested in paper trades. N-20 already counted the ends on the three research trade days, so the claim is new only for the paper test.",
+   "alternatives": [
+    "the reading marks the program's own rule for where a trade starts or ends (the stored program acts on turns of the same line), not the market's next move",
+    "the reading marks the tape's speed (a slow tape makes trades long in seconds and the line jump), not the piece itself"
+   ],
+   "falsifiers": [
+    {
+     "observation": "the quote goes the program's own way after its start as often as the other",
+     "record": "the paper decision journal's hold calls and signal rows, each entry's saying laid beside the quote's next change on the same ticks (paper run, on Greg's go)"
+    },
+    {
+     "observation": "the entry names a column known only afterwards, or says anything at a tick from a value received after it",
+     "record": "the check file tests/agent_program/test_closing_options.py and the known-at table tools/kgraph/known_at.py"
+    }
+   ],
+   "artifact_repo": "Markets",
+   "artifact_path": "tools/decider/closing_pieces.py",
+   "code_commit": "d2d5c6a583fb69bec6bc0b36886f63c6eed1959e",
+   "artifact_sha256": "8951cd9a8faf6ec57020277818fe8eb71f74da9b203b0349bbade0b20b275de7",
+   "data_manifest_hashes": {
+    "none": "no stored data file is read by the claim itself; it is about what the entry says at a tick from columns of the daily files known at that tick"
+   },
+   "outcome_visibility": {
+    "outcome_seen": true,
+    "what": "the research's own counts on the three research trade days are on record in the cited line (the reading it was found on); no paper outcome of this entry has been seen, none exists"
+   },
+   "inference": false,
+   "rests_on": [
+    {
+     "kind": "cited",
+     "repo": "markets-data",
+     "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+     "line_start": 853,
+     "line_end": 853,
+     "quote": "THE STORED PROGRAM'S OWN STARTS: AGAINST the program's direction",
+     "said_by": "the main session"
+    }
+   ],
+   "proposer": "builder run 1015"
+  }
+ }
+]

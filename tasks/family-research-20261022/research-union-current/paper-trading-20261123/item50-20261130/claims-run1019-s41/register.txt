@@ -1,0 +1,15 @@
+entries in all: 82; under run:0489: 77; under run:1015: 5
+stamping code commit d2d5c6a583fb69bec6bc0b36886f63c6eed1959e, tools/decider/closing_pieces.py sha256 8951cd9a8faf6ec57020277818fe8eb71f74da9b203b0349bbade0b20b275de7, platform commit 7cf28a1ed1f281948c68856ee19d770f384cb728
+registered 1 revised 76 unchanged 0 refused 0
+PEAK wall_s=51.7 peak_mb=837 rc=0 cmd=python3 -m tools.decider.closing_pieces register-claims --data /home/user/markets-data --run run:0489 --platform /home/user/paper-trading-platform --out /home/user/markets-data/tasks/family-research-2
+register 0489 EXIT 0
+stamping code commit d2d5c6a583fb69bec6bc0b36886f63c6eed1959e, tools/decider/closing_pieces.py sha256 8951cd9a8faf6ec57020277818fe8eb71f74da9b203b0349bbade0b20b275de7, platform commit 7cf28a1ed1f281948c68856ee19d770f384cb728
+registered 5 revised 0 unchanged 0 refused 0
+PEAK wall_s=6.6 peak_mb=839 rc=0 cmd=python3 -m tools.decider.closing_pieces register-claims --data /home/user/markets-data --run run:1015 --platform /home/user/paper-trading-platform --out /home/user/markets-data/tasks/family-research-2
+register 1015 EXIT 0
+program claim stamped d2d5c6a583fb69bec6bc0b36886f63c6eed1959e 62523adcb6d9e8c848dcd8271ef337096ad7e9de71373b7394d24a59667c940f
+register 1019 EXIT 0
+{"new": 6, "revised": 0, "unchanged": 0, "withdrawn": [], "claim": "claim:reg-87f7aba2fd8d"}
+PEAK wall_s=4.4 peak_mb=790 rc=0 cmd=python3 -m tools.kgraph.defend register --data /home/user/markets-data --claim-file /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/item50-20261130
+manifest EXIT 0
+PEAK wall_s=5.0 peak_mb=785 rc=0 cmd=python3 -m tools.kgraph check
