@@ -1,0 +1,152 @@
+{
+ "what": "the files of this run's folder as the run wrote them; a file of 90 MB or more is kept as parts, in order: joined byte for byte (cat <file>.part* > <file>) they are the file, whose sha256 is given",
+ "files": [
+  {
+   "file": "afterwards.jsonl",
+   "bytes": 3064006,
+   "sha256": "f2872497b47e2efee6f9ab0eacaf9722c59ce09eb9db88dbb27cd6f5d4a10649",
+   "parts": null
+  },
+  {
+   "file": "differences.jsonl.gz",
+   "bytes": 43,
+   "sha256": "ddedafa6480acdd3bfc4f5162b1c23f88ca1174d6c19fdb0da4329d7efa22daf",
+   "parts": null
+  },
+  {
+   "file": "events.jsonl.gz",
+   "bytes": 677400789,
+   "sha256": "63151bd0ce521939c8678aa69809be633353bcf486d35e33fc0f85392c1e7ad8",
+   "parts": [
+    {
+     "name": "events.jsonl.gz.part000",
+     "bytes": 94371840,
+     "sha256": "89d943220f4b02fa1de92cdbad6191d87afe869e8c92e647c9b084781da1da81"
+    },
+    {
+     "name": "events.jsonl.gz.part001",
+     "bytes": 94371840,
+     "sha256": "68d6c403b355c6dc16c6e60a48a050112a46f11ba02d324866e5815533b4cfd4"
+    },
+    {
+     "name": "events.jsonl.gz.part002",
+     "bytes": 94371840,
+     "sha256": "ed245ea3b815af668bc3848439532dfb195cf9f27ea93ea0585adfa40633b94c"
+    },
+    {
+     "name": "events.jsonl.gz.part003",
+     "bytes": 94371840,
+     "sha256": "91ad78c38fca981d6fc85026d718b063c2110f1ada649169a9cbbced14bfcbbf"
+    },
+    {
+     "name": "events.jsonl.gz.part004",
+     "bytes": 94371840,
+     "sha256": "95970eae0f281bd8013d43b84a9e9bc90cf12486e1923ac5fd86d9b34c5bb9dc"
+    },
+    {
+     "name": "events.jsonl.gz.part005",
+     "bytes": 94371840,
+     "sha256": "798f3eb1619d0ed4d5918a9a3cb9797bd5d1b872664dc6ba944566444f75bf05"
+    },
+    {
+     "name": "events.jsonl.gz.part006",
+     "bytes": 94371840,
+     "sha256": "b9fdc0139ecdef56f9d94d5ed905002744d08229ffc9461dd76fd4bc660be71f"
+    },
+    {
+     "name": "events.jsonl.gz.part007",
+     "bytes": 16797909,
+     "sha256": "7b38ac53dde357806ece1d30842f7266149c1cb302d17f10bef9d20f21e559d9"
+    }
+   ]
+  },
+  {
+   "file": "header.json",
+   "bytes": 12757,
+   "sha256": "5c26505627245c2c3a4fcdf29a91467803d23709b970a6c95d6b51624737119f",
+   "parts": null
+  },
+  {
+   "file": "holds.jsonl.gz",
+   "bytes": 262827058,
+   "sha256": "488e05be14659a7a4c3fa0178dd59da3526ea0c67d50e8eaaf7ce776803dea95",
+   "parts": [
+    {
+     "name": "holds.jsonl.gz.part000",
+     "bytes": 94371840,
+     "sha256": "5aa9ee1f633de41feaa4e3d3495fa2f5f703627e85ef18372a662e9ffe274cab"
+    },
+    {
+     "name": "holds.jsonl.gz.part001",
+     "bytes": 94371840,
+     "sha256": "e237985e25a77b6f7beb1884d300e6e9204d32b8e5ddef46500a40d0d8ed4532"
+    },
+    {
+     "name": "holds.jsonl.gz.part002",
+     "bytes": 74083378,
+     "sha256": "d571600e35f12552e7f30c45264ba10a3f720bc94462c99ec8bdc0353a07c7cf"
+    }
+   ]
+  },
+  {
+   "file": "laid.jsonl.gz",
+   "bytes": 207615,
+   "sha256": "0387c5a224ba0660af7e657ed266df11c65bdad7f3b8ed5bad399a647eeaf77d",
+   "parts": null
+  },
+  {
+   "file": "open-at-end.jsonl.gz",
+   "bytes": 4255,
+   "sha256": "08b145f65e4328251d43979d5d570cf2094a25cc2cf9ed98aea98853c7b90b19",
+   "parts": null
+  },
+  {
+   "file": "option-texts.jsonl.gz",
+   "bytes": 8946,
+   "sha256": "4e05e24f9b68c704c3991940a3e75523dc3258a8ef64e7d17ae5cbf9eca7dad8",
+   "parts": null
+  },
+  {
+   "file": "program-header.json",
+   "bytes": 29270,
+   "sha256": "829f4061109b2b44cf6942b15d365b13134aee5f79e96f5dbc1f6fc3b3f22b13",
+   "parts": null
+  },
+  {
+   "file": "receipt.json",
+   "bytes": 21624,
+   "sha256": "6c89c01a911055b6984f43b1a370dd451ddf60901698637371c477818405f9df",
+   "parts": null
+  },
+  {
+   "file": "receive-ns.u64le",
+   "bytes": 77592,
+   "sha256": "a308d4198189580fe158c9663740a1fd7d761af131cc9ac819042dc56e3f668a",
+   "parts": null
+  },
+  {
+   "file": "signals.jsonl.gz",
+   "bytes": 2847445,
+   "sha256": "0691d2b2716b62b987c470c5b0e059c432fa2e9f40a04ad3439fbeae0f038088",
+   "parts": null
+  },
+  {
+   "file": "start.json",
+   "bytes": 19021,
+   "sha256": "94d673a67832c612ec217b4bc94cdc16144dd6d874061360cd9fd5ef3d099673",
+   "parts": null
+  },
+  {
+   "file": "starts.jsonl.gz",
+   "bytes": 53256,
+   "sha256": "25f063eca5faf04b2927cab2b6f5d5337808fc51f1aecdd4d512079825cdf7f3",
+   "parts": null
+  },
+  {
+   "file": "ticks.jsonl.gz",
+   "bytes": 5144253,
+   "sha256": "a2c6b19aa34084760231a9ae09f44241f466a5b474700f88f645d73d77748cb7",
+   "parts": null
+  }
+ ]
+}
