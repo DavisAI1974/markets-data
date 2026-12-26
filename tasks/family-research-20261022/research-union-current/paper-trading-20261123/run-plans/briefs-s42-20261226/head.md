@@ -10,3 +10,4 @@
 - NOTHING OF TRADE DAY 2023-10-18 is fetched or opened. No AWS tool. No push, no fetch, no pull by an agent. No whole read of `closing_pieces.py`, `feed_rows.py` or `row_deciders.py`: a brief names the lines to read.
 - A commit's subject by a builder begins `PROPOSED, NOT YET READ BY THE REVIEWER: ` and ends ` [skip ci]`; no emoji; no model name in a commit.
 - The limits of a run are figures it reports against; it goes on to its end. A plan's token limit is on the transcript's sum.
+- ADDED AFTER AUDIT 1036 (for the runs from 1037 on): the output file of a command started in the background is NOT read before its completion notice has come; a script of your own that has never been measured takes the heavy lock the first time it runs (unless the brief gives its measured figure); a spot count that cuts a text prints how many items it took beside the number the row itself holds.
