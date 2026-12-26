@@ -1,0 +1,57 @@
+afterwards/swing-fitting/ : THE BIGGER SWINGS, THE FITTING (entry N-27): THE CALLS OF THE TWO STORED LINES AND, BESIDE EVERY START
+OF THE JOIN TABLE, THE PIECES LAID AS LAYERS (forty-sixth session, 2026-12-26)
+
+What it is: two research tables on the stored files of one trade day, so that the pieces found so far can be laid TOGETHER and
+APART. IT IS NOT A PIECE AND NOT A RUN: nothing is registered from it, no order is in it, no paper run was made. Greg's words
+(2026-12-26): "I want us to start spending time to see how we can stack things together and use all of pieces of his research or
+your 6 steps to make extremely strong strategies. And keep them apart also for when the stack doesn't apply. Have it both ways";
+"this isn't a contest or a this or that thing, it's a this and that thing"; "Just don't eliminate or rank or discount because
+something is only part of the picture"; his go: "Yes to all three, you have my go and I'll raise your thinking". What is built was
+said exactly, before any result existed, on one page in markets-data (its claims with their mechanisms are in it):
+tasks/family-research-20261022/research-union-current/the-fitting-s46/THE_OPTIONS_OF_THE_FITTING_SAID_EXACTLY_20261226.md
+(second writing, with its dated notes of 2026-12-26; the tables were built from it as it stood at markets-data ea4afde5).
+
+How it is read (Greg): there is no right or wrong in it, only why and how; "We want explains it"; nothing dropped or ranked;
+"Anything that goes further is better". Nothing is counted right or wrong and no line is drawn: every piece is an option with its
+record, never a gate. A STANDING IS A NUMBER, NEVER A CUT-OFF (his choice 1: no size of "big" is chosen). Each trade day its own.
+Gross: no fee, fill, slippage or cost, and no mid price: each quote's change is its own, no fill is assumed.
+
+Everything is said for a BUY AT A LOW; a SELL AT A HIGH is the same turned over (in a sell's line "the low" is the trade day's high).
+
+THE FILES
+  research-fitting-calls-<trade day>.parquet    ONE LINE FOR EVERY CALL of the two stored lines (line20: the 20-second exhaustion
+      line; line60: the 60-second dipole): every hump's first read. Whether it is A FLIP (the line stood on the other side since it
+      was last on this one); how it began; its old stretch and where its four figures STAND among the flips of the line before it
+      (0 to 1); THE COUNT OF FLIPS SO FAR in 51 forms (every flip; at every tenth of each of five standings; weighted by each);
+      its low (the call's bail level); its tick and its ORIGIN (the last row of the tick's own exchange event); the join table's
+      TEN WAYS OUT read from that origin with every column the join table holds for them; THE COUNT TURNING in every form; the
+      holds on its life; the first going back of its own line. `origin_last_call_line` is the key to THE COUNT AT THE ORIGIN.
+  research-fitting-starts-<trade day>.parquet   ONE LINE FOR EVERY LINE OF THE JOIN TABLE (afterwards/swing-trades/), in its order
+      (`trade_line`): the last and the next call of each line; the counts at the origin; THE LOOK-AHEAD's twelve readings at the
+      origin (afterwards/look-ahead/, entry D-08) with how long each had stood; the trade day so far; the holds on the trade's own
+      life (H1, H2); the dipole's first going back; the way back in after bail 2; the count turning of each line.
+  FITTING-<trade day>.json                      the receipt: every column's name, what it is and WHEN IT IS KNOWN; the placed
+      tables read, each by its sha256; the program's own text by its sha256; how many lines of each kind.
+
+THE COUNTS OF THE FITTING ARE NOT IN THIS FOLDER YET (2026-12-26). They were made and passed their own check on this trade day,
+but reviewer run 1058 found six things to mend in the counts program (root.fitting_counts) before its counts are placed and read;
+they are made again after the mends and placed here then, with their own lines in this page.
+
+A COLUMN THAT IS EMPTY ON EVERY LINE OF A TRADE DAY IS STORED WITH NO TYPE OF ITS OWN in the starts table (2023-10-02: none;
+2023-10-03: 7 columns; 2023-10-17: 35; all of them the count turning at one tenth of one standing: on that trade day no start had
+that count on its side and saw it turn). The same column is a number on another trade day. Read such a column as empty, and where
+the three trade days are joined, let the join take the number type.
+
+WHEN A COLUMN IS KNOWN is written beside every column in the receipt. Nothing known only later than a tick may be handed to a
+decider at that tick: this folder is under afterwards/ because where a way out closed, what followed a hold and when the next
+call came are known only later than the start. The test's feed never reads afterwards/.
+
+A CALL NOT SEEN AT ITS TICK (`seen_at_its_tick` false) still enters the count of flips and can be a start's last call; a decider
+asked only at ticks never saw it, and the count turning may fall at such a call.
+
+Made by root.swing_fitting (Markets 558ff91), checked by tests/root/test_swing_fitting.py: 12 checks, each a recount by a second
+method on these stored files, passed on this trade day before the files were placed. Read after the build by reviewer run 1057
+(four musts, mended before placing) and the mends read by reviewer run 1058 (sound; no existing column's value changed by them);
+both hand-backs, word for word, in markets-data
+tasks/family-research-20261022/research-union-current/paper-trading-20261123/reviews-20261124/.
+Provisional until live. Trade day 2023-10-18 is the test: the program refuses it and nothing of it is here.
