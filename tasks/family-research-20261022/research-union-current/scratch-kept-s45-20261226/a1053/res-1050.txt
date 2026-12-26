@@ -1,0 +1,1949 @@
+########## #1 Bash
+# Brief of reviewer run 1050 (Opus): ONE READ of the natural gas look-ahead program and its check file (entry N-24), before its tables are placed on the daily files and entered
+
+You are the reviewer. READ ONLY in the repositories: no edit, no commit, no push, no fetch, no pull. Read first, whole: this brief; the common head `/home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/briefs-s45-20261226/head.md` (its rules hold for you: `export GIT_OPTIONAL_LOCKS=0` is the FIRST LINE of every command, a plain read too; every script and inline python3 of yours runs under `/home/user/out/bin/peak`; anything that opens a stored data file takes the heavy lock: `flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 ...`; a long command goes in the background and your reply ends, you are told when it is done); your limits `.../run-plans/run-1050.json` (0 retries: the same command run again after it failed is a retry; a script of your own that you changed and ran again is not, and you say it). Your own scripts, copies and outputs go under `/home/user/out/r1050` only; your TMPDIR is `/home/user/tmp-pytest/r1050`. Say at the head WHICH COMMITS YOU READ TO. NOTHING of trade day 2023-10-18 is opened: the three research trade days are 2023-10-02, 2023-10-03 and 2023-10-17, their daily files under `/home/user/out/rows/<trade day as 20231002>/`. No AWS tool is called (one is offered by the session; it is not used). No sub-agents.
+
+WHERE IT STANDS. Greg (the founder; he sets the direction) remembers a "look-ahead time" from the older crypto work: how long before price moves a reading comes over. It was searched for in git once and NOT found (entry N-24), so on his word it is counted FRESH on the natural gas tape: "we have to calc it for nat gas. We would use the same steps though, just not with crypto"; "start fresh. Do not let your original findings influence a new calc". His go: "Take recommendations and you have my go". NO EARLIER FIGURE IS CARRIED: no span, lag or cut-off from the crypto work or an old handoff may be in the program, and none is used to judge what it finds. The program is built and its check file is green on all three research trade days; its tables are NOT yet placed on the daily files and nothing is entered. Your read comes before that.
+
+HOW GREG WANTS IT READ (his words): "There is no right or wrong answers in this portion. There is only why and how"; "we don't want to count anything 'right' or 'wrong'. We want explains it". A count is a record, never a gate; nothing is ranked, pooled, averaged as the final word or costed; each trade day and each way its own; every calculation is made at the tick, timed to the nanosecond, with no time grid; no mid price; no fee, fill or slippage; no made-up numbers, not even in a check (checks run on the real stored tape).
+
+WHAT TO READ (say which lines you saw of anything not read whole):
+- THE PROGRAM, whole: `/home/user/Markets/root/look_ahead.py` at Markets commit `e2f7ed45de93345a03562c6385c7021814dc9237` (branch `claude/nice-wright-yl23n3`; the working copy at `/home/user/Markets` stands at it).
+- ITS CHECK FILE, whole: `/home/user/Markets/tests/root/test_look_ahead.py` (ten checks; green on 2023-10-02, 2023-10-03 and 2023-10-17: the three outputs of the check at the committed state are `/home/user/out/look-ahead/try/check2-<day>.txt`).
+- Entry N-24 of `/home/user/markets-data/tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md` (from the line that begins "- N-24" to the next entry): his words, and what "fresh" forbids.
+- The receipts of the three runs: `/home/user/out/look-ahead/<day>/LOOK-AHEAD-<day>.json` (each about 2 MB: read them with a script of your own, do not print them whole).
+- Only where a point needs it: `crypto_ng/tick.py` (`reads`, `line`: the two line functions), `root/crypto_ng_tick.py` (how the stored lines are made), `root/tape.py` (the two gates), `root/leg_renders.py` (`LINES`, `table`), `root/swing_lows.py` (how a neighbouring research program loads gated rows), and Markets `CLAUDE.md` for a rule.
+
+WHAT TO SAY, each with file and line:
+1. ONE WAY ONLY AND TRUE TO ITS OWN WORDS. For each of these, does the code do what the head and the column text say, and could two builders read the words two ways: a MOVE of each kind (the settled bid, the settled ask, the print); "BEFORE" a move for a book reading (the end of the exchange event before) and for a line (its last read strictly earlier than the nanosecond the move's event began); "TOGETHER" (never "before"); SINCE WHEN (in nanoseconds, in exchange events, in prints); CAME WITH and after how long; HOW FAR IT WENT and UNDONE; each line of the readings table (came over, stood, moved together, next, still stood, next with, next against).
+2. NOTHING LATER THAN ITS TICK. Is any column said to be known at the move, before the move or at the reading made from anything received later? Is the check that cuts the tape a real test of that (what could still leak past it)? The tables lie under `afterwards/`: is anything in them said to be known earlier than it is?
+3. THE BOOK WALK. The levels are kept from each row's touched and left line and held against the row's own totals, level counts, best price and best size on EVERY row; the second method is the stored book pictures at every trade that opens its exchange event. Is the walk right for every kind of row (joined, left by cancel, left by fill, shrank, lost its place by a price change, a fill that names no side at the opening, the cleared book)? Is "the K best levels of a side, all of them where it has fewer" what the code holds? What does the reading say while the opening's book is crossed, and is that said?
+4. THE RULES. Only ticks of the trade day are calculated on (the rows outside seat the book only): is that true of every array the tables are made from? The 20-second and 60-second lines are the stored ones (made again and held equal); the 300 seconds is "the flow over 300 seconds" under its own name, made by the two line functions: is anything else called dipole or exhaustion, and is any turn amount, wait, fee or other setting of the crypto-and-ng package used? Is any figure in the program a cut-off, a span or a lag taken from an earlier count? (The distances read are an even ladder, 1, 2, 5 of every size, grouped only to be read; the 20 slides are even parts of the trade day.) No mid price, no cost, nothing pooled across trade days, ways, kinds or readings.
+5. THE COUNTS AND THE SLID COUNTS. Is "with less against" beside its slid counts a fair thing to set side by side (what does a slide keep and what does it break; what does it say while much of a trade day is quiet)? Is anything in the receipt a verdict word or a figure that reads as one ("stands outside every slid count": is that said as what it is)?
+6. THE CHECKS. For each of the ten: is its second method truly another method, or the program's own way written again? Which statement of the program has NO check? TRY IT: copy `root/look_ahead.py` to a scratch package under `/home/user/out/r1050` (never edit the repository), change ONE thing at a time that should be caught (for example: "before" taken at the move's own event instead of the event before; "strictly earlier" made "at or earlier"; the K best levels taken from the wrong end of a side; a slide's turn changed), run the check file against the changed copy for trade day 2023-10-02, and say for each change which check caught it or that none did. Each such run is about 45 seconds and 2,300 MB: under the heavy lock, in the background.
+7. WHAT IT WILL BE READ FOR. The entry will say, for each kind of move and each way, how long before the move each reading stood with it, and what price did after a reading came over. From the three receipts, say what you see that the main session must not miss or must not overstate (a reading that is with the move only because of how a quote moves: a bid goes down when its best level empties, so the size there is small just before; the print crossing the gap; the trade day's own drift). You do not call anything right or wrong: you say what stood and what could explain it.
+
+HAND BACK: the seven points in order, each with what MUST be mended before the tables are placed (a MUST is something that makes a table, a count or a sentence of the entry untrue or unreadable) and what is a note; then what you could not show, what you saw only in part, your own slips, and your tool calls against your limit.
+=====
+# The common head of the forty-fifth session's briefs (2026-12-26). Every brief of this session carries these rules; they are the forty-fourth session's head, word for word below its first line, with what auditor run 1047 said the next briefs carry (the ledger's closing line of the forty-fourth session) added at the end.
+
+- Every command carries `GIT_OPTIONAL_LOCKS=0`. An agent's own script file and every inline python3 runs under `/home/user/out/bin/peak` (it prints `PEAK wall_s= peak_mb= rc=` on the error stream).
+- THE ONE LOCK RULE, written one way: a command read under 2,000 MB takes no lock and runs beside others while `free -m` shows 6,000 MB available, at most four at once, each its own temporary folder; over 2,000 MB or never measured, the heavy lock (`flock /home/user/tmp-pytest/heavy.lock <command>`); over 4,000 MB, both (`flock /home/user/tmp-pytest/heavy.lock flock /home/user/tmp-pytest/research.lock <command>`). MEASURED OVER 4,000 MB: `test_packet_by_place.py`, `test_live_platform.py`, `test_decider.py`, `test_research_layers_stack.py`, `test_closing_options.py`, `test_decider_carried.py`, `test_wiring_job_d.py`, `test_row_feed_run.py`, `tests/root/test_research_steps.py` (11,900 MB), `tests/root/test_store.py`. `test_decider.py` is never run whole; `test_live_platform.py` is not run by an agent.
+- NO `sleep` at all, no `until` loop, no polling. A command that may take over a minute is started in the background and the reply ended.
+- A check's exit code is read from the check's own command, never through a pipe: write the output to a file and read the file.
+- A commit is made only after its check ended green in an EARLIER call, and with `git commit` only (never `commit-tree`, `update-ref` or a private index: those do not sign). A second run of a check is never chained to the first. A check that fails twice for the same cause is handed back with the cause.
+- A check is never made to pass by asserting less. A builder runs its whole heavy check files once on its tip before hand-back.
+- Nothing is cut, ranked, pooled, averaged or costed; no fixed count of ticks, trades or seconds is a start, a hold or an exit; no fee, fill or slippage enters a figure; each trade its own, each trade day its own. No made-up numbers, not even in a check: a check is made on real stored files.
+- NOTHING OF TRADE DAY 2023-10-18 is fetched or opened. No AWS tool. No push, no fetch, no pull by an agent. No whole read of `closing_pieces.py`, `feed_rows.py` or `row_deciders.py`: a brief names the lines to read.
+- A commit's subject by a builder begins `PROPOSED, NOT YET READ BY THE REVIEWER: ` and ends ` [skip ci]`; no emoji; no model name in a commit.
+- The limits of a run are figures it reports against; it goes on to its end. A plan's token limit is on the transcript's sum.
+- ADDED AFTER AUDIT 1036 (for the runs from 1037 on): the output file of a command started in the background is NOT read before its completion notice has come; a script of your own that has never been measured takes the heavy lock the first time it runs (unless the brief gives its measured figure); a spot count that cuts a text prints how many items it took beside the number the row itself holds.
+- ADDED FROM GREG'S PAGE OF THE FORTY-THIRD SESSION: `export GIT_OPTIONAL_LOCKS=0` is the FIRST LINE of every command, a plain read too; an edit and a check are never chained in one command; a check that takes the heavy lock and a script beside it are both started in the background; a review that cites a file it saw only in part says which lines it saw. MEASURED OVER 2,000 MB (the heavy lock): `tests/root/test_swing_candidates.py` (2,236 MB), `tests/root/test_swing_rides.py` (2,696 MB). `/home/user/out/bin/peak` of this machine prints `PEAK seconds= mb= rc=` on the error stream and ends with the command's own exit code.
+- ADDED FROM AUDITOR RUN 1044 (the forty-third session's audit) AND GREG'S PAGE OF THE FORTY-FOURTH SESSION: a brief that forbids reading a column says not to `head` or `cat` that table (print chosen columns by a script); THE CO-AUTHOR LINE of a commit by an agent is the one the agent's own attribution reminder gives, and that line is the one exception to "no model name in a commit" (the subject and the body carry none); "show the diff and wait" cannot be done by a run that ends at its hand-back: the diff goes IN the hand-back; EVERY script's first run takes the heavy lock, a small one and a short inline read too (this head names no size below which it need not); a check's run writes its own `EXIT=` line into its output file (`...; echo "EXIT=$?" >> <the file>`); a second read sent to a run after a long wait writes the whole conversation to cache again: the main session weighs a new short run instead; a check that takes the heavy lock is not run in the foreground beside a background one; a review that read a receipt or an output CUT (a `cut -c`, a `head`, a `tail`, a tool's own cut) says so and says how much it saw. A RUN WHOSE TRANSCRIPT IS KEPT IS NOT RESUMED: a mend after its read is a NEW run with its own plan. MEASURED UNDER 2,000 MB on this machine (no lock for the MAIN SESSION's own runs; an agent's first run of anything still takes the heavy lock): `tests/root/test_swing_bails.py` (35 s, 642 MB), `python3 -m root.swing_bails` (7 s, 399 MB), `tests/root/test_swing_lows.py` (19 to 24 s, 1,209 MB at most), `python3 -m root.swing_lows` (6 to 7 s, 564 MB at most), `tests/agent_program/test_exits_at_the_quote.py` (11 s, 434 MB). The daily files of a trade day are under BOTH names on this machine: `/home/user/out/rows/2023-10-02` and `/home/user/out/rows/20231002` (one folder).
+- ADDED FROM AUDITOR RUN 1047 (the forty-fourth session's audit): (1) a command that needs another command's output is never sent in the same reply as the command that makes it; (2) a saved over-long output is read from its line 1, and "read whole" is written only after that; (3) a long file is printed in pieces that fit the first time; (4) a brief that asks for an old commit's program names every package to take out of git (`root` AND `crypto_ng`); (5) a brief with 0 retries says whether running a changed script again counts; (6) a run's start is taken from its first user message where queued attachments carry earlier stamps. THE MACHINE OF THE FORTY-FIFTH SESSION: the working copies are `/home/user/Markets` (sparse, without `artifacts/`), `/home/user/markets-data` and `/home/user/paper-trading-platform`, all on `claude/nice-wright-yl23n3`; the daily files of the three research trade days are under `/home/user/out/rows/2023-10-02` (and `20231002`), `2023-10-03`, `2023-10-17`; `MARKETS_DATA=/home/user/markets-data MARKETS_PLANES_GIT=/home/user/planes.git ROOT_ROWS=/home/user/out/rows`. An AWS tool is offered by the session: it is NOT called.
+====
+{
+ "run": 1050,
+ "session": "session_017eY1WQyB7zJ2tgwoxAVf2Y",
+ "agent": "reviewer",
+ "model": "opus (the reviewer's agent file)",
+ "task": "one read of the natural gas look-ahead program (root/look_ahead.py, Markets e2f7ed4) and its check file (tests/root/test_look_ahead.py), entry N-24, before its tables are placed on the daily files and before anything of it is entered: seven points (one way only and true to its words; nothing later than its tick; the book walk; the rules; the counts and the slid counts; the checks, tried by changing a scratch copy; what it will be read for)",
+ "written_before_the_run_started": true,
+ "max_model_calls": 90,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_tool_calls": 90,
+ "max_tokens": 12000000,
+ "max_wall_clock_s": 5400,
+ "max_retries": 0,
+ "max_retries_is": "the same command run again after it failed; a script of the run's own that it changed and ran again is not counted as a retry and is said in the hand-back",
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data; a write into a scratch copy is not counted",
+ "max_tokens_is": "the transcript's sum (every model reply's usage record, cache reads included), by the rule of the forty-first session's audit",
+ "on_reaching_a_limit": "the run stops and returns what is done, what is open and why it stopped",
+ "note": "read only in the repositories: no edit, no commit; a NEW run; the stored data files of the three research trade days are opened only by its own scripts and by the check file, each under the heavy lock and under peak, in the background; a changed COPY of the program lives under /home/user/out/r1050 only; nothing of trade day 2023-10-18; says which commits it read to; each figure is reported against and the read goes on to its end",
+ "tickets": [
+  "48"
+ ]
+}
+########## #2 Bash
+e2f7ed4 root.look_ahead: only the two line functions of the crypto-and-ng package are used
+1a397e1 root.look_ahead: the natural gas look-ahead time, counted fresh (N-24)
+  803  6638 57656 root/look_ahead.py
+  593  4063 38400 tests/root/test_look_ahead.py
+ 1396 10701 96056 total
+     1	"""THE NATURAL GAS LOOK-AHEAD TIME, COUNTED FRESH (entry N-24 of the one research file).
+     2	
+     3	Greg (2026-12-26, forty-fourth session): "we have to calc it for nat gas. We would use the same steps though, just not
+     4	with crypto"; "if you don't find it then we recalc it but disregard the earlier findings you referenced and start
+     5	fresh. Do not let your original findings influence a new calc if needed". His go (forty-fifth session): "Take
+     6	recommendations and you have my go". NOTHING IS SET FROM ANY EARLIER FIGURE: no span, no lag, no cut-off is carried in
+     7	from the crypto work or from an older handoff. THE STEPS are the crypto steps and nothing else of it: a reading that
+     8	leans, set against price's next move, with the distance in time between them looked at both ways (before and after),
+     9	beside the same count with the two slid apart. Here they are made AT THE TICK, timed to the nanosecond, with no grid,
+    10	EACH EVENT ITS OWN, each trade day and each way its own. HOW IT IS READ (his words): no right or wrong, only why and
+    11	how; a reading is said for everything it tells. This program counts nothing as right or wrong and draws no line.
+    12	
+    13	THE READINGS, each its own, each +1 (leans up), -1 (leans down) or 0 (no reading: equal, zero or empty):
+    14	  THE BOOK, read at the settled quote only (the last row of an exchange event: the book after the whole event):
+    15	    size_at_the_best_quote            the size at the best bid against the size at the best ask
+    16	    size_of_the_best_K_levels         K = 2, 3, 5, 10: the size of the K best price levels of the bids against the asks
+    17	                                      (all of a side's levels where it has fewer); no weighting, no mid price
+    18	    size_of_the_whole_book            every level of each side
+    19	    The levels are walked from the stored rows themselves (what each tick did to the line it touched) and checked on
+    20	    EVERY row against the row's own stored totals, level count, best price and best size.
+    21	  THE LINES, read at every read of the line (a trade received, or the moment trades leave its span):
+    22	    line_20s_side, line_60s_side      the stored exhaustion (20 seconds) and dipole (60 seconds) lines: above or below zero
+    23	    flow_300s_side                    THE FLOW OVER 300 SECONDS, under its own name: the same figure made by the same two
+    24	                                      functions (`crypto_ng.tick.reads`, `crypto_ng.tick.line`) with a span of 300 seconds
+    25	                                      (Greg allowed it beside the 60-second line; it is not the dipole and not the exhaustion)
+    26	    ..._turn                          which way the line last moved (it rose: up; it fell: down), of any size: NO TURN
+    27	                                      AMOUNT IS SET (the stored program's turn amount was tuned on crypto and is not used)
+    28	
+    29	PRICE'S MOVES, each kind its own, each move one line:
+    30	  bid, ask    the settled best bid (the best ask) at an event's end differs from the one at the event's end before
+    31	  print       a print at another price than the print before
+    32	  HOW FAR IT THEN WENT is beside each: the furthest that quote (that print) stood the move's way before it first stood
+    33	  back at or beyond where it stood before the move, in price steps from there.
+    34	
+    35	TWO TABLES AND THEIR COUNTS.
+    36	  THE MOVES: one line for every move of price. For each reading: where it stood just before the move's own exchange
+    37	  event (with the move, against it, no reading), since when (in nanoseconds, in exchange events and in prints: no one
+    38	  measurement for everything), and where it did not stand with the move, when it next came with it.
+    39	  THE READINGS: one line for every time a reading comes over to a side. For each kind of move: what price did next and
+    40	  when, the next move with the reading and the next against it, and whether the reading still stood there.
+    41	  A READING THAT CHANGES IN THE SAME EXCHANGE EVENT AS THE PRICE IS WRITTEN "together", NEVER "before" (for a line: a
+    42	  read at the very nanosecond the move's event begins, or inside it, is together).
+    43	  THE COUNTS, for each trade day and each way of the move: how many moves each reading stood with and against just
+    44	  before; how long it had stood there (the whole distribution, in tenths); and the same count AT EVERY DISTANCE READ
+    45	  before and after the move, beside the count with the moves SLID along the trade day (the moves' times turned by an
+    46	  even part of the trade day, 20 times). The distances are GROUPED ONLY TO BE READ: every moment is in the two tables.
+    47	
+    48	WHEN A COLUMN IS KNOWN is on every column of the receipt. The tables lie in `afterwards/` and are never handed to a
+    49	decider as they are. The rows outside the trade day are read for ONE thing, seating the order book; nothing is
+    50	calculated on them. Gross: no order, fill, fee or cost. Trade day 2023-10-18 is refused before anything of it is read.
+    51	
+    52	    python3 -m root.look_ahead <trade day> --rows <the trade day's daily files> --out <a folder outside them>
+    53	"""
+    54	from __future__ import annotations
+    55	
+    56	import argparse
+    57	import bisect
+    58	import hashlib
+    59	import json
+    60	import time
+    61	from pathlib import Path
+    62	
+    63	import numpy as np
+    64	
+    65	from crypto_ng.tick import line as line_of_the_reads, reads as reads_of_a_line      # the two line functions, exactly as they are; nothing else of that package
+    66	from . import checks
+    67	from . import leg_renders as LR
+    68	from . import price_swings as PS
+    69	from . import tape
+    70	from .price_swings import NS_PER_SECOND, parse_trade_day
+    71	from .trade_renders import trade_day_bounds
+    72	
+    73	PLACE = "afterwards/look-ahead/"
+    74	WHY_PLACE = "what price did after a reading came over, and when a reading came with a move after it, are known only afterwards"
+    75	SOURCE = ("root.look_ahead over every stored row of the trade day's files (the book walked level by level), the stored tape trades and the "
+    76	          "stored 20-second and 60-second lines; the flow over 300 seconds made here by crypto_ng.tick.reads and crypto_ng.tick.line")
+    77	STEP_UNIT = LR.PRICE_UNIT // PS.STEPS_PER_DOLLAR       # a price step in the stored rows' price unit
+    78	LEVELS = (1, 2, 3, 5, 10)                              # the best K price levels of a side, each its own reading
+    79	FLOW_SECONDS = 300                                     # the flow over 300 seconds (his word: allowed beside the 60-second line)
+    80	READ_AT_SECONDS = (0.0001, 0.0002, 0.0005, 0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 30, 60, 120, 300, 600, 1800)
+    81	#                    an even ladder (1, 2, 5 of every size from a ten-thousandth of a second to half an hour, with 30 seconds): GROUPED ONLY TO BE
+    82	#                    READ, set from no earlier figure; every moment is in the tables and any other distance is one look-up
+    83	SLIDES = 20                                            # the moves' times turned by k/(SLIDES+1) of the trade day's span, k = 1..SLIDES
+    84	TENTHS = tuple(range(0, 101, 10))
+    85	BUY, SELL, TRADE, CLEAR = "B", "A", "T", "R"           # the tape's codes, as the rows store them
+    86	BOUGHT, SOLD = "buy", "sell"                           # a trade's side, as the stored tape trades name it
+    87	BOOK_READINGS = (["size_at_the_best_quote"] + [f"size_of_the_best_{k}_levels" for k in LEVELS[1:]] + ["size_of_the_whole_book"])
+    88	LINE_READINGS = ["line_20s_side", "line_20s_turn", "line_60s_side", "line_60s_turn", "flow_300s_side", "flow_300s_turn"]
+    89	READINGS = BOOK_READINGS + LINE_READINGS
+    90	KINDS = ("bid", "ask", "print")
+    91	WAYS = {1: "up", -1: "down"}
+    92	STOOD = {1: "with the move", -1: "against the move", 0: "no reading"}
+    93	TOGETHER, AFTER, NEVER = "together", "after", "not by the end of the trade day"
+    94	NONE_BY_THE_END = "none by the end of the trade day"
+    95	WALK_COLUMNS = ["position_on_tape", "received_time_ns", "exchange_event", "ends_exchange_event", "action", "side", "price",
+    96	                "best_bid", "best_ask", "best_bid_size", "best_ask_size", "bid_total_size", "ask_total_size", "bid_levels", "ask_levels",
+    97	                "touched_price", "touched_line_size_before", "touched_line_size_after",
+    98	                "left_price", "left_line_size_before", "left_line_size_after"]
+    99	NO = -1                                                # an empty whole number in a walked column
+   100	
+   101	AT_THE_MOVE = "at the move's own tick: nothing of the tape later than the move is in it"
+   102	BEFORE_THE_MOVE = ("at the move's own tick: the reading as it stood before the move's own exchange event began; nothing of the tape from that "
+   103	                   "event on is in it")
+   104	AFTERWARDS = "only afterwards"
+   105	AT_THE_READING = "at the reading's own moment: nothing of the tape later than it is in it"
+   106	
+   107	
+   108	# ---------------------------------------------------------------- the book, walked level by level from the stored rows
+   109	
+   110	def _whole(table, name) -> np.ndarray:
+   111	    import pyarrow.compute as pc
+   112	    return pc.fill_null(table.column(name), NO).to_numpy(zero_copy_only=False).astype(np.int64)
+   113	
+   114	
+   115	def the_book(rows_folder: Path, trade_day, upto=None) -> dict:
+   116	    """Every stored row of the trade day's files is walked once (the rows outside the trade day only seat the book: nothing
+   117	    is calculated on them). A row says which line it touched and that line's size after it (and, for an order that
+   118	    changed price, the line it left): the book's levels are kept from that alone. ON EVERY ROW the book so kept is
+   119	    checked against the row's own stored figures: each side's total size, its count of levels, its best price and the
+   120	    size at its best price; and the touched line's size before the row against the size the walk held. Gives, for the
+   121	    rows the gate passes: the columns the tables read, and at every exchange event's end the size of each side's K best
+   122	    levels. `upto` (a place on the tape, the last row of an exchange event) cuts the tape there: the check's own use."""
+   123	    import pyarrow as pa
+   124	    import pyarrow.parquet as pq
+   125	    table = pa.concat_tables([pq.read_table(p, columns=WALK_COLUMNS) for p in tape.stored_row_files(rows_folder, trade_day)])
+   126	    position = table.column("position_on_tape").to_numpy().astype(np.int64)
+   127	    gated = np.fromiter((p for p, _ in tape.rows_for_calculations(rows_folder, trade_day, [])), np.int64)
+   128	    if upto is not None:
+   129	        table = table.slice(0, int(np.searchsorted(position, upto, "right")))
+   130	        position, gated = position[:table.num_rows], gated[gated <= upto]
+   131	    n = table.num_rows
+   132	    keep = np.isin(position, gated)
+   133	    checks.need(int(keep.sum()) == len(gated) > 0, "the rows gate passed a row the stored rows do not hold")
+   134	    action, side = table.column("action").to_pylist(), table.column("side").to_pylist()
+   135	    ends = np.array(table.column("ends_exchange_event").to_pylist(), bool)
+   136	    col = {name: _whole(table, name) for name in WALK_COLUMNS[6:]}
+   137	    touched, before, after = col["touched_price"].tolist(), col["touched_line_size_before"].tolist(), col["touched_line_size_after"].tolist()
+   138	    left, left_before, left_after = col["left_price"].tolist(), col["left_line_size_before"].tolist(), col["left_line_size_after"].tolist()
+   139	    best = (col["best_bid"].tolist(), col["best_ask"].tolist())
+   140	    best_size = (col["best_bid_size"].tolist(), col["best_ask_size"].tolist())
+   141	    totals = (col["bid_total_size"].tolist(), col["ask_total_size"].tolist())
+   142	    levels = (col["bid_levels"].tolist(), col["ask_levels"].tolist())
+   143	    lines, prices, total = ({}, {}), ([], []), [0, 0]
+   144	    seated = None
+   145	    if action[0] != CLEAR:                                 # the files do not begin at a cleared book: it is seated from the stored picture
+   146	        _seat(rows_folder, trade_day, int(position[0]), lines, prices, total)
+   147	        seated = "after" if _stands(lines, prices, total, 0, best, best_size, totals, levels) else "before"
+   148	    depth = np.zeros((2, len(LEVELS), n), np.int64)
+   149	    ends_list, deepest = ends.tolist(), LEVELS[-1]
+   150	
+   151	    def put(s, price, was, now, at):
+   152	        held = lines[s].get(price, 0)
+   153	        checks.need(held == was, f"row at position {at}: the line at {price} held {held} in the walk and {was} on the row")
+   154	        if now:
+   155	            if not held:
+   156	                bisect.insort(prices[s], price)
+   157	            lines[s][price] = now
+   158	        elif held:
+   159	            del lines[s][price]
+   160	            prices[s].pop(bisect.bisect_left(prices[s], price))
+   161	        total[s] += now - held
+   162	
+   163	    for i in range(n):
+   164	        if action[i] == CLEAR:
+   165	            lines[0].clear(); lines[1].clear(); prices[0].clear(); prices[1].clear(); total[0] = total[1] = 0
+   166	        elif touched[i] != NO and not (i == 0 and seated == "after"):    # a picture that already holds its own row's change is not changed twice
+   167	            if side[i] in (BUY, SELL):
+   168	                s = 0 if side[i] == BUY else 1
+   169	                put(s, touched[i], before[i], after[i], int(position[i]))
+   170	                if left[i] != NO:
+   171	                    put(s, left[i], left_before[i], left_after[i], int(position[i]))
+   172	            else:                                          # a fill of the opening names no side: it changes no line, and the line it names is held
+   173	                checks.need(before[i] == after[i] and left[i] == NO and before[i] in (lines[0].get(touched[i], 0), lines[1].get(touched[i], 0)),
+   174	                            f"row at position {int(position[i])} names no side and changed a line, or the line it touched is not held so")
+   175	        checks.need(_stands(lines, prices, total, i, best, best_size, totals, levels),
+   176	                    f"row at position {int(position[i])}: the walked book does not stand as the row's own totals, levels, best price and best size")
+   177	        if ends_list[i]:
+   178	            for s in (0, 1):
+   179	                top = prices[s][:-deepest - 1:-1] if s == 0 else prices[s][:deepest]
+   180	                running, k = 0, 0
+   181	                for j, price in enumerate(top):
+   182	                    running += lines[s][price]
+   183	                    if j + 1 == LEVELS[k]:
+   184	                        depth[s, k, i] = running
+   185	                        k += 1
+   186	                for k in range(k, len(LEVELS)):            # fewer levels than K: all of them
+   187	                    depth[s, k, i] = running
+   188	    r = dict(position=position[keep], received=table.column("received_time_ns").to_numpy()[keep].astype(np.int64),
+   189	             event=table.column("exchange_event").to_numpy()[keep].astype(np.int64), ends=ends[keep],
+   190	             trade=np.array([a == TRADE for a in action], bool)[keep], rows_walked=n, rows_outside_the_trade_day=int(n - keep.sum()),
+   191	             seated="the files begin at a cleared book" if seated is None else f"from the stored picture of the first written row (the book {seated} that row's own change)")
+   192	    checks.need(bool(np.all(np.diff(r["position"]) > 0)) and bool(np.all(np.diff(r["received"]) >= 0)), "the stored rows are not in tape order")
+   193	    checks.need(np.array_equal(r["ends"], np.r_[r["event"][1:] != r["event"][:-1], True]),
+   194	                "an exchange event's last row does not carry the end-of-event flag, or a flagged row is not its event's last")
+   195	    for name in ("price", "best_bid", "best_ask"):
+   196	        there = (col[name][keep] != NO) & (r["trade"] if name == "price" else True)
+   197	        checks.need(bool(np.all(col[name][keep][there] % STEP_UNIT == 0)), f"a stored {name} is not a whole price step")
+   198	        r[name] = np.where(there, col[name][keep] // STEP_UNIT, np.nan).astype(float)
+   199	    for name in ("best_bid_size", "best_ask_size", "bid_total_size", "ask_total_size"):
+   200	        r[name] = col[name][keep]
+   201	    r["end_rows"] = np.flatnonzero(r["ends"])
+   202	    r["depth"] = depth[:, :, keep][:, :, r["end_rows"]]
+   203	    return r
+   204	
+   205	
+   206	def _stands(lines, prices, total, i, best, best_size, totals, levels) -> bool:
+   207	    for s in (0, 1):
+   208	        if total[s] != totals[s][i] or len(prices[s]) != levels[s][i]:
+   209	            return False
+   210	        top = (prices[s][-1] if s == 0 else prices[s][0]) if prices[s] else NO
+   211	        if top != best[s][i] or (top != NO and lines[s][top] != best_size[s][i]):
+   212	            return False
+   213	    return True
+   214	
+   215	
+   216	def _seat(rows_folder: Path, trade_day, first_position: int, lines, prices, total) -> None:
+   217	    """The book as the stored picture of the first written row holds it: every order of the whole book, summed by line."""
+   218	    import pyarrow.parquet as pq
+   219	    files = sorted(Path(rows_folder).glob(f"book-pictures-{trade_day:%Y%m%d}-part*.parquet"))
+   220	    checks.need(files, "the stored rows do not begin at a cleared book and no book picture is beside them")
+   221	    found = False
+   222	    for path in files:
+   223	        f = pq.ParquetFile(path)
+   224	        for g in range(f.metadata.num_row_groups):
+   225	            t = f.read_row_group(g, columns=["picture_position", "why", "side", "price", "size"])
+   226	            at = t.column("picture_position").to_numpy()
+   227	            pick = np.flatnonzero((at == first_position) & (np.array(t.column("why").to_pylist(), object) == "first written row"))
+   228	            if len(pick):
+   229	                found = True
+   230	                sides, price, size = t.column("side").to_pylist(), t.column("price").to_pylist(), t.column("size").to_pylist()
+   231	                for k in pick.tolist():
+   232	                    s = 0 if sides[k] == BUY else 1
+   233	                    lines[s][price[k]] = lines[s].get(price[k], 0) + size[k]
+   234	                    total[s] += size[k]
+   235	            elif found or (len(at) and int(at[0]) > first_position):
+   236	                break
+   237	        if found:
+   238	            break
+   239	    checks.need(found, f"no stored picture of the first written row (position {first_position}) to seat the book from")
+   240	    for s in (0, 1):
+   241	        prices[s].extend(sorted(lines[s]))
+   242	
+   243	
+   244	# ---------------------------------------------------------------- the readings, each a state that stands from one moment to the next
+   245	
+   246	def _runs(state: np.ndarray) -> np.ndarray:
+   247	    """For every place: the place its own unbroken state began at."""
+   248	    change = np.r_[True, state[1:] != state[:-1]]
+   249	    return np.maximum.accumulate(np.where(change, np.arange(len(state)), 0))
+   250	
+   251	
+   252	def _turn(value: np.ndarray, empty: np.ndarray) -> np.ndarray:
+   253	    """Which way the line last moved: +1 it rose, -1 it fell; carried while it stands still; 0 while it is empty and at
+   254	    the first read after an empty one."""
+   255	    n = len(value)
+   256	    moved = np.zeros(n, np.int8)
+   257	    if n > 1:
+   258	        both = ~empty[1:] & ~empty[:-1]
+   259	        step = np.where(both, value[1:], 0.0) - np.where(both, value[:-1], 0.0)
+   260	        moved[1:] = np.sign(step).astype(np.int8)
+   261	    last = np.maximum.accumulate(np.where((moved != 0) | empty | np.r_[True, empty[:-1]], np.arange(n), 0))
+   262	    return moved[last]
+   263	
+   264	
+   265	def the_lines(rows_folder: Path, day: str, r: dict, closes: int, upto=None) -> dict:
+   266	    """The two stored lines at every read, and the flow over 300 seconds made by the same two functions. The 20-second
+   267	    and the 60-second line are made again here from the stored tape trades and must equal the stored ones read for read:
+   268	    that shows the trades, their sides and the end of the reads are the stored lines' own before the 300-second span
+   269	    is trusted. On a cut tape (`upto`: the check's own use) the reads end at the cut's last tick and the stored lines,
+   270	    which were made on the whole trade day, are not compared here: the check compares them itself."""
+   271	    folder = rows_folder / "crypto-ng-tick"
+   272	    trades = LR.table(folder / f"crypto-ng-tick-tape-trades-{day}.parquet", ["position_on_tape", "received_time_ns", "side", "size", "price"])
+   273	    t_position, t_recv = np.array(trades["position_on_tape"], np.int64), np.array(trades["received_time_ns"], np.int64)
+   274	    side, size, price = np.array(trades["side"], object), np.array(trades["size"], np.int64), np.array(trades["price"], float)
+   275	    if upto is not None:
+   276	        cut = t_position <= upto
+   277	        t_position, t_recv, side, size, price = t_position[cut], t_recv[cut], side[cut], size[cut], price[cut]
+   278	    checks.need(set(side.tolist()) <= {BOUGHT, SOLD, None}, "a stored tape trade names a side this program does not know")
+   279	    sided = (side == BOUGHT) | (side == SOLD)
+   280	    s_recv, s_buy, s_size, s_position = t_recv[sided], side[sided] == BOUGHT, size[sided], t_position[sided]
+   281	    until = max(closes, int(r["received"][-1]) + 1) if upto is None else int(r["received"][-1]) + 1
+   282	    out = {}
+   283	    (file_60, seconds_60), (file_20, seconds_20) = LR.LINES["dipole"], LR.LINES["exhaustion"]      # the stored lines' own files and spans
+   284	    for name, file, seconds in (("line_20s", file_20, seconds_20), ("line_60s", file_60, seconds_60), ("flow_300s", None, FLOW_SECONDS)):
+   285	        span = seconds * NS_PER_SECOND
+   286	        made = reads_of_a_line(s_recv, s_buy, s_size, span, until)
+   287	        made = {key: np.asarray(made[key], np.int64) for key in ("moment", "trade", "bought", "sold")}
+   288	        flow, quiet = line_of_the_reads(made["bought"], made["sold"])
+   289	        if file is None:
+   290	            again = _counted_again(s_recv, s_buy, s_size, span, made)
+   291	            checks.need(np.array_equal(again[0], made["bought"]) and np.array_equal(again[1], made["sold"]),
+   292	                        "the flow over 300 seconds differs from its second count (running totals and two look-ups on the clock)")
+   293	        elif upto is None:
+   294	            stored = LR.table(folder / f"{file}-{day}.parquet", ["moment_received_ns", "bought", "sold", "nothing_traded"])
+   295	            checks.need(np.array_equal(made["moment"], np.array(stored["moment_received_ns"], np.int64))
+   296	                        and np.array_equal(made["bought"], np.array(stored["bought"], np.int64))
+   297	                        and np.array_equal(made["sold"], np.array(stored["sold"], np.int64))
+   298	                        and np.array_equal(quiet, np.array(stored["nothing_traded"], bool)),
+   299	                        f"the stored {file} is not what crypto_ng.tick makes from the stored tape trades")
+   300	        out[name] = dict(moment=made["moment"], position=np.where(made["trade"] >= 0, s_position[np.maximum(made["trade"], 0)], NO)
+   301	                         if len(s_position) else np.full(len(flow), NO), side=np.where(quiet, 0, np.sign(flow)).astype(np.int8),
+   302	                         turn=_turn(flow, quiet), reads=int(len(flow)), value=flow, quiet=quiet)
+   303	    out["prints"] = dict(position=t_position, received=t_recv, steps=np.round(price * PS.STEPS_PER_DOLLAR).astype(np.int64))
+   304	    return out
+   305	
+   306	
+   307	def _counted_again(received: np.ndarray, is_buy: np.ndarray, size: np.ndarray, span: int, made: dict) -> tuple:
+   308	    """A second count of the size bought and sold at every read, from running totals and two look-ups on the clock: at a
+   309	    trade's read every sided trade up to and including it, at a read of trades leaving every one received up to that
+   310	    moment; less, at both, every one received `span` or more before the read's moment."""
+   311	    bought = np.r_[0, np.cumsum(np.where(is_buy, size, 0))]
+   312	    sold = np.r_[0, np.cumsum(np.where(is_buy, 0, size))]
+   313	    through = np.where(made["trade"] >= 0, made["trade"] + 1, np.searchsorted(received, made["moment"], "right"))
+   314	    gone = np.searchsorted(received, made["moment"] - span, "right")
+   315	    return bought[through] - bought[gone], sold[through] - sold[gone]
+   316	
+   317	
+   318	def the_readings(r: dict, lines: dict) -> dict:
+   319	    """Every reading as a state that stands from one of its moments to the next: `moment` (received, nanoseconds),
+   320	    `state` (+1 up, -1 down, 0 no reading), `position` (its place on the tape, or none for a read of trades leaving),
+   321	    `book` (true: its moments are the exchange events' ends, in their order), `began` (where its unbroken state began)."""
+   322	    ends = r["end_rows"]
+   323	    moment, position = r["received"][ends], r["position"][ends]
+   324	    bid, ask = r["depth"][0], r["depth"][1]
+   325	    there = ~np.isnan(r["best_bid"][ends]) & ~np.isnan(r["best_ask"][ends])
+   326	    out = {}
+   327	    for k, name in enumerate(BOOK_READINGS[:-1]):
+   328	        out[name] = dict(moment=moment, position=position, book=True, state=np.where(there, np.sign(bid[k] - ask[k]), 0).astype(np.int8))
+   329	    whole = np.sign(r["bid_total_size"][ends] - r["ask_total_size"][ends])
+   330	    out[BOOK_READINGS[-1]] = dict(moment=moment, position=position, book=True, state=np.where(there, whole, 0).astype(np.int8))
+########## #3 Bash
+   330	    out[BOOK_READINGS[-1]] = dict(moment=moment, position=position, book=True, state=np.where(there, whole, 0).astype(np.int8))
+   331	    checks.need(np.array_equal(bid[0][there], r["best_bid_size"][ends][there]) and np.array_equal(ask[0][there], r["best_ask_size"][ends][there]),
+   332	                "the walked size at the best quote is not the stored one at an event's end")
+   333	    for line in ("line_20s", "line_60s", "flow_300s"):
+   334	        for part in ("side", "turn"):
+   335	            out[f"{line}_{part}"] = dict(moment=lines[line]["moment"], position=lines[line]["position"], book=False, state=lines[line][part])
+   336	    for name in READINGS:
+   337	        out[name]["began"] = _runs(out[name]["state"])
+   338	    return out
+   339	
+   340	
+   341	# ---------------------------------------------------------------- price's moves
+   342	
+   343	def _went(series: np.ndarray, moved: np.ndarray) -> tuple:
+   344	    """For moves UP of `series` at the places `moved` (the series stood lower at the place before): the furthest it stood
+   345	    before it first stood back at or below where it stood before the move, from there; and the place it was undone at
+   346	    (the length of the series where it never was). An empty place is neither a furthest nor an undoing."""
+   347	    n = len(series)
+   348	    if not len(moved):
+   349	        return np.zeros(0), np.zeros(0, np.int64)
+   350	    values = np.where(np.isnan(series), np.inf, series).tolist()
+   351	    undone, stack = np.full(n, n, np.int64), []
+   352	    for i in range(n):
+   353	        v = values[i]
+   354	        while stack and v <= values[stack[-1]]:
+   355	            undone[stack.pop()] = i
+   356	        stack.append(i)
+   357	    table, span = [np.where(np.isnan(series), -np.inf, series)], 1
+   358	    while span * 2 <= n:
+   359	        table.append(np.maximum(table[-1][:n - span * 2 + 1], table[-1][span:n - span + 1]))
+   360	        span *= 2
+   361	    first, last = moved, undone[moved - 1]                 # the furthest over [first, last)
+   362	    level = np.floor(np.log2(last - first)).astype(np.int64)
+   363	    furthest = np.empty(len(moved))
+   364	    for k in np.unique(level).tolist():
+   365	        pick = level == k
+   366	        furthest[pick] = np.maximum(table[k][first[pick]], table[k][last[pick] - (1 << k)])
+   367	    return furthest - series[moved - 1], last
+   368	
+   369	
+   370	def the_moves(r: dict, lines: dict) -> dict:
+   371	    """Every move of price, each kind its own, in tape order: its way, its event, when its own exchange event began and
+   372	    ended, how many steps, and how far it then went."""
+   373	    ends = r["end_rows"]
+   374	    t_end, first_rows = r["received"][ends], np.r_[0, ends[:-1] + 1]
+   375	    t_first, pos_end, event_id = r["received"][first_rows], r["position"][ends], r["event"][ends]
+   376	    prints = lines["prints"]
+   377	    print_row = np.searchsorted(r["position"], prints["position"])
+   378	    checks.need(bool(np.all(print_row < len(r["position"]))) and np.array_equal(r["position"][print_row], prints["position"])
+   379	                and bool(np.all(r["trade"][print_row])) and int(r["trade"].sum()) == len(print_row),
+   380	                "a stored tape trade is not a trade row of the stored rows at its place")
+   381	    checks.need(np.array_equal(r["price"][print_row], prints["steps"].astype(float)), "a stored tape trade's price is not its row's")
+   382	    print_event = np.searchsorted(ends, print_row, "left")
+   383	    out = dict(t_end=t_end, t_first=t_first, print_received=prints["received"], events=len(ends))
+   384	    for kind in KINDS:
+   385	        series = prints["steps"].astype(float) if kind == "print" else r["best_bid" if kind == "bid" else "best_ask"][ends]
+   386	        change = np.r_[0.0, series[1:] - series[:-1]]
+   387	        at = np.flatnonzero(~np.isnan(change) & (change != 0))
+   388	        way = np.sign(change[at]).astype(np.int64)
+   389	        went, undone = np.zeros(len(at)), np.zeros(len(at), np.int64)
+   390	        for sd in (1, -1):
+   391	            pick = way == sd
+   392	            went[pick], undone[pick] = _went(sd * series, at[pick])
+   393	        if kind == "print":
+   394	            event, clock = print_event[at], prints["received"]
+   395	            begins, moment, position = prints["received"][at], prints["received"][at], prints["position"][at]
+   396	        else:
+   397	            event, clock = at, t_end
+   398	            begins, moment, position = t_first[at], t_end[at], pos_end[at]
+   399	        was_undone = undone < len(series)
+   400	        out[kind] = dict(n=len(at), way=way, event=event, exchange_event=event_id[event], begins=begins, moment=moment, settled=t_end[event],
+   401	                         position=position, steps=np.abs(change[at]).astype(np.int64), went=went.astype(np.int64), undone=was_undone,
+   402	                         undone_at=np.where(was_undone, clock[np.minimum(undone, len(series) - 1)], NO), empty_places=int(np.isnan(series).sum()))
+   403	    return out
+   404	
+   405	
+   406	# ---------------------------------------------------------------- the two tables (a column is an array; an empty place is not-a-number)
+   407	
+   408	def _between(clock: np.ndarray, a, b, ends: str = "left") -> np.ndarray:
+   409	    """How many moments of `clock` lie in [a, b) (`ends` 'left') or in (a, b] (`ends` 'right')."""
+   410	    return (np.searchsorted(clock, b, ends) - np.searchsorted(clock, a, ends)).astype(float)
+   411	
+   412	
+   413	def _next_at(state: np.ndarray, sd: int) -> np.ndarray:
+   414	    """For every place i (and one past the end): the first place at or after i where the state is `sd`; the length where none."""
+   415	    n = len(state)
+   416	    places = np.flatnonzero(state == sd)
+   417	    return np.r_[places, n][np.searchsorted(places, np.arange(n + 1), "left")]
+   418	
+   419	
+   420	def _words(codes: np.ndarray, words: tuple) -> np.ndarray:
+   421	    return np.array(words, object)[codes]
+   422	
+   423	
+   424	def moves_table(day: str, moves: dict, readings: dict) -> dict:
+   425	    """For each kind of move: its columns, in tape order."""
+   426	    t_end, prints = moves["t_end"], moves["print_received"]
+   427	    parts = {}
+   428	    for kind in KINDS:
+   429	        m = moves[kind]
+   430	        n, way = m["n"], m["way"]
+   431	        c = dict(trade_day=np.full(n, day, object), kind=np.full(n, kind, object), way=_words((way < 0).astype(int), ("up", "down")),
+   432	                 position_on_tape=m["position"], received_ns=m["moment"], event_began_received_ns=m["begins"], event_ended_received_ns=m["settled"],
+   433	                 exchange_event=m["exchange_event"], steps=m["steps"], went_on_steps=m["went"], undone=m["undone"],
+   434	                 undone_after_ns=np.where(m["undone"], (m["undone_at"] - m["moment"]).astype(float), np.nan))
+   435	        for name in READINGS:
+   436	            g = readings[name]
+   437	            state, moment, began = g["state"].astype(np.int64), g["moment"], g["began"]
+   438	            if g["book"]:
+   439	                before, at_end = m["event"] - 1, m["event"]
+   440	            else:
+   441	                before = np.searchsorted(moment, m["begins"], "left") - 1
+   442	                at_end = np.searchsorted(moment, m["settled"], "right") - 1
+   443	            has = before >= 0
+   444	            b = np.maximum(before, 0)
+   445	            stood = np.where(has, state[b] * way, 0)
+   446	            since = moment[began[b]]
+   447	            j = np.where(way > 0, _next_at(state, 1)[before + 1], _next_at(state, -1)[before + 1])
+   448	            apart = stood != 1
+   449	            never, together = apart & (j >= len(state)), apart & (j <= at_end)
+   450	            after = apart & ~never & ~together
+   451	            when = np.where(after, moment[np.minimum(j, len(state) - 1)], 0)
+   452	            c[f"{name}_stood"] = stood
+   453	            c[f"{name}_since_ns"] = np.where(has, (m["begins"] - since).astype(float), np.nan)
+   454	            c[f"{name}_since_events"] = np.where(has, (m["event"] - began[b]).astype(float) if g["book"] else _between(t_end, since, m["begins"]), np.nan)
+   455	            c[f"{name}_since_prints"] = np.where(has, _between(prints, since, m["begins"]), np.nan)
+   456	            c[f"{name}_came_with"] = _words(np.where(never, 3, np.where(together, 1, np.where(after, 2, 0))), ("", TOGETHER, AFTER, NEVER))
+   457	            c[f"{name}_came_with_after_ns"] = np.where(after, (when - m["settled"]).astype(float), np.nan)
+   458	            c[f"{name}_came_with_after_events"] = np.where(after, (j - m["event"]).astype(float) if g["book"]
+   459	                                                           else _between(t_end, m["settled"], when, "right"), np.nan)
+   460	            c[f"{name}_came_with_after_prints"] = np.where(after, _between(prints, m["settled"], when, "right"), np.nan)
+   461	        parts[kind] = c
+   462	    return parts
+   463	
+   464	
+   465	def readings_table(day: str, moves: dict, readings: dict) -> dict:
+   466	    """For each reading: one line for every time it comes over to a side, in order."""
+   467	    t_end, prints = moves["t_end"], moves["print_received"]
+   468	    parts = {}
+   469	    for name in READINGS:
+   470	        g = readings[name]
+   471	        state, moment, position = g["state"].astype(np.int64), g["moment"], g["position"]
+   472	        n = len(state)
+   473	        came = np.flatnonzero(np.r_[state[:1] != 0, (state[1:] != state[:-1]) & (state[1:] != 0)])
+   474	        sd, at = state[came], moment[came]
+   475	        change = np.flatnonzero(np.r_[True, state[1:] != state[:-1]])
+   476	        ended = np.r_[change, n][np.searchsorted(change, came, "right")]      # the place the state next changes at (n: it stood to the end)
+   477	        to_end = ended >= n
+   478	        ended_at = np.where(to_end, 0, moment[np.minimum(ended, n - 1)])
+   479	        c = dict(trade_day=np.full(len(came), day, object), reading=np.full(len(came), name, object), came_to=_words((sd < 0).astype(int), ("up", "down")),
+   480	                 came_from=_words(np.where(came == 0, 0, state[np.maximum(came - 1, 0)]) + 1, ("down", "no reading", "up")),
+   481	                 moment_received_ns=at, position_on_tape=np.where(position[came] == NO, np.nan, position[came].astype(float)),
+   482	                 stood_ns=np.where(to_end, np.nan, (ended_at - at).astype(float)),
+   483	                 stood_events=np.where(to_end, np.nan, (ended - came).astype(float) if g["book"] else _between(t_end, at, ended_at)),
+   484	                 stood_prints=np.where(to_end, np.nan, _between(prints, at, ended_at)), _side=sd, _moment=at)
+   485	        for kind in KINDS:
+   486	            m = moves[kind]
+   487	            last = max(m["n"] - 1, 0)
+   488	            if g["book"]:                                   # a book reading's place is an exchange event: by the events' own order
+   489	                k_with = np.searchsorted(m["event"], came, "left")
+   490	                together = (k_with < m["n"]) & (m["event"][np.minimum(k_with, last)] == came)
+   491	                nxt = np.searchsorted(m["event"], came, "right")
+   492	            else:                                           # a line's read is a moment: by the clock
+   493	                k_with = np.searchsorted(m["begins"], at, "right") - 1
+   494	                together = (k_with >= 0) & (m["settled"][np.clip(k_with, 0, last)] >= at)
+   495	                nxt = np.searchsorted(m["begins"], at, "right")
+   496	            k_with = np.clip(k_with, 0, last)
+   497	            some, k = nxt < m["n"], np.minimum(nxt, last)
+   498	            leans = m["way"][k] * sd
+   499	            if g["book"]:
+   500	                still, between = to_end | (m["event"][k] <= ended), (m["event"][k] - came - 1).astype(float)
+   501	            else:
+   502	                still, between = to_end | (m["begins"][k] <= ended_at), _between(t_end, at, m["begins"][k])
+   503	            c[f"{kind}_moved_together"] = _words(np.where(together, np.where(m["way"][k_with] * sd > 0, 1, 2), 0), ("", "with the reading", "against the reading"))
+   504	            c[f"{kind}_next"] = _words(np.where(some, np.where(leans > 0, 1, 2), 0), (NONE_BY_THE_END, "with the reading", "against the reading"))
+   505	            c[f"{kind}_next_after_ns"] = np.where(some, (m["begins"][k] - at).astype(float), np.nan)
+   506	            c[f"{kind}_next_after_events"] = np.where(some, between, np.nan)
+   507	            c[f"{kind}_next_after_prints"] = np.where(some, _between(prints, at, m["begins"][k]), np.nan)
+   508	            c[f"{kind}_next_steps"] = np.where(some, m["steps"][k].astype(float), np.nan)
+   509	            c[f"{kind}_next_went_on_steps"] = np.where(some, m["went"][k].astype(float), np.nan)
+   510	            c[f"{kind}_next_reading_still_stood"] = np.where(some, still.astype(float), np.nan)
+   511	            for label, want in (("with", 1), ("against", -1)):
+   512	                when = np.full(len(came), np.nan)
+   513	                for side in (1, -1):
+   514	                    of_way, pick = np.flatnonzero(m["way"] == side * want), np.flatnonzero(sd == side)
+   515	                    j = np.searchsorted(of_way, nxt[pick], "left")
+   516	                    ok = j < len(of_way)
+   517	                    when[pick[ok]] = (m["begins"][of_way[j[ok]]] - at[pick[ok]]).astype(float)
+   518	                c[f"{kind}_next_{label}_after_ns"] = when
+   519	        parts[name] = c
+   520	    return parts
+   521	
+   522	
+   523	def joined(parts: dict, order_by: str, columns: list) -> dict:
+   524	    """The parts laid one under the other in tape order (the parts' own order where two stand at one place)."""
+   525	    names = [name for name, _, _, _ in columns]
+   526	    merged = {name: np.concatenate([part[name] for part in parts.values()]) for name in names}
+   527	    part_number = np.concatenate([np.full(len(part[names[0]]), i) for i, part in enumerate(parts.values())])
+   528	    order = np.lexsort((part_number, merged[order_by].astype(np.int64)))
+   529	    return {name: merged[name][order] for name in names}
+   530	
+   531	
+   532	# ---------------------------------------------------------------- the counts
+   533	
+   534	def _tenths(values) -> list:
+   535	    """The nearest-rank tenths: for each, the smallest value with at least that part of the values at or below it (the
+   536	    lowest at 0, the highest at 100). The whole spread of the values, never their mean."""
+   537	    values = np.asarray(values, float)
+   538	    values = np.sort(values[~np.isnan(values)])
+   539	    n = len(values)
+   540	    return [None] * len(TENTHS) if not n else [float(values[max(0, (p * n + 99) // 100 - 1)]) for p in TENTHS]
+   541	
+   542	
+   543	def _state_before(g: dict, when: np.ndarray) -> np.ndarray:
+   544	    """The reading as it stood strictly before each moment, by the clock (0 where it had no state yet)."""
+   545	    at = np.searchsorted(g["moment"], when, "left") - 1
+   546	    return np.where(at >= 0, g["state"][np.maximum(at, 0)], 0)
+   547	
+   548	
+   549	def _state_at(g: dict, when: np.ndarray, closes: int) -> np.ndarray:
+   550	    """The reading as it stood at each moment, by the clock (0 where it had no state yet, and 0 from the trade day's halt
+   551	    on: nothing is read past the end of the trade day)."""
+   552	    at = np.searchsorted(g["moment"], when, "right") - 1
+   553	    return np.where((at >= 0) & (when < closes), g["state"][np.maximum(at, 0)], 0)
+   554	
+   555	
+   556	def _three(stood: np.ndarray) -> dict:
+   557	    return {STOOD[1]: int((stood == 1).sum()), STOOD[-1]: int((stood == -1).sum()), STOOD[0]: int((stood == 0).sum())}
+   558	
+   559	
+   560	def _slid(when: np.ndarray, k: int, opens: int, span: int) -> np.ndarray:
+   561	    """The moments turned along the trade day by k/(SLIDES+1) of its length (past its end: round to its start)."""
+   562	    return opens + (when - opens + (span * k) // (SLIDES + 1)) % span
+   563	
+   564	
+   565	def counts_of(made: dict, came: dict, moves: dict, readings: dict, opens: int, closes: int) -> dict:
+   566	    """For each kind of move and each way: every reading's record; for each reading and each side it came over to: what
+   567	    each kind of price did next. Nothing is pooled across trade days, ways, kinds or readings; the distances read are
+   568	    groups to read by and nothing else."""
+   569	    span = closes - opens
+   570	    out = dict(moves={}, readings={})
+########## #4 Bash
+   571	    for kind in KINDS:
+   572	        m, c = moves[kind], made[kind]
+   573	        for sd, way in WAYS.items():
+   574	            pick = m["way"] == sd
+   575	            cell = dict(moves=int(pick.sum()), steps_of_the_move_in_tenths=_tenths(m["steps"][pick]), went_on_steps_in_tenths=_tenths(m["went"][pick]),
+   576	                        undone_by_the_end=int(m["undone"][pick].sum()), readings={})
+   577	            begins, settled = m["begins"][pick], m["settled"][pick]
+   578	            for name in READINGS:
+   579	                g = readings[name]
+   580	                stood, words = c[f"{name}_stood"][pick], c[f"{name}_came_with"][pick]
+   581	                rec = dict(just_before_the_move=_three(stood), stood_since={}, came_with={})
+   582	                for value in (1, -1):
+   583	                    of = stood == value
+   584	                    rec["stood_since"][STOOD[value]] = dict(
+   585	                        seconds_in_tenths=_tenths(c[f"{name}_since_ns"][pick][of] / NS_PER_SECOND),
+   586	                        exchange_events_in_tenths=_tenths(c[f"{name}_since_events"][pick][of]),
+   587	                        prints_in_tenths=_tenths(c[f"{name}_since_prints"][pick][of]))
+   588	                for word in (TOGETHER, AFTER, NEVER):
+   589	                    rec["came_with"][word] = int((words == word).sum())
+   590	                rec["came_with"]["after_seconds_in_tenths"] = _tenths(c[f"{name}_came_with_after_ns"][pick][words == AFTER] / NS_PER_SECOND)
+   591	                profile = []
+   592	                for seconds in READ_AT_SECONDS:
+   593	                    d = int(round(seconds * NS_PER_SECOND))
+   594	                    before = _three(_state_before(g, begins - d) * sd)
+   595	                    slid = [_state_before(g, _slid(begins, k, opens, span) - d) * sd for k in range(1, SLIDES + 1)]
+   596	                    slid_with, slid_against = [int((s == 1).sum()) for s in slid], [int((s == -1).sum()) for s in slid]
+   597	                    lean, slid_lean = before[STOOD[1]] - before[STOOD[-1]], [a - b for a, b in zip(slid_with, slid_against)]
+   598	                    profile.append(dict(seconds=seconds, before_the_move=before, after_the_move=_three(_state_at(g, settled + d, closes) * sd),
+   599	                                        with_less_against_before_the_move=lean, slid_with_less_against_lowest=min(slid_lean),
+   600	                                        slid_with_less_against_highest=max(slid_lean),
+   601	                                        with_less_against_stands_outside_every_slid_count=bool(not min(slid_lean) <= lean <= max(slid_lean)),
+   602	                                        slid_with_the_move_each=slid_with, slid_against_the_move_each=slid_against))
+   603	                rec["at_each_distance_read"] = profile
+   604	                cell["readings"][name] = rec
+   605	            out["moves"][f"{kind} {way}"] = cell
+   606	    for name in READINGS:
+   607	        c = came[name]
+   608	        for sd, way in WAYS.items():
+   609	            pick = c["_side"] == sd
+   610	            moment = c["_moment"][pick]
+   611	            cell = dict(times_it_came_over=int(pick.sum()), stood_seconds_in_tenths=_tenths(c["stood_ns"][pick] / NS_PER_SECOND),
+   612	                        stood_to_the_end=int(np.isnan(c["stood_ns"][pick]).sum()))
+   613	            for kind in KINDS:
+   614	                m = moves[kind]
+   615	                nxt, tog = c[f"{kind}_next"][pick], c[f"{kind}_moved_together"][pick]
+   616	                rec = dict(moved_together_with_the_reading=int((tog == "with the reading").sum()),
+   617	                           moved_together_against_the_reading=int((tog == "against the reading").sum()),
+   618	                           next_move_with_the_reading=int((nxt == "with the reading").sum()),
+   619	                           next_move_against_the_reading=int((nxt == "against the reading").sum()),
+   620	                           none_by_the_end=int((nxt == NONE_BY_THE_END).sum()))
+   621	                for word in ("with", "against"):
+   622	                    of = nxt == f"{word} the reading"
+   623	                    rec[f"the_next_moves_{word}_the_reading"] = dict(
+   624	                        of_them_the_reading_still_stood=int(np.nansum(c[f"{kind}_next_reading_still_stood"][pick][of])),
+   625	                        after_seconds_in_tenths=_tenths(c[f"{kind}_next_after_ns"][pick][of] / NS_PER_SECOND),
+   626	                        after_exchange_events_in_tenths=_tenths(c[f"{kind}_next_after_events"][pick][of]),
+   627	                        after_prints_in_tenths=_tenths(c[f"{kind}_next_after_prints"][pick][of]),
+   628	                        went_on_steps_in_tenths=_tenths(c[f"{kind}_next_went_on_steps"][pick][of]))
+   629	                slid_with, slid_against = [], []
+   630	                for k in range(1, SLIDES + 1):
+   631	                    j = np.searchsorted(m["begins"], _slid(moment, k, opens, span), "right")
+   632	                    ok = j < m["n"]
+   633	                    slid_with.append(int((m["way"][j[ok]] * sd == 1).sum()))
+   634	                    slid_against.append(int((m["way"][j[ok]] * sd == -1).sum()))
+   635	                lean, slid_lean = rec["next_move_with_the_reading"] - rec["next_move_against_the_reading"], [a - b for a, b in zip(slid_with, slid_against)]
+   636	                rec.update(with_less_against=lean, slid_with_less_against_lowest=min(slid_lean), slid_with_less_against_highest=max(slid_lean),
+   637	                           with_less_against_stands_outside_every_slid_count=bool(not min(slid_lean) <= lean <= max(slid_lean)),
+   638	                           slid_next_move_with_the_reading_each=slid_with, slid_next_move_against_the_reading_each=slid_against)
+   639	                cell[kind] = rec
+   640	            out["readings"][f"{name} came {way}"] = cell
+   641	    return out
+   642	
+   643	
+   644	# ---------------------------------------------------------------- the columns and when each is known
+   645	
+   646	TEXT, WHOLE, YES_NO = "text", "a whole number", "true or false"
+   647	
+   648	
+   649	def moves_columns() -> list:
+   650	    c = [("trade_day", "the trade day", AT_THE_MOVE, TEXT), ("kind", "which price moved: the settled best bid, the settled best ask, or the print", AT_THE_MOVE, TEXT),
+   651	         ("way", "the move's way: up or down", AT_THE_MOVE, TEXT),
+   652	         ("position_on_tape", "the move's place: the last row of its exchange event (bid, ask) or the print's own row (print)", AT_THE_MOVE, WHOLE),
+   653	         ("received_ns", "its received time: the end of its exchange event (bid, ask) or the print's own time (print)", AT_THE_MOVE, WHOLE),
+   654	         ("event_began_received_ns", "when the move's own exchange event began (bid, ask); the print's own time (print): a line's reading 'before' "
+   655	                                     "the move stood before this moment", AT_THE_MOVE, WHOLE),
+   656	         ("event_ended_received_ns", "when the move's own exchange event ended", AT_THE_MOVE, WHOLE),
+   657	         ("exchange_event", "the exchange event the move is in", AT_THE_MOVE, WHOLE),
+   658	         ("steps", "how many price steps it moved", AT_THE_MOVE, WHOLE),
+   659	         ("went_on_steps", "the furthest that quote (that print) stood the move's way, in price steps from where it stood before the move, before "
+   660	                           "it first stood back at or beyond that place (or the trade day ended)", AFTERWARDS, WHOLE),
+   661	         ("undone", "true where it stood back at or beyond where it stood before the move, before the trade day ended", AFTERWARDS, YES_NO),
+   662	         ("undone_after_ns", "nanoseconds from the move to that (empty where not undone)", AFTERWARDS, WHOLE)]
+   663	    for name in READINGS:
+   664	        c += [(f"{name}_stood", f"{name}: 1 it leaned with the move, -1 against it, 0 no reading, as it stood before the move's own exchange event "
+   665	                                "(a book reading: at the end of the exchange event before; a line: its last read before the event began)", BEFORE_THE_MOVE, WHOLE),
+   666	              (f"{name}_since_ns", "nanoseconds it had stood so, to the moment the move's event began (empty: it had no state yet)", BEFORE_THE_MOVE, WHOLE),
+   667	              (f"{name}_since_events", "the same in exchange events (a book reading: the events' ends it had stood so at; a line: the events ended in that time)",
+   668	               BEFORE_THE_MOVE, WHOLE),
+   669	              (f"{name}_since_prints", "the same in prints received in that time", BEFORE_THE_MOVE, WHOLE),
+   670	              (f"{name}_came_with", "where it did not stand with the move: 'together' (it came with the move inside the move's own exchange "
+   671	                                    "event), 'after', or 'not by the end of the trade day'; empty where it stood with the move already",
+   672	               "'together': at the end of the move's exchange event; else only afterwards", TEXT),
+   673	              (f"{name}_came_with_after_ns", "for 'after': nanoseconds from the end of the move's exchange event to the reading coming with it", AFTERWARDS, WHOLE),
+   674	              (f"{name}_came_with_after_events", "the same in exchange events ended after the move's own", AFTERWARDS, WHOLE),
+   675	              (f"{name}_came_with_after_prints", "the same in prints received after the move's event ended", AFTERWARDS, WHOLE)]
+   676	    return c
+   677	
+   678	
+   679	def readings_columns() -> list:
+   680	    c = [("trade_day", "the trade day", AT_THE_READING, TEXT), ("reading", "which reading", AT_THE_READING, TEXT),
+   681	         ("came_to", "the side it came over to: up or down", AT_THE_READING, TEXT),
+   682	         ("came_from", "where it stood before: the other side, or no reading", AT_THE_READING, TEXT),
+   683	         ("moment_received_ns", "when: the end of the exchange event (the book) or the line's read", AT_THE_READING, WHOLE),
+   684	         ("position_on_tape", "its place on the tape (empty for a read of trades leaving a line's span: a moment between ticks)", AT_THE_READING, WHOLE),
+   685	         ("stood_ns", "how long it then stood there (empty: to the end of the trade day)", AFTERWARDS, WHOLE),
+   686	         ("stood_events", "the same in exchange events", AFTERWARDS, WHOLE), ("stood_prints", "the same in prints", AFTERWARDS, WHOLE)]
+   687	    for kind in KINDS:
+   688	        c += [(f"{kind}_moved_together", f"a move of the {kind} in the same exchange event (the book) or with its event standing over the read's "
+   689	                                         "moment (a line): with the reading, against the reading, or empty",
+   690	               "at the end of that exchange event", TEXT),
+   691	              (f"{kind}_next", f"the next move of the {kind} after it (in a later exchange event for the book; beginning at a later moment for a "
+   692	                               "line): with the reading, against the reading, or none by the end of the trade day", AFTERWARDS, TEXT),
+   693	              (f"{kind}_next_after_ns", "nanoseconds from the reading to that move's event beginning", AFTERWARDS, WHOLE),
+   694	              (f"{kind}_next_after_events", "the exchange events between the two (0: the move is in the very next event)", AFTERWARDS, WHOLE),
+   695	              (f"{kind}_next_after_prints", "the prints received between the two", AFTERWARDS, WHOLE),
+   696	              (f"{kind}_next_steps", "that move's price steps", AFTERWARDS, WHOLE), (f"{kind}_next_went_on_steps", "how far that move then went", AFTERWARDS, WHOLE),
+   697	              (f"{kind}_next_reading_still_stood", "true where the reading still stood on this side when that move came", AFTERWARDS, YES_NO),
+   698	              (f"{kind}_next_with_after_ns", f"nanoseconds to the next move of the {kind} WITH the reading (empty: none)", AFTERWARDS, WHOLE),
+   699	              (f"{kind}_next_against_after_ns", f"nanoseconds to the next move of the {kind} AGAINST the reading (empty: none)", AFTERWARDS, WHOLE)]
+   700	    return c
+   701	
+   702	
+   703	MOVES_COLUMNS, READINGS_COLUMNS = moves_columns(), readings_columns()
+   704	
+   705	
+   706	def make(day: str, rows_folder: Path, trade_day, upto=None) -> dict:
+   707	    PS.refuse_the_test_day(trade_day)
+   708	    opens, closes = trade_day_bounds(trade_day)
+   709	    r = the_book(rows_folder, trade_day, upto)
+   710	    lines = the_lines(rows_folder, day, r, closes, upto)
+   711	    readings = the_readings(r, lines)
+   712	    moves = the_moves(r, lines)
+   713	    return dict(r=r, lines=lines, readings=readings, moves=moves, made=moves_table(day, moves, readings),
+   714	                came=readings_table(day, moves, readings), opens=opens, closes=closes)
+   715	
+   716	
+   717	def _arrow(values: np.ndarray, kind: str):
+   718	    import pyarrow as pa
+   719	    if kind == TEXT:
+   720	        return pa.array(values.tolist(), pa.string())
+   721	    empty = np.isnan(values) if values.dtype.kind == "f" else np.zeros(len(values), bool)
+   722	    filled = np.where(empty, 0, values)
+   723	    checks.need(bool(np.all(filled == np.round(filled))), "a column of whole numbers holds a part of one")
+   724	    return pa.array(filled.astype(bool if kind == YES_NO else np.int64), mask=empty)
+   725	
+   726	
+   727	def run(day, rows_folder, out) -> dict:
+   728	    trade_day = parse_trade_day(str(day))
+   729	    PS.refuse_the_test_day(trade_day)
+   730	    day, rows_folder, out = f"{trade_day:%Y%m%d}", Path(rows_folder), Path(out)
+   731	    checks.need(rows_folder.resolve() not in [out.resolve(), *out.resolve().parents],
+   732	                "the output folder is inside the daily files: give a folder outside them")
+   733	    began = time.time()
+   734	    return write(day, make(day, rows_folder, trade_day), out, began)
+   735	
+   736	
+   737	def write(day: str, w: dict, out: Path, began: float = None) -> dict:
+   738	    """The two tables and the receipt of one trade day, from what `make` made."""
+   739	    import pyarrow as pa
+   740	    import pyarrow.parquet as pq
+   741	    began = time.time() if began is None else began
+   742	    r, lines, moves = w["r"], w["lines"], w["moves"]
+   743	    counts = counts_of(w["made"], w["came"], moves, w["readings"], w["opens"], w["closes"])   # before a file is written
+   744	    out.mkdir(parents=True, exist_ok=True)
+   745	    files = {}
+   746	    for name, parts, order_by, columns in ((f"research-look-ahead-moves-{day}.parquet", w["made"], "position_on_tape", MOVES_COLUMNS),
+   747	                                           (f"research-look-ahead-readings-{day}.parquet", w["came"], "moment_received_ns", READINGS_COLUMNS)):
+   748	        whole = joined(parts, order_by, columns)
+   749	        table = pa.table({column: _arrow(whole[column], kind) for column, _, _, kind in columns})
+   750	        pq.write_table(table, out / name, compression="zstd")
+   751	        files[name] = dict(lines=table.num_rows, columns=table.num_columns, sha256=hashlib.sha256((out / name).read_bytes()).hexdigest())
+   752	    receipt = dict(
+   753	        what="the natural gas look-ahead time, counted fresh (entry N-24): every move of price on its own line with where each reading "
+   754	             "stood before it and since when; every time a reading came over on its own line with what price did next and when",
+   755	        how_it_is_read="nothing is counted right or wrong and no line is drawn: what stood, what came, and how long between; a reading is said "
+   756	                       "for everything it tells (Greg, 2026-12-26)",
+   757	        his_words="'we have to calc it for nat gas. We would use the same steps though, just not with crypto'; 'start fresh. Do not let your "
+   758	                  "original findings influence a new calc'; his go: 'Take recommendations and you have my go' (2026-12-26)",
+   759	        nothing_carried="no span, lag or cut-off of an earlier count is in this program; the 20 and 60 seconds are the two stored lines' own, the "
+   760	                        "300 seconds is the flow he allowed beside them, and the distances read are groups to read by",
+   761	        trade_day=day, source=SOURCE, place=PLACE, why_there=WHY_PLACE, provisional_and_gross=True,
+   762	        stored_rows_walked=r["rows_walked"], of_them_outside_the_trade_day_seating_the_book_only=r["rows_outside_the_trade_day"],
+   763	        the_book_was_seated=r["seated"], rows_of_the_trade_day=int(len(r["position"])), exchange_events=int(len(r["end_rows"])),
+   764	        prints=int(len(lines["prints"]["position"])),
+   765	        the_book_walk="on every stored row the walked book stood as the row's own totals, levels, best price and best size, and every touched "
+   766	                      "line's size before the row was the size the walk held: otherwise the run stops",
+   767	        reads_of_the_lines={name: lines[name]["reads"] for name in ("line_20s", "line_60s", "flow_300s")},
+   768	        the_lines_made_again="the 20-second and the 60-second line were made again from the stored tape trades by crypto_ng.tick.reads and "
+   769	                             "crypto_ng.tick.line and equal the stored ones read for read; the flow over 300 seconds is those two functions with "
+   770	                             "a span of 300 seconds, and equals a second count made here; nothing else of that package is used (no turn amount, no "
+   771	                             "wait, no fee setting, none of its trades)",
+   772	        moves={kind: dict(lines=int(moves[kind]["n"]), places_with_no_quote_or_price=moves[kind]["empty_places"]) for kind in KINDS},
+   773	        times_each_reading_came_over={name: int(len(w["came"][name]["_side"])) for name in READINGS},
+   774	        files=files, columns_of_the_moves_table=[dict(name=n, what=t, known=k, holds=h) for n, t, k, h in MOVES_COLUMNS],
+   775	        columns_of_the_readings_table=[dict(name=n, what=t, known=k, holds=h) for n, t, k, h in READINGS_COLUMNS],
+   776	        together="a reading that changes in the same exchange event as the price is written 'together', never 'before': a book reading "
+   777	                 "'before' a move is the one at the end of the exchange event before the move's; a line 'before' a move is its last read "
+   778	                 "strictly earlier than the nanosecond the move's event began",
+   779	        the_distances_read=dict(seconds=list(READ_AT_SECONDS), what="an even ladder set from no earlier figure, GROUPED ONLY TO BE READ: every moment "
+   780	                                "is in the two tables, and any other distance is one look-up. At a distance before a move the reading is taken as "
+   781	                                "it stood strictly before that moment by the clock (the moment the move's event began, less the distance); after, "
+   782	                                "as it stood at the end of the move's event plus the distance (no reading from the trade day's halt on)"),
+   783	        slid=f"the same count with the moments turned along the trade day by k/{SLIDES + 1} of its length, k = 1 to {SLIDES} (a moment turned "
+   784	             "past the trade day's end comes round to its start): what a reading's own time on each side gives with no tie to the move. Much of a "
+   785	             "trade day is quiet, so a slid moment often finds no reading: WITH LESS AGAINST is the figure to set beside its slid counts",
+   786	        counts=counts, seconds=round(time.time() - began, 1))
+   787	    (out / f"LOOK-AHEAD-{day}.json").write_text(json.dumps(receipt, indent=1) + "\n")
+   788	    return receipt
+   789	
+   790	
+   791	def main():
+   792	    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+   793	    parser.add_argument("trade_day")
+   794	    parser.add_argument("--rows", required=True, help="the trade day's daily files")
+   795	    parser.add_argument("--out", required=True, help="a folder outside the daily files")
+   796	    args = parser.parse_args()
+   797	    receipt = run(args.trade_day, args.rows, args.out)
+   798	    print(json.dumps(dict(files=receipt["files"], moves=receipt["moves"], times_each_reading_came_over=receipt["times_each_reading_came_over"],
+   799	                          seconds=receipt["seconds"]), indent=1))
+   800	
+   801	
+   802	if __name__ == "__main__":
+   803	    main()
+########## #5 Bash
+     1	"""The check of `root.look_ahead` (the natural gas look-ahead time, counted fresh: entry N-24). Made on the REAL stored
+     2	tape of a research trade day (no made-up numbers); skipped, with its reason, where the daily files are not on the
+     3	machine.
+     4	
+     5	The two tables the program WRITES are read back and counted again BY SECOND METHODS:
+     6	  the levels of the book the program walks from the rows are held against the stored BOOK PICTURES (every order of the
+     7	  whole book, summed here by price) at every trade message that opens its exchange event;
+     8	  every move of price is found again by a plain walk along the stored rows and the stored tape trades, and how far it
+     9	  went by a plain search forward from it;
+    10	  where each reading stood before each move, since when, and when it came with it, by plain walks (no running
+    11	  maximum, no look-up table of places);
+    12	  the side of the 20-second line, of the 60-second line and of the flow over 300 seconds straight from the tape trades
+    13	  inside the span (running totals and two look-ups on the clock at the move's own moment, with no reads at all);
+    14	  every line of the readings table by a plain walk;
+    15	  the counts of the receipt from the written tables;
+    16	  and, with the tape CUT at an exchange event's end, everything known at a move and at a reading is the same.
+    17	Trade day 2023-10-18 is refused before anything is read.
+    18	"""
+    19	import bisect
+    20	import math
+    21	import os
+    22	from pathlib import Path
+    23	
+    24	import numpy as np
+    25	import pytest
+    26	
+    27	from root import look_ahead as LA
+    28	from root import price_swings as PS
+    29	from root import tape
+    30	from root.trade_renders import trade_day_bounds
+    31	
+    32	DAY = os.environ.get("RESEARCH_DAY", "20231002")
+    33	TRADE_DAY = PS.parse_trade_day(DAY)
+    34	PS.refuse_the_test_day(TRADE_DAY)                      # before any path of that trade day is built or a file is read
+    35	ROWS = Path(os.environ.get("RESEARCH_ROWS", "/home/user/out/rows")) / DAY
+    36	TICK = ROWS / "crypto-ng-tick"
+    37	there = pytest.mark.skipif(not TICK.exists(), reason="the stored crypto-ng-tick tables of %s are not on this machine" % DAY)
+    38	NS = PS.NS_PER_SECOND
+    39	SPANS = {"line_20s": 20 * NS, "line_60s": 60 * NS, "flow_300s": LA.FLOW_SECONDS * NS}
+    40	SIGN = {"up": 1, "down": -1}
+    41	STORED_ROWS = ["received_time_ns", "exchange_event", "ends_exchange_event", "action", "best_bid", "best_ask", "best_bid_size", "best_ask_size",
+    42	               "bid_total_size", "ask_total_size"]
+    43	
+    44	
+    45	def sign(x) -> int:
+    46	    return (x > 0) - (x < 0)
+    47	
+    48	
+    49	def empty(value) -> bool:
+    50	    return value is None or (isinstance(value, float) and math.isnan(value))
+    51	
+    52	
+    53	def same(a, b) -> bool:
+    54	    return (empty(a) and empty(b)) or (not empty(a) and not empty(b) and a == b)
+    55	
+    56	
+    57	def read_back(path) -> dict:
+    58	    import pyarrow.parquet as pq
+    59	    table = pq.read_table(path)
+    60	    return {name: table.column(name).to_numpy(zero_copy_only=False) for name in table.column_names}      # an empty cell reads as not-a-number (or None)
+    61	
+    62	
+    63	def steps_of(price):
+    64	    if price is None:
+    65	        return None
+    66	    assert price % LA.STEP_UNIT == 0
+    67	    return price // LA.STEP_UNIT
+    68	
+    69	
+    70	def began_of(state: list) -> list:
+    71	    """A plain walk: for every place, the place its unbroken state began at."""
+    72	    out, start = [], 0
+    73	    for i, s in enumerate(state):
+    74	        if i and s != state[i - 1]:
+    75	            start = i
+    76	        out.append(start)
+    77	    return out
+    78	
+    79	
+    80	def next_of(state: list, want: int) -> list:
+    81	    """A plain walk back: for every place (and one past the end), the first place at or after it where the state is `want`."""
+    82	    n = len(state)
+    83	    out, nxt = [n] * (n + 1), n
+    84	    for i in range(n - 1, -1, -1):
+    85	        if state[i] == want:
+    86	            nxt = i
+    87	        out[i] = nxt
+    88	    return out
+    89	
+    90	
+    91	def next_change_of(state: list) -> list:
+    92	    n = len(state)
+    93	    out, nxt = [n] * n, n
+    94	    for i in range(n - 1, -1, -1):
+    95	        out[i] = nxt
+    96	        if i and state[i] != state[i - 1]:
+    97	            nxt = i
+    98	    return out
+    99	
+   100	
+   101	def turn_of(flow: list, quiet: list) -> list:
+   102	    """A plain walk: which way the line last moved (it rose 1, it fell -1); 0 while it is empty and at the first read after an empty one."""
+   103	    out, turn = [], 0
+   104	    for k in range(len(flow)):
+   105	        if quiet[k] or k == 0 or quiet[k - 1]:
+   106	            turn = 0
+   107	        elif flow[k] > flow[k - 1]:
+   108	            turn = 1
+   109	        elif flow[k] < flow[k - 1]:
+   110	            turn = -1
+   111	        out.append(turn)
+   112	    return out
+   113	
+   114	
+   115	@pytest.fixture(scope="module")
+   116	def made(tmp_path_factory):
+   117	    import pyarrow.parquet as pq
+   118	    out = tmp_path_factory.mktemp("look-ahead")
+   119	    w = LA.make(DAY, ROWS, TRADE_DAY)
+   120	    receipt = LA.write(DAY, w, out)
+   121	    moves = read_back(out / f"research-look-ahead-moves-{DAY}.parquet")
+   122	    came = read_back(out / f"research-look-ahead-readings-{DAY}.parquet")
+   123	    position, got = [], {name: [] for name in STORED_ROWS}
+   124	    for at, values in tape.rows_for_calculations(ROWS, TRADE_DAY, STORED_ROWS):          # the stored rows of the trade day, through the gate
+   125	        position.append(at)
+   126	        for name, value in zip(STORED_ROWS, values):
+   127	            got[name].append(value)
+   128	    ends = [i for i, last in enumerate(got["ends_exchange_event"]) if last]
+   129	    assert ends[-1] == len(position) - 1
+   130	    received = got["received_time_ns"]
+   131	    ev = dict(row=ends, position=[position[i] for i in ends], time=[received[i] for i in ends],
+   132	              first_time=[received[0]] + [received[i + 1] for i in ends[:-1]], id=[got["exchange_event"][i] for i in ends],
+   133	              bid=[steps_of(got["best_bid"][i]) for i in ends], ask=[steps_of(got["best_ask"][i]) for i in ends],
+   134	              bid_size=[got["best_bid_size"][i] for i in ends], ask_size=[got["best_ask_size"][i] for i in ends],
+   135	              bid_total=[got["bid_total_size"][i] for i in ends], ask_total=[got["ask_total_size"][i] for i in ends])
+   136	    opens_event = {}                                   # a trade row that is the first row of its exchange event: the event before its own
+   137	    for e in range(1, len(ends)):
+   138	        first = ends[e - 1] + 1
+   139	        if got["action"][first] == "T":
+   140	            opens_event[position[first]] = e - 1
+   141	    kept = pq.read_table(TICK / f"crypto-ng-tick-tape-trades-{DAY}.parquet", columns=["position_on_tape", "received_time_ns", "side", "size", "price"]).to_pydict()
+   142	    prints = dict(position=kept["position_on_tape"], time=kept["received_time_ns"], side=kept["side"], size=kept["size"],
+   143	                  steps=[int(round(float(v) * PS.STEPS_PER_DOLLAR)) for v in kept["price"]])
+   144	    assert prints["position"] == [position[i] for i, a in enumerate(got["action"]) if a == "T"]
+   145	    both = [b is not None and a is not None for b, a in zip(ev["bid"], ev["ask"])]
+   146	    plain = {"size_at_the_best_quote": dict(book=True, state=[sign(b - a) if ok else 0 for b, a, ok in zip(ev["bid_size"], ev["ask_size"], both)]),
+   147	             "size_of_the_whole_book": dict(book=True, state=[sign(b - a) if ok else 0 for b, a, ok in zip(ev["bid_total"], ev["ask_total"], both)])}
+   148	    depth = w["r"]["depth"]                            # held against the stored book pictures in a check of its own
+   149	    for k, levels in enumerate(LA.LEVELS):
+   150	        if levels > 1:
+   151	            plain[f"size_of_the_best_{levels}_levels"] = dict(book=True, state=[sign(int(b) - int(a)) if ok else 0
+   152	                                                                               for b, a, ok in zip(depth[0][k], depth[1][k], both)])
+   153	    for name, file in (("line_20s", "crypto-ng-tick-line-20s"), ("line_60s", "crypto-ng-tick-lean-60s"), ("flow_300s", None)):
+   154	        if file:                                       # the two stored lines, as stored
+   155	            t = pq.read_table(TICK / f"{file}-{DAY}.parquet", columns=["moment_received_ns", "position_on_tape", "flow", "nothing_traded"]).to_pydict()
+   156	            moment, at, flow, quiet = t["moment_received_ns"], t["position_on_tape"], t["flow"], t["nothing_traded"]
+   157	        else:                                          # the flow over 300 seconds is made by the program only; its side is counted again from the tape trades below
+   158	            line = w["lines"]["flow_300s"]
+   159	            moment, flow, quiet = line["moment"].tolist(), line["value"].tolist(), line["quiet"].tolist()
+   160	            at = [None if p == LA.NO else p for p in line["position"].tolist()]
+   161	        plain[f"{name}_side"] = dict(book=False, moment=moment, position=at, state=[0 if q else sign(f) for f, q in zip(flow, quiet)])
+   162	        plain[f"{name}_turn"] = dict(book=False, moment=moment, position=at, state=turn_of(flow, quiet))
+   163	    for name in LA.READINGS:
+   164	        g = plain[name]
+   165	        if g["book"]:
+   166	            g["moment"], g["position"] = ev["time"], ev["position"]
+   167	        g["began"], g["next"], g["next_change"] = began_of(g["state"]), {1: next_of(g["state"], 1), -1: next_of(g["state"], -1)}, next_change_of(g["state"])
+   168	    kinds = {}
+   169	    for kind in LA.KINDS:                              # the written moves table, kind by kind, as plain lists
+   170	        pick = np.flatnonzero(moves["kind"] == kind)
+   171	        k = {name: moves[name][pick].tolist() for name in ("position_on_tape", "event_began_received_ns", "event_ended_received_ns", "way", "steps",
+   172	                                                            "went_on_steps", "exchange_event")}
+   173	        k["rows"], k["sign"] = pick.tolist(), [SIGN[x] for x in k["way"]]
+   174	        k["event"] = [bisect.bisect_left(ev["position"], p) for p in k["position_on_tape"]]      # the place of the move's exchange event among the events
+   175	        kinds[kind] = k
+   176	    opens, closes = trade_day_bounds(TRADE_DAY)
+   177	    return dict(w=w, receipt=receipt, moves=moves, came=came, ev=ev, prints=prints, plain=plain, kinds=kinds, opens_event=opens_event, out=out,
+   178	                opens=opens, closes=closes)
+   179	
+   180	
+   181	def test_the_test_day_is_refused_before_anything_is_read(tmp_path):
+   182	    with pytest.raises(SystemExit, match="2023-10-18"):
+   183	        LA.run("20231018", tmp_path / "no-such-daily-files", tmp_path / "out")
+   184	    with pytest.raises(SystemExit, match="2023-10-18"):
+   185	        LA.make("20231018", tmp_path / "no-such-daily-files", PS.parse_trade_day("20231018"))
+   186	    assert not (tmp_path / "out").exists()
+   187	
+   188	
+   189	@there
+   190	def test_the_walked_levels_are_the_stored_book_pictures_own_at_every_trade_that_opens_an_exchange_event(made):
+   191	    """The second method for the book: the stored pictures hold every ORDER of the whole book at every trade message. Summed
+   192	    here by price, the best 1, 2, 3, 5 and 10 levels and the whole of each side must be what the program's walk held at
+   193	    the end of the exchange event before (a trade message changes no line, so the picture at a trade that opens its event
+   194	    is the book as the event before left it). A picture cut by the end of a stored part is left to its other half."""
+   195	    import pyarrow.compute as pc
+   196	    import pyarrow.parquet as pq
+   197	    ev, depth, opens_event = made["ev"], made["w"]["r"]["depth"], made["opens_event"]
+   198	    compared = set()
+   199	    for path in sorted(ROWS.glob(f"book-pictures-{DAY}-part*.parquet")):
+   200	        t = pq.read_table(path, columns=["picture_position", "why", "side", "price", "size"])
+   201	        at = t.column("picture_position").to_numpy()
+   202	        pick = pc.equal(t.column("why"), "trade").to_numpy(zero_copy_only=False) & (at != at[0]) & (at != at[-1])
+   203	        at, price, size = at[pick], t.column("price").to_numpy()[pick], t.column("size").to_numpy()[pick]
+   204	        asks = (~pc.equal(t.column("side"), "B").to_numpy(zero_copy_only=False)[pick]).astype(np.int64)
+   205	        del t
+   206	        key = np.where(asks == 1, price, -price)                                # best first on each side
+   207	        order = np.lexsort((key, asks, at))
+   208	        at, asks, key, size = at[order], asks[order], key[order], size[order]
+   209	        new_level = np.r_[True, (at[1:] != at[:-1]) | (asks[1:] != asks[:-1]) | (key[1:] != key[:-1])]
+   210	        starts = np.flatnonzero(new_level)
+   211	        level_size, level_at, level_side = np.add.reduceat(size, starts), at[starts], asks[starts]
+   212	        new_side = np.r_[True, (level_at[1:] != level_at[:-1]) | (level_side[1:] != level_side[:-1])]
+   213	        side_starts = np.flatnonzero(new_side)
+   214	        side_lengths = np.diff(np.r_[side_starts, len(level_size)])
+   215	        running = np.cumsum(level_size)
+   216	        before = np.r_[0, running][side_starts]
+   217	        best = {levels: running[side_starts + np.minimum(side_lengths, levels) - 1] - before for levels in LA.LEVELS}
+   218	        whole = running[side_starts + side_lengths - 1] - before
+   219	        held = {}
+   220	        for j, (p, s) in enumerate(zip(level_at[side_starts].tolist(), level_side[side_starts].tolist())):
+   221	            held[(p, s)] = ([int(best[levels][j]) for levels in LA.LEVELS], int(whole[j]))
+   222	        for p in sorted(set(level_at[side_starts].tolist())):
+   223	            if p not in opens_event:
+   224	                continue
+   225	            e = opens_event[p]
+   226	            for s, total in ((0, ev["bid_total"][e]), (1, ev["ask_total"][e])):
+   227	                levels, all_of_it = held.get((p, s), ([0] * len(LA.LEVELS), 0))
+   228	                assert levels == [int(depth[s][k][e]) for k in range(len(LA.LEVELS))], (p, s)
+   229	                assert all_of_it == total, (p, s)
+   230	            compared.add(p)
+   231	    assert compared and len(compared) > len(opens_event) - 2 * len(list(ROWS.glob(f"book-pictures-{DAY}-part*.parquet"))) - 1
+   232	    print("\npictures held against the walk:", len(compared), "of", len(opens_event), "trades that open an exchange event")
+   233	
+   234	
+   235	@there
+   236	def test_every_move_of_price_is_a_line_by_a_plain_walk_and_how_far_it_went_by_a_plain_search_forward(made):
+   237	    ev, prints, moves, kinds = made["ev"], made["prints"], made["moves"], made["kinds"]
+   238	    for kind in LA.KINDS:
+   239	        if kind == "print":
+   240	            series, place, clock = prints["steps"], prints["position"], prints["time"]
+   241	        else:
+   242	            series, place, clock = ev[kind], ev["position"], ev["time"]
+   243	        k, n = kinds[kind], 0
+   244	        values = np.array([np.nan if v is None else v for v in series], float)
+   245	        for i in range(1, len(series)):
+   246	            a, b = series[i - 1], series[i]
+   247	            if a is None or b is None or a == b:
+   248	                continue
+   249	            row, way = k["rows"][n], 1 if b > a else -1
+   250	            assert k["position_on_tape"][n] == place[i] and k["way"][n] == ("up" if way > 0 else "down") and k["steps"][n] == abs(b - a), (kind, i)
+   251	            if kind == "print":                             # a print's moment is its own; its event ends where the event it lies in ends
+   252	                e = bisect.bisect_left(ev["position"], place[i])
+   253	                assert moves["received_ns"][row] == clock[i] == k["event_began_received_ns"][n] and k["event_ended_received_ns"][n] == ev["time"][e]
+   254	            else:
+   255	                e = i
+   256	                assert moves["received_ns"][row] == clock[i] == k["event_ended_received_ns"][n] and k["event_began_received_ns"][n] == ev["first_time"][i]
+   257	            assert k["exchange_event"][n] == ev["id"][e] and k["event"][n] == e
+   258	            j, width, undone = i + 1, 64, None             # a plain search forward: the first place it stands back at or beyond where it stood before
+   259	            while j < len(series) and undone is None:
+   260	                hit = np.flatnonzero(way * values[j:j + width] <= way * a)
+   261	                if len(hit):
+   262	                    undone = j + int(hit[0])
+   263	                j, width = j + width, width * 8
+   264	            stop = len(series) if undone is None else undone
+   265	            assert k["went_on_steps"][n] == int(np.nanmax(way * values[i:stop]) - way * a), (kind, i)
+   266	            assert bool(moves["undone"][row]) == (undone is not None)
+   267	            assert same(moves["undone_after_ns"][row], None if undone is None else clock[undone] - clock[i])
+   268	            n += 1
+   269	        assert n == len(k["rows"]) == made["receipt"]["moves"][kind]["lines"], kind
+   270	    order = [(int(p), LA.KINDS.index(kd)) for p, kd in zip(moves["position_on_tape"], moves["kind"])]
+   271	    assert order == sorted(order) and len(order) == sum(len(kinds[kind]["rows"]) for kind in LA.KINDS)
+   272	
+   273	
+   274	@there
+   275	def test_where_each_reading_stood_before_each_move_since_when_and_when_it_came_with_it_by_plain_walks(made):
+   276	    ev, prints, moves, kinds, plain = made["ev"], made["prints"], made["moves"], made["kinds"], made["plain"]
+   277	    seen = 0
+   278	    for name in LA.READINGS:
+   279	        g = plain[name]
+   280	        state, moment, began = g["state"], g["moment"], g["began"]
+   281	        col = {part: moves[f"{name}_{part}"] for part in ("stood", "since_ns", "since_events", "since_prints", "came_with", "came_with_after_ns",
+   282	                                                           "came_with_after_events", "came_with_after_prints")}
+   283	        for kind in LA.KINDS:
+   284	            k = kinds[kind]
+   285	            for n, row in enumerate(k["rows"]):
+   286	                e, way, begins, ended = k["event"][n], k["sign"][n], k["event_began_received_ns"][n], k["event_ended_received_ns"][n]
+   287	                if g["book"]:
+   288	                    before, at_end = e - 1, e
+   289	                else:
+   290	                    before, at_end = bisect.bisect_left(moment, begins) - 1, bisect.bisect_right(moment, ended) - 1
+   291	                stood = state[before] * way if before >= 0 else 0
+   292	                assert col["stood"][row] == stood, (name, kind, n)
+   293	                if before < 0:
+   294	                    assert all(empty(col[part][row]) for part in ("since_ns", "since_events", "since_prints"))
+   295	                else:
+   296	                    since = moment[began[before]]
+   297	                    assert col["since_ns"][row] == begins - since
+   298	                    assert col["since_events"][row] == (e - began[before] if g["book"] else bisect.bisect_left(ev["time"], begins) - bisect.bisect_left(ev["time"], since))
+   299	                    assert col["since_prints"][row] == bisect.bisect_left(prints["time"], begins) - bisect.bisect_left(prints["time"], since)
+   300	                if stood == 1:
+########## #6 Bash
+   301	                    word, after = "", None
+   302	                else:
+   303	                    j = g["next"][way][before + 1]
+   304	                    word = LA.NEVER if j >= len(state) else LA.TOGETHER if j <= at_end else LA.AFTER
+   305	                    after = j if word == LA.AFTER else None
+   306	                assert col["came_with"][row] == word, (name, kind, n)
+   307	                if after is None:
+   308	                    assert all(empty(col[part][row]) for part in ("came_with_after_ns", "came_with_after_events", "came_with_after_prints"))
+   309	                else:
+   310	                    assert col["came_with_after_ns"][row] == moment[after] - ended
+   311	                    assert col["came_with_after_events"][row] == (after - e if g["book"] else bisect.bisect_right(ev["time"], moment[after]) - bisect.bisect_right(ev["time"], ended))
+   312	                    assert col["came_with_after_prints"][row] == bisect.bisect_right(prints["time"], moment[after]) - bisect.bisect_right(prints["time"], ended)
+   313	                seen += 1
+   314	    assert seen == len(LA.READINGS) * len(moves["kind"])
+   315	
+   316	
+   317	def tape_sides(prints: dict):
+   318	    """The sided tape trades and their running totals, for the second method of a line's side: bought and sold inside a span, straight from the trades."""
+   319	    sided = [(t, s == "buy", z) for t, s, z in zip(prints["time"], prints["side"], prints["size"]) if s in ("buy", "sell")]
+   320	    at = np.array([t for t, _, _ in sided], np.int64)
+   321	    bought = np.r_[0, np.cumsum([z if b else 0 for _, b, z in sided])]
+   322	    sold = np.r_[0, np.cumsum([0 if b else z for _, b, z in sided])]
+   323	    return at, bought, sold
+   324	
+   325	
+   326	def side_before(tape_side, span: int, when: np.ndarray) -> np.ndarray:
+   327	    """Just before the moment: the trades received from `span` before it up to, not at, it."""
+   328	    at, bought, sold = tape_side
+   329	    lo, hi = np.searchsorted(at, when - span, "left"), np.searchsorted(at, when, "left")
+   330	    return np.sign((bought[hi] - bought[lo]) - (sold[hi] - sold[lo]))
+   331	
+   332	
+   333	def side_at(tape_side, span: int, when: np.ndarray) -> np.ndarray:
+   334	    """At the moment: the trades received after `span` before it, up to and at it."""
+   335	    at, bought, sold = tape_side
+   336	    lo, hi = np.searchsorted(at, when - span, "right"), np.searchsorted(at, when, "right")
+   337	    return np.sign((bought[hi] - bought[lo]) - (sold[hi] - sold[lo]))
+   338	
+   339	
+   340	def three(stood) -> dict:
+   341	    stood = np.asarray(stood)
+   342	    return {LA.STOOD[1]: int((stood == 1).sum()), LA.STOOD[-1]: int((stood == -1).sum()), LA.STOOD[0]: int((stood == 0).sum())}
+   343	
+   344	
+   345	@there
+   346	def test_the_side_of_each_line_before_a_move_and_at_every_distance_read_straight_from_the_tape_trades(made):
+   347	    """No reads at all: the size bought and sold inside the span at the moment itself. It holds the stored 20-second and
+   348	    60-second lines and the flow over 300 seconds made here, the column of every move, and the receipt's counts at every
+   349	    distance before and after a move and for the first and the last slide. Size at the best quote and the whole book are
+   350	    held the same way from the stored rows."""
+   351	    ev, kinds, moves, counts = made["ev"], made["kinds"], made["moves"], made["receipt"]["counts"]["moves"]
+   352	    tape_side, opens, span_day = tape_sides(made["prints"]), made["opens"], made["closes"] - made["opens"]
+   353	    ev_time = np.array(ev["time"], np.int64)
+   354	    book = {name: np.array(made["plain"][name]["state"], np.int64) for name in ("size_at_the_best_quote", "size_of_the_whole_book")}
+   355	
+   356	    def before(name, when):
+   357	        if name in book:
+   358	            at = np.searchsorted(ev_time, when, "left") - 1
+   359	            return np.where(at >= 0, book[name][np.maximum(at, 0)], 0)
+   360	        return side_before(tape_side, SPANS[name[:-5]], when)
+   361	
+   362	    def after(name, when):                             # nothing is read from the trade day's halt on
+   363	        if name in book:
+   364	            at = np.searchsorted(ev_time, when, "right") - 1
+   365	            return np.where((at >= 0) & (when < made["closes"]), book[name][np.maximum(at, 0)], 0)
+   366	        return np.where(when < made["closes"], side_at(tape_side, SPANS[name[:-5]], when), 0)
+   367	
+   368	    names = [f"{line}_side" for line in SPANS] + list(book)
+   369	    for kind in LA.KINDS:
+   370	        k = kinds[kind]
+   371	        begins, ended, way = np.array(k["event_began_received_ns"], np.int64), np.array(k["event_ended_received_ns"], np.int64), np.array(k["sign"])
+   372	        for line in SPANS:
+   373	            assert np.array_equal(moves[f"{line}_side_stood"][k["rows"]], side_before(tape_side, SPANS[line], begins) * way), (kind, line)
+   374	        for sd, word in LA.WAYS.items():
+   375	            pick = way == sd
+   376	            for name in names:
+   377	                profile = counts[f"{kind} {word}"]["readings"][name]["at_each_distance_read"]
+   378	                assert [p["seconds"] for p in profile] == list(LA.READ_AT_SECONDS)
+   379	                for p in profile:
+   380	                    d = int(round(p["seconds"] * NS))
+   381	                    assert p["before_the_move"] == three(before(name, begins[pick] - d) * sd), (kind, word, name, p["seconds"])
+   382	                    assert p["after_the_move"] == three(after(name, ended[pick] + d) * sd), (kind, word, name, p["seconds"])
+   383	                    for slide in (1, LA.SLIDES):
+   384	                        turned = opens + (begins[pick] - opens + (span_day * slide) // (LA.SLIDES + 1)) % span_day
+   385	                        slid = three(before(name, turned - d) * sd)
+   386	                        assert p["slid_with_the_move_each"][slide - 1] == slid[LA.STOOD[1]] and p["slid_against_the_move_each"][slide - 1] == slid[LA.STOOD[-1]]
+   387	                    lean = [a - b for a, b in zip(p["slid_with_the_move_each"], p["slid_against_the_move_each"])]
+   388	                    assert len(lean) == LA.SLIDES and p["slid_with_less_against_lowest"] == min(lean) and p["slid_with_less_against_highest"] == max(lean)
+   389	                    assert p["with_less_against_before_the_move"] == p["before_the_move"][LA.STOOD[1]] - p["before_the_move"][LA.STOOD[-1]]
+   390	                    assert p["with_less_against_stands_outside_every_slid_count"] == (not min(lean) <= p["with_less_against_before_the_move"] <= max(lean))
+   391	
+   392	
+   393	@there
+   394	def test_every_line_of_the_readings_table_by_a_plain_walk(made):
+   395	    ev, prints, came, kinds, plain = made["ev"], made["prints"], made["came"], made["kinds"], made["plain"]
+   396	    total = 0
+   397	    for name in LA.READINGS:
+   398	        g = plain[name]
+   399	        state, moment, where, change = g["state"], g["moment"], g["position"], g["next_change"]
+   400	        rows = np.flatnonzero(came["reading"] == name).tolist()
+   401	        n = 0
+   402	        for i, s in enumerate(state):
+   403	            if s == 0 or (i and s == state[i - 1]):
+   404	                continue
+   405	            row, t = rows[n], moment[i]
+   406	            n += 1
+   407	            assert came["moment_received_ns"][row] == t and came["came_to"][row] == ("up" if s > 0 else "down"), (name, i)
+   408	            assert came["came_from"][row] == ("no reading" if i == 0 or state[i - 1] == 0 else "up" if state[i - 1] > 0 else "down")
+   409	            assert same(came["position_on_tape"][row], where[i])
+   410	            ended = change[i]
+   411	            if ended >= len(state):
+   412	                assert all(empty(came[part][row]) for part in ("stood_ns", "stood_events", "stood_prints"))
+   413	            else:
+   414	                assert came["stood_ns"][row] == moment[ended] - t
+   415	                assert came["stood_events"][row] == (ended - i if g["book"] else bisect.bisect_left(ev["time"], moment[ended]) - bisect.bisect_left(ev["time"], t))
+   416	                assert came["stood_prints"][row] == bisect.bisect_left(prints["time"], moment[ended]) - bisect.bisect_left(prints["time"], t)
+   417	            for kind in LA.KINDS:
+   418	                k = kinds[kind]
+   419	                count = len(k["rows"])
+   420	                if g["book"]:                               # by the events' own order
+   421	                    first = bisect.bisect_left(k["event"], i)
+   422	                    together = first if first < count and k["event"][first] == i else None
+   423	                    nxt = bisect.bisect_right(k["event"], i)
+   424	                else:                                       # by the clock
+   425	                    last = bisect.bisect_right(k["event_began_received_ns"], t) - 1
+   426	                    together = last if last >= 0 and k["event_ended_received_ns"][last] >= t else None
+   427	                    nxt = last + 1
+   428	                assert came[f"{kind}_moved_together"][row] == ("" if together is None else "with the reading" if k["sign"][together] == s else "against the reading")
+   429	                if nxt >= count:
+   430	                    assert came[f"{kind}_next"][row] == LA.NONE_BY_THE_END
+   431	                    assert all(empty(came[f"{kind}_next_{part}"][row]) for part in ("after_ns", "after_events", "after_prints", "steps", "went_on_steps", "reading_still_stood"))
+   432	                else:
+   433	                    begins = k["event_began_received_ns"][nxt]
+   434	                    assert came[f"{kind}_next"][row] == ("with the reading" if k["sign"][nxt] == s else "against the reading"), (name, kind, i)
+   435	                    assert came[f"{kind}_next_after_ns"][row] == begins - t
+   436	                    assert came[f"{kind}_next_after_events"][row] == (k["event"][nxt] - i - 1 if g["book"] else bisect.bisect_left(ev["time"], begins) - bisect.bisect_left(ev["time"], t))
+   437	                    assert came[f"{kind}_next_after_prints"][row] == bisect.bisect_left(prints["time"], begins) - bisect.bisect_left(prints["time"], t)
+   438	                    assert came[f"{kind}_next_steps"][row] == k["steps"][nxt] and came[f"{kind}_next_went_on_steps"][row] == k["went_on_steps"][nxt]
+   439	                    still = ended >= len(state) or (k["event"][nxt] <= ended if g["book"] else begins <= moment[ended])
+   440	                    assert bool(came[f"{kind}_next_reading_still_stood"][row]) == still, (name, kind, i)
+   441	                for label, want in (("with", s), ("against", -s)):
+   442	                    j = nxt
+   443	                    while j < count and k["sign"][j] != want:
+   444	                        j += 1
+   445	                    assert same(came[f"{kind}_next_{label}_after_ns"][row], None if j >= count else k["event_began_received_ns"][j] - t)
+   446	        assert n == len(rows) == made["receipt"]["times_each_reading_came_over"][name], name
+   447	        total += n
+   448	    assert total == len(came["reading"])
+   449	    order = [(int(t), LA.READINGS.index(r)) for t, r in zip(came["moment_received_ns"], came["reading"])]
+   450	    assert order == sorted(order)
+   451	
+   452	
+   453	def tenths(values) -> list:
+   454	    """The tenths by their own meaning, in whole numbers: for each, the smallest value such that the count of values at or
+   455	    below it, times 100, is at least that many hundredths of them all (the lowest at 0)."""
+   456	    values = sorted(float(v) for v in values if not empty(v))
+   457	    n = len(values)
+   458	    if not n:
+   459	        return [None] * len(LA.TENTHS)
+   460	    out = []
+   461	    for p in LA.TENTHS:
+   462	        lo, hi = 0, n - 1                                  # the first place whose value has enough of the values at or below it
+   463	        while lo < hi:
+   464	            mid = (lo + hi) // 2
+   465	            if bisect.bisect_right(values, values[mid]) * 100 >= p * n:
+   466	                hi = mid
+   467	            else:
+   468	                lo = mid + 1
+   469	        out.append(values[lo])
+   470	    return out
+   471	
+   472	
+   473	@there
+   474	def test_the_counts_of_the_receipt_are_the_written_tables_own(made):
+   475	    moves, came, counts = made["moves"], made["came"], made["receipt"]["counts"]
+   476	    for kind in LA.KINDS:
+   477	        for way in LA.WAYS.values():
+   478	            pick = (moves["kind"] == kind) & (moves["way"] == way)
+   479	            cell = counts["moves"][f"{kind} {way}"]
+   480	            assert cell["moves"] == int(pick.sum()) and cell["undone_by_the_end"] == int(moves["undone"][pick].sum())
+   481	            assert cell["steps_of_the_move_in_tenths"] == tenths(moves["steps"][pick]) and cell["went_on_steps_in_tenths"] == tenths(moves["went_on_steps"][pick])
+   482	            for name in LA.READINGS:
+   483	                rec, stood, word = cell["readings"][name], moves[f"{name}_stood"][pick], moves[f"{name}_came_with"][pick]
+   484	                assert rec["just_before_the_move"] == three(stood) and sum(rec["just_before_the_move"].values()) == cell["moves"]
+   485	                for value in (1, -1):
+   486	                    of = stood == value
+   487	                    since = rec["stood_since"][LA.STOOD[value]]
+   488	                    assert since["seconds_in_tenths"] == tenths(moves[f"{name}_since_ns"][pick][of] / NS)
+   489	                    assert since["exchange_events_in_tenths"] == tenths(moves[f"{name}_since_events"][pick][of])
+   490	                    assert since["prints_in_tenths"] == tenths(moves[f"{name}_since_prints"][pick][of])
+   491	                assert [rec["came_with"][x] for x in (LA.TOGETHER, LA.AFTER, LA.NEVER)] == [int((word == x).sum()) for x in (LA.TOGETHER, LA.AFTER, LA.NEVER)]
+   492	                assert int((word == "").sum()) == rec["just_before_the_move"][LA.STOOD[1]]
+   493	                assert rec["came_with"]["after_seconds_in_tenths"] == tenths(moves[f"{name}_came_with_after_ns"][pick][word == LA.AFTER] / NS)
+   494	    for name in LA.READINGS:
+   495	        for way in LA.WAYS.values():
+   496	            pick = (came["reading"] == name) & (came["came_to"] == way)
+   497	            cell = counts["readings"][f"{name} came {way}"]
+   498	            assert cell["times_it_came_over"] == int(pick.sum())
+   499	            assert cell["stood_to_the_end"] == sum(empty(v) for v in came["stood_ns"][pick]) and cell["stood_seconds_in_tenths"] == tenths(came["stood_ns"][pick] / NS)
+   500	            for kind in LA.KINDS:
+   501	                rec, nxt, together = cell[kind], came[f"{kind}_next"][pick], came[f"{kind}_moved_together"][pick]
+   502	                assert rec["moved_together_with_the_reading"] == int((together == "with the reading").sum())
+   503	                assert rec["moved_together_against_the_reading"] == int((together == "against the reading").sum())
+   504	                assert rec["next_move_with_the_reading"] == int((nxt == "with the reading").sum())
+   505	                assert rec["next_move_against_the_reading"] == int((nxt == "against the reading").sum())
+   506	                assert rec["none_by_the_end"] == int((nxt == LA.NONE_BY_THE_END).sum())
+   507	                assert rec["with_less_against"] == rec["next_move_with_the_reading"] - rec["next_move_against_the_reading"]
+   508	                for word in ("with", "against"):
+   509	                    of = nxt == f"{word} the reading"
+   510	                    part = rec[f"the_next_moves_{word}_the_reading"]
+   511	                    assert part["of_them_the_reading_still_stood"] == sum(bool(v) for v in came[f"{kind}_next_reading_still_stood"][pick][of])
+   512	                    assert part["after_seconds_in_tenths"] == tenths(came[f"{kind}_next_after_ns"][pick][of] / NS)
+   513	                    assert part["after_exchange_events_in_tenths"] == tenths(came[f"{kind}_next_after_events"][pick][of])
+   514	                    assert part["after_prints_in_tenths"] == tenths(came[f"{kind}_next_after_prints"][pick][of])
+   515	                    assert part["went_on_steps_in_tenths"] == tenths(came[f"{kind}_next_went_on_steps"][pick][of])
+   516	
+   517	
+   518	@there
+   519	def test_the_slid_count_of_what_price_did_next_by_a_plain_walk_for_the_first_and_the_last_slide(made):
+   520	    came, kinds, counts, opens, span_day = made["came"], made["kinds"], made["receipt"]["counts"]["readings"], made["opens"], made["closes"] - made["opens"]
+   521	    for name in LA.READINGS:
+   522	        for sd, way in LA.WAYS.items():
+   523	            pick = (came["reading"] == name) & (came["came_to"] == way)
+   524	            moments = came["moment_received_ns"][pick].tolist()
+   525	            for kind in LA.KINDS:
+   526	                k, rec = kinds[kind], counts[f"{name} came {way}"][kind]
+   527	                for slide in (1, LA.SLIDES):
+   528	                    with_it = against = 0
+   529	                    for t in moments:
+   530	                        turned = opens + (t - opens + (span_day * slide) // (LA.SLIDES + 1)) % span_day
+   531	                        j = bisect.bisect_right(k["event_began_received_ns"], turned)
+   532	                        if j < len(k["rows"]):
+   533	                            with_it += k["sign"][j] == sd
+   534	                            against += k["sign"][j] == -sd
+   535	                    assert rec["slid_next_move_with_the_reading_each"][slide - 1] == with_it and rec["slid_next_move_against_the_reading_each"][slide - 1] == against
+   536	                lean = [a - b for a, b in zip(rec["slid_next_move_with_the_reading_each"], rec["slid_next_move_against_the_reading_each"])]
+   537	                assert len(lean) == LA.SLIDES and rec["slid_with_less_against_lowest"] == min(lean) and rec["slid_with_less_against_highest"] == max(lean)
+   538	                assert rec["with_less_against_stands_outside_every_slid_count"] == (not min(lean) <= rec["with_less_against"] <= max(lean))
+   539	
+   540	
+   541	@there
+   542	def test_every_column_says_when_it_is_known_and_the_files_hold_exactly_those_columns(made):
+   543	    import hashlib
+   544	    receipt, out = made["receipt"], made["out"]
+   545	    for file, table, columns, key in ((f"research-look-ahead-moves-{DAY}.parquet", made["moves"], LA.MOVES_COLUMNS, "columns_of_the_moves_table"),
+   546	                                      (f"research-look-ahead-readings-{DAY}.parquet", made["came"], LA.READINGS_COLUMNS, "columns_of_the_readings_table")):
+   547	        assert list(table) == [name for name, _, _, _ in columns] == [c["name"] for c in receipt[key]]
+   548	        assert all(what and known and holds in (LA.TEXT, LA.WHOLE, LA.YES_NO) for _, what, known, holds in columns)
+   549	        assert receipt["files"][file] == dict(lines=len(table["trade_day"]), columns=len(columns), sha256=hashlib.sha256((out / file).read_bytes()).hexdigest())
+   550	        assert set(table["trade_day"].tolist()) == {DAY}
+   551	    known = {name: when for name, _, when, _ in LA.MOVES_COLUMNS}
+   552	    for name in LA.READINGS:                               # nothing later than the move is said to be known at it
+   553	        assert known[f"{name}_stood"] == known[f"{name}_since_ns"] == known[f"{name}_since_events"] == known[f"{name}_since_prints"] == LA.BEFORE_THE_MOVE
+   554	        assert known[f"{name}_came_with_after_ns"] == LA.AFTERWARDS
+   555	    assert known["went_on_steps"] == known["undone"] == known["undone_after_ns"] == LA.AFTERWARDS
+   556	    assert receipt["place"] == LA.PLACE == "afterwards/look-ahead/" and receipt["trade_day"] == DAY and receipt["provisional_and_gross"] is True
+   557	    assert receipt["rows_of_the_trade_day"] == made["ev"]["row"][-1] + 1 and receipt["exchange_events"] == len(made["ev"]["row"])
+   558	    assert receipt["prints"] == len(made["prints"]["position"])
+   559	
+   560	
+   561	@there
+   562	def test_with_the_tape_cut_at_an_exchange_events_end_what_is_known_at_a_move_and_at_a_reading_is_the_same(made):
+   563	    """The program is run again on the tape cut at the end of an exchange event near three fifths of the trade day (the
+   564	    next event received strictly later). Every move up to the cut is a line of the cut table with the same columns
+   565	    known at the move; every reading that came over up to the cut is a line with the same columns known at it; and a
+   566	    line's 20-second, 60-second and 300-second reads on the cut tape are the whole tape's own up to the cut."""
+   567	    ev, moves, came, w = made["ev"], made["moves"], made["came"], made["w"]
+   568	    e = len(ev["row"]) * 3 // 5
+   569	    while ev["first_time"][e + 1] <= ev["time"][e]:
+   570	        e += 1
+   571	    cut, cut_time = ev["position"][e], ev["time"][e]
+   572	    c = LA.make(DAY, ROWS, TRADE_DAY, upto=cut)
+   573	    for line in SPANS:
+   574	        whole, part = w["lines"][line], c["lines"][line]
+   575	        n = part["reads"]
+   576	        assert n and int(part["moment"][-1]) <= cut_time and (n == whole["reads"] or int(whole["moment"][n]) > cut_time)
+   577	        for key in ("moment", "position", "side", "turn"):
+   578	            assert np.array_equal(part[key], whole[key][:n]), (line, key)
+   579	    cut_moves = LA.joined(c["made"], "position_on_tape", LA.MOVES_COLUMNS)
+   580	    n = len(cut_moves["position_on_tape"])
+   581	    assert n and int(moves["position_on_tape"][n - 1]) <= cut < int(moves["position_on_tape"][n])
+   582	    for name, _, known, _ in LA.MOVES_COLUMNS:
+   583	        if known in (LA.AT_THE_MOVE, LA.BEFORE_THE_MOVE):
+   584	            assert all(same(a, b) for a, b in zip(cut_moves[name].tolist(), moves[name][:n].tolist())), name
+   585	        elif name.endswith("_came_with"):                  # 'together' and 'it stood with the move already' are known at the end of the move's event
+   586	            for a, b in zip(cut_moves[name].tolist(), moves[name][:n].tolist()):
+   587	                assert (a == LA.TOGETHER) == (b == LA.TOGETHER) and (a == "") == (b == "")
+   588	    cut_came = LA.joined(c["came"], "moment_received_ns", LA.READINGS_COLUMNS)
+   589	    n = len(cut_came["moment_received_ns"])
+   590	    assert n and int(came["moment_received_ns"][n - 1]) <= cut_time < int(came["moment_received_ns"][n])
+   591	    for name, _, known, _ in LA.READINGS_COLUMNS:
+   592	        if known == LA.AT_THE_READING or name.endswith("_moved_together"):
+   593	            assert all(same(a, b) for a, b in zip(cut_came[name].tolist(), came[name][:n].tolist())), name
+########## #7 Bash
+     1	"""Crypto and ng: the rules of the July 2026 crypto exhaustion calculation, written at the nanosecond.
+     2	
+     3	Greg, 2026-11-18: "I want everything in our new exhaustion calc to be exactly like the old calc"; "The only
+     4	difference between the two should be that was crypto and we're doing ng"; "Definitely run it on nano ticks".
+     5	
+     6	Every trade is taken at the nanosecond it was received. Nothing is put on a time grid of any size.
+     7	
+     8	THE RULES (the July ones; the original files stay where they were made, Markets commit `75b15fa`, branch
+     9	`claude/davisai-s71-counterparty-capacity-sf1168`):
+    10	- THE 20-SECOND LINE (the exhaustion line): bought minus sold over bought plus sold, over the trades received in the
+    11	  last 20 seconds. Where nothing traded in them the July rule reads 0; a stored line is EMPTY there, never 0.
+    12	- THE TURN FINDER: the same figure over the last 60 seconds (its lean), and a zigzag on it: it follows the lean to
+    13	  its furthest point and marks a turn when the lean comes back from there by 0.10. It is walked over every moment
+    14	  the lean changes, starting at the open of the trade day, where nothing has traded and the rule reads 0.
+    15	- A TRADE OF THE PROGRAM starts at the first trade on the other side received after a turn, and only if that
+    16	  comes before the next turn (the program stands first in line at the best price).
+    17	- IT ENDS when the next turn is filled (that fill starts the next trade). When the next turn is not filled: at the
+    18	  first trade on the other side within a wait of 30 seconds, or after the wait but before the turn after; else
+    19	  when the wait runs out, 30 seconds after the turn, at no tick.
+    20	- NO PICTURE EDGE IS A NUMBER OF OURS. The July pictures ran from 45 seconds before a trade to 60 after; here a
+    21	  picture starts and ends where the line itself says (Greg, 2026-11-18: "We need the data to be telling us what
+    22	  those times are"): `root/crypto_ng_tick.py`, `whole_humps`.
+    23	- The natural gas settings are the plain ones of the July list (its row for sol): no early entry, no stop.
+    24	
+    25	A line is READ: after every trade with a side is received (one read per trade, in tape order, also when several
+    26	share one nanosecond), and at every moment trades leave the span (one read per moment; trades that leave at the
+    27	very nanosecond a trade is received leave first and are read with that trade). The same convention as the stored
+    28	20-second flow of piece 1 (`root/calcs/flow_peak.py`).
+    29	
+    30	LEFT OUT ON GREG'S WORD (2026-11-18): the winner and loser labels; the average line of each kind; the short or
+    31	long split. Every trade is kept and drawn on its own.
+    32	
+    33	Observation and verification only. This is the ONE exception, on Greg's explicit word, to "no bitcoin-era rules":
+    34	the fill rule, the wait and the fee settings here apply inside this package and nowhere else. Nothing here may be
+    35	imported by a calculation, a strategy or the Kalshi work.
+    36	"""
+    37	from __future__ import annotations
+    38	
+    39	import numpy as np
+    40	
+    41	NS = 10 ** 9
+    42	LINE_SECONDS, LEAN_SECONDS, WAIT_SECONDS = 20, 60, 30  # the exhaustion line; the turn finder's lean; the wait
+    43	LINE_NS, LEAN_NS, WAIT_NS = LINE_SECONDS * NS, LEAN_SECONDS * NS, WAIT_SECONDS * NS
+    44	TURN = 0.10                                            # how far the lean comes back before a turn is marked
+    45	IMPROVE_BPS = 0.5                                      # the program's close, improved by this, on one of its exits
+    46	MAKER_FEE_BPS, TAKER_FEE_BPS = 0.0, 5.0                # the program's own fee settings (observation columns only)
+    47	SPREAD_EVERY = 50                                      # the half spread is read on every 50th tick with both sides
+    48	BPS = 1e4
+    49	NONE = -1                                              # "no trade here" in a column of trade numbers
+    50	SETTINGS = dict(line_seconds=LINE_SECONDS, turn_finder_lean_seconds=LEAN_SECONDS, turn_amount=TURN,
+    51	                wait_seconds=WAIT_SECONDS, close_improved_by_bps=IMPROVE_BPS, maker_fee_bps=MAKER_FEE_BPS,
+    52	                taker_fee_bps=TAKER_FEE_BPS, early_entry=None, stop=None, first_in_line=True)
+    53	
+    54	# how a trade of the program ended (the branches of the July trade maker, in its order)
+    55	END_NEXT_TURN = 'the next turn was filled: that fill ended this trade and started the next'
+    56	END_IN_WAIT = 'the next turn was not filled; a trade on the other side came within the 30-second wait'
+    57	END_BEFORE_TURN = 'the next turn was not filled; a trade on the other side came after the wait, before the turn after'
+    58	END_WAIT_OUT = 'the next turn was not filled and the wait ran out: 30 seconds after the turn, at no tick'
+    59	END_OPEN = 'still open at the last tick of the trade day'
+    60	
+    61	# what became of a turn
+    62	TURN_FILLED = 'filled: a trade of the program started'
+    63	TURN_HELD = 'not acted on: a fill or a wait before it was still resolving'
+    64	TURN_SAME_SIDE = 'not acted on: the program already held this side'
+    65	TURN_UNFILLED = 'not filled before the next turn'
+    66	
+    67	
+    68	def half_spread_bps(mid: np.ndarray, spread: np.ndarray) -> float:
+    69	    """The July figure: half the middle value of spread over mid (in hundredths of a percent), read on every
+    70	    50th tick that has both a best bid and a best ask."""
+    71	    m, sp = mid[::SPREAD_EVERY], spread[::SPREAD_EVERY]
+    72	    ok = (m > 0) & ~np.isnan(sp)
+    73	    values = sp[ok] / m[ok] * BPS
+    74	    return (float(np.median(values)) if values.size else float('nan')) / 2.0
+    75	
+    76	
+    77	def reads(received: np.ndarray, is_buy: np.ndarray, size: np.ndarray, span_ns: int, until_ns: int) -> dict:
+    78	    """Every read of one line, in order. `received`, `is_buy`, `size`: the trades WITH A SIDE, in tape order.
+    79	    Gives, per read: its moment; the trade received at it (its place among the sided trades, NONE when the read is
+    80	    a moment trades left); how many trades left at it; the size bought and sold inside the span after it."""
+    81	    n = len(received)
+    82	    moment, trade, left, bought, sold = [], [], [], [], []
+    83	    b = s = 0
+    84	    i = j = 0                                          # the next trade to arrive; the next trade to leave
+    85	    while True:
+    86	        arrives = int(received[i]) if i < n else None
+    87	        leaves = int(received[j]) + span_ns if j < i else None
+    88	        if leaves is not None and leaves >= until_ns:  # the trade day is over: nothing is read past its end
+    89	            leaves = None
+    90	        if arrives is None and leaves is None:
+    91	            break
+    92	        gone = 0
+    93	        if leaves is not None and (arrives is None or leaves <= arrives):
+    94	            while j < i and int(received[j]) + span_ns == leaves:
+    95	                if is_buy[j]:
+    96	                    b -= int(size[j])
+    97	                else:
+    98	                    s -= int(size[j])
+    99	                j += 1
+   100	                gone += 1
+   101	            if arrives is None or leaves < arrives:    # a moment with no trade: the read of the trades leaving
+   102	                moment.append(leaves); trade.append(NONE); left.append(gone); bought.append(b); sold.append(s)
+   103	                continue
+   104	        if is_buy[i]:                                  # a trade is received (those leaving at this nanosecond
+   105	            b += int(size[i])                          # have left first)
+   106	        else:
+   107	            s += int(size[i])
+   108	        moment.append(arrives); trade.append(i); left.append(gone); bought.append(b); sold.append(s)
+   109	        i += 1
+   110	    as_ints = lambda x: np.array(x, np.int64)
+   111	    return dict(moment=as_ints(moment), trade=as_ints(trade), left=as_ints(left), bought=as_ints(bought),
+   112	                sold=as_ints(sold))
+   113	
+   114	
+   115	def line(bought: np.ndarray, sold: np.ndarray) -> tuple:
+   116	    """The July formula: bought minus sold over bought plus sold; 0 where nothing traded. Also gives where nothing
+   117	    traded, so the 0 is never stored as a reading."""
+   118	    total = bought + sold
+   119	    out = np.zeros(len(total))
+   120	    some = total > 0
+   121	    out[some] = (bought[some] - sold[some]) / total[some]
+   122	    return out, ~some
+   123	
+   124	
+   125	def recount(received: np.ndarray, is_buy: np.ndarray, size: np.ndarray, span_ns: int, r: dict) -> tuple:
+   126	    """The second method: bought and sold at every read, from running totals and two look-ups on the clock. At a
+   127	    trade's read: every sided trade up to and including it, less every one received 20 (or 60) seconds or more
+   128	    before. At a read of trades leaving: every sided trade received up to that moment, less the same."""
+   129	    cb = np.concatenate([[0], np.cumsum(np.where(is_buy, size, 0))])
+   130	    cs = np.concatenate([[0], np.cumsum(np.where(is_buy, 0, size))])
+   131	    through = np.where(r['trade'] != NONE, r['trade'] + 1, np.searchsorted(received, r['moment'], 'right'))
+   132	    gone = np.searchsorted(received, r['moment'] - span_ns, 'right')
+   133	    return cb[through] - cb[gone], cs[through] - cs[gone]
+   134	
+   135	
+   136	def turns(lean: np.ndarray) -> list:
+   137	    """The July turn finder, walked over the reads of the 60-second lean. It starts at the open of the trade day,
+   138	    where nothing has traded and the rule reads 0. While it looks for a high it follows the lean up; when the lean
+   139	    comes back from its furthest point by the turn amount a turn is marked (to sell), and it looks for a low the
+   140	    same way (to buy). Gives (the read the turn was marked at, the read the lean stood furthest at or NONE for
+"""ROOT `checks`: the success criteria of SPEC-root.md, made on the real rows as they are built.
+
+A failed check stops the run with its reason (CheckFailed). Nothing here uses a later tick to judge an earlier one
+except where the criterion itself is about the whole record (one history per order; counts).
+"""
+from __future__ import annotations
+
+import collections
+import datetime as dt
+import hashlib
+import json
+from pathlib import Path
+
+from root import pin
+from root import rows as R
+from root import tape
+from root.book import TRADE
+from root.calendar import STRETCH, TRADE_DAY, label, trade_day_bounds
+
+I = R.INDEX
+ORDER_FIELDS = ('order_size_before', 'order_size_after', 'orders_ahead_before', 'size_ahead_before', 'life_step',
+                'first_entered_position', 'first_entered_exchange_time_ns', 'took_place_exchange_time_ns',
+                'rested_exchange_ns', 'rested_is_at_least', 'entered_before_written_record')
+ENDINGS = (R.LEFT_BY_CANCEL, R.LEFT_BY_FILL)
+FIRST = object()
+HALVE = 2                          # the playback cut inside an exchange event is taken at the middle such trade
+
+
+class CheckFailed(AssertionError):
+    pass
+
+
+def need(condition, *reason):
+    if not condition:
+        raise CheckFailed(' '.join(str(x) for x in reason))
+
+
+class RowChecker:
+    """Sees every row of one trade day's box, in order. Criteria 2 (the cut), 5 (one history per order), and that
+    each row is consistent with itself: empties are empty, the line on the row adds up, a best-price move is marked
+73:LINES = dict(dipole=('crypto-ng-tick-lean-60s', 60), exhaustion=('crypto-ng-tick-line-20s', 20))   # the stored line
+74-#                                                        each graph reads, and its span in seconds (a label here:
+75-#                                                        the span is in the stored line, `crypto_ng/tick.py`)
+76-SIDE = {LP.UP: (1, 'buying'), LP.DOWN: (-1, 'selling')}   # the crypto turn to the trade's side
+77-INCHES, GRAPHS, DPI = (7.2, 11.5), 3, 110              # drawing only: to be read on a phone
+78-LEAN_LIMIT = 1.05                                      # the lines run from -1 to 1: the scale of a graph whose
+79-#                                                        line is empty or at zero through the whole picture
+--
+127:    for name, (file, _) in LINES.items():              # the two crypto lines, each at every moment it changes
+128-        line = table(tick / f'{file}-{day}.parquet', ['moment_received_ns', 'flow'])
+129-        moments = np.array(line['moment_received_ns'], np.int64)
+130-        checks.need(len(moments) and bool(np.all(np.diff(moments) >= 0)), f'the stored {file} is not in time order')
+131-        s[name + '_at'] = moments
+132-        s[name] = np.array([np.nan if v is None else v for v in line['flow']], float)
+133-    return s
+--
+168:    reach = [whole_humps(s[name + '_at'], s[name], int(left), int(right), opens, closes) for name in LINES]
+169-    return min([int(left)] + [first for first, _ in reach]), max([int(right)] + [last for _, last in reach])   # the
+170-#                                                        humps only widen the frame (a trade received a moment
+171-#                                                        after the halt stays in its picture)
+172-
+173-
+174-def helper(cpus, work):
+--
+224:    for number, (name, (_, seconds)) in enumerate(LINES.items(), start=GRAPHS - len(LINES)):
+225-        axis = axes[number]
+226-        at, values = cut(w[name + '_at'], w[name], first, last)
+227-        axis.step([clock(int(v)) for v in at], turn * values, where='post', color='#1f618d', lw=1)
+228-        axis.axhline(0, color='#aab7b8', lw=THIN)
+229-        axis.set_ylim(*scale(turn * values))
+112:def table(path: Path, columns: list) -> dict:
+113-    import pyarrow.parquet as pq
+114-    checks.need(path.is_file(), f'{path.name} is not beside the rows')
+115-    return pq.read_table(path, columns=columns).to_pydict()
+116-
+117-
+118-def stored(rows_folder: Path, day: str) -> dict:
+119-    """Everything a picture is drawn from, as stored for the trade day. Nothing is worked out."""
+120-    tick = rows_folder / 'crypto-ng-tick'
+121-    trades = table(tick / f'crypto-ng-tick-tape-trades-{day}.parquet', ['position_on_tape', 'received_time_ns', 'price'])
+122-    position = np.array(trades['position_on_tape'], np.int64)
+123-    at = np.array(trades['received_time_ns'], np.int64)
+124-    checks.need(len(at) and bool(np.all(np.diff(at) >= 0)) and bool(np.all(np.diff(position) > 0)),
+125-                'the stored trades on the tape are not in tape order')
+126-    s = dict(position=position, time=at, price=np.array(trades['price'], float))
+127-    for name, (file, _) in LINES.items():              # the two crypto lines, each at every moment it changes
+128-        line = table(tick / f'{file}-{day}.parquet', ['moment_received_ns', 'flow'])
+129-        moments = np.array(line['moment_received_ns'], np.int64)
+130-        checks.need(len(moments) and bool(np.all(np.diff(moments) >= 0)), f'the stored {file} is not in time order')
+131-        s[name + '_at'] = moments
+132-        s[name] = np.array([np.nan if v is None else v for v in line['flow']], float)
+133-    return s
+134-
+135-
+136-def legs_as_stored(rows_folder: Path, day: str) -> list:
+137-    """The stored trade legs in order, each with the facts `leg_peaks` wrote about it."""
+66:TEST_DAY = dt.date(2023, 10, 18)                       # the test's trade day: unseen until Greg says
+67:STEPS_PER_DOLLAR = 1000                                # the contract's price step is a tenth of a cent
+68-PLACE = "afterwards/price-swings/"
+69-WHY_PLACE = "how far a swing went is known only when it is over, so this is known only afterwards"
+70-SOURCE = "root.price_swings over the stored crypto-ng-tick tables and the stored rows' best bid and best ask"
+--
+138:        raise SystemExit(f"refused: trade day {TEST_DAY.isoformat()} is the test and unseen until Greg says: nothing is read")
+139-
+140-
+141-def stays(steps: np.ndarray) -> tuple:
+--
+183:    steps = np.round(price * STEPS_PER_DOLLAR).astype(np.int64)
+184:    checks.need(bool(np.all(np.abs(price * STEPS_PER_DOLLAR - steps) < 1e-6)), "a trade's price is not a whole price step")
+185-    first, last = stays(steps)
+186-    seconds = lambda a, b: (int(at[b]) - int(at[a])) / NS_PER_SECOND
+187-    rows = []
+- N-24 (START, DIRECTION; THE BIGGER SWINGS) THE NATURAL GAS LOOK-AHEAD TIME: NOT FOUND IN GIT, SO IT IS COUNTED FRESH, FROM NOTHING (2026-12-26, forty-fourth session;
+  nothing is built yet; its design is put to him first). HIS WORDS, in order: "Why haven't we incorporated the nat gas look ahead time that we have with dipole?"; "I
+  thought we had calculated a .4 second look ahead at some point. It was almost .8 seconds with bitcoin. I know that doesn't apply here but I just want to make sure that we
+  aren't overlooking the nat gas part. Maybe I'm just not understanding how that .4 is being applied"; "That. 8 is for crypto though and we have to calc it for nat gas. We
+  would use the same steps though, just not with crypto. Search in old handoffs for the look ahead discussion. Look for the crypto reference if you don't find the nat gas
+  discussion."; "Look for the nat gas reference first though"; "And I am probably mistaken, it's more likely .04 than .4. I think chatgpt did the calcs if that helps. We
+  redid the calcs you referred to and realized that those calcs were incorrect and that the same look ahead applied but smaller"; "And if you don't find it then we recalc
+  it but disregard the earlier findings you referenced and start fresh. Do not let your original findings influence a new calc if needed"; "In regards to the look ahead
+  time, nothing else". WHAT WAS SEARCHED (2026-12-26, one file at a time through the GitHub API, no branch fetched; nothing of trade day 2023-10-18): the Markets trunk; the
+  87 documents at the root of branch `archive/crypto`; the 60 handoffs and kickoffs of sessions 38 to 71 (Markets commit `75b15fa`); the handoffs and kickoffs of sessions
+  94 to 104 (ChatGPT's branch `chatgpt/live-intelligence`, commit `2e596e99`); the 77 research documents of `chatgpt/ng-exhaustion-entry-timing-revival-20260818`; this
+  folder's research records. The handoffs of sessions 72 to 77 were not found in git. WHAT WAS FOUND, AS WHERE THINGS LIE ONLY (BY HIS WORD NO FIGURE OF THEM IS CARRIED
+  INTO THE NEW COUNT OR USED TO JUDGE IT): the natural gas discussion is handoff S90 (2026-07-13, "NEXT-SESSION RESEARCH IDEA (Greg S90)": a trial on one natural gas day
+  read once a second, and his ruling there that one second is far too coarse and the real test is at the native tick); the crypto reference is handoff S42 (2026-06-23,
+  `_liquidity_dive.py`, the book read every 100 milliseconds) and S40 (the dipole's rate against the price's rate); ChatGPT's redo is branch
+  `chatgpt/s40-independent-recalc-20260816` (`research/s40_independent_recalc.py` and `research/ng_s90_exhaustion_recalc.py`, both of 2026-08-16). THE REDO'S RESULT IS NOT
+  IN GIT: both programs wrote a results file to a workflow artifact that GitHub no longer lists, and the branch's handoff does not give it; no 0.4-second or 0.04-second
+  figure was found in any file searched. If he pastes the result from that chat it is entered here with its source, as a thing said, beside the fresh count and not in it.
+  NOT APPLIED ANYWHERE TODAY: nothing in the build uses a natural gas look-ahead time, and none has been counted on the three rebuilt research trade days. D-01 (the larger
+  size at the best quote against the quote's next change) is a reading of the same kind with no time on it. THE NEW COUNT, AS FAR AS HIS WORDS FIX IT: on natural gas only;
+  the same steps as the crypto work (a reading that leans, set against price's next move, with the lag slid both ways to see where it stands), made at the tick, each read
+  at its own nanosecond, no grid (the standing rule); each event its own beside any count; each trade day and way its own; started from nothing. WHAT IS HIS TO SAY BEFORE
+  IT IS BUILT (put to him with the design): which readings are set against price (the book's lean at the best quote and deeper; the 20-second and the 60-second lines; each
+  its own), what 'price's next move' is read by (the settled quote, the print), and whether it is made before part 2 of step 6 or beside it.
+-rw-r--r-- 1 root root 1064 Dec 26 13:35 /home/user/out/look-ahead/run-20231002.txt
+-rw-r--r-- 1 root root 1064 Dec 26 13:36 /home/user/out/look-ahead/run-20231003.txt
+-rw-r--r-- 1 root root 1063 Dec 26 13:36 /home/user/out/look-ahead/run-20231017.txt
+
+/home/user/out/look-ahead:
+total 36
+drwxr-xr-x  6 root root 4096 Dec 26 13:36 .
+drwxr-xr-x 10 root root 4096 Dec 26 13:36 ..
+drwxr-xr-x  2 root root 4096 Dec 26 13:35 20231002
+drwxr-xr-x  2 root root 4096 Dec 26 13:36 20231003
+drwxr-xr-x  2 root root 4096 Dec 26 13:36 20231017
+-rw-r--r--  1 root root 1064 Dec 26 13:35 run-20231002.txt
+-rw-r--r--  1 root root 1064 Dec 26 13:36 run-20231003.txt
+-rw-r--r--  1 root root 1063 Dec 26 13:36 run-20231017.txt
+drwxr-xr-x  2 root root 4096 Dec 26 13:34 try
+
+/home/user/out/look-ahead/20231002:
+total 24640
+drwxr-xr-x 2 root root     4096 Dec 26 13:35 .
+drwxr-xr-x 6 root root     4096 Dec 26 13:36 ..
+-rw-r--r-- 1 root root  2421105 Dec 26 13:35 LOOK-AHEAD-20231002.json
+-rw-r--r-- 1 root root  8550670 Dec 26 13:35 research-look-ahead-moves-20231002.parquet
+-rw-r--r-- 1 root root 14244666 Dec 26 13:35 research-look-ahead-readings-20231002.parquet
+
+/home/user/out/look-ahead/20231003:
+total 25376
+drwxr-xr-x 2 root root     4096 Dec 26 13:36 .
+drwxr-xr-x 6 root root     4096 Dec 26 13:36 ..
+-rw-r--r-- 1 root root  2417468 Dec 26 13:36 LOOK-AHEAD-20231003.json
+-rw-r--r-- 1 root root  8910021 Dec 26 13:35 research-look-ahead-moves-20231003.parquet
+-rw-r--r-- 1 root root 14643162 Dec 26 13:36 research-look-ahead-readings-20231003.parquet
+
+/home/user/out/look-ahead/20231017:
+total 25564
+drwxr-xr-x 2 root root     4096 Dec 26 13:36 .
+drwxr-xr-x 6 root root     4096 Dec 26 13:36 ..
+-rw-r--r-- 1 root root  2421310 Dec 26 13:36 LOOK-AHEAD-20231017.json
+-rw-r--r-- 1 root root  9018286 Dec 26 13:36 research-look-ahead-moves-20231017.parquet
+-rw-r--r-- 1 root root 14721200 Dec 26 13:36 research-look-ahead-readings-20231017.parquet
+
+/home/user/out/look-ahead/try:
+total 23472
+drwxr-xr-x 2 root root     4096 Dec 26 13:34 .
+drwxr-xr-x 6 root root     4096 Dec 26 13:36 ..
+-rw-r--r-- 1 root root  1197416 Dec 26 13:23 LOOK-AHEAD-20231002.json
+-rw-r--r-- 1 root root      150 Dec 26 13:29 check-1.txt
+-rw-r--r-- 1 root root      150 Dec 26 13:31 check-20231003.txt
+-rw-r--r-- 1 root root      150 Dec 26 13:32 check-20231017.txt
+-rw-r--r-- 1 root root      150 Dec 26 13:33 check2-20231002.txt
+-rw-r--r-- 1 root root      150 Dec 26 13:34 check2-20231003.txt
+-rw-r--r-- 1 root root      150 Dec 26 13:35 check2-20231017.txt
+-rw-r--r-- 1 root root  8550670 Dec 26 13:23 research-look-ahead-moves-20231002.parquet
+-rw-r--r-- 1 root root 14244666 Dec 26 13:23 research-look-ahead-readings-20231002.parquet
+-rw-r--r-- 1 root root     1069 Dec 26 13:23 run-20231002.txt
+0b38d2ce The plan and the brief of reviewer run 1050: one read of the natural gas look-ahead program and its check file (N-24), before its tables are placed [skip ci]
+########## #8 Bash
+.
+pictures held against the walk: 37226 of 37237 trades that open an exchange event
+.........
+10 passed in 39.98s
+PEAK seconds=40.3 mb=2246 rc=0
+RC=0
+.
+pictures held against the walk: 40505 of 40516 trades that open an exchange event
+.........
+10 passed in 42.22s
+PEAK seconds=42.5 mb=2421 rc=0
+RC=0
+.
+pictures held against the walk: 32718 of 32728 trades that open an exchange event
+.........
+10 passed in 40.52s
+PEAK seconds=40.8 mb=2329 rc=0
+RC=0
+#!/usr/bin/env python3
+"""peak <command...>: run the command, print PEAK seconds= mb= rc= on the error stream."""
+import os, resource, subprocess, sys, time
+t = time.time()
+rc = subprocess.call(sys.argv[1:])
+mb = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / 1024.0
+sys.stderr.write("PEAK seconds=%.1f mb=%.0f rc=%d\n" % (time.time() - t, mb, rc))
+sys.exit(rc)
+root/__init__.py
+2.1M	root
+52K	crypto_ng
+root/crypto_ng_excel.py:39:from root.crypto_ng_tick import TRADE_COLUMNS
+root/price_swings.py:64:from root.crypto_ng_tick import clock, clock_text, whole_humps
+root/crypto_ng_tick.py:73:from crypto_ng import tick
+root/look_ahead.py:65:from crypto_ng.tick import line as line_of_the_reads, reads as reads_of_a_line      # the two line functions, exactly as they are; nothing else of that package
+root/leg_renders.py:67:from root.crypto_ng_tick import clock, clock_text, whole_humps
+root/research_excel.py:34:from root.crypto_ng_excel import DAYS, label, links_of, same, values
+root/swing_turns.py:64:from root.crypto_ng_tick import sides_of
+root/research_threads.py:66:from root.crypto_ng_tick import HUMP_COLUMNS
+root/trade_renders.py:74:from root.crypto_ng_tick import HALVE, clock_text, number, whole_humps
+227-
+228-
+229:def rows_for_calculations(rows_folder: Path, trade_day: dt.date, columns, built=BUILT_TRADE_DAYS):
+230-    """The ONE gate through which a calculation receives STORED ROWS (what each tick did to the book is on the row,
+231-    not on the raw tape record). Yields (position on the tape, the row's values in `columns` order) for the rows of
+232-    that trade day only, decided by the same `calculation_eligible` on the row's exchange time as
+233-    `for_calculations()`: so it passes exactly the same ticks. The rows of the 5 pm to 6 pm stretches and of the
+234-    Sunday start-up never come through. A calculation must never open a stored file itself."""
+235-    import pyarrow.parquet as pq
+236-    last = None
+237-    for path in stored_row_files(rows_folder, trade_day):
+238-        table = pq.read_table(path, columns=list(dict.fromkeys([ROW_POSITION, ROW_EXCHANGE_TIME, *columns])))
+239-        position = table.column(ROW_POSITION).to_pylist()
+240-        exchange = table.column(ROW_EXCHANGE_TIME).to_pylist()
+241-        values = [table.column(name).to_pylist() for name in columns]
+242-        del table
+243-        for k, (at, moment) in enumerate(zip(position, exchange)):
+244-            if last is not None and at <= last:
+245-                raise ValueError(f'{path.name}: the stored rows are out of tape order at position {at}')
+246-            last = at
+247-            if calculation_eligible(moment, built) and label(moment)[1] == trade_day:
+248-                yield at, tuple(column[k] for column in values)
+249-
+250-
+251-def position_base(week: list[WeekFile]) -> list:
+252-    """For each file of the week, the number to add to a record's index in that file to get the tick's position on
+253-    the tape for the week (the same numbering as the rows: ticks only, from the week's first tick)."""
+254-    out, ticks_before = [], 0
+255-    for f in week:
+256-        out.append(ticks_before - f.vendor_snapshot)
+257-        ticks_before += len(f.records) - f.vendor_snapshot
+258-    return out
+259-
+260-
+261-def columns(records) -> dict:
+262-    """Every field of a block of records as plain lists (one pass over a file is far faster on lists)."""
+263-    return {name: records[name].tolist() for name in records.dtype.names}
+221:def stored_row_files(rows_folder: Path, trade_day: dt.date) -> list:
+222-    """The stored rows files of one trade day, in row order. Refuses when there are none."""
+223-    files = sorted(Path(rows_folder).glob(STORED_ROWS.format(day=f'{trade_day:%Y%m%d}')))
+224-    if not files:
+225-        raise FileNotFoundError(f'no stored rows of trade day {trade_day} in {rows_folder}')
+226-    return files
+227-
+228-
+229-def rows_for_calculations(rows_folder: Path, trade_day: dt.date, columns, built=BUILT_TRADE_DAYS):
+230-    """The ONE gate through which a calculation receives STORED ROWS (what each tick did to the book is on the row,
+231-    not on the raw tape record). Yields (position on the tape, the row's values in `columns` order) for the rows of
+232-    that trade day only, decided by the same `calculation_eligible` on the row's exchange time as
+233-    `for_calculations()`: so it passes exactly the same ticks. The rows of the 5 pm to 6 pm stretches and of the
+234-    Sunday start-up never come through. A calculation must never open a stored file itself."""
+235-    import pyarrow.parquet as pq
+root/swing_lows.py:278:    table = pa.concat_tables([pq.read_table(p, columns=ROW_COLUMNS) for p in tape.stored_row_files(rows_folder, trade_day)])
+root/swing_lows.py:280:    gated = np.fromiter((p for p, _ in tape.rows_for_calculations(rows_folder, trade_day, [])), np.int64)
+root/swing_candidates.py:201:    read = lambda parts, columns: pa.concat_tables([pq.read_table(p, columns=columns) for p in parts])
+root/swing_candidates.py:209:    gated = np.fromiter((p for p, _ in tape.rows_for_calculations(rows_folder, trade_day, [])), np.int64)
+root/swing_candidates.py:459:                taken.append(pq.read_table(p, columns=some).take(pa.array(mine)))
+root/swing_lows.py:278:    table = pa.concat_tables([pq.read_table(p, columns=ROW_COLUMNS) for p in tape.stored_row_files(rows_folder, trade_day)])
+root/swing_lows.py:280:    gated = np.fromiter((p for p, _ in tape.rows_for_calculations(rows_folder, trade_day, [])), np.int64)
+root/swing_turns.py:195:    for position, (received, bid, ask) in tape.rows_for_calculations(rows_folder, trade_day, ["received_time_ns", "best_bid", "best_ask"]):
+tests/root/test_tape.py:124:                 # nor may one open a stored file itself: the stored rows come through tape.rows_for_calculations()
+tests/root/test_tape.py:125:                 'parquet', 'pyarrow', 'read_table', 'stored_row_files', 'glob', 'Path', 'read_text', 'read_bytes')
+tests/root/test_tape.py:131:                           f'tape.for_calculations() or tape.rows_for_calculations()')
+tests/root/test_tape.py:133:    assert 'def for_calculations' in gate and 'def rows_for_calculations' in gate
+tests/root/test_tape.py:138:    """A calculation that reads the stored rows gets them through tape.rows_for_calculations(). For every trade day
+tests/root/test_tape.py:150:        through_rows = [position for position, _ in tape.rows_for_calculations(ROWS / f'rows-{day:%Y%m%d}', day, [])]
+grep: /home/user/markets-data/tasks/family-research-20261022/research-union-current/ROOT_GAMEPLAN_DECISIONS.md: No such file or directory
+2026-12-26 13:35:14 +0000
+########## #9 Bash
+m01_book_before_is_the_moves_own_event 1
+m02_line_at_or_earlier 1
+m03_bids_from_the_wrong_end 1
+m04_slide_turn_changed 1
+m05_only_middle_slides_changed 1
+m06_distance_doubled_for_turns_and_K_levels 1
+m07_still_stood_strict 1
+m07_still_stood_strict 1
+m08_came_after_from_the_begin 1
+m09_turn_carried_over_an_empty_line 1
+m10_undone_only_beyond 1
+m11_no_stop_at_the_halt 1
+m12_fewer_than_K_left_at_zero 1
+m13_depth_wrong_where_no_trade_opens_the_next_event 1
+m14_walk_not_held_against_the_rows 1
+m15_300s_span_is_299 1
+m16_event_end_of_a_print_read_as_the_prints_time 1
+m17_line_together_is_last_not_own 1
+########## #10 Bash
+Command running in background with ID: buovrlaiu. Output is being written to: /tmp/claude-0/-home-user/4aa45238-6909-5e7d-9fbb-11e6786f308f/tasks/buovrlaiu.output. You will be notified when it completes. To check interim output, use Read on that file path.
+Session cwd remains /home/user/markets-data; directory changes made by the backgrounded command do not apply to subsequent commands.
+########## #11 Bash
+./tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md
+664:  45-second refractory gap; horizons 5 to 300 seconds; a 2-tick material move; the top 10 book levels; weeks and days
+2815:    read over the 300 seconds before the move, in 10 bins. The crypto version (`odcore/info_dipole.py`) read
+10849:  BE READ FOR SHAPE: the lead-in runs back up to 5,300 seconds and the run is a sliver; builder 463 has the redraw by message, the same run, the
+11626:THE BIGGER SWINGS, DECIDED (Greg, 2026-12-26): "It's totally fine to get in a little after."; flow over 300 seconds may be tried beside the dipole, under its own name ("You can try for #2"); "Let's figure out a cutoff where we bail on the trade ... We have to watch out for getting out too early if it just dips a little before going up"; then "Go with your recommendations on all three": (1) the bail that closes is the low broken WITH the sellers back in the lines, a second lower low behind 
+11677:- HIS WORD (2026-12-26): "Go". THE DESIGN WAS PUT TO HIM, every part an option the deciders pick from. (a) STEP 6, PART 2: all four starts registered (at the low first, the three that wait beside it), all four bails (the print below the level, the settled quote below the level, his bail 2, his bail 3), the ways out when right (the exit state X-04, the ride exit of BS-04, and one new one that reads price alone: the guard moves up to each dip's low once price makes a new high), the two holds
+########## #12 Bash
+Command running in background with ID: bxxiu97sy. Output is being written to: /tmp/claude-0/-home-user/4aa45238-6909-5e7d-9fbb-11e6786f308f/tasks/bxxiu97sy.output. You will be notified when it completes. To check interim output, use Read on that file path.
+Session cwd remains /home/user/markets-data; directory changes made by the backgrounded command do not apply to subsequent commands.
+########## #13 Bash
+Command running in background with ID: bc1d89ayc. Output is being written to: /tmp/claude-0/-home-user/4aa45238-6909-5e7d-9fbb-11e6786f308f/tasks/bc1d89ayc.output. You will be notified when it completes. To check interim output, use Read on that file path.
+Session cwd remains /home/user/markets-data; directory changes made by the backgrounded command do not apply to subsequent commands.

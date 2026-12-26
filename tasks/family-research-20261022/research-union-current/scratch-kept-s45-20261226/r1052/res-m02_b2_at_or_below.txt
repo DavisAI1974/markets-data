@@ -1,0 +1,39 @@
+..FF..F                                                                  [100%]
+=================================== FAILURES ===================================
+_ test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s _
+tests/root/test_swing_trades.py:186: in test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s
+    assert later("b1", "x3p") and later("bq", "x3q") and later("b2", "b1") and later("b3", "b1") and later("j2", "j1")
+E   AssertionError: assert (True and True and False)
+E    +  where True = <function test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s.<locals>.<lambda> at 0x7f722ee20900>('b1', 'x3p')
+E    +  and   True = <function test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s.<locals>.<lambda> at 0x7f722ee20900>('bq', 'x3q')
+E    +  and   False = <function test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s.<locals>.<lambda> at 0x7f722ee20900>('b2', 'b1')
+_ test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many _
+tests/root/test_swing_trades.py:364: in test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many
+    assert c["j1_spoke"][n] == spoke["j1"] and c["j2_spoke"][n] == spoke["j2"]
+E   AssertionError: assert ('bail 2' == 'the exit state'
+E     
+E     - the exit state
+E     + bail 2)
+_ test_with_the_tape_cut_at_an_events_end_everything_known_up_to_the_cut_is_the_same _
+tests/root/test_swing_trades.py:616: in test_with_the_tape_cut_at_an_events_end_everything_known_up_to_the_cut_is_the_same
+    assert same(f[name], c[name][n]), (n, name, f[name], c[name][n])
+E   AssertionError: (10396, 'b2_by_the_clock_seconds_before_the_tick', None, -6045.835255312)
+E   assert False
+E    +  where False = same(None, -6045.835255312)
+============================= slowest 8 durations ==============================
+17.81s setup    trees/m02_b2_at_or_below/tests/root/test_swing_trades.py::test_every_distinct_start_by_a_plain_pass_over_the_placed_lows_table
+14.16s call     trees/m02_b2_at_or_below/tests/root/test_swing_trades.py::test_the_record_of_the_holds_and_the_ride_exit_by_a_plain_pass_with_the_lines_read_at_each_prints_own_tick
+10.84s call     trees/m02_b2_at_or_below/tests/root/test_swing_trades.py::test_with_the_tape_cut_at_an_events_end_everything_known_up_to_the_cut_is_the_same
+0.67s call     trees/m02_b2_at_or_below/tests/root/test_swing_trades.py::test_every_column_says_when_it_is_known_and_the_counts_are_the_tables_own
+0.30s call     trees/m02_b2_at_or_below/tests/root/test_swing_trades.py::test_every_distinct_start_by_a_plain_pass_over_the_placed_lows_table
+0.03s call     trees/m02_b2_at_or_below/tests/root/test_swing_trades.py::test_the_test_day_is_refused_before_anything_is_read
+0.01s call     trees/m02_b2_at_or_below/tests/root/test_swing_trades.py::test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many
+
+(1 durations < 0.005s hidden.  Use -vv to show these durations.)
+=========================== short test summary info ============================
+FAILED tests/root/test_swing_trades.py::test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s
+FAILED tests/root/test_swing_trades.py::test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many
+FAILED tests/root/test_swing_trades.py::test_with_the_tape_cut_at_an_events_end_everything_known_up_to_the_cut_is_the_same
+3 failed, 4 passed in 44.36s
+PEAK seconds=45.6 mb=1486 rc=1
+EXIT=1

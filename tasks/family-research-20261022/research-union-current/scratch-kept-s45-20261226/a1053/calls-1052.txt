@@ -1,0 +1,291 @@
+--- #1 L12 14:20:09 Bash bg=False res=21121 err=False rts=14:20:10
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans
+cat briefs-s45-20261226/run-1052.md; echo; echo =====HEAD; cat briefs-s45-20261226/head.md; echo; echo ====LIM; cat run-1052.json
+--- #2 L17 14:20:14 Bash bg=False res=1000 err=False rts=14:20:14
+export GIT_OPTIONAL_LOCKS=0
+mkdir -p /home/user/out/r1052 /home/user/tmp-pytest/r1052
+git -C /home/user/Markets show 50c3069:root/swing_trades.py > /home/user/out/r1052/prog.py
+git -C /home/user/Markets show 50c3069:tests/root/test_swing_trades.py > /home/user/out/r1052/check.py
+git -C /home/user/markets-data show acd5f29934da76aa91c8bfafa7dd48de3caf1ba3:tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md > /home/user/out/r1052/page.md
+cd /home/user/out/r1052; wc prog.py check.py page.md
+git -C /home/user/Markets log --oneline -3; git -C /home/user/markets-data log --oneline -3; git -C /home/user/Markets diff --stat 50c3069
+--- #3 L18 14:20:14 Read bg=False res=25989 err=None rts=14:20:14
+{"file_path": "/home/user/out/r1052/page.md"}
+--- #4 L21 14:20:16 Read bg=False res=36185 err=None rts=14:20:16
+{"file_path": "/home/user/out/r1052/prog.py", "limit": 420, "allow_large": true}
+--- #5 L23 14:20:17 Read bg=False res=32226 err=None rts=14:20:17
+{"file_path": "/home/user/out/r1052/prog.py", "offset": 421, "allow_large": true}
+--- #6 L25 14:20:17 Read bg=False res=43580 err=None rts=14:20:17
+{"file_path": "/home/user/out/r1052/check.py", "allow_large": true}
+--- #7 L28 14:20:42 Bash bg=False res=13896 err=False rts=14:20:46
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/Markets
+git status --short | head; for f in swing_lows swing_bails swing_rides swing_candidates swing_turns research_threads; do echo "== $f"; git show 50c3069:root/$f.py > /home/user/out/r1052/dep_$f.py; wc -l /home/user/out/r1052/dep_$f.py; grep -n "^def \|^[A-Z_]* = " /home/user/out/r1052/dep_$f.py; done
+--- #8 L29 14:20:44 Bash bg=False res=4171 err=False rts=14:20:46
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1052
+grep -n "steps_up_so_far\|steps_below_the_high\|the_peak\|after_the_peak\|new_high_of_the_ride\|step_3_direction\|print_is\|tape_trades_riding\|steps_still_to_come\|seconds_to_the_low_breaking" dep_swing_rides.py
+--- #9 L30 14:20:46 Bash bg=False res=2483 err=True rts=14:20:46
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1052
+cat /home/user/out/bin/peak; ls -la /home/user/out/swing-trades/try/ /home/user/out/swing-trades/try/20231002; tail -5 /home/user/out/swing-trades/try/check2-20231002.txt; ls /home/user/out/rows; free -m | head -2; ls /home/user/Markets/tests/root/conftest.py /home/user/Markets/tests/conftest.py /home/user/Markets/conftest.py /home/user/Markets/pytest.ini /home/user/Markets/pyproject.toml 2>&1
+--- #10 L35 14:20:48 Bash bg=False res=27862 err=False rts=14:20:53
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1052
+sed -n '270,508p' dep_swing_lows.py; echo ------BAILS; sed -n '227,268p' dep_swing_bails.py; sed -n 290,418p dep_swing_bails.py
+--- #11 L36 14:20:50 Bash bg=False res=14105 err=False rts=14:20:53
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1052
+sed -n '142,190p' dep_research_threads.py; echo -----TURNS; sed -n 157,205p dep_swing_turns.py; echo ----RIDES; sed -n 121,166p dep_swing_rides.py; echo ---CAND; sed -n 233,280p dep_swing_candidates.py; grep -n "stands" dep_swing_candidates.py | head -20
+git -C /home/user/Markets grep -n "exhaustion_20s" 50c3069 -- root/ | grep -v "50c3069:root/swing\|research_threads" | cut -c1-260
+--- #12 L37 14:20:53 Bash bg=False res=9133 err=False rts=14:20:53
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/Markets
+git show 50c3069:root/look_ahead.py | grep -n "_tenths\|TENTHS" ; git show 50c3069:root/look_ahead.py | grep -n -A14 "def _tenths"; git grep -n "def stored\b\|def table\b" 50c3069 -- root/leg_renders.py; git show 50c3069:root/leg_renders.py | grep -n -A32 "^def stored"; git show 50c3069:root/tape.py | grep -n -A40 "def rows_for_calculations"
+cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/reviews-20261124; ls | grep -E "104[89]"; grep -n "R1\|R2\|R3" REVIEW_RUN_1049*
+--- #13 L42 14:22:00 Bash bg=False res=621 err=False rts=14:23:21
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1052
+cat > setup.py <<'E'
+import subprocess, shutil, pathlib
+B=pathlib.Path('/home/user/out/r1052/trees'); B.mkdir(exist_ok=True)
+base=B/'m00_unchanged'; base.mkdir(exist_ok=True)
+p1=subprocess.run(['git','-C','/home/user/Markets','archive','50c3069','root','crypto_ng','tests/root/test_swing_trades.py'],stdout=subprocess.PIPE,check=True)
+subprocess.run(['tar','x','-C',str(base)],input=p1.stdout,check=True)
+src=(base/'root/swing_trades.py').read_text()
+M={
+'m01_x1_from_the_origins_own_tick':[('int(np.searchsorted(w["exit"], origin, "right"))','int(np.searchsorted(w["exit"], origin, "left"))')],
+'m02_b2_at_or_below':[('int(np.searchsorted(w["back"], origin, "right")), lambda v: v < level)','int(np.searchsorted(w["back"], origin, "right")), lambda v: v <= level)')],
+'m03_guard_moves_without_a_dip':[('            state[1], state[2] = v, None\n','            elif state[2] is None and state[1] > state[0]:\n                state[0], state[3] = state[1], state[3] + 1\n            state[1], state[2] = v, None\n')],
+'m04_handover_at_or_before':[('tick_of[x] < with_row)','tick_of[x] <= with_row)')],
+'m05_b3_from_the_print_bail_itself':[('int(w["after"][int(w["up"][u]) - 1])','int(w["after"][j1])')],
+'m06_x2_half_or_more':[('(2 * piece < highest + level)','(2 * piece <= highest + level)')],
+'m07_holds_sides_not_turned':[('turn = np.where(own_way, 1, -1)','turn = np.where(own_way, 1, 1)')],
+'m08_tie_given_to_one':[('return tick, " and ".join(SPOKE[x] for x in names if tick_of[x] == tick)','return tick, [SPOKE[x] for x in names if tick_of[x] == tick][0]')],
+'m09_own_quote_at_the_closing_tick':[('moved = change(own[settled], own[e])','moved = change(own[settled], w["own_on_row"][tick])')],
+'m10_x3q_not_read_at_the_origin':[('if own[settled] < state[0]:','if False:')],
+'m11_x3q_guard_before_the_events_own_prints':[('        while j < n and eop[j] == e:                        #','        held_guard = state[0]\n        while j < n and eop[j] == e:                        #'),('if by_quote is None and own[e] < state[0]:','if by_quote is None and own[e] < held_guard:')],
+'m12_x2_without_a_way_up':[(' & (highest > level)','')],
+'m13_a8_break_at_the_print_not_counted':[('np.searchsorted(w["low_broke"], at, "right")','np.searchsorted(w["low_broke"], at, "left")')],
+'m14_origin_lines_read_one_tick_later':[('origin_line20=STANDS[int(w["s20"][origin])], origin_line60=STANDS[int(w["s60"][origin])]','origin_line20=STANDS[int(w["s20"][min(origin + 1, len(w["s20"]) - 1)])], origin_line60=STANDS[int(w["s60"][min(origin + 1, len(w["s60"]) - 1)])]')],
+'m15_clock_of_b2_wrong_on_the_four_other_kinds':[('f["b2_by_the_clock_received_ns"] = moment','moment = moment if prefix == "at_the_low" or tick_of["b2"] is None else int(received[tick_of["b2"]])\n            f["b2_by_the_clock_received_ns"] = moment')],
+'m16_origin_columns_said_known_at_the_start':[('said the same way", AT_THE_ORIGIN_KNOWN)','said the same way", AT_THE_START)'),('the best bid at the origin, dollars (empty: none)", AT_THE_ORIGIN_KNOWN)','the best bid at the origin, dollars (empty: none)", AT_THE_START)')],
+'m17_came_read_as_the_pages_shorthand':[('came = ~rides["the_peak"].astype(bool) & ~rides','came = ~rides')],
+}
+for name,ch in M.items():
+    d=B/name
+    if d.exists(): shutil.rmtree(d)
+    shutil.copytree(base,d)
+    t=src
+    for a,b in ch:
+        assert t.count(a)==1,(name,t.count(a),a)
+        t=t.replace(a,b)
+    (d/'root/swing_trades.py').write_text(t)
+    compile(t,name,'exec')
+    print(name,'ok')
+E
+cat > runone.sh <<'E'
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1052
+for t in "$@"; do
+ cd /home/user/out/r1052/trees/$t && RESEARCH_DAY=20231002 WALK_ONE_LINE_IN=10 PYTHONDONTWRITEBYTECODE=1 flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 -m pytest -p no:cacheprovider tests/root/test_swing_trades.py -q --tb=short --durations=8 --basetemp=$TMPDIR/$t > /home/user/out/r1052/res-$t.txt 2>&1
+ echo "EXIT=$?" >> /home/user/out/r1052/res-$t.txt
+ rm -rf $TMPDIR/$t
+done
+E
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 setup.py
+--- #14 L45 14:23:26 Bash bg=True res=256 err=False rts=14:23:33
+bash /home/user/out/r1052/runone.sh m00_unchanged
+--- #15 L46 14:23:28 Bash bg=True res=389 err=False rts=14:23:33
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1052/trees/m00_unchanged
+for d in 20231003 20231017; do PYTHONDONTWRITEBYTECODE=1 flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 -m root.swing_trades $d --rows /home/user/out/rows/$d --out /home/user/out/r1052/$d > /home/user/out/r1052/make-$d.txt 2>&1; echo "EXIT=$?" >> /home/user/out/r1052/make-$d.txt; done
+--- #16 L47 14:23:30 Bash bg=False res=26057 err=False rts=14:23:33
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45; ls -R . | head -30
+grep -rhoE '"(exact_claim|claim|falsifier|statement|text)": "[^"]*"' claim-files | cut -c1-1400 | head -40
+cat /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/reviews-20261124/REVIEW_RUN_1049*
+--- #17 L48 14:23:31 Bash bg=False res=2860 err=False rts=14:23:33
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/paper-trading-platform && grep -rn "exhaustion_20s\|research_columns" --include=*.py . | grep -v tests | cut -c1-220 | head -20
+sed -n 95,115p <(git -C /home/user/Markets show 50c3069:root/research_columns.py)
+grep -n "^- \*\*BS-04\|^- \*\*BS-05\|^- \*\*BS-06\|^- \*\*X-04\|BS-06" /home/user/markets-data/tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md | cut -c1-200
+--- #18 L54 14:24:09 Bash bg=True res=256 err=False rts=14:24:14
+cat > /home/user/out/r1052/look.py <<'E'
+import sys, json, numpy as np, pandas as pd, pyarrow.parquet as pq, collections
+D=sys.argv[1]; P=sys.argv[2]; R=f'/home/user/out/rows/{D}'
+rec=json.load(open(f'{P}/SWING-TRADES-{D}.json'))
+t=pq.read_table(f'{P}/research-swing-trades-{D}.parquet').to_pandas()
+low=pq.read_table(f'{R}/afterwards/swing-lows/research-swing-lows-{D}.parquet',columns=['low_line','direction','print_position_on_tape']).to_pandas()
+s3=pq.read_table(f'{R}/afterwards/swing-candidates/research-swing-candidates-{D}.parquet',columns=['candidate','direction','print_position_on_tape']).to_pandas()
+s5=pq.read_table(f'{R}/afterwards/swing-bails/research-swing-bails-{D}.parquet',columns=['candidate','bail2_fired','bail2_received_ns','bail3_fired','bail3_print_position_on_tape','print_position_on_tape','direction']).to_pandas()
+n=len(low)
+print('DAY',D,'lines',len(t),'lows',n)
+for nm,x in(('step3',s3),('step5',s5)): print(nm,'first lines are the lows in order:',bool((x.direction[:n].values==low.direction.values).all() and (x.print_position_on_tape[:n].values==low.print_position_on_tape.values).all()), 'later lines a new price:',int((x.candidate[n:]=='a new price').sum()))
+al=t[t.no_start==''].copy()
+# all kinds against step 5 by the valley's own low
+key={(a,b):i for i,(a,b) in enumerate(zip(low.print_position_on_tape,low.direction))}
+bad3=badc=miss=0; hit=0
+for r in al.itertuples():
+    i=r.earliest_low_line if r.kind in('at the low','above','higher, under the low') else key.get((r.first_seen_position_on_tape,r.direction))
+    if i is None: miss+=1; continue
+    hit+=1
+    e3=s5.bail3_print_position_on_tape[i] if s5.bail3_fired[i] else None
+    ec=s5.bail2_received_ns[i] if s5.bail2_fired[i] else None
+    a=r.b3_print_position_on_tape; b=t.b2_by_the_clock_received_ns
+    if (e3 is None)!=bool(pd.isna(a)) or (e3 is not None and int(e3)!=int(a)): bad3+=1
+print('b3 every kind against step 5 by the valley: held',hit,'differ',bad3,'no valley line',miss)
+tab=pq.read_table(f'{P}/research-swing-trades-{D}.parquet',columns=['b2_by_the_clock_received_ns','no_start','kind','earliest_low_line','first_seen_position_on_tape','direction']).to_pylist()
+ns=pq.read_table(f'{R}/afterwards/swing-bails/research-swing-bails-{D}.parquet',columns=['bail2_received_ns']).to_pydict()['bail2_received_ns']
+for r in tab:
+    if r['no_start']: continue
+    i=r['earliest_low_line'] if r['kind'] in('at the low','above','higher, under the low') else key[(r['first_seen_position_on_tape'],r['direction'])]
+    e=ns[i] if s5.bail2_fired[i] else None
+    if e!=r['b2_by_the_clock_received_ns']: badc+=1
+print('b2 by the clock every kind against step 5: differ',badc)
+W=['b1','bq','b2','b3','x1','x2','x3p','x3q','j1','j2']
+for d in('up','down'):
+  own,oth=('origin_best_bid','origin_best_ask') if d=='up' else ('origin_best_ask','origin_best_bid')
+  for k in t.kind.unique():
+    a=al[(al.direction==d)&(al.kind==k)]; c=t[(t.direction==d)&(t.kind==k)]
+    gap=((a.origin_best_ask-a.origin_best_bid)*1000).round()
+    x=((a.origin_line20=='against the trade')&(a.origin_line60=='with the trade'))
+    both=(a.x1_ticks_from_the_origin==1)
+    print(f'\n== {D} {d} | {k}: starts {len(c)} lows {c.lows_it_stands_for.sum()} most lows on one {c.lows_it_stands_for.max()} no_start {len(c)-len(a)}; origin: gap tenths {np.nanpercentile(gap,[0,10,50,90,100])} no own q {int(a[own].isna().sum())} no other {int(a[oth].isna().sum())}; dipole with {int(a.dipole_with_at_the_origin.sum())}; x1 state already stood {int(x.sum())}; x1 at the very next tick {int(both.sum())}; start already guard moved at x3q origin {int(((a.x3q=="closed at the origin")&(a.x3q_guard_moves>0)).sum())}; share print w other kinds {int((a.other_kinds_at_this_print_side_and_bail_level!="").sum())}')
+    for w in W:
+      e=a[w].value_counts(); s=a[a[w]=='closed']; q=s[f'{w}_own_quote_steps_from_the_origin']; g=gap[s.index]
+      res=s[f'{w}_result'].value_counts()
+      print(f"  {w:4} closed {len(s)} origin {int(e.get('closed at the origin',0))} nolife {int(a[w].str.startswith('no life').sum())} open {int(e.get('open at the end of the trade day',0))} | above {res.get('above',0)} same {res.get('unchanged',0)} below {res.get('below',0)} noq {res.get('no own-side quote',0)} | above more than the gap {int((q>g).sum())} | distinct closing ticks {s[f'{w}_position_on_tape'].nunique()} | median s {s[f'{w}_seconds_from_the_origin'].median():.2f} max s {s[f'{w}_seconds_from_the_origin'].max():.0f} | within the same ns {int((s[f'{w}_seconds_from_the_origin']==0).sum())}")
+    j=rec['counts'][d][k]['j1_and_the_handover']; print('  j1/j2',j, 'j1 spoke',dict(a.j1_spoke.value_counts()),'j2',dict(a.j2_spoke.value_counts()))
+    tie=a[(a.b3_position_on_tape==a.dipole_first_with_position_on_tape)&a.b3_position_on_tape.notna()]
+    print('  b3 at the very tick the dipole comes over',len(tie),'| guard moved before x3p close',int(((a.x3p=='closed')&(a.x3p_guard_moves>0)).sum()),'x3q',int(((a.x3q=='closed')&(a.x3q_guard_moves>0)).sum()),'| x2_then',dict(a.x2_then.value_counts()), '| clock earlier than tick',int((a.b2_by_the_clock_seconds_before_the_tick>0).sum()),'clock filled tick open',int((a.b2_by_the_clock_received_ns.notna()&(a.b2=='open at the end of the trade day')).sum()))
+def show(x,ind=0):
+    for k,v in x.items():
+        if isinstance(v,dict) and 'lines' in v: print(' '*ind,k,{a:b for a,b in v.items() if not isinstance(b,(dict,list))}); show({a:b for a,b in v.items() if isinstance(b,dict)},ind+2)
+        elif isinstance(v,dict) and k in('at a print below the ride\'s high so far','the_lower_prints_only'): print(' '*ind,k); show(v,ind+2)
+for d in('up','down'):
+    h=rec['the_record_of_the_holds_and_the_ride_exit'][d]
+    print('\nHOLDS',D,d,'lines',h['lines'])
+    for k,v in h.items():
+        if k=='lines': continue
+        print(' ',k,{a:b for a,b in v.items() if not isinstance(b,(dict,list))})
+        if k.startswith('at a new high'):
+            for a,b in v['by_the_two_lines'].items(): print('     ',a,b)
+txt=json.dumps({k:v for k,v in rec.items() if k!='columns'})+json.dumps(rec['columns'])
+import re
+for w in ('win','lose','profit','loss','good','bad','better','best way','fail','right','wrong','succe','P&L','result'): print('word',w,len(re.findall(r'\b'+w,txt,re.I)), [txt[max(0,m.start()-40):m.end()+30] for m in list(re.finditer(r'\b'+w,txt,re.I))[:3]] if w!='result' else '')
+E
+cat > /home/user/out/r1052/looks.sh <<'E'
+export GIT_OPTIONAL_LOCKS=0
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 /home/user/out/r1052/look.py 20231002 /home/user/out/swing-trades/try/20231002 > /home/user/out/r1052/look-20231002.txt 2>&1; echo "EXIT=$?" >> /home/user/out/r1052/look-20231002.txt
+E
+bash /home/user/out/r1052/looks.sh
+--- #19 L55 14:24:10 Bash bg=True res=256 err=False rts=14:24:14
+bash /home/user/out/r1052/runone.sh m01_x1_from_the_origins_own_tick m02_b2_at_or_below m03_guard_moves_without_a_dip
+--- #20 L56 14:24:11 Bash bg=True res=256 err=False rts=14:24:14
+bash /home/user/out/r1052/runone.sh m04_handover_at_or_before m05_b3_from_the_print_bail_itself m06_x2_half_or_more
+--- #21 L57 14:24:12 Bash bg=True res=256 err=False rts=14:24:14
+bash /home/user/out/r1052/runone.sh m07_holds_sides_not_turned m08_tie_given_to_one m09_own_quote_at_the_closing_tick
+--- #22 L58 14:24:13 Bash bg=True res=256 err=False rts=14:24:14
+bash /home/user/out/r1052/runone.sh m10_x3q_not_read_at_the_origin m11_x3q_guard_before_the_events_own_prints m12_x2_without_a_way_up m13_a8_break_at_the_print_not_counted
+--- #23 L59 14:24:14 Bash bg=True res=256 err=False rts=14:24:14
+bash /home/user/out/r1052/runone.sh m14_origin_lines_read_one_tick_later m15_clock_of_b2_wrong_on_the_four_other_kinds m16_origin_columns_said_known_at_the_start m17_came_read_as_the_pages_shorthand
+--- #24 L70 14:27:19 Bash bg=False res=1466 err=False rts=14:27:19
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1052/res-m00_unchanged.txt; ls /home/user/Markets/root | head -3; git -C /home/user/Markets diff --stat 50c3069 -- root/swing_trades.py tests/root/test_swing_trades.py
+--- #25 L74 14:27:37 Bash bg=False res=2171 err=False rts=14:27:37
+cat /home/user/out/r1052/look-20231002.txt
+--- #26 L76 14:27:39 Read bg=False res=35868 err=None rts=14:27:39
+{"file_path": "/home/user/out/r1052/look-20231002.txt", "allow_large": true}
+--- #27 L79 14:28:00 Bash bg=False res=422 err=False rts=14:28:00
+cat > /home/user/out/r1052/look2.py <<'E'
+import sys, numpy as np, pandas as pd, pyarrow.parquet as pq
+for D,P in (('20231002','/home/user/out/swing-trades/try/20231002'),('20231003','/home/user/out/r1052/20231003'),('20231017','/home/user/out/r1052/20231017')):
+    R=f'/home/user/out/rows/{D}'
+    t=pq.read_table(f'{P}/research-swing-trades-{D}.parquet').to_pandas(); a=t[t.no_start=='']
+    print('\nDAY',D)
+    # events that move the guard inside the start's own event
+    tr=pq.read_table(f'{R}/crypto-ng-tick/crypto-ng-tick-tape-trades-{D}.parquet',columns=['position_on_tape','price']).to_pandas()
+    pos=tr.position_on_tape.values; q=np.round(tr.price.values*1000).astype(int)
+    mv=0; more=0; dips=0
+    for p,o,lev,d in zip(a.start_print_number.values,a.origin_position_on_tape.values,a.bail_level_price.values,a.direction.values):
+        e=np.searchsorted(pos,o,'right')
+        if e>p+1:
+            more+=1; sd=1 if d=='up' else -1; v=sd*q[p:e]; h=v[0]; dip=None; g=sd*round(lev*1000)
+            for x in v[1:]:
+                if x>h:
+                    if dip is not None and dip>g: mv+=1; break
+                    h=x; dip=None
+                elif x<h: dip=x if dip is None else min(dip,x)
+            if dip is not None: dips+=1
+    print('starts with more prints in their own event',more,'of them guard moved there',mv,'a dip standing at the origin',dips)
+    for d in('up','down'):
+        for k in a.kind.unique():
+            m=a[(a.direction==d)&(a.kind==k)]; nl=m.bq.str.startswith('no life')
+            f=lambda x:tuple(int((x==w).sum()) for w in('above','unchanged','below'))
+            vc=m.x1_position_on_tape.value_counts()
+            print(d,k,'| J1 above/same/below no life',f(m[nl].j1_result),'with life',f(m[~nl].j1_result),'| X1 no life',f(m[nl].x1_result),'with life',f(m[~nl].x1_result),'| starts on one X1 close, most',int(vc.max()),'| X1 other quote above/below',int((m.x1_other_quote_steps_from_the_origin>0).sum()),int((m.x1_other_quote_steps_from_the_origin<0).sum()),'| level words',dict(m.low_level_at_the_event_end.value_counts()) if k=='at the low' else '', '| X1 closes inside an event (tick not its end)',int((m.x1_position_on_tape!=m.x1_event_end_position_on_tape).sum()))
+    s3=pq.read_table(f'{R}/afterwards/swing-candidates/research-swing-candidates-{D}.parquet',columns=['print_position_on_tape','direction','line20_stands','line60_stands']).to_pandas()
+    r=pq.read_table(f'{R}/afterwards/swing-rides/research-swing-rides-{D}.parquet',columns=['direction','swing','print_position_on_tape','step_3_direction','new_high_of_the_ride','steps_below_the_high_so_far','steps_up_so_far','the_peak','after_the_peak','print_is']).to_pandas()
+    j=r.merge(s3,left_on=['print_position_on_tape','step_3_direction'],right_on=['print_position_on_tape','direction'],suffixes=('','_3'),how='left')
+    own=j.step_3_direction==j.direction
+    A={'on this side':1,'on the other side':-1,'at zero or empty':0}
+    l20=j.line20_stands.map(A)*np.where(own,1,-1); l60=j.line60_stands.map(A)*np.where(own,1,-1)
+    dn,up=j.steps_below_the_high_so_far,j.steps_up_so_far
+    H={'H1':j.new_high_of_the_ride&(l20==-1)&(l60==-1),'H2':(dn>0)&(l20==1)&(dn<=up),'X2':(dn>0)&(l20==-1)&(l60==-1)&(dn>up)}
+    for d in('up','down'):
+        for n,h in H.items():
+            x=j[h&(j.direction==d)]; pc=x.swing.value_counts()
+            print(' ',d,n,'lines',len(x),'distinct prints',x.print_position_on_tape.nunique(),'swings',x.swing.nunique(),'most swings on one print',int(x.print_position_on_tape.value_counts().max()),'lines of the ten longest swings',int(pc.head(10).sum()), '| the peak itself among them',int(x.the_peak.sum()))
+E
+echo ok; ls /home/user/out/r1052/res-* /home/user/out/r1052/make*
+--- #28 L83 14:34:32 Bash bg=True res=443 err=False rts=14:34:32
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1052; L="flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3"
+for d in 20231003 20231017; do $L look.py $d /home/user/out/r1052/$d > look-$d.txt 2>&1; echo "EXIT=$?" >> look-$d.txt; done
+$L look2.py > look2.txt 2>&1; echo "EXIT=$?" >> look2.txt
+--- #29 L84 14:34:32 Bash bg=False res=484 err=False rts=14:34:32
+cat /home/user/out/r1052/make-20231003.txt /home/user/out/r1052/make-20231017.txt
+--- #30 L89 14:41:08 Bash bg=False res=2038 err=False rts=14:41:08
+cd /home/user/out/r1052; for f in res-m01* res-m02* res-m03*; do echo "## $f"; grep -E "^(FAILED|ERROR|E  )|passed|failed|EXIT|PEAK" $f | cut -c1-330; done
+--- #31 L100 14:47:04 Bash bg=False res=4242 err=False rts=14:47:04
+cd /home/user/out/r1052; for f in res-m04* res-m05* res-m06* res-m07* res-m08* res-m09* res-m10* res-m11* res-m12* res-m13*; do echo "## $f"; grep -E "^(FAILED|ERROR|E  )|passed|failed|EXIT" $f | cut -c1-260; done
+--- #32 L107 14:49:01 Bash bg=True res=443 err=False rts=14:49:02
+cat > /home/user/out/r1052/look3.py <<'E'
+import pandas as pd, numpy as np, pyarrow.parquet as pq
+for D,P in (('20231002','/home/user/out/swing-trades/try/20231002'),('20231003','/home/user/out/r1052/20231003'),('20231017','/home/user/out/r1052/20231017')):
+    C=[f'{x}_position_on_tape' for x in('b1','bq','b2','b3','x1','x2','x3p','x3q','j1','j2')]
+    t=pq.read_table(f'{P}/research-swing-trades-{D}.parquet',columns=C+['no_start','kind','direction','dipole_first_with_position_on_tape','origin_position_on_tape','start_print_position_on_tape','j1_spoke','j2_spoke','lows_it_stands_for']).to_pandas()
+    a=t[t.no_start=='']; I=np.inf
+    g=lambda c:a[c+'_position_on_tape'].fillna(I)
+    w=a.dipole_first_with_position_on_tape.fillna(I)
+    b=np.minimum(g('b2').where(g('b2')<w,I),g('b3').where(g('b3')<w,I)); want=b.where(b<I,g('x1'))
+    b_=np.minimum(g('b2').where(g('b2')<=w,I),g('b3').where(g('b3')<=w,I)); alt=b_.where(b_<I,g('x1'))
+    tie=(g('b3')==w)&(w<I)
+    print(D,'alive',len(a),'J2 not what strictly before gives',int((want!=g('j2')).sum()),'J1 not the first of three',int((np.minimum(np.minimum(g('b2'),g('b3')),g('x1'))!=g('j1')).sum()),'at or before would differ',int((alt!=want).sum()),'b3 at the coming over',int(tie.sum()),'their lines',list(a.index[tie]),'their place in the one in ten',[int((t.loc[:i][(t.kind==t.kind[i])&(t.direction==t.direction[i])]).shape[0]%10) for i in a.index[tie]],'origin row is not the start print',int((a.origin_position_on_tape!=a.start_print_position_on_tape).sum()))
+E
+cd /home/user/out/r1052; flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 look3.py > look3.txt 2>&1; echo "EXIT=$?" >> look3.txt
+--- #33 L108 14:49:02 Bash bg=False res=1218 err=False rts=14:49:02
+cd /home/user/out/r1052; for f in res-m14* res-m15* res-m16* res-m17*; do echo "## $f"; grep -E "^(FAILED|ERROR|E  )|passed|failed|EXIT" $f | cut -c1-260; done
+--- #34 L113 14:49:05 Bash bg=False res=1834 err=False rts=14:49:05
+cd /home/user/out/r1052; cat look2.txt; for d in 20231003 20231017; do echo; echo "#### $d"; grep -vE "^word|the 20-second line .*the dipole" look-$d.txt | grep -E "^DAY|step|b3 every|b2 by|^==|  (b1|bq|b2|b3|x1|j1|j2) |tie|very tick|j1/j2|H1|H2|X2|EXIT" | sed -E 's/np.int64\(([0-9]+)\)/\1/g' | grep -vE "^  (b1|b2|b3) " ; done
+--- #35 L116 14:49:07 Bash bg=False res=10865 err=False rts=14:49:09
+cd /home/user/out/r1052; cat look3.txt; grep -vE "^(up|down) " look2.txt; echo; grep -E "^DAY|^up|^down" look2.txt | sed -E 's/np.int64\(([0-9]+)\)/\1/g; s/\| level words  \|/|/' | tail -n +12
+--- #36 L117 14:49:09 Bash bg=False res=23664 err=False rts=14:49:09
+cd /home/user/out/r1052; for d in 20231003 20231017; do echo "#### $d"; grep -E "^DAY|^step|b3 every|b2 by|^==|^  (bq|x1|x2|j1|j2) |very tick|EXIT" look-$d.txt | sed -E 's/np.int64\(([0-9]+)\)/\1/g; s/within the same/same/; s/share print w other kinds.*//; s/start already guard moved at x3q origin/guard/; s/\| x2_then.*//; s/ origin 0 nolife 0//' ; done
+--- #37 L121 14:49:34 Bash bg=False res=10434 err=False rts=14:49:38
+cd /home/user/out/r1052; python3 - <<'E'
+s=open('look2.py').read()
+a="columns=['print_position_on_tape','direction','line20_stands','line60_stands']).to_pandas()"
+assert s.count(a)==1
+s=s.replace(a,"columns=['candidate','print_position_on_tape','direction','line20_stands','line60_stands']).to_pandas(); s3=s3[s3.candidate=='a new price']")
+s=s.replace("(d,'most","(d,'most")
+i=s.index("    # events that move"); k=s.index("    s3=pq")
+open('look4.py','w').write(s[:i]+s[k:].replace("'| the peak itself among them',int(x.the_peak.sum())","'| shares, came first:',int((~x.the_peak&~x.after_the_peak).sum()),'distinct prints that came',x[~x.the_peak&~x.after_the_peak].print_position_on_tape.nunique(),'distinct prints that did not',x[x.the_peak|x.after_the_peak].print_position_on_tape.nunique()"))
+E
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 look4.py > look4.txt 2>&1; echo "EXIT=$?" >> look4.txt; cat look4.txt
+for d in 20231002 20231003 20231017; do grep -E "^HOLDS|  H1|  H2|  X2|dipole with the ride \{|dipole against the ride \{" look-$d.txt | grep -E "HOLDS|H1|H2|X2|line with the ride; the dipole with|line against the ride; the dipole against"| cut -c1-230; done
+grep -n "same price as the print before\|H2" prog.py | head; git -C /home/user/Markets status --short; git -C /home/user/markets-data status --short | head -3
+--- #38 L124 14:50:29 SubagentHandback bg=False res=61 err=None rts=14:50:29
+chars 15067

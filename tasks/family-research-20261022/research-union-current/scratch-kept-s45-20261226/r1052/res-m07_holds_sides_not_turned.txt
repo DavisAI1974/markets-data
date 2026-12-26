@@ -1,0 +1,30 @@
+.....F.                                                                  [100%]
+=================================== FAILURES ===================================
+_ test_the_record_of_the_holds_and_the_ride_exit_by_a_plain_pass_with_the_lines_read_at_each_prints_own_tick _
+tests/root/test_swing_trades.py:546: in test_the_record_of_the_holds_and_the_ride_exit_by_a_plain_pass_with_the_lines_read_at_each_prints_own_tick
+    held(rec["at a new high of the ride"]["by_the_two_lines"][cell], (direction, "new", cell))
+tests/root/test_swing_trades.py:538: in held
+    assert {k: rec[k] for k in ("lines",) + names} == followed(key), key
+E   AssertionError: ('up', 'new', 'the 20-second line with the ride; the dipole with the ride')
+E   assert {'lines': 220...day's end": 0} == {'lines': 100...day's end": 0}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'lines': 2200} != {'lines': 10090}
+E     {'the low broke first': 729} != {'the low broke first': 1568}
+E     {'a new high of the ride came': 1471} != {'a new high of the ride came': 8522}
+E     Use -v to get more diff
+============================= slowest 8 durations ==============================
+59.38s call     trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many
+17.52s setup    trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_every_distinct_start_by_a_plain_pass_over_the_placed_lows_table
+13.20s call     trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_the_record_of_the_holds_and_the_ride_exit_by_a_plain_pass_with_the_lines_read_at_each_prints_own_tick
+11.55s call     trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_with_the_tape_cut_at_an_events_end_everything_known_up_to_the_cut_is_the_same
+0.66s call     trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_every_column_says_when_it_is_known_and_the_counts_are_the_tables_own
+0.29s call     trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_every_distinct_start_by_a_plain_pass_over_the_placed_lows_table
+0.14s call     trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s
+0.03s call     trees/m07_holds_sides_not_turned/tests/root/test_swing_trades.py::test_the_test_day_is_refused_before_anything_is_read
+=========================== short test summary info ============================
+FAILED tests/root/test_swing_trades.py::test_the_record_of_the_holds_and_the_ride_exit_by_a_plain_pass_with_the_lines_read_at_each_prints_own_tick
+1 failed, 6 passed in 103.36s (0:01:43)
+PEAK seconds=104.1 mb=1788 rc=1
+EXIT=1

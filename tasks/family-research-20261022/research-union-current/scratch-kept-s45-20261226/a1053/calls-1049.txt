@@ -1,0 +1,59 @@
+--- #1 L14 13:07:13 Bash bg=False res=9914 err=False rts=13:07:13
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/briefs-s45-20261226; cat run-1049.md; ls
+--- #2 L19 13:07:15 Bash bg=False res=10560 err=False rts=13:07:20
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans; cat briefs-s45-20261226/head.md run-1049.json; git log --oneline -3; git -C /home/user/Markets log --oneline -1; cd ../..; git status --short . | head; git diff --stat ada92f6b -- the-bigger-swings-step-6-part-2-s45 | cat
+--- #3 L20 13:07:16 Bash bg=False res=22501 err=False rts=13:07:20
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current; f=the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md; wc $f; cat -n $f | head -c 28000
+--- #4 L21 13:07:17 Bash bg=False res=31 err=False rts=13:07:20
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current; f=the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md; cat -n $f | tail -c +28001 | head -c 28000
+--- #5 L22 13:07:19 Bash bg=False res=24116 err=False rts=13:07:20
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current; f=paper-trading-20261123/reviews-20261124/REVIEW_RUN_1048_THE_BIGGER_SWINGS_STEP_6_PART_2_THE_CLAIMS_AND_THE_OPTIONS_PAGE.md; wc $f; cat -n $f | head -c 29000
+--- #6 L23 13:07:20 Bash bg=False res=31 err=False rts=13:07:20
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current; f=paper-trading-20261123/reviews-20261124/REVIEW_RUN_1048_THE_BIGGER_SWINGS_STEP_6_PART_2_THE_CLAIMS_AND_THE_OPTIONS_PAGE.md; cat -n $f | tail -c +29001 | head -c 29500
+--- #7 L30 13:07:22 Bash bg=False res=18640 err=False rts=13:07:26
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45; wc make_claims.py; cat -n make_claims.py | head -n 150
+--- #8 L31 13:07:23 Bash bg=False res=20397 err=False rts=13:07:26
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45; cat -n make_claims.py | tail -n +151
+--- #9 L32 13:07:24 Bash bg=False res=10857 err=False rts=13:07:26
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/architect-options-20261226; cat -n ARCHITECT_OPTIONS_ADDENDUM_1.md | sed -n 1,50p; echo ------; tail -n 14 READ-FIRST.md; cd ..; sha256sum the-bigger-swings-step-6-part-2-s45/THE_OPTIONS*.md; git status --short . | head; git log --oneline -1 -- the-bigger-swings-step-6-part-2-s45
+--- #10 L33 13:07:26 Bash bg=False res=8977 err=False rts=13:07:26
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/Markets; sed -n '1,60p;95,112p' root/research_columns.py | cat -n; echo =====closing; sed -n '96,112p;211,238p' tools/decider/closing_pieces.py; echo ====rowdec; sed -n '231,252p' tools/decider/row_deciders.py
+--- #11 L34 13:07:26 Bash bg=False res=21067 err=False rts=13:07:26
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/Markets; wc root/swing_rides.py root/swing_bails.py root/swing_lows.py; cat -n root/swing_rides.py | head -c 29000
+--- #12 L41 13:08:45 Bash bg=False res=16402 err=False rts=13:08:53
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/Markets; grep -n -A22 "^def standing" root/research_threads.py; echo ====bails; sed -n '1,60p' root/swing_bails.py; echo ...; sed -n '225,380p' root/swing_bails.py
+--- #13 L42 13:08:46 Bash bg=False res=15606 err=False rts=13:08:53
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/Markets; grep -n "line20_stands\|line60_stands\|_stands\|candidate_line\|tape_speed\|prints_last" root/swing_candidates.py | cut -c1-420; echo ====lows; sed -n '1,175p' root/swing_lows.py
+--- #14 L43 13:08:46 Bash bg=False res=10211 err=False rts=13:08:53
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/Markets; cat -n root/swing_lows.py | sed -n '300,440p'
+--- #15 L44 13:08:47 Bash bg=False res=24880 err=False rts=13:08:53
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current; cat -n ALL_RESEARCH_IN_ONE_PLACE.md | sed -n '1241,1387p'
+--- #16 L45 13:08:48 Bash bg=False res=24780 err=False rts=13:08:53
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current; cat -n ALL_RESEARCH_IN_ONE_PLACE.md | sed -n '1388,1530p'
+--- #17 L46 13:08:49 Bash bg=False res=21091 err=False rts=13:08:53
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current; cat -n ALL_RESEARCH_IN_ONE_PLACE.md | sed -n '1531,1650p'
+--- #18 L47 13:08:53 Bash bg=False res=1254 err=False rts=13:08:54
+export GIT_OPTIONAL_LOCKS=0; mkdir -p /home/user/out/r1049 /home/user/tmp-pytest/r1049; cat > /home/user/out/r1049/quotes.py <<'E'
+import json,glob,hashlib,subprocess
+D="/home/user/markets-data"; F=D+"/tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/claim-files/"
+n=q=bad=0
+for f in sorted(glob.glob(F+"*.json")):
+    c=json.load(open(f)); n+=1
+    b=open(D+"/"+c["artifact_path"],"rb").read()
+    at=subprocess.run(["git","-C",D,"show",c["code_commit"]+":"+c["artifact_path"]],capture_output=True).stdout
+    print(f.split("/")[-1],c["code_commit"][:8],"sha now",hashlib.sha256(b).hexdigest()==c["artifact_sha256"],"sha at commit",hashlib.sha256(at).hexdigest()==c["artifact_sha256"],len(c["falsifiers"]),len(c["alternatives"]),c["outcome_visibility"]["outcome_seen"])
+    for g in c["rests_on"]:
+        q+=1
+        L=open(D+"/"+g["path"]).read().split("\n")
+        if g["quote"] not in L[g["line_start"]-1]: bad+=1; print("BAD",g)
+print(n,"claims",q,"quotes",bad,"not at their line")
+E
+TMPDIR=/home/user/tmp-pytest/r1049 flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 -I /home/user/out/r1049/quotes.py
+--- #19 L56 13:10:14 Bash bg=False res=7017 err=False rts=13:10:15
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/Markets; cat -n root/swing_candidates.py | sed -n '325,375p'; grep -n "STANDS\b\|STANDS =\|_stands\"\|stands_" root/swing_candidates.py | cut -c1-300; echo ===steps; grep -n "the way in\|seconds_fell\|steps_fell" root/swing_candidates.py | cut -c1-260 | sed -n 1,12p; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/architect-options-20261226; echo ===guard; grep -rniE "guard|handover|C1\.|C2\." --include=*.md --include=*.py --include=*.csv . | cut -c1-260 | sed -n 1,30p
+--- #20 L57 13:10:15 Bash bg=False res=2328 err=False rts=13:10:15
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/architect-options-20261226; ls addendum_1_measurements; grep -rnE "unbroken|still_stand|beneath|so_far" --include=*.py --include=README* addendum_1_measurements | cut -c1-300 | sed -n 1,30p
+--- #21 L61 13:10:19 Bash bg=False res=5579 err=False rts=13:10:19
+export GIT_OPTIONAL_LOCKS=0; cd /home/user/markets-data/tasks/family-research-20261022/research-union-current/architect-options-20261226/addendum_1_measurements/programs; cat -n active2.py | sed -n 1,16p | cut -c1-700; cat -n active.py | sed -n 1,20p | cut -c1-600; sed -n 107,109p ../../ARCHITECT_OPTIONS_BIGGER_SWINGS_AND_WHOLE_DAY_RUN.md; cat -n /home/user/Markets/root/swing_candidates.py | sed -n 60,72p
+--- #22 L64 13:11:07 SubagentHandback bg=False res=61 err=None rts=13:11:07
+chars 13381

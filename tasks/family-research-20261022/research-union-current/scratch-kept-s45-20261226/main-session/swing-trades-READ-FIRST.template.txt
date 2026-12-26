@@ -1,0 +1,72 @@
+afterwards/swing-trades/ : THE BIGGER SWINGS, STEP 6, PART 2: THE JOIN TABLE. EVERY DISTINCT START ON ITS OWN LINE, WITH WHERE
+EACH WAY OUT WOULD FIRST HAVE CLOSED IT (forty-fifth session, 2026-12-26)
+
+What it is: the starts of step 6, part 1 (afterwards/swing-lows/) joined to the bails and the ways out when right, each read at
+ticks and at the settled quote, so the start piece and the exit piece for paper trades can be laid as OPTIONS with their records.
+IT IS NOT A PIECE: nothing is registered from it, no order is in it, no run was made. Greg's word (2026-12-26): "Take
+recommendations and you have my go". What is built was said, before any joined result existed, on one page in markets-data:
+tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md.
+
+How it is read (Greg): there is no right or wrong in it, only why and how; "We want explains it"; nothing dropped or ranked;
+"Anything that goes further is better". Nothing is counted right or wrong and no line is drawn: every start, bail, hold and way out
+is an option with its record, never a gate. EVERY PIECE IS A LAYER (Greg, the same day: "These aren't this or that, they are this
+and that. They are just additional layers that we use"): the records here are laid on the other pieces, never in their place.
+
+Everything is said for a BUY AT A LOW; a SELL AT A HIGH is the same trade turned over.
+
+ONE LINE is one kind of start (at the low; above; higher, under the low; higher, under the higher low; back), one start print, one
+side and one bail level's price. The lows it stands for are named on it (`low_lines`); the earliest gives the readings "at the low".
+ITS ORIGIN is the last row of the start print's own exchange event: the trade begins there. Where a print of that event, after the
+start print, is below the bail level the line says "no start" and no way out is read on it.
+FIRST SEEN and KNOWN are the start's two times: where the last piece of its pattern first stood on the tape, and the start print.
+
+TEN WAYS OUT, EACH READ AT EVERY TICK AFTER THE ORIGIN AS IF NO OTHER EXISTED (the two at the settled quote at the origin as well):
+  b1   the print bail: the first print below the bail level
+  bq   the quote bail: the first event's end where the own-side quote stands below the bail level
+  b2   the level breaks and the sellers are back (his bail 2); beside its tick, the same state by the clock
+  b3   a second lower low (his bail 3)
+  x1   the exit state (entry X-04): the 20-second line against the trade and the dipole with it
+  x2   the ride exit (entry BS-04), with what came after its close
+  x3p  the guard moves up, the print form        x3q  the guard moves up, the quote form
+  j1   his rule or the exit state, whichever speaks first (which piece spoke is written; a tie is its own group)
+  j2   the handover: a bail closes only strictly before the dipole has come over to the trade; from then on only the exit state
+
+WHAT CAME OF A TRADE is read AT THE SETTLED QUOTE from the origin to the end of the closing tick's own exchange event: the own-side
+quote's change and the other-side quote's change, EACH ITS OWN, in whole price steps; the print-to-print figure beside. NO FILL IS
+ASSUMED: "one step above" is not a trade that made a step (a trade opened by taking at the other-side quote stands lower by the gap
+at the origin). `<way out>_result` is the own-side quote's change in groups; IT IS NOT A TRADE'S RESULT, and a line that closed AT
+the origin carries 'unchanged' there by what it is (the receipt counts those apart). How long: seconds, ticks, exchange events and
+prints side by side. No fixed count of any of them is a start, a hold or an exit.
+
+ALSO ON EVERY LINE: how many earlier lows of the trade's way stood unbroken at the start and at each bail's place, and where the
+print stood in the trade day's range so far; the tape's speed up to the start; the size at the quotes and the two lines at the origin.
+
+THE RECORD OF THE HOLDS AND THE RIDE EXIT is in the receipt, counted on step 4's table (afterwards/swing-rides/), one line for
+every print at a new price inside every swing's life: IT IS A RECORD OF RIDES, NOT OF TRADES, and a print inside several swings is
+counted in each (the lines are not separate prints). THE TWO HOLDS (H1, H2) HAVE A RECORD ONLY THERE: this table holds no column of
+a hold, and a hold at a print at the same price as the print before is counted nowhere.
+
+THE LINES ARE NOT SEPARATE HAPPENINGS: starts of several kinds share a start print, and many starts are closed by a way out at one
+and the same tick. Counts of lines are to be read beside the distinct closing ticks.
+
+Files:
+  research-swing-trades-<trade day>.parquet   one line a distinct start, 220 columns
+  SWING-TRADES-<trade day>.json               what every column is and when it is known, how the counts are named, the counts for
+                                              each way, kind of start and way out, and the record of the holds and the ride exit
+
+When a column is known is on every column of the receipt. That a way out did NOT close is known only at the trade day's end. The
+test's feed never reads afterwards/, and nothing of this table is handed to a decider as it is. The two lines are the stored
+`exhaustion_20s` and `dipole_60s`, the very columns a decider is handed; no line is made here.
+
+Reading it with pandas: columns that hold empty cells among whole numbers are turned into floats by plain `pandas.read_parquet`,
+which rounds the nanoseconds. Read them with pyarrow, or with `dtype_backend="pyarrow"`.
+
+Made by: Markets root/swing_trades.py at @COMMIT@ (checked by tests/root/test_swing_trades.py, 7 checks on the real tape of each
+trade day: every distinct start by a plain pass over the lows table; the two bails the lows table's own, bail 3 and the clock's
+bail 2 step 5's for every kind, the handover made again on every line; every way out by one plain walk tick by tick for one line in
+ten; every column's known-at and the receipt's counts; the record of the holds by a plain pass; the tape cut at an event's end).
+Read by reviewer run 1052 at 50c3069 (its hand-back kept word for word in markets-data): nothing found that makes a table or a
+count untrue; one must in words and four notes on words, mended in @COMMIT@ with three checks more; the table of @COMMIT@ is cell
+for cell that of 50c3069; the mend itself was read by no later reviewer. The research file's entry: BS-07.
+Provisional and gross: no order, fill, fee, slippage or other cost is in any figure. Each trade day its own, each way its own, each
+kind of start its own; nothing is averaged, pooled or ranked.

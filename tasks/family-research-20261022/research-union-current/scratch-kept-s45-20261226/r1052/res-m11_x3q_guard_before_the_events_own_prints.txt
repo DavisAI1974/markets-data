@@ -1,0 +1,23 @@
+...F...                                                                  [100%]
+=================================== FAILURES ===================================
+_ test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many _
+tests/root/test_swing_trades.py:372: in test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many
+    assert c[name][n] == word and c[f"{name}_position_on_tape"][n] == position[t] and c[f"{name}_received_ns"][n] == received[t], (n, name)
+E   AssertionError: (272, 'x3q')
+E   assert ('closed' == 'closed'
+E     
+E       closed and 5620 == 5596)
+============================= slowest 8 durations ==============================
+17.20s setup    trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_every_distinct_start_by_a_plain_pass_over_the_placed_lows_table
+13.70s call     trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_the_record_of_the_holds_and_the_ride_exit_by_a_plain_pass_with_the_lines_read_at_each_prints_own_tick
+11.65s call     trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_with_the_tape_cut_at_an_events_end_everything_known_up_to_the_cut_is_the_same
+4.43s call     trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many
+0.69s call     trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_every_column_says_when_it_is_known_and_the_counts_are_the_tables_own
+0.31s call     trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_every_distinct_start_by_a_plain_pass_over_the_placed_lows_table
+0.13s call     trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_the_print_bail_and_the_quote_bail_are_the_lows_tables_own_and_bail_3_and_the_clocks_bail_2_are_step_5s
+0.03s call     trees/m11_x3q_guard_before_the_events_own_prints/tests/root/test_swing_trades.py::test_the_test_day_is_refused_before_anything_is_read
+=========================== short test summary info ============================
+FAILED tests/root/test_swing_trades.py::test_every_way_out_by_one_plain_walk_tick_by_tick_for_one_line_in_every_so_many
+1 failed, 6 passed in 48.62s
+PEAK seconds=49.2 mb=1498 rc=1
+EXIT=1

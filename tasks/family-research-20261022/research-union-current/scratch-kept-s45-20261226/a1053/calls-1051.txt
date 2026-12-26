@@ -1,0 +1,287 @@
+--- #1 L13 13:43:28 Read bg=False res=9772 err=None rts=13:43:28
+{"file_path": "/home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/briefs-s45-20261226/run-1051.md"}
+--- #2 L15 13:43:28 Read bg=False res=6851 err=None rts=13:43:28
+{"file_path": "/home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/briefs-s45-20261226/head.md"}
+--- #3 L17 13:43:29 Read bg=False res=2182 err=None rts=13:43:29
+{"file_path": "/home/user/markets-data/tasks/family-research-20261022/research-union-current/paper-trading-20261123/run-plans/run-1051.json"}
+--- #4 L19 13:43:29 Read bg=False res=60764 err=None rts=13:43:29
+{"file_path": "/home/user/Markets/root/look_ahead.py"}
+--- #5 L21 13:43:29 Read bg=False res=40668 err=None rts=13:43:29
+{"file_path": "/home/user/Markets/tests/root/test_look_ahead.py"}
+--- #6 L23 13:43:30 Read bg=False res=4192 err=None rts=13:43:30
+{"file_path": "/home/user/out/r1050/mutate.py"}
+--- #7 L29 13:44:34 Bash bg=False res=4845 err=False rts=13:44:36
+export GIT_OPTIONAL_LOCKS=0
+mkdir -p /home/user/out/r1051 /home/user/tmp-pytest/r1051
+for r in Markets markets-data paper-trading-platform; do echo "$r $(git -C /home/user/$r rev-parse HEAD) $(git -C /home/user/$r status --porcelain | wc -l)"; done
+git -C /home/user/Markets diff --stat e2f7ed45de93345a03562c6385c7021814dc9237 -- root/look_ahead.py tests/root/test_look_ahead.py crypto_ng root
+sed -e 's#/home/user/out/r1050#/home/user/out/r1051#g; s#/home/user/tmp-pytest/r1050#/home/user/tmp-pytest/r1051#g' /home/user/out/r1050/mutate.py > /home/user/out/r1051/mutate.py
+grep -c r1050 /home/user/out/r1051/mutate.py; cat /home/user/out/bin/peak; free -m; uptime
+awk '/^- N-24/{p=1;print;next} p&&/^(- [A-Z]+-[0-9]|#)/{exit} p' /home/user/markets-data/tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md
+--- #8 L30 13:44:35 Bash bg=False res=17310 err=False rts=13:44:36
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/Markets/crypto_ng/tick.py | head -150; echo =======; grep -n "LINES\|def table" -A12 /home/user/Markets/root/leg_renders.py | head -60; echo ======; grep -n "def calculation_eligible\|def rows_for_calculations\|def for_calculations\|def stored_row_files" -A32 /home/user/Markets/root/tape.py
+--- #9 L31 13:44:36 Bash bg=False res=11934 err=False rts=13:44:36
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1050/facts.py; echo =========; cat /home/user/out/r1050/receipt.py; ls -la /home/user/out/look-ahead/* /home/user/out/r1050; cat /home/user/out/look-ahead/try/check2-*.txt | cut -c1-300 | tail -40
+--- #10 L36 13:44:51 Bash bg=False res=3603 err=False rts=13:44:55
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1051
+python3 - <<'E'
+p='/home/user/out/r1051/mutate.py'; s=open(p).read()
+add='''"m18_K_levels_from_the_wrong_end_best_one_right": [("for j, price in enumerate(top):","for j, price in enumerate(top[:1] + ((prices[s][:deepest] if s == 0 else prices[s][::-1][:deepest]) if len(prices[s]) > 2 * deepest else top)[:max(0, len(top) - 1)]):")],
+"m19_distance_at_or_before": [('at = np.searchsorted(g["moment"], when, "left") - 1','at = np.searchsorted(g["moment"], when, "right") - 1')],
+"m20_since_events_one_more_for_a_line": [('else _between(t_end, since, m["begins"]), np.nan)','else _between(t_end, since, m["begins"]) + 1, np.nan)')],
+}
+only ='''
+assert s.count('}\nonly =')==1
+open(p,'w').write(s.replace('}\nonly =',add))
+q=open('/home/user/out/r1050/facts.py').read()
+extra='''            tr=np.flatnonzero(isT); tt=g["received_time_ns"][tr]; te_=np.searchsorted(end,tr)
+            mi=np.searchsorted(pos,m["position_on_tape"][p]); own=m["received_ns"][p]; me=np.searchsorted(end,mi)
+            ft=np.searchsorted(te_,me,"left"); s+=f"; moves with an EARLIER-ns trade of the SAME event {(tt[ft]<own).sum()}"
+            late=m['event_ended_received_ns'][p]-own; s+=f"; event end after own ns, max ns {late.max()}"
+            fw=np.r_[True,pe[1:]!=pe[:-1]]; f1=w[fw]; l1=w[np.r_[pe[1:]!=pe[:-1],True]]; s+=f"; first and last print move of an event differ {(f1!=l1).sum()}"
+'''
+a="            both=sum("
+assert q.count(a)==1
+q=q.replace(a,extra+a)
+open('/home/user/out/r1051/facts.py','w').write(q)
+E
+cp /home/user/out/r1050/receipt.py receipt.py; tail -35 mutate.py | cut -c1-200
+--- #11 L37 13:44:52 Bash bg=False res=19629 err=False rts=13:44:56
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 receipt.py > receipt.txt 2>&1; echo "EXIT=$?" >> receipt.txt; wc receipt.txt; tail -2 receipt.txt; sed -n 1,95p receipt.txt
+--- #12 L38 13:44:53 Bash bg=True res=389 err=False rts=13:44:56
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 facts.py > facts.txt 2>&1; echo "EXIT=$?" >> facts.txt
+--- #13 L39 13:44:55 Bash bg=True res=389 err=False rts=13:44:56
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 mutate.py m00 m01 m02 m03 > mutA.txt 2>&1; echo "EXIT=$?" >> mutA.txt
+--- #14 L45 13:45:02 Bash bg=False res=3610 err=False rts=13:45:02
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1051; tail -12 receipt.txt | cut -c1-600; grep -n "OUTSIDE\|=====" receipt.txt | cut -c1-900
+--- #15 L48 13:45:14 Bash bg=True res=389 err=False rts=13:45:14
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1051
+sed -i "s/n=o=0; o2=0/n=o=0; o2=0; F=lambda v:'-' if v is None else '%.3g'%v/; s/{q\['the_next_moves_with_the_reading'\]\['after_seconds_in_tenths'\]\[5\]:.3g}/{F(q['the_next_moves_with_the_reading']['after_seconds_in_tenths'][5])}/; s/{q\['the_next_moves_against_the_reading'\]\['after_seconds_in_tenths'\]\[5\]:.3g}/{F(q['the_next_moves_against_the_reading']['after_seconds_in_tenths'][5])}/" receipt.py
+cat > compact.py <<'E'
+import json
+D={d:json.load(open(f"/home/user/out/look-ahead/{d}/LOOK-AHEAD-{d}.json"))["counts"] for d in ("20231002","20231003","20231017")}
+def flag(l,lo,hi): return "^" if l>hi else "v" if l<lo else "."
+print("moves cells: lean before at 1ms,20ms,100ms,1s,5s | per trade day; ^ above every slid, v below every slid")
+sec=(0.001,0.02,0.1,1,5)
+tot={}
+for kw in D["20231002"]["moves"]:
+  for nm in D["20231002"]["moves"][kw]["readings"]:
+    s=f"{kw:10} {nm:26}"
+    for d in D:
+      x=D[d]["moves"][kw]["readings"][nm]; j=x["just_before_the_move"]; s+=f" || {j['with the move']}/{j['against the move']}/{j['no reading']} "
+      for p in x["at_each_distance_read"]:
+        l,lo,hi=p["with_less_against_before_the_move"],p["slid_with_less_against_lowest"],p["slid_with_less_against_highest"]
+        f=flag(l,lo,hi); assert (f!=".")==p["with_less_against_stands_outside_every_slid_count"]
+        t=tot.setdefault((d,p["seconds"]),[0,0,0]); t["^v.".index(f)]+=1
+        if p["seconds"] in sec: s+=f"{l}{f} "
+    print(s)
+print("above/below/inside of 72 at each distance"); 
+for s_ in sorted({k[1] for k in tot}): print(s_,[tot[(d,s_)] for d in D])
+print("after-the-move lean at 10,20,30,60,120,300 s for the turns")
+for kw in D["20231002"]["moves"]:
+  for nm in ("line_20s_turn","line_60s_turn","flow_300s_turn","line_20s_side"):
+    print(kw,nm,[[p["after_the_move"]["with the move"]-p["after_the_move"]["against the move"] for p in D[d]["moves"][kw]["readings"][nm]["at_each_distance_read"] if p["seconds"] in (10,20,30,60,120,300)] for d in D])
+print("cells moves: n, undone", {d:{k:(c["moves"],c["undone_by_the_end"]) for k,c in D[d]["moves"].items()} for d in D})
+E
+export TMPDIR=/home/user/tmp-pytest/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 receipt.py > receipt2.txt 2>&1; echo "EXIT=$?" >> receipt2.txt
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 compact.py > compact.txt 2>&1; echo "EXIT=$?" >> compact.txt
+tail -2 receipt2.txt; cat compact.txt
+--- #16 L54 13:45:25 Bash bg=False res=12923 err=False rts=13:45:25
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1051/facts.txt; ls /home/user/out/r1051
+--- #17 L59 13:49:24 Bash bg=True res=384 err=False rts=13:49:25
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 mutate.py m04 m05 m06 m07 > mutB.txt 2>&1; echo "EXIT=$?" >> mutB.txt
+--- #18 L60 13:49:25 Bash bg=False res=18858 err=False rts=13:49:25
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1051; cat mutA.txt; grep -n "Exit\|walked\|SystemExit" mut/m03*/out.txt | cut -c1-250 | sort -u | head -5; tail -2 receipt2.txt; cat compact.txt
+--- #19 L65 13:49:36 Bash bg=False res=11847 err=False rts=13:49:37
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/out/r1051
+cat > r3.py <<'E'
+import json
+D={d:json.load(open(f"/home/user/out/look-ahead/{d}/LOOK-AHEAD-{d}.json"))["counts"]["readings"] for d in ("20231002","20231003","20231017")}
+print("reading: n | per kind: together with/against, next with/against flag, (median s with/against)")
+f=lambda v:'-' if v is None else '%.2g'%v
+for nm in D["20231002"]:
+  print(nm)
+  for d in D:
+    c=D[d][nm]; s=f"   {d} n{c['times_it_came_over']} stood {f(c['stood_seconds_in_tenths'][5])}"
+    for k in ("bid","ask","print"):
+      q=c[k]; l,lo,hi=q["with_less_against"],q["slid_with_less_against_lowest"],q["slid_with_less_against_highest"]
+      s+=f" | {k} tog {q['moved_together_with_the_reading']}/{q['moved_together_against_the_reading']} next {q['next_move_with_the_reading']}/{q['next_move_against_the_reading']}{'^' if l>hi else 'v' if l<lo else '.'} {f(q['the_next_moves_with_the_reading']['after_seconds_in_tenths'][5])}/{f(q['the_next_moves_against_the_reading']['after_seconds_in_tenths'][5])}"
+    print(s)
+E
+export TMPDIR=/home/user/tmp-pytest/r1051
+/home/user/out/bin/peak python3 r3.py
+--- #20 L66 13:49:37 Bash bg=False res=493 err=False rts=13:49:37
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/Markets; git show --stat --format='%H %ad %s' e2f7ed45 | head; cat /home/user/out/look-ahead/run-20231002.txt | tail -4; grep -n "touched\|left_\|'T'\|TRADE" root/book.py | head -60
+--- #21 L70 13:49:44 Bash bg=False res=9895 err=False rts=13:49:44
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/tmp-pytest/r1051/m00; sha256sum look-ahead0/*.parquet /home/user/out/look-ahead/20231002/*.parquet
+/home/user/out/bin/peak python3 -c "
+import json
+a=json.load(open('look-ahead0/LOOK-AHEAD-20231002.json'));b=json.load(open('/home/user/out/look-ahead/20231002/LOOK-AHEAD-20231002.json'))
+print([k for k in a if a[k]!=b[k]], b['slid'][:80]); print([c for c in b['columns_of_the_moves_table'] if c['name']=='event_ended_received_ns'])"
+sed -n 60,232p /home/user/Markets/root/book.py; grep -n "touched\|left_line" /home/user/Markets/root/store.py | head -20
+--- #22 L73 13:49:48 Bash bg=True res=384 err=False rts=13:49:51
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 mutate.py m08 m09 m10 m11 > mutC.txt 2>&1; echo "EXIT=$?" >> mutC.txt
+--- #23 L74 13:49:49 Bash bg=True res=384 err=False rts=13:49:51
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 mutate.py m12 m13 m14 m15 > mutD.txt 2>&1; echo "EXIT=$?" >> mutD.txt
+--- #24 L75 13:49:51 Bash bg=True res=384 err=False rts=13:49:51
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 mutate.py m16 m17 m18 m19 m20 > mutE.txt 2>&1; echo "EXIT=$?" >> mutE.txt
+--- #25 L82 13:54:30 Bash bg=True res=384 err=False rts=13:54:31
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051; cat mutB.txt
+cat > why.py <<'E'
+import numpy as np, pyarrow.parquet as pq
+O="/home/user/out/look-ahead"
+for day in ("20231002","20231003","20231017"):
+    R=["size_at_the_best_quote","size_of_the_best_5_levels","line_20s_side","line_20s_turn","flow_300s_turn"]
+    cols=["kind","way","position_on_tape","received_ns","event_began_received_ns","event_ended_received_ns","exchange_event","undone_after_ns","went_on_steps"]+[f"{r}_{x}" for r in R for x in ("stood","since_ns")]
+    t=pq.read_table(f"{O}/{day}/research-look-ahead-moves-{day}.parquet",columns=cols).to_pandas()
+    q=t[t.kind!="print"]; quote=np.unique(q.received_ns.to_numpy()); pr=t[t.kind=="print"].received_ns.to_numpy()
+    print("==",day)
+    for k in ("bid","ask","print"):
+        for w in ("up","down"):
+            x=t[(t.kind==k)&(t.way==w)]; s=f"{k} {w} n{len(x)} undone within 1ms/100ms/1s {[(int((x.undone_after_ns<=d).sum())) for d in (1e6,1e8,1e9)]}"
+            for r in R:
+                y=x[x[f"{r}_stood"]==1]; b=(y.event_began_received_ns-y[f"{r}_since_ns"]).to_numpy().astype(np.int64)
+                s+=f" | {r}: with {len(y)}, began at the end of a quote move's event {int(np.isin(b,quote).sum())}"
+                if "line" in r or "flow" in r: s+=f", since<=1ms {int((y[f'{r}_since_ns']<=1e6).sum())}"
+            print(s)
+    p=t[t.kind=="print"]; print("print event end minus own ns tenths",np.percentile(p.event_ended_received_ns-p.received_ns,[0,50,90,100]).tolist())
+E
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 why.py > why.txt 2>&1; echo "EXIT=$?" >> why.txt
+--- #26 L83 13:54:31 Bash bg=False res=975 err=False rts=13:54:31
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1051/mutB.txt
+--- #27 L90 13:58:39 Bash bg=True res=389 err=False rts=13:58:40
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+cat > recount.py <<'E'
+# every distance, all 20 slides, all 12 readings, recounted from the two WRITTEN tables alone
+import json, numpy as np, pyarrow.parquet as pq, datetime as dt
+from zoneinfo import ZoneInfo
+O="/home/user/out/look-ahead"; ET=ZoneInfo("America/New_York")
+for day in ("20231002","20231003","20231017"):
+    d=dt.date(int(day[:4]),int(day[4:6]),int(day[6:]))
+    ns=lambda a,h:int(dt.datetime(a.year,a.month,a.day,h,tzinfo=ET).timestamp())*10**9
+    op,cl=ns(d-dt.timedelta(1),18),ns(d,17); span=cl-op
+    C=json.load(open(f"{O}/{day}/LOOK-AHEAD-{day}.json"))["counts"]
+    m=pq.read_table(f"{O}/{day}/research-look-ahead-moves-{day}.parquet",columns=["kind","way","event_began_received_ns","event_ended_received_ns"]).to_pandas()
+    c=pq.read_table(f"{O}/{day}/research-look-ahead-readings-{day}.parquet",columns=["reading","came_to","moment_received_ns","stood_ns"])
+    rd=np.array(c["reading"].to_pylist(),object); to=np.where(np.array(c["came_to"].to_pylist(),object)=="up",1,-1); at=c["moment_received_ns"].to_numpy()
+    st=c["stood_ns"].fill_null(2**61).to_numpy(); bad=n=0
+    M={}
+    for kw in C["moves"]:
+        k,w=kw.split(); p=(m.kind==k)&(m.way==w); M[kw]=(m.event_began_received_ns[p].to_numpy(),m.event_ended_received_ns[p].to_numpy(),1 if w=="up" else -1)
+    for r in dict.fromkeys(rd):
+        q=rd==r; a,s,e=at[q],to[q],at[q]+st[q]
+        def before(t):
+            i=np.searchsorted(a,t,"left")-1; j=np.maximum(i,0); return np.where((i>=0)&(e[j]>=t),s[j],0)
+        def after(t):
+            i=np.searchsorted(a,t,"right")-1; j=np.maximum(i,0); return np.where((i>=0)&(e[j]>t)&(t<cl),s[j],0)
+        for kw,(b,f,sd) in M.items():
+            for p in C["moves"][kw]["readings"][r]["at_each_distance_read"]:
+                D=int(round(p["seconds"]*1e9))
+                z=lambda x:{"with the move":int((x*sd==1).sum()),"against the move":int((x*sd==-1).sum()),"no reading":int((x==0).sum())}
+                ok=[z(before(b-D))==p["before_the_move"],z(after(f+D))==p["after_the_move"]]
+                for k in range(1,21):
+                    x=before(op+(b-op+span*k//21)%span-D)*sd
+                    ok.append(int((x==1).sum())==p["slid_with_the_move_each"][k-1] and int((x==-1).sum())==p["slid_against_the_move_each"][k-1])
+                n+=len(ok); bad+=len(ok)-sum(ok)
+        for sd,w in ((1,"up"),(-1,"down")):
+            t=a[s==sd]
+            for k in ("bid","ask","print"):
+                y=m[m.kind==k]; b=y.event_began_received_ns.to_numpy(); v=np.where(y.way=="up",1,-1); x=C["readings"][f"{r} came {w}"][k]
+                for h in range(1,21):
+                    j=np.searchsorted(b,op+(t-op+span*h//21)%span,"right"); j=j[j<len(b)]; n+=1
+                    bad+=not(int((v[j]==sd).sum())==x["slid_next_move_with_the_reading_each"][h-1] and int((v[j]==-sd).sum())==x["slid_next_move_against_the_reading_each"][h-1])
+    print(day,"counts recounted",n,"differing",bad,flush=True)
+E
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 recount.py > recount.txt 2>&1; echo "EXIT=$?" >> recount.txt
+--- #28 L91 13:58:40 Bash bg=False res=1216 err=False rts=13:58:40
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1051/mutC.txt
+--- #29 L98 14:02:28 Bash bg=False res=786 err=False rts=14:02:28
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1051/mutD.txt
+--- #30 L101 14:02:42 Bash bg=True res=384 err=False rts=14:02:42
+export GIT_OPTIONAL_LOCKS=0
+export TMPDIR=/home/user/tmp-pytest/r1051; cd /home/user/out/r1051
+cat > kwalk.py <<'E'
+# own walk (plain dict a side, best K found afresh by heapq at EVERY exchange event's end), trade day 2023-10-02 (begins at a cleared book)
+import heapq, sys, numpy as np, pyarrow as pa, pyarrow.parquet as pq
+sys.path.insert(0,"/home/user/Markets")
+from root import tape, price_swings as PS
+day="20231002"; td=PS.parse_trade_day(day); rows="/home/user/out/rows/"+day
+from pathlib import Path
+rows=Path(rows)
+C=["position_on_tape","received_time_ns","ends_exchange_event","action","side","touched_price","touched_line_size_after","left_price","left_line_size_after"]
+t=pa.concat_tables([pq.read_table(p,columns=C) for p in tape.stored_row_files(rows,td)])
+g={p for p,_ in tape.rows_for_calculations(rows,td,[])}
+v=[t[c].to_pylist() for c in C]; B={"B":{},"A":{}}; K=(2,3,5,10); prev={k:0 for k in K}; came={k:[] for k in K}; ends=0
+for pos,rec,end,act,sd,tp,ta,lp,la in zip(*v):
+    if act=="R": B["B"].clear(); B["A"].clear()
+    elif sd in B and tp is not None:
+        for p,z in ((tp,ta),(lp,la)):
+            if p is None: continue
+            if z: B[sd][p]=z
+            else: B[sd].pop(p,None)
+    if end and pos in g:
+        ends+=1
+        b=[B["B"][p] for p in heapq.nlargest(10,B["B"])]; a=[B["A"][p] for p in heapq.nsmallest(10,B["A"])]
+        for k in K:
+            x=sum(b[:k])-sum(a[:k]); s=(x>0)-(x<0)
+            if s!=prev[k]:
+                if s: came[k].append((pos,rec,s))
+                prev[k]=s
+c=pq.read_table(f"/home/user/out/look-ahead/{day}/research-look-ahead-readings-{day}.parquet",columns=["reading","came_to","moment_received_ns","position_on_tape"]).to_pandas()
+print("events' ends",ends)
+for k in K:
+    q=c[c.reading==f"size_of_the_best_{k}_levels"]
+    w=list(zip(q.position_on_tape.astype("int64").tolist(),q.moment_received_ns.tolist(),[1 if x=="up" else -1 for x in q.came_to]))
+    print(k,len(w),len(came[k]),"the same" if w==came[k] else "DIFFER")
+E
+flock /home/user/tmp-pytest/heavy.lock /home/user/out/bin/peak python3 kwalk.py > kwalk.txt 2>&1; echo "EXIT=$?" >> kwalk.txt
+--- #31 L105 14:07:46 Bash bg=False res=1370 err=False rts=14:07:46
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1051/mutE.txt
+--- #32 L108 14:07:50 Bash bg=False res=9237 err=False rts=14:07:51
+export GIT_OPTIONAL_LOCKS=0
+cd /home/user/Markets; grep -rn "look_ahead" --include=*.py --include=*.md . | grep -v "^./root/look_ahead.py\|^./tests/root/test_look_ahead.py" | cut -c1-200 | head; cat /home/user/out/r1051/why.txt | cut -c1-900
+--- #33 L112 14:07:54 Bash bg=False res=225 err=False rts=14:07:54
+export GIT_OPTIONAL_LOCKS=0
+for r in Markets markets-data paper-trading-platform; do echo "$r $(git -C /home/user/$r rev-parse HEAD)"; git -C /home/user/$r status --porcelain | head -5; done
+git -C /home/user/Markets diff --stat e2f7ed45 -- root/look_ahead.py tests/root/test_look_ahead.py
+git -C /home/user/Markets ls-files root/swing_trades.py
+cat /home/user/out/r1051/recount.txt /home/user/out/r1051/kwalk.txt 2>&1
+--- #34 L117 14:08:26 Bash bg=False res=168 err=False rts=14:08:27
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1051/recount.txt
+--- #35 L122 14:08:55 Bash bg=False res=151 err=False rts=14:08:55
+export GIT_OPTIONAL_LOCKS=0
+cat /home/user/out/r1051/kwalk.txt; ps aux | grep -c "[r]1051"
+--- #36 L125 14:09:52 SubagentHandback bg=False res=61 err=None rts=14:09:52
+chars 17607
