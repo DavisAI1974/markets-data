@@ -157,3 +157,41 @@ Either keeps all 534 firings.
 **For the main session:** send B-a to B-d to me again or to another builder. The only thing to redesign is how B-b reaches its ticks. B-a, B-c and B-d can be finished without it.
 
 **Tool calls:** about 150 of 300 for the whole run.
+
+## Hand-back 4 (the four further points B-a to B-d committed and green: `1068f31`, `1a1deae`, `0332602`, `295d1ed`)
+
+**B-a to B-d are all committed and green on `b1015wiringA`, tip `295d1ed` (`/home/user/wt/b1015`, clean).** Nothing is pushed, nothing registered in the real graph, nothing of 2023-10-18 opened, `row_deciders.py`, `after_stretch.py` and `b1019` not touched. None of the four has been read by the reviewer.
+
+| Commit | Point | What it does |
+|---|---|---|
+| `1068f31` | B-a | The ending word is read from the rule file: `exit` where `role` is `manager` and `when_confirmed` is not `exit`, `close` otherwise. No rule name is in the code. `test_p9`'s closes use the engine's action. |
+| `1a1deae` | B-d | The `kept` fixture fails instead of skipping, and the written hold questions are marked. |
+| `0332602` | B-c | `register-claims --entries NAME ...`; the proposer is the run's own number; an unknown name is refused with nothing written. |
+| `295d1ed` | B-b | The manager check on all 534 firings, read from the stored rows through the rows gate, with no walk. |
+
+**Three check files on `295d1ed`, each once**
+
+| File in `tests/agent_program/` | Last line | EXIT | Peak MB |
+|---|---|---|---|
+| `test_closing_options.py` | 34 passed | 0 | 4,513 |
+| `test_closing_pieces_register_claims.py` | 7 passed | 0 | 1,714 |
+| `test_decider_carried.py` | 21 passed | 0 | 4,342 |
+
+**B-b on the way there**
+- **First firing alone, measured first:** 1 passed, peak 303 MB.
+- **Against a scratch copy where `_own_action` returns "open":** 1 failed, `('CX12', 'sell', 'hold', 1337, 'no reading')`, peak 301 MB. So the check does fail when a manager's own action is lost.
+
+**Point checks run before the final files**
+
+| Check | Last line | EXIT | Peak MB |
+|---|---|---|---|
+| Carried file without `test_bb` (B-a, B-d) | 20 passed | 0 | 4,299 |
+| `-k test_p9` | 2 passed | 0 | 2,429 |
+| `-k test_bc` | 2 passed | 0 | 1,605 |
+
+**For the registration (main session)**
+- `run:1015` has to be loaded into the real graph (its line, then `ingest_agent_runs`) before its five claims can be registered. The check wrote it into a scratch graph only.
+- On a scratch copy of the graph at `e16f983a`: under `run:0489`, the 77 give 1 registered and 76 revised; under `run:1015`, the 5 are registered. Nothing is refused and each claim carries its own run as proposer.
+- B-a added a sentence to every rule close entry's mechanism, so those texts changed again.
+
+**Tool calls:** about 165 of 300 for the whole run.
