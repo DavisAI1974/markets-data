@@ -120,12 +120,13 @@ Results are read at the quote, gross. A trade day will hold few bigger swings, s
 His words: "Let's figure out a cutoff where we bail on the trade. Thus is paper trading so it doesn't hurt us to be wrong. We have to watch out for getting
 out too early if it just dips a little before going up."
 
-PROPOSED TO HIM, NOT YET ANSWERED, NOTHING COUNTED (said for a buy; a short is the same turned over). No fixed number of ticks or seconds:
+DECIDED (Greg, 2026-12-26: "Go with your recommendations on all three"): BAIL 2 CLOSES THE TRADE, BAIL 3 IS THE BACKSTOP, all three are written down on
+every trade. Nothing is counted yet (said for a buy; a short is the same turned over). No fixed number of ticks or seconds:
 - A dip that stays ABOVE the low we bought is never a bail.
 - BAIL 1, the low breaks: price trades below the low. The tightest; the one most likely to be shaken out by a small dip.
 - BAIL 2, the low breaks AND the sellers are back: price below the low while the 20-second line is on the sellers' side and the dipole has not come over. A
-  poke under the low with the selling fading is held. PROPOSED AS THE ONE THAT CLOSES.
-- BAIL 3, a second lower low: price broke the low, bounced, and broke the new low too. PROPOSED AS THE BACKSTOP, for when the lines never speak (in the short
+  poke under the low with the selling fading is held. THIS ONE CLOSES.
+- BAIL 3, a second lower low: price broke the low, bounced, and broke the new low too. THE BACKSTOP, for when the lines never speak (in the short
   run 82 of the rules' own buys were never closed by the exit state; some stood as far as 9 price steps against at its end).
 - All three are written down on every trade, so each trade shows what each would have done. After a bail, the next valley may be bought.
 THE COUNT THAT SETTLES IT: for every swing of step 1, how far price dipped after the entry before it went on, and what the lines did in that dip; beside it
@@ -135,10 +136,10 @@ the same for the lows that failed. That shows which bail keeps the good trades a
 
 - Getting in a little after the bottom: "It's totally fine to get in a little after."
 - Flow over 300 seconds beside the 60-second dipole: "You can try for #2." It is named for what it is, not called the dipole.
+- "Go with your recommendations on all three": (1) bail 2 closes, bail 3 behind it; (2) short, middle and long are grouped by HOW FAR PRICE MOVED, the time
+  shown beside it; (3) THIS COMES FIRST in the forty-second session, ahead of the exits reading of the short run.
 
-## Open, his to say
+## What the go covers
 
-1. The bails above: is bail 2 the one that closes, with bail 3 behind it?
-2. Does this come first in the next session, ahead of the exits reading of the short run?
-3. Are short, middle and long grouped by how far price moved (proposed) or by how long it took?
-4. Steps 1 to 3 read stored files only and place no orders; they still need his go.
+The main session's reading, his to correct: steps 1 to 5 may be made in the forty-second session, because they read stored files of the three research trade
+days and place no orders. NOT COVERED: any paper run (each needs a go file with his words), and anything of trade day 2023-10-18.

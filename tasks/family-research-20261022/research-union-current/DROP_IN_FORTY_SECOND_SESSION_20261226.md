@@ -15,8 +15,8 @@ THE GAMEPLAN WE TALKED THROUGH AT THE END OF THE FORTY-FIRST SESSION: `research-
 RIGHT AFTER THIS PAGE. We want THE BIGGER SWINGS: buy the valley, ride to the peak, out before it flips; the opposite for a short. It holds my
 words, where every older dipole flip and look-ahead finding is, THE CALCULATED NATURAL GAS LOOK-AHEAD of August 2026 among them (already looked up:
 DO NOT SEARCH FOR THEM AGAIN), what our own file says for and
-against, THE EXHAUSTION LINE BESIDE THE TRADE for the short, middle and long trades up and down (that is the way in), the steps, where we bail, what I answered, and what is still mine to say. Start the talk there. If my answers are written in it, follow them; whether it comes
-ahead of job 1 below is the second of the open questions there.
+against, THE EXHAUSTION LINE BESIDE THE TRADE for the short, middle and long trades up and down (that is the way in), the steps, where we bail, what I answered. MY ANSWERS ARE IN IT: FOLLOW THEM. It comes first,
+as job 0 below.
 
 NOTHING TESTED IN THE FORTY-FIRST SESSION IS TESTED AGAIN UNLESS IT CHANGES. Whether something changed is read from git in one command (`git
 diff <the ledger's commit>..HEAD -- <the file>`). THE SHORT RUN IS NOT MADE AGAIN: its go file allowed one run and its folder is kept.
@@ -67,6 +67,9 @@ WHERE IT STANDS AT THE CLOSE OF THE FORTY-FIRST SESSION (PROVISIONAL AND GROSS; 
   part has its block (`audits-20261124/AUDIT_RUN_1011.md`); auditor 1011's own line is not in the record yet.
 
 THE WORK, IN ORDER:
+0. THE BIGGER SWINGS (first, on my word of 2026-12-26: "Go with your recommendations on all three"): steps 1 to 5 of the gameplan, on the stored files of the
+   three research trade days, no orders placed. Start with step 1 (list price's own swings, no fixed size) and step 1b (one picture a swing, price above, the
+   20-second and 60-second lines below; up and down; short, middle and long by HOW FAR price moved, the time beside it). Show me the pictures before counting.
 1. THE EXITS, FROM THE KEPT JOURNAL FIRST (no run): from `holds.jsonl.gz` of the short run, for every order's trade and every tick it was
    open, which exit piece said close first and where; each trade its own, each exit its own; entered as PT-02. A program in `tools/decider/`
    with a check, read by a reviewer (the labels, the figures, nothing falls away, 2023-10-18 refused).
