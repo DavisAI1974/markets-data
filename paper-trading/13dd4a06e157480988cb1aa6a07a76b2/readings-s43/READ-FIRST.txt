@@ -1,0 +1,31 @@
+readings-s43/ : THE EXITS FROM THE KEPT JOURNAL (forty-second and forty-third sessions, 2026-12-26; entry PT-02 of ALL_RESEARCH_IN_ONE_PLACE.md)
+
+What it is: for every trade of this kept short run (845) and every exit piece (58 names), the first hold call on which the piece said close, and the best bid and ask
+of the stored rows standing there, with the bid's change and the ask's change from the trade's first hold call. ONE HALF HOUR (18:30 to 19:00 Eastern of trade day
+2023-10-02). Nothing here is a finding about an exit: it is the record of which piece spoke where, kept to be laid beside the next runs.
+
+Files (the two large tables are gzip; the sha256 below is of the table unpacked):
+  EXITS-FROM-HOLDS.json, exits-first-close-by-trade.csv (845 lines), exits-first-close-by-trade-and-piece.csv.gz (49,010 lines)
+      made by Markets tools/decider/exits_from_holds.py from holds.jsonl.gz of this run
+  EXITS-AT-THE-QUOTE.json, exits-at-the-quote-by-trade.csv (845), exits-at-the-quote-by-trade-and-piece.csv.gz (49,010), exits-at-the-quote-moments.csv (777)
+      made by Markets tools/decider/exits_at_the_quote.py from the tables above and the trade day's stored rows
+
+READ WITH IT, every time:
+  - Quotes and changes are whole price steps (a step is 0.001 dollar). A change is counted WITH THE TRADE AS PLUS (a buy: later minus earlier; a sell: earlier minus later).
+  - THE ROW OF A TRADE SHOWS THE BOOK BEFORE THAT TRADE TOOK FROM IT.
+  - The quote and change columns hold no fill, fee or cost. BUT the two pieces give_back and give_back_also_before_profit read their open profit from the paper
+    venue's opening FILL: which tick is their first close, and the open_profit inside their reason and reading, rest on that fill.
+  - The 845 trades come from 217 parent starts and share ticks: a count of trades is not a count of separate market moments (the moments table has each moment once).
+  - A trade's rows end where the run's own picking closed it (496 trades, on the exit state) or the half hour ended
+    (349): "never said close" means "not before the trade ended".
+  - rule_close and the trade's own rule_<rule>_close are ONE reading under two names.
+  - Plain counts only; nothing is averaged, ranked or summed across pieces. PROVISIONAL AND GROSS.
+
+sha256 of each table as made:
+  fc9b5b2ccf1b75874cae1644ecc8aa9eda955ae5a8c35d72fcd4d66f8a17272c  EXITS-FROM-HOLDS.json
+  8f8560f71a8509845751f85bd72d835ce42bfb1906216fbb426a2642d328cfee  exits-first-close-by-trade.csv
+  3ae117d9a3f656daf0ce5a6da2113c0c55c1d159f3d9b0ea29b5144e6c94d1eb  exits-first-close-by-trade-and-piece.csv
+  d93f9b899099b8c209db2f32a275fe3bf68ad6964f634ecd8bda359eca0fbac3  EXITS-AT-THE-QUOTE.json
+  44f59badb560711f37e8c3a7c711854fcc199d34c0738b68b37aa92b8c4e1a63  exits-at-the-quote-by-trade.csv
+  69487b5355bdf2429eb59aa8bb2693502d8f77d942cadd5a6f5dfdc32255ed6c  exits-at-the-quote-by-trade-and-piece.csv
+  b8fac061f43fb628143b98104edf7707985344aac24e95d6b48bc9a653433d5b  exits-at-the-quote-moments.csv

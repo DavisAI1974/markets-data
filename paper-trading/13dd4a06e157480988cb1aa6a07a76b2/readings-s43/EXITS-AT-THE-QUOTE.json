@@ -1,0 +1,2800 @@
+{
+ "run": "13dd4a06e157480988cb1aa6a07a76b2",
+ "trade_day": "2023-10-02",
+ "standing": "PROVISIONAL AND GROSS",
+ "no_cost": "the quote columns and the change columns hold no fill, fee or cost, and nothing between two fills is USED in any figure; BUT the two give-back pieces read their open profit from the paper venue's opening FILL (the platform's paper_execution.py, profit = venue.cash[key] + held * quote), so (a) WHICH TICK is their first close, and with it their change columns, their moments and their counts, and (b) the open_profit and highest_open_profit inside their first_close_reason and first_close_reading, rest on that fill",
+ "pieces_whose_saying_rests_on_a_fill": [
+  "give_back",
+  "give_back_also_before_profit"
+ ],
+ "sign_and_unit": "a change is counted WITH THE TRADE AS PLUS (for a buy later minus earlier, for a sell earlier minus later); a price step is 0.001 dollar; the quote columns of the tables are in whole price steps; table two holds the quote only at the piece's first close, and the first-call and last-call quotes of the same trade are in table one by trade_id",
+ "quote": "the best bid and ask of the stored rows standing at the tick, in price steps; THE ROW OF A TRADE SHOWS THE BOOK BEFORE THE TRADE TOOK FROM IT",
+ "where_a_trades_rows_end": "A TRADE'S ROWS END WHERE THE RUN'S OWN PICKING CLOSED IT OR THE HALF HOUR ENDED, so 'never said close' means 'not before the trade ended'",
+ "how_much": "ONE HALF HOUR of one trade day: the half hour 18:30 to 19:00 Eastern of trade day 2023-10-02",
+ "trades_by_closed_by": {
+  "end of input": 349,
+  "exit state": 496
+ },
+ "seconds": "the seconds to a first close (first_close_seconds_from_first_hold_call) are counted from the trade's first hold call, not from its opening",
+ "tables_read": {
+  "exits-first-close-by-trade.csv": {
+   "sha256": "8f8560f71a8509845751f85bd72d835ce42bfb1906216fbb426a2642d328cfee",
+   "lines": 846
+  },
+  "exits-first-close-by-trade-and-piece.csv": {
+   "sha256": "3ae117d9a3f656daf0ce5a6da2113c0c55c1d159f3d9b0ea29b5144e6c94d1eb",
+   "lines": 49011
+  },
+  "order-trades-each-its-own.csv": {
+   "sha256": "8fbc57d101457993a55bb0b2c6c42f5aa605527465f7a02778c1c4a07030af3c",
+   "lines": 846
+  }
+ },
+ "tables_written": {
+  "exits-at-the-quote-by-trade.csv": {
+   "sha256": "44f59badb560711f37e8c3a7c711854fcc199d34c0738b68b37aa92b8c4e1a63",
+   "lines": 846
+  },
+  "exits-at-the-quote-by-trade-and-piece.csv": {
+   "sha256": "69487b5355bdf2429eb59aa8bb2693502d8f77d942cadd5a6f5dfdc32255ed6c",
+   "lines": 49011
+  },
+  "exits-at-the-quote-moments.csv": {
+   "sha256": "b8fac061f43fb628143b98104edf7707985344aac24e95d6b48bc9a653433d5b",
+   "lines": 778
+  }
+ },
+ "trades": 845,
+ "every_call_no_reading": "'every call no reading' is several different things: the piece was read and its state did not hold; a measure that is not a saying; another rule's close; no opening signal line; an empty line; the rule has no written close; reads this ground only for its listed rules; no hump under way at the origin; the start's own exchange event has not ended; does not speak on the trade's side. The per-piece counts hold every reason word for word. The table holds only the FIRST reason of a trade and piece",
+ "went_on_and_fell_silent": "trades_it_went_on_saying_close_from_its_first_close counts only trades whose first close was NOT the last hold call; with trades_it_fell_silent_again and trades_its_first_close_was_the_trades_last_hold_call it adds up to trades_it_ever_said_close_on; 'fell silent again' means at least one later call was not a close, not that the piece stopped for good",
+ "by_piece_name": {
+  "rule_close": {
+   "trades_it_ever_said_close_on": 179,
+   "distinct_moments": {
+    "buy": 78,
+    "sell": 53
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 53,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "no reading: the rule has no written close": 217
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 174,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 5,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-3": 1,
+     "-2": 6,
+     "-1": 16,
+     "0": 68,
+     "1": 12,
+     "2": 2,
+     "3": 3
+    },
+    "sell": {
+     "-1": 17,
+     "0": 44,
+     "1": 4,
+     "2": 5,
+     "3": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 5,
+     "-1": 34,
+     "0": 37,
+     "1": 20,
+     "2": 9,
+     "3": 2,
+     "5": 1
+    },
+    "sell": {
+     "-3": 1,
+     "-2": 3,
+     "-1": 19,
+     "0": 32,
+     "1": 9,
+     "2": 3,
+     "4": 1,
+     "5": 3
+    }
+   }
+  },
+  "give_back": {
+   "trades_it_ever_said_close_on": 224,
+   "distinct_moments": {
+    "buy": 5,
+    "sell": 8
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 6,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 1,
+   "trades_it_fell_silent_again": 223,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 7,
+     "1": 17,
+     "2": 31,
+     "3": 55,
+     "4": 24,
+     "5": 23,
+     "6": 10,
+     "7": 6,
+     "8": 3
+    },
+    "sell": {
+     "0": 2,
+     "1": 1,
+     "2": 13,
+     "3": 15,
+     "4": 5,
+     "5": 12
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "1": 5,
+     "2": 56,
+     "3": 26,
+     "4": 58,
+     "5": 28,
+     "6": 3
+    },
+    "sell": {
+     "-1": 2,
+     "0": 3,
+     "1": 14,
+     "2": 8,
+     "3": 5,
+     "4": 13,
+     "5": 3
+    }
+   }
+  },
+  "give_back_also_before_profit": {
+   "trades_it_ever_said_close_on": 739,
+   "distinct_moments": {
+    "buy": 23,
+    "sell": 43
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 340,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 89,
+   "trades_it_fell_silent_again": 650,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 8,
+     "-1": 203,
+     "0": 122,
+     "1": 43,
+     "2": 31,
+     "3": 28,
+     "4": 7
+    },
+    "sell": {
+     "-1": 65,
+     "0": 178,
+     "1": 10,
+     "2": 37,
+     "3": 7
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-3": 7,
+     "-2": 8,
+     "-1": 34,
+     "0": 160,
+     "1": 101,
+     "2": 76,
+     "3": 24,
+     "4": 28,
+     "5": 4
+    },
+    "sell": {
+     "-3": 4,
+     "-2": 8,
+     "-1": 137,
+     "0": 82,
+     "1": 38,
+     "2": 17,
+     "3": 8,
+     "4": 3
+    }
+   }
+  },
+  "second_decider_ground_1_suspended_additions": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the trade has no opening signal line of its own to ask with (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 651
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "second_decider_ground_2_same_run": {
+   "trades_it_ever_said_close_on": 1,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 1
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 1,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the trade has no opening signal line of its own to ask with (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 651
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 1,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {
+     "0": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {
+     "0": 1
+    }
+   }
+  },
+  "second_decider_ground_3_crossed_quote": {
+   "trades_it_ever_said_close_on": 74,
+   "distinct_moments": {
+    "buy": 2,
+    "sell": 2
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the trade has no opening signal line of its own to ask with (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 651
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 74,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 2,
+     "-1": 2,
+     "0": 10,
+     "1": 14,
+     "2": 21,
+     "3": 4,
+     "4": 4,
+     "5": 5,
+     "6": 1
+    },
+    "sell": {
+     "-2": 2,
+     "-1": 6,
+     "0": 3
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-4": 2,
+     "-3": 5,
+     "-2": 9,
+     "-1": 26,
+     "0": 9,
+     "1": 7,
+     "2": 5
+    },
+    "sell": {
+     "0": 4,
+     "1": 5,
+     "2": 2
+    }
+   }
+  },
+  "o3a_line20_against_the_trade": {
+   "trades_it_ever_said_close_on": 111,
+   "distinct_moments": {
+    "buy": 20,
+    "sell": 28
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 5,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 29,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the trade has no opening signal line of its own to ask with (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 651,
+    "the second decider reads this ground only for its listed rules, not CL11 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL05 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CL07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 10,
+    "the second decider reads this ground only for its listed rules, not CL14 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 7,
+    "the second decider reads this ground only for its listed rules, not CL09 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL02 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CX03 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 3,
+    "the second decider reads this ground only for its listed rules, not CL08 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 5,
+    "the second decider reads this ground only for its listed rules, not CL04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1,
+    "the second decider reads this ground only for its listed rules, not CX04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX10 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 83,
+   "trades_its_first_close_was_the_trades_last_hold_call": 28,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-8": 2,
+     "-7": 1,
+     "-5": 1,
+     "-2": 2,
+     "0": 35,
+     "1": 20,
+     "2": 4
+    },
+    "sell": {
+     "-3": 1,
+     "-2": 5,
+     "-1": 1,
+     "0": 37,
+     "2": 2
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-5": 3,
+     "-3": 1,
+     "-2": 5,
+     "-1": 13,
+     "0": 32,
+     "1": 5,
+     "2": 5,
+     "3": 1
+    },
+    "sell": {
+     "-3": 2,
+     "-2": 1,
+     "-1": 1,
+     "0": 26,
+     "1": 13,
+     "2": 2,
+     "3": 1
+    }
+   }
+  },
+  "o3b_leader_weakening": {
+   "trades_it_ever_said_close_on": 85,
+   "distinct_moments": {
+    "buy": 7,
+    "sell": 6
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 4,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 1,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the trade has no opening signal line of its own to ask with (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 651,
+    "the second decider reads this ground only for its listed rules, not CL11 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL05 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CL07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 10,
+    "the second decider reads this ground only for its listed rules, not CL14 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 7,
+    "the second decider reads this ground only for its listed rules, not CL09 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL02 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CX03 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 3,
+    "the second decider reads this ground only for its listed rules, not CL08 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 5,
+    "the second decider reads this ground only for its listed rules, not CL04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1,
+    "the second decider reads this ground only for its listed rules, not CX04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX10 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 85,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 2,
+     "0": 14,
+     "1": 9,
+     "2": 15,
+     "3": 5,
+     "4": 5,
+     "5": 3,
+     "6": 1
+    },
+    "sell": {
+     "-5": 1,
+     "-4": 3,
+     "-3": 1,
+     "-1": 4,
+     "0": 9,
+     "1": 4,
+     "2": 1,
+     "4": 2,
+     "5": 2,
+     "7": 3,
+     "8": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 3,
+     "-1": 7,
+     "0": 14,
+     "1": 16,
+     "2": 6,
+     "3": 7,
+     "4": 1
+    },
+    "sell": {
+     "-5": 1,
+     "-4": 2,
+     "-2": 2,
+     "-1": 1,
+     "0": 3,
+     "1": 3,
+     "2": 1,
+     "3": 4,
+     "4": 5,
+     "5": 4,
+     "7": 1,
+     "8": 2,
+     "9": 2
+    }
+   }
+  },
+  "o3c_dipole_against_the_trade": {
+   "trades_it_ever_said_close_on": 69,
+   "distinct_moments": {
+    "buy": 13,
+    "sell": 16
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 5,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 26,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the trade has no opening signal line of its own to ask with (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 651,
+    "the second decider reads this ground only for its listed rules, not CL10 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL11 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL05 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CL07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 10,
+    "the second decider reads this ground only for its listed rules, not CL14 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 7,
+    "the second decider reads this ground only for its listed rules, not CL09 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL02 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CX03 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 3,
+    "the second decider reads this ground only for its listed rules, not CL08 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 5,
+    "the second decider reads this ground only for its listed rules, not CL04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1,
+    "the second decider reads this ground only for its listed rules, not CX04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX10 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 69,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 3,
+     "0": 20,
+     "1": 9,
+     "2": 12,
+     "3": 3
+    },
+    "sell": {
+     "-1": 1,
+     "0": 21
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 2,
+     "-1": 11,
+     "0": 18,
+     "1": 9,
+     "2": 2,
+     "3": 4,
+     "4": 1
+    },
+    "sell": {
+     "0": 19,
+     "1": 3
+    }
+   }
+  },
+  "o3d_first_level_against_the_trade": {
+   "trades_it_ever_said_close_on": 106,
+   "distinct_moments": {
+    "buy": 37,
+    "sell": 32
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 47,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 26,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the trade has no opening signal line of its own to ask with (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 651,
+    "the second decider reads this ground only for its listed rules, not CL11 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL05 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CL07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 10,
+    "the second decider reads this ground only for its listed rules, not CL14 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 7,
+    "the second decider reads this ground only for its listed rules, not CL09 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 17,
+    "the second decider reads this ground only for its listed rules, not CL02 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 8,
+    "the second decider reads this ground only for its listed rules, not CX03 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 3,
+    "the second decider reads this ground only for its listed rules, not CL08 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 5,
+    "the second decider reads this ground only for its listed rules, not CL04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX07 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1,
+    "the second decider reads this ground only for its listed rules, not CX04 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 2,
+    "the second decider reads this ground only for its listed rules, not CX10 (asked of the second decider's program on the trade's own OPENING SIGNAL LINE carried to this tick (its time and, where it reads the quote, its quote are this tick's): not a line of the tape)": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 5,
+   "trades_it_fell_silent_again": 100,
+   "trades_its_first_close_was_the_trades_last_hold_call": 1,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-3": 2,
+     "-2": 2,
+     "-1": 5,
+     "0": 43,
+     "1": 8,
+     "2": 1
+    },
+    "sell": {
+     "0": 36,
+     "1": 4,
+     "2": 4,
+     "3": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 5,
+     "-1": 3,
+     "0": 42,
+     "1": 8,
+     "2": 3
+    },
+    "sell": {
+     "-2": 2,
+     "-1": 1,
+     "0": 29,
+     "1": 8,
+     "2": 2,
+     "4": 3
+    }
+   }
+  },
+  "o4_step_against": {
+   "trades_it_ever_said_close_on": 743,
+   "distinct_moments": {
+    "buy": 24,
+    "sell": 45
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 30,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 343,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 743,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 8,
+     "-1": 199,
+     "0": 129,
+     "1": 43,
+     "2": 28,
+     "3": 28,
+     "4": 7
+    },
+    "sell": {
+     "-1": 61,
+     "0": 193,
+     "1": 10,
+     "2": 33,
+     "3": 4
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 11,
+     "-1": 26,
+     "0": 175,
+     "1": 98,
+     "2": 76,
+     "3": 24,
+     "4": 28,
+     "5": 4
+    },
+    "sell": {
+     "-3": 4,
+     "-2": 8,
+     "-1": 133,
+     "0": 93,
+     "1": 38,
+     "2": 17,
+     "3": 8
+    }
+   }
+  },
+  "o5_step_against_with_the_dipole": {
+   "trades_it_ever_said_close_on": 547,
+   "distinct_moments": {
+    "buy": 9,
+    "sell": 29
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 125,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 547,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 4,
+     "-1": 58,
+     "0": 94,
+     "1": 58,
+     "2": 32,
+     "3": 68,
+     "4": 19,
+     "5": 4
+    },
+    "sell": {
+     "-2": 22,
+     "-1": 32,
+     "0": 127,
+     "1": 3,
+     "2": 22,
+     "3": 4
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 11,
+     "-1": 18,
+     "0": 119,
+     "1": 73,
+     "2": 60,
+     "3": 24,
+     "4": 28,
+     "5": 4
+    },
+    "sell": {
+     "-2": 19,
+     "-1": 83,
+     "0": 63,
+     "1": 23,
+     "2": 14,
+     "3": 8
+    }
+   }
+  },
+  "stop_end_of_the_stretch": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "step_with_the_20s_line_on_its_side (exit)": {
+   "trades_it_ever_said_close_on": 546,
+   "distinct_moments": {
+    "buy": 14,
+    "sell": 28
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 33,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 103,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 544,
+   "trades_its_first_close_was_the_trades_last_hold_call": 2,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 60,
+     "0": 92,
+     "1": 24,
+     "2": 28,
+     "3": 68,
+     "4": 19,
+     "5": 23,
+     "6": 7,
+     "7": 8,
+     "8": 4,
+     "9": 4
+    },
+    "sell": {
+     "-2": 11,
+     "-1": 60,
+     "0": 113,
+     "1": 7,
+     "2": 14,
+     "3": 4
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 8,
+     "-1": 50,
+     "0": 87,
+     "1": 46,
+     "2": 56,
+     "3": 12,
+     "4": 58,
+     "5": 8,
+     "7": 12
+    },
+    "sell": {
+     "-2": 8,
+     "-1": 77,
+     "0": 71,
+     "1": 39,
+     "2": 14
+    }
+   }
+  },
+  "line_against_the_trade_once_the_dipole_is_with (exit)": {
+   "trades_it_ever_said_close_on": 496,
+   "distinct_moments": {
+    "buy": 2,
+    "sell": 11
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 18,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 27,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 496,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-8": 12,
+     "-7": 26,
+     "-5": 24,
+     "-4": 4,
+     "-2": 12,
+     "0": 41,
+     "1": 15
+    },
+    "sell": {
+     "-4": 11,
+     "-3": 16,
+     "-2": 47,
+     "-1": 58,
+     "0": 136,
+     "1": 45,
+     "2": 8,
+     "3": 8,
+     "4": 8,
+     "6": 18,
+     "7": 7
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-5": 26,
+     "-4": 19,
+     "-3": 9,
+     "-2": 8,
+     "-1": 12,
+     "0": 36,
+     "1": 20,
+     "2": 4
+    },
+    "sell": {
+     "-3": 16,
+     "-2": 22,
+     "-1": 53,
+     "0": 126,
+     "1": 56,
+     "2": 56,
+     "3": 8,
+     "4": 14,
+     "5": 8,
+     "6": 3
+    }
+   }
+  },
+  "hump_of_the_line_has_ended (exit)": {
+   "trades_it_ever_said_close_on": 676,
+   "distinct_moments": {
+    "buy": 32,
+    "sell": 24
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 206,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 61,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "no reading: no hump under way at the origin": 149,
+    "no reading: the start's own exchange event has not ended": 3
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 626,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 50,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 8,
+     "-1": 22,
+     "0": 272,
+     "1": 95,
+     "2": 23,
+     "3": 7
+    },
+    "sell": {
+     "-2": 4,
+     "-1": 68,
+     "0": 138,
+     "1": 31,
+     "2": 8
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 49,
+     "-1": 77,
+     "0": 222,
+     "1": 51,
+     "2": 28
+    },
+    "sell": {
+     "-3": 4,
+     "-2": 8,
+     "-1": 20,
+     "0": 127,
+     "1": 40,
+     "2": 35,
+     "3": 3,
+     "4": 12
+    }
+   }
+  },
+  "hold_state_has_ended (exit)": {
+   "trades_it_ever_said_close_on": 426,
+   "distinct_moments": {
+    "buy": 9,
+    "sell": 3
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 22,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 28,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 66,
+   "trades_it_fell_silent_again": 360,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 8,
+     "-1": 50,
+     "0": 106,
+     "1": 51,
+     "2": 100,
+     "3": 30,
+     "4": 4
+    },
+    "sell": {
+     "-1": 8,
+     "0": 28,
+     "4": 8,
+     "5": 8,
+     "7": 18,
+     "8": 7
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 27,
+     "-1": 99,
+     "0": 105,
+     "1": 74,
+     "2": 12,
+     "3": 28,
+     "4": 4
+    },
+    "sell": {
+     "-2": 8,
+     "-1": 8,
+     "0": 9,
+     "1": 19,
+     "2": 4,
+     "4": 4,
+     "5": 14,
+     "6": 8,
+     "7": 3
+    }
+   }
+  },
+  "rule_CL01_close (exit)": {
+   "trades_it_ever_said_close_on": 5,
+   "distinct_moments": {
+    "buy": 4,
+    "sell": 1
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 1,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL01": 123,
+    "the open trade is a trade of CX11, not of CL01": 123,
+    "the open trade is a trade of CX13, not of CL01": 123,
+    "the open trade is a trade of CL10, not of CL01": 17,
+    "the open trade is a trade of CL11, not of CL01": 17,
+    "the open trade is a trade of CX06, not of CL01": 94,
+    "the open trade is a trade of CX12, not of CL01": 94,
+    "the open trade is a trade of CX14, not of CL01": 94,
+    "the open trade is a trade of CL05, not of CL01": 8,
+    "the open trade is a trade of CL07, not of CL01": 10,
+    "the open trade is a trade of CL14, not of CL01": 7,
+    "the open trade is a trade of CL03, not of CL01": 33,
+    "the open trade is a trade of CL06, not of CL01": 34,
+    "the open trade is a trade of CL15, not of CL01": 22,
+    "the open trade is a trade of CL09, not of CL01": 17,
+    "the open trade is a trade of CL02, not of CL01": 8,
+    "the open trade is a trade of CX03, not of CL01": 3,
+    "the open trade is a trade of CL13, not of CL01": 2,
+    "the open trade is a trade of CL08, not of CL01": 5,
+    "the open trade is a trade of CL04, not of CL01": 2,
+    "the open trade is a trade of CX07, not of CL01": 1,
+    "the open trade is a trade of CX04, not of CL01": 2,
+    "the open trade is a trade of CX10, not of CL01": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 5,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1,
+     "0": 2,
+     "1": 1
+    },
+    "sell": {
+     "-1": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 2,
+     "1": 2
+    },
+    "sell": {
+     "5": 1
+    }
+   }
+  },
+  "rule_CL02_close (exit)": {
+   "trades_it_ever_said_close_on": 8,
+   "distinct_moments": {
+    "buy": 4,
+    "sell": 4
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 6,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL02": 123,
+    "the open trade is a trade of CX11, not of CL02": 123,
+    "the open trade is a trade of CX13, not of CL02": 123,
+    "the open trade is a trade of CL10, not of CL02": 17,
+    "the open trade is a trade of CL11, not of CL02": 17,
+    "the open trade is a trade of CX06, not of CL02": 94,
+    "the open trade is a trade of CX12, not of CL02": 94,
+    "the open trade is a trade of CX14, not of CL02": 94,
+    "the open trade is a trade of CL05, not of CL02": 8,
+    "the open trade is a trade of CL07, not of CL02": 10,
+    "the open trade is a trade of CL14, not of CL02": 7,
+    "the open trade is a trade of CL03, not of CL02": 33,
+    "the open trade is a trade of CL06, not of CL02": 34,
+    "the open trade is a trade of CL15, not of CL02": 22,
+    "the open trade is a trade of CL09, not of CL02": 17,
+    "the open trade is a trade of CX03, not of CL02": 3,
+    "the open trade is a trade of CL01, not of CL02": 5,
+    "the open trade is a trade of CL13, not of CL02": 2,
+    "the open trade is a trade of CL08, not of CL02": 5,
+    "the open trade is a trade of CL04, not of CL02": 2,
+    "the open trade is a trade of CX07, not of CL02": 1,
+    "the open trade is a trade of CX04, not of CL02": 2,
+    "the open trade is a trade of CX10, not of CL02": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 7,
+   "trades_its_first_close_was_the_trades_last_hold_call": 1,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1,
+     "0": 3
+    },
+    "sell": {
+     "-1": 1,
+     "0": 3
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 4
+    },
+    "sell": {
+     "-1": 1,
+     "0": 3
+    }
+   }
+  },
+  "rule_CL03_close (exit)": {
+   "trades_it_ever_said_close_on": 27,
+   "distinct_moments": {
+    "buy": 21,
+    "sell": 6
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 5,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL03": 123,
+    "the open trade is a trade of CX11, not of CL03": 123,
+    "the open trade is a trade of CX13, not of CL03": 123,
+    "the open trade is a trade of CL10, not of CL03": 17,
+    "the open trade is a trade of CL11, not of CL03": 17,
+    "the open trade is a trade of CX06, not of CL03": 94,
+    "the open trade is a trade of CX12, not of CL03": 94,
+    "the open trade is a trade of CX14, not of CL03": 94,
+    "the open trade is a trade of CL05, not of CL03": 8,
+    "the open trade is a trade of CL07, not of CL03": 10,
+    "the open trade is a trade of CL14, not of CL03": 7,
+    "the open trade is a trade of CL06, not of CL03": 34,
+    "the open trade is a trade of CL15, not of CL03": 22,
+    "the open trade is a trade of CL09, not of CL03": 17,
+    "the open trade is a trade of CL02, not of CL03": 8,
+    "the open trade is a trade of CX03, not of CL03": 3,
+    "the open trade is a trade of CL01, not of CL03": 5,
+    "the open trade is a trade of CL13, not of CL03": 2,
+    "the open trade is a trade of CL08, not of CL03": 5,
+    "the open trade is a trade of CL04, not of CL03": 2,
+    "the open trade is a trade of CX07, not of CL03": 1,
+    "the open trade is a trade of CX04, not of CL03": 2,
+    "the open trade is a trade of CX10, not of CL03": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 27,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 1,
+     "-1": 4,
+     "0": 14,
+     "1": 1,
+     "3": 1
+    },
+    "sell": {
+     "-1": 4,
+     "0": 2
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 2,
+     "-1": 13,
+     "0": 3,
+     "1": 2,
+     "2": 1
+    },
+    "sell": {
+     "0": 2,
+     "1": 3,
+     "5": 1
+    }
+   }
+  },
+  "rule_CL04_close (exit)": {
+   "trades_it_ever_said_close_on": 2,
+   "distinct_moments": {
+    "buy": 2,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 2,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL04": 123,
+    "the open trade is a trade of CX11, not of CL04": 123,
+    "the open trade is a trade of CX13, not of CL04": 123,
+    "the open trade is a trade of CL10, not of CL04": 17,
+    "the open trade is a trade of CL11, not of CL04": 17,
+    "the open trade is a trade of CX06, not of CL04": 94,
+    "the open trade is a trade of CX12, not of CL04": 94,
+    "the open trade is a trade of CX14, not of CL04": 94,
+    "the open trade is a trade of CL05, not of CL04": 8,
+    "the open trade is a trade of CL07, not of CL04": 10,
+    "the open trade is a trade of CL14, not of CL04": 7,
+    "the open trade is a trade of CL03, not of CL04": 33,
+    "the open trade is a trade of CL06, not of CL04": 34,
+    "the open trade is a trade of CL15, not of CL04": 22,
+    "the open trade is a trade of CL09, not of CL04": 17,
+    "the open trade is a trade of CL02, not of CL04": 8,
+    "the open trade is a trade of CX03, not of CL04": 3,
+    "the open trade is a trade of CL01, not of CL04": 5,
+    "the open trade is a trade of CL13, not of CL04": 2,
+    "the open trade is a trade of CL08, not of CL04": 5,
+    "the open trade is a trade of CX07, not of CL04": 1,
+    "the open trade is a trade of CX04, not of CL04": 2,
+    "the open trade is a trade of CX10, not of CL04": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 2,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 2
+    },
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 1,
+     "2": 1
+    },
+    "sell": {}
+   }
+  },
+  "rule_CL05_close (exit)": {
+   "trades_it_ever_said_close_on": 7,
+   "distinct_moments": {
+    "buy": 5,
+    "sell": 2
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL05": 123,
+    "the open trade is a trade of CX11, not of CL05": 123,
+    "the open trade is a trade of CX13, not of CL05": 123,
+    "the open trade is a trade of CL10, not of CL05": 17,
+    "the open trade is a trade of CL11, not of CL05": 17,
+    "the open trade is a trade of CX06, not of CL05": 94,
+    "the open trade is a trade of CX12, not of CL05": 94,
+    "the open trade is a trade of CX14, not of CL05": 94,
+    "the open trade is a trade of CL07, not of CL05": 10,
+    "the open trade is a trade of CL14, not of CL05": 7,
+    "the open trade is a trade of CL03, not of CL05": 33,
+    "the open trade is a trade of CL06, not of CL05": 34,
+    "the open trade is a trade of CL15, not of CL05": 22,
+    "the open trade is a trade of CL09, not of CL05": 17,
+    "the open trade is a trade of CL02, not of CL05": 8,
+    "the open trade is a trade of CX03, not of CL05": 3,
+    "the open trade is a trade of CL01, not of CL05": 5,
+    "the open trade is a trade of CL13, not of CL05": 2,
+    "the open trade is a trade of CL08, not of CL05": 5,
+    "the open trade is a trade of CL04, not of CL05": 2,
+    "the open trade is a trade of CX07, not of CL05": 1,
+    "the open trade is a trade of CX04, not of CL05": 2,
+    "the open trade is a trade of CX10, not of CL05": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 7,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 1,
+     "0": 3,
+     "2": 1
+    },
+    "sell": {
+     "-1": 1,
+     "0": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 1,
+     "-1": 2,
+     "0": 1,
+     "2": 1
+    },
+    "sell": {
+     "-1": 1,
+     "0": 1
+    }
+   }
+  },
+  "rule_CL06_close (exit)": {
+   "trades_it_ever_said_close_on": 30,
+   "distinct_moments": {
+    "buy": 17,
+    "sell": 13
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 1,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL06": 123,
+    "the open trade is a trade of CX11, not of CL06": 123,
+    "the open trade is a trade of CX13, not of CL06": 123,
+    "the open trade is a trade of CL10, not of CL06": 17,
+    "the open trade is a trade of CL11, not of CL06": 17,
+    "the open trade is a trade of CX06, not of CL06": 94,
+    "the open trade is a trade of CX12, not of CL06": 94,
+    "the open trade is a trade of CX14, not of CL06": 94,
+    "the open trade is a trade of CL05, not of CL06": 8,
+    "the open trade is a trade of CL07, not of CL06": 10,
+    "the open trade is a trade of CL14, not of CL06": 7,
+    "the open trade is a trade of CL03, not of CL06": 33,
+    "the open trade is a trade of CL15, not of CL06": 22,
+    "the open trade is a trade of CL09, not of CL06": 17,
+    "the open trade is a trade of CL02, not of CL06": 8,
+    "the open trade is a trade of CX03, not of CL06": 3,
+    "the open trade is a trade of CL01, not of CL06": 5,
+    "the open trade is a trade of CL13, not of CL06": 2,
+    "the open trade is a trade of CL08, not of CL06": 5,
+    "the open trade is a trade of CL04, not of CL06": 2,
+    "the open trade is a trade of CX07, not of CL06": 1,
+    "the open trade is a trade of CX04, not of CL06": 2,
+    "the open trade is a trade of CX10, not of CL06": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 30,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 1,
+     "-1": 1,
+     "0": 12,
+     "1": 2,
+     "2": 1
+    },
+    "sell": {
+     "-1": 2,
+     "0": 10,
+     "2": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 2,
+     "0": 8,
+     "1": 4,
+     "2": 3
+    },
+    "sell": {
+     "-3": 1,
+     "-2": 1,
+     "-1": 4,
+     "0": 5,
+     "1": 2
+    }
+   }
+  },
+  "rule_CL07_close (exit)": {
+   "trades_it_ever_said_close_on": 10,
+   "distinct_moments": {
+    "buy": 10,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 5,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL07": 123,
+    "the open trade is a trade of CX11, not of CL07": 123,
+    "the open trade is a trade of CX13, not of CL07": 123,
+    "the open trade is a trade of CL10, not of CL07": 17,
+    "the open trade is a trade of CL11, not of CL07": 17,
+    "the open trade is a trade of CX06, not of CL07": 94,
+    "the open trade is a trade of CX12, not of CL07": 94,
+    "the open trade is a trade of CX14, not of CL07": 94,
+    "the open trade is a trade of CL05, not of CL07": 8,
+    "the open trade is a trade of CL14, not of CL07": 7,
+    "the open trade is a trade of CL03, not of CL07": 33,
+    "the open trade is a trade of CL06, not of CL07": 34,
+    "the open trade is a trade of CL15, not of CL07": 22,
+    "the open trade is a trade of CL09, not of CL07": 17,
+    "the open trade is a trade of CL02, not of CL07": 8,
+    "the open trade is a trade of CX03, not of CL07": 3,
+    "the open trade is a trade of CL01, not of CL07": 5,
+    "the open trade is a trade of CL13, not of CL07": 2,
+    "the open trade is a trade of CL08, not of CL07": 5,
+    "the open trade is a trade of CL04, not of CL07": 2,
+    "the open trade is a trade of CX07, not of CL07": 1,
+    "the open trade is a trade of CX04, not of CL07": 2,
+    "the open trade is a trade of CX10, not of CL07": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 9,
+   "trades_its_first_close_was_the_trades_last_hold_call": 1,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 5,
+     "1": 5
+    },
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 2,
+     "0": 6,
+     "1": 1,
+     "2": 1
+    },
+    "sell": {}
+   }
+  },
+  "rule_CL08_close (exit)": {
+   "trades_it_ever_said_close_on": 5,
+   "distinct_moments": {
+    "buy": 3,
+    "sell": 2
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 3,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL08": 123,
+    "the open trade is a trade of CX11, not of CL08": 123,
+    "the open trade is a trade of CX13, not of CL08": 123,
+    "the open trade is a trade of CL10, not of CL08": 17,
+    "the open trade is a trade of CL11, not of CL08": 17,
+    "the open trade is a trade of CX06, not of CL08": 94,
+    "the open trade is a trade of CX12, not of CL08": 94,
+    "the open trade is a trade of CX14, not of CL08": 94,
+    "the open trade is a trade of CL05, not of CL08": 8,
+    "the open trade is a trade of CL07, not of CL08": 10,
+    "the open trade is a trade of CL14, not of CL08": 7,
+    "the open trade is a trade of CL03, not of CL08": 33,
+    "the open trade is a trade of CL06, not of CL08": 34,
+    "the open trade is a trade of CL15, not of CL08": 22,
+    "the open trade is a trade of CL09, not of CL08": 17,
+    "the open trade is a trade of CL02, not of CL08": 8,
+    "the open trade is a trade of CX03, not of CL08": 3,
+    "the open trade is a trade of CL01, not of CL08": 5,
+    "the open trade is a trade of CL13, not of CL08": 2,
+    "the open trade is a trade of CL04, not of CL08": 2,
+    "the open trade is a trade of CX07, not of CL08": 1,
+    "the open trade is a trade of CX04, not of CL08": 2,
+    "the open trade is a trade of CX10, not of CL08": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 5,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 2,
+     "3": 1
+    },
+    "sell": {
+     "0": 1,
+     "1": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1,
+     "0": 1,
+     "2": 1
+    },
+    "sell": {
+     "0": 1,
+     "2": 1
+    }
+   }
+  },
+  "rule_CL09_close (exit)": {
+   "trades_it_ever_said_close_on": 17,
+   "distinct_moments": {
+    "buy": 3,
+    "sell": 8
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 16,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL09": 123,
+    "the open trade is a trade of CX11, not of CL09": 123,
+    "the open trade is a trade of CX13, not of CL09": 123,
+    "the open trade is a trade of CL10, not of CL09": 17,
+    "the open trade is a trade of CL11, not of CL09": 17,
+    "the open trade is a trade of CX06, not of CL09": 94,
+    "the open trade is a trade of CX12, not of CL09": 94,
+    "the open trade is a trade of CX14, not of CL09": 94,
+    "the open trade is a trade of CL05, not of CL09": 8,
+    "the open trade is a trade of CL07, not of CL09": 10,
+    "the open trade is a trade of CL14, not of CL09": 7,
+    "the open trade is a trade of CL03, not of CL09": 33,
+    "the open trade is a trade of CL06, not of CL09": 34,
+    "the open trade is a trade of CL15, not of CL09": 22,
+    "the open trade is a trade of CL02, not of CL09": 8,
+    "the open trade is a trade of CX03, not of CL09": 3,
+    "the open trade is a trade of CL01, not of CL09": 5,
+    "the open trade is a trade of CL13, not of CL09": 2,
+    "the open trade is a trade of CL08, not of CL09": 5,
+    "the open trade is a trade of CL04, not of CL09": 2,
+    "the open trade is a trade of CX07, not of CL09": 1,
+    "the open trade is a trade of CX04, not of CL09": 2,
+    "the open trade is a trade of CX10, not of CL09": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 14,
+   "trades_its_first_close_was_the_trades_last_hold_call": 3,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 4
+    },
+    "sell": {
+     "0": 13
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 4
+    },
+    "sell": {
+     "-1": 1,
+     "0": 12
+    }
+   }
+  },
+  "rule_CL10_close (exit)": {
+   "trades_it_ever_said_close_on": 17,
+   "distinct_moments": {
+    "buy": 8,
+    "sell": 9
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL10": 123,
+    "the open trade is a trade of CX11, not of CL10": 123,
+    "the open trade is a trade of CX13, not of CL10": 123,
+    "the open trade is a trade of CL11, not of CL10": 17,
+    "the open trade is a trade of CX06, not of CL10": 94,
+    "the open trade is a trade of CX12, not of CL10": 94,
+    "the open trade is a trade of CX14, not of CL10": 94,
+    "the open trade is a trade of CL05, not of CL10": 8,
+    "the open trade is a trade of CL07, not of CL10": 10,
+    "the open trade is a trade of CL14, not of CL10": 7,
+    "the open trade is a trade of CL03, not of CL10": 33,
+    "the open trade is a trade of CL06, not of CL10": 34,
+    "the open trade is a trade of CL15, not of CL10": 22,
+    "the open trade is a trade of CL09, not of CL10": 17,
+    "the open trade is a trade of CL02, not of CL10": 8,
+    "the open trade is a trade of CX03, not of CL10": 3,
+    "the open trade is a trade of CL01, not of CL10": 5,
+    "the open trade is a trade of CL13, not of CL10": 2,
+    "the open trade is a trade of CL08, not of CL10": 5,
+    "the open trade is a trade of CL04, not of CL10": 2,
+    "the open trade is a trade of CX07, not of CL10": 1,
+    "the open trade is a trade of CX04, not of CL10": 2,
+    "the open trade is a trade of CX10, not of CL10": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 17,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 2,
+     "-1": 2,
+     "0": 2,
+     "1": 2
+    },
+    "sell": {
+     "-1": 1,
+     "0": 5,
+     "2": 2,
+     "3": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 1,
+     "-1": 3,
+     "0": 3,
+     "3": 1
+    },
+    "sell": {
+     "-1": 5,
+     "0": 2,
+     "2": 1,
+     "4": 1
+    }
+   }
+  },
+  "rule_CL11_close (exit)": {
+   "trades_it_ever_said_close_on": 17,
+   "distinct_moments": {
+    "buy": 9,
+    "sell": 8
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 7,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL11": 123,
+    "the open trade is a trade of CX11, not of CL11": 123,
+    "the open trade is a trade of CX13, not of CL11": 123,
+    "the open trade is a trade of CL10, not of CL11": 17,
+    "the open trade is a trade of CX06, not of CL11": 94,
+    "the open trade is a trade of CX12, not of CL11": 94,
+    "the open trade is a trade of CX14, not of CL11": 94,
+    "the open trade is a trade of CL05, not of CL11": 8,
+    "the open trade is a trade of CL07, not of CL11": 10,
+    "the open trade is a trade of CL14, not of CL11": 7,
+    "the open trade is a trade of CL03, not of CL11": 33,
+    "the open trade is a trade of CL06, not of CL11": 34,
+    "the open trade is a trade of CL15, not of CL11": 22,
+    "the open trade is a trade of CL09, not of CL11": 17,
+    "the open trade is a trade of CL02, not of CL11": 8,
+    "the open trade is a trade of CX03, not of CL11": 3,
+    "the open trade is a trade of CL01, not of CL11": 5,
+    "the open trade is a trade of CL13, not of CL11": 2,
+    "the open trade is a trade of CL08, not of CL11": 5,
+    "the open trade is a trade of CL04, not of CL11": 2,
+    "the open trade is a trade of CX07, not of CL11": 1,
+    "the open trade is a trade of CX04, not of CL11": 2,
+    "the open trade is a trade of CX10, not of CL11": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 17,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-3": 1,
+     "-2": 1,
+     "0": 7
+    },
+    "sell": {
+     "-1": 1,
+     "0": 3,
+     "1": 2,
+     "2": 2
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 3,
+     "0": 1,
+     "1": 5
+    },
+    "sell": {
+     "-2": 1,
+     "0": 4,
+     "1": 2,
+     "2": 1
+    }
+   }
+  },
+  "rule_CL12_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL12": 123,
+    "the open trade is a trade of CX11, not of CL12": 123,
+    "the open trade is a trade of CX13, not of CL12": 123,
+    "the open trade is a trade of CL10, not of CL12": 17,
+    "the open trade is a trade of CL11, not of CL12": 17,
+    "the open trade is a trade of CX06, not of CL12": 94,
+    "the open trade is a trade of CX12, not of CL12": 94,
+    "the open trade is a trade of CX14, not of CL12": 94,
+    "the open trade is a trade of CL05, not of CL12": 8,
+    "the open trade is a trade of CL07, not of CL12": 10,
+    "the open trade is a trade of CL14, not of CL12": 7,
+    "the open trade is a trade of CL03, not of CL12": 33,
+    "the open trade is a trade of CL06, not of CL12": 34,
+    "the open trade is a trade of CL15, not of CL12": 22,
+    "the open trade is a trade of CL09, not of CL12": 17,
+    "the open trade is a trade of CL02, not of CL12": 8,
+    "the open trade is a trade of CX03, not of CL12": 3,
+    "the open trade is a trade of CL01, not of CL12": 5,
+    "the open trade is a trade of CL13, not of CL12": 2,
+    "the open trade is a trade of CL08, not of CL12": 5,
+    "the open trade is a trade of CL04, not of CL12": 2,
+    "the open trade is a trade of CX07, not of CL12": 1,
+    "the open trade is a trade of CX04, not of CL12": 2,
+    "the open trade is a trade of CX10, not of CL12": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CL13_close (exit)": {
+   "trades_it_ever_said_close_on": 2,
+   "distinct_moments": {
+    "buy": 1,
+    "sell": 1
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL13": 123,
+    "the open trade is a trade of CX11, not of CL13": 123,
+    "the open trade is a trade of CX13, not of CL13": 123,
+    "the open trade is a trade of CL10, not of CL13": 17,
+    "the open trade is a trade of CL11, not of CL13": 17,
+    "the open trade is a trade of CX06, not of CL13": 94,
+    "the open trade is a trade of CX12, not of CL13": 94,
+    "the open trade is a trade of CX14, not of CL13": 94,
+    "the open trade is a trade of CL05, not of CL13": 8,
+    "the open trade is a trade of CL07, not of CL13": 10,
+    "the open trade is a trade of CL14, not of CL13": 7,
+    "the open trade is a trade of CL03, not of CL13": 33,
+    "the open trade is a trade of CL06, not of CL13": 34,
+    "the open trade is a trade of CL15, not of CL13": 22,
+    "the open trade is a trade of CL09, not of CL13": 17,
+    "the open trade is a trade of CL02, not of CL13": 8,
+    "the open trade is a trade of CX03, not of CL13": 3,
+    "the open trade is a trade of CL01, not of CL13": 5,
+    "the open trade is a trade of CL08, not of CL13": 5,
+    "the open trade is a trade of CL04, not of CL13": 2,
+    "the open trade is a trade of CX07, not of CL13": 1,
+    "the open trade is a trade of CX04, not of CL13": 2,
+    "the open trade is a trade of CX10, not of CL13": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 2,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1
+    },
+    "sell": {
+     "-1": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1
+    },
+    "sell": {
+     "5": 1
+    }
+   }
+  },
+  "rule_CL14_close (exit)": {
+   "trades_it_ever_said_close_on": 7,
+   "distinct_moments": {
+    "buy": 5,
+    "sell": 2
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 4,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL14": 123,
+    "the open trade is a trade of CX11, not of CL14": 123,
+    "the open trade is a trade of CX13, not of CL14": 123,
+    "the open trade is a trade of CL10, not of CL14": 17,
+    "the open trade is a trade of CL11, not of CL14": 17,
+    "the open trade is a trade of CX06, not of CL14": 94,
+    "the open trade is a trade of CX12, not of CL14": 94,
+    "the open trade is a trade of CX14, not of CL14": 94,
+    "the open trade is a trade of CL05, not of CL14": 8,
+    "the open trade is a trade of CL07, not of CL14": 10,
+    "the open trade is a trade of CL03, not of CL14": 33,
+    "the open trade is a trade of CL06, not of CL14": 34,
+    "the open trade is a trade of CL15, not of CL14": 22,
+    "the open trade is a trade of CL09, not of CL14": 17,
+    "the open trade is a trade of CL02, not of CL14": 8,
+    "the open trade is a trade of CX03, not of CL14": 3,
+    "the open trade is a trade of CL01, not of CL14": 5,
+    "the open trade is a trade of CL13, not of CL14": 2,
+    "the open trade is a trade of CL08, not of CL14": 5,
+    "the open trade is a trade of CL04, not of CL14": 2,
+    "the open trade is a trade of CX07, not of CL14": 1,
+    "the open trade is a trade of CX04, not of CL14": 2,
+    "the open trade is a trade of CX10, not of CL14": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 7,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1,
+     "0": 4
+    },
+    "sell": {
+     "-1": 1,
+     "1": 1
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1,
+     "1": 4
+    },
+    "sell": {
+     "0": 2
+    }
+   }
+  },
+  "rule_CL15_close (exit)": {
+   "trades_it_ever_said_close_on": 19,
+   "distinct_moments": {
+    "buy": 11,
+    "sell": 8
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 2,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL15": 123,
+    "the open trade is a trade of CX11, not of CL15": 123,
+    "the open trade is a trade of CX13, not of CL15": 123,
+    "the open trade is a trade of CL10, not of CL15": 17,
+    "the open trade is a trade of CL11, not of CL15": 17,
+    "the open trade is a trade of CX06, not of CL15": 94,
+    "the open trade is a trade of CX12, not of CL15": 94,
+    "the open trade is a trade of CX14, not of CL15": 94,
+    "the open trade is a trade of CL05, not of CL15": 8,
+    "the open trade is a trade of CL07, not of CL15": 10,
+    "the open trade is a trade of CL14, not of CL15": 7,
+    "the open trade is a trade of CL03, not of CL15": 33,
+    "the open trade is a trade of CL06, not of CL15": 34,
+    "the open trade is a trade of CL09, not of CL15": 17,
+    "the open trade is a trade of CL02, not of CL15": 8,
+    "the open trade is a trade of CX03, not of CL15": 3,
+    "the open trade is a trade of CL01, not of CL15": 5,
+    "the open trade is a trade of CL13, not of CL15": 2,
+    "the open trade is a trade of CL08, not of CL15": 5,
+    "the open trade is a trade of CL04, not of CL15": 2,
+    "the open trade is a trade of CX07, not of CL15": 1,
+    "the open trade is a trade of CX04, not of CL15": 2,
+    "the open trade is a trade of CX10, not of CL15": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 19,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 4,
+     "0": 6,
+     "3": 1
+    },
+    "sell": {
+     "-1": 4,
+     "0": 4
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-2": 1,
+     "-1": 4,
+     "0": 3,
+     "1": 1,
+     "3": 1,
+     "5": 1
+    },
+    "sell": {
+     "-2": 1,
+     "-1": 5,
+     "1": 2
+    }
+   }
+  },
+  "rule_CL16_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL16": 123,
+    "the open trade is a trade of CX11, not of CL16": 123,
+    "the open trade is a trade of CX13, not of CL16": 123,
+    "the open trade is a trade of CL10, not of CL16": 17,
+    "the open trade is a trade of CL11, not of CL16": 17,
+    "the open trade is a trade of CX06, not of CL16": 94,
+    "the open trade is a trade of CX12, not of CL16": 94,
+    "the open trade is a trade of CX14, not of CL16": 94,
+    "the open trade is a trade of CL05, not of CL16": 8,
+    "the open trade is a trade of CL07, not of CL16": 10,
+    "the open trade is a trade of CL14, not of CL16": 7,
+    "the open trade is a trade of CL03, not of CL16": 33,
+    "the open trade is a trade of CL06, not of CL16": 34,
+    "the open trade is a trade of CL15, not of CL16": 22,
+    "the open trade is a trade of CL09, not of CL16": 17,
+    "the open trade is a trade of CL02, not of CL16": 8,
+    "the open trade is a trade of CX03, not of CL16": 3,
+    "the open trade is a trade of CL01, not of CL16": 5,
+    "the open trade is a trade of CL13, not of CL16": 2,
+    "the open trade is a trade of CL08, not of CL16": 5,
+    "the open trade is a trade of CL04, not of CL16": 2,
+    "the open trade is a trade of CX07, not of CL16": 1,
+    "the open trade is a trade of CX04, not of CL16": 2,
+    "the open trade is a trade of CX10, not of CL16": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CL17_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CL17": 123,
+    "the open trade is a trade of CX11, not of CL17": 123,
+    "the open trade is a trade of CX13, not of CL17": 123,
+    "the open trade is a trade of CL10, not of CL17": 17,
+    "the open trade is a trade of CL11, not of CL17": 17,
+    "the open trade is a trade of CX06, not of CL17": 94,
+    "the open trade is a trade of CX12, not of CL17": 94,
+    "the open trade is a trade of CX14, not of CL17": 94,
+    "the open trade is a trade of CL05, not of CL17": 8,
+    "the open trade is a trade of CL07, not of CL17": 10,
+    "the open trade is a trade of CL14, not of CL17": 7,
+    "the open trade is a trade of CL03, not of CL17": 33,
+    "the open trade is a trade of CL06, not of CL17": 34,
+    "the open trade is a trade of CL15, not of CL17": 22,
+    "the open trade is a trade of CL09, not of CL17": 17,
+    "the open trade is a trade of CL02, not of CL17": 8,
+    "the open trade is a trade of CX03, not of CL17": 3,
+    "the open trade is a trade of CL01, not of CL17": 5,
+    "the open trade is a trade of CL13, not of CL17": 2,
+    "the open trade is a trade of CL08, not of CL17": 5,
+    "the open trade is a trade of CL04, not of CL17": 2,
+    "the open trade is a trade of CX07, not of CL17": 1,
+    "the open trade is a trade of CX04, not of CL17": 2,
+    "the open trade is a trade of CX10, not of CL17": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX01_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX01": 123,
+    "the open trade is a trade of CX11, not of CX01": 123,
+    "the open trade is a trade of CX13, not of CX01": 123,
+    "the open trade is a trade of CL10, not of CX01": 17,
+    "the open trade is a trade of CL11, not of CX01": 17,
+    "the open trade is a trade of CX06, not of CX01": 94,
+    "the open trade is a trade of CX12, not of CX01": 94,
+    "the open trade is a trade of CX14, not of CX01": 94,
+    "the open trade is a trade of CL05, not of CX01": 8,
+    "the open trade is a trade of CL07, not of CX01": 10,
+    "the open trade is a trade of CL14, not of CX01": 7,
+    "the open trade is a trade of CL03, not of CX01": 33,
+    "the open trade is a trade of CL06, not of CX01": 34,
+    "the open trade is a trade of CL15, not of CX01": 22,
+    "the open trade is a trade of CL09, not of CX01": 17,
+    "the open trade is a trade of CL02, not of CX01": 8,
+    "the open trade is a trade of CX03, not of CX01": 3,
+    "the open trade is a trade of CL01, not of CX01": 5,
+    "the open trade is a trade of CL13, not of CX01": 2,
+    "the open trade is a trade of CL08, not of CX01": 5,
+    "the open trade is a trade of CL04, not of CX01": 2,
+    "the open trade is a trade of CX07, not of CX01": 1,
+    "the open trade is a trade of CX04, not of CX01": 2,
+    "the open trade is a trade of CX10, not of CX01": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX02_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX02": 123,
+    "the open trade is a trade of CX11, not of CX02": 123,
+    "the open trade is a trade of CX13, not of CX02": 123,
+    "the open trade is a trade of CL10, not of CX02": 17,
+    "the open trade is a trade of CL11, not of CX02": 17,
+    "the open trade is a trade of CX06, not of CX02": 94,
+    "the open trade is a trade of CX12, not of CX02": 94,
+    "the open trade is a trade of CX14, not of CX02": 94,
+    "the open trade is a trade of CL05, not of CX02": 8,
+    "the open trade is a trade of CL07, not of CX02": 10,
+    "the open trade is a trade of CL14, not of CX02": 7,
+    "the open trade is a trade of CL03, not of CX02": 33,
+    "the open trade is a trade of CL06, not of CX02": 34,
+    "the open trade is a trade of CL15, not of CX02": 22,
+    "the open trade is a trade of CL09, not of CX02": 17,
+    "the open trade is a trade of CL02, not of CX02": 8,
+    "the open trade is a trade of CX03, not of CX02": 3,
+    "the open trade is a trade of CL01, not of CX02": 5,
+    "the open trade is a trade of CL13, not of CX02": 2,
+    "the open trade is a trade of CL08, not of CX02": 5,
+    "the open trade is a trade of CL04, not of CX02": 2,
+    "the open trade is a trade of CX07, not of CX02": 1,
+    "the open trade is a trade of CX04, not of CX02": 2,
+    "the open trade is a trade of CX10, not of CX02": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX03_close (exit)": {
+   "trades_it_ever_said_close_on": 2,
+   "distinct_moments": {
+    "buy": 2,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX03": 123,
+    "the open trade is a trade of CX11, not of CX03": 123,
+    "the open trade is a trade of CX13, not of CX03": 123,
+    "the open trade is a trade of CL10, not of CX03": 17,
+    "the open trade is a trade of CL11, not of CX03": 17,
+    "the open trade is a trade of CX06, not of CX03": 94,
+    "the open trade is a trade of CX12, not of CX03": 94,
+    "the open trade is a trade of CX14, not of CX03": 94,
+    "the open trade is a trade of CL05, not of CX03": 8,
+    "the open trade is a trade of CL07, not of CX03": 10,
+    "the open trade is a trade of CL14, not of CX03": 7,
+    "the open trade is a trade of CL03, not of CX03": 33,
+    "the open trade is a trade of CL06, not of CX03": 34,
+    "the open trade is a trade of CL15, not of CX03": 22,
+    "the open trade is a trade of CL09, not of CX03": 17,
+    "the open trade is a trade of CL02, not of CX03": 8,
+    "the open trade is a trade of CL01, not of CX03": 5,
+    "the open trade is a trade of CL13, not of CX03": 2,
+    "the open trade is a trade of CL08, not of CX03": 5,
+    "the open trade is a trade of CL04, not of CX03": 2,
+    "the open trade is a trade of CX07, not of CX03": 1,
+    "the open trade is a trade of CX04, not of CX03": 2,
+    "the open trade is a trade of CX10, not of CX03": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 2,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 1,
+     "1": 1
+    },
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 1,
+     "1": 1
+    },
+    "sell": {}
+   }
+  },
+  "rule_CX04_close (exit)": {
+   "trades_it_ever_said_close_on": 2,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 2
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX04": 123,
+    "the open trade is a trade of CX11, not of CX04": 123,
+    "the open trade is a trade of CX13, not of CX04": 123,
+    "the open trade is a trade of CL10, not of CX04": 17,
+    "the open trade is a trade of CL11, not of CX04": 17,
+    "the open trade is a trade of CX06, not of CX04": 94,
+    "the open trade is a trade of CX12, not of CX04": 94,
+    "the open trade is a trade of CX14, not of CX04": 94,
+    "the open trade is a trade of CL05, not of CX04": 8,
+    "the open trade is a trade of CL07, not of CX04": 10,
+    "the open trade is a trade of CL14, not of CX04": 7,
+    "the open trade is a trade of CL03, not of CX04": 33,
+    "the open trade is a trade of CL06, not of CX04": 34,
+    "the open trade is a trade of CL15, not of CX04": 22,
+    "the open trade is a trade of CL09, not of CX04": 17,
+    "the open trade is a trade of CL02, not of CX04": 8,
+    "the open trade is a trade of CX03, not of CX04": 3,
+    "the open trade is a trade of CL01, not of CX04": 5,
+    "the open trade is a trade of CL13, not of CX04": 2,
+    "the open trade is a trade of CL08, not of CX04": 5,
+    "the open trade is a trade of CL04, not of CX04": 2,
+    "the open trade is a trade of CX07, not of CX04": 1,
+    "the open trade is a trade of CX10, not of CX04": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 2,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {
+     "0": 2
+    }
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {
+     "-1": 2
+    }
+   }
+  },
+  "rule_CX05_opening (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX06_opening (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {},
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX07_close (exit)": {
+   "trades_it_ever_said_close_on": 1,
+   "distinct_moments": {
+    "buy": 1,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX07": 123,
+    "the open trade is a trade of CX11, not of CX07": 123,
+    "the open trade is a trade of CX13, not of CX07": 123,
+    "the open trade is a trade of CL10, not of CX07": 17,
+    "the open trade is a trade of CL11, not of CX07": 17,
+    "the open trade is a trade of CX06, not of CX07": 94,
+    "the open trade is a trade of CX12, not of CX07": 94,
+    "the open trade is a trade of CX14, not of CX07": 94,
+    "the open trade is a trade of CL05, not of CX07": 8,
+    "the open trade is a trade of CL07, not of CX07": 10,
+    "the open trade is a trade of CL14, not of CX07": 7,
+    "the open trade is a trade of CL03, not of CX07": 33,
+    "the open trade is a trade of CL06, not of CX07": 34,
+    "the open trade is a trade of CL15, not of CX07": 22,
+    "the open trade is a trade of CL09, not of CX07": 17,
+    "the open trade is a trade of CL02, not of CX07": 8,
+    "the open trade is a trade of CX03, not of CX07": 3,
+    "the open trade is a trade of CL01, not of CX07": 5,
+    "the open trade is a trade of CL13, not of CX07": 2,
+    "the open trade is a trade of CL08, not of CX07": 5,
+    "the open trade is a trade of CL04, not of CX07": 2,
+    "the open trade is a trade of CX04, not of CX07": 2,
+    "the open trade is a trade of CX10, not of CX07": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 1,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "-1": 1
+    },
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "2": 1
+    },
+    "sell": {}
+   }
+  },
+  "rule_CX08_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX08": 123,
+    "the open trade is a trade of CX11, not of CX08": 123,
+    "the open trade is a trade of CX13, not of CX08": 123,
+    "the open trade is a trade of CL10, not of CX08": 17,
+    "the open trade is a trade of CL11, not of CX08": 17,
+    "the open trade is a trade of CX06, not of CX08": 94,
+    "the open trade is a trade of CX12, not of CX08": 94,
+    "the open trade is a trade of CX14, not of CX08": 94,
+    "the open trade is a trade of CL05, not of CX08": 8,
+    "the open trade is a trade of CL07, not of CX08": 10,
+    "the open trade is a trade of CL14, not of CX08": 7,
+    "the open trade is a trade of CL03, not of CX08": 33,
+    "the open trade is a trade of CL06, not of CX08": 34,
+    "the open trade is a trade of CL15, not of CX08": 22,
+    "the open trade is a trade of CL09, not of CX08": 17,
+    "the open trade is a trade of CL02, not of CX08": 8,
+    "the open trade is a trade of CX03, not of CX08": 3,
+    "the open trade is a trade of CL01, not of CX08": 5,
+    "the open trade is a trade of CL13, not of CX08": 2,
+    "the open trade is a trade of CL08, not of CX08": 5,
+    "the open trade is a trade of CL04, not of CX08": 2,
+    "the open trade is a trade of CX07, not of CX08": 1,
+    "the open trade is a trade of CX04, not of CX08": 2,
+    "the open trade is a trade of CX10, not of CX08": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX09_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX09": 123,
+    "the open trade is a trade of CX11, not of CX09": 123,
+    "the open trade is a trade of CX13, not of CX09": 123,
+    "the open trade is a trade of CL10, not of CX09": 17,
+    "the open trade is a trade of CL11, not of CX09": 17,
+    "the open trade is a trade of CX06, not of CX09": 94,
+    "the open trade is a trade of CX12, not of CX09": 94,
+    "the open trade is a trade of CX14, not of CX09": 94,
+    "the open trade is a trade of CL05, not of CX09": 8,
+    "the open trade is a trade of CL07, not of CX09": 10,
+    "the open trade is a trade of CL14, not of CX09": 7,
+    "the open trade is a trade of CL03, not of CX09": 33,
+    "the open trade is a trade of CL06, not of CX09": 34,
+    "the open trade is a trade of CL15, not of CX09": 22,
+    "the open trade is a trade of CL09, not of CX09": 17,
+    "the open trade is a trade of CL02, not of CX09": 8,
+    "the open trade is a trade of CX03, not of CX09": 3,
+    "the open trade is a trade of CL01, not of CX09": 5,
+    "the open trade is a trade of CL13, not of CX09": 2,
+    "the open trade is a trade of CL08, not of CX09": 5,
+    "the open trade is a trade of CL04, not of CX09": 2,
+    "the open trade is a trade of CX07, not of CX09": 1,
+    "the open trade is a trade of CX04, not of CX09": 2,
+    "the open trade is a trade of CX10, not of CX09": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX10_close (exit)": {
+   "trades_it_ever_said_close_on": 1,
+   "distinct_moments": {
+    "buy": 1,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 1,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX10": 123,
+    "the open trade is a trade of CX11, not of CX10": 123,
+    "the open trade is a trade of CX13, not of CX10": 123,
+    "the open trade is a trade of CL10, not of CX10": 17,
+    "the open trade is a trade of CL11, not of CX10": 17,
+    "the open trade is a trade of CX06, not of CX10": 94,
+    "the open trade is a trade of CX12, not of CX10": 94,
+    "the open trade is a trade of CX14, not of CX10": 94,
+    "the open trade is a trade of CL05, not of CX10": 8,
+    "the open trade is a trade of CL07, not of CX10": 10,
+    "the open trade is a trade of CL14, not of CX10": 7,
+    "the open trade is a trade of CL03, not of CX10": 33,
+    "the open trade is a trade of CL06, not of CX10": 34,
+    "the open trade is a trade of CL15, not of CX10": 22,
+    "the open trade is a trade of CL09, not of CX10": 17,
+    "the open trade is a trade of CL02, not of CX10": 8,
+    "the open trade is a trade of CX03, not of CX10": 3,
+    "the open trade is a trade of CL01, not of CX10": 5,
+    "the open trade is a trade of CL13, not of CX10": 2,
+    "the open trade is a trade of CL08, not of CX10": 5,
+    "the open trade is a trade of CL04, not of CX10": 2,
+    "the open trade is a trade of CX07, not of CX10": 1,
+    "the open trade is a trade of CX04, not of CX10": 2
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 1,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 1
+    },
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {
+     "0": 1
+    },
+    "sell": {}
+   }
+  },
+  "rule_CX11_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX11": 123,
+    "the open trade is a trade of CX13, not of CX11": 123,
+    "the open trade is a trade of CL10, not of CX11": 17,
+    "the open trade is a trade of CL11, not of CX11": 17,
+    "the open trade is a trade of CX06, not of CX11": 94,
+    "the open trade is a trade of CX12, not of CX11": 94,
+    "the open trade is a trade of CX14, not of CX11": 94,
+    "the open trade is a trade of CL05, not of CX11": 8,
+    "the open trade is a trade of CL07, not of CX11": 10,
+    "the open trade is a trade of CL14, not of CX11": 7,
+    "the open trade is a trade of CL03, not of CX11": 33,
+    "the open trade is a trade of CL06, not of CX11": 34,
+    "the open trade is a trade of CL15, not of CX11": 22,
+    "the open trade is a trade of CL09, not of CX11": 17,
+    "the open trade is a trade of CL02, not of CX11": 8,
+    "the open trade is a trade of CX03, not of CX11": 3,
+    "the open trade is a trade of CL01, not of CX11": 5,
+    "the open trade is a trade of CL13, not of CX11": 2,
+    "the open trade is a trade of CL08, not of CX11": 5,
+    "the open trade is a trade of CL04, not of CX11": 2,
+    "the open trade is a trade of CX07, not of CX11": 1,
+    "the open trade is a trade of CX04, not of CX11": 2,
+    "the open trade is a trade of CX10, not of CX11": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX12_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX12": 123,
+    "the open trade is a trade of CX11, not of CX12": 123,
+    "the open trade is a trade of CX13, not of CX12": 123,
+    "the open trade is a trade of CL10, not of CX12": 17,
+    "the open trade is a trade of CL11, not of CX12": 17,
+    "the open trade is a trade of CX06, not of CX12": 94,
+    "the open trade is a trade of CX14, not of CX12": 94,
+    "the open trade is a trade of CL05, not of CX12": 8,
+    "the open trade is a trade of CL07, not of CX12": 10,
+    "the open trade is a trade of CL14, not of CX12": 7,
+    "the open trade is a trade of CL03, not of CX12": 33,
+    "the open trade is a trade of CL06, not of CX12": 34,
+    "the open trade is a trade of CL15, not of CX12": 22,
+    "the open trade is a trade of CL09, not of CX12": 17,
+    "the open trade is a trade of CL02, not of CX12": 8,
+    "the open trade is a trade of CX03, not of CX12": 3,
+    "the open trade is a trade of CL01, not of CX12": 5,
+    "the open trade is a trade of CL13, not of CX12": 2,
+    "the open trade is a trade of CL08, not of CX12": 5,
+    "the open trade is a trade of CL04, not of CX12": 2,
+    "the open trade is a trade of CX07, not of CX12": 1,
+    "the open trade is a trade of CX04, not of CX12": 2,
+    "the open trade is a trade of CX10, not of CX12": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX13_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX13": 123,
+    "the open trade is a trade of CX11, not of CX13": 123,
+    "the open trade is a trade of CL10, not of CX13": 17,
+    "the open trade is a trade of CL11, not of CX13": 17,
+    "the open trade is a trade of CX06, not of CX13": 94,
+    "the open trade is a trade of CX12, not of CX13": 94,
+    "the open trade is a trade of CX14, not of CX13": 94,
+    "the open trade is a trade of CL05, not of CX13": 8,
+    "the open trade is a trade of CL07, not of CX13": 10,
+    "the open trade is a trade of CL14, not of CX13": 7,
+    "the open trade is a trade of CL03, not of CX13": 33,
+    "the open trade is a trade of CL06, not of CX13": 34,
+    "the open trade is a trade of CL15, not of CX13": 22,
+    "the open trade is a trade of CL09, not of CX13": 17,
+    "the open trade is a trade of CL02, not of CX13": 8,
+    "the open trade is a trade of CX03, not of CX13": 3,
+    "the open trade is a trade of CL01, not of CX13": 5,
+    "the open trade is a trade of CL13, not of CX13": 2,
+    "the open trade is a trade of CL08, not of CX13": 5,
+    "the open trade is a trade of CL04, not of CX13": 2,
+    "the open trade is a trade of CX07, not of CX13": 1,
+    "the open trade is a trade of CX04, not of CX13": 2,
+    "the open trade is a trade of CX10, not of CX13": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX14_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX14": 123,
+    "the open trade is a trade of CX11, not of CX14": 123,
+    "the open trade is a trade of CX13, not of CX14": 123,
+    "the open trade is a trade of CL10, not of CX14": 17,
+    "the open trade is a trade of CL11, not of CX14": 17,
+    "the open trade is a trade of CX06, not of CX14": 94,
+    "the open trade is a trade of CX12, not of CX14": 94,
+    "the open trade is a trade of CL05, not of CX14": 8,
+    "the open trade is a trade of CL07, not of CX14": 10,
+    "the open trade is a trade of CL14, not of CX14": 7,
+    "the open trade is a trade of CL03, not of CX14": 33,
+    "the open trade is a trade of CL06, not of CX14": 34,
+    "the open trade is a trade of CL15, not of CX14": 22,
+    "the open trade is a trade of CL09, not of CX14": 17,
+    "the open trade is a trade of CL02, not of CX14": 8,
+    "the open trade is a trade of CX03, not of CX14": 3,
+    "the open trade is a trade of CL01, not of CX14": 5,
+    "the open trade is a trade of CL13, not of CX14": 2,
+    "the open trade is a trade of CL08, not of CX14": 5,
+    "the open trade is a trade of CL04, not of CX14": 2,
+    "the open trade is a trade of CX07, not of CX14": 1,
+    "the open trade is a trade of CX04, not of CX14": 2,
+    "the open trade is a trade of CX10, not of CX14": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX15_close (exit)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the open trade is a trade of CX05, not of CX15": 123,
+    "the open trade is a trade of CX11, not of CX15": 123,
+    "the open trade is a trade of CX13, not of CX15": 123,
+    "the open trade is a trade of CL10, not of CX15": 17,
+    "the open trade is a trade of CL11, not of CX15": 17,
+    "the open trade is a trade of CX06, not of CX15": 94,
+    "the open trade is a trade of CX12, not of CX15": 94,
+    "the open trade is a trade of CX14, not of CX15": 94,
+    "the open trade is a trade of CL05, not of CX15": 8,
+    "the open trade is a trade of CL07, not of CX15": 10,
+    "the open trade is a trade of CL14, not of CX15": 7,
+    "the open trade is a trade of CL03, not of CX15": 33,
+    "the open trade is a trade of CL06, not of CX15": 34,
+    "the open trade is a trade of CL15, not of CX15": 22,
+    "the open trade is a trade of CL09, not of CX15": 17,
+    "the open trade is a trade of CL02, not of CX15": 8,
+    "the open trade is a trade of CX03, not of CX15": 3,
+    "the open trade is a trade of CL01, not of CX15": 5,
+    "the open trade is a trade of CL13, not of CX15": 2,
+    "the open trade is a trade of CL08, not of CX15": 5,
+    "the open trade is a trade of CL04, not of CX15": 2,
+    "the open trade is a trade of CX07, not of CX15": 1,
+    "the open trade is a trade of CX04, not of CX15": 2,
+    "the open trade is a trade of CX10, not of CX15": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "line_with_the_trade_while_the_dipole_is_against (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the line is not with the trade while the dipole is against it at this tick": 383,
+    "the 20-second line or the 60-second dipole is empty at this tick": 36
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "ticks_held_since_the_start (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "a measure, not a saying: the trade has been held 1 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 819,
+    "a measure, not a saying: the trade has been held 170 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 61 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 94 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 52 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 42 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 77 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 80 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 240 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 213 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 153 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 379 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 180 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 37 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 148 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 235 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 22 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 48 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 2,
+    "a measure, not a saying: the trade has been held 274 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 255 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 69 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 20 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 40 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 115 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 31 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1,
+    "a measure, not a saying: the trade has been held 100 ticks since its opening tick; the record has no number of ticks after which a trade is safe, and no count is made a rule": 1
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "line_on_the_other_side_at_the_start (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the 20-second line at the trade's start was not on the other side from the trade": 655
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "line_and_dipole_both_against_at_the_start (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the line and the dipole were not both against the trade at its start": 683
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "dipole_against_at_the_start (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the dipole at the trade's start was not against the trade": 537
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "dipole_against_at_the_tick_before_the_start (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the dipole at the tick before the start was not against the trade": 537
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "line_has_crossed_zero_since_the_start (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "the 20-second line has not been on the other side of zero since the trade's start": 177
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX11_opening (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "CX11 does not speak on the trade's side in the signal rows this reading holds": 845
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  },
+  "rule_CX12_opening (hold)": {
+   "trades_it_ever_said_close_on": 0,
+   "distinct_moments": {
+    "buy": 0,
+    "sell": 0
+   },
+   "trades_it_was_the_earliest_to_say_close_on_alone": 0,
+   "trades_it_was_the_earliest_to_say_close_on_with_others": 0,
+   "trades_on_which_every_call_was_no_reading_by_the_words_of_the_first_reason": {
+    "CX12 does not speak on the trade's side in the signal rows this reading holds": 845
+   },
+   "trades_it_went_on_saying_close_from_its_first_close": 0,
+   "trades_it_fell_silent_again": 0,
+   "trades_its_first_close_was_the_trades_last_hold_call": 0,
+   "trades_by_the_bids_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   },
+   "trades_by_the_asks_change_from_first_hold_call_to_first_close": {
+    "buy": {},
+    "sell": {}
+   }
+  }
+ },
+ "pieces_that_never_said_close": {
+  "note": "a zero here is not a finding about an exit; 9 of the 9 (hold) pieces are among these",
+  "names": [
+   "second_decider_ground_1_suspended_additions",
+   "stop_end_of_the_stretch",
+   "rule_CL12_close (exit)",
+   "rule_CL16_close (exit)",
+   "rule_CL17_close (exit)",
+   "rule_CX01_close (exit)",
+   "rule_CX02_close (exit)",
+   "rule_CX05_opening (exit)",
+   "rule_CX06_opening (exit)",
+   "rule_CX08_close (exit)",
+   "rule_CX09_close (exit)",
+   "rule_CX11_close (exit)",
+   "rule_CX12_close (exit)",
+   "rule_CX13_close (exit)",
+   "rule_CX14_close (exit)",
+   "rule_CX15_close (exit)",
+   "line_with_the_trade_while_the_dipole_is_against (hold)",
+   "ticks_held_since_the_start (hold)",
+   "line_on_the_other_side_at_the_start (hold)",
+   "line_and_dipole_both_against_at_the_start (hold)",
+   "dipole_against_at_the_start (hold)",
+   "dipole_against_at_the_tick_before_the_start (hold)",
+   "line_has_crossed_zero_since_the_start (hold)",
+   "rule_CX11_opening (hold)",
+   "rule_CX12_opening (hold)"
+  ]
+ },
+ "one_reading_under_two_names": [],
+ "rule_close_and_the_trades_own_rule_close": {
+  "trades_where_either_has_a_first_close": 179,
+  "trades_where_both_have_one_at_the_same_tick": 179,
+  "trades_where_the_ticks_differ_or_only_one_has_one": 0,
+  "rules_with_no_such_piece_of_their_own_and_their_trades": {
+   "CX05": 123,
+   "CX06": 94
+  }
+ },
+ "one_reading_under_two_names_note": "no single pair of names has the same first-close tick on every trade, BUT rule_close and the trade's own rule's close are ONE reading under two names where the count above (rule_close_and_the_trades_own_rule_close) says so; they are not two pieces that agree, and every 'with others' count of these names holds the other name of the same reading"
+}
