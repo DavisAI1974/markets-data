@@ -1,0 +1,23 @@
+tip 1a283ab
+== test_parse_kept EXIT 0
+4 passed in 26.65s
+PEAK wall_s=27.2 peak_mb=3014 rc=0 cmd=python3 -m pytest tests/agent_program/test_parse_kept.py -s -q -p no:cacheprovider --tb=short --assert=plain
+== test_closing_options EXIT 0
+34 passed in 67.57s (0:01:07)
+PEAK wall_s=68.1 peak_mb=4419 rc=0 cmd=python3 -m pytest tests/agent_program/test_closing_options.py -q -p no:cacheprovider --tb=short --assert=plain
+== test_decider_carried EXIT 0
+21 passed in 19.59s
+PEAK wall_s=20.2 peak_mb=4370 rc=0 cmd=python3 -m pytest tests/agent_program/test_decider_carried.py -q -p no:cacheprovider --tb=short --assert=plain
+== test_wiring_job_d EXIT 0
+18 passed in 82.78s (0:01:22)
+PEAK wall_s=83.4 peak_mb=4306 rc=0 cmd=python3 -m pytest tests/agent_program/test_wiring_job_d.py -q -p no:cacheprovider --tb=short --assert=plain
+== test_wiring_job_d_laid EXIT 0
+8 passed in 27.87s
+PEAK wall_s=28.5 peak_mb=3825 rc=0 cmd=python3 -m pytest tests/agent_program/test_wiring_job_d_laid.py -q -p no:cacheprovider --tb=short --assert=plain
+== test_row_feed_run EXIT 0
+32 passed, 1 skipped, 2 warnings in 137.41s (0:02:17)
+PEAK wall_s=138.1 peak_mb=4179 rc=0 cmd=python3 -m pytest tests/agent_program/test_row_feed_run.py -q -p no:cacheprovider --tb=short --assert=plain
+== test_no_figure_cuts_a_message_in_the_graph_tools EXIT 0
+3 passed in 0.74s
+PEAK wall_s=1.0 peak_mb=48 rc=0 cmd=python3 -m pytest tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py -q -p no:cacheprovider --tb=short --assert=plain
+DONE

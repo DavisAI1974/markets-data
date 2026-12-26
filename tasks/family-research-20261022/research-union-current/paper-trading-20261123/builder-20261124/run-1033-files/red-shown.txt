@@ -1,0 +1,13 @@
+MEASURED: openings asked 217 differ 1 whole tags ['None', '[book-against]', '[crossed-quote]', '[dipole-against]', '[divergence-at-tick]', '[same-run]']
+F
+=================================== FAILURES ===================================
+_____________ test_the_kept_parse_changes_no_answer_and_no_packet ______________
+tests/agent_program/test_parse_kept.py:75: in test_the_kept_parse_changes_no_answer_and_no_packet
+    assert not differ
+           ^^^^^^^^^^
+E   AssertionError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_parse_kept.py::test_the_kept_parse_changes_no_answer_and_no_packet
+1 failed, 3 deselected in 23.59s
+PEAK wall_s=24.3 peak_mb=3000 rc=1 cmd=python3 -m pytest tests/agent_program/test_parse_kept.py -s -k changes_no_answer -q -p no:cacheprovider --tb=short --assert=plain
+EXIT 1
