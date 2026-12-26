@@ -1,0 +1,95 @@
+afterwards/swing-lows/ : THE BIGGER SWINGS, STEP 6, PART 1: EVERY LOW ON ITS OWN LINE, READ AT THE PRINT AND AT THE
+SETTLED QUOTE (forty-fourth session, 2026-12-26)
+
+What it is: the table the design of step 6 (a start piece and an exit piece for paper trades) is put to Greg on. IT IS NOT A PIECE:
+nothing is registered from it, no order is in it, no run was made. Greg's word for it (2026-12-26): "You have my go", to "one checked
+table, one line a low, with every candidate's own line kept under it", read at the settled quote.
+
+A LOW is every "a new price" candidate of step 3's table (afterwards/swing-candidates/), LINE FOR LINE: a first print at a price
+below the print before it (a candidate for a turn up). A candidate for a turn down is a HIGH, the same trade turned over: for it
+"low", "below", "above", "higher", "bid" mean high, above, below, lower and ask. Every `steps` column is in whole price steps FROM
+THE LOW, the trade's way counted up (below zero: beyond the low), so a reading from one moment to another is one subtraction.
+
+TWO READINGS OF PRICE, SIDE BY SIDE, on every line.
+  FROM PRINT TO PRINT   the trade prints. A low prints at the bid and a rise prints at the ask, so a print can cross the quote without
+                        the quote moving.
+  AT THE SETTLED QUOTE  the best bid and ask on THE LAST ROW OF AN EXCHANGE EVENT: the book after the whole event. THE ROW OF A TRADE
+                        SHOWS THE BOOK BEFORE ITS EVENT'S TRADES TOOK FROM IT (a later trade of the same event still shows the
+                        book before the event), so no reading "at the quote" is made inside an event.
+  THE OWN-SIDE QUOTE is the side a trade the low's way would be closed at by taking (the bid for a buy at a low, the ask for a sell at
+  a high); THE OTHER-SIDE QUOTE the side it would be opened at by taking. NO FILL IS ASSUMED and none is in any figure: which side a
+  trade is opened or closed at is not said here; both quotes are on every line.
+
+THE LEVEL AT THE END OF THE LOW'S OWN EVENT (`level_at_the_event_end`): 'broke inside the event' (a print below the low in the same
+event), 'still standing' (the own-side quote at or above the low), 'level gone' (the low printed at or beyond the own-side quote,
+and the own-side quote stands below the low), 'no own-side level at the print' (the low printed inside the gap or at the other-side
+quote, so its price was not an own-side level, and the own-side quote stands below it), 'no own-side quote'.
+Beside it what stood at the low's price on the own side: before the print, what the event printed there, at the event's end, and at
+the last event's end before the next print. THESE ARE NET: the size pulled and the size added between two of these moments are not
+told apart here, AND what an event printed at the low's price is not always what was taken from the own-side line there, so these
+figures do not give the size pulled or added. Only the best line of each side is read: what stood deeper is not shown.
+
+FOUR STARTS ON EVERY LOW, each an OPTION with its record, none over another (no fixed count of ticks, trades or seconds in any):
+  at_the_low   the low's own print.
+  above        the first print above the low, before the low broke.
+  higher       a higher low: after a print above the low, price dipped below its highest print so far, the dip's lowest print stayed
+               above the low, and price then printed above that highest print. The start is that print. Two bail levels, each an
+               option: under the first low, and under the higher low.
+  back         back over after a break: the low broke, and price printed back at or above the low. The bail level is the deepest
+               print of the stay below.
+TWO BAILS FOR EACH START AND BAIL LEVEL, each an OPTION:
+  THE PRINT BAIL   the first print after the start below the bail level.
+  THE QUOTE BAIL   the first event's end, from the start's settled moment on, where the own-side quote stands below the bail level.
+For each: how far price went before the bail by the print and by the own-side quote. FURTHER IS BETTER.
+THE TWO SETTLED-QUOTE RECORDS OF THE RECEIPT DO NOT HOLD THE SAME STARTS: the record with the print bail also holds the starts whose
+own-side quote already stood below the bail level at the settled moment; the record with the quote bail leaves them out. The receipt
+gives the count of them and the print-bail record on the quote-bail record's own starts.
+
+How it is read (Greg, 2026-12-26): there is no right or wrong in it, only why and how. Nothing is counted right or wrong and no line
+is drawn. A low that never gave a start says so on its own line. The work on it is to find what EXPLAINS each group.
+
+LINES ARE NOT SEPARATE MOMENTS. THE FAMILIES: the low (`low_line`); THE LEVEL (`level_line`: the lows of one way at one price with
+no print below it between them); THE FIRST BREAK (`at_the_low_print_bail_position_on_tape`: the lows of one level share it, and one
+print can be the first break of several levels where price fell through them at once); the exchange event. The second table names,
+for EVERY candidate of step 3's table (line for line), the low, the level, the first break and the exchange event it stands on.
+THE LOWS ARE NOT SEPARATE STARTS EITHER: one print can be the start of several lows (the lows of one level; lows at different prices
+whose `higher` or `back` start is the same print; up to 34 lows on one), and such lows share everything that came after it. THE
+RECEIPT LAYS EACH START'S RECORD TWICE, neither over the other: by lows, and with every distinct start print and bail level counted
+once (one print that carries two bail levels is counted under each).
+
+Files:
+  research-swing-lows-<trade day>.parquet              one line a low, 155 columns
+  research-swing-lows-candidates-<trade day>.parquet   one line a candidate of step 3's table, 17 columns
+  SWING-LOWS-<trade day>.json                          what every column is and when it is known, how the counts are named, the counts
+
+WHAT ELSE STOOD AT THE LOW is not copied here: it is the line of the same number in step 3's table and in step 5's
+(afterwards/swing-bails/): `low_line` is their `candidate_line`, from 0. IT IS A KEY, NEVER A READING: the lows are numbered in
+tape order, so the number holds nothing later than the low's tick, but a table that is whole exists only when the trade day is over.
+
+"A PRICE WITH NO LEAN" in the receipt's counts is A THING TO READ BESIDE, NEVER A GATE AND NEVER A TEST: for each start its own room
+(the steps from the start down to the first price that bails), the sum of room in (room + k): what a price that moves ONE STEP AT A
+TIME, up and down alike, would give. PRINTS AND QUOTES DO NOT MOVE ONE STEP AT A TIME (a first break can print several steps below the
+low and a quote bail can land deeper still); a low prints mostly at the bid and a rise at the ask, so a one-step rise of the prints can
+be the quote's gap being crossed with the quote unmoved; a start still open at the trade day's end is counted with what it had reached
+by then. It says nothing of any single low. The distances 1, 2, 5, 10, 20 of the counts are GROUPED ONLY TO BE READ: every
+amount is in the table and no distance is a start, a hold or an exit.
+
+When a column is known is on every column of the receipt. That a low NEVER gave a start, and that a bail did NOT come, are known only
+afterwards (for `back`, only when the trade day has ended; ONLY `<start>_given` says whether a start was given; a cell can be empty
+though it was). The columns of the next print after the low's event are known at that print's own tick. The test's feed never reads
+afterwards/, and nothing of these tables is handed to a decider as it is.
+
+Reading it with pandas: columns that hold empty cells among whole numbers (the `_received_ns`, `_position_on_tape`, `_print_number`
+and `steps` columns of a start or a bail that did not come) are turned into floats by plain `pandas.read_parquet`, which rounds the
+nanoseconds. Read them with pyarrow, or with `dtype_backend="pyarrow"`.
+
+NOT LAID IN THIS PART: the exits when right (entries X-04 and BS-04) are not joined to these starts and bails yet; step 5's bail 2
+and bail 3 are not laid again here (afterwards/swing-bails/, the same line numbers); the first looks of entries BS-04 and BS-05 are
+not made again here, nor the STEPS of the way in of BS-03's first look (2) (BS-03's first look (1) to (3) otherwise is: the
+receipt's `the_pieces_of_step_3s_first_look_counted_again`); a natural gas look-ahead TIME (how long before a move a reading leans) is
+not counted here or anywhere on these trade days yet.
+
+Made by: Markets root/swing_lows.py at 561f761 (checked by tests/root/test_swing_lows.py, 7 checks on the real tape of each trade
+day; read twice, reviewer runs 1045 and 1046, their hand-backs kept word for word in markets-data). The research file's entry: BS-06.
+Provisional and gross: no fee, fill, slippage or other cost is in any figure. Each trade day its own, each way its own; nothing is
+averaged, pooled or ranked.
