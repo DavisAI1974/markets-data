@@ -2260,6 +2260,21 @@ Open questions already written down (each stays here until a finding answers it)
   closed below; what the lows that gave no start had. BEFORE THE CLAIMS ARE REGISTERED IN THE GRAPH (his word): the fourteen claims of
   `the-bigger-swings-step-6-part-2-s45/` are read against BS-07, the H2 sentence mended, and what the tables show beside each claim written with it, the claim and the
   count both kept.
+- N-27 (START, DIRECTION, HOLD, EXIT; THE BIGGER SWINGS; a stack to be laid) THE SIX STEPS FITTED TOGETHER: BUILD, NOT PICK A WINNER (2026-12-26, forty-fifth session;
+  nothing built). HIS WORDS: "we should be looking to combine things from the 6 steps you've been working on to get better, more comprehensive strategies and not a
+  contest where we have one winner. We should be spending part of next chat to see how we can fit all or pieces of the 6 steps together to build not pick a winner"; and
+  of every finding: "These aren't this or that, they are this and that ... They are just additional layers that we use". WHAT IS PLANNED, as a design put to him before
+  anything is built: ONE PAGE, under the four jobs, of what each step gives and what it leaves, in a form known at the tick: START (the kinds of start of BS-06 and BS-07;
+  what stood at the candidate's tick, BS-03; where the two lines stood at the turn, BS-02b; the look-ahead's readings at the quote, D-08; the level and the size at the
+  low); DIRECTION (D-01, D-08, the trade day's own way); HOLD (the two holds of BS-04, H-03, H-07); EXIT (the exit state X-04, the ride exit, the guard, the bails of
+  BS-05, his rule, the handover). THEN THE JOINS TO LOOK AT, each an option with its reason, none set over another: a way out joined to the KIND OF START and to what
+  stood at its origin; a bail before the dipole has come over and the exit state after it, with a hold between; the look-ahead as the last layer on a start already called
+  (N-25); and, where two pieces say different things on one trade, what the other pieces show there (the combining process, `THE_RESEARCH_PROCESS_COMBINING_20261130.md`).
+  A LEAD FOR IT, FROM BS-07 (6), not a finding: the ways out do not carry on the same starts (the exit state on the starts that wait in all six cells and on 2 of 6 at the
+  low; the ride exit on 4 of 6 at the low and on none or one of the starts that wait), and a start at the low stands ON its bail level where a 'higher' start stands above
+  it; whether that is two pieces covering each other's gaps is to be counted by a checked count, with the cautions of BS-07 (5) laid in (shared closes, no life at the
+  quote, past the gap). What the pieces together still leave is written as the conditions not to trade in or to leave fast. A stack is entered in section 4b when it is
+  laid. THE ARCHITECT'S NEXT ADDENDUM (he will send it from Desktop) is read into this design when it is there. NOT A CONTEST: no table of this work names a best piece.
 
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
