@@ -1,0 +1,299 @@
+{
+ "what": "the bigger swings, step 4: the ride. Every print at a new price inside every swing's life, on the way up and on the way back",
+ "how_it_is_read": "nothing is counted right or wrong and no line is drawn: what stood, what came, and what explains each group; further is better (Greg, 2026-12-26)",
+ "trade_day": "20231017",
+ "source": "root.swing_rides over the stored tape trades and the swing list of root.price_swings (the stored helper also opens the two stored line files; nothing of them is used here)",
+ "place": "afterwards/swing-rides/",
+ "why_there": "a ride is a swing of step 1's list, and a swing is known only when it is over",
+ "provisional_and_gross": true,
+ "trades_read": 33703,
+ "swings": 5660,
+ "files": {
+  "research-swing-rides-20231017.parquet": {
+   "lines": 927436,
+   "sha256": "6ad0f817e46db19fa76eefd2ef4b55608789c8ec88593bb3d94bcb7e0a78afb5"
+  }
+ },
+ "columns": [
+  {
+   "name": "trade_day",
+   "what": "the trade day",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "direction",
+   "what": "the swing's way: up (from a low) or down (from a high; mirrored)",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "swing",
+   "what": "the swing of step 1's list (its number within its own way: a swing is named by `direction` and `swing`)",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  },
+  {
+   "name": "swing_touch",
+   "what": "that swing's touch of its low",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  },
+  {
+   "name": "swing_steps",
+   "what": "that swing's size in price steps, from its low to the furthest it reached",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  },
+  {
+   "name": "print_position_on_tape",
+   "what": "this print: a print inside the swing's life whose price differs from the print before",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "received_ns",
+   "what": "its received time",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "price",
+   "what": "its price",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "print_is",
+   "what": "higher or lower than the print before",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "step_3_direction",
+   "what": "the `direction` of this same print's line in step 3's table (candidate 'a new price'): the other way for a higher print, the swing's own way for a lower print",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "low_price",
+   "what": "the price of the low the swing began at",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "low_last_position_on_tape",
+   "what": "the last print at that low before the swing",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "steps_up_so_far",
+   "what": "price steps from the swing's low to this print",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "seconds_riding",
+   "what": "seconds from the last print at the low to this print",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "tape_trades_riding",
+   "what": "prints from the last print at the low to this print",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "new_high_of_the_ride",
+   "what": "true where this print is above every print of the swing before it",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "steps_below_the_high_so_far",
+   "what": "price steps from the swing's high so far down to this print (0 at a new high, and 0 where price is back AT the high so far: `new_high_of_the_ride` tells the two apart)",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "seconds_since_the_high_so_far",
+   "what": "seconds from the first print at the swing's high so far to this print (0 at a new high)",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "new_highs_before",
+   "what": "how many new highs of the swing came before this print",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "deepest_dip_so_far",
+   "what": "the most price steps the swing had come back from a high of its own BEFORE this print (the dip this print itself makes is `steps_below_the_high_so_far`: at a lower print the deepest dip up to and including it is the larger of the two)",
+   "known": "at the tick, to one who took this low as his start: nothing of the tape later than this print is in it. The low is known as a low from the first print away from it, never at the low itself; nothing at the tick says which unbroken low is the bigger swing's"
+  },
+  {
+   "name": "the_peak",
+   "what": "true where this print is the swing's furthest: the first print at the highest price of its life (where the low never broke, `seconds_to_the_low_breaking` empty, it is only the furthest by the trade day's end)",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  },
+  {
+   "name": "after_the_peak",
+   "what": "true where this print comes after the peak: the high so far is the peak, and this is the way back that ended the swing (or ran to the trade day's end)",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  },
+  {
+   "name": "steps_still_to_come",
+   "what": "price steps from this print to the peak (0 at the peak; EMPTY AFTER IT: the ride went no further. Those lines are kept beside the others in any count: to drop the empty cells is to choose the lines by what came later). FURTHER IS BETTER",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  },
+  {
+   "name": "seconds_to_the_peak",
+   "what": "seconds from this print to the peak (empty after it)",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  },
+  {
+   "name": "dip_that_followed",
+   "what": "price steps price went below this print before printing above it, or to the trade day's end (0: the next change of price was higher). For a higher print it is step 3's `steps_still_to_go` of this same print",
+   "known": "only afterwards: when price has printed above this print, or the trade day has ended (for a peak that is after its swing is already over)"
+  },
+  {
+   "name": "printed_above_again",
+   "what": "true where price printed above this print before the trade day ended",
+   "known": "only afterwards: when price has printed above this print, or the trade day has ended (for a peak that is after its swing is already over)"
+  },
+  {
+   "name": "seconds_to_above_again",
+   "what": "seconds from this print to the first print above it",
+   "known": "only afterwards: when price has printed above this print, or the trade day has ended (for a peak that is after its swing is already over)"
+  },
+  {
+   "name": "dip_went_below_the_low",
+   "what": "true where price printed below the swing's low before printing above this print",
+   "known": "only afterwards: at the first print below the swing's low or the first print above this print, whichever comes first, or when the trade day has ended"
+  },
+  {
+   "name": "seconds_to_the_low_breaking",
+   "what": "seconds from this print to the first print below the swing's low (empty where the low never broke)",
+   "known": "only afterwards: when the swing is over (its low has broken, or the trade day has ended)"
+  }
+ ],
+ "what_stood_at_each_print": "in step 3's table (afterwards/swing-candidates/): the line with candidate 'a new price', the same print_position_on_tape and direction equal to this table's step_3_direction",
+ "every_size_is_kept": "the small swings sit inside the big ones, so ONE PRINT HAS A LINE IN EVERY SWING IT IS INSIDE: in the counts below `lines` and the six kinds are counts of lines, not of prints; `distinct_prints` and `distinct_peak_prints` are counts of prints",
+ "whose_a_column_is": {
+  "the_prints_own": [
+   "dip_that_followed",
+   "printed_above_again",
+   "seconds_to_above_again"
+  ],
+  "note": "they repeat on every line of one print of the same direction (the two ways are mirrored), as do the print's place, time, price, print_is and step_3_direction; the other columns are the swing's: one print can be the peak of one swing and not of another, and the swings of a low's later touches lie inside the swing of its first touch and can end at the same peak"
+ },
+ "not_known_at_the_tick": "a low is known as a low only from the first print away from it, and nothing at the tick says which unbroken low is the bigger swing's; this table lies in afterwards/ and is never handed to a decider as it is",
+ "lines_are_chosen_by_nothing_later": "from the first print away from a low until that low breaks, every print at a new price has a line",
+ "counts": {
+  "up | swing of 1 steps": {
+   "swings": 936,
+   "lines": 2728,
+   "distinct_prints": 1808,
+   "distinct_peak_prints": 936,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 0,
+   "higher_prints_not_a_new_high_before_the_peak": 0,
+   "peaks": 936,
+   "lower_prints_before_the_peak": 0,
+   "lower_prints_after_the_peak": 1318,
+   "higher_prints_after_the_peak": 474
+  },
+  "up | swing of 2 to 4 steps": {
+   "swings": 999,
+   "lines": 12085,
+   "distinct_prints": 4652,
+   "distinct_peak_prints": 535,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 1522,
+   "higher_prints_not_a_new_high_before_the_peak": 1115,
+   "peaks": 999,
+   "lower_prints_before_the_peak": 1166,
+   "lower_prints_after_the_peak": 4880,
+   "higher_prints_after_the_peak": 2403
+  },
+  "up | swing of 5 to 9 steps": {
+   "swings": 425,
+   "lines": 21214,
+   "distinct_prints": 5277,
+   "distinct_peak_prints": 114,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 2240,
+   "higher_prints_not_a_new_high_before_the_peak": 3494,
+   "peaks": 425,
+   "lower_prints_before_the_peak": 3671,
+   "lower_prints_after_the_peak": 6981,
+   "higher_prints_after_the_peak": 4403
+  },
+  "up | swing of 10 to 19 steps": {
+   "swings": 191,
+   "lines": 28958,
+   "distinct_prints": 5413,
+   "distinct_peak_prints": 34,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 2197,
+   "higher_prints_not_a_new_high_before_the_peak": 5984,
+   "peaks": 191,
+   "lower_prints_before_the_peak": 6126,
+   "lower_prints_after_the_peak": 8325,
+   "higher_prints_after_the_peak": 6135
+  },
+  "up | swing of 20 or more steps": {
+   "swings": 279,
+   "lines": 350561,
+   "distinct_prints": 8825,
+   "distinct_peak_prints": 9,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 9772,
+   "higher_prints_not_a_new_high_before_the_peak": 107449,
+   "peaks": 279,
+   "lower_prints_before_the_peak": 109033,
+   "lower_prints_after_the_peak": 65866,
+   "higher_prints_after_the_peak": 58162
+  },
+  "down | swing of 1 steps": {
+   "swings": 1013,
+   "lines": 2908,
+   "distinct_prints": 1943,
+   "distinct_peak_prints": 1013,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 0,
+   "higher_prints_not_a_new_high_before_the_peak": 0,
+   "peaks": 1013,
+   "lower_prints_before_the_peak": 0,
+   "lower_prints_after_the_peak": 1399,
+   "higher_prints_after_the_peak": 496
+  },
+  "down | swing of 2 to 4 steps": {
+   "swings": 949,
+   "lines": 11615,
+   "distinct_prints": 4507,
+   "distinct_peak_prints": 514,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 1445,
+   "higher_prints_not_a_new_high_before_the_peak": 1138,
+   "peaks": 949,
+   "lower_prints_before_the_peak": 1164,
+   "lower_prints_after_the_peak": 4620,
+   "higher_prints_after_the_peak": 2299
+  },
+  "down | swing of 5 to 9 steps": {
+   "swings": 369,
+   "lines": 18691,
+   "distinct_prints": 4908,
+   "distinct_peak_prints": 116,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 1886,
+   "higher_prints_not_a_new_high_before_the_peak": 2739,
+   "peaks": 369,
+   "lower_prints_before_the_peak": 2734,
+   "lower_prints_after_the_peak": 6509,
+   "higher_prints_after_the_peak": 4454
+  },
+  "down | swing of 10 to 19 steps": {
+   "swings": 232,
+   "lines": 44420,
+   "distinct_prints": 5939,
+   "distinct_peak_prints": 36,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 2778,
+   "higher_prints_not_a_new_high_before_the_peak": 7560,
+   "peaks": 232,
+   "lower_prints_before_the_peak": 7754,
+   "lower_prints_after_the_peak": 14305,
+   "higher_prints_after_the_peak": 11791
+  },
+  "down | swing of 20 or more steps": {
+   "swings": 267,
+   "lines": 434256,
+   "distinct_prints": 9672,
+   "distinct_peak_prints": 9,
+   "higher_prints_that_are_new_highs_and_not_the_peak": 10940,
+   "higher_prints_not_a_new_high_before_the_peak": 96753,
+   "peaks": 267,
+   "lower_prints_before_the_peak": 97334,
+   "lower_prints_after_the_peak": 118290,
+   "higher_prints_after_the_peak": 110672
+  }
+ },
+ "seconds": 2.6
+}
