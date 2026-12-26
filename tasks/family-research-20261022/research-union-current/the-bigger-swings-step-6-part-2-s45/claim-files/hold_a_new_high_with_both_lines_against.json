@@ -1,33 +1,35 @@
 {
  "claim_key": "bigger-swings:step6:hold:a_new_high_with_both_lines_against",
  "hypothesis": "A new high of the ride made while both lines still stand against the trade is a young ride, not its peak.",
- "exact_claim": "The hold H1 of the options page says stay at a print above the highest print since the start where both lines are against the trade. In each of the six cells, of the new highs at which it says stay, the ones that were the last high before a print below the valley are fewer than of the new highs made with both lines with the trade.",
- "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells); a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
+ "exact_claim": "The hold H1 of the page says stay at a print above the trade's highest print at which both lines are against the trade. In each of the six cells (each research trade day and each way its own), once for each swing and print: of the new highs of a ride at which both lines are against it, a SMALLER part were the peak (the last new high of that swing) than of the new highs at which both lines are with it.",
+ "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
  "mechanism": "The two lines look back 20 and 60 seconds; at a new high with both still on the sellers' side the buying is newer than either line can show, so the ride has only begun. It is the hold state of H-03 and H-07 seen from price's own swings.",
  "alternatives": [
   "it is the ride's age under another name: early new highs are seldom the peak whatever the lines say",
-  "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads"
+  "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads",
+  "the tape's speed (the architect's addendum 1, C6): a line strongly against tends to come on a slow tape, and a slow stretch lasts longer by the clock; read in price steps or in prints the lean may not be there",
+  "a print inside several swings is counted in each, so a lean may be the few long swings counted many times"
  ],
  "falsifiers": [
   {
-   "observation": "in a cell, the new highs at which this hold says stay were the last high of their ride as large a part of the time as the new highs made with both lines with the trade",
-   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, read cell by cell with no total across cells; then the laid lines of a paper run (on Greg's go)"
+   "observation": "in a cell, once for each swing and print, the new highs of a ride at which both lines are against it were the peak on as large a part, or a larger part, as the new highs at which both lines are with it",
+   "record": "the record of the holds and the ride exit of step 6, part 2 (section 6 of the page): the stored table of step 4 (afterwards/swing-rides/) joined to step 3's line of the same print for the two lines' sides, once for each swing and print, counted by a checked program after this claim was committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest)"
   },
   {
-   "observation": "the option names a column known only afterwards, or speaks at a place on the tape from a value received after it",
+   "observation": "the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
    "record": "the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py"
   }
  ],
  "artifact_repo": "markets-data",
  "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
- "code_commit": "0a4b4769ae81a83f2e47a45b10be5509352dd271",
- "artifact_sha256": "2cb0b23d471a63c081c2399eb9da48b3eeb8fde8a40772d5fe8855e3d651136f",
+ "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
+ "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
  "data_manifest_hashes": {
-  "none": "no stored data file is read by the claim itself; the join table that will hold its first record was not made when the claim was committed"
+  "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
  },
  "outcome_visibility": {
   "outcome_seen": true,
-  "what": "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script, not yet made again by a checked program): a new high made with both lines against the ride was the peak in 0 to 24 of 1,000. NOT seen by anyone when this claim was committed: what a trade made, in steps at the settled quote, once a way out when right is joined to a bail; no such table exists and no paper outcome of this option exists."
+  "what": "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script on swings of 5 steps or more, each print once, not yet made again by a checked program): THE VERY COMPARISON THIS CLAIM MAKES, on all six cells: a new high made with both lines against the ride was the peak in 0 to 24 of 1,000, with both lines with the ride in 49 to 74 of 1,000. NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade days for his first page and for addendum 1 before anything was registered."
  },
  "inference": false,
  "rests_on": [

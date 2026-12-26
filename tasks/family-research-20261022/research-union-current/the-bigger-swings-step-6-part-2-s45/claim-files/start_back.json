@@ -1,34 +1,35 @@
 {
  "claim_key": "bigger-swings:step6:start:back",
  "hypothesis": "A low that broke and was bought back to its own price found no sellers to carry the break on: the deepest print of the stay below is the new valley.",
- "exact_claim": "The start S4 of the options page says up at the print back at or above a low that had broken; the trade begins at that print's origin with its bail level at the deepest print of the stay below. Joined to a way out when right, in each of the six cells, counted once for each distinct start, the starts closed with the own-side quote above its place at the origin are more than those closed below it.",
- "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells); a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
+ "exact_claim": "The start S4 of the page says up at the first print back at or above a low after its first break; the trade begins at that print's origin with its bail level at the deepest print of the stay below. UNDER J1 (his rule or the exit state, whichever speaks first), in each of the six cells (each research trade day and each way its own), counted once for each distinct start, more of these starts are closed with the own-side quote above its place at the origin than below it. (a result at the own-side quote is above its place at the origin, unchanged, below, open at the end of the trade day, or without a quote: the unchanged, the open and those without a quote are written beside and counted as neither above nor below)",
+ "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
  "mechanism": "Price printed under the low and came back to it: the break was sold and then bought through, so those who sold the break stand wrong-sided at the low and the stay's deepest print is where the buyers were found. The dip itself sets the room: the bail is under that deepest print.",
  "alternatives": [
   "almost every low breaks later in the trade day and nearly every low gives this start, so it is close to every low taken later: its record is the tape's own two-way movement and no reading of a turn",
   "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads",
-  "one print is the start of up to 34 lows, so a record by lows counts one moment many times"
+  "the clock: later in the trade day price goes less far, so a start's record follows the time of the trade day and not what the start reads",
+  "the same print is often also the first print above a lower low with the same bail level (S2 of that low): its record is then S2's record under another name"
  ],
  "falsifiers": [
   {
-   "observation": "in a cell, counted once for each distinct start, under his rule or the exit state (J1) and under the guard that moves up (X3) alike, the starts closed with the own-side quote below its place at the origin are as many as, or more than, those closed above it",
-   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, read cell by cell with no total across cells; then the laid lines of a paper run (on Greg's go)"
+   "observation": "in a cell, under J1, counted once for each distinct start, the starts closed with the own-side quote above its place at the origin are no more than those closed below it",
+   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, each way out's first close found as if no other existed, read cell by cell and start by start with no total across cells or kinds; then the laid lines of a paper run (on Greg's go)"
   },
   {
-   "observation": "the option names a column known only afterwards, or speaks at a place on the tape from a value received after it",
+   "observation": "the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
    "record": "the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py"
   }
  ],
  "artifact_repo": "markets-data",
  "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
- "code_commit": "0a4b4769ae81a83f2e47a45b10be5509352dd271",
- "artifact_sha256": "2cb0b23d471a63c081c2399eb9da48b3eeb8fde8a40772d5fe8855e3d651136f",
+ "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
+ "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
  "data_manifest_hashes": {
-  "none": "no stored data file is read by the claim itself; the join table that will hold its first record was not made when the claim was committed"
+  "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
  },
  "outcome_visibility": {
   "outcome_seen": true,
-  "what": "Seen on the three research trade days before this claim was written (entry BS-06 and the architect's tables): how far price went from this start before a bail, by lows and counted once; at twenty steps the two cells against the trade day's own net way stand under a price with no lean. NOT seen by anyone when this claim was committed: what a trade made, in steps at the settled quote, once a way out when right is joined to a bail; no such table exists and no paper outcome of this option exists."
+  "what": "Seen on the three research trade days before this claim was written (entry BS-06 and the architect's tables): how far price went from this start before a bail, from print to print and at the settled quote, at every distance read (1, 2, 5, 10 and 20 steps), by lows and counted once for each distinct start, beside a price with no lean, on all six cells. NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade days for his first page and for addendum 1 before anything was registered."
  },
  "inference": false,
  "rests_on": [

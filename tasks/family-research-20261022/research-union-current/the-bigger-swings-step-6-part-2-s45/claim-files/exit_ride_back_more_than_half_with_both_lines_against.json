@@ -1,34 +1,36 @@
 {
  "claim_key": "bigger-swings:step6:exit:ride_back_more_than_half_with_both_lines_against",
  "hypothesis": "On a way back inside a ride, price nearer its valley than its high with both lines against the trade is the ride being over, not a dip inside it.",
- "exact_claim": "The way out X2 of the options page says close at a print below the highest print since the start where both lines are against the trade and the print is nearer the trade's valley than that highest print. In each of the six cells, of the trades it closes, fewer made a new high of the ride afterwards (before a print below the valley) than did not.",
- "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells); a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
+ "exact_claim": "The way out X2 of the page says close at a print below the trade's highest print, where that highest print stands above the valley, both lines are against the trade and the print is nearer the valley than the highest print. Three things can follow such a print, each its own group: a new high of the ride came; the low broke first; neither by the trade day's end (written beside, counted as neither). In each of the six cells (each research trade day and each way its own), once for each swing and print: of the prints at which it says close, those followed by a new high of the ride are FEWER than those where the low broke first.",
+ "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
  "mechanism": "A dip inside a ride gives back the smaller part of the way up while the last 20 seconds stay the buyers'; once the sellers have both the 20 and the 60 seconds and price has given back more than half, the leader has changed and the high so far is the peak more often than not.",
  "alternatives": [
   "back more than half is nearer the low, so part of what it reads is the distance itself and not the market",
   "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads",
-  "the first look it comes from was a scratch count by distinct print on swings of 5 steps or more known only afterwards: on every start, known at the tick, the lean may not be there"
+  "the tape's speed (the architect's addendum 1, C6): a line strongly against tends to come on a slow tape, and a slow stretch lasts longer by the clock; read in price steps or in prints the lean may not be there",
+  "a print inside several swings is counted in each, so a lean may be the few long swings counted many times",
+  "the first look it comes from was a scratch count by distinct print on swings of 5 steps or more known only afterwards: on every swing, known at the tick, the lean may not be there"
  ],
  "falsifiers": [
   {
-   "observation": "in a cell, of the trades this way out closes, as many or more made a new high of the ride afterwards (before a print below the valley) as did not",
-   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, read cell by cell with no total across cells; then the laid lines of a paper run (on Greg's go)"
+   "observation": "in a cell, once for each swing and print, of the prints at which this way out says close, those followed by a new high of the ride are as many as, or more than, those where the low broke first",
+   "record": "the record of the holds and the ride exit of step 6, part 2 (section 6 of the page): the stored table of step 4 (afterwards/swing-rides/) joined to step 3's line of the same print for the two lines' sides, once for each swing and print, counted by a checked program after this claim was committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest)"
   },
   {
-   "observation": "the option names a column known only afterwards, or speaks at a place on the tape from a value received after it",
+   "observation": "the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
    "record": "the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py"
   }
  ],
  "artifact_repo": "markets-data",
  "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
- "code_commit": "0a4b4769ae81a83f2e47a45b10be5509352dd271",
- "artifact_sha256": "2cb0b23d471a63c081c2399eb9da48b3eeb8fde8a40772d5fe8855e3d651136f",
+ "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
+ "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
  "data_manifest_hashes": {
-  "none": "no stored data file is read by the claim itself; the join table that will hold its first record was not made when the claim was committed"
+  "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
  },
  "outcome_visibility": {
   "outcome_seen": true,
-  "what": "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script, not yet made again by a checked program): on a way back more than half with both lines against, a new high was still to come on 21 to 30 in 100. NOT seen by anyone when this claim was committed: what a trade made, in steps at the settled quote, once a way out when right is joined to a bail; no such table exists and no paper outcome of this option exists."
+  "what": "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script on swings of 5 steps or more, each print once, not yet made again by a checked program): on a way back more than half with both lines against, a new high was still to come on 21 to 30 in 100, against 42 to 60 in 100 where both lines were with the ride. NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade days for his first page and for addendum 1 before anything was registered."
  },
  "inference": false,
  "rests_on": [

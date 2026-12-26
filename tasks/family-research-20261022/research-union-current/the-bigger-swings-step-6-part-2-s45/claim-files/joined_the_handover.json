@@ -1,0 +1,65 @@
+{
+ "claim_key": "bigger-swings:step6:joined:the_handover",
+ "hypothesis": "A trade has two lives: before the dipole has come over only a break of its level with the sellers back says it will not go on; once the dipole has come over, only the 20-second line turning back against it says the move is over.",
+ "exact_claim": "The joined way out J2 of the page (the architect's C2) closes by bail 2, with bail 3 behind it, until the first tick at or after the origin at which the dipole is with the trade, and from that tick on by the exit state only. It differs from J1 only on the trades J1 closes by a bail AFTER the dipole had come over. In each of the six cells (each research trade day and each way its own) and for each start and bail level its own (S1; S2; S3 under the low; S3 under the higher low; S4), the kinds never added together: on those trades, J2's close stands with the own-side quote ABOVE J1's close on more trades than below it (those J2 leaves open at the end of the trade day, the unchanged and those without a quote are written beside and counted as neither).",
+ "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
+ "mechanism": "Once the last 60 seconds have been the buyers', the trade has been carried by a move of its own; a later break of the old level with the dipole fallen back is then more often a dip inside that move than its end, and the line turning against with the dipole with it is the reading that the move is over.",
+ "alternatives": [
+  "after the dipole has come over and fallen back, the exit state needs it to come over AGAIN before it can speak: J2 then waits on a line that may never come back, and holds a trade down a break that goes on",
+  "the trades on which the two differ are few and are all trades that broke their level after going on: what J2 gains or gives up there is the size of that one break",
+  "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads",
+  "the tape's speed (the architect's addendum 1, C6): a line strongly against tends to come on a slow tape, and a slow stretch lasts longer by the clock; read in price steps or in prints the lean may not be there"
+ ],
+ "falsifiers": [
+  {
+   "observation": "in a cell, for a start and bail level, on the trades J1 closes by a bail after the dipole had come over, J2's close stands with the own-side quote above J1's close on no more trades than below it",
+   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, each way out's first close found as if no other existed, read cell by cell and start by start with no total across cells or kinds; then the laid lines of a paper run (on Greg's go)"
+  },
+  {
+   "observation": "the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
+   "record": "the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "markets-data",
+ "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
+ "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
+ "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "Seen before this claim was written: the exit state (entries X-04 and PT-01) and bail 2 and bail 3 (entry BS-05), each alone. The handover has been counted by no one; the architect's page names it as his option C2 and gives no count of it in the lines read. NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade days for his first page and for addendum 1 before anything was registered."
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/architect-options-20261226/ARCHITECT_OPTIONS_BIGGER_SWINGS_AND_WHOLE_DAY_RUN.md",
+   "line_start": 107,
+   "line_end": 107,
+   "quote": "Until the dipole has come over, bail 2 with bail 3 behind it. Once it has, the exit state",
+   "said_by": "the architect"
+  },
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+   "line_start": 429,
+   "line_end": 429,
+   "quote": "THE EXIT STATE: THE LINE BACK AGAINST THE TRADE ONCE THE DIPOLE IS WITH IT",
+   "said_by": "the main session"
+  },
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+   "line_start": 1304,
+   "line_end": 1304,
+   "quote": "ALMOST EVERY LOW IS BROKEN BEFORE THE TRADE DAY ENDS, OFTEN LONG AFTER PRICE HAD GONE THE TRADE'S WAY",
+   "said_by": "the main session"
+  }
+ ],
+ "proposer": "the main session, forty-fifth session"
+}

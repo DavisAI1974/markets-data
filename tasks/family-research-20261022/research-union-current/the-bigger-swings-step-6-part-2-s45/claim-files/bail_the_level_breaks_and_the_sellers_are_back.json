@@ -1,33 +1,35 @@
 {
  "claim_key": "bigger-swings:step6:bail:the_level_breaks_and_the_sellers_are_back",
- "hypothesis": "A break of the level with the selling fading is a poke to be held; a break with the sellers back in both lines is the trade being wrong.",
- "exact_claim": "The bail B2 of the options page (his bail 2, the one that closes by his rule) says close at the first place on the tape where the print standing is below the trade's bail level while the 20-second line is against the trade and the 60-second dipole is not with it. Joined to a way out when right (the exit state X1), in each of the six cells it closes a smaller part of the trades that the way out when right would have closed with the own-side quote above its place at the origin, had no bail closed them, than of the trades it would have closed below it.",
- "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells); a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
+ "hypothesis": "A break of the level with the selling fading is a poke to be held through; a break with the sellers back in both lines is a break that goes on.",
+ "exact_claim": "The bail B2 of the page (his bail 2, the one that closes by his rule) says close at the first tick after the origin at which the print standing is below the trade's bail level while the 20-second line is against the trade and the 60-second dipole is not with it. Two groups of trades are set side by side, each trade sorted by what THE EXIT STATE ALONE (X1 as if no bail existed) comes to: those it closes with the own-side quote above its place at the origin, and those it closes below it (the unchanged, those it never closes and those without a quote are further groups, written beside). In each of the six cells (each research trade day and each way its own) and for each start and bail level its own (S1; S2; S3 under the low; S3 under the higher low; S4), the kinds never added together: B2 speaks before the exit state's own close on a SMALLER part of the first group than of the second.",
+ "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
  "mechanism": "Under the level with the 20-second line on the sellers' side and the dipole not come over, the last 20 and the last 60 seconds are both the sellers': the leader of the move into the low is still leading. A break while the 20-second line is with the trade is selling that no longer moves the flow.",
  "alternatives": [
+  "distance: a trade the exit state alone would close above its origin mostly stood further from its level, so any close at that level sorts the two groups by distance alone and not by what the bail reads",
   "the sellers are back at the break's own print on more than half of the lines, so this bail is the print bail on most trades and a wait on the rest that mostly ends at the same price or lower",
-  "the side of the two lines at the break does not sort what came next (entry BS-05 (9)): the wait reads the lines' lag behind price, not the market"
+  "the side of the two lines at the break does not sort what came next (entry BS-05 (9)): the wait reads the lines' lag behind price, not the market",
+  "the tape's speed (the architect's addendum 1, C6): a line strongly against tends to come on a slow tape, and a slow stretch lasts longer by the clock; read in price steps or in prints the lean may not be there"
  ],
  "falsifiers": [
   {
-   "observation": "on the trades a way out when right would have closed with the own-side quote above its place at the origin had no bail closed them, this bail closes as large a part as on the trades it would have closed below it (in a cell, with the exit state X1 as the way out when right): it does not tell the wrong trade from the dip inside the ride",
-   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, read cell by cell with no total across cells; then the laid lines of a paper run (on Greg's go)"
+   "observation": "in a cell, for a start and bail level, B2 speaks before the exit state's own close on as large a part, or a larger part, of the trades the exit state alone closes above the origin as of those it closes below it",
+   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, each way out's first close found as if no other existed, read cell by cell and start by start with no total across cells or kinds; then the laid lines of a paper run (on Greg's go)"
   },
   {
-   "observation": "the option names a column known only afterwards, or speaks at a place on the tape from a value received after it",
+   "observation": "the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
    "record": "the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py"
   }
  ],
  "artifact_repo": "markets-data",
  "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
- "code_commit": "0a4b4769ae81a83f2e47a45b10be5509352dd271",
- "artifact_sha256": "2cb0b23d471a63c081c2399eb9da48b3eeb8fde8a40772d5fe8855e3d651136f",
+ "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
+ "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
  "data_manifest_hashes": {
-  "none": "no stored data file is read by the claim itself; the join table that will hold its first record was not made when the claim was committed"
+  "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
  },
  "outcome_visibility": {
   "outcome_seen": true,
-  "what": "Seen on the three research trade days before this claim was written (entry BS-05): where this bail fires, that where it waited it mostly closed at bail 1's price or lower, and that the side of the two lines at the break did not sort what came. NOT seen by anyone when this claim was committed: what a trade made, in steps at the settled quote, once a way out when right is joined to a bail; no such table exists and no paper outcome of this option exists."
+  "what": "Seen on the three research trade days before this claim was written (entry BS-05): where this bail fires by the clock, that where it waited it mostly closed at bail 1's price or lower, and that the side of the two lines at the break did not sort what came. NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade days for his first page and for addendum 1 before anything was registered."
  },
  "inference": false,
  "rests_on": [
