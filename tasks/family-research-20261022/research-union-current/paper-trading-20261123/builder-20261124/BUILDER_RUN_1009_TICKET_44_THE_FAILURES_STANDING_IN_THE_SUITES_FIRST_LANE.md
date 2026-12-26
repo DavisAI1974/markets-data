@@ -236,3 +236,48 @@ The one red run was its first failure, and it passed after one fix. `b7117b7` ch
 **Read only in part:** I read each dropped credit's sentence, cut to a short stretch around the commit, not the whole run lines.
 
 **Count against plan:** about 142 tool calls of 250 and about 125 model calls of 250. Tokens, cache reads included, were about 29.4 million at 01:42 UTC, past the 4,000,000 plan. Wall clock is past 14,400 s (run started 17:20 on 2026-12-25; last read 01:43 on 2026-12-26). The commit trailer is the one the common head gives (`Claude Fable 5.2`).
+
+## Hand-back 4 (after the fourth message: H-6 committed `5f5561e`: the 25 own-work credits and 7 merges kept by a named table)
+
+H-6 is done: commit `5f5561e` on `b1009suite` in `/home/user/wt/b1009`, tree clean, nothing pushed. The whole `test_ingest_artifacts.py` on that tip gave `36 passed in 890.51s (0:14:50)`, EXIT 0, peak 1,296 MB.
+
+**What is in it**
+- `NAMED_CREDITS` in `tools/kgraph/ingest_artifacts.py` holds 32 credits: your 25 and 7 merges. Each entry has the run, commit, record line number, the words around the commit and why it is the run's own.
+- `check_named_credits` runs at load. It refuses, naming the run, line and commit, when the numbered line no longer holds those words. The new check changes run 916's commit on a scratch copy and the load refuses.
+- `FALLS_AWAY` now holds only the tokens that are not commits, the 7 mentions and the 6 merges below.
+
+**Two limits of the refusal**
+- A record that has not yet reached the line (an older data commit, a short copy) is not refused, and gives no credit from that entry.
+- A later correcting line for the same run does not withdraw a credit, because the check reads the numbered line.
+
+**The 13 merges** (committer time from `git log -1 --format=%cI`, 2026)
+
+| Run | Merge | Merge time | Run start to end | Judgment |
+|---|---|---|---|---|
+| 128 | `cd9c7fd` | 11-24 14:23:24 | none in any line | out |
+| 130 | `74006f2` | 11-24 14:49:46 | none in any line | out |
+| 137 | `931b2b3` | 11-24 14:19:53 | none in any line | out |
+| 147 | `b12d8ef` | 11-24 14:30:30 | none in any line | out |
+| 194 | `8715471` | 11-24 18:15:48 | 18:10:49 to 18:19:33 | run's own |
+| 195 | `0abcb7d` | 11-24 18:15:24 | 18:10:49 to 18:15:43 | run's own |
+| 221 | `a6a4213` | 11-29 03:58:32 | 02:36:17 to 03:58:45 | run's own |
+| 321 | `9ac0ea5` | 11-29 12:11:56 | 12:11:09 to 12:12:06 | run's own |
+| 468 | `c5cab97` | 11-30 05:08:56 | 04:23:09 to 05:09:12 | run's own |
+| 470 | `ce6deb7` | 11-30 08:27:24 | 07:39:17 to 08:27:49 | out |
+| 491 | `8920669` | 11-30 11:33:35 | 08:44:05 to 11:43:32 | run's own |
+| 560 | `6549e44` | 11-30 11:32:25 | 10:16:14 to 11:33:20 | run's own |
+| 919 | `d7fe0a7` | 12-25 10:57:09 | 09:38:57 to 10:55:13 | out (made after the run ended) |
+
+All 13 are held by a checkout here.
+
+**Two judgments you may want to change**
+- **Runs 128, 130, 137 and 147:** they are out only because their lines carry no start or end. Git suggests they did make those merges: each merge's first parent is a commit the run is credited with.
+- **Run 470:** the time is inside the run and the first parent is its own commit `9867ec9`. Its line says "tip `ce6deb7`" and never says it merged, so your second condition fails. Adding it would be one table line and one removal from `FALLS_AWAY`.
+
+**Order of work**
+- The two new or changed checks failed first (no `NAMED_CREDITS`), EXIT 1.
+- A selection of 9 checks then ended green, as did `test_no_figure_cuts_...` (3 passed), `test_no_ranking` (4) and `test_no_sandbox_results` (3).
+- I committed after those, and ran the whole file on the commit afterwards.
+- Outputs are `/home/user/out/b1009/h6-*`.
+
+**Count against plan:** about 158 tool calls of 250 and about 140 model calls. Tokens, cache reads included, were already past the 4,000,000 plan, and so was the wall clock.
