@@ -681,3 +681,58 @@ and its check take BOTH locks.
 
 WHERE IT STANDS: the mends are PROPOSED. ONE reviewer's read of them comes next (run 1060); the counts are placed in `afterwards/swing-fitting/`
 after it, with their own lines in READ-FIRST, and are read only then.
+
+## SIXTH NOTE OF 2026-12-26 (forty-seventh session): REVIEWER RUN 1060 READ THE MENDS: NOTHING IN THE PROGRAM OR THE COUNTS TO MEND; TWO THINGS ARE SAID HERE BEFORE THE COUNTS ARE READ; THE COUNTS ARE PLACED
+
+Reviewer run 1060 read the mends (Markets `65471b4`); its hand-back, word for word:
+`paper-trading-20261123/reviews-20261124/REVIEW_RUN_1060_THE_MENDS_ON_RUN_1058S_SIX_MUSTS_IN_THE_COUNTS_PROGRAM.md`. Its word: the six mends do in the
+program what the musts asked; no count is wrong for the words on its own row; no claim of section 5 is changed; NO COUNT IS MADE AGAIN. Two things
+MUST BE SAID before the counts are read (W1, W2); they are said here and in the folder's READ-FIRST. THE COUNTS ARE PLACED in
+`afterwards/swing-fitting/` of the three research trade days: `root-rows-20231002` `caf236a` (on `d5d3e3e`), `root-rows-20231003` `c31f8d0` (on `f95d433`), `root-rows-20231017` `26900f0` (on `4b44e2c`); each one new commit on its
+parent that adds the counts files and their receipt and brings READ-FIRST up to date.
+
+**W1. AN EMPTY CELL IN `the_way_out_depends_on_the_member_laid` DOES NOT SAY THE SIDE CAN BE READ ON THESE ROWS; THEY ARE READ AS CASE 4** (the group
+fixes the close as fully as in the rows the column marks; the second slide does not help on them):
+- `life_at_the_quote` and `the_quote_bail_at_the_origin_or_the_first_event` under **x3q**: the guard is never below the bail level, so a line with no
+  life at the quote is "closed at the origin" there, every time. (These are S3's and S6's own claim sets under that one way out.)
+- `origin_own_quote_steps_from_the_bail_level`, starts and calls, under **bq** and under **x3q**: "below zero" IS "no life at the quote" (the same lines
+  on every started line of the three trade days).
+- `the_exit_state_closed_at_the_next_tick` under **j1** and under **j2**: j1 is the first of three that includes x1, and for j2 only x1 can close at that
+  next tick; a line that says "true" closes there at x1's own tick.
+MORE WEAKLY: members of the first going back read FROM THE ORIGIN are read as case 5 (section 5 already says such a reading is partly decided by
+the grouping), and `back_in_is` under j1 and j2 leans the same way. NOT MENDED IN THE PROGRAM NOW (it would make every count again for a column of
+words): when the program is next run for another reason these go into `MADE_FROM` and into the check's own list.
+
+**W2. S8'S NEXT-CALL ROWS UNDER "LESS x1" ARE NOT S8'S RECORD.** S8 on this page reads the next call's standing "where the dipole was not with the
+trade at the origin, read from that call's event's end". The rows laid for it under "<way out> less x1, line by line" are on EVERY start and from
+the ORIGIN (they hold starts whose dipole was with the trade, and lines where a way out had closed before the call came); each row is true to its
+own label (it is marked case 5 and says "the origin"), but it is not this page's reading. S8'S CLAIM IS READ FROM THE ROWS OF THE LAST CALL WITH
+THE TRADE. The page's own reading of the next call can be laid later by the same function (on the starts with the dipole not with the trade, the
+lines closed by the call's event's end set apart); that is a lay not yet made, and is said so wherever S8 is read.
+
+ITS NOTES, EACH KEPT (none changes a count):
+- LINE BY LINE: "unchanged" is mostly ONE CLOSE, not a tie (where the turning came first both ways closed at one tick): S10 asks "lower" against
+  "higher", so those two are read beside each other and "unchanged" apart. S10's longest-held lines are in no comparison (where the count never
+  turned by the trade day's end the row says open, even if the bail had closed). S10 under bq and x3q leaves out the lines closed at the origin.
+  How long, in such a row, is a difference and can be below zero. Distinct closing ticks are the FIRST way's.
+- No lay holds a form of the count together with a member known at a later tick, so "the count turning", "the first of" and "bail 2 with the way
+  back in" are never read from a later tick in these files: that code is unrun and unheld; a set laid later that needs it needs its own recount.
+- The comment in the program that a line-by-line difference has no reading from a later tick is not so in general (W2's reading needs exactly that).
+- M4's new words are each made of whole old words, so a set holding both an old word and its new one makes the same groups as the old alone: two
+  such rows are not two findings. A set holding the old word stays known only afterwards.
+- On the calls `value_at_the_beginning` and `other_side_most_one_sided_value` stand on one side of zero in every cell (the cell fixes the way): their
+  sign lay says nothing beyond zero and empty; their tenths are there. The same holds for `every_flip` and some low tenths of the count.
+- Where a row says "2; 4", case 4 is the one that holds. In a set of two with the count's sign, the second slide IS fair for the other member among
+  the starts with the count (the receipt is stricter there than need be).
+- The module's first lines say it reads the three tables; beside them it reads the stored prints file for the trade day's own net way only (in no
+  count and no group; the receipt names the file and its sha256). Said in READ-FIRST; no new run for it.
+- THE CHECK: no test pins the claim sets BY NAME (a claim set forgotten in both the program and the receipt would pass; in this build all are there:
+  the reviewer read them in the receipt of 2023-10-02 and the other two trade days hold the same stacks); M4's and M5's rows and each branch inside
+  bail 2 with the way back in are not asserted as reached; the column `on` has no assertion (each lay carries one text only on all three trade days);
+  on 2023-10-03 no row marked 4 alone was sampled. TO DO WITH THE PROGRAM'S NEXT RUN, NOT BEFORE: the claim sets of this page written in the check by
+  hand and the receipt held to them (it changes only the check, so the counts stand).
+- What it could not show: that the counts the mends should not touch are the same as before (the unmended output is deleted and comparing would
+  mean reading counts); that the later reading of a way made with a turning is right when run (no lay holds one).
+
+WHERE IT STANDS: the counts are placed and may be read. NOTHING OF THEM IS A FINDING YET. The reading begins from the architect's own stacks as
+the base (Greg, 2026-12-26; the decisions file, "## Forty-seventh session"), toward the trade day's profit, every piece kept apart beside.
