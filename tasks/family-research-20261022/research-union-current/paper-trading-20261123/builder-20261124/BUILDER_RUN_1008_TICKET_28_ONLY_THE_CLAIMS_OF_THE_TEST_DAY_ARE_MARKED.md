@@ -181,3 +181,72 @@ The rules alone give 771, which is what reviewer 1016 predicted. With the refusa
 - **Figures against limits.** 123 tool calls over both passes (limit 250). About 26.4M transcript tokens including cache reads (limit 4M). About 23,000 s from start to end, waits included (limit 14,400 s).
 
 Logs are in `/home/user/out/b1008/` (`full-*.txt`).
+
+## Hand-back 3 (the pass after reviewer 1026: G-a, G-b, G-c committed `5fef562`, `6289fc3`, `60856c3`; G-d stopped on the second failure of one check, uncommitted)
+
+## Answer
+I stopped on the second-failure rule. **G-a, G-b and G-c are built, committed and green on their selected checks. G-d is not green and not committed.** The full run of each check file on the tip was **not** made.
+
+| point | state | commit |
+|---|---|---|
+| G-a | built, selected checks green | `5fef562` |
+| G-b | built, `stage4c_grounding` and `grounding_document_order...` whole and green (14 passed) | `6289fc3` |
+| G-c | built, selected checks green | `60856c3` |
+| G-d | written, one check red twice, uncommitted | patch `/home/user/out/b1008/gd-unfinished.patch`; also still in the worktree `/home/user/wt/b1008` |
+
+Nothing was pushed. I did not run `mark` or `withdraw` on the real graph, and `git status` of `markets-data` `graph/` is empty.
+
+## The failing check
+`test_every_claim_that_names_the_test_day_is_asked_whoever_said_it_and_nothing_else_is_marked` (bare `AssertionError`; 1 failed, 10 passed, 2041 MB).
+- **Cause of both failures:** my G-d rewrite of the check's own forms (plain examples in place of `CHECK_FORMS`). The test passed with the old forms.
+- **First failure:** the check's forms missed "3 and 18", and a whole date inside a file name. I fixed both.
+- **Second failure:** 12 claims are marked (program match "Oct 18") that the check's forms do not name: `095b531270c9 0d6a686c71b5 0f374ce97338 6d36dcca77df 902e579b9168 99d58551f72e 9c76e7df8363 c5c12bc24c1e cb02750b4661 d2c6932bccc6 de7b20073e43 ecba384090ca`.
+- **Likely cause, not verified:** the check refuses any colon after a form ("Oct 18:"), where the program refuses only a colon followed by a digit, and only at the end of a list.
+- **One claim the other way:** `claim:9fd301995c2f` is named by the check's forms, and the program neither marks it nor lists it as staying. The match sits inside a slash-separated list of figures, so it is probably the check's false positive. **Someone should read it before `mark`**, to see whether one of those figures belongs to the test day.
+
+## Counts on a scratch copy (tip `60856c3`)
+| | count |
+|---|---|
+| marks `mark` would write | 1055 |
+| by their own words | 690 |
+| by a table head | 81 |
+| by the list by id | 284 |
+| naming the day, staying in the text | 206 |
+| unread | 68 |
+| listed ids not in the graph | 0 |
+
+`mark` refused on the copy as it stands (the one file is not read at `a85ec8c7bb`). With the refusal lifted it wrote 1055, and a second run wrote 0.
+
+## G-a: what was listed
+- **Reviewer 1026:** 41 four in trade-day order, 6 the test day's figure alone or shorter, 4 in the quote only (`ebcfc18b5e34` and your three). Each has the reason you gave plus its shape.
+- **Totals: 55 ids**, reason "a total over the four trade days: the test day's figure is in it".
+
+| wording | count | sure? |
+|---|---|---|
+| a count said to be over the four trade days | 14 | sure |
+| "in all" | 6 | sure |
+| "all" or "every one of" a count made over the four trade days | 10 | sure |
+| a count with no span said, from work on the four trade days | 10 | unsure |
+| a size or storage total over the four trade days | 8 | unsure |
+| a count over selected ticks of the four trade days, or dates I cannot tell | 7 | unsure |
+
+- **Ranges and bounds: 21 more ids, my own widening, for you to decide.** 11 are a range or an extreme across the four trade days, and 10 a bound or estimate for every trade day. They are not totals, so they carry their own reason: "a figure taken across the four trade days: the test day's is in it".
+- **Scope of the scan:** I read the candidates masked, from the research documents of the rebuild. I did not read claims from the older Kalshi and crypto documents, and I did not hold most ids against their source lines. It can have missed totals.
+
+## G-b and G-c
+- **G-b:** my earlier check required the matching marked ids to be named. By your decision it is replaced: the answer must equal the answer on the graph with the marked claims taken out, with a digit changed too, and always carry the same line.
+- **G-c:** `defend brief` and `defend show` of a marked registered claim now give only its id, the notice and (for `show`) its artifact and commit fields.
+- **Not mended, both found by the G-d walk:** `verify._disposition` copies a registered claim's falsifier words into an Evaluation, and `tools/decider/falsifier_checks.py:build` copies them into a checks file. `decider/` is not mine. No registered claim is marked today.
+- **Docstring:** at `60856c3`, `research_home.py` still says every other place asks the mark. That is not true until the patch's wording, which names these two exceptions, goes in.
+
+## G-d, as it stands in the patch
+- The walk over the five tool folders, its list of places (grouped, with reasons), and a check that it finds a newly added printer all passed in the last run.
+- The plain-example forms and their own check passed.
+- The walk sees reads by key only. A node printed whole is not seen.
+
+## Not run
+The whole-file runs on the tip (`research_home_marks`, `stage5a_context`, `defend`, `stage6_swarm`, `platform_scope`, `verify`, `read_driver`, `resolve` and the rest) were not made, so nothing outside the selected checks is shown green since `397e899`.
+
+## Run notes
+- **Lock rule:** two selected-check runs peaked at 2041 MB without the heavy lock.
+- **Figures:** this pass took 57 tool calls and about 12.8M transcript tokens including cache reads, in about 38 minutes. Over the whole run that is 181 calls and about 39.4M tokens, against limits of 250 and 4M.
