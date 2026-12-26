@@ -1,0 +1,50 @@
+afterwards/swing-bails/ : THE BIGGER SWINGS, STEP 5: THE WAY OUT WHEN WRONG (forty-third session, 2026-12-26)
+
+What it is: one line for every candidate of step 3's table (afterwards/swing-candidates/), LINE FOR LINE, and on it where each of
+three bails would have closed that candidate's trade, what stood there and what came. The trade: bought at the candidate, THE LOW
+WE BOUGHT is the candidate's `low_price`. A candidate for a turn down is the same trade turned over (sold at a high): for it "low",
+"below", "lower", "higher", "best", "worst", "sellers" mean high, above, higher, lower, best and worst for the short, and buyers.
+  BAIL 1  the low breaks: the first print after the entry below the low.
+  BAIL 2  the low breaks AND the sellers are back: the first place on the tape where the print standing is below the low while the
+          20-second line is below zero and the 60-second dipole is not above zero (below, at zero or empty). Read at every print
+          and at every moment trades leave a line's span. THIS ONE CLOSES THE TRADE (Greg, 2026-12-26).
+  BAIL 3  a second lower low: after bail 1 a print above the lowest print so far (a bounce of any size, its size carried), then a
+          print below that lowest print. THE BACKSTOP.
+  A dip that stays at or above the low is never a bail (step 3's `steps_dipped_first` and step 4's table hold those dips).
+All three are written down on every trade. `closed_by` is his rule: bail 2 or bail 3, whichever fires first on the tape.
+
+How it is read (Greg, 2026-12-26): there is no right or wrong in it, only why and how. Nothing is counted right or wrong and no line
+is drawn. The three bails are three OPTIONS, each with its record, never a gate. A trade that goes further is BETTER. The work on it
+is to find what EXPLAINS each group.
+
+LINES ARE NOT SEPARATE TRADES. Many candidates stand on one low and share what came after it (a hump's line and the new price it
+came out of; the small swings inside the big ones). The receipt gives the lines whose low broke and the distinct first breaks they
+stand on, for the trade day and for every cell. THE LOW BREAKS AT ANY TIME BEFORE THE TRADE DAY ENDS, often long after price had
+gone the trade's way: `bail1_best_steps_before` says how far it had gone. A BAIL CAN FIRE IN A LATER STAY below the low, after price
+had been back at or above it: `bail2_in_the_first_stay` and `bail3_in_the_first_stay` tell which.
+
+Files:
+  research-swing-bails-<trade day>.parquet   one line a candidate, 112 columns
+  SWING-BAILS-<trade day>.json               what every column is and when it is known, how the counts are named, and the counts
+
+WHAT STOOD AT THE ENTRY is not copied here: it is the line of the same number in step 3's table (`candidate_line`, from 0; the two
+tables are in the same order). `candidate_line` is a key, known only when the trade day is over, never a reading.
+
+PRICE. Every `steps` column is from print to print, the trade's way counted up. AT THE QUOTE there are, each its own column, the best
+bid and ask that stood at the entry and at each bail and the bid's change and the ask's change between them. THE ROW OF A TRADE SHOWS
+THE BOOK BEFORE THAT TRADE TOOK FROM IT: a print can stand beyond or inside that quote. No fill is assumed and none is in any figure.
+WHICH SIDE A TRADE WOULD BE OPENED OR CLOSED AT IS NOT SAID HERE, so neither change is a trade's result at the quote (a buy opened at
+the ask and closed at the bid differs from the bid's change by the spread at the entry).
+
+When a column is known: everything of a bail but `bail<n>_steps_came_back` and `bail<n>_before_it_went_on` holds nothing of the tape
+later than the place where the bail fires. That a bail did NOT fire is known only at the trade day's end, and ONLY `bail<n>_fired`
+says whether it fired (a cell can be empty though it fired). The columns of the first stay below the low are known when price is
+back at or above the low; what came after is known only afterwards. The test's feed never reads afterwards/, and nothing of this
+table is handed to a decider as it is.
+
+Reading it with pandas: the three `bail<n>_received_ns` columns hold empty cells, so plain `pandas.read_parquet` turns them into
+floats and rounds the nanoseconds. Read them with pyarrow, or with `dtype_backend="pyarrow"`.
+
+Made by: Markets root/swing_bails.py (the commit is in the ledger's line and in the research file's entry BS-05).
+Provisional and gross: no fee, fill, slippage or other cost is in any figure. Each trade day its own; nothing is averaged, pooled or
+ranked.

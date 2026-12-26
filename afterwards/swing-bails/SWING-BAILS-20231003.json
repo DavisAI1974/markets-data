@@ -1,0 +1,3045 @@
+{
+ "what": "the bigger swings, step 5: the way out when wrong. For every candidate of step 3's table, where each of the three bails would have closed its trade, what stood there and what came",
+ "how_it_is_read": "nothing is counted right or wrong and no line is drawn: the three bails are three options, each with its record; what stood, what came, and what explains each group; further is better (Greg, 2026-12-26)",
+ "the_bails": {
+  "bail_1": "the low breaks: the first print after the entry below the low we bought",
+  "bail_2": "the low breaks AND the sellers are back: the first place on the tape after the entry where the print standing is below the low while the 20-second line is below zero and the 60-second dipole is not above zero (below, at zero or empty); read at every print and at every moment trades leave a line's span. THIS ONE CLOSES (Greg, 2026-12-26)",
+  "bail_3": "a second lower low: after bail 1 a print above the lowest print so far (a bounce of any size, its size carried), then a print below that lowest print. THE BACKSTOP",
+  "never": "a dip that stays at or above the low is never a bail",
+  "a_down_candidate": "the same trade turned over: sold at a high; low, below, sellers mean high, above, buyers"
+ },
+ "trade_day": "20231003",
+ "source": "root.swing_bails over the stored tape trades, the stored 20-second and 60-second lines, step 2's humps (root.swing_turns) and the stored rows' best bid and ask",
+ "place": "afterwards/swing-bails/",
+ "why_there": "that a bail did not fire, and what came after one, are known only afterwards",
+ "provisional_and_gross": true,
+ "trades_read": 41410,
+ "files": {
+  "research-swing-bails-20231003.parquet": {
+   "lines": 17730,
+   "columns": 112,
+   "sha256": "536168d4fe6b659137fe3a27ff522125736de1655575d6e4bc51afd5acff4811"
+  }
+ },
+ "columns": [
+  {
+   "name": "trade_day",
+   "what": "the trade day",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "candidate_line",
+   "what": "the line's number in step 3's table (afterwards/swing-candidates/), from 0: this table is that table line for line, so EVERYTHING THAT STOOD AT THE ENTRY is that line's columns, not copied here",
+   "known": "only when the trade day is over: every 'a new price' of the whole trade day is numbered before the first 'a line came over'. It is a key to step 3's table, never a reading"
+  },
+  {
+   "name": "candidate",
+   "what": "the kind of candidate: 'a new price' or 'a line came over'",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "direction",
+   "what": "up: bought at a low; down: sold at a high (the same trade turned over)",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "line",
+   "what": "for 'a line came over': which line (line20 the 20-second exhaustion line, line60 the 60-second dipole line)",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "hump",
+   "what": "for 'a line came over': the hump's number in step 2's table",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "began_received_ns",
+   "what": "THE ENTRY'S MOMENT: the candidate's print's received time, or the moment trades left the line's span",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "began_by",
+   "what": "'a trade' or 'trades leaving' (a line came over with no tick of its own)",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "print_position_on_tape",
+   "what": "the print standing at the entry: the candidate's own print, or the last before trades leaving",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "entry_price",
+   "what": "THE ENTRY: that print's price (step 3's `print_price`)",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "low_price",
+   "what": "THE LOW WE BOUGHT: for 'a new price' the entry itself; for 'a line came over' the low the line came out of",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "low_position_on_tape",
+   "what": "the last print at that low up to the entry",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "steps_from_the_low",
+   "what": "price steps from that low to the entry (0 for 'a new price')",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "entry_best_bid",
+   "what": "the best bid on the stored row that stood at the entry (the row of the entry's print; for trades leaving the last row received by that moment), held from the last row that had one, dollars. THE ROW OF A TRADE SHOWS THE BOOK BEFORE THAT TRADE TOOK FROM IT",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "entry_best_ask",
+   "what": "the best ask at the entry, read the same way",
+   "known": "at the entry: nothing of the tape later than the candidate is in it"
+  },
+  {
+   "name": "bail1_fired",
+   "what": "true where the bail fired before the trade day ended",
+   "known": "true: at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_by",
+   "what": "'a trade': it fired at a print; 'trades leaving': at a moment trades left a line's span (bail 2 only)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_received_ns",
+   "what": "the moment it fired",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_print_position_on_tape",
+   "what": "the print standing where it fired: the print itself, or the last print before trades leaving",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_print_price",
+   "what": "that print's price",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_best_bid",
+   "what": "the best bid on the stored row that stood (the row of that print's tick; for trades leaving the last row received by that moment), held from the last row that had one, dollars. THE ROW OF A TRADE SHOWS THE BOOK BEFORE THAT TRADE TOOK FROM IT",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_best_ask",
+   "what": "the best ask, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_bid_steps_from_the_entry",
+   "what": "AT THE QUOTE: THE BID'S CHANGE, in price steps, from the row that stood at the entry to the row that stood at the bail, the trade's way counted up (empty where either had no bid yet). No fill is assumed",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_ask_steps_from_the_entry",
+   "what": "AT THE QUOTE: THE ASK'S CHANGE, its own column, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_steps_from_the_entry",
+   "what": "FROM PRINT TO PRINT: price steps from the entry's print to that print, the trade's way counted up (below zero: against the trade)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_steps_below_the_low",
+   "what": "price steps that print stands below the low we bought",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_seconds_from_the_entry",
+   "what": "seconds from the entry to the bail",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_tape_trades_from_the_entry",
+   "what": "prints from the entry's print to the print standing at the bail",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_best_steps_before",
+   "what": "THE BEST PRINT BEFORE IT: the highest of the prints after the entry that stand before the bail's place on the tape, in price steps from the entry (empty where no print stands between)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_worst_steps_before",
+   "what": "the worst print before it: the lowest of those prints, in price steps from the entry",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_line20_value",
+   "what": "the 20-second line (exhaustion) at the bail: the last read up to it by place on the tape",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_line20_stands",
+   "what": "where it stands for the trade: with the trade (the buyers' side for a buy), against the trade, at zero or empty",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_line60_value",
+   "what": "the 60-second line (dipole) at the bail, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_line60_stands",
+   "what": "where it stands for the trade",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail1_steps_came_back",
+   "what": "WHAT CAME AFTER IT: price steps price went the trade's way from the print standing at the bail before it printed below that print (or by the trade day's end). FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "bail2_fired",
+   "what": "true where the bail fired before the trade day ended",
+   "known": "true: at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_by",
+   "what": "'a trade': it fired at a print; 'trades leaving': at a moment trades left a line's span (bail 2 only)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_received_ns",
+   "what": "the moment it fired",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_print_position_on_tape",
+   "what": "the print standing where it fired: the print itself, or the last print before trades leaving",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_print_price",
+   "what": "that print's price",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_best_bid",
+   "what": "the best bid on the stored row that stood (the row of that print's tick; for trades leaving the last row received by that moment), held from the last row that had one, dollars. THE ROW OF A TRADE SHOWS THE BOOK BEFORE THAT TRADE TOOK FROM IT",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_best_ask",
+   "what": "the best ask, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_bid_steps_from_the_entry",
+   "what": "AT THE QUOTE: THE BID'S CHANGE, in price steps, from the row that stood at the entry to the row that stood at the bail, the trade's way counted up (empty where either had no bid yet). No fill is assumed",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_ask_steps_from_the_entry",
+   "what": "AT THE QUOTE: THE ASK'S CHANGE, its own column, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_steps_from_the_entry",
+   "what": "FROM PRINT TO PRINT: price steps from the entry's print to that print, the trade's way counted up (below zero: against the trade)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_steps_below_the_low",
+   "what": "price steps that print stands below the low we bought",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_seconds_from_the_entry",
+   "what": "seconds from the entry to the bail",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_tape_trades_from_the_entry",
+   "what": "prints from the entry's print to the print standing at the bail",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_best_steps_before",
+   "what": "THE BEST PRINT BEFORE IT: the highest of the prints after the entry that stand before the bail's place on the tape, in price steps from the entry (empty where no print stands between)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_worst_steps_before",
+   "what": "the worst print before it: the lowest of those prints, in price steps from the entry",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_line20_value",
+   "what": "the 20-second line (exhaustion) at the bail: the last read up to it by place on the tape",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_line20_stands",
+   "what": "where it stands for the trade: with the trade (the buyers' side for a buy), against the trade, at zero or empty",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_line60_value",
+   "what": "the 60-second line (dipole) at the bail, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_line60_stands",
+   "what": "where it stands for the trade",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_steps_came_back",
+   "what": "WHAT CAME AFTER IT: price steps price went the trade's way from the print standing at the bail before it printed below that print (or by the trade day's end). FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "bail2_in_the_first_stay",
+   "what": "true where this bail fired in THE FIRST STAY BELOW THE LOW (before price first printed back at or above the low after bail 1); false where price had been back at or above the low and this bail fired in a LATER stay below it: then it is no longer about the first break",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_seconds_after_bail1",
+   "what": "seconds from bail 1 to this bail (0: at bail 1's own print, or at a later print received in the same nanosecond; the print's place on the tape tells which)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_steps_past_bail1",
+   "what": "WHAT WAITING PAST BAIL 1 COST OR GAVE: price steps from bail 1's print to the print standing at this bail, the trade's way counted up (below zero: waiting cost that many steps)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail2_best_steps_since_bail1",
+   "what": "the best print between bail 1 and this bail: the highest of the prints after bail 1's print that stand before this bail's place (to the trade day's end where this bail did not fire), in price steps from the entry; empty where none stands between",
+   "known": "at this bail's own tick where it fired; where it did not fire, only at the trade day's end (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "bail2_worst_steps_since_bail1",
+   "what": "the worst of those prints, in price steps from the entry",
+   "known": "at this bail's own tick where it fired; where it did not fire, only at the trade day's end (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "bail2_before_it_went_on",
+   "what": "true where this bail fired at or before the print price went on to after the first stay below the low (`went_on_position_on_tape`): the bail let the trade go before it went on; false where it fired after that print or did not fire. Where no print rose above the stay's deepest print, that deepest print is itself the print price went on to, and `went_on_steps_from_the_entry` says how far that is (it can be below zero: price did not come back to the entry before printing below that deepest print)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "bail3_fired",
+   "what": "true where the bail fired before the trade day ended",
+   "known": "true: at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_by",
+   "what": "'a trade': it fired at a print; 'trades leaving': at a moment trades left a line's span (bail 2 only)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_received_ns",
+   "what": "the moment it fired",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_print_position_on_tape",
+   "what": "the print standing where it fired: the print itself, or the last print before trades leaving",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_print_price",
+   "what": "that print's price",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_best_bid",
+   "what": "the best bid on the stored row that stood (the row of that print's tick; for trades leaving the last row received by that moment), held from the last row that had one, dollars. THE ROW OF A TRADE SHOWS THE BOOK BEFORE THAT TRADE TOOK FROM IT",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_best_ask",
+   "what": "the best ask, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_bid_steps_from_the_entry",
+   "what": "AT THE QUOTE: THE BID'S CHANGE, in price steps, from the row that stood at the entry to the row that stood at the bail, the trade's way counted up (empty where either had no bid yet). No fill is assumed",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_ask_steps_from_the_entry",
+   "what": "AT THE QUOTE: THE ASK'S CHANGE, its own column, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_steps_from_the_entry",
+   "what": "FROM PRINT TO PRINT: price steps from the entry's print to that print, the trade's way counted up (below zero: against the trade)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_steps_below_the_low",
+   "what": "price steps that print stands below the low we bought",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_seconds_from_the_entry",
+   "what": "seconds from the entry to the bail",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_tape_trades_from_the_entry",
+   "what": "prints from the entry's print to the print standing at the bail",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_best_steps_before",
+   "what": "THE BEST PRINT BEFORE IT: the highest of the prints after the entry that stand before the bail's place on the tape, in price steps from the entry (empty where no print stands between)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_worst_steps_before",
+   "what": "the worst print before it: the lowest of those prints, in price steps from the entry",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_line20_value",
+   "what": "the 20-second line (exhaustion) at the bail: the last read up to it by place on the tape",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_line20_stands",
+   "what": "where it stands for the trade: with the trade (the buyers' side for a buy), against the trade, at zero or empty",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_line60_value",
+   "what": "the 60-second line (dipole) at the bail, read the same way",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_line60_stands",
+   "what": "where it stands for the trade",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_steps_came_back",
+   "what": "WHAT CAME AFTER IT: price steps price went the trade's way from the print standing at the bail before it printed below that print (or by the trade day's end). FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "bail3_in_the_first_stay",
+   "what": "true where this bail fired in THE FIRST STAY BELOW THE LOW (before price first printed back at or above the low after bail 1); false where price had been back at or above the low and this bail fired in a LATER stay below it: then it is no longer about the first break",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_seconds_after_bail1",
+   "what": "seconds from bail 1 to this bail (0: at bail 1's own print, or at a later print received in the same nanosecond; the print's place on the tape tells which)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_steps_past_bail1",
+   "what": "WHAT WAITING PAST BAIL 1 COST OR GAVE: price steps from bail 1's print to the print standing at this bail, the trade's way counted up (below zero: waiting cost that many steps)",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_best_steps_since_bail1",
+   "what": "the best print between bail 1 and this bail: the highest of the prints after bail 1's print that stand before this bail's place (to the trade day's end where this bail did not fire), in price steps from the entry; empty where none stands between",
+   "known": "at this bail's own tick where it fired; where it did not fire, only at the trade day's end (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "bail3_worst_steps_since_bail1",
+   "what": "the worst of those prints, in price steps from the entry",
+   "known": "at this bail's own tick where it fired; where it did not fire, only at the trade day's end (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "bail3_before_it_went_on",
+   "what": "true where this bail fired at or before the print price went on to after the first stay below the low (`went_on_position_on_tape`): the bail let the trade go before it went on; false where it fired after that print or did not fire. Where no print rose above the stay's deepest print, that deepest print is itself the print price went on to, and `went_on_steps_from_the_entry` says how far that is (it can be below zero: price did not come back to the entry before printing below that deepest print)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "bail3_new_low_price",
+   "what": "THE NEW LOW bail 3 broke: the lowest print since bail 1 before the bounce",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_new_low_position_on_tape",
+   "what": "the last print at that new low before the bounce",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_new_low_steps_below_the_low",
+   "what": "price steps the new low stands below the low we bought",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_bounce_steps",
+   "what": "THE BOUNCE'S OWN SIZE: price steps from the new low up to the highest print between it and bail 3",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "bail3_bounce_reached_the_low",
+   "what": "true where that highest print stood at or above the low we bought",
+   "known": "at the bail's own tick: nothing of the tape later than the place where the bail fires is in it (that the bail did NOT fire is known only at the trade day's end; ONLY `bail<n>_fired` says whether it fired: a cell can be empty though the bail fired, where no print stands between, the line's last read is itself empty or no row had a quote yet)"
+  },
+  {
+   "name": "below_ended",
+   "what": "THE FIRST STAY BELOW THE LOW (it begins at bail 1's print): true where price printed back at or above the low before the trade day ended",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_seconds",
+   "what": "seconds from bail 1's print to that first print back at or above the low (empty where it did not come back)",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_tape_trades",
+   "what": "prints in the stay (from bail 1's print to the last print before price was back, or to the last print)",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_deepest_steps",
+   "what": "HOW DEEP: price steps the stay's lowest print stands below the low we bought",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_deepest_position_on_tape",
+   "what": "the first print at that lowest price",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_line20_most_against_value",
+   "what": "WHAT THE 20-SECOND LINE DID IN THE STAY: its value furthest on the sellers' side among the reads standing at any place of the stay (empty where it never stood there)",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_line20_most_with_value",
+   "what": "its value furthest on the buyers' side among them (empty where it never stood there)",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_line60_most_against_value",
+   "what": "the 60-second line (dipole), read the same way: furthest on the sellers' side",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "below_line60_most_with_value",
+   "what": "furthest on the buyers' side",
+   "known": "when price has printed back at or above the low, or the trade day has ended (empty where bail 1 did not fire)"
+  },
+  {
+   "name": "went_on_steps_from_the_entry",
+   "what": "HOW FAR PRICE THEN WENT ON: from the stay's deepest print, the highest print before price printed below that deepest print (or by the trade day's end), in price steps from the entry (below zero: it did not come back to the entry before printing below that deepest print). FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "went_on_position_on_tape",
+   "what": "the first print at that highest price",
+   "known": "only afterwards"
+  },
+  {
+   "name": "went_on_seconds_from_bail1",
+   "what": "seconds from bail 1's print to that print",
+   "known": "only afterwards"
+  },
+  {
+   "name": "went_on_then_broke_lower",
+   "what": "true where price then printed below the stay's deepest print before the trade day ended",
+   "known": "only afterwards"
+  },
+  {
+   "name": "closed_by",
+   "what": "THE CLOSE BY HIS RULE (bail 2 closes, bail 3 is the backstop): whichever of the two fires first on the tape: 'bail 2'; 'bail 3'; 'bail 2 and bail 3 at the same print'; \"neither by the trade day's end\"",
+   "known": "at the close's own tick; 'neither' only at the trade day's end"
+  },
+  {
+   "name": "closed_steps_from_the_entry",
+   "what": "price steps from the entry to the print standing at that close (empty where neither fired)",
+   "known": "at the close's own tick"
+  },
+  {
+   "name": "end_print_position_on_tape",
+   "what": "the trade day's last print",
+   "known": "only afterwards"
+  },
+  {
+   "name": "end_steps_from_the_entry",
+   "what": "WHERE THE TRADE STOOD AT THE TRADE DAY'S END: price steps from the entry to the last print",
+   "known": "only afterwards"
+  },
+  {
+   "name": "end_below_the_low",
+   "what": "true where that last print stands below the low we bought",
+   "known": "only afterwards"
+  },
+  {
+   "name": "best_steps_to_the_end",
+   "what": "the highest print after the entry by the trade day's end, in price steps from the entry (empty where the entry stands at the last print)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "worst_steps_to_the_end",
+   "what": "the lowest print after the entry by the trade day's end, in price steps from the entry",
+   "known": "only afterwards"
+  }
+ ],
+ "what_stood_at_the_entry": "in step 3's table (afterwards/swing-candidates/): the line of the same number (`candidate_line`); nothing of it is copied here",
+ "dips_above_the_low": "a dip that stays at or above the low fires no bail and is not laid again: step 3's `steps_dipped_first` and step 4's table (afterwards/swing-rides/) hold every print of it",
+ "the_candidates_are_not_separate_trades": "many candidates stand on one low and share what came after it (a hump's line and the new price it came out of; the small swings inside the big ones): a count of lines is not a count of separate moments",
+ "the_quote_at_a_bail": "THE ROW OF A TRADE SHOWS THE BOOK BEFORE THAT TRADE TOOK FROM IT: the best bid and ask at the entry and at a bail are those on the stored row of that tick, held from the last row that had one (for trades leaving, the last row received by that moment). A print can stand beyond or inside that quote",
+ "steps_are_from_print_to_print": "every `steps` column is counted from print to print. AT THE QUOTE there are, each its own column, the bid's change and the ask's change from the entry to each bail (`bail<n>_bid_steps_from_the_entry`, `bail<n>_ask_steps_from_the_entry`). No fill is assumed and none is in any figure: WHICH SIDE A TRADE WOULD BE OPENED OR CLOSED AT IS NOT SAID HERE, so neither change is a trade's result at the quote (a buy opened at the ask and closed at the bid differs from the bid's change by the spread at the entry)",
+ "bail_2_and_3_in_a_later_stay": "bail 2 (and bail 3) can fire after price had been back at or above the low, in a LATER stay below it: `bail<n>_in_the_first_stay` is false there, and the bail is then no longer about the first break",
+ "how_the_counts_are_named": {
+  "the cells": "each kind of candidate, line and way its own ('a new price | - | up'); nothing is summed across cells, averaged or ranked",
+  "the step groups": "0, 1, 2 to 4, 5 to 9, 10 to 19, 20 or more: GROUPED ONLY TO BE READ; every amount is in the table, and no group is a line drawn for a trade",
+  "the_low_never_broke": "no print below the low before the trade day ended: no bail could fire. by_best_steps_to_the_end: the highest print after the entry, in price steps from the entry; 'no print after the entry': the entry stands at the trade day's last print",
+  "the_low_broke": "bail 1 fired. THE LOW BREAKS AT ANY TIME BEFORE THE TRADE DAY ENDS, often long after price had gone the trade's way",
+  "distinct_first_breaks": "the distinct bail 1 prints the cell's lines stand on: MANY LINES SHARE ONE BREAK, so a count of lines is not a count of separate moments",
+  "by_how_far_price_then_went_on": "from the deepest print of the first stay below the low: the highest print before price printed below that deepest print, in price steps from the entry; 'not back to the entry': it did not come back to the entry before it printed below that deepest print (it may have later in the trade day)",
+  "bail2_before_it_went_on / bail3_before_it_went_on": "the bail fired at or before that highest print",
+  "closed_before_it_went_on": "bail 2 or bail 3 had fired at or before that highest print (in the group 'not back to the entry' price did not come back to the entry before it printed below the stay's deepest print)",
+  "not_closed_by_the_print_it_went_on_to": "neither bail 2 nor bail 3 had fired by that highest print. IT DOES NOT SAY THE TRADE WAS NEVER CLOSED: most of these lines are closed later, at a print below the low",
+  "by_how_far_price_had_gone_before_the_low_broke": "the highest print between the entry and bail 1, in price steps from the entry; 'no print between': bail 1 is the next print after the entry; 'never above the entry': every print between stood below the entry"
+ },
+ "lines_whose_low_broke": 17229,
+ "distinct_first_breaks_each_way": 4581,
+ "counts": {
+  "a new price | - | down": {
+   "candidates": 5343,
+   "the_low_never_broke": {
+    "candidates": 50,
+    "by_best_steps_to_the_end": {
+     "no print after the entry": 0,
+     "not back to the entry": 0,
+     "0": 1,
+     "1": 0,
+     "2 to 4": 3,
+     "5 to 9": 5,
+     "10 to 19": 19,
+     "20 or more": 22
+    }
+   },
+   "the_low_broke": {
+    "candidates": 5293,
+    "distinct_first_breaks": 1973,
+    "bail2_at_bail1s_own_print": 3141,
+    "bail2_fired": 5275,
+    "bail2_fired_in_the_first_stay": 3994,
+    "bail2_fired_in_a_later_stay": 1281,
+    "bail3_fired": 5216,
+    "bail3_fired_in_the_first_stay": 957,
+    "bail3_fired_in_a_later_stay": 4259,
+    "closed_by": {
+     "bail 2": 4653,
+     "bail 3": 596,
+     "bail 2 and bail 3 at the same print": 26,
+     "neither by the trade day's end": 18
+    },
+    "by_how_far_price_then_went_on": {
+     "not back to the entry": {
+      "candidates": 136,
+      "bail2_before_it_went_on": 136,
+      "bail3_before_it_went_on": 133,
+      "closed_before_it_went_on": 136,
+      "not_closed_by_the_print_it_went_on_to": 0
+     },
+     "0": {
+      "candidates": 1693,
+      "bail2_before_it_went_on": 1270,
+      "bail3_before_it_went_on": 76,
+      "closed_before_it_went_on": 1270,
+      "not_closed_by_the_print_it_went_on_to": 423
+     },
+     "1": {
+      "candidates": 841,
+      "bail2_before_it_went_on": 654,
+      "bail3_before_it_went_on": 117,
+      "closed_before_it_went_on": 661,
+      "not_closed_by_the_print_it_went_on_to": 180
+     },
+     "2 to 4": {
+      "candidates": 1136,
+      "bail2_before_it_went_on": 921,
+      "bail3_before_it_went_on": 185,
+      "closed_before_it_went_on": 928,
+      "not_closed_by_the_print_it_went_on_to": 208
+     },
+     "5 to 9": {
+      "candidates": 638,
+      "bail2_before_it_went_on": 536,
+      "bail3_before_it_went_on": 189,
+      "closed_before_it_went_on": 536,
+      "not_closed_by_the_print_it_went_on_to": 102
+     },
+     "10 to 19": {
+      "candidates": 602,
+      "bail2_before_it_went_on": 462,
+      "bail3_before_it_went_on": 180,
+      "closed_before_it_went_on": 468,
+      "not_closed_by_the_print_it_went_on_to": 134
+     },
+     "20 or more": {
+      "candidates": 247,
+      "bail2_before_it_went_on": 212,
+      "bail3_before_it_went_on": 77,
+      "closed_before_it_went_on": 212,
+      "not_closed_by_the_print_it_went_on_to": 35
+     }
+    },
+    "by_how_far_price_had_gone_before_the_low_broke": {
+     "no print between": {
+      "candidates": 457,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 11,
+        "closed_before_it_went_on": 11,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 134,
+        "closed_before_it_went_on": 101,
+        "not_closed_by_the_print_it_went_on_to": 33
+       },
+       "1": {
+        "candidates": 85,
+        "closed_before_it_went_on": 69,
+        "not_closed_by_the_print_it_went_on_to": 16
+       },
+       "2 to 4": {
+        "candidates": 105,
+        "closed_before_it_went_on": 82,
+        "not_closed_by_the_print_it_went_on_to": 23
+       },
+       "5 to 9": {
+        "candidates": 47,
+        "closed_before_it_went_on": 33,
+        "not_closed_by_the_print_it_went_on_to": 14
+       },
+       "10 to 19": {
+        "candidates": 47,
+        "closed_before_it_went_on": 33,
+        "not_closed_by_the_print_it_went_on_to": 14
+       },
+       "20 or more": {
+        "candidates": 28,
+        "closed_before_it_went_on": 23,
+        "not_closed_by_the_print_it_went_on_to": 5
+       }
+      }
+     },
+     "never above the entry": {
+      "candidates": 0,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "0": {
+      "candidates": 1432,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 33,
+        "closed_before_it_went_on": 33,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 435,
+        "closed_before_it_went_on": 294,
+        "not_closed_by_the_print_it_went_on_to": 141
+       },
+       "1": {
+        "candidates": 240,
+        "closed_before_it_went_on": 161,
+        "not_closed_by_the_print_it_went_on_to": 79
+       },
+       "2 to 4": {
+        "candidates": 328,
+        "closed_before_it_went_on": 261,
+        "not_closed_by_the_print_it_went_on_to": 67
+       },
+       "5 to 9": {
+        "candidates": 194,
+        "closed_before_it_went_on": 161,
+        "not_closed_by_the_print_it_went_on_to": 33
+       },
+       "10 to 19": {
+        "candidates": 145,
+        "closed_before_it_went_on": 112,
+        "not_closed_by_the_print_it_went_on_to": 33
+       },
+       "20 or more": {
+        "candidates": 57,
+        "closed_before_it_went_on": 48,
+        "not_closed_by_the_print_it_went_on_to": 9
+       }
+      }
+     },
+     "1": {
+      "candidates": 1371,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 26,
+        "closed_before_it_went_on": 26,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 410,
+        "closed_before_it_went_on": 277,
+        "not_closed_by_the_print_it_went_on_to": 133
+       },
+       "1": {
+        "candidates": 224,
+        "closed_before_it_went_on": 179,
+        "not_closed_by_the_print_it_went_on_to": 45
+       },
+       "2 to 4": {
+        "candidates": 285,
+        "closed_before_it_went_on": 232,
+        "not_closed_by_the_print_it_went_on_to": 53
+       },
+       "5 to 9": {
+        "candidates": 163,
+        "closed_before_it_went_on": 133,
+        "not_closed_by_the_print_it_went_on_to": 30
+       },
+       "10 to 19": {
+        "candidates": 194,
+        "closed_before_it_went_on": 150,
+        "not_closed_by_the_print_it_went_on_to": 44
+       },
+       "20 or more": {
+        "candidates": 69,
+        "closed_before_it_went_on": 58,
+        "not_closed_by_the_print_it_went_on_to": 11
+       }
+      }
+     },
+     "2 to 4": {
+      "candidates": 1157,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 22,
+        "closed_before_it_went_on": 22,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 404,
+        "closed_before_it_went_on": 313,
+        "not_closed_by_the_print_it_went_on_to": 91
+       },
+       "1": {
+        "candidates": 162,
+        "closed_before_it_went_on": 131,
+        "not_closed_by_the_print_it_went_on_to": 31
+       },
+       "2 to 4": {
+        "candidates": 265,
+        "closed_before_it_went_on": 222,
+        "not_closed_by_the_print_it_went_on_to": 43
+       },
+       "5 to 9": {
+        "candidates": 149,
+        "closed_before_it_went_on": 129,
+        "not_closed_by_the_print_it_went_on_to": 20
+       },
+       "10 to 19": {
+        "candidates": 121,
+        "closed_before_it_went_on": 95,
+        "not_closed_by_the_print_it_went_on_to": 26
+       },
+       "20 or more": {
+        "candidates": 34,
+        "closed_before_it_went_on": 27,
+        "not_closed_by_the_print_it_went_on_to": 7
+       }
+      }
+     },
+     "5 to 9": {
+      "candidates": 504,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 13,
+        "closed_before_it_went_on": 13,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 199,
+        "closed_before_it_went_on": 183,
+        "not_closed_by_the_print_it_went_on_to": 16
+       },
+       "1": {
+        "candidates": 70,
+        "closed_before_it_went_on": 64,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "2 to 4": {
+        "candidates": 91,
+        "closed_before_it_went_on": 75,
+        "not_closed_by_the_print_it_went_on_to": 16
+       },
+       "5 to 9": {
+        "candidates": 47,
+        "closed_before_it_went_on": 43,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "10 to 19": {
+        "candidates": 50,
+        "closed_before_it_went_on": 41,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "20 or more": {
+        "candidates": 34,
+        "closed_before_it_went_on": 31,
+        "not_closed_by_the_print_it_went_on_to": 3
+       }
+      }
+     },
+     "10 to 19": {
+      "candidates": 276,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 17,
+        "closed_before_it_went_on": 17,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 92,
+        "closed_before_it_went_on": 83,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "1": {
+        "candidates": 46,
+        "closed_before_it_went_on": 43,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "2 to 4": {
+        "candidates": 54,
+        "closed_before_it_went_on": 49,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "5 to 9": {
+        "candidates": 24,
+        "closed_before_it_went_on": 23,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "10 to 19": {
+        "candidates": 30,
+        "closed_before_it_went_on": 28,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "20 or more": {
+        "candidates": 13,
+        "closed_before_it_went_on": 13,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "20 or more": {
+      "candidates": 96,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 14,
+        "closed_before_it_went_on": 14,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 19,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 14,
+        "closed_before_it_went_on": 14,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 8,
+        "closed_before_it_went_on": 7,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "5 to 9": {
+        "candidates": 14,
+        "closed_before_it_went_on": 14,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 15,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "20 or more": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "a new price | - | up": {
+   "candidates": 5229,
+   "the_low_never_broke": {
+    "candidates": 188,
+    "by_best_steps_to_the_end": {
+     "no print after the entry": 0,
+     "not back to the entry": 0,
+     "0": 0,
+     "1": 0,
+     "2 to 4": 2,
+     "5 to 9": 8,
+     "10 to 19": 0,
+     "20 or more": 178
+    }
+   },
+   "the_low_broke": {
+    "candidates": 5041,
+    "distinct_first_breaks": 1843,
+    "bail2_at_bail1s_own_print": 3261,
+    "bail2_fired": 5009,
+    "bail2_fired_in_the_first_stay": 3780,
+    "bail2_fired_in_a_later_stay": 1229,
+    "bail3_fired": 4684,
+    "bail3_fired_in_the_first_stay": 747,
+    "bail3_fired_in_a_later_stay": 3937,
+    "closed_by": {
+     "bail 2": 4502,
+     "bail 3": 483,
+     "bail 2 and bail 3 at the same print": 29,
+     "neither by the trade day's end": 27
+    },
+    "by_how_far_price_then_went_on": {
+     "not back to the entry": {
+      "candidates": 17,
+      "bail2_before_it_went_on": 17,
+      "bail3_before_it_went_on": 17,
+      "closed_before_it_went_on": 17,
+      "not_closed_by_the_print_it_went_on_to": 0
+     },
+     "0": {
+      "candidates": 1415,
+      "bail2_before_it_went_on": 1043,
+      "bail3_before_it_went_on": 53,
+      "closed_before_it_went_on": 1044,
+      "not_closed_by_the_print_it_went_on_to": 371
+     },
+     "1": {
+      "candidates": 809,
+      "bail2_before_it_went_on": 571,
+      "bail3_before_it_went_on": 70,
+      "closed_before_it_went_on": 571,
+      "not_closed_by_the_print_it_went_on_to": 238
+     },
+     "2 to 4": {
+      "candidates": 1008,
+      "bail2_before_it_went_on": 779,
+      "bail3_before_it_went_on": 123,
+      "closed_before_it_went_on": 784,
+      "not_closed_by_the_print_it_went_on_to": 224
+     },
+     "5 to 9": {
+      "candidates": 635,
+      "bail2_before_it_went_on": 543,
+      "bail3_before_it_went_on": 86,
+      "closed_before_it_went_on": 543,
+      "not_closed_by_the_print_it_went_on_to": 92
+     },
+     "10 to 19": {
+      "candidates": 357,
+      "bail2_before_it_went_on": 269,
+      "bail3_before_it_went_on": 56,
+      "closed_before_it_went_on": 273,
+      "not_closed_by_the_print_it_went_on_to": 84
+     },
+     "20 or more": {
+      "candidates": 800,
+      "bail2_before_it_went_on": 739,
+      "bail3_before_it_went_on": 342,
+      "closed_before_it_went_on": 740,
+      "not_closed_by_the_print_it_went_on_to": 60
+     }
+    },
+    "by_how_far_price_had_gone_before_the_low_broke": {
+     "no print between": {
+      "candidates": 418,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 105,
+        "closed_before_it_went_on": 70,
+        "not_closed_by_the_print_it_went_on_to": 35
+       },
+       "1": {
+        "candidates": 64,
+        "closed_before_it_went_on": 42,
+        "not_closed_by_the_print_it_went_on_to": 22
+       },
+       "2 to 4": {
+        "candidates": 75,
+        "closed_before_it_went_on": 59,
+        "not_closed_by_the_print_it_went_on_to": 16
+       },
+       "5 to 9": {
+        "candidates": 59,
+        "closed_before_it_went_on": 44,
+        "not_closed_by_the_print_it_went_on_to": 15
+       },
+       "10 to 19": {
+        "candidates": 42,
+        "closed_before_it_went_on": 36,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "20 or more": {
+        "candidates": 73,
+        "closed_before_it_went_on": 67,
+        "not_closed_by_the_print_it_went_on_to": 6
+       }
+      }
+     },
+     "never above the entry": {
+      "candidates": 0,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "0": {
+      "candidates": 1358,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 381,
+        "closed_before_it_went_on": 262,
+        "not_closed_by_the_print_it_went_on_to": 119
+       },
+       "1": {
+        "candidates": 230,
+        "closed_before_it_went_on": 162,
+        "not_closed_by_the_print_it_went_on_to": 68
+       },
+       "2 to 4": {
+        "candidates": 268,
+        "closed_before_it_went_on": 195,
+        "not_closed_by_the_print_it_went_on_to": 73
+       },
+       "5 to 9": {
+        "candidates": 154,
+        "closed_before_it_went_on": 131,
+        "not_closed_by_the_print_it_went_on_to": 23
+       },
+       "10 to 19": {
+        "candidates": 86,
+        "closed_before_it_went_on": 72,
+        "not_closed_by_the_print_it_went_on_to": 14
+       },
+       "20 or more": {
+        "candidates": 236,
+        "closed_before_it_went_on": 219,
+        "not_closed_by_the_print_it_went_on_to": 17
+       }
+      }
+     },
+     "1": {
+      "candidates": 1243,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 337,
+        "closed_before_it_went_on": 218,
+        "not_closed_by_the_print_it_went_on_to": 119
+       },
+       "1": {
+        "candidates": 239,
+        "closed_before_it_went_on": 138,
+        "not_closed_by_the_print_it_went_on_to": 101
+       },
+       "2 to 4": {
+        "candidates": 254,
+        "closed_before_it_went_on": 184,
+        "not_closed_by_the_print_it_went_on_to": 70
+       },
+       "5 to 9": {
+        "candidates": 147,
+        "closed_before_it_went_on": 118,
+        "not_closed_by_the_print_it_went_on_to": 29
+       },
+       "10 to 19": {
+        "candidates": 87,
+        "closed_before_it_went_on": 55,
+        "not_closed_by_the_print_it_went_on_to": 32
+       },
+       "20 or more": {
+        "candidates": 174,
+        "closed_before_it_went_on": 159,
+        "not_closed_by_the_print_it_went_on_to": 15
+       }
+      }
+     },
+     "2 to 4": {
+      "candidates": 1221,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 340,
+        "closed_before_it_went_on": 271,
+        "not_closed_by_the_print_it_went_on_to": 69
+       },
+       "1": {
+        "candidates": 180,
+        "closed_before_it_went_on": 140,
+        "not_closed_by_the_print_it_went_on_to": 40
+       },
+       "2 to 4": {
+        "candidates": 274,
+        "closed_before_it_went_on": 216,
+        "not_closed_by_the_print_it_went_on_to": 58
+       },
+       "5 to 9": {
+        "candidates": 167,
+        "closed_before_it_went_on": 153,
+        "not_closed_by_the_print_it_went_on_to": 14
+       },
+       "10 to 19": {
+        "candidates": 90,
+        "closed_before_it_went_on": 64,
+        "not_closed_by_the_print_it_went_on_to": 26
+       },
+       "20 or more": {
+        "candidates": 165,
+        "closed_before_it_went_on": 155,
+        "not_closed_by_the_print_it_went_on_to": 10
+       }
+      }
+     },
+     "5 to 9": {
+      "candidates": 432,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 4,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 120,
+        "closed_before_it_went_on": 110,
+        "not_closed_by_the_print_it_went_on_to": 10
+       },
+       "1": {
+        "candidates": 54,
+        "closed_before_it_went_on": 49,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "2 to 4": {
+        "candidates": 61,
+        "closed_before_it_went_on": 54,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "5 to 9": {
+        "candidates": 74,
+        "closed_before_it_went_on": 68,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "10 to 19": {
+        "candidates": 25,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "20 or more": {
+        "candidates": 94,
+        "closed_before_it_went_on": 86,
+        "not_closed_by_the_print_it_went_on_to": 8
+       }
+      }
+     },
+     "10 to 19": {
+      "candidates": 257,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 105,
+        "closed_before_it_went_on": 95,
+        "not_closed_by_the_print_it_went_on_to": 10
+       },
+       "1": {
+        "candidates": 29,
+        "closed_before_it_went_on": 29,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 44,
+        "closed_before_it_went_on": 44,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 6,
+        "closed_before_it_went_on": 6,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 24,
+        "closed_before_it_went_on": 24,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 49,
+        "closed_before_it_went_on": 45,
+        "not_closed_by_the_print_it_went_on_to": 4
+       }
+      }
+     },
+     "20 or more": {
+      "candidates": 112,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 27,
+        "closed_before_it_went_on": 18,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "1": {
+        "candidates": 13,
+        "closed_before_it_went_on": 11,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "2 to 4": {
+        "candidates": 32,
+        "closed_before_it_went_on": 32,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 28,
+        "closed_before_it_went_on": 23,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "10 to 19": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 9,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "a line came over | line20 | up": {
+   "candidates": 2321,
+   "the_low_never_broke": {
+    "candidates": 123,
+    "by_best_steps_to_the_end": {
+     "no print after the entry": 0,
+     "not back to the entry": 0,
+     "0": 0,
+     "1": 0,
+     "2 to 4": 2,
+     "5 to 9": 4,
+     "10 to 19": 0,
+     "20 or more": 117
+    }
+   },
+   "the_low_broke": {
+    "candidates": 2198,
+    "distinct_first_breaks": 1153,
+    "bail2_at_bail1s_own_print": 1399,
+    "bail2_fired": 2186,
+    "bail2_fired_in_the_first_stay": 1765,
+    "bail2_fired_in_a_later_stay": 421,
+    "bail3_fired": 2016,
+    "bail3_fired_in_the_first_stay": 354,
+    "bail3_fired_in_a_later_stay": 1662,
+    "closed_by": {
+     "bail 2": 2072,
+     "bail 3": 100,
+     "bail 2 and bail 3 at the same print": 14,
+     "neither by the trade day's end": 12
+    },
+    "by_how_far_price_then_went_on": {
+     "not back to the entry": {
+      "candidates": 305,
+      "bail2_before_it_went_on": 261,
+      "bail3_before_it_went_on": 29,
+      "closed_before_it_went_on": 261,
+      "not_closed_by_the_print_it_went_on_to": 44
+     },
+     "0": {
+      "candidates": 492,
+      "bail2_before_it_went_on": 376,
+      "bail3_before_it_went_on": 36,
+      "closed_before_it_went_on": 376,
+      "not_closed_by_the_print_it_went_on_to": 116
+     },
+     "1": {
+      "candidates": 292,
+      "bail2_before_it_went_on": 233,
+      "bail3_before_it_went_on": 19,
+      "closed_before_it_went_on": 233,
+      "not_closed_by_the_print_it_went_on_to": 59
+     },
+     "2 to 4": {
+      "candidates": 404,
+      "bail2_before_it_went_on": 340,
+      "bail3_before_it_went_on": 43,
+      "closed_before_it_went_on": 341,
+      "not_closed_by_the_print_it_went_on_to": 63
+     },
+     "5 to 9": {
+      "candidates": 191,
+      "bail2_before_it_went_on": 168,
+      "bail3_before_it_went_on": 28,
+      "closed_before_it_went_on": 168,
+      "not_closed_by_the_print_it_went_on_to": 23
+     },
+     "10 to 19": {
+      "candidates": 152,
+      "bail2_before_it_went_on": 125,
+      "bail3_before_it_went_on": 43,
+      "closed_before_it_went_on": 125,
+      "not_closed_by_the_print_it_went_on_to": 27
+     },
+     "20 or more": {
+      "candidates": 362,
+      "bail2_before_it_went_on": 344,
+      "bail3_before_it_went_on": 156,
+      "closed_before_it_went_on": 344,
+      "not_closed_by_the_print_it_went_on_to": 18
+     }
+    },
+    "by_how_far_price_had_gone_before_the_low_broke": {
+     "no print between": {
+      "candidates": 286,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 78,
+        "closed_before_it_went_on": 58,
+        "not_closed_by_the_print_it_went_on_to": 20
+       },
+       "1": {
+        "candidates": 47,
+        "closed_before_it_went_on": 32,
+        "not_closed_by_the_print_it_went_on_to": 15
+       },
+       "2 to 4": {
+        "candidates": 55,
+        "closed_before_it_went_on": 46,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "5 to 9": {
+        "candidates": 17,
+        "closed_before_it_went_on": 17,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 38,
+        "closed_before_it_went_on": 32,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "20 or more": {
+        "candidates": 48,
+        "closed_before_it_went_on": 46,
+        "not_closed_by_the_print_it_went_on_to": 2
+       }
+      }
+     },
+     "never above the entry": {
+      "candidates": 60,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 16,
+        "closed_before_it_went_on": 13,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "0": {
+        "candidates": 13,
+        "closed_before_it_went_on": 11,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "1": {
+        "candidates": 9,
+        "closed_before_it_went_on": 7,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "2 to 4": {
+        "candidates": 5,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "5 to 9": {
+        "candidates": 6,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "10 to 19": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 9,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "0": {
+      "candidates": 596,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 72,
+        "closed_before_it_went_on": 59,
+        "not_closed_by_the_print_it_went_on_to": 13
+       },
+       "0": {
+        "candidates": 153,
+        "closed_before_it_went_on": 99,
+        "not_closed_by_the_print_it_went_on_to": 54
+       },
+       "1": {
+        "candidates": 74,
+        "closed_before_it_went_on": 48,
+        "not_closed_by_the_print_it_went_on_to": 26
+       },
+       "2 to 4": {
+        "candidates": 122,
+        "closed_before_it_went_on": 92,
+        "not_closed_by_the_print_it_went_on_to": 30
+       },
+       "5 to 9": {
+        "candidates": 44,
+        "closed_before_it_went_on": 36,
+        "not_closed_by_the_print_it_went_on_to": 8
+       },
+       "10 to 19": {
+        "candidates": 37,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "20 or more": {
+        "candidates": 94,
+        "closed_before_it_went_on": 85,
+        "not_closed_by_the_print_it_went_on_to": 9
+       }
+      }
+     },
+     "1": {
+      "candidates": 437,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 56,
+        "closed_before_it_went_on": 51,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "0": {
+        "candidates": 99,
+        "closed_before_it_went_on": 73,
+        "not_closed_by_the_print_it_went_on_to": 26
+       },
+       "1": {
+        "candidates": 75,
+        "closed_before_it_went_on": 63,
+        "not_closed_by_the_print_it_went_on_to": 12
+       },
+       "2 to 4": {
+        "candidates": 62,
+        "closed_before_it_went_on": 55,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "5 to 9": {
+        "candidates": 40,
+        "closed_before_it_went_on": 37,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "10 to 19": {
+        "candidates": 32,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 13
+       },
+       "20 or more": {
+        "candidates": 73,
+        "closed_before_it_went_on": 68,
+        "not_closed_by_the_print_it_went_on_to": 5
+       }
+      }
+     },
+     "2 to 4": {
+      "candidates": 439,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 62,
+        "closed_before_it_went_on": 53,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "0": {
+        "candidates": 86,
+        "closed_before_it_went_on": 78,
+        "not_closed_by_the_print_it_went_on_to": 8
+       },
+       "1": {
+        "candidates": 55,
+        "closed_before_it_went_on": 53,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "2 to 4": {
+        "candidates": 100,
+        "closed_before_it_went_on": 86,
+        "not_closed_by_the_print_it_went_on_to": 14
+       },
+       "5 to 9": {
+        "candidates": 42,
+        "closed_before_it_went_on": 37,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "10 to 19": {
+        "candidates": 24,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "20 or more": {
+        "candidates": 70,
+        "closed_before_it_went_on": 70,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "5 to 9": {
+      "candidates": 186,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 49,
+        "closed_before_it_went_on": 45,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "0": {
+        "candidates": 27,
+        "closed_before_it_went_on": 24,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "1": {
+        "candidates": 15,
+        "closed_before_it_went_on": 13,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "2 to 4": {
+        "candidates": 24,
+        "closed_before_it_went_on": 22,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "5 to 9": {
+        "candidates": 23,
+        "closed_before_it_went_on": 21,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "10 to 19": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 43,
+        "closed_before_it_went_on": 42,
+        "not_closed_by_the_print_it_went_on_to": 1
+       }
+      }
+     },
+     "10 to 19": {
+      "candidates": 135,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 42,
+        "closed_before_it_went_on": 36,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "0": {
+        "candidates": 31,
+        "closed_before_it_went_on": 30,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "1": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 6,
+        "closed_before_it_went_on": 6,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 11,
+        "closed_before_it_went_on": 11,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 21,
+        "closed_before_it_went_on": 20,
+        "not_closed_by_the_print_it_went_on_to": 1
+       }
+      }
+     },
+     "20 or more": {
+      "candidates": 59,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 5,
+        "closed_before_it_went_on": 1,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "0": {
+        "candidates": 5,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "1": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 24,
+        "closed_before_it_went_on": 24,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 13,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "10 to 19": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 4,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "a line came over | line20 | down": {
+   "candidates": 2258,
+   "the_low_never_broke": {
+    "candidates": 40,
+    "by_best_steps_to_the_end": {
+     "no print after the entry": 0,
+     "not back to the entry": 0,
+     "0": 0,
+     "1": 0,
+     "2 to 4": 1,
+     "5 to 9": 6,
+     "10 to 19": 18,
+     "20 or more": 15
+    }
+   },
+   "the_low_broke": {
+    "candidates": 2218,
+    "distinct_first_breaks": 1167,
+    "bail2_at_bail1s_own_print": 1232,
+    "bail2_fired": 2208,
+    "bail2_fired_in_the_first_stay": 1701,
+    "bail2_fired_in_a_later_stay": 507,
+    "bail3_fired": 2173,
+    "bail3_fired_in_the_first_stay": 430,
+    "bail3_fired_in_a_later_stay": 1743,
+    "closed_by": {
+     "bail 2": 2036,
+     "bail 3": 157,
+     "bail 2 and bail 3 at the same print": 15,
+     "neither by the trade day's end": 10
+    },
+    "by_how_far_price_then_went_on": {
+     "not back to the entry": {
+      "candidates": 382,
+      "bail2_before_it_went_on": 340,
+      "bail3_before_it_went_on": 78,
+      "closed_before_it_went_on": 341,
+      "not_closed_by_the_print_it_went_on_to": 41
+     },
+     "0": {
+      "candidates": 528,
+      "bail2_before_it_went_on": 377,
+      "bail3_before_it_went_on": 36,
+      "closed_before_it_went_on": 377,
+      "not_closed_by_the_print_it_went_on_to": 151
+     },
+     "1": {
+      "candidates": 251,
+      "bail2_before_it_went_on": 188,
+      "bail3_before_it_went_on": 31,
+      "closed_before_it_went_on": 192,
+      "not_closed_by_the_print_it_went_on_to": 59
+     },
+     "2 to 4": {
+      "candidates": 453,
+      "bail2_before_it_went_on": 365,
+      "bail3_before_it_went_on": 83,
+      "closed_before_it_went_on": 368,
+      "not_closed_by_the_print_it_went_on_to": 85
+     },
+     "5 to 9": {
+      "candidates": 243,
+      "bail2_before_it_went_on": 222,
+      "bail3_before_it_went_on": 82,
+      "closed_before_it_went_on": 222,
+      "not_closed_by_the_print_it_went_on_to": 21
+     },
+     "10 to 19": {
+      "candidates": 241,
+      "bail2_before_it_went_on": 192,
+      "bail3_before_it_went_on": 71,
+      "closed_before_it_went_on": 192,
+      "not_closed_by_the_print_it_went_on_to": 49
+     },
+     "20 or more": {
+      "candidates": 120,
+      "bail2_before_it_went_on": 109,
+      "bail3_before_it_went_on": 49,
+      "closed_before_it_went_on": 109,
+      "not_closed_by_the_print_it_went_on_to": 11
+     }
+    },
+    "by_how_far_price_had_gone_before_the_low_broke": {
+     "no print between": {
+      "candidates": 334,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 9,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 96,
+        "closed_before_it_went_on": 65,
+        "not_closed_by_the_print_it_went_on_to": 31
+       },
+       "1": {
+        "candidates": 52,
+        "closed_before_it_went_on": 37,
+        "not_closed_by_the_print_it_went_on_to": 15
+       },
+       "2 to 4": {
+        "candidates": 89,
+        "closed_before_it_went_on": 67,
+        "not_closed_by_the_print_it_went_on_to": 22
+       },
+       "5 to 9": {
+        "candidates": 46,
+        "closed_before_it_went_on": 39,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "10 to 19": {
+        "candidates": 24,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "20 or more": {
+        "candidates": 18,
+        "closed_before_it_went_on": 15,
+        "not_closed_by_the_print_it_went_on_to": 3
+       }
+      }
+     },
+     "never above the entry": {
+      "candidates": 56,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 17,
+        "closed_before_it_went_on": 15,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "0": {
+        "candidates": 9,
+        "closed_before_it_went_on": 8,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "1": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 8,
+        "closed_before_it_went_on": 7,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "5 to 9": {
+        "candidates": 5,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "10 to 19": {
+        "candidates": 5,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "20 or more": {
+        "candidates": 7,
+        "closed_before_it_went_on": 7,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "0": {
+      "candidates": 631,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 78,
+        "closed_before_it_went_on": 67,
+        "not_closed_by_the_print_it_went_on_to": 11
+       },
+       "0": {
+        "candidates": 158,
+        "closed_before_it_went_on": 86,
+        "not_closed_by_the_print_it_went_on_to": 72
+       },
+       "1": {
+        "candidates": 68,
+        "closed_before_it_went_on": 44,
+        "not_closed_by_the_print_it_went_on_to": 24
+       },
+       "2 to 4": {
+        "candidates": 138,
+        "closed_before_it_went_on": 122,
+        "not_closed_by_the_print_it_went_on_to": 16
+       },
+       "5 to 9": {
+        "candidates": 83,
+        "closed_before_it_went_on": 78,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "10 to 19": {
+        "candidates": 71,
+        "closed_before_it_went_on": 55,
+        "not_closed_by_the_print_it_went_on_to": 16
+       },
+       "20 or more": {
+        "candidates": 35,
+        "closed_before_it_went_on": 32,
+        "not_closed_by_the_print_it_went_on_to": 3
+       }
+      }
+     },
+     "1": {
+      "candidates": 403,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 74,
+        "closed_before_it_went_on": 64,
+        "not_closed_by_the_print_it_went_on_to": 10
+       },
+       "0": {
+        "candidates": 92,
+        "closed_before_it_went_on": 62,
+        "not_closed_by_the_print_it_went_on_to": 30
+       },
+       "1": {
+        "candidates": 43,
+        "closed_before_it_went_on": 32,
+        "not_closed_by_the_print_it_went_on_to": 11
+       },
+       "2 to 4": {
+        "candidates": 76,
+        "closed_before_it_went_on": 63,
+        "not_closed_by_the_print_it_went_on_to": 13
+       },
+       "5 to 9": {
+        "candidates": 50,
+        "closed_before_it_went_on": 44,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "10 to 19": {
+        "candidates": 49,
+        "closed_before_it_went_on": 36,
+        "not_closed_by_the_print_it_went_on_to": 13
+       },
+       "20 or more": {
+        "candidates": 19,
+        "closed_before_it_went_on": 16,
+        "not_closed_by_the_print_it_went_on_to": 3
+       }
+      }
+     },
+     "2 to 4": {
+      "candidates": 421,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 94,
+        "closed_before_it_went_on": 82,
+        "not_closed_by_the_print_it_went_on_to": 12
+       },
+       "0": {
+        "candidates": 89,
+        "closed_before_it_went_on": 74,
+        "not_closed_by_the_print_it_went_on_to": 15
+       },
+       "1": {
+        "candidates": 40,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "2 to 4": {
+        "candidates": 91,
+        "closed_before_it_went_on": 66,
+        "not_closed_by_the_print_it_went_on_to": 25
+       },
+       "5 to 9": {
+        "candidates": 35,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "10 to 19": {
+        "candidates": 50,
+        "closed_before_it_went_on": 42,
+        "not_closed_by_the_print_it_went_on_to": 8
+       },
+       "20 or more": {
+        "candidates": 22,
+        "closed_before_it_went_on": 21,
+        "not_closed_by_the_print_it_went_on_to": 1
+       }
+      }
+     },
+     "5 to 9": {
+      "candidates": 183,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 58,
+        "closed_before_it_went_on": 55,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "0": {
+        "candidates": 44,
+        "closed_before_it_went_on": 44,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 18,
+        "closed_before_it_went_on": 17,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "2 to 4": {
+        "candidates": 26,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "5 to 9": {
+        "candidates": 10,
+        "closed_before_it_went_on": 10,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 22,
+        "closed_before_it_went_on": 20,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "20 or more": {
+        "candidates": 5,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 1
+       }
+      }
+     },
+     "10 to 19": {
+      "candidates": 132,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 33,
+        "closed_before_it_went_on": 30,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "0": {
+        "candidates": 31,
+        "closed_before_it_went_on": 29,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "1": {
+        "candidates": 23,
+        "closed_before_it_went_on": 21,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "2 to 4": {
+        "candidates": 20,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "5 to 9": {
+        "candidates": 4,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 12,
+        "closed_before_it_went_on": 11,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "20 or more": {
+        "candidates": 9,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "20 or more": {
+      "candidates": 58,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 19,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 9,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 10,
+        "closed_before_it_went_on": 10,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 8,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "20 or more": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "a line came over | line60 | up": {
+   "candidates": 1269,
+   "the_low_never_broke": {
+    "candidates": 76,
+    "by_best_steps_to_the_end": {
+     "no print after the entry": 0,
+     "not back to the entry": 0,
+     "0": 0,
+     "1": 1,
+     "2 to 4": 3,
+     "5 to 9": 0,
+     "10 to 19": 0,
+     "20 or more": 72
+    }
+   },
+   "the_low_broke": {
+    "candidates": 1193,
+    "distinct_first_breaks": 702,
+    "bail2_at_bail1s_own_print": 817,
+    "bail2_fired": 1187,
+    "bail2_fired_in_the_first_stay": 987,
+    "bail2_fired_in_a_later_stay": 200,
+    "bail3_fired": 1109,
+    "bail3_fired_in_the_first_stay": 190,
+    "bail3_fired_in_a_later_stay": 919,
+    "closed_by": {
+     "bail 2": 1142,
+     "bail 3": 36,
+     "bail 2 and bail 3 at the same print": 9,
+     "neither by the trade day's end": 6
+    },
+    "by_how_far_price_then_went_on": {
+     "not back to the entry": {
+      "candidates": 204,
+      "bail2_before_it_went_on": 180,
+      "bail3_before_it_went_on": 19,
+      "closed_before_it_went_on": 180,
+      "not_closed_by_the_print_it_went_on_to": 24
+     },
+     "0": {
+      "candidates": 252,
+      "bail2_before_it_went_on": 204,
+      "bail3_before_it_went_on": 16,
+      "closed_before_it_went_on": 204,
+      "not_closed_by_the_print_it_went_on_to": 48
+     },
+     "1": {
+      "candidates": 152,
+      "bail2_before_it_went_on": 114,
+      "bail3_before_it_went_on": 10,
+      "closed_before_it_went_on": 114,
+      "not_closed_by_the_print_it_went_on_to": 38
+     },
+     "2 to 4": {
+      "candidates": 206,
+      "bail2_before_it_went_on": 178,
+      "bail3_before_it_went_on": 15,
+      "closed_before_it_went_on": 178,
+      "not_closed_by_the_print_it_went_on_to": 28
+     },
+     "5 to 9": {
+      "candidates": 96,
+      "bail2_before_it_went_on": 87,
+      "bail3_before_it_went_on": 17,
+      "closed_before_it_went_on": 87,
+      "not_closed_by_the_print_it_went_on_to": 9
+     },
+     "10 to 19": {
+      "candidates": 98,
+      "bail2_before_it_went_on": 84,
+      "bail3_before_it_went_on": 23,
+      "closed_before_it_went_on": 84,
+      "not_closed_by_the_print_it_went_on_to": 14
+     },
+     "20 or more": {
+      "candidates": 185,
+      "bail2_before_it_went_on": 180,
+      "bail3_before_it_went_on": 90,
+      "closed_before_it_went_on": 180,
+      "not_closed_by_the_print_it_went_on_to": 5
+     }
+    },
+    "by_how_far_price_had_gone_before_the_low_broke": {
+     "no print between": {
+      "candidates": 150,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 45,
+        "closed_before_it_went_on": 38,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "1": {
+        "candidates": 21,
+        "closed_before_it_went_on": 14,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "2 to 4": {
+        "candidates": 30,
+        "closed_before_it_went_on": 26,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "5 to 9": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 17,
+        "closed_before_it_went_on": 15,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "20 or more": {
+        "candidates": 25,
+        "closed_before_it_went_on": 24,
+        "not_closed_by_the_print_it_went_on_to": 1
+       }
+      }
+     },
+     "never above the entry": {
+      "candidates": 35,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 19,
+        "closed_before_it_went_on": 15,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "0": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 0,
+        "closed_before_it_went_on": 0,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "0": {
+      "candidates": 293,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 50,
+        "closed_before_it_went_on": 41,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "0": {
+        "candidates": 72,
+        "closed_before_it_went_on": 48,
+        "not_closed_by_the_print_it_went_on_to": 24
+       },
+       "1": {
+        "candidates": 29,
+        "closed_before_it_went_on": 19,
+        "not_closed_by_the_print_it_went_on_to": 10
+       },
+       "2 to 4": {
+        "candidates": 48,
+        "closed_before_it_went_on": 41,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "5 to 9": {
+        "candidates": 19,
+        "closed_before_it_went_on": 16,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "10 to 19": {
+        "candidates": 26,
+        "closed_before_it_went_on": 21,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "20 or more": {
+        "candidates": 49,
+        "closed_before_it_went_on": 47,
+        "not_closed_by_the_print_it_went_on_to": 2
+       }
+      }
+     },
+     "1": {
+      "candidates": 269,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 35,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "0": {
+        "candidates": 64,
+        "closed_before_it_went_on": 51,
+        "not_closed_by_the_print_it_went_on_to": 13
+       },
+       "1": {
+        "candidates": 43,
+        "closed_before_it_went_on": 31,
+        "not_closed_by_the_print_it_went_on_to": 12
+       },
+       "2 to 4": {
+        "candidates": 42,
+        "closed_before_it_went_on": 35,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "5 to 9": {
+        "candidates": 25,
+        "closed_before_it_went_on": 22,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "10 to 19": {
+        "candidates": 26,
+        "closed_before_it_went_on": 22,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "20 or more": {
+        "candidates": 34,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "2 to 4": {
+      "candidates": 238,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 39,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "0": {
+        "candidates": 38,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "1": {
+        "candidates": 39,
+        "closed_before_it_went_on": 30,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "2 to 4": {
+        "candidates": 53,
+        "closed_before_it_went_on": 43,
+        "not_closed_by_the_print_it_went_on_to": 10
+       },
+       "5 to 9": {
+        "candidates": 21,
+        "closed_before_it_went_on": 18,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "10 to 19": {
+        "candidates": 11,
+        "closed_before_it_went_on": 8,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "20 or more": {
+        "candidates": 37,
+        "closed_before_it_went_on": 37,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "5 to 9": {
+      "candidates": 104,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 35,
+        "closed_before_it_went_on": 32,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "0": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 9,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 8,
+        "closed_before_it_went_on": 8,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 8,
+        "closed_before_it_went_on": 8,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 20,
+        "closed_before_it_went_on": 18,
+        "not_closed_by_the_print_it_went_on_to": 2
+       }
+      }
+     },
+     "10 to 19": {
+      "candidates": 68,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 24,
+        "closed_before_it_went_on": 23,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "0": {
+        "candidates": 13,
+        "closed_before_it_went_on": 13,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 8,
+        "closed_before_it_went_on": 8,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 11,
+        "closed_before_it_went_on": 11,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "20 or more": {
+      "candidates": 36,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 2,
+        "closed_before_it_went_on": 1,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "0": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 4,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 15,
+        "closed_before_it_went_on": 15,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 4,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "a line came over | line60 | down": {
+   "candidates": 1310,
+   "the_low_never_broke": {
+    "candidates": 24,
+    "by_best_steps_to_the_end": {
+     "no print after the entry": 0,
+     "not back to the entry": 0,
+     "0": 0,
+     "1": 1,
+     "2 to 4": 0,
+     "5 to 9": 5,
+     "10 to 19": 7,
+     "20 or more": 11
+    }
+   },
+   "the_low_broke": {
+    "candidates": 1286,
+    "distinct_first_breaks": 720,
+    "bail2_at_bail1s_own_print": 798,
+    "bail2_fired": 1280,
+    "bail2_fired_in_the_first_stay": 1045,
+    "bail2_fired_in_a_later_stay": 235,
+    "bail3_fired": 1265,
+    "bail3_fired_in_the_first_stay": 253,
+    "bail3_fired_in_a_later_stay": 1012,
+    "closed_by": {
+     "bail 2": 1199,
+     "bail 3": 76,
+     "bail 2 and bail 3 at the same print": 5,
+     "neither by the trade day's end": 6
+    },
+    "by_how_far_price_then_went_on": {
+     "not back to the entry": {
+      "candidates": 222,
+      "bail2_before_it_went_on": 209,
+      "bail3_before_it_went_on": 45,
+      "closed_before_it_went_on": 209,
+      "not_closed_by_the_print_it_went_on_to": 13
+     },
+     "0": {
+      "candidates": 287,
+      "bail2_before_it_went_on": 230,
+      "bail3_before_it_went_on": 20,
+      "closed_before_it_went_on": 230,
+      "not_closed_by_the_print_it_went_on_to": 57
+     },
+     "1": {
+      "candidates": 172,
+      "bail2_before_it_went_on": 133,
+      "bail3_before_it_went_on": 25,
+      "closed_before_it_went_on": 139,
+      "not_closed_by_the_print_it_went_on_to": 33
+     },
+     "2 to 4": {
+      "candidates": 262,
+      "bail2_before_it_went_on": 218,
+      "bail3_before_it_went_on": 43,
+      "closed_before_it_went_on": 219,
+      "not_closed_by_the_print_it_went_on_to": 43
+     },
+     "5 to 9": {
+      "candidates": 136,
+      "bail2_before_it_went_on": 128,
+      "bail3_before_it_went_on": 44,
+      "closed_before_it_went_on": 128,
+      "not_closed_by_the_print_it_went_on_to": 8
+     },
+     "10 to 19": {
+      "candidates": 136,
+      "bail2_before_it_went_on": 106,
+      "bail3_before_it_went_on": 47,
+      "closed_before_it_went_on": 108,
+      "not_closed_by_the_print_it_went_on_to": 28
+     },
+     "20 or more": {
+      "candidates": 71,
+      "bail2_before_it_went_on": 65,
+      "bail3_before_it_went_on": 29,
+      "closed_before_it_went_on": 65,
+      "not_closed_by_the_print_it_went_on_to": 6
+     }
+    },
+    "by_how_far_price_had_gone_before_the_low_broke": {
+     "no print between": {
+      "candidates": 179,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 1,
+        "closed_before_it_went_on": 1,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 52,
+        "closed_before_it_went_on": 39,
+        "not_closed_by_the_print_it_went_on_to": 13
+       },
+       "1": {
+        "candidates": 28,
+        "closed_before_it_went_on": 24,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "2 to 4": {
+        "candidates": 56,
+        "closed_before_it_went_on": 45,
+        "not_closed_by_the_print_it_went_on_to": 11
+       },
+       "5 to 9": {
+        "candidates": 25,
+        "closed_before_it_went_on": 23,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "10 to 19": {
+        "candidates": 11,
+        "closed_before_it_went_on": 6,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "20 or more": {
+        "candidates": 6,
+        "closed_before_it_went_on": 6,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "never above the entry": {
+      "candidates": 33,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 16,
+        "closed_before_it_went_on": 15,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "0": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 3,
+        "closed_before_it_went_on": 3,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "0": {
+      "candidates": 344,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 38,
+        "closed_before_it_went_on": 32,
+        "not_closed_by_the_print_it_went_on_to": 6
+       },
+       "0": {
+        "candidates": 85,
+        "closed_before_it_went_on": 63,
+        "not_closed_by_the_print_it_went_on_to": 22
+       },
+       "1": {
+        "candidates": 50,
+        "closed_before_it_went_on": 34,
+        "not_closed_by_the_print_it_went_on_to": 16
+       },
+       "2 to 4": {
+        "candidates": 67,
+        "closed_before_it_went_on": 56,
+        "not_closed_by_the_print_it_went_on_to": 11
+       },
+       "5 to 9": {
+        "candidates": 42,
+        "closed_before_it_went_on": 40,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "10 to 19": {
+        "candidates": 37,
+        "closed_before_it_went_on": 29,
+        "not_closed_by_the_print_it_went_on_to": 8
+       },
+       "20 or more": {
+        "candidates": 25,
+        "closed_before_it_went_on": 22,
+        "not_closed_by_the_print_it_went_on_to": 3
+       }
+      }
+     },
+     "1": {
+      "candidates": 231,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 36,
+        "closed_before_it_went_on": 33,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "0": {
+        "candidates": 53,
+        "closed_before_it_went_on": 35,
+        "not_closed_by_the_print_it_went_on_to": 18
+       },
+       "1": {
+        "candidates": 28,
+        "closed_before_it_went_on": 25,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "2 to 4": {
+        "candidates": 53,
+        "closed_before_it_went_on": 49,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "5 to 9": {
+        "candidates": 27,
+        "closed_before_it_went_on": 23,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "10 to 19": {
+        "candidates": 24,
+        "closed_before_it_went_on": 20,
+        "not_closed_by_the_print_it_went_on_to": 4
+       },
+       "20 or more": {
+        "candidates": 10,
+        "closed_before_it_went_on": 8,
+        "not_closed_by_the_print_it_went_on_to": 2
+       }
+      }
+     },
+     "2 to 4": {
+      "candidates": 275,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 55,
+        "closed_before_it_went_on": 52,
+        "not_closed_by_the_print_it_went_on_to": 3
+       },
+       "0": {
+        "candidates": 55,
+        "closed_before_it_went_on": 53,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "1": {
+        "candidates": 37,
+        "closed_before_it_went_on": 28,
+        "not_closed_by_the_print_it_went_on_to": 9
+       },
+       "2 to 4": {
+        "candidates": 55,
+        "closed_before_it_went_on": 43,
+        "not_closed_by_the_print_it_went_on_to": 12
+       },
+       "5 to 9": {
+        "candidates": 22,
+        "closed_before_it_went_on": 22,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 36,
+        "closed_before_it_went_on": 29,
+        "not_closed_by_the_print_it_went_on_to": 7
+       },
+       "20 or more": {
+        "candidates": 15,
+        "closed_before_it_went_on": 15,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "5 to 9": {
+      "candidates": 115,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 40,
+        "closed_before_it_went_on": 40,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 25,
+        "closed_before_it_went_on": 23,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "1": {
+        "candidates": 11,
+        "closed_before_it_went_on": 11,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 14,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 5
+       },
+       "5 to 9": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 13,
+        "closed_before_it_went_on": 13,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "20 or more": {
+        "candidates": 7,
+        "closed_before_it_went_on": 6,
+        "not_closed_by_the_print_it_went_on_to": 1
+       }
+      }
+     },
+     "10 to 19": {
+      "candidates": 76,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 24,
+        "closed_before_it_went_on": 24,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 10,
+        "closed_before_it_went_on": 9,
+        "not_closed_by_the_print_it_went_on_to": 1
+       },
+       "2 to 4": {
+        "candidates": 10,
+        "closed_before_it_went_on": 10,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 7,
+        "closed_before_it_went_on": 7,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 8,
+        "closed_before_it_went_on": 6,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "20 or more": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     },
+     "20 or more": {
+      "candidates": 33,
+      "then_went_on": {
+       "not back to the entry": {
+        "candidates": 12,
+        "closed_before_it_went_on": 12,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "0": {
+        "candidates": 2,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "1": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "2 to 4": {
+        "candidates": 4,
+        "closed_before_it_went_on": 4,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "5 to 9": {
+        "candidates": 5,
+        "closed_before_it_went_on": 5,
+        "not_closed_by_the_print_it_went_on_to": 0
+       },
+       "10 to 19": {
+        "candidates": 4,
+        "closed_before_it_went_on": 2,
+        "not_closed_by_the_print_it_went_on_to": 2
+       },
+       "20 or more": {
+        "candidates": 1,
+        "closed_before_it_went_on": 1,
+        "not_closed_by_the_print_it_went_on_to": 0
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "seconds": 6.7
+}
