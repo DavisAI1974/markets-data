@@ -1,0 +1,5539 @@
+{
+ "what": "the bigger swings, step 6, part 1: every low on its own line (every 'a new price' candidate of step 3's table), with the level at the end of its own exchange event, four starts and their bails, and how far price went by the print and at the settled quote; and for every candidate of step 3's table the low, the level, the first break and the exchange event it stands on",
+ "how_it_is_read": "nothing is counted right or wrong and no line is drawn: every start and every bail is an option with its record; what stood, what came, and what explains each group; further is better (Greg, 2026-12-26)",
+ "his_go": "'You have my go' (Greg, 2026-12-26, forty-fourth session), to one checked table, one line a low, read at the settled quote",
+ "trade_day": "20231017",
+ "source": "root.swing_lows over the stored tape trades, the stored rows' exchange events and best quotes, and the placed tables of step 3 (afterwards/swing-candidates/)",
+ "place": "afterwards/swing-lows/",
+ "why_there": "how far price went from a low, and that a start was never given, are known only afterwards",
+ "provisional_and_gross": true,
+ "trades_read": 33703,
+ "stored_rows_read": 845246,
+ "exchange_events_read": 638269,
+ "files": {
+  "research-swing-lows-20231017.parquet": {
+   "lines": 9873,
+   "columns": 155,
+   "sha256": "e8d955199b648699e003932c054ff41c77109a6cf54ad3fcc20d298e985c6967"
+  },
+  "research-swing-lows-candidates-20231017.parquet": {
+   "lines": 16286,
+   "columns": 17,
+   "sha256": "8ccd73643bb293c4c517f4f51a6394e633265395ffd7ad7c5862f7f95b877ef7"
+  }
+ },
+ "columns": [
+  {
+   "name": "trade_day",
+   "what": "the trade day",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "low_line",
+   "what": "A KEY, NEVER A READING: the line's number in step 3's table (afterwards/swing-candidates/) and in step 5's (afterwards/swing-bails/), from 0: its `candidate_line` there. The lows are numbered in tape order, so the number itself holds nothing later than the low's tick. EVERYTHING ELSE THAT STOOD AT THE LOW is that line's columns, not copied here",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "direction",
+   "what": "up: a low, bought; down: a high, sold (the same trade turned over)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "print_position_on_tape",
+   "what": "the low's own print",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "print_number",
+   "what": "that print's number among the trade day's prints, from 0",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "began_received_ns",
+   "what": "that print's received time",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "low_price",
+   "what": "THE LOW: that print's price, dollars",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "seconds_since_the_trade_day_opened",
+   "what": "seconds from 18:00 Eastern, the trade day's open, to the low",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "seconds_left_in_the_trade_day",
+   "what": "THE CLOCK: seconds from the low to 17:00 Eastern, the trade day's close. A late low has less time to go far or to break: read it beside every distance",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "exchange_event",
+   "what": "THE FAMILY, EXCHANGE EVENT: the low's own exchange event (the position of the event's first tick)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "place_in_the_event",
+   "what": "the low's number among the lows of its way in that event, from 1 (above 1: one event printed through several prices)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "lows_this_way_in_the_event",
+   "what": "how many lows of its way that event holds",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "level_line",
+   "what": "THE FAMILY, LEVEL: the `low_line` of the first low of this way at this price since price last printed below it. The lows of one level share one first break (THE FAMILY, FIRST BREAK is `at_the_low_print_bail_position_on_tape`: one print can break several levels at once)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "touch",
+   "what": "the low's number among the lows of its level, from 1 (above 1: price had come away from this price and come back)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "lows_on_this_level",
+   "what": "how many lows the level holds by the trade day's end",
+   "known": "only when the trade day is over: a key or a count across the trade day, never a reading"
+  },
+  {
+   "name": "lines_came_over_on_this_low",
+   "what": "how many 'a line came over' candidates of step 3's table stand on this low (the second table names them)",
+   "known": "only when the trade day is over: a key or a count across the trade day, never a reading"
+  },
+  {
+   "name": "furthest_entry_steps_from_the_low",
+   "what": "the furthest entry among the candidates that stand on this low, in price steps from the low (0: the low itself is the only or the furthest entry)",
+   "known": "only when the trade day is over: a key or a count across the trade day, never a reading"
+  },
+  {
+   "name": "furthest_entry_candidate_line",
+   "what": "that candidate's line in step 3's table (the low's own line where it is the furthest)",
+   "known": "only when the trade day is over: a key or a count across the trade day, never a reading"
+  },
+  {
+   "name": "print_stood",
+   "what": "where the low's print stood against the quote on its own row (the book before its event's trades took from it): 'at the own-side quote'; 'beyond the own-side quote'; 'inside the gap'; 'at the other-side quote'; 'beyond the other-side quote'; 'a side of the book was empty'",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "own_quote_size_before_the_print",
+   "what": "the size at the best own-side quote on the print's own row",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "other_quote_size_before_the_print",
+   "what": "the size at the best other-side quote on the print's own row",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "level_size_before_the_print",
+   "what": "WHAT STOOD AT THE LOW'S PRICE on the own side before the print: the size there, where the print stood at the own-side quote (empty elsewhere)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "level_orders_before_the_print",
+   "what": "the orders in that line, read the same way",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "level_size_printed_in_the_event",
+   "what": "the size the low's own event printed at the low's price (the low's print among them). IT IS NOT ALWAYS SIZE TAKEN FROM THE OWN-SIDE LINE THERE: a print at the low's price can leave that line as it was",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "event_end_position_on_tape",
+   "what": "THE SETTLED MOMENT: the last row of the low's own exchange event",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "event_end_received_ns",
+   "what": "that row's received time",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "settled_best_bid",
+   "what": "the best bid on that row, dollars: the book after the whole event",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "settled_best_ask",
+   "what": "the best ask on that row, dollars",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "settled_own_quote_steps_from_the_low",
+   "what": "the own-side quote on that row, in price steps from the low (0: it stands at the low; below zero: it stands below the low, see `level_at_the_event_end` for whether a level stood there; empty: no own-side quote)",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "settled_other_quote_steps_from_the_low",
+   "what": "the other-side quote on that row, in price steps from the low",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "level_at_the_event_end",
+   "what": "THE LEVEL AT THE END OF THE LOW'S OWN EVENT: 'broke inside the event'; 'still standing'; 'level gone'; 'no own-side level at the print'; 'no own-side quote'. 'level gone' is said only where the low printed at or beyond the own-side quote (`print_stood`); where it printed inside the gap or at the other-side quote and the own-side quote stands below it, its price was not an own-side level: 'no own-side level at the print'. 'still standing' is the own-side quote AT OR ABOVE the low, whatever stood before",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "level_size_at_the_event_end",
+   "what": "the size at the low's price on the own side on that row: the best own-side size where the own-side quote stands at the low, 0 where it stands below the low (NOTHING STANDS THERE: under 'no own-side level at the print' nothing stood there before either, so 0 is not 'taken'), empty where it stands above the low or there is none",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "level_orders_at_the_event_end",
+   "what": "the orders in that line, read the same way",
+   "known": "at the last row of the low's own exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "next_print_position_on_tape",
+   "what": "the first print after the low's own event (empty: none by the trade day's end, and that is known only then)",
+   "known": "at the next print's own tick: the row read is the last event's end before that print's event, and that no print came sooner is known only when that print comes (nothing of the tape later than that print's tick is in it)"
+  },
+  {
+   "name": "before_the_next_print_position_on_tape",
+   "what": "the last event's end before that print's event (the low's own event's end where nothing came between)",
+   "known": "at the next print's own tick: the row read is the last event's end before that print's event, and that no print came sooner is known only when that print comes (nothing of the tape later than that print's tick is in it)"
+  },
+  {
+   "name": "before_the_next_print_received_ns",
+   "what": "that row's received time",
+   "known": "at the next print's own tick: the row read is the last event's end before that print's event, and that no print came sooner is known only when that print comes (nothing of the tape later than that print's tick is in it)"
+  },
+  {
+   "name": "own_quote_steps_before_the_next_print",
+   "what": "WHAT CAME BACK OR WENT before anyone traded again: the own-side quote on that row, in price steps from the low",
+   "known": "at the next print's own tick: the row read is the last event's end before that print's event, and that no print came sooner is known only when that print comes (nothing of the tape later than that print's tick is in it)"
+  },
+  {
+   "name": "level_size_before_the_next_print",
+   "what": "the size at the low's price on the own side on that row, read as at the event's end",
+   "known": "at the next print's own tick: the row read is the last event's end before that print's event, and that no print came sooner is known only when that print comes (nothing of the tape later than that print's tick is in it)"
+  },
+  {
+   "name": "level_orders_before_the_next_print",
+   "what": "the orders in that line",
+   "known": "at the next print's own tick: the row read is the last event's end before that print's event, and that no print came sooner is known only when that print comes (nothing of the tape later than that print's tick is in it)"
+  },
+  {
+   "name": "above_given",
+   "what": "ABOVE. true where the low gave this start before the trade day ended",
+   "known": "true: at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "above_position_on_tape",
+   "what": "ABOVE. the start's print",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "above_print_number",
+   "what": "ABOVE. that print's number among the trade day's prints",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "above_received_ns",
+   "what": "ABOVE. that print's received time",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "above_steps_from_the_low",
+   "what": "ABOVE. that print, in price steps from the low",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "above_event_end_position_on_tape",
+   "what": "ABOVE. THE START'S SETTLED MOMENT: the last row of the start print's exchange event",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "above_event_end_received_ns",
+   "what": "ABOVE. that row's received time",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "above_settled_own_quote_steps_from_the_low",
+   "what": "ABOVE. the own-side quote on that row, in price steps from the low",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "above_settled_other_quote_steps_from_the_low",
+   "what": "ABOVE. the other-side quote on that row, in price steps from the low",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "higher_given",
+   "what": "HIGHER. true where the low gave this start before the trade day ended",
+   "known": "true: at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_position_on_tape",
+   "what": "HIGHER. the start's print",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_print_number",
+   "what": "HIGHER. that print's number among the trade day's prints",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_received_ns",
+   "what": "HIGHER. that print's received time",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_steps_from_the_low",
+   "what": "HIGHER. that print, in price steps from the low",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_event_end_position_on_tape",
+   "what": "HIGHER. THE START'S SETTLED MOMENT: the last row of the start print's exchange event",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "higher_event_end_received_ns",
+   "what": "HIGHER. that row's received time",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "higher_settled_own_quote_steps_from_the_low",
+   "what": "HIGHER. the own-side quote on that row, in price steps from the low",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "higher_settled_other_quote_steps_from_the_low",
+   "what": "HIGHER. the other-side quote on that row, in price steps from the low",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "back_given",
+   "what": "BACK. true where the low gave this start before the trade day ended",
+   "known": "true: at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_position_on_tape",
+   "what": "BACK. the start's print",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_print_number",
+   "what": "BACK. that print's number among the trade day's prints",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_received_ns",
+   "what": "BACK. that print's received time",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_steps_from_the_low",
+   "what": "BACK. that print, in price steps from the low",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_event_end_position_on_tape",
+   "what": "BACK. THE START'S SETTLED MOMENT: the last row of the start print's exchange event",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "back_event_end_received_ns",
+   "what": "BACK. that row's received time",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "back_settled_own_quote_steps_from_the_low",
+   "what": "BACK. the own-side quote on that row, in price steps from the low",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "back_settled_other_quote_steps_from_the_low",
+   "what": "BACK. the other-side quote on that row, in price steps from the low",
+   "known": "at the last row of the start print's exchange event: nothing of the tape later than that row is in it"
+  },
+  {
+   "name": "higher_low_steps_from_the_low",
+   "what": "THE HIGHER LOW: the lowest print of the dip, in price steps from the low (above zero)",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_first_rise_steps_from_the_low",
+   "what": "the highest print before that dip, in price steps from the low: the start is the first print above it",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_deepest_steps_below_the_low",
+   "what": "THE STAY BELOW: price steps its deepest print stands below the low (the bail level of this start is that print)",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_break_position_on_tape",
+   "what": "the print that broke the low (the first print below it)",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "at_the_low_bail_level_steps_from_the_low",
+   "what": "AT THE LOW, THE BAIL under the low. THE BAIL LEVEL of this start, in price steps from the low: a print, or the own-side quote, below it bails",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "at_the_low_print_best_steps_from_the_low",
+   "what": "AT THE LOW, THE BAIL under the low. FROM PRINT TO PRINT, THE PRINT BAIL: the highest print from the start on before the print bail (or by the trade day's end), in price steps from the low. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_print_best_position_on_tape",
+   "what": "AT THE LOW, THE BAIL under the low. the first print at that highest price",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_print_best_print_number",
+   "what": "AT THE LOW, THE BAIL under the low. its number among the trade day's prints",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_print_best_received_ns",
+   "what": "AT THE LOW, THE BAIL under the low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_print_bail_position_on_tape",
+   "what": "AT THE LOW, THE BAIL under the low. THE PRINT BAIL: the first print after the start below the bail level (empty: none by the trade day's end)",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "at_the_low_print_bail_print_number",
+   "what": "AT THE LOW, THE BAIL under the low. its number among the trade day's prints",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "at_the_low_print_bail_received_ns",
+   "what": "AT THE LOW, THE BAIL under the low. its received time",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "at_the_low_print_bail_steps_from_the_low",
+   "what": "AT THE LOW, THE BAIL under the low. that print, in price steps from the low",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "at_the_low_quote_best_steps_before_the_print_bail",
+   "what": "AT THE LOW, THE BAIL under the low. AT THE SETTLED QUOTE, THE PRINT BAIL: the highest own-side quote at any event's end from the start's settled moment up to the last event's end before the print bail's own event (or the trade day's end), in price steps from the low; empty where no event ended between (the bail printed inside the start's own event)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_quote_steps_after_the_print_bail",
+   "what": "AT THE LOW, THE BAIL under the low. the own-side quote at the end of the print bail's own exchange event, in price steps from the low: where a trade bailed at that print could be closed by taking once the event had settled",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "at_the_low_quote_best_steps_from_the_low",
+   "what": "AT THE LOW, THE BAIL under the low. AT THE SETTLED QUOTE, THE QUOTE BAIL: the highest own-side quote at any event's end from the start's settled moment on before the quote bail (or by the trade day's end), in price steps from the low; empty where the own-side quote already stood below the bail level at the start's settled moment. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_quote_best_position_on_tape",
+   "what": "AT THE LOW, THE BAIL under the low. the first event's end at that highest quote",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_quote_best_received_ns",
+   "what": "AT THE LOW, THE BAIL under the low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "at_the_low_quote_bail_position_on_tape",
+   "what": "AT THE LOW, THE BAIL under the low. THE QUOTE BAIL: the first event's end, from the start's settled moment on, where the own-side quote stands below the bail level (the settled moment itself where it already stood below; empty: none by the trade day's end)",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "at_the_low_quote_bail_received_ns",
+   "what": "AT THE LOW, THE BAIL under the low. its received time",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "at_the_low_quote_bail_steps_from_the_low",
+   "what": "AT THE LOW, THE BAIL under the low. the own-side quote there, in price steps from the low",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_bail_level_steps_from_the_low",
+   "what": "ABOVE, THE BAIL under the low. THE BAIL LEVEL of this start, in price steps from the low: a print, or the own-side quote, below it bails",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "above_print_best_steps_from_the_low",
+   "what": "ABOVE, THE BAIL under the low. FROM PRINT TO PRINT, THE PRINT BAIL: the highest print from the start on before the print bail (or by the trade day's end), in price steps from the low. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_print_best_position_on_tape",
+   "what": "ABOVE, THE BAIL under the low. the first print at that highest price",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_print_best_print_number",
+   "what": "ABOVE, THE BAIL under the low. its number among the trade day's prints",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_print_best_received_ns",
+   "what": "ABOVE, THE BAIL under the low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_print_bail_position_on_tape",
+   "what": "ABOVE, THE BAIL under the low. THE PRINT BAIL: the first print after the start below the bail level (empty: none by the trade day's end)",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_print_bail_print_number",
+   "what": "ABOVE, THE BAIL under the low. its number among the trade day's prints",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_print_bail_received_ns",
+   "what": "ABOVE, THE BAIL under the low. its received time",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_print_bail_steps_from_the_low",
+   "what": "ABOVE, THE BAIL under the low. that print, in price steps from the low",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_quote_best_steps_before_the_print_bail",
+   "what": "ABOVE, THE BAIL under the low. AT THE SETTLED QUOTE, THE PRINT BAIL: the highest own-side quote at any event's end from the start's settled moment up to the last event's end before the print bail's own event (or the trade day's end), in price steps from the low; empty where no event ended between (the bail printed inside the start's own event)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_quote_steps_after_the_print_bail",
+   "what": "ABOVE, THE BAIL under the low. the own-side quote at the end of the print bail's own exchange event, in price steps from the low: where a trade bailed at that print could be closed by taking once the event had settled",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_quote_best_steps_from_the_low",
+   "what": "ABOVE, THE BAIL under the low. AT THE SETTLED QUOTE, THE QUOTE BAIL: the highest own-side quote at any event's end from the start's settled moment on before the quote bail (or by the trade day's end), in price steps from the low; empty where the own-side quote already stood below the bail level at the start's settled moment. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_quote_best_position_on_tape",
+   "what": "ABOVE, THE BAIL under the low. the first event's end at that highest quote",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_quote_best_received_ns",
+   "what": "ABOVE, THE BAIL under the low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "above_quote_bail_position_on_tape",
+   "what": "ABOVE, THE BAIL under the low. THE QUOTE BAIL: the first event's end, from the start's settled moment on, where the own-side quote stands below the bail level (the settled moment itself where it already stood below; empty: none by the trade day's end)",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_quote_bail_received_ns",
+   "what": "ABOVE, THE BAIL under the low. its received time",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "above_quote_bail_steps_from_the_low",
+   "what": "ABOVE, THE BAIL under the low. the own-side quote there, in price steps from the low",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_bail_level_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the first low. THE BAIL LEVEL of this start, in price steps from the low: a print, or the own-side quote, below it bails",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_under_the_low_print_best_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the first low. FROM PRINT TO PRINT, THE PRINT BAIL: the highest print from the start on before the print bail (or by the trade day's end), in price steps from the low. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_print_best_position_on_tape",
+   "what": "HIGHER, THE BAIL under the first low. the first print at that highest price",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_print_best_print_number",
+   "what": "HIGHER, THE BAIL under the first low. its number among the trade day's prints",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_print_best_received_ns",
+   "what": "HIGHER, THE BAIL under the first low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_print_bail_position_on_tape",
+   "what": "HIGHER, THE BAIL under the first low. THE PRINT BAIL: the first print after the start below the bail level (empty: none by the trade day's end)",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_print_bail_print_number",
+   "what": "HIGHER, THE BAIL under the first low. its number among the trade day's prints",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_print_bail_received_ns",
+   "what": "HIGHER, THE BAIL under the first low. its received time",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_print_bail_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the first low. that print, in price steps from the low",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_quote_best_steps_before_the_print_bail",
+   "what": "HIGHER, THE BAIL under the first low. AT THE SETTLED QUOTE, THE PRINT BAIL: the highest own-side quote at any event's end from the start's settled moment up to the last event's end before the print bail's own event (or the trade day's end), in price steps from the low; empty where no event ended between (the bail printed inside the start's own event)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_quote_steps_after_the_print_bail",
+   "what": "HIGHER, THE BAIL under the first low. the own-side quote at the end of the print bail's own exchange event, in price steps from the low: where a trade bailed at that print could be closed by taking once the event had settled",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_quote_best_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the first low. AT THE SETTLED QUOTE, THE QUOTE BAIL: the highest own-side quote at any event's end from the start's settled moment on before the quote bail (or by the trade day's end), in price steps from the low; empty where the own-side quote already stood below the bail level at the start's settled moment. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_quote_best_position_on_tape",
+   "what": "HIGHER, THE BAIL under the first low. the first event's end at that highest quote",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_quote_best_received_ns",
+   "what": "HIGHER, THE BAIL under the first low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_low_quote_bail_position_on_tape",
+   "what": "HIGHER, THE BAIL under the first low. THE QUOTE BAIL: the first event's end, from the start's settled moment on, where the own-side quote stands below the bail level (the settled moment itself where it already stood below; empty: none by the trade day's end)",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_quote_bail_received_ns",
+   "what": "HIGHER, THE BAIL under the first low. its received time",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_low_quote_bail_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the first low. the own-side quote there, in price steps from the low",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_bail_level_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the higher low. THE BAIL LEVEL of this start, in price steps from the low: a print, or the own-side quote, below it bails",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_best_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the higher low. FROM PRINT TO PRINT, THE PRINT BAIL: the highest print from the start on before the print bail (or by the trade day's end), in price steps from the low. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_best_position_on_tape",
+   "what": "HIGHER, THE BAIL under the higher low. the first print at that highest price",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_best_print_number",
+   "what": "HIGHER, THE BAIL under the higher low. its number among the trade day's prints",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_best_received_ns",
+   "what": "HIGHER, THE BAIL under the higher low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_bail_position_on_tape",
+   "what": "HIGHER, THE BAIL under the higher low. THE PRINT BAIL: the first print after the start below the bail level (empty: none by the trade day's end)",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_bail_print_number",
+   "what": "HIGHER, THE BAIL under the higher low. its number among the trade day's prints",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_bail_received_ns",
+   "what": "HIGHER, THE BAIL under the higher low. its received time",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_print_bail_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the higher low. that print, in price steps from the low",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_best_steps_before_the_print_bail",
+   "what": "HIGHER, THE BAIL under the higher low. AT THE SETTLED QUOTE, THE PRINT BAIL: the highest own-side quote at any event's end from the start's settled moment up to the last event's end before the print bail's own event (or the trade day's end), in price steps from the low; empty where no event ended between (the bail printed inside the start's own event)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_steps_after_the_print_bail",
+   "what": "HIGHER, THE BAIL under the higher low. the own-side quote at the end of the print bail's own exchange event, in price steps from the low: where a trade bailed at that print could be closed by taking once the event had settled",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_best_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the higher low. AT THE SETTLED QUOTE, THE QUOTE BAIL: the highest own-side quote at any event's end from the start's settled moment on before the quote bail (or by the trade day's end), in price steps from the low; empty where the own-side quote already stood below the bail level at the start's settled moment. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_best_position_on_tape",
+   "what": "HIGHER, THE BAIL under the higher low. the first event's end at that highest quote",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_best_received_ns",
+   "what": "HIGHER, THE BAIL under the higher low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_bail_position_on_tape",
+   "what": "HIGHER, THE BAIL under the higher low. THE QUOTE BAIL: the first event's end, from the start's settled moment on, where the own-side quote stands below the bail level (the settled moment itself where it already stood below; empty: none by the trade day's end)",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_bail_received_ns",
+   "what": "HIGHER, THE BAIL under the higher low. its received time",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "higher_under_the_higher_low_quote_bail_steps_from_the_low",
+   "what": "HIGHER, THE BAIL under the higher low. the own-side quote there, in price steps from the low",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_bail_level_steps_from_the_low",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. THE BAIL LEVEL of this start, in price steps from the low: a print, or the own-side quote, below it bails",
+   "known": "at the start's own tick: nothing of the tape later than the start's print is in it (that the low NEVER gave the start is known only afterwards: for `above` and `higher` when the low has broken or the trade day has ended, for `back` only when the trade day has ended, since a broken low can be come back over at any later time. ONLY `<start>_given` says whether it did)"
+  },
+  {
+   "name": "back_print_best_steps_from_the_low",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. FROM PRINT TO PRINT, THE PRINT BAIL: the highest print from the start on before the print bail (or by the trade day's end), in price steps from the low. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_print_best_position_on_tape",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. the first print at that highest price",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_print_best_print_number",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. its number among the trade day's prints",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_print_best_received_ns",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_print_bail_position_on_tape",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. THE PRINT BAIL: the first print after the start below the bail level (empty: none by the trade day's end)",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_print_bail_print_number",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. its number among the trade day's prints",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_print_bail_received_ns",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. its received time",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_print_bail_steps_from_the_low",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. that print, in price steps from the low",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_quote_best_steps_before_the_print_bail",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. AT THE SETTLED QUOTE, THE PRINT BAIL: the highest own-side quote at any event's end from the start's settled moment up to the last event's end before the print bail's own event (or the trade day's end), in price steps from the low; empty where no event ended between (the bail printed inside the start's own event)",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_quote_steps_after_the_print_bail",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. the own-side quote at the end of the print bail's own exchange event, in price steps from the low: where a trade bailed at that print could be closed by taking once the event had settled",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_quote_best_steps_from_the_low",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. AT THE SETTLED QUOTE, THE QUOTE BAIL: the highest own-side quote at any event's end from the start's settled moment on before the quote bail (or by the trade day's end), in price steps from the low; empty where the own-side quote already stood below the bail level at the start's settled moment. FURTHER IS BETTER",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_quote_best_position_on_tape",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. the first event's end at that highest quote",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_quote_best_received_ns",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. its received time",
+   "known": "only afterwards"
+  },
+  {
+   "name": "back_quote_bail_position_on_tape",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. THE QUOTE BAIL: the first event's end, from the start's settled moment on, where the own-side quote stands below the bail level (the settled moment itself where it already stood below; empty: none by the trade day's end)",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_quote_bail_received_ns",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. its received time",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "back_quote_bail_steps_from_the_low",
+   "what": "BACK, THE BAIL under the deepest print of the stay below the low. the own-side quote there, in price steps from the low",
+   "known": "at the last row of its own exchange event where it came; that it did NOT come is known only at the trade day's end"
+  }
+ ],
+ "columns_of_the_candidates_table": [
+  {
+   "name": "trade_day",
+   "what": "the trade day",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "candidate_line",
+   "what": "the line's number in step 3's table, from 0: this table is that table line for line",
+   "known": "only when the trade day is over: a key or a count across the trade day, never a reading"
+  },
+  {
+   "name": "candidate",
+   "what": "the kind of candidate: 'a new price' or 'a line came over'",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "direction",
+   "what": "up or down",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "line",
+   "what": "for 'a line came over': which line",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "hump",
+   "what": "for 'a line came over': the hump's number in step 2's table",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "print_position_on_tape",
+   "what": "the print standing at the candidate",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "low_price",
+   "what": "the low the candidate stands on, dollars",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "low_position_on_tape",
+   "what": "the last print at that low up to the candidate",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "steps_from_the_low",
+   "what": "price steps from that low to the candidate's print",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "low_line",
+   "what": "THE FAMILY, LOW: the line of the lows table this candidate stands on: itself for 'a new price'; for 'a line came over' the low whose own print, or a print that follows it at the same price with no other price between, is the candidate's `low_position_on_tape` (empty: see `why_no_low_line`)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "why_no_low_line",
+   "what": "where `low_line` is empty, one of: 'price came up into the low the line came out of: no lower print made it, so no line of this table is its low'; \"its low is the trade day's opening stay: no print stood before it, so no line of this table is its low\"",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "level_first_position_on_tape",
+   "what": "THE FAMILY, LEVEL: the first print at the low's price since price last printed below it",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  },
+  {
+   "name": "candidates_on_this_level",
+   "what": "how many candidates of its way stand on that level",
+   "known": "only when the trade day is over: a key or a count across the trade day, never a reading"
+  },
+  {
+   "name": "print_break_position_on_tape",
+   "what": "THE FAMILY, FIRST BREAK: the first print after the candidate below its low (empty: none by the trade day's end). It is step 5's bail 1. One print can be the first break of several levels",
+   "known": "at its own tick where it came; that it did NOT come is known only at the trade day's end"
+  },
+  {
+   "name": "candidates_on_this_break",
+   "what": "how many candidates of its way stand on that first break: MANY LINES SHARE ONE BREAK (empty where the low never broke)",
+   "known": "only when the trade day is over: a key or a count across the trade day, never a reading"
+  },
+  {
+   "name": "exchange_event",
+   "what": "THE FAMILY, EXCHANGE EVENT: the exchange event of the stored row that stood at the candidate (step 3's `row_position_on_tape`)",
+   "known": "at the low's own tick: nothing of the tape later than the low's print is in it"
+  }
+ ],
+ "the_settled_quote": "the best bid and ask on the last row of an exchange event: the book after the whole event. THE ROW OF A TRADE SHOWS THE BOOK BEFORE ITS EVENT'S TRADES TOOK FROM IT (a later trade of the same event still shows the book before the event), so no reading at the quote is made inside an event. An event's end with no own-side quote is no reading: it is neither a bail nor a highest quote",
+ "the_own_side_and_the_other_side": "the own-side quote is the side a trade the low's way would be closed at by taking (the bid for a buy at a low, the ask for a sell at a high); the other-side quote the side it would be opened at by taking. NO FILL IS ASSUMED and none is in any figure: which side a trade is opened or closed at is not said here",
+ "every_steps_column": "whole price steps FROM THE LOW, the trade's way counted up: any reading from one moment to another is one subtraction",
+ "the_starts": {
+  "at_the_low": "AT THE LOW: the low's own print",
+  "above": "ABOVE: the first print above the low, before the low broke",
+  "higher": "HIGHER: a higher low (a print above the low, a dip below the highest print so far whose lowest print stayed above the low, then a print above that highest print: the start is that print), before the low broke",
+  "back": "BACK: back over after a break (the low broke, and price printed back at or above the low: the start is that print)"
+ },
+ "the_bails": {
+  "print_bail": "the first print after the start below the bail level",
+  "quote_bail": "the first event's end, from the start's settled moment on, where the own-side quote stands below the bail level",
+  "levels": {
+   "at_the_low": "under the low",
+   "above": "under the low",
+   "higher_under_the_low": "under the first low",
+   "higher_under_the_higher_low": "under the higher low",
+   "back": "under the deepest print of the stay below the low"
+  }
+ },
+ "what_took_the_level_and_what_came_back": "the size and orders at the low's price on the own side are read from the best own-side line: before the print, at the event's end and at the last event's end before the next print. They are NET: the size pulled and the size added between two of these moments are not told apart here (the stored rows' own columns and the refills layer hold each order). AND WHAT THE EVENT PRINTED AT THE LOW'S PRICE IS NOT ALWAYS WHAT WAS TAKEN FROM THE OWN-SIDE LINE THERE (reviewer run 1045 counted it on 2023-10-03: of the lows at the own-side quote most, not all), so the size before the print, less the size printed, against the size at the event's end is NOT the size pulled or added",
+ "the_families": "the low (`low_line`); the level (`level_line`: the lows of one way at one price with no print below it between them); the first break (the lows of one level share it; one print can break several levels at once); the exchange event; for every candidate of step 3's table the second table names all of them. THE CANDIDATES ARE NOT SEPARATE TRADES AND THE LOWS ARE NOT SEPARATE STARTS: a count of lines is not a count of separate moments, and one start print can be the start of several lows (see `counted_once_for_each_start_print_and_bail_level`)",
+ "not_laid_in_this_part": {
+  "the_exits_when_right": "the exit state (entry X-04) and the ride's exit (entry BS-04) are not joined to these starts and bails yet",
+  "the_three_bails_with_the_lines": "step 5's bail 2 and bail 3 (afterwards/swing-bails/, the same line numbers) are not laid again here",
+  "the_first_looks_of_steps_4_and_5": "the figures under 'a first look' in entries BS-04 and BS-05 are not made again here",
+  "the_steps_of_the_way_in": "entry BS-03's first look (2) also gives the STEPS of the way in (its last sentence): not made again here",
+  "the_gross_pulled_and_added": "see what_took_the_level_and_what_came_back"
+ },
+ "how_the_counts_are_named": {
+  "the cells": "each way its own (the trade day is the file's); nothing is summed across ways or trade days, averaged or ranked",
+  "went_at_least": "how many starts went at least 1, 2, 5, 10, 20 price steps FROM THE START before the bail: GROUPED ONLY TO BE READ; every amount is in the table, and no distance is a line drawn for a trade",
+  "a_price_with_no_lean": "TO READ BESIDE, NEVER A GATE AND NEVER A TEST: for each start its own room (the steps from the start down to the first price that bails), the sum of room in (room + k): how many of the same starts a price that moves ONE STEP AT A TIME, up and down alike, would take k steps up before the bail. PRINTS AND QUOTES DO NOT MOVE ONE STEP AT A TIME: a first break can print two or more steps below the low and a quote bail can land deeper still. A LOW PRINTS MOSTLY AT THE BID AND A RISE AT THE ASK, so a one-step rise of the prints can be the quote's gap being crossed with the quote unmoved. A start still open at the trade day's end is counted with what it had reached by then. It says nothing of any single low",
+  "counted_once_for_each_start_print_and_bail_level": "ONE START PRINT CAN BE THE START OF SEVERAL LOWS (the lows of one level; lows at different prices whose `higher` or `back` start is the same print): such lows share everything that came after it. Beside each record by lows the same record is laid with every distinct start print and bail level counted ONCE (the earliest low of each stands for all). The two can differ, and neither is over the other: one says what the lows met, the other what the distinct start prints and bail levels gave (one print that carries two bail levels is counted under each)",
+  "by_the_print_with_the_print_bail": "from print to print: how far the highest print before the print bail stands above the start's print; the room is from the start's print down to the first print price below the bail level",
+  "at_the_settled_quote_with_the_quote_bail": "the own-side quote at events' ends: how far its highest before the quote bail stands above the own-side quote at the start's settled moment; only the starts whose own-side quote stood at or above the bail level then; the room is from that quote down to the first price below the bail level. IT IS THE OWN-SIDE QUOTE'S RISE: a trade opened by taking at the other-side quote stands lower by the gap at the start, which is on every line",
+  "at_the_settled_quote_with_the_print_bail": "the same rise of the own-side quote, up to the last event's end before the print bail's event. No price with no lean is laid beside it: the bail is a print and the reading a quote. IT HOLDS MORE STARTS THAN THE QUOTE-BAIL RECORD: the starts whose own-side quote ALREADY stood below the bail level at the settled moment are in it (`of_them_the_quote_already_stood_below_the_bail_level`) and are left out of the quote-bail record, so the two are not read side by side as they are: `the_starts_whose_quote_stood_at_or_above_the_bail_level` is the same starts as the quote-bail record's, with the print bail",
+  "the_pieces_of_step_3s_first_look_counted_again": "entry BS-03's first look ((1) the size at the best quote under the candidate, (2) the seconds of the way in, (3) both lines and the larger size, stacked) was made by scratch scripts that are not kept; here the same pieces are counted by this checked program on the lows, at both readings. Three equal groups BY PLACE, equal amounts in tape order; the size is the best own-side size on the print's own row (the book before its event's trades took from it). THAT LINE IS NOT UNDER THE LOW ON EVERY LINE: where the print stood beyond the own-side quote it is above the low, and where the print stood inside the gap or at the other-side quote it is below it (`print_stood`); the count is named as the first look named it"
+ },
+ "counts": {
+  "up": {
+   "the_families": {
+    "lows": 4977,
+    "levels": 2258,
+    "first_touches": 2258,
+    "first_breaks": 2212,
+    "the_most_lows_on_one_level": 34,
+    "exchange_events": 4814,
+    "lows_in_an_event_with_another_low_of_its_way": 288,
+    "lows_whose_low_never_broke": 74,
+    "candidates_of_step_3": 8202,
+    "lines_came_over": 3225,
+    "lines_came_over_on_a_low_of_this_table": 2191,
+    "lines_came_over_on_no_low_of_this_table": 1034,
+    "levels_the_candidates_stand_on": 2578,
+    "the_most_candidates_on_one_level": 66,
+    "candidates_whose_low_never_broke": 134,
+    "first_breaks_the_candidates_stand_on": 2511,
+    "the_most_candidates_on_one_first_break": 66
+   },
+   "where_the_lows_print_stood": {
+    "at the own-side quote": 4384,
+    "beyond the own-side quote": 318,
+    "inside the gap": 50,
+    "at the other-side quote": 225,
+    "beyond the other-side quote": 0,
+    "a side of the book was empty": 0
+   },
+   "the_level_at_the_end_of_the_lows_own_event": {
+    "broke inside the event": {
+     "lows": 162,
+     "gave_the_start": 162,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 162,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 81.0,
+       "2": 54.0,
+       "5": 27.0,
+       "10": 14.7,
+       "20": 7.7
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 162,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 162,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 162,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 162,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 81.0,
+        "2": 54.0,
+        "5": 27.0,
+        "10": 14.7,
+        "20": 7.7
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 162,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 162,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 162
+    },
+    "still standing": {
+     "lows": 3147,
+     "gave_the_start": 3147,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 3147,
+      "went_at_least": {
+       "1": 2102,
+       "2": 1431,
+       "5": 676,
+       "10": 361,
+       "20": 220
+      },
+      "a_price_with_no_lean": {
+       "1": 1573.5,
+       "2": 1049.0,
+       "5": 524.5,
+       "10": 286.1,
+       "20": 149.9
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 0,
+      "starts": 3147,
+      "went_at_least": {
+       "1": 1067,
+       "2": 652,
+       "5": 271,
+       "10": 140,
+       "20": 74
+      },
+      "a_price_with_no_lean": {
+       "1": 1573.8,
+       "2": 1049.3,
+       "5": 524.7,
+       "10": 286.2,
+       "20": 149.9
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 3147,
+      "went_at_least": {
+       "1": 1735,
+       "2": 1205,
+       "5": 608,
+       "10": 341,
+       "20": 213
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 3147,
+       "went_at_least": {
+        "1": 1735,
+        "2": 1205,
+        "5": 608,
+        "10": 341,
+        "20": 213
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 3147,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 3147,
+       "went_at_least": {
+        "1": 2102,
+        "2": 1431,
+        "5": 676,
+        "10": 361,
+        "20": 220
+       },
+       "a_price_with_no_lean": {
+        "1": 1573.5,
+        "2": 1049.0,
+        "5": 524.5,
+        "10": 286.1,
+        "20": 149.9
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 0,
+       "starts": 3147,
+       "went_at_least": {
+        "1": 1067,
+        "2": 652,
+        "5": 271,
+        "10": 140,
+        "20": 74
+       },
+       "a_price_with_no_lean": {
+        "1": 1573.8,
+        "2": 1049.3,
+        "5": 524.7,
+        "10": 286.2,
+        "20": 149.9
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 3147,
+       "went_at_least": {
+        "1": 1735,
+        "2": 1205,
+        "5": 608,
+        "10": 341,
+        "20": 213
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 3147,
+        "went_at_least": {
+         "1": 1735,
+         "2": 1205,
+         "5": 608,
+         "10": 341,
+         "20": 213
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 1045
+    },
+    "level gone": {
+     "lows": 1405,
+     "gave_the_start": 1405,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 1405,
+      "went_at_least": {
+       "1": 594,
+       "2": 368,
+       "5": 178,
+       "10": 89,
+       "20": 49
+      },
+      "a_price_with_no_lean": {
+       "1": 702.5,
+       "2": 468.3,
+       "5": 234.2,
+       "10": 127.7,
+       "20": 66.9
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 1405,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 1405,
+      "went_at_least": {
+       "1": 827,
+       "2": 448,
+       "5": 198,
+       "10": 95,
+       "20": 49
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 1405,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 1405,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1405,
+       "went_at_least": {
+        "1": 594,
+        "2": 368,
+        "5": 178,
+        "10": 89,
+        "20": 49
+       },
+       "a_price_with_no_lean": {
+        "1": 702.5,
+        "2": 468.3,
+        "5": 234.2,
+        "10": 127.7,
+        "20": 66.9
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 1405,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 1405,
+       "went_at_least": {
+        "1": 827,
+        "2": 448,
+        "5": 198,
+        "10": 95,
+        "20": 49
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 1405,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 811
+    },
+    "no own-side level at the print": {
+     "lows": 263,
+     "gave_the_start": 263,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 263,
+      "went_at_least": {
+       "1": 134,
+       "2": 95,
+       "5": 41,
+       "10": 20,
+       "20": 10
+      },
+      "a_price_with_no_lean": {
+       "1": 131.5,
+       "2": 87.7,
+       "5": 43.8,
+       "10": 23.9,
+       "20": 12.5
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 263,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 263,
+      "went_at_least": {
+       "1": 186,
+       "2": 109,
+       "5": 48,
+       "10": 21,
+       "20": 11
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 263,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 263,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 263,
+       "went_at_least": {
+        "1": 134,
+        "2": 95,
+        "5": 41,
+        "10": 20,
+        "20": 10
+       },
+       "a_price_with_no_lean": {
+        "1": 131.5,
+        "2": 87.7,
+        "5": 43.8,
+        "10": 23.9,
+        "20": 12.5
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 263,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 263,
+       "went_at_least": {
+        "1": 186,
+        "2": 109,
+        "5": 48,
+        "10": 21,
+        "20": 11
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 263,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 129
+    },
+    "no own-side quote": {
+     "lows": 0,
+     "gave_the_start": 0,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 0,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 0,
+      "the_most_lows_on_one": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 0,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 0
+    }
+   },
+   "the_starts": {
+    "at_the_low": {
+     "lows": 4977,
+     "gave_the_start": 4977,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 4977,
+      "went_at_least": {
+       "1": 2830,
+       "2": 1894,
+       "5": 895,
+       "10": 470,
+       "20": 279
+      },
+      "a_price_with_no_lean": {
+       "1": 2488.5,
+       "2": 1659.0,
+       "5": 829.5,
+       "10": 452.5,
+       "20": 237.0
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 1830,
+      "starts": 3147,
+      "went_at_least": {
+       "1": 1067,
+       "2": 652,
+       "5": 271,
+       "10": 140,
+       "20": 74
+      },
+      "a_price_with_no_lean": {
+       "1": 1573.8,
+       "2": 1049.3,
+       "5": 524.7,
+       "10": 286.2,
+       "20": 149.9
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 162,
+      "starts": 4815,
+      "went_at_least": {
+       "1": 2748,
+       "2": 1762,
+       "5": 854,
+       "10": 457,
+       "20": 273
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 1668,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 3147,
+       "went_at_least": {
+        "1": 1735,
+        "2": 1205,
+        "5": 608,
+        "10": 341,
+        "20": 213
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 4977,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 4977,
+       "went_at_least": {
+        "1": 2830,
+        "2": 1894,
+        "5": 895,
+        "10": 470,
+        "20": 279
+       },
+       "a_price_with_no_lean": {
+        "1": 2488.5,
+        "2": 1659.0,
+        "5": 829.5,
+        "10": 452.5,
+        "20": 237.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 1830,
+       "starts": 3147,
+       "went_at_least": {
+        "1": 1067,
+        "2": 652,
+        "5": 271,
+        "10": 140,
+        "20": 74
+       },
+       "a_price_with_no_lean": {
+        "1": 1573.8,
+        "2": 1049.3,
+        "5": 524.7,
+        "10": 286.2,
+        "20": 149.9
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 162,
+       "starts": 4815,
+       "went_at_least": {
+        "1": 2748,
+        "2": 1762,
+        "5": 854,
+        "10": 457,
+        "20": 273
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 1668,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 3147,
+        "went_at_least": {
+         "1": 1735,
+         "2": 1205,
+         "5": 608,
+         "10": 341,
+         "20": 213
+        }
+       }
+      }
+     }
+    },
+    "above": {
+     "lows": 4977,
+     "gave_the_start": 2830,
+     "never_gave_it": 2147,
+     "by_the_print_with_the_print_bail": {
+      "starts": 2830,
+      "went_at_least": {
+       "1": 1836,
+       "2": 1321,
+       "5": 746,
+       "10": 427,
+       "20": 261
+      },
+      "a_price_with_no_lean": {
+       "1": 1904.3,
+       "2": 1436.3,
+       "5": 827.7,
+       "10": 485.5,
+       "20": 265.8
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 543,
+      "starts": 2287,
+      "went_at_least": {
+       "1": 1607,
+       "2": 1010,
+       "5": 434,
+       "10": 229,
+       "20": 130
+      },
+      "a_price_with_no_lean": {
+       "1": 1189.4,
+       "2": 808.7,
+       "5": 414.8,
+       "10": 229.6,
+       "20": 121.4
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 2830,
+      "went_at_least": {
+       "1": 2337,
+       "2": 1636,
+       "5": 808,
+       "10": 449,
+       "20": 269
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 543,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 2287,
+       "went_at_least": {
+        "1": 1840,
+        "2": 1293,
+        "5": 652,
+        "10": 371,
+        "20": 233
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 2830,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 2830,
+       "went_at_least": {
+        "1": 1836,
+        "2": 1321,
+        "5": 746,
+        "10": 427,
+        "20": 261
+       },
+       "a_price_with_no_lean": {
+        "1": 1904.3,
+        "2": 1436.3,
+        "5": 827.7,
+        "10": 485.5,
+        "20": 265.8
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 543,
+       "starts": 2287,
+       "went_at_least": {
+        "1": 1607,
+        "2": 1010,
+        "5": 434,
+        "10": 229,
+        "20": 130
+       },
+       "a_price_with_no_lean": {
+        "1": 1189.4,
+        "2": 808.7,
+        "5": 414.8,
+        "10": 229.6,
+        "20": 121.4
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 2830,
+       "went_at_least": {
+        "1": 2337,
+        "2": 1636,
+        "5": 808,
+        "10": 449,
+        "20": 269
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 543,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 2287,
+        "went_at_least": {
+         "1": 1840,
+         "2": 1293,
+         "5": 652,
+         "10": 371,
+         "20": 233
+        }
+       }
+      }
+     }
+    },
+    "higher_under_the_low": {
+     "lows": 4977,
+     "gave_the_start": 1018,
+     "never_gave_it": 3959,
+     "by_the_print_with_the_print_bail": {
+      "starts": 1018,
+      "went_at_least": {
+       "1": 844,
+       "2": 705,
+       "5": 494,
+       "10": 330,
+       "20": 212
+      },
+      "a_price_with_no_lean": {
+       "1": 851.3,
+       "2": 732.8,
+       "5": 519.0,
+       "10": 350.5,
+       "20": 213.1
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 0,
+      "starts": 1018,
+      "went_at_least": {
+       "1": 934,
+       "2": 759,
+       "5": 468,
+       "10": 283,
+       "20": 174
+      },
+      "a_price_with_no_lean": {
+       "1": 799.4,
+       "2": 662.8,
+       "5": 443.1,
+       "10": 287.7,
+       "20": 169.9
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 1018,
+      "went_at_least": {
+       "1": 952,
+       "2": 805,
+       "5": 531,
+       "10": 341,
+       "20": 219
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 1018,
+       "went_at_least": {
+        "1": 952,
+        "2": 805,
+        "5": 531,
+        "10": 341,
+        "20": 219
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 614,
+      "the_most_lows_on_one": 21,
+      "by_the_print_with_the_print_bail": {
+       "starts": 614,
+       "went_at_least": {
+        "1": 499,
+        "2": 414,
+        "5": 282,
+        "10": 185,
+        "20": 117
+       },
+       "a_price_with_no_lean": {
+        "1": 511.8,
+        "2": 439.6,
+        "5": 310.0,
+        "10": 208.7,
+        "20": 126.5
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 0,
+       "starts": 614,
+       "went_at_least": {
+        "1": 563,
+        "2": 451,
+        "5": 269,
+        "10": 159,
+        "20": 100
+       },
+       "a_price_with_no_lean": {
+        "1": 479.3,
+        "2": 395.9,
+        "5": 262.9,
+        "10": 169.9,
+        "20": 99.9
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 614,
+       "went_at_least": {
+        "1": 575,
+        "2": 478,
+        "5": 306,
+        "10": 193,
+        "20": 122
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 614,
+        "went_at_least": {
+         "1": 575,
+         "2": 478,
+         "5": 306,
+         "10": 193,
+         "20": 122
+        }
+       }
+      }
+     }
+    },
+    "higher_under_the_higher_low": {
+     "lows": 4977,
+     "gave_the_start": 1018,
+     "never_gave_it": 3959,
+     "by_the_print_with_the_print_bail": {
+      "starts": 1018,
+      "went_at_least": {
+       "1": 748,
+       "2": 585,
+       "5": 370,
+       "10": 221,
+       "20": 129
+      },
+      "a_price_with_no_lean": {
+       "1": 781.9,
+       "2": 635.8,
+       "5": 408.7,
+       "10": 256.8,
+       "20": 147.6
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 18,
+      "starts": 1000,
+      "went_at_least": {
+       "1": 879,
+       "2": 652,
+       "5": 345,
+       "10": 191,
+       "20": 106
+      },
+      "a_price_with_no_lean": {
+       "1": 657.9,
+       "2": 498.1,
+       "5": 292.3,
+       "10": 174.5,
+       "20": 97.0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 1018,
+      "went_at_least": {
+       "1": 923,
+       "2": 711,
+       "5": 404,
+       "10": 234,
+       "20": 135
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 18,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 1000,
+       "went_at_least": {
+        "1": 905,
+        "2": 696,
+        "5": 399,
+        "10": 233,
+        "20": 135
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 583,
+      "the_most_lows_on_one": 21,
+      "by_the_print_with_the_print_bail": {
+       "starts": 583,
+       "went_at_least": {
+        "1": 424,
+        "2": 332,
+        "5": 206,
+        "10": 121,
+        "20": 72
+       },
+       "a_price_with_no_lean": {
+        "1": 446.4,
+        "2": 362.2,
+        "5": 232.0,
+        "10": 145.4,
+        "20": 83.4
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 12,
+       "starts": 571,
+       "went_at_least": {
+        "1": 501,
+        "2": 368,
+        "5": 187,
+        "10": 99,
+        "20": 59
+       },
+       "a_price_with_no_lean": {
+        "1": 372.9,
+        "2": 281.0,
+        "5": 163.8,
+        "10": 97.4,
+        "20": 53.9
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 583,
+       "went_at_least": {
+        "1": 528,
+        "2": 405,
+        "5": 225,
+        "10": 128,
+        "20": 76
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 12,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 571,
+        "went_at_least": {
+         "1": 516,
+         "2": 396,
+         "5": 221,
+         "10": 127,
+         "20": 76
+        }
+       }
+      }
+     }
+    },
+    "back": {
+     "lows": 4977,
+     "gave_the_start": 4801,
+     "never_gave_it": 176,
+     "by_the_print_with_the_print_bail": {
+      "starts": 4801,
+      "went_at_least": {
+       "1": 3450,
+       "2": 2685,
+       "5": 1647,
+       "10": 1053,
+       "20": 633
+      },
+      "a_price_with_no_lean": {
+       "1": 3555.2,
+       "2": 2868.5,
+       "5": 1877.2,
+       "10": 1234.5,
+       "20": 758.5
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 619,
+      "starts": 4182,
+      "went_at_least": {
+       "1": 3391,
+       "2": 2431,
+       "5": 1373,
+       "10": 837,
+       "20": 496
+      },
+      "a_price_with_no_lean": {
+       "1": 2653.6,
+       "2": 2036.6,
+       "5": 1283.3,
+       "10": 842.1,
+       "20": 524.3
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 4801,
+      "went_at_least": {
+       "1": 4218,
+       "2": 3213,
+       "5": 1802,
+       "10": 1117,
+       "20": 648
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 619,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 4182,
+       "went_at_least": {
+        "1": 3648,
+        "2": 2805,
+        "5": 1629,
+        "10": 1027,
+        "20": 621
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 2142,
+      "the_most_lows_on_one": 34,
+      "by_the_print_with_the_print_bail": {
+       "starts": 2142,
+       "went_at_least": {
+        "1": 1544,
+        "2": 1215,
+        "5": 751,
+        "10": 475,
+        "20": 284
+       },
+       "a_price_with_no_lean": {
+        "1": 1591.7,
+        "2": 1287.4,
+        "5": 846.0,
+        "10": 558.0,
+        "20": 343.5
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 244,
+       "starts": 1898,
+       "went_at_least": {
+        "1": 1529,
+        "2": 1103,
+        "5": 616,
+        "10": 379,
+        "20": 227
+       },
+       "a_price_with_no_lean": {
+        "1": 1211.0,
+        "2": 932.2,
+        "5": 589.7,
+        "10": 387.6,
+        "20": 241.2
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 2142,
+       "went_at_least": {
+        "1": 1864,
+        "2": 1424,
+        "5": 817,
+        "10": 506,
+        "20": 296
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 244,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1898,
+        "went_at_least": {
+         "1": 1641,
+         "2": 1267,
+         "5": 741,
+         "10": 465,
+         "20": 280
+        }
+       }
+      }
+     }
+    }
+   },
+   "the_pieces_of_step_3s_first_look_counted_again": {
+    "1_the_size_at_the_best_quote_under_the_low": {
+     "the least third": {
+      "lows": 1659,
+      "gave_the_start": 1659,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1659,
+       "went_at_least": {
+        "1": 845,
+        "2": 568,
+        "5": 281,
+        "10": 142,
+        "20": 83
+       },
+       "a_price_with_no_lean": {
+        "1": 829.5,
+        "2": 553.0,
+        "5": 276.5,
+        "10": 150.8,
+        "20": 79.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 983,
+       "starts": 676,
+       "went_at_least": {
+        "1": 191,
+        "2": 117,
+        "5": 50,
+        "10": 29,
+        "20": 15
+       },
+       "a_price_with_no_lean": {
+        "1": 338.3,
+        "2": 225.7,
+        "5": 112.9,
+        "10": 61.6,
+        "20": 32.3
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 63,
+       "starts": 1596,
+       "went_at_least": {
+        "1": 944,
+        "2": 573,
+        "5": 284,
+        "10": 146,
+        "20": 82
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 920,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 676,
+        "went_at_least": {
+         "1": 378,
+         "2": 276,
+         "5": 147,
+         "10": 83,
+         "20": 48
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1659,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1659,
+        "went_at_least": {
+         "1": 845,
+         "2": 568,
+         "5": 281,
+         "10": 142,
+         "20": 83
+        },
+        "a_price_with_no_lean": {
+         "1": 829.5,
+         "2": 553.0,
+         "5": 276.5,
+         "10": 150.8,
+         "20": 79.0
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 983,
+        "starts": 676,
+        "went_at_least": {
+         "1": 191,
+         "2": 117,
+         "5": 50,
+         "10": 29,
+         "20": 15
+        },
+        "a_price_with_no_lean": {
+         "1": 338.3,
+         "2": 225.7,
+         "5": 112.9,
+         "10": 61.6,
+         "20": 32.3
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 63,
+        "starts": 1596,
+        "went_at_least": {
+         "1": 944,
+         "2": 573,
+         "5": 284,
+         "10": 146,
+         "20": 82
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 920,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 676,
+         "went_at_least": {
+          "1": 378,
+          "2": 276,
+          "5": 147,
+          "10": 83,
+          "20": 48
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 814
+     },
+     "the middle third": {
+      "lows": 1659,
+      "gave_the_start": 1659,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1659,
+       "went_at_least": {
+        "1": 931,
+        "2": 654,
+        "5": 304,
+        "10": 154,
+        "20": 91
+       },
+       "a_price_with_no_lean": {
+        "1": 829.5,
+        "2": 553.0,
+        "5": 276.5,
+        "10": 150.8,
+        "20": 79.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 526,
+       "starts": 1133,
+       "went_at_least": {
+        "1": 357,
+        "2": 220,
+        "5": 93,
+        "10": 47,
+        "20": 28
+       },
+       "a_price_with_no_lean": {
+        "1": 566.5,
+        "2": 377.7,
+        "5": 188.8,
+        "10": 103.0,
+        "20": 54.0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 59,
+       "starts": 1600,
+       "went_at_least": {
+        "1": 891,
+        "2": 590,
+        "5": 287,
+        "10": 145,
+        "20": 88
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 467,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1133,
+        "went_at_least": {
+         "1": 607,
+         "2": 418,
+         "5": 214,
+         "10": 113,
+         "20": 74
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1659,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1659,
+        "went_at_least": {
+         "1": 931,
+         "2": 654,
+         "5": 304,
+         "10": 154,
+         "20": 91
+        },
+        "a_price_with_no_lean": {
+         "1": 829.5,
+         "2": 553.0,
+         "5": 276.5,
+         "10": 150.8,
+         "20": 79.0
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 526,
+        "starts": 1133,
+        "went_at_least": {
+         "1": 357,
+         "2": 220,
+         "5": 93,
+         "10": 47,
+         "20": 28
+        },
+        "a_price_with_no_lean": {
+         "1": 566.5,
+         "2": 377.7,
+         "5": 188.8,
+         "10": 103.0,
+         "20": 54.0
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 59,
+        "starts": 1600,
+        "went_at_least": {
+         "1": 891,
+         "2": 590,
+         "5": 287,
+         "10": 145,
+         "20": 88
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 467,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1133,
+         "went_at_least": {
+          "1": 607,
+          "2": 418,
+          "5": 214,
+          "10": 113,
+          "20": 74
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 728
+     },
+     "the most third": {
+      "lows": 1659,
+      "gave_the_start": 1659,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1659,
+       "went_at_least": {
+        "1": 1054,
+        "2": 672,
+        "5": 310,
+        "10": 174,
+        "20": 105
+       },
+       "a_price_with_no_lean": {
+        "1": 829.5,
+        "2": 553.0,
+        "5": 276.5,
+        "10": 150.8,
+        "20": 79.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 321,
+       "starts": 1338,
+       "went_at_least": {
+        "1": 519,
+        "2": 315,
+        "5": 128,
+        "10": 64,
+        "20": 31
+       },
+       "a_price_with_no_lean": {
+        "1": 669.0,
+        "2": 446.0,
+        "5": 223.0,
+        "10": 121.6,
+        "20": 63.7
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 40,
+       "starts": 1619,
+       "went_at_least": {
+        "1": 913,
+        "2": 599,
+        "5": 283,
+        "10": 166,
+        "20": 103
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 281,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1338,
+        "went_at_least": {
+         "1": 750,
+         "2": 511,
+         "5": 247,
+         "10": 145,
+         "20": 91
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1659,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1659,
+        "went_at_least": {
+         "1": 1054,
+         "2": 672,
+         "5": 310,
+         "10": 174,
+         "20": 105
+        },
+        "a_price_with_no_lean": {
+         "1": 829.5,
+         "2": 553.0,
+         "5": 276.5,
+         "10": 150.8,
+         "20": 79.0
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 321,
+        "starts": 1338,
+        "went_at_least": {
+         "1": 519,
+         "2": 315,
+         "5": 128,
+         "10": 64,
+         "20": 31
+        },
+        "a_price_with_no_lean": {
+         "1": 669.0,
+         "2": 446.0,
+         "5": 223.0,
+         "10": 121.6,
+         "20": 63.7
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 40,
+        "starts": 1619,
+        "went_at_least": {
+         "1": 913,
+         "2": 599,
+         "5": 283,
+         "10": 166,
+         "20": 103
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 281,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1338,
+         "went_at_least": {
+          "1": 750,
+          "2": 511,
+          "5": 247,
+          "10": 145,
+          "20": 91
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 605
+     }
+    },
+    "2_the_seconds_of_the_way_in": {
+     "the least third": {
+      "lows": 1659,
+      "gave_the_start": 1659,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1659,
+       "went_at_least": {
+        "1": 1065,
+        "2": 706,
+        "5": 337,
+        "10": 173,
+        "20": 112
+       },
+       "a_price_with_no_lean": {
+        "1": 829.5,
+        "2": 553.0,
+        "5": 276.5,
+        "10": 150.8,
+        "20": 79.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 554,
+       "starts": 1105,
+       "went_at_least": {
+        "1": 467,
+        "2": 282,
+        "5": 122,
+        "10": 68,
+        "20": 43
+       },
+       "a_price_with_no_lean": {
+        "1": 552.7,
+        "2": 368.5,
+        "5": 184.3,
+        "10": 100.5,
+        "20": 52.7
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 40,
+       "starts": 1619,
+       "went_at_least": {
+        "1": 1039,
+        "2": 665,
+        "5": 319,
+        "10": 167,
+        "20": 110
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 514,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1105,
+        "went_at_least": {
+         "1": 680,
+         "2": 469,
+         "5": 240,
+         "10": 132,
+         "20": 92
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1659,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1659,
+        "went_at_least": {
+         "1": 1065,
+         "2": 706,
+         "5": 337,
+         "10": 173,
+         "20": 112
+        },
+        "a_price_with_no_lean": {
+         "1": 829.5,
+         "2": 553.0,
+         "5": 276.5,
+         "10": 150.8,
+         "20": 79.0
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 554,
+        "starts": 1105,
+        "went_at_least": {
+         "1": 467,
+         "2": 282,
+         "5": 122,
+         "10": 68,
+         "20": 43
+        },
+        "a_price_with_no_lean": {
+         "1": 552.7,
+         "2": 368.5,
+         "5": 184.3,
+         "10": 100.5,
+         "20": 52.7
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 40,
+        "starts": 1619,
+        "went_at_least": {
+         "1": 1039,
+         "2": 665,
+         "5": 319,
+         "10": 167,
+         "20": 110
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 514,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1105,
+         "went_at_least": {
+          "1": 680,
+          "2": 469,
+          "5": 240,
+          "10": 132,
+          "20": 92
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 594
+     },
+     "the middle third": {
+      "lows": 1659,
+      "gave_the_start": 1659,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1659,
+       "went_at_least": {
+        "1": 908,
+        "2": 598,
+        "5": 283,
+        "10": 148,
+        "20": 83
+       },
+       "a_price_with_no_lean": {
+        "1": 829.5,
+        "2": 553.0,
+        "5": 276.5,
+        "10": 150.8,
+        "20": 79.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 634,
+       "starts": 1025,
+       "went_at_least": {
+        "1": 302,
+        "2": 186,
+        "5": 71,
+        "10": 31,
+        "20": 10
+       },
+       "a_price_with_no_lean": {
+        "1": 512.5,
+        "2": 341.7,
+        "5": 170.8,
+        "10": 93.2,
+        "20": 48.8
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 35,
+       "starts": 1624,
+       "went_at_least": {
+        "1": 882,
+        "2": 565,
+        "5": 270,
+        "10": 143,
+        "20": 82
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 599,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1025,
+        "went_at_least": {
+         "1": 534,
+         "2": 361,
+         "5": 173,
+         "10": 96,
+         "20": 55
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1659,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1659,
+        "went_at_least": {
+         "1": 908,
+         "2": 598,
+         "5": 283,
+         "10": 148,
+         "20": 83
+        },
+        "a_price_with_no_lean": {
+         "1": 829.5,
+         "2": 553.0,
+         "5": 276.5,
+         "10": 150.8,
+         "20": 79.0
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 634,
+        "starts": 1025,
+        "went_at_least": {
+         "1": 302,
+         "2": 186,
+         "5": 71,
+         "10": 31,
+         "20": 10
+        },
+        "a_price_with_no_lean": {
+         "1": 512.5,
+         "2": 341.7,
+         "5": 170.8,
+         "10": 93.2,
+         "20": 48.8
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 35,
+        "starts": 1624,
+        "went_at_least": {
+         "1": 882,
+         "2": 565,
+         "5": 270,
+         "10": 143,
+         "20": 82
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 599,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1025,
+         "went_at_least": {
+          "1": 534,
+          "2": 361,
+          "5": 173,
+          "10": 96,
+          "20": 55
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 751
+     },
+     "the most third": {
+      "lows": 1659,
+      "gave_the_start": 1659,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1659,
+       "went_at_least": {
+        "1": 857,
+        "2": 590,
+        "5": 275,
+        "10": 149,
+        "20": 84
+       },
+       "a_price_with_no_lean": {
+        "1": 829.5,
+        "2": 553.0,
+        "5": 276.5,
+        "10": 150.8,
+        "20": 79.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 642,
+       "starts": 1017,
+       "went_at_least": {
+        "1": 298,
+        "2": 184,
+        "5": 78,
+        "10": 41,
+        "20": 21
+       },
+       "a_price_with_no_lean": {
+        "1": 508.7,
+        "2": 339.2,
+        "5": 169.6,
+        "10": 92.5,
+        "20": 48.5
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 87,
+       "starts": 1572,
+       "went_at_least": {
+        "1": 827,
+        "2": 532,
+        "5": 265,
+        "10": 147,
+        "20": 81
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 555,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1017,
+        "went_at_least": {
+         "1": 521,
+         "2": 375,
+         "5": 195,
+         "10": 113,
+         "20": 66
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1659,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1659,
+        "went_at_least": {
+         "1": 857,
+         "2": 590,
+         "5": 275,
+         "10": 149,
+         "20": 84
+        },
+        "a_price_with_no_lean": {
+         "1": 829.5,
+         "2": 553.0,
+         "5": 276.5,
+         "10": 150.8,
+         "20": 79.0
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 642,
+        "starts": 1017,
+        "went_at_least": {
+         "1": 298,
+         "2": 184,
+         "5": 78,
+         "10": 41,
+         "20": 21
+        },
+        "a_price_with_no_lean": {
+         "1": 508.7,
+         "2": 339.2,
+         "5": 169.6,
+         "10": 92.5,
+         "20": 48.5
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 87,
+        "starts": 1572,
+        "went_at_least": {
+         "1": 827,
+         "2": 532,
+         "5": 265,
+         "10": 147,
+         "20": 81
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 555,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1017,
+         "went_at_least": {
+          "1": 521,
+          "2": 375,
+          "5": 195,
+          "10": 113,
+          "20": 66
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 802
+     }
+    },
+    "3_stacked": {
+     "both lines on the low's side and the larger size under it": {
+      "lows": 741,
+      "gave_the_start": 741,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 741,
+       "went_at_least": {
+        "1": 501,
+        "2": 351,
+        "5": 175,
+        "10": 88,
+        "20": 56
+       },
+       "a_price_with_no_lean": {
+        "1": 370.5,
+        "2": 247.0,
+        "5": 123.5,
+        "10": 67.4,
+        "20": 35.3
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 177,
+       "starts": 564,
+       "went_at_least": {
+        "1": 240,
+        "2": 158,
+        "5": 69,
+        "10": 34,
+        "20": 18
+       },
+       "a_price_with_no_lean": {
+        "1": 282.2,
+        "2": 188.2,
+        "5": 94.1,
+        "10": 51.3,
+        "20": 26.9
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 12,
+       "starts": 729,
+       "went_at_least": {
+        "1": 463,
+        "2": 314,
+        "5": 165,
+        "10": 85,
+        "20": 56
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 165,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 564,
+        "went_at_least": {
+         "1": 347,
+         "2": 244,
+         "5": 127,
+         "10": 69,
+         "20": 47
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 741,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 741,
+        "went_at_least": {
+         "1": 501,
+         "2": 351,
+         "5": 175,
+         "10": 88,
+         "20": 56
+        },
+        "a_price_with_no_lean": {
+         "1": 370.5,
+         "2": 247.0,
+         "5": 123.5,
+         "10": 67.4,
+         "20": 35.3
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 177,
+        "starts": 564,
+        "went_at_least": {
+         "1": 240,
+         "2": 158,
+         "5": 69,
+         "10": 34,
+         "20": 18
+        },
+        "a_price_with_no_lean": {
+         "1": 282.2,
+         "2": 188.2,
+         "5": 94.1,
+         "10": 51.3,
+         "20": 26.9
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 12,
+        "starts": 729,
+        "went_at_least": {
+         "1": 463,
+         "2": 314,
+         "5": 165,
+         "10": 85,
+         "20": 56
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 165,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 564,
+         "went_at_least": {
+          "1": 347,
+          "2": 244,
+          "5": 127,
+          "10": 69,
+          "20": 47
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 240
+     },
+     "both lines against the low and the larger size ahead of it": {
+      "lows": 986,
+      "gave_the_start": 986,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 986,
+       "went_at_least": {
+        "1": 524,
+        "2": 338,
+        "5": 159,
+        "10": 69,
+        "20": 53
+       },
+       "a_price_with_no_lean": {
+        "1": 493.0,
+        "2": 328.7,
+        "5": 164.3,
+        "10": 89.6,
+        "20": 47.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 447,
+       "starts": 539,
+       "went_at_least": {
+        "1": 175,
+        "2": 104,
+        "5": 38,
+        "10": 18,
+        "20": 14
+       },
+       "a_price_with_no_lean": {
+        "1": 269.5,
+        "2": 179.7,
+        "5": 89.8,
+        "10": 49.0,
+        "20": 25.7
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 50,
+       "starts": 936,
+       "went_at_least": {
+        "1": 541,
+        "2": 325,
+        "5": 153,
+        "10": 73,
+        "20": 53
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 397,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 539,
+        "went_at_least": {
+         "1": 303,
+         "2": 209,
+         "5": 96,
+         "10": 48,
+         "20": 37
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 986,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 986,
+        "went_at_least": {
+         "1": 524,
+         "2": 338,
+         "5": 159,
+         "10": 69,
+         "20": 53
+        },
+        "a_price_with_no_lean": {
+         "1": 493.0,
+         "2": 328.7,
+         "5": 164.3,
+         "10": 89.6,
+         "20": 47.0
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 447,
+        "starts": 539,
+        "went_at_least": {
+         "1": 175,
+         "2": 104,
+         "5": 38,
+         "10": 18,
+         "20": 14
+        },
+        "a_price_with_no_lean": {
+         "1": 269.5,
+         "2": 179.7,
+         "5": 89.8,
+         "10": 49.0,
+         "20": 25.7
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 50,
+        "starts": 936,
+        "went_at_least": {
+         "1": 541,
+         "2": 325,
+         "5": 153,
+         "10": 73,
+         "20": 53
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 397,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 539,
+         "went_at_least": {
+          "1": 303,
+          "2": 209,
+          "5": 96,
+          "10": 48,
+          "20": 37
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 462
+     }
+    }
+   }
+  },
+  "down": {
+   "the_families": {
+    "lows": 4896,
+    "levels": 2210,
+    "first_touches": 2210,
+    "first_breaks": 2150,
+    "the_most_lows_on_one_level": 18,
+    "exchange_events": 4709,
+    "lows_in_an_event_with_another_low_of_its_way": 344,
+    "lows_whose_low_never_broke": 97,
+    "candidates_of_step_3": 8084,
+    "lines_came_over": 3188,
+    "lines_came_over_on_a_low_of_this_table": 2117,
+    "lines_came_over_on_no_low_of_this_table": 1071,
+    "levels_the_candidates_stand_on": 2529,
+    "the_most_candidates_on_one_level": 27,
+    "candidates_whose_low_never_broke": 210,
+    "first_breaks_the_candidates_stand_on": 2449,
+    "the_most_candidates_on_one_first_break": 27
+   },
+   "where_the_lows_print_stood": {
+    "at the own-side quote": 4230,
+    "beyond the own-side quote": 359,
+    "inside the gap": 57,
+    "at the other-side quote": 250,
+    "beyond the other-side quote": 0,
+    "a side of the book was empty": 0
+   },
+   "the_level_at_the_end_of_the_lows_own_event": {
+    "broke inside the event": {
+     "lows": 187,
+     "gave_the_start": 187,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 187,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 93.5,
+       "2": 62.3,
+       "5": 31.2,
+       "10": 17.0,
+       "20": 8.9
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 187,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 187,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 187,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 187,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 93.5,
+        "2": 62.3,
+        "5": 31.2,
+        "10": 17.0,
+        "20": 8.9
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 187,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 187,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 187
+    },
+    "still standing": {
+     "lows": 2925,
+     "gave_the_start": 2925,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 2925,
+      "went_at_least": {
+       "1": 1975,
+       "2": 1312,
+       "5": 640,
+       "10": 369,
+       "20": 191
+      },
+      "a_price_with_no_lean": {
+       "1": 1462.5,
+       "2": 975.0,
+       "5": 487.5,
+       "10": 265.9,
+       "20": 139.3
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 0,
+      "starts": 2925,
+      "went_at_least": {
+       "1": 989,
+       "2": 612,
+       "5": 311,
+       "10": 182,
+       "20": 86
+      },
+      "a_price_with_no_lean": {
+       "1": 1462.7,
+       "2": 975.2,
+       "5": 487.6,
+       "10": 266.0,
+       "20": 139.3
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 2925,
+      "went_at_least": {
+       "1": 1601,
+       "2": 1095,
+       "5": 591,
+       "10": 340,
+       "20": 186
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 2925,
+       "went_at_least": {
+        "1": 1601,
+        "2": 1095,
+        "5": 591,
+        "10": 340,
+        "20": 186
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 2925,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 2925,
+       "went_at_least": {
+        "1": 1975,
+        "2": 1312,
+        "5": 640,
+        "10": 369,
+        "20": 191
+       },
+       "a_price_with_no_lean": {
+        "1": 1462.5,
+        "2": 975.0,
+        "5": 487.5,
+        "10": 265.9,
+        "20": 139.3
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 0,
+       "starts": 2925,
+       "went_at_least": {
+        "1": 989,
+        "2": 612,
+        "5": 311,
+        "10": 182,
+        "20": 86
+       },
+       "a_price_with_no_lean": {
+        "1": 1462.7,
+        "2": 975.2,
+        "5": 487.6,
+        "10": 266.0,
+        "20": 139.3
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 2925,
+       "went_at_least": {
+        "1": 1601,
+        "2": 1095,
+        "5": 591,
+        "10": 340,
+        "20": 186
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 2925,
+        "went_at_least": {
+         "1": 1601,
+         "2": 1095,
+         "5": 591,
+         "10": 340,
+         "20": 186
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 950
+    },
+    "level gone": {
+     "lows": 1489,
+     "gave_the_start": 1489,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 1489,
+      "went_at_least": {
+       "1": 719,
+       "2": 416,
+       "5": 190,
+       "10": 108,
+       "20": 59
+      },
+      "a_price_with_no_lean": {
+       "1": 744.5,
+       "2": 496.3,
+       "5": 248.2,
+       "10": 135.4,
+       "20": 70.9
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 1489,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 1489,
+      "went_at_least": {
+       "1": 899,
+       "2": 480,
+       "5": 206,
+       "10": 108,
+       "20": 59
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 1489,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 1489,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1489,
+       "went_at_least": {
+        "1": 719,
+        "2": 416,
+        "5": 190,
+        "10": 108,
+        "20": 59
+       },
+       "a_price_with_no_lean": {
+        "1": 744.5,
+        "2": 496.3,
+        "5": 248.2,
+        "10": 135.4,
+        "20": 70.9
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 1489,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 1489,
+       "went_at_least": {
+        "1": 899,
+        "2": 480,
+        "5": 206,
+        "10": 108,
+        "20": 59
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 1489,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 770
+    },
+    "no own-side level at the print": {
+     "lows": 295,
+     "gave_the_start": 295,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 295,
+      "went_at_least": {
+       "1": 135,
+       "2": 88,
+       "5": 37,
+       "10": 22,
+       "20": 17
+      },
+      "a_price_with_no_lean": {
+       "1": 147.5,
+       "2": 98.3,
+       "5": 49.2,
+       "10": 26.8,
+       "20": 14.0
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 295,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 295,
+      "went_at_least": {
+       "1": 190,
+       "2": 98,
+       "5": 39,
+       "10": 22,
+       "20": 17
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 295,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 295,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 295,
+       "went_at_least": {
+        "1": 135,
+        "2": 88,
+        "5": 37,
+        "10": 22,
+        "20": 17
+       },
+       "a_price_with_no_lean": {
+        "1": 147.5,
+        "2": 98.3,
+        "5": 49.2,
+        "10": 26.8,
+        "20": 14.0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 295,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 295,
+       "went_at_least": {
+        "1": 190,
+        "2": 98,
+        "5": 39,
+        "10": 22,
+        "20": 17
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 295,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 160
+    },
+    "no own-side quote": {
+     "lows": 0,
+     "gave_the_start": 0,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 0,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "a_price_with_no_lean": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 0,
+      "went_at_least": {
+       "1": 0,
+       "2": 0,
+       "5": 0,
+       "10": 0,
+       "20": 0
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 0,
+      "the_most_lows_on_one": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 0,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "a_price_with_no_lean": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 0,
+       "went_at_least": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 0,
+        "went_at_least": {
+         "1": 0,
+         "2": 0,
+         "5": 0,
+         "10": 0,
+         "20": 0
+        }
+       }
+      }
+     },
+     "never_printed_above_the_low": 0
+    }
+   },
+   "the_starts": {
+    "at_the_low": {
+     "lows": 4896,
+     "gave_the_start": 4896,
+     "never_gave_it": 0,
+     "by_the_print_with_the_print_bail": {
+      "starts": 4896,
+      "went_at_least": {
+       "1": 2829,
+       "2": 1816,
+       "5": 867,
+       "10": 499,
+       "20": 267
+      },
+      "a_price_with_no_lean": {
+       "1": 2448.0,
+       "2": 1632.0,
+       "5": 816.0,
+       "10": 445.1,
+       "20": 233.1
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 1971,
+      "starts": 2925,
+      "went_at_least": {
+       "1": 989,
+       "2": 612,
+       "5": 311,
+       "10": 182,
+       "20": 86
+      },
+      "a_price_with_no_lean": {
+       "1": 1462.7,
+       "2": 975.2,
+       "5": 487.6,
+       "10": 266.0,
+       "20": 139.3
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 187,
+      "starts": 4709,
+      "went_at_least": {
+       "1": 2690,
+       "2": 1673,
+       "5": 836,
+       "10": 470,
+       "20": 262
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 1784,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 2925,
+       "went_at_least": {
+        "1": 1601,
+        "2": 1095,
+        "5": 591,
+        "10": 340,
+        "20": 186
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 4896,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 4896,
+       "went_at_least": {
+        "1": 2829,
+        "2": 1816,
+        "5": 867,
+        "10": 499,
+        "20": 267
+       },
+       "a_price_with_no_lean": {
+        "1": 2448.0,
+        "2": 1632.0,
+        "5": 816.0,
+        "10": 445.1,
+        "20": 233.1
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 1971,
+       "starts": 2925,
+       "went_at_least": {
+        "1": 989,
+        "2": 612,
+        "5": 311,
+        "10": 182,
+        "20": 86
+       },
+       "a_price_with_no_lean": {
+        "1": 1462.7,
+        "2": 975.2,
+        "5": 487.6,
+        "10": 266.0,
+        "20": 139.3
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 187,
+       "starts": 4709,
+       "went_at_least": {
+        "1": 2690,
+        "2": 1673,
+        "5": 836,
+        "10": 470,
+        "20": 262
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 1784,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 2925,
+        "went_at_least": {
+         "1": 1601,
+         "2": 1095,
+         "5": 591,
+         "10": 340,
+         "20": 186
+        }
+       }
+      }
+     }
+    },
+    "above": {
+     "lows": 4896,
+     "gave_the_start": 2829,
+     "never_gave_it": 2067,
+     "by_the_print_with_the_print_bail": {
+      "starts": 2829,
+      "went_at_least": {
+       "1": 1749,
+       "2": 1273,
+       "5": 720,
+       "10": 447,
+       "20": 259
+      },
+      "a_price_with_no_lean": {
+       "1": 1901.2,
+       "2": 1432.8,
+       "5": 824.8,
+       "10": 483.4,
+       "20": 264.6
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 673,
+      "starts": 2156,
+      "went_at_least": {
+       "1": 1545,
+       "2": 977,
+       "5": 490,
+       "10": 278,
+       "20": 143
+      },
+      "a_price_with_no_lean": {
+       "1": 1112.1,
+       "2": 753.0,
+       "5": 384.1,
+       "10": 211.8,
+       "20": 111.8
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 2829,
+      "went_at_least": {
+       "1": 2320,
+       "2": 1566,
+       "5": 805,
+       "10": 464,
+       "20": 259
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 673,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 2156,
+       "went_at_least": {
+        "1": 1742,
+        "2": 1214,
+        "5": 648,
+        "10": 388,
+        "20": 212
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 2829,
+      "the_most_lows_on_one": 1,
+      "by_the_print_with_the_print_bail": {
+       "starts": 2829,
+       "went_at_least": {
+        "1": 1749,
+        "2": 1273,
+        "5": 720,
+        "10": 447,
+        "20": 259
+       },
+       "a_price_with_no_lean": {
+        "1": 1901.2,
+        "2": 1432.8,
+        "5": 824.8,
+        "10": 483.4,
+        "20": 264.6
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 673,
+       "starts": 2156,
+       "went_at_least": {
+        "1": 1545,
+        "2": 977,
+        "5": 490,
+        "10": 278,
+        "20": 143
+       },
+       "a_price_with_no_lean": {
+        "1": 1112.1,
+        "2": 753.0,
+        "5": 384.1,
+        "10": 211.8,
+        "20": 111.8
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 2829,
+       "went_at_least": {
+        "1": 2320,
+        "2": 1566,
+        "5": 805,
+        "10": 464,
+        "20": 259
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 673,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 2156,
+        "went_at_least": {
+         "1": 1742,
+         "2": 1214,
+         "5": 648,
+         "10": 388,
+         "20": 212
+        }
+       }
+      }
+     }
+    },
+    "higher_under_the_low": {
+     "lows": 4896,
+     "gave_the_start": 959,
+     "never_gave_it": 3937,
+     "by_the_print_with_the_print_bail": {
+      "starts": 959,
+      "went_at_least": {
+       "1": 795,
+       "2": 693,
+       "5": 499,
+       "10": 350,
+       "20": 214
+      },
+      "a_price_with_no_lean": {
+       "1": 801.2,
+       "2": 689.4,
+       "5": 488.1,
+       "10": 329.9,
+       "20": 200.9
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 0,
+      "starts": 959,
+      "went_at_least": {
+       "1": 904,
+       "2": 761,
+       "5": 498,
+       "10": 322,
+       "20": 203
+      },
+      "a_price_with_no_lean": {
+       "1": 749.1,
+       "2": 619.5,
+       "5": 412.9,
+       "10": 267.9,
+       "20": 158.4
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 959,
+      "went_at_least": {
+       "1": 913,
+       "2": 784,
+       "5": 531,
+       "10": 357,
+       "20": 221
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 0,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 959,
+       "went_at_least": {
+        "1": 913,
+        "2": 784,
+        "5": 531,
+        "10": 357,
+        "20": 221
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 622,
+      "the_most_lows_on_one": 9,
+      "by_the_print_with_the_print_bail": {
+       "starts": 622,
+       "went_at_least": {
+        "1": 511,
+        "2": 441,
+        "5": 316,
+        "10": 226,
+        "20": 139
+       },
+       "a_price_with_no_lean": {
+        "1": 518.7,
+        "2": 445.8,
+        "5": 315.0,
+        "10": 212.6,
+        "20": 129.3
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 0,
+       "starts": 622,
+       "went_at_least": {
+        "1": 584,
+        "2": 491,
+        "5": 315,
+        "10": 210,
+        "20": 128
+       },
+       "a_price_with_no_lean": {
+        "1": 484.5,
+        "2": 400.0,
+        "5": 265.9,
+        "10": 172.3,
+        "20": 101.7
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 622,
+       "went_at_least": {
+        "1": 591,
+        "2": 508,
+        "5": 336,
+        "10": 233,
+        "20": 141
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 0,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 622,
+        "went_at_least": {
+         "1": 591,
+         "2": 508,
+         "5": 336,
+         "10": 233,
+         "20": 141
+        }
+       }
+      }
+     }
+    },
+    "higher_under_the_higher_low": {
+     "lows": 4896,
+     "gave_the_start": 959,
+     "never_gave_it": 3937,
+     "by_the_print_with_the_print_bail": {
+      "starts": 959,
+      "went_at_least": {
+       "1": 732,
+       "2": 615,
+       "5": 382,
+       "10": 249,
+       "20": 161
+      },
+      "a_price_with_no_lean": {
+       "1": 738.2,
+       "2": 601.2,
+       "5": 387.7,
+       "10": 244.3,
+       "20": 140.8
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 18,
+      "starts": 941,
+      "went_at_least": {
+       "1": 846,
+       "2": 633,
+       "5": 366,
+       "10": 210,
+       "20": 129
+      },
+      "a_price_with_no_lean": {
+       "1": 616.0,
+       "2": 465.9,
+       "5": 273.6,
+       "10": 163.6,
+       "20": 91.1
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 959,
+      "went_at_least": {
+       "1": 879,
+       "2": 713,
+       "5": 423,
+       "10": 256,
+       "20": 163
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 18,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 941,
+       "went_at_least": {
+        "1": 861,
+        "2": 697,
+        "5": 413,
+        "10": 249,
+        "20": 157
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 586,
+      "the_most_lows_on_one": 9,
+      "by_the_print_with_the_print_bail": {
+       "starts": 586,
+       "went_at_least": {
+        "1": 435,
+        "2": 356,
+        "5": 221,
+        "10": 148,
+        "20": 94
+       },
+       "a_price_with_no_lean": {
+        "1": 450.8,
+        "2": 367.0,
+        "5": 236.5,
+        "10": 149.0,
+        "20": 85.8
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 12,
+       "starts": 574,
+       "went_at_least": {
+        "1": 514,
+        "2": 381,
+        "5": 211,
+        "10": 128,
+        "20": 74
+       },
+       "a_price_with_no_lean": {
+        "1": 376.6,
+        "2": 284.9,
+        "5": 167.2,
+        "10": 99.9,
+        "20": 55.6
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 586,
+       "went_at_least": {
+        "1": 536,
+        "2": 432,
+        "5": 244,
+        "10": 154,
+        "20": 95
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 12,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 574,
+        "went_at_least": {
+         "1": 524,
+         "2": 421,
+         "5": 238,
+         "10": 150,
+         "20": 92
+        }
+       }
+      }
+     }
+    },
+    "back": {
+     "lows": 4896,
+     "gave_the_start": 4766,
+     "never_gave_it": 130,
+     "by_the_print_with_the_print_bail": {
+      "starts": 4766,
+      "went_at_least": {
+       "1": 3335,
+       "2": 2699,
+       "5": 1719,
+       "10": 1226,
+       "20": 776
+      },
+      "a_price_with_no_lean": {
+       "1": 3518.6,
+       "2": 2833.5,
+       "5": 1847.4,
+       "10": 1209.5,
+       "20": 738.2
+      }
+     },
+     "at_the_settled_quote_with_the_quote_bail": {
+      "no_own_side_quote_at_the_start": 0,
+      "the_quote_already_stood_below_the_bail_level": 589,
+      "starts": 4177,
+      "went_at_least": {
+       "1": 3355,
+       "2": 2558,
+       "5": 1536,
+       "10": 1014,
+       "20": 623
+      },
+      "a_price_with_no_lean": {
+       "1": 2631.7,
+       "2": 2012.9,
+       "5": 1260.7,
+       "10": 821.5,
+       "20": 506.3
+      }
+     },
+     "at_the_settled_quote_with_the_print_bail": {
+      "no_event_ended_before_the_print_bail_or_no_quote": 0,
+      "starts": 4766,
+      "went_at_least": {
+       "1": 4075,
+       "2": 3157,
+       "5": 1881,
+       "10": 1279,
+       "20": 771
+      },
+      "of_them_the_quote_already_stood_below_the_bail_level": 589,
+      "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+       "starts": 4177,
+       "went_at_least": {
+        "1": 3568,
+        "2": 2846,
+        "5": 1750,
+        "10": 1209,
+        "20": 718
+       }
+      }
+     },
+     "counted_once_for_each_start_print_and_bail_level": {
+      "distinct_start_prints_and_bail_levels": 2101,
+      "the_most_lows_on_one": 18,
+      "by_the_print_with_the_print_bail": {
+       "starts": 2101,
+       "went_at_least": {
+        "1": 1484,
+        "2": 1185,
+        "5": 776,
+        "10": 550,
+        "20": 349
+       },
+       "a_price_with_no_lean": {
+        "1": 1550.4,
+        "2": 1248.0,
+        "5": 813.1,
+        "10": 532.0,
+        "20": 324.6
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 282,
+       "starts": 1819,
+       "went_at_least": {
+        "1": 1468,
+        "2": 1112,
+        "5": 686,
+        "10": 454,
+        "20": 283
+       },
+       "a_price_with_no_lean": {
+        "1": 1152.1,
+        "2": 882.9,
+        "5": 554.0,
+        "10": 361.3,
+        "20": 222.8
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 0,
+       "starts": 2101,
+       "went_at_least": {
+        "1": 1805,
+        "2": 1384,
+        "5": 841,
+        "10": 567,
+        "20": 349
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 282,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1819,
+        "went_at_least": {
+         "1": 1561,
+         "2": 1234,
+         "5": 777,
+         "10": 533,
+         "20": 326
+        }
+       }
+      }
+     }
+    }
+   },
+   "the_pieces_of_step_3s_first_look_counted_again": {
+    "1_the_size_at_the_best_quote_under_the_low": {
+     "the least third": {
+      "lows": 1632,
+      "gave_the_start": 1632,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1632,
+       "went_at_least": {
+        "1": 885,
+        "2": 544,
+        "5": 243,
+        "10": 119,
+        "20": 62
+       },
+       "a_price_with_no_lean": {
+        "1": 816.0,
+        "2": 544.0,
+        "5": 272.0,
+        "10": 148.4,
+        "20": 77.7
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 1049,
+       "starts": 583,
+       "went_at_least": {
+        "1": 147,
+        "2": 93,
+        "5": 41,
+        "10": 18,
+        "20": 10
+       },
+       "a_price_with_no_lean": {
+        "1": 291.5,
+        "2": 194.3,
+        "5": 97.2,
+        "10": 53.0,
+        "20": 27.8
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 84,
+       "starts": 1548,
+       "went_at_least": {
+        "1": 907,
+        "2": 529,
+        "5": 242,
+        "10": 113,
+        "20": 61
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 965,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 583,
+        "went_at_least": {
+         "1": 303,
+         "2": 207,
+         "5": 97,
+         "10": 43,
+         "20": 28
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1632,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1632,
+        "went_at_least": {
+         "1": 885,
+         "2": 544,
+         "5": 243,
+         "10": 119,
+         "20": 62
+        },
+        "a_price_with_no_lean": {
+         "1": 816.0,
+         "2": 544.0,
+         "5": 272.0,
+         "10": 148.4,
+         "20": 77.7
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 1049,
+        "starts": 583,
+        "went_at_least": {
+         "1": 147,
+         "2": 93,
+         "5": 41,
+         "10": 18,
+         "20": 10
+        },
+        "a_price_with_no_lean": {
+         "1": 291.5,
+         "2": 194.3,
+         "5": 97.2,
+         "10": 53.0,
+         "20": 27.8
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 84,
+        "starts": 1548,
+        "went_at_least": {
+         "1": 907,
+         "2": 529,
+         "5": 242,
+         "10": 113,
+         "20": 61
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 965,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 583,
+         "went_at_least": {
+          "1": 303,
+          "2": 207,
+          "5": 97,
+          "10": 43,
+          "20": 28
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 747
+     },
+     "the middle third": {
+      "lows": 1632,
+      "gave_the_start": 1632,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1632,
+       "went_at_least": {
+        "1": 929,
+        "2": 608,
+        "5": 310,
+        "10": 200,
+        "20": 116
+       },
+       "a_price_with_no_lean": {
+        "1": 816.0,
+        "2": 544.0,
+        "5": 272.0,
+        "10": 148.4,
+        "20": 77.7
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 594,
+       "starts": 1038,
+       "went_at_least": {
+        "1": 329,
+        "2": 207,
+        "5": 113,
+        "10": 78,
+        "20": 40
+       },
+       "a_price_with_no_lean": {
+        "1": 519.0,
+        "2": 346.0,
+        "5": 173.0,
+        "10": 94.4,
+        "20": 49.4
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 67,
+       "starts": 1565,
+       "went_at_least": {
+        "1": 877,
+        "2": 557,
+        "5": 299,
+        "10": 188,
+        "20": 114
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 527,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1038,
+        "went_at_least": {
+         "1": 563,
+         "2": 393,
+         "5": 230,
+         "10": 146,
+         "20": 81
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1632,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1632,
+        "went_at_least": {
+         "1": 929,
+         "2": 608,
+         "5": 310,
+         "10": 200,
+         "20": 116
+        },
+        "a_price_with_no_lean": {
+         "1": 816.0,
+         "2": 544.0,
+         "5": 272.0,
+         "10": 148.4,
+         "20": 77.7
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 594,
+        "starts": 1038,
+        "went_at_least": {
+         "1": 329,
+         "2": 207,
+         "5": 113,
+         "10": 78,
+         "20": 40
+        },
+        "a_price_with_no_lean": {
+         "1": 519.0,
+         "2": 346.0,
+         "5": 173.0,
+         "10": 94.4,
+         "20": 49.4
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 67,
+        "starts": 1565,
+        "went_at_least": {
+         "1": 877,
+         "2": 557,
+         "5": 299,
+         "10": 188,
+         "20": 114
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 527,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1038,
+         "went_at_least": {
+          "1": 563,
+          "2": 393,
+          "5": 230,
+          "10": 146,
+          "20": 81
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 703
+     },
+     "the most third": {
+      "lows": 1632,
+      "gave_the_start": 1632,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1632,
+       "went_at_least": {
+        "1": 1015,
+        "2": 664,
+        "5": 314,
+        "10": 180,
+        "20": 89
+       },
+       "a_price_with_no_lean": {
+        "1": 816.0,
+        "2": 544.0,
+        "5": 272.0,
+        "10": 148.4,
+        "20": 77.7
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 328,
+       "starts": 1304,
+       "went_at_least": {
+        "1": 513,
+        "2": 312,
+        "5": 157,
+        "10": 86,
+        "20": 36
+       },
+       "a_price_with_no_lean": {
+        "1": 652.2,
+        "2": 434.8,
+        "5": 217.5,
+        "10": 118.6,
+        "20": 62.1
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 36,
+       "starts": 1596,
+       "went_at_least": {
+        "1": 906,
+        "2": 587,
+        "5": 295,
+        "10": 169,
+        "20": 87
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 292,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1304,
+        "went_at_least": {
+         "1": 735,
+         "2": 495,
+         "5": 264,
+         "10": 151,
+         "20": 77
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1632,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1632,
+        "went_at_least": {
+         "1": 1015,
+         "2": 664,
+         "5": 314,
+         "10": 180,
+         "20": 89
+        },
+        "a_price_with_no_lean": {
+         "1": 816.0,
+         "2": 544.0,
+         "5": 272.0,
+         "10": 148.4,
+         "20": 77.7
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 328,
+        "starts": 1304,
+        "went_at_least": {
+         "1": 513,
+         "2": 312,
+         "5": 157,
+         "10": 86,
+         "20": 36
+        },
+        "a_price_with_no_lean": {
+         "1": 652.2,
+         "2": 434.8,
+         "5": 217.5,
+         "10": 118.6,
+         "20": 62.1
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 36,
+        "starts": 1596,
+        "went_at_least": {
+         "1": 906,
+         "2": 587,
+         "5": 295,
+         "10": 169,
+         "20": 87
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 292,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1304,
+         "went_at_least": {
+          "1": 735,
+          "2": 495,
+          "5": 264,
+          "10": 151,
+          "20": 77
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 617
+     }
+    },
+    "2_the_seconds_of_the_way_in": {
+     "the least third": {
+      "lows": 1632,
+      "gave_the_start": 1632,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1632,
+       "went_at_least": {
+        "1": 1037,
+        "2": 657,
+        "5": 291,
+        "10": 150,
+        "20": 80
+       },
+       "a_price_with_no_lean": {
+        "1": 816.0,
+        "2": 544.0,
+        "5": 272.0,
+        "10": 148.4,
+        "20": 77.7
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 700,
+       "starts": 932,
+       "went_at_least": {
+        "1": 335,
+        "2": 195,
+        "5": 91,
+        "10": 46,
+        "20": 24
+       },
+       "a_price_with_no_lean": {
+        "1": 466.2,
+        "2": 310.8,
+        "5": 155.5,
+        "10": 84.8,
+        "20": 44.4
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 57,
+       "starts": 1575,
+       "went_at_least": {
+        "1": 999,
+        "2": 597,
+        "5": 275,
+        "10": 140,
+        "20": 78
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 643,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 932,
+        "went_at_least": {
+         "1": 542,
+         "2": 364,
+         "5": 182,
+         "10": 96,
+         "20": 54
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1632,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1632,
+        "went_at_least": {
+         "1": 1037,
+         "2": 657,
+         "5": 291,
+         "10": 150,
+         "20": 80
+        },
+        "a_price_with_no_lean": {
+         "1": 816.0,
+         "2": 544.0,
+         "5": 272.0,
+         "10": 148.4,
+         "20": 77.7
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 700,
+        "starts": 932,
+        "went_at_least": {
+         "1": 335,
+         "2": 195,
+         "5": 91,
+         "10": 46,
+         "20": 24
+        },
+        "a_price_with_no_lean": {
+         "1": 466.2,
+         "2": 310.8,
+         "5": 155.5,
+         "10": 84.8,
+         "20": 44.4
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 57,
+        "starts": 1575,
+        "went_at_least": {
+         "1": 999,
+         "2": 597,
+         "5": 275,
+         "10": 140,
+         "20": 78
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 643,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 932,
+         "went_at_least": {
+          "1": 542,
+          "2": 364,
+          "5": 182,
+          "10": 96,
+          "20": 54
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 595
+     },
+     "the middle third": {
+      "lows": 1632,
+      "gave_the_start": 1632,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1632,
+       "went_at_least": {
+        "1": 903,
+        "2": 580,
+        "5": 297,
+        "10": 181,
+        "20": 98
+       },
+       "a_price_with_no_lean": {
+        "1": 816.0,
+        "2": 544.0,
+        "5": 272.0,
+        "10": 148.4,
+        "20": 77.7
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 611,
+       "starts": 1021,
+       "went_at_least": {
+        "1": 331,
+        "2": 200,
+        "5": 110,
+        "10": 71,
+        "20": 29
+       },
+       "a_price_with_no_lean": {
+        "1": 510.5,
+        "2": 340.3,
+        "5": 170.2,
+        "10": 92.8,
+        "20": 48.6
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 55,
+       "starts": 1577,
+       "went_at_least": {
+        "1": 869,
+        "2": 536,
+        "5": 290,
+        "10": 169,
+        "20": 97
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 556,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 1021,
+        "went_at_least": {
+         "1": 540,
+         "2": 365,
+         "5": 217,
+         "10": 133,
+         "20": 73
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1632,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1632,
+        "went_at_least": {
+         "1": 903,
+         "2": 580,
+         "5": 297,
+         "10": 181,
+         "20": 98
+        },
+        "a_price_with_no_lean": {
+         "1": 816.0,
+         "2": 544.0,
+         "5": 272.0,
+         "10": 148.4,
+         "20": 77.7
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 611,
+        "starts": 1021,
+        "went_at_least": {
+         "1": 331,
+         "2": 200,
+         "5": 110,
+         "10": 71,
+         "20": 29
+        },
+        "a_price_with_no_lean": {
+         "1": 510.5,
+         "2": 340.3,
+         "5": 170.2,
+         "10": 92.8,
+         "20": 48.6
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 55,
+        "starts": 1577,
+        "went_at_least": {
+         "1": 869,
+         "2": 536,
+         "5": 290,
+         "10": 169,
+         "20": 97
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 556,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 1021,
+         "went_at_least": {
+          "1": 540,
+          "2": 365,
+          "5": 217,
+          "10": 133,
+          "20": 73
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 729
+     },
+     "the most third": {
+      "lows": 1632,
+      "gave_the_start": 1632,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1632,
+       "went_at_least": {
+        "1": 889,
+        "2": 579,
+        "5": 279,
+        "10": 168,
+        "20": 89
+       },
+       "a_price_with_no_lean": {
+        "1": 816.0,
+        "2": 544.0,
+        "5": 272.0,
+        "10": 148.4,
+        "20": 77.7
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 660,
+       "starts": 972,
+       "went_at_least": {
+        "1": 323,
+        "2": 217,
+        "5": 110,
+        "10": 65,
+        "20": 33
+       },
+       "a_price_with_no_lean": {
+        "1": 486.0,
+        "2": 324.0,
+        "5": 162.0,
+        "10": 88.4,
+        "20": 46.3
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 75,
+       "starts": 1557,
+       "went_at_least": {
+        "1": 822,
+        "2": 540,
+        "5": 271,
+        "10": 161,
+        "20": 87
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 585,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 972,
+        "went_at_least": {
+         "1": 519,
+         "2": 366,
+         "5": 192,
+         "10": 111,
+         "20": 59
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1632,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1632,
+        "went_at_least": {
+         "1": 889,
+         "2": 579,
+         "5": 279,
+         "10": 168,
+         "20": 89
+        },
+        "a_price_with_no_lean": {
+         "1": 816.0,
+         "2": 544.0,
+         "5": 272.0,
+         "10": 148.4,
+         "20": 77.7
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 660,
+        "starts": 972,
+        "went_at_least": {
+         "1": 323,
+         "2": 217,
+         "5": 110,
+         "10": 65,
+         "20": 33
+        },
+        "a_price_with_no_lean": {
+         "1": 486.0,
+         "2": 324.0,
+         "5": 162.0,
+         "10": 88.4,
+         "20": 46.3
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 75,
+        "starts": 1557,
+        "went_at_least": {
+         "1": 822,
+         "2": 540,
+         "5": 271,
+         "10": 161,
+         "20": 87
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 585,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 972,
+         "went_at_least": {
+          "1": 519,
+          "2": 366,
+          "5": 192,
+          "10": 111,
+          "20": 59
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 743
+     }
+    },
+    "3_stacked": {
+     "both lines on the low's side and the larger size under it": {
+      "lows": 548,
+      "gave_the_start": 548,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 548,
+       "went_at_least": {
+        "1": 375,
+        "2": 256,
+        "5": 120,
+        "10": 68,
+        "20": 46
+       },
+       "a_price_with_no_lean": {
+        "1": 274.0,
+        "2": 182.7,
+        "5": 91.3,
+        "10": 49.8,
+        "20": 26.1
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 150,
+       "starts": 398,
+       "went_at_least": {
+        "1": 162,
+        "2": 98,
+        "5": 52,
+        "10": 25,
+        "20": 16
+       },
+       "a_price_with_no_lean": {
+        "1": 199.0,
+        "2": 132.7,
+        "5": 66.3,
+        "10": 36.2,
+        "20": 19.0
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 10,
+       "starts": 538,
+       "went_at_least": {
+        "1": 338,
+        "2": 222,
+        "5": 114,
+        "10": 63,
+        "20": 46
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 140,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 398,
+        "went_at_least": {
+         "1": 241,
+         "2": 165,
+         "5": 89,
+         "10": 45,
+         "20": 31
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 548,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 548,
+        "went_at_least": {
+         "1": 375,
+         "2": 256,
+         "5": 120,
+         "10": 68,
+         "20": 46
+        },
+        "a_price_with_no_lean": {
+         "1": 274.0,
+         "2": 182.7,
+         "5": 91.3,
+         "10": 49.8,
+         "20": 26.1
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 150,
+        "starts": 398,
+        "went_at_least": {
+         "1": 162,
+         "2": 98,
+         "5": 52,
+         "10": 25,
+         "20": 16
+        },
+        "a_price_with_no_lean": {
+         "1": 199.0,
+         "2": 132.7,
+         "5": 66.3,
+         "10": 36.2,
+         "20": 19.0
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 10,
+        "starts": 538,
+        "went_at_least": {
+         "1": 338,
+         "2": 222,
+         "5": 114,
+         "10": 63,
+         "20": 46
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 140,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 398,
+         "went_at_least": {
+          "1": 241,
+          "2": 165,
+          "5": 89,
+          "10": 45,
+          "20": 31
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 173
+     },
+     "both lines against the low and the larger size ahead of it": {
+      "lows": 1192,
+      "gave_the_start": 1192,
+      "never_gave_it": 0,
+      "by_the_print_with_the_print_bail": {
+       "starts": 1192,
+       "went_at_least": {
+        "1": 600,
+        "2": 362,
+        "5": 189,
+        "10": 102,
+        "20": 53
+       },
+       "a_price_with_no_lean": {
+        "1": 596.0,
+        "2": 397.3,
+        "5": 198.7,
+        "10": 108.4,
+        "20": 56.8
+       }
+      },
+      "at_the_settled_quote_with_the_quote_bail": {
+       "no_own_side_quote_at_the_start": 0,
+       "the_quote_already_stood_below_the_bail_level": 635,
+       "starts": 557,
+       "went_at_least": {
+        "1": 159,
+        "2": 93,
+        "5": 46,
+        "10": 25,
+        "20": 13
+       },
+       "a_price_with_no_lean": {
+        "1": 278.5,
+        "2": 185.7,
+        "5": 92.8,
+        "10": 50.6,
+        "20": 26.5
+       }
+      },
+      "at_the_settled_quote_with_the_print_bail": {
+       "no_event_ended_before_the_print_bail_or_no_quote": 65,
+       "starts": 1127,
+       "went_at_least": {
+        "1": 603,
+        "2": 351,
+        "5": 189,
+        "10": 96,
+        "20": 51
+       },
+       "of_them_the_quote_already_stood_below_the_bail_level": 570,
+       "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+        "starts": 557,
+        "went_at_least": {
+         "1": 275,
+         "2": 185,
+         "5": 110,
+         "10": 59,
+         "20": 33
+        }
+       }
+      },
+      "counted_once_for_each_start_print_and_bail_level": {
+       "distinct_start_prints_and_bail_levels": 1192,
+       "the_most_lows_on_one": 1,
+       "by_the_print_with_the_print_bail": {
+        "starts": 1192,
+        "went_at_least": {
+         "1": 600,
+         "2": 362,
+         "5": 189,
+         "10": 102,
+         "20": 53
+        },
+        "a_price_with_no_lean": {
+         "1": 596.0,
+         "2": 397.3,
+         "5": 198.7,
+         "10": 108.4,
+         "20": 56.8
+        }
+       },
+       "at_the_settled_quote_with_the_quote_bail": {
+        "no_own_side_quote_at_the_start": 0,
+        "the_quote_already_stood_below_the_bail_level": 635,
+        "starts": 557,
+        "went_at_least": {
+         "1": 159,
+         "2": 93,
+         "5": 46,
+         "10": 25,
+         "20": 13
+        },
+        "a_price_with_no_lean": {
+         "1": 278.5,
+         "2": 185.7,
+         "5": 92.8,
+         "10": 50.6,
+         "20": 26.5
+        }
+       },
+       "at_the_settled_quote_with_the_print_bail": {
+        "no_event_ended_before_the_print_bail_or_no_quote": 65,
+        "starts": 1127,
+        "went_at_least": {
+         "1": 603,
+         "2": 351,
+         "5": 189,
+         "10": 96,
+         "20": 51
+        },
+        "of_them_the_quote_already_stood_below_the_bail_level": 570,
+        "the_starts_whose_quote_stood_at_or_above_the_bail_level": {
+         "starts": 557,
+         "went_at_least": {
+          "1": 275,
+          "2": 185,
+          "5": 110,
+          "10": 59,
+          "20": 33
+         }
+        }
+       }
+      },
+      "went_no_further_by_the_print": 592
+     }
+    }
+   }
+  }
+ },
+ "seconds": 5.3
+}
