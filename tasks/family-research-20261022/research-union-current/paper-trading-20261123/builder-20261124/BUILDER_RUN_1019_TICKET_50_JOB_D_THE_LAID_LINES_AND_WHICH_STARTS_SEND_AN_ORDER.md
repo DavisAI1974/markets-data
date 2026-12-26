@@ -130,3 +130,98 @@ I read reviewer 1022's hand-back whole this time. The half-hour run still must n
 ### What the main session did on it (read from `date -u`: 2026-12-25T23:45:00Z)
 
 The main session made the one-line change the builder named but did not apply, itself, in the working copy `/home/user/wt/b1019` (`tests/agent_program/test_wiring_job_d_laid.py`, the assertion at line 154: `c[2] <= ...` became `c[2][1] <= ...`, the position of the place; the assertion "a close signal with no place" stays as written), and ran the file once behind the heavy lock (output `/home/user/out/main/d1-fourth.txt`). The check that failed three times, and this change, are named to the reviewer of job D.
+
+
+## Hand-back 3 (D1 to D4 committed, the size change, job A's twelve commits under it; tip `237392e`; one check red, stopped on the second-failure rule; platform commit `7cf28a1` in `/home/user/wt/p1019`)
+
+BUILDER RUN 1019, final hand-back. D1 to D4 are built and committed. The tip is NOT fully green: one check in `test_decider_carried.py` fails, and I stopped there on the second-failure rule. Do not start the half hour before reading the SIZE section, because my size change made the gzip files larger.
+
+WHERE (nothing pushed or fetched)
+- Markets: `/home/user/wt/b1019`, branch `b1019wiringD`, tip `237392e682b8307634689a9f31e4e8aa76c8e6c9`, tree clean.
+- Platform: `/home/user/wt/p1019`, branch `p1019journal`, one commit `7cf28a1ed1f281948c68856ee19d770f384cb728`.
+
+COMMITS since `1d58a5c`
+- D4 `598aff5`, D2 `ef0911d`, D3 `325a17f`, D1 `b96bcf0` (committed by you).
+- Builder 1015's eight mends (`a989247` to `201cfce`) and its four further ones (`af5ed5a`, `5702ce2`, `b6196fa`, `237392e`). No conflicts.
+- `fa9b7d4`: size (S1 to S3), D-d, D-e, D-f, item 4, E-a and E-b. This is one commit, not one a point.
+- `a818d0c`: `gate_last` initialised where a bare driver starts.
+
+THE ONE FAILURE
+`test_ad_a_signal_row_with_no_place_on_the_tape_is_refused` (test_decider_carried.py:548, builder 1015's).
+- First run: it was among 15 failures, `'Driver' object has no attribute 'gate_last'`. That was my fault, fixed in `a818d0c`.
+- Second run: `signal_log[-1]` is `(row, (1696199400005347961, 7438))`, and the check expects `(row, None)`.
+- Cause: E-b and this check contradict each other. The check builds "no tick in hand and none before it" after real ticks, and E-b now gives that row the last gate tick. The refusal can only fire for a row before any tick.
+- Untried fix, in 1015's check: hand the placeless row to a driver that has seen no tick, then assert the refusal.
+
+FINAL CHECKS on `237392e`, outputs `/home/user/out/b1019/{new,base}-*.txt`
+"new" is the platform at `/home/user/wt/p1019`; "base" is the unchanged `/home/user/wt/b423-platform`.
+| check | new | peak MB | base | peak MB |
+|---|---|---|---|---|
+| wiring_job_d | 14 passed | 4219 | 14 passed | 4227 |
+| wiring_job_d_laid | 5 passed | 3829 | - | - |
+| row_feed_run | 32 passed, 1 skipped | 4162 | 32 passed, 1 skipped | 4113 |
+| closing_options | 34 passed | 4477 | 34 passed | 4443 |
+| decider_carried | **1 failed, 20 passed** | 4315 | - | - |
+| gate_on_rows | 16 passed | 474 | 16 passed | 482 |
+| feed_rows | 50 passed, 11 skipped | 3942 | - | - |
+| paced_gate | 7 passed | 259 | - | - |
+| signal_packet_state_hash | 3 passed | 289 | 3 passed | not copied |
+| no_figure_cuts_..._graph_tools | 3 passed | 46 | - | - |
+| closing_pieces_register_claims | 7 passed | 1714 | - | - |
+| row_feed_seat | 17 passed | 390 | - | - |
+| cl_rules_files | 12 passed | 471 | - | - |
+
+Platform's own checks (answers, follower, ledger, page_lines, session_source, decider_call_exit): 107 passed, 9 skipped, 1 failed. The unchanged platform gives the same, and the failure is a missing `MARKETS_DATA_TOKEN`. Not run: causal_gate, cl_observations, cx_observations, replay, viewer, workflow. `test_decider.py` and `test_research_steps.py` were not run.
+
+WHAT THE SIZE CHANGE DOES
+- Each hold entry carries `name`, `says`, `disposition`, `reason`, `reading`, `read: []` and `text`, the sha256 of its fixed text. The platform's refusal keys are all kept.
+- Label, columns read, kind and picking words are written once a run in `option-texts.jsonl.gz`.
+- The driver's ticks, signals, holds, starts, laid, open-at-end and differences files are written gzip as made. `afterwards.jsonl` and the headers stay plain.
+- `Driver.rows` keeps only signal, paper order and fill rows. `after_stretch` streams the journal.
+- Readers are `read_record`, `read_events` and `iter_events` in `row_deciders.py`. Other Markets tools that take `--journal events.jsonl` need it unpacked.
+- The platform writes the journal gzip only when asked (`gzip_journal`). The receipt keeps the unpacked digest under `events.jsonl`, `replay_comparison` and `restore_view` read both forms, and publication refuses a gzip journal. The run program asks for gzip unless publishing.
+
+SIZE, measured on the 50-row check (248 hold calls)
+| per hold call, bytes | raw before | raw after | gzip on disk before | gzip on disk after |
+|---|---|---|---|---|
+| journal (file / 248) | 52,600 | 39,781 | 1,780 | **5,960** |
+| holds (file / 248) | 46,400 | 32,381 | 3,310 | **6,340** |
+
+- **Raw went down and gzip went UP.** A 64-character sha per entry (about 150 a call) does not compress once a record is longer than gzip's 32 KB window.
+- The same holds records joined with compact separators compress to about 1,560 bytes a call, so record length against the window matters.
+- Untried fix: a short id per text (the sha kept in the texts file) and compact separators.
+- Tick line: 1,247 raw, 68 gzip (7,009 lines, warm rows included). My earlier "195 KB a tick" was a wrong division.
+- Whole files (raw, gzip): events 10,212,464 / 1,477,609; holds 8,402,504 / 1,572,108; ticks 9,761,015 / 495,762; option-texts 50,539 / 8,527.
+
+MEMORY AND TIME
+- Peak RSS was 3.9 GB on 50 rows. Growth over the half hour was not measured.
+- Mean wall time a tick was 13 to 22 ms across runs, against 6.6 ms before. The machine was shared, and I did not isolate the cause. A likely one is gzip plus `slim` serialising each fixed text at every call.
+- Time a hold call was not measured; the "decider ns a hold call" line in the output is only the program's ask time.
+- Job A's opening records are **not released**: 200 open signals keep 281 ticks, 16.0 MB at the end of the half hour. After a close or skip, a manager's trade `<id>/<manager>` can still read its parent's opening while the engine's idea is open, so the venue's position does not show that nothing will read it.
+
+COUNT FOR PLANNING (from laid lines and stored lines, NOT a run)
+- With every rule sending orders: 217 starts, being 200 rule starts on the engine-alone walk plus CL01 and CL02's 17 stored.
+- Trade-ticks under `picking_exit_state_alone`: 117,710 (107,159 walk, 83 starts open at the end, most open at once 93; plus 10,551 for CL01/CL02).
+- At the measured gzip bytes that is about 1.45 GB for journal plus holds, and about 8.5 GB raw. Free disk is 19 GB.
+
+THE OTHER ITEMS
+- D-b and E-d: laid trades call no picking and read exits only after the origin, and their exit-state ends match the stored ones. No code.
+- D-d, D-e, D-f: header `notes`, and each order trade open at the end has its own line with no result figure.
+- Item 4: `afterwards.jsonl` names the program that ran; checked.
+- E-a: every difference is written to `differences.jsonl.gz`, checked with the comparison forced to differ.
+- E-c: in, via your cherry-pick. I did not count the CX11 to CX14 closes.
+- A row with no place: no check run raised, apart from the constructed one.
+- Item 5, from the code only (50 rows cannot reach those starts):
+  - CL01 and CL02 are armed by the platform session, so in a paper run they are laid and send orders. Their absence is the check's walk only.
+  - The CX differences (6 stored only, 6 laid only) WILL be in a run, because the session clears open ideas at every warming row. The session's starts are what a decider gets when it starts at the stretch; the stored table assumes ideas carried from earlier in the trade day.
+  - **These counts are not written into the run's header**; that part of item 5 is not done.
+- `run.origin_tick` (cited as `row_deciders.py:314`) is now at line 759.
+- The claim for `decider_take_where_readable` is still unregistered.
+
+COMMAND FOR THE SHORT RUN (not to be started by me)
+```
+python3 -m tools.decider.paper_from_rows --rows /home/user/out/rows/20231002 --platform /home/user/wt/p1019 --data <markets-data checkout> --trade-day 2023-10-02 --from-ns 1696199400000000000 --to-ns 1696201200000000000 --expect-rows 2271 --plan ngx3-12be6ea6e40347def5f574b1c2f36093bba99200-decidercall.json --go <go file> --first 50 --program decider_take_where_readable --picking picking_exit_state_alone
+```
+For one named exit use `--picking picking_one_named_exit --picked-exit "<name>"`.
+
+Tool calls: 175 before this one (Bash 148, Read 17, Grep 3, Write 3, Edit 2, two earlier hand-backs), against 300. Tokens and wall clock not measured. The environment notes mid-run named other working folders; I ignored them.
