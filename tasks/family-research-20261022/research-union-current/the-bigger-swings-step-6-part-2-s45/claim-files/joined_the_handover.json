@@ -1,7 +1,7 @@
 {
  "claim_key": "bigger-swings:step6:joined:the_handover",
  "hypothesis": "A trade has two lives: before the dipole has come over only a break of its level with the sellers back says it will not go on; once the dipole has come over, only the 20-second line turning back against it says the move is over.",
- "exact_claim": "The joined way out J2 of the page (the architect's C2) closes by bail 2, with bail 3 behind it, until the first tick at or after the origin at which the dipole is with the trade, and from that tick on by the exit state only. It differs from J1 only on the trades J1 closes by a bail AFTER the dipole had come over. In each of the six cells (each research trade day and each way its own) and for each start and bail level its own (S1; S2; S3 under the low; S3 under the higher low; S4), the kinds never added together: on those trades, J2's close stands with the own-side quote ABOVE J1's close on more trades than below it (those J2 leaves open at the end of the trade day, the unchanged and those without a quote are written beside and counted as neither).",
+ "exact_claim": "The joined way out J2 of the page (the architect's C2) closes by bail 2, with bail 3 behind it, until the first tick at or after the origin at which the dipole is with the trade, and from that tick on by the exit state only. It differs from J1 only on the trades J1 closes by a bail AT OR AFTER the tick the dipole came over (bail 3 can speak at that very tick; bail 2 cannot). In each of the six cells (each research trade day and each way its own) and for each start and bail level its own (S1; S2; S3 under the low; S3 under the higher low; S4), the kinds never added together: on those trades, J2's close stands with the own-side quote ABOVE J1's close on more trades than below it (those J2 leaves open at the end of the trade day, the unchanged and those without a quote are written beside and counted as neither).",
  "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
  "mechanism": "Once the last 60 seconds have been the buyers', the trade has been carried by a move of its own; a later break of the old level with the dipole fallen back is then more often a dip inside that move than its end, and the line turning against with the dipole with it is the reading that the move is over.",
  "alternatives": [
@@ -12,7 +12,7 @@
  ],
  "falsifiers": [
   {
-   "observation": "in a cell, for a start and bail level, on the trades J1 closes by a bail after the dipole had come over, J2's close stands with the own-side quote above J1's close on no more trades than below it",
+   "observation": "in a cell, for a start and bail level, on the trades J1 closes by a bail at or after the tick the dipole came over, J2's close stands with the own-side quote above J1's close on no more trades than below it",
    "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, each way out's first close found as if no other existed, read cell by cell and start by start with no total across cells or kinds; then the laid lines of a paper run (on Greg's go)"
   },
   {
@@ -22,8 +22,8 @@
  ],
  "artifact_repo": "markets-data",
  "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
- "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
- "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
+ "code_commit": "acd5f29934da76aa91c8bfafa7dd48de3caf1ba3",
+ "artifact_sha256": "556c2061f6862b344d760239a3278a7423fce196f9aa237fc2d0b74c9b1de4da",
  "data_manifest_hashes": {
   "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
  },

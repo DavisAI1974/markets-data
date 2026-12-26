@@ -1,6 +1,6 @@
-"""The claim files of step 6, part 2 (forty-fifth session), SECOND WRITING, after reviewer run 1048's read and the architect's addendum 1:
+"""The claim files of step 6, part 2 (forty-fifth session), THIRD WRITING, after reviewer run 1048's read, the architect's addendum 1 and reviewer run 1049's read of the mend:
 written before any joined result exists. Each quote is looked up in its file and must stand, whole, on one line; the line number is taken
-from the file. The first writing is markets-data 5764f94a (thirteen files); these replace them (fourteen)."""
+from the file. The first writing is markets-data 5764f94a (thirteen files), the second 92b4630e (fourteen); these replace them (fourteen)."""
 import json, os, sys, glob
 D = "/home/user/markets-data"
 U = "tasks/family-research-20261022/research-union-current"
@@ -32,7 +32,9 @@ JOIN = ("the join table of step 6, part 2 (afterwards/swing-trades/ of each rese
         "cells or kinds; then the laid lines of a paper run (on Greg's go)")
 RIDES = ("the record of the holds and the ride exit of step 6, part 2 (section 6 of the page): the stored table of step 4 (afterwards/swing-rides/) joined to "
          "step 3's line of the same print for the two lines' sides, once for each swing and print, counted by a checked program after this claim was "
-         "committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest)")
+         "committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest). "
+         "THE RECORD HOLDS the prints at a new price (a price other than the print before) inside a swing's life (from its low to the print before the low "
+         "breaks); it is a record of rides, not of trades")
 KNOWN = dict(observation="the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
              record="the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py")
 NOT_SEEN = ("NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on "
@@ -42,7 +44,8 @@ NOT_SEEN = ("NOT seen by anyone when this claim was committed: what came of a tr
 NET = "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads"
 GAP = ("what reads as price going on is the print crossing the gap (a low prints at the bid and a rise at the ask) with the quote unmoved: "
        "nothing stood at the settled quote")
-CLOCK = "the clock: later in the trade day price goes less far, so a start's record follows the time of the trade day and not what the start reads"
+CLOCK = ("the clock: later in the trade day price goes less far, so a start's record follows the time of the trade day and not what the start reads; and the "
+         "tape's speed (the architect's addendum 1, C6): on a slow tape the two lines move little and J1 speaks late, so the record follows how fast the tape was")
 DIST = ("distance: a trade the exit state alone would close above its origin mostly stood further from its level, so any close at that level sorts the two "
         "groups by distance alone and not by what the bail reads")
 SPEED = ("the tape's speed (the architect's addendum 1, C6): a line strongly against tends to come on a slow tape, and a slow stretch lasts longer by the "
@@ -116,7 +119,7 @@ claim("start:back",
       "The start S4 of the page says up at the first print back at or above a low after its first break; the trade begins at that print's origin with its bail level at "
       f"the deepest print of the stay below. UNDER J1 (his rule or the exit state, whichever speaks first), {CELLS}, counted once for each distinct start, more of these "
       f"starts are closed with the own-side quote above its place at the origin than below it. {GROUPS}",
-      "Price printed under the low and came back to it: the break was sold and then bought through, so those who sold the break stand wrong-sided at the low and the stay's "
+      "Price printed under the low and came back to it: the break was sold and then bought through, so those who sold the break hold a sale under where price now trades and the stay's "
       "deepest print is where the buyers were found. The dip itself sets the room: the bail is under that deepest print.",
       ["almost every low breaks later in the trade day and nearly every low gives this start, so it is close to every low taken later: its record is the tape's own two-way "
        "movement and no reading of a turn", NET, CLOCK,
@@ -144,7 +147,8 @@ claim("bail:print_below_the_level",
        "at a new price the bail is one step from the entry on most lines, so it closes every one-step dip: what it reads is the tape's one-step bounce, not a broken level"],
       [dict(observation=tells_not("B1"), record=JOIN)],
       "Seen on the three research trade days before this claim was written (entries BS-05 and BS-06): where this bail closes, how far price had gone before it and how "
-      "far it went on after; that it mostly closes one step under the entry at a new price and on some lines two steps or more.",
+      "far it went on after; that it mostly closes one step under the entry at a new price and on some lines two steps or more; and that it closes the lines that then "
+      "went on as readily as the others.",
       [BS05, cite(GAME, "BAIL 1, the low breaks: price trades below the low. The tightest; the one most likely to be shaken out by a small dip.", "the main session, his rule of 2026-12-26")])
 claim("bail:quote_below_the_level",
       "The level is gone for a trade when the own-side quote stands below it after a whole exchange event, not when one print crosses it.",
@@ -172,7 +176,8 @@ claim("bail:the_level_breaks_and_the_sellers_are_back",
        "the side of the two lines at the break does not sort what came next (entry BS-05 (9)): the wait reads the lines' lag behind price, not the market", SPEED],
       [dict(observation=tells_not("B2"), record=JOIN)],
       "Seen on the three research trade days before this claim was written (entry BS-05): where this bail fires by the clock, that where it waited it mostly closed at "
-      "bail 1's price or lower, and that the side of the two lines at the break did not sort what came.",
+      "bail 1's price or lower, that the side of the two lines at the break did not sort what came, and that where price then went on 5 steps or more bail 2 had "
+      "mostly already fired (and had mostly fired where it went on 0 to 4 steps as well).",
       [BS05, cite(GAME, "BAIL 2, the low breaks AND the sellers are back: price below the low while the 20-second line is on the sellers' side and the dipole has not come over.", "the main session, his rule of 2026-12-26"),
        cite(DEC, "Go with your recommendations on all three", "Greg")])
 claim("bail:a_second_lower_low",
@@ -193,20 +198,23 @@ claim("bail:a_second_lower_low",
 BS04 = cite(ONE, "WHILE BOTH LINES STILL STAND AGAINST THE RIDE IS SELDOM THE PEAK", "the main session")
 THREE = ("Three things can follow such a print, each its own group: a new high of the ride came; the low broke first; neither by the trade day's end (written beside, "
          "counted as neither).")
+IN_THE_RECORD = ("THE CLAIM IS ABOUT THE PRINTS OF THE RECORD: the prints at a new price inside a swing's life, EVERY such print below the ride's high so far (the higher "
+                 "prints among them; the first look counted the lower prints only, and that count is written beside).")
 claim("exit:ride_back_more_than_half_with_both_lines_against",
       "On a way back inside a ride, price nearer its valley than its high with both lines against the trade is the ride being over, not a dip inside it.",
       "The way out X2 of the page says close at a print below the trade's highest print, where that highest print stands above the valley, both lines are against the "
-      f"trade and the print is nearer the valley than the highest print. {THREE} {CELLS[0].upper() + CELLS[1:]}, once for each swing and print: of the prints at which "
-      "it says close, those followed by a new high of the ride are FEWER than those where the low broke first.",
+      f"trade and the print is nearer the valley than the highest print. {IN_THE_RECORD} Where it speaks at a print at the same price as the print before, or below the "
+      f"valley, is on the trades' own lines and is NOT in this claim. {THREE} {CELLS[0].upper() + CELLS[1:]}, once for each swing and print: of the prints of the "
+      "record at which it says close, those followed by a new high of the ride are FEWER than those where the low broke first.",
       "A dip inside a ride gives back the smaller part of the way up while the last 20 seconds stay the buyers'; once the sellers have both the 20 and the 60 seconds and "
       "price has given back more than half, the leader has changed and the high so far is the peak more often than not.",
       ["back more than half is nearer the low, so part of what it reads is the distance itself and not the market", NET, SPEED, NESTED,
        "the first look it comes from was a scratch count by distinct print on swings of 5 steps or more known only afterwards: on every swing, known at the tick, the lean may not be there"],
-      [dict(observation="in a cell, once for each swing and print, of the prints at which this way out says close, those followed by a new high of the ride are as many as, "
+      [dict(observation="in a cell, once for each swing and print, of the prints of the record at which this way out says close, those followed by a new high of the ride are as many as, "
                         "or more than, those where the low broke first", record=RIDES)],
       "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script on swings of 5 steps or more, each print once, not "
-      "yet made again by a checked program): on a way back more than half with both lines against, a new high was still to come on 21 to 30 in 100, against 42 to 60 "
-      "in 100 where both lines were with the ride.",
+      "yet made again by a checked program; LOWER PRINTS ONLY): on a way back more than half with both lines against, a new high was still to come on 21 to 30 in 100, "
+      "against 42 to 60 in 100 where both lines were with the ride.",
       [BS04, cite(ONE, "on a way back, both lines against the trade and price back more than half of the way up", "the main session")])
 claim("exit:the_guard_moves_up",
       "A ride is a run of higher lows; the first print under the last dip's low is the ride's own flip, read from price alone.",
@@ -228,7 +236,8 @@ claim("hold:a_new_high_with_both_lines_against",
       "A new high of the ride made while both lines still stand against the trade is a young ride, not its peak.",
       "The hold H1 of the page says stay at a print above the trade's highest print at which both lines are against the trade. "
       f"{CELLS[0].upper() + CELLS[1:]}, once for each swing and print: of the new highs of a ride at which both lines are against it, a SMALLER part were the peak "
-      "(the last new high of that swing) than of the new highs at which both lines are with it.",
+      "(the table's own peak: the last new high of that swing, and for a swing whose low never broke the furthest by the trade day's end; the count with those swings "
+      "apart is written beside) than of the new highs at which both lines are with it.",
       "The two lines look back 20 and 60 seconds; at a new high with both still on the sellers' side the buying is newer than either line can show, so the ride has only "
       "begun. It is the hold state of H-03 and H-07 seen from price's own swings.",
       ["it is the ride's age under another name: early new highs are seldom the peak whatever the lines say", NET, SPEED, NESTED],
@@ -241,20 +250,22 @@ claim("hold:a_new_high_with_both_lines_against",
 claim("hold:a_way_back_with_the_line_with_the_trade_and_back_half_or_less",
       "A way back that gives up half or less of the way up while the last 20 seconds are still the buyers' is a dip inside the ride.",
       "The hold H2 of the page says stay at a print below the trade's highest print, where that highest print stands above the valley, the 20-second line is with the "
-      f"trade and the print is no nearer the valley than the highest print. {THREE} {CELLS[0].upper() + CELLS[1:]}, once for each swing and print: of the prints at "
+      f"trade and the print is no nearer the valley than the highest print. {IN_THE_RECORD} Where it speaks at a print at the same price as the print before is on the "
+      f"trades' own lines and is NOT in this claim. {THREE} {CELLS[0].upper() + CELLS[1:]}, once for each swing and print: of the prints of the record at "
       "which it says stay, those followed by a new high of the ride are MORE than those where the low broke first.",
       "A dip that the buyers of the last 20 seconds still lead, and that has given back the smaller part of the way up, is profit being taken inside a move that still has its leader.",
       ["half or less of the way up is far from the low, so part of what it reads is the distance itself: a new high is nearer than the valley", NET, SPEED, NESTED],
-      [dict(observation="in a cell, once for each swing and print, of the prints at which this hold says stay, those followed by a new high of the ride are no more than "
+      [dict(observation="in a cell, once for each swing and print, of the prints of the record at which this hold says stay, those followed by a new high of the ride are no more than "
                         "those where the low broke first", record=RIDES)],
       "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script on swings of 5 steps or more, each print once, not "
-      "yet made again by a checked program): on a way back half or less, a new high was still to come on 58 to 81 in 100 in every one of the 24 stacked cells; this "
+      "yet made again by a checked program; LOWER PRINTS ONLY): on a way back half or less, a new high was still to come on 58 to 81 in 100 in every one of the 24 stacked cells; this "
       "hold's own state (the 20-second line with, back half or less, whatever the dipole) was not printed as a cell of its own.",
       [BS04, cite(ONE, "ON THE WAY BACK, A NEW HIGH IS STILL TO COME MORE OFTEN WHERE THE 20-SECOND LINE IS STILL WITH THE", "the main session")])
 
 # ---------------- the joined ways out
 claim("joined:his_rule_or_the_exit_state",
-      "His rule and the exit state read the same two lines from two sides, so joined they leave no state of the lines in which a trade under its level has no way out.",
+      "His rule and the exit state read the same two lines from two sides, so joined they leave a trade under its level open only while the 20-second line is not against "
+      "it, with bail 3 behind.",
       "The joined way out J1 of the page closes a trade at whichever of bail 2, bail 3 and the exit state (X1) speaks first; bail 2 and the exit state can never speak at "
       f"one tick. {CELLS[0].upper() + CELLS[1:]} and {EACH}: of the trades J1 closes BY THE EXIT STATE, more are closed with the own-side quote above its place at the "
       f"origin than below it. {GROUPS}",
@@ -276,14 +287,15 @@ claim("joined:the_handover",
       "A trade has two lives: before the dipole has come over only a break of its level with the sellers back says it will not go on; once the dipole has come over, "
       "only the 20-second line turning back against it says the move is over.",
       "The joined way out J2 of the page (the architect's C2) closes by bail 2, with bail 3 behind it, until the first tick at or after the origin at which the dipole is "
-      "with the trade, and from that tick on by the exit state only. It differs from J1 only on the trades J1 closes by a bail AFTER the dipole had come over. "
+      "with the trade, and from that tick on by the exit state only. It differs from J1 only on the trades J1 closes by a bail AT OR AFTER the tick the dipole came "
+      "over (bail 3 can speak at that very tick; bail 2 cannot). "
       f"{CELLS[0].upper() + CELLS[1:]} and {EACH}: on those trades, J2's close stands with the own-side quote ABOVE J1's close on more trades than below it (those J2 "
       "leaves open at the end of the trade day, the unchanged and those without a quote are written beside and counted as neither).",
       "Once the last 60 seconds have been the buyers', the trade has been carried by a move of its own; a later break of the old level with the dipole fallen back is then "
       "more often a dip inside that move than its end, and the line turning against with the dipole with it is the reading that the move is over.",
       ["after the dipole has come over and fallen back, the exit state needs it to come over AGAIN before it can speak: J2 then waits on a line that may never come back, and holds a trade down a break that goes on",
        "the trades on which the two differ are few and are all trades that broke their level after going on: what J2 gains or gives up there is the size of that one break", NET, SPEED],
-      [dict(observation="in a cell, for a start and bail level, on the trades J1 closes by a bail after the dipole had come over, J2's close stands with the own-side quote "
+      [dict(observation="in a cell, for a start and bail level, on the trades J1 closes by a bail at or after the tick the dipole came over, J2's close stands with the own-side quote "
                         "above J1's close on no more trades than below it", record=JOIN)],
       "Seen before this claim was written: the exit state (entries X-04 and PT-01) and bail 2 and bail 3 (entry BS-05), each alone. The handover has been counted by no one; "
       "the architect's page names it as his option C2 and gives no count of it in the lines read.",

@@ -1,7 +1,7 @@
 {
  "claim_key": "bigger-swings:step6:hold:a_new_high_with_both_lines_against",
  "hypothesis": "A new high of the ride made while both lines still stand against the trade is a young ride, not its peak.",
- "exact_claim": "The hold H1 of the page says stay at a print above the trade's highest print at which both lines are against the trade. In each of the six cells (each research trade day and each way its own), once for each swing and print: of the new highs of a ride at which both lines are against it, a SMALLER part were the peak (the last new high of that swing) than of the new highs at which both lines are with it.",
+ "exact_claim": "The hold H1 of the page says stay at a print above the trade's highest print at which both lines are against the trade. In each of the six cells (each research trade day and each way its own), once for each swing and print: of the new highs of a ride at which both lines are against it, a SMALLER part were the peak (the table's own peak: the last new high of that swing, and for a swing whose low never broke the furthest by the trade day's end; the count with those swings apart is written beside) than of the new highs at which both lines are with it.",
  "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
  "mechanism": "The two lines look back 20 and 60 seconds; at a new high with both still on the sellers' side the buying is newer than either line can show, so the ride has only begun. It is the hold state of H-03 and H-07 seen from price's own swings.",
  "alternatives": [
@@ -13,7 +13,7 @@
  "falsifiers": [
   {
    "observation": "in a cell, once for each swing and print, the new highs of a ride at which both lines are against it were the peak on as large a part, or a larger part, as the new highs at which both lines are with it",
-   "record": "the record of the holds and the ride exit of step 6, part 2 (section 6 of the page): the stored table of step 4 (afterwards/swing-rides/) joined to step 3's line of the same print for the two lines' sides, once for each swing and print, counted by a checked program after this claim was committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest)"
+   "record": "the record of the holds and the ride exit of step 6, part 2 (section 6 of the page): the stored table of step 4 (afterwards/swing-rides/) joined to step 3's line of the same print for the two lines' sides, once for each swing and print, counted by a checked program after this claim was committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest). THE RECORD HOLDS the prints at a new price (a price other than the print before) inside a swing's life (from its low to the print before the low breaks); it is a record of rides, not of trades"
   },
   {
    "observation": "the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
@@ -22,8 +22,8 @@
  ],
  "artifact_repo": "markets-data",
  "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
- "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
- "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
+ "code_commit": "acd5f29934da76aa91c8bfafa7dd48de3caf1ba3",
+ "artifact_sha256": "556c2061f6862b344d760239a3278a7423fce196f9aa237fc2d0b74c9b1de4da",
  "data_manifest_hashes": {
   "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
  },

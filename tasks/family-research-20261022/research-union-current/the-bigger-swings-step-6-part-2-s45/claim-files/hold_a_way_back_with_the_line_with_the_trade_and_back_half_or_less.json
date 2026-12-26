@@ -1,7 +1,7 @@
 {
  "claim_key": "bigger-swings:step6:hold:a_way_back_with_the_line_with_the_trade_and_back_half_or_less",
  "hypothesis": "A way back that gives up half or less of the way up while the last 20 seconds are still the buyers' is a dip inside the ride.",
- "exact_claim": "The hold H2 of the page says stay at a print below the trade's highest print, where that highest print stands above the valley, the 20-second line is with the trade and the print is no nearer the valley than the highest print. Three things can follow such a print, each its own group: a new high of the ride came; the low broke first; neither by the trade day's end (written beside, counted as neither). In each of the six cells (each research trade day and each way its own), once for each swing and print: of the prints at which it says stay, those followed by a new high of the ride are MORE than those where the low broke first.",
+ "exact_claim": "The hold H2 of the page says stay at a print below the trade's highest print, where that highest print stands above the valley, the 20-second line is with the trade and the print is no nearer the valley than the highest print. THE CLAIM IS ABOUT THE PRINTS OF THE RECORD: the prints at a new price inside a swing's life, EVERY such print below the ride's high so far (the higher prints among them; the first look counted the lower prints only, and that count is written beside). Where it speaks at a print at the same price as the print before is on the trades' own lines and is NOT in this claim. Three things can follow such a print, each its own group: a new high of the ride came; the low broke first; neither by the trade day's end (written beside, counted as neither). In each of the six cells (each research trade day and each way its own), once for each swing and print: of the prints of the record at which it says stay, those followed by a new high of the ride are MORE than those where the low broke first.",
  "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells), each kind of start and bail level its own; a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
  "mechanism": "A dip that the buyers of the last 20 seconds still lead, and that has given back the smaller part of the way up, is profit being taken inside a move that still has its leader.",
  "alternatives": [
@@ -12,8 +12,8 @@
  ],
  "falsifiers": [
   {
-   "observation": "in a cell, once for each swing and print, of the prints at which this hold says stay, those followed by a new high of the ride are no more than those where the low broke first",
-   "record": "the record of the holds and the ride exit of step 6, part 2 (section 6 of the page): the stored table of step 4 (afterwards/swing-rides/) joined to step 3's line of the same print for the two lines' sides, once for each swing and print, counted by a checked program after this claim was committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest)"
+   "observation": "in a cell, once for each swing and print, of the prints of the record at which this hold says stay, those followed by a new high of the ride are no more than those where the low broke first",
+   "record": "the record of the holds and the ride exit of step 6, part 2 (section 6 of the page): the stored table of step 4 (afterwards/swing-rides/) joined to step 3's line of the same print for the two lines' sides, once for each swing and print, counted by a checked program after this claim was committed, read cell by cell; beside it the first look's own unit (swings of 5 steps or more, each print once for the swing whose low is nearest). THE RECORD HOLDS the prints at a new price (a price other than the print before) inside a swing's life (from its low to the print before the low breaks); it is a record of rides, not of trades"
   },
   {
    "observation": "the option names a column known only afterwards, or speaks at a tick from a value received after it (a check of the program, not of the market)",
@@ -22,14 +22,14 @@
  ],
  "artifact_repo": "markets-data",
  "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
- "code_commit": "ada92f6b6c90966dde7ae9ec26bd25ebb67b7818",
- "artifact_sha256": "328ba7888477a6844be95b5d7ac1e80541c386c84477df7da2c442108315d63d",
+ "code_commit": "acd5f29934da76aa91c8bfafa7dd48de3caf1ba3",
+ "artifact_sha256": "556c2061f6862b344d760239a3278a7423fce196f9aa237fc2d0b74c9b1de4da",
  "data_manifest_hashes": {
   "none": "no stored data file is read by the claim itself; the table that will hold its first record was not made when the claim was committed"
  },
  "outcome_visibility": {
   "outcome_seen": true,
-  "what": "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script on swings of 5 steps or more, each print once, not yet made again by a checked program): on a way back half or less, a new high was still to come on 58 to 81 in 100 in every one of the 24 stacked cells; this hold's own state (the 20-second line with, back half or less, whatever the dipole) was not printed as a cell of its own. NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade days for his first page and for addendum 1 before anything was registered."
+  "what": "Seen on the three research trade days before this claim was written (entry BS-04, a first look by a scratch script on swings of 5 steps or more, each print once, not yet made again by a checked program; LOWER PRINTS ONLY): on a way back half or less, a new high was still to come on 58 to 81 in 100 in every one of the 24 stacked cells; this hold's own state (the 20-second line with, back half or less, whatever the dipole) was not printed as a cell of its own. NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade days for his first page and for addendum 1 before anything was registered."
  },
  "inference": false,
  "rests_on": [
