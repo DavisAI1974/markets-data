@@ -1,9 +1,24 @@
-# The fitting: its two tables, its stacks and their claims, said exactly (forty-sixth session, 2026-12-26; first writing)
+# The fitting: its two tables, its stacks and their claims, said exactly (forty-sixth session, 2026-12-26; SECOND WRITING)
 
 WHAT THIS PAGE IS. The design `THE_FITTING_DESIGN_20261226.md` (beside this file) as Greg took it ("Yes to all three, you have my go and I'll raise your
 thinking"), with every new column, every stack and every count said exactly enough to be built ONE way only, and with each stack's claim. IT IS WRITTEN AND
-COMMITTED BEFORE ANY TABLE OF THE FITTING EXISTS: when this page is committed no table that lays a call of a line, a reading of the look-ahead, a count of
-flips or a hold beside what came of a start has been made by us, on any trade day. Nothing here is a result. Results stay in `ALL_RESEARCH_IN_ONE_PLACE.md`.
+COMMITTED BEFORE ANY TABLE OF THE FITTING EXISTS: when this writing is committed no table that lays a call of a line, a reading of the look-ahead, a count of
+flips or a hold beside what came of a start has been made by us, on any trade day (a first draft of the program exists on the machine and has never been
+run). Nothing here is a result. Results stay in `ALL_RESEARCH_IN_ONE_PLACE.md`.
+
+WHAT CHANGED IN THE SECOND WRITING, AND WHY. (a) REVIEWER RUN 1056 read the first writing (markets-data `54c90eff`) before anything was built and handed
+back sixteen things that had to be mended (its hand-back word for word: `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1056_THE_FITTINGS_EXACT_PAGE_
+BEFORE_ANYTHING_IS_BUILT.md`; its marks M1 to M16 are named below where each is taken). Each is taken. The four that would have changed what the counts
+say: what a flip is (M1: a line that came over through zero is a flip too); a claim whose own grouping had already decided its result (M14: what came is
+read from the later tick, not from the origin); a slid count that was not a fair twin (M13); stacks with more member sets than can be laid (M12). Where
+this page does not take the reviewer's own words it says so: `later_extreme_so_far` is read over the prints BEFORE the start print, as the join table's
+own readings of the trade day so far are, and each extreme at its LAST print at that price (the latest time price stood there). (b) FIVE THINGS OF THE
+DESIGN the first writing did not carry are carried: the swing under way (its form known at the tick), which starts a call's low gave, the first flip of
+the trade day as a reading on every start, the flip with no start standing, and "since when" as a member of a stack. (c) THE ARCHITECT'S ADDENDUM 5
+(kept in `architect-options-20261226/`, read whole as options; his figures are his own and none is entered; none of his programs was run) and Greg's
+word on it ("Desktop did some work for you. His stack did worse than the count so you may need to tweak his stuff a little") add three pieces: THE COUNT
+TURNING as a way out (his F15 and F16), price against the trade day's first print (his A13), and the next call after bail 2 (his A14); and one stack,
+S10.
 
 HIS THREE CHOICES, TAKEN: (1) no size of "big" is chosen: the count of flips so far is carried at every tenth of standing and weighted by standing; (2) the
 architect's readings are made again by our own checked program from our stored files, and no figure of his is entered or used; (3) the first second after
@@ -13,20 +28,24 @@ HOW IT IS READ (his words): there is no right or wrong, only why and how; a coun
 is dropped, ranked, eliminated or discounted for being only part of the picture; "this isn't a contest or a this or that thing, it's a this and that thing";
 everything is there for the deciders to select from; anything that goes further is better. EVERY PIECE AND EVERY STACK BELOW IS AN OPTION with its counts as
 its record, never a gate. PROVISIONAL AND GROSS: no fee, fill, slippage or other cost is in any figure and no fill is assumed. Each trade day and each way
-its own (2023-10-02 | 2023-10-03 | 2023-10-17; six cells); trade day 2023-10-18 is refused before anything of it is read. No fixed count of ticks, trades or
-seconds is a start, a hold or an exit (the 20 and the 60 seconds are the two lines' own formulas; the 300 seconds is the flow's own span, under its own
-name). No mid price is used: price is the print, the settled best bid and the settled best ask, each its own.
+its own (2023-10-02 | 2023-10-03 | 2023-10-17; six cells); trade day 2023-10-18 is refused before anything of it is read; nothing of trade day 2023-10-16
+is read. No fixed count of ticks, trades or seconds is a start, a hold or an exit (the 20 and the 60 seconds are the two lines' own formulas; the 300
+seconds is the flow's own span, under its own name). No mid price is used: price is the print, the settled best bid and the settled best ask, each its own.
 
 WHAT HAS ALREADY BEEN SEEN, SAID ONCE FOR ALL OF IT. Everything of entries BS-01 to BS-07 and D-08 (the join table's counts of BS-07 (2) to (6) among
-them). The architect looked at all three research trade days many times, with the dipole's calls, the size of the push that ended, the first going back
-and the count of flips (his addenda 2 to 4; his figures cross the quote or stand at a middle price and are not ours), and the main session read his pages
-and all 309 of his pictures. So for these three trade days NOTHING BELOW IS REGISTERED BEFORE IT WAS SEEN IN SOME FORM. What has not been seen by anyone
-when this page is committed: the calls of our own stored lines laid on our starts and our ten ways out at the settled quote; our own count of flips; the
-look-ahead's readings at a start; the holds on a trade's own life; a way back in after bail 2. That is the new thing. A claim registered from this page
+them; step 3's first look, which counted the size at the best quote under each candidate). The architect looked at all three research trade days many
+times, with the dipole's calls, the size of the push that ended, the first going back, the count of flips, our starts and four of our bails laid under
+his count, and his stacks (his addenda 2 to 5; his figures cross the quote, are taken one trade at a time, or stand at a middle price, and are not ours),
+and the main session read his pages, his pictures and the heads of his tables. So for these three trade days NOTHING BELOW IS REGISTERED BEFORE IT WAS
+SEEN IN SOME FORM. What has not been seen by anyone when this page is committed: the calls of our own stored lines laid on every one of our starts with
+all ten ways out at the settled quote, no trade left out for another being open; our own count of flips at every standing; the look-ahead's readings at
+a start; the holds on a trade's own life; a way back in after bail 2; the count turning as a way out beside our ten. A claim registered from this page
 says both.
 
 Everything is said for a BUY AT A LOW and for A CALL TO BUYING. A sell at a high and a call to selling are the same turned over: low, below, above,
-higher, bid, buyers, buying mean high, above, below, lower, ask, sellers, selling, and the lines' signs are turned with it.
+higher, bid, buyers, buying mean high, above, below, lower, ask, sellers, selling, and the lines' signs are turned with it. EVERY COLUMN IS TURNED SO
+(the trade's way counted up; `later_extreme_so_far` says "the low" for the extreme a sell would call the high) EXCEPT the columns named
+`buying_less_selling` on the table of calls, which are the trade day's own and the same for both ways (M6).
 
 ## 1. The readings this page stands on (the words of the join table's page, unchanged)
 
@@ -35,197 +54,309 @@ A TICK, THE PRINT STANDING, THE SETTLED QUOTE, THE OWN-SIDE AND THE OTHER-SIDE Q
 and THE GUARD are those of `the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md` (third writing) as `root/swing_trades.py` builds
 them (Markets `8cdb7ef`). A READ of a line is one value of the stored line (`crypto-ng-tick/`): made by a trade received, or by trades leaving the line's
 span at a moment with no tick; reads are laid among the prints BY PLACE ON THE TAPE as `root.swing_turns.by_tape_place` lays them. A HUMP is step 2's:
-the reads a line stays on one side of zero (`root.swing_turns.humps_of`); at zero or empty the line is on neither side and in no hump.
+the reads a line stays on one side of zero (`root.swing_turns.humps_of`); at zero or empty the line is on neither side and in no hump. THE DECIDER'S
+COLUMN AT A TICK is the line's last read made before the tick's nanosecond, or at it and not after the tick on the tape: trades leaving at a tick's own
+nanosecond leave first (`root.research_threads.standing`).
 
 THE JOIN TABLE IS NOT MADE AGAIN. The new columns on the starts lie in a table BESIDE it, one line for every line of the join table in the same order,
 joined by `trade_line`. His answer 7 (the two holds given columns on the trades) is met there; the join table's program does not change, so the mend
-`8cdb7ef` needs only its read.
+`8cdb7ef` needs only its read. THE TEN WAYS OUT ON A CALL are written again in the new program (in the join table's program they lie inside its one
+function): the new program's ways out, run on every start of the join table, must give back the stored join table on EVERY line and every column of a
+way out (section 6).
 
 ## 2. A CALL (the architect's "flip", made from our stored lines)
 
 - A CALL is the first read of a hump: one line of step 3's table of kind "a line came over" (`afterwards/swing-candidates/`), which is one line of step
   2's humps table (`afterwards/swing-turns/research-line-humps-and-price-<trade day>.parquet`), for the 20-second line and for the 60-second line, each
   its own. A call TO BUYING is a hump on the buying side. THE TABLE OF CALLS HAS ONE LINE FOR EVERY SUCH LINE, none left out, in step 3's order,
-  named by step 3's `candidate_line` (its number in step 3's table) and by `line` and `hump`.
-- WHERE IT CAME FROM is step 2's `came_from`, copied; a call "from the other side" is A FLIP; the others (from zero on its own side again; the first of
-  the trade day) are kept with every column and are not counted as flips. HOW IT WAS BROUGHT OVER is step 2's `began_by`, copied: "a trade" (a fresh
-  trade received) or "trades leaving" (old trades leaving the span).
-- THE CALL'S TICK: for a call made by a trade, that trade's own row; for a call made by trades leaving, the first tick received after that moment (a
-  decider is asked at ticks). `seen_at_its_tick`: true where the decider's column of that line at the call's tick stands on the call's side; false where
-  the line had left that side before a tick came, or no tick of the trade day follows. A call not seen at its tick keeps its line and every column that
-  is known without a tick; no origin, no way out and no hold is read on it, and its line says so.
+  named by `candidate_line` (the line's number in step 3's table, the key steps 5 and 6 use) and by `line` and `hump`.
+- A FLIP (M1) is a call before which the line stood on the OTHER side since it was last on this side, straight over or through zero or empty (step 2's
+  `other_side_most_one_sided_value` is not empty): `is_a_flip`. `came_from` is copied beside it as step 2 says it ("the other side", "zero or empty",
+  "the first read"). The calls that are not flips: the line had only been at zero or empty since it was last on this side, or had never stood on either
+  side. They are kept with every column and laid apart. HOW IT WAS BROUGHT OVER is step 2's `began_by`, copied: "a trade" or "trades leaving".
+- THE CALL'S TICK (M2): for a call made by a trade, that trade's own row; for a call made by trades leaving, the first tick received AT OR AFTER that
+  moment (trades leaving at a tick's own nanosecond leave first; a decider is asked at ticks). Where several calls of a line have one tick, the last is
+  the one with the highest hump number and the next is the one with the lowest. `seen_at_its_tick`: true where the decider's column of that line at the
+  call's tick stands on the call's side; false where the line had left that side by then, or no tick of the trade day follows. A call not seen at its
+  tick keeps its line and every column that is known without a decider seeing it; no way out and no hold is read on it, and its line says so.
 - THE CALL'S ORIGIN: the last row of the call's tick's own exchange event. THE CALL'S START PRINT, for the bookkeeping of price only (the highest print,
   the dip, the guard): the print standing at the call's tick.
-- THE CALL'S BAIL LEVEL: step 2's `low_price` of its hump: the lowest print since the line was last on the buying side (the architect's "the old push's
-  furthest price", from our prints). Where step 2 holds no low, the line says "no low" and no way out is read.
-- NO START: where a print of the origin's own exchange event, received after the call's tick, is below the bail level, the line says so (the join
-  table's own words) and no way out is read. Where the print standing at the origin is itself below the bail level, the same.
-- THE OLD STRETCH of a call: the places on the tape after the line's last read on the call's side before this hump (from the trade day's first print
-  where there is none) up to, and not with, the call's own read. ITS PRINTS are the prints in it; a print that made the call's own read is not among
-  them. Four figures of it, each known at the call's own place on the tape:
-  `old_stretch_prints` how many prints;
+- THE OLD STRETCH of a call (M3) begins where step 2's low begins: at the line's first read OFF the call's side before this hump (that read's print in
+  it, if a print made it; from the trade day's first print where the line was never on this side before), and ends before the call's own read. Prints
+  with no side made no read: such prints after the line's last read on this side and before its first read off it are in neither. ITS PRINTS are the
+  prints in it; the print that made the call's own read is not among them. Four figures of it, each known at the call's own place on the tape:
+  `old_stretch_prints` how many prints (0 where it holds none);
   `old_stretch_contracts_its_way` the contracts sold less the contracts bought over those prints for a call to buying (a print's side is the tape's own
-  mark, as the line's formula reads it; a print with no side counts nothing);
-  `old_stretch_print_steps_its_way` the print standing just before the stretch began less the last print of the stretch (the print standing just before
-  the call's own read), in price steps, a fall counted up for a call to buying (empty where no print stood before the stretch);
+  mark, as the line's formula reads it; a print with no side counts nothing; 0 where the stretch holds no print);
+  `old_stretch_print_steps_its_way` the print standing just before the stretch began less the last print of the stretch, in price steps, a fall counted
+  up for a call to buying (0 where the stretch holds no print; empty where it holds prints and no print stood before it);
   `old_stretch_fall_into_the_low_steps` the highest print from the print standing just before the stretch began up to the low's print, less the low, in
   price steps (empty where there is no low).
-- THE STANDING of each figure, a number from 0 to 1, never a cut-off: among the FLIPS of the same line already made on that trade day before this call
-  (both ways together), the share whose figure is smaller plus half the share whose figure is equal; empty where no earlier flip holds the figure.
-  `old_stretch_standing` is the plain mean of the four standings (empty where any of the four is empty). It is one number for reading four numbers at once;
-  the four are carried beside it and none is dropped for it.
-- THE COUNT OF FLIPS SO FAR (his choice 1), for the 60-second line and for the 20-second line each its own, known at a call's place on the tape with
-  that call counted: for each tenth t = 0.0, 0.1, ... 0.9, `flips_so_far_buying_less_selling_at_<t>`: the flips so far of that line whose
-  `old_stretch_standing` is at or above t (at 0.0 every flip, one with an empty standing too) to buying, less those to selling; and
-  `flips_so_far_weighted_buying_less_selling`: the sum of `old_stretch_standing` (empty counted 0) of the flips to buying less that of the flips to
-  selling. No tenth is named over another.
-- HOW FAR A CONTRACT MOVED PRICE SO FAR, BUYING LESS SELLING (the architect's A12, from our prints): over the flips so far of the 60-second line with this
-  one, for the old stretches of the buying side (those that ended in a flip to selling) the sum of `old_stretch_print_steps_its_way` over the sum of
-  `old_stretch_contracts_its_way` where that sum is above zero, less the same for the selling side; empty until both sides hold one.
-- ON EVERY CALL'S LINE BESIDE THESE: the clock (`seconds_since_the_trade_day_opened`, from 18:00 Eastern; `seconds_left_in_the_trade_day`); at the call's
-  start print the join table's own readings of the trade day so far (the lows of its way still unbroken and at how many prices; the steps above the trade
-  day's low so far; the place in the trade day's range so far) and `later_extreme_so_far` ("the low" where the trade day's lowest print so far was printed
-  after its highest so far, "the high" the other way, empty where they are one price) with the seconds since each; the look-ahead's readings at the
-  origin (section 3 (c)); the best bid and ask and their sizes at the origin; the other line's side at the origin; `low_line`, the line of the lows table
-  (`afterwards/swing-lows/`) whose print is the call's low print for the call's way (empty where that print is not a low of that table); the ten ways
-  out read from the call's origin with the call's bail level, with the join table's own columns for each (`<way out>`, its closing tick, both quotes'
-  changes, its result, how long by seconds, ticks, exchange events and prints, the guard's columns, which piece spoke, what came after the ride exit's
-  close); the holds of section 3 (e); the first going back of section 3 (f), read for the call's own line. SO THE FLIP ALONE IS KEPT AS A START OF ITS OWN.
-  What kind a call was by price's own swings is NOT made again: step 2's table holds it on the same line (`low_is_swing`, `low_swing_steps`,
-  `steps_still_to_go`, `low_broken`), known only afterwards.
+- THE CALL'S BAIL LEVEL: step 2's `low_price` of its hump: the lowest print from the old stretch's first print up to AND WITH the call's own print, at
+  the last print at that price (the architect's "the old push's furthest price", from our prints). `low_is` says which print it is: "in the old stretch",
+  "the call's own print" (the stretch held no lower print), "the print standing before the stretch" (nothing printed in it). Where step 2 holds no low,
+  the line says "no low" and no way out is read. `low_line` and `why_no_low_line` (M5) are copied from the lows table's second file
+  (`afterwards/swing-lows/research-swing-lows-candidates-<trade day>.parquet`), by `candidate_line`.
+- NO START (M4): where any print of the origin's own exchange event, AT or after the call's tick, is below the bail level, the line says so (the join
+  table's own words) and no way out is read.
+- THE STANDING of each of the four figures (M7), a number from 0 to 1, never a cut-off: among the FLIPS of the same line already made on that trade
+  day before this call (both ways together) THAT HOLD THE FIGURE, the share whose figure is smaller plus half the share whose figure is equal; empty
+  where no earlier flip holds the figure, or this call holds none. A call keeps the standing it had at its own place: it is never made again.
+  `old_stretch_standing_mean_of_the_four` (M8) is the plain mean of the four standings of that one call (empty where any is empty), NAMED AS A MEAN,
+  written beside the four as a fifth and taking no other's place: nothing is averaged across calls, trades or trade days.
+- THE COUNT OF FLIPS SO FAR (his choice 1; M8), for the 60-second line and for the 20-second line each its own, known at a call's place on the tape
+  with that call counted, IN 51 FORMS, none named over another: `every_flip` (every flip so far to buying, less those to selling); and for each of the
+  five standings (the four figures' and the mean's: `prints`, `contracts`, `print_steps`, `fall_into_the_low`, `the_mean_of_the_four`), for each tenth
+  t = 0.1 ... 0.9, `<standing>_at_0_<t>`: the flips so far whose standing of that figure is at or above t, to buying less to selling; and
+  `<standing>_weighted`: the sum of that standing (empty counted 0) over the flips so far to buying, less the same over those to selling. On the table
+  of calls: `flips_buying_less_selling_<form>`, of the call's own line. EMPTY IN EVERY FORM BEFORE THE TRADE DAY'S FIRST FLIP of that line (M7). The
+  sums are kept exactly (as fractions), so a count that stands at zero is zero.
+- HOW FAR A CONTRACT MOVED PRICE SO FAR, BUYING LESS SELLING (the architect's A12, from our prints), each line its own: over the flips so far of that
+  line with this one, for the old stretches of the buying side (those that ended in a flip to selling) the sum of `old_stretch_print_steps_its_way` over
+  the sum of `old_stretch_contracts_its_way` where that sum is above zero, less the same for the selling side; empty until both sides hold one. A flip
+  whose steps are empty enters neither sum (M7).
+- THE FIRST FLIP OF THE TRADE DAY (the architect's F14): `first_flip_so_far`, "to buying" or "to selling": the side of the line's first flip of the
+  trade day, this call counted; empty before it.
+- THE COUNT TURNING (the architect's F15 and F16 way out, in our readings; Greg, the same session: "you may need to tweak his stuff a little"). For a
+  form of the count and a trade: where the count in that form is WITH the trade at the origin (above zero, the trade's way counted up), the first call
+  of that line whose tick is after the origin and after which the count in that form is no longer above zero. Its tick is that call's tick. For each
+  line and each of the 51 forms: `<line>_count_<form>_turned_position_on_tape`, `_seconds_from_the_origin`, and the own-side and the other-side quote
+  at the end of that tick's exchange event less the same quote at the origin (`_own_quote_steps_from_the_origin`, `_other_quote_steps_from_the_origin`).
+  Empty where the count in that form was not with the trade at the origin, or never turned by the trade day's end (the two are told apart by the count
+  at the origin, which is on the line). It is a way out like the ten: known at its tick; that it did not come is known only at the trade day's end.
+- ON EVERY CALL'S LINE BESIDE THESE: the clock, read at the origin's received time (`seconds_since_the_trade_day_opened`, from 18:00 Eastern;
+  `seconds_left_in_the_trade_day`); at the call's start print the join table's own readings of the trade day so far (the lows of its way still unbroken
+  and at how many prices; the steps above the trade day's low so far; the place in the trade day's range so far); THE SWING UNDER WAY in the form known
+  at the tick: beside those lows still unbroken beneath, `start_earlier_highs_unbroken` and at how many prices (the lows-table's highs printed before
+  the start print above which no print has come up to it: step 1's swings of the other way whose origin still stands);
+  `start_steps_from_the_trade_days_first_print` (the start print less the trade day's first print, the trade's way counted up: the architect's A13);
+  `later_extreme_so_far` (M6: over the prints BEFORE the start print: "the low" where the last print at the trade day's lowest price so far came after
+  the last print at its highest so far, "the high" the other way; empty where they are one price or no print stood before) with the seconds from each
+  of those two prints to the origin; the look-ahead's readings at the origin (section 3 (c)); the best bid and ask and their sizes at the origin; both
+  lines' sides at the origin; the starts the call's low gave (for each kind of start of the join table: the line of the join table of the call's way
+  whose `low_lines` hold the call's `low_line`, and the seconds and ticks from the call's tick to that start's origin, below zero where the start came
+  first); `starts_standing_at_the_call` (how many lines of the join table of the call's way have their origin at or before the call's tick and their
+  print bail not yet closed at it: 0 is the design's "flip with no start standing"); the ten ways out read from the call's origin with the call's bail
+  level, with the join table's own columns for each; the count turning for the call's own line; the holds of section 3 (e); the first going back of
+  section 3 (f), read for the call's own line (both lines' sides are written there); and the next call after bail 2 (the architect's A14):
+  `b2_next_call_same_way_line`, the next call of the same line to the same side, seen at its tick, whose tick is after bail 2's closing tick, with the
+  seconds, ticks, exchange events and prints from that close to it. SO THE FLIP ALONE IS KEPT AS A START OF ITS OWN. What kind a call was by price's
+  own swings is NOT made again: step 2's table holds it on the same line (`low_is_swing`, `low_swing_steps`, `steps_still_to_go`, `low_broken`), known
+  only afterwards.
 
 ## 3. The new columns on every start (one line for every line of the join table, by `trade_line`)
 
 (a) THE LAST CALL AND THE NEXT, for the 20-second line and the 60-second line each (`line20_`, `line60_`): `last_call_line` (the call's line in the table
-    of calls: the last call of that line whose tick is at or before the origin; empty where none); `last_call_is` (with the trade, against the trade);
-    `last_call_still_stands` (the line at the origin is still on that call's side); how long ago, from the call's tick to the origin, in seconds, ticks,
-    exchange events and prints side by side; its `began_by`, `came_from` and `old_stretch_standing`, copied; `last_call_low_steps_from_the_bail_level`
-    (that call's bail level less the start's bail level, in price steps: above zero where the call's low stands above the start's);
-    `next_call_with_line` (the first call of that line TO THE TRADE'S SIDE whose tick is after the origin; empty where none by the trade day's end) and
-    the seconds, ticks, exchange events and prints from the origin to it: known at that call's tick, not at the origin.
-(b) THE COUNT OF FLIPS AT THE ORIGIN, the trade's way counted up, for each line: the eleven figures of section 2 as they stood after the last call at or
-    before the origin (`origin_<line>_flips_with_less_against_at_<t>`, `..._weighted`); and for the 60-second line the contract figure, the trade's way
-    counted up. Empty before the trade day's first flip.
-(c) THE LOOK-AHEAD AT THE ORIGIN (entry D-08's twelve readings, by `root.look_ahead`'s own functions, none made anew): for each reading
-    (`size_at_the_best_quote`, `size_of_the_best_2_levels`, `_3_`, `_5_`, `_10_`, `size_of_the_whole_book`, `line_20s_side`, `line_20s_turn`,
-    `line_60s_side`, `line_60s_turn`, `flow_300s_side`, `flow_300s_turn`): `origin_<reading>` (with the trade, against the trade, no reading) and how
-    long it had stood so at the origin, in seconds, exchange events and prints. A book reading is the one at the origin's own settled quote; a line's
-    reading is its last read at or before the origin by place on the tape.
-(d) THE TRADE DAY SO FAR: `seconds_since_the_trade_day_opened`; `later_extreme_so_far` at the start print and the seconds since each. (The lows still
-    unbroken, the steps above the trade day's low so far and the place in its range so far are on the join table's own line.)
+    of calls: the last call of that line whose tick is at or before the origin, seen at its tick or not; empty where none); `last_call_is` (with the
+    trade, against the trade); `last_call_still_stands` (the line at the origin is still on that call's side); `last_call_seen_at_its_tick`; how long
+    ago, from the call's tick to the origin, in seconds, ticks, exchange events and prints side by side; its `began_by`, `came_from`, `is_a_flip`, its
+    four standings and their mean, copied; `last_call_low_steps_from_the_bail_level` (that call's bail level less the start's bail level, in price steps
+    the trade's way up; for a last call AGAINST the trade that call's "low" is its own high). `next_call_with_line`: the first call of that line TO THE
+    TRADE'S SIDE, SEEN AT ITS TICK, whose tick is after the origin (M14: only a call a decider could have seen confirms; empty where none by the trade
+    day's end), with `next_call_with_not_seen_before_it` (how many calls to the trade's side not seen at their tick lie between; each has its own line
+    in the table of calls); the seconds, ticks, exchange events and prints from the origin to it; its `began_by`, `is_a_flip`, four standings and their
+    mean; and, for reading what came FROM it (M14): the own-side and the other-side quote at the end of its tick's exchange event less the same quote
+    at the origin, and the print standing at its tick less the bail level. All of the next call is known at that call's tick, not at the origin.
+(b) THE COUNT OF FLIPS AT THE ORIGIN, the trade's way counted up, for each line: the 51 forms of section 2 as they stood after the last call whose tick
+    is at or before the origin (`origin_<line>_flips_with_less_against_<form>`); the contract figure the same way; the first flip of the trade day
+    (`origin_<line>_first_flip_is`: with the trade, against the trade; and the seconds from its tick to the origin). Empty before that line's first
+    flip. And THE COUNT TURNING of section 2 for each line and form, from the start's origin.
+(c) THE LOOK-AHEAD AT THE ORIGIN (entry D-08's twelve readings; M9). The states are made by `root.look_ahead`'s own `the_book`, `the_lines` and
+    `the_readings`, none made anew. For each reading (`size_at_the_best_quote`, `size_of_the_best_2_levels`, `_3_`, `_5_`, `_10_`,
+    `size_of_the_whole_book`, `line_20s_side`, `line_20s_turn`, `line_60s_side`, `line_60s_turn`, `flow_300s_side`, `flow_300s_turn`):
+    `origin_<reading>` (with the trade, against the trade, no reading). A book reading is the one at the origin's own settled quote. A line's reading
+    is looked up BY PLACE ON THE TAPE as the decider's column is, never by the clock alone: its last read made before the origin's nanosecond, or at it
+    and not after the origin on the tape. HOW LONG IT HAD STOOD SO, from the first event's end (a book reading) or the first read (a line) of its
+    unbroken state to the origin: in seconds between the two received times; in exchange events ended after that moment up to and with the origin's;
+    in prints received after that moment up to the origin. Where the state began at a row its place on the tape is what "after" means; where it began
+    as trades left the span, the clock (ticks of that very nanosecond come after it). A turn stands since the line's direction last changed.
+(d) THE TRADE DAY SO FAR: `seconds_since_the_trade_day_opened` (at the origin's received time); `later_extreme_so_far` and the two seconds;
+    `start_earlier_highs_unbroken` and at how many prices; `start_steps_from_the_trade_days_first_print`. (The lows still unbroken, the steps above the
+    trade day's low so far and the place in its range so far are on the join table's own line.)
 (e) THE HOLDS ON THE TRADE'S OWN LIFE (his answer 7). THE TRADE'S HIGHEST PRINT at a print is the highest print from the start print up to and with it.
-    THE HOLD STATE AT A TICK AFTER THE ORIGIN, by the print standing and the two lines at that tick, one of four words:
+    THE HOLD STATE AT A TICK FROM THE ORIGIN ON, by the print standing and the two lines at that tick, one of four words:
     "H1": the print standing is the trade's highest print, it stands above the start print, and both lines are against the trade;
     "H2": the print standing is below the trade's highest print, that highest print stands above the bail level, the 20-second line is with the trade,
     and price has come back half or less (highest less print is at most print less bail level);
     "the ride exit's state": below the highest print, the highest above the bail level, both lines against the trade, back more than half;
     "none of them".
-    H1 SPEAKS at a print after the origin that is above every print of the trade before it, where the state at its tick is "H1". H2 SPEAKS at EVERY print
-    after the origin (a print at the price of the print before too) where the state at its tick is "H2". THE TRADE'S LIFE, for counting them, runs from
-    the origin to the print bail's print (or the trade day's end). For each of the two: `<h>_prints_in_the_life`; the first print it spoke at (its place,
-    its received time, its steps from the start print, and seconds, ticks, exchange events and prints from the origin); and, known only afterwards, of the
-    prints it spoke at, how many were followed first by a print above the trade's highest print as it stood there, how many first by a print below the
-    bail level, how many by neither. For each of the ten ways out: `<way out>_h1_prints_before` and `<way out>_h2_prints_before` (the prints each spoke
-    at after the origin up to and with the closing tick) and `<way out>_hold_state_at_the_close` (the hold state at the closing tick).
+    `origin_hold_state` is the state at the origin itself (M10: a way out can close there). H1 SPEAKS at a print after the origin that is above every
+    print of the trade before it, where the state at its tick is "H1". H2 SPEAKS at EVERY print after the origin (a print at the price of the print
+    before too) where the state at its tick is "H2". THE TRADE'S LIFE, for counting them, runs from the origin to the print bail's print (or the trade
+    day's end). For each of the two: `<h>_prints_in_the_life`; the first print it spoke at (its place, its received time, its steps from the start
+    print, and seconds, ticks, exchange events and prints from the origin); and, known only afterwards, of the prints it spoke at in the life, how many
+    were followed first by a print above the trade's highest print as it stood there, how many first by a print below the bail level, how many by
+    neither. For each of the ten ways out: `<way out>_h1_prints_before` and `<way out>_h2_prints_before` (EVERY print each spoke at after the origin up
+    to and with the closing tick, past the life's end too: M10) and `<way out>_hold_state_at_the_close`.
 (f) THE DIPOLE'S FIRST GOING BACK (the architect's F11, in our readings): the first tick after `dipole_first_with_position_on_tape` (the join table's
-    column) at which the 60-second dipole is AGAINST the trade. Its place and received time; seconds, ticks, exchange events and prints from the origin
-    and from the first tick the dipole was with the trade; the print standing less the bail level and the trade's highest print less the bail level, in
-    price steps; the own-side and the other-side quote at that tick's event's end less the bail level; the 20-second line there; the hold state there;
-    and, known only afterwards: `first_going_back_then`, whichever came first after it: "a new high of the trade" (a print above the trade's highest
-    print as it stood there), "a print below the bail level", "neither by the trade day's end", "it stood below the bail level already". Empty where the
-    dipole was never with the trade or never went back.
-(g) BACK IN AFTER BAIL 2 (the architect's C7 and C5, his rule kept as it is), on the kinds whose bail level is the low (at the low; above; higher, under
-    the low): `back_in_trade_line`, the line of this table of kind "back" and the same side whose `low_lines` hold this line's earliest low (empty where
-    that low gave no start "back"); `back_in_is` ("after bail 2 closed", "before bail 2 closed", "bail 2 never closed"), by the back start's origin
-    against bail 2's closing tick; and, where it came after: the seconds, ticks, exchange events and prints from bail 2's closing tick to the back
-    start's origin; the back start print less the print standing at bail 2's close, in price steps; the own-side quote at the back start's origin less
-    the own-side quote at the end of bail 2's closing event, and the same for the other-side quote, each its own. No fill is assumed: what coming back in
-    costs is read from both quotes, not written as one figure.
+    column; the origin itself where the dipole is with the trade there) at which the 60-second dipole is AGAINST the trade. Its place and received
+    time; seconds, ticks, exchange events and prints from the origin and from the first tick the dipole was with the trade; the print standing less the
+    bail level and the trade's highest print less the bail level, in price steps, and `first_going_back_share_of_the_way_up_still_held` (the first over
+    the second; empty where the highest print stands at the level); the own-side and the other-side quote at that tick's event's end less the bail
+    level; both lines' sides there; the hold state there; and, known only afterwards: `first_going_back_then`, whichever came first after it: "a new
+    high of the trade" (a print above the trade's highest print as it stood there), "a print below the bail level", "neither by the trade day's end",
+    "it stood below the bail level already". Empty where the dipole was never with the trade or never went back.
+(g) BACK IN AFTER BAIL 2 (the architect's C7 and C5, his rule kept as it is; M11), on the kinds whose bail level is the low (at the low; above; higher,
+    under the low): `back_in_trade_line`, the line of this table of kind "back" and the same side whose `low_lines` hold this line's earliest low
+    (empty where that low gave no start "back"); `back_in_is`, by the back start's origin against bail 2's closing tick: "after bail 2 closed", "at
+    bail 2's own tick", "before bail 2 closed", "bail 2 never closed"; `back_in_start_print_before_bail_2` (true where the back start's PRINT stood
+    before bail 2's closing tick: bail 2 closing inside the back start's own event is seen so); and, where it came after: the seconds, ticks, exchange
+    events and prints from bail 2's closing tick to the back start's origin; the back start print less the print standing at bail 2's close, in price
+    steps; the own-side quote at the back start's origin less the own-side quote at the end of bail 2's closing event, and the same for the other-side
+    quote, each its own. No fill is assumed: what coming back in costs is read from both quotes, not written as one figure. AND ON EVERY LINE OF KIND
+    "back", once: `back_of_at_the_low_trade_line` (the line of kind "at the low" and the same side whose `low_lines` hold this back line's earliest
+    low) and `back_of_is`, by that line's bail 2 against this back start's origin: "bail 2 of its low's start at the low had closed before", "at bail
+    2's own tick", "it had not closed", "it never closed", "that start is no start".
+ON A LINE THAT IS NO START (M10): (a) to (d) are written; (e), (f), (g) and the count turning are empty.
 
 ## 4. When each column is known
 
-Every column of the receipt carries one of: at the call's own place on the tape; at the start print's own tick; at the origin; at its own tick (a close,
-a first going back, a next call: and that it did NOT come is known only at the trade day's end); at its tick's event's end; only afterwards; a key, never a
-reading. Both tables lie in `afterwards/swing-fitting/` and are never handed to a decider as they are. The columns of section 2 and of 3 (a) to (d), and the
-hold state of 3 (e), are in a form a decider could be handed at the tick; which of them get a checked known-at entry (his answer 4) is decided when the
-counts have been read, and is put to him.
+Every column of the receipt carries one of: at the call's own place on the tape; at the call's tick; at the start print's own tick; at the origin; at its
+own tick (a close, a count turning, a first going back, a next call: and that it did NOT come is known only at the trade day's end); at its tick's
+event's end; only afterwards; a key, never a reading. Both tables lie in `afterwards/swing-fitting/` and are never handed to a decider as they are. IN A
+FORM A DECIDER COULD BE HANDED AT THE TICK (M16): of section 2 only the columns marked at the call's own place, its tick or its origin; of section 3:
+(a) all but the next call, (b) but the count turning, (c), (d), and the hold state at a tick. No tenth and no third of section 5 is (each holds the whole
+trade day). Which of them get a checked known-at entry (his answer 4) is decided when the counts have been read, and is put to him.
 
 ## 5. The counts
 
-THE LAYING, one rule for every stack. A stack names MEMBERS: columns of the two tables and of the join table. A member that holds words is laid by its
-words; a member that holds a number is laid by its sign (above zero, zero, below zero, empty) and, beside that, by the tenth it stands in among the lines of
-its own cell that hold it (THE TENTHS ARE GROUPS ONLY TO BE READ: no tenth is a cut-off and none is named over another). A CELL is one trade day, one way
-and one kind of start (for the table of calls: one trade day, one way, one line). For every cell, for every combination of the members' groups that occurs,
-AND FOR EVERY SMALLER SET OF THE SAME MEMBERS DOWN TO EACH MEMBER ALONE AND TO NO MEMBER AT ALL (the whole cell), and under each of the ten ways out: the
-lines; the distinct closing ticks (so starts that share one close are seen as one happening beside the lines); the lines by the join table's result (above,
-unchanged, below, open at the end of the trade day, no own-side quote), with "closed at the origin" and "no life at the quote" counted apart; of those
-above, how many by more than the gap at the origin; the own-side quote's change and the other-side quote's change in whole tenths of their spread (the
-whole distribution, never a mean). A combination that holds one line is laid like any other. BESIDE EVERY COUNT, THE SAME COUNT SLID, 20 times: the lines
-of the cell are kept in the order of their origins, and for the k-th slide a line's members are laid beside what came of the line whose origin is the
-first at or after its own origin plus k parts in 21 of the trade day, going round at the trade day's end. A count is said by its side beside its 20 slid
-counts (above, below, inside): THAT IS NOT A VERDICT AND NAMES NO CAUSE.
+A MEMBER is a column of the two tables or of the join table, or one named reading made from them (said where a stack names it). Its GROUP on a line:
+a member that holds words is laid by its words; a number that can stand on both sides of zero by its SIGN (above zero, zero, below zero, empty); a number
+that cannot (a standing, a place, a count of lows, how long) by its THIRD among the lines of its own cell that hold it (Greg, 2026-11-30: "three equal
+groups by place"); and ALONE every number is also laid by its TENTH. A line's tenth (M12): ten times (the share of the cell's lines holding the number
+that are smaller, plus half the share that are equal), its whole part, at most 9; its third the same with three, at most 2. Equal numbers are always in
+one group; fewer lines than groups leave groups empty. THE GROUPS ARE ONLY TO BE READ: none is a cut-off and none is named over another; each is known
+only afterwards. A CELL is one trade day, one way and one kind of start (for the table of calls: one trade day, one way, one line, flips and the calls
+that are not flips each their own).
 
-THE STACKS (S1 to S8 of the design; S9, two trades beside one another, is laid from the others' tables and has no count of its own), each with ITS CLAIM
-(what the members together are thought to say and why), WHAT WOULD SHOW IT DOES NOT HOLD ON A CELL, and WHAT ELSE COULD EXPLAIN IT. A claim that does not
-hold on a cell is kept with that cell beside it; what differs between the cells is then looked for. No claim is a gate.
+THE GROUPS ARE STORED, SO NOTHING IS LEFT OUT (M12). The counts program writes, for every line of the two tables, its group in every member and every
+form (a member with several forms: the count of flips, 51; the five standings; the twelve look-ahead readings; the four measures of how long). Any set
+of members in any forms is then ONE GROUPING of stored columns by the one function that lays a count, and its record is made the same way whenever a
+reading asks for it. The first writing's "every smaller set" in every form cannot be written out (the reviewer counted 19 million sets for S4 as first
+written and 4 thousand million for the flip alone). WHAT IS LAID AND WRITTEN AT ONCE, for every cell:
+  A. every member in every form ALONE, by its words or sign, and by its tenth;
+  B. for each stack: the whole stack, and every set of two or more of its members, by words, signs and thirds. A member with several forms takes
+     every one of its forms in the sets of two and in the whole stack; in the sets between, its forms that choose no size: `every_flip` and the five
+     `_weighted` for the count; the mean beside each of the four for a standing; seconds for how long.
+What is laid later by the same function is written beside these with its date, and is no lesser record.
 
-S1. THE LOW IS THERE FIRST, THE CALL CONFIRMS. Members, on the starts whose dipole is not with the trade at the origin: the kind of start;
-    `line60_next_call_with` by its `old_stretch_standing` and its `began_by`; which came first after the origin, that call's tick or the print bail's.
-    CLAIM: where the next call to the trade's side comes before the level breaks, more starts close with the own-side quote above the origin under the
-    handover (j2) than where the level breaks first, and more so the higher the standing of the push that ended. MECHANISM: a selling push that ends at a
-    level still standing has spent itself against resting size; the bigger the push, the more of the day's selling it held. NOT SO ON A CELL where the
-    two groups close above alike or the other way, or no differently from their slid counts. ELSE: the call comes first simply where price has already
-    risen (the dipole is made of the same trades), so the reading is price's own; the trade day's way.
-S2. THE CALL IS THERE FIRST, THE NEXT START THAT WAITS ENTERS. Members, on the kinds above, higher (both) and back, where the dipole's last call is with
-    the trade and still stands at the origin: that call's `old_stretch_standing`, its `began_by`, `line60_last_call_low_steps_from_the_bail_level` (the
-    start stands on a low above, at or below the call's low), how long ago the call was. CLAIM: a start that waits, taken after a call with a high
-    standing and on a low at or above the call's low, closes above the origin more often under the exit state (x1) and the handover than one with no
-    such call. MECHANISM: a higher low after a big push has ended is the first test of the old low by sellers who are no longer leading. NOT SO where the
-    groups do not differ, or not past slid. ELSE: the starts that wait already close above in all six cells under x1 (BS-07 (6)); a call still standing
-    is nearly always there (the dipole is with half the starts), so the standing must carry it, not the call.
-S3. THE LOOK-AHEAD ON THE ENTRY TICK. Members: each of the twelve readings of 3 (c) at the origin, alone; then the size at the best quote with the best 2
-    and the best 3 levels; then the two turns of the lines. On every kind of start, and on the calls. CLAIM: at a start at the low, where the size at the
-    best quote leans against the trade at the origin, more starts have no life at the quote or are closed by the quote bail at once than where it leans
-    with; the reading says nothing past the first second or so. MECHANISM: D-08: the larger size at the best quote goes with the quote's next change for
-    milliseconds to tenths of a second. NOT SO where the two groups hold no-life and quick quote bails alike. ELSE: at a low the bid has just been hit,
-    so its size is small by what a low is: the reading may only say again that this is a low.
-S4. THE TRADE DAY'S WAY, KNOWN AT THE TICK. Members, each alone and together: `origin_line60_flips_with_less_against_at_<t>` for every tenth and the
-    weighted one; `later_extreme_so_far` turned to the trade's way; the place in the trade day's range so far; `origin_flow_300s_side`; the contract
-    figure; the lows still unbroken. The lines whose origin lies in the first second after 18:00 are laid apart and are in no other group. CLAIM: starts
-    taken with the count of flips (more big pushes of the other side have ended than of the trade's side) close above the origin more often, and stay
-    open longer under the guard, than starts against it; the lean grows with the tenth. MECHANISM: the side whose pushes keep running out is losing the
-    trade day. NOT SO where with and against close alike, or the lean does not grow with the tenth, or on the cells against the trade day's net way
-    (2023-10-02 up, 2023-10-03 down) only. ELSE: three research trade days, two that fell and one that rose, none sideways: any reading that leans with
-    the trade day's way does this; the count has no way out of its own.
+WHAT A COUNT HOLDS, under each way out: the lines; the lines that are no start, apart; the distinct closing ticks (so starts that share one close are
+seen as one happening beside the lines); how many unbroken RUNS of the cell's lines, in the order of their origins, the group's lines lie in (a group
+whose lines all lie in a few stretches of the trade day is seen so); the lines by the join table's result (above, unchanged, below, open at the end of
+the trade day, no own-side quote), with "closed at the origin" and "no life at the quote" counted apart; of those above, how many by more than THE GAP
+(the other-side quote less the own-side quote at the origin of the line whose result it is); and, in the lays of A and in each whole stack: the
+own-side quote's change, the other-side quote's change, and how long from the origin to the close in seconds, ticks, exchange events and prints, each in
+whole tenths of its spread (the whole distribution, never a mean). A group of one line is laid like any other.
+
+THE WAYS OUT of a count: the ten of the join table; and, where a form of the count is a member, THE COUNT TURNING in that form alone and "the first of
+<way out> and the count turning" for each of the ten (the result at whichever closes first; where neither closes, open).
+
+WHERE A MEMBER IS KNOWN ONLY LATER THAN THE ORIGIN (the next call, the first going back; M14), what came is read FROM THE END OF THAT TICK'S OWN
+EXCHANGE EVENT to the close, both quotes (the close's change from the origin less that tick's change from the origin); the lines closed at or before it
+are counted apart; the result from the origin stands beside, said to be partly decided by the grouping.
+
+BESIDE EVERY COUNT, THE SAME COUNT SLID (M13). The cell's n lines stand in the order of their origins, then `trade_line`. For slide k = 1 ... 20, line
+i's members are laid beside what came of line i + (k times n over 21, rounded), going round. So every result is used exactly once, the whole cell's
+count stays as it is, and from 21 lines on no line meets its own. In a cell under 21 lines the slides that would meet their own are not made, and how
+many were made is written. A count is said by its side beside its slid counts (above, below, inside): THAT IS NOT A VERDICT AND NAMES NO CAUSE; the
+number of runs stands beside it because twenty slides of a group that lies in three stretches are not twenty separate looks.
+
+THE STACKS (S1 to S8 of the design; S9, two trades beside one another, is laid from the others' tables and has no count of its own; S10 from addendum
+5 and Greg's word on it), each with ITS CLAIM (what the members together are thought to say and why), WHAT WOULD SHOW IT DOES NOT HOLD ON A CELL, and
+WHAT ELSE COULD EXPLAIN IT. A claim that does not hold on a cell is kept with that cell beside it; what differs between the cells is then looked for.
+No claim is a gate. THE TRADE DAY'S OWN NET WAY, where a claim names it, is its last print against its first, read from the stored prints when the
+counts are made.
+
+S1. THE LOW IS THERE FIRST, THE CALL CONFIRMS. On the starts whose dipole is not with the trade at the origin. Members: `line60_next_call_with` (there
+    or none by the trade day's end: "the start with no flip yet" is its own group); which came first, that call's tick or the print bail's closing
+    tick; the call's `began_by`, `is_a_flip`, and each of its five standings. CLAIM (M14): read FROM THE CALL'S OWN EVENT'S END on the starts where the
+    call came before the level broke, more starts close with the own-side quote above where it stood at the call than below under the exit state (x1),
+    and more so the higher the standing of the push that ended. MECHANISM: a selling push that ends at a level still standing has spent itself against
+    resting size; the bigger the push, the more of the trade day's selling it held. NOT SO ON A CELL where as many or more close below, or not more so
+    with the standing. ELSE: the call comes simply where price has already risen (the dipole is made of the same trades), so the reading is price's
+    own; the trade day's way. APART, on the table of calls: the flips with no start standing (`starts_standing_at_the_call` 0), laid as the flip alone.
+S2. THE CALL IS THERE FIRST, THE NEXT START THAT WAITS ENTERS. On the kinds above, higher (both) and back. Members (M15): the dipole's last call at
+    the origin in four words ("with the trade and still standing", "with the trade and gone", "against the trade", "none yet"); that call's five
+    standings, `began_by`, `is_a_flip`; `line60_last_call_low_steps_from_the_bail_level` (the start stands on a low above, at or below the call's low);
+    how long ago the call was. CLAIM: a start that waits, taken while a call with the trade of a high standing still stands and on a low at or above
+    the call's low, closes above the origin more often under the exit state (x1) and the handover (j2) than the starts of the other three words.
+    MECHANISM: a higher low after a big push has ended is the first test of the old low by sellers who are no longer leading. NOT SO where the groups
+    close alike, or the other way. ELSE: the starts that wait already close above in all six cells under x1 (BS-07 (6)); a call still standing is
+    there on about half the starts (the dipole is with half of them), so the standing must carry it, not the call.
+S3. THE LOOK-AHEAD ON THE ENTRY TICK. On every kind of start, and on the calls. Members: each of the twelve readings of 3 (c) at the origin with how
+    long it had stood so (M: "since when" is a member here); the size at the best quote with the best 2 and the best 3 levels; the two turns of the
+    lines. CLAIM (M15): at a start at the low, where the size at the best quote leans against the trade at the origin, more starts have no life at the
+    quote, or are closed by the quote bail at the first event's end after the origin, than where it leans with. How long each stayed open is laid
+    beside, in tenths of its spread; no span of time is named. MECHANISM: D-08: the larger size at the best quote goes with the quote's next change.
+    NOT SO where the two groups hold no-life and first-event quote bails alike. ELSE: at a low the bid has just been hit, so its size is small by what
+    a low is; and with no life at the quote the best bid is already the next level down, whose size was never hit: the reading may lean the OTHER way
+    there by what it is. ALREADY SEEN: step 3's first look counted the size at the best quote under each candidate; the architect split our starts by
+    it (addendum 5, part 5).
+S4. THE TRADE DAY'S WAY, KNOWN AT THE TICK. Members: the count of flips of the 60-second line at the origin in each of its 51 forms; the first flip of
+    the trade day; `later_extreme_so_far`; the place in the trade day's range so far; `start_steps_from_the_trade_days_first_print`;
+    `origin_flow_300s_side`; the contract figure; the lows still unbroken beneath and the highs still unbroken above. The 20-second line's count is
+    laid alone. The lines whose origin lies in the first second after 18:00 are laid apart and are in no other group (his choice 3). CLAIM: starts
+    taken with the count close above the origin more often, and stay open longer under the guard, than starts against it; the lean grows with the
+    tenth. MECHANISM: the side whose pushes keep running out is losing the trade day. NOT SO (M15) where with and against close alike or the other
+    way, or the lean does not grow with the tenth; where it holds only on the cells of the trade day's own net way, that is said beside it. ELSE: three
+    research trade days, none sideways: any reading that leans with the trade day's way does this; flips ALTERNATE, so at the low tenths and at
+    `every_flip` the count is little more than the side the dipole last came to; the count has no way out of its own. ALREADY SEEN: with every flip
+    counted the architect's reading lost on all his trade days (addendum 4); with his big flips it was the layer that added most (addendum 5, parts 2
+    and 6, his figures); starts AGAINST price since the open did better trade by trade in his count (part 6).
 S5. THE DIPOLE'S FIRST GOING BACK IS A HOLD QUESTION. Members, at the first going back of 3 (f): the hold state there; the print standing less the bail
-    level; the share of the way up still held (print less level over highest less level); the 20-second line there. What came is read by
-    `first_going_back_then` and under each way out that closes after it. CLAIM: where at the first going back the hold state is H2, or price stands well
-    above the bail level, a new high of the trade comes first more often than a print below the level; where it is the ride exit's state, the level
-    breaks first more often. MECHANISM: BS-04: on the way back a new high is still to come more often where the 20-second line is still with the ride
-    and price has come back half or less. NOT SO where H2 and the ride exit's state are followed alike. ELSE: a trade already far above its level needs
-    a longer fall to break it: the reading may be distance alone, which is why the steps are a member of their own.
-S6. A WAY OUT BY THE KIND OF START AND BY WHAT STOOD AT ITS ORIGIN (N-26 (a) to (d) by a checked count). Members: the kind; `origin_line20`;
-    `origin_line60`; whether the exit state already stood at the origin; life or no life at the quote. CLAIM: the difference between the kinds under one
-    way out (BS-07 (6)) stays when the starts with no life at the quote and those the exit state closed at the next tick are laid apart, and when closes
-    are counted as distinct ticks: the exit state carries on the starts that wait and the ride exit at the low. MECHANISM: a start at the low stands ON
-    its bail level; a start that waits stands above it with the dipole more often already with it. NOT SO where the difference is gone once those lines
-    are laid apart. ELSE: BS-07 (5) itself: shared closes, no life at the quote, the gap.
-S7. BAIL 2, THEN BACK IN. Members, on the starts bail 2 closed: `back_in_is`; the steps between; the back start's own readings of (a) to (d). What came
-    is the back start's own line under each way out. CLAIM: where the low is back over after bail 2 closed and the dipole's last call at the back
-    start is with the trade, the back start closes above its origin more often than the starts "back" with no bail 2 before them. MECHANISM: a break
-    that fails quickly has shown that the sellers who were back could not hold price below the level. NOT SO where the two kinds of back start close
-    alike. ELSE: "back" already closes above in all six cells under x1; what the second start cost at both quotes may be more than it gives.
-S8. ROOM FOR A FAR RUN AFTER A BIG PUSH ENDS. Members: `line60_last_call` standing (and `next_call_with` standing where the dipole was not with the
-    trade); the way out. CLAIM: after a push of high standing has ended, the guard (x3p, x3q) and the ride exit close further above the origin than the
-    exit state does on the same starts; after a push of low standing they do not. MECHANISM: the architect's lead (his point 6): the far runs came more
-    often after a big life ended. NOT SO where the spread of the own-side quote's change under the guard is no wider on the high tenths than on the low.
-    ELSE: a bigger push leaves price further from the trade day's other extreme, so any way out that waits has more room.
-THE FLIP ALONE (the table of calls, the flips of each line): members `old_stretch_standing`, `began_by`, the count of flips at the call turned to the
-    call's way, the look-ahead at the call's origin. CLAIM: under every way out a flip taken at its own origin closes with the own-side quote above the
-    origin less often than below, at every standing; a fresh trade and more size on the call's own best quote lean it the other way for the first
-    fractions of a second only. MECHANISM: the call is made by the trade that also moved the print, so the quote has already moved when a decider sees
-    it. NOT SO on a cell where the flips of a high standing close above more often than below past their slid counts: that cell is then a start of its
-    own, kept. ELSE: the bail level of a call is far below it after a big push, so a way out that reads the level leaves it open longer.
+    level; the share of the way up still held; the 20-second line there. What came is read by `first_going_back_then` and, from that tick's event's
+    end (M14), under each way out that closes after it. CLAIM: where at the first going back the hold state is H2, a new high of the trade comes first
+    more often than a print below the level; where it is the ride exit's state, the level breaks first more often; and the further above the bail
+    level price stands, the more often the new high. MECHANISM: BS-04: on the way back a new high is still to come more often where the 20-second line
+    is still with the ride and price has come back half or less. NOT SO (M15) where, inside one tenth of the share still held, H2 and the ride exit's
+    state are followed alike; and, for the steps, where the tenths of the steps are followed alike. ELSE: H2 is half or less back and the ride exit's
+    state more than half, so the two differ by place by what they are, and a price with no lean reaches the nearer end first more often: which is why
+    the test lies inside one tenth of the share. ALREADY SEEN: from the first going back on, what was left paid back about as often as even odds in
+    the architect's count (addendum 2, point 11).
+S6. A WAY OUT BY THE KIND OF START AND BY WHAT STOOD AT ITS ORIGIN (N-26 (a) to (d) by a checked count). Members: `origin_line20`; `origin_line60`;
+    `origin_hold_state`; life or no life at the quote. CLAIM: the difference between the kinds under one way out (BS-07 (6): the exit state above on
+    the starts that wait in six of six cells and at the low in two of six; the ride exit at the low in four of six) stays when the starts with no life
+    at the quote and those the exit state closed at the next tick are laid apart, and when closes are counted as distinct ticks. MECHANISM: a start at
+    the low stands ON its bail level; a start that waits stands above it with the dipole more often already with it. NOT SO where the difference is
+    gone once those lines are laid apart. ELSE: BS-07 (5) itself: shared closes, no life at the quote, the gap.
+S7. BAIL 2, THEN BACK IN (M11). LAID ON THE LINES OF KIND "back", each once. Members: `back_of_is`; the dipole's last call at the back start's origin
+    (S2's four words) and its standings; the count of flips at its origin; the steps and how long between bail 2's close and the back start (from the
+    first start's line). What came is the back start's own line under each way out. The first starts' own lines (`back_in_is`) are laid beside, never
+    added to it. CLAIM: a back start taken after bail 2 of its low's start at the low had closed, with the dipole's last call with the trade, closes
+    above its origin more often than the back starts with no bail 2 before them. MECHANISM: a break that fails quickly has shown that the sellers who
+    were back could not hold price below the level. NOT SO where the two kinds of back start close alike, or the other way. ELSE: "back" already
+    closes above in all six cells under x1; after bail 2 the stay below was longer or deeper, so the bail level lies further away; what the second
+    start cost at both quotes may be more than it gives.
+S8. ROOM FOR A FAR RUN AFTER A BIG PUSH ENDS. Members (M15): the dipole's last call WITH the trade, by each of its five standings (and
+    `next_call_with` standing where the dipole was not with the trade at the origin, read from that call's event's end). CLAIM: after a push of high
+    standing has ended, the guard (x3p, x3q) and the ride exit (x2) close further above the origin than the exit state (x1) does on the same line;
+    after a push of low standing they do not. MECHANISM: none offered yet beyond the architect's lead (his point 6: the far runs came more often after
+    a big life ended); a reason is looked for in what the counts show. NOT SO where, line by line, the guard (the ride exit) did not close further
+    above than the exit state on more lines than it closed less far, or no more so on the high tenths than on the low. ELSE: a bigger push leaves
+    price further from the trade day's other extreme, so any way out that waits has more room. ALREADY SEEN: none of the architect's ways out on big
+    calls was up on all three trade days (addendum 2, point 10).
+S10. THE COUNT HELD, AND WHAT A BAIL TAKES FROM IT (addendum 5; Greg: "His stack did worse than the count"). On the starts whose count of flips of the
+    60-second line is with the trade at the origin, in each of the 51 forms. Members: the kind; the count's form. Ways out: the count turning alone;
+    each of the ten; the first of each of the ten and the count turning; and, for the lines bail 2 closed, the way back in of 3 (g) read to the count
+    turning. CLAIM: a start with the count that is closed at the first of a bail and the count turning stands with the own-side quote LOWER against
+    the origin than the same start held to the count turning alone on more lines than it stands higher; the ways out that wait for the lines (the exit
+    state, the ride exit, the guard) or the count turning give up less of it than the bails; a way back in after bail 2 gives part of it back.
+    MECHANISM: a count changes side a few times a trade day, so a start with it is held across many small breaks of its level; a bail closes at a
+    break price mostly comes back from while the count stands. NOT SO on a cell and a form where the lines closed by a bail or the turning stand as
+    high or higher than those held to the turning alone, as often or more. ELSE: every start with the count between two turnings closes at ONE tick,
+    so "held to the turning" is a handful of happenings a trade day however many lines it holds (the distinct closing ticks and the runs say how
+    few); the trade day's own way; three trade days, none sideways. ALREADY SEEN: the architect's figures, crossing the quote a tenth of a second
+    late and one trade at a time, on his big flips: the count held with no bail made more than his stack with a higher low and bail 2 on all four of
+    his trade days (addendum 5, his picture FIG10). One trade at a time is a rule of a run and is not in these tables: every start has its own line.
+THE FLIP ALONE (the table of calls; the flips of each line, and the calls that are not flips laid apart the same way): members: each of the five
+    standings; `began_by`; the count of flips at the call turned to the call's way, in each form; each look-ahead reading at the call's origin with
+    how long it had stood; `starts_standing_at_the_call`. Ways out: the ten and, with a count form, the count turning (the architect's F15: "bail 3 or
+    the count turning" is "the first of b3 and the count turning"). CLAIM (M15): under every way out a flip taken at its own origin closes with the
+    own-side quote above the origin less often than below, at every tenth of every standing. MECHANISM: a call made by a trade is made by the trade
+    that also moved the print, so the quote has already moved when a decider sees it; for a call made by trades leaving, none offered yet (the
+    architect's count: a flip that came as old trades left did better). NOT SO on a cell and at a tenth of standing where as many or more close above
+    than below: that cell is then a start of its own, kept. ELSE: the bail level of a call is far below it after a big push, so a way out that reads
+    the level leaves it open longer. What the next change of the quote did after a call is D-08's own table and is not counted again here.
 
 WHAT THE STACKS LEAVE. Every combination in which more starts closed below than above in all six cells, and every one that differs between the cells, is
 listed as it stands, as conditions not to trade in or to leave fast and as things still to be explained; none is deleted and none is called a failure.
@@ -235,24 +366,35 @@ listed as it stands, as conditions not to trade in or to leave fast and as thing
 - ONE PROGRAM, `root/swing_fitting.py`, with `tests/root/test_swing_fitting.py`. For a trade day it writes, into a folder outside the daily files:
   `research-fitting-calls-<trade day>.parquet` (section 2), `research-fitting-starts-<trade day>.parquet` (section 3), and `FITTING-<trade day>.json`
   (every column with what it is and when it is known; the lines by kind, way and line; how many calls are flips, were seen at their tick, hold no low or
-  no start; sha256 of each table; the commits and tables it stood on). It reads the tape and the rows only through the gates the six steps use, the
-  placed tables of steps 2, 3 and 6 and the look-ahead's own functions; it makes no line, changes no stored file and writes nothing into the daily files.
-- THE COUNTS of section 5 are made by a second part (`root/fitting_counts.py` with its own check) from the three placed tables, after the two tables
-  have been checked and read: it is a count over stored tables and holds no reading of its own.
-- THE CHECKS, on the real stored files of each research trade day, each a recount by a second method, none made to pass by asserting less: every call
-  found again by a plain walk over the line's reads; the old stretch's four figures, the standings, the counts of flips and the contract figure by a plain
-  pass in tape order that keeps only what it has seen; every start's last and next call by a plain search; the look-ahead's readings at the origin
-  against the placed readings table; the ten ways out on the calls by the join table's own plain walk tick by tick, on at least one call in ten of each
-  line and on every call the first time a column is new; the hold states, the first going back and the way back in by a plain walk on at least one
-  line in ten; every column's known-at word; the tape cut at an event's end (what is known at a place is the same when the tape ends there).
-- ONE REVIEWER READ BEFORE THE BUILD (this page: is each column said one way only; does it agree with the built programs; can each be known where it is
-  said to be; can each claim be shown not to hold by the counts as said). ONE REVIEWER READ AFTER (the new program, with the unread mends Markets
-  `8cdb7ef` and `9a114ad`). The tables are placed on the daily files only after that read, one signed commit a branch.
+  no start; sha256 of each table written and of each placed table read). It reads the tape and the rows only through the gates the six steps use, the
+  decider's two line columns (`calc-research_columns`), the placed tables of steps 2, 3 and 6 (both files of the lows table; the join table) and the
+  look-ahead's own functions; it makes no line, changes no stored file and writes nothing into the daily files.
+- THE COUNTS of section 5 are made by a second part (`root/fitting_counts.py` with its own check) from the placed tables, after the two tables have
+  been checked and read: it is a count over stored tables and holds no reading of its own. Its check (M16): the tenths and thirds by a plain sort and
+  a pass; a count by a plain loop over the lines of a cell for one set in every so many; the slid counts by building the turned order line by line;
+  "above by more than the gap" from the two origin quotes read again from the join table.
+- THE CHECKS of the two tables, on the real stored files of each research trade day, each a recount by a second method, none made to pass by asserting
+  less (M16 names the columns that had none): every call found again by a plain walk over the line's stored reads (its side before, whether it is a
+  flip, how it began), with its tick, `seen_at_its_tick`, its origin and its NO START by a plain walk along the rows the gate passes; the old stretch's
+  four figures, the low and `low_is` by a plain pass over the prints; `low_line` against the lows table's second file and against the lows table
+  itself; the standings, every form of the count, the contract figure and the first flip by a plain pass in tape order that keeps only what it has
+  seen; THE TEN WAYS OUT of the new program given back equal to the stored join table on every line and every way-out column; on the calls by the join
+  table's own plain walk tick by tick, on at least one call in ten of each line and way; the count turning by a plain walk along the calls; every
+  start's last and next call, with every `last_call_` and `next_call_with_` column, by a plain search; the look-ahead's states at the origin by a plain
+  walk back over the reading's own moments, and `origin_line_20s_side` and `origin_line_60s_side` equal to the join table's `origin_line20` and
+  `origin_line60` on every line; the clock, `later_extreme_so_far` with its seconds, the highs still unbroken and the steps from the first print by a
+  plain pass over the prints; the hold states (at the origin and at every close), the holds' counts, the first going back and the way back in by a
+  plain walk print by print on at least one line in ten of every kind and way; every column's known-at word; and the tape cut at an event's end (what
+  is known at a place is the same when the tape ends there).
+- ONE REVIEWER READ BEFORE THE BUILD (run 1056, made: this second writing is what it left). ONE REVIEWER READ AFTER (the new program and its check, with
+  the unread mends Markets `8cdb7ef` and `9a114ad`). The tables are placed on the daily files only after that read, one signed commit a branch.
 
 ## 7. What is not in it
 
-The architect's dollar figures; an order rested at the own quote and a delay to the exchange (his F9 and F8: fill questions, Greg's, for a paper run);
-any fixed count of ticks, trades or seconds; any cut-off on a line or on a standing; a mid price; anything of trade days 2023-10-16 and 2023-10-18; the
-workbook that names 2023-10-18. The kinds of a flip by price's swings are known only afterwards and stay on step 2's table. THE CLAIMS ARE NOT YET IN THE
-GRAPH: they are in git at this page's commit, before any table of the fitting exists, and are registered in the real graph, once, with the other new
-entries (ticket 28), each naming this page and its commit.
+The architect's dollar figures; an order rested at the own quote, a place in line and a delay to the exchange (his F9, F8 and F18: fill questions,
+Greg's, for a paper run); the size of a trade by its layers (his F17: how a decider sizes is Greg's); one trade at a time (a rule of a run); any fixed
+count of ticks, trades or seconds; any cut-off on a line or on a standing; a mid price; anything of trade days 2023-10-16 and 2023-10-18 (the
+architect's D10, to bring 2023-10-16 into the swing tables, is Greg's to decide and is put to him; his table of that trade day's starts is not opened);
+the workbook that names 2023-10-18. The kinds of a flip by price's swings are known only afterwards and stay on step 2's table. THE CLAIMS ARE NOT YET
+IN THE GRAPH: they are in git at this page's commits, before any table of the fitting exists, and are registered in the real graph, once, with the
+other new entries (ticket 28), each naming this page and its commit.
