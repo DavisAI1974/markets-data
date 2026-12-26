@@ -13,7 +13,8 @@ ONLY FILE USED FOR RESEARCH RESULTS) only the entries of the job at hand: PT-01 
 
 THE GAMEPLAN WE TALKED THROUGH AT THE END OF THE FORTY-FIRST SESSION: `research-union-current/GAMEPLAN_THE_BIGGER_SWINGS_20261226.md`. READ IT WHOLE,
 RIGHT AFTER THIS PAGE. We want THE BIGGER SWINGS: buy the valley, ride to the peak, out before it flips; the opposite for a short. It holds my
-words, where every older dipole flip and look-ahead finding is (already looked up: DO NOT SEARCH FOR THEM AGAIN), what our own file says for and
+words, where every older dipole flip and look-ahead finding is, THE CALCULATED NATURAL GAS LOOK-AHEAD of August 2026 among them (already looked up:
+DO NOT SEARCH FOR THEM AGAIN), what our own file says for and
 against, the six steps, and four questions that are mine. Start the talk there. If my answers are written in it, follow them; whether it comes
 ahead of job 1 below is the third of those questions.
 

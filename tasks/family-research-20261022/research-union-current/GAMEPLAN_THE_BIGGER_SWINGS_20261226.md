@@ -26,6 +26,38 @@ None of this is on our rebuilt data, so by the standing rule each is counted afr
 DO NOT OPEN `agent-pass/reanalysis/claude/REPORT.md`, `REPORT_v1_superseded.md`, `PAPER_STRATEGIES.md`, `OPEN_QUESTIONS.md`: their counts stand
 beside those of trade day 2023-10-18, the test. The scan of 2026-12-26 printed some of those lines; none is used or copied here.
 
+## THE NATURAL GAS LOOK-AHEAD WAS CALCULATED (found after Greg said so: "We calculated the ng look ahead at some point")
+
+The first scan missed it: it sits on August 2026 branches of Markets that never came to the trunk. READ THIS BEFORE THE TABLE ABOVE, which it corrects:
+the natural gas work did go further than the table says.
+
+WHERE: branches `chatgpt/ng-exhaustion-runway-clock-20260817` (the clock), `chatgpt/ng-exhaustion-aftermath-20260817` (what comes next) and
+`chatgpt/ng-exhaustion-entry-timing-revival-20260818` (before the event; it holds the documents of the other two as well). Read one file at a time with
+`gh api`; no branch is fetched whole.
+
+1. HOW MUCH OF THE MOVE IS LEFT: THE STRONGEST RESULT. `research/FRANKIE_NG_EXHAUSTION_REVEAL_BLIND_FINDINGS_FROZEN_20260817.md`; the program and its
+   check are `research/NG_EXHAUSTION_RUNWAY_CLOCK_V0_20260817.md` and the files it names. The 20-second line over the 60 seconds after a flip falls
+   into two kinds, PERSISTENT and FAST COLLAPSE. Persistent went with a longer price leg on all four days not used to find it, at all four leg sizes.
+   Middle leg on those days, persistent | fast collapse: legs cut at 3 ticks 706 | 344 seconds; 5 ticks 1,898 | 992.5; 8 ticks 3,455 | 1,576; 13 ticks
+   7,474 | 3,786. 1,616 events. IT IS ABOUT THE BIGGER SWINGS: the legs were cut at 2, 3, 5, 8 and 13 ticks. It says how LONG, not which way.
+2. HOW EARLY THE NEXT EXHAUSTION COULD BE CALLED. `research/NG_EXHAUSTION_D1_D5_CHAIN_BIRTH_PRIOR_AVAILABILITY_20260819.md`: of 20,562 next events, the
+   earlier event's information was complete before the next began in 13,372 (one second after it was confirmed), with 43 seconds to spare in the middle
+   case. THAT IS TIME AVAILABLE, NOT SKILL; the document says so itself. On skill, `.../NG_EXHAUSTION_D1_D5_PREDICTABILITY_ALL_AGENT_FINDINGS_20260819.md` gives
+   the first link callable BEFORE it began and none for the second and third. The day after, `NG_EXHAUSTION_V4_INTERPRETATION_CORRECTION_20260820.md` says the
+   later (V3) rates and timings are not to be leaned on, and that timing is to be found by watching continuously, not from fixed seconds. V4 was
+   planned; no result of it was found.
+3. WHICH WAY THE NEXT ONE GOES. `research/NG_EXHAUSTION_AFTERMATH_VALIDATION_CONCLUSION_20260817.md`: the 80 to 90 percent cells were withdrawn there, because
+   most of those next events had already begun. A real but modest lean stayed: after a collapse, the more the late flow was on the old side, the more
+   often the next was on that side (lowest to highest fifth 46 to 63 percent on the events held back). The tape right after an exhaustion ends is
+   mostly chop, and "exhaustion ended" alone is not a direction.
+
+WHAT LIMITS ALL THREE: 2025 and 2026 data, not our rebuilt trade days; read once a second; flips picked by that work's own detector; legs cut at fixed
+ticks; the kind is known only 60 seconds after the flip; middle values quoted. By the standing rules it is counted afresh, at the tick, each trade its own.
+
+WHAT IT CHANGES IN THE PLAN: step 2 does not start from nothing. It starts from result 1, made again on our lines: at a flip of the 20-second line, does
+the way the line behaves afterwards say how much of the swing is left, and at what tick is that first plain (the data says, not 60 seconds)? For the
+ride (step 4) it is the first piece to try. The look-ahead before the turn itself is still the open half.
+
 ## What our own file already holds (rebuilt data, three research trade days)
 
 - For: H-03 and S-08, the dipole AGAINST the trade at its start goes with the longer trades. X-04, the exit state, reads like a peak: the dipole
