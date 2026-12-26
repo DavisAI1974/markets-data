@@ -1,8 +1,8 @@
-# Reviewer run 1040: one short read of the bigger swings, step 5 (the way out when wrong: the three bails), read to Markets `9dc8a24`
+# Reviewer run 1040: two short reads of the bigger swings, step 5 (the way out when wrong: the three bails): Markets `9dc8a24`, then the mend `6bfe94d`
 
 Everything below this line is the agent's own report, word for word; nothing below it is the main session's.
 
-## Hand-back 1
+## Hand-back 1 of 2
 
 # Reviewer run 1040: root/swing_bails.py, step 5
 
@@ -156,3 +156,63 @@ Everything below this line is the agent's own report, word for word; nothing bel
 - I cannot read my own token sum or wall clock from here.
 - My scripts took the heavy lock and peaked at 425 MB at most. The check took 32 s and 608 MB, no lock.
 - Scripts and the check's output are in `/home/user/out/r1040/`: `scan.py`, `spot.py`, `spot2.py`, `more.py`, `check-20231003.txt`.
+
+## Hand-back 2 of 2
+
+# Reviewer run 1040, second short read: the mend of step 5
+
+**READ TO:** Markets `6bfe94d` (the tip; working tree clean). I read the whole diff `9dc8a24..6bfe94d` of both files, and nothing of either file beyond the diff and its context lines. A search also printed single lines of `root/swing_bails.py` (48, 80-176, 199, 322-449, 540). Nothing of 2023-10-18 was opened, and no AWS tool was called.
+
+**IN SHORT:** Nothing I found must be mended before the tables are placed. Both MUST points are truly mended. No figure is wrong: the 102 old columns are unchanged, and my count of the ten new ones gave 100 agreed, 0 differed. Two sentences of the receipt say something that is not so. They are words only, and best put right before placing, because the receipt is placed with the table.
+
+## A. IS EACH POINT MENDED
+- **Point 1 (MUST): mended.** `candidate_line` carries `A_KEY` (81-82, 117), and the check holds it.
+- **Point 7 (MUST): mended.** The groups add up to `candidates` in every cell on all three trade days. "No print after the entry" holds 2 | 0 | 2 lines. The KeyError is gone, because "not back to the entry" is now a key (434, 449).
+- **Points 3, 5, 6, 9 and the other should-points of 7:** mended as you said, except for these:
+  - **Should be mended: the reason given for an empty line cell is not the true one (80).** `AT_THE_BAIL` says "a line had no read yet". In every case I counted (bails 1 and 3, both lines, three trade days) the line HAD a read, and that read is itself empty.
+    - Bail 1, 20-second line: 74 | 29 | 108. Bail 1, 60-second line: 11 | 9 | 15.
+    - "No read yet": 0 everywhere.
+    - Say instead: "the line's last read is itself empty".
+  - **Should be mended: "price never came back to the entry after it" is not so (105-106, in the receipt).** The count stops when price prints below the stay's deepest print, not at the trade day's end.
+    - Of the 1,243 | 1,266 | 1,104 lines in that group, 921 | 918 | 835 did print at or beyond the entry LATER in the trade day.
+    - Say instead: "not before it printed below that deepest print".
+    - The same goes for line 199 ("it never came back to the entry"), which was there before and which I missed the first time. The same goes for the end of line 176 ("price never went on").
+  - **A note:** the docstring of `counts_of` (425) still says "kept through it". It is not in the receipt.
+
+**A correction to my first hand-back:** I gave bail 2 in a later stay as 3,457 | 3,873 | 3,299. The right figures are yours: 3,456 | 3,873 | 3,297. I had compared by the nanosecond. In three lines (337 on 20231002; 1820 and 1822 on 20231017) bail 2 fired at bail 1's own print, and the print back came in the same nanosecond. By place on the tape they are in the first stay, as the table says.
+
+## B. THE NEW COLUMNS
+- **`bail<n>_in_the_first_stay` (362-363, 400): right.** It compares places on the tape. A bail made by trades leaving just before the print back counts as in the first stay. It is known at the bail's own tick, since whether price had already been back is settled by then.
+- **The entry's quote (319-321): right.** It is read the same way as at a bail, trades leaving included.
+- **The bid's and ask's change (340-342): right for both ways.** It is empty where either quote is missing, which never happens on the three trade days.
+- **"No fill is assumed" holds.** Each side is compared only with itself. No fee, slippage or other cost is in the program; the only "cost" words are the statement that there is none (48) and the "cost or gave" wording (166-167).
+- **A note:** neither column is the trade's result at the quote. A buy opened at the ask and closed at the bid differs from "the bid's change" by the spread at the entry. The head says "which side a trade would be opened or closed at is not said here" (43-45), but the receipt does not carry that sentence. One line in the receipt or the READ-FIRST would keep someone from reading the bid's change as the result.
+
+## C. DID THE MEND CHANGE ANYTHING ELSE
+- **No.** On 20231017, by my own script: 16,286 lines in both tables, and all 102 old columns are the same in value and type. Ten columns are added.
+- The sha256 in each of the three receipts matches its table.
+- The lines whose low broke and their distinct breaks are 16,467 on 4,579 | 17,229 on 4,581 | 15,942 on 4,960.
+
+## D. MY OWN SPOT COUNT, TRADE DAY 20231017
+Ten lines, the ten new columns, counted from the stored rows and tape trades with nothing of the program imported. Where each bail fired was taken from the table, not counted again.
+
+| Case | Lines |
+|---|---|
+| Bail 2 in a later stay | 8935, 10220, 14682 (by trades leaving), 11314 |
+| Bail 2 in the first stay, bail 3 later | 10843, 1445 (bail 2 by trades leaving) |
+| Both in the first stay | 16015, 11619 (bail 2 by trades leaving) |
+| Entry by trades leaving | 16015, 11314, 11619, 16285 |
+| No bail fired | 3745 |
+| Bail 1 only | 16285 |
+
+**100 figures agreed, 0 differed.**
+
+## WHAT I DID NOT DO
+- I did not run the check again; its "7 passed" on each trade day is your figure.
+- I did not repeat the three deliberate mistakes.
+- The comparison in C is for one trade day only.
+
+## AGAINST THE LIMITS
+- This read took 6 tool calls, this hand-back among them. With the first read's 18 that is 24 of 60. Sub-agents 0, graph writes 0.
+- I cannot read my token sum or wall clock from here.
+- My two scripts, `second.py` and `third.py` in `/home/user/out/r1040/`, took the heavy lock and peaked at 456 MB.
