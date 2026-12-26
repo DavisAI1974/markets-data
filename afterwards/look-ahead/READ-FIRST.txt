@@ -1,0 +1,75 @@
+afterwards/look-ahead/ : THE NATURAL GAS LOOK-AHEAD TIME, COUNTED FRESH (forty-fifth session, 2026-12-26; entry N-24)
+
+What it is: for every move of price on the natural gas tape of this trade day, where each reading stood before it and since when;
+and for every time a reading came over to a side, what price did next and when. IT IS NOT A PIECE: nothing is registered from it,
+no order is in it, no run was made. Greg's words (2026-12-26): "we have to calc it for nat gas. We would use the same steps though,
+just not with crypto"; "start fresh. Do not let your original findings influence a new calc"; his go: "Take recommendations and you
+have my go".
+
+NOTHING IS CARRIED IN: no span, lag or cut-off of an earlier count (the crypto work, an older handoff, a remembered figure) is in
+the program, in the distances read or in how anything is said. The 20 and the 60 seconds are the two stored lines' own; the 300
+seconds is the flow he allowed beside them, under its own name.
+
+THE STEPS are the crypto steps and nothing else of it: a reading that leans, set against price's next move, the distance in time
+between them looked at both ways (before and after), beside the same count with the two slid apart. Made AT THE TICK, timed to the
+nanosecond, no grid, each event its own.
+
+THE READINGS, each its own, each up, down or no reading:
+  THE BOOK, read at the settled quote only (the last row of an exchange event: the book after the whole event):
+    size_at_the_best_quote        the size at the best bid against the size at the best ask
+    size_of_the_best_K_levels     K = 2, 3, 5, 10: the K best price levels of the bids against the asks; no weighting, no mid price
+    size_of_the_whole_book        every level of each side
+  THE LINES, read at every read of the line (a trade received, or the moment trades leave its span):
+    line_20s_side, line_60s_side  the stored exhaustion (20 seconds) and dipole (60 seconds) lines: above or below zero
+    flow_300s_side                THE FLOW OVER 300 SECONDS: the same figure by the same two functions with a span of 300 seconds.
+                                  It is not the dipole and not the exhaustion.
+    ..._turn                      which way the line last moved, of any size: NO TURN AMOUNT IS SET.
+
+PRICE'S MOVES, each kind its own, each move one line:
+  bid, ask   the settled best bid (best ask) at an event's end differs from the one at the event's end before
+  print      a print at another price than the print before
+  Beside each: how far it then went before it first stood back at or beyond where it was before the move, in price steps.
+
+"TOGETHER" IS NEVER "BEFORE": a reading that changes in the same exchange event as the price is written together. A book reading
+before a move is the one at the end of the exchange event before the move's. A line before a move of the bid or the ask is its last
+read strictly earlier than the nanosecond the move's event began. A line before a move of the PRINT is its last read strictly
+earlier than the print's own nanosecond, AND MAY HOLD AN EARLIER PRINT OF THE SAME EXCHANGE EVENT.
+
+Files:
+  research-look-ahead-moves-<trade day>.parquet      one line a move of price, 108 columns
+  research-look-ahead-readings-<trade day>.parquet   one line each time a reading came over, 39 columns
+  LOOK-AHEAD-<trade day>.json                        what every column is and when it is known; the counts for each kind of move
+                                                     and each way, each reading its own: just before the move, since when (tenths),
+                                                     and at every distance read before AND after the move, each beside 20 slid counts
+
+HOW THE COUNTS ARE READ (Greg, 2026-12-26: there is no right or wrong in it, only why and how):
+  - THE DISTANCES (0.0001 second to 1,800 seconds) are a ladder set from no earlier figure, GROUPED ONLY TO BE READ: every moment is
+    in the two tables and any other distance is one look-up. No distance is a start, a hold or an exit.
+  - THE SLID COUNTS: the same count with the moments turned along the trade day by k/21 of its length, k = 1 to 20. A slide keeps
+    the number of moves, their bunching and order, the reading's whole path and the trade day's own tilt; it breaks the tie to the
+    move and the tie to busy times. "above / below every slid count / inside the slid counts" says where the real count (with less
+    against) stands beside its 20, BY ITS SIDE. IT IS NOT A VERDICT AND NAMES NO CAUSE; one count among 21 like ones lies at an end
+    about 2 times in 21, and neighbouring distances are not separate evidence.
+  - THINGS TO READ BESIDE ANY COUNT (found by the reviewer of run 1051 and kept with the entry): the size at the best quote before a
+    quote moves is mostly that quote emptying; the quote and the print bounce (a move goes opposite to the one before more often
+    than not), so a print's move crosses the gap and the lines' turns stand against it; the count AFTER a move at a line's own span
+    (20, 60, 300 seconds) is the move's own trade leaving the span, arithmetic; the whole book stands on one side for most of a
+    trade day, which is the trade day's tilt; many moves of the quote are undone within a tenth of a second.
+  - NO SINGLE "LOOK-AHEAD TIME" IS WRITTEN HERE: the counts fade with distance, each reading and each kind of move its own.
+
+When a column is known is on every column of the receipt. What price did after a reading came over, and when a reading came with a
+move after it, are known only afterwards: that is why the tables lie in afterwards/. The test's feed never reads afterwards/, and
+nothing of these tables is handed to a decider as it is. The rows outside the trade day were read for ONE thing, seating the order
+book; nothing is calculated on them.
+
+Reading it with pandas: columns that hold empty cells among whole numbers are turned into floats by plain `pandas.read_parquet`,
+which rounds the nanoseconds. Read them with pyarrow, or with `dtype_backend="pyarrow"`.
+
+Made by: Markets root/look_ahead.py at 9a114ad (checked by tests/root/test_look_ahead.py, 12 checks on the real tape of each trade
+day, among them every count made again from the two written tables alone and the best K levels found afresh at every exchange
+event's end from a stored picture on). Read by reviewer run 1051 at e2f7ed4 (its hand-back kept word for word in markets-data):
+no count and no cell differed in anything it counted again; six musts on the WORDS of columns and on the slid count after a move,
+mended in 9a114ad; the two tables of 9a114ad are byte for byte those of e2f7ed4, the receipt is the mended one; the mend itself was
+read by no later reviewer. The research file's entry: N-24.
+Provisional and gross: no order, fill, fee, slippage or other cost is in any figure. Each trade day its own, each way its own;
+nothing is averaged, pooled or ranked.
