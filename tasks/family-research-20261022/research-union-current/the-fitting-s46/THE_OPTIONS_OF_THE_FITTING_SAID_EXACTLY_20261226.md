@@ -955,3 +955,167 @@ trades or seconds; trade days 2023-10-16 and 2023-10-18; what a trade stood at w
 figures of D3 (his); a best stack. Whether any stack here becomes a known-at entry or a decider's option is his answer 4, put to him when the walks have been
 read.
 
+## EIGHTH NOTE OF 2026-12-26 (forty-seventh session): REVIEWER RUN 1062 READ THE SEVENTH NOTE BEFORE THE WALK WAS RUN: ITS FOURTEEN MUSTS TAKEN, EACH WHERE IT BELONGS. WRITTEN BEFORE THE WALK IS RUN ON ANY TRADE DAY
+
+The seventh note stands as written, with these mends; where the two differ THIS NOTE HOLDS. The reviewer's hand-back is kept word for word:
+`paper-trading-20261123/reviews-20261124/REVIEW_RUN_1062_THE_SEVENTH_NOTE_THE_ARCHITECTS_STACKS_IN_OUR_COLUMNS_AND_THE_WALK_BEFORE_IT_IS_BUILT.md`. It read
+text only: no table, no result column and no count of ours was opened. NOTHING OF THE WALK HAS BEEN SEEN when this note is committed: the program's text was
+being written while the reviewer read, and it has not been run on a trade day.
+
+### A. His rules, said again where the seventh note said them wrongly or by half (M1 to M4, and the reviewer's notes on B1, B7, B11)
+
+- B1, added. A settled quote of his also needs the ask ABOVE the bid: an event's end with the two quotes locked or crossed is no place of his. Ours: an origin
+  is the last row of an exchange event whatever the quotes stand at; where a side is empty see D5 below.
+- B2, replaced (M1). He drops the first THREE changes of side of a trade day from the flips he sizes and counts (`days.flips` begins at the fourth). They stay
+  flips for his layers (2) and (3), never big (their size is taken as 0); every change but the first is offered as a start at the call, unless no print lies
+  in its old life. His flip is read at the event's end.
+- C2, added (M1). A call of ours seen at its tick but gone by its event's end is a start of ours and no flip of his: "came and went inside one event" is not
+  the same as `seen_at_its_tick` false.
+- C3, added. Our second flip of a line can stand at 0 or at 1 on each figure with one flip before it, so our count can hold a big flip earlier in the trade
+  day than his (his first three are never big).
+- B7, added. In `stack4` and `stack16` his five kinds are his own remaking of them, held by him line for line against our table; only `joinlay` and
+  `stackcheck` read our stored table.
+- B11, added. His slid counts are more than the seventh note named: 300 slides of the count in `stack4`, 200 in `hole`, 400 in `stack16b` (those include the
+  start at the call). In every slide of his the count's TURNING slides with the count; in ours it never does (D7 (2): under a way out made with the turning
+  the count is not slid at all).
+- B12, added (M2, M3). (a) `joinlay` lays ALL TEN of our ways out on the five kinds of our stored table, with the count at the start, against it and with
+  none, each side and each kind walked apart. (b) IN `hole` AN AGREEMENT IS A DIRECTION, NOT ONLY A LAYER: he puts zero in the count's own series wherever the
+  last big flip, or price against the first trade, disagrees with the count, and makes the turning from that series: so a trade is also CLOSED at the first
+  settled quote where the agreement ends, before the count turns. (c) "PROVE", EXACTLY: after a trade closed by its bail, EVERY start on that side is passed
+  over until one whose quote to be opened at stands STRICTLY beyond, the trade's way, the quote that trade was opened at (both read at the start's own settled
+  quote, not a tenth of a second later), or until a trade on the other side is taken; where the bail and the turning fall at one settled quote the turning
+  closed it and no proof is asked. (d) HIS DIAL has fourteen settings, 0.70 to 0.96 by 0.02; three of them (0.70, 0.80, 0.90) are forms of ours. In `stack16b`
+  it moves the count AND the big push together; in `hole` the count only.
+- B13, replaced (M4). The count held with no bail made more than his higher-low stack on all four of his trade days (not more than his flip stack on the
+  fourth, his added trade day).
+- C9, replaced (M3). He laid: the turning with no bail and with the four bails (`stack4`); all ten ways out with the count at the start only (`joinlay`);
+  layers (1) to (3) under `b2` and `b3` only. NOT laid by him: the other six ways out joined to the turning, and our other eight ways out on layers (1) to
+  (3).
+
+### B. The mapping, mended (M5 to M8)
+
+- C4, replaced for a call (M6). On a line of the calls table the count as a layer is the count AT THE ORIGIN: `count_at_the_origin_with_less_against_<form>`,
+  the count on the line `origin_last_call_line` names (the second note's F1); never the call's own `flips_buying_less_selling_<form>`. The layer and the
+  turning read one count.
+- C6, added (M5). His dipole side is kept through zero and empty; `origin_line60` says neither side there and the start does not pass our layer. So a start
+  with the 60-second line at zero or empty at its origin passes his layer (1) on the side the line last stood on and does not pass ours. His reading is not
+  made as a named reading in the first lays; the receipt counts the lines it touches.
+- C8, added (M5). His bail level for a call takes in every print of the flip's own event, so none of his calls is "no start"; ours ends at the call's own
+  print, and a later print of that event below it makes the call "no start" (`no_way_out_read`). His page says itself that the two levels are not always one
+  price.
+- C10 to C12, added (M7). Each takes the calls of the named line WHETHER OR NOT SEEN AT THEIR TICK (as the stored count and its turning do), and on a line of
+  the calls table the call's own line can itself be the answer. C11's "not zero" also passes over an empty count (before the line's first flip). ON A CALL,
+  THE COUNT, ITS LAST SIDE AND ITS TURNING FOR THE OTHER LINE ARE NOT STORED: the walk makes them, in both readings of C5, by the same rule from that line's
+  calls (the last call of the line whose tick is at or before the origin; the first call after it at which the count has turned; both quotes at the end of
+  that tick's exchange event). So the walk makes every reading of the count one way, for every line of both tables; the check holds what it makes equal to the
+  stored columns on the starts for both lines and on the calls for their own line, and by a plain search everywhere else.
+- C13, "the count alone, held", mended (M8). A coming-over is a start only where the count's side is still the call's at the origin (a later call at the same
+  tick can have undone it). UNDER A WAY OUT THAT HOLDS NONE OF THE TEN, a call seen at its tick is a start also where its `no_way_out_read` says "no low" or
+  "no start: its level broke inside the start's own event": those are the bail's reasons, and there is no bail; its origin, its quotes at the origin and its
+  lines are stored all the same. Under any way out that holds one of the ten it is no start, as before. A call with no tick, or not seen at its tick, is never
+  a start. THE FIVE KINDS KEEP THEIR OWN `no_start` UNDER EVERY WAY OUT (the level is what makes the kind). The receipt counts the coming-overs of the
+  architect's count by what became of each: a start under every way out; a start only where no one of the ten is in the way out; not seen at its tick; no
+  tick; and, apart, those undone by the origin.
+- NOT MAPPED, named (the reviewer's notes). TIES at one origin: his order is all buys then all sells; ours is starts before calls, then the line's number
+  (print, kind, buy before sell, level); it matters only where no count is laid. "PRICE AGAINST THE FIRST TRADE" (his: the middle price against the trade
+  day's first trade, its side kept through zero): ours is the sign of `start_steps_from_the_trade_days_first_print` (prints, the trade's way counted up), a
+  member laid by its sign; its way-out half is C15 below.
+
+### C. Two named ways out, for the way-out half of his agreements (M2: MADE, not left out), and what a way out is from here on
+
+- C14. THE NEXT FLIP AT OR ABOVE, AGAINST THE TRADE (named by a line, a standing and a tenth): the first flip of the line, seen at its tick or not, whose
+  standing is at or above the tenth, to the side AGAINST the trade, whose tick is after the origin. The trade closes at that tick; both quotes are read at the
+  end of that tick's exchange event; open where none comes. With the layer "the last flip at or above ... is with the trade" (C13) and the count with the
+  trade in the same line, standing and tenth, this is where his series "the last big flip agrees with the count" changes after the origin: the agreement ends
+  at the next big flip against the trade (a big flip with the trade keeps it; that count cannot turn without one).
+- C15. THE PRINT ACROSS THE TRADE DAY'S FIRST PRINT: the first print after the origin whose price stands on the side AGAINST the trade of the trade day's
+  first print (strictly). The trade closes at that print's tick, quotes at the end of its exchange event; open where none comes. With the layer
+  `start_steps_from_the_trade_days_first_print` "above zero" this is the way-out half of his "price against the first trade agrees with the count", in prints
+  (no middle price).
+- A WAY OUT IS "THE FIRST OF" ANY OF: one of the ten; the count turning; C14; C15. The first is the one whose closing tick's exchange event ends first. Where
+  two fall in one exchange event the quote is the same, and the trade is said to be closed by the count turning (or C14, or C15) and not by the one of the
+  ten: so no proof is asked after it (his rule, B12 (c)). A way out that holds the count turning needs the count as a layer.
+
+### D. The walk, mended (M9 to M12, and the reviewer's notes on D)
+
+- D2, said more exactly. "At or after the closing tick" is the same as "at or after the end of the closing tick's exchange event": an origin is an event's
+  last row. The walk keeps the event's end as the place of a close.
+- D3, REPLACED (M10). TWO READINGS OF A TRADE, NEITHER NAMED ITS RESULT, each in price steps, the trade's way counted up. (i) THE OWN-SIDE QUOTE'S CHANGE from
+  the origin to the close: bid to bid for a buy, ask to ask for a sell: the figure of every count on this page; our own column says of it that it "is not a
+  trade's result". (ii) ACROSS: the own-side quote at the close less the other-side quote at the origin: what the trade would stand at if both orders crossed
+  at once. THAT CROSSING IS THE ASSUMPTION `READ-FIRST` NAMES AS KEPT OUT OF A RESEARCH FIGURE BY HIS RULE. It is written apart, as (i) less the stored gap,
+  FOR HIS CHOICE; NO CLAIM AND NO NEXT STACK RESTS ON IT UNTIL HE SAYS. WHAT HE IS TOLD WITH THE FIRST READING: (i) is not what a trade makes; (ii) assumes
+  both orders cross at once; a trade day's sum in (ii) is its sum in (i) less one gap FOR EVERY TRADE, so the two can put a stack of many trades and a stack
+  of few in opposite places; the choice changes what "maximize the profits for the day" is read by.
+- D5, replaced (M9). A LINE WITH NO OWN-SIDE OR NO OTHER-SIDE QUOTE AT ITS ORIGIN is not taken and is counted apart (known at the origin): so both readings
+  are over the same trades. A trade with no own-side quote at its close is in no sum of either reading and is counted apart; the walk goes on from its close.
+- D6, added. The deepest fall begins from zero (a trade day that only falls has a fall). The lines "prove" passed over are counted.
+- D7 (1), added. Every start alone: its lines open at the end, closed at the origin, with no life at the quote and with a missing quote are counted apart and
+  are in no sum of it.
+- D7 (2), added: WHAT THE SLIDE HOLDS AND WHAT IT DOES NOT. It holds the lines, each line's own close and how many lines pass. It does not hold the share of
+  buys and sells, the time of the trade day (the shift is in lines), nor how many trades are taken. Where the count is among the slid layers, the true layer
+  picks one side for a long stretch and the slid one lets buys and sells through mixed: a stack above its slid sums may be saying only "one side at a time".
+  Under the turning the count's side and its turn stand still, and the side beside the slid sums then says nothing of the count. A shift that comes to 0 (few
+  lines) is not made; the line says how many slides were made.
+- D7 (3) and (4), replaced (M11). NO LAYER and THE TRADE DAY'S OWN NET WAY are walked under the stack's way out WITHOUT the count turning (the first of
+  whichever of the ten, C14 and C15 it holds); where the way out is the count turning alone neither is made, and the line says so. The no-layer walk is a
+  yardstick too: it says what the starts and the way out give with nothing read.
+- D4, D6, D7, added (M12). EVERY SUM IS WRITTEN TWICE: over the closed trades, and with the open trade's mark added (`..._with_the_open_mark`); the slid sums
+  too. EVERY CLAIM, EVERY SLID COMPARISON AND EVERY COMPARISON OF TWO STACKS IS SAID ON BOTH, each in its own words; where they differ both are said.
+- D8, added. A close is DECIDED at its tick and its quote is read at the end of that tick's exchange event. The known-at word alone does not keep a layer
+  honest (a third's VALUE is early, its group holds the whole trade day): the refusal of thirds and tenths stands beside it.
+
+### E. The first lays, mended (M13, M2, M3)
+
+- E1, added. (d) each of his six starts with the count as the ONLY layer, under `b2` alone and under `b3` alone (the bail alone, no turning): W-1 is read
+  here, where a slide exists. (e) each of the five kinds and the five together with the count as the only layer, under each of the ten ways out alone and as
+  the first of it and the turning: W-3 is read here (his `joinlay` in our walk, both sides together). (f) HIS `hole`, on each of his four (the five kinds
+  together held to the turning alone; "higher, under the low" with `b2`; the same with `b3`; "higher, under the higher low" with `b3`): the count as it is;
+  "prove"; the last big flip agrees with the count (the layer of C13 at his setting, with C14 in the way out); price against the first trade agrees (the
+  member's sign, with C15 in the way out); both.
+- E2, added. (c) also C14 at the stack's own line and his setting, and C15, each joined to the stack's way out. (g) "prove" is not walked on a stack whose way
+  out holds none of the ten: no proof is ever asked there, and the receipt says so. (h) THE DIAL (his `stack16b`): on a stack with a big push, the count's
+  form and the big push moved together through the nine tenths of the mean of the four.
+- (a) on "the count alone, held" cannot be walked on starts that are not calls of the count's own line ("the count came over at this call" is read on a call's
+  own line): the receipt names each such stack with the reason. NOTHING IS SILENTLY DROPPED: every stack laid is in the receipt, walked or not, and where not,
+  why.
+- AFTER THE FIRST LAYS, replaced in part. "A change that makes a trade day more on all three trade days is carried into the next stack to change" is read on
+  reading (i), with the open mark and without, until he says which reading a trade day is read by; (ii) stands beside it. A STACK REACHED THIS WAY HAS BEEN
+  FITTED TO THESE THREE TRADE DAYS, out of the number of stacks looked at by then (said with it); no trade day is left that it has not been fitted to, until
+  paper trades.
+- THE PIECES ALONE (his word: "we also want to have the individual pieces available for the times that the stacks aren't the best answer"). Each piece's own
+  record lies in two places: the placed counts (every member, every group, every cell, under every way out, every start on its own line: the counts files in
+  `afterwards/swing-fitting/` of each trade day), and the walk's `alone_...` columns on every stack the piece is a layer of. THE SECOND LAY, to be said in
+  words before it is walked: what the pieces hold IN THE TIME A STACK IS OUT (the lines offered while a stack of his is in no trade, or passes them over),
+  read from the first lays' file of trades.
+
+### F. The claims, mended (M13, M12), with what had already been seen
+
+- W-1, replaced. Read on E1 (d): on each of the six starts under `b2` alone and under `b3` alone, the walked sum of reading (i) with the count as the only
+  layer is above the sum with no layer, and above more of its slid sums than it is below, on each trade day; said with the open mark and without. The same
+  with the turning joined stands beside it, with no slide. ALREADY SEEN (his page): his count added on 2023-10-02 in half of his cells; the claim says every
+  trade day, so NOT SO is expected on some start and bail of 2023-10-02. NOT SO and ELSE: as written.
+- W-2, the figure named. Reading (i): the sum WITH the open trade's mark (a walk held to the turning normally ends the trade day in a trade, and that one can
+  be its longest) and the sum without it, each said.
+- W-3, its starts named. Read on E1 (e): each of the five kinds and the five together, with the count. ALREADY SEEN (his page, part 6): with the gap paid,
+  these ways out lost for every kind of start in his count, in all six of his squares: so reading (ii) is expected to take away what (i) shows, and the claim
+  is said of (i) only.
+
+### G. The check, added to (M14, M7)
+
+Nine more, each with the fault it would let through: (1) "prove" by its own plain loop over the lines (a rule that asks only one start, or never lapses); (2)
+every start alone, no layer and the net way walked again (the wrong side as the net way; lines against the count held to the end); (3) every count on a
+stack's line reconciled to the lines offered (a line silently dropped); (4) each trade's origin at or after the event's end of the close before it (a start
+inside an open trade); (5) reading (ii) made again from the stored bid and ask at the origin, both ways (a sell's gap added instead of taken); (6) the stored
+turning held equal on the starts for both lines and on the calls for their own line, and the other line's on the calls by a plain search (a reading of the
+wrong line); (7) C11's side equal to the stored count's sign wherever that is not zero (a reading of the wrong call); (8) the open mark in no closed sum; (9)
+a layer named by a third, a tenth or a later-known word is refused. AND THE SECOND WALK IS HANDED NOTHING OF THE PROGRAM'S: for the stacks it is run on (his
+named stacks, his `hole`, and one stack in every so many) it makes its own layers, closes and order from the tables' columns read on their own, so it holds
+the layers and the ways out and not only the order.
+
+### H. What the reviewer could not show, and what the walk counts for it
+
+HOW OFTEN M1, M5, M6, M8 and M9 bite was not measured: the reviewer's one script for it was refused by the session's permission check (it went past its brief:
+beside counts of lines it would have printed standings and tallies of two ways out's words; it never ran and nothing of it was seen). THE MAIN SESSION DOES
+NOT RUN THAT SCRIPT. What the walk itself writes in its receipt, as part of its own work: the lines with a missing quote at the origin (M9); the coming-overs
+by what became of each (M8); the lines whose `origin_line60` is "at zero or empty" (M5, C6); the calls by each word of `no_way_out_read` (M5, C8; M1, C2).
