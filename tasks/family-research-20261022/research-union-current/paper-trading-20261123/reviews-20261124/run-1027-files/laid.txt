@@ -1,0 +1,102 @@
+walk s 12.1 platform /home/user/wt/p1019
+exits laid 43 | pickable names 49 | pickable not laid ['second_decider_ground_1_suspended_additions', 'second_decider_ground_2_same_run', 'second_decider_ground_3_crossed_quote', 'o3a_line20_against_the_trade', 'o3c_dipole_against_the_trade', 'o3d_first_level_against_the_trade'] | laid not pickable []
+starts 506 laid 506 results 21758 last tick 9698 1696201195086056846
+SIGNAL ROWS BY RULE AND ACTION (stretch, engine-alone walk):
+   ('CL03', 'close') 34
+   ('CL03', 'open') 36
+   ('CL04', 'close') 2
+   ('CL04', 'open') 2
+   ('CL05', 'close') 8
+   ('CL05', 'open') 8
+   ('CL06', 'close') 36
+   ('CL06', 'open') 36
+   ('CL07', 'close') 10
+   ('CL07', 'open') 10
+   ('CL08', 'close') 5
+   ('CL08', 'open') 5
+   ('CL09', 'close') 30
+   ('CL09', 'open') 30
+   ('CL10', 'close') 17
+   ('CL10', 'open') 17
+   ('CL11', 'close') 17
+   ('CL11', 'open') 17
+   ('CL13', 'close') 2
+   ('CL13', 'open') 2
+   ('CL14', 'close') 7
+   ('CL14', 'open') 7
+   ('CL15', 'close') 21
+   ('CL15', 'open') 22
+   ('CX01', 'not scored') 1
+   ('CX01', 'open') 1
+   ('CX01', 'print observed') 1
+   ('CX03', 'close') 3
+   ('CX03', 'open') 3
+   ('CX03', 'price response unresolved') 1
+   ('CX03', 'print observed') 3
+   ('CX04', 'close') 2
+   ('CX04', 'open') 2
+   ('CX04', 'price response unresolved') 2
+   ('CX04', 'print observed') 1
+   ('CX07', 'close') 1
+   ('CX07', 'open') 1
+   ('CX07', 'print observed') 1
+   ('CX07', 'quote followed') 1
+   ('CX10', 'close') 1
+   ('CX10', 'open') 1
+   ('CX10', 'price response unresolved') 1
+   ('CX13', 'price response unresolved') 1
+   ('CX13', 'release warning') 1
+   ('CX13', 'suspend additions') 1
+   MANAGER FIRED CX13 suspend additions buy (1696200210172518330, 8811) 0f5721d0-a143-5d3d-ab03-1858cfe9b482/CX13
+no place rows 0
+timer rows Counter({('CL07', 'close'): 6})
+ORIGINS that differ from the last row of the start's own exchange event: [] 0
+AGREE {'rule_close not closed': 310, 'o4_step_against closed': 497, 'o5_step_against_with_the_dipole closed': 488, 'step_with_the_20s_line_on_its_side (exit) closed': 498, 'line_against_the_trade_once_the_dipole_is_with (exit) closed': 302, 'rule_CL01_close (exit) not closed': 506, 'rule_CL02_close (exit) not closed': 506, 'rule_CL03_close (exit) not closed': 472, 'rule_CL04_close (exit) not closed': 504, 'rule_CL05_close (exit) not closed': 498, 'rule_CL06_close (exit) not closed': 470, 'rule_CL07_close (exit) not closed': 496, 'rule_CL08_close (exit) not closed': 501, 'rule_CL09_close (exit) not closed': 476, 'rule_CL10_close (exit) not closed': 489, 'rule_CL11_close (exit) not closed': 489, 'rule_CL12_close (exit) not closed': 506, 'rule_CL13_close (exit) not closed': 504, 'rule_CL14_close (exit) not closed': 499, 'rule_CL15_close (exit) not closed': 485, 'rule_CL16_close (exit) not closed': 506, 'rule_CL17_close (exit) not closed': 506, 'rule_CX01_close (exit) not closed': 506, 'rule_CX02_close (exit) not closed': 506, 'rule_CX03_close (exit) not closed': 503, 'rule_CX04_close (exit) not closed': 504, 'rule_CX05_opening (exit) not closed': 506, 'rule_CX06_opening (exit) not closed': 506, 'rule_CX07_close (exit) not closed': 505, 'rule_CX08_close (exit) not closed': 506, 'rule_CX09_close (exit) not closed': 506, 'rule_CX10_close (exit) not closed': 505, 'rule_CX11_close (exit) not closed': 506, 'rule_CX12_close (exit) not closed': 506, 'rule_CX13_close (exit) not closed': 506, 'rule_CX14_close (exit) not closed': 506, 'rule_CX15_close (exit) not closed': 506, 'rule_close closed': 196, 'rule_CL09_close (exit) closed': 30, 'rule_CL10_close (exit) closed': 17, 'rule_CL11_close (exit) closed': 17, 'rule_CL07_close (exit) closed': 10, 'rule_CL05_close (exit) closed': 8, 'rule_CL14_close (exit) closed': 7, 'rule_CL03_close (exit) closed': 34, 'rule_CL15_close (exit) closed': 21, 'rule_CL06_close (exit) closed': 36, 'rule_CX03_close (exit) closed': 3, 'rule_CL13_close (exit) closed': 2, 'line_against_the_trade_once_the_dipole_is_with (exit) not closed': 204, 'rule_CL08_close (exit) closed': 5, 'rule_CL04_close (exit) closed': 2, 'rule_CX07_close (exit) closed': 1, 'rule_CX04_close (exit) closed': 2, 'rule_CX10_close (exit) closed': 1, 'o5_step_against_with_the_dipole not closed': 18, 'o4_step_against not closed': 9, 'step_with_the_20s_line_on_its_side (exit) not closed': 8}
+DIFFER {}
+[]
+FLOW agree 506 differ 0
+STATUS o4_step_against {'closed': 497, 'open at the end of the stretch': 9}
+STATUS o5_step_against_with_the_dipole {'closed': 488, 'open at the end of the stretch': 18}
+STATUS step_with_the_20s_line_on_its_side (exit) {'closed': 498, 'open at the end of the stretch': 8}
+STATUS hump_of_the_line_has_ended (exit) {'closed': 409, 'no reading: no hump under way at the origin': 97}
+STATUS rule_close {'closed': 196, "no reading: a start that is not a rule's has no rule's own close": 306, 'open at the end of the stretch': 4}
+STATUS rule_CL10_close (exit) {'closed': 17, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 183}
+STATUS rule_CL11_close (exit) {'closed': 17, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 183}
+STATUS rule_CL14_close (exit) {'closed': 7, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 193}
+STATUS rule_CL09_close (exit) {'closed': 30, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 170}
+STATUS rule_CL03_close (exit) {'closed': 34, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 164, 'open at the end of the stretch': 2}
+STATUS rule_CL06_close (exit) {'closed': 36, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 164}
+STATUS o3b_leader_weakening {'closed': 90, 'no reading: the start has no opening signal line of its own to ask with': 306, 'no reading: the second decider reads this ground only for its listed rules, not CX01': 1, 'no reading: the second decider reads this ground only for its listed rules, not CL09': 30, 'no reading: the second decider reads this ground only for its listed rules, not CL11': 17, 'no reading: the second decider reads this ground only for its listed rules, not CL07': 10, 'no reading: the second decider reads this ground only for its listed rules, not CL05': 8, 'no reading: the second decider reads this ground only for its listed rules, not CL14': 7, 'no reading: the second decider reads this ground only for its listed rules, not CX03': 3, 'no reading: the second decider reads this ground only for its listed rules, not CL08': 5, 'no reading: the second decider reads this ground only for its listed rules, not CL04': 2, 'no reading: the second decider reads this ground only for its listed rules, not CX07': 1, 'no reading: the second decider reads this ground only for its listed rules, not CX04': 2, 'no reading: the second decider reads this ground only for its listed rules, not CX10': 1, 'open at the end of the stretch': 23}
+STATUS rule_CL15_close (exit) {'closed': 21, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 178, 'open at the end of the stretch': 1}
+STATUS rule_CL07_close (exit) {'closed': 10, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 190}
+STATUS rule_CL05_close (exit) {'closed': 8, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 192}
+STATUS rule_CX03_close (exit) {'closed': 3, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 197}
+STATUS line_against_the_trade_once_the_dipole_is_with (exit) {'closed': 302, 'open at the end of the stretch': 204}
+STATUS hold_state_has_ended (exit) {'closed': 326, 'open at the end of the stretch': 180}
+STATUS rule_CL13_close (exit) {'closed': 2, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 198}
+STATUS rule_CL08_close (exit) {'closed': 5, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 195}
+STATUS rule_CL04_close (exit) {'closed': 2, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 198}
+STATUS rule_CX07_close (exit) {'closed': 1, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 199}
+STATUS rule_CX04_close (exit) {'closed': 2, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 198}
+STATUS rule_CX10_close (exit) {'closed': 1, "no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 199}
+STATUS give_back {'no reading: a laid trade has no order and no open profit': 506}
+STATUS give_back_also_before_profit {'no reading: a laid trade has no order and no open profit': 506}
+STATUS stop_end_of_the_stretch {'open at the end of the stretch': 506}
+STATUS rule_CL01_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CL02_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CL12_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CL16_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CL17_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX01_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, 'open at the end of the stretch': 1, "no reading: another rule's": 199}
+STATUS rule_CX02_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX05_opening (exit) {'open at the end of the stretch': 506}
+STATUS rule_CX06_opening (exit) {'open at the end of the stretch': 506}
+STATUS rule_CX08_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX09_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX11_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX12_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX13_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX14_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+STATUS rule_CX15_close (exit) {"no reading: a start that is not a rule's has no rule's own close": 306, "no reading: another rule's": 200}
+PEAK wall_s=14.1 peak_mb=2985 rc=0 cmd=python3 /home/user/out/r1027/laid.py
+EXIT 0

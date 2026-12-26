@@ -1,0 +1,17 @@
+as it is | every_start_is_beside_every_exit_and_a_laid_trade_sa | passes
+as it is | the_laid_starts_and_their_ends_against_the_stored_li | passes
+as it is | no_line_rests_on_a_later_tick_a_shorter_stretch_writ | passes
+exit state never closes | every_start_is_beside_every_exit_and_a_laid_trade_sa | passes
+exit state never closes | the_laid_starts_and_their_ends_against_the_stored_li | FAILS 257 of the ends differ: [(('ask-run-first-step', 7467, 'down'), 'exit_state', 'tick', 8085, 'open at the end of the stre
+exit state never closes | no_line_rests_on_a_later_tick_a_shorter_stretch_writ | passes
+o4 never closes | every_start_is_beside_every_exit_and_a_laid_trade_sa | passes
+o4 never closes | the_laid_starts_and_their_ends_against_the_stored_li | passes
+o4 never closes | no_line_rests_on_a_later_tick_a_shorter_stretch_writ | passes
+the step exit never closes | every_start_is_beside_every_exit_and_a_laid_trade_sa | passes
+the step exit never closes | the_laid_starts_and_their_ends_against_the_stored_li | passes
+the step exit never closes | no_line_rests_on_a_later_tick_a_shorter_stretch_writ | passes
+CL09's own closes lost | every_start_is_beside_every_exit_and_a_laid_trade_sa | passes
+CL09's own closes lost | the_laid_starts_and_their_ends_against_the_stored_li | passes
+CL09's own closes lost | no_line_rests_on_a_later_tick_a_shorter_stretch_writ | passes
+PEAK wall_s=119.0 peak_mb=4780 rc=0 cmd=python3 /home/user/out/r1027/mutate.py
+EXIT 0
