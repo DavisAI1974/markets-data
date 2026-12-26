@@ -152,3 +152,122 @@ Everything else stays. With exactly those two changes in a scratch copy, all 4 p
 - **One write to disclose:** `git merge-tree --write-tree` put loose, unreferenced objects into the shared Markets object store. No branch, index or file changed; `b1009` is clean.
 - The scratch graph and the joined copy are removed. Nothing of trade day 2023-10-18 was opened as a file. I copied and loaded the real graph whole but printed no claim's words.
 - Scripts and outputs are in `/home/user/out/r1021/`: `spans.py`, `more.py`, `load2.py`, `tr.py`, `mut.py`, `test_7f_four.py`, and their `.txt` files.
+
+
+## The second part of the same run (2026-12-26, by message: the short read of the seven later commits `576e4d1..5f5561e`), word for word
+
+# Reviewer run 1021 (Opus), second part: ticket 44, the short read of builder 1009's seven later commits (`576e4d1..5f5561e`)
+
+**MAY THE SEVEN BE BROUGHT INTO THE SESSION'S BRANCH: YES, all seven, as they stand.** No commit has to change first.
+
+- **Second load on a copy of the real graph (markets-data `4f3fef7c`): it writes 0.** A third writes 0 too, and a second `ingest_artifacts` load writes 0.
+- **The five merges left out are the runs' own, all five** (128, 130, 137, 147, 470). They belong in the table. No listed artifact stands at any of them, so nothing a load writes waits on this.
+- **One mention is still credited:** run 242 gets markets-data `55d8ab3d`, which it only read. It is older than these commits, and no artifact stands at it today.
+
+## 1. H-1 to H-4 against my four points
+- **H-1 (`c263ce7`): as written.** Both files now hold that the live bytes begin with the kept ones. This closes the gap I named.
+- **H-2 (`9dbddf1`): as written.** HEAD is resolved once and both logs use it. The new check commits a plan between the two reads, which gave `KeyError` before. Its last line, `added[0] != HEAD~1`, can hardly fail; the check's strength is that `read_snapshot` returns at all.
+- **H-3 (`38a4431`): right, with both added rules.**
+  - *From the first line not found, that line and every later one are given.* This keeps the newest revision equal to the newest line. It can repeat a later line once; the next load then finds them all in order.
+  - *Where all stand but the newest revision is an earlier line of this record, the newest line is given.* This mends a graph whose newest revision went backwards. An older record takes nothing back, because its newest revision is not among its lines.
+  - Measured: load 1 wrote 78 new and 589 revised (owed lines). Loads 2 and 3 wrote 0. Run 244 stayed at 71 revisions and run 221 at 5. Every run's newest revision is its newest line.
+- **H-4 (`b157f32`): as written.** It has the four commits and `[30, 2, 17, 1]`.
+
+## 2. H-5 (`7620efa`): are the five changes right
+**Yes, each of the five.**
+
+| Artifact | Now | Why it is right |
+|---|---|---|
+| plans 0190, 0191, 0192 (`a3b0687`) | the main session | committed 18:00:56; run 192 started 18:02:03 and only checked that range |
+| `CL16.json` (`ff20103`) | outside the runs | run 1009 only reported it |
+| platform head `43bd591` | outside the runs | runs 1009 and 1013 only named it; the main-session rule reads markets-data alone |
+
+On today's record the old and new rules differ on four of 910, not five. `CL16.json` now reads the same under both.
+
+**What the rule still lets through.** A repository word directly before a commit can also mark one that was only read. I looked at the 112 text credits; where a run has a start and an end, I held the commit's time against them:
+- Run 242: "at markets-data 55d8ab3d", made on 2026-11-24, five days before the run. A false credit, and the old rule gave it too.
+- Run 919: `e35d36b` is in no checkout here, so I could not judge it.
+- Every other commit that could be timed lies inside its run.
+
+A small guard would end this: no text credit where the commit is older than the run's start.
+
+## 3. H-6 (`5f5561e`): is the table the right way
+**Yes, for what is already written.**
+- These sentences follow no common form. A rule wide enough to catch them catches mentions again.
+- A rule on time alone would credit a run with another builder's commit made in the same minutes.
+- All 32 entries hold: each commit is in a checkout, and each numbered line is still that run's newest. 30 were made inside their run's start and end; runs 77 and 80 have no times in their lines.
+
+**The rule it does hide is about the record, not the text.** A run's commits belong in the line's `commits` field, which is step (a). `run_record append` takes only one `--code-commit`. Of the 17 builder runs from 900 on, none has `commits`. Until `append` takes a list, sentences will go on being read and the table will grow.
+
+**Do its two limits matter at a real load? Neither does today.**
+- *A record that has not reached the line gives no credit:* a real load reads the whole record. I ran the table on all 754 past versions of the record, and none was refused.
+- *A later correcting line does not withdraw a credit:* none of the 32 has a later line. It would matter only if a correction said "this commit was not the run's".
+- If someone edits an old line of the record, the load stops and names it. That is loud, not silent.
+
+## 4. The five merges
+In all five, git's own subject names the working copy merged INTO, and the first parent is that run's own commit.
+
+| Run | Merge | Merged into | First parent | Gap | The run's own? |
+|---|---|---|---|---|---|
+| 128 | `cd9c7fd` | `wt-b18` (ticket 18) | `643ca97`, its field | 6 min 3 s | yes; "26 checks ran clean ... after its last merge" |
+| 130 | `74006f2` | `wt-b25` (ticket 25) | `6de2e47`, its field | same second | yes; "BEFORE its last merge" |
+| 137 | `931b2b3` | `wt-b456` | `821c2a0`, its field | 1 s | yes; "after its last merge" |
+| 147 | `b12d8ef` | `wt-b456` | `de1b3e0`, its field | 4 s | yes; "after the merge" |
+| 470 | `ce6deb7` | `b470` | `9867ec9`, named in its line | 1 s | yes; inside its time |
+
+- **Your reading holds:** in each, the second parent is the session's branch coming in.
+- **The contrast is run 919's `d7fe0a7`:** "Merge branch 'b919mend' INTO claude/sharp-franklin-ym3kc7", first parent the session's tip, made after the run ended. That one is the main session's and is rightly out.
+- **When they go in:** the comment above the table ("only where its committer time lies inside the run's own start and end") must name this second ground. Five entries leave `FALLS_AWAY`, and the count 32 becomes 37.
+
+## 5. `b7117b7`
+It cuts nothing. The `break` ends the search at the first line that does not stand; that line and all later ones are given. The commit adds one named entry and removes none. Builder 1008 changes the line beside it; I merged the two versions of that file and there is no conflict.
+
+## 6. Is less asserted, and what the next loads would write
+**No check asserts less.** `FALLS_AWAY` got shorter only by what the table now credits, and the new check holds each of those 32 to its run.
+
+**Dry run on a scratch copy**, with the seven commits' loaders. They equal the joined tip's: the session branch changed neither loader since `576e4d1`.
+
+`ingest_agent_runs`: 78 new, 589 revised.
+- 333 lines of 287 runs, 39 of them new runs.
+- The 248 already-loaded runs change only in their start, wall clock and correction fields, plus line numbers.
+
+`ingest_artifacts`: 5,741 new, 206 revised, of 910 artifacts and heads.
+- **New artifacts: 600**, of which 592 are run plans. The rest of the new ones are metrics, commits and links.
+- **206 revised:** 148 only reword the basis. 31 keep their version and change author:
+  - 28 plans go from "outside" to their session (the rule you already took).
+  - The 3 plans of `a3b0687`.
+  - The others moved to a newer version.
+- **Of my 73 plans, only those already in the graph show as revised.** The rest go in new, already right.
+- The graph's own check afterwards: no breach.
+
+**I found nothing it should not write.** Two that may look odd but follow the rule:
+- `PLAN_39_SECOND_DECIDER_20261129.md` reads "outside": its last commit `4d261c5` carries no session line.
+- `builder.md` reads "outside": a main-session commit in Markets always does.
+
+## The list
+**For a builder (none holds the merge):**
+1. Add the five merges to `NAMED_CREDITS`, with the comment, the count and `FALLS_AWAY` brought along.
+2. `run_record append`: take a list of commits and write the `commits` field, so the table can stop growing.
+3. `ingest_artifacts.py`: no text credit where the commit is older than the run's start (run 242's `55d8ab3d`).
+
+**For the main session:**
+
+4. Bring the seven in, in their order. Together with 1008's change the shared check file merges clean.
+5. The two real loads can run after the merge without waiting for 1 to 3. Commit the record first, and load `ingest_agent_runs` before `ingest_artifacts`.
+
+**For Greg:**
+
+6. Still only whether run 244's repeated revisions stay. They no longer grow.
+
+## Read in part
+- Builder 1009's hand-backs 2 to 4, messages 2 to 4 and the seven diffs: whole.
+- `ingest_artifacts.py`: lines 60 to 330 (first part) and 425 to its end.
+- The record: the lines of the five runs, and by script the words around each commit.
+- I ran no check file. The builder's own last run of `test_ingest_artifacts` on `5f5561e` reads 36 passed, EXIT 0.
+
+## Tool calls and limits
+- **This part:** Bash 11, Read 1, hand-back apart. **Both parts:** 42 of 120, by my count.
+- **Wall clock of this part:** about 6 minutes (02:28:54 to about 02:35 UTC). I cannot read my token total. Real graph writes 0, sub-agents 0.
+- **One slip:** a short inline `python3` that printed the five runs' record lines ran without `peak`. The other scripts ran under it; the dry run also took the heavy lock (785 MB).
+- The scratch graph is removed and `b1009` is clean. Nothing of trade day 2023-10-18 was opened as a file; the graph was copied whole and no claim's words were printed.
+- Scripts and outputs: `/home/user/out/r1021/cred.py`, `cred.txt`, `dry2.py`, `dry2.txt`.

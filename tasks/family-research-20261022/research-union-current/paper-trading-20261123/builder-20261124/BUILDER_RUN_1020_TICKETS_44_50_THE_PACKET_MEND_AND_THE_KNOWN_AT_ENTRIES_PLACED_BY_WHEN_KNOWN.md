@@ -223,3 +223,45 @@ WHAT CITES AN OLD PLANE ID (no kept record changed)
 
 FURTHER FINDING, NOT CHANGED
 `root/research_steps.py:326`, the standing layer for `peak-lives`, still closes a peak by `('end_received_time_ns', 'end_position')`. That is the same rounded end time as the point 3 fault, so a peak can leave the standing set a few places early.
+
+
+## Hand-back 3 (the three small things K-a, K-b, K-c committed `bf4dc2b`, `1e80dc8`, `655baef`; the table written again)
+
+K-a, K-b and K-c are built and green. They are three commits on `b1020packet`, tip 655baef, working tree clean, nothing pushed.
+
+COMMITS (in /home/user/wt/b1020, on top of fdff253)
+- **bf4dc2b, K-a.** `peak-lives` has `rounded=('begin_received_time_ns', 'end_received_time_ns')`. `late_cells` compares those two as doubles for that layer only.
+  - The new check runs at nanosecond 1696199446623270290 on real rows. Rows whose stored end is up to 128 ns later now pass both the since check and `plane_leak`.
+  - On one of those rows, a tick 1,000 ns before its end is still refused. `known_received_time_ns` 1 ns late is still refused. The same column name in another layer keeps the nanosecond comparison.
+  - The check calls the two leak functions directly. It does not drive the door.
+- **1e80dc8, K-b.** The 14 `standing.peak-lives.*` columns are afterwards. The table's `research-steps` line now names 36 columns.
+- **655baef, K-c.** The two checks find the row by its place or through `lay.stored`. The docstring numbers are now `rows` 6970, `calc-book_totals` 6970 and `research-moves` 399.
+
+TABLE
+- /home/user/out/b1020/KNOWN_AT_TABLE_38_20261129.json, sha256 b663ea9b68a455521d5108c311d74510058e210fcf046567ba9bb15665c0eb9d
+- Totals (packet, afterwards, out), counted by the module and by the table's words with 0 columns differing:
+  - 10-02: (2646, 35753, 17)
+  - 10-03: (2626, 35680, 17)
+  - 10-17: (2646, 39463, 17)
+- `proof.py` was run again: EXIT 0, 0 errors, every column placed once.
+- The `research-steps` entry of the afterwards-directory list in `test_known_at.py` is now 1270 columns, sha 9e3a125c...87ab. I checked it against the old list minus the 14.
+
+THE TWO `test_decider.py` CHECKS (each by `-k`, behind both locks)
+
+| `-k` | Last line | Exit | Peak MB |
+|---|---|---|---|
+| `test_a_tick_of_the_signals_own_nanosecond` | 1 passed, 52 deselected | 0 | 4,213 |
+| `test_a_questions_folder_holds_every_column` | 1 passed, 52 deselected | 0 | 5,434 |
+
+FINAL TIP 655baef, EACH ONCE (summary in /home/user/out/b1020/final2-summary.txt)
+
+| Check | Last line | Exit | Peak MB |
+|---|---|---|---|
+| `test_known_at` (scratch table) | 12 passed | 0 | 256 |
+| `test_packet_by_place` | 22 passed | 0 | 5,113 |
+| `test_feed_rows` | 29 passed, 11 skipped | 0 | 3,942 |
+| `test_stage5b_packet` | 9 passed | 0 | 82 |
+| `test_no_figure_cuts_a_message_in_the_graph_tools` | 3 passed | 0 | 48 |
+| `test_live_platform -k "not four_days"` | 9 passed, 1 deselected | 0 | 8,321 |
+
+`research_steps.py:326` and the `calc-trade_counts` entry are untouched, as you said.

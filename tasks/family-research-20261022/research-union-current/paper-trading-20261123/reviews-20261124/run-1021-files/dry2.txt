@@ -1,0 +1,28 @@
+data head 4f3fef7c 2026-12-26T02:28:45+00:00
+runs load 1 {'new': 78, 'revised': 589, 'unchanged': 0}
+ run lines given 333 of runs 287 | runs new 39 | 221/244 history {221: 5, 244: 71} {221: 5, 244: 71}
+   248 ('corrects', 'line_end', 'line_start', 'start_taken_from', 'started_at', 'wall_clock_ms')
+runs load 2 {'new': 0, 'revised': 0, 'unchanged': 0}
+runs load 3 {'new': 0, 'revised': 0, 'unchanged': 0}
+ runs whose newest revision is not its newest line: []
+{'markets-data': '/home/user/markets-data', 'Markets': '/home/user/Markets', 'paper-trading-platform': '/home/user/wt/paper-trading-platform'}
+artifacts load 1 {'new': 5741, 'revised': 206, 'unchanged': 2559} {'control files': 4, 'decider programs': 7, 'rule files': 32, 'execution plans': 8, 'run plans': 836, 'plan files': 15, 'agent files': 4} {'field': 5, 'outcome text of a builder': 4, "the main session's commits": 724, 'outside the agent runs': 177, 'two runs': 0} metrics 6579 skipped [] runs skipped []
+ new artifacts 600 Counter({'current/paper-trading-20261123/run-plans': 592, 'per-trading-20261123/tickets-44-20261124': 6, 'artifact:Markets:tools/ratchet/programs': 1, '-platform:paper_platform/execution_plans': 1})
+ revised [(('authoring_basis', 'authoring_run', 'bytes', 'commit_date', 'first_read_at', 'sha256', 'version'), 3), (('bytes', 'commit_date', 'first_read_at', 'git_author', 'sha256', 'version'), 17), (('authoring_basis', 'authoring_run', 'first_read_at', 'git_author'), 28), (('authoring_basis', 'first_read_at'), 148), (('authoring_basis', 'authoring_run', 'first_read_at'), 3), (('authoring_basis', 'authoring_run', 'bytes', 'commit_date', 'first_read_at', 'git_author', 'sha256', 'version'), 4), (('authoring_basis', 'authoring_run', 'branch', 'first_read_at', 'head', 'head_date', 'head_subject', 'version'), 1), (('branch', 'first_read_at', 'head', 'head_date', 'head_subject', 'version'), 1), (('authoring_basis', 'authoring_run', 'branch', 'first_read_at', 'git_author', 'head', 'head_date', 'head_subject', 'version'), 1)]
+ same version, other author 31
+Counter({('none: made outside the agent runs', 'the main session of session_017eY1WNqn4qjiWrebH9RLQd'): 9, ('none: made outside the agent runs', 'the main session of session_017eY1WPt9EC5hj5UsmEc2Jg'): 8, ('none: made outside the agent runs', 'the main session of session_017eY1WPiATLz5UVegZX8E8S'): 6, ('none: made outside the agent runs', 'the main session of session_017eY1WSS3Qut93aDb3jnVG6'): 5, ('run:0192', 'the main session of session_017eY1WSS3Qut93aDb3jnVG6'): 3})
+ version moved and author changed [('decider_v1.md', 'c00a448', '073f43d', 'run:0087', '->', 'run:0407'), ('decider_v1.py', '9173ca4', '04f4378', 'run:0087', '->', 'run:0407'), ('PLAN_03b_04_05_06.md', '8565bc1', '16b14f6', 'the main session of session_017eY1WPrMpaE6yS', '->', 'the main session of session_017eY1WR3eFGk3oww1KJMrtD'), ('builder.md', 'b48e01b', '2fc12c7', 'run:0121', '->', 'none: made outside the agent runs'), ('working-branch', '4f3fef7', 'f2530c8', 'the main session of session_017eY1WPt9EC5hj5', '->', 'the main session of session_017eY1WPba5KkQqYBb8RvoUL'), ('working-branch', '43bd591', 'de2d342', 'run:0252', '->', 'none: made outside the agent runs'), ('decider_v2.md', '4522869', '9af42cb', 'none: made outside the agent runs', '->', 'run:0380'), ('decider_v2.py', '4522869', '344ca08', 'none: made outside the agent runs', '->', 'run:0380'), ('PLAN_39_SECOND_DECIDER_20261129.md', '4d261c5', '642b2e5', 'the main session of session_017eY1WNqn4qjiWr', '->', 'none: made outside the agent runs')]
+ newly author by run basis: [('platform_exit.md', 'run:0069', '35d1537'), ('loop_decider.py', 'run:0088', '131a9dc'), ('skip_all.py', 'run:0085', '1d0a6dc'), ('reviewer.md', 'run:0121', '2fc12c7')]
+artifacts load 2 {'new': 0, 'revised': 0, 'unchanged': 8408}
+55d8ab3d artifacts []
+artifacts at a named or left-out commit []
+ DIFF run-0190.json a3b0687 {'author': 'Claude', 'time': '2026-11-24T18:00:56+00:00', 'session': 'session_017eY1WSS3Qut93aDb3jnVG6'} | run:0192 -> the main session of session_017eY1WSS3Qut93aDb3jnVG6
+ DIFF run-0191.json a3b0687 {'author': 'Claude', 'time': '2026-11-24T18:00:56+00:00', 'session': 'session_017eY1WSS3Qut93aDb3jnVG6'} | run:0192 -> the main session of session_017eY1WSS3Qut93aDb3jnVG6
+ DIFF run-0192.json a3b0687 {'author': 'Claude', 'time': '2026-11-24T18:00:56+00:00', 'session': 'session_017eY1WSS3Qut93aDb3jnVG6'} | run:0192 -> the main session of session_017eY1WSS3Qut93aDb3jnVG6
+ DIFF artifact:paper-trading-platform:working-branch 43bd591 {'author': 'Claude', 'time': '2026-12-25T13:33:59+00:00', 'session': None} | run:1013 -> none: made outside the agent runs
+listed 910
+check_all []
+builder runs from 900: 17 with commits field [] code_commit [919, 966, 995, 1003, 993, 1004, 1008, 1010, 1009, 1013, 1015, 1014, 1020]
+192 2026-11-24T18:02:03.676000Z 2026-11-24T18:00:56+00:00 docs(markets-data): runs 182 and 186 handed back, auditor runs 188 and 189 on record; the platform repository can be read; the limits of runs 190 to 192 [skip ci]
+
+PEAK wall_s=111.0 peak_mb=785 rc=0 cmd=python3 dry2.py

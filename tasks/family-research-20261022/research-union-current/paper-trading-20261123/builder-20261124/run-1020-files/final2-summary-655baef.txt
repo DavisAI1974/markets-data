@@ -1,0 +1,26 @@
+655baefca201e2dd63e8b162fe6384454b1ecc7d
+== z-known_at
+12 passed in 59.48s
+PEAK wall_s=59.8 peak_mb=256 rc=0 cmd=python3 -m pytest tests/agent_program/test_known_at.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-z-known_at
+EXIT 0
+== z-stage5b
+9 passed in 1.28s
+PEAK wall_s=1.7 peak_mb=82 rc=0 cmd=python3 -m pytest tests/agent_program/test_stage5b_packet.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-z-stage5b
+EXIT 0
+== z-figure
+3 passed in 0.69s
+PEAK wall_s=1.0 peak_mb=48 rc=0 cmd=python3 -m pytest tests/agent_program/test_no_figure_cuts_a_message_in_the_graph_tools.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-z-fig
+EXIT 0
+== z-feed
+29 passed, 11 skipped in 63.77s (0:01:03)
+PEAK wall_s=64.2 peak_mb=3942 rc=0 cmd=python3 -m pytest tests/agent_program/test_feed_rows.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-z-feed
+EXIT 0
+== z-by_place
+22 passed in 234.29s (0:03:54)
+PEAK wall_s=237.8 peak_mb=5113 rc=0 cmd=python3 -m pytest tests/agent_program/test_packet_by_place.py -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-z-by_place
+EXIT 0
+== z-live
+9 passed, 1 deselected in 151.28s (0:02:31)
+PEAK wall_s=168.9 peak_mb=8321 rc=0 cmd=python3 -m pytest tests/agent_program/test_live_platform.py -k not four_days -q -rs -s -p no:cacheprovider --basetemp=/home/user/tmp-pytest/b1020-z-live
+EXIT 0
+DONE
