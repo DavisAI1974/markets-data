@@ -556,3 +556,53 @@ written, with that beside it.
 **(7) WHERE THE READING BEGINS (Greg, the same day):** "start with Desktops initial research stacks and make adjustments from there instead of
 reinventing the wheel": the architect's own stacks as he built them, laid on these tables by the one function that lays a count, then adjusted piece
 by piece; S1 to S10 stand beside. None of his figures is entered.
+
+## FOURTH NOTE OF 2026-12-26 (forty-sixth session): REVIEWER RUN 1058's READ OF THE COUNTS PROGRAM. SIX MUSTS, NOT YET MENDED; THE COUNTS ARE NOT PLACED
+
+Its hand-back, word for word: `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1058_THE_FITTINGS_COUNTS_PROGRAM_AND_THE_MENDS_ON_RUN_1057S_MUSTS.md`
+(it read Markets `8e172b0`; it was given no figure of the first look). THE MENDS ON RUN 1057's FOUR MUSTS ARE SOUND, so THE TWO TABLES ARE PLACED on
+the daily files of the three research trade days (`afterwards/swing-fitting/`; `root-rows-20231002` `d5d3e3e`, `root-rows-20231003` `f95d433`,
+`root-rows-20231017` `4b44e2c`), with their receipt and READ-FIRST; the wholly empty columns stored with no type are named there (the reviewer would
+give the table declared types; that is done, or not, when the counts are made again, and is said here then).
+
+THE COUNTS ARE NOT PLACED AND ARE NOT READ FURTHER UNTIL THESE ARE MENDED (each needs the counts made again on all three trade days; no claim of
+section 5 changes):
+- **M1.** A STANDING IS LAID BY ITS THIRD, as section 5 says; the program laid two of the five standings (contracts its way, print steps its way) by
+  their sign, because their names hold a piece of a both-sides name. Three more numbers that cannot stand below zero were laid by sign:
+  `back_of_print_steps_from_bail_2`, `first_going_back_highest_print_steps_from_the_bail_level`, `start_steps_from_the_bail_level`. The tenths, and
+  so the claim sets, were right; the sets of two and the profiles with those standings said nearly nothing. The check must name which members may
+  be laid by sign.
+- **M2.** FROM A LATER TICK, a line that closed after the tick but INSIDE THAT TICK'S OWN EXCHANGE EVENT had closed before the reading began: it is
+  counted APART ("apart: closed by the end of that tick's own exchange event"), by the count of exchange events, not as "unchanged".
+- **M3.** S10's CLAIM IS LINE BY LINE ("the same start held to the count turning alone on more lines than it stands higher") AND NO LAY WAS: for every
+  form of the count on the starts, each of the ten "the first of <way out> and the count turning, less the count turning, line by line", and "bail
+  2, the way back in, then the count turning, less the first of b2 and the count turning, line by line"; open where either is open; each with a
+  recount by a second method.
+- **M4.** TWO CLAIM GROUPS WERE SPLIT BY WHAT CAME LATER. S1's "the starts where the call came before the level broke" stood in two words ("the call
+  first", where the level broke later, and "the call came, the level never broke"); S7's "back starts with no bail 2 before them" in two ("it had
+  not closed", "it never closed"). New named readings, known at the tick, laid in the claim sets with the present ones beside:
+  `<line>_next_call_with_before_the_level_broke` ("the call came before the level broke", "at one tick", "the level broke before it"; empty where no
+  call came) and `back_of_is_at_the_origin` (S7's last two words joined).
+- **M5.** HALF OF S3's CLAIM WAS COUNTED NOWHERE: a named reading `the_quote_bail_at_the_origin_or_the_first_event` ("no life at the quote", "closed at
+  the first event's end after the origin", "later or never"; known one event later), laid with the size at the best quote as a claim set.
+- **M6 (words).** BESIDE A WAY OUT THAT ITSELF DEPENDS ON THE MEMBER LAID, THE SIDE BESIDE THE SLID COUNTS SAYS NOTHING AND IS NOT READ. The cases:
+  (1) every form of the count, by its sign or its tenth, under the count turning, the first of a way out and it, and bail 2 with the way back in,
+  alone or with another member; (2) every next-call and first-going-back member read from its own tick; (3) "what came after the first going back";
+  (4) life at the quote under bq, the exit state at the next tick under x1, which came first under b1, `back_in_is` under b2; (5) more weakly, a
+  next call read from the origin; (6) a little, every member that is empty on a line that is no start. FAIR THERE: for (2), (3) and a tenth of the
+  count under the turning, a second slide among the lines that can be read under that way out (its own columns: the reviewer's proposal, taken);
+  for the count's sign under its own turning, the same line under two ways out (M3) and the count's groups under the ten ways out; for (4), the
+  member under the other ways out.
+
+ITS NOTES, taken when the program is mended: `slides_made` counts two slides of one shift in a cell under 21 lines (say so or count the different
+shifts); S10 is named in the receipt's stacks as read from A; on the calls the sizes of the best quote with the best 2 and 3 levels and the two
+turns are laid as sets too; the first second's lines stand in no other group in A (his choice 3); THE TRADE DAY'S OWN NET WAY is written into the
+receipt; the next call's standing under "less x1" is laid for S8; a line whose guard never closed is in no line-by-line comparison (said beside
+S8); `known` in the receipt is when the VALUE is known, its third and tenth only at the trade day's end; the check holds that every lay of A, B and
+C is there with every line (the reviewer's own comparison, as a test), holds the three tables' sha256 in its fixture, and says rules its own way
+where it now says the program's (the later tick).
+
+WHAT A ROW IS READ BESIDE (the reviewer's words, kept for the reading): "above" is the own-side quote against itself, not a trade's result (above by
+more than the gap is the one that crosses the quote both ways); one happening is seen many times (read the distinct ticks, origins and runs first);
+twenty slides are a coarse look (by turning alone a count falls above all twenty about one time in 21, and there are over 800,000 rows); open lines
+are in no spread, so a way out that waits looks shorter than it is.

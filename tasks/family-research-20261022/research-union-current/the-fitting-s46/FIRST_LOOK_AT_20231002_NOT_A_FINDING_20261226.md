@@ -83,3 +83,14 @@ ticks). One form of 51, one trade day; "back" and "higher" mostly inside their s
 
 S2, S4 (beyond the above), S5, S6, S7, S8, the flip alone (the table of calls), how long each look-ahead reading had stood, the best 2 and 3 levels,
 the other 50 forms beside the look-ahead, and trade days 2023-10-03 and 2023-10-17.
+
+## ADDED AFTER REVIEWER RUN 1058's READ (the same day): WHICH OF ITS SIX MUSTS TOUCH THIS FIRST LOOK
+
+The reviewer was given none of these figures. M1 (standings laid by sign) touches none of them: sections 1, 3 and 4 use the count's sign and the
+size's words, section 2 the standings' tenths, which were right. M2 touches section 2: among the lines read from the call's own event's end, a line
+that closed inside that event was counted "unchanged" (0 to 24 lines a way out and trade day from the next call, by the reviewer's count), so the
+above and below of section 2 stand and the unchanged are a few too many. M4 touches section 2: "the call first" there is only the starts whose
+level broke LATER; the starts whose level never broke (302 lines on 2023-10-02, by the reviewer's count) stood in another word and are not in it.
+M3 says section 1 is not yet the claim's own comparison (the same start under two ways out, line by line). M5 says the other half of section 3's
+claim was never counted. M6 is the fault of the slid counts named in section 1, in six cases. None of the figures above is made again here; the
+reading proper is made after the mends.
