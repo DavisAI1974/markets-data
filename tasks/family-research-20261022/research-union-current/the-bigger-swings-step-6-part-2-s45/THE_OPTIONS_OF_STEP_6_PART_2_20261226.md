@@ -183,7 +183,10 @@ THREE JOINED WAYS OUT ARE NAMED, each an option:
   first (`after_the_peak` true and `seconds_to_the_low_breaking` filled); neither by the trade day's end (true and empty).
   WHAT THAT RECORD HOLDS AND DOES NOT (R2): the table holds the prints AT A NEW PRICE (a price other than the print before) INSIDE A SWING'S
   LIFE (from its low to the print before the low breaks). X2 also speaks at a print at the same price as the print before and at a print
-  below the valley, and H2 at a print at the same price: those are on the trades' own lines (the join table) and are NOT in this count. It is
+  below the valley, and H2 at a print at the same price: those are on the trades' own lines (the join table) and are NOT in this count.
+  [CORRECTED 2026-12-26 after reviewer run 1052 read the built program (entry BS-07 (7)(c)): for X2 this is so (the join table reads X2 at every tick); for H2
+  IT IS NOT SO: the join table holds no column of a hold, so H2 at a print at the same price as the print before is counted NOWHERE yet. The page as the
+  reviewers read it is markets-data acd5f299.] It is
   a record of RIDES, not of trades: a swing is a low's ride whether or not a start was taken there (the prints before S2's, S3's and S4's
   starts are in it), and two touches of one low are two swings. X2 and H2 are counted at EVERY print of the record below the ride's high so
   far, the higher prints among them (BS-04's first look counted the lower prints only; that count is written beside). For H1, "the peak" is

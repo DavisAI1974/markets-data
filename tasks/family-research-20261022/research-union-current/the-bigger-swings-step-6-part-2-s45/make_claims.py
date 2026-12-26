@@ -1,6 +1,8 @@
 """The claim files of step 6, part 2 (forty-fifth session), THIRD WRITING, after reviewer run 1048's read, the architect's addendum 1 and reviewer run 1049's read of the mend:
 written before any joined result exists. Each quote is looked up in its file and must stand, whole, on one line; the line number is taken
-from the file. The first writing is markets-data 5764f94a (thirteen files), the second 92b4630e (fourteen); these replace them (fourteen)."""
+from the file. The first writing is markets-data 5764f94a (thirteen files), the second 92b4630e (fourteen); these replace them (fourteen).
+FOURTH WRITING (2026-12-26, for the registration on his word "And commit the 14", after the join table was made): the third is markets-data 1d5d019a; changed here are only
+the sentence of H2 on a print at a repeated price (reviewer run 1052's must), the sentence that says when the claims were registered, and the line numbers of the grounds."""
 import json, os, sys, glob
 D = "/home/user/markets-data"
 U = "tasks/family-research-20261022/research-union-current"
@@ -40,7 +42,7 @@ KNOWN = dict(observation="the option names a column known only afterwards, or sp
 NOT_SEEN = ("NOT seen by anyone when this claim was committed: what came of a trade, in steps at the settled quote, once a way out when right is joined to a bail on "
             "these starts; no such table exists and no paper outcome of this option exists. (Entry PT-01 (e) holds laid lines of OTHER kinds of start beside every "
             "exit, the exit state among them, on one half hour of 2023-10-02: an exit with none of these bails.) The architect looked at all three research trade "
-            "days for his first page and for addendum 1 before anything was registered.")
+            "days for his first page and for addendum 1 before anything was registered. REGISTERED IN THE REAL GRAPH ON GREG'S WORD OF 2026-12-26 (\"And commit the 14\") AFTER the join table had been made, placed on the daily files and entered as entry BS-07 of the one research file, which the proposer has read: the text of this claim is that of markets-data 1d5d019a, committed before that table existed, and nothing in it was changed afterwards but the line numbers of its grounds, this sentence and, in the claim of the hold H2 alone, one sentence on where a hold at a print at a repeated price is counted.")
 NET = "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads"
 GAP = ("what reads as price going on is the print crossing the gap (a low prints at the bid and a rise at the ask) with the quote unmoved: "
        "nothing stood at the settled quote")
@@ -250,8 +252,10 @@ claim("hold:a_new_high_with_both_lines_against",
 claim("hold:a_way_back_with_the_line_with_the_trade_and_back_half_or_less",
       "A way back that gives up half or less of the way up while the last 20 seconds are still the buyers' is a dip inside the ride.",
       "The hold H2 of the page says stay at a print below the trade's highest print, where that highest print stands above the valley, the 20-second line is with the "
-      f"trade and the print is no nearer the valley than the highest print. {IN_THE_RECORD} Where it speaks at a print at the same price as the print before is on the "
-      f"trades' own lines and is NOT in this claim. {THREE} {CELLS[0].upper() + CELLS[1:]}, once for each swing and print: of the prints of the record at "
+      f"trade and the print is no nearer the valley than the highest print. {IN_THE_RECORD} Where it speaks at a print at the same price as the print before is NOT in "
+      "this claim and is counted NOWHERE yet: the join table holds no column of a hold (this sentence was corrected on 2026-12-26 after reviewer run 1052 read the "
+      "built program: as first committed it said such a print \"is on the trades' own lines\", which is not so). "
+      f"{THREE} {CELLS[0].upper() + CELLS[1:]}, once for each swing and print: of the prints of the record at "
       "which it says stay, those followed by a new high of the ride are MORE than those where the low broke first.",
       "A dip that the buyers of the last 20 seconds still lead, and that has given back the smaller part of the way up, is profit being taken inside a move that still has its leader.",
       ["half or less of the way up is far from the low, so part of what it reads is the distance itself: a new high is nearer than the valley", NET, SPEED, NESTED],
