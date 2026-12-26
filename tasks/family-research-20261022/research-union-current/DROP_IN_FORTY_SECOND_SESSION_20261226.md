@@ -1,22 +1,22 @@
 #run mattpocock-skills to stay focused and finish quickly
 
 Forty-second session. THERE IS NO START PAGE. Markets, markets-data and paper-trading-platform are on branch `claude/clever-davinci-j7wkqn`
-(Markets `d2d5c6a` or later; markets-data its tip; paper-trading-platform `7cf28a1`).
+(Markets `d2d5c6a` or later; markets-data its tip; paper-trading-platform `7cf28a1`). `research-union-current/` below is markets-data
+`tasks/family-research-20261022/research-union-current/`.
 
 READ FIRST, IN THIS ORDER, AND NOTHING ELSE WHOLE (my rule of 2026-12-25, NOTHING IS DONE TWICE): (1) THE LEDGER,
 `research-union-current/WHAT_IS_DONE_AND_IS_NOT_DONE_AGAIN.md`, from the line "THE WIRING, WHAT WAS READ AND MEASURED ONCE AFTER THAT" to its
 end (the forty-first session's lines: every check with its commit, the rules for briefs made from the audits, where every output is kept).
 (2) This page. (3) Markets `CLAUDE.md`, the standing rules of the research. (4) Of `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md` (THE
-ONLY FILE USED FOR RESEARCH RESULTS) only the entries of the job at hand: PT-01 (the short run), X-04, N-20, H-17, S-18. (5)
-`root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Forty-first session", whole. (6) `THE_PLAN_PAGE_20261225.md` and
+ONLY FILE USED FOR RESEARCH RESULTS) only the entries of the job at hand: for job 0, S-01, S-18, D-01, D-05 to D-07, H-01 to H-09, H-16, H-17, X-04, PT-01. (5)
+`research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Forty-first session", whole. (6) `THE_PLAN_PAGE_20261225.md` and
 `paper-trading-20261123/tickets-44-20261124/WIRING_BUILD_PLAN_20261225.md`, only where a job below names them.
 
-THE GAMEPLAN WE TALKED THROUGH AT THE END OF THE FORTY-FIRST SESSION: `research-union-current/GAMEPLAN_THE_BIGGER_SWINGS_20261226.md`. READ IT WHOLE,
-RIGHT AFTER THIS PAGE. We want THE BIGGER SWINGS: buy the valley, ride to the peak, out before it flips; the opposite for a short. It holds my
-words, where every older dipole flip and look-ahead finding is, THE CALCULATED NATURAL GAS LOOK-AHEAD of August 2026 among them (already looked up:
-DO NOT SEARCH FOR THEM AGAIN), what our own file says for and
-against, THE EXHAUSTION LINE BESIDE THE TRADE for the short, middle and long trades up and down (that is the way in), the steps, where we bail, what I answered. MY ANSWERS ARE IN IT: FOLLOW THEM. It comes first,
-as job 0 below.
+THE GAMEPLAN WE TALKED THROUGH AT THE END OF THE FORTY-FIRST SESSION: `research-union-current/GAMEPLAN_THE_BIGGER_SWINGS_20261226.md`. READ IT WHOLE, RIGHT
+AFTER THIS PAGE. We want THE BIGGER SWINGS: buy the valley, ride to the peak, out before it flips; the opposite for a short. It holds my words and MY ANSWERS
+(FOLLOW THEM); where every older dipole flip and look-ahead finding is, the natural gas look-ahead calculated in August 2026 among them (DO NOT SEARCH FOR THEM
+AGAIN); what our own file says for and against; THE EXHAUSTION LINE BESIDE THE TRADE for the short, middle and long trades up and down, which is the way in; the
+steps; and where we bail. It names four files of `agent-pass/reanalysis/claude/` that are NOT to be opened: they carry counts of the test day.
 
 NOTHING TESTED IN THE FORTY-FIRST SESSION IS TESTED AGAIN UNLESS IT CHANGES. Whether something changed is read from git in one command (`git
 diff <the ledger's commit>..HEAD -- <the file>`). THE SHORT RUN IS NOT MADE AGAIN: its go file allowed one run and its folder is kept.
@@ -63,8 +63,8 @@ WHERE IT STANDS AT THE CLOSE OF THE FORTY-FIRST SESSION (PROVISIONAL AND GROSS; 
   868 opening orders, 845 filled; the exit state alone closed 496 and left 349 open to the end (every sell was closed; 82 of the rules' own
   buys were not); 524 starts laid with 22,532 result lines; 34 minutes, 3,361 MB, 908 MB of journal.
 - TICKET 28: the marks are made on the real graph (1,086); the one research file is read into the graph at `a85ec8c7bb` (2,041 claims; 50
-  thrown out, kept to be read again). TICKET 44: its sixteen commits are in. THE AUDIT: every run of the session but reviewer 1027's third
-  part has its block (`audits-20261124/AUDIT_RUN_1011.md`); auditor 1011's own line is not in the record yet.
+  thrown out, kept to be read again). TICKET 44: its sixteen commits are in. THE AUDIT: every run of the session has its block
+  (`audits-20261124/AUDIT_RUN_1011.md`) and `auditor_called` passes; reviewer 1027's third part is the one piece still owed.
 
 THE WORK, IN ORDER:
 0. THE BIGGER SWINGS (first, on my word of 2026-12-26: "Go with your recommendations on all three"): steps 1 to 5 of the gameplan, on the stored files of the
