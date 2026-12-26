@@ -1,0 +1,58 @@
+{
+ "claim_key": "bigger-swings:step6:bail:print_below_the_level",
+ "hypothesis": "A print under the level a trade was started on says the level is gone; closed there, a trade is closed at the least distance against.",
+ "exact_claim": "The bail B1 of the options page says close at the first print after the start below the trade's bail level. Joined to a way out when right it is the earliest of the four bails to close on every trade, it closes a trade started at a new price one step against, and it closes the trades that then went on as readily as the others.",
+ "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells); a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
+ "mechanism": "The start stood on a level; a trade printing under it has taken what rested there. It is the nearest and soonest way out when wrong and asks nothing of the two lines.",
+ "alternatives": [
+  "a print under the level is often one sell crossing a level that is refilled at once: the own-side quote never stood below the level, so the bail reads a print and not the book",
+  "at a new price the bail is one step from the entry, so it closes every one-step dip: what it reads is the tape's one-step bounce, not a broken level"
+ ],
+ "falsifiers": [
+  {
+   "observation": "in a cell, a trade is closed by another of the four bails at a place on the tape before this one",
+   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, read cell by cell with no total across cells; then the laid lines of a paper run (on Greg's go)"
+  },
+  {
+   "observation": "in a cell, this bail closes a smaller part of the trades that a way out when right would have closed above the origin than of those it would have closed below it, by the same margin as his bail 2 does: it tells them apart as well as the bail that waits for the lines",
+   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, read cell by cell with no total across cells; then the laid lines of a paper run (on Greg's go)"
+  },
+  {
+   "observation": "the option names a column known only afterwards, or speaks at a place on the tape from a value received after it",
+   "record": "the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "markets-data",
+ "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
+ "code_commit": "0a4b4769ae81a83f2e47a45b10be5509352dd271",
+ "artifact_sha256": "2cb0b23d471a63c081c2399eb9da48b3eeb8fde8a40772d5fe8855e3d651136f",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; the join table that will hold its first record was not made when the claim was committed"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "Seen on the three research trade days before this claim was written (entries BS-05 and BS-06): where this bail closes, how far price had gone before it and how far it went on after. NOT seen by anyone when this claim was committed: what a trade made, in steps at the settled quote, once a way out when right is joined to a bail; no such table exists and no paper outcome of this option exists."
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+   "line_start": 1304,
+   "line_end": 1304,
+   "quote": "ALMOST EVERY LOW IS BROKEN BEFORE THE TRADE DAY ENDS, OFTEN LONG AFTER PRICE HAD GONE THE TRADE'S WAY",
+   "said_by": "the main session"
+  },
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/GAMEPLAN_THE_BIGGER_SWINGS_20261226.md",
+   "line_start": 126,
+   "line_end": 126,
+   "quote": "BAIL 1, the low breaks: price trades below the low. The tightest; the one most likely to be shaken out by a small dip.",
+   "said_by": "the main session, his rule of 2026-12-26"
+  }
+ ],
+ "proposer": "the main session, forty-fifth session"
+}

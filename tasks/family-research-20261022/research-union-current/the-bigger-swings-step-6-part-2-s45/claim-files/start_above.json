@@ -1,0 +1,64 @@
+{
+ "claim_key": "bigger-swings:step6:start:above",
+ "hypothesis": "A low that has held one trade (a buyer has paid above it before it broke) is a level that was defended once, and a trade started at that print stands on it.",
+ "exact_claim": "The start S2 of the options page says up at the first print above a low, before the low broke; the trade begins at that print's origin with its bail level at the low's price. Joined to a way out when right, in each of the six cells the starts closed with the own-side quote above its place at the origin are more than those closed below it.",
+ "scope": "the natural gas tape, the research trade days 2023-10-02, 2023-10-03 and 2023-10-17, each trade day and each way its own (six cells); a sell at a high is the same trade turned over; gross; PROVISIONAL; the option is offered to the deciders, paper trading is where it is tested, and no count of its record is a gate",
+ "mechanism": "The first print above the low is a buyer taking the ask while the low still stands: the selling that made the low did not carry on at once. The start gives up one print of price for that fact, and its bail keeps the low as the level whose break says the fact no longer holds.",
+ "alternatives": [
+  "the start is itself a print at the ask and the next print is as often at the bid: its print-to-print record reads low because of the gap and its settled-quote record reads high for the same reason turned over, with no market reason in either",
+  "it is the trade day's own net way: the trades against it do not go on and the trades with it do, whatever this option reads",
+  "about three lows in five give this start, so its record is the record of the lows that lasted one trade, not of anything the start adds"
+ ],
+ "falsifiers": [
+  {
+   "observation": "in a cell, under his rule or the exit state (J1) and under the guard that moves up (X3) alike, the starts closed with the own-side quote below its place at the origin are as many as, or more than, those closed above it",
+   "record": "the join table of step 6, part 2 (afterwards/swing-trades/ of each research trade day's daily files, made after this claim was committed), each distinct start its own line, read cell by cell with no total across cells; then the laid lines of a paper run (on Greg's go)"
+  },
+  {
+   "observation": "the option names a column known only afterwards, or speaks at a place on the tape from a value received after it",
+   "record": "the join table's check on the real tape (the table made again on the tape cut at an exchange event's end) and the known-at table tools/kgraph/known_at.py"
+  }
+ ],
+ "artifact_repo": "markets-data",
+ "artifact_path": "tasks/family-research-20261022/research-union-current/the-bigger-swings-step-6-part-2-s45/THE_OPTIONS_OF_STEP_6_PART_2_20261226.md",
+ "code_commit": "0a4b4769ae81a83f2e47a45b10be5509352dd271",
+ "artifact_sha256": "2cb0b23d471a63c081c2399eb9da48b3eeb8fde8a40772d5fe8855e3d651136f",
+ "data_manifest_hashes": {
+  "none": "no stored data file is read by the claim itself; the join table that will hold its first record was not made when the claim was committed"
+ },
+ "outcome_visibility": {
+  "outcome_seen": true,
+  "what": "Seen on the three research trade days before this claim was written (entry BS-06 and the architect's tables): how far price went from this start before a bail; at the settled quote more of these starts went one and two steps than a price with no lean gives on all six cells, from print to print fewer. NOT seen by anyone when this claim was committed: what a trade made, in steps at the settled quote, once a way out when right is joined to a bail; no such table exists and no paper outcome of this option exists."
+ },
+ "inference": false,
+ "rests_on": [
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+   "line_start": 1389,
+   "line_end": 1389,
+   "quote": "THE PRINT AND THE SETTLED QUOTE GIVE TWO DIFFERENT RECORDS OF THE SAME START",
+   "said_by": "the main session"
+  },
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md",
+   "line_start": 1391,
+   "line_end": 1391,
+   "quote": "THE STARTS THAT WAIT ARE GIVEN BY FEWER LOWS AND STAND FURTHER FROM THE LOW",
+   "said_by": "the main session"
+  },
+  {
+   "kind": "cited",
+   "repo": "markets-data",
+   "path": "tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md",
+   "line_start": 11626,
+   "line_end": 11626,
+   "quote": "It's totally fine to get in a little after.",
+   "said_by": "Greg"
+  }
+ ],
+ "proposer": "the main session, forty-fifth session"
+}
