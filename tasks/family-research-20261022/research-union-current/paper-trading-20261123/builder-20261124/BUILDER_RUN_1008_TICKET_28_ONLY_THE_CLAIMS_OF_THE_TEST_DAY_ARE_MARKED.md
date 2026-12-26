@@ -330,3 +330,42 @@ A check line has to carry the falsifier's words, and `verify.check` refuses any 
 - About 220 tool calls (limit 250).
 - About 44.3M tokens in total, of which 253k output (limit 4M).
 - About 9.5 h from first start to now, including waits between passes and on the lock (limit 14,400 s).
+
+## Hand-back 5 (L-a `9e14f7c` the list at 315; L-b `1f6c7e4` the merge of `f343305`)
+
+Both commits are in on `b1008marks` (worktree `/home/user/wt/b1008`, nothing pushed), and each was made only after its checks had ended green. The tip is `1f6c7e4`.
+
+**Commits**
+- `9e14f7c`, L-a: 20 off and 51 on the list by id, now 315. The check's written-out ids and counts changed with it. The 20 taken off are named in a comment beside `LISTED` and checked as not listed.
+- `1f6c7e4`, L-b: merge of `f343305`. The one conflict keeps both sides' removals. In the walk's list `build_task.assemble` is now `build_task`. I read it: it takes no claim's words of its own, and the claim text it carries comes from `context.build`, which asks the mark. The walk finds nothing else new or gone on the merged tools.
+
+**Checks**
+
+| check file | tip | last line | EXIT | peak MB |
+|---|---|---|---|---|
+| `test_research_home_marks.py` | L-a | 42 passed | 0 | 2970 |
+| `test_research_home_marks.py` | merged tree | 42 passed | 0 | 2961 |
+| `test_no_figure_cuts_a_message_in_the_graph_tools.py` | merged tree | 3 passed | 0 | 47 |
+
+`test_live_platform.py` was not run.
+
+**The list, 315 by wording**
+
+| count | wording or found as |
+|---|---|
+| 4 | a reading or count of the test day in words (reviewer 1016) |
+| 153 | four figures in the order of the four trade days (reviewer 1016) |
+| 41 | the same shape (reviewer 1026) |
+| 6 | the test day's figure alone or in a shorter run |
+| 9 | the test day's figure in the quote only |
+| 49 | a total over the four trade days |
+| 1 | a total over the four trade days, in its quote only |
+| 41 | a figure taken across the four trade days |
+| 9 | a reading across the four trade days, in words |
+| 2 | the test day's own count |
+
+**What `mark` would write (scratch copy of the real graph, removed after)**
+- As the copy stands it is **refused**, because `ALL_RESEARCH_IN_ONE_PLACE.md` has not been read into the graph at `a85ec8c7bb`.
+- With the refusal lifted it writes **1,086 new marks**: 690 own words, 81 table head, 315 list by id. 206 stay, 68 sources are unread, and no listed id is missing from the graph. A second `mark` writes 0.
+- None of the listed ids is already marked by its own words or a table head, so there is no overlap.
+- The real graph is unchanged.
