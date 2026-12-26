@@ -115,3 +115,45 @@ Commit trailers are the two lines the common head gave. Another reminder gave a 
 - **Cuts not lifted, because the message and reviewer did not name them:** `_rule_quote` returns up to 12 words (`closing_pieces.py`), and `row_deciders.py` near line 667 keeps only the first ten difference places.
 
 **Tool calls:** about 130 for the whole run, job A included (`Bash` about 115, `Read` 12, hand-backs apart), of the 300 in `run-1015.json`. Token and wall-time totals now include this second pass, so job A's earlier over-run of the 5,000,000 token figure has grown.
+
+## Hand-back 3 (stopped under the second-failure rule on the four further points: the B-b check was killed twice at about 13 GB; nothing committed)
+
+**I have stopped under the second-failure rule. None of B-a to B-d is committed, and no program file has changed.** `b1015wiringA` is still at `ed53197`, which the reviewer passed. Nothing is pushed, nothing registered, nothing of 2023-10-18 opened, `row_deciders.py`, `after_stretch.py` and `b1019` not touched.
+
+**What failed:** my new B-b check, `test_bb_a_managers_own_action_speaks_on_the_real_ticks_where_the_rules_say_table_has_it_firing`, did not complete, twice in a row. Both times the process was killed (rc -9, EXIT 247).
+
+| Run (behind the heavy lock) | Code | Time | Peak MB |
+|---|---|---|---|
+| `-k "test_ba or test_bb"` | unmended | 53.9 s | **12,987** |
+| `-k test_bb` | scratch copy with `_own_action` returning "open" | 41.0 s | **13,425** |
+
+**Both runs took about 13 GB of memory on the shared machine.** Anything else running at those moments may have felt it. No process of mine is left.
+
+**Cause, as I understand it (not proved):** the check asks `fr.Walk` for a stretch running to 17:00 ET of 2023-10-02, so that every firing's tick is reached. It keeps none of the ticks, so I infer the walk itself holds the whole stretch's columns and reads in memory. Reviewer 1022 went through the whole day at 680 MB with a different loop (`/home/user/out/r1022/a4.py`).
+
+**The fix I would try (not tried):**
+- read the stored rows at the firing positions through `root/tape.py`'s rows gate and build each tick from the row, with no walk; or
+- walk the day in stretches, one at a time.
+
+Either keeps all 534 firings.
+
+**Where each point stands.** The uncommitted changes are in the worktree, copied to `/home/user/out/b1015/b-uncommitted.diff`. They are test files only.
+
+| Point | Check written | Run | Mend |
+|---|---|---|---|
+| B-a | `test_ba_...` in `test_decider_carried.py`; `test_p9`'s closes now use the engine's action | `test_ba` failed on the unmended code, as it should; `test_p9` not run | not applied |
+| B-b | `test_bb_...` | never completed | none needed (check only) |
+| B-c | two `test_bc_...` in the register check file | 2 failed on the unmended code, as they should (peak 1,605 MB) | not applied |
+| B-d | the `kept` fixture fails instead of skipping; the written questions are marked | not run | check-file change only |
+
+**The B-a and B-c mends are written but not applied,** as steps `ba` and `bc` of `/home/user/out/b1015/b_edit.py` (`python3 b_edit.py ba`, then `bc`):
+- **B-a:** the ending word is read from the rule file. It is `exit` where `role` is `manager` and `when_confirmed` is not `exit`, and `close` otherwise. No rule names are written into the code.
+- **B-c:** `register-claims` gains `--entries NAME ...`, passes its own run's number to `claims()`, and refuses an unknown name with nothing written.
+
+**Facts the successor will need for B-c's check**
+- The graph at markets-data `e16f983a` holds 76 `ticket50:entry:` claims.
+- `run:1015` is not an AgentRun there. The check writes it into the scratch graph only, as a marked copy of run 489's line.
+
+**For the main session:** send B-a to B-d to me again or to another builder. The only thing to redesign is how B-b reaches its ticks. B-a, B-c and B-d can be finished without it.
+
+**Tool calls:** about 150 of 300 for the whole run.
