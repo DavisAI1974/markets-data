@@ -11,6 +11,12 @@ ONLY FILE USED FOR RESEARCH RESULTS) only the entries of the job at hand: PT-01 
 `root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Forty-first session", whole. (6) `THE_PLAN_PAGE_20261225.md` and
 `paper-trading-20261123/tickets-44-20261124/WIRING_BUILD_PLAN_20261225.md`, only where a job below names them.
 
+THE GAMEPLAN WE TALKED THROUGH AT THE END OF THE FORTY-FIRST SESSION: `research-union-current/GAMEPLAN_THE_BIGGER_SWINGS_20261226.md`. READ IT WHOLE,
+RIGHT AFTER THIS PAGE. We want THE BIGGER SWINGS: buy the valley, ride to the peak, out before it flips; the opposite for a short. It holds my
+words, where every older dipole flip and look-ahead finding is (already looked up: DO NOT SEARCH FOR THEM AGAIN), what our own file says for and
+against, the six steps, and four questions that are mine. Start the talk there. If my answers are written in it, follow them; whether it comes
+ahead of job 1 below is the third of those questions.
+
 NOTHING TESTED IN THE FORTY-FIRST SESSION IS TESTED AGAIN UNLESS IT CHANGES. Whether something changed is read from git in one command (`git
 diff <the ledger's commit>..HEAD -- <the file>`). THE SHORT RUN IS NOT MADE AGAIN: its go file allowed one run and its folder is kept.
 
