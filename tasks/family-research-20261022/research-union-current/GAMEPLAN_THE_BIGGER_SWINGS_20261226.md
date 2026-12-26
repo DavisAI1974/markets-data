@@ -110,14 +110,35 @@ SO: THE SAME GROUPS, ON PRICE'S OWN SWINGS. Up and down, short, middle and long,
    did not stand at the lows that kept falling: the lines, how long and how one-sided the selling had been, selling that no longer moves the price,
    the larger size at the best quote (D-01), a level eaten or pulled (S-03), resting orders arriving or leaving ahead of price.
 4. THE RIDE. Inside a bigger swing the small dips back are not the end. What tells a dip inside the ride from the peak: the reading of step 3, turned over.
-5. THE WAY OUT WHEN WRONG. Proposed, his to say: price trading below the low that was bought (above the high that was sold). No fixed number of ticks.
+5. THE WAY OUT WHEN WRONG: see "Where we bail" below.
 6. ONLY THEN a start piece and an exit piece for paper trades, their claims registered before any result is seen.
 
 Results are read at the quote, gross. A trade day will hold few bigger swings, so counts will be small on three trade days.
 
+## Where we bail (Greg, 2026-12-26)
+
+His words: "Let's figure out a cutoff where we bail on the trade. Thus is paper trading so it doesn't hurt us to be wrong. We have to watch out for getting
+out too early if it just dips a little before going up."
+
+PROPOSED TO HIM, NOT YET ANSWERED, NOTHING COUNTED (said for a buy; a short is the same turned over). No fixed number of ticks or seconds:
+- A dip that stays ABOVE the low we bought is never a bail.
+- BAIL 1, the low breaks: price trades below the low. The tightest; the one most likely to be shaken out by a small dip.
+- BAIL 2, the low breaks AND the sellers are back: price below the low while the 20-second line is on the sellers' side and the dipole has not come over. A
+  poke under the low with the selling fading is held. PROPOSED AS THE ONE THAT CLOSES.
+- BAIL 3, a second lower low: price broke the low, bounced, and broke the new low too. PROPOSED AS THE BACKSTOP, for when the lines never speak (in the short
+  run 82 of the rules' own buys were never closed by the exit state; some stood as far as 9 price steps against at its end).
+- All three are written down on every trade, so each trade shows what each would have done. After a bail, the next valley may be bought.
+THE COUNT THAT SETTLES IT: for every swing of step 1, how far price dipped after the entry before it went on, and what the lines did in that dip; beside it
+the same for the lows that failed. That shows which bail keeps the good trades and which throws them away.
+
+## Answered by him (2026-12-26)
+
+- Getting in a little after the bottom: "It's totally fine to get in a little after."
+- Flow over 300 seconds beside the 60-second dipole: "You can try for #2." It is named for what it is, not called the dipole.
+
 ## Open, his to say
 
-1. Is getting in a little after the bottom, and out a little after the top, all right?
-2. May flow over 300 seconds be tried beside the 60-second dipole for the bigger swings? It would be named for what it is, not called the dipole.
-3. Does this come first in the next session, ahead of the exits reading of the short run?
+1. The bails above: is bail 2 the one that closes, with bail 3 behind it?
+2. Does this come first in the next session, ahead of the exits reading of the short run?
+3. Are short, middle and long grouped by how far price moved (proposed) or by how long it took?
 4. Steps 1 to 3 read stored files only and place no orders; they still need his go.
