@@ -1385,6 +1385,269 @@ Open questions already written down (each stays here until a finding answers it)
   WHAT EACH BAIL IS, AS A PIECE (all valid, each an option with this record, tested in paper trades; none registered yet: that is step 6, on his word). Bail 1 closes
   soonest and nearest (one step at a new price) and closes the lines that then went on as readily as the others. Bail 2 waits for the two lines; where it waited it mostly
   closed at bail 1's price or lower. Bail 3 closes 2 steps or more against, and on the lines that went on it had mostly not fired. WHAT IS LEFT UNEXPLAINED is entry N-22.
+- BS-06 (START, EXIT; THE BIGGER SWINGS) STEP 6, PART 1: EVERY LOW ON ITS OWN LINE, READ FROM PRINT TO PRINT AND AT THE SETTLED QUOTE, WITH FOUR STARTS AND TWO BAILS, EACH
+  AN OPTION, AND THE FAMILIES THE LINES STAND IN. THE PRINT AND THE SETTLED QUOTE GIVE TWO DIFFERENT RECORDS OF THE SAME START. AT THE LOW, FROM PRINT TO PRINT, MORE STARTS
+  WENT ONE AND TWO STEPS THAN A PRICE WITH NO LEAN GIVES; AT THE SETTLED QUOTE FEWER DID, AT EVERY DISTANCE, ON ALL SIX CELLS. WHETHER THE LEVEL STILL STOOD WHEN THE LOW'S
+  OWN EXCHANGE EVENT ENDED GOES WITH HOW FAR THE PRINTS THEN WENT. THE STARTS THAT WAIT ARE GIVEN BY FEWER LOWS AND STAND FURTHER FROM THE LOW; AT THE SETTLED QUOTE MORE OF
+  THEM WENT ONE AND TWO STEPS THAN A PRICE WITH NO LEAN GIVES, AND AT TWENTY STEPS THE CELLS DIFFER. ONE PRINT IS THE START OF MANY LOWS FOR THE STARTS `higher` AND `back`,
+  SO EACH RECORD IS LAID TWICE: BY LOWS, AND WITH EVERY DISTINCT START COUNTED ONCE (2026-12-26, forty-fourth session; his word: "You have my go", to one checked table, one
+  line a low, read at the settled quote). IT IS NOT A PIECE: nothing is registered from it, no order is in it, no run was made; it is the table the design of step 6 is put
+  to him on. READ HIS WAY: what stood and what came, no right or wrong, no line drawn; EVERY START AND EVERY BAIL IS AN OPTION, each with its record, never a gate; a trade
+  that goes further is better. His word on the start, the same session: "We don't need to leave room for the bail. We want to get in as low or high as possible." So the
+  start AT THE LOW stays an option and the starts that wait are laid BESIDE it, none over another. PROVISIONAL AND GROSS (no fee, fill, slippage or other cost in any
+  figure; NO FILL IS ASSUMED); each trade day and way its own. IT STANDS ON BS-03 (the candidates), BS-05 (the bails: almost every low breaks, and at a new price the break
+  is one step against), N-21 (g) and N-22 (what step 5 leaves), and D-01 (the larger size at the best quote).
+  WHERE THE OPTIONS CAME FROM. Greg gave the architect `PAGE_FOR_THE_ARCHITECT_20261226.md` and brought back his answer ("OPTIONS, never answers"); it is kept as given in
+  `architect-options-20261226/` beside this file (his page, two figures, his tables and programs; READ-FIRST.md says how it is used). This table lays his options A1
+  (whether the level still stood when the low's own event ended), A2 (what stood at the low's price before and after), B2, B3, B4 (the starts that wait) and D1 (the
+  families) by our own checked program. NO FIGURE OF HIS IS ENTERED HERE. THE CAUTION THAT GOES WITH EVERY OPTION OF HIS: HE LOOKED AT ALL THREE RESEARCH TRADE DAYS BEFORE
+  ANYTHING WAS REGISTERED, so a claim registered from one of them says that its record on these three trade days was seen before the claim was written. Laid beside his
+  tables by a script of the main session (read by no reviewer): 126 of 126 figures of his `standing.csv` and all 210 counts of his `starts.csv` are equal to this program's
+  print-to-print counts on all three trade days and both ways (of his 150 sums for a price with no lean 142 are equal and 8 differ by one in the last whole number: ours is
+  rounded to a tenth). AT THE SETTLED QUOTE THE TWO DIFFER BY DEFINITION: ours reads the last row of the start print's OWN exchange event, his table reads the end of the
+  NEXT event; they are not laid beside each other.
+  THE TABLE (Markets `root/swing_lows.py`, `561f761`; built `d02cb62`, mended after the first read `6896dcc`, two wordings after the second read `561f761`). ONE LINE FOR
+  EVERY LOW: every 'a new price' candidate of step 3's table, line for line (a first print at a price below the print before it; a HIGH is the same trade turned over):
+  9,845 | 10,572 | 9,873 lines on 2023-10-02 | 2023-10-03 | 2023-10-17, 155 columns. Every `steps` column is in whole price steps FROM THE LOW, the trade's way counted up,
+  so a reading from one moment to another is one subtraction. TWO READINGS OF PRICE, side by side on every line: FROM PRINT TO PRINT (the trade prints: a low prints at the
+  bid and a rise prints at the ask, so a print can cross the quote without the quote moving) and AT THE SETTLED QUOTE (the best bid and ask on THE LAST ROW OF AN EXCHANGE
+  EVENT, the book after the whole event; THE ROW OF A TRADE SHOWS THE BOOK BEFORE ITS EVENT'S TRADES TOOK FROM IT: a later trade of the same event still shows the book
+  before the event, so no reading at the quote is made inside an event). THE OWN-SIDE QUOTE is the side a trade the low's way would be closed at by taking (the bid for a
+  buy at a low, the ask for a sell at a high), THE OTHER-SIDE QUOTE the side it would be opened at by taking; which side a trade is opened or closed at is NOT said, both
+  are on every line. THE LEVEL AT THE END OF THE LOW'S OWN EVENT: 'broke inside the event' (a print below the low in the same event), 'still standing' (the own-side quote
+  at or above the low), 'level gone' (the low printed at or beyond the own-side quote, and the own-side quote stands below the low), 'no own-side level at the print' (the
+  low printed inside the gap or at the other-side quote, so its price was not an own-side level, and the own-side quote stands below it), 'no own-side quote'; beside it
+  what stood at the low's price on the own side before the print, what the event printed there, at the event's end, and at the last event's end before the next print (NET:
+  the size pulled and the size added between two of these moments are not told apart; AND what an event printed at the low's price is not always what was taken from the
+  own-side line there, so these figures do not give the size pulled or added). FOUR STARTS, each an option: AT THE LOW (the low's own print); ABOVE (the first print above
+  the low, before the low broke); HIGHER (a higher low: a print above the low, a dip below the highest print so far whose lowest print stayed above the low, then a print
+  above that highest print: the start is that print; two bail levels, under the first low and under the higher low); BACK (the low broke, and price printed back at or above
+  the low; the bail level is the deepest print of the stay below). TWO BAILS for each start and bail level, each an option: THE PRINT BAIL (the first print after the start
+  below the level) and THE QUOTE BAIL (the first event's end, from the start's settled moment on, where the own-side quote stands below the level; an event's end with no
+  own-side quote is no reading). No fixed count of ticks, trades or seconds is in any start or bail. A SECOND TABLE, one line for every candidate of step 3's table line for
+  line (16,850 | 17,730 | 16,286 lines, 17 columns), names the low, the level, the first break and the exchange event each candidate stands on. WHEN A COLUMN IS KNOWN is on
+  every column of the receipt; that a low NEVER gave a start and that a bail did NOT come are known only afterwards (for `back`, only when the trade day has ended), and the
+  columns of the next print are known at that print's own tick. The tables lie in `afterwards/swing-lows/` of each research trade day's daily files (`root-rows-20231002`
+  `14bfad7`, `root-rows-20231003` `99b1220`, `root-rows-20231017` `20a323d`, each with READ-FIRST.txt and its receipt) and are never handed to a decider as they are.
+  THE CHECK (7 tests on the real tape, a second method): the rows come through the rows gate as plain lists and an event's end is found by the event's number changing; the
+  two tables are held line for line against the placed tables of steps 3 and 5 (the first break is step 5's bail 1; how far by the print is step 3's `steps_still_to_go`);
+  the families by plain walks back along the tape; the level at the event's end and what stood there from the gate's rows; every start by a plain walk print by print; every
+  bail and every highest print or quote by the check's own blocks of plain lists; every column says when it is known and every count of the receipt is counted again; the
+  table made again on the tape cut at an event's end. Run by the main session at `561f761`: 7 passed on each of 2023-10-02, 2023-10-03 and 2023-10-17 (18 to 21 s, 1,189 MB
+  at most). Shown red on eighteen deliberate mistakes, none kept: sixteen by an assertion of the check, two by the program falling over (it now names the line). NOT HELD BY
+  THE CHECK: the words that say when a column is known are taken from the program (their truth was read by the two reviewers, not counted), and the cut-tape test is one cut
+  at an event's end. READ TWICE. Reviewer run 1045 (to `d02cb62`): no wrong figure in the tables (its own recount of 20 lows on 2023-10-03: 2,300 figures, 0 differed; a
+  trade's row shows the book before its event's trades on 41,409 of 41,409 trade rows); one must-mend (a known-at word false on six columns) and its other points, mended in
+  `6896dcc`. Reviewer run 1046 (the mend, to `6896dcc`): every point done and true; nothing must be mended before the tables are placed; the tables of 2023-10-03 made again
+  from `d02cb62` and compared cell by cell: only the two columns the mend meant to change differ; ten lows against the stored rows: 445 figures, 0 differ; lows that share a
+  start print and bail level are alike in everything counted from the start (0 not alike on all three trade days); two wordings left behind, mended in `561f761` (words
+  only: the tables and the counts made from `561f761` are equal to those of `6896dcc`; read by no later reviewer). Both hand-backs are kept word for word:
+  `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1045_*.md` and `REVIEW_RUN_1046_*.md`.
+  "A PRICE WITH NO LEAN" IS A THING TO READ BESIDE, NEVER A GATE AND NEVER A TEST: for each start its own room (the steps from the start down to the first price that
+  bails), the sum of room in (room + k) over the starts: how many of the same starts a price that moves ONE STEP AT A TIME, up and down alike, would take k steps up before
+  the bail. PRINTS AND QUOTES DO NOT MOVE ONE STEP AT A TIME (a first break can print two or more steps below the low, and a quote bail can land deeper still); A LOW PRINTS
+  MOSTLY AT THE BID AND A RISE AT THE ASK, so a one-step rise of the prints can be the quote's gap being crossed with the quote unmoved; a start still open at the trade
+  day's end is counted with what it had reached by then. It says nothing of any single low. THE DISTANCES 1, 2, 5, 10, 20 ARE GROUPED ONLY TO BE READ: every amount is in
+  the table and no distance is a start, a hold or an exit. AT THE QUOTE the figure is THE OWN-SIDE QUOTE'S RISE from the start's settled moment: a trade opened by taking at
+  the other-side quote stands lower by the gap at the start, which is on every line.
+  LINES ARE NOT SEPARATE MOMENTS: THE FAMILIES, in the order 2023-10-02 up, down, 2023-10-03 up, down, 2023-10-17 up, down. LOWS 5,000, 4,845, 5,229, 5,343, 4,977, 4,896;
+  they stand on 2,032, 1,935, 1,928, 2,000, 2,258, 2,210 LEVELS (the lows of one way at one price with no print below it between them; the most lows on one level 29, 34,
+  18, 27, 34, 18), on 2,013, 1,850, 1,843, 1,973, 2,212, 2,150 distinct FIRST BREAKS (one print can be the first break of several levels where price fell through them at
+  once) and in 4,813, 4,739, 5,126, 5,167, 4,814, 4,709 exchange events (327, 188, 190, 323, 288, 344 lows share their event with another low of their way: one event
+  printed through several prices); the low never broke before the trade day's end on 17, 151, 188, 50, 74, 97. OF STEP 3'S CANDIDATES (8,618, 8,232, 8,819, 8,911, 8,202,
+  8,084), 'a line came over' 3,618, 3,387, 3,590, 3,568, 3,225, 3,188: on a low of this table 2,447, 2,260, 2,346, 2,475, 2,191, 2,117, on none 1,171, 1,127, 1,244, 1,093,
+  1,034, 1,071 (price came up into the low the line came out of, so no lower print made it). All candidates stand on 2,422, 2,317, 2,343, 2,403, 2,578, 2,529 levels (the
+  most on one 39, 40, 30, 44, 66, 27) and on 2,380, 2,199, 2,229, 2,352, 2,511, 2,449 first breaks (the most on one 40, 40, 30, 44, 66, 27; a trade day's two ways together
+  are BS-05's distinct first breaks). WHERE THE LOW'S PRINT STOOD against the quote on its own row (the book before its event's trades took from it): at the own-side quote
+  4,374, 4,346, 4,734, 4,736, 4,384, 4,230; beyond it 348, 252, 262, 333, 318, 359; inside the gap 25, 27, 23, 20, 50, 57; at the other-side quote 253, 220, 210, 254, 225,
+  250; beyond the other-side quote and a side of the book empty: none. THE LOWS ARE NOT SEPARATE STARTS EITHER: one print can be the start of several lows (the lows of one
+  level; lows at different prices whose `higher` or `back` start is the same print), and such lows share everything that came after it. Distinct start prints and bail
+  levels: `higher` under the first low 567, 600, 648, 556, 614, 622 (the most lows on one 22, 15, 12, 20, 21, 9); `back` 1,897, 1,833, 1,815, 1,882, 2,142, 2,101 (the most
+  on one 29, 34, 18, 27, 34, 18); `at_the_low` and `above` are one start a low.
+  WHAT THE RECEIPT HOLDS (counted by the program and counted again by the check; the whole counts are section G of the full count tables), in the order 2023-10-02 up, down,
+  2023-10-03 up, down, 2023-10-17 up, down. (1) THE LEVEL AT THE END OF THE LOW'S OWN EVENT. BROKE INSIDE THE EVENT 187, 106, 103, 176, 162, 187 lows (none of them printed
+  above the low before it broke; no reading at the settled quote exists for them: the level was gone before the event ended). STILL STANDING 3,429, 3,488, 3,849, 3,666,
+  3,147, 2,925 lows; of them never printed above the low before it broke 1,014, 962, 1,020, 987, 1,045, 950. LEVEL GONE 1,115, 1,013, 1,052, 1,235, 1,405, 1,489 lows; never
+  printed above the low 616, 610, 555, 615, 811, 770. NO OWN-SIDE LEVEL AT THE PRINT 269, 238, 225, 266, 263, 295 lows (the low printed inside the gap or at the other-side
+  quote; nothing stood at its price on the own side before or after); never printed above the low 124, 108, 98, 112, 129, 160. No own-side quote: none. STILL STANDING, FROM
+  PRINT TO PRINT WITH THE PRINT BAIL (starts 3,429, 3,488, 3,849, 3,666, 3,147, 2,925), went at least k steps beside a price with no lean: 1: 2,415 beside 1,714.5 | 2,526
+  beside 1,744.0 | 2,829 beside 1,924.5 | 2,679 beside 1,833.0 | 2,102 beside 1,573.5 | 1,975 beside 1,462.5; 2: 1,550 beside 1,143.0 | 1,671 beside 1,162.7 | 1,855 beside
+  1,283.0 | 1,680 beside 1,222.0 | 1,431 beside 1,049.0 | 1,312 beside 975.0; 5: 669 beside 571.5 | 740 beside 581.3 | 814 beside 641.5 | 761 beside 611.0 | 676 beside
+  524.5 | 640 beside 487.5; 10: 346 beside 311.7 | 391 beside 317.1 | 440 beside 349.9 | 349 beside 333.3 | 361 beside 286.1 | 369 beside 265.9; 20: 128 beside 163.3 | 214
+  beside 166.1 | 228 beside 183.3 | 99 beside 174.6 | 220 beside 149.9 | 191 beside 139.3. STILL STANDING, AT THE SETTLED QUOTE WITH THE QUOTE BAIL (starts 3,429, 3,488,
+  3,849, 3,666, 3,147, 2,925), went at least k steps beside a price with no lean: 1: 1,236 beside 1,714.7 | 1,362 beside 1,744.5 | 1,626 beside 1,924.7 | 1,250 beside
+  1,833.0 | 1,067 beside 1,573.8 | 989 beside 1,462.7; 2: 748 beside 1,143.2 | 835 beside 1,163.2 | 939 beside 1,283.2 | 750 beside 1,222.0 | 652 beside 1,049.3 | 612
+  beside 975.2; 5: 334 beside 571.6 | 366 beside 581.7 | 431 beside 641.6 | 351 beside 611.0 | 271 beside 524.7 | 311 beside 487.6; 10: 170 beside 311.8 | 202 beside 317.4
+  | 205 beside 350.0 | 170 beside 333.3 | 140 beside 286.2 | 182 beside 266.0; 20: 61 beside 163.3 | 111 beside 166.3 | 109 beside 183.3 | 39 beside 174.6 | 74 beside 149.9
+  | 86 beside 139.3. STILL STANDING, AT THE SETTLED QUOTE WITH THE PRINT BAIL (starts 3,429, 3,488, 3,849, 3,666, 3,147, 2,925): 1: 1,852, 1,992, 2,281, 1,999, 1,735,
+  1,601; 2: 1,235, 1,354, 1,466, 1,325, 1,205, 1,095; 5: 596, 651, 755, 651, 608, 591; 10: 313, 380, 400, 332, 341, 340; 20: 124, 212, 218, 83, 213, 186. LEVEL GONE, FROM
+  PRINT TO PRINT WITH THE PRINT BAIL, went at least k steps beside a price with no lean: 1: 499 beside 557.5 | 403 beside 506.5 | 497 beside 526.0 | 620 beside 617.5 | 594
+  beside 702.5 | 719 beside 744.5; 2: 277 beside 371.7 | 250 beside 337.7 | 277 beside 350.7 | 323 beside 411.7 | 368 beside 468.3 | 416 beside 496.3; 5: 119 beside 185.8 |
+  113 beside 168.8 | 138 beside 175.3 | 133 beside 205.8 | 178 beside 234.2 | 190 beside 248.2; 10: 59 beside 101.4 | 56 beside 92.1 | 89 beside 95.6 | 52 beside 112.3 | 89
+  beside 127.7 | 108 beside 135.4; 20: 32 beside 53.1 | 30 beside 48.2 | 56 beside 50.1 | 14 beside 58.8 | 49 beside 66.9 | 59 beside 70.9. NO OWN-SIDE LEVEL AT THE PRINT,
+  the same: 1: 145 beside 134.5 | 130 beside 119.0 | 127 beside 112.5 | 154 beside 133.0 | 134 beside 131.5 | 135 beside 147.5; 2: 76 beside 89.7 | 76 beside 79.3 | 78
+  beside 75.0 | 79 beside 88.7 | 95 beside 87.7 | 88 beside 98.3; 5: 32 beside 44.8 | 35 beside 39.7 | 35 beside 37.5 | 28 beside 44.3 | 41 beside 43.8 | 37 beside 49.2;
+  10: 10 beside 24.5 | 19 beside 21.6 | 18 beside 20.5 | 12 beside 24.2 | 20 beside 23.9 | 22 beside 26.8; 20: 9 beside 12.8 | 12 beside 11.3 | 6 beside 10.7 | 5 beside
+  12.7 | 10 beside 12.5 | 17 beside 14.0 (for the lows of these two words the own-side quote already stood below the low at the settled moment, so the quote bail is that
+  moment itself and no rise at the settled quote is counted from it). SO, WHAT STOOD, against a price with no lean, from print to print. STILL STANDING: 1: more on all six;
+  2: more on all six; 5: more on all six; 10: more on all six; 20: more on four, fewer on two (fewer: 2023-10-02 up, 2023-10-03 down). LEVEL GONE: 1: more on one, fewer on
+  five (more: 2023-10-03 down); 2: fewer on all six; 5: fewer on all six; 10: fewer on all six; 20: more on one, fewer on five (more: 2023-10-03 up). NO OWN-SIDE LEVEL AT
+  THE PRINT: 1: more on five, fewer on one (fewer: 2023-10-17 down); 2: more on two, fewer on four (more: 2023-10-03 up, 2023-10-17 up); 5: fewer on all six; 10: fewer on
+  all six; 20: more on two, fewer on four (more: 2023-10-02 down, 2023-10-17 down). STILL STANDING AT THE SETTLED QUOTE WITH THE QUOTE BAIL: 1: fewer on all six; 2: fewer
+  on all six; 5: fewer on all six; 10: fewer on all six; 20: fewer on all six.
+  (2) THE START AT THE LOW. AT THE LOW, FROM PRINT TO PRINT WITH THE PRINT BAIL (starts 5,000, 4,845, 5,229, 5,343, 4,977, 4,896), went at least k steps beside a price with
+  no lean: 1: 3,059 beside 2,500.0 | 3,059 beside 2,422.5 | 3,453 beside 2,614.5 | 3,453 beside 2,671.5 | 2,830 beside 2,488.5 | 2,829 beside 2,448.0; 2: 1,903 beside
+  1,666.7 | 1,997 beside 1,615.0 | 2,210 beside 1,743.0 | 2,082 beside 1,781.0 | 1,894 beside 1,659.0 | 1,816 beside 1,632.0; 5: 820 beside 833.3 | 888 beside 807.5 | 987
+  beside 871.5 | 922 beside 890.5 | 895 beside 829.5 | 867 beside 816.0; 10: 415 beside 454.5 | 466 beside 440.5 | 547 beside 475.4 | 413 beside 485.7 | 470 beside 452.5 |
+  499 beside 445.1; 20: 169 beside 238.1 | 256 beside 230.7 | 290 beside 249.0 | 118 beside 254.4 | 279 beside 237.0 | 267 beside 233.1. AT THE LOW, AT THE SETTLED QUOTE
+  WITH THE QUOTE BAIL (starts 3,429, 3,488, 3,849, 3,666, 3,147, 2,925), went at least k steps beside a price with no lean: 1: 1,236 beside 1,714.7 | 1,362 beside 1,744.5 |
+  1,626 beside 1,924.7 | 1,250 beside 1,833.0 | 1,067 beside 1,573.8 | 989 beside 1,462.7; 2: 748 beside 1,143.2 | 835 beside 1,163.2 | 939 beside 1,283.2 | 750 beside
+  1,222.0 | 652 beside 1,049.3 | 612 beside 975.2; 5: 334 beside 571.6 | 366 beside 581.7 | 431 beside 641.6 | 351 beside 611.0 | 271 beside 524.7 | 311 beside 487.6; 10:
+  170 beside 311.8 | 202 beside 317.4 | 205 beside 350.0 | 170 beside 333.3 | 140 beside 286.2 | 182 beside 266.0; 20: 61 beside 163.3 | 111 beside 166.3 | 109 beside 183.3
+  | 39 beside 174.6 | 74 beside 149.9 | 86 beside 139.3. AT THE LOW, AT THE SETTLED QUOTE WITH THE PRINT BAIL (starts 4,813, 4,739, 5,126, 5,167, 4,815, 4,709): 1: 2,722,
+  2,725, 3,082, 2,994, 2,748, 2,690; 2: 1,666, 1,733, 1,887, 1,827, 1,762, 1,673; 5: 766, 812, 948, 825, 854, 836; 10: 388, 460, 509, 400, 457, 470; 20: 167, 258, 283, 102,
+  273, 262. At the settled moment the own-side quote already stood below the low on 1,571, 1,357, 1,380, 1,677, 1,830, 1,971 lows (the level gone, no own-side level at the
+  print, and the breaks inside the event together). THE TWO SETTLED-QUOTE RECORDS DO NOT HOLD THE SAME STARTS: of the print-bail record's starts the quote already stood
+  below the bail level on 1,384, 1,251, 1,277, 1,501, 1,668, 1,784; on the quote-bail record's own starts (3,429, 3,488, 3,849, 3,666, 3,147, 2,925) with the print bail: 1:
+  1,852, 1,992, 2,281, 1,999, 1,735, 1,601; 2: 1,235, 1,354, 1,466, 1,325, 1,205, 1,095; 5: 596, 651, 755, 651, 608, 591; 10: 313, 380, 400, 332, 341, 340; 20: 124, 212,
+  218, 83, 213, 186. SO, WHAT STOOD, against a price with no lean. FROM PRINT TO PRINT: 1: more on all six; 2: more on all six; 5: more on five, fewer on one (fewer:
+  2023-10-02 up); 10: more on four, fewer on two (fewer: 2023-10-02 up, 2023-10-03 down); 20: more on four, fewer on two (fewer: 2023-10-02 up, 2023-10-03 down). AT THE
+  SETTLED QUOTE WITH THE QUOTE BAIL: 1: fewer on all six; 2: fewer on all six; 5: fewer on all six; 10: fewer on all six; 20: fewer on all six: where the bid still stands
+  at a low when its event ends, it is gone before it has risen a step more often than not. The print's record and the quote's record of the same start are two different
+  things, and which one a paper result is read by is his open question (1).
+  (3) THE STARTS THAT WAIT (each counted FROM ITS OWN START, not from the low). ABOVE was given by 3,059, 3,059, 3,453, 3,453, 2,830, 2,829 lows and never by 1,941, 1,786,
+  1,776, 1,890, 2,147, 2,067; the own-side quote already stood below the low at its settled moment on 600, 519, 580, 762, 543, 673. ABOVE, FROM PRINT TO PRINT WITH THE
+  PRINT BAIL (starts 3,059, 3,059, 3,453, 3,453, 2,830, 2,829), went at least k steps beside a price with no lean: 1: 1,824 beside 2,057.6 | 1,936 beside 2,056.2 | 2,153
+  beside 2,317.3 | 2,017 beside 2,317.4 | 1,836 beside 1,904.3 | 1,749 beside 1,901.2; 2: 1,309 beside 1,551.6 | 1,418 beside 1,549.9 | 1,526 beside 1,744.9 | 1,439 beside
+  1,745.1 | 1,321 beside 1,436.3 | 1,273 beside 1,432.8; 5: 680 beside 894.1 | 732 beside 892.5 | 835 beside 1,003.1 | 709 beside 1,003.3 | 746 beside 827.7 | 720 beside
+  824.8; 10: 345 beside 524.5 | 440 beside 523.3 | 508 beside 587.4 | 387 beside 587.6 | 427 beside 485.5 | 447 beside 483.4; 20: 153 beside 287.3 | 253 beside 286.5 | 279
+  beside 321.2 | 101 beside 321.4 | 261 beside 265.8 | 259 beside 264.6. ABOVE, AT THE SETTLED QUOTE WITH THE QUOTE BAIL (starts 2,459, 2,540, 2,873, 2,691, 2,287, 2,156),
+  went at least k steps beside a price with no lean: 1: 1,683 beside 1,259.5 | 1,807 beside 1,308.9 | 2,043 beside 1,483.2 | 1,738 beside 1,387.3 | 1,607 beside 1,189.4 |
+  1,545 beside 1,112.1; 2: 1,043 beside 849.9 | 1,126 beside 885.9 | 1,209 beside 1,004.7 | 1,045 beside 939.3 | 1,010 beside 808.7 | 977 beside 753.0; 5: 465 beside 431.7
+  | 515 beside 451.8 | 572 beside 512.8 | 478 beside 479.2 | 434 beside 414.8 | 490 beside 384.1; 10: 236 beside 237.6 | 286 beside 249.2 | 288 beside 283.0 | 222 beside
+  264.4 | 229 beside 229.6 | 278 beside 211.8; 20: 90 beside 125.2 | 153 beside 131.5 | 152 beside 149.4 | 53 beside 139.6 | 130 beside 121.4 | 143 beside 111.8. ABOVE, AT
+  THE SETTLED QUOTE WITH THE PRINT BAIL (starts 3,058, 3,058, 3,452, 3,452, 2,830, 2,829): 1: 2,440, 2,468, 2,776, 2,711, 2,337, 2,320; 2: 1,574, 1,657, 1,810, 1,731,
+  1,636, 1,566; 5: 750, 797, 925, 796, 808, 805; 10: 387, 457, 504, 390, 449, 464; 20: 160, 255, 282, 101, 269, 259. (of the print-bail record's starts the quote already
+  stood below the bail level on 599, 518, 579, 761, 543, 673; on the quote-bail record's own starts (2,459, 2,540, 2,873, 2,691, 2,287, 2,156) with the print bail: 1:
+  1,895, 2,004, 2,267, 2,025, 1,840, 1,742; 2: 1,282, 1,371, 1,490, 1,359, 1,293, 1,214; 5: 628, 681, 780, 666, 652, 648; 10: 333, 399, 429, 334, 371, 388; 20: 136, 224,
+  233, 84, 233, 212.) HIGHER was given by 1,032, 1,043, 1,224, 1,058, 1,018, 959 lows and never by 3,968, 3,802, 4,005, 4,285, 3,959, 3,937. HIGHER, THE BAIL UNDER THE
+  FIRST LOW, FROM PRINT TO PRINT WITH THE PRINT BAIL (starts 1,032, 1,043, 1,224, 1,058, 1,018, 959), went at least k steps beside a price with no lean: 1: 787 beside 857.1
+  | 879 beside 866.4 | 994 beside 1,014.7 | 866 beside 876.2 | 844 beside 851.3 | 795 beside 801.2; 2: 637 beside 734.1 | 736 beside 742.3 | 847 beside 867.9 | 740 beside
+  748.8 | 705 beside 732.8 | 693 beside 689.4; 5: 440 beside 515.0 | 494 beside 521.4 | 576 beside 607.6 | 446 beside 523.3 | 494 beside 519.0 | 499 beside 488.1; 10: 265
+  beside 345.2 | 365 beside 350.1 | 373 beside 406.7 | 241 beside 349.6 | 330 beside 350.5 | 350 beside 329.9; 20: 126 beside 208.6 | 216 beside 212.0 | 234 beside 245.5 |
+  69 beside 210.6 | 212 beside 213.1 | 214 beside 200.9. HIGHER, THE BAIL UNDER THE FIRST LOW, AT THE SETTLED QUOTE WITH THE QUOTE BAIL (starts 1,032, 1,043, 1,224, 1,058,
+  1,018, 959), went at least k steps beside a price with no lean: 1: 950 beside 796.8 | 989 beside 807.9 | 1,123 beside 933.2 | 972 beside 816.2 | 934 beside 799.4 | 904
+  beside 749.1; 2: 721 beside 652.9 | 826 beside 664.3 | 955 beside 761.1 | 791 beside 668.6 | 759 beside 662.8 | 761 beside 619.5; 5: 431 beside 427.6 | 492 beside 438.4 |
+  592 beside 496.1 | 447 beside 437.6 | 468 beside 443.1 | 498 beside 412.9; 10: 239 beside 273.4 | 347 beside 282.4 | 353 beside 316.8 | 239 beside 279.6 | 283 beside
+  287.7 | 322 beside 267.9; 20: 110 beside 159.6 | 201 beside 165.9 | 216 beside 184.7 | 57 beside 163.0 | 174 beside 169.9 | 203 beside 158.4. HIGHER, THE BAIL UNDER THE
+  FIRST LOW, AT THE SETTLED QUOTE WITH THE PRINT BAIL (starts 1,032, 1,043, 1,224, 1,058, 1,018, 959): 1: 956, 997, 1,138, 985, 952, 913; 2: 747, 841, 984, 824, 805, 784;
+  5: 474, 526, 644, 497, 531, 531; 10: 277, 375, 399, 271, 341, 357; 20: 129, 219, 249, 66, 219, 221. HIGHER, THE BAIL UNDER THE FIRST LOW, COUNTED ONCE FOR EACH DISTINCT
+  START PRINT AND BAIL LEVEL: 567, 600, 648, 556, 614, 622 of them (the most lows on one 22, 15, 12, 20, 21, 9). From print to print with the print bail, beside a price
+  with no lean: 1: 439 beside 470.6 | 500 beside 497.9 | 526 beside 536.6 | 449 beside 459.1 | 499 beside 511.8 | 511 beside 518.7; 2: 354 beside 402.9 | 419 beside 426.4 |
+  454 beside 458.7 | 378 beside 391.5 | 414 beside 439.6 | 441 beside 445.8; 5: 250 beside 282.7 | 292 beside 299.3 | 309 beside 320.8 | 234 beside 272.6 | 282 beside 310.0
+  | 316 beside 315.0; 10: 158 beside 189.6 | 211 beside 200.9 | 211 beside 214.5 | 129 beside 181.6 | 185 beside 208.7 | 226 beside 212.6; 20: 80 beside 114.6 | 121 beside
+  121.6 | 131 beside 129.4 | 37 beside 109.2 | 117 beside 126.5 | 139 beside 129.3. At the settled quote with the quote bail (starts 567, 600, 648, 556, 614, 622): 1: 525
+  beside 436.2 | 568 beside 462.6 | 602 beside 492.5 | 509 beside 425.9 | 563 beside 479.3 | 584 beside 484.5; 2: 398 beside 356.9 | 469 beside 379.4 | 504 beside 401.1 |
+  406 beside 347.6 | 451 beside 395.9 | 491 beside 400.0; 5: 246 beside 233.4 | 289 beside 249.5 | 317 beside 261.1 | 228 beside 226.3 | 269 beside 262.9 | 315 beside
+  265.9; 10: 152 beside 149.2 | 197 beside 160.4 | 197 beside 166.6 | 126 beside 144.1 | 159 beside 169.9 | 210 beside 172.3; 20: 76 beside 87.1 | 111 beside 94.1 | 120
+  beside 97.1 | 31 beside 83.8 | 100 beside 99.9 | 128 beside 101.7. HIGHER, THE BAIL UNDER THE HIGHER LOW, FROM PRINT TO PRINT WITH THE PRINT BAIL (starts 1,032, 1,043,
+  1,224, 1,058, 1,018, 959), went at least k steps beside a price with no lean: 1: 708 beside 789.3 | 807 beside 798.1 | 917 beside 933.1 | 780 beside 808.5 | 748 beside
+  781.9 | 732 beside 738.2; 2: 531 beside 640.0 | 631 beside 647.3 | 696 beside 754.8 | 623 beside 655.1 | 585 beside 635.8 | 615 beside 601.2; 5: 346 beside 409.4 | 360
+  beside 414.4 | 444 beside 480.9 | 343 beside 418.6 | 370 beside 408.7 | 382 beside 387.7; 10: 194 beside 256.4 | 245 beside 259.7 | 258 beside 300.2 | 195 beside 261.9 |
+  221 beside 256.8 | 249 beside 244.3; 20: 85 beside 146.9 | 145 beside 148.9 | 153 beside 171.6 | 51 beside 150.0 | 129 beside 147.6 | 161 beside 140.8. HIGHER, THE BAIL
+  UNDER THE HIGHER LOW, AT THE SETTLED QUOTE WITH THE QUOTE BAIL (starts 1,014, 1,016, 1,184, 1,039, 1,000, 941), went at least k steps beside a price with no lean: 1: 902
+  beside 647.1 | 925 beside 660.8 | 1,044 beside 743.1 | 906 beside 671.6 | 879 beside 657.9 | 846 beside 616.0; 2: 603 beside 482.5 | 731 beside 497.0 | 814 beside 550.5 |
+  650 beside 503.4 | 652 beside 498.1 | 633 beside 465.9; 5: 316 beside 277.4 | 348 beside 289.2 | 395 beside 314.1 | 330 beside 291.1 | 345 beside 292.3 | 366 beside
+  273.6; 10: 172 beside 163.5 | 204 beside 171.9 | 226 beside 184.3 | 181 beside 172.1 | 191 beside 174.5 | 210 beside 163.6; 20: 74 beside 90.1 | 119 beside 95.3 | 127
+  beside 101.2 | 41 beside 94.9 | 106 beside 97.0 | 129 beside 91.1. HIGHER, THE BAIL UNDER THE HIGHER LOW, AT THE SETTLED QUOTE WITH THE PRINT BAIL (starts 1,032, 1,043,
+  1,224, 1,058, 1,018, 959): 1: 932, 970, 1,100, 948, 923, 879; 2: 655, 791, 896, 726, 711, 713; 5: 371, 395, 491, 379, 404, 423; 10: 206, 254, 284, 214, 234, 256; 20: 88,
+  148, 161, 51, 135, 163. (the quote already stood below the higher low on 18, 27, 40, 19, 18, 18; of the print-bail record's starts the quote already stood below the bail
+  level on 18, 27, 40, 19, 18, 18; on the quote-bail record's own starts (1,014, 1,016, 1,184, 1,039, 1,000, 941) with the print bail: 1: 916, 943, 1,060, 929, 905, 861; 2:
+  644, 768, 860, 719, 696, 697; 5: 363, 389, 475, 376, 399, 413; 10: 202, 250, 281, 211, 233, 249; 20: 87, 146, 158, 51, 135, 157.) HIGHER, THE BAIL UNDER THE HIGHER LOW,
+  COUNTED ONCE FOR EACH DISTINCT START PRINT AND BAIL LEVEL: 526, 563, 596, 526, 583, 586 of them (the most lows on one 22, 16, 14, 20, 21, 9). From print to print with the
+  print bail, beside a price with no lean: 1: 364 beside 403.1 | 427 beside 431.1 | 443 beside 454.5 | 386 beside 401.7 | 424 beside 446.4 | 435 beside 450.8; 2: 277 beside
+  327.3 | 341 beside 349.8 | 349 beside 367.8 | 299 beside 325.4 | 332 beside 362.2 | 356 beside 367.0; 5: 183 beside 210.0 | 204 beside 224.1 | 225 beside 234.5 | 170
+  beside 207.8 | 206 beside 232.0 | 221 beside 236.5; 10: 115 beside 131.9 | 134 beside 140.5 | 144 beside 146.4 | 96 beside 130.0 | 121 beside 145.4 | 148 beside 149.0;
+  20: 55 beside 75.7 | 76 beside 80.6 | 85 beside 83.7 | 25 beside 74.4 | 72 beside 83.4 | 94 beside 85.8. At the settled quote with the quote bail (starts 515, 547, 572,
+  516, 571, 574): 1: 457 beside 329.4 | 493 beside 353.4 | 504 beside 362.2 | 452 beside 331.4 | 501 beside 372.9 | 514 beside 376.6; 2: 306 beside 246.1 | 381 beside 265.3
+  | 384 beside 269.2 | 316 beside 247.8 | 368 beside 281.0 | 381 beside 284.9; 5: 161 beside 142.0 | 194 beside 154.1 | 206 beside 154.2 | 159 beside 143.1 | 187 beside
+  163.8 | 211 beside 167.2; 10: 100 beside 83.9 | 111 beside 91.5 | 123 beside 90.7 | 84 beside 84.6 | 99 beside 97.4 | 128 beside 99.9; 20: 47 beside 46.4 | 61 beside 50.7
+  | 70 beside 49.9 | 20 beside 46.7 | 59 beside 53.9 | 74 beside 55.6. BACK was given by 4,862, 4,692, 5,024, 5,157, 4,801, 4,766 lows and never by 138, 153, 205, 186, 176,
+  130; the quote already stood below its bail level on 598, 488, 503, 637, 619, 589. BACK, FROM PRINT TO PRINT WITH THE PRINT BAIL (starts 4,862, 4,692, 5,024, 5,157,
+  4,801, 4,766), went at least k steps beside a price with no lean: 1: 3,194 beside 3,531.9 | 3,242 beside 3,421.5 | 3,547 beside 3,635.0 | 3,350 beside 3,730.2 | 3,450
+  beside 3,555.2 | 3,335 beside 3,518.6; 2: 2,465 beside 2,810.1 | 2,546 beside 2,730.2 | 2,764 beside 2,882.7 | 2,575 beside 2,960.6 | 2,685 beside 2,868.5 | 2,699 beside
+  2,833.5; 5: 1,388 beside 1,789.1 | 1,621 beside 1,748.2 | 1,788 beside 1,820.5 | 1,473 beside 1,876.6 | 1,647 beside 1,877.2 | 1,719 beside 1,847.4; 10: 758 beside
+  1,145.8 | 1,149 beside 1,125.5 | 1,151 beside 1,153.3 | 847 beside 1,195.3 | 1,053 beside 1,234.5 | 1,226 beside 1,209.5; 20: 372 beside 683.8 | 713 beside 675.4 | 800
+  beside 677.7 | 245 beside 707.0 | 633 beside 758.5 | 776 beside 738.2. BACK, AT THE SETTLED QUOTE WITH THE QUOTE BAIL (starts 4,264, 4,204, 4,521, 4,520, 4,182, 4,177),
+  went at least k steps beside a price with no lean: 1: 3,255 beside 2,569.8 | 3,335 beside 2,572.8 | 3,540 beside 2,730.8 | 3,406 beside 2,721.4 | 3,391 beside 2,653.6 |
+  3,355 beside 2,631.7; 2: 2,271 beside 1,915.6 | 2,377 beside 1,933.5 | 2,556 beside 2,031.5 | 2,306 beside 2,028.4 | 2,431 beside 2,036.6 | 2,558 beside 2,012.9; 5: 1,176
+  beside 1,151.3 | 1,411 beside 1,175.8 | 1,499 beside 1,207.8 | 1,211 beside 1,217.4 | 1,373 beside 1,283.3 | 1,536 beside 1,260.7; 10: 638 beside 727.0 | 890 beside 748.3
+  | 927 beside 749.3 | 618 beside 764.5 | 837 beside 842.1 | 1,014 beside 821.5; 20: 319 beside 435.6 | 556 beside 451.2 | 649 beside 437.5 | 153 beside 452.3 | 496 beside
+  524.3 | 623 beside 506.3. BACK, AT THE SETTLED QUOTE WITH THE PRINT BAIL (starts 4,862, 4,690, 5,020, 5,156, 4,801, 4,766): 1: 4,112, 3,965, 4,260, 4,307, 4,218, 4,075;
+  2: 2,955, 2,903, 3,168, 3,015, 3,213, 3,157; 5: 1,532, 1,759, 1,921, 1,609, 1,802, 1,881; 10: 816, 1,171, 1,169, 861, 1,117, 1,279; 20: 415, 720, 815, 242, 648, 771. (of
+  the print-bail record's starts the quote already stood below the bail level on 598, 486, 499, 636, 619, 589; on the quote-bail record's own starts (4,264, 4,204, 4,521,
+  4,520, 4,182, 4,177) with the print bail: 1: 3,549, 3,540, 3,811, 3,730, 3,648, 3,568; 2: 2,612, 2,634, 2,867, 2,716, 2,805, 2,846; 5: 1,398, 1,641, 1,758, 1,509, 1,629,
+  1,750; 10: 756, 1,091, 1,098, 830, 1,027, 1,209; 20: 381, 671, 771, 225, 621, 718.) BACK, COUNTED ONCE FOR EACH DISTINCT START PRINT AND BAIL LEVEL: 1,897, 1,833, 1,815,
+  1,882, 2,142, 2,101 of them (the most lows on one 29, 34, 18, 27, 34, 18). From print to print with the print bail, beside a price with no lean: 1: 1,293 beside 1,390.5 |
+  1,306 beside 1,342.7 | 1,292 beside 1,315.5 | 1,270 beside 1,363.4 | 1,544 beside 1,591.7 | 1,484 beside 1,550.4; 2: 992 beside 1,113.9 | 1,039 beside 1,074.9 | 1,005
+  beside 1,044.9 | 956 beside 1,082.7 | 1,215 beside 1,287.4 | 1,185 beside 1,248.0; 5: 564 beside 719.0 | 672 beside 692.4 | 659 beside 662.0 | 519 beside 686.2 | 751
+  beside 846.0 | 776 beside 813.1; 10: 315 beside 466.6 | 468 beside 447.8 | 443 beside 420.7 | 284 beside 436.6 | 475 beside 558.0 | 550 beside 532.0; 20: 160 beside 282.4
+  | 288 beside 269.6 | 315 beside 248.0 | 83 beside 257.8 | 284 beside 343.5 | 349 beside 324.6. At the settled quote with the quote bail (starts 1,663, 1,632, 1,618,
+  1,652, 1,898, 1,819): 1: 1,319 beside 1,024.3 | 1,330 beside 1,012.0 | 1,298 beside 984.5 | 1,271 beside 1,001.7 | 1,529 beside 1,211.0 | 1,468 beside 1,152.1; 2: 932
+  beside 773.7 | 963 beside 766.0 | 927 beside 735.7 | 885 beside 748.2 | 1,103 beside 932.2 | 1,112 beside 882.9; 5: 471 beside 475.6 | 566 beside 470.6 | 557 beside 440.6
+  | 441 beside 449.1 | 616 beside 589.7 | 686 beside 554.0; 10: 260 beside 305.8 | 376 beside 301.3 | 343 beside 274.9 | 214 beside 281.3 | 379 beside 387.6 | 454 beside
+  361.3; 20: 136 beside 186.5 | 234 beside 182.2 | 245 beside 161.3 | 55 beside 166.0 | 227 beside 241.2 | 283 beside 222.8.
+  SO, WHAT STOOD FOR THE STARTS THAT WAIT, against a price with no lean (each said from the counts, cell by cell; BY LOWS and COUNTED ONCE are two records of one start and
+  neither is over the other: one says what the lows met, the other what the distinct moments gave). ABOVE, from print to print: 1: fewer on all six; 2: fewer on all six; 5:
+  fewer on all six; 10: fewer on all six; 20: fewer on all six; at the settled quote with the quote bail: 1: more on all six; 2: more on all six; 5: more on five, fewer on
+  one (fewer: 2023-10-03 down); 10: more on three, fewer on three (fewer: 2023-10-02 up, 2023-10-03 down, 2023-10-17 up); 20: more on four, fewer on two (fewer: 2023-10-02
+  up, 2023-10-03 down). HIGHER UNDER THE FIRST LOW, from print to print, by lows: 1: more on one, fewer on five (more: 2023-10-02 down); 2: more on one, fewer on five
+  (more: 2023-10-17 down); 5: more on one, fewer on five (more: 2023-10-17 down); 10: more on two, fewer on four (more: 2023-10-02 down, 2023-10-17 down); 20: more on two,
+  fewer on four (more: 2023-10-02 down, 2023-10-17 down); counted once: 1: more on one, fewer on five (more: 2023-10-02 down); 2: fewer on all six; 5: more on one, fewer on
+  five (more: 2023-10-17 down); 10: more on two, fewer on four (more: 2023-10-02 down, 2023-10-17 down); 20: more on two, fewer on four (more: 2023-10-03 up, 2023-10-17
+  down); at the settled quote, by lows: 1: more on all six; 2: more on all six; 5: more on all six; 10: more on three, fewer on three (fewer: 2023-10-02 up, 2023-10-03
+  down, 2023-10-17 up); 20: more on four, fewer on two (fewer: 2023-10-02 up, 2023-10-03 down); counted once: 1: more on all six; 2: more on all six; 5: more on all six;
+  10: more on four, fewer on two (fewer: 2023-10-03 down, 2023-10-17 up); 20: more on four, fewer on two (fewer: 2023-10-02 up, 2023-10-03 down). HIGHER UNDER THE HIGHER
+  LOW, from print to print, by lows: 1: more on one, fewer on five (more: 2023-10-02 down); 2: more on one, fewer on five (more: 2023-10-17 down); 5: fewer on all six; 10:
+  more on one, fewer on five (more: 2023-10-17 down); 20: more on one, fewer on five (more: 2023-10-17 down); counted once: 1: fewer on all six; 2: fewer on all six; 5:
+  fewer on all six; 10: fewer on all six; 20: more on two, fewer on four (more: 2023-10-03 up, 2023-10-17 down); at the settled quote, by lows: 1: more on all six; 2: more
+  on all six; 5: more on all six; 10: more on all six; 20: more on four, fewer on two (fewer: 2023-10-02 up, 2023-10-03 down); counted once: 1: more on all six; 2: more on
+  all six; 5: more on all six; 10: more on five, fewer on one (fewer: 2023-10-03 down); 20: more on five, fewer on one (fewer: 2023-10-03 down). BACK, from print to print,
+  by lows: 1: fewer on all six; 2: fewer on all six; 5: fewer on all six; 10: more on two, fewer on four (more: 2023-10-02 down, 2023-10-17 down); 20: more on three, fewer
+  on three (fewer: 2023-10-02 up, 2023-10-03 down, 2023-10-17 up); counted once: 1: fewer on all six; 2: fewer on all six; 5: fewer on all six; 10: more on three, fewer on
+  three (fewer: 2023-10-02 up, 2023-10-03 down, 2023-10-17 up); 20: more on three, fewer on three (fewer: 2023-10-02 up, 2023-10-03 down, 2023-10-17 up); at the settled
+  quote, by lows: 1: more on all six; 2: more on all six; 5: more on five, fewer on one (fewer: 2023-10-03 down); 10: more on three, fewer on three (fewer: 2023-10-02 up,
+  2023-10-03 down, 2023-10-17 up); 20: more on three, fewer on three (fewer: 2023-10-02 up, 2023-10-03 down, 2023-10-17 up); counted once: 1: more on all six; 2: more on
+  all six; 5: more on four, fewer on two (fewer: 2023-10-02 up, 2023-10-03 down); 10: more on three, fewer on three (fewer: 2023-10-02 up, 2023-10-03 down, 2023-10-17 up);
+  20: more on three, fewer on three (fewer: 2023-10-02 up, 2023-10-03 down, 2023-10-17 up). READ TOGETHER: from print to print a waiting start went one and two steps on
+  fewer starts than a price with no lean gives on nearly every cell (the start is itself a print at the ask, and the next print is as often at the bid); at the settled
+  quote each went one and two steps on more starts than it gives on all six cells, by lows and counted once alike; at 10 and 20 steps the cells differ. AT 20 STEPS, of the
+  sixteen records of the waiting starts (four starts and bail levels, each from print to print and at the settled quote, each by lows and counted once), a cell stands under
+  a price with no lean in: 2023-10-02 up in 15 of 16; 2023-10-02 down in 5 of 16; 2023-10-03 up in 4 of 16; 2023-10-03 down in 16 of 16; 2023-10-17 up in 10 of 16;
+  2023-10-17 down in 2 of 16 (2023-10-02's prints ran from 2.958 to 2.841 and 2023-10-03's from 2.842 to 2.943: 2023-10-02 up and 2023-10-03 down are the trades against the
+  trade day's own net way). A WAITING START IS NOT GIVEN BY EVERY LOW: `above` by about three in five, `higher` by about one in five, `back` by nearly all (it is a start
+  AFTER the low broke). The lows that never gave a start are on their own lines with that said. NOTHING HERE RANKS THE STARTS: each stands further from the low than the
+  start at the low by its own `<start>_steps_from_the_low`, and how far a trade went FROM THE LOW is one subtraction on its line.
+  (4) THE PIECES OF BS-03'S FIRST LOOK, COUNTED AGAIN BY THIS CHECKED PROGRAM ON THE LOWS (N-21 (g) asked for it before a piece is registered from them). THE SIZE AT THE
+  BEST QUOTE UNDER THE LOW (named as the first look named it: the best own-side size on the print's own row, which is above the low where the print stood beyond the
+  own-side quote and below it where the print stood inside the gap or at the other-side quote), three equal groups by place: went no further by the print, in 100: the least
+  third 49, 48, 42, 44, 49, 46; the middle third 39, 36, 34, 35, 44, 43; the most third 29, 27, 25, 27, 36, 38. THE SECONDS OF THE WAY IN: the least third 31, 29, 27, 29,
+  36, 36; the middle 42, 40, 35, 38, 45, 45; the most 43, 42, 40, 39, 48, 46. STACKED: both lines on the low's side and the larger size under it 676, 749, 928, 677, 741,
+  548 lows, went no further 31, 25, 25, 31, 32, 32 in 100, went 5 steps or more 21, 23, 21, 22, 24, 22 in 100; both lines against the low and the larger size ahead of it
+  1,195, 1,048, 971, 1,301, 986, 1,192 lows, went no further 46, 45, 44, 38, 47, 50 in 100, went 5 steps or more 14, 16, 16, 13, 16, 16 in 100. EVERY ONE OF THESE FIGURES
+  IS EQUAL TO THE FIRST LOOK'S IN BS-03 (1), (2), (3) AND THE STACKED LINE OF (4): those figures of the first look now rest on a checked program. NOT MADE AGAIN HERE: the
+  steps of the way in (BS-03 (2), its last sentence), and the first looks of BS-04 (the ride) and BS-05 (6) to (10) (the bails): they stay owed under N-21 (g). NEW BESIDE
+  THEM, at the settled quote with the quote bail (starts whose own-side quote still stood at the low, then went at least 1 step beside a price with no lean): the least
+  third of the size 198 beside 365.2 | 216 beside 380.3 | 245 beside 427.0 | 208 beside 428.0 | 191 beside 338.3 | 147 beside 291.5; the most third 647 beside 716.5 | 687
+  beside 726.0 | 838 beside 792.0 | 624 beside 731.5 | 519 beside 669.0 | 513 beside 652.2; stacked with the low 228 beside 265.5 | 312 beside 309.2 | 376 beside 389.0 |
+  200 beside 260.5 | 240 beside 282.2 | 162 beside 199.0; stacked against it 198 beside 350.5 | 196 beside 322.5 | 198 beside 291.5 | 233 beside 398.0 | 175 beside 269.5 |
+  159 beside 278.5. The pieces sort the settled quote's record the same way as the print's: with the most size under the low, and with both lines and the larger size on the
+  low's side, the own-side quote rose a step on about eight to ten in ten of what a price with no lean gives (over it on one cell each); with the least size, and with both
+  against, on about five to seven in ten.
+  WHAT THIS SETS ASIDE, HIS WAY, AND WHAT IS TAKEN UP. Nothing here is right or wrong. The start at the low, the three starts that wait, the two bails and the two readings
+  are all kept as options, each with its record. WHAT IS STILL TO BE EXPLAINED is entry N-23. NOT LAID IN THIS PART: the exits when right (X-04 and BS-04's ride exit) are
+  not joined to these starts and bails yet (the way out when right and the bail as one way out is part 2 of step 6, on his word); step 5's bail 2 and bail 3 are not laid
+  again here (the same line numbers in `afterwards/swing-bails/`); the size pulled and the size added at the low's price are not told apart (net only).
 - N-21 (START, DIRECTION, HOLD, EXIT; THE BIGGER SWINGS) WHAT STEPS 3 AND 4 LEAVE TO BE EXPLAINED, AND WHAT IS OWED FROM THEIR READS (2026-12-26, forty-second session;
   from BS-03 and BS-04; nothing here is started). (a) OWED BY A BUILDER BEFORE ANY RUN: the known-at table (`tools/kgraph/known_at.py`) places
   `calc-research_columns.humps_begun_between_ticks` at the tick, and its writer fills it only when the next row arrives (reviewer 1038, A): give it its own afterwards
@@ -1405,6 +1668,53 @@ Open questions already written down (each stays here until a finding answers it)
   SIZE: a one-step bounce is the commonest; what a bounce must be before the second low says something is not laid. (e) THE FIRST LOOK'S COUNTS (BS-05 (6) to (10)) are
   made again by a checked program before a piece is registered from them (N-21 (g)). (f) THE SAME READING AT THE QUOTE: the table carries the bid's and the ask's change
   beside every bail; no count has been made on them yet.
+    [2026-12-26, forty-fourth session: of (g), BS-03's first look (1), (2) (the seconds; not the steps of the way in) and (3), and the stacked line of (4), are made again
+  by the checked program of BS-06 and are equal on all six cells. Still owed: the first looks of BS-04 and BS-05, and the steps of the way in. N-22 (b) (a start that leaves
+  room) and (f) (the same reading at the quote) are laid by BS-06 as options, each with its record; (c) (the bail and the exit when right as one way out) is part 2 of step
+  6; (a), (d) and (e) stay as they are. What BS-06 leaves is N-23.]
+- N-23 (START, EXIT, HOLD; THE BIGGER SWINGS) WHAT STEP 6, PART 1 LEAVES TO BE EXPLAINED, AND WHAT IS OWED FROM ITS READS (2026-12-26, forty-fourth session; from BS-06;
+  nothing here is started; each is an option or a question, none a verdict). (a) WHICH OF THE LOWS WHOSE LEVEL STILL STANDS GO ON. At the settled quote, with the bid still
+  at the low when the low's event ends, the bid is gone before it has risen a step more often than not, on all six cells. What stood on the ones that rose is to be laid
+  from what is known at that event's end: the size at the low before and after (BS-06's own columns), the size pulled against the size added (not told apart yet: the
+  refills layer and the MBO messages hold each order), how many lows the level already carries, the larger size at the best quote (D-01), the two lines, and the columns of
+  step 3's line. (b) THE LOWS WITH NO OWN-SIDE LEVEL AT THE PRINT (a low printed inside the gap or at the other-side quote: 225 to 295 a cell): from print to print more of
+  them went one step than a price with no lean gives on five of six cells, unlike the lows whose level was gone; what kind of print they are (whose order, what the book did
+  around it) is not laid. (c) THE TWO CELLS AGAINST THE TRADE DAY'S OWN NET WAY (2023-10-02 up, 2023-10-03 down) stand under a price with no lean at 20 steps in 15 and 16
+  of the sixteen records of the waiting starts, the other four cells in 2 to 10: what a decider can know AT THE TICK of which way the trade day is going (the swing it
+  stands in, steps 1 and 2; the outside columns) is to be laid on these starts. (d) THE EXITS WHEN RIGHT ARE NOT JOINED: every figure of BS-06 is how far price went before
+  a bail, not what a trade made; X-04's exit state and BS-04's ride exit beside each start and bail, as one way out, is part 2 of step 6, on his word; which figure a paper
+  result is read by (the print, the settled quote, a fill) is his open question (1). (e) A RECORD BY LOWS AND A RECORD COUNTED ONCE DIFFER for `higher` and `back` (one
+  print is the start of up to 34 lows): a piece registered from them says which it counts, and a paper run that sends an order for every low sends several at one print. (f)
+  STILL OWED FROM N-21 (g): the first looks of BS-04 (the ride) and BS-05 (6) to (10) (the bails) and the STEPS of the way in of BS-03 (2) are not made again by a checked
+  program. (g) THE HOLD READING OF THE OLDER NATURAL GAS WORK (the 20-second line after a flip, persistent or a fast collapse, read for how much of the move is left; the
+  gameplan's result 1) has not been made on our three trade days at the tick: owed as a hold piece, an option beside the starts. (h) THE ARCHITECT'S OPTIONS NOT LAID in
+  BS-06 stay options in `architect-options-20261226/`; his R1 to R9 (the whole trade day in a paper run) and M1 (what 'unseen' covers) are Greg's to take up. (i) FROM THE
+  READS, NOT MENDED BECAUSE THEY ARE NOT FAULTS OF A FIGURE: the words that say when a column is known are held by a reviewer's read, not by a count; the cut-tape check is
+  one cut; only the best line of each side is read, so what stood at a low's price deeper than the best line is not shown.
+- N-24 (START, DIRECTION; THE BIGGER SWINGS) THE NATURAL GAS LOOK-AHEAD TIME: NOT FOUND IN GIT, SO IT IS COUNTED FRESH, FROM NOTHING (2026-12-26, forty-fourth session;
+  nothing is built yet; its design is put to him first). HIS WORDS, in order: "Why haven't we incorporated the nat gas look ahead time that we have with dipole?"; "I
+  thought we had calculated a .4 second look ahead at some point. It was almost .8 seconds with bitcoin. I know that doesn't apply here but I just want to make sure that we
+  aren't overlooking the nat gas part. Maybe I'm just not understanding how that .4 is being applied"; "That. 8 is for crypto though and we have to calc it for nat gas. We
+  would use the same steps though, just not with crypto. Search in old handoffs for the look ahead discussion. Look for the crypto reference if you don't find the nat gas
+  discussion."; "Look for the nat gas reference first though"; "And I am probably mistaken, it's more likely .04 than .4. I think chatgpt did the calcs if that helps. We
+  redid the calcs you referred to and realized that those calcs were incorrect and that the same look ahead applied but smaller"; "And if you don't find it then we recalc
+  it but disregard the earlier findings you referenced and start fresh. Do not let your original findings influence a new calc if needed"; "In regards to the look ahead
+  time, nothing else". WHAT WAS SEARCHED (2026-12-26, one file at a time through the GitHub API, no branch fetched; nothing of trade day 2023-10-18): the Markets trunk; the
+  87 documents at the root of branch `archive/crypto`; the 60 handoffs and kickoffs of sessions 38 to 71 (Markets commit `75b15fa`); the handoffs and kickoffs of sessions
+  94 to 104 (ChatGPT's branch `chatgpt/live-intelligence`, commit `2e596e99`); the 77 research documents of `chatgpt/ng-exhaustion-entry-timing-revival-20260818`; this
+  folder's research records. The handoffs of sessions 72 to 77 were not found in git. WHAT WAS FOUND, AS WHERE THINGS LIE ONLY (BY HIS WORD NO FIGURE OF THEM IS CARRIED
+  INTO THE NEW COUNT OR USED TO JUDGE IT): the natural gas discussion is handoff S90 (2026-07-13, "NEXT-SESSION RESEARCH IDEA (Greg S90)": a trial on one natural gas day
+  read once a second, and his ruling there that one second is far too coarse and the real test is at the native tick); the crypto reference is handoff S42 (2026-06-23,
+  `_liquidity_dive.py`, the book read every 100 milliseconds) and S40 (the dipole's rate against the price's rate); ChatGPT's redo is branch
+  `chatgpt/s40-independent-recalc-20260816` (`research/s40_independent_recalc.py` and `research/ng_s90_exhaustion_recalc.py`, both of 2026-08-16). THE REDO'S RESULT IS NOT
+  IN GIT: both programs wrote a results file to a workflow artifact that GitHub no longer lists, and the branch's handoff does not give it; no 0.4-second or 0.04-second
+  figure was found in any file searched. If he pastes the result from that chat it is entered here with its source, as a thing said, beside the fresh count and not in it.
+  NOT APPLIED ANYWHERE TODAY: nothing in the build uses a natural gas look-ahead time, and none has been counted on the three rebuilt research trade days. D-01 (the larger
+  size at the best quote against the quote's next change) is a reading of the same kind with no time on it. THE NEW COUNT, AS FAR AS HIS WORDS FIX IT: on natural gas only;
+  the same steps as the crypto work (a reading that leans, set against price's next move, with the lag slid both ways to see where it stands), made at the tick, each read
+  at its own nanosecond, no grid (the standing rule); each event its own beside any count; each trade day and way its own; started from nothing. WHAT IS HIS TO SAY BEFORE
+  IT IS BUILT (put to him with the design): which readings are set against price (the book's lean at the best quote and deeper; the 20-second and the 60-second lines; each
+  its own), what 'price's next move' is read by (the settled quote, the print), and whether it is made before part 2 of step 6 or beside it.
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
 By his rule of 2026-11-30 strategies and rules come only from three sources (the agent building, the list of 32, what was found from 2026-11-30 on),
@@ -3482,6 +3792,772 @@ rule_CX12_opening (hold): said close on 0 trades; distinct moments buy 0, sell 0
     buys: by the bid's change [none]; by the ask's change [none]
     sells: by the bid's change [none]; by the ask's change [none]
     every call no reading, by the words of the first reason: CX12 does not speak on the trade's side in the signal rows this reading holds: 845
+```
+
+### G. The whole counts of step 6, part 1, of the bigger swings (entry BS-06; three research trade days)
+
+Every count of the three receipts (`afterwards/swing-lows/SWING-LOWS-<trade day>.json`, made by Markets `root/swing_lows.py` at `561f761` and counted again by its check), laid side by side. Nothing is counted here: each figure is a receipt's own. "A price with no lean" is a thing to read beside, never a gate and never a test (entry BS-06 says what it is). COUNTED ONCE is the same record with every distinct start print and bail level counted once.
+
+```
+cells: 10-02 up, 10-02 down, 10-03 up, 10-03 down, 10-17 up, 10-17 down
+
+THE FAMILIES
+lows                                                                                                 5000     4845     5229     5343     4977     4896
+levels                                                                                               2032     1935     1928     2000     2258     2210
+first_touches                                                                                        2032     1935     1928     2000     2258     2210
+first_breaks                                                                                         2013     1850     1843     1973     2212     2150
+the_most_lows_on_one_level                                                                             29       34       18       27       34       18
+exchange_events                                                                                      4813     4739     5126     5167     4814     4709
+lows_in_an_event_with_another_low_of_its_way                                                          327      188      190      323      288      344
+lows_whose_low_never_broke                                                                             17      151      188       50       74       97
+candidates_of_step_3                                                                                 8618     8232     8819     8911     8202     8084
+lines_came_over                                                                                      3618     3387     3590     3568     3225     3188
+lines_came_over_on_a_low_of_this_table                                                               2447     2260     2346     2475     2191     2117
+lines_came_over_on_no_low_of_this_table                                                              1171     1127     1244     1093     1034     1071
+levels_the_candidates_stand_on                                                                       2422     2317     2343     2403     2578     2529
+the_most_candidates_on_one_level                                                                       39       40       30       44       66       27
+candidates_whose_low_never_broke                                                                       37      346      387      114      134      210
+first_breaks_the_candidates_stand_on                                                                 2380     2199     2229     2352     2511     2449
+the_most_candidates_on_one_first_break                                                                 40       40       30       44       66       27
+
+WHERE THE LOW'S PRINT STOOD
+at the own-side quote                                                                                4374     4346     4734     4736     4384     4230
+beyond the own-side quote                                                                             348      252      262      333      318      359
+inside the gap                                                                                         25       27       23       20       50       57
+at the other-side quote                                                                               253      220      210      254      225      250
+beyond the other-side quote                                                                             0        0        0        0        0        0
+a side of the book was empty                                                                            0        0        0        0        0        0
+
+THE LEVEL AT THE END OF THE LOW'S OWN EVENT
+broke inside the event: lows                                                                          187      106      103      176      162      187
+broke inside the event: never printed above the low                                                   187      106      103      176      162      187
+broke inside the event: by the print, the print bail | starts                                         187      106      103      176      162      187
+   went at least 1                                                                                      0        0        0        0        0        0
+   a price with no lean, 1                                                                           93.5     53.0     51.5     88.0     81.0     93.5
+   went at least 2                                                                                      0        0        0        0        0        0
+   a price with no lean, 2                                                                           62.3     35.3     34.3     58.7     54.0     62.3
+   went at least 5                                                                                      0        0        0        0        0        0
+   a price with no lean, 5                                                                           31.2     17.7     17.2     29.3     27.0     31.2
+   went at least 10                                                                                     0        0        0        0        0        0
+   a price with no lean, 10                                                                          17.0      9.6      9.4     16.0     14.7     17.0
+   went at least 20                                                                                     0        0        0        0        0        0
+   a price with no lean, 20                                                                           8.9      5.0      4.9      8.4      7.7      8.9
+broke inside the event: at the settled quote, the quote bail | starts                                   0        0        0        0        0        0
+   went at least 1                                                                                      0        0        0        0        0        0
+   a price with no lean, 1                                                                              0        0        0        0        0        0
+   went at least 2                                                                                      0        0        0        0        0        0
+   a price with no lean, 2                                                                              0        0        0        0        0        0
+   went at least 5                                                                                      0        0        0        0        0        0
+   a price with no lean, 5                                                                              0        0        0        0        0        0
+   went at least 10                                                                                     0        0        0        0        0        0
+   a price with no lean, 10                                                                             0        0        0        0        0        0
+   went at least 20                                                                                     0        0        0        0        0        0
+   a price with no lean, 20                                                                             0        0        0        0        0        0
+broke inside the event: at the settled quote, the print bail | starts                                   0        0        0        0        0        0
+   went at least 1                                                                                      0        0        0        0        0        0
+   went at least 2                                                                                      0        0        0        0        0        0
+   went at least 5                                                                                      0        0        0        0        0        0
+   went at least 10                                                                                     0        0        0        0        0        0
+   went at least 20                                                                                     0        0        0        0        0        0
+still standing: lows                                                                                 3429     3488     3849     3666     3147     2925
+still standing: never printed above the low                                                          1014      962     1020      987     1045      950
+still standing: by the print, the print bail | starts                                                3429     3488     3849     3666     3147     2925
+   went at least 1                                                                                   2415     2526     2829     2679     2102     1975
+   a price with no lean, 1                                                                         1714.5   1744.0   1924.5   1833.0   1573.5   1462.5
+   went at least 2                                                                                   1550     1671     1855     1680     1431     1312
+   a price with no lean, 2                                                                         1143.0   1162.7   1283.0   1222.0   1049.0    975.0
+   went at least 5                                                                                    669      740      814      761      676      640
+   a price with no lean, 5                                                                          571.5    581.3    641.5    611.0    524.5    487.5
+   went at least 10                                                                                   346      391      440      349      361      369
+   a price with no lean, 10                                                                         311.7    317.1    349.9    333.3    286.1    265.9
+   went at least 20                                                                                   128      214      228       99      220      191
+   a price with no lean, 20                                                                         163.3    166.1    183.3    174.6    149.9    139.3
+still standing: at the settled quote, the quote bail | starts                                        3429     3488     3849     3666     3147     2925
+   went at least 1                                                                                   1236     1362     1626     1250     1067      989
+   a price with no lean, 1                                                                         1714.7   1744.5   1924.7   1833.0   1573.8   1462.7
+   went at least 2                                                                                    748      835      939      750      652      612
+   a price with no lean, 2                                                                         1143.2   1163.2   1283.2   1222.0   1049.3    975.2
+   went at least 5                                                                                    334      366      431      351      271      311
+   a price with no lean, 5                                                                          571.6    581.7    641.6    611.0    524.7    487.6
+   went at least 10                                                                                   170      202      205      170      140      182
+   a price with no lean, 10                                                                         311.8    317.4    350.0    333.3    286.2    266.0
+   went at least 20                                                                                    61      111      109       39       74       86
+   a price with no lean, 20                                                                         163.3    166.3    183.3    174.6    149.9    139.3
+still standing: at the settled quote, the print bail | starts                                        3429     3488     3849     3666     3147     2925
+   went at least 1                                                                                   1852     1992     2281     1999     1735     1601
+   went at least 2                                                                                   1235     1354     1466     1325     1205     1095
+   went at least 5                                                                                    596      651      755      651      608      591
+   went at least 10                                                                                   313      380      400      332      341      340
+   went at least 20                                                                                   124      212      218       83      213      186
+level gone: lows                                                                                     1115     1013     1052     1235     1405     1489
+level gone: never printed above the low                                                               616      610      555      615      811      770
+level gone: by the print, the print bail | starts                                                    1115     1013     1052     1235     1405     1489
+   went at least 1                                                                                    499      403      497      620      594      719
+   a price with no lean, 1                                                                          557.5    506.5    526.0    617.5    702.5    744.5
+   went at least 2                                                                                    277      250      277      323      368      416
+   a price with no lean, 2                                                                          371.7    337.7    350.7    411.7    468.3    496.3
+   went at least 5                                                                                    119      113      138      133      178      190
+   a price with no lean, 5                                                                          185.8    168.8    175.3    205.8    234.2    248.2
+   went at least 10                                                                                    59       56       89       52       89      108
+   a price with no lean, 10                                                                         101.4     92.1     95.6    112.3    127.7    135.4
+   went at least 20                                                                                    32       30       56       14       49       59
+   a price with no lean, 20                                                                          53.1     48.2     50.1     58.8     66.9     70.9
+level gone: at the settled quote, the quote bail | starts                                               0        0        0        0        0        0
+   went at least 1                                                                                      0        0        0        0        0        0
+   a price with no lean, 1                                                                              0        0        0        0        0        0
+   went at least 2                                                                                      0        0        0        0        0        0
+   a price with no lean, 2                                                                              0        0        0        0        0        0
+   went at least 5                                                                                      0        0        0        0        0        0
+   a price with no lean, 5                                                                              0        0        0        0        0        0
+   went at least 10                                                                                     0        0        0        0        0        0
+   a price with no lean, 10                                                                             0        0        0        0        0        0
+   went at least 20                                                                                     0        0        0        0        0        0
+   a price with no lean, 20                                                                             0        0        0        0        0        0
+level gone: at the settled quote, the print bail | starts                                            1115     1013     1052     1235     1405     1489
+   went at least 1                                                                                    659      559      627      791      827      899
+   went at least 2                                                                                    345      284      330      399      448      480
+   went at least 5                                                                                    134      120      153      141      198      206
+   went at least 10                                                                                    64       60       91       56       95      108
+   went at least 20                                                                                    34       34       57       14       49       59
+no own-side level at the print: lows                                                                  269      238      225      266      263      295
+no own-side level at the print: never printed above the low                                           124      108       98      112      129      160
+no own-side level at the print: by the print, the print bail | starts                                 269      238      225      266      263      295
+   went at least 1                                                                                    145      130      127      154      134      135
+   a price with no lean, 1                                                                          134.5    119.0    112.5    133.0    131.5    147.5
+   went at least 2                                                                                     76       76       78       79       95       88
+   a price with no lean, 2                                                                           89.7     79.3     75.0     88.7     87.7     98.3
+   went at least 5                                                                                     32       35       35       28       41       37
+   a price with no lean, 5                                                                           44.8     39.7     37.5     44.3     43.8     49.2
+   went at least 10                                                                                    10       19       18       12       20       22
+   a price with no lean, 10                                                                          24.5     21.6     20.5     24.2     23.9     26.8
+   went at least 20                                                                                     9       12        6        5       10       17
+   a price with no lean, 20                                                                          12.8     11.3     10.7     12.7     12.5     14.0
+no own-side level at the print: at the settled quote, the quote bail | starts                           0        0        0        0        0        0
+   went at least 1                                                                                      0        0        0        0        0        0
+   a price with no lean, 1                                                                              0        0        0        0        0        0
+   went at least 2                                                                                      0        0        0        0        0        0
+   a price with no lean, 2                                                                              0        0        0        0        0        0
+   went at least 5                                                                                      0        0        0        0        0        0
+   a price with no lean, 5                                                                              0        0        0        0        0        0
+   went at least 10                                                                                     0        0        0        0        0        0
+   a price with no lean, 10                                                                             0        0        0        0        0        0
+   went at least 20                                                                                     0        0        0        0        0        0
+   a price with no lean, 20                                                                             0        0        0        0        0        0
+no own-side level at the print: at the settled quote, the print bail | starts                         269      238      225      266      263      295
+   went at least 1                                                                                    211      174      174      204      186      190
+   went at least 2                                                                                     86       95       91      103      109       98
+   went at least 5                                                                                     36       41       40       33       48       39
+   went at least 10                                                                                    11       20       18       12       21       22
+   went at least 20                                                                                     9       12        8        5       11       17
+no own-side quote: lows                                                                                 0        0        0        0        0        0
+no own-side quote: never printed above the low                                                          0        0        0        0        0        0
+no own-side quote: by the print, the print bail | starts                                                0        0        0        0        0        0
+   went at least 1                                                                                      0        0        0        0        0        0
+   a price with no lean, 1                                                                              0        0        0        0        0        0
+   went at least 2                                                                                      0        0        0        0        0        0
+   a price with no lean, 2                                                                              0        0        0        0        0        0
+   went at least 5                                                                                      0        0        0        0        0        0
+   a price with no lean, 5                                                                              0        0        0        0        0        0
+   went at least 10                                                                                     0        0        0        0        0        0
+   a price with no lean, 10                                                                             0        0        0        0        0        0
+   went at least 20                                                                                     0        0        0        0        0        0
+   a price with no lean, 20                                                                             0        0        0        0        0        0
+no own-side quote: at the settled quote, the quote bail | starts                                        0        0        0        0        0        0
+   went at least 1                                                                                      0        0        0        0        0        0
+   a price with no lean, 1                                                                              0        0        0        0        0        0
+   went at least 2                                                                                      0        0        0        0        0        0
+   a price with no lean, 2                                                                              0        0        0        0        0        0
+   went at least 5                                                                                      0        0        0        0        0        0
+   a price with no lean, 5                                                                              0        0        0        0        0        0
+   went at least 10                                                                                     0        0        0        0        0        0
+   a price with no lean, 10                                                                             0        0        0        0        0        0
+   went at least 20                                                                                     0        0        0        0        0        0
+   a price with no lean, 20                                                                             0        0        0        0        0        0
+no own-side quote: at the settled quote, the print bail | starts                                        0        0        0        0        0        0
+   went at least 1                                                                                      0        0        0        0        0        0
+   went at least 2                                                                                      0        0        0        0        0        0
+   went at least 5                                                                                      0        0        0        0        0        0
+   went at least 10                                                                                     0        0        0        0        0        0
+   went at least 20                                                                                     0        0        0        0        0        0
+
+THE STARTS
+at_the_low: gave the start                                                                           5000     4845     5229     5343     4977     4896
+at_the_low: never gave it                                                                               0        0        0        0        0        0
+at_the_low: by the print, the print bail | starts                                                    5000     4845     5229     5343     4977     4896
+   went at least 1                                                                                   3059     3059     3453     3453     2830     2829
+   a price with no lean, 1                                                                         2500.0   2422.5   2614.5   2671.5   2488.5   2448.0
+   went at least 2                                                                                   1903     1997     2210     2082     1894     1816
+   a price with no lean, 2                                                                         1666.7   1615.0   1743.0   1781.0   1659.0   1632.0
+   went at least 5                                                                                    820      888      987      922      895      867
+   a price with no lean, 5                                                                          833.3    807.5    871.5    890.5    829.5    816.0
+   went at least 10                                                                                   415      466      547      413      470      499
+   a price with no lean, 10                                                                         454.5    440.5    475.4    485.7    452.5    445.1
+   went at least 20                                                                                   169      256      290      118      279      267
+   a price with no lean, 20                                                                         238.1    230.7    249.0    254.4    237.0    233.1
+at_the_low: the quote already stood below the bail level                                             1571     1357     1380     1677     1830     1971
+at_the_low: at the settled quote, the quote bail | starts                                            3429     3488     3849     3666     3147     2925
+   went at least 1                                                                                   1236     1362     1626     1250     1067      989
+   a price with no lean, 1                                                                         1714.7   1744.5   1924.7   1833.0   1573.8   1462.7
+   went at least 2                                                                                    748      835      939      750      652      612
+   a price with no lean, 2                                                                         1143.2   1163.2   1283.2   1222.0   1049.3    975.2
+   went at least 5                                                                                    334      366      431      351      271      311
+   a price with no lean, 5                                                                          571.6    581.7    641.6    611.0    524.7    487.6
+   went at least 10                                                                                   170      202      205      170      140      182
+   a price with no lean, 10                                                                         311.8    317.4    350.0    333.3    286.2    266.0
+   went at least 20                                                                                    61      111      109       39       74       86
+   a price with no lean, 20                                                                         163.3    166.3    183.3    174.6    149.9    139.3
+at_the_low: at the settled quote, the print bail | starts                                            4813     4739     5126     5167     4815     4709
+   went at least 1                                                                                   2722     2725     3082     2994     2748     2690
+   went at least 2                                                                                   1666     1733     1887     1827     1762     1673
+   went at least 5                                                                                    766      812      948      825      854      836
+   went at least 10                                                                                   388      460      509      400      457      470
+   went at least 20                                                                                   167      258      283      102      273      262
+at_the_low: of them the quote already stood below the bail level                                     1384     1251     1277     1501     1668     1784
+at_the_low: at the settled quote, the print bail, the quote-bail record's starts | starts            3429     3488     3849     3666     3147     2925
+   went at least 1                                                                                   1852     1992     2281     1999     1735     1601
+   went at least 2                                                                                   1235     1354     1466     1325     1205     1095
+   went at least 5                                                                                    596      651      755      651      608      591
+   went at least 10                                                                                   313      380      400      332      341      340
+   went at least 20                                                                                   124      212      218       83      213      186
+at_the_low: COUNTED ONCE: distinct start prints and bail levels                                      5000     4845     5229     5343     4977     4896
+at_the_low: COUNTED ONCE: the most lows on one                                                          1        1        1        1        1        1
+at_the_low: COUNTED ONCE: by the print, the print bail | starts                                      5000     4845     5229     5343     4977     4896
+   went at least 1                                                                                   3059     3059     3453     3453     2830     2829
+   a price with no lean, 1                                                                         2500.0   2422.5   2614.5   2671.5   2488.5   2448.0
+   went at least 2                                                                                   1903     1997     2210     2082     1894     1816
+   a price with no lean, 2                                                                         1666.7   1615.0   1743.0   1781.0   1659.0   1632.0
+   went at least 5                                                                                    820      888      987      922      895      867
+   a price with no lean, 5                                                                          833.3    807.5    871.5    890.5    829.5    816.0
+   went at least 10                                                                                   415      466      547      413      470      499
+   a price with no lean, 10                                                                         454.5    440.5    475.4    485.7    452.5    445.1
+   went at least 20                                                                                   169      256      290      118      279      267
+   a price with no lean, 20                                                                         238.1    230.7    249.0    254.4    237.0    233.1
+at_the_low: COUNTED ONCE: the quote already stood below the bail level                               1571     1357     1380     1677     1830     1971
+at_the_low: COUNTED ONCE: at the settled quote, the quote bail | starts                              3429     3488     3849     3666     3147     2925
+   went at least 1                                                                                   1236     1362     1626     1250     1067      989
+   a price with no lean, 1                                                                         1714.7   1744.5   1924.7   1833.0   1573.8   1462.7
+   went at least 2                                                                                    748      835      939      750      652      612
+   a price with no lean, 2                                                                         1143.2   1163.2   1283.2   1222.0   1049.3    975.2
+   went at least 5                                                                                    334      366      431      351      271      311
+   a price with no lean, 5                                                                          571.6    581.7    641.6    611.0    524.7    487.6
+   went at least 10                                                                                   170      202      205      170      140      182
+   a price with no lean, 10                                                                         311.8    317.4    350.0    333.3    286.2    266.0
+   went at least 20                                                                                    61      111      109       39       74       86
+   a price with no lean, 20                                                                         163.3    166.3    183.3    174.6    149.9    139.3
+at_the_low: COUNTED ONCE: at the settled quote, the print bail | starts                              4813     4739     5126     5167     4815     4709
+   went at least 1                                                                                   2722     2725     3082     2994     2748     2690
+   went at least 2                                                                                   1666     1733     1887     1827     1762     1673
+   went at least 5                                                                                    766      812      948      825      854      836
+   went at least 10                                                                                   388      460      509      400      457      470
+   went at least 20                                                                                   167      258      283      102      273      262
+at_the_low: COUNTED ONCE: at the settled quote, the print bail, the quote-bail record's starts | starts     3429     3488     3849     3666     3147     2925
+   went at least 1                                                                                   1852     1992     2281     1999     1735     1601
+   went at least 2                                                                                   1235     1354     1466     1325     1205     1095
+   went at least 5                                                                                    596      651      755      651      608      591
+   went at least 10                                                                                   313      380      400      332      341      340
+   went at least 20                                                                                   124      212      218       83      213      186
+above: gave the start                                                                                3059     3059     3453     3453     2830     2829
+above: never gave it                                                                                 1941     1786     1776     1890     2147     2067
+above: by the print, the print bail | starts                                                         3059     3059     3453     3453     2830     2829
+   went at least 1                                                                                   1824     1936     2153     2017     1836     1749
+   a price with no lean, 1                                                                         2057.6   2056.2   2317.3   2317.4   1904.3   1901.2
+   went at least 2                                                                                   1309     1418     1526     1439     1321     1273
+   a price with no lean, 2                                                                         1551.6   1549.9   1744.9   1745.1   1436.3   1432.8
+   went at least 5                                                                                    680      732      835      709      746      720
+   a price with no lean, 5                                                                          894.1    892.5   1003.1   1003.3    827.7    824.8
+   went at least 10                                                                                   345      440      508      387      427      447
+   a price with no lean, 10                                                                         524.5    523.3    587.4    587.6    485.5    483.4
+   went at least 20                                                                                   153      253      279      101      261      259
+   a price with no lean, 20                                                                         287.3    286.5    321.2    321.4    265.8    264.6
+above: the quote already stood below the bail level                                                   600      519      580      762      543      673
+above: at the settled quote, the quote bail | starts                                                 2459     2540     2873     2691     2287     2156
+   went at least 1                                                                                   1683     1807     2043     1738     1607     1545
+   a price with no lean, 1                                                                         1259.5   1308.9   1483.2   1387.3   1189.4   1112.1
+   went at least 2                                                                                   1043     1126     1209     1045     1010      977
+   a price with no lean, 2                                                                          849.9    885.9   1004.7    939.3    808.7    753.0
+   went at least 5                                                                                    465      515      572      478      434      490
+   a price with no lean, 5                                                                          431.7    451.8    512.8    479.2    414.8    384.1
+   went at least 10                                                                                   236      286      288      222      229      278
+   a price with no lean, 10                                                                         237.6    249.2    283.0    264.4    229.6    211.8
+   went at least 20                                                                                    90      153      152       53      130      143
+   a price with no lean, 20                                                                         125.2    131.5    149.4    139.6    121.4    111.8
+above: at the settled quote, the print bail | starts                                                 3058     3058     3452     3452     2830     2829
+   went at least 1                                                                                   2440     2468     2776     2711     2337     2320
+   went at least 2                                                                                   1574     1657     1810     1731     1636     1566
+   went at least 5                                                                                    750      797      925      796      808      805
+   went at least 10                                                                                   387      457      504      390      449      464
+   went at least 20                                                                                   160      255      282      101      269      259
+above: of them the quote already stood below the bail level                                           599      518      579      761      543      673
+above: at the settled quote, the print bail, the quote-bail record's starts | starts                 2459     2540     2873     2691     2287     2156
+   went at least 1                                                                                   1895     2004     2267     2025     1840     1742
+   went at least 2                                                                                   1282     1371     1490     1359     1293     1214
+   went at least 5                                                                                    628      681      780      666      652      648
+   went at least 10                                                                                   333      399      429      334      371      388
+   went at least 20                                                                                   136      224      233       84      233      212
+above: COUNTED ONCE: distinct start prints and bail levels                                           3059     3059     3453     3453     2830     2829
+above: COUNTED ONCE: the most lows on one                                                               1        1        1        1        1        1
+above: COUNTED ONCE: by the print, the print bail | starts                                           3059     3059     3453     3453     2830     2829
+   went at least 1                                                                                   1824     1936     2153     2017     1836     1749
+   a price with no lean, 1                                                                         2057.6   2056.2   2317.3   2317.4   1904.3   1901.2
+   went at least 2                                                                                   1309     1418     1526     1439     1321     1273
+   a price with no lean, 2                                                                         1551.6   1549.9   1744.9   1745.1   1436.3   1432.8
+   went at least 5                                                                                    680      732      835      709      746      720
+   a price with no lean, 5                                                                          894.1    892.5   1003.1   1003.3    827.7    824.8
+   went at least 10                                                                                   345      440      508      387      427      447
+   a price with no lean, 10                                                                         524.5    523.3    587.4    587.6    485.5    483.4
+   went at least 20                                                                                   153      253      279      101      261      259
+   a price with no lean, 20                                                                         287.3    286.5    321.2    321.4    265.8    264.6
+above: COUNTED ONCE: the quote already stood below the bail level                                     600      519      580      762      543      673
+above: COUNTED ONCE: at the settled quote, the quote bail | starts                                   2459     2540     2873     2691     2287     2156
+   went at least 1                                                                                   1683     1807     2043     1738     1607     1545
+   a price with no lean, 1                                                                         1259.5   1308.9   1483.2   1387.3   1189.4   1112.1
+   went at least 2                                                                                   1043     1126     1209     1045     1010      977
+   a price with no lean, 2                                                                          849.9    885.9   1004.7    939.3    808.7    753.0
+   went at least 5                                                                                    465      515      572      478      434      490
+   a price with no lean, 5                                                                          431.7    451.8    512.8    479.2    414.8    384.1
+   went at least 10                                                                                   236      286      288      222      229      278
+   a price with no lean, 10                                                                         237.6    249.2    283.0    264.4    229.6    211.8
+   went at least 20                                                                                    90      153      152       53      130      143
+   a price with no lean, 20                                                                         125.2    131.5    149.4    139.6    121.4    111.8
+above: COUNTED ONCE: at the settled quote, the print bail | starts                                   3058     3058     3452     3452     2830     2829
+   went at least 1                                                                                   2440     2468     2776     2711     2337     2320
+   went at least 2                                                                                   1574     1657     1810     1731     1636     1566
+   went at least 5                                                                                    750      797      925      796      808      805
+   went at least 10                                                                                   387      457      504      390      449      464
+   went at least 20                                                                                   160      255      282      101      269      259
+above: COUNTED ONCE: at the settled quote, the print bail, the quote-bail record's starts | starts     2459     2540     2873     2691     2287     2156
+   went at least 1                                                                                   1895     2004     2267     2025     1840     1742
+   went at least 2                                                                                   1282     1371     1490     1359     1293     1214
+   went at least 5                                                                                    628      681      780      666      652      648
+   went at least 10                                                                                   333      399      429      334      371      388
+   went at least 20                                                                                   136      224      233       84      233      212
+higher_under_the_low: gave the start                                                                 1032     1043     1224     1058     1018      959
+higher_under_the_low: never gave it                                                                  3968     3802     4005     4285     3959     3937
+higher_under_the_low: by the print, the print bail | starts                                          1032     1043     1224     1058     1018      959
+   went at least 1                                                                                    787      879      994      866      844      795
+   a price with no lean, 1                                                                          857.1    866.4   1014.7    876.2    851.3    801.2
+   went at least 2                                                                                    637      736      847      740      705      693
+   a price with no lean, 2                                                                          734.1    742.3    867.9    748.8    732.8    689.4
+   went at least 5                                                                                    440      494      576      446      494      499
+   a price with no lean, 5                                                                          515.0    521.4    607.6    523.3    519.0    488.1
+   went at least 10                                                                                   265      365      373      241      330      350
+   a price with no lean, 10                                                                         345.2    350.1    406.7    349.6    350.5    329.9
+   went at least 20                                                                                   126      216      234       69      212      214
+   a price with no lean, 20                                                                         208.6    212.0    245.5    210.6    213.1    200.9
+higher_under_the_low: the quote already stood below the bail level                                      0        0        0        0        0        0
+higher_under_the_low: at the settled quote, the quote bail | starts                                  1032     1043     1224     1058     1018      959
+   went at least 1                                                                                    950      989     1123      972      934      904
+   a price with no lean, 1                                                                          796.8    807.9    933.2    816.2    799.4    749.1
+   went at least 2                                                                                    721      826      955      791      759      761
+   a price with no lean, 2                                                                          652.9    664.3    761.1    668.6    662.8    619.5
+   went at least 5                                                                                    431      492      592      447      468      498
+   a price with no lean, 5                                                                          427.6    438.4    496.1    437.6    443.1    412.9
+   went at least 10                                                                                   239      347      353      239      283      322
+   a price with no lean, 10                                                                         273.4    282.4    316.8    279.6    287.7    267.9
+   went at least 20                                                                                   110      201      216       57      174      203
+   a price with no lean, 20                                                                         159.6    165.9    184.7    163.0    169.9    158.4
+higher_under_the_low: at the settled quote, the print bail | starts                                  1032     1043     1224     1058     1018      959
+   went at least 1                                                                                    956      997     1138      985      952      913
+   went at least 2                                                                                    747      841      984      824      805      784
+   went at least 5                                                                                    474      526      644      497      531      531
+   went at least 10                                                                                   277      375      399      271      341      357
+   went at least 20                                                                                   129      219      249       66      219      221
+higher_under_the_low: of them the quote already stood below the bail level                              0        0        0        0        0        0
+higher_under_the_low: at the settled quote, the print bail, the quote-bail record's starts | starts     1032     1043     1224     1058     1018      959
+   went at least 1                                                                                    956      997     1138      985      952      913
+   went at least 2                                                                                    747      841      984      824      805      784
+   went at least 5                                                                                    474      526      644      497      531      531
+   went at least 10                                                                                   277      375      399      271      341      357
+   went at least 20                                                                                   129      219      249       66      219      221
+higher_under_the_low: COUNTED ONCE: distinct start prints and bail levels                             567      600      648      556      614      622
+higher_under_the_low: COUNTED ONCE: the most lows on one                                               22       15       12       20       21        9
+higher_under_the_low: COUNTED ONCE: by the print, the print bail | starts                             567      600      648      556      614      622
+   went at least 1                                                                                    439      500      526      449      499      511
+   a price with no lean, 1                                                                          470.6    497.9    536.6    459.1    511.8    518.7
+   went at least 2                                                                                    354      419      454      378      414      441
+   a price with no lean, 2                                                                          402.9    426.4    458.7    391.5    439.6    445.8
+   went at least 5                                                                                    250      292      309      234      282      316
+   a price with no lean, 5                                                                          282.7    299.3    320.8    272.6    310.0    315.0
+   went at least 10                                                                                   158      211      211      129      185      226
+   a price with no lean, 10                                                                         189.6    200.9    214.5    181.6    208.7    212.6
+   went at least 20                                                                                    80      121      131       37      117      139
+   a price with no lean, 20                                                                         114.6    121.6    129.4    109.2    126.5    129.3
+higher_under_the_low: COUNTED ONCE: the quote already stood below the bail level                        0        0        0        0        0        0
+higher_under_the_low: COUNTED ONCE: at the settled quote, the quote bail | starts                     567      600      648      556      614      622
+   went at least 1                                                                                    525      568      602      509      563      584
+   a price with no lean, 1                                                                          436.2    462.6    492.5    425.9    479.3    484.5
+   went at least 2                                                                                    398      469      504      406      451      491
+   a price with no lean, 2                                                                          356.9    379.4    401.1    347.6    395.9    400.0
+   went at least 5                                                                                    246      289      317      228      269      315
+   a price with no lean, 5                                                                          233.4    249.5    261.1    226.3    262.9    265.9
+   went at least 10                                                                                   152      197      197      126      159      210
+   a price with no lean, 10                                                                         149.2    160.4    166.6    144.1    169.9    172.3
+   went at least 20                                                                                    76      111      120       31      100      128
+   a price with no lean, 20                                                                          87.1     94.1     97.1     83.8     99.9    101.7
+higher_under_the_low: COUNTED ONCE: at the settled quote, the print bail | starts                     567      600      648      556      614      622
+   went at least 1                                                                                    528      573      607      516      575      591
+   went at least 2                                                                                    412      478      520      424      478      508
+   went at least 5                                                                                    270      312      343      254      306      336
+   went at least 10                                                                                   166      217      222      142      193      233
+   went at least 20                                                                                    83      123      139       37      122      141
+higher_under_the_low: COUNTED ONCE: at the settled quote, the print bail, the quote-bail record's starts | starts      567      600      648      556      614      622
+   went at least 1                                                                                    528      573      607      516      575      591
+   went at least 2                                                                                    412      478      520      424      478      508
+   went at least 5                                                                                    270      312      343      254      306      336
+   went at least 10                                                                                   166      217      222      142      193      233
+   went at least 20                                                                                    83      123      139       37      122      141
+higher_under_the_higher_low: gave the start                                                          1032     1043     1224     1058     1018      959
+higher_under_the_higher_low: never gave it                                                           3968     3802     4005     4285     3959     3937
+higher_under_the_higher_low: by the print, the print bail | starts                                   1032     1043     1224     1058     1018      959
+   went at least 1                                                                                    708      807      917      780      748      732
+   a price with no lean, 1                                                                          789.3    798.1    933.1    808.5    781.9    738.2
+   went at least 2                                                                                    531      631      696      623      585      615
+   a price with no lean, 2                                                                          640.0    647.3    754.8    655.1    635.8    601.2
+   went at least 5                                                                                    346      360      444      343      370      382
+   a price with no lean, 5                                                                          409.4    414.4    480.9    418.6    408.7    387.7
+   went at least 10                                                                                   194      245      258      195      221      249
+   a price with no lean, 10                                                                         256.4    259.7    300.2    261.9    256.8    244.3
+   went at least 20                                                                                    85      145      153       51      129      161
+   a price with no lean, 20                                                                         146.9    148.9    171.6    150.0    147.6    140.8
+higher_under_the_higher_low: the quote already stood below the bail level                              18       27       40       19       18       18
+higher_under_the_higher_low: at the settled quote, the quote bail | starts                           1014     1016     1184     1039     1000      941
+   went at least 1                                                                                    902      925     1044      906      879      846
+   a price with no lean, 1                                                                          647.1    660.8    743.1    671.6    657.9    616.0
+   went at least 2                                                                                    603      731      814      650      652      633
+   a price with no lean, 2                                                                          482.5    497.0    550.5    503.4    498.1    465.9
+   went at least 5                                                                                    316      348      395      330      345      366
+   a price with no lean, 5                                                                          277.4    289.2    314.1    291.1    292.3    273.6
+   went at least 10                                                                                   172      204      226      181      191      210
+   a price with no lean, 10                                                                         163.5    171.9    184.3    172.1    174.5    163.6
+   went at least 20                                                                                    74      119      127       41      106      129
+   a price with no lean, 20                                                                          90.1     95.3    101.2     94.9     97.0     91.1
+higher_under_the_higher_low: at the settled quote, the print bail | starts                           1032     1043     1224     1058     1018      959
+   went at least 1                                                                                    932      970     1100      948      923      879
+   went at least 2                                                                                    655      791      896      726      711      713
+   went at least 5                                                                                    371      395      491      379      404      423
+   went at least 10                                                                                   206      254      284      214      234      256
+   went at least 20                                                                                    88      148      161       51      135      163
+higher_under_the_higher_low: of them the quote already stood below the bail level                      18       27       40       19       18       18
+higher_under_the_higher_low: at the settled quote, the print bail, the quote-bail record's starts | starts     1014     1016     1184     1039     1000      941
+   went at least 1                                                                                    916      943     1060      929      905      861
+   went at least 2                                                                                    644      768      860      719      696      697
+   went at least 5                                                                                    363      389      475      376      399      413
+   went at least 10                                                                                   202      250      281      211      233      249
+   went at least 20                                                                                    87      146      158       51      135      157
+higher_under_the_higher_low: COUNTED ONCE: distinct start prints and bail levels                      526      563      596      526      583      586
+higher_under_the_higher_low: COUNTED ONCE: the most lows on one                                        22       16       14       20       21        9
+higher_under_the_higher_low: COUNTED ONCE: by the print, the print bail | starts                      526      563      596      526      583      586
+   went at least 1                                                                                    364      427      443      386      424      435
+   a price with no lean, 1                                                                          403.1    431.1    454.5    401.7    446.4    450.8
+   went at least 2                                                                                    277      341      349      299      332      356
+   a price with no lean, 2                                                                          327.3    349.8    367.8    325.4    362.2    367.0
+   went at least 5                                                                                    183      204      225      170      206      221
+   a price with no lean, 5                                                                          210.0    224.1    234.5    207.8    232.0    236.5
+   went at least 10                                                                                   115      134      144       96      121      148
+   a price with no lean, 10                                                                         131.9    140.5    146.4    130.0    145.4    149.0
+   went at least 20                                                                                    55       76       85       25       72       94
+   a price with no lean, 20                                                                          75.7     80.6     83.7     74.4     83.4     85.8
+higher_under_the_higher_low: COUNTED ONCE: the quote already stood below the bail level                11       16       24       10       12       12
+higher_under_the_higher_low: COUNTED ONCE: at the settled quote, the quote bail | starts              515      547      572      516      571      574
+   went at least 1                                                                                    457      493      504      452      501      514
+   a price with no lean, 1                                                                          329.4    353.4    362.2    331.4    372.9    376.6
+   went at least 2                                                                                    306      381      384      316      368      381
+   a price with no lean, 2                                                                          246.1    265.3    269.2    247.8    281.0    284.9
+   went at least 5                                                                                    161      194      206      159      187      211
+   a price with no lean, 5                                                                          142.0    154.1    154.2    143.1    163.8    167.2
+   went at least 10                                                                                   100      111      123       84       99      128
+   a price with no lean, 10                                                                          83.9     91.5     90.7     84.6     97.4     99.9
+   went at least 20                                                                                    47       61       70       20       59       74
+   a price with no lean, 20                                                                          46.4     50.7     49.9     46.7     53.9     55.6
+higher_under_the_higher_low: COUNTED ONCE: at the settled quote, the print bail | starts              526      563      596      526      583      586
+   went at least 1                                                                                    474      521      537      472      528      536
+   went at least 2                                                                                    337      421      430      353      405      432
+   went at least 5                                                                                    197      225      250      184      225      244
+   went at least 10                                                                                   122      138      153      102      128      154
+   went at least 20                                                                                    58       77       88       26       76       95
+higher_under_the_higher_low: COUNTED ONCE: at the settled quote, the print bail, the quote-bail record's starts | starts      515      547      572      516      571      574
+   went at least 1                                                                                    464      505      513      462      516      524
+   went at least 2                                                                                    330      407      408      348      396      421
+   went at least 5                                                                                    192      222      239      183      221      238
+   went at least 10                                                                                   120      136      150      101      127      150
+   went at least 20                                                                                    57       76       85       26       76       92
+back: gave the start                                                                                 4862     4692     5024     5157     4801     4766
+back: never gave it                                                                                   138      153      205      186      176      130
+back: by the print, the print bail | starts                                                          4862     4692     5024     5157     4801     4766
+   went at least 1                                                                                   3194     3242     3547     3350     3450     3335
+   a price with no lean, 1                                                                         3531.9   3421.5   3635.0   3730.2   3555.2   3518.6
+   went at least 2                                                                                   2465     2546     2764     2575     2685     2699
+   a price with no lean, 2                                                                         2810.1   2730.2   2882.7   2960.6   2868.5   2833.5
+   went at least 5                                                                                   1388     1621     1788     1473     1647     1719
+   a price with no lean, 5                                                                         1789.1   1748.2   1820.5   1876.6   1877.2   1847.4
+   went at least 10                                                                                   758     1149     1151      847     1053     1226
+   a price with no lean, 10                                                                        1145.8   1125.5   1153.3   1195.3   1234.5   1209.5
+   went at least 20                                                                                   372      713      800      245      633      776
+   a price with no lean, 20                                                                         683.8    675.4    677.7    707.0    758.5    738.2
+back: the quote already stood below the bail level                                                    598      488      503      637      619      589
+back: at the settled quote, the quote bail | starts                                                  4264     4204     4521     4520     4182     4177
+   went at least 1                                                                                   3255     3335     3540     3406     3391     3355
+   a price with no lean, 1                                                                         2569.8   2572.8   2730.8   2721.4   2653.6   2631.7
+   went at least 2                                                                                   2271     2377     2556     2306     2431     2558
+   a price with no lean, 2                                                                         1915.6   1933.5   2031.5   2028.4   2036.6   2012.9
+   went at least 5                                                                                   1176     1411     1499     1211     1373     1536
+   a price with no lean, 5                                                                         1151.3   1175.8   1207.8   1217.4   1283.3   1260.7
+   went at least 10                                                                                   638      890      927      618      837     1014
+   a price with no lean, 10                                                                         727.0    748.3    749.3    764.5    842.1    821.5
+   went at least 20                                                                                   319      556      649      153      496      623
+   a price with no lean, 20                                                                         435.6    451.2    437.5    452.3    524.3    506.3
+back: at the settled quote, the print bail | starts                                                  4862     4690     5020     5156     4801     4766
+   went at least 1                                                                                   4112     3965     4260     4307     4218     4075
+   went at least 2                                                                                   2955     2903     3168     3015     3213     3157
+   went at least 5                                                                                   1532     1759     1921     1609     1802     1881
+   went at least 10                                                                                   816     1171     1169      861     1117     1279
+   went at least 20                                                                                   415      720      815      242      648      771
+back: of them the quote already stood below the bail level                                            598      486      499      636      619      589
+back: at the settled quote, the print bail, the quote-bail record's starts | starts                  4264     4204     4521     4520     4182     4177
+   went at least 1                                                                                   3549     3540     3811     3730     3648     3568
+   went at least 2                                                                                   2612     2634     2867     2716     2805     2846
+   went at least 5                                                                                   1398     1641     1758     1509     1629     1750
+   went at least 10                                                                                   756     1091     1098      830     1027     1209
+   went at least 20                                                                                   381      671      771      225      621      718
+back: COUNTED ONCE: distinct start prints and bail levels                                            1897     1833     1815     1882     2142     2101
+back: COUNTED ONCE: the most lows on one                                                               29       34       18       27       34       18
+back: COUNTED ONCE: by the print, the print bail | starts                                            1897     1833     1815     1882     2142     2101
+   went at least 1                                                                                   1293     1306     1292     1270     1544     1484
+   a price with no lean, 1                                                                         1390.5   1342.7   1315.5   1363.4   1591.7   1550.4
+   went at least 2                                                                                    992     1039     1005      956     1215     1185
+   a price with no lean, 2                                                                         1113.9   1074.9   1044.9   1082.7   1287.4   1248.0
+   went at least 5                                                                                    564      672      659      519      751      776
+   a price with no lean, 5                                                                          719.0    692.4    662.0    686.2    846.0    813.1
+   went at least 10                                                                                   315      468      443      284      475      550
+   a price with no lean, 10                                                                         466.6    447.8    420.7    436.6    558.0    532.0
+   went at least 20                                                                                   160      288      315       83      284      349
+   a price with no lean, 20                                                                         282.4    269.6    248.0    257.8    343.5    324.6
+back: COUNTED ONCE: the quote already stood below the bail level                                      234      201      197      230      244      282
+back: COUNTED ONCE: at the settled quote, the quote bail | starts                                    1663     1632     1618     1652     1898     1819
+   went at least 1                                                                                   1319     1330     1298     1271     1529     1468
+   a price with no lean, 1                                                                         1024.3   1012.0    984.5   1001.7   1211.0   1152.1
+   went at least 2                                                                                    932      963      927      885     1103     1112
+   a price with no lean, 2                                                                          773.7    766.0    735.7    748.2    932.2    882.9
+   went at least 5                                                                                    471      566      557      441      616      686
+   a price with no lean, 5                                                                          475.6    470.6    440.6    449.1    589.7    554.0
+   went at least 10                                                                                   260      376      343      214      379      454
+   a price with no lean, 10                                                                         305.8    301.3    274.9    281.3    387.6    361.3
+   went at least 20                                                                                   136      234      245       55      227      283
+   a price with no lean, 20                                                                         186.5    182.2    161.3    166.0    241.2    222.8
+back: COUNTED ONCE: at the settled quote, the print bail | starts                                    1897     1832     1814     1881     2142     2101
+   went at least 1                                                                                   1638     1580     1556     1597     1864     1805
+   went at least 2                                                                                   1183     1184     1165     1141     1424     1384
+   went at least 5                                                                                    621      718      712      578      817      841
+   went at least 10                                                                                   332      479      443      288      506      567
+   went at least 20                                                                                   174      291      316       82      296      349
+back: COUNTED ONCE: at the settled quote, the print bail, the quote-bail record's starts | starts     1663     1632     1618     1652     1898     1819
+   went at least 1                                                                                   1420     1401     1383     1392     1641     1561
+   went at least 2                                                                                   1053     1063     1044     1027     1267     1234
+   went at least 5                                                                                    564      663      654      535      741      777
+   went at least 10                                                                                   308      449      416      274      465      533
+   went at least 20                                                                                   160      274      297       75      280      326
+
+THE PIECES OF STEP 3'S FIRST LOOK, COUNTED AGAIN
+1_the_size_at_the_best_quote_under_the_low | the least third: lows                                   1666     1615     1743     1781     1659     1632
+   went no further by the print                                                                       819      769      732      788      814      747
+   went no further by the print, in 100                                                                49       48       42       44       49       46
+   by the print, the print bail | starts                                                             1666     1615     1743     1781     1659     1632
+   went at least 1                                                                                    847      846     1011      993      845      885
+   a price with no lean, 1                                                                          833.0    807.5    871.5    890.5    829.5    816.0
+   went at least 2                                                                                    532      560      627      572      568      544
+   a price with no lean, 2                                                                          555.3    538.3    581.0    593.7    553.0    544.0
+   went at least 5                                                                                    231      263      303      250      281      243
+   a price with no lean, 5                                                                          277.7    269.2    290.5    296.8    276.5    272.0
+   went at least 10                                                                                   107      148      181      115      142      119
+   a price with no lean, 10                                                                         151.5    146.8    158.5    161.9    150.8    148.4
+   went at least 20                                                                                    54       87      101       38       83       62
+   a price with no lean, 20                                                                          79.3     76.9     83.0     84.8     79.0     77.7
+   at the settled quote, the quote bail | starts                                                      730      760      854      856      676      583
+   went at least 1                                                                                    198      216      245      208      191      147
+   a price with no lean, 1                                                                          365.2    380.3    427.0    428.0    338.3    291.5
+   went at least 2                                                                                    125      129      153      113      117       93
+   a price with no lean, 2                                                                          243.5    253.7    284.7    285.3    225.7    194.3
+   went at least 5                                                                                     50       70       70       44       50       41
+   a price with no lean, 5                                                                          121.8    126.9    142.3    142.7    112.9     97.2
+   went at least 10                                                                                    24       42       38       26       29       18
+   a price with no lean, 10                                                                          66.4     69.3     77.6     77.8     61.6     53.0
+   went at least 20                                                                                    12       27       23       10       15       10
+   a price with no lean, 20                                                                          34.8     36.3     40.7     40.8     32.3     27.8
+1_the_size_at_the_best_quote_under_the_low | the middle third: lows                                  1667     1615     1743     1781     1659     1632
+   went no further by the print                                                                       642      578      601      627      728      703
+   went no further by the print, in 100                                                                39       36       34       35       44       43
+   by the print, the print bail | starts                                                             1667     1615     1743     1781     1659     1632
+   went at least 1                                                                                   1025     1037     1142     1154      931      929
+   a price with no lean, 1                                                                          833.5    807.5    871.5    890.5    829.5    816.0
+   went at least 2                                                                                    616      683      762      694      654      608
+   a price with no lean, 2                                                                          555.7    538.3    581.0    593.7    553.0    544.0
+   went at least 5                                                                                    265      304      366      288      304      310
+   a price with no lean, 5                                                                          277.8    269.2    290.5    296.8    276.5    272.0
+   went at least 10                                                                                   124      168      205      127      154      200
+   a price with no lean, 10                                                                         151.5    146.8    158.5    161.9    150.8    148.4
+   went at least 20                                                                                    58       97      112       37       91      116
+   a price with no lean, 20                                                                          79.4     76.9     83.0     84.8     79.0     77.7
+   at the settled quote, the quote bail | starts                                                     1266     1276     1411     1347     1133     1038
+   went at least 1                                                                                    391      459      543      418      357      329
+   a price with no lean, 1                                                                          633.0    638.2    705.7    673.5    566.5    519.0
+   went at least 2                                                                                    228      268      336      265      220      207
+   a price with no lean, 2                                                                          422.0    425.5    470.5    449.0    377.7    346.0
+   went at least 5                                                                                     94      126      176      121       93      113
+   a price with no lean, 5                                                                          211.0    212.8    235.3    224.5    188.8    173.0
+   went at least 10                                                                                    44       76       81       61       47       78
+   a price with no lean, 10                                                                         115.1    116.1    128.3    122.5    103.0     94.4
+   went at least 20                                                                                    22       44       49       15       28       40
+   a price with no lean, 20                                                                          60.3     60.8     67.2     64.1     54.0     49.4
+1_the_size_at_the_best_quote_under_the_low | the most third: lows                                    1667     1615     1743     1781     1659     1632
+   went no further by the print                                                                       480      439      443      475      605      617
+   went no further by the print, in 100                                                                29       27       25       27       36       38
+   by the print, the print bail | starts                                                             1667     1615     1743     1781     1659     1632
+   went at least 1                                                                                   1187     1176     1300     1306     1054     1015
+   a price with no lean, 1                                                                          833.5    807.5    871.5    890.5    829.5    816.0
+   went at least 2                                                                                    755      754      821      816      672      664
+   a price with no lean, 2                                                                          555.7    538.3    581.0    593.7    553.0    544.0
+   went at least 5                                                                                    324      321      318      384      310      314
+   a price with no lean, 5                                                                          277.8    269.2    290.5    296.8    276.5    272.0
+   went at least 10                                                                                   184      150      161      171      174      180
+   a price with no lean, 10                                                                         151.5    146.8    158.5    161.9    150.8    148.4
+   went at least 20                                                                                    57       72       77       43      105       89
+   a price with no lean, 20                                                                          79.4     76.9     83.0     84.8     79.0     77.7
+   at the settled quote, the quote bail | starts                                                     1433     1452     1584     1463     1338     1304
+   went at least 1                                                                                    647      687      838      624      519      513
+   a price with no lean, 1                                                                          716.5    726.0    792.0    731.5    669.0    652.2
+   went at least 2                                                                                    395      438      450      372      315      312
+   a price with no lean, 2                                                                          477.7    484.0    528.0    487.7    446.0    434.8
+   went at least 5                                                                                    190      170      185      186      128      157
+   a price with no lean, 5                                                                          238.8    242.0    264.0    243.8    223.0    217.5
+   went at least 10                                                                                   102       84       86       83       64       86
+   a price with no lean, 10                                                                         130.3    132.0    144.0    133.0    121.6    118.6
+   went at least 20                                                                                    27       40       37       14       31       36
+   a price with no lean, 20                                                                          68.2     69.1     75.4     69.7     63.7     62.1
+2_the_seconds_of_the_way_in | the least third: lows                                                  1666     1615     1743     1781     1659     1632
+   went no further by the print                                                                       524      470      467      524      594      595
+   went no further by the print, in 100                                                                31       29       27       29       36       36
+   by the print, the print bail | starts                                                             1666     1615     1743     1781     1659     1632
+   went at least 1                                                                                   1142     1145     1276     1257     1065     1037
+   a price with no lean, 1                                                                          833.0    807.5    871.5    890.5    829.5    816.0
+   went at least 2                                                                                    703      722      797      731      706      657
+   a price with no lean, 2                                                                          555.3    538.3    581.0    593.7    553.0    544.0
+   went at least 5                                                                                    303      326      354      324      337      291
+   a price with no lean, 5                                                                          277.7    269.2    290.5    296.8    276.5    272.0
+   went at least 10                                                                                   164      170      196      130      173      150
+   a price with no lean, 10                                                                         151.5    146.8    158.5    161.9    150.8    148.4
+   went at least 20                                                                                    62      102      100       39      112       80
+   a price with no lean, 20                                                                          79.3     76.9     83.0     84.8     79.0     77.7
+   at the settled quote, the quote bail | starts                                                     1176     1217     1311     1186     1105      932
+   went at least 1                                                                                    486      558      615      452      467      335
+   a price with no lean, 1                                                                          588.0    608.5    655.7    593.0    552.7    466.2
+   went at least 2                                                                                    293      347      350      271      282      195
+   a price with no lean, 2                                                                          392.0    405.7    437.2    395.3    368.5    310.8
+   went at least 5                                                                                    140      162      161      137      122       91
+   a price with no lean, 5                                                                          196.0    202.8    218.6    197.7    184.3    155.5
+   went at least 10                                                                                    83       90       66       55       68       46
+   a price with no lean, 10                                                                         106.9    110.6    119.3    107.8    100.5     84.8
+   went at least 20                                                                                    27       53       32       16       43       24
+   a price with no lean, 20                                                                          56.0     58.0     62.5     56.5     52.7     44.4
+2_the_seconds_of_the_way_in | the middle third: lows                                                 1667     1615     1743     1781     1659     1632
+   went no further by the print                                                                       693      640      604      671      751      729
+   went no further by the print, in 100                                                                42       40       35       38       45       45
+   by the print, the print bail | starts                                                             1667     1615     1743     1781     1659     1632
+   went at least 1                                                                                    974      975     1139     1110      908      903
+   a price with no lean, 1                                                                          833.5    807.5    871.5    890.5    829.5    816.0
+   went at least 2                                                                                    590      639      720      653      598      580
+   a price with no lean, 2                                                                          555.7    538.3    581.0    593.7    553.0    544.0
+   went at least 5                                                                                    251      258      302      285      283      297
+   a price with no lean, 5                                                                          277.8    269.2    290.5    296.8    276.5    272.0
+   went at least 10                                                                                   131      119      164      159      148      181
+   a price with no lean, 10                                                                         151.5    146.8    158.5    161.9    150.8    148.4
+   went at least 20                                                                                    47       66       84       43       83       98
+   a price with no lean, 20                                                                          79.4     76.9     83.0     84.8     79.0     77.7
+   at the settled quote, the quote bail | starts                                                     1159     1205     1296     1214     1025     1021
+   went at least 1                                                                                    373      425      544      360      302      331
+   a price with no lean, 1                                                                          579.5    602.8    648.0    607.0    512.5    510.5
+   went at least 2                                                                                    226      258      309      213      186      200
+   a price with no lean, 2                                                                          386.3    402.0    432.0    404.7    341.7    340.3
+   went at least 5                                                                                     99      104      138       99       71      110
+   a price with no lean, 5                                                                          193.2    201.1    216.0    202.3    170.8    170.2
+   went at least 10                                                                                    43       56       64       60       31       71
+   a price with no lean, 10                                                                         105.4    109.7    117.8    110.4     93.2     92.8
+   went at least 20                                                                                    10       28       33       11       10       29
+   a price with no lean, 20                                                                          55.2     57.5     61.7     57.8     48.8     48.6
+2_the_seconds_of_the_way_in | the most third: lows                                                   1667     1615     1743     1781     1659     1632
+   went no further by the print                                                                       724      676      705      695      802      743
+   went no further by the print, in 100                                                                43       42       40       39       48       46
+   by the print, the print bail | starts                                                             1667     1615     1743     1781     1659     1632
+   went at least 1                                                                                    943      939     1038     1086      857      889
+   a price with no lean, 1                                                                          833.5    807.5    871.5    890.5    829.5    816.0
+   went at least 2                                                                                    610      636      693      698      590      579
+   a price with no lean, 2                                                                          555.7    538.3    581.0    593.7    553.0    544.0
+   went at least 5                                                                                    266      304      331      313      275      279
+   a price with no lean, 5                                                                          277.8    269.2    290.5    296.8    276.5    272.0
+   went at least 10                                                                                   120      177      187      124      149      168
+   a price with no lean, 10                                                                         151.5    146.8    158.5    161.9    150.8    148.4
+   went at least 20                                                                                    60       88      106       36       84       89
+   a price with no lean, 20                                                                          79.4     76.9     83.0     84.8     79.0     77.7
+   at the settled quote, the quote bail | starts                                                     1094     1066     1242     1266     1017      972
+   went at least 1                                                                                    377      379      467      438      298      323
+   a price with no lean, 1                                                                          547.2    533.2    621.0    633.0    508.7    486.0
+   went at least 2                                                                                    229      230      280      266      184      217
+   a price with no lean, 2                                                                          364.8    355.5    414.0    422.0    339.2    324.0
+   went at least 5                                                                                     95      100      132      115       78      110
+   a price with no lean, 5                                                                          182.5    177.8    207.0    211.0    169.6    162.0
+   went at least 10                                                                                    44       56       75       55       41       65
+   a price with no lean, 10                                                                          99.5     97.0    112.9    115.1     92.5     88.4
+   went at least 20                                                                                    24       30       44       12       21       33
+   a price with no lean, 20                                                                          52.1     50.8     59.1     60.3     48.5     46.3
+3_stacked | both lines on the low's side and the larger size under it: lows                           676      749      928      677      741      548
+   went no further by the print                                                                       208      188      230      209      240      173
+   went no further by the print, in 100                                                                31       25       25       31       32       32
+   by the print, the print bail | starts                                                              676      749      928      677      741      548
+   went at least 1                                                                                    468      561      698      468      501      375
+   a price with no lean, 1                                                                          338.0    374.5    464.0    338.5    370.5    274.0
+   went at least 2                                                                                    306      372      470      295      351      256
+   a price with no lean, 2                                                                          225.3    249.7    309.3    225.7    247.0    182.7
+   went at least 5                                                                                    139      176      195      149      175      120
+   a price with no lean, 5                                                                          112.7    124.8    154.7    112.8    123.5     91.3
+   went at least 10                                                                                    82       86      103       74       88       68
+   a price with no lean, 10                                                                          61.5     68.1     84.4     61.5     67.4     49.8
+   went at least 20                                                                                    38       48       56       19       56       46
+   a price with no lean, 20                                                                          32.2     35.7     44.2     32.2     35.3     26.1
+   at the settled quote, the quote bail | starts                                                      531      618      778      521      564      398
+   went at least 1                                                                                    228      312      376      200      240      162
+   a price with no lean, 1                                                                          265.5    309.2    389.0    260.5    282.2    199.0
+   went at least 2                                                                                    137      194      213      110      158       98
+   a price with no lean, 2                                                                          177.0    206.2    259.3    173.7    188.2    132.7
+   went at least 5                                                                                     65       94       93       61       69       52
+   a price with no lean, 5                                                                           88.5    103.1    129.7     86.8     94.1     66.3
+   went at least 10                                                                                    41       47       46       30       34       25
+   a price with no lean, 10                                                                          48.3     56.3     70.7     47.4     51.3     36.2
+   went at least 20                                                                                    17       25       19        5       18       16
+   a price with no lean, 20                                                                          25.3     29.5     37.0     24.8     26.9     19.0
+3_stacked | both lines against the low and the larger size ahead of it: lows                         1195     1048      971     1301      986     1192
+   went no further by the print                                                                       545      475      423      499      462      592
+   went no further by the print, in 100                                                                46       45       44       38       47       50
+   by the print, the print bail | starts                                                             1195     1048      971     1301      986     1192
+   went at least 1                                                                                    650      573      548      802      524      600
+   a price with no lean, 1                                                                          597.5    524.0    485.5    650.5    493.0    596.0
+   went at least 2                                                                                    376      380      331      446      338      362
+   a price with no lean, 2                                                                          398.3    349.3    323.7    433.7    328.7    397.3
+   went at least 5                                                                                    165      165      154      175      159      189
+   a price with no lean, 5                                                                          199.2    174.7    161.8    216.8    164.3    198.7
+   went at least 10                                                                                    69       91       90       74       69      102
+   a price with no lean, 10                                                                         108.6     95.3     88.3    118.3     89.6    108.4
+   went at least 20                                                                                    30       45       46       23       53       53
+   a price with no lean, 20                                                                          56.9     49.9     46.2     62.0     47.0     56.8
+   at the settled quote, the quote bail | starts                                                      701      645      583      796      539      557
+   went at least 1                                                                                    198      196      198      233      175      159
+   a price with no lean, 1                                                                          350.5    322.5    291.5    398.0    269.5    278.5
+   went at least 2                                                                                    116      120      126      144      104       93
+   a price with no lean, 2                                                                          233.7    215.0    194.3    265.3    179.7    185.7
+   went at least 5                                                                                     51       54       50       66       38       46
+   a price with no lean, 5                                                                          116.8    107.5     97.2    132.7     89.8     92.8
+   went at least 10                                                                                    20       29       24       33       18       25
+   a price with no lean, 10                                                                          63.7     58.6     53.0     72.4     49.0     50.6
+   went at least 20                                                                                     9       14       13       11       14       13
+   a price with no lean, 20                                                                          33.4     30.7     27.8     37.9     25.7     26.5
 ```
 
 ## OWED (what is still to be copied into this file so that no other file is read for a result)
