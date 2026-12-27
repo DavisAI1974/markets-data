@@ -201,3 +201,5 @@ The run's header, facts, trades and compare are placed in git in the session tha
 3. The home of the package, and the two crypto functions called from it.
 4. The leakage gate made as a cut tape in place of `odcore/leakage.py`.
 5. The settlement window: nothing in the stack trader excludes it.
+
+ANSWERED 2026-12-27 UTC: THE TEST'S TRADE DAY. Greg: "Yes carry on with the second builder run here and use whichever of our test days you want as long as we have the calcs we need already done to grade against what we do iin real time". The test is on trade day 2023-10-02 (the main session's choice; why: the decisions file, "HIS WORD ON THE TEST'S TRADE DAY"); with his words of the same day on the test this is taken as his go for it, in the three steps of section F, after the build and the reviewer's read of the whole diff. The other four points of section H stay put to him.
