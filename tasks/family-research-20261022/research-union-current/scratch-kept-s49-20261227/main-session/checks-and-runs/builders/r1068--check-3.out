@@ -1,0 +1,56 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/user/Markets
+plugins: anyio-4.15.1
+collecting ... collected 11 items
+
+tests/agent_program/test_stack_trader.py::test_the_trader_imports_no_day_and_refuses_what_lies_under_afterwards PASSED
+tests/agent_program/test_stack_trader.py::test_it_is_refused_without_a_go_with_a_checks_go_of_more_than_50_rows_and_inside_git PASSED
+tests/agent_program/test_stack_trader.py::test_the_run_takes_closes_and_leaves_open_and_no_trade_before_the_stretch[A] 
+stretch A: 24 trades taken by 20 stacks; 4 closed, 20 open at its end
+closed by: ['one of the ten ways out'] | with no own-side quote: False
+sides taken: [1] | tables: [0] | a stack took on the row its trade closed on: True
+layers read on a taken line: ['count', 'member', 'push']
+no-reading kinds on a taken line: []
+passed over by prove: 0 | closed at the origin or no life: 0
+run A: 10211 ticks (10161 warm), trader loop 3.332 s, whole process 10.3 s, peak 1218.3 MB
+PASSED
+tests/agent_program/test_stack_trader.py::test_the_run_takes_closes_and_leaves_open_and_no_trade_before_the_stretch[B] 
+stretch B: 30 trades taken by 27 stacks; 4 closed, 26 open at its end
+closed by: ['one of the ten ways out'] | with no own-side quote: False
+sides taken: [-1, 1] | tables: [0] | a stack took on the row its trade closed on: True
+layers read on a taken line: ['count', 'dipole', 'last flip at or above', 'member']
+no-reading kinds on a taken line: []
+passed over by prove: 1 | closed at the origin or no life: 0
+run B: 33666 ticks (33616 warm), trader loop 6.759 s, whole process 14.4 s, peak 1660.2 MB
+PASSED
+tests/agent_program/test_stack_trader.py::test_the_run_takes_closes_and_leaves_open_and_no_trade_before_the_stretch[C] 
+stretch C: 57 trades taken by 57 stacks; 9 closed, 48 open at its end
+closed by: ['one of the ten ways out', 'the next flip at or above, against the trade'] | with no own-side quote: False
+sides taken: [1] | tables: [0] | a stack took on the row its trade closed on: False
+layers read on a taken line: ['count', 'dipole', 'last flip at or above', 'member']
+no-reading kinds on a taken line: []
+passed over by prove: 0 | closed at the origin or no life: 0
+run C: 409146 ticks (409096 warm), trader loop 52.77 s, whole process 65.0 s, peak 1849.1 MB
+PASSED
+tests/agent_program/test_stack_trader.py::test_the_word_for_an_open_trade_at_the_trade_days_end PASSED
+tests/agent_program/test_stack_trader.py::test_a_layer_with_no_reading_says_which_kind PASSED
+tests/agent_program/test_stack_trader.py::test_the_compare_gives_every_stack_equal[A] 
+compare A: {"stacks": 86, "equal": 86, "differs": 0, "not_walked": 0, "all_equal": true}
+PASSED
+tests/agent_program/test_stack_trader.py::test_the_compare_gives_every_stack_equal[B] 
+compare B: {"stacks": 86, "equal": 86, "differs": 0, "not_walked": 0, "all_equal": true}
+PASSED
+tests/agent_program/test_stack_trader.py::test_the_compare_gives_every_stack_equal[C] 
+compare C: {"stacks": 86, "equal": 86, "differs": 0, "not_walked": 0, "all_equal": true}
+PASSED
+tests/agent_program/test_stack_trader.py::test_a_row_handed_at_another_tick_stops_the_run count proved before the start: 50 rows in the stretch
+{"ticks": 10211, "rows_in_stretch": 50, "warm_ticks": 10161, "records_taken": 24, "records_ended": 24, "seconds": 3.089, "peak_mb": 1544.2}
+count proved before the start: 50 rows in the stretch
+count proved before the start: 50 rows in the stretch
+count proved before the start: 50 rows in the stretch
+PASSED
+
+======================== 11 passed in 144.98s (0:02:24) ========================
+PEAK seconds=145.7 mb=1849 rc=0
+EXIT=0 03:06:01Z
