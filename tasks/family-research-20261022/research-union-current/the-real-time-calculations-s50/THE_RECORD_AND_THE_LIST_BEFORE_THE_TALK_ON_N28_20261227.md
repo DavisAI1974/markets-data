@@ -110,3 +110,24 @@ known-at entries of the three layers say it). No program has yet made one of tho
 ## Part 3. What is put to him (the talk)
 
 Written in the main session's report to him; his answers are recorded in the decisions file, "## Fiftieth session", and joined to entry N-28.
+
+## Dated note, 2026-12-27 UTC, after auditor run 1076 (`paper-trading-20261123/audits-20261124/AUDIT_RUN_1076.md`): what the audit found of the two scouts, and what was held against it
+
+- BOTH SCOUTS' HAND-BACKS ARE PARTIAL, and this page stands on them only as far as it says. Scout run 1075 read `root/stack_layers.py` and
+  `root/fitting_walk.py` whole and the other programs of group B by 43 to 93 lines each (their head words) and by search: part 2's column "what its own
+  words say" is each program's head words, held against the file by the main session (34 quotes of this page, all found); how each program's BODY takes
+  its input has not been read by anyone for this page. Scout run 1074 read 208 of the decisions file's 11,757 lines and left cut lines unread.
+- SCOUT RUN 1074 WROTE ITS REPORT TWICE; the kept hand-back is the second writing, and it dropped three of Greg's quoted words that the first held. The
+  main session read the three at their source: `paper-trading-20261123/tickets-44-20261124/50.md` line 65 ("We've done all of those calcs and work to
+  do this very job. We started with 32 initial strategies ..."), the decisions file line 1410 ("we hold off on labels and groups and identifiers until
+  all 4 days have run all their calcs") and line 3223 ("And the pod ran the exhaustion calcs for 30k+ trades each day.for 4 days in a matter of
+  minues earlier?"). NONE OF THE THREE SPEAKS OF WHO MAKES THE CALCULATIONS IN REAL TIME; part 1 is not changed by them. The first writing is in
+  `paper-trading-20261123/transcripts/run-1074.jsonl.gz`.
+- THE 59 CUT LINES OF THE DECISIONS FILE THE SCOUT DID NOT READ (11365 to 11757, the forty-fifth to the fiftieth session) were searched by the main
+  session for a real-time word beside Root, Frankie or a calculation: the only places are his words of entry N-28 (line 11748) and this session's own
+  lines. NOT READ BY ANYONE for this page: the 30 claim lines of the graph the scout's search returned cut, and five saved search outputs it never read
+  back (the ChatGPT and conversation searches among them): "no kept Codex, Desktop or ChatGPT page speaks of it" stands on the previews of those
+  searches and on the pages the scout named, not on a whole read.
+- A SEARCH OF SCOUT RUN 1074 REACHED INSIDE A FILE NAMED FOR TRADE DAY 2023-10-18: a count-mode search over the whole research folder counted one
+  matching line in `root-redesign-20261116/receipts/check-book-20231018.json` (a receipt of the book check). A count came back and no content; nothing
+  of that file is in the hand-back or on this page. Said to him.
