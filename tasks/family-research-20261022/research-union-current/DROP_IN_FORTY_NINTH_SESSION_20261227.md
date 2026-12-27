@@ -49,15 +49,25 @@ many were looked at. AND ON THE TWO READINGS OF A TRADE, when they were put to m
 MEANS FOR THE WORK: every sum of a stack is said in reading (i) (`own`) AND in reading (ii) (`across`), each over the closed trades and with the open
 trade's mark; neither is named a trade's result and neither is dropped for the other; a claim and a change kept say in which reading they are SO.
 
+THE FOCUS OF THIS SESSION: TWO THINGS, SHORT, THEN PAPER TRADES (my words of 2026-12-27, at the close of the forty-eighth session, after each trade
+day's sums were laid before me one by one; they come before the order of work of every earlier page): "So tell next session to focus one 2 things.
+Getting the positive numbers better and getting the negative numbers to at least break even. We are just missing pieces. But we aren't going to take
+hours and hours with this. Make whatever improvement we can and then we need to do real paper trade withthem so we can get started soon on the real
+ones". WHAT THAT MEANS FOR THE WORK: (1) where a stack stands above zero on a trade day, the piece that makes that trade day more is looked for; (2)
+where a stack stands below zero on a trade day, the missing piece that brings it to level or above is looked for; both by the template above, each
+trade day its own, both readings side by side; (3) IT IS SHORT: one more lay of the walk and one reading of it, then it stops, whatever is still
+open; (4) THEN THE PAPER TRADES with the stacks and pieces as they stand, so real trading can start soon. Nothing here sets one stack over another:
+every stack and every piece stays an option the deciders are offered.
+
 READ FIRST, IN THIS ORDER, AND NOTHING ELSE WHOLE (my rule of 2026-12-25, NOTHING IS DONE TWICE): (1) THE LEDGER,
 `research-union-current/WHAT_IS_DONE_AND_IS_NOT_DONE_AGAIN.md`, from its first line that names the forty-eighth session ("THE FORTY-EIGHTH SESSION'S
 MACHINE IS SET UP") to its end. (2) This page. (3) Markets `CLAUDE.md`, the standing rules of the research. (4) Of
 `research-union-current/ALL_RESEARCH_IN_ONE_PLACE.md` (THE ONLY FILE USED FOR RESEARCH RESULTS): the entry that begins "N-27, THE READING OF THE
 WALK", whole, and the two lines under it; its whole tables (section J of THE FULL COUNT TABLES) by the table you need, never whole; other entries by
 the cell you need. (5) `research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md`, "## Forty-eighth session", whole: my words and
-what I decided. (6) FOR JOBS 3, 4 AND LATER, the forty-seventh session's page (`DROP_IN_FORTY_SEVENTH_SESSION_20261226.md`): its jobs 3 and 4, its
+what I decided. (6) FOR JOB 1 AND LATER, the forty-seventh session's page (`DROP_IN_FORTY_SEVENTH_SESSION_20261226.md`): its jobs 3 and 4, its
 LATER, and the two paragraphs this page does not repeat: THE AGENT BUILD DOCUMENTS (read again only where a document changed since Markets
-`8cdb7ef`) and MY SEVEN ANSWERS OF 2026-12-26 (of them only (7) is built). (7) ONLY IF A LAY OR A READING OF THE WALK IS TAKEN UP: the fitting's
+`8cdb7ef`) and MY SEVEN ANSWERS OF 2026-12-26 (of them only (7) is built). (7) FOR JOB 0: the fitting's
 exact page, its NINTH NOTE whole (`research-union-current/the-fitting-s46/THE_OPTIONS_OF_THE_FITTING_SAID_EXACTLY_20261226.md`, search
 `## NINTH NOTE`; the seventh and eighth by the piece you need), `READ-FIRST.txt` in `afterwards/swing-fitting/` on a daily-files branch, and
 `research-union-current/THE_RESEARCH_PROCESS_COMBINING_20261130.md` whole. The architect's pages are NOT read again.
@@ -142,24 +152,44 @@ RESEARCH FIGURE; no mid price):
   reading (ii) with the mark only, not yet read one by one; a member of ours as one more layer on a changed count and a changed way out (a third
   change: a third lay); his next big flip against the trade and our ways out under the count on our low, read trade by trade; reviewer run 1063's two
   notes for the next lay and the next run of the check.
+- A CHART OF DESKTOP'S THAT I SHOWED AT THE CLOSE (dollars a trade day on one micro, crossing the gap against resting in line; it holds trade day
+  2023-10-16): nothing of it is entered and nothing was run for it. It was noticed that his count alone stands above zero on 2023-10-02 on his chart
+  where our writing of his count stood below zero on our walk. My word: "No need to do anything else, i was just curious". IT IS NOT A JOB; if the
+  reading of 2023-10-02 in job 0 meets it (the times his count turned), say so in one line.
 - NO PROGRAM OF THE RESEARCH WAS BUILT OR CHANGED IN THE FORTY-EIGHTH SESSION, no check was added, no agent was started after auditor run 1064.
 - MY WORD ON THE BUILDERS MAKING STACKS STANDS: "Do it between days at first and we can do that when we're done with the 6 steps and stacking and
   everything". BETWEEN TRADE DAYS FIRST; nothing is built for it yet.
 - UNCHANGED: THE FITTING'S CLAIMS (now W-1 to W-5 with them) ARE IN GIT AND NOT YET IN THE GRAPH (ticket 28). STILL OWED FROM BEFORE: the
   forty-seventh session's page, the last lines of its "WHERE IT STANDS".
 
-THE WORK, IN ORDER (ordinary thinking unless a job says otherwise; tell me before a job that needs it up):
-1. THE CHECKED COUNTS THE FITTING STILL NEEDS: of N-26 what the reading uses that the counts do not already carry; THE COLUMNS THE FITTING NAMES among
-   the 8,448 get their known-at entries (answer 4), with U2 and U3; and the pieces the reading laid in (the count in its forms on both lines; the fall
-   into our low; the standings) each with its known-at word.
-2. TICKET 28 TO ITS BOX: the new entries (PT-01, PT-02, BS-01 to BS-07, D-08, N-21 to N-27 with THE READING OF THE WALK) and THE FITTING'S CLAIMS
-   read into the REAL graph (no scratch copy), the thrown-out claims, the auditor's rows; and an independent challenge of each claim by a reviewer.
-3. BEFORE THE NEXT RUN, A BUILDER'S (short runs): as the forty-seventh session's page lists them under its job 3.
-4. THE NEXT RUNS, EACH ON A GO FILE OF ITS OWN WITH MY WORDS: as the forty-seventh session's page says under its job 4 (measure first).
-5. TICKET 44'S LEFTOVERS, THE PACKET MEND'S LEFTOVERS, tickets 50, 42, 45, 48 as the ledger has them.
-LATER, ON MY WORD (put to me when jobs 1 and 2 are done, or sooner if I ask): THE THIRD LAY of the walk and the reading's open lines above, by the
-template, said in words before it is walked; THE BUILDERS MAKE STACKS BETWEEN TRADE DAYS (a short command over the walk and a menu page of every
-piece with its known-at word), after the six steps and the stacking are done; and what the forty-seventh session's page names under LATER.
+THE WORK, IN ORDER:
+0. THE TWO THINGS, SHORT (tell me to turn my thinking up before the lay is said in words, and tell me when it can come down). ONE MORE LAY OF THE
+   WALK BY THE TEMPLATE, AND ONE READING OF IT:
+   (a) THE POSITIVE NUMBERS BETTER: from the stacks that already stand above zero on a trade day (Desktop's bases on 2023-10-03 and 2023-10-17; the
+   74 stacks of the second lay above zero on all three trade days in both readings), name from their own trades what they still leave (the time out
+   of a trade; the sum that rests on one trade open at the end; what a bail gives back) and lay in the piece of ours or his that covers it.
+   (b) THE NEGATIVE NUMBERS TO AT LEAST BREAK EVEN: where a stack stands below zero on a trade day (his stacks on 2023-10-02 in both readings;
+   reading (ii) under our ways out and on every stack of many trades; the three cells where W-5 was NOT SO), name the missing piece from those
+   trades and lay it in. Where no piece brings a cell to level, what stood there is written down as a condition not to trade in or to leave fast.
+   HOW: the stacks are said in words in a dated note (the tenth) BEFORE they are walked; what the program says it would walk (`--count-only`) and
+   how many lines of trades it will make are said to me; it is walked (about 30 s a trade day, both locks) and placed on the daily files; it is
+   read each trade day its own, both readings, over the closed trades and with the open mark; what is found is entered in
+   `ALL_RESEARCH_IN_ONE_PLACE.md` in the same commit as its line in the decisions file and the ledger; every stack reached after sums were seen is
+   said to be fitted, with how many were looked at. THE TIME: ONE LAY AND ONE READING. No program is built, no check is added, no agent is needed.
+   What it leaves open is entered as open and NOT chased; the work moves on to job 1.
+1. THE PAPER TRADES WITH THEM. PUT TO ME AT THE START OF THE SESSION, in plain words, THE SHORTEST PATH from the stacks to a paper run: only the
+   steps a run cannot be made without, what each is for and how long each takes. WHAT IS KNOWN TO STAND BETWEEN: the stacks and their pieces as
+   entries the deciders are offered, each with its known-at word (nothing known only afterwards is handed to a decider): the part of the earlier
+   pages' jobs 1 and 2 that a run needs, and no more; the builder's short runs the forty-seventh session's page lists under its job 3; MEASURE
+   FIRST of its job 4 (a whole trade day does not fit as built); then the go file with my words, and how many trades the run will make a line for.
+   No run without my go.
+2. WHAT IS LEFT OF THE EARLIER JOBS, ONCE THE PAPER TRADES ARE GOING: the rest of the checked counts and the known-at entries (N-26; the columns
+   the fitting names among the 8,448, answer 4, with U2 and U3); the rest of ticket 28 (every new entry, PT-01, PT-02, BS-01 to BS-07, D-08, N-21
+   to N-27, and the fitting's claims in the REAL graph, the thrown-out claims, the auditor's rows, a reviewer's independent challenge of each
+   claim); ticket 44's leftovers, the packet mend's leftovers, tickets 50, 42, 45, 48 as the ledger has them.
+LATER: the reading's open lines that job 0 does not meet; THE BUILDERS MAKE STACKS BETWEEN TRADE DAYS (a short command over the walk and a menu
+page of every piece with its known-at word), after the six steps and the stacking are done; and what the forty-seventh session's page names under
+LATER.
 
 PUT TO ME AND NOT ANSWERED AT THIS PAGE'S WRITING (each is mine; none is taken up until I answer; none holds the fitting back):
 - THE ARCHITECT'S D10: bring trade day 2023-10-16 into the swing tables. WHY IT IS MINE: only the four trade days enter a calculation, and any other
@@ -170,7 +200,10 @@ PUT TO ME AND NOT ANSWERED AT THIS PAGE'S WRITING (each is mine; none is taken u
 - HIS F17 (the size of a trade by its layers) and F18 (orders rested in line, his F9 measured). WHY THEY ARE MINE: how a decider sizes and picks, and
   every fill question, are mine. THE RECOMMENDATION: both wait for the paper runs; neither enters a research figure.
 - HIS D9 (fetch and build trade days 2023-10-04 to 2023-10-13) stays as I left it: not taken now.
+- WHAT "REAL PAPER TRADE" IS TO BE FIRST: a run of the paper runner with the deciders over a stored research trade day, or ticket 42's real paced
+  run. WHY IT IS MINE: every run is on my go, and ticket 42's run, its token and the Pushover keys are mine. THE RECOMMENDATION: the paper runner
+  over a stored research trade day first, since it waits on nothing of mine but the go; ticket 42's paced run after it.
 A new question is put to me in plain words, with what it is, why it is mine, and your recommendation.
 
-Stop after reading so we can discuss. I want to make sure we stay focused and efficient. Tell me before a job that needs my thinking up, and tell
-me when it can come down.
+Stop after reading so we can discuss. I want to make sure we stay focused and efficient: two things, short, then the paper trades. Tell me before
+a job that needs my thinking up, and tell me when it can come down.
