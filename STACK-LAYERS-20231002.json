@@ -1,0 +1,3566 @@
+{
+ "what": "the three layers a stack reads at a start, beside the rows: each row with the time it is known; from the walk's own day, unchanged",
+ "trade_day": "20231002",
+ "the_program": {
+  "file": "root/stack_layers.py",
+  "sha256": "3f6ead4f6907b48a4bf99a1100683a5ed6a08abe2887b71e038f8d080be2e319"
+ },
+ "the_walks_program": {
+  "file": "root/fitting_walk.py",
+  "sha256": "4a823fd312cf7193d9c9dc5b97908b2188ce5083e324ec68e7d60dbabd4ca912"
+ },
+ "the_counts_program": {
+  "file": "root/fitting_counts.py",
+  "sha256": "28b137ee479dbb2bc9d36e22e9ecf7caf57d2cf8472937990a5f118089b09659"
+ },
+ "the_tables_read": {
+  "join": {
+   "file": "research-swing-trades-20231002.parquet",
+   "sha256": "08b1d9c34727b5a522f309d251de33e5307e340cc2724aa8422b2d0cf83c26d8"
+  },
+  "starts": {
+   "file": "research-fitting-starts-20231002.parquet",
+   "sha256": "9b66eced5ff5069ce218d83989b9adc83cf032bddd716f363f23d94f66f0f6bd"
+  },
+  "calls": {
+   "file": "research-fitting-calls-20231002.parquet",
+   "sha256": "956055058cfc529b85c1feba7627424b1fc1e0af78b9ca9190f7e1f705d2023d"
+  },
+  "the stored rows": {
+   "rows-20231002-part000.parquet": "f79c3f322a8dcb5077fa4edc4cadc5f5e889b8a13154d806975417f318499932",
+   "rows-20231002-part001.parquet": "8390ed82b3e4d10eecd717dbe8436a93b80a0e6b10a69bffe6e3d9306e3406b9",
+   "rows-20231002-part002.parquet": "f160a13f58c51550c635b646a8fa7929fdead459840bc62569adefbf7800e1e2",
+   "rows-20231002-part003.parquet": "490e3f61988482632b4f7dd82868bafc3a761731c2931d574ddf9855753defa4"
+  },
+  "the stored prints (the walk's net way reads them; nothing of it is written)": {
+   "file": "crypto-ng-tick-tape-trades-20231002.parquet",
+   "sha256": "c928ff49aa92d72104512a70c7f56e6ad1ac653cf75f319994dd32852eb4c45b"
+  }
+ },
+ "the_quotes_of_the_lines": "price steps, MIRRORED for a sell: own = best bid (buy), minus best ask (sell); other = best ask (buy), minus best bid (sell)",
+ "placed": {
+  "stack-lines": [
+   "origin_received_ns",
+   "origin_position_on_tape"
+  ],
+  "stack-calls": [
+   "tick_received_ns",
+   "tick_position_on_tape"
+  ],
+  "stack-closes": [
+   "close_received_ns",
+   "close_position_on_tape"
+  ]
+ },
+ "order_of_each_file": {
+  "stack-lines": "origin time, origin place, table, key",
+  "stack-calls": "tick time, tick place, line, hump",
+  "stack-closes": "closing time, closing place, table, key, way"
+ },
+ "columns": {
+  "stack-lines": {
+   "table": {
+    "known": {
+     "starts": {
+      "the line's table": "a key, never a reading"
+     },
+     "calls": {
+      "the line's table": "a key, never a reading"
+     }
+    }
+   },
+   "key": {
+    "known": {
+     "starts": {
+      "trade_line": "a key, never a reading"
+     },
+     "calls": {
+      "call_line": "a key, never a reading"
+     }
+    }
+   },
+   "kind": {
+    "known": {
+     "starts": {
+      "kind": "at the start print's own tick: nothing of the tape later than the start print is in it"
+     },
+     "calls": {
+      "line": "at the call's own place on the tape (its first read): nothing later on the tape is in it",
+      "is_a_flip": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "side": {
+    "known": {
+     "starts": {
+      "direction": "at the start print's own tick: nothing of the tape later than the start print is in it"
+     },
+     "calls": {
+      "direction": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "apart": {
+    "known": {
+     "starts": {
+      "no_start": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "no_way_out_read": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "apart_free": {
+    "known": {
+     "starts": {
+      "no_start": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "seen_at_its_tick": "at the call's tick: nothing of the tape later than that row is in it",
+      "no_way_out_read": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+      "tick_position_on_tape": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "dipole_at_the_origin": {
+    "known": {
+     "starts": {
+      "origin_line60": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_line60": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "origin_own_quote_steps": {
+    "known": {
+     "starts": {
+      "direction": "at the start print's own tick: nothing of the tape later than the start print is in it",
+      "origin_best_bid": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it",
+      "origin_best_ask": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "direction": "at the call's own place on the tape (its first read): nothing later on the tape is in it",
+      "origin_best_bid": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+      "origin_best_ask": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "origin_other_quote_steps": {
+    "known": {
+     "starts": {
+      "direction": "at the start print's own tick: nothing of the tape later than the start print is in it",
+      "origin_best_bid": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it",
+      "origin_best_ask": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "direction": "at the call's own place on the tape (its first read): nothing later on the tape is in it",
+      "origin_best_bid": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+      "origin_best_ask": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "origin_received_ns": {
+    "known": {
+     "starts": {
+      "origin_received_ns": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_received_ns": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "origin_position_on_tape": {
+    "known": {
+     "starts": {
+      "origin_position_on_tape": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_position_on_tape": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "at_the_origin__b1": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `b1`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__bq": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `bq`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__b2": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `b2`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__b3": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `b3`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__x1": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `x1`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__x2": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `x2`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__x3p": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `x3p`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__x3q": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `x3q`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__j1": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `j1`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "at_the_origin__j2": {
+    "known": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it",
+    "derived_from": "the walk's `cat` AT_ORIGIN and NO_LIFE under `j2`, nothing else of it",
+    "source_column_word": {
+     "starts": {
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    },
+    "why": "the source column's word is later than the origin; what is written is only that the way out closed at the origin, or that there was no life at the quote: the quote bail's and the settled quote's own reading at the origin. Every other line is empty, and an empty cell says nothing of a later close"
+   },
+   "m__other_kinds_at_this_print_side_and_bail_level": {
+    "known": {
+     "starts": {
+      "other_kinds_at_this_print_side_and_bail_level": "at the start print's own tick: nothing of the tape later than the start print is in it"
+     }
+    },
+    "derived_from": "Day.members['other_kinds_at_this_print_side_and_bail_level']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_own_quote_steps_from_the_bail_level": {
+    "known": {
+     "starts": {
+      "origin_own_quote_steps_from_the_bail_level": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_own_quote_steps_from_the_bail_level": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_own_quote_steps_from_the_bail_level']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_other_quote_steps_from_the_bail_level": {
+    "known": {
+     "starts": {
+      "origin_other_quote_steps_from_the_bail_level": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_other_quote_steps_from_the_bail_level": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_other_quote_steps_from_the_bail_level']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20": {
+    "known": {
+     "starts": {
+      "origin_line20": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_line20": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60": {
+    "known": {
+     "starts": {
+      "origin_line60": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_line60": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__start_steps_above_the_trade_days_low_so_far": {
+    "known": {
+     "starts": {
+      "start_steps_above_the_trade_days_low_so_far": "at the start print's own tick: nothing of the tape later than the start print is in it"
+     },
+     "calls": {
+      "start_steps_above_the_trade_days_low_so_far": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['start_steps_above_the_trade_days_low_so_far']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__start_place_in_the_trade_days_range_so_far": {
+    "known": {
+     "starts": {
+      "start_place_in_the_trade_days_range_so_far": "at the start print's own tick: nothing of the tape later than the start print is in it"
+     },
+     "calls": {
+      "start_place_in_the_trade_days_range_so_far": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['start_place_in_the_trade_days_range_so_far']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__low_level_at_the_event_end": {
+    "known": {
+     "starts": {
+      "low_level_at_the_event_end": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['low_level_at_the_event_end']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__dipole_with_at_the_origin": {
+    "known": {
+     "starts": {
+      "dipole_with_at_the_origin": "at the origin (the last row of the start print's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['dipole_with_at_the_origin']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_is": {
+    "known": {
+     "starts": {
+      "line20_last_call_is": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_is']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_still_stands": {
+    "known": {
+     "starts": {
+      "line20_last_call_still_stands": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_still_stands']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_seen_at_its_tick": {
+    "known": {
+     "starts": {
+      "line20_last_call_seen_at_its_tick": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_seen_at_its_tick']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_began_by": {
+    "known": {
+     "starts": {
+      "line20_last_call_began_by": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_began_by']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_came_from": {
+    "known": {
+     "starts": {
+      "line20_last_call_came_from": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_came_from']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_is_a_flip": {
+    "known": {
+     "starts": {
+      "line20_last_call_is_a_flip": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_is_a_flip']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_low_steps_from_the_bail_level": {
+    "known": {
+     "starts": {
+      "line20_last_call_low_steps_from_the_bail_level": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_low_steps_from_the_bail_level']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_is": {
+    "known": {
+     "starts": {
+      "line60_last_call_is": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_is']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_still_stands": {
+    "known": {
+     "starts": {
+      "line60_last_call_still_stands": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_still_stands']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_seen_at_its_tick": {
+    "known": {
+     "starts": {
+      "line60_last_call_seen_at_its_tick": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_seen_at_its_tick']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_began_by": {
+    "known": {
+     "starts": {
+      "line60_last_call_began_by": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_began_by']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_came_from": {
+    "known": {
+     "starts": {
+      "line60_last_call_came_from": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_came_from']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_is_a_flip": {
+    "known": {
+     "starts": {
+      "line60_last_call_is_a_flip": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_is_a_flip']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_low_steps_from_the_bail_level": {
+    "known": {
+     "starts": {
+      "line60_last_call_low_steps_from_the_bail_level": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_low_steps_from_the_bail_level']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_every_flip": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_every_flip": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_every_flip']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_prints_weighted": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_prints_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_prints_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_contracts_weighted": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_contracts_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_contracts_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_print_steps_weighted": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_print_steps_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_print_steps_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_fall_into_the_low_weighted": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_fall_into_the_low_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_fall_into_the_low_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_flips_with_less_against_the_mean_of_the_four_weighted": {
+    "known": {
+     "starts": {
+      "origin_line20_flips_with_less_against_the_mean_of_the_four_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_flips_with_less_against_the_mean_of_the_four_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_steps_a_contract_moved_price_with_less_against": {
+    "known": {
+     "starts": {
+      "origin_line20_steps_a_contract_moved_price_with_less_against": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_steps_a_contract_moved_price_with_less_against']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line20_first_flip_is": {
+    "known": {
+     "starts": {
+      "origin_line20_first_flip_is": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line20_first_flip_is']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_every_flip": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_every_flip": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_every_flip']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_prints_weighted": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_prints_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_prints_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_contracts_weighted": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_contracts_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_contracts_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_print_steps_weighted": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_print_steps_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_print_steps_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_fall_into_the_low_weighted": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_fall_into_the_low_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_fall_into_the_low_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_1": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_2": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_3": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_4": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_5": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_6": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_7": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_8": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_9": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_flips_with_less_against_the_mean_of_the_four_weighted": {
+    "known": {
+     "starts": {
+      "origin_line60_flips_with_less_against_the_mean_of_the_four_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_flips_with_less_against_the_mean_of_the_four_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_steps_a_contract_moved_price_with_less_against": {
+    "known": {
+     "starts": {
+      "origin_line60_steps_a_contract_moved_price_with_less_against": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_steps_a_contract_moved_price_with_less_against']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line60_first_flip_is": {
+    "known": {
+     "starts": {
+      "origin_line60_first_flip_is": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line60_first_flip_is']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_size_at_the_best_quote": {
+    "known": {
+     "starts": {
+      "origin_size_at_the_best_quote": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_size_at_the_best_quote": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_size_at_the_best_quote']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_size_of_the_best_2_levels": {
+    "known": {
+     "starts": {
+      "origin_size_of_the_best_2_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_size_of_the_best_2_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_size_of_the_best_2_levels']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_size_of_the_best_3_levels": {
+    "known": {
+     "starts": {
+      "origin_size_of_the_best_3_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_size_of_the_best_3_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_size_of_the_best_3_levels']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_size_of_the_best_5_levels": {
+    "known": {
+     "starts": {
+      "origin_size_of_the_best_5_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_size_of_the_best_5_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_size_of_the_best_5_levels']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_size_of_the_best_10_levels": {
+    "known": {
+     "starts": {
+      "origin_size_of_the_best_10_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_size_of_the_best_10_levels": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_size_of_the_best_10_levels']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_size_of_the_whole_book": {
+    "known": {
+     "starts": {
+      "origin_size_of_the_whole_book": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_size_of_the_whole_book": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_size_of_the_whole_book']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line_20s_side": {
+    "known": {
+     "starts": {
+      "origin_line_20s_side": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_line_20s_side": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line_20s_side']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line_20s_turn": {
+    "known": {
+     "starts": {
+      "origin_line_20s_turn": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_line_20s_turn": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line_20s_turn']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line_60s_side": {
+    "known": {
+     "starts": {
+      "origin_line_60s_side": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_line_60s_side": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line_60s_side']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_line_60s_turn": {
+    "known": {
+     "starts": {
+      "origin_line_60s_turn": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_line_60s_turn": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_line_60s_turn']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_flow_300s_side": {
+    "known": {
+     "starts": {
+      "origin_flow_300s_side": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_flow_300s_side": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_flow_300s_side']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_flow_300s_turn": {
+    "known": {
+     "starts": {
+      "origin_flow_300s_turn": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_flow_300s_turn": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_flow_300s_turn']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__later_extreme_so_far": {
+    "known": {
+     "starts": {
+      "later_extreme_so_far": "at the start print's own tick: nothing of the tape later than the start print is in it"
+     },
+     "calls": {
+      "later_extreme_so_far": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['later_extreme_so_far']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__start_steps_from_the_trade_days_first_print": {
+    "known": {
+     "starts": {
+      "start_steps_from_the_trade_days_first_print": "at the start print's own tick: nothing of the tape later than the start print is in it"
+     },
+     "calls": {
+      "start_steps_from_the_trade_days_first_print": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['start_steps_from_the_trade_days_first_print']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__origin_hold_state": {
+    "known": {
+     "starts": {
+      "origin_hold_state": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     },
+     "calls": {
+      "origin_hold_state": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['origin_hold_state']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line20_last_call_in_four_words": {
+    "known": {
+     "starts": {
+      "line20_last_call_in_four_words": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line20_last_call_in_four_words']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__line60_last_call_in_four_words": {
+    "known": {
+     "starts": {
+      "line60_last_call_in_four_words": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['line60_last_call_in_four_words']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__life_at_the_quote": {
+    "known": {
+     "starts": {
+      "life_at_the_quote": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['life_at_the_quote']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__the_first_second_after_the_open": {
+    "known": {
+     "starts": {
+      "the_first_second_after_the_open": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['the_first_second_after_the_open']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__back_of_own_quote_steps_from_bail_2": {
+    "known": {
+     "starts": {
+      "back_of_own_quote_steps_from_bail_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['back_of_own_quote_steps_from_bail_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__back_of_other_quote_steps_from_bail_2": {
+    "known": {
+     "starts": {
+      "back_of_other_quote_steps_from_bail_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['back_of_other_quote_steps_from_bail_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__back_of_is_at_the_origin": {
+    "known": {
+     "starts": {
+      "back_of_is_at_the_origin": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['back_of_is_at_the_origin']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__began_by": {
+    "known": {
+     "calls": {
+      "began_by": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['began_by']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__came_from": {
+    "known": {
+     "calls": {
+      "came_from": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['came_from']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__value_at_the_beginning": {
+    "known": {
+     "calls": {
+      "value_at_the_beginning": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['value_at_the_beginning']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__other_side_most_one_sided_value": {
+    "known": {
+     "calls": {
+      "other_side_most_one_sided_value": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['other_side_most_one_sided_value']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__old_stretch_contracts_its_way": {
+    "known": {
+     "calls": {
+      "old_stretch_contracts_its_way": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['old_stretch_contracts_its_way']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__old_stretch_print_steps_its_way": {
+    "known": {
+     "calls": {
+      "old_stretch_print_steps_its_way": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['old_stretch_print_steps_its_way']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_every_flip": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_every_flip": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_every_flip']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_prints_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_prints_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_contracts_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_contracts_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_print_steps_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_print_steps_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_fall_into_the_low_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_fall_into_the_low_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__flips_buying_less_selling_the_mean_of_the_four_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['flips_buying_less_selling_the_mean_of_the_four_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__steps_a_contract_moved_price_buying_less_selling": {
+    "known": {
+     "calls": {
+      "steps_a_contract_moved_price_buying_less_selling": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['steps_a_contract_moved_price_buying_less_selling']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__first_flip_so_far": {
+    "known": {
+     "calls": {
+      "first_flip_so_far": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['first_flip_so_far']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__low_is": {
+    "known": {
+     "calls": {
+      "low_is": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['low_is']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__why_no_low_line": {
+    "known": {
+     "calls": {
+      "why_no_low_line": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['why_no_low_line']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__seen_at_its_tick": {
+    "known": {
+     "calls": {
+      "seen_at_its_tick": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['seen_at_its_tick']['group'] (laid by its words; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__start_steps_from_the_bail_level": {
+    "known": {
+     "calls": {
+      "start_steps_from_the_bail_level": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['start_steps_from_the_bail_level']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_every_flip": {
+    "known": {
+     "calls": {
+      "count_with_less_against_every_flip": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_every_flip']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_1": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_2": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_3": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_4": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_5": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_6": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_7": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_8": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_at_0_9": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_prints_weighted": {
+    "known": {
+     "calls": {
+      "count_with_less_against_prints_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_prints_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_1": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_2": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_3": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_4": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_5": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_6": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_7": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_8": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_at_0_9": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_contracts_weighted": {
+    "known": {
+     "calls": {
+      "count_with_less_against_contracts_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_contracts_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_1": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_2": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_3": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_4": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_5": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_6": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_7": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_8": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_at_0_9": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_print_steps_weighted": {
+    "known": {
+     "calls": {
+      "count_with_less_against_print_steps_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_print_steps_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_1": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_2": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_3": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_4": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_5": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_6": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_7": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_8": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_at_0_9": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_fall_into_the_low_weighted": {
+    "known": {
+     "calls": {
+      "count_with_less_against_fall_into_the_low_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_fall_into_the_low_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_1": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_2": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_3": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_4": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_5": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_6": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_7": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_8": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_at_0_9": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_with_less_against_the_mean_of_the_four_weighted": {
+    "known": {
+     "calls": {
+      "count_with_less_against_the_mean_of_the_four_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['count_with_less_against_the_mean_of_the_four_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_every_flip": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_every_flip": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_every_flip']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_1": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_2": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_3": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_4": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_5": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_6": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_7": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_8": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_at_0_9": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_prints_weighted": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_prints_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_prints_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_1": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_2": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_3": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_4": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_5": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_6": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_7": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_8": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_at_0_9": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_contracts_weighted": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_contracts_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_contracts_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_1": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_2": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_3": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_4": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_5": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_6": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_7": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_8": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_at_0_9": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_print_steps_weighted": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_print_steps_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_print_steps_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_1": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_2": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_3": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_4": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_5": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_6": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_7": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_8": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_at_0_9": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_fall_into_the_low_weighted": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_fall_into_the_low_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_fall_into_the_low_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_1": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_1": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_1']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_2": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_2": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_2']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_3": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_3": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_3']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_4": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_4": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_4']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_5": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_5": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_5']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_6": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_6": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_6']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_7": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_7": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_7']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_8": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_8": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_8']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_9": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_9": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_9']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__count_at_the_origin_with_less_against_the_mean_of_the_four_weighted": {
+    "known": {
+     "calls": {
+      "count_at_the_origin_with_less_against_the_mean_of_the_four_weighted": "at the origin (the last row of the tick's own exchange event): nothing of the tape later than that row is in it"
+     }
+    },
+    "derived_from": "Day.members['count_at_the_origin_with_less_against_the_mean_of_the_four_weighted']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   },
+   "m__contract_figure_with_less_against": {
+    "known": {
+     "calls": {
+      "contract_figure_with_less_against": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    },
+    "derived_from": "Day.members['contract_figure_with_less_against']['group'] (laid by its sign; a line of a table that does not hold it: 'not on this table')"
+   }
+  },
+  "stack-calls": {
+   "call_line": {
+    "known": {
+     "calls": {
+      "call_line": "a key, never a reading"
+     }
+    }
+   },
+   "hump": {
+    "known": {
+     "calls": {
+      "hump": "a key, never a reading"
+     }
+    }
+   },
+   "line": {
+    "known": {
+     "calls": {
+      "line": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "began_by": {
+    "known": {
+     "calls": {
+      "began_by": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "way": {
+    "known": {
+     "calls": {
+      "direction": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "is_a_flip": {
+    "known": {
+     "calls": {
+      "is_a_flip": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "seen_at_its_tick": {
+    "known": {
+     "calls": {
+      "seen_at_its_tick": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "standing__prints": {
+    "known": {
+     "calls": {
+      "old_stretch_prints_standing": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "standing__contracts": {
+    "known": {
+     "calls": {
+      "old_stretch_contracts_its_way_standing": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "standing__print_steps": {
+    "known": {
+     "calls": {
+      "old_stretch_print_steps_its_way_standing": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "standing__fall_into_the_low": {
+    "known": {
+     "calls": {
+      "old_stretch_fall_into_the_low_steps_standing": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "standing__the_mean_of_the_four": {
+    "known": {
+     "calls": {
+      "old_stretch_standing_mean_of_the_four": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_every_flip": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_every_flip": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_prints_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_prints_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_contracts_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_contracts_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_print_steps_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_print_steps_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_fall_into_the_low_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_fall_into_the_low_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_1": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_1": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_2": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_2": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_3": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_3": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_4": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_4": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_5": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_5": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_6": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_6": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_7": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_7": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_8": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_8": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_at_0_9": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_at_0_9": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "flips_buying_less_selling_the_mean_of_the_four_weighted": {
+    "known": {
+     "calls": {
+      "flips_buying_less_selling_the_mean_of_the_four_weighted": "at the call's own place on the tape (its first read): nothing later on the tape is in it"
+     }
+    }
+   },
+   "tick_received_ns": {
+    "known": {
+     "calls": {
+      "tick_received_ns": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    }
+   },
+   "tick_position_on_tape": {
+    "known": {
+     "calls": {
+      "tick_position_on_tape": "at the call's tick: nothing of the tape later than that row is in it"
+     }
+    }
+   }
+  },
+  "stack-closes": {
+   "table": {
+    "known": {
+     "starts": {
+      "the line's table": "a key, never a reading"
+     },
+     "calls": {
+      "the line's table": "a key, never a reading"
+     }
+    }
+   },
+   "key": {
+    "known": {
+     "starts": {
+      "trade_line": "a key, never a reading"
+     },
+     "calls": {
+      "call_line": "a key, never a reading"
+     }
+    }
+   },
+   "way": {
+    "known": {
+     "starts": {
+      "b1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "b1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    }
+   },
+   "close_received_ns": {
+    "known": {
+     "starts": {
+      "b1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "b1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    }
+   },
+   "close_position_on_tape": {
+    "known": {
+     "starts": {
+      "b1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     },
+     "calls": {
+      "b1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2_position_on_tape": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "bq": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "b3": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3p": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "x3q": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j1": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end",
+      "j2": "at the closing tick where it closed; that it did NOT close is known only at the trade day's end"
+     }
+    }
+   }
+  }
+ },
+ "the_closes_rows": "the lines each of the ten closed after its origin (the walk's `one_of_the_ten` `closed`, held equal to the way out's own column being 'closed' and the line not apart, a word known at the origin); the walk's `cat` also reads `<x>_result`, known at the end of the closing tick's event, and no result is in the file",
+ "members": 317,
+ "rows": {
+  "stack-lines": 28954,
+  "stack-calls": 7005,
+  "stack-closes": 258286
+ },
+ "lines_with_no_origin_by_kind": {
+  "starts": {},
+  "calls": {}
+ },
+ "files": {
+  "stack-lines-20231002.parquet": {
+   "sha256": "2b40a44e410d108749ebd6b83fc39c344b7c0dc2a75383991984e66e6ab8cba1",
+   "bytes": 3559776,
+   "rows": 28954
+  },
+  "stack-calls-20231002.parquet": {
+   "sha256": "eca4ec0e8e3533f1812b17f1ef4c1a20a0466013c0ecf2732da1b57353e14b40",
+   "bytes": 913098,
+   "rows": 7005
+  },
+  "stack-closes-20231002.parquet": {
+   "sha256": "e2c241c5c3cf5ed94b068c73a0e45ac893a79447bdd441651dc24dc209b65d29",
+   "bytes": 821618,
+   "rows": 258286
+  }
+ },
+ "seconds": 7.2
+}
