@@ -166,6 +166,7 @@ PUT TO ME AND NOT ANSWERED AT THIS PAGE'S WRITING (each is mine; none is taken u
   use is put to me first; it also bears on my answer 5 (he built and looked at that trade day, so it is not a trade day nobody has opened). THE
   RECOMMENDATION: not now; decide it with D9 and my answer 5 once the fitting has been read on the three trade days, because a fourth research trade
   day is worth most when there is a fitted strategy to count on it.
+  THE FITTING HAS NOW BEEN READ ON THE THREE TRADE DAYS (N-27), so D10, D9 and my answer 5 are ready for my word whenever I take them up.
 - HIS F17 (the size of a trade by its layers) and F18 (orders rested in line, his F9 measured). WHY THEY ARE MINE: how a decider sizes and picks, and
   every fill question, are mine. THE RECOMMENDATION: both wait for the paper runs; neither enters a research figure.
 - HIS D9 (fetch and build trade days 2023-10-04 to 2023-10-13) stays as I left it: not taken now.
