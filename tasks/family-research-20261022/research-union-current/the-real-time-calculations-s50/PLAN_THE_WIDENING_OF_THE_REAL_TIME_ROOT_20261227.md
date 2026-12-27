@@ -46,3 +46,5 @@ EACH PIECE STAYS ITS OWN COLUMN, as the stored layers hold it: a stack is a comb
 The reviewer reads the whole diff of the widening once; its audit; what it says must be mended is mended. Then THE MAIN SESSION holds the widened version to the stored
 layers of trade day 2023-10-02 (one run of `facts-only` and its compare; no trader, no trade), which no builder run opens. Then a run in which every piece is offered and
 an agent chooses is HIS TO GIVE (a decider run; how the decider picks is his; which model the decider runs on is his open question of this session).
+
+AMENDED 2026-12-27 UTC ON HIS QUESTION ("Can't we do the builders in parallel?"): W2 (run 1107, every form of the count) RUNS BESIDE W1, in a second working copy of the code (`/home/user/Markets-w2`, a git worktree on a local branch that is never pushed), and the main session joins its commits onto W1's when both are kept; W3 (every member) starts when the two are joined.
