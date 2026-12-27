@@ -1,7 +1,10 @@
 # The plan: a real-time version of ROOT that makes only what the stack pieces need, and its blind test (fiftieth session, 2026-12-27 UTC)
 
-Written by the main session. READ BY THE REVIEWER BEFORE ANY BUILDER STARTS (it touches ROOT, the tape and what is known at a
-tick). Nothing is built, fetched or run by this page.
+Written by the main session. READ BY REVIEWER RUN 1095 BEFORE ANY BUILDER STARTS and MENDED from its read (its hand-back word
+for word: `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1095_THE_PLAN_OF_THE_REAL_TIME_ROOT_AND_ITS_BLIND_TEST_BEFORE_ANY_BUILDER_STARTS.md`;
+audited by run 1096, which corrected eight of its line numbers: `audits-20261124/AUDIT_RUN_1096.md`). The first writing is in
+git at markets-data `dfde2040`. Each of the reviewer's thirteen things to mend (M1 to M13) and its thirteen "should" (S1 to
+S13) is named below where it was taken. Nothing is built, fetched or run by this page.
 
 ## A. His words, and what they do not decide
 
@@ -14,130 +17,187 @@ The record it stands on (`WHAT_THE_RECORD_SAYS_BY_DATE_ON_WHO_MAKES_THE_CALCULAT
 SECOND VERSION OF ROOT does the live calculations. It sits beside ROOT, never replaces it, and uses ROOT's own calculation code
 so live and historical numbers come from the same math."
 
+WHERE THIS PLAN DIFFERS FROM THAT SENTENCE, SAID PLAINLY (M13). The two lines are made by ROOT's and the crypto formula's own
+code, called as it is. EVERYTHING ABOVE THEM (lows, starts, calls, standings, counts, members, ways out) IS WRITTEN A SECOND
+TIME, forward, because the stored programs take a whole trade day at once and cannot be asked at a tick. The second writing
+is shown equal to the stored tables on the trade days it is compared on, and on no other. This is put to him.
+
 Not decided by his words, and not taken: which of the trade days is the test (2023-10-02 was told to him as taken unless he
 says otherwise; he has not answered); a paper run with a decider or an order; trade days 2023-10-18 and 2023-10-16; more trade
-days. The blind test's last step runs the stack trader, which is a paper run: it is made only under a go file that holds his
-words, after the number of trades it will make a line for has been said to him.
+days. The test is made only under a go file that holds his words.
 
 ## B. The list
 
-`THE_NEW_LIST_FROM_SCRATCH_WHAT_THE_REAL_TIME_ROOT_MAKES_20261227.md` beside this page: the row columns taken as they are
-(section 0), twelve calculations, what is not on it, and three things that cannot be known at the tick as they are stored.
+`THE_NEW_LIST_FROM_SCRATCH_WHAT_THE_REAL_TIME_ROOT_MAKES_20261227.md` beside this page, as mended: the row columns taken as
+they are (section 0), twelve calculations, THE TABLE OF EXACTLY WHAT IS MADE, layer by layer (M5), what is not on it, and
+three things that cannot be known at the tick as they are stored.
 
 ## C. What is built: three programs, all in Markets on the session's branch (nothing to the trunk)
 
 **C1. The package `root_real_time/`, beside `root/`.** The twelve calculations of the list, forward only.
-- ONE DOOR: a class made for one trade day, with `seat(book)` (the book as it stands when the day's rows begin), `tick(row)`
-  (one row's columns of section 0 of the list, in tape order; it gives back what became known at that tick) and `end()` (the
-  trade day has ended). It keeps its own state between ticks and never sees a row before it is handed.
-- IT OPENS NOTHING: no file, no table, no tape, no folder. It does not import `pyarrow`, `pathlib` or `root.tape`. A test of
-  the package's own text holds it to that (the same kind of test as `tests/root/test_tape.py` holds `root/calcs/` to).
-- THE SAME MATH: it imports the constants and the words of the programs it must equal (`root.swing_lows`, `root.swing_trades`,
-  `root.swing_fitting`, `root.look_ahead`, `root.fitting_counts`: step unit, kinds of start, the words for why no way out is
-  read, the forms of the count, the standings' names) and copies none of them. It calls `crypto_ng.tick.line` exactly as it is
-  for every value of the two lines; the spans 20 and 60 seconds are read from `root.leg_renders.LINES`. `crypto_ng.tick.reads`
-  takes a whole trade day at once and cannot be called at a tick: the real-time ROOT keeps the span's trades forward itself,
-  and a check calls `crypto_ng.tick.reads` on the same trades and holds every read to it (moment, trade, trades left, bought,
-  sold). Nothing else of `crypto_ng` is imported.
+- ITS DOOR: a class made for one trade day, with `seat(book or nothing)` (the book as it stands when the trade day's stored
+  rows begin; nothing where they begin at the cleared book), `outside(row)` (a stored row that is not of the trade day: for
+  the book alone, nothing is calculated on it), `tick(row)` (one row of the trade day, the columns of section 0 of the list,
+  in tape order; it gives back what became known at that tick) and `end()` (the trade day has ended). It keeps its own state
+  between ticks and never sees a row before it is handed.
+- ITS OWN TEXT OPENS NOTHING (M4): no call that opens a file, a table or a folder, and no import of `pyarrow`, `pathlib` or
+  `root.tape` in its own files. From `root/` it takes ONLY NAMED CONSTANTS AND WORDS, by `from root.<program> import <name>`,
+  each on a written list in the package (step unit, the kinds of start and their order, the words for why no way out is read,
+  the names of the forms and standings, the members' words, the book's level counts); never a function of those programs and
+  never the module itself. A test reads the package's import lines and holds them to that list. This is a rule on the text;
+  THE WALL is the folder of D1.
+- THE TWO LINES (S1): `crypto_ng.tick.reads` is called itself, at a trade with a side and whenever the oldest trade inside
+  the span is due to leave, on the trades still inside the span and the new one, with its end one nanosecond past the tick;
+  only the new reads are kept. `crypto_ng.tick.line` gives every value. The spans are read from `root.leg_renders.LINES`.
+  Nothing of either function is written again. The builder shows on real tape that the reads so made equal, read for read
+  (moment, trade, trades left, bought, sold), those of one whole-day call; if they cannot be made equal it hands back.
+  A read is made at EVERY moment trades leave (S4).
+- EXACT FRACTIONS for the standings, their mean and the counts, as the stored program keeps them; a float only when handed (S5).
+- THE ORDER INSIDE ONE TICK: the calls first, by line then hump (S6); then the closes; then the lines, by table and key. A
+  call at an origin's own tick is worked before that origin's lines (list, item 11).
+- KEYS (S7, S8). A start's key is its number in the order written in the list's item 5. A call's key is the line's index
+  times a large fixed number plus the hump's number on that line; the package stops if a hump's number reaches the fixed
+  number. `stack-calls.call_line`, `stack-lines.key` and `stack-closes.key` of one call are that one number.
+- WHAT IT GIVES BACK at a tick: rows in the shape of the three stack layers, holding exactly the rows and columns of the
+  list's table, the members as words, a call that is apart but free with its count member empty (M10), no close for a line
+  that is apart (M9), `apart` and `apart_free` of a call fixed at its origin and not at its tick (M8).
+- IT COUNTS, for the run's record (S11, S12): each case of the list's second thing, of either kind; reads made after the last
+  tick; a clear of the book inside the trade day; a tick with one side of the book empty; which of the two seats was taken;
+  the most lines open at once.
 - ROOT IS NOT TOUCHED: no file under `root/`, `crypto_ng/` or `tests/root/` changes; the four-trade-day gate stays as it is.
-- WHAT IT GIVES BACK at a tick: rows in the shape of the three stack layers, holding only the columns the pieces and the
-  trader read. `stack-lines`: `table`, `key`, `kind`, `side`, `apart`, `apart_free`, `dipole_at_the_origin`, the five
-  `at_the_origin__` columns (empty), the ten `m__` columns, `origin_position_on_tape`, `origin_own_quote_steps`,
-  `origin_other_quote_steps`. `stack-calls`: `line`, `way`, `tick_position_on_tape`, `is_a_flip`, `call_line`, the four
-  `standing__` columns, the two `flips_buying_less_selling_` columns. `stack-closes`: `table`, `key`, `way`,
-  `close_position_on_tape`. Which rows of the tables are in each layer is as `root/stack_layers.py` says; the builder reads it
-  and `root/fitting_walk.py` whole before writing.
-- KEYS. A start's key is its number in the order the starts come (`trade_line`: by start print, then kind, then way, then
-  level), which is knowable by its origin. A call's key cannot be the stored `call_line` (list, thing 1): it is the line's
-  index times a large fixed number plus the hump's number on that line, which keeps the stored order of any two lines at one
-  tick (the trader sorts the lines of a tick by table and key; everywhere else it uses the key as a name).
-- THE THREE THINGS of the list that are not knowable at the tick as stored are done as the list says, and each is counted in
-  the run's record: the calls' numbering, a leaving that shares a later row's nanosecond, reads after the last tick.
 
-**C2. `tools/decider/real_time_feed.py`.** The run program of the test.
-- It walks the trade day's rows with `tools.decider.feed_rows.Walk`, ASKING FOR NO LAYER, takes from each tick's row only the
-  columns of section 0, hands them to the real-time ROOT, and puts what comes back into the tick's `facts`. It then hands the
-  tick to the stack trader's own class, UNCHANGED (`tools/decider/stack_trader.py` stays byte for byte the file of the first
-  paper run; its sha256 is held to the first run's header).
-- THE SEAT: before the first tick it reads the book as it stands at the trade day's first row, the way `root.look_ahead`
-  `_seat` does (the stored book picture of the first written row, and any stored rows before the trade day's first tick, for
-  the book only: nothing is calculated on them). This is the one stored file besides the rows that it opens.
-- It stops if a tick arrives with a stack layer or any per-tick column on it, and if any path it is given holds `afterwards`.
-- It is refused without a go file (the trader's own reader of a go), refuses trade day 2023-10-18 by its parsed date, and
-  writes into a folder outside git: the trader's own outputs, every fact the real-time ROOT made (one file a layer), and a
-  header that names every file opened, the counts of the three things, the time taken and the memory.
+**C2. `tools/decider/real_time_feed.py`.** The run program.
+- THE FOLDER IT IS GIVEN (M3, the wall): a folder made for the run that holds ONLY the trade day's stored row files and its
+  book picture files, and nothing else: no stack layer, no stored line, no research column, no `afterwards/`. The old
+  calculations are not in it, so nothing can open them. It stops if the folder holds any other file.
+- THE WALK: `tools.decider.feed_rows.Walk` with `only_layers=()` (an empty list: with nothing given the walk hands every
+  layer but the stack layers, `feed_rows.py` 294). It stops if a tick arrives with a per-tick column or a fact on it.
+- THE BOOK (M1, M2, S9): EVERY stored row of the folder goes to the book in tape order, the rows the calculation gate does
+  not pass among them (`outside`); only the rows the gate passes go to the calculations (`tick`) and to the trader. TWO
+  SEATS, as `root/look_ahead.py` 152: where the stored rows begin at the cleared book (by the reviewer's reading the files
+  of 2023-10-02, a Monday, begin at the exchange's Sunday start-up) nothing is seated and the book is built from those rows;
+  elsewhere the book picture of the first written row is seated. AT EVERY ROW the walked book is held to the row's own
+  totals and level counts (the four check columns), and the run stops at the first row where they differ.
+- TWO MODES (M12). FACTS ONLY: no trader is built; it writes every fact the real-time ROOT made, one file a layer, and what
+  was made inside. WITH THE TRADER: the same, and each tick with its facts is handed to the stack trader's own class,
+  UNCHANGED (`tools/decider/stack_trader.py` stays byte for byte the file of the first paper run; its sha256 is held to
+  the first run's header).
+- ITS OWN GO (M11): a go file that names THIS program (`tools.decider.real_time_feed`), the trade day, the mode and the
+  number of runs allowed; the first paper run's go does not open it. The program itself holds the go to its number of runs
+  (it refuses when that many runs of the go are already recorded) and refuses trade day 2023-10-18 by its parsed date and
+  any path that holds `afterwards`. On trade days 2023-10-03 and 2023-10-17 the facts-only mode may be called by the build's
+  checks without a go; on any other trade day nothing runs without one.
+- IT WRITES, into a folder outside git: the facts, the trader's own outputs (in that mode), and a header that names every
+  file in the folder it was given with its sha256, the counts of C1, the seconds taken, the memory at most.
 
 **C3. `tools/decider/real_time_compare.py`.** Run only after a run has ended. It opens the old calculations then, and only then.
-- (a) Every fact made against the three placed layers of the trade day: the same rows (none missing, none extra), the same
-  tick, and the same value in each of the 37 columns, the calls' keys matched one to one.
-- (b) The trades against the first paper run's `stack-trades.jsonl.gz` (7,343 ended trades), field for field.
+- (a) EVERYTHING MADE against the stored tables that hold it (M5, M6): the rows and columns of the list's table against the
+  three placed layers (none missing, none extra among the rows made; the same tick; the same value in every column made,
+  the keys and the origin columns among them), and what was made inside against the stored line files, the research columns,
+  the join table and the fitting's two tables. What the stored layers hold and the list does not make is listed as NOT MADE,
+  NOT COMPARED, with its count of rows and columns.
+- CALLS ARE MATCHED by line, tick and way, then by their order inside the tick, never by the hump's number (M7). For each
+  line the FIRST difference is named with its tick; every later difference of that line is still written whole, marked as
+  standing after the first.
+- (b) THE TRADES against the first paper run's `stack-trades.jsonl.gz`, field for field, the calls' keys translated by the
+  match made in (a) (M6).
 - Every difference is written whole, each on its own line with the tick, the row and both values; none is folded or counted
-  in place of being shown; where the program can name the cause (thing 2 of the list) it does. Nothing is tuned to make a
-  difference go away: a difference is a finding.
+  in place of being shown; where the program can name the cause (the list's second thing) it does. Where a difference's
+  cause is not plain, the stored programs' own functions are run on the tape cut at that exchange event's end (they are
+  written to take a cut tape: `root/swing_trades.py` 745 to 747, `root/swing_fitting.py` 381, `root/look_ahead.py` 129) to
+  see what was knowable by then (S10); they are not run otherwise. Nothing is tuned to make a difference go away: a
+  difference is a finding.
 
 ## D. Blind: how the old calculations are kept from it
 
-1. The package cannot open anything (C1, held by a test).
-2. The feed asks for no layer and stops if it is handed one (C2).
-3. Only the columns of section 0 leave the row; the other columns of the stored row are not passed on.
-4. The header names every file opened; the audit of the run holds that list to the rows and the seat.
-5. The build never opens trade day 2023-10-02: the build's checks refuse it by its parsed date unless given the test's go file.
+1. THE FOLDER (C2): the run is given the rows and the book picture and nothing else. This is the wall.
+2. The walk is asked for no layer and the run stops if it is handed one.
+3. The package's own text opens nothing and takes only named constants from `root/` (C1, held by a test).
+4. The header names every file of the folder; the audit of the run holds that list to the rows and the picture.
+5. The build never opens trade day 2023-10-02: the build's checks refuse it by its parsed date.
+WHAT BLIND DOES NOT MEAN: the trade day is not new to the stacks (they were fitted on 2023-10-02) nor to the stored programs
+(made and checked on it). It means the real-time ROOT, while it ran, could not open a calculation made afterwards.
 
-## E. The build, in slices, each held row for row to the stored tables of trade days 2023-10-03 and 2023-10-17 only
+## E. The build, in slices, each held to the stored tables of trade days 2023-10-03 and 2023-10-17 only
 
 The daily files of those two trade days are fetched by name (`root-rows-20231003`, `root-rows-20231017`; never a fetch without
-the branch's name, never a blob filter) into a folder outside git. Checks are made on the real tape only; no made-up row.
+the branch's name, never a blob filter) and unpacked outside git; for each a second folder of the rows and the book picture
+alone is made (links) for the facts-only mode. Checks are made on the real tape only; no made-up row.
 
-1. Rows in; prints; the two lines forward. Held to: `crypto_ng.tick.reads` read for read; the stored line files; the two
-   columns `exhaustion_20s` and `dipole_60s` at every tick.
-2. Humps; lows; starts, origins, `no_start`, the starts' numbers. Held to: the starts of the placed `stack-lines`.
-3. Calls; the old stretch; standings; the count in its five forms. Held to: the placed `stack-calls`, every row and column.
-4. The book's two readings; the ten members; `dipole_at_the_origin`. Held to: the placed `stack-lines`, every row and column.
-5. The five ways out, for starts and for calls. Held to: the placed `stack-closes`, every row.
-6. The feed and the compare; then, on each of the two trade days, the whole day's facts against the three placed layers.
-   No trade is made on those two days (a run of the trader there waits for his own go of Job 1).
+1. Rows in; the book walked and held to each row's totals; prints; the two lines by `reads` itself. Held to: one whole-day
+   call of `crypto_ng.tick.reads`, read for read; the stored line files; the columns `exhaustion_20s` and `dipole_60s` at
+   every tick.
+2. Humps; lows; starts, origins, `no_start`, the starts' numbers. Held to: the join table and the starts of the placed
+   `stack-lines`.
+3. Calls in their two parts; the old stretch; standings; the count in its five forms. Held to: the fitting's calls table
+   and the placed `stack-calls`, the rows and columns of the list's table.
+4. The book's two readings; the ten members; `dipole_at_the_origin`. Held to: the fitting's two tables and the placed
+   `stack-lines`, the rows and columns of the list's table.
+5. The five ways out, for the lines made that are not apart. Held to: the placed `stack-closes`, the rows of the list's table.
+6. The feed in its two modes and the compare; then, on each of the two trade days, one facts-only run over the whole day and
+   the compare. No trade is made on those two days.
 
-THE LEAKAGE GATE, before the test: on a build day, the facts handed up to a tick are the same whether the rows stop at that
-tick or go on (the tape cut at several places, each compared with the whole); the reviewer says whether `odcore/leakage.py` is
-put over it as well.
+THE LEAKAGE GATE, before the test (S10; his rule: before any backtest). `odcore/leakage.py` DOES NOT FIT a program handed one
+row at a time: it wants whole arrays and a value at an index, and it shuffles later prices and sizes, which makes a tape that
+never was (zero synthetic data). IN ITS PLACE, on real rows: the stored row files of a build day are CUT IN THE FILE at
+chosen rows (inside an exchange event; between two ticks that share a nanosecond; just before a call, an origin and a
+close), the whole facts-only run is made on each cut folder, and every fact handed up to the cut is held to the whole day's
+run. This is a substitution for the file his rule names; it is written here and told to him.
+
+WHAT THE BUILD DAYS NEVER EXERCISED (S11) is named in the build's record from the counts of C1: at least the seat at the
+cleared book, and any of the list's second thing that did not occur.
 
 Slices 1 and 2 are one builder run, 3 and 4 a second, 5 and 6 a third; each has its plan and limits in git before it starts,
-shows its diff before writing, stops after the second failure of the same check, and is audited. The reviewer reads the final
-diff before the test. Memory is measured on the first whole-day check under the heavy lock.
+puts its diff in its hand-back, stops after the second failure of the same check, and is audited. The reviewer reads the
+final diff before the test. On the first whole-day check the seconds, the memory and the most lines open at once are measured
+under the heavy lock (S12).
 
-## F. The test
+## F. The test (on his go; the go file holds his words and names each step)
 
-One run of C2 over one already-calculated trade day (2023-10-02 unless he names another; never 2023-10-18), from its first row
-to its last (819,783 rows on 2023-10-02), with the first paper run's file of 86 stacks, then C3. Before it he is told the
-number of trades it will make a line for: 7,343 if the real-time ROOT hands what the placed layers handed. What it shows, said
-plainly: whether calculations made at the tick, blind, give the pieces what the calculations made afterwards gave them. It
-does not show that a stack holds on another trade day (the stacks are fitted to this one), and it is not a live run: the rows
-and the book on them are the stored tape.
+On one already-calculated trade day (2023-10-02 unless he names another; never 2023-10-18), from its first stored row to its
+last (819,783 rows of the trade day on 2023-10-02), in a folder that holds its rows and its book picture alone:
 
-The run's header, trades, facts and compare are placed in git in the session that makes them.
+- STEP 0, THE BOOK ALONE. The book is walked over the stored rows and held to each row's own totals. No calculation is made
+  and no old calculation is opened. It is there because the seat at the cleared book is first met on this trade day (M1).
+- STEP 1, THE FACTS. One facts-only run, blind; then the compare (a). THIS IS THE TEST HE ASKED FOR: whether the calculations
+  made at the tick, blind, are the calculations made afterwards.
+- STEP 2, THE TRADER. One run with the stack trader and the first paper run's file of 86 stacks; then the compare (b).
+  Before it he is told the number of lines it will make: 7,343 if step 1 shows no difference in anything the trader reads.
+  The trader is one unchanged program with no chance in it, so with the same facts it must make the same trades: step 2
+  then shows only that the wiring holds. Where step 1 shows a difference, step 2 shows what it does to the trades.
+
+WHAT IT SHOWS, AND WHAT IT DOES NOT.
+- 7,343 is lines over 86 stacks side by side; one start can be in many stacks. It is not 7,343 different trades.
+- A match repeats a known result. It is not a second confirmation that the stacks make anything: the stacks are fitted to
+  this trade day.
+- It does not show that the real-time ROOT keeps up with a live feed, nor that the book is kept rightly live: the rows and
+  the book on them are the stored tape.
+- A difference that comes from the list's second thing is not a mistake of the real-time ROOT: there the stored line knew
+  something early.
+- The stack trader excludes no settlement window (the reviewer found none in the trader or the walk); the test inherits
+  what the first paper run did. Put to him.
+
+The run's header, facts, trades and compare are placed in git in the session that makes them.
 
 ## G. Said before the build, so the result is not read for more than it is
 
 - THE BOOK ON THE ROWS IS TAKEN AS THE TAPE. The real-time ROOT does not rebuild the order book from the exchange's messages;
-  ROOT's book class does that, and the platform's draft already runs it message by message. What is new here is everything
-  above the book.
-- THE TWO LINES ARE THE SAME FORMULA. `crypto_ng.tick.line` is called as it is. Only the keeping of the span's trades is made
-  forward, and it is held read for read to `crypto_ng.tick.reads`.
-- SIZE. About twelve state machines and three programs with their checks: three builder runs and more than one session.
+  ROOT's book class does that, and the platform's draft already runs it message by message. It keeps the price levels above
+  the best quote from what each row says it did to the book, as `root/look_ahead.py` does.
+- THE TWO LINES ARE THE STORED FUNCTIONS, CALLED. Everything above them is a second writing (section A).
+- THE HOME. The package is in Markets beside `root/`, not under `root/calcs/` (the standing rule's place for calculation
+  modules, and the one folder its test searches): his word is a second version beside ROOT, and ROOT is not touched. It
+  carries its own test of the same kind. `crypto_ng.tick.reads` and `line` are called from it, a new place for those two
+  calls (the amendment of 2026-11-23 names the paper runner; `root/look_ahead.py` 68 already calls both). Both are put to him.
+- THE PLATFORM'S DRAFT (`paper_platform/inputs.py`) is unchanged. It makes the two lines its own way (a value at each
+  message, not every read), and its quote runs and legs are not on this list. Which of the two makes the lines when the
+  platform is wired to live data is put to him then.
+- SIZE. Three builder runs and more than one session.
 
-## H. Asked of the reviewer
+## H. Put to Greg (each his; none blocks slices 1 and 2)
 
-1. Is anything on the list not needed, or anything a piece or the trader reads missing from it? Hold it to
-   `root/stack_layers.py`, `root/fitting_walk.py`, `tools/decider/stack_trader.py` and the 42 pieces.
-2. Is each item knowable when the list says it is? Above all: a start's number by its origin; `no_start`; a call's tick,
-   `seen_at_its_tick` and `no_way_out_read`; the hump's low; the members that read the last call at or before the origin; the
-   ways out x2 and x3p.
-3. Thing 2 of the list (a leaving that shares a later row's nanosecond): is booking it at the first tick of that nanosecond
-   right, and is there another place where the stored tables lean on a later row that the list has missed?
-4. The calls' keys: does the real-time key keep the trader's order inside a tick in every case, the closes among them?
-5. Blind (section D): is there a way the old calculations could still reach it?
-6. The standing rules: the crypto formulas not reinvented; every calculation at the tick; calculation modules opening no
-   stored file; ROOT, its gate and its tests untouched; only the four trade days in a calculation (the seat reads outside
-   rows for the book alone).
-7. Are the build's checks enough to trust the test, and is trade day 2023-10-02 truly unseen by the build?
-8. Is anything in section F or G liable to be read by Greg for more than it shows?
+1. That everything above the two lines is a second writing held equal to the stored tables, not ROOT's own code run live.
+2. Which trade day is the test (2023-10-02 proposed), and the test in three steps under one go.
+3. The home of the package, and the two crypto functions called from it.
+4. The leakage gate made as a cut tape in place of `odcore/leakage.py`.
+5. The settlement window: nothing in the stack trader excludes it.
