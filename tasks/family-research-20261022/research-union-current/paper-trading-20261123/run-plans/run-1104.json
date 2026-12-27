@@ -1,0 +1,24 @@
+{
+ "run": 1104,
+ "agent": "frankie-performance-auditor",
+ "model": "sonnet (the auditor's agent file)",
+ "task": "the fiftieth session's audit of reviewer run 1103 (the one read of the whole diff of the real-time ROOT before its test), in its own block against its own plan; then the main session since auditor run 1102's report",
+ "max_model_calls": 80,
+ "max_tool_calls": 80,
+ "max_tokens": 9000000,
+ "max_wall_clock_s": 3600,
+ "on_reaching_a_limit": "each figure is reported against and the audit goes on to its end",
+ "note": "inspection commands only; never prints a transcript; nothing averaged or totalled across runs; its own scripts only count and search transcripts or read git (under 100 MB): no lock; it runs no check and no program of ours; its scratch files under /home/user/out/a1104 only, the folder deleted at its end",
+ "tickets": [
+  "03b"
+ ],
+ "session": "session_017eY1WPr2UHKgRToGLGXR9K",
+ "written_before_the_run_started": true,
+ "max_sub_agents": 0,
+ "max_concurrent_workers": 1,
+ "max_retries": 0,
+ "max_retries_is": "the same command run again after it failed",
+ "max_graph_writes": 0,
+ "max_graph_writes_is": "writes into the real graph of markets-data",
+ "max_tokens_is": "the transcript's sum (every model reply's usage record, cache reads included), by the rule of the forty-first session's audit"
+}
