@@ -1,0 +1,7 @@
+The machine of the forty-ninth session was restarted at about 2026-12-27T02:38:55Z, while builder run 1067 (the feed reads forward in pieces) waited on its own
+background run of the existing check files. Nothing on the disk was lost; the background run was. These three files are builder run 1067's UNCOMMITTED work in
+/home/user/Markets as it stood at 02:39Z (on Markets 77f5e03), copied here so that a lost machine does not make it be written again:
+  feed_rows.py.diff               git diff of tools/decider/feed_rows.py against 77f5e03
+  feed_counts.py.txt              tools/decider/feed_counts.py (new)
+  test_feed_rows_forward.py.txt   tests/agent_program/test_feed_rows_forward.py (new)
+THEY ARE NOT A RESULT AND NOT A REVIEWED PROGRAM: unfinished, its checks not all run, not read by the reviewer. The program is what the builder commits in Markets.
