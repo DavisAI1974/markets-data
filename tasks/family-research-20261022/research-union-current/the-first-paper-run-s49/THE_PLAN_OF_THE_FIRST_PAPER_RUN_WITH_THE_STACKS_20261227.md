@@ -328,3 +328,25 @@ trades are the same lines; it adds the rules' signals journaled and their starts
 whole trade day that is not yet shown to fit (N4). His page names the paper runner; so the runner's options stay in the plan and
 are built unless he says step 6 is the first paper run and the paper runner waits for the step in which the deciders are offered
 the pieces.
+
+## 8. DATED NOTE (2026-12-27 UTC): HIS ANSWER ON WHICH RUN IS THE FIRST PAPER RUN. THIS NOTE HOLDS OVER SECTIONS 1 TO 7 WHERE THEY DIFFER
+
+HIS WORDS, to the question "Do you want the feed-alone run to be the first paper run, with the paper runner held for the step
+where the deciders are offered the pieces?": "Yes, make the feed-alone run the first paper run".
+
+SO: THE FIRST PAPER RUN IS STEP 6: the 86 stacks traded at the tick by the feed alone over the whole of trade day 2023-10-02,
+each stack by its own rules, side by side, each trade laid at the quote in both readings, then the compare with the walk. 7,343
+stack trades are expected. No decider is asked anything in it (M6); no order, no fill, no platform session, no rule of the 32.
+IT STILL WAITS FOR HIS GO, on a go file of its own that holds his words. BESIDE IT, in the same pass or just before it and under
+the same go: `feed_counts` over the whole trade day for the three stack layers alone (M4 (iii) for the layers this run reads; it
+makes no trade line).
+
+HELD, NOT BUILT NOW, FOR THE STEP IN WHICH THE DECIDERS ARE OFFERED THE PIECES: the runner's options (step 2c: `--stacks`,
+`--order-rules none`, the header's time by part and memory); the measure on the kept half hour with the paper runner and
+`feed_counts` over the whole trade day for every layer (step 7); the paper runner over the whole trade day with the stacks
+(step 8). They stay in section 6's list of what is not built here, with what the reviewer said of the memory (N4).
+
+THE ORDER NOW: builder runs 1066 (done: the three layers), 1067 (the feed) and 1069 (the known-at entries of the 25 layers under
+`afterwards/`); then builder run 1068 (the stack trader, the trader over the feed alone, the compare); the reviewer's read of all
+of it and of the known-at entries on the real rows; the performance auditor; the three layers placed on the daily files; then
+THE FIRST PAPER RUN on his go.
