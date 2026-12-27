@@ -1,0 +1,849 @@
+stacks that are one change from a base, by base and class (a stack can be a change from more than one base):
+cls    (a)  (b)  (c)  (d)  (e)  (f)  (g)  (h)
+base                                         
+ALONE    1  101   22   45    4  869    0    0
+F15      9  203   22   45    4  812    1    8
+F16b2    9  203   22   45    4  792    1    0
+F16b3    9  203   22   45    4  792    1    0
+FIVE     9  203   22   45    3  824    0    0
+
+READ: on each trade day: trades | (i)m = reading (i) with the open mark [its change from the base] | cl = reading (i) over the closed trades [change] | (ii)m = reading (ii) with the mark
+========================================================================================================================================================================================================
+BASE F15 = F15, the flip stack | 02: tr 23 (i)m -66 cl -67 (ii)m -105 | 03: tr 12 (i)m +141 cl +23 (ii)m +125 | 17: tr 10 (i)m +97 cl +22 (ii)m +78
+  --- (a): 9 changes
+   (a) the starts                                                                                                                                                             
+        02: tr  23 (i)m  -66 [  +0] cl  -67 [  +0] (ii)m -105 | 03: tr  12 (i)m +141 [  +0] cl  +23 [  +0] (ii)m +125 | 17: tr  10 (i)m  +97 [  +0] cl  +22 [  +0] (ii)m  +78
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr  42 (i)m  -93 [ -27] cl  -93 [ -26] (ii)m -164 | 03: tr  16 (i)m +152 [ +11] cl  +35 [ +12] (ii)m +119 | 17: tr  14 (i)m  +56 [ -41] cl  -19 [ -41] (ii)m  +31
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr  37 (i)m  -79 [ -13] cl  -79 [ -12] (ii)m -137 | 03: tr  16 (i)m +153 [ +12] cl  +36 [ +13] (ii)m +122 | 17: tr   9 (i)m  +84 [ -13] cl  +10 [ -12] (ii)m  +62
+   (a) the starts                                               starts: ["higher, under the low"]                                                                             
+        02: tr  18 (i)m  -93 [ -27] cl  -93 [ -26] (ii)m -122 | 03: tr   6 (i)m +114 [ -27] cl   -2 [ -25] (ii)m +100 | 17: tr   7 (i)m  +35 [ -62] cl   -3 [ -25] (ii)m  +21
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr  20 (i)m  -79 [ -13] cl  -79 [ -12] (ii)m -111 | 03: tr   6 (i)m +125 [ -16] cl   +9 [ -14] (ii)m +111 | 17: tr   8 (i)m  +37 [ -60] cl   -1 [ -23] (ii)m  +21
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr  30 (i)m  -75 [  -9] cl  -75 [  -8] (ii)m -117 | 03: tr  14 (i)m +145 [  +4] cl  +29 [  +6] (ii)m +115 | 17: tr   8 (i)m  +88 [  -9] cl  +14 [  -8] (ii)m  +71
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"]              
+        02: tr  40 (i)m  -90 [ -24] cl  -90 [ -23] (ii)m -160 | 03: tr  15 (i)m +150 [  +9] cl  +33 [ +10] (ii)m +119 | 17: tr  10 (i)m  +80 [ -17] cl   +6 [ -16] (ii)m  +62
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr  28 (i)m  -64 [  +2] cl  -64 [  +3] (ii)m -111 | 03: tr  12 (i)m +146 [  +5] cl  +30 [  +7] (ii)m +125 | 17: tr   8 (i)m  +99 [  +2] cl  +26 [  +4] (ii)m  +83
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr  34 (i)m -100 [ -34] cl -101 [ -34] (ii)m -158 | 03: tr  15 (i)m +152 [ +11] cl  +34 [ +11] (ii)m +127 | 17: tr  11 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +74
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  12 (i)m  +47 [+113] cl  -23 [ +44] (ii)m  +25 | 03: tr   5 (i)m +106 [ -35] cl  -12 [ -35] (ii)m +100 | 17: tr   7 (i)m  +66 [ -31] cl   -9 [ -31] (ii)m  +54
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  12 (i)m  +47 [+113] cl  -23 [ +44] (ii)m  +26 | 03: tr   5 (i)m +106 [ -35] cl  -12 [ -35] (ii)m  +99 | 17: tr   8 (i)m  +65 [ -32] cl  -10 [ -32] (ii)m  +52
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  12 (i)m  +46 [+112] cl  -24 [ +43] (ii)m  +24 | 03: tr   5 (i)m +102 [ -39] cl  -16 [ -39] (ii)m  +96 | 17: tr   7 (i)m  +66 [ -31] cl   -9 [ -31] (ii)m  +54
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr   8 (i)m  +65 [+131] cl  -21 [ +46] (ii)m  +49 | 03: tr   4 (i)m +109 [ -32] cl   -9 [ -32] (ii)m +104 | 17: tr   6 (i)m  +62 [ -35] cl  -13 [ -35] (ii)m  +52
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr  47 (i)m   -6 [ +60] cl   -6 [ +61] (ii)m  -80 | 03: tr  33 (i)m  +81 [ -60] cl  +39 [ +16] (ii)m  +36 | 17: tr  52 (i)m  +12 [ -85] cl  +12 [ -10] (ii)m  -66
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr  49 (i)m   -3 [ +63] cl   -3 [ +64] (ii)m  -81 | 03: tr  63 (i)m +105 [ -36] cl +105 [ +82] (ii)m  +12 | 17: tr  54 (i)m  +68 [ -29] cl  +68 [ +46] (ii)m  -19
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr  45 (i)m  -29 [ +37] cl  -29 [ +38] (ii)m  -98 | 03: tr  56 (i)m  +65 [ -76] cl  +65 [ +42] (ii)m  -17 | 17: tr  49 (i)m  +56 [ -41] cl  +56 [ +34] (ii)m  -21
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr  49 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -75 | 03: tr  65 (i)m  +14 [-127] cl  +14 [  -9] (ii)m  -81 | 17: tr  54 (i)m  +66 [ -31] cl  +66 [ +44] (ii)m  -21
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr  33 (i)m  -80 [ -14] cl  -81 [ -14] (ii)m -133 | 03: tr  12 (i)m +151 [ +10] cl  +33 [ +10] (ii)m +135 | 17: tr  12 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +81
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr  34 (i)m  -77 [ -11] cl  -78 [ -11] (ii)m -132 | 03: tr  12 (i)m +155 [ +14] cl  +37 [ +14] (ii)m +139 | 17: tr  12 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +81
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr  36 (i)m  -86 [ -20] cl  -86 [ -19] (ii)m -142 | 03: tr  11 (i)m +145 [  +4] cl  +27 [  +4] (ii)m +129 | 17: tr  12 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +83
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr  47 (i)m   -6 [ +60] cl   -6 [ +61] (ii)m  -80 | 03: tr  34 (i)m  +85 [ -56] cl  +43 [ +20] (ii)m  +39 | 17: tr  53 (i)m   +8 [ -89] cl   +8 [ -14] (ii)m  -75
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr  49 (i)m   -3 [ +63] cl   -3 [ +64] (ii)m  -81 | 03: tr  64 (i)m +120 [ -21] cl +120 [ +97] (ii)m  +26 | 17: tr  54 (i)m  +68 [ -29] cl  +68 [ +46] (ii)m  -19
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr  45 (i)m  -29 [ +37] cl  -29 [ +38] (ii)m  -98 | 03: tr  57 (i)m  +68 [ -73] cl  +68 [ +45] (ii)m  -15 | 17: tr  49 (i)m  +56 [ -41] cl  +56 [ +34] (ii)m  -21
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr  49 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -75 | 03: tr  65 (i)m  +14 [-127] cl  +14 [  -9] (ii)m  -81 | 17: tr  54 (i)m  +66 [ -31] cl  +66 [ +44] (ii)m  -21
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: the next big flip against the trade joined  way out: ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                             
+        02: tr  42 (i)m   +3 [ +69] cl   +2 [ +69] (ii)m  -64 | 03: tr  64 (i)m +104 [ -37] cl +104 [ +81] (ii)m  +10 | 17: tr  47 (i)m  +67 [ -30] cl  +67 [ +45] (ii)m  -10
+   (c) the way out: the print across the trade day's first prin way out: ["b3", "turning", "print across"]                                                                    
+        02: tr  42 (i)m   +6 [ +72] cl   +6 [ +73] (ii)m  -60 | 03: tr  26 (i)m  +70 [ -71] cl  -18 [ -41] (ii)m  +32 | 17: tr  27 (i)m   -1 [ -98] cl  -39 [ -61] (ii)m  -50
+   (c) the way out: the turning alone                           way out: ["turning"]                                                                                          
+        02: tr   3 (i)m  -73 [  -7] cl   -7 [ +60] (ii)m  -81 | 03: tr   7 (i)m +148 [  +7] cl  +58 [ +35] (ii)m +138 | 17: tr   4 (i)m +108 [ +11] cl  +52 [ +30] (ii)m  +96
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr  33 (i)m  -84 [ -18] cl  -87 [ -20] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr  32 (i)m  -80 [ -14] cl  -83 [ -16] (ii)m -131 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +89 [  -8] cl  +14 [  -8] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr  31 (i)m  -79 [ -13] cl  -82 [ -15] (ii)m -129 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  14 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr  32 (i)m  -84 [ -18] cl  -88 [ -21] (ii)m -136 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  14 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr  32 (i)m  -86 [ -20] cl  -88 [ -21] (ii)m -139 | 03: tr  17 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +143 | 17: tr  13 (i)m  +83 [ -14] cl   +8 [ -14] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr  31 (i)m  -83 [ -17] cl  -85 [ -18] (ii)m -135 | 03: tr  16 (i)m +169 [ +28] cl  +48 [ +25] (ii)m +146 | 17: tr  13 (i)m  +83 [ -14] cl   +8 [ -14] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr  32 (i)m  -88 [ -22] cl  -90 [ -23] (ii)m -142 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +144 | 17: tr  13 (i)m  +86 [ -11] cl  +11 [ -11] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr  31 (i)m  -86 [ -20] cl  -87 [ -20] (ii)m -141 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +144 | 17: tr  11 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +72
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr  35 (i)m -131 [ -65] cl -132 [ -65] (ii)m -191 | 03: tr  15 (i)m +155 [ +14] cl  +36 [ +13] (ii)m +133 | 17: tr  10 (i)m  +97 [  +0] cl  +22 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr  30 (i)m  -82 [ -16] cl  -86 [ -19] (ii)m -132 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr  29 (i)m  -77 [ -11] cl  -81 [ -14] (ii)m -125 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr  32 (i)m  -77 [ -11] cl  -79 [ -12] (ii)m -129 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr  32 (i)m  -77 [ -11] cl  -79 [ -12] (ii)m -129 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +67
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr  32 (i)m  -77 [ -11] cl  -79 [ -12] (ii)m -131 | 03: tr  17 (i)m +164 [ +23] cl  +43 [ +20] (ii)m +140 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +67
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr  29 (i)m  -66 [  +0] cl  -68 [  -1] (ii)m -116 | 03: tr  17 (i)m +163 [ +22] cl  +44 [ +21] (ii)m +139 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr  27 (i)m  -55 [ +11] cl  -57 [ +10] (ii)m -102 | 03: tr  17 (i)m +160 [ +19] cl  +41 [ +18] (ii)m +137 | 17: tr  13 (i)m  +87 [ -10] cl  +12 [ -10] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr  28 (i)m  -72 [  -6] cl  -74 [  -7] (ii)m -120 | 03: tr  14 (i)m +150 [  +9] cl  +31 [  +8] (ii)m +131 | 17: tr  13 (i)m  +78 [ -19] cl  +11 [ -11] (ii)m  +51
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr  28 (i)m  -73 [  -7] cl  -74 [  -7] (ii)m -120 | 03: tr  12 (i)m +141 [  +0] cl  +22 [  -1] (ii)m +124 | 17: tr  10 (i)m  +88 [  -9] cl  +21 [  -1] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr  31 (i)m  -85 [ -19] cl  -88 [ -21] (ii)m -136 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr  31 (i)m  -86 [ -20] cl  -90 [ -23] (ii)m -138 | 03: tr  16 (i)m +166 [ +25] cl  +45 [ +22] (ii)m +144 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr  31 (i)m  -86 [ -20] cl  -90 [ -23] (ii)m -138 | 03: tr  16 (i)m +166 [ +25] cl  +45 [ +22] (ii)m +144 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr  29 (i)m  -68 [  -2] cl  -72 [  -5] (ii)m -115 | 03: tr  17 (i)m +162 [ +21] cl  +44 [ +21] (ii)m +138 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr  38 (i)m  -90 [ -24] cl  -94 [ -27] (ii)m -154 | 03: tr  17 (i)m +162 [ +21] cl  +44 [ +21] (ii)m +138 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr  38 (i)m  -90 [ -24] cl  -94 [ -27] (ii)m -154 | 03: tr  17 (i)m +162 [ +21] cl  +44 [ +21] (ii)m +138 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr  31 (i)m  -58 [  +8] cl  -62 [  +5] (ii)m -111 | 03: tr  19 (i)m +159 [ +18] cl  +41 [ +18] (ii)m +131 | 17: tr  12 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr  33 (i)m  -65 [  +1] cl  -66 [  +1] (ii)m -121 | 03: tr  17 (i)m +153 [ +12] cl  +35 [ +12] (ii)m +129 | 17: tr  11 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr  25 (i)m  -48 [ +18] cl  -49 [ +18] (ii)m  -90 | 03: tr  14 (i)m +131 [ -10] cl  +13 [ -10] (ii)m +112 | 17: tr  10 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr  31 (i)m  -88 [ -22] cl  -91 [ -24] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr  31 (i)m  -83 [ -17] cl  -86 [ -19] (ii)m -133 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +90 [  -7] cl  +15 [  -7] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr  30 (i)m  -81 [ -15] cl  -85 [ -18] (ii)m -130 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +90 [  -7] cl  +15 [  -7] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr  30 (i)m  -81 [ -15] cl  -85 [ -18] (ii)m -130 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +90 [  -7] cl  +15 [  -7] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr  30 (i)m  -73 [  -7] cl  -77 [ -10] (ii)m -124 | 03: tr  16 (i)m +159 [ +18] cl  +40 [ +17] (ii)m +136 | 17: tr  14 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +65
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr  31 (i)m  -78 [ -12] cl  -79 [ -12] (ii)m -132 | 03: tr  16 (i)m +159 [ +18] cl  +40 [ +17] (ii)m +136 | 17: tr  13 (i)m  +84 [ -13] cl   +9 [ -13] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr  27 (i)m  -59 [  +7] cl  -60 [  +7] (ii)m -106 | 03: tr  16 (i)m +159 [ +18] cl  +40 [ +17] (ii)m +136 | 17: tr  13 (i)m  +83 [ -14] cl   +8 [ -14] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr  33 (i)m  -78 [ -12] cl  -79 [ -12] (ii)m -135 | 03: tr  15 (i)m +160 [ +19] cl  +41 [ +18] (ii)m +141 | 17: tr  11 (i)m  +92 [  -5] cl  +17 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr  25 (i)m  -78 [ -12] cl  -79 [ -12] (ii)m -121 | 03: tr  14 (i)m +166 [ +25] cl  +48 [ +25] (ii)m +148 | 17: tr  11 (i)m  +92 [  -5] cl  +17 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr  31 (i)m  -88 [ -22] cl  -91 [ -24] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr  32 (i)m  -82 [ -16] cl  -85 [ -18] (ii)m -136 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr  32 (i)m  -83 [ -17] cl  -87 [ -20] (ii)m -135 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr  32 (i)m  -78 [ -12] cl  -82 [ -15] (ii)m -131 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr  31 (i)m  -79 [ -13] cl  -83 [ -16] (ii)m -130 | 03: tr  16 (i)m +169 [ +28] cl  +48 [ +25] (ii)m +146 | 17: tr  15 (i)m  +89 [  -8] cl  +14 [  -8] (ii)m  +61
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr  30 (i)m  -72 [  -6] cl  -73 [  -6] (ii)m -124 | 03: tr  16 (i)m +166 [ +25] cl  +47 [ +24] (ii)m +142 | 17: tr  13 (i)m  +87 [ -10] cl  +12 [ -10] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr  36 (i)m  -93 [ -27] cl  -94 [ -27] (ii)m -155 | 03: tr  15 (i)m +153 [ +12] cl  +34 [ +11] (ii)m +131 | 17: tr  13 (i)m  +86 [ -11] cl  +11 [ -11] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr  34 (i)m -104 [ -38] cl -105 [ -38] (ii)m -165 | 03: tr  15 (i)m +161 [ +20] cl  +43 [ +20] (ii)m +141 | 17: tr  12 (i)m  +88 [  -9] cl  +13 [  -9] (ii)m  +65
+   (d) the big push: none                                       layers: []                                                                                                    
+        02: tr  31 (i)m  -88 [ -22] cl  -91 [ -24] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+  --- (e): 4 changes
+   (e) one of his other layers added                            layers: [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]]                                           
+        02: tr  23 (i)m  -66 [  +0] cl  -67 [  +0] (ii)m -105 | 03: tr  12 (i)m +141 [  +0] cl  +23 [  +0] (ii)m +125 | 17: tr  10 (i)m  +97 [  +0] cl  +22 [  +0] (ii)m  +78
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]]                     
+        02: tr  16 (i)m  -28 [ +38] cl  -28 [ +39] (ii)m  -57 | 03: tr   9 (i)m  +55 [ -86] cl   -5 [ -28] (ii)m  +44 | 17: tr  13 (i)m  +48 [ -49] cl  +10 [ -12] (ii)m  +24
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"], ["push", "line60", "the_mean_of_the_four", 9]]              
+        02: tr  21 (i)m  -73 [  -7] cl  -74 [  -7] (ii)m -106 | 03: tr   7 (i)m +132 [  -9] cl  +14 [  -9] (ii)m +123 | 17: tr   7 (i)m  +48 [ -49] cl  -27 [ -49] (ii)m  +37
+   (e) the count taken out                                      count: null; way out: ["b3"]                                                                                  
+        02: tr  11 (i)m  +54 [+120] cl  -32 [ +35] (ii)m  +33 | 03: tr  11 (i)m  +67 [ -74] cl  -35 [ -58] (ii)m  +48 | 17: tr   9 (i)m  +50 [ -47] cl  -25 [ -47] (ii)m  +34
+  --- (g): 1 changes
+   (g) the rule of the run 'prove'                              prove: true                                                                                                   
+        02: tr   4 (i)m  -10 [ +56] cl  -10 [ +57] (ii)m  -20 | 03: tr  10 (i)m  +74 [ -67] cl   +9 [ -14] (ii)m  +61 | 17: tr   8 (i)m  +12 [ -85] cl  +12 [ -10] (ii)m   -7
+  --- (h): 8 changes
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_1", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  21 (i)m  -93 [ -27] cl  -96 [ -29] (ii)m -133 | 03: tr  30 (i)m -119 [-260] cl -140 [-163] (ii)m -161 | 17: tr  21 (i)m  -64 [-161] cl  -94 [-116] (ii)m -104
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_2", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  41 (i)m  +21 [ +87] cl  -46 [ +21] (ii)m  -62 | 03: tr  41 (i)m  -95 [-236] cl -116 [-139] (ii)m -154 | 17: tr  19 (i)m  +51 [ -46] cl  -24 [ -46] (ii)m  +15
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_3", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  55 (i)m  -11 [ +55] cl  -78 [ -11] (ii)m -107 | 03: tr  62 (i)m +104 [ -37] cl +102 [ +79] (ii)m  +10 | 17: tr  20 (i)m  +44 [ -53] cl  -31 [ -53] (ii)m   +6
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_4", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  55 (i)m  -60 [  +6] cl  -61 [  +6] (ii)m -148 | 03: tr  65 (i)m  -11 [-152] cl   -8 [ -31] (ii)m -103 | 17: tr  13 (i)m  +76 [ -21] cl   +1 [ -21] (ii)m  +49
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_5", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  47 (i)m  +45 [+111] cl  +44 [+111] (ii)m  -28 | 03: tr  36 (i)m  -92 [-233] cl -113 [-136] (ii)m -144 | 17: tr  28 (i)m  +63 [ -34] cl   -3 [ -25] (ii)m  +17
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  42 (i)m  +69 [+135] cl  +55 [+122] (ii)m   +2 | 03: tr  60 (i)m  +97 [ -44] cl  +76 [ +53] (ii)m  +14 | 17: tr  16 (i)m  +75 [ -22] cl   +0 [ -22] (ii)m  +41
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_7", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  36 (i)m   -6 [ +60] cl  -52 [ +15] (ii)m  -62 | 03: tr  28 (i)m +164 [ +23] cl +154 [+131] (ii)m +123 | 17: tr  30 (i)m +113 [ +16] cl  +47 [ +25] (ii)m  +58
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  35 (i)m +100 [+166] cl  +94 [+161] (ii)m  +48 | 03: tr  15 (i)m +119 [ -22] cl  +26 [  +3] (ii)m  +95 | 17: tr  24 (i)m  +40 [ -57] cl   +2 [ -20] (ii)m   -3
+========================================================================================================================================================================================================
+BASE F16b3 = F16, the higher-low stack, bail 3 | 02: tr 26 (i)m -108 cl -112 (ii)m -149 | 03: tr 14 (i)m +157 cl +38 (ii)m +130 | 17: tr 11 (i)m +82 cl +8 (ii)m +64
+  --- (a): 9 changes
+   (a) the starts                                               starts: ["the flips of line60"]                                                                               
+        02: tr  31 (i)m  -88 [ +20] cl  -91 [ +21] (ii)m -139 | 03: tr  17 (i)m +162 [  +5] cl  +41 [  +3] (ii)m +139 | 17: tr  16 (i)m  +95 [ +13] cl  +20 [ +12] (ii)m  +63
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr  50 (i)m  -87 [ +21] cl  -92 [ +20] (ii)m -177 | 03: tr  27 (i)m +154 [  -3] cl  +34 [  -4] (ii)m +100 | 17: tr  21 (i)m  +81 [  -1] cl   +5 [  -3] (ii)m  +37
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr  45 (i)m  -72 [ +36] cl  -76 [ +36] (ii)m -149 | 03: tr  19 (i)m +163 [  +6] cl  +45 [  +7] (ii)m +128 | 17: tr  17 (i)m  +88 [  +6] cl  +16 [  +8] (ii)m  +54
+   (a) the starts                                                                                                                                                             
+        02: tr  26 (i)m -108 [  +0] cl -112 [  +0] (ii)m -149 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr  34 (i)m  -89 [ +19] cl  -93 [ +19] (ii)m -146 | 03: tr  18 (i)m +158 [  +1] cl  +39 [  +1] (ii)m +126 | 17: tr  12 (i)m  +85 [  +3] cl  +11 [  +3] (ii)m  +65
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr  43 (i)m  -78 [ +30] cl  -83 [ +29] (ii)m -145 | 03: tr  19 (i)m +161 [  +4] cl  +43 [  +5] (ii)m +126 | 17: tr  17 (i)m  +86 [  +4] cl  +14 [  +6] (ii)m  +55
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"]              
+        02: tr  46 (i)m  -82 [ +26] cl  -87 [ +25] (ii)m -160 | 03: tr  22 (i)m +165 [  +8] cl  +45 [  +7] (ii)m +116 | 17: tr  20 (i)m  +84 [  +2] cl   +8 [  +0] (ii)m  +42
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr  37 (i)m  -90 [ +18] cl  -92 [ +20] (ii)m -145 | 03: tr  20 (i)m +161 [  +4] cl  +40 [  +2] (ii)m +126 | 17: tr  15 (i)m  +91 [  +9] cl  +19 [ +11] (ii)m  +62
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr  45 (i)m  -80 [ +28] cl  -85 [ +27] (ii)m -155 | 03: tr  21 (i)m +164 [  +7] cl  +44 [  +6] (ii)m +121 | 17: tr  20 (i)m  +84 [  +2] cl   +8 [  +0] (ii)m  +39
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  10 (i)m  +48 [+156] cl  -55 [ +57] (ii)m  +29 | 03: tr   7 (i)m  +93 [ -64] cl  -26 [ -64] (ii)m  +77 | 17: tr  10 (i)m  +29 [ -53] cl  -45 [ -53] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr  10 (i)m  +36 [+144] cl  -67 [ +45] (ii)m  +16 | 03: tr   7 (i)m  +85 [ -72] cl  -34 [ -72] (ii)m  +69 | 17: tr   9 (i)m  +30 [ -52] cl  -44 [ -52] (ii)m  +15
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  10 (i)m  +49 [+157] cl  -54 [ +58] (ii)m  +30 | 03: tr   7 (i)m  +97 [ -60] cl  -22 [ -60] (ii)m  +81 | 17: tr  10 (i)m  +29 [ -53] cl  -45 [ -53] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  10 (i)m  +53 [+161] cl  -50 [ +62] (ii)m  +34 | 03: tr  10 (i)m  +87 [ -70] cl  -29 [ -67] (ii)m  +66 | 17: tr   9 (i)m  +36 [ -46] cl  -38 [ -46] (ii)m  +21
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr 269 (i)m  +49 [+157] cl  +49 [+161] (ii)m -380 | 03: tr 333 (i)m +201 [ +44] cl +201 [+163] (ii)m -329 | 17: tr 294 (i)m +268 [+186] cl +268 [+260] (ii)m -225
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr 114 (i)m   -3 [+105] cl   -3 [+109] (ii)m -191 | 03: tr  54 (i)m +121 [ -36] cl  +75 [ +37] (ii)m  +26 | 17: tr  86 (i)m  +67 [ -15] cl  +59 [ +51] (ii)m  -83
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr 152 (i)m   +3 [+111] cl   +5 [+117] (ii)m -243 | 03: tr 162 (i)m +195 [ +38] cl +195 [+157] (ii)m  -66 | 17: tr 170 (i)m +202 [+120] cl +202 [+194] (ii)m  -86
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr 181 (i)m  -53 [ +55] cl  -53 [ +59] (ii)m -349 | 03: tr 186 (i)m +174 [ +17] cl +174 [+136] (ii)m -138 | 17: tr 201 (i)m +158 [ +76] cl +158 [+150] (ii)m -187
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr 282 (i)m  +72 [+180] cl  +72 [+184] (ii)m -382 | 03: tr 344 (i)m +213 [ +56] cl +213 [+175] (ii)m -335 | 17: tr 315 (i)m +257 [+175] cl +257 [+249] (ii)m -270
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr 275 (i)m  +61 [+169] cl  +61 [+173] (ii)m -379 | 03: tr 342 (i)m +210 [ +53] cl +210 [+172] (ii)m -336 | 17: tr 307 (i)m +255 [+173] cl +255 [+247] (ii)m -260
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr  30 (i)m  -91 [ +17] cl  -94 [ +18] (ii)m -141 | 03: tr  15 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +133 | 17: tr  12 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +64
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr  32 (i)m  -95 [ +13] cl  -99 [ +13] (ii)m -148 | 03: tr  15 (i)m +165 [  +8] cl  +46 [  +8] (ii)m +137 | 17: tr  13 (i)m  +85 [  +3] cl  +11 [  +3] (ii)m  +60
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr  35 (i)m  -99 [  +9] cl -103 [  +9] (ii)m -155 | 03: tr  20 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +112 | 17: tr  14 (i)m  +84 [  +2] cl  +10 [  +2] (ii)m  +58
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr 269 (i)m  +49 [+157] cl  +49 [+161] (ii)m -380 | 03: tr 333 (i)m +208 [ +51] cl +208 [+170] (ii)m -322 | 17: tr 294 (i)m +243 [+161] cl +243 [+235] (ii)m -250
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr 114 (i)m   +1 [+109] cl   +1 [+113] (ii)m -187 | 03: tr  66 (i)m +153 [  -4] cl +107 [ +69] (ii)m  +36 | 17: tr  75 (i)m +110 [ +28] cl +102 [ +94] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr 153 (i)m  +13 [+121] cl  +15 [+127] (ii)m -233 | 03: tr 166 (i)m +203 [ +46] cl +203 [+165] (ii)m  -66 | 17: tr 172 (i)m +193 [+111] cl +193 [+185] (ii)m  -98
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr 182 (i)m  -44 [ +64] cl  -44 [ +68] (ii)m -341 | 03: tr 192 (i)m +169 [ +12] cl +169 [+131] (ii)m -154 | 17: tr 203 (i)m +151 [ +69] cl +151 [+143] (ii)m -197
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr 282 (i)m  +72 [+180] cl  +72 [+184] (ii)m -382 | 03: tr 344 (i)m +220 [ +63] cl +220 [+182] (ii)m -328 | 17: tr 317 (i)m +240 [+158] cl +240 [+232] (ii)m -290
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr 275 (i)m  +61 [+169] cl  +61 [+173] (ii)m -379 | 03: tr 342 (i)m +217 [ +60] cl +217 [+179] (ii)m -329 | 17: tr 307 (i)m +230 [+148] cl +230 [+222] (ii)m -285
+   (c) the way out: the next big flip against the trade joined  way out: ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                             
+        02: tr 111 (i)m   -8 [+100] cl   -6 [+106] (ii)m -179 | 03: tr 108 (i)m +215 [ +58] cl +215 [+177] (ii)m  +31 | 17: tr 114 (i)m +155 [ +73] cl +147 [+139] (ii)m  -28
+   (c) the way out: the print across the trade day's first prin way out: ["b3", "turning", "print across"]                                                                    
+        02: tr 314 (i)m  +68 [+176] cl  +68 [+180] (ii)m -413 | 03: tr 103 (i)m +128 [ -29] cl  +31 [  -7] (ii)m  -78 | 17: tr  87 (i)m  +84 [  +2] cl  +22 [ +14] (ii)m  -85
+   (c) the way out: the turning alone                           way out: ["turning"]                                                                                          
+        02: tr   3 (i)m  -90 [ +18] cl  -19 [ +93] (ii)m  -94 | 03: tr   9 (i)m +153 [  -4] cl  +68 [ +30] (ii)m +137 | 17: tr   4 (i)m  +86 [  +4] cl  +26 [ +18] (ii)m  +78
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 9]]                                                       
+        02: tr  18 (i)m  -93 [ +15] cl  -93 [ +19] (ii)m -122 | 03: tr   6 (i)m +114 [ -43] cl   -2 [ -40] (ii)m +100 | 17: tr   7 (i)m  +35 [ -47] cl   -3 [ -11] (ii)m  +21
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr  25 (i)m -103 [  +5] cl -107 [  +5] (ii)m -142 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr  25 (i)m -103 [  +5] cl -107 [  +5] (ii)m -144 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr  26 (i)m -110 [  -2] cl -114 [  -2] (ii)m -152 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr  26 (i)m  -89 [ +19] cl  -89 [ +23] (ii)m -137 | 03: tr  14 (i)m +152 [  -5] cl  +33 [  -5] (ii)m +126 | 17: tr   9 (i)m  +87 [  +5] cl  +13 [  +5] (ii)m  +69
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr  24 (i)m  -76 [ +32] cl  -76 [ +36] (ii)m -123 | 03: tr  14 (i)m +154 [  -3] cl  +35 [  -3] (ii)m +128 | 17: tr   7 (i)m  +89 [  +7] cl  +15 [  +7] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr  23 (i)m  -79 [ +29] cl  -79 [ +33] (ii)m -122 | 03: tr  12 (i)m +124 [ -33] cl   +5 [ -33] (ii)m +100 | 17: tr   7 (i)m  +89 [  +7] cl  +15 [  +7] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr  21 (i)m  -94 [ +14] cl  -94 [ +18] (ii)m -135 | 03: tr  10 (i)m +116 [ -41] cl   -3 [ -41] (ii)m  +95 | 17: tr   6 (i)m  +84 [  +2] cl  +10 [  +2] (ii)m  +69
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr  20 (i)m -104 [  +4] cl -104 [  +8] (ii)m -140 | 03: tr  10 (i)m +116 [ -41] cl   -3 [ -41] (ii)m  +95 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr  25 (i)m -130 [ -22] cl -130 [ -18] (ii)m -170 | 03: tr   7 (i)m +114 [ -43] cl   -5 [ -43] (ii)m  +98 | 17: tr   8 (i)m  +26 [ -56] cl  -12 [ -20] (ii)m  +10
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr  26 (i)m -108 [  +0] cl -110 [  +2] (ii)m -150 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr  26 (i)m -104 [  +4] cl -106 [  +6] (ii)m -149 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr  27 (i)m  -95 [ +13] cl  -95 [ +17] (ii)m -143 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr  27 (i)m  -95 [ +13] cl  -95 [ +17] (ii)m -143 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr  25 (i)m  -96 [ +12] cl  -96 [ +16] (ii)m -141 | 03: tr  13 (i)m +134 [ -23] cl  +15 [ -23] (ii)m +108 | 17: tr   7 (i)m  +93 [ +11] cl  +19 [ +11] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr  26 (i)m  -86 [ +22] cl  -89 [ +23] (ii)m -135 | 03: tr  12 (i)m +132 [ -25] cl  +13 [ -25] (ii)m +108 | 17: tr   7 (i)m  +93 [ +11] cl  +19 [ +11] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr  22 (i)m  -66 [ +42] cl  -69 [ +43] (ii)m -106 | 03: tr  12 (i)m +132 [ -25] cl  +13 [ -25] (ii)m +108 | 17: tr   6 (i)m  +90 [  +8] cl  +16 [  +8] (ii)m  +76
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr  22 (i)m -113 [  -5] cl -113 [  -1] (ii)m -151 | 03: tr  11 (i)m +132 [ -25] cl  +13 [ -25] (ii)m +108 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr  24 (i)m -123 [ -15] cl -123 [ -11] (ii)m -163 | 03: tr   6 (i)m +117 [ -40] cl   -2 [ -40] (ii)m +103 | 17: tr   5 (i)m  +56 [ -26] cl  -11 [ -19] (ii)m  +45
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr  26 (i)m -104 [  +4] cl -108 [  +4] (ii)m -146 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr  28 (i)m  -97 [ +11] cl  -99 [ +13] (ii)m -145 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr  28 (i)m  -97 [ +11] cl  -99 [ +13] (ii)m -145 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +77 [  -5] cl   +3 [  -5] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr  27 (i)m  -92 [ +16] cl  -94 [ +18] (ii)m -141 | 03: tr  14 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +123 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr  29 (i)m -116 [  -8] cl -116 [  -4] (ii)m -168 | 03: tr  14 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +123 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr  29 (i)m -116 [  -8] cl -116 [  -4] (ii)m -168 | 03: tr  14 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +123 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr  23 (i)m  -80 [ +28] cl  -80 [ +32] (ii)m -117 | 03: tr  10 (i)m +112 [ -45] cl   -4 [ -42] (ii)m  +91 | 17: tr   6 (i)m +105 [ +23] cl  +31 [ +23] (ii)m  +90
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr  20 (i)m  -49 [ +59] cl  -52 [ +60] (ii)m  -83 | 03: tr   9 (i)m +118 [ -39] cl   +2 [ -36] (ii)m  +98 | 17: tr  10 (i)m  +43 [ -39] cl   +7 [  -1] (ii)m  +22
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr  15 (i)m  -48 [ +60] cl  -51 [ +61] (ii)m  -73 | 03: tr   7 (i)m +125 [ -32] cl   +9 [ -29] (ii)m +108 | 17: tr   7 (i)m  +31 [ -51] cl   -1 [  -9] (ii)m  +16
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr  26 (i)m -108 [  +0] cl -112 [  +0] (ii)m -149 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr  23 (i)m  -86 [ +22] cl  -90 [ +22] (ii)m -132 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr  23 (i)m  -96 [ +12] cl  -96 [ +16] (ii)m -142 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr  23 (i)m  -96 [ +12] cl  -96 [ +16] (ii)m -142 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr  23 (i)m  -80 [ +28] cl  -80 [ +32] (ii)m -126 | 03: tr  11 (i)m +125 [ -32] cl   +6 [ -32] (ii)m +103 | 17: tr   7 (i)m +101 [ +19] cl  +27 [ +19] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr  28 (i)m -101 [  +7] cl -104 [  +8] (ii)m -154 | 03: tr  11 (i)m +125 [ -32] cl   +6 [ -32] (ii)m +103 | 17: tr   6 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr  23 (i)m  -92 [ +16] cl  -95 [ +17] (ii)m -130 | 03: tr  11 (i)m +125 [ -32] cl   +6 [ -32] (ii)m +103 | 17: tr   6 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr  24 (i)m  -95 [ +13] cl  -98 [ +14] (ii)m -135 | 03: tr  10 (i)m +133 [ -24] cl  +14 [ -24] (ii)m +112 | 17: tr   4 (i)m  +92 [ +10] cl  +18 [ +10] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr  18 (i)m  -88 [ +20] cl  -91 [ +21] (ii)m -120 | 03: tr  10 (i)m +130 [ -27] cl  +14 [ -24] (ii)m +109 | 17: tr   8 (i)m  +26 [ -56] cl  -12 [ -20] (ii)m  +11
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr  26 (i)m -108 [  +0] cl -112 [  +0] (ii)m -149 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr  26 (i)m -106 [  +2] cl -110 [  +2] (ii)m -149 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr  25 (i)m  -90 [ +18] cl  -90 [ +22] (ii)m -134 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr  23 (i)m  -76 [ +32] cl  -76 [ +36] (ii)m -124 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   8 (i)m  +90 [  +8] cl  +16 [  +8] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr  27 (i)m  -93 [ +15] cl  -93 [ +19] (ii)m -146 | 03: tr  13 (i)m +135 [ -22] cl  +16 [ -22] (ii)m +109 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr  27 (i)m -103 [  +5] cl -106 [  +6] (ii)m -155 | 03: tr  12 (i)m +133 [ -24] cl  +14 [ -24] (ii)m +109 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr  25 (i)m -107 [  +1] cl -110 [  +2] (ii)m -148 | 03: tr  11 (i)m +122 [ -35] cl   +3 [ -35] (ii)m +100 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr  23 (i)m -111 [  -3] cl -114 [  -2] (ii)m -148 | 03: tr  10 (i)m +122 [ -35] cl   +6 [ -32] (ii)m +102 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+  --- (e): 4 changes
+   (e) one of his other layers added                            layers: [["dipole"]]                                                                                          
+        02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  10 (i)m  +82 [  +0] cl  +13 [  +5] (ii)m  +65
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"]]                                                                    
+        02: tr  25 (i)m -115 [  -7] cl -119 [  -7] (ii)m -153 | 03: tr  15 (i)m +145 [ -12] cl  +26 [ -12] (ii)m +115 | 17: tr  10 (i)m  +77 [  -5] cl  +10 [  +2] (ii)m  +60
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"]]                                                             
+        02: tr  22 (i)m  -69 [ +39] cl  -69 [ +43] (ii)m -113 | 03: tr  12 (i)m +166 [  +9] cl  +47 [  +9] (ii)m +146 | 17: tr   8 (i)m  +80 [  -2] cl   +6 [  -2] (ii)m  +66
+   (e) the count taken out                                      count: null; way out: ["b3"]                                                                                  
+        02: tr   1 (i)m +113 [+221] cl   +0 [+112] (ii)m +108 | 03: tr   6 (i)m  +54 [-103] cl  -36 [ -74] (ii)m  +43 | 17: tr  17 (i)m  -57 [-139] cl -119 [-127] (ii)m  -87
+  --- (g): 1 changes
+   (g) the rule of the run 'prove'                              prove: true                                                                                                   
+        02: tr   4 (i)m  -41 [ +67] cl  -41 [ +71] (ii)m  -46 | 03: tr  14 (i)m  +99 [ -58] cl  +24 [ -14] (ii)m  +72 | 17: tr  10 (i)m  +34 [ -48] cl  -17 [ -25] (ii)m  +17
+========================================================================================================================================================================================================
+BASE F16b2 = F16, the higher-low stack, bail 2 | 02: tr 30 (i)m -91 cl -94 (ii)m -141 | 03: tr 15 (i)m +161 cl +42 (ii)m +133 | 17: tr 12 (i)m +88 cl +14 (ii)m +64
+  --- (a): 9 changes
+   (a) the starts                                               starts: ["the flips of line60"]                                                                               
+        02: tr  46 (i)m  -86 [  +5] cl  -88 [  +6] (ii)m -159 | 03: tr  22 (i)m +168 [  +7] cl  +47 [  +5] (ii)m +137 | 17: tr  24 (i)m  +93 [  +5] cl  +18 [  +4] (ii)m  +49
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr 112 (i)m  -92 [  -1] cl  -96 [  -2] (ii)m -305 | 03: tr  47 (i)m +155 [  -6] cl  +33 [  -9] (ii)m  +44 | 17: tr  44 (i)m  +80 [  -8] cl   +4 [ -10] (ii)m  -12
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr  84 (i)m  -64 [ +27] cl  -68 [ +26] (ii)m -204 | 03: tr  31 (i)m +172 [ +11] cl  +50 [  +8] (ii)m +109 | 17: tr  28 (i)m  +95 [  +7] cl  +19 [  +5] (ii)m  +39
+   (a) the starts                                                                                                                                                             
+        02: tr  30 (i)m  -91 [  +0] cl  -94 [  +0] (ii)m -141 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr  44 (i)m  -64 [ +27] cl  -66 [ +28] (ii)m -142 | 03: tr  30 (i)m +133 [ -28] cl  +17 [ -25] (ii)m  +76 | 17: tr  18 (i)m  +80 [  -8] cl  +11 [  -3] (ii)m  +45
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr  79 (i)m  -62 [ +29] cl  -66 [ +28] (ii)m -192 | 03: tr  31 (i)m +170 [  +9] cl  +48 [  +6] (ii)m +107 | 17: tr  28 (i)m  +93 [  +5] cl  +17 [  +3] (ii)m  +40
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"]              
+        02: tr  99 (i)m  -85 [  +6] cl  -89 [  +5] (ii)m -266 | 03: tr  39 (i)m +166 [  +5] cl  +44 [  +2] (ii)m  +68 | 17: tr  40 (i)m  +83 [  -5] cl   +7 [  -7] (ii)m   +1
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr  58 (i)m  -80 [ +11] cl  -84 [ +10] (ii)m -166 | 03: tr  33 (i)m +159 [  -2] cl  +39 [  -3] (ii)m +101 | 17: tr  26 (i)m  +87 [  -1] cl  +13 [  -1] (ii)m  +40
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr  97 (i)m  -83 [  +8] cl  -87 [  +7] (ii)m -258 | 03: tr  37 (i)m +164 [  +3] cl  +42 [  +0] (ii)m  +76 | 17: tr  39 (i)m  +83 [  -5] cl   +7 [  -7] (ii)m   +0
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  10 (i)m  +48 [+139] cl  -55 [ +39] (ii)m  +29 | 03: tr   7 (i)m  +93 [ -68] cl  -26 [ -68] (ii)m  +77 | 17: tr  10 (i)m  +29 [ -59] cl  -45 [ -59] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr  10 (i)m  +36 [+127] cl  -67 [ +27] (ii)m  +16 | 03: tr   7 (i)m  +85 [ -76] cl  -34 [ -76] (ii)m  +69 | 17: tr   9 (i)m  +30 [ -58] cl  -44 [ -58] (ii)m  +15
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  10 (i)m  +49 [+140] cl  -54 [ +40] (ii)m  +30 | 03: tr   7 (i)m  +97 [ -64] cl  -22 [ -64] (ii)m  +81 | 17: tr  10 (i)m  +29 [ -59] cl  -45 [ -59] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  10 (i)m  +53 [+144] cl  -50 [ +44] (ii)m  +34 | 03: tr  10 (i)m  +87 [ -74] cl  -29 [ -71] (ii)m  +66 | 17: tr   9 (i)m  +36 [ -52] cl  -38 [ -52] (ii)m  +21
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr 269 (i)m  +49 [+140] cl  +49 [+143] (ii)m -380 | 03: tr 333 (i)m +201 [ +40] cl +201 [+159] (ii)m -329 | 17: tr 294 (i)m +268 [+180] cl +268 [+254] (ii)m -225
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr 114 (i)m   -3 [ +88] cl   -3 [ +91] (ii)m -191 | 03: tr  54 (i)m +121 [ -40] cl  +75 [ +33] (ii)m  +26 | 17: tr  86 (i)m  +67 [ -21] cl  +59 [ +45] (ii)m  -83
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr 152 (i)m   +3 [ +94] cl   +5 [ +99] (ii)m -243 | 03: tr 162 (i)m +195 [ +34] cl +195 [+153] (ii)m  -66 | 17: tr 170 (i)m +202 [+114] cl +202 [+188] (ii)m  -86
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr 181 (i)m  -53 [ +38] cl  -53 [ +41] (ii)m -349 | 03: tr 186 (i)m +174 [ +13] cl +174 [+132] (ii)m -138 | 17: tr 201 (i)m +158 [ +70] cl +158 [+144] (ii)m -187
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr 282 (i)m  +72 [+163] cl  +72 [+166] (ii)m -382 | 03: tr 344 (i)m +213 [ +52] cl +213 [+171] (ii)m -335 | 17: tr 315 (i)m +257 [+169] cl +257 [+243] (ii)m -270
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr 275 (i)m  +61 [+152] cl  +61 [+155] (ii)m -379 | 03: tr 342 (i)m +210 [ +49] cl +210 [+168] (ii)m -336 | 17: tr 307 (i)m +255 [+167] cl +255 [+241] (ii)m -260
+   (c) the way out: the first of one of the ten and the turning way out: ["b3", "turning"]                                                                                    
+        02: tr  26 (i)m -108 [ -17] cl -112 [ -18] (ii)m -149 | 03: tr  14 (i)m +157 [  -4] cl  +38 [  -4] (ii)m +130 | 17: tr  11 (i)m  +82 [  -6] cl   +8 [  -6] (ii)m  +64
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr  32 (i)m  -95 [  -4] cl  -99 [  -5] (ii)m -148 | 03: tr  15 (i)m +165 [  +4] cl  +46 [  +4] (ii)m +137 | 17: tr  13 (i)m  +85 [  -3] cl  +11 [  -3] (ii)m  +60
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr  35 (i)m  -99 [  -8] cl -103 [  -9] (ii)m -155 | 03: tr  20 (i)m +150 [ -11] cl  +34 [  -8] (ii)m +112 | 17: tr  14 (i)m  +84 [  -4] cl  +10 [  -4] (ii)m  +58
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr 269 (i)m  +49 [+140] cl  +49 [+143] (ii)m -380 | 03: tr 333 (i)m +208 [ +47] cl +208 [+166] (ii)m -322 | 17: tr 294 (i)m +243 [+155] cl +243 [+229] (ii)m -250
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr 114 (i)m   +1 [ +92] cl   +1 [ +95] (ii)m -187 | 03: tr  66 (i)m +153 [  -8] cl +107 [ +65] (ii)m  +36 | 17: tr  75 (i)m +110 [ +22] cl +102 [ +88] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr 153 (i)m  +13 [+104] cl  +15 [+109] (ii)m -233 | 03: tr 166 (i)m +203 [ +42] cl +203 [+161] (ii)m  -66 | 17: tr 172 (i)m +193 [+105] cl +193 [+179] (ii)m  -98
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr 182 (i)m  -44 [ +47] cl  -44 [ +50] (ii)m -341 | 03: tr 192 (i)m +169 [  +8] cl +169 [+127] (ii)m -154 | 17: tr 203 (i)m +151 [ +63] cl +151 [+137] (ii)m -197
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr 282 (i)m  +72 [+163] cl  +72 [+166] (ii)m -382 | 03: tr 344 (i)m +220 [ +59] cl +220 [+178] (ii)m -328 | 17: tr 317 (i)m +240 [+152] cl +240 [+226] (ii)m -290
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr 275 (i)m  +61 [+152] cl  +61 [+155] (ii)m -379 | 03: tr 342 (i)m +217 [ +56] cl +217 [+175] (ii)m -329 | 17: tr 307 (i)m +230 [+142] cl +230 [+216] (ii)m -285
+   (c) the way out: the next big flip against the trade joined  way out: ["b2", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                             
+        02: tr 128 (i)m   +2 [ +93] cl   +4 [ +98] (ii)m -200 | 03: tr 129 (i)m +201 [ +40] cl +200 [+158] (ii)m  -16 | 17: tr 131 (i)m +163 [ +75] cl +155 [+141] (ii)m  -52
+   (c) the way out: the print across the trade day's first prin way out: ["b2", "turning", "print across"]                                                                    
+        02: tr 314 (i)m  +77 [+168] cl  +77 [+171] (ii)m -404 | 03: tr 103 (i)m +132 [ -29] cl  +35 [  -7] (ii)m  -74 | 17: tr  87 (i)m  +84 [  -4] cl  +22 [  +8] (ii)m  -85
+   (c) the way out: the turning alone                           way out: ["turning"]                                                                                          
+        02: tr   3 (i)m  -90 [  +1] cl  -19 [ +75] (ii)m  -94 | 03: tr   9 (i)m +153 [  -8] cl  +68 [ +26] (ii)m +137 | 17: tr   4 (i)m  +86 [  -2] cl  +26 [ +12] (ii)m  +78
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 9]]                                                       
+        02: tr  20 (i)m  -84 [  +7] cl  -84 [ +10] (ii)m -116 | 03: tr   6 (i)m +117 [ -44] cl   +1 [ -41] (ii)m +103 | 17: tr   8 (i)m  +41 [ -47] cl   +3 [ -11] (ii)m  +25
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr  29 (i)m  -89 [  +2] cl  -92 [  +2] (ii)m -137 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr  29 (i)m  -89 [  +2] cl  -92 [  +2] (ii)m -139 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr  30 (i)m  -94 [  -3] cl  -97 [  -3] (ii)m -145 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +82 [  -6] cl   +8 [  -6] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr  30 (i)m  -70 [ +21] cl  -73 [ +21] (ii)m -124 | 03: tr  14 (i)m +151 [ -10] cl  +32 [ -10] (ii)m +125 | 17: tr  11 (i)m  +85 [  -3] cl  +11 [  -3] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr  29 (i)m  -65 [ +26] cl  -68 [ +26] (ii)m -120 | 03: tr  14 (i)m +153 [  -8] cl  +34 [  -8] (ii)m +127 | 17: tr   8 (i)m  +92 [  +4] cl  +18 [  +4] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr  27 (i)m  -65 [ +26] cl  -68 [ +26] (ii)m -114 | 03: tr  12 (i)m +123 [ -38] cl   +4 [ -38] (ii)m  +99 | 17: tr   8 (i)m  +92 [  +4] cl  +18 [  +4] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr  24 (i)m  -72 [ +19] cl  -75 [ +19] (ii)m -117 | 03: tr  10 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +103 | 17: tr   7 (i)m  +87 [  -1] cl  +13 [  -1] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr  23 (i)m  -84 [  +7] cl  -87 [  +7] (ii)m -125 | 03: tr  10 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +103 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr  30 (i)m -114 [ -23] cl -117 [ -23] (ii)m -163 | 03: tr   7 (i)m +118 [ -43] cl   -1 [ -43] (ii)m +102 | 17: tr  10 (i)m  +28 [ -60] cl  -10 [ -24] (ii)m   +8
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr  30 (i)m  -88 [  +3] cl  -91 [  +3] (ii)m -140 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr  31 (i)m  -86 [  +5] cl  -89 [  +5] (ii)m -143 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr   9 (i)m  +98 [ +10] cl  +24 [ +10] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr  32 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -136 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr   9 (i)m  +98 [ +10] cl  +24 [ +10] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr  32 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -136 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr   9 (i)m  +98 [ +10] cl  +24 [ +10] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr  30 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -131 | 03: tr  13 (i)m +133 [ -28] cl  +14 [ -28] (ii)m +107 | 17: tr   9 (i)m  +97 [  +9] cl  +23 [  +9] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr  29 (i)m  -64 [ +27] cl  -67 [ +27] (ii)m -118 | 03: tr  12 (i)m +131 [ -30] cl  +12 [ -30] (ii)m +107 | 17: tr   9 (i)m  +97 [  +9] cl  +23 [  +9] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr  24 (i)m  -48 [ +43] cl  -51 [ +43] (ii)m  -91 | 03: tr  12 (i)m +131 [ -30] cl  +12 [ -30] (ii)m +107 | 17: tr   8 (i)m  +80 [  -8] cl   +6 [  -8] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr  24 (i)m  -99 [  -8] cl  -99 [  -5] (ii)m -140 | 03: tr  11 (i)m +138 [ -23] cl  +19 [ -23] (ii)m +114 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr  26 (i)m -106 [ -15] cl -106 [ -12] (ii)m -149 | 03: tr   6 (i)m +120 [ -41] cl   +1 [ -41] (ii)m +106 | 17: tr   6 (i)m  +50 [ -38] cl  -17 [ -31] (ii)m  +37
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr  30 (i)m  -87 [  +4] cl  -90 [  +4] (ii)m -138 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr  31 (i)m  -76 [ +15] cl  -79 [ +15] (ii)m -133 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr  31 (i)m  -76 [ +15] cl  -79 [ +15] (ii)m -133 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +83 [  -5] cl   +9 [  -5] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr  29 (i)m  -69 [ +22] cl  -72 [ +22] (ii)m -123 | 03: tr  14 (i)m +149 [ -12] cl  +33 [  -9] (ii)m +122 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr  31 (i)m  -83 [  +8] cl  -86 [  +8] (ii)m -139 | 03: tr  14 (i)m +149 [ -12] cl  +33 [  -9] (ii)m +122 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr  31 (i)m  -83 [  +8] cl  -86 [  +8] (ii)m -139 | 03: tr  14 (i)m +149 [ -12] cl  +33 [  -9] (ii)m +122 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr  24 (i)m  -48 [ +43] cl  -51 [ +43] (ii)m  -88 | 03: tr  10 (i)m +111 [ -50] cl   -5 [ -47] (ii)m  +90 | 17: tr   7 (i)m +106 [ +18] cl  +32 [ +18] (ii)m  +89
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr  21 (i)m  -29 [ +62] cl  -32 [ +62] (ii)m  -65 | 03: tr   9 (i)m +118 [ -43] cl   +2 [ -40] (ii)m  +98 | 17: tr  13 (i)m  +44 [ -44] cl   +6 [  -8] (ii)m  +19
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr  15 (i)m  -30 [ +61] cl  -33 [ +61] (ii)m  -55 | 03: tr   7 (i)m +123 [ -38] cl   +7 [ -35] (ii)m +106 | 17: tr   7 (i)m  +38 [ -50] cl   +6 [  -8] (ii)m  +23
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr  30 (i)m  -91 [  +0] cl  -94 [  +0] (ii)m -141 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr  27 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +95 [  +7] cl  +21 [  +7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr  27 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr  27 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr  26 (i)m  -57 [ +34] cl  -60 [ +34] (ii)m -107 | 03: tr  11 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +102 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr  31 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -135 | 03: tr  11 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +102 | 17: tr   7 (i)m  +96 [  +8] cl  +22 [  +8] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr  26 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -120 | 03: tr  11 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +102 | 17: tr   7 (i)m  +96 [  +8] cl  +22 [  +8] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr  27 (i)m  -80 [ +11] cl  -83 [ +11] (ii)m -125 | 03: tr  10 (i)m +129 [ -32] cl  +10 [ -32] (ii)m +108 | 17: tr   5 (i)m  +93 [  +5] cl  +19 [  +5] (ii)m  +80
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr  20 (i)m  -82 [  +9] cl  -85 [  +9] (ii)m -116 | 03: tr  10 (i)m +126 [ -35] cl  +10 [ -32] (ii)m +105 | 17: tr  10 (i)m  +29 [ -59] cl   -9 [ -23] (ii)m  +11
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr  30 (i)m  -91 [  +0] cl  -94 [  +0] (ii)m -141 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr  30 (i)m  -88 [  +3] cl  -91 [  +3] (ii)m -140 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +65
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr  29 (i)m  -74 [ +17] cl  -77 [ +17] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr  26 (i)m  -50 [ +41] cl  -53 [ +41] (ii)m -103 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  10 (i)m  +95 [  +7] cl  +21 [  +7] (ii)m  +72
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr  29 (i)m  -58 [ +33] cl  -61 [ +33] (ii)m -114 | 03: tr  13 (i)m +134 [ -27] cl  +15 [ -27] (ii)m +108 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr  30 (i)m  -84 [  +7] cl  -87 [  +7] (ii)m -141 | 03: tr  12 (i)m +132 [ -29] cl  +13 [ -29] (ii)m +108 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr  28 (i)m  -92 [  -1] cl  -95 [  -1] (ii)m -138 | 03: tr  11 (i)m +121 [ -40] cl   +2 [ -40] (ii)m  +99 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr  27 (i)m -102 [ -11] cl -105 [ -11] (ii)m -146 | 03: tr  10 (i)m +120 [ -41] cl   +4 [ -38] (ii)m +100 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+  --- (e): 4 changes
+   (e) one of his other layers added                            layers: [["dipole"]]                                                                                          
+        02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  11 (i)m  +89 [  +1] cl  +20 [  +6] (ii)m  +66
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"]]                                                                    
+        02: tr  26 (i)m  -80 [ +11] cl  -83 [ +11] (ii)m -120 | 03: tr  17 (i)m +145 [ -16] cl  +26 [ -16] (ii)m +112 | 17: tr  11 (i)m  +82 [  -6] cl  +15 [  +1] (ii)m  +59
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"]]                                                             
+        02: tr  24 (i)m  -49 [ +42] cl  -52 [ +42] (ii)m  -97 | 03: tr  13 (i)m +163 [  +2] cl  +44 [  +2] (ii)m +142 | 17: tr  10 (i)m  +76 [ -12] cl   +2 [ -12] (ii)m  +58
+   (e) the count taken out                                      count: null; way out: ["b2"]                                                                                  
+        02: tr   1 (i)m +113 [+204] cl   +0 [ +94] (ii)m +108 | 03: tr   8 (i)m  +66 [ -95] cl  -34 [ -76] (ii)m  +50 | 17: tr  17 (i)m  -28 [-116] cl  -90 [-104] (ii)m  -60
+  --- (g): 1 changes
+   (g) the rule of the run 'prove'                              prove: true                                                                                                   
+        02: tr   5 (i)m  -36 [ +55] cl  -36 [ +58] (ii)m  -42 | 03: tr  15 (i)m +108 [ -53] cl  +33 [  -9] (ii)m  +80 | 17: tr  10 (i)m  +38 [ -50] cl  -13 [ -27] (ii)m  +21
+========================================================================================================================================================================================================
+BASE FIVE = the five kinds with the count, held to its turning | 02: tr 3 (i)m -82 cl -16 (ii)m -90 | 03: tr 9 (i)m +165 cl +74 (ii)m +148 | 17: tr 4 (i)m +84 cl +27 (ii)m +78
+  --- (a): 9 changes
+   (a) the starts                                                                                                                                                             
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr   3 (i)m  -87 [  -5] cl  -17 [  -1] (ii)m  -93 | 03: tr   9 (i)m +154 [ -11] cl  +68 [  -6] (ii)m +139 | 17: tr   4 (i)m  +81 [  -3] cl  +24 [  -3] (ii)m  +74
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr   3 (i)m  -86 [  -4] cl  -17 [  -1] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +85 [  +1] cl  +27 [  +0] (ii)m  +75
+   (a) the starts                                               starts: ["higher, under the low"]                                                                             
+        02: tr   3 (i)m  -90 [  -8] cl  -19 [  -3] (ii)m  -94 | 03: tr   9 (i)m +153 [ -12] cl  +68 [  -6] (ii)m +137 | 17: tr   4 (i)m  +86 [  +2] cl  +26 [  -1] (ii)m  +78
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr   3 (i)m  -90 [  -8] cl  -19 [  -3] (ii)m  -94 | 03: tr   9 (i)m +153 [ -12] cl  +68 [  -6] (ii)m +137 | 17: tr   4 (i)m  +86 [  +2] cl  +26 [  -1] (ii)m  +78
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +163 [  -2] cl  +72 [  -2] (ii)m +146 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +76
+   (a) the starts                                               starts: ["the flips of line60"]                                                                               
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +164 [  -1] cl  +74 [  +0] (ii)m +152 | 17: tr   4 (i)m  +84 [  +0] cl  +28 [  +1] (ii)m  +75
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +75 [  +1] (ii)m +150 | 17: tr   4 (i)m  +84 [  +0] cl  +28 [  +1] (ii)m  +77
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +164 [  -1] cl  +74 [  +0] (ii)m +152 | 17: tr   4 (i)m  +84 [  +0] cl  +28 [  +1] (ii)m  +75
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  45 (i)m  +41 [+123] cl  -63 [ -47] (ii)m  -56 | 03: tr  19 (i)m  +96 [ -69] cl  -26 [-100] (ii)m  +48 | 17: tr  35 (i)m  +36 [ -48] cl  -40 [ -67] (ii)m  -32
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  59 (i)m  +27 [+109] cl  -76 [ -60] (ii)m  -79 | 03: tr  29 (i)m  +87 [ -78] cl  -34 [-108] (ii)m  +34 | 17: tr  32 (i)m  +40 [ -44] cl  -34 [ -61] (ii)m  -10
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  43 (i)m  +39 [+121] cl  -65 [ -49] (ii)m  -52 | 03: tr  16 (i)m  +96 [ -69] cl  -26 [-100] (ii)m  +54 | 17: tr  32 (i)m  +42 [ -42] cl  -34 [ -61] (ii)m  -19
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr  19 (i)m  +40 [+122] cl  -63 [ -47] (ii)m   +1 | 03: tr   9 (i)m  +86 [ -79] cl  -34 [-108] (ii)m  +67 | 17: tr  18 (i)m  +35 [ -49] cl  -41 [ -68] (ii)m   -3
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr 1643 (i)m  -27 [ +55] cl  -28 [ -12] (ii)m -2452 | 03: tr 1609 (i)m +228 [ +63] cl +227 [+153] (ii)m -2176 | 17: tr 1414 (i)m +230 [+146] cl +230 [+203] (ii)m -1975
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr  96 (i)m  -32 [ +50] cl  +32 [ +48] (ii)m -204 | 03: tr 311 (i)m +123 [ -42] cl +143 [ +69] (ii)m -331 | 17: tr 153 (i)m  +94 [ +10] cl +119 [ +92] (ii)m -158
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr 758 (i)m  -97 [ -15] cl  -98 [ -82] (ii)m -1317 | 03: tr 684 (i)m +125 [ -40] cl +124 [ +50] (ii)m -951 | 17: tr 818 (i)m +114 [ +30] cl +115 [ +88] (ii)m -1260
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr 1074 (i)m -414 [-332] cl -415 [-399] (ii)m -1888 | 03: tr 932 (i)m -133 [-298] cl -134 [-208] (ii)m -1444 | 17: tr 1051 (i)m -122 [-206] cl -122 [-149] (ii)m -1707
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr 2259 (i)m  -13 [ +69] cl  -14 [  +2] (ii)m -3456 | 03: tr 2207 (i)m +234 [ +69] cl +233 [+159] (ii)m -3118 | 17: tr 2156 (i)m +242 [+158] cl +242 [+215] (ii)m -3207
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr 2017 (i)m  -22 [ +60] cl  -23 [  -7] (ii)m -3039 | 03: tr 1994 (i)m +237 [ +72] cl +236 [+162] (ii)m -2762 | 17: tr 1860 (i)m +236 [+152] cl +236 [+209] (ii)m -2727
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr 103 (i)m  -82 [  +0] cl  -87 [ -71] (ii)m -272 | 03: tr  43 (i)m +165 [  +0] cl  +43 [ -31] (ii)m  +59 | 17: tr  41 (i)m  +84 [  +0] cl   +8 [ -19] (ii)m   +1
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr 161 (i)m -142 [ -60] cl -147 [-131] (ii)m -380 | 03: tr  63 (i)m +146 [ -19] cl  +25 [ -49] (ii)m  +22 | 17: tr  48 (i)m  +80 [  -4] cl   +6 [ -21] (ii)m   -6
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr  99 (i)m  -85 [  -3] cl  -89 [ -73] (ii)m -266 | 03: tr  39 (i)m +166 [  +1] cl  +44 [ -30] (ii)m  +68 | 17: tr  40 (i)m  +83 [  -1] cl   +7 [ -20] (ii)m   +1
+   (c) the way out: the first of one of the ten and the turning way out: ["b3", "turning"]                                                                                    
+        02: tr  46 (i)m  -82 [  +0] cl  -87 [ -71] (ii)m -160 | 03: tr  22 (i)m +165 [  +0] cl  +45 [ -29] (ii)m +116 | 17: tr  20 (i)m  +84 [  +0] cl   +8 [ -19] (ii)m  +42
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr 1651 (i)m  -20 [ +62] cl  -21 [  -5] (ii)m -2459 | 03: tr 1613 (i)m +235 [ +70] cl +234 [+160] (ii)m -2174 | 17: tr 1414 (i)m +208 [+124] cl +208 [+181] (ii)m -1997
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr  70 (i)m  -79 [  +3] cl  -14 [  +2] (ii)m -224 | 03: tr 356 (i)m +184 [ +19] cl +204 [+130] (ii)m -355 | 17: tr 151 (i)m  +86 [  +2] cl +111 [ +84] (ii)m -163
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr 762 (i)m  -82 [  +0] cl  -83 [ -67] (ii)m -1313 | 03: tr 706 (i)m +165 [  +0] cl +164 [ +90] (ii)m -956 | 17: tr 842 (i)m  +84 [  +0] cl  +85 [ +58] (ii)m -1337
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr 1074 (i)m -407 [-325] cl -408 [-392] (ii)m -1883 | 03: tr 964 (i)m -118 [-283] cl -119 [-193] (ii)m -1491 | 17: tr 1068 (i)m -145 [-229] cl -145 [-172] (ii)m -1762
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr 2259 (i)m  -13 [ +69] cl  -14 [  +2] (ii)m -3456 | 03: tr 2208 (i)m +244 [ +79] cl +243 [+169] (ii)m -3107 | 17: tr 2163 (i)m +219 [+135] cl +219 [+192] (ii)m -3247
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr 2025 (i)m  -15 [ +67] cl  -16 [  +0] (ii)m -3046 | 03: tr 1995 (i)m +244 [ +79] cl +243 [+169] (ii)m -2755 | 17: tr 1859 (i)m +214 [+130] cl +214 [+187] (ii)m -2748
+   (c) the way out: the next big flip against the trade joined  way out: ["turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                                   
+        02: tr  66 (i)m  -84 [  -2] cl  -72 [ -56] (ii)m -188 | 03: tr  76 (i)m +173 [  +8] cl +176 [+102] (ii)m  +53 | 17: tr  68 (i)m  +84 [  +0] cl  +88 [ +61] (ii)m  -23
+   (c) the way out: the print across the trade day's first prin way out: ["turning", "print across"]                                                                          
+        02: tr 6146 (i)m  +73 [+155] cl  +72 [ +88] (ii)m -8559 | 03: tr 1438 (i)m +125 [ -40] cl  +26 [ -48] (ii)m -2626 | 17: tr 1117 (i)m +102 [ +18] cl  +40 [ +13] (ii)m -2159
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr   3 (i)m  -77 [  +5] cl  -11 [  +5] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -85 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr   3 (i)m  -75 [  +7] cl   -9 [  +7] (ii)m  -82 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +76
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr   3 (i)m  -87 [  -5] cl  -21 [  -5] (ii)m  -96 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +89 [  +5] cl  +32 [  +5] (ii)m  +82
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr   3 (i)m  -83 [  -1] cl  -17 [  -1] (ii)m  -92 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   3 (i)m  +82 [  -2] cl  +21 [  -6] (ii)m  +76
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +79 [  -5] cl  +22 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +79 [  -5] cl  +22 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +79 [  -5] cl  +22 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr   3 (i)m  -75 [  +7] cl   -9 [  +7] (ii)m  -82 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr   3 (i)m  -87 [  -5] cl  -21 [  -5] (ii)m  -96 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -84 | 03: tr   7 (i)m +150 [ -15] cl  +59 [ -15] (ii)m +136 | 17: tr   3 (i)m  +78 [  -6] cl  +21 [  -6] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +81 [  -3] cl  +24 [  -3] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -89 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -84 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -84 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   8 (i)m +159 [  -6] cl  +70 [  -4] (ii)m +145 | 17: tr   3 (i)m  +69 [ -15] cl  +12 [ -15] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -86 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -86 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   9 (i)m +168 [  +3] cl  +77 [  +3] (ii)m +152 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +166 [  +1] cl  +77 [  +3] (ii)m +151 | 17: tr   3 (i)m  +69 [ -15] cl  +12 [ -15] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr   3 (i)m  -76 [  +6] cl  -10 [  +6] (ii)m  -85 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -85 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr   3 (i)m  -75 [  +7] cl   -9 [  +7] (ii)m  -82 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr   3 (i)m  -87 [  -5] cl  -21 [  -5] (ii)m  -93 | 03: tr   9 (i)m +168 [  +3] cl  +77 [  +3] (ii)m +152 | 17: tr   4 (i)m  +78 [  -6] cl  +21 [  -6] (ii)m  +72
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 9]]                                                       
+        02: tr   3 (i)m  -73 [  +9] cl   -7 [  +9] (ii)m  -81 | 03: tr   8 (i)m +161 [  -4] cl  +70 [  -4] (ii)m +146 | 17: tr   3 (i)m  +78 [  -6] cl  +21 [  -6] (ii)m  +73
+  --- (e): 3 changes
+   (e) one of his other layers added                            layers: [["dipole"]]                                                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +163 [  -2] cl  +75 [  +1] (ii)m +146 | 17: tr   4 (i)m  +85 [  +1] cl  +27 [  +0] (ii)m  +78
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"]]                                                                    
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +160 [  -5] cl  +72 [  -2] (ii)m +145 | 17: tr   4 (i)m  +90 [  +6] cl  +27 [  +0] (ii)m  +82
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"]]                                                             
+        02: tr   3 (i)m  -83 [  -1] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +158 [  -7] cl  +67 [  -7] (ii)m +141 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +78
+========================================================================================================================================================================================================
+BASE ALONE = the count alone, held | 02: tr 3 (i)m -80 cl -14 (ii)m -87 | 03: tr 8 (i)m +151 cl +61 (ii)m +140 | 17: tr 3 (i)m +78 cl +22 (ii)m +71
+  --- (a): 1 changes
+   (a) the starts                                                                                                                                                             
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   5 (i)m  -14 [-165] cl  -14 [ -75] (ii)m  -21 | 17: tr   2 (i)m   -2 [ -80] cl   -2 [ -24] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr   3 (i)m  -15 [ +65] cl  -15 [  -1] (ii)m  -22 | 03: tr   4 (i)m  -11 [-162] cl  -11 [ -72] (ii)m  -17 | 17: tr   2 (i)m   -2 [ -80] cl   -2 [ -24] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   5 (i)m  -14 [-165] cl  -14 [ -75] (ii)m  -21 | 17: tr   2 (i)m   -2 [ -80] cl   -2 [ -24] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr   3 (i)m  -24 [ +56] cl  -24 [ -10] (ii)m  -31 | 03: tr   4 (i)m  -19 [-170] cl  -19 [ -80] (ii)m  -25 | 17: tr   2 (i)m   -5 [ -83] cl   -5 [ -27] (ii)m  -10
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr   3 (i)m   -5 [ +75] cl   -5 [  +9] (ii)m  -12 | 03: tr   7 (i)m   +5 [-146] cl   +5 [ -56] (ii)m   -5 | 17: tr   3 (i)m  +17 [ -61] cl  +17 [  -5] (ii)m  +10
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr   3 (i)m   -4 [ +76] cl   -4 [ +10] (ii)m  -11 | 03: tr   7 (i)m   +0 [-151] cl   +0 [ -61] (ii)m  -10 | 17: tr   3 (i)m   +6 [ -72] cl   +6 [ -16] (ii)m   -1
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr   3 (i)m   -1 [ +79] cl   -1 [ +13] (ii)m   -8 | 03: tr   5 (i)m   +2 [-149] cl   +2 [ -59] (ii)m   -6 | 17: tr   3 (i)m   +7 [ -71] cl   +7 [ -15] (ii)m   +0
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   8 (i)m  +21 [-130] cl  +21 [ -40] (ii)m  +10 | 17: tr   3 (i)m  +12 [ -66] cl  +12 [ -10] (ii)m   +5
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr   3 (i)m  -15 [ +65] cl  -15 [  -1] (ii)m  -22 | 03: tr   6 (i)m  +11 [-140] cl  +11 [ -50] (ii)m   +2 | 17: tr   3 (i)m  +12 [ -66] cl  +12 [ -10] (ii)m   +5
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   8 (i)m  +21 [-130] cl  +21 [ -40] (ii)m  +10 | 17: tr   3 (i)m  +11 [ -67] cl  +11 [ -11] (ii)m   +4
+   (c) the way out: the first of one of the ten and the turning way out: ["b3", "turning"]                                                                                    
+        02: tr   3 (i)m  -24 [ +56] cl  -24 [ -10] (ii)m  -31 | 03: tr   8 (i)m  +13 [-138] cl  +13 [ -48] (ii)m   +2 | 17: tr   3 (i)m   +9 [ -69] cl   +9 [ -13] (ii)m   +2
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr   3 (i)m   -5 [ +75] cl   -5 [  +9] (ii)m  -12 | 03: tr   8 (i)m   +9 [-142] cl   +9 [ -52] (ii)m   -2 | 17: tr   3 (i)m  +12 [ -66] cl  +12 [ -10] (ii)m   +5
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr   3 (i)m   -4 [ +76] cl   -4 [ +10] (ii)m  -11 | 03: tr   8 (i)m  +15 [-136] cl  +15 [ -46] (ii)m   +4 | 17: tr   3 (i)m   +6 [ -72] cl   +6 [ -16] (ii)m   -1
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr   3 (i)m   -1 [ +79] cl   -1 [ +13] (ii)m   -8 | 03: tr   6 (i)m   +5 [-146] cl   +5 [ -56] (ii)m   -4 | 17: tr   3 (i)m   +7 [ -71] cl   +7 [ -15] (ii)m   +0
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the next big flip against the trade joined  way out: ["turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                                   
+        02: tr   3 (i)m   +2 [ +82] cl   +2 [ +16] (ii)m   -5 | 03: tr   8 (i)m  +36 [-115] cl  +36 [ -25] (ii)m  +25 | 17: tr   3 (i)m   -3 [ -81] cl   -3 [ -25] (ii)m  -10
+   (c) the way out: the print across the trade day's first prin way out: ["turning", "print across"]                                                                          
+        02: tr   3 (i)m   -1 [ +79] cl   -1 [ +13] (ii)m   -8 | 03: tr   8 (i)m   -2 [-153] cl   -2 [ -63] (ii)m  -13 | 17: tr   3 (i)m   -6 [ -84] cl   -6 [ -28] (ii)m  -13
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 1]]                                                      
+        02: tr   2 (i)m  -69 [ +11] cl   -3 [ +11] (ii)m  -73 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 2]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 3]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 4]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 5]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 6]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 7]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 8]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 9]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   2 (i)m  +22 [ -56] cl  +22 [  +0] (ii)m  +17
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 1]]                                                   
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 2]]                                                   
+        02: tr   2 (i)m  -77 [  +3] cl  -11 [  +3] (ii)m  -83 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 3]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 4]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 5]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 6]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 7]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 8]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 9]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   6 (i)m +137 [ -14] cl  +47 [ -14] (ii)m +128 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 1]]                                                 
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 2]]                                                 
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 3]]                                                 
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 4]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 5]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 6]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 7]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 8]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 9]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   6 (i)m  +58 [ -93] cl  +58 [  -3] (ii)m  +49 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 1]]                                           
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 2]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 3]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 4]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 5]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 6]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 7]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 8]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 9]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   6 (i)m  +58 [ -93] cl  +58 [  -3] (ii)m  +49 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 1]]                                        
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 2]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 3]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 4]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 5]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 6]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 7]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 8]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 9]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+  --- (e): 4 changes
+   (e) a layer taken out                                        layers: []                                                                                                    
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   9 (i)m +164 [ +13] cl  +74 [ +13] (ii)m +152 | 17: tr   4 (i)m  +84 [  +6] cl  +28 [  +6] (ii)m  +75
+   (e) one of his other layers added                            layers: [["came over"], ["dipole"]]                                                                           
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"], ["came over"]]                                                     
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   4 (i)m  +46 [-105] cl  +46 [ -15] (ii)m  +41 | 17: tr   2 (i)m  +22 [ -56] cl  +22 [  +0] (ii)m  +17
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"], ["came over"]]                                              
+        02: tr   2 (i)m  -14 [ +66] cl  -14 [  +0] (ii)m  -18 | 03: tr   4 (i)m +105 [ -46] cl  +15 [ -46] (ii)m  +99 | 17: tr   1 (i)m  +56 [ -22] cl   +0 [ -22] (ii)m  +54
+EXIT=0 2026-12-27T00:01:59Z

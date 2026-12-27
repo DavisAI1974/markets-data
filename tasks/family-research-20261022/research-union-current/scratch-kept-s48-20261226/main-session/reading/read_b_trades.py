@@ -7,7 +7,7 @@ for d in W.DAYS:
     print("TRADE DAY", d)
     for name, key in W.BASES.items():
         r = S.loc[key]
-        t = T[T.stack == r.stack].sort_values("n")
+        t = T[T["stack"] == r["stack"]].sort_values("n")
         print("-" * 150)
         print(name, "| stack", r.stack)
         run = 0.0
