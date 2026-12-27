@@ -185,7 +185,8 @@ PUT TO ME AND NOT ANSWERED AT THIS PAGE'S WRITING (each is mine; none is taken u
   what the list makes).
 - HIS F17 (the size of a trade by its layers) and F18 (orders rested in line): both wait for the paper runs; neither enters a research figure.
 - THE LOCK WHEN BUILDERS WORK SIDE BY SIDE. My standing rule is one heavy thing at a time on the machine. In the fiftieth session three builders queued behind the one heavy lock; you gave two of them a lock each so the
-  three ran their checks side by side (each check under 2,800 MB then; none started with under 4,000 MB free). WHY IT IS MINE: it changes a standing rule of mine. THE RECOMMENDATION: a lock a builder for checks measured under
+  three ran their checks side by side (the checks of two of them were under 2,800 MB each; ONE CHECK OF THE THIRD, RUNNING BESIDE THEM, PEAKED AT 4,806 MB, which you did not know
+  when you changed it; no check failed for memory). WHY IT IS MINE: it changes a standing rule of mine. THE RECOMMENDATION: a lock a builder for checks measured under
   3,000 MB, the shared locks for anything over 4,000 MB (`test_real_time_feed.py` is over that now).
 A new question is put to me in plain words, with what it is, why it is mine, and your recommendation.
 
