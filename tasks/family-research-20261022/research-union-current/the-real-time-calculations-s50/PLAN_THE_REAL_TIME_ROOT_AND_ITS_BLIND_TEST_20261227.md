@@ -124,15 +124,15 @@ The daily files of those two trade days are fetched by name (`root-rows-20231003
 the branch's name, never a blob filter) and unpacked outside git; for each a second folder of the rows and the book picture
 alone is made (links) for the facts-only mode. Checks are made on the real tape only; no made-up row.
 
-1. Rows in; the book walked and held to each row's totals; prints; the two lines by `reads` itself. Held to: one whole-day
-   call of `crypto_ng.tick.reads`, read for read; the stored line files; the columns `exhaustion_20s` and `dipole_60s` at
-   every tick.
+1. Rows in; prints; the two lines by `reads` itself. Held to: one whole-day call of `crypto_ng.tick.reads`, read for read;
+   the stored line files; the columns `exhaustion_20s` and `dipole_60s` at every tick.
 2. Humps; lows; starts, origins, `no_start`, the starts' numbers. Held to: the join table and the starts of the placed
    `stack-lines`.
 3. Calls in their two parts; the old stretch; standings; the count in its five forms. Held to: the fitting's calls table
    and the placed `stack-calls`, the rows and columns of the list's table.
-4. The book's two readings; the ten members; `dipole_at_the_origin`. Held to: the fitting's two tables and the placed
-   `stack-lines`, the rows and columns of the list's table.
+4. The book walked from its seat and held to each row's own totals; its two readings; the ten members;
+   `dipole_at_the_origin`. Held to: the fitting's two tables and the placed `stack-lines`, the rows and columns of the
+   list's table.
 5. The five ways out, for the lines made that are not apart. Held to: the placed `stack-closes`, the rows of the list's table.
 6. The feed in its two modes and the compare; then, on each of the two trade days, one facts-only run over the whole day and
    the compare. No trade is made on those two days.
