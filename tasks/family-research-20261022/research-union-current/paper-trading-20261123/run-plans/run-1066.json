@@ -3,7 +3,7 @@
  "session": "session_017eY1WSZAYd7FFKt9vMC25L",
  "agent": "builder",
  "model": "sonnet (the builder's agent file)",
- "task": "the plan's B1 and B2 (the-first-paper-run-s49/THE_PLAN_OF_THE_FIRST_PAPER_RUN_WITH_THE_STACKS_20261227.md, with its dated note): root/stack_layers.py, which writes for each research trade day the three layers a stack reads at a start (stack-lines, stack-calls, stack-closes), each row with the time it is known, from the walk's own unchanged Day, with a receipt and a check on the real stored tables; and the three known-at entries (the source JSON in markets-data, tools/kgraph/known_at.py, its check)",
+ "task": "the plan's B1 and B2 as its dated note (section 7: M1, M2, N2) changes them (the-first-paper-run-s49/THE_PLAN_OF_THE_FIRST_PAPER_RUN_WITH_THE_STACKS_20261227.md): root/stack_layers.py, which writes for each research trade day the three layers a stack reads at a start (stack-lines, stack-calls, stack-closes), each row with the time it is known, from the walk's own unchanged Day, with a receipt and a check on the real stored tables; and the three known-at entries (the source JSON in markets-data, tools/kgraph/known_at.py, its check with the list of layers not placed yet)",
  "written_before_the_run_started": true,
  "max_model_calls": 150,
  "max_sub_agents": 0,
@@ -17,7 +17,7 @@
  "max_graph_writes_is": "writes into the real graph of markets-data",
  "max_tokens_is": "the transcript's sum (every model reply's usage record, cache reads included), by the rule of the forty-first session's audit",
  "on_reaching_a_limit": "each figure is reported against and the run goes on to its end (Greg, 2026-11-30: a limit is gone through, not stopped at); a check that fails twice for the same cause is handed back with the cause",
- "note": "it writes only its own named files (Markets: root/stack_layers.py, tests/root/test_stack_layers.py, tools/kgraph/known_at.py, tests/agent_program/test_known_at.py; markets-data: the known-at source JSON) and commits them by name, no push; builder run 1067 works in the same working copy on other files at the same time; root/fitting_walk.py, fitting_counts.py, swing_*.py and tape.py are not changed; no paper run, no run of the walk's main; it prints no result; the made files are left under /home/user/out/stack-layers/; the making of a trade day builds the walk's Day (about 2,100 MB): the heavy lock",
+ "note": "it writes only its own named files (Markets: root/stack_layers.py, tests/root/test_stack_layers.py, tools/kgraph/known_at.py, tests/agent_program/test_known_at.py; markets-data: the known-at source JSON) and commits them by name, no push; builder run 1067 (the feed) works in the same working copy on other files at the same time; root/fitting_walk.py, fitting_counts.py, swing_*.py and tape.py are not changed; no paper run, no run of the walk's main; it prints no result; the made files are left under /home/user/out/stack-layers/; the making of a trade day builds the walk's Day (about 2,100 MB): the heavy lock",
  "tickets": [
   "48",
   "50"

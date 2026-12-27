@@ -227,3 +227,104 @@ beside every exit of the register; the stack pieces joined to the hold call's op
 graph (ticket 28, job 2); a maker of the three layers at the tick from the tape alone (G9); the rest of U1, U5 and U6 (the
 forty-seventh session's page, job 3) and that page's other short runs; more stacks than the 86 (any file in the walk's form can be
 offered to a later run).
+
+## 7. DATED NOTE (2026-12-27 UTC): REVIEWER RUN 1065'S READ, TAKEN. WHERE THIS NOTE AND THE BODY ABOVE DIFFER, THE NOTE HOLDS
+
+The read, word for word: `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1065_THE_PLAN_OF_THE_FIRST_PAPER_RUN_WITH_THE_STACKS_BEFORE_ANYTHING_IS_BUILT.md`
+(it read this plan at markets-data `24792e5b`, Markets `4e9eb27`, the platform `7cf28a1`). IN SHORT, ITS WORDS: no look-ahead found
+in the three layers; no place found where the walk takes or refuses a line by something not known at that line's origin; the
+order of B4 written out event by event over the walk's own arrays gives, for all 86 stacks on 2023-10-02, the walk's own lines,
+closing rows and `closed_by` (7,343 against 7,343; no stack differs) ONCE `prove` IS SAID WHOLE (M5). SIX MUSTS, none of which
+changes the shape. COUNTS OF LINES IT MEASURED ON 2023-10-02 (no result among them), for the builders to hold theirs against:
+28,954 lines, all with an origin, every origin an event's last row; 317 members; 258,286 closes, none at or before its origin;
+only `bq` and `x3q` hold a word at the origin (7,133 lines each); 8,951 origins hold more than one line (12 at most); 1,954 of the
+7,343 trades are taken on the very row the stack's trade before closed on; in 100 trades two parts spoke in one event; 50 trades
+stand open at the end.
+
+### THE SIX MUSTS, EACH TAKEN AS A CHANGE OF THE PLAN'S WORDS
+
+M1 (B1, the refusals). `at_the_origin__<x>` is THE ONE DERIVED COLUMN WHOSE SOURCE COLUMN'S WORD IS LATER (the column `<x>` is
+"at its tick"). It may hold only `closed at the origin` or `no life at the quote`; the program refuses if it is filled for any
+way out but `bq` and `x3q` (the two that read the settled quote at the origin); its known word in the receipt is the origin, with
+that reason; on every other line it is empty, and an empty cell says nothing of a later close. In `stack-closes` the only source
+words allowed are the ten's own "at its tick" word and keys; no row is written for a way out that did not close.
+
+M2 (B2, its check). `tests/agent_program/test_known_at.py` holds today that the table's layers are EXACTLY those the three
+branches hold. Until step 5 (the placing) the check names the three layers in a list `NOT_PLACED_YET` and holds everything else
+exactly as today; in the change that records the placing the main session empties the list and brings the counts up to the
+branches' new tips. The check is green at both, and never asserts less of a placed layer.
+
+M3 (B3 and B5: "byte for byte what it is today"). Once the layers are placed, every run would be handed them. So: THE THREE STACK
+LAYERS ARE HANDED ONLY WHEN ASKED FOR. `feed_rows.ONLY_WHEN_ASKED = ("stack-lines", "stack-calls", "stack-closes")`;
+`Walk(..., only_layers=None, asked_layers=())`: a layer of that list is opened and handed only when `asked_layers` or
+`only_layers` names it; otherwise the walk opens none of them and names each in `not_handed` with the words "not asked for by
+this run". Without `--stacks` every record of a run is what it is today BUT FOR those three names in `not_handed` and the
+receipt's name (`STACK-LAYERS-<yyyymmdd>.json`) in the list of documents. The check is made with the three files IN the folder.
+
+M4 (B3, the proof). The span of the kept half hour (9,699 rows) crosses no border of the mend. So the part size and the window
+are PARAMETERS, and the proof is: (i) old against new over the kept span with a part and a window small enough that several
+borders fall inside it, and once with the sizes a run uses; (ii) old against new over a short window across EACH of the three
+borders of the stored part files of the rows (parts of 262,144, 262,144, 262,144 and 34,238 rows) and over the trade day's last
+rows (the old walk with no rows before the window, so it holds the window alone); (iii) FOR EACH LAYER, OVER THE WHOLE TRADE DAY,
+the new walk's count of rows handed and of rows with no time equals the count read from the files' keys: a small program
+`tools/decider/feed_counts.py` (new; through the feed only: no decider, no order, no trade), checked by the builder on the kept
+span, and RUN OVER THE WHOLE TRADE DAY BY THE MAIN SESSION AS PART OF THE MEASURE (step 7; it makes no trade line, and it gives
+the feed's own time and memory over a whole trade day as a measure).
+
+M5 (B4 and G6, `prove`). The walk replaces the remembered side at EVERY trade taken. So: under `prove`, TAKING any trade, on
+either side, CLEARS the remembered side; when a trade closes and its `closed_by`, settled at the event's end, is its one of the
+ten, the side and that trade's quote to be opened at (the ask for a buy, the bid for a sell) are remembered. (Measured by the
+reviewer with no clearing: one `prove` stack differs, 7,341 trades against 7,343.)
+
+M6 (the shape; SAID TO HIM, HIS TO CORRECT; the builders do not wait on it). IN THIS RUN NO DECIDER IS ASKED ANYTHING: not the
+second decider at a start (a rule whose orders are off never reaches it: the platform's `session.py`, lines 433 to 449), not the
+hold call (no order's trade is open). The stacks trade by their own rules, side by side; `stack-pieces.json` lists the pieces
+with their known-at entries and offers them to no one. His page's words are "THE PAPER RUNNER WITH THE DECIDERS" and the stacks
+"as entries the deciders are offered": THE STACK PIECES AS OPTIONS IN FRONT OF THE DECIDERS ARE THE NEXT STEP (section 6), and how
+a decider picks among them is his and is not answered.
+
+### THE NOTES, TAKEN
+
+N1. B3 reads "a batch of rows at a time" (`iter_batches`), each file opened once and read forward once; never a whole part read
+again for each window (every fact layer stored today is one file of ONE row group, and a part of a per-tick layer is 262,144
+rows by up to 328 columns). N2. THE ORDER OF EACH LAYER'S FILE IS PART OF THE CONTRACT (rows that share one key are handed in the
+file's order): `stack-lines` by (origin time, origin place, table, key); `stack-calls` by (tick time, tick place, line, hump);
+`stack-closes` by (closing time, closing place, table, key, way). The parts B3 writes of the rows keep names that sort in the
+rows' order. N3. The trader over the feed alone ALWAYS builds `Walk(..., warm_ns=None)` (from the trade day's first row), and its
+command line takes `--platform` (the go file's reader needs it). N4. The runner's header writes the bytes of the opening records
+at the stages of the run; step 7 says the whole trade day's memory from the measure before step 8 is put to him. THE REVIEWER'S
+ARITHMETIC, NOT A MEASURE: every rule's opening keeps two whole ticks to the run's end, orders on or off (16,671,831 bytes for
+the kept half hour's 2,271 rows); at that rate a whole trade day is about 6 GB beside the run's own memory. STEP 6 DOES NOT CARRY
+THIS (no rule, no platform). N5. The compare also holds, for each stack, the walk's own counts (`lines_offered`, `passing`,
+`passing_while_a_trade_was_open`, `passed_over_by_prove`) and the seconds. N6. A PRINT is a row whose action is T (other rows hold
+a price too). N7. The trader's header names every branch a stack of the run used; a branch no stack of the run used (among the
+86: `bq`, `x3q` and so `at_the_origin__<x>`; the print across; `brought`; the count read above zero) is said there as BUILT, NOT
+SHOWN EQUAL ON A RUN. The compare is made after every run, so a later run that offers a stack using such a branch shows it then.
+N8. THE 86 STACKS WERE REACHED AFTER SUMS WERE SEEN: they are FITTED to these three trade days (the walk's own head and
+`READ-FIRST.txt` say so; the first lays walked between 5,559 and 5,774 stacks on each trade day and the third lay 18,225 on each). A run over the same
+trade day shows the trading at the tick, never that a stack holds on a day it was not fitted to. N9. A CORRECTION OF SECTION 2,
+POINT 2: "1,775 of 1,801 seconds", "360 hours" and "18 TB" are THE ARCHITECT'S figures, not ours, and are not checked by us; what
+our own kept header holds is 1,968.774 seconds of wall clock, 1,815.4 seconds in the ticks, 460,981 hold calls and 845 order
+trades. Step 7 gives our own split.
+
+### THE BUILD IS SPLIT IN THREE, AND WHAT STEP 6 NEEDS COMES FIRST
+
+| step | who | what | waits for his go |
+|---|---|---|---|
+| 1 | reviewer, run 1065 | DONE: this note | no |
+| 2a | builder, run 1066, beside builder, run 1067 (no file in common) | 1066: B1 and B2 (M1, M2, N2). 1067: B3 alone (M3, M4, N1, N2) with `feed_counts.py` | no |
+| 2b | builder, run 1068, after both hand back | B4 (M5, N3, N6, N7), the trader over the feed alone, the compare (N5): ALL THAT STEP 6 NEEDS | no |
+| 3 | reviewer, the next free number | the diff of 2a and 2b; the known-at entries on the real rows | no |
+| 4 | performance auditor | every run, each its own row | no |
+| 5 | main session | the three layers made and PLACED for the three research trade days; the list of M2 emptied | no |
+| 6 | main session | THE STACKS TRADED AT THE TICK BY THE FEED ALONE over the whole of trade day 2023-10-02 (7,343 stack trades expected), then the compare | YES, a go file of its own |
+| 7 | main session | THE MEASURE: `feed_counts` over the whole trade day (no trade line); and, once the runner's options are built, the kept half hour with the paper runner | YES |
+| 2c | a builder's short run, with its own read by the reviewer | the runner's options (B5's first point: `--stacks`, `--order-rules none`, the header; N4) | no; NOT STARTED BEFORE HIS WORD ON THE QUESTION BELOW |
+| 8 | main session | the paper runner over the whole of trade day 2023-10-02 with the stacks, then the compare | YES, a go file of its own |
+
+PUT TO HIM (the reviewer: "which of them he calls the first paper run is his"): EVERY STACK TRADE OF THIS SHAPE IS MADE AT STEP 6.
+Step 8 is the same stacks inside the paper runner with the 32 rules signalling beside them: with no decider asked (M6) its stack
+trades are the same lines; it adds the rules' signals journaled and their starts laid, the platform's time, and a memory over a
+whole trade day that is not yet shown to fit (N4). His page names the paper runner; so the runner's options stay in the plan and
+are built unless he says step 6 is the first paper run and the paper runner waits for the step in which the deciders are offered
+the pieces.
