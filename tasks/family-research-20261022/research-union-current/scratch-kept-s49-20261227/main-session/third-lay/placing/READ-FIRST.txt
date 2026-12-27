@@ -1,0 +1,236 @@
+afterwards/swing-fitting/ : THE BIGGER SWINGS, THE FITTING (entry N-27): THE CALLS OF THE TWO STORED LINES AND, BESIDE EVERY START
+OF THE JOIN TABLE, THE PIECES LAID AS LAYERS (forty-sixth session, 2026-12-26)
+
+What it is: two research tables on the stored files of one trade day, so that the pieces found so far can be laid TOGETHER and
+APART. IT IS NOT A PIECE AND NOT A RUN: nothing is registered from it, no order is in it, no paper run was made. Greg's words
+(2026-12-26): "I want us to start spending time to see how we can stack things together and use all of pieces of his research or
+your 6 steps to make extremely strong strategies. And keep them apart also for when the stack doesn't apply. Have it both ways";
+"this isn't a contest or a this or that thing, it's a this and that thing"; "Just don't eliminate or rank or discount because
+something is only part of the picture"; his go: "Yes to all three, you have my go and I'll raise your thinking". What is built was
+said exactly, before any result existed, on one page in markets-data (its claims with their mechanisms are in it):
+tasks/family-research-20261022/research-union-current/the-fitting-s46/THE_OPTIONS_OF_THE_FITTING_SAID_EXACTLY_20261226.md
+(second writing, with its dated notes of 2026-12-26, six of them; the tables were built from it as it stood at markets-data
+ea4afde5).
+
+How it is read (Greg): there is no right or wrong in it, only why and how; "We want explains it"; nothing dropped or ranked;
+"Anything that goes further is better". Nothing is counted right or wrong and no line is drawn: every piece is an option with its
+record, never a gate. A STANDING IS A NUMBER, NEVER A CUT-OFF (his choice 1: no size of "big" is chosen). Each trade day its own.
+Gross: no fee, fill, slippage or cost, and no mid price: each quote's change is its own, no fill is assumed.
+
+Everything is said for a BUY AT A LOW; a SELL AT A HIGH is the same turned over (in a sell's line "the low" is the trade day's high).
+
+THE FILES
+  research-fitting-calls-<trade day>.parquet    ONE LINE FOR EVERY CALL of the two stored lines (line20: the 20-second exhaustion
+      line; line60: the 60-second dipole): every hump's first read. Whether it is A FLIP (the line stood on the other side since it
+      was last on this one); how it began; its old stretch and where its four figures STAND among the flips of the line before it
+      (0 to 1); THE COUNT OF FLIPS SO FAR in 51 forms (every flip; at every tenth of each of five standings; weighted by each);
+      its low (the call's bail level); its tick and its ORIGIN (the last row of the tick's own exchange event); the join table's
+      TEN WAYS OUT read from that origin with every column the join table holds for them; THE COUNT TURNING in every form; the
+      holds on its life; the first going back of its own line. `origin_last_call_line` is the key to THE COUNT AT THE ORIGIN.
+  research-fitting-starts-<trade day>.parquet   ONE LINE FOR EVERY LINE OF THE JOIN TABLE (afterwards/swing-trades/), in its order
+      (`trade_line`): the last and the next call of each line; the counts at the origin; THE LOOK-AHEAD's twelve readings at the
+      origin (afterwards/look-ahead/, entry D-08) with how long each had stood; the trade day so far; the holds on the trade's own
+      life (H1, H2); the dipole's first going back; the way back in after bail 2; the count turning of each line.
+  FITTING-<trade day>.json                      the receipt: every column's name, what it is and WHEN IT IS KNOWN; the placed
+      tables read, each by its sha256; the program's own text by its sha256; how many lines of each kind.
+
+THE COUNTS OF THE FITTING (placed 2026-12-26, forty-seventh session; made by root.fitting_counts, Markets 65471b4)
+  research-fitting-groups-<table>-<trade day>.parquet        every line's GROUP in every laid member (its word, its sign or its
+      third) and its TENTH, made among the lines of the line's own cell (starts: way x kind; calls: way x line x flip).
+  research-fitting-counts-<table>-<trade day>-partNN.parquet THE FIRST LAYS, one row for a group under a way out. `lay` is A (every
+      member alone, every line of the cell), "B, <stack>" (a stack's sets of two) or "C, <stack>" (a stack's claim sets as the page
+      wrote them before any count was seen). `n_00` ... `n_14` count the group's lines by what came (the fifteen words of the
+      receipt's `categories`, in their order: above, unchanged, below, open, ... , apart). `slid` holds the same count made 20
+      times with the groups slid round the cell's own order; `side_above|unchanged|below` says where the count stands beside them.
+      `spread_...` are values at every tenth, never a mean. Read the parts of one table together.
+  research-fitting-sets-<table>-<trade day>.parquet          THE PROFILE: for every set of two or more members of a stack, how
+      many groups it makes and how many lines each holds (no result in it).
+  FITTING-COUNTS-<trade day>.json                            the receipt: every member laid (how, and when its value is known),
+      every column not laid with why, the stacks and their claim sets, the ways out, the words below.
+
+HOW A ROW OF THE COUNTS IS READ. A count is a piece's RECORD, never a gate: nothing is ranked, pooled across trade days or ways
+out, averaged or costed; a tenth or a third is a place among the lines of the cell on that trade day (known only at the trade
+day's end), never a cut-off. `way_out` is one of the join table's ten, "the count turning", "the first of <way out> and the count
+turning", "bail 2, the way back in, then the count turning", or one way out LESS another, LINE BY LINE (the same line under two
+ways out, only where both closed with a quote). `read_from` says from which tick the way out is read (the origin, or a later
+tick at which a member became known: lines closed by the end of that tick's own exchange event are then counted apart).
+
+WHERE THE SIDE BESIDE THE SLID COUNTS IS NOT READ. Beside a way out that itself depends on the member laid, `side_...` says
+nothing. The column `the_way_out_depends_on_the_member_laid` names the case by its number (1: a form of the count under a way out
+made with its own turning; 2: a member known at a later tick, read from that tick; 3: a member of the first going back under what
+came after it; 4: a member made from the way out's own columns; 5, weaker: a next call read from the origin). THE SECOND SLIDE
+(`slid_among_the_readable`, `side_among_the_readable_...`) is the same slide among the lines that can be read under the way out;
+it is the fair one for cases 2 and 3 and for a TENTH of the count in case 1; it is stored EMPTY where every line can be read (it
+is then the first slide). For the count's SIGN in case 1 no slide is fair: read the line-by-line rows. For case 4 none: read the
+member under the OTHER ways out. Where a row says two cases, case 4 is the one that holds.
+  AN EMPTY CELL IN THAT COLUMN DOES NOT SAY THE SIDE CAN BE READ ON THESE ROWS (reviewer run 1060, W1; they are read as case 4):
+    `life_at_the_quote` and `the_quote_bail_at_the_origin_or_the_first_event` under x3q (the guard is never below the bail
+      level, so a line with no life at the quote is closed at the origin there, every time);
+    `origin_own_quote_steps_from_the_bail_level` under bq and under x3q, starts and calls ("below zero" IS "no life at the quote");
+    `the_exit_state_closed_at_the_next_tick` under j1 and under j2 (a line that says "true" closes there at x1's own tick).
+  Members of the first going back read FROM THE ORIGIN are read as case 5 (the grouping partly decides the reading), and
+  `back_in_is` under j1 and j2 leans the same way. The second slide does not help on these rows.
+
+S8'S NEXT-CALL ROWS UNDER "LESS x1" ARE NOT S8'S RECORD (reviewer run 1060, W2). The page reads S8's next call "where the dipole
+was not with the trade at the origin, read from that call's event's end". The rows of the next call's standing under "<way out>
+less x1, line by line" are laid on EVERY start and from the ORIGIN: each is true to its own label, but it is not the page's
+reading. S8's claim is read from the rows of the last call WITH the trade.
+
+FIVE THINGS A READER OF THE LINE-BY-LINE ROWS IS TOLD (reviewer run 1060). "Unchanged" is mostly ONE CLOSE, not a tie: where the
+turning came first both ways closed at one tick and the difference is 0; S10 asks "lower" against "higher": read those two beside
+each other and "unchanged" apart. S10's longest-held lines are in no comparison (where the count never turned by the trade day's
+end the row says open, even if the bail had closed). S10 under bq and x3q leaves out the lines closed at the origin (what the
+bail cost there is not in it). How long, in such a row, is a DIFFERENCE and can be below zero. Distinct closing ticks are the
+FIRST way's.
+
+ALSO SAID. Beside the three tables the counts program reads the stored prints file (crypto-ng-tick/) for ONE thing: the trade
+day's own net way in the receipt (its last stored print against its first); it is in no count and no group. On the calls,
+`value_at_the_beginning` and `other_side_most_one_sided_value` stand on one side of zero in every cell (the cell fixes the way),
+so their sign lay says nothing beyond zero and empty; their tenths are there. Two members of one stack can make the same
+grouping twice (a new word made of whole old words): two such rows are not two findings. No lay holds a form of the count
+together with a member known at a later tick, so no way out made with a turning is read from a later tick in these files.
+
+A COLUMN THAT IS EMPTY ON EVERY LINE OF A TRADE DAY IS STORED WITH NO TYPE OF ITS OWN in the starts table (2023-10-02: none;
+2023-10-03: 7 columns; 2023-10-17: 35; all of them the count turning at one tenth of one standing: on that trade day no start had
+that count on its side and saw it turn). The same column is a number on another trade day. Read such a column as empty, and where
+the three trade days are joined, let the join take the number type.
+
+WHEN A COLUMN IS KNOWN is written beside every column in the receipt. Nothing known only later than a tick may be handed to a
+decider at that tick: this folder is under afterwards/ because where a way out closed, what followed a hold and when the next
+call came are known only later than the start. The test's feed never reads afterwards/.
+
+A CALL NOT SEEN AT ITS TICK (`seen_at_its_tick` false) still enters the count of flips and can be a start's last call; a decider
+asked only at ticks never saw it, and the count turning may fall at such a call.
+
+THE WALK OF A TRADE DAY, ONE TRADE AT A TIME (forty-seventh session, 2026-12-26; the page's SEVENTH and EIGHTH notes)
+
+Greg's words: "start with the work that Desktop already did and use it as a base to start from. Tweak it, change it, swap pieces in
+and out to fill gaps"; "Our goal is to maximize the profits for the day. That's all"; "But we also want to have the individual
+pieces available for the times that the stacks aren't the best answer". ("Desktop" is the architect: his stacks are OPTIONS written
+in our columns, never answers; none of his figures is here and none of his programs was run.)
+
+  research-fitting-walk-stacks-first-lays-<trade day>.parquet        ONE LINE FOR EVERY STACK WALKED. A stack is: ITS STARTS (kinds
+      of the join table's lines; the flips, or the calls that are not flips, of a stored line), ITS LAYERS (each a test that can be
+      made at the origin), ITS WAY OUT (the first of: one of the ten ways out; the count turning; the next flip at or above, against
+      the trade; the print across the trade day's first print) and, where named, the rule `prove`. `said` is the stack in words,
+      `laid_as` why it was laid (a base of the architect's; one change from a base; a yardstick beside a stack), `key` the same as
+      a list a program can read.
+  research-fitting-walk-trades-first-lays-<trade day>-partNN.parquet ONE LINE FOR EVERY TRADE A STACK TAKES, in the order taken.
+  FITTING-WALK-first-lays-<trade day>.json                           the receipt: every rule in words, what could not be walked
+      and why (`not_walked`), the lines counted apart, the members a layer may read with when each is known.
+
+  research-fitting-walk-stacks-second-lay-<trade day>.parquet, research-fitting-walk-trades-second-lay-<trade day>-partNN.parquet,
+  FITTING-WALK-second-lay-<trade day>.json                           THE SECOND LAY (walked 2026-12-27 UTC, forty-eighth session):
+      the same three kinds of file for 5,814 stacks SAID IN WORDS BEFORE THEY WERE WALKED (the page's ninth note) and the 50 that
+      stand beside them. What they are: the count alone, held, on the 20-second line, in each of its 51 forms and both readings of
+      its side (102); and, on three shapes of the architect's (his flip stack; his higher-low stack; the five kinds together), the
+      count in each of its 204 forms under each of: held to its turning; the first of his bail and the turning; the same with his
+      next big flip against the trade; the first of one of six of our ways out that wait for the lines (x1, x2, x3p, x3q, j1, j2)
+      and the turning. Walked by the same program from its file of stacks (markets-data
+      tasks/family-research-20261022/research-union-current/scratch-kept-s48-20261226/main-session/second-lay/second-lay-stacks.json);
+      a later lay on the program as it stands owes no check of its own. EVERYTHING BELOW HOLDS FOR IT AS FOR THE FIRST LAYS, and one
+      thing more: ITS STACKS WERE CHOSEN AFTER THE FIRST LAYS' SUMS HAD BEEN SEEN (which holes of the architect's stacks to fill, and
+      with which pieces of ours). A stack of it that stands far from zero HAS BEEN FITTED, among 5,814 walked on each trade day; the
+      two claims registered before its sums were seen are W-4 and W-5 of the ninth note, read in ALL_RESEARCH_IN_ONE_PLACE.md (N-27).
+
+  research-fitting-walk-stacks-third-lay-<trade day>.parquet, research-fitting-walk-trades-third-lay-<trade day>-partNN.parquet,
+  FITTING-WALK-third-lay-<trade day>.json                            THE THIRD LAY (walked 2026-12-27 UTC, forty-ninth session):
+      the same three kinds of file for 17,817 stacks SAID IN WORDS BEFORE THEY WERE WALKED (the page's tenth note) and the 408 that
+      stand beside them. Greg's words for it: "Getting the positive numbers better and getting the negative numbers to at least
+      break even. We are just missing pieces". What they are: (G1) on the three shapes of the architect's, held and under his
+      bails, with his form of the count, with the count on our low (`fall_into_the_low_at_0_8` of line60, kept) and with
+      `the_mean_of_the_four_at_0_7` (kept): the next flip against the trade joined to the way out, big by each of the five
+      standings at 0.7, 0.8 and 0.9 on each line; (G2) our starts added to his flips of line60, with and without his big push;
+      (G3) on nineteen bases (five that stood above zero in both readings on all three trade days; fourteen under our ways out
+      x1, x2, x3p and under his next big flip against, with his count and with the count on our low): ONE MORE LAYER, each alone:
+      every member a layer can read at the origin, every named reading of the last flip, "it ended a big push" at every standing
+      and tenth, his other layers, and the rule `prove`; (G4) the five kinds under x3p with eight layers, with and without
+      `prove`. Walked by the same program from its file of stacks (markets-data
+      tasks/family-research-20261022/research-union-current/scratch-kept-s49-20261227/main-session/third-lay/third-lay-stacks.json).
+      EVERYTHING BELOW HOLDS FOR IT AS FOR THE FIRST LAYS, and one thing more: ITS STACKS WERE CHOSEN AFTER THE FIRST AND THE
+      SECOND LAYS' SUMS HAD BEEN SEEN, and G3 is a SEARCH: about 900 single layers on each base. A stack of it that stands far from
+      its base or from zero HAS BEEN FITTED, among 17,817 walked on each trade day; the three claims registered before its sums
+      were seen are W-6, W-7 and W-8 of the tenth note, read in ALL_RESEARCH_IN_ONE_PLACE.md (N-27).
+
+HOW A STACK IS WALKED. Its lines stand in the order of their origins on the tape, both sides together. A line is TAKEN where it
+passes every layer, both quotes stand at its origin, and its origin lies at or after the end of the exchange event the trade taken
+before it closed in. One trade at a time: a start that comes while a trade is open is not taken (`passing_while_a_trade_was_open`).
+
+TWO READINGS OF A TRADE, NEITHER NAMED ITS RESULT (price steps, the trade's way counted up):
+  `own`     the own-side quote at the close less the own-side quote at the origin (bid to bid for a buy, ask to ask for a sell).
+            The figure every count of the fitting uses. It is not what a trade makes.
+  `across`  the own-side quote at the close less the OTHER-side quote at the origin: `own` less the gap at the origin. It assumes
+            both orders cross at once: AN ASSUMPTION GREG'S RULE KEEPS OUT OF A RESEARCH FIGURE. It is written apart FOR HIS
+            CHOICE; no claim and no next stack rests on it until he says. A trade day's sum in it is the sum in `own` less one gap
+            for every trade, so a stack of many trades and a stack of few can stand in opposite places in the two readings.
+EVERY SUM IS WRITTEN TWICE: over the closed trades (`sum_own`, `sum_across`) and with the open trade's mark added
+(`..._with_the_open_mark`: a trade its way out never closes is marked at the trade day's last exchange event's end that holds both
+quotes). No fee, fill, slippage, delay, size or place in line is in any of it, and no mid price.
+
+THE COUNT HAS TWO READINGS, both laid: `above zero` (ours: with the trade where the count stands above zero; it turns when it is no
+longer above zero) and `its last side, kept through zero` (the architect's: a count back at zero keeps the side it had; it turns
+only when the count stands on the other side).
+
+BESIDE EVERY STACK, so that no stack is read alone:
+  `alone_...`   EVERY START ALONE: every line that passes the layers, none left out for another being open. THE PIECE'S OWN RECORD.
+                It is not a trade day's profit (lines that close in one exchange event are one happening).
+  `slid_...`    THE SAME WALK WITH THE LAYERS SLID, twenty times. It keeps the lines, each line's own close and how many pass; it
+                does NOT keep the share of buys and sells or the time of the trade day. A stack above its slid sums may be saying
+                only "one side at a time". It is not a verdict and names no cause.
+  the stacks whose `laid_as` begins `beside:`   the same starts and way out with NO LAYER, and with THE TRADE DAY'S OWN NET WAY
+                (`known_only_afterwards` true: a yardstick, never a stack: nobody knows it at the tick).
+
+WHAT A READER IS TOLD. (1) A trade day's sum is a stack's RECORD on that trade day, never a gate; no stack and no piece is ranked or
+named over another; each trade day its own. (2) Thousands of stacks were walked on each trade day: a stack that stands far from the
+others has been picked out of that many, and a stack reached by changing an earlier one after its sums were seen has been FITTED to
+these trade days. (3) Every layer reads only what is known at the line's origin; a member laid by a third or a tenth of the whole
+trade day is refused as a layer. (4) The count of flips and a flip's standing are made among the calls BEFORE it that trade day.
+(5) All of it is provisional until paper trades.
+
+WHAT REVIEWER RUN 1063 SAYS A READER MUST ALSO BE TOLD (it read the program and its check after the run and before any sum was read;
+its hand-back is in git word for word; it found nothing that must be mended before these files are read; the counts below are of
+lines and stacks, in the order 2023-10-02 | 2023-10-03 | 2023-10-17):
+(6) THE STACKS WALKED ARE NOT THAT MANY DIFFERENT THINGS. Of the 5,774 | 5,567 | 5,559 stacks, 1,266 | 911 | 1,054 take no trade (a
+    sum of 0 there is not a result), 1,575 | 1,096 | 1,988 take one to five trades, and the stacks that trade hold 2,965 | 2,959 |
+    2,534 different lists of trades.
+(7) "THE COUNT ALONE, HELD" IS 3 | 8 | 3 TRADES. Its one-change neighbours that add a layer divide those few; about 1,030 stacks a
+    trade day carry its layer.
+(8) THE SLID SUMS say what the lines and closes would give if the layers were laid on other lines. They cannot show a cause.
+    `slides_made` 0 beside "every layer" means the layers passed every line or none.
+(9) UNDER THE COUNT'S TURNING ALONE NOTHING STANDS BESIDE A STACK: no walk with no layer and no net way is made for it (2,089 |
+    2,087 | 2,090 stacks). The receipt's sentence that the net way "stands beside for that" is not true of those stacks.
+(10) MORE THAN HALF THE STACKS END THE TRADE DAY WITH A TRADE OPEN (3,248 | 3,816 | 3,419). The counts of above and below, the
+    smallest, the largest and the falls leave the open trade out; the sums with the open mark hold it.
+(11) A TIE IN ONE EXCHANGE EVENT is given here to the part that is not one of the ten ways out; the placed counts of the fitting
+    (`research-fitting-counts-...`) give the same tie to the one of the ten. The quote is the same; only `closed_by` and its counts
+    differ. Such ties: 17 | 33 | 33 trades.
+(12) NOT LAID IN THE FIRST LAYS, and not said in the receipt: the architect's flip stack with the layer "the count came over at this
+    call" (the second named reading of the last flip); "the count taken out" on the two bases the turning alone closes (no way out
+    would be left). On a stack with the rule `prove`, the walk with no layer beside it keeps `prove`, so it is not "with nothing
+    read".
+(13) `a_yardstick` is false on a no-layer stack that the architect's own lattice also laid; it is the same yardstick all the same.
+    In the receipt, `said` of a stack not walked is its key as text, not words.
+(14) NEVER REACHED ON THESE THREE TRADE DAYS, so no run has shown them: a start with a quote missing at its origin; a close with no
+    own-side quote; under `prove`, a bail and the turning in one exchange event.
+(15) WHAT THE CHECK HOLDS AND DOES NOT. Held on every stack: its line made again from its trades; the counts of lines; every reading
+    of the count; the ten ways' closes. Held trade by trade by a second walk only on the named stacks (184 | 181 | 182), none of
+    them under the ways out `b1`, `x1`, `x3p` or `j1`. The reviewer's own third walk held, on EVERY stack, the trades taken, each
+    one's side, origin and place of its close (0 differences in 545,846 trades); it did not read a trade's `own_steps` or
+    `closed_by`, a sum, or a slid figure.
+
+Made by root.swing_fitting (Markets 558ff91), checked by tests/root/test_swing_fitting.py: 12 checks, each a recount by a second
+method on these stored files, passed on this trade day before the files were placed. Read after the build by reviewer run 1057
+(four musts, mended before placing) and the mends read by reviewer run 1058 (sound; no existing column's value changed by them).
+THE COUNTS: made by root.fitting_counts (Markets 65471b4), checked by tests/root/test_fitting_counts.py: 6 tests by a second method
+on these stored files (every line's group made again; one row in every 401 counted again line by line with both slides; every lay
+of A, B and C there with every line of its cell), passed on this trade day before placing. Reviewer run 1058 left six musts on
+the counts program; they are mended and the mends were read by reviewer run 1060 (nothing in the program or the counts to mend;
+two things to be SAID, said above). All hand-backs, word for word, in markets-data
+tasks/family-research-20261022/research-union-current/paper-trading-20261123/reviews-20261124/.
+THE WALK: made by root.fitting_walk (Markets 4e9eb27), checked by tests/root/test_fitting_walk.py: 8 tests by second methods on these
+stored files (a second walk made line by line for the architect's named stacks, every stack with the rule `prove` and one stack in
+61; every stack's line made again from the file of trades; every reading of the count by a plain search and held to the fitting's
+stored columns), passed on this trade day before placing. The walk's rules were read before it was built (reviewer run 1062:
+fourteen musts, each taken in the page's eighth note) and the program and its check after (reviewer run 1063: nothing to mend
+before these files are read; four notes for the next lay and the next run of the check).
+Provisional until live. Trade day 2023-10-18 is the test: the programs refuse it and nothing of it is here.
