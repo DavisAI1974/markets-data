@@ -1,0 +1,802 @@
+From ac9d4868a4a014865dbd449bdc160dc851592ffd Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 09:11:22 +0000
+Subject: [PATCH] PROPOSED, NOT YET READ BY THE REVIEWER: the real-time ROOT
+ makes the 57 members of stack-lines that are not forms of the count, forward,
+ at the line's origin [skip ci]
+
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017eY1WPr2UHKgRToGLGXR9K
+---
+ root_real_time/door.py                   |  18 +-
+ root_real_time/names.py                  |   5 +
+ root_real_time/starts.py                 |  35 +--
+ root_real_time/wide.py                   | 317 +++++++++++++++++++++++
+ tests/root_real_time/test_slices_1_2.py  |   3 +-
+ tests/root_real_time/test_slices_3_4.py  |   3 +-
+ tests/root_real_time/test_text.py        |  11 +-
+ tests/root_real_time/test_widening_3a.py | 151 +++++++++++
+ tools/decider/real_time_feed.py          |   4 +-
+ 9 files changed, 522 insertions(+), 25 deletions(-)
+ create mode 100644 root_real_time/wide.py
+ create mode 100644 tests/root_real_time/test_widening_3a.py
+
+diff --git a/root_real_time/door.py b/root_real_time/door.py
+index e235e77..b286f82 100644
+--- a/root_real_time/door.py
++++ b/root_real_time/door.py
+@@ -11,6 +11,7 @@ from .names import BUY, CLEAR, FLIPS, KINDS, SELL, STANDS, STEP_UNIT, TRADE
+ from .prints import Prints
+ from .starts import Starts
+ from .ways import Carried, Ways
++from .wide import WIDE, Wide
+ 
+ # the columns of section 0 of the list (the four check columns of the book among them)
+ COLUMNS = ("position_on_tape", "received_time_ns", "exchange_event", "ends_exchange_event", "action", "side", "size",
+@@ -42,6 +43,7 @@ class RealTimeRoot:
+         self.starts = []                               # every start and every line that is no start, by its number
+         self.calls = Calls()
+         self.ways = Ways(self.prints)
++        self.wide = Wide(self.sided, self.prints, self.book, self.lines, self.calls, self.closes)
+         self._humps_called = {name: 0 for name in NAMES}
+         self._waiting = []                             # the starts of the exchange event now open
+         self._waiting_calls = []                       # its calls
+@@ -57,7 +59,7 @@ class RealTimeRoot:
+         of the first stored row; None where they begin at the cleared book. Before the first row."""
+         if self.book.rows:
+             raise RealTimeRootError("the book is seated before its first row")
+-        self.book = Book(picture)
++        self.book = self.wide.book = Book(picture)
+ 
+     def outside(self, row: dict) -> None:
+         """A stored row that is not of the trade day: for the book alone, nothing is calculated on it."""
+@@ -104,6 +106,7 @@ class RealTimeRoot:
+         prints = (self.prints.times, self.prints.positions)
+         for name, own in self.lines.items():
+             own.leaving_before(t, position, prints)
++        self.wide.leaving_before(t, position)
+         if sided:
+             for name, own in self.lines.items():
+                 if own.last_leaving == t:              # (c): the leaving was read at an earlier tick of this nanosecond
+@@ -118,11 +121,17 @@ class RealTimeRoot:
+                 if is_print and own.last_leaving == t:  # (d): a print with no side where trades leaving are read
+                     self.counted["d"].append((name, position, t))
+ 
++        self.wide.read(t, position, sided)
+         if is_print:
++            held = len(self.starts)
+             self._print(len(self.prints.steps) - 1, steps, position, t)
++            self.wide.print_row(steps, bid, ask, self.starts[held:], self.walk.earliest)
+         calls = self._the_calls(position, steps)       # the calls first: one at an origin's own tick is its last call
+         closes = self.ways.tick(is_print, position, t, on_side(self.lines["line20"].value, 1),
+                                 on_side(self.lines["line60"].value, 1))
++        self.wide.closes(closes)
++        if row["ends_exchange_event"]:
++            self.wide.event_end(bid, ask)
+         # the lines last: a line added at its origin's tick cannot close at it
+         given = self._at_the_origin(position, t, bid, ask) if row["ends_exchange_event"] else []
+         return {"stack-lines": given, "stack-calls": calls, "stack-closes": closes}
+@@ -150,6 +159,7 @@ class RealTimeRoot:
+         for name, own in self.lines.items():
+             for hump in own.humps[self._humps_called[name]:]:
+                 call = self.calls.make(hump, self.prints, position, own.value)
++                self.wide.call_made(call, hump, own)
+                 if steps is not None:                  # the tick itself, where it is a print below the level
+                     self.calls.a_print(call, steps)
+                 if name == FROM_CALLS and call["flip"] and call["level"] is not None:
+@@ -170,7 +180,7 @@ class RealTimeRoot:
+                "origin_own_quote_steps": None if own is None else sd * own,
+                "origin_other_quote_steps": None if other is None else sd * other}
+         row.update({f"at_the_origin__{x}": None for x in EMPTY_AT_THE_ORIGIN})
+-        row.update({f"m__{name}": words[name] for name in TEN})
++        row.update({f"m__{name}": words[name] for name in TEN + WIDE})
+         return row
+ 
+     def _at_the_origin(self, position: int, t: int, bid, ask) -> list:
+@@ -179,12 +189,15 @@ class RealTimeRoot:
+             return []
+         e20, d60 = self.lines["line20"].value, self.lines["line60"].value
+         readings = self.book.readings()
++        wide = self.wide.readings()
+         for call in self._waiting_calls:
+             call.update(origin_position=position, origin_received=t, no_way_out_read=self.calls.why(call))
++            call["wide_words"] = self.wide.of_a_call(call, wide, e20, d60, bid, ask)
+         given = []
+         for start in self._waiting:
+             start.update(origin_position=position, origin_received=t)
+             start["words"], start["values"] = of_a_start(start, self.calls, e20, d60, readings)
++            start["words"].update(self.wide.of_a_start(start, wide, e20, d60, bid, ask, position, t))
+             given.append(self._line(STARTS_TABLE, start["number"], start["kind"], start["sd"], start["no_start"],
+                                     start["no_start"], d60, position, t, bid, ask, start["words"]))
+             carried = start.pop("carried")
+@@ -192,6 +205,7 @@ class RealTimeRoot:
+                 self.ways.add(STARTS_TABLE, start["number"], carried)
+         for call in sorted((c for c in self._waiting_calls if c["line"] == FROM_CALLS and c["flip"]), key=lambda c: c["key"]):
+             call["words"], call["values"] = of_a_call(call, self.calls, e20, readings)
++            call["words"].update(call["wide_words"])
+             apart, apart_free = self.calls.apart(call)
+             given.append(self._line(CALLS_TABLE, call["key"], FLIPS[FROM_CALLS], call["sd"], apart, apart_free, d60,
+                                     position, t, bid, ask, call["words"]))
+diff --git a/root_real_time/names.py b/root_real_time/names.py
+index 70973c2..dcdc516 100644
+--- a/root_real_time/names.py
++++ b/root_real_time/names.py
+@@ -11,3 +11,8 @@ from root.swing_fitting import FIGURES, FORMS, MEAN, NO_LOW, NOT_SEEN, WITH
+ from root.swing_lows import STEP_UNIT
+ from root.swing_trades import KINDS, NO_START, ORDER, OUT_NAMES
+ from root.swing_turns import LINES as TURN_LINES
++from root.calendar import HALT_EASTERN, OPEN_EASTERN
++from root.fitting_counts import BACK_OF_NOT_CLOSED
++from root.look_ahead import FLOW_SECONDS
++from root.swing_fitting import BACK_OF, EXTREME, HOLD_STATES, LOW_IS, TO
++from root.swing_lows import LEVEL_WORDS, NO_LOW as NO_LOW_LINE, NO_LOW_OPENING
+diff --git a/root_real_time/starts.py b/root_real_time/starts.py
+index 14f750e..e566b6b 100644
+--- a/root_real_time/starts.py
++++ b/root_real_time/starts.py
+@@ -18,10 +18,10 @@ WAYS = (1, -1)                                         # a buy at a low first, t
+ 
+ 
+ class Low:
+-    __slots__ = ("level", "broken")
++    __slots__ = ("level", "print", "broken")
+ 
+-    def __init__(self, level: int):
+-        self.level = level
++    def __init__(self, level: int, number: int):
++        self.level, self.print = level, number
+         self.broken = False
+ 
+ 
+@@ -33,7 +33,7 @@ class Way:
+         self.previous = None                           # the turned price of the print before
+         self.unbroken = []                             # lows, price never falling from bottom to top
+         self.pending = None                            # the low waiting for the first print at another price
+-        self.broken = []                               # heap of (level, order, the print that broke it)
++        self.broken = []                               # heap of (level, order, the print that broke it, the low's print)
+         self.groups = []                               # [highest, the print it first printed, heap of (level, order, low)]
+         self.lowest_values, self.lowest_prints = [], []        # for "the lowest print from print b on"
+         self.order = 0
+@@ -42,21 +42,21 @@ class Way:
+         return self.lowest_values[bisect_left(self.lowest_prints, print_number)]
+ 
+     def step(self, p: int, steps: int, emit) -> bool:
+-        """One print, number `p`. `emit(prefix, way, level)` for every start decided at it. True: the print is a low."""
++        """One print, number `p`. `emit(prefix, way, level, the low's print)` for every start decided at it. True: the print is a low."""
+         q = self.sd * steps
+         while self.unbroken and self.unbroken[-1].level > q:
+             low = self.unbroken.pop()
+             low.broken = True
+             self.order += 1
+-            heapq.heappush(self.broken, (low.level, self.order, p))
++            heapq.heappush(self.broken, (low.level, self.order, p, low.print))
+         while self.broken and self.broken[0][0] <= q:
+-            _, _, broke = heapq.heappop(self.broken)
+-            emit("back", self.sd, self._lowest_from(broke))
++            _, _, broke, of = heapq.heappop(self.broken)
++            emit("back", self.sd, self._lowest_from(broke), of)
+         self._higher(p, q, emit)
+         if self.pending is not None and q != self.pending.level:
+             low, self.pending = self.pending, None
+             if q > low.level:
+-                emit("above", self.sd, low.level)
++                emit("above", self.sd, low.level, low.print)
+                 self.order += 1
+                 if self.groups and self.groups[-1][0] == q and self.groups[-1][1] == p:
+                     heapq.heappush(self.groups[-1][2], (low.level, self.order, low))
+@@ -67,10 +67,10 @@ class Way:
+         self.lowest_values.append(q), self.lowest_prints.append(p)
+         is_low = self.previous is not None and q < self.previous
+         if is_low:
+-            low = Low(q)
++            low = Low(q, p)
+             self.unbroken.append(low)
+             self.pending = low
+-            emit("at_the_low", self.sd, q)
++            emit("at_the_low", self.sd, q, p)
+         self.previous = q
+         return is_low
+ 
+@@ -85,8 +85,8 @@ class Way:
+                 while lows and lows[0][0] < dip:
+                     _, _, low = heapq.heappop(lows)
+                     if not low.broken:
+-                        emit("higher_under_the_low", self.sd, low.level)
+-                        emit("higher_under_the_higher_low", self.sd, dip)
++                        emit("higher_under_the_low", self.sd, low.level, low.print)
++                        emit("higher_under_the_higher_low", self.sd, dip, low.print)
+             if passed is None or len(passed) < len(lows):
+                 passed, lows = lows, passed or []
+             for entry in lows:
+@@ -101,11 +101,16 @@ class Starts:
+     def __init__(self):
+         self.ways = [Way(sd) for sd in WAYS]
+         self.lows = []                                 # (print number, way +1 up or -1 down), in tape order
++        self.earliest = {}                             # of the last print: (kind, way, level) -> its earliest low's print
+ 
+     def step(self, p: int, steps: int) -> list:
+-        found = set()
+-        emit = lambda prefix, sd, level: found.add((ORDER.index(prefix), -sd, level))
++        found = {}
++
++        def emit(prefix, sd, level, of):
++            key = (ORDER.index(prefix), -sd, level)
++            found[key] = min(of, found.get(key, of))
+         for way in self.ways:
+             if way.step(p, steps, emit):
+                 self.lows.append((p, way.sd))
++        self.earliest = {(ORDER[kind], -minus, level): found[(kind, minus, level)] for kind, minus, level in found}
+         return [(ORDER[kind], -minus, level) for kind, minus, level in sorted(found)]
+diff --git a/root_real_time/wide.py b/root_real_time/wide.py
+new file mode 100644
+index 0000000..7266410
+--- /dev/null
++++ b/root_real_time/wide.py
+@@ -0,0 +1,317 @@
++"""THE 57 MEMBERS THAT ARE NOT FORMS OF THE COUNT, each its own column, read at a line's origin and handed as words: the
++statements of `root.swing_fitting.the_starts`, `the_calls`, `_look_ahead_at`, `_so_far`, `life`; `root.swing_lows`;
++`root.swing_trades` (the start's lows and A8); `root.fitting_counts.starts_table`; `root.look_ahead.the_readings`, forward.
++Everything is carried: nothing walks back over the rows, the prints or the calls, and nothing waits on a later row. A
++member a line does not hold is said by the stored program's word for that (NOT_HERE); a stored empty cell by EMPTY.
++The door feeds it at each step; a call's words are made for every call, of any kind, at its origin."""
++from bisect import bisect_left, bisect_right
++
++from .lines import Line
++from .members import _sign, side as on_side
++from .names import (BACK_OF, BACK_OF_NOT_CLOSED, EMPTY, EXTREME, FLOW_SECONDS, HALT_EASTERN, HOLD_STATES,
++                    LEVEL_WORDS, LEVELS, LOW_IS, NO_LOW_LINE, NO_LOW_OPENING, NOT_HERE, NS_PER_SECOND, OPEN_EASTERN,
++                    STANDS, TO, WITH)
++
++LINES_OF = ("line20", "line60")
++# held by the table of starts alone
++STARTS_ONLY = ("other_kinds_at_this_print_side_and_bail_level", "low_level_at_the_event_end",
++               *(f"{line}_last_call_{tail}" for line in LINES_OF
++                 for tail in ("is", "still_stands", "seen_at_its_tick", "began_by", "came_from", "is_a_flip", "in_four_words")),
++               "line20_last_call_low_steps_from_the_bail_level",
++               *(f"origin_{line}_{tail}" for line in LINES_OF
++                 for tail in ("steps_a_contract_moved_price_with_less_against", "first_flip_is")),
++               "life_at_the_quote", "the_first_second_after_the_open", "back_of_own_quote_steps_from_bail_2",
++               "back_of_other_quote_steps_from_bail_2", "back_of_is_at_the_origin")
++# held by the table of calls alone
++CALLS_ONLY = ("began_by", "came_from", "value_at_the_beginning", "other_side_most_one_sided_value",
++              "old_stretch_contracts_its_way", "old_stretch_print_steps_its_way",
++              "steps_a_contract_moved_price_buying_less_selling", "first_flip_so_far", "low_is", "why_no_low_line",
++              "seen_at_its_tick", "start_steps_from_the_bail_level", "contract_figure_with_less_against")
++# the book readings at 2, 5 and 10 levels and of the whole book, and the lines' readings
++SIZE_LEVELS = (2, 5, 10)
++BOOK_NAMES = tuple(f"size_of_the_best_{k}_levels" for k in SIZE_LEVELS) + ("size_of_the_whole_book",)
++LINE_NAMES = ("line_20s_side", "line_20s_turn", "line_60s_side", "line_60s_turn", "flow_300s_side", "flow_300s_turn")
++BOTH = ("origin_own_quote_steps_from_the_bail_level", "origin_other_quote_steps_from_the_bail_level", "origin_line60",
++        "start_steps_above_the_trade_days_low_so_far", "start_place_in_the_trade_days_range_so_far",
++        *(f"origin_{name}" for name in BOOK_NAMES + LINE_NAMES), "later_extreme_so_far",
++        "start_steps_from_the_trade_days_first_print", "origin_hold_state")
++WIDE = STARTS_ONLY + CALLS_ONLY + BOTH
++assert all(k in LEVELS for k in SIZE_LEVELS)
++
++
++def _truth(value) -> str:
++    return EMPTY if value is None else "true" if value else "false"
++
++
++def hold_state(q_print: int, highest: int, start: int, level: int, s20: int, s60: int) -> str:
++    """`root.swing_fitting.hold_state`, the trade's way up."""
++    if q_print == highest and q_print > start and s20 == -1 and s60 == -1:
++        return HOLD_STATES[0]
++    if q_print < highest and highest > level:
++        if s20 == 1 and highest - q_print <= q_print - level:
++            return HOLD_STATES[1]
++        if s20 == -1 and s60 == -1 and highest - q_print > q_print - level:
++            return HOLD_STATES[2]
++    return HOLD_STATES[3]
++
++
++class FlowLine(Line):
++    """The flow over 300 seconds: the lines' own reads by `crypto_ng.tick`, over that span."""
++
++    def __init__(self, sided):
++        super().__init__(LINES_OF[0], sided)
++        self.name, self.span = "flow300", FLOW_SECONDS * NS_PER_SECOND
++
++
++class Turn:
++    """Which way a line last moved (`root.look_ahead._turn`), carried read by read."""
++
++    def __init__(self, line):
++        self.line, self.done, self.value = line, 0, 0
++
++    def now(self) -> int:
++        reads = self.line.reads
++        for k in range(self.done, len(reads)):
++            v, before = reads[k]["flow"], reads[k - 1]["flow"] if k else None
++            if v is None or before is None:
++                self.value = 0
++            elif v != before:
++                self.value = 1 if v > before else -1
++        self.done = len(reads)
++        return self.value
++
++
++class Wide:
++    def __init__(self, sided, prints, book, lines, calls, closes_ns: int):
++        self.prints, self.book, self.lines, self.calls = prints, book, lines, calls
++        seconds = (24 - OPEN_EASTERN.hour + HALT_EASTERN.hour) * 3600       # opens the evening before the named date
++        self.opens = closes_ns - seconds * NS_PER_SECOND
++        self.flow = FlowLine(sided)
++        self.turns = dict(line_20s=Turn(lines["line20"]), line_60s=Turn(lines["line60"]), flow_300s=Turn(self.flow))
++        self.stay_first = []                           # for each print: the first print of its stay at one price
++        self.lows_open = []                            # the lows of the exchange event now open
++        self.low_level = {}                            # (low's print, way) -> the level at the end of its own event
++        self.at_low_start = {}                         # (low's print, way) -> the start of kind 'at the low'
++        self.b2_open, self.b2 = [], {}                 # bail 2 closed in the open event; number -> (place, bid, ask at its end)
++        self.gained = {n: {1: 0, -1: 0} for n in LINES_OF}
++        self.traded = {n: {1: 0, -1: 0} for n in LINES_OF}
++        self.first = {n: None for n in LINES_OF}
++
++    # ---------------------------------------------------------------- what is carried
++
++    def leaving_before(self, t: int, position: int) -> None:
++        self.flow.leaving_before(t, position, (self.prints.times, self.prints.positions))
++
++    def read(self, t: int, position: int, sided: bool) -> None:
++        prints = (self.prints.times, self.prints.positions)
++        if sided:
++            self.flow.trade(t, position, prints)
++        elif self.flow.due() == t:
++            self.flow.leaving_at(t, position, prints)
++
++    def print_row(self, steps: int, bid, ask, started: list, earliest: dict) -> None:
++        """A print, after its starts are made: `started`, the starts decided at it; `earliest`, their earliest lows."""
++        p = len(self.prints.steps) - 1
++        previous = self.prints.steps[p - 1] if p else None
++        self.stay_first.append(self.stay_first[p - 1] if p and previous == steps else p)
++        for low in self.lows_open:
++            if low["sd"] * steps < low["level"]:
++                low["inside"] = True
++        if previous is not None and previous != steps:
++            sd = 1 if steps < previous else -1
++            own, other = (bid, ask) if sd == 1 else (ask, bid)
++            self.lows_open.append(dict(k=p, sd=sd, level=sd * steps, inside=False, own0=None if own is None else sd * own,
++                                       other0=None if other is None else sd * other))
++        same = {}
++        for s in started:
++            s["low"] = earliest[(s["prefix"], s["sd"], s["level"])]
++            same.setdefault((s["sd"], s["level"]), []).append(s)
++            if s["prefix"] == "at_the_low":
++                self.at_low_start[(p, s["sd"])] = s
++        for s in started:
++            s["others"] = "; ".join(x["kind"] for x in same[(s["sd"], s["level"])] if x is not s)
++
++    def call_made(self, call: dict, hump: dict, own) -> None:
++        """At the call's tick."""
++        name, sd, q = call["line"], call["sd"], self.prints.steps
++        figures = call["figures"]
++        if call["flip"]:
++            self.first[name] = self.first[name] or sd
++            if figures["print_steps"] is not None:
++                self.gained[name][-sd] += figures["print_steps"]
++                self.traded[name][-sd] += figures["contracts"]
++        gained, traded = self.gained[name], self.traded[name]
++        moved = gained[1] / traded[1] - gained[-1] / traded[-1] if traded[1] > 0 and traded[-1] > 0 else None
++        k, a = hump["print"], hump["read"]
++        before = own.reads[a - 1]["flow"] if a else None
++        came_from = ("the first read" if a == 0 else
++                     "the other side" if on_side(before, sd) == -1 else "zero or empty")
++        low_is, why_no_low = None, None
++        if k >= 0 and call["level"] is not None:
++            price = sd * call["level"]
++            places = self.prints.at_price[price]
++            low_at = places[bisect_right(places, k) - 1]
++            last = k if hump["leaving"] else k - 1
++            low_is = LOW_IS[0] if hump["first"] <= low_at <= last else (LOW_IS[1] if not hump["leaving"] and low_at == k
++                                                                        else LOW_IS[2])
++            f = self.stay_first[low_at]
++            why_no_low = NO_LOW_OPENING if f == 0 else None if sd * q[f - 1] > sd * q[f] else NO_LOW_LINE
++        call["wide"] = dict(p=len(q) - 1, began_by="trades leaving" if hump["leaving"] else "a trade", came_from=came_from,
++                            value=hump["value"], moved=moved, first=self.first[name], low_is=low_is, why_no_low=why_no_low)
++
++    def closes(self, closes: list) -> None:
++        for c in closes:
++            if c["way"] == "b2" and c["table"] == 0:
++                self.b2_open.append((c["key"], c["close_position_on_tape"]))
++
++    def event_end(self, bid, ask) -> None:
++        """The last row of an exchange event, before its lines are made."""
++        for low in self.lows_open:
++            sd, level = low["sd"], low["level"]
++            own = bid if sd == 1 else ask
++            own = None if own is None else sd * own
++            on_own_side = low["own0"] is not None and low["other0"] is not None and level <= low["own0"]
++            self.low_level[(low["k"], sd)] = (LEVEL_WORDS[0] if low["inside"] else LEVEL_WORDS[4] if own is None else
++                                              LEVEL_WORDS[1] if own >= level else
++                                              LEVEL_WORDS[2] if on_own_side else LEVEL_WORDS[3])
++        self.lows_open = []
++        for number, position in self.b2_open:
++            self.b2[number] = (position, bid, ask)
++        self.b2_open = []
++
++    # ---------------------------------------------------------------- the words at an origin
++
++    def readings(self) -> dict:
++        """The book's four further readings and the lines' six, raw (+1, -1, 0), at the last row of an exchange event."""
++        out = {}
++        empty, lines, prices = self.book.one_side_empty(), self.book.lines, self.book.prices
++        for k in SIZE_LEVELS:
++            bid = 0 if empty else sum(lines[0][p] for p in prices[0][-k:])
++            ask = 0 if empty else sum(lines[1][p] for p in prices[1][:k])
++            out[f"size_of_the_best_{k}_levels"] = (bid > ask) - (bid < ask)
++        bid, ask = (0, 0) if empty else self.book.total
++        out["size_of_the_whole_book"] = (bid > ask) - (bid < ask)
++        for name, line in (("line_20s", self.lines["line20"]), ("line_60s", self.lines["line60"]), ("flow_300s", self.flow)):
++            out[f"{name}_side"], out[f"{name}_turn"] = line.side, self.turns[name].now()
++        return out
++
++    def _so_far(self, sd: int, p: int) -> dict:
++        """Of the prints before print `p`, and `p` itself."""
++        q = self.prints.steps
++        out = dict.fromkeys(("later_extreme_so_far", "start_steps_above_the_trade_days_low_so_far",
++                             "start_place_in_the_trade_days_range_so_far",
++                             "start_steps_from_the_trade_days_first_print"), EMPTY)
++        if p < 0:
++            return out
++        out["start_steps_from_the_trade_days_first_print"] = _sign(sd * (q[p] - q[0]))
++        if p == 0:
++            return out
++        low, high = self.prints.lowest.of(0, p - 1), self.prints.highest.of(0, p - 1)
++        if sd == -1:
++            low, high = high, low                      # turned: the trade's low is the day's highest price
++        steps = sd * (q[p] - low)
++        out["start_steps_above_the_trade_days_low_so_far"] = _sign(steps)
++        out["start_place_in_the_trade_days_range_so_far"] = _sign(steps if low != high else None)
++        if low != high:
++            a, b = (self.prints.at_price[v][bisect_left(self.prints.at_price[v], p) - 1] for v in (low, high))
++            out["later_extreme_so_far"] = EXTREME[0] if a > b else EXTREME[1]
++        return out
++
++    def _both(self, sd: int, level, p: int, hold: bool, readings: dict, e20, d60, bid, ask) -> dict:
++        words = self._so_far(sd, p)
++        own, other = (bid, ask) if sd == 1 else (ask, bid)
++        for name, quote in (("own", own), ("other", other)):
++            words[f"origin_{name}_quote_steps_from_the_bail_level"] = _sign(
++                None if quote is None or level is None else sd * quote - level)
++        words["origin_line60"] = STANDS[on_side(d60, sd)]
++        words.update({f"origin_{name}": WITH[sd * state] for name, state in readings.items()})
++        words["origin_hold_state"] = EMPTY
++        if hold:
++            q, last = self.prints.steps, len(self.prints.steps) - 1
++            highest = self.prints.highest.of(p, last) if sd == 1 else -self.prints.lowest.of(p, last)
++            words["origin_hold_state"] = hold_state(sd * q[last], highest, sd * q[p], level, on_side(e20, sd),
++                                                    on_side(d60, sd))
++        return words
++
++    def _last_call(self, start: dict, e20, d60) -> dict:
++        sd, words = start["sd"], {}
++        for line, value in zip(LINES_OF, (e20, d60)):
++            call = self.calls.last(line)
++            tail = dict.fromkeys(("is", "still_stands", "seen_at_its_tick", "began_by", "came_from", "is_a_flip"), EMPTY)
++            four, moved, first = "none yet", EMPTY, EMPTY
++            if call is not None:
++                made = call["wide"]
++                with_ = call["sd"] * sd
++                stands = on_side(value, 1) == call["sd"]
++                tail.update({"is": WITH[with_], "still_stands": _truth(stands), "seen_at_its_tick": _truth(call["seen"]),
++                             "began_by": made["began_by"], "came_from": made["came_from"], "is_a_flip": _truth(call["flip"])})
++                four = ("against the trade" if with_ == -1 else
++                        "with the trade and still standing" if stands else "with the trade and gone")
++                if call["counts"] is not None:
++                    moved = _sign(None if made["moved"] is None else sd * made["moved"])
++                    first = WITH[made["first"] * sd]
++            words.update({f"{line}_last_call_{name}": word for name, word in tail.items()})
++            words[f"{line}_last_call_in_four_words"] = four
++            words[f"origin_{line}_steps_a_contract_moved_price_with_less_against"] = moved
++            words[f"origin_{line}_first_flip_is"] = first
++            if line == "line20":
++                words["line20_last_call_low_steps_from_the_bail_level"] = _sign(
++                    None if call is None or call["level"] is None else sd * call["sd"] * call["level"] - start["level"])
++        return words
++
++    def _back(self, start: dict, position: int, bid, ask) -> dict:
++        """On a start of kind 'back' that is a start: bail 2 of its low's start at the low against this origin."""
++        words = dict(back_of_own_quote_steps_from_bail_2=EMPTY, back_of_other_quote_steps_from_bail_2=EMPTY,
++                     back_of_is_at_the_origin=EMPTY)
++        sd = start["sd"]
++        first = self.at_low_start.get((start["low"], sd))
++        if start["prefix"] != "back" or start["no_start"] or first is None:
++            return words
++        if first["no_start"]:
++            words["back_of_is_at_the_origin"] = BACK_OF[4]
++            return words
++        b2 = self.b2.get(first["number"])
++        closed = None if b2 is None else b2[0]     # every close up to this tick is in: event_end ran
++        words["back_of_is_at_the_origin"] = (BACK_OF_NOT_CLOSED if closed is None else
++                                             BACK_OF[0] if position > closed else BACK_OF[1])
++        if b2 is not None and position > b2[0]:
++            for name, now, then in (("own", bid if sd == 1 else ask, b2[1] if sd == 1 else b2[2]),
++                                    ("other", ask if sd == 1 else bid, b2[2] if sd == 1 else b2[1])):
++                words[f"back_of_{name}_quote_steps_from_bail_2"] = _sign(
++                    None if now is None or then is None else sd * now - sd * then)
++        return words
++
++    def of_a_start(self, start: dict, readings: dict, e20, d60, bid, ask, position: int, t: int) -> dict:
++        sd, level, p, apart = start["sd"], start["level"], start["print"], start["no_start"]
++        words = self._both(sd, level, p, not apart, readings, e20, d60, bid, ask)
++        own = bid if sd == 1 else ask
++        words.update(other_kinds_at_this_print_side_and_bail_level=start["others"] or EMPTY,
++                     low_level_at_the_event_end=self.low_level.get((start["low"], sd), EMPTY),
++                     life_at_the_quote=(EMPTY if apart else "no life at the quote" if own is not None and sd * own < level
++                                        else "life at the quote"),
++                     the_first_second_after_the_open=("in the first second after 18:00"
++                                                      if (t - self.opens) / NS_PER_SECOND < 1 else "after it"))
++        words.update(self._last_call(start, e20, d60))
++        words.update(self._back(start, position, bid, ask))
++        words.update({name: NOT_HERE for name in CALLS_ONLY})
++        return words
++
++    def of_a_call(self, call: dict, readings: dict, e20, d60, bid, ask) -> dict:
++        """Any call of either line, at its origin; its `no_way_out_read` is set."""
++        sd, level, made, figures = call["sd"], call["level"], call["wide"], call["figures"]
++        p = made["p"]
++        words = self._both(sd, level, p, call["no_way_out_read"] == "", readings, e20, d60, bid, ask)
++        moved = made["moved"]
++        words.update(
++            began_by=made["began_by"], came_from=made["came_from"], value_at_the_beginning=_sign(made["value"]),
++            other_side_most_one_sided_value=_sign(-sd if call["flip"] else None),
++            old_stretch_contracts_its_way=_sign(figures["contracts"]),
++            old_stretch_print_steps_its_way=_sign(figures["print_steps"]),
++            steps_a_contract_moved_price_buying_less_selling=_sign(moved),
++            first_flip_so_far=EMPTY if made["first"] is None else TO[made["first"]],
++            low_is=made["low_is"] or EMPTY, why_no_low_line=made["why_no_low"] or EMPTY,
++            seen_at_its_tick=_truth(call["seen"]),
++            start_steps_from_the_bail_level=_sign(None if level is None or p < 0 else sd * self.prints.steps[p] - level),
++            contract_figure_with_less_against=_sign(None if moved is None else sd * moved))
++        words.update({name: NOT_HERE for name in STARTS_ONLY})
++        return words
+diff --git a/tests/root_real_time/test_slices_1_2.py b/tests/root_real_time/test_slices_1_2.py
+index ea7ccb2..2b99eda 100644
+--- a/tests/root_real_time/test_slices_1_2.py
++++ b/tests/root_real_time/test_slices_1_2.py
+@@ -38,6 +38,7 @@ from root import swing_turns as ST
+ from root import tape
+ from root.calendar import parse_trade_day, trade_day_bounds
+ from root_real_time import COLUMNS, RealTimeRoot, RealTimeRootError
++from root_real_time.wide import WIDE
+ from stored_rows import all_rows, seated
+ 
+ DAY = os.environ.get("RESEARCH_DAY", "20231003").replace("-", "")
+@@ -251,7 +252,7 @@ def test_7_the_rows_given_back_equal_the_placed_stack_lines(day):
+     later = {f"at_the_origin__{x}" for x in ("b3", "b2", "x2", "x3p", "x1")}
+     for _, line in day["given"]:
+         members = {c for c in line if c.startswith("m__")}
+-        assert len(members) == 10 and set(line) == set(columns) | later | members
++        assert len(members) == 10 + len(WIDE) and {f"m__{m}" for m in WIDE} <= members and set(line) == set(columns) | later | members
+     assert len(ours) == len(stored), f"(7) {len(ours)} rows given back, {len(stored)} stored"
+     for a, b in zip(ours, stored):
+         assert a == b, f"(7) the first difference: made {a}, stored {b}"
+diff --git a/tests/root_real_time/test_slices_3_4.py b/tests/root_real_time/test_slices_3_4.py
+index 35bd077..8b82a7d 100644
+--- a/tests/root_real_time/test_slices_3_4.py
++++ b/tests/root_real_time/test_slices_3_4.py
+@@ -30,6 +30,7 @@ pq = pytest.importorskip("pyarrow.parquet")
+ from root import look_ahead as LA
+ from root.calendar import parse_trade_day, trade_day_bounds
+ from root_real_time import COLUMNS, RealTimeRoot
++from root_real_time.wide import WIDE
+ from stored_rows import all_rows, first_row, seated
+ 
+ DAY = os.environ.get("RESEARCH_DAY", "20231003").replace("-", "")
+@@ -231,7 +232,7 @@ def test_12_the_rows_of_stack_lines(day, stack_calls):
+             s["key"] = stack_calls["keys"][s["key"]]   # the stored number of a call to the real-time key (check 10's match)
+     given = day["lines"]
+     for k, line in given:
+-        assert set(line) == set(LINE_COLUMNS)
++        assert set(line) == set(LINE_COLUMNS) | {f"m__{m}" for m in WIDE}      # the wider members: test_widening_3a.py
+         assert day["kept"]["position"][k] == line["origin_position_on_tape"] and day["kept"]["ends"][k], "(12) not at its origin's tick"
+     identity = lambda x: (x["table"], x["key"])
+     assert len(given) == len(stored), (f"(12) {len(given)} rows given back, {len(stored)} stored: missing "
+diff --git a/tests/root_real_time/test_text.py b/tests/root_real_time/test_text.py
+index 5150e0a..5b35536 100644
+--- a/tests/root_real_time/test_text.py
++++ b/tests/root_real_time/test_text.py
+@@ -15,15 +15,16 @@ NEVER = ("pyarrow", "pandas", "pathlib", "os", "io", "glob", "shutil", "gzip", "
+ WORDS = ("DBNStore", "read_week", "TapeFolder", ".ticks(", "tape.ticks", ".records", "dbn.zst", "parquet", "pyarrow",
+          "read_table", "stored_row_files", "glob", "Path", "read_text", "read_bytes")
+ OPENS = re.compile(r"(?<![\w.])open\(")
+-TAKEN = {"root.calendar": {"NS_PER_SECOND"},
++TAKEN = {"root.calendar": {"NS_PER_SECOND", "OPEN_EASTERN", "HALT_EASTERN"},
+          "root.crypto_ng_tick": {"BUY", "SELL", "TRADE"},
+-         "root.fitting_counts": {"EMPTY", "SIGN_WORDS"},
++         "root.fitting_counts": {"EMPTY", "SIGN_WORDS", "BACK_OF_NOT_CLOSED"},
+          "root.fitting_walk": {"FLIPS", "NOT_HERE"},
+          "root.leg_renders": {"LINES"},
+-         "root.look_ahead": {"CLEAR", "LEVELS"},
++         "root.look_ahead": {"CLEAR", "LEVELS", "FLOW_SECONDS"},
+          "root.swing_bails": {"STANDS"},
+-         "root.swing_fitting": {"FIGURES", "FORMS", "MEAN", "NO_LOW", "NOT_SEEN", "WITH"},
+-         "root.swing_lows": {"STEP_UNIT"},
++         "root.swing_fitting": {"FIGURES", "FORMS", "MEAN", "NO_LOW", "NOT_SEEN", "WITH", "BACK_OF", "EXTREME", "HOLD_STATES",
++                               "LOW_IS", "TO"},
++         "root.swing_lows": {"STEP_UNIT", "LEVEL_WORDS", "NO_LOW", "NO_LOW_OPENING"},
+          "root.swing_trades": {"KINDS", "NO_START", "ORDER", "OUT_NAMES"},
+          "root.swing_turns": {"LINES"}}
+ OURS = {p.name if p.is_dir() else p.stem for p in REPO.iterdir()
+diff --git a/tests/root_real_time/test_widening_3a.py b/tests/root_real_time/test_widening_3a.py
+new file mode 100644
+index 0000000..8ed9368
+--- /dev/null
++++ b/tests/root_real_time/test_widening_3a.py
+@@ -0,0 +1,151 @@
++"""The check of W3a, the members that are not forms of the count, on the REAL stored rows of a build day (no made-up
++number). Every stored row is handed to the real-time ROOT one at a time; then every row of the stored `stack-lines` of the
++kinds made (the five starts, the flips of line60) is held to the rows given back, every one of the members, and every
++call of either line and any kind (their words are made though their rows are not given) is held to the stored table's
++rows of the calls. The prefix check: a second real-time ROOT handed only the rows up to a chosen row has given back and
++made exactly the same up to that row. It prints counts, seconds and memory, and no result.
++
++    RESEARCH_DAY=20231003 python3 -m pytest tests/root_real_time/test_widening_3a.py -s
++"""
++import collections
++import datetime as dt
++import os
++import resource
++import time
++from pathlib import Path
++
++import numpy as np
++import pytest
++
++pq = pytest.importorskip("pyarrow.parquet")
++
++from root.calendar import parse_trade_day, trade_day_bounds
++from root_real_time import COLUMNS, RealTimeRoot
++from root_real_time.wide import CALLS_ONLY, STARTS_ONLY, WIDE
++from stored_rows import all_rows, seated
++
++DAY = os.environ.get("RESEARCH_DAY", "20231003").replace("-", "")
++TRADE_DAY = parse_trade_day(DAY)
++BUILD_DAYS = (dt.date(2023, 10, 3), dt.date(2023, 10, 17))
++if TRADE_DAY not in BUILD_DAYS:                        # before any path of that trade day is built or a file is read
++    raise SystemExit(f"refused: trade day {TRADE_DAY.isoformat()} is no build day of the real-time ROOT: nothing is read")
++ROWS = Path(os.environ.get("RESEARCH_ROWS", "/home/user/out/rows")) / DAY
++pytestmark = pytest.mark.skipif(not (ROWS / f"stack-lines-{DAY}.parquet").exists(),
++                                reason=f"the daily files of {DAY} are not at {ROWS}")
++CLOSES = trade_day_bounds(TRADE_DAY)[1]
++FLIPS60 = "the flips of line60"
++COLUMNS_OF_A_MEMBER = [f"m__{m}" for m in WIDE]
++
++
++def said(what: str) -> None:
++    print(f"\n[{DAY}] {what}; memory at most so far {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB")
++
++
++def fresh():
++    real = RealTimeRoot(TRADE_DAY, CLOSES)
++    real.seat(seated(ROWS, DAY, TRADE_DAY))
++    return real
++
++
++def walk(real):
++    for gated, row in all_rows(ROWS, TRADE_DAY, COLUMNS):
++        if gated:
++            yield row, real.tick(row)
++        else:
++            real.outside(row)
++
++
++@pytest.fixture(scope="module")
++def day():
++    began = time.monotonic()
++    real = fresh()
++    calls, lines = [], []
++    for k, (row, out) in enumerate(walk(real)):
++        calls += [(k, c) for c in out["stack-calls"]]
++        lines += [(k, x) for x in out["stack-lines"]]
++    real.end()
++    said(f"walked {real.book.rows} stored rows in {time.monotonic() - began:.1f} s; lines given {len(lines)}, calls "
++         f"given {len(calls)}; the flow over 300 seconds: {len(real.wide.flow.reads)} reads")
++    return dict(real=real, calls=calls, lines=lines)
++
++
++@pytest.fixture(scope="module")
++def stored(day):
++    """The stored rows of `stack-lines` (the members), and each stored call's number to the real-time key (by line, tick
++    and way, then by order inside them)."""
++    t = pq.read_table(ROWS / f"stack-lines-{DAY}.parquet", columns=["table", "key", "kind"] + COLUMNS_OF_A_MEMBER)
++    lines = t.to_pylist()
++    c = pq.read_table(ROWS / f"stack-calls-{DAY}.parquet", columns=["call_line", "line", "way", "tick_position_on_tape"])
++    there = collections.defaultdict(collections.deque)
++    for s in c.to_pylist():
++        there[(s["line"], s["tick_position_on_tape"], s["way"])].append(s["call_line"])
++    number = {}
++    for calls in day["real"].calls.by_line.values():
++        for call in calls:
++            number[there[(call["line"], call["tick"], call["sd"])].popleft()] = call
++    assert not any(there.values()), "a stored call has no call made"
++    return dict(lines=lines, number=number)
++
++
++def settle(what: str, differences: list, compared: int) -> None:
++    by_member = collections.Counter(m for _, m, _, _ in differences)
++    for member, n in by_member.items():
++        first = next(d for d in differences if d[1] == member)
++        print(f"[{DAY}] {what} DIFFERENCE {member}: {n} rows; first {first[0]}: made {first[2]!r}, stored {first[3]!r}")
++    said(f"{what}: {compared} values compared, {len(differences)} differences in {len(by_member)} members")
++    assert not differences, f"{what}: {len(differences)} differences in {sorted(by_member)}"
++
++
++def test_the_57_names_are_the_split_ones():
++    assert len(WIDE) == len(set(WIDE)) == 57
++
++
++def test_every_row_of_the_kinds_made(day, stored):
++    by_key = {call["key"]: number for number, call in stored["number"].items()}
++    made = {(x["table"], x["key"] if x["table"] == 0 else by_key[x["key"]]): x for _, x in day["lines"]}
++    wanted = {(s["table"], s["key"]): s for s in stored["lines"] if s["table"] == 0 or s["kind"] == FLIPS60}
++    assert set(made) == set(wanted), f"{len(set(wanted) - set(made))} rows missing, {len(set(made) - set(wanted))} extra"
++    differences = [(identity, m, made[identity][m], s[m]) for identity, s in wanted.items()
++                   for m in COLUMNS_OF_A_MEMBER if made[identity][m] != s[m]]
++    settle(f"the rows made ({dict(collections.Counter(t for t, _ in wanted))} by table)", differences,
++           len(wanted) * len(COLUMNS_OF_A_MEMBER))
++
++
++def test_every_call_of_any_kind(day, stored):
++    """The words of every call that has an origin, the kinds whose rows are not given among them."""
++    rows = [s for s in stored["lines"] if s["table"] == 1]
++    have = {number: call for number, call in stored["number"].items() if "wide_words" in call}
++    assert {s["key"] for s in rows} == set(have), "the stored rows of the calls are not the calls with words"
++    names = [m for m in WIDE if m not in STARTS_ONLY]
++    differences = [(s["key"], m, have[s["key"]]["wide_words"][m], s[f"m__{m}"]) for s in rows for m in names
++                   if have[s["key"]]["wide_words"][m] != s[f"m__{m}"]]
++    held = collections.Counter(s["kind"] for s in rows)
++    settle(f"every call by its stored kind ({dict(held)})", differences, len(rows) * len(names))
++    not_on = [m for m in STARTS_ONLY if any(s[f"m__{m}"] != "not on this table" for s in rows)]
++    assert not not_on, f"a member of the starts alone is held on a call: {not_on}"
++    assert all(s[f"m__{m}"] == "not on this table" for s in stored["lines"] if s["table"] == 0 for m in CALLS_ONLY)
++
++
++def test_a_second_one_handed_only_the_rows_up_to_a_row_gives_the_same(day, stored):
++    positions = np.array([row["position_on_tape"] for gated, row in all_rows(ROWS, TRADE_DAY, ["position_on_tape"]) if gated],
++                         np.int64)
++    ticks = np.sort(np.array([call["tick"] for call in stored["number"].values()], np.int64))
++    origins = np.sort(np.array([x["origin_position_on_tape"] for _, x in day["lines"]], np.int64))
++    at = lambda where, share: int(np.searchsorted(positions, where[int(len(where) * share)]))
++    chosen = {at(ticks, 0.25) - 1, at(ticks, 0.75) - 1, at(origins, 0.4) + 1, at(origins, 0.9) + 1, at(ticks, 0.55),
++              at(origins, 0.65)}
++    assert len(chosen) == 6, "six distinct rows were not chosen"
++    real = fresh()
++    lines, done = [], 0
++    for k, (row, out) in enumerate(walk(real)):
++        lines += [(k, x) for x in out["stack-lines"]]
++        if k in chosen:
++            assert lines == [(i, x) for i, x in day["lines"] if i <= k], f"lines up to row {k}"
++            full = {c["key"]: c for calls in day["real"].calls.by_line.values() for c in calls}
++            words = [c for calls in real.calls.by_line.values() for c in calls if "wide_words" in c]
++            assert all(c["wide_words"] == full[c["key"]]["wide_words"] for c in words), f"calls' words up to row {k}"
++            said(f"prefix up to row {k}: {len(lines)} lines and {len(words)} calls' words, 0 differences")
++            done += 1
++            if done == len(chosen):
++                break
++    assert done == len(chosen)
+diff --git a/tools/decider/real_time_feed.py b/tools/decider/real_time_feed.py
+index 0f5f545..9e3e424 100644
+--- a/tools/decider/real_time_feed.py
++++ b/tools/decider/real_time_feed.py
+@@ -37,6 +37,7 @@ from pathlib import Path
+ from root import tape
+ from root_real_time import COLUMNS, RealTimeRoot, RealTimeRootError
+ from root_real_time.book import Book
++from root_real_time.wide import WIDE
+ from tools.decider import feed_rows as fr
+ from tools.decider.stack_trader import REFUSED_DAYS, day_end_ns, refuse_afterwards
+ 
+@@ -59,7 +60,8 @@ LINE_COLUMNS = ("table", "key", "kind", "side", "apart", "apart_free", "dipole_a
+                                       "origin_line20_flips_with_less_against_print_steps_at_0_3",
+                                       "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_9",
+                                       "count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_9", "origin_line20",
+-                                      "origin_size_at_the_best_quote", "origin_size_of_the_best_3_levels")))
++                                      "origin_size_at_the_best_quote", "origin_size_of_the_best_3_levels")),
++                *(f"m__{m}" for m in WIDE))
+ CALL_COLUMNS = ("call_line", "line", "way", "is_a_flip", "tick_position_on_tape", "standing__prints",
+                 "standing__print_steps", "standing__fall_into_the_low", "standing__the_mean_of_the_four",
+                 "flips_buying_less_selling_the_mean_of_the_four_at_0_9",
+-- 
+2.43.0
+

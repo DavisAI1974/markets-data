@@ -1,0 +1,65 @@
+
+[20231003] walked 878671 rows in 59.2 s; reads line20 78454 (0 after the last tick), line60 78446 (0 after the last tick); prints 41410; counted (c) 0, (d) 0; memory at most so far 1188 MB
+
+[20231003] (1) reads against the whole-day call line20: 78454 compared, 0 differences; memory at most so far 1188 MB
+
+[20231003] (1) reads against the whole-day call line60: 78446 compared, 0 differences; memory at most so far 1188 MB
+.
+[20231003] (2) reads against the stored line file line20: 78454 compared, 0 differences; memory at most so far 1188 MB
+
+[20231003] (2) reads against the stored line file line60: 78446 compared, 0 differences; memory at most so far 1188 MB
+.
+[20231003] (3) value of line20 at every tick against exhaustion_20s: 878671 compared, 0 differences; memory at most so far 1188 MB
+
+[20231003] (3) value of line60 at every tick against dipole_60s: 878671 compared, 0 differences; memory at most so far 1188 MB
+.
+[20231003] (4) humps of line20: 4579 held to humps_of and by_tape_place and to 7 columns of the stored table, 0 differences; 0 seen by no tick; memory at most so far 1188 MB
+
+[20231003] (4) humps of line60: 2579 held to humps_of and by_tape_place and to 7 columns of the stored table, 0 differences; 0 seen by no tick; memory at most so far 1188 MB
+.
+[20231003] (5) lows: 10572 compared, 0 differences; memory at most so far 1188 MB
+.
+[20231003] (6) starts against the join table: 23501 lines, 10 columns, 0 differences; memory at most so far 1188 MB
+.F
+[20231003] (8) prefix up to row 0 (the first row): 0 rows given back and 0 reads of line20, 0 reads of line60, 0 differences; memory at most so far 1925 MB
+
+[20231003] (8) prefix up to row 109848 (inside an exchange event): 4824 rows given back and 8126 reads of line20, 8120 reads of line60, 0 differences; memory at most so far 1925 MB
+
+[20231003] (8) prefix up to row 175758 (between two rows that share a nanosecond): 6930 rows given back and 12740 reads of line20, 12715 reads of line60, 0 differences; memory at most so far 1925 MB
+
+[20231003] (8) prefix up to row 292942 (just before an origin): 10371 rows given back and 23761 reads of line20, 23700 reads of line60, 0 differences; memory at most so far 1925 MB
+
+[20231003] (8) prefix up to row 439407 (at an origin): 14197 rows given back and 37563 reads of line20, 37529 reads of line60, 0 differences; memory at most so far 1925 MB
+
+[20231003] (8) prefix up to row 585817 (just after an origin): 18273 rows given back and 51287 reads of line20, 51231 reads of line60, 0 differences; memory at most so far 1925 MB
+
+[20231003] (8) prefix up to row 768865 (inside an event, later): 22940 rows given back and 70305 reads of line20, 69717 reads of line60, 0 differences; memory at most so far 1925 MB
+.
+[20231003] the door refused a row handed twice and a row lacking a column; memory at most so far 2058 MB
+.
+=================================== FAILURES ===================================
+___________ test_7_the_rows_given_back_equal_the_placed_stack_lines ____________
+
+day = {'real': <root_real_time.door.RealTimeRoot object at 0x7fb9f18fb8c0>, 'kept': {'position': [820670, 820671, 820672, 82...key': 4, 'kind': 'back', 'side': -1, ...}), (287, {'table': 0, 'key': 5, 'kind': 'at the low', 'side': -1, ...}), ...]}
+
+    def test_7_the_rows_given_back_equal_the_placed_stack_lines(day):
+        columns = ["table", "key", "kind", "side", "apart", "apart_free", "dipole_at_the_origin", "origin_position_on_tape",
+                   "origin_received_ns", "origin_own_quote_steps", "origin_other_quote_steps"]
+        t = plain(ROWS / f"stack-lines-{DAY}.parquet", columns)
+        stored = [tuple(None if (isinstance(v, float) and v != v) else v for v in (t[c][i] for c in columns))
+                  for i, table in enumerate(t["table"]) if table == 0]
+        ours = [tuple(line[c] for c in columns) for _, line in day["given"] if line["table"] == 0]
+        # beside these 11 a line carries the columns of slices 3 and 4, held in test_slices_3_4.py
+        later = {f"at_the_origin__{x}" for x in ("b3", "b2", "x2", "x3p", "x1")}
+        for _, line in day["given"]:
+            members = {c for c in line if c.startswith("m__")}
+>           assert len(members) == 10 and set(line) == set(columns) | later | members
+E           AssertionError: assert (67 == 10)
+E            +  where 67 = len({'m__back_of_is_at_the_origin', 'm__back_of_other_quote_steps_from_bail_2', 'm__back_of_own_quote_steps_from_bail_2', 'm__began_by', 'm__came_from', 'm__contract_figure_with_less_against', ...})
+
+tests/root_real_time/test_slices_1_2.py:254: AssertionError
+=========================== short test summary info ============================
+FAILED tests/root_real_time/test_slices_1_2.py::test_7_the_rows_given_back_equal_the_placed_stack_lines
+1 failed, 8 passed in 122.49s (0:02:02)
+PEAK seconds=123.0 mb=2058 rc=1
+EXIT=1 end 2026-12-27T08:31:23Z
