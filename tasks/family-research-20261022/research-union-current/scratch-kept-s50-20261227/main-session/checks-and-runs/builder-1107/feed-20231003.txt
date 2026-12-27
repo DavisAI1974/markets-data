@@ -1,0 +1,172 @@
+EEEEEE
+==================================== ERRORS ====================================
+__________ ERROR at setup of test_18_the_wall_stops_on_one_more_file ___________
+
+tmp_path_factory = TempPathFactory(_given_basetemp=PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), _trace=<pluggy._tracing.TagTracerSub object at 0x7f2d9e4d6190>, _basetemp=None, _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="module")
+    def wall(tmp_path_factory):
+>       return make_wall(tmp_path_factory.mktemp("real-time") / "wall")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_real_time_feed.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:136: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:117: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:158: in getbasetemp
+    basetemp.mkdir(mode=0o700)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/user/out/r1107/scratch/pt/feed-20231003'
+
+/usr/local/lib/python3.13/pathlib/_local.py:722: FileNotFoundError
+__________ ERROR at setup of test_18_a_tick_with_a_layer_on_it_stops ___________
+
+self = PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/user/out/r1107/scratch/pt/feed-20231003'
+
+/usr/local/lib/python3.13/pathlib/_local.py:722: FileNotFoundError
+_______ ERROR at setup of test_18_the_days_and_the_modes_that_need_a_go ________
+
+self = PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/user/out/r1107/scratch/pt/feed-20231003'
+
+/usr/local/lib/python3.13/pathlib/_local.py:722: FileNotFoundError
+_____________________ ERROR at setup of test_18_the_paths ______________________
+
+tmp_path_factory = TempPathFactory(_given_basetemp=PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), _trace=<pluggy._tracing.TagTracerSub object at 0x7f2d9e4d6190>, _basetemp=None, _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="module")
+    def wall(tmp_path_factory):
+>       return make_wall(tmp_path_factory.mktemp("real-time") / "wall")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_real_time_feed.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:136: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:117: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:158: in getbasetemp
+    basetemp.mkdir(mode=0o700)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/user/out/r1107/scratch/pt/feed-20231003'
+
+/usr/local/lib/python3.13/pathlib/_local.py:722: FileNotFoundError
+____________ ERROR at setup of test_18_a_go_whose_runs_are_used_up _____________
+
+tmp_path_factory = TempPathFactory(_given_basetemp=PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), _trace=<pluggy._tracing.TagTracerSub object at 0x7f2d9e4d6190>, _basetemp=None, _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="module")
+    def wall(tmp_path_factory):
+>       return make_wall(tmp_path_factory.mktemp("real-time") / "wall")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_real_time_feed.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:136: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:117: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:158: in getbasetemp
+    basetemp.mkdir(mode=0o700)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/user/out/r1107/scratch/pt/feed-20231003'
+
+/usr/local/lib/python3.13/pathlib/_local.py:722: FileNotFoundError
+_ ERROR at setup of test_20_the_hand_over_equals_what_the_walk_lays_from_the_placed_layers _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), _trace=<pluggy._tracing.TagTracerSub object at 0x7f2d9e4d6190>, _basetemp=None, _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="module")
+    def wall(tmp_path_factory):
+>       return make_wall(tmp_path_factory.mktemp("real-time") / "wall")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_real_time_feed.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:136: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:117: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/_pytest/tmpdir.py:158: in getbasetemp
+    basetemp.mkdir(mode=0o700)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/user/out/r1107/scratch/pt/feed-20231003'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/user/out/r1107/scratch/pt/feed-20231003'
+
+/usr/local/lib/python3.13/pathlib/_local.py:722: FileNotFoundError
+=========================== short test summary info ============================
+ERROR tests/agent_program/test_real_time_feed.py::test_18_the_wall_stops_on_one_more_file
+ERROR tests/agent_program/test_real_time_feed.py::test_18_a_tick_with_a_layer_on_it_stops
+ERROR tests/agent_program/test_real_time_feed.py::test_18_the_days_and_the_modes_that_need_a_go
+ERROR tests/agent_program/test_real_time_feed.py::test_18_the_paths - FileNot...
+ERROR tests/agent_program/test_real_time_feed.py::test_18_a_go_whose_runs_are_used_up
+ERROR tests/agent_program/test_real_time_feed.py::test_20_the_hand_over_equals_what_the_walk_lays_from_the_placed_layers
+6 errors in 0.50s
+PEAK seconds=0.8 mb=95 rc=1
+EXIT=1 2026-12-27T08:25:27Z
