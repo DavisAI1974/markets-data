@@ -2301,6 +2301,17 @@ Open questions already written down (each stays here until a finding answers it)
 - N-27, WHAT IS PLANNED NEXT, ENTERED BEFORE ANY OF IT IS BUILT OR COUNTED (2026-12-26, forty-seventh session; the lines above stay as written): THE WALK OF A TRADE DAY, ONE TRADE AT A TIME, BEGINNING FROM THE ARCHITECT'S OWN STACKS (START, DIRECTION, HOLD, EXIT). Greg: "start with the work that dwsktop already did and use it as a base to start from. Tweak it, change it, swap pieces in and out to fill gaps"; "Our goal is to maximize the profits for the day. That's all"; "But we also want to have the individual pieces available for the times that the stacks aren't the best answer". What is to be walked, how a trade's result is said (two figures side by side: the own-side quote's change, and across the quote; which a trade day is read by is his), what stands beside every stack (every start alone as the piece's record; the layers slid; no layer; the trade day's own net way as a yardstick known only afterwards) and the first stacks (his lattice in our columns; one change at a time from five of his stacks): the fitting's page, SEVENTH NOTE (`the-fitting-s46/THE_OPTIONS_OF_THE_FITTING_SAID_EXACTLY_20261226.md`). THREE CLAIMS, WRITTEN BEFORE ANY SUM OF OURS EXISTS (the architect's own figures for his stacks on these trade days had been read: nothing here is registered before it was seen in some form): W-1 the count as a layer makes a trade day more on each start under bail 2 and bail 3 than no layer and than its slid walks; W-2 a bail takes from the count held, one trade at a time too (S10 walked); W-3 a way out that waits for the lines, with the next start taken again, makes more than a bail. Each with its mechanism, what would show it does not hold, and what else could explain it, on that page. NOTHING OF THIS IS A FINDING; no stack is named best; every piece keeps its own record.
 - N-27, THE PLAN OF THE WALK AS MENDED BEFORE IT IS RUN (2026-12-26, forty-seventh session; the line above stays as written): reviewer run 1062 read the seventh note against the architect's programs (text only) and gave fourteen musts; each is taken in the fitting's page, EIGHTH NOTE. WHAT CHANGES IN THE PLAN: a trade has TWO READINGS, NEITHER NAMED ITS RESULT ((i) the own-side quote's change; (ii) across, which assumes both orders cross at once: written apart for Greg's choice, and no claim and no next stack rests on it until he says); every sum is written with the open trade's mark and without; a way out is the first of any of the ten, the count turning and two named ways out made for the architect's `hole` (C14 the next flip at or above, against the trade; C15 the print across the trade day's first print); a line with a missing quote at its origin is not taken; under a way out with none of the ten a call seen at its tick is a start also where it has no low or its level broke in its own event. THE THREE CLAIMS AS MENDED, STILL WRITTEN BEFORE ANY SUM OF OURS EXISTS: W-1 is read where a slide exists (each of the six starts, the count the only layer, under bail 2 alone and bail 3 alone), with what was already seen said beside it (the architect's count added on 2023-10-02 in half of his cells, so NOT SO is expected somewhere on that trade day); W-2 on reading (i) with the open mark and without; W-3 on each of the five kinds and the five together with the count, said of reading (i) only (already seen on his page: with the gap paid those ways out lost). NOTHING OF THIS IS A FINDING.
 - N-27, WHERE IT STANDS, AFTER THE WALK WAS BUILT, RUN, READ AND PLACED (2026-12-26, forty-seventh session; the lines above stay as written): THE WALK'S FIRST LAYS ARE ON THE DAILY FILES OF THE THREE RESEARCH TRADE DAYS (`afterwards/swing-fitting/`; `root-rows-20231002` `8ad47d7` (on `caf236a`), `root-rows-20231003` `161d03e` (on `c31f8d0`), `root-rows-20231017` `78d4488` (on `26900f0`)): one line for every stack walked (5,774 | 5,567 | 5,559 on 2023-10-02 | 2023-10-03 | 2023-10-17), one for every trade it takes (202,667 | 187,015 | 156,164), the receipt, and READ-FIRST with what a reader is told. Made by `root/fitting_walk.py` (Markets `4e9eb27`), its check (8 tests by second methods) green on each trade day before the commit; the rules read before the build (reviewer run 1062, fourteen musts, the page's eighth note) and the program after (reviewer run 1063: nothing to mend; its own third walk held every stack's trades, 0 differences; four notes, two taken into READ-FIRST and two for the next lay and the next run of the check). NOTHING OF IT IS A FINDING: NO SUM OF THE WALK HAS BEEN READ. The three claims it is read for (W-1 to W-3, the eighth note) were written before the program existed. OPEN, UNDER THE JOBS THEY SERVE: THE READING (all four jobs: START the starts and layers of each stack; DIRECTION the count's side and the layers; HOLD the count held to its turning; EXIT the ways out, C14 and C15), beginning from the architect's stacks as the base on each trade day its own, one change at a time; THE SECOND LAY, said in words before it is walked (what the pieces hold in the time a stack is out of a trade; "the count alone, held" on the 20-second line with its own flips as starts; the flip stack with "the count came over at this call"); and, HIS TO SAY, which of the two readings of a trade ((i) own-side quote to own-side quote; (ii) the same less the gap at the origin) a trade day is read by: until he says, every claim rests on (i) with (ii) beside. When a finding of the reading is entered, this line is named by it.
+- N-27, THE READING OF THE WALK: THE FIRST LAYS READ FROM THE ARCHITECT'S OWN STACKS AS THE BASE, THE SECOND LAY SAID IN WORDS, WALKED AND READ (2026-12-27 UTC, forty-eighth session; the lines above stay as written; this is the finding the line above says will name it). START, DIRECTION, HOLD and EXIT. HOW EVERY FIGURE HERE IS READ: price steps ($0.001 is one step), gross, no fee, fill or cost, no mid price; three figures in a row are 2023-10-02 | 2023-10-03 | 2023-10-17, EACH TRADE DAY ITS OWN, nothing pooled, averaged or ranked and no stack named over another; "(i)" is the own-side quote at the close less the own-side quote at the origin, "(ii)" the same less the gap at the origin; "m" is with the open trade's mark, "cl" the closed trades alone; UNTIL HE SAYS every claim rests on (i), with (ii) beside. THE THREE TRADE DAYS BY THEIR PRINTS: the first print to the last -117 | +101 | -63 steps (2.958 to 2.841, lowest 2.835; 2.842 to 2.943, lowest 2.820, highest 2.966; 3.124 to 3.061, lowest 3.024). A sum is a stack's record on its trade day, never a gate; three trade days prove nothing (valid is not proven; paper trades decide). WHERE IT LIES: the walk's files on the daily files, `afterwards/swing-fitting/` (the first lays as the line above says; THE SECOND LAY: `root-rows-20231002` `82003da` (on `8ad47d7`), `root-rows-20231003` `07fb233` (on `161d03e`), `root-rows-20231017` `61a5598` (on `78d4488`): 5,864 stacks walked on each trade day, 2,045,692 | 2,196,296 | 2,043,066 lines of trades); THE WHOLE TABLES OF THE READING: section J of THE FULL COUNT TABLES below; the scripts that read the placed files, and the second lay's file of stacks: `scratch-kept-s48-20261226/main-session/reading/` and `second-lay/`; the second lay said in words before it was walked: the fitting's page, ninth note (markets-data `032562fc`). No program of the research was built or changed and no check was added: the walk is `root/fitting_walk.py` as it stands (Markets `4e9eb27`). HIS FRAME FOR IT (Greg, this session): "remember to use desktop research as the jumping off point. See where his stacks are lacking and you fill in with your pieces"; of the page that says the flip and the six steps look at the same moments from two sides and fills the holes in both directions: "That's one. And it might be the ultimate fix but if nothing else a template of what we want to do".
+  - (a) HIS FIVE BASES, AS THEY STOOD. THE FLIP STACK (F15: the flips of the 60-second line; his count; "it ended a big push"; the first of bail 3 and the count's turning): trades 23 (16 buying, 7 selling) | 12 (10, 2) | 10 (2, 8); (i) m -66 | +141 | +97, cl -67 | +23 | +22; (ii) m -105 | +125 | +78, cl -104 | +8 | +4; closed by the bail 20 | 6 | 7, by the turning 2 | 5 | 2; of its 20 slid sums, above | below its own: cl 15|4, 11|9, 2|18; m 16|4, 8|12, 1|19; the same starts with no layer: (i) m -84 | +51 | -3, cl -130 | -37 | -69; with the trade day's own net way (known only afterwards): m +96 | +98 | +62. THE HIGHER-LOW STACK UNDER BAIL 3 (F16: higher, under the low; his count; the first of bail 3 and the turning): trades 26 (18, 8) | 14 (9, 5) | 11 (5, 6); (i) m -108 | +157 | +82, cl -112 | +38 | +8; (ii) m -149 | +130 | +64, cl -151 | +13 | -8; by the bail 23 | 5 | 7, by the turning 2 | 8 | 3; with no layer: (i) m +113 (one sell never bailed, open at the end) | +54 | -57, cl 0 | -36 | -119; with the net way: m +113 | +106 | +55. THE SAME UNDER BAIL 2: trades 30 (22, 8) | 15 (10, 5) | 12 (5, 7); (i) m -91 | +161 | +88, cl -94 | +42 | +14; (ii) m -141 | +133 | +64, cl -142 | +16 | -8; by the bail 27 | 6 | 8, by the turning 2 | 8 | 3; with no layer m +113 | +66 | -28. THE FIVE KINDS WITH THE COUNT, HELD TO ITS TURNING: trades 3 (2, 1) | 9 (5, 4) | 4 (2, 2); (i) m -82 | +165 | +84, cl -16 | +74 | +27; (ii) m -90 | +148 | +78, cl -21 | +59 | +22. THE COUNT ALONE, HELD (the flips of the 60-second line where the count came over; held to the turning): trades 3 (2, 1) | 8 (5, 3) | 3 (1, 2); (i) m -80 | +151 | +78, cl -14 | +61 | +22; (ii) m -87 | +140 | +71, cl -18 | +51 | +17; of its 20 slid sums with the mark, above | below its own: 20|0, 0|20, 1|19. EVERY START ALONE (each line the stack passes taken as a trade of its own, the member speaking alone): the flip stack's 49 | 67 | 54 lines, (i) -155 | -111 | -117; the higher-low stack's 556 | 658 | 644 lines, -2,433 | -1,754 | -2,699 under bail 3 and -1,780 | -1,401 | -2,066 under bail 2; the five kinds held, 10,645 | 11,597 | 10,910 lines (most of them still open at the end), -5,607 | +7,767 | +7,950.
+  - (b) WHAT THE BASES' TRADES SHOW, AND WHAT EACH MISSES. THE COUNT'S SIDE CARRIES THE SUM. His count (the 60-second line, `the_mean_of_the_four_at_0_9`, its last side kept through zero) turned 2 | 8 | 3 times. On 2023-10-02 it stood to buying from Sun 18:29 ET to 21:24 (the print 2.918 to 2.903), to selling from 21:24 to Mon 08:44 (2.903, up to 2.943, back to 2.908), and to buying from Mon 08:44 to the end while the print fell from 2.908 to 2.835: the held trades closed -12 and -4 (the five kinds; -11 and -3 the count alone) and the open one stood at -66. On 2023-10-03 every one of the 7 to 8 closed held trades stood above zero (+3 to +22) and the last, a buy, was open at the end at +90 to +91; on 2023-10-17 the 2 to 3 closed held trades stood above zero (+6 to +15) and the last, a sell, was open at +56 to +57. ON HIS BAILED STACKS, ON ALL THREE TRADE DAYS, EVERY CLOSED TRADE BELOW ZERO WAS CLOSED BY THE BAIL AND EVERY CLOSED TRADE ABOVE ZERO BY THE COUNT TURNING: the flip stack 20 | 6 | 7 below (their sum -88 | -31 | -23) and 2 | 5 | 2 above (+21 | +54 | +45); the higher-low stack under bail 3, 23 | 5 | 7 below (-150 | -31 | -35) and 2 | 8 | 3 above (+38 | +69 | +43); under bail 2, 27 | 6 | 8 below (-132 | -26 | -36) and 2 | 8 | 3 above (+38 | +68 | +50). WHAT THE TRADES BELOW SHARE: on 2023-10-02, buys taken with the count in the fall (14 of 20, 16 of 23, 20 of 27 were buys; 14, 15 and 19 had their origin in the hours 08 to 14 ET) and sells in the hours 02 to 04 ET (5, 6 and 6); on 2023-10-03, buys (6 of 6, 4 of 5, 5 of 6), four of them on each stack with their origin in the hour 03 ET, in the dip before the rise; on 2023-10-17, sells in the hours 03 to 06 ET (6 of 7 on the flip stack; 4 of 7 and 5 of 8 on the higher-low stack, with buys in the hours 20 to 22 ET beside). THE SUM RESTS ON ONE OPEN TRADE: the open trade's mark is +1 | +118 | +75 of the flip stack's -66 | +141 | +97 and +4 | +119 | +74 of the higher-low stack's -108 | +157 | +82. THE TIME OUT OF A TRADE: in a trade 53% | 75% | 89% of the trade day (the flip stack), 91% | 89% | 93% (the higher-low stack, bail 3), 89% | 88% | 92% (bail 2), 98% | 98% | 99% (the five kinds held), 98% | 87% | 72% (the count alone). Between its trades the flip stack was out 31,317 s in 22 stretches | 19,996 s in 11 | 9,339 s in 9, and over those stretches the print moved, counted in the next trade's way, +8 | -28 | -24 steps (below zero: it came back in at a better print than it left); the higher-low stack under bail 3, 4,978 s in 25 | 8,331 s in 13 | 4,631 s in 10, and +50 | +23 | +13 (it came back in at a worse print than it left); under bail 2, 6,601 s in 29 | 8,935 s in 14 | 5,556 s in 11, and +38 | +21 | +7; the count alone was out in one long stretch on two trade days (Mon 19:18 to 22:00 ET on 2023-10-03, the print -15 in the next trade's way; Mon 20:54 to Tue 03:25 ET on 2023-10-17, -8).
+  - (a, his lattice) HIS FOUR LAYERS, EACH ALONE AGAINST THE SAME STACK WITHOUT IT (E1 (a): his six starts, bail 2 and bail 3, every set of the other three layers: 96 pairs a layer; reading (i) with the mark: more, same, less). THE COUNT: 22, 1, 73 | 96, 0, 0 | 93, 0, 3 (closed: 31, 0, 65 | 96, 0, 0 | 94, 0, 2; reading (ii) with the mark: 21, 0, 75 | 96, 0, 0 | 93, 0, 3). THE DIPOLE'S SIDE: 57, 26, 13 | 43, 19, 34 | 42, 27, 27. "IT ENDED A BIG PUSH": 56, 0, 40 | 26, 0, 70 | 40, 1, 55 (closed: 58, 0, 38 | 40, 1, 55 | 55, 3, 38). "A FRESH TRADE BROUGHT IT": 68, 0, 28 | 13, 3, 80 | 38, 4, 54 (closed: 70, 0, 26 | 19, 6, 71 | 49, 3, 44). THE COUNT THE ONLY LAYER ON EVERY SET OF STARTS, UNDER THE TURNING AND THE FOUR BAILS (E1 (b)): on a trade day every set of starts stood near the same sum with the mark (about -58 to -174 | +110 to +174 | +59 to +95); in reading (ii) each time back in is one more gap (the five kinds, the first of bail 2 and the turning: (ii) m -266 | +68 | +1 against -90 | +148 | +78 held). HIS `hole` (E1 (f)), on the higher-low stack under bail 2 ((i) m -91 | +161 | +88, cl -94 | +42 | +14): "the last big flip agrees with the count", with the next big flip against the trade as one more way out: 63 | 72 | 71 trades, (i) m -10 | +133 | +37, cl -8 | +133 | +29, (ii) m -108 | +21 | -83; "price against the trade day's first print agrees": 8 | 16 | 13 trades, (i) m -1 | +102 | +44, cl -1 | +5 | -18; both: 21 | 59 | 57 trades, (i) m and cl +12 | +112 | +14, (ii) m -26 | +24 | -74; the rule `prove`: 5 | 15 | 10 trades, (i) m -36 | +108 | +38. On the five kinds held: the last big flip agrees, 34 | 46 | 35 trades, (i) -17 | +114 | +55 (all closed), (ii) m -74 | +36 | -9; price agrees, 1 | 30 | 22 trades, -4 | +108 | +50; both, 14 | 42 | 41 trades, +14 | +90 | +32, (ii) m -13 | +20 | -50.
+  - (c) ONE CHANGE AT A TIME FROM EACH BASE (E2). THE PATTERN ON EVERY BASE: ON 2023-10-02 NEARLY EVERY CHANGE MAKES MORE THAN THE BASE, AND ON 2023-10-03 AND 2023-10-17 NEARLY EVERY CHANGE MAKES LESS. THE COUNT IN ANOTHER OF ITS 203 FORMS (b), reading (i) with the mark, more | less than the base: the flip stack 198, 5 | 18, 184 | 48, 153; the higher-low stack under bail 3, 202, 1 | 16, 186 | 22, 181; under bail 2, 202, 1 | 17, 186 | 29, 174; the five kinds held 182, 20 | 23, 180 | 23, 178; the count alone (101 forms of its own line) 91, 10 | 8, 92 | 6, 94. ONE MEMBER OF OURS OR ONE NAMED READING ADDED AS A LAYER (f; 792 to 869 changes a base): more on 671 | 38 | 63 (the flip stack), 706 | 99 | 98 (bail 3), 734 | 66 | 62 (bail 2), 586 | 53 | 101 (the five kinds held), 717 | 0 | 0 (the count alone). THE WAY OUT CHANGED (c; 22 a base): more on 18 | 4 | 4 (the flip stack), 22 | 13 | 17 (bail 3), 19 | 12 | 12 (bail 2), 13 | 9 | 10 (the five kinds held), 22 | 0 | 0 (the count alone). THE STARTS CHANGED (a; 8 a base): 1 | 6 | 1 (the flip stack), 8 | 7 | 7 (bail 3), 7 | 5 | 3 (bail 2), 4 | 0 | 3 (the five kinds held). THE BIG PUSH AT ANOTHER STANDING AND TENTH, OR NONE (d; 45 a base): 5 | 43 | 0 (the flip stack), 35 | 0 | 27 (bail 3), 37 | 0 | 24 (bail 2), 31 | 20 | 1 (the five kinds held), 39 | 0 | 0 (the count alone): none more on all three on any base. THE RULE `prove` (g): more on 2023-10-02, less on the other two, on each base it was laid on. THE DIAL (h; his count and his big push moved together to another tenth, the flip stack): 7 | 1 | 1 of 8. CHANGES THAT MADE MORE ON ALL THREE TRADE DAYS, reading (i) with the mark (EVERY ONE FOUND AFTER ITS SUM WAS SEEN; all listed whole in section J, `out-c-carry.txt`): the flip stack: (a) 1, (b) 2, (f) 5, (h) 1 (the dial at 0.7: by +60 | +23 | +16), (c) (d) (e) (g) none; the higher-low stack under bail 3: (a) 7 of 8 (by 1 to 36 steps), (b) 3, (c) 13 of 22, (f) 22 of 792, (d) (e) (g) none; under bail 2: (a) 3, (b) 3, (c) 11, (e) 1 (the dipole's side added: +25 | +3 | +1), (f) 12; the five kinds held: (b) 5, (c) 7, (f) 6; the count alone: (b) 3 (one of them the count on every flip of the 60-second line: 844 | 857 | 774 trades, (i) m +290 | +251 | +341, (ii) m -996 | -1,002 | -864). OUR WAYS OUT IN PLACE OF HIS BAIL ON THE HIGHER-LOW STACK (the first of it and the turning): the exit state at the next tick (j1) 282 | 344 | 317 trades, (i) +72 | +220 | +240 (all closed), (ii) m -382 | -328 | -290; the exit state (x1) 269 | 333 | 294 trades, (i) +49 | +208 | +243, (ii) m -380 | -322 | -250; the guard at the print (x3p) 153 | 166 | 172 trades, (i) +13 | +203 | +193, (ii) m -233 | -66 | -98; the ride exit (x2) 114 | 66 | 75 trades, (i) m +1 | +153 | +110, (ii) m -187 | +36 | -13. Of the thirteen ways out that made more on all three in reading (i), eleven stood below the base on all three in reading (ii); the two that did not are his own other bails (b1, b2).
+  - (d) THE THREE CLAIMS OF THE EIGHTH NOTE, cell by cell (registered before the walk existed). W-1, THE COUNT AS A LAYER MAKES A TRADE DAY MORE (six sets of starts with the count the only layer, under bail 2 alone and bail 3 alone; a cell is SO where reading (i) is above the same walk with no layer AND above more of its 20 slid sums than it is below): 2023-10-02 NOT SO in all 12 cells, with the mark and closed (on three sets of starts the walk with no layer is one sell never bailed, +113 with the mark); 2023-10-03 SO in 12 of 12 with the mark and 10 of 12 closed (NOT SO closed: "back" under bail 2 and under bail 3); 2023-10-17 SO in 12 of 12, with the mark and closed. W-2, A BAIL TAKES FROM THE COUNT HELD (the five kinds with the count: held to the turning against the first of a bail and the turning): CLOSED, SO in all 12 cells (the bail takes 71, 131, 73, 71 under b1, bq, b2, b3 | 31, 49, 30, 29 | 19, 21, 20, 19); WITH THE MARK, under b1 and under b3 the sum is THE SAME TO THE STEP as held on all three trade days (NOT SO), under b2 it is 3 less | 1 more | 1 less, under bq 60 | 19 | 4 less (SO): in reading (i) a bail with the next start taken again is a wash with the mark, the closed sum falls because the trade open at the end begins later, and in reading (ii) each time back in is one more gap. W-3, A WAY OUT THAT WAITS FOR THE LINES MAKES MORE THAN A BAIL (reading (i) only; the count the only layer; x1, x2, x3p, x3q as the first of it and the turning against the same starts under bail 2 and bail 3; j1 and j2 beside): SO on all three trade days, with the mark and closed, on "above", "higher, under the low", "higher, under the higher low" and "back" under x1 and x3p (and under x2 but for "higher, under the low" on 2023-10-03 with the mark, 153 against 161 and 157); e.g. "above" under x1: 921 | 921 | 768 trades and (i) m +109 | +352 | +378 against -64 and -72 | +172 and +163 | +95 and +88; "back" under x3p +176 | +378 | +361; "above" under j1 (1,220 | 1,222 | 1,121 trades) +256 | +494 | +560. NOT SO on "at the low" under x1, x3q, j1 and j2 (x1: -253 | 0 | +33 against -92 and -87 | +155 and +154 | +80 and +81); under x3q NOT SO on the five together on all three (-407 | -118 | -145), on "above" on 2023-10-02 and, with the mark, on "above" and "back" on 2023-10-03; on the five together x1 and x2 are SO on all three and x3p stands level with bail 3 (the same as held, to the step). IN READING (ii), of these 108 sums with the mark (six sets of starts, six ways out, three trade days) 106 stand below zero (-13 to -3,456) and 2 above (x2 on the two higher-low starts on 2023-10-03, +36 and +14): the eighth note's ELSE (more trades, each across a gap).
+  - (e) THE SECOND LAY (the ninth note; walked after its stacks were said in words; ITS STACKS WERE CHOSEN AFTER THE FIRST LAYS' SUMS HAD BEEN SEEN). WHAT IT IS: on three shapes of his (his flip stack; his higher-low stack; the five kinds together) the count in each of its 204 forms (two lines, 51 forms, two readings of its side) under each of: held to the turning; the first of his bail and the turning; the same with his next big flip against the trade (C14); the first of one of six of our ways out that wait for the lines (x1, x2, x3p, x3q, j1, j2) and the turning: 28 pairs of a shape and a way out, 5,712 stacks; and the count alone, held, on the 20-second line in its 102 forms. W-4, THE COUNT ON OUR LOW TURNS WHERE HIS DOES NOT (`fall_into_the_low_at_0_8` of the 60-second line, its last side kept, against his form; said of 2023-10-02; registered before the 26 cells not yet seen were walked): SO IN 28 OF 28 CELLS ON 2023-10-02, with the mark and closed (the five kinds held: +135 against -82, cl +118 against -16, 18 trades against 3; the flip stack under bail 3 and the turning: +197 against -66; the higher-low stack under bail 3: +160 against -108, under x1 +213 against +49, under j1 +215 against +72; the five kinds under j1: +217 against -13). BESIDE, THE OTHER TWO TRADE DAYS (not part of the claim): on 2023-10-03 it made NO MORE than his form in 25 of 28 cells (the five kinds held 151 against 165; the higher-low stack under bail 3, 143 against 157; under x1, 198 against 208) and more in 3 (the flip stack under x1, j1 and j2, by 1 step each); on 2023-10-17 no more in 20 of 28 (66 against 84; 62 against 82; 218 against 243) and more in 8 (seven of them on the flip stack, by 1 to 9 steps; the higher-low stack under x2, by 2). IT IS ONE FORM OF 203 FOUND AFTER THE SUMS WERE SEEN. W-5, UNDER A WAY OUT THAT WAITS FOR THE LINES THE COUNT'S FORM MATTERS LESS THAN UNDER THE TURNING ALONE (the spread of reading (i) with the mark across the 204 forms, highest less lowest): SO in 24 of 27 cells: the flip stack, held 258 | 362 | 252, under x1 53 | 35 | 81, under x3p 75 | 158 | 76, under j1 50 | 33 | 60; the higher-low stack, held 265 | 352 | 297, under x1 178 | 155 | 139, under x3p 178 | 209 | 165, under j1 152 | 136 | 104; the five kinds, held 378 | 492 | 569, under x1 316 | 352 | 420, under j1 312 | 349 | 398. NOT SO in 3: the five kinds under x3p on all three trade days, where the spread is the same to the step as held (378 | 492 | 569) and, on the two forms looked at, the sum itself is the same as held (his form -82 | +165 | +84 with 762 | 706 | 842 trades against 3 | 9 | 4): closed at the guard and taken again at the next start, the five kinds lose and gain nothing in reading (i), and stand at -1,313 | -956 | -1,337 in reading (ii). ACROSS THE 204 FORMS, HOW MANY STOOD ABOVE ZERO ON ALL THREE TRADE DAYS, reading (i) with the mark and then reading (ii) with the mark: the flip stack: held 103 and 69; under bail 3 and the turning 103 and 54; with C14 joined 130 and 1; under x1 198 and 0; x2 99 and 0; x3p 147 and 0; x3q 55 and 0; j1 200 and 0; j2 198 and 0. The higher-low stack: held 91 and 40; under bail 2, 100 and 28; under bail 3, 89 and 26; with C14 joined 143 and 0 (bail 2), 138 and 0 (bail 3); under x1, j1 and j2, 204 of 204 and 0; x2 164 and 0; x3p 195 and 0; x3q 126 and 0. The five kinds: held 90 and 35; with C14 joined 92 and 0; under x1 180 and 0; x2 102 and 0; x3p 90 and 0; x3q 2 and 0; j1 196 and 0; j2 192 and 0. On the higher-low stack under x1, across all 204 forms, reading (i) stood at +49 to +227 | +107 to +262 | +150 to +289 and reading (ii) at -409 to -218 | -359 to -222 | -329 to -182. HOW MANY FORMS MADE MORE THAN HIS ON ALL THREE TRADE DAYS, reading (i) with the mark: 0 to 5 of 204 in 24 of the 28 pairs; 10 (the flip stack under x3p), 40 (under j1), 54 (under x1 and under j2). ABOVE ZERO ON ALL THREE TRADE DAYS IN READING (ii) AS WELL, WITH THE MARK AND CLOSED: 74 of the 5,712 (found after their sums were seen; listed whole in section J): 43 on the flip stack held to the turning, 13 on the flip stack under bail 3 and the turning, 1 with C14 joined, 10 on the higher-low stack held, 7 on the five kinds held; none under one of our six ways out. Among the 74, the count on our low or our prints stands on every shape: `fall_into_the_low_at_0_8` of the 60-second line, kept: the flip stack held 15 | 7 | 3 trades, (i) m +185 | +145 | +98, cl +161 | +27 | +42, (ii) m +167 | +135 | +89, cl +144 | +18 | +35; the flip stack under bail 3, 32 | 12 | 8 trades, (i) m +197 | +139 | +103, (ii) m +153 | +121 | +88, cl +108 | +4 | +14; the higher-low stack held 17 | 8 | 3 trades, (i) m +156 | +145 | +67, (ii) m +128 | +129 | +59, cl +113 | +11 | +2; the five kinds held 18 | 8 | 3 trades, (i) m +135 | +151 | +66, (ii) m +103 | +132 | +59, cl +88 | +20 | +1. THE COUNT ALONE, HELD, ON THE 20-SECOND LINE (102 forms): above zero on all three trade days in 56 (reading (i) with the mark) and 16 (reading (ii) with the mark); at his setting (`the_mean_of_the_four_at_0_9`, kept) it took 1 | 2 | 6 trades and stood at (i) m -63 | -83 | +120; two forms stood above zero on all three in reading (ii) with the mark and closed: `fall_into_the_low_at_0_8`, kept: 17 | 10 | 3 trades, (i) m +132 | +130 | +67, cl +132 | +130 | +8, (ii) m +110 | +112 | +61; `the_mean_of_the_four_at_0_6`, kept: 3 | 13 | 4 trades, (i) m +64 | +21 | +75, (ii) m +61 | +3 | +68.
+  - (f) THE TWO READINGS OF A TRADE, PUT TO HIM (which a trade day is read by is his; neither is named a trade's result). WHAT EACH SHOWS ON THE FIRST LAYS (5,433 stacks walked on all three trade days and not known only afterwards): above zero on all three trade days: reading (i) with the mark 647, closed 374; reading (ii) with the mark 204, closed 68 (on each trade day alone, reading (i) with the mark: 960 | 4,140 | 3,892; reading (ii): 456 | 3,691 | 3,514). BY THE MOST TRADES A STACK TOOK ON A TRADE DAY (stacks; above zero on all three in reading (i); in reading (ii); with the mark): 0 to 10 trades: 2,738; 89; 30. 11 to 30: 1,730; 161; 104. 31 to 100: 762; 273; 70. 101 to 300: 91; 56; 0. 301 to 1,000: 80; 57; 0. Over 1,000: 32; 11; 0. SO: no stack that took more than 100 trades on a trade day stood above zero on all three in reading (ii), on the first lays or the second, while most of them did in reading (i). The reading chosen decides whether our ways out that wait for the lines, and the count on every flip, are what makes a trade day most or what makes it least: in reading (i) a close and the next start taken again cost nothing, in reading (ii) each costs the gap at its origin. The ones that stand in both readings are the stacks of few trades (3 to 48 a trade day) held to the count's turning.
+  - WHERE HIS STACKS LACK AND WHICH PIECES OF OURS ARE LAID IN (his template; the stack, each smaller stack inside it, each member alone are in (a) to (e)). H1, THE COUNT'S SIDE: his form holds few flips and can stand for hours against price (2023-10-02 from Mon 08:44 ET); LAID IN: what counts as a big push measured by step 2's own figures (how far price fell into OUR low; our print steps) and at the dial's lower tenths: held to its turning the stack takes 15 to 18 trades on 2023-10-02 in place of 3 (W-4). On the three shapes held to the turning it gives 2023-10-02 +217 to +258 and takes 3 to 19 from each of the other two: KEPT FOR 2023-10-02; on the other two what differs is to be looked for, not held against it. H2, THE BAIL: with the next start taken again it is a wash in reading (i) and one more gap each time in reading (ii) (W-2); LAID IN: our ways out that wait for the lines, which make more on all three trade days in reading (i) and less on all three in reading (ii) (W-3, (c), (e)). H3, THE SUM RESTS ON ONE OPEN TRADE on the two trade days his count was right; LAID IN: C14 of his own and our ways out turn the mark into closed trades (the flip stack with C14: closed +2 | +104 | +67 against -67 | +23 | +22) at the price of the with-mark sum on those two trade days in reading (i) (+3 | +104 | +67 against -66 | +141 | +97). H4, THE TIME OUT: the flip stack is out of a trade 47% | 25% | 11% of the trade day; LAID IN: our starts (the higher-low stack and the five kinds are in a trade 88% to 99%). THE OTHER WAY, HIS PIECES INTO OURS: his count as a layer on our starts (W-1: 96 of 96 and 93 of 96 pairs more on two trade days, 22 of 96 on the third); his bail-then-back-in (W-2); his next big flip against the trade as a way out (C14).
+  - WHAT HAS BEEN FITTED, SAID PLAINLY: every stack named in (c), in the fills above and among the 74 of (e) was reached after sums were seen: (c) from 1,041 to 1,105 changes looked at on each base; the first lays' stacks above zero in both readings from 5,433; the second lay's from 5,712; `fall_into_the_low_at_0_8` is one form of 203. What was registered before its sums were seen: W-1, W-2, W-3 (before the walk existed) and W-4, W-5 (before the second lay was walked; two of W-4's 28 cells had been seen). Slid sums stand beside a stack only where the count is not its only layer that reads the line: none beside the held stacks of (e).
+  - OPEN, EACH UNDER THE JOB IT SERVES (none taken up without his word where it is his): HIS TO SAY: WHICH OF THE TWO READINGS A TRADE DAY IS READ BY ((f)). DIRECTION and HOLD: why the count on our low turns on 2023-10-02 where his form does not, and why his form makes more on the other two (what differs between those trade days, looked for in the full book and the MBO messages); the 166 stacks of the first lays above zero on all three in reading (ii) with the mark only, not yet read one by one. START: a member of ours as one more layer on top of a changed count and a changed way out (a third change; (c) has each member alone on each base). EXIT: C14 and our ways out under the count on our low, read trade by trade as (b) reads the bases. FOR THE NEXT LAY OR THE NEXT RUN OF THE CHECK: reviewer run 1063's two notes left. ALL OF IT IS VALID AND NONE OF IT PROVEN: every stack and every member here is an option for the deciders, tested in paper trades; trade day 2023-10-18 unseen.
 
 ## 9. OLDER BODIES OF RESEARCH (listed so nothing is overlooked; pointers only)
 
@@ -8647,6 +8658,4414 @@ gross; nothing is averaged, pooled or ranked; no figure of how long is a start, 
       - a new high of the ride came: 19,894 | 6,435 | 8,005
       - the low broke first: 22,909 | 21,130 | 25,040
       - neither by the trade day's end: 2,587 | 147 | 17,193
+
+### J. The whole tables of the reading of the walk (entry N-27, the forty-eighth session; three research trade days)
+
+Written by the scripts kept in `scratch-kept-s48-20261226/main-session/reading/` from the walk's placed files (first lays and second lay), word for word as they printed them. HOW THEY ARE READ: as the entry N-27 says (price steps, gross, each trade day its own; `(i)m` reading (i) with the open trade's mark, `cl` the closed trades; `(ii)` beside; `tr` trades; `02`, `03`, `17` the trade days 2023-10-02, 2023-10-03, 2023-10-17). Nothing in them is ranked: a list is in the order of the lay. A stack that stands far from zero in a list reached after sums were seen HAS BEEN FITTED.
+
+#### J.1 `out-a-bases.txt`: the five bases, each trade day: the record of each, every start alone, the slid sums, the two yardsticks
+
+```
+======================================================================================================================================================
+BASE: F15 the flip stack (flips of line60; count; ended a big push; first of b3 and turning)
+  2023-10-02  (stack 22)
+    trades 23 (buying 16, selling 7); closed 22, open at the end 1; offered 1701, passing 49, passing while a trade was open 26, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed -67 | with the open mark -66 (the mark +1)   (ii) across: closed -104 | with the open mark -105
+    closed trades by (i): above 2, unchanged 0, below 20; smallest -11, largest +19; deepest fall (i) -72, (ii) -104
+    closed by: one of the ten 20, the count turning 2, the next flip against 0, the print across 0; seconds in closed trades 42860, in the open trade 632
+    every start alone: lines 49 (closed 48, open 1, distinct closing events 44); above 3, unchanged 0, below 45; sum (i) -155, (ii) -231
+    slid (20 slides; the layers beside the count, among the lines whose count is with the trade): slid sums above | at | below the stack's own: (i) closed 15|1|4, with the mark 16|0|4; (ii) closed 16|0|4, with the mark 17|0|3
+    beside, no layer: trades   24 (b  15, s   9, open 1) | (i)   -130 / with mark    -84 | (ii)   -173 / with mark   -128
+    beside, the trade day's own net way (known only afterwards): trades    1 (b   0, s   1, open 1) | (i)     +0 / with mark    +96 | (ii)     +0 / with mark    +95
+  2023-10-03  (stack 22)
+    trades 12 (buying 10, selling 2); closed 11, open at the end 1; offered 1720, passing 67, passing while a trade was open 55, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +23 | with the open mark +141 (the mark +118)   (ii) across: closed +8 | with the open mark +125
+    closed trades by (i): above 5, unchanged 0, below 6; smallest -8, largest +24; deepest fall (i) -27, (ii) -32
+    closed by: one of the ten 6, the count turning 5, the next flip against 0, the print across 0; seconds in closed trades 20574, in the open trade 41288
+    every start alone: lines 67 (closed 52, open 15, distinct closing events 46); above 6, unchanged 0, below 46; sum (i) -111, (ii) -188
+    slid (20 slides; the layers beside the count, among the lines whose count is with the trade): slid sums above | at | below the stack's own: (i) closed 11|0|9, with the mark 8|0|12; (ii) closed 9|0|11, with the mark 5|0|15
+    beside, no layer: trades    9 (b   3, s   6, open 1) | (i)    -37 / with mark    +51 | (ii)    -50 / with mark    +37
+    beside, the trade day's own net way (known only afterwards): trades    8 (b   8, s   0, open 1) | (i)    -23 / with mark    +98 | (ii)    -34 / with mark    +86
+  2023-10-17  (stack 22)
+    trades 10 (buying 2, selling 8); closed 9, open at the end 1; offered 1548, passing 54, passing while a trade was open 44, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +22 | with the open mark +97 (the mark +75)   (ii) across: closed +4 | with the open mark +78
+    closed trades by (i): above 2, unchanged 0, below 7; smallest -5, largest +30; deepest fall (i) -21, (ii) -29
+    closed by: one of the ten 7, the count turning 2, the next flip against 0, the print across 0; seconds in closed trades 40189, in the open trade 33166
+    every start alone: lines 54 (closed 50, open 4, distinct closing events 45); above 5, unchanged 0, below 45; sum (i) -117, (ii) -199
+    slid (20 slides; the layers beside the count, among the lines whose count is with the trade): slid sums above | at | below the stack's own: (i) closed 2|0|18, with the mark 1|0|19; (ii) closed 4|0|16, with the mark 3|0|17
+    beside, no layer: trades   16 (b   7, s   9, open 1) | (i)    -69 / with mark     -3 | (ii)    -94 / with mark    -30
+    beside, the trade day's own net way (known only afterwards): trades    6 (b   0, s   6, open 1) | (i)    -13 / with mark    +62 | (ii)    -23 / with mark    +51
+======================================================================================================================================================
+BASE: F16 the higher-low stack, bail 3 (higher under the low; count; first of b3 and turning)
+  2023-10-02  (stack 123)
+    trades 26 (buying 18, selling 8); closed 25, open at the end 1; offered 1167, passing 556, passing while a trade was open 530, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed -112 | with the open mark -108 (the mark +4)   (ii) across: closed -151 | with the open mark -149
+    closed trades by (i): above 2, unchanged 0, below 23; smallest -18, largest +36; deepest fall (i) -112, (ii) -151
+    closed by: one of the ten 23, the count turning 2, the next flip against 0, the print across 0; seconds in closed trades 68073, in the open trade 7191
+    every start alone: lines 556 (closed 546, open 10, distinct closing events 237); above 34, unchanged 0, below 512; sum (i) -2433, (ii) -3324
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside, no layer: trades    1 (b   0, s   1, open 1) | (i)     +0 / with mark   +113 | (ii)     +0 / with mark   +108
+    beside, the trade day's own net way (known only afterwards): trades    1 (b   0, s   1, open 1) | (i)     +0 / with mark   +113 | (ii)     +0 / with mark   +108
+  2023-10-03  (stack 123)
+    trades 14 (buying 9, selling 5); closed 13, open at the end 1; offered 1204, passing 658, passing while a trade was open 644, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +38 | with the open mark +157 (the mark +119)   (ii) across: closed +13 | with the open mark +130
+    closed trades by (i): above 8, unchanged 0, below 5; smallest -12, largest +21; deepest fall (i) -28, (ii) -38
+    closed by: one of the ten 5, the count turning 8, the next flip against 0, the print across 0; seconds in closed trades 30257, in the open trade 43312
+    every start alone: lines 658 (closed 500, open 158, distinct closing events 206); above 63, unchanged 5, below 432; sum (i) -1754, (ii) -2607
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside, no layer: trades    6 (b   3, s   3, open 1) | (i)    -36 / with mark    +54 | (ii)    -46 / with mark    +43
+    beside, the trade day's own net way (known only afterwards): trades    4 (b   4, s   0, open 1) | (i)    -13 / with mark   +106 | (ii)    -19 / with mark    +98
+  2023-10-17  (stack 123)
+    trades 11 (buying 5, selling 6); closed 10, open at the end 1; offered 1236, passing 644, passing while a trade was open 633, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +8 | with the open mark +82 (the mark +74)   (ii) across: closed -8 | with the open mark +64
+    closed trades by (i): above 3, unchanged 0, below 7; smallest -6, largest +23; deepest fall (i) -22, (ii) -28
+    closed by: one of the ten 7, the count turning 3, the next flip against 0, the print across 0; seconds in closed trades 43808, in the open trade 33207
+    every start alone: lines 644 (closed 574, open 70, distinct closing events 274); above 40, unchanged 5, below 529; sum (i) -2699, (ii) -3677
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside, no layer: trades   17 (b   7, s  10, open 1) | (i)   -119 / with mark    -57 | (ii)   -147 / with mark    -87
+    beside, the trade day's own net way (known only afterwards): trades    5 (b   0, s   5, open 1) | (i)    -19 / with mark    +55 | (ii)    -27 / with mark    +45
+======================================================================================================================================================
+BASE: F16 the higher-low stack, bail 2 (higher under the low; count; first of b2 and turning)
+  2023-10-02  (stack 107)
+    trades 30 (buying 22, selling 8); closed 29, open at the end 1; offered 1167, passing 556, passing while a trade was open 526, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed -94 | with the open mark -91 (the mark +3)   (ii) across: closed -142 | with the open mark -141
+    closed trades by (i): above 2, unchanged 0, below 27; smallest -14, largest +36; deepest fall (i) -94, (ii) -142
+    closed by: one of the ten 27, the count turning 2, the next flip against 0, the print across 0; seconds in closed trades 66128, in the open trade 7513
+    every start alone: lines 556 (closed 547, open 9, distinct closing events 339); above 26, unchanged 0, below 521; sum (i) -1780, (ii) -2672
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside, no layer: trades    1 (b   0, s   1, open 1) | (i)     +0 / with mark   +113 | (ii)     +0 / with mark   +108
+    beside, the trade day's own net way (known only afterwards): trades    1 (b   0, s   1, open 1) | (i)     +0 / with mark   +113 | (ii)     +0 / with mark   +108
+  2023-10-03  (stack 107)
+    trades 15 (buying 10, selling 5); closed 14, open at the end 1; offered 1204, passing 658, passing while a trade was open 643, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +42 | with the open mark +161 (the mark +119)   (ii) across: closed +16 | with the open mark +133
+    closed trades by (i): above 8, unchanged 0, below 6; smallest -9, largest +21; deepest fall (i) -21, (ii) -31
+    closed by: one of the ten 6, the count turning 8, the next flip against 0, the print across 0; seconds in closed trades 29653, in the open trade 43312
+    every start alone: lines 658 (closed 553, open 105, distinct closing events 326); above 58, unchanged 5, below 490; sum (i) -1401, (ii) -2332
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside, no layer: trades    8 (b   4, s   4, open 1) | (i)    -34 / with mark    +66 | (ii)    -49 / with mark    +50
+    beside, the trade day's own net way (known only afterwards): trades    6 (b   6, s   0, open 1) | (i)    -21 / with mark    +98 | (ii)    -31 / with mark    +86
+  2023-10-17  (stack 107)
+    trades 12 (buying 5, selling 7); closed 11, open at the end 1; offered 1236, passing 644, passing while a trade was open 632, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +14 | with the open mark +88 (the mark +74)   (ii) across: closed -8 | with the open mark +64
+    closed trades by (i): above 3, unchanged 0, below 8; smallest -8, largest +30; deepest fall (i) -26, (ii) -34
+    closed by: one of the ten 8, the count turning 3, the next flip against 0, the print across 0; seconds in closed trades 42887, in the open trade 33207
+    every start alone: lines 644 (closed 584, open 60, distinct closing events 391); above 31, unchanged 3, below 550; sum (i) -2066, (ii) -3064
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside, no layer: trades   17 (b   9, s   8, open 1) | (i)    -90 / with mark    -28 | (ii)   -120 / with mark    -60
+    beside, the trade day's own net way (known only afterwards): trades    7 (b   0, s   7, open 1) | (i)    -25 / with mark    +49 | (ii)    -36 / with mark    +36
+======================================================================================================================================================
+BASE: the five kinds with the count, held to its turning
+  2023-10-02  (stack 192)
+    trades 3 (buying 2, selling 1); closed 2, open at the end 1; offered 21653, passing 10645, passing while a trade was open 10642, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed -16 | with the open mark -82 (the mark -66)   (ii) across: closed -21 | with the open mark -90
+    closed trades by (i): above 0, unchanged 0, below 2; smallest -12, largest -4; deepest fall (i) -16, (ii) -21
+    closed by: one of the ten 0, the count turning 2, the next flip against 0, the print across 0; seconds in closed trades 51132, in the open trade 29730
+    every start alone: lines 10645 (closed 3434, open 7211, distinct closing events 2); above 1482, unchanged 94, below 1858; sum (i) -5607, (ii) -11811
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside: under the turning alone no walk with no layer and no net way is made
+  2023-10-03  (stack 192)
+    trades 9 (buying 5, selling 4); closed 8, open at the end 1; offered 23218, passing 11597, passing while a trade was open 11588, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +74 | with the open mark +165 (the mark +91)   (ii) across: closed +59 | with the open mark +148
+    closed trades by (i): above 8, unchanged 0, below 0; smallest +3, largest +21; deepest fall (i) +0, (ii) +0
+    closed by: one of the ten 0, the count turning 8, the next flip against 0, the print across 0; seconds in closed trades 33040, in the open trade 48557
+    every start alone: lines 11597 (closed 999, open 10598, distinct closing events 8); above 941, unchanged 37, below 21; sum (i) +7767, (ii) +5870
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside: under the turning alone no walk with no layer and no net way is made
+  2023-10-17  (stack 192)
+    trades 4 (buying 2, selling 2); closed 3, open at the end 1; offered 21831, passing 10910, passing while a trade was open 10906, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +27 | with the open mark +84 (the mark +57)   (ii) across: closed +22 | with the open mark +78
+    closed trades by (i): above 3, unchanged 0, below 0; smallest +6, largest +14; deepest fall (i) +0, (ii) +0
+    closed by: one of the ten 0, the count turning 3, the next flip against 0, the print across 0; seconds in closed trades 33553, in the open trade 48863
+    every start alone: lines 10910 (closed 1018, open 9892, distinct closing events 3); above 861, unchanged 86, below 71; sum (i) +7950, (ii) +5803
+    slid: no slide made (nothing: the count is its only layer and its way out is made with the count's turning)
+    beside: under the turning alone no walk with no layer and no net way is made
+======================================================================================================================================================
+BASE: the count alone, held (flips of line60 where the count came over; held to the turning)
+  2023-10-02  (stack 212)
+    trades 3 (buying 2, selling 1); closed 2, open at the end 1; offered 1708, passing 3, passing while a trade was open 0, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed -14 | with the open mark -80 (the mark -66)   (ii) across: closed -18 | with the open mark -87
+    closed trades by (i): above 0, unchanged 0, below 2; smallest -11, largest -3; deepest fall (i) -14, (ii) -18
+    closed by: one of the ten 0, the count turning 2, the next flip against 0, the print across 0; seconds in closed trades 51333, in the open trade 29730
+    every start alone: lines 3 (closed 2, open 1, distinct closing events 2); above 0, unchanged 0, below 2; sum (i) -14, (ii) -18
+    slid (20 slides; the layers beside the count, among the lines whose count is with the trade): slid sums above | at | below the stack's own: (i) closed 17|0|3, with the mark 20|0|0; (ii) closed 19|0|1, with the mark 20|0|0
+    beside: under the turning alone no walk with no layer and no net way is made
+  2023-10-03  (stack 212)
+    trades 8 (buying 5, selling 3); closed 7, open at the end 1; offered 1731, passing 8, passing while a trade was open 0, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +61 | with the open mark +151 (the mark +90)   (ii) across: closed +51 | with the open mark +140
+    closed trades by (i): above 7, unchanged 0, below 0; smallest +3, largest +22; deepest fall (i) +0, (ii) +0
+    closed by: one of the ten 0, the count turning 7, the next flip against 0, the print across 0; seconds in closed trades 23571, in the open trade 48584
+    every start alone: lines 8 (closed 7, open 1, distinct closing events 7); above 7, unchanged 0, below 0; sum (i) +61, (ii) +51
+    slid (20 slides; the layers beside the count, among the lines whose count is with the trade): slid sums above | at | below the stack's own: (i) closed 0|0|20, with the mark 0|0|20; (ii) closed 0|0|20, with the mark 0|0|20
+    beside: under the turning alone no walk with no layer and no net way is made
+  2023-10-17  (stack 212)
+    trades 3 (buying 1, selling 2); closed 2, open at the end 1; offered 1557, passing 3, passing while a trade was open 0, closed at the origin or no life 0, passed over by prove 0
+    (i) own: closed +22 | with the open mark +78 (the mark +56)   (ii) across: closed +17 | with the open mark +71
+    closed trades by (i): above 2, unchanged 0, below 0; smallest +7, largest +15; deepest fall (i) +0, (ii) +0
+    closed by: one of the ten 0, the count turning 2, the next flip against 0, the print across 0; seconds in closed trades 10373, in the open trade 48880
+    every start alone: lines 3 (closed 2, open 1, distinct closing events 2); above 2, unchanged 0, below 0; sum (i) +22, (ii) +17
+    slid (20 slides; the layers beside the count, among the lines whose count is with the trade): slid sums above | at | below the stack's own: (i) closed 1|0|19, with the mark 1|0|19; (ii) closed 1|0|19, with the mark 1|0|19
+    beside: under the turning alone no walk with no layer and no net way is made
+EXIT=0 2026-12-26T23:58:03Z
+```
+
+#### J.2 `out-b-trades.txt`: every trade of the five bases, in the order taken, with its time (ET), kind, side, what closed it, both readings and the running sum
+
+```
+######################################################################################################################################################
+TRADE DAY 2023-10-02
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F15 the flip stack (flips of line60; count; ended a big push; first of b3 and turning) | stack 22
+    0 the flips of line60          BUY  in Sun 20:12:20 @2.904  out Sun 21:23:55     @2.903      4295s  the count turning  (i)   +2  gap 2  (ii)   +0   run(i)    +2
+    1 the flips of line60          SELL in Sun 23:25:02 @2.898  out Mon 02:00:16     @2.902      9314s  one of the ten     (i)   -3  gap 3  (ii)   -6   run(i)    -1
+    2 the flips of line60          SELL in Mon 02:08:47 @2.911  out Mon 02:10:45     @2.914       118s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)    -4
+    3 the flips of line60          SELL in Mon 03:07:40 @2.918  out Mon 04:10:15     @2.921      3755s  one of the ten     (i)   -2  gap 1  (ii)   -3   run(i)    -6
+    4 the flips of line60          SELL in Mon 04:22:28 @2.930  out Mon 04:48:29     @2.933      1561s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)    -8
+    5 the flips of line60          SELL in Mon 04:50:02 @2.934  out Mon 04:52:01     @2.938       120s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   -11
+    6 the flips of line60          SELL in Mon 04:55:41 @2.940  out Mon 05:00:01     @2.943       260s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   -14
+    7 the flips of line60          SELL in Mon 06:09:10 @2.927  out Mon 08:44:29     @2.908      9319s  the count turning  (i)  +19  gap 2  (ii)  +17   run(i)    +5
+    8 the flips of line60          BUY  in Mon 08:44:29 @2.908  out Mon 08:49:39     @2.904       310s  one of the ten     (i)   -3  gap 3  (ii)   -6   run(i)    +2
+    9 the flips of line60          BUY  in Mon 08:51:23 @2.908  out Mon 08:58:02     @2.896       399s  one of the ten     (i)  -11  gap 1  (ii)  -12   run(i)    -9
+   10 the flips of line60          BUY  in Mon 09:02:08 @2.897  out Mon 09:02:38     @2.888        30s  one of the ten     (i)   -9  gap 1  (ii)  -10   run(i)   -18
+   11 the flips of line60          BUY  in Mon 09:04:16 @2.887  out Mon 09:20:50     @2.883       995s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -22
+   12 the flips of line60          BUY  in Mon 09:25:30 @2.878  out Mon 10:04:40     @2.872      2350s  one of the ten     (i)   -6  gap 1  (ii)   -7   run(i)   -28
+   13 the flips of line60          BUY  in Mon 10:05:13 @2.874  out Mon 10:07:01     @2.868       108s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)   -33
+   14 the flips of line60          BUY  in Mon 10:08:28 @2.869  out Mon 10:10:08     @2.864       100s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -37
+   15 the flips of line60          BUY  in Mon 10:21:26 @2.854  out Mon 10:49:21     @2.846      1676s  one of the ten     (i)   -7  gap 1  (ii)   -8   run(i)   -44
+   16 the flips of line60          BUY  in Mon 11:19:57 @2.877  out Mon 11:28:32     @2.871       515s  one of the ten     (i)   -5  gap 2  (ii)   -7   run(i)   -49
+   17 the flips of line60          BUY  in Mon 11:30:51 @2.868  out Mon 11:35:47     @2.861       296s  one of the ten     (i)   -6  gap 1  (ii)   -7   run(i)   -55
+   18 the flips of line60          BUY  in Mon 12:08:23 @2.861  out Mon 12:29:48     @2.858      1285s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)   -59
+   19 the flips of line60          BUY  in Mon 12:34:21 @2.868  out Mon 13:14:15     @2.863      2395s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -63
+   20 the flips of line60          BUY  in Mon 13:39:44 @2.854  out Mon 13:48:19     @2.852       515s  one of the ten     (i)   -2  gap 1  (ii)   -3   run(i)   -65
+   21 the flips of line60          BUY  in Mon 14:02:00 @2.839  out Mon 14:54:37     @2.836      3157s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   -67
+   22 the flips of line60          BUY  in Mon 16:48:51 @2.840  out open at the end  @nan       nans  open at the end    (i)   +1  gap 2  (ii)   -1   (mark; run with it   -66)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 3 (higher under the low; count; first of b3 and turning) | stack 123
+    0 higher, under the low        BUY  in Sun 18:43:30 @2.920  out Sun 20:11:26     @2.900      5276s  one of the ten     (i)  -18  gap 2  (ii)  -20   run(i)   -18
+    1 higher, under the low        BUY  in Sun 20:12:20 @2.904  out Sun 21:23:55     @2.903      4295s  the count turning  (i)   +2  gap 2  (ii)   +0   run(i)   -16
+    2 higher, under the low        SELL in Sun 22:01:44 @2.903  out Mon 02:08:20     @2.911     14796s  one of the ten     (i)   -8  gap 1  (ii)   -9   run(i)   -24
+    3 higher, under the low        SELL in Mon 02:12:00 @2.912  out Mon 02:18:31     @2.919       391s  one of the ten     (i)   -6  gap 2  (ii)   -8   run(i)   -30
+    4 higher, under the low        SELL in Mon 02:19:04 @2.915  out Mon 02:39:51     @2.922      1246s  one of the ten     (i)   -6  gap 2  (ii)   -8   run(i)   -36
+    5 higher, under the low        SELL in Mon 02:45:07 @2.917  out Mon 04:14:00     @2.926      5333s  one of the ten     (i)   -9  gap 1  (ii)  -10   run(i)   -45
+    6 higher, under the low        SELL in Mon 04:17:23 @2.923  out Mon 04:21:20     @2.930       237s  one of the ten     (i)   -5  gap 2  (ii)   -7   run(i)   -50
+    7 higher, under the low        SELL in Mon 04:27:00 @2.925  out Mon 04:48:29     @2.933      1289s  one of the ten     (i)   -7  gap 2  (ii)   -9   run(i)   -57
+    8 higher, under the low        SELL in Mon 04:50:14 @2.932  out Mon 04:52:01     @2.938       108s  one of the ten     (i)   -5  gap 2  (ii)   -7   run(i)   -62
+    9 higher, under the low        SELL in Mon 05:03:54 @2.943  out Mon 08:44:29     @2.908     13235s  the count turning  (i)  +36  gap 2  (ii)  +34   run(i)   -26
+   10 higher, under the low        BUY  in Mon 08:45:07 @2.912  out Mon 08:49:39     @2.904       273s  one of the ten     (i)   -8  gap 1  (ii)   -9   run(i)   -34
+   11 higher, under the low        BUY  in Mon 08:50:11 @2.908  out Mon 08:54:50     @2.897       279s  one of the ten     (i)  -11  gap 1  (ii)  -12   run(i)   -45
+   12 higher, under the low        BUY  in Mon 08:55:27 @2.902  out Mon 09:01:54     @2.894       387s  one of the ten     (i)   -7  gap 1  (ii)   -8   run(i)   -52
+   13 higher, under the low        BUY  in Mon 09:02:23 @2.898  out Mon 09:02:38     @2.888        15s  one of the ten     (i)   -9  gap 1  (ii)  -10   run(i)   -61
+   14 higher, under the low        BUY  in Mon 09:02:50 @2.890  out Mon 09:03:10     @2.885        20s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   -64
+   15 higher, under the low        BUY  in Mon 09:03:14 @2.889  out Mon 09:20:50     @2.883      1057s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -68
+   16 higher, under the low        BUY  in Mon 09:25:20 @2.877  out Mon 10:04:40     @2.872      2360s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -72
+   17 higher, under the low        BUY  in Mon 10:04:44 @2.875  out Mon 10:07:01     @2.868       138s  one of the ten     (i)   -5  gap 2  (ii)   -7   run(i)   -77
+   18 higher, under the low        BUY  in Mon 10:08:01 @2.869  out Mon 10:10:08     @2.864       128s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)   -81
+   19 higher, under the low        BUY  in Mon 10:10:42 @2.867  out Mon 10:17:38     @2.861       416s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -85
+   20 higher, under the low        BUY  in Mon 10:17:52 @2.866  out Mon 10:19:45     @2.856       113s  one of the ten     (i)   -9  gap 1  (ii)  -10   run(i)   -94
+   21 higher, under the low        BUY  in Mon 10:19:51 @2.855  out Mon 10:20:53     @2.849        61s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -98
+   22 higher, under the low        BUY  in Mon 10:21:20 @2.852  out Mon 10:49:21     @2.846      1681s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)  -103
+   23 higher, under the low        BUY  in Mon 10:51:25 @2.847  out Mon 14:01:59     @2.841     11435s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)  -108
+   24 higher, under the low        BUY  in Mon 14:02:25 @2.840  out Mon 14:59:57     @2.835      3452s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)  -112
+   25 higher, under the low        BUY  in Mon 15:00:08 @2.838  out open at the end  @nan       nans  open at the end    (i)   +4  gap 2  (ii)   +2   (mark; run with it  -108)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 2 (higher under the low; count; first of b2 and turning) | stack 107
+    0 higher, under the low        BUY  in Sun 18:43:30 @2.920  out Sun 20:11:26     @2.904      5276s  one of the ten     (i)  -14  gap 2  (ii)  -16   run(i)   -14
+    1 higher, under the low        BUY  in Sun 20:12:20 @2.904  out Sun 21:23:55     @2.903      4295s  the count turning  (i)   +2  gap 2  (ii)   +0   run(i)   -12
+    2 higher, under the low        SELL in Sun 22:01:44 @2.903  out Mon 02:02:53     @2.908     14469s  one of the ten     (i)   -6  gap 1  (ii)   -7   run(i)   -18
+    3 higher, under the low        SELL in Mon 02:12:00 @2.912  out Mon 02:17:31     @2.916       331s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -22
+    4 higher, under the low        SELL in Mon 02:19:04 @2.915  out Mon 02:29:03     @2.920       599s  one of the ten     (i)   -5  gap 2  (ii)   -7   run(i)   -27
+    5 higher, under the low        SELL in Mon 02:45:07 @2.917  out Mon 04:14:06     @2.926      5340s  one of the ten     (i)   -9  gap 1  (ii)  -10   run(i)   -36
+    6 higher, under the low        SELL in Mon 04:17:23 @2.923  out Mon 04:21:19     @2.927       237s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   -38
+    7 higher, under the low        SELL in Mon 04:27:00 @2.925  out Mon 04:48:04     @2.932      1264s  one of the ten     (i)   -6  gap 2  (ii)   -8   run(i)   -44
+    8 higher, under the low        SELL in Mon 04:50:14 @2.932  out Mon 04:52:41     @2.938       147s  one of the ten     (i)   -5  gap 2  (ii)   -7   run(i)   -49
+    9 higher, under the low        SELL in Mon 05:03:54 @2.943  out Mon 08:44:29     @2.908     13235s  the count turning  (i)  +36  gap 2  (ii)  +34   run(i)   -13
+   10 higher, under the low        BUY  in Mon 08:45:07 @2.912  out Mon 08:46:33     @2.905        86s  one of the ten     (i)   -6  gap 1  (ii)   -7   run(i)   -19
+   11 higher, under the low        BUY  in Mon 08:50:11 @2.908  out Mon 08:50:45     @2.903        34s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)   -24
+   12 higher, under the low        BUY  in Mon 08:52:13 @2.909  out Mon 08:54:50     @2.897       157s  one of the ten     (i)  -10  gap 3  (ii)  -13   run(i)   -34
+   13 higher, under the low        BUY  in Mon 08:55:27 @2.902  out Mon 08:58:02     @2.896       155s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)   -39
+   14 higher, under the low        BUY  in Mon 08:58:58 @2.901  out Mon 09:01:54     @2.894       176s  one of the ten     (i)   -6  gap 2  (ii)   -8   run(i)   -45
+   15 higher, under the low        BUY  in Mon 09:02:23 @2.898  out Mon 09:02:30     @2.890         7s  one of the ten     (i)   -7  gap 1  (ii)   -8   run(i)   -52
+   16 higher, under the low        BUY  in Mon 09:02:50 @2.890  out Mon 09:03:03     @2.886        13s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   -54
+   17 higher, under the low        BUY  in Mon 09:03:14 @2.889  out Mon 09:20:27     @2.884      1033s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   -57
+   18 higher, under the low        BUY  in Mon 09:25:20 @2.877  out Mon 10:04:35     @2.873      2355s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   -59
+   19 higher, under the low        BUY  in Mon 10:04:44 @2.875  out Mon 10:06:40     @2.871       116s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   -61
+   20 higher, under the low        BUY  in Mon 10:08:01 @2.869  out Mon 10:09:24     @2.865        83s  one of the ten     (i)   -3  gap 1  (ii)   -4   run(i)   -64
+   21 higher, under the low        BUY  in Mon 10:10:42 @2.867  out Mon 10:15:25     @2.862       283s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   -67
+   22 higher, under the low        BUY  in Mon 10:16:07 @2.866  out Mon 10:18:42     @2.859       155s  one of the ten     (i)   -7  gap 1  (ii)   -8   run(i)   -74
+   23 higher, under the low        BUY  in Mon 10:18:49 @2.862  out Mon 10:19:45     @2.856        57s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   -78
+   24 higher, under the low        BUY  in Mon 10:19:51 @2.855  out Mon 10:20:14     @2.850        23s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   -81
+   25 higher, under the low        BUY  in Mon 10:20:17 @2.853  out Mon 10:20:53     @2.849        35s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   -83
+   26 higher, under the low        BUY  in Mon 10:21:20 @2.852  out Mon 10:47:53     @2.847      1592s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)   -87
+   27 higher, under the low        BUY  in Mon 10:51:25 @2.847  out Mon 14:01:14     @2.842     11389s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)   -91
+   28 higher, under the low        BUY  in Mon 14:02:25 @2.840  out Mon 14:54:37     @2.836      3132s  one of the ten     (i)   -3  gap 1  (ii)   -4   run(i)   -94
+   29 higher, under the low        BUY  in Mon 14:54:46 @2.839  out open at the end  @nan       nans  open at the end    (i)   +3  gap 2  (ii)   +1   (mark; run with it   -91)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+the five kinds with the count, held to its turning | stack 192
+    0 back                         BUY  in Sun 18:29:55 @2.918  out Sun 21:23:55     @2.903     10440s  the count turning  (i)  -12  gap 2  (ii)  -14   run(i)   -12
+    1 at the low                   SELL in Sun 21:27:09 @2.905  out Mon 08:44:29     @2.908     40640s  the count turning  (i)   -4  gap 3  (ii)   -7   run(i)   -16
+    2 back                         BUY  in Mon 08:44:29 @2.908  out open at the end  @nan       nans  open at the end    (i)  -66  gap 3  (ii)  -69   (mark; run with it   -82)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+the count alone, held (flips of line60 where the count came over; held to the turning) | stack 212
+    0 the flips of line60          BUY  in Sun 18:28:25 @2.917  out Sun 21:23:55     @2.903     10529s  the count turning  (i)  -11  gap 3  (ii)  -14   run(i)   -11
+    1 the flips of line60          SELL in Sun 21:23:55 @2.903  out Mon 08:44:29     @2.908     40834s  the count turning  (i)   -3  gap 1  (ii)   -4   run(i)   -14
+    2 the flips of line60          BUY  in Mon 08:44:29 @2.908  out open at the end  @nan       nans  open at the end    (i)  -66  gap 3  (ii)  -69   (mark; run with it   -80)
+######################################################################################################################################################
+TRADE DAY 2023-10-03
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F15 the flip stack (flips of line60; count; ended a big push; first of b3 and turning) | stack 22
+    0 the flips of line60          BUY  in Mon 18:15:21 @2.840  out Mon 19:18:33     @2.845      3793s  the count turning  (i)   +3  gap 2  (ii)   +1   run(i)    +3
+    1 the flips of line60          BUY  in Mon 22:00:35 @2.830  out Mon 22:11:48     @2.828       673s  one of the ten     (i)   -1  gap 1  (ii)   -2   run(i)    +2
+    2 the flips of line60          BUY  in Mon 22:47:32 @2.828  out Mon 23:42:21     @2.853      3289s  the count turning  (i)  +24  gap 1  (ii)  +23   run(i)   +26
+    3 the flips of line60          SELL in Mon 23:42:21 @2.853  out Tue 01:02:26     @2.844      4805s  the count turning  (i)   +9  gap 2  (ii)   +7   run(i)   +35
+    4 the flips of line60          BUY  in Tue 01:02:26 @2.844  out Tue 01:21:56     @2.841      1169s  one of the ten     (i)   -3  gap 1  (ii)   -4   run(i)   +32
+    5 the flips of line60          SELL in Tue 02:02:41 @2.850  out Tue 02:12:01     @2.844       559s  the count turning  (i)   +7  gap 2  (ii)   +5   run(i)   +39
+    6 the flips of line60          BUY  in Tue 02:12:01 @2.844  out Tue 02:32:58     @2.855      1257s  the count turning  (i)  +11  gap 1  (ii)  +10   run(i)   +50
+    7 the flips of line60          BUY  in Tue 03:30:06 @2.850  out Tue 03:48:54     @2.844      1128s  one of the ten     (i)   -7  gap 1  (ii)   -8   run(i)   +43
+    8 the flips of line60          BUY  in Tue 03:49:57 @2.843  out Tue 03:50:33     @2.837        35s  one of the ten     (i)   -5  gap 2  (ii)   -7   run(i)   +38
+    9 the flips of line60          BUY  in Tue 03:52:00 @2.834  out Tue 03:53:39     @2.827       100s  one of the ten     (i)   -7  gap 1  (ii)   -8   run(i)   +31
+   10 the flips of line60          BUY  in Tue 03:55:09 @2.830  out Tue 04:58:06     @2.822      3777s  one of the ten     (i)   -8  gap 1  (ii)   -9   run(i)   +23
+   11 the flips of line60          BUY  in Tue 05:31:42 @2.824  out open at the end  @nan       nans  open at the end    (i) +118  gap 1  (ii) +117   (mark; run with it  +141)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 3 (higher under the low; count; first of b3 and turning) | stack 123
+    0 higher, under the low        BUY  in Mon 18:16:06 @2.842  out Mon 19:18:33     @2.845      3747s  the count turning  (i)   +3  gap 3  (ii)   +0   run(i)    +3
+    1 higher, under the low        SELL in Mon 19:20:10 @2.843  out Mon 22:00:35     @2.830      9624s  the count turning  (i)  +13  gap 1  (ii)  +12   run(i)   +16
+    2 higher, under the low        BUY  in Mon 23:21:22 @2.831  out Mon 23:42:21     @2.853      1259s  the count turning  (i)  +21  gap 1  (ii)  +20   run(i)   +37
+    3 higher, under the low        SELL in Mon 23:45:13 @2.850  out Tue 01:02:26     @2.844      4634s  the count turning  (i)   +8  gap 2  (ii)   +6   run(i)   +45
+    4 higher, under the low        BUY  in Tue 01:26:01 @2.844  out Tue 02:02:41     @2.850      2200s  the count turning  (i)   +6  gap 1  (ii)   +5   run(i)   +51
+    5 higher, under the low        SELL in Tue 02:07:03 @2.846  out Tue 02:12:01     @2.844       297s  the count turning  (i)   +3  gap 2  (ii)   +1   run(i)   +54
+    6 higher, under the low        BUY  in Tue 02:19:23 @2.847  out Tue 02:32:58     @2.855       815s  the count turning  (i)   +8  gap 2  (ii)   +6   run(i)   +62
+    7 higher, under the low        SELL in Tue 02:39:20 @2.856  out Tue 02:59:51     @2.861      1230s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   +59
+    8 higher, under the low        SELL in Tue 03:00:03 @2.858  out Tue 03:30:06     @2.850      1803s  the count turning  (i)   +7  gap 1  (ii)   +6   run(i)   +66
+    9 higher, under the low        BUY  in Tue 03:38:16 @2.858  out Tue 03:48:54     @2.844       638s  one of the ten     (i)  -12  gap 2  (ii)  -14   run(i)   +54
+   10 higher, under the low        BUY  in Tue 03:50:43 @2.838  out Tue 03:50:59     @2.832        16s  one of the ten     (i)   -4  gap 3  (ii)   -7   run(i)   +50
+   11 higher, under the low        BUY  in Tue 03:51:44 @2.834  out Tue 03:53:39     @2.827       116s  one of the ten     (i)   -5  gap 4  (ii)   -9   run(i)   +45
+   12 higher, under the low        BUY  in Tue 03:54:35 @2.829  out Tue 04:58:06     @2.822      3811s  one of the ten     (i)   -7  gap 1  (ii)   -8   run(i)   +38
+   13 higher, under the low        BUY  in Tue 04:58:07 @2.824  out open at the end  @nan       nans  open at the end    (i) +119  gap 2  (ii) +117   (mark; run with it  +157)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 2 (higher under the low; count; first of b2 and turning) | stack 107
+    0 higher, under the low        BUY  in Mon 18:16:06 @2.842  out Mon 19:18:33     @2.845      3747s  the count turning  (i)   +3  gap 3  (ii)   +0   run(i)    +3
+    1 higher, under the low        SELL in Mon 19:20:10 @2.843  out Mon 22:00:35     @2.830      9624s  the count turning  (i)  +13  gap 1  (ii)  +12   run(i)   +16
+    2 higher, under the low        BUY  in Mon 23:21:22 @2.831  out Mon 23:42:21     @2.853      1259s  the count turning  (i)  +21  gap 1  (ii)  +20   run(i)   +37
+    3 higher, under the low        SELL in Mon 23:45:13 @2.850  out Tue 01:02:26     @2.844      4634s  the count turning  (i)   +8  gap 2  (ii)   +6   run(i)   +45
+    4 higher, under the low        BUY  in Tue 01:26:01 @2.844  out Tue 01:43:35     @2.840      1054s  one of the ten     (i)   -3  gap 1  (ii)   -4   run(i)   +42
+    5 higher, under the low        BUY  in Tue 01:48:52 @2.844  out Tue 02:02:41     @2.850       829s  the count turning  (i)   +5  gap 1  (ii)   +4   run(i)   +47
+    6 higher, under the low        SELL in Tue 02:07:03 @2.846  out Tue 02:12:01     @2.844       297s  the count turning  (i)   +3  gap 2  (ii)   +1   run(i)   +50
+    7 higher, under the low        BUY  in Tue 02:19:23 @2.847  out Tue 02:32:58     @2.855       815s  the count turning  (i)   +8  gap 2  (ii)   +6   run(i)   +58
+    8 higher, under the low        SELL in Tue 02:39:20 @2.856  out Tue 02:55:49     @2.860       989s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   +56
+    9 higher, under the low        SELL in Tue 03:00:03 @2.858  out Tue 03:30:06     @2.850      1803s  the count turning  (i)   +7  gap 1  (ii)   +6   run(i)   +63
+   10 higher, under the low        BUY  in Tue 03:38:16 @2.858  out Tue 03:48:53     @2.848       637s  one of the ten     (i)   -8  gap 2  (ii)  -10   run(i)   +55
+   11 higher, under the low        BUY  in Tue 03:50:43 @2.838  out Tue 03:50:52     @2.834         9s  one of the ten     (i)   -1  gap 3  (ii)   -4   run(i)   +54
+   12 higher, under the low        BUY  in Tue 03:51:44 @2.834  out Tue 03:53:02     @2.828        78s  one of the ten     (i)   -3  gap 4  (ii)   -7   run(i)   +51
+   13 higher, under the low        BUY  in Tue 03:54:35 @2.829  out Tue 04:58:06     @2.820      3811s  one of the ten     (i)   -9  gap 1  (ii)  -10   run(i)   +42
+   14 higher, under the low        BUY  in Tue 04:58:07 @2.824  out open at the end  @nan       nans  open at the end    (i) +119  gap 2  (ii) +117   (mark; run with it  +161)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+the five kinds with the count, held to its turning | stack 192
+    0 above                        BUY  in Mon 18:16:06 @2.842  out Mon 19:18:33     @2.845      3747s  the count turning  (i)   +3  gap 3  (ii)   +0   run(i)    +3
+    1 above                        SELL in Mon 19:20:10 @2.843  out Mon 22:00:35     @2.830      9624s  the count turning  (i)  +13  gap 1  (ii)  +12   run(i)   +16
+    2 above                        BUY  in Mon 22:01:46 @2.832  out Mon 23:42:21     @2.853      6035s  the count turning  (i)  +21  gap 2  (ii)  +19   run(i)   +37
+    3 above                        SELL in Mon 23:43:01 @2.851  out Tue 01:02:26     @2.844      4765s  the count turning  (i)   +9  gap 2  (ii)   +7   run(i)   +46
+    4 above                        BUY  in Tue 01:02:27 @2.845  out Tue 02:02:41     @2.850      3615s  the count turning  (i)   +6  gap 2  (ii)   +4   run(i)   +52
+    5 above                        SELL in Tue 02:02:41 @2.850  out Tue 02:12:01     @2.844       559s  the count turning  (i)   +7  gap 2  (ii)   +5   run(i)   +59
+    6 at the low                   BUY  in Tue 02:12:11 @2.843  out Tue 02:32:58     @2.855      1246s  the count turning  (i)  +11  gap 1  (ii)  +10   run(i)   +70
+    7 at the low                   SELL in Tue 02:33:46 @2.856  out Tue 03:30:06     @2.850      3380s  the count turning  (i)   +4  gap 2  (ii)   +2   run(i)   +74
+    8 above                        BUY  in Tue 03:30:42 @2.851  out open at the end  @nan       nans  open at the end    (i)  +91  gap 2  (ii)  +89   (mark; run with it  +165)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+the count alone, held (flips of line60 where the count came over; held to the turning) | stack 212
+    0 the flips of line60          BUY  in Mon 18:15:21 @2.840  out Mon 19:18:33     @2.845      3793s  the count turning  (i)   +3  gap 2  (ii)   +1   run(i)    +3
+    1 the flips of line60          BUY  in Mon 22:00:35 @2.830  out Mon 23:42:21     @2.853      6106s  the count turning  (i)  +22  gap 1  (ii)  +21   run(i)   +25
+    2 the flips of line60          SELL in Mon 23:42:21 @2.853  out Tue 01:02:26     @2.844      4805s  the count turning  (i)   +9  gap 2  (ii)   +7   run(i)   +34
+    3 the flips of line60          BUY  in Tue 01:02:26 @2.844  out Tue 02:02:41     @2.850      3615s  the count turning  (i)   +6  gap 1  (ii)   +5   run(i)   +40
+    4 the flips of line60          SELL in Tue 02:02:41 @2.850  out Tue 02:12:01     @2.844       559s  the count turning  (i)   +7  gap 2  (ii)   +5   run(i)   +47
+    5 the flips of line60          BUY  in Tue 02:12:01 @2.844  out Tue 02:32:58     @2.855      1257s  the count turning  (i)  +11  gap 1  (ii)  +10   run(i)   +58
+    6 the flips of line60          SELL in Tue 02:32:58 @2.855  out Tue 03:30:06     @2.850      3428s  the count turning  (i)   +3  gap 1  (ii)   +2   run(i)   +61
+    7 the flips of line60          BUY  in Tue 03:30:06 @2.850  out open at the end  @nan       nans  open at the end    (i)  +90  gap 1  (ii)  +89   (mark; run with it  +151)
+######################################################################################################################################################
+TRADE DAY 2023-10-17
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F15 the flip stack (flips of line60; count; ended a big push; first of b3 and turning) | stack 22
+    0 the flips of line60          BUY  in Mon 18:02:00 @3.120  out Mon 18:11:27     @3.116       567s  one of the ten     (i)   -2  gap 3  (ii)   -5   run(i)    -2
+    1 the flips of line60          SELL in Mon 18:55:14 @3.126  out Mon 20:54:18     @3.110      7144s  the count turning  (i)  +15  gap 2  (ii)  +13   run(i)   +13
+    2 the flips of line60          BUY  in Mon 22:20:43 @3.090  out Tue 03:25:00     @3.118     18258s  the count turning  (i)  +30  gap 5  (ii)  +25   run(i)   +43
+    3 the flips of line60          SELL in Tue 03:25:00 @3.118  out Tue 03:29:13     @3.121       253s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   +39
+    4 the flips of line60          SELL in Tue 03:30:52 @3.122  out Tue 05:27:06     @3.127      6974s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)   +34
+    5 the flips of line60          SELL in Tue 05:27:23 @3.125  out Tue 05:44:26     @3.130      1024s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)   +30
+    6 the flips of line60          SELL in Tue 05:45:29 @3.129  out Tue 05:59:48     @3.133       859s  one of the ten     (i)   -3  gap 1  (ii)   -4   run(i)   +27
+    7 the flips of line60          SELL in Tue 06:00:03 @3.131  out Tue 06:10:13     @3.135       610s  one of the ten     (i)   -2  gap 2  (ii)   -4   run(i)   +25
+    8 the flips of line60          SELL in Tue 06:31:50 @3.132  out Tue 07:46:31     @3.135      4480s  one of the ten     (i)   -3  gap 1  (ii)   -4   run(i)   +22
+    9 the flips of line60          SELL in Tue 07:47:07 @3.136  out open at the end  @nan       nans  open at the end    (i)  +75  gap 1  (ii)  +74   (mark; run with it   +97)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 3 (higher under the low; count; first of b3 and turning) | stack 123
+    0 higher, under the low        BUY  in Mon 18:20:07 @3.120  out Mon 18:55:14     @3.126      2107s  the count turning  (i)   +7  gap 2  (ii)   +5   run(i)    +7
+    1 higher, under the low        SELL in Mon 19:00:34 @3.124  out Mon 20:54:18     @3.110      6824s  the count turning  (i)  +13  gap 2  (ii)  +11   run(i)   +20
+    2 higher, under the low        BUY  in Mon 20:57:03 @3.112  out Mon 21:14:51     @3.106      1069s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   +16
+    3 higher, under the low        BUY  in Mon 21:31:10 @3.107  out Mon 21:35:15     @3.101       245s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)   +11
+    4 higher, under the low        BUY  in Mon 22:10:33 @3.097  out Mon 22:18:11     @3.091       457s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)    +7
+    5 higher, under the low        BUY  in Mon 22:19:19 @3.094  out Tue 03:25:00     @3.118     18342s  the count turning  (i)  +23  gap 1  (ii)  +22   run(i)   +30
+    6 higher, under the low        SELL in Tue 03:32:09 @3.121  out Tue 05:30:12     @3.128      7083s  one of the ten     (i)   -6  gap 2  (ii)   -8   run(i)   +24
+    7 higher, under the low        SELL in Tue 05:33:30 @3.124  out Tue 05:44:32     @3.131       662s  one of the ten     (i)   -6  gap 1  (ii)   -7   run(i)   +18
+    8 higher, under the low        SELL in Tue 05:48:39 @3.128  out Tue 05:59:48     @3.133       669s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)   +14
+    9 higher, under the low        SELL in Tue 06:01:34 @3.131  out Tue 07:46:32     @3.137      6298s  one of the ten     (i)   -6  gap 2  (ii)   -8   run(i)    +8
+   10 higher, under the low        SELL in Tue 07:46:32 @3.134  out open at the end  @nan       nans  open at the end    (i)  +74  gap 2  (ii)  +72   (mark; run with it   +82)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 2 (higher under the low; count; first of b2 and turning) | stack 107
+    0 higher, under the low        BUY  in Mon 18:20:07 @3.120  out Mon 18:55:14     @3.126      2107s  the count turning  (i)   +7  gap 2  (ii)   +5   run(i)    +7
+    1 higher, under the low        SELL in Mon 19:00:34 @3.124  out Mon 20:54:18     @3.110      6824s  the count turning  (i)  +13  gap 2  (ii)  +11   run(i)   +20
+    2 higher, under the low        BUY  in Mon 20:57:03 @3.112  out Mon 21:14:39     @3.107      1056s  one of the ten     (i)   -4  gap 2  (ii)   -6   run(i)   +16
+    3 higher, under the low        BUY  in Mon 21:31:10 @3.107  out Mon 21:32:18     @3.103        68s  one of the ten     (i)   -3  gap 1  (ii)   -4   run(i)   +13
+    4 higher, under the low        BUY  in Mon 22:10:33 @3.097  out Mon 22:20:11     @3.093       577s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   +10
+    5 higher, under the low        BUY  in Mon 22:20:43 @3.090  out Tue 03:25:00     @3.118     18258s  the count turning  (i)  +30  gap 5  (ii)  +25   run(i)   +40
+    6 higher, under the low        SELL in Tue 03:32:09 @3.121  out Tue 05:27:06     @3.127      6897s  one of the ten     (i)   -6  gap 2  (ii)   -8   run(i)   +34
+    7 higher, under the low        SELL in Tue 05:33:30 @3.124  out Tue 05:44:26     @3.130       656s  one of the ten     (i)   -5  gap 1  (ii)   -6   run(i)   +29
+    8 higher, under the low        SELL in Tue 05:48:39 @3.128  out Tue 05:58:54     @3.132       615s  one of the ten     (i)   -4  gap 1  (ii)   -5   run(i)   +25
+    9 higher, under the low        SELL in Tue 06:01:34 @3.131  out Tue 06:10:13     @3.135       519s  one of the ten     (i)   -3  gap 2  (ii)   -5   run(i)   +22
+   10 higher, under the low        SELL in Tue 06:19:01 @3.129  out Tue 07:46:32     @3.137      5251s  one of the ten     (i)   -8  gap 2  (ii)  -10   run(i)   +14
+   11 higher, under the low        SELL in Tue 07:46:32 @3.134  out open at the end  @nan       nans  open at the end    (i)  +74  gap 2  (ii)  +72   (mark; run with it   +88)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+the five kinds with the count, held to its turning | stack 192
+    0 at the low                   BUY  in Mon 18:02:01 @3.119  out Mon 18:55:14     @3.126      3193s  the count turning  (i)   +7  gap 2  (ii)   +5   run(i)    +7
+    1 at the low                   SELL in Mon 18:58:45 @3.126  out Mon 20:54:18     @3.110      6933s  the count turning  (i)  +14  gap 1  (ii)  +13   run(i)   +21
+    2 above                        BUY  in Mon 20:55:28 @3.111  out Tue 03:25:00     @3.118     23372s  the count turning  (i)   +6  gap 2  (ii)   +4   run(i)   +27
+    3 back                         SELL in Tue 03:25:37 @3.118  out open at the end  @nan       nans  open at the end    (i)  +57  gap 1  (ii)  +56   (mark; run with it   +84)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+the count alone, held (flips of line60 where the count came over; held to the turning) | stack 212
+    0 the flips of line60          BUY  in Mon 18:02:00 @3.120  out Mon 18:55:14     @3.126      3194s  the count turning  (i)   +7  gap 3  (ii)   +4   run(i)    +7
+    1 the flips of line60          SELL in Mon 18:55:14 @3.126  out Mon 20:54:18     @3.110      7144s  the count turning  (i)  +15  gap 2  (ii)  +13   run(i)   +22
+    2 the flips of line60          SELL in Tue 03:25:00 @3.118  out open at the end  @nan       nans  open at the end    (i)  +56  gap 2  (ii)  +54   (mark; run with it   +78)
+EXIT=0 2026-12-27T00:00:32Z
+```
+
+#### J.3 `out-b-out.txt`: the time each base was in and out of a trade, what the prints did while it was out, and what the trades below and above zero share
+
+```
+##########################################################################################################################################################################
+TRADE DAY 2023-10-02: first print 2.958, last print 2.841 (-117 steps), highest 2.958, lowest 2.835; 82796 s from the first print to the last
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F15 the flip stack (flips of line60; count; ended a big push; first of b3 and turning)
+   in a trade  43539 s (53% of the trade day) | before its first trade 7940 s | out between trades  31317 s in 22 stretches (10 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +8 steps (above zero in 9, zero in 2, below in 11)
+        out   7267 s from Sun 21:23:55 to Sun 23:25:02, then a SELL: the print moved +5 steps that way meanwhile
+        out   3415 s from Mon 02:10:45 to Mon 03:07:40, then a SELL: the print moved -4 steps that way meanwhile
+        out   4149 s from Mon 05:00:01 to Mon 06:09:10, then a SELL: the print moved +16 steps that way meanwhile
+        out   1836 s from Mon 10:49:21 to Mon 11:19:57, then a BUY: the print moved +31 steps that way meanwhile
+        out   1956 s from Mon 11:35:47 to Mon 12:08:23, then a BUY: the print moved +0 steps that way meanwhile
+        out   6854 s from Mon 14:54:37 to Mon 16:48:51, then a BUY: the print moved +4 steps that way meanwhile
+   BELOW ZERO, closed: 20 trades: {'SELL': 6, 'BUY': 14} | closed by {'one of the ten': 20} | kind {'the flips of line60': 20} | hour of origin (ET) {'02': 1, '03': 1, '04': 3, '08': 2, '09': 3, '10': 3, '11': 2, '12': 2, '13': 1, '14': 1, '23': 1} | sum (i) -88
+   ABOVE ZERO, closed: 2 trades: {'BUY': 1, 'SELL': 1} | closed by {'the count turning': 2} | kind {'the flips of line60': 2} | hour of origin (ET) {'06': 1, '20': 1} | sum (i) +21
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 3 (higher under the low; count; first of b3 and turning)
+   in a trade  75208 s (91% of the trade day) | before its first trade 2610 s | out between trades   4978 s in 25 stretches (2 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +50 steps (above zero in 19, zero in 1, below in 5)
+        out   2269 s from Sun 21:23:55 to Sun 22:01:44, then a SELL: the print moved -0 steps that way meanwhile
+   BELOW ZERO, closed: 23 trades: {'BUY': 16, 'SELL': 7} | closed by {'one of the ten': 23} | kind {'higher, under the low': 23} | hour of origin (ET) {'02': 3, '04': 3, '08': 3, '09': 4, '10': 7, '14': 1, '18': 1, '22': 1} | sum (i) -150
+   ABOVE ZERO, closed: 2 trades: {'BUY': 1, 'SELL': 1} | closed by {'the count turning': 2} | kind {'higher, under the low': 2} | hour of origin (ET) {'05': 1, '20': 1} | sum (i) +38
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 2 (higher under the low; count; first of b2 and turning)
+   in a trade  73586 s (89% of the trade day) | before its first trade 2610 s | out between trades   6601 s in 29 stretches (3 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +38 steps (above zero in 18, zero in 5, below in 6)
+        out   2269 s from Sun 21:23:55 to Sun 22:01:44, then a SELL: the print moved -0 steps that way meanwhile
+   BELOW ZERO, closed: 27 trades: {'BUY': 20, 'SELL': 7} | closed by {'one of the ten': 27} | kind {'higher, under the low': 27} | hour of origin (ET) {'02': 3, '04': 3, '08': 5, '09': 4, '10': 9, '14': 1, '18': 1, '22': 1} | sum (i) -132
+   ABOVE ZERO, closed: 2 trades: {'BUY': 1, 'SELL': 1} | closed by {'the count turning': 2} | kind {'higher, under the low': 2} | hour of origin (ET) {'05': 1, '20': 1} | sum (i) +38
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+the five kinds with the count, held to its turning
+   in a trade  80807 s (98% of the trade day) | before its first trade 1796 s | out between trades    194 s in 2 stretches (0 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: -2 steps (above zero in 0, zero in 1, below in 1)
+   BELOW ZERO, closed: 2 trades: {'BUY': 1, 'SELL': 1} | closed by {'the count turning': 2} | kind {'back': 1, 'at the low': 1} | hour of origin (ET) {'18': 1, '21': 1} | sum (i) -16
+   ABOVE ZERO, closed: 0 trades: {} | closed by {} | kind {} | hour of origin (ET) {} | sum (i) +0
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+the count alone, held (flips of line60 where the count came over; held to the turning)
+   in a trade  81091 s (98% of the trade day) | before its first trade 1706 s | out between trades      0 s in 2 stretches (0 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +0 steps (above zero in 0, zero in 2, below in 0)
+   BELOW ZERO, closed: 2 trades: {'BUY': 1, 'SELL': 1} | closed by {'the count turning': 2} | kind {'the flips of line60': 2} | hour of origin (ET) {'18': 1, '21': 1} | sum (i) -14
+   ABOVE ZERO, closed: 0 trades: {} | closed by {} | kind {} | hour of origin (ET) {} | sum (i) +0
+##########################################################################################################################################################################
+TRADE DAY 2023-10-03: first print 2.842, last print 2.943 (+101 steps), highest 2.966, lowest 2.820; 82799 s from the first print to the last
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F15 the flip stack (flips of line60; count; ended a big push; first of b3 and turning)
+   in a trade  61883 s (75% of the trade day) | before its first trade 921 s | out between trades  19996 s in 11 stretches (5 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: -28 steps (above zero in 2, zero in 4, below in 5)
+        out   9721 s from Mon 19:18:33 to Mon 22:00:35, then a BUY: the print moved -15 steps that way meanwhile
+        out   2145 s from Mon 22:11:48 to Mon 22:47:32, then a BUY: the print moved +0 steps that way meanwhile
+        out   2446 s from Tue 01:21:56 to Tue 02:02:41, then a SELL: the print moved -9 steps that way meanwhile
+        out   3428 s from Tue 02:32:58 to Tue 03:30:06, then a BUY: the print moved -5 steps that way meanwhile
+        out   2016 s from Tue 04:58:06 to Tue 05:31:42, then a BUY: the print moved +2 steps that way meanwhile
+   BELOW ZERO, closed: 6 trades: {'BUY': 6} | closed by {'one of the ten': 6} | kind {'the flips of line60': 6} | hour of origin (ET) {'01': 1, '03': 4, '22': 1} | sum (i) -31
+   ABOVE ZERO, closed: 5 trades: {'BUY': 3, 'SELL': 2} | closed by {'the count turning': 5} | kind {'the flips of line60': 5} | hour of origin (ET) {'02': 2, '18': 1, '22': 1, '23': 1} | sum (i) +54
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 3 (higher under the low; count; first of b3 and turning)
+   in a trade  73502 s (89% of the trade day) | before its first trade 966 s | out between trades   8331 s in 13 stretches (2 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +23 steps (above zero in 10, zero in 1, below in 2)
+        out   4848 s from Mon 22:00:35 to Mon 23:21:22, then a BUY: the print moved +1 steps that way meanwhile
+   BELOW ZERO, closed: 5 trades: {'SELL': 1, 'BUY': 4} | closed by {'one of the ten': 5} | kind {'higher, under the low': 5} | hour of origin (ET) {'02': 1, '03': 4} | sum (i) -31
+   ABOVE ZERO, closed: 8 trades: {'BUY': 4, 'SELL': 4} | closed by {'the count turning': 8} | kind {'higher, under the low': 8} | hour of origin (ET) {'01': 1, '02': 2, '03': 1, '18': 1, '19': 1, '23': 2} | sum (i) +69
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 2 (higher under the low; count; first of b2 and turning)
+   in a trade  72898 s (88% of the trade day) | before its first trade 966 s | out between trades   8935 s in 14 stretches (2 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +21 steps (above zero in 10, zero in 2, below in 2)
+        out   4848 s from Mon 22:00:35 to Mon 23:21:22, then a BUY: the print moved +1 steps that way meanwhile
+   BELOW ZERO, closed: 6 trades: {'BUY': 5, 'SELL': 1} | closed by {'one of the ten': 6} | kind {'higher, under the low': 6} | hour of origin (ET) {'01': 1, '02': 1, '03': 4} | sum (i) -26
+   ABOVE ZERO, closed: 8 trades: {'BUY': 4, 'SELL': 4} | closed by {'the count turning': 8} | kind {'higher, under the low': 8} | hour of origin (ET) {'01': 1, '02': 2, '03': 1, '18': 1, '19': 1, '23': 2} | sum (i) +68
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+the five kinds with the count, held to its turning
+   in a trade  81529 s (98% of the trade day) | before its first trade 966 s | out between trades    304 s in 8 stretches (0 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +6 steps (above zero in 5, zero in 1, below in 2)
+   BELOW ZERO, closed: 0 trades: {} | closed by {} | kind {} | hour of origin (ET) {} | sum (i) +0
+   ABOVE ZERO, closed: 8 trades: {'BUY': 4, 'SELL': 4} | closed by {'the count turning': 8} | kind {'above': 6, 'at the low': 2} | hour of origin (ET) {'01': 1, '02': 3, '18': 1, '19': 1, '22': 1, '23': 1} | sum (i) +74
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+the count alone, held (flips of line60 where the count came over; held to the turning)
+   in a trade  72157 s (87% of the trade day) | before its first trade 921 s | out between trades   9721 s in 7 stretches (1 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: -15 steps (above zero in 0, zero in 6, below in 1)
+        out   9721 s from Mon 19:18:33 to Mon 22:00:35, then a BUY: the print moved -15 steps that way meanwhile
+   BELOW ZERO, closed: 0 trades: {} | closed by {} | kind {} | hour of origin (ET) {} | sum (i) +0
+   ABOVE ZERO, closed: 7 trades: {'BUY': 4, 'SELL': 3} | closed by {'the count turning': 7} | kind {'the flips of line60': 7} | hour of origin (ET) {'01': 1, '02': 3, '18': 1, '22': 1, '23': 1} | sum (i) +61
+##########################################################################################################################################################################
+TRADE DAY 2023-10-17: first print 3.124, last print 3.061 (-63 steps), highest 3.137, lowest 3.024; 82793 s from the first print to the last
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F15 the flip stack (flips of line60; count; ended a big push; first of b3 and turning)
+   in a trade  73335 s (89% of the trade day) | before its first trade 120 s | out between trades   9339 s in 9 stretches (3 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: -24 steps (above zero in 4, zero in 1, below in 4)
+        out   2627 s from Mon 18:11:27 to Mon 18:55:14, then a SELL: the print moved -10 steps that way meanwhile
+        out   5185 s from Mon 20:54:18 to Mon 22:20:43, then a BUY: the print moved -20 steps that way meanwhile
+   BELOW ZERO, closed: 7 trades: {'BUY': 1, 'SELL': 6} | closed by {'one of the ten': 7} | kind {'the flips of line60': 7} | hour of origin (ET) {'03': 2, '05': 2, '06': 2, '18': 1} | sum (i) -23
+   ABOVE ZERO, closed: 2 trades: {'SELL': 1, 'BUY': 1} | closed by {'the count turning': 2} | kind {'the flips of line60': 2} | hour of origin (ET) {'18': 1, '22': 1} | sum (i) +45
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 3 (higher under the low; count; first of b3 and turning)
+   in a trade  76956 s (93% of the trade day) | before its first trade 1207 s | out between trades   4631 s in 10 stretches (2 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +13 steps (above zero in 8, zero in 0, below in 2)
+        out   2119 s from Mon 21:35:15 to Mon 22:10:33, then a BUY: the print moved -4 steps that way meanwhile
+   BELOW ZERO, closed: 7 trades: {'BUY': 3, 'SELL': 4} | closed by {'one of the ten': 7} | kind {'higher, under the low': 7} | hour of origin (ET) {'03': 1, '05': 2, '06': 1, '20': 1, '21': 1, '22': 1} | sum (i) -35
+   ABOVE ZERO, closed: 3 trades: {'BUY': 2, 'SELL': 1} | closed by {'the count turning': 3} | kind {'higher, under the low': 3} | hour of origin (ET) {'18': 1, '19': 1, '22': 1} | sum (i) +43
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+F16 the higher-low stack, bail 2 (higher under the low; count; first of b2 and turning)
+   in a trade  76030 s (92% of the trade day) | before its first trade 1207 s | out between trades   5556 s in 11 stretches (2 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +7 steps (above zero in 7, zero in 1, below in 3)
+        out   2295 s from Mon 21:32:18 to Mon 22:10:33, then a BUY: the print moved -6 steps that way meanwhile
+   BELOW ZERO, closed: 8 trades: {'BUY': 3, 'SELL': 5} | closed by {'one of the ten': 8} | kind {'higher, under the low': 8} | hour of origin (ET) {'03': 1, '05': 2, '06': 2, '20': 1, '21': 1, '22': 1} | sum (i) -36
+   ABOVE ZERO, closed: 3 trades: {'BUY': 2, 'SELL': 1} | closed by {'the count turning': 3} | kind {'higher, under the low': 3} | hour of origin (ET) {'18': 1, '19': 1, '22': 1} | sum (i) +50
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+the five kinds with the count, held to its turning
+   in a trade  82356 s (99% of the trade day) | before its first trade 121 s | out between trades    317 s in 3 stretches (0 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: +1 steps (above zero in 1, zero in 2, below in 0)
+   BELOW ZERO, closed: 0 trades: {} | closed by {} | kind {} | hour of origin (ET) {} | sum (i) +0
+   ABOVE ZERO, closed: 3 trades: {'BUY': 2, 'SELL': 1} | closed by {'the count turning': 3} | kind {'at the low': 2, 'above': 1} | hour of origin (ET) {'18': 2, '20': 1} | sum (i) +27
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+the count alone, held (flips of line60 where the count came over; held to the turning)
+   in a trade  59232 s (72% of the trade day) | before its first trade 120 s | out between trades  23442 s in 2 stretches (1 of 10 minutes or more) | the prints' move over those stretches, the next trade's way: -8 steps (above zero in 0, zero in 1, below in 1)
+        out  23442 s from Mon 20:54:18 to Tue 03:25:00, then a SELL: the print moved -8 steps that way meanwhile
+   BELOW ZERO, closed: 0 trades: {} | closed by {} | kind {} | hour of origin (ET) {} | sum (i) +0
+   ABOVE ZERO, closed: 2 trades: {'BUY': 1, 'SELL': 1} | closed by {'the count turning': 2} | kind {'the flips of line60': 2} | hour of origin (ET) {'18': 2} | sum (i) +22
+EXIT=0 2026-12-27T00:07:58Z
+```
+
+#### J.4 `out-a-lattice.txt`: his lattice E1 (a): every one of its 192 stacks on each trade day, with the yardsticks beside
+
+```
+==============================================================================================================================================================================================
+LAY: E1 (a)
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   17 (b11/s6) (i)m   -34 cl   -34 (ii)m   -65 cl   -65 ten/turn 16/1 slid above|below: m 20|0 cl 20|0
+     03: tr   10 (b9/s1) (i)m   +66 cl    +6 (ii)m   +53 cl    -6 ten/turn 7/2 slid above|below: m 15|5 cl 10|9
+     17: tr   13 (b2/s11) (i)m   +60 cl   +22 (ii)m   +36 cl    -1 ten/turn 10/2 slid above|below: m 2|18 cl 0|20
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   33 (b22/s11) (i)m   -80 cl   -81 (ii)m  -133 cl  -132 ten/turn 30/2 slid above|below: m 20|0 cl 20|0
+     03: tr   12 (b10/s2) (i)m  +151 cl   +33 (ii)m  +135 cl   +18 ten/turn 6/5 slid above|below: m 5|15 cl 5|15
+     17: tr   12 (b2/s10) (i)m  +104 cl   +29 (ii)m   +81 cl    +7 ten/turn 9/2 slid above|below: m 1|19 cl 1|19
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   50 (b34/s16) (i)m   -39 cl   -41 (ii)m  -124 cl  -125 ten/turn 47/2 slid above|below: m 1|19 cl 1|19
+     03: tr   34 (b27/s7) (i)m  +157 cl   +36 (ii)m   +96 cl   -24 ten/turn 25/8 slid above|below: m 12|6 cl 13|6
+     17: tr   24 (b10/s14) (i)m   +95 cl   +29 (ii)m   +46 cl   -18 ten/turn 20/3 slid above|below: m 11|7 cl 2|17
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   17 (b11/s6) (i)m   -34 cl   -34 (ii)m   -65 cl   -65 ten/turn 16/1 slid above|below: m 20|0 cl 20|0
+     03: tr   10 (b9/s1) (i)m   +66 cl    +6 (ii)m   +53 cl    -6 ten/turn 7/2 slid above|below: m 15|5 cl 10|9
+     17: tr   13 (b2/s11) (i)m   +60 cl   +22 (ii)m   +36 cl    -1 ten/turn 10/2 slid above|below: m 2|18 cl 0|20
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   25 (b16/s9) (i)m   -58 cl   -58 (ii)m  -104 cl  -104 ten/turn 25/0 slid above|below: m 19|1 cl 19|1
+     03: tr   15 (b9/s6) (i)m   +31 cl   -29 (ii)m    +6 cl   -53 ten/turn 14/0 slid above|below: m 13|7 cl 13|7
+     17: tr   17 (b7/s10) (i)m   -24 cl   -47 (ii)m   -57 cl   -78 ten/turn 16/0 slid above|below: m 5|15 cl 8|8
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   46 (b29/s17) (i)m   -86 cl   -88 (ii)m  -159 cl  -160 ten/turn 43/2
+     03: tr   22 (b16/s6) (i)m  +168 cl   +47 (ii)m  +137 cl   +17 ten/turn 13/8
+     17: tr   24 (b13/s11) (i)m   +93 cl   +18 (ii)m   +49 cl   -25 ten/turn 20/3
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   33 (b22/s11) (i)m   -80 cl   -81 (ii)m  -133 cl  -132 ten/turn 30/2 slid above|below: m 20|0 cl 20|0
+     03: tr   12 (b10/s2) (i)m  +151 cl   +33 (ii)m  +135 cl   +18 ten/turn 6/5 slid above|below: m 5|15 cl 5|15
+     17: tr   12 (b2/s10) (i)m  +104 cl   +29 (ii)m   +81 cl    +7 ten/turn 9/2 slid above|below: m 1|19 cl 1|19
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b2", "turning"] | prove False
+     02: tr   50 (b34/s16) (i)m   -39 cl   -41 (ii)m  -124 cl  -125 ten/turn 47/2 slid above|below: m 1|19 cl 1|19
+     03: tr   34 (b27/s7) (i)m  +157 cl   +36 (ii)m   +96 cl   -24 ten/turn 25/8 slid above|below: m 12|6 cl 13|6
+     17: tr   24 (b10/s14) (i)m   +95 cl   +29 (ii)m   +46 cl   -18 ten/turn 20/3 slid above|below: m 11|7 cl 2|17
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   24 (b13/s11) (i)m   +22 cl   -48 (ii)m   -21 cl   -90 ten/turn 23/0 slid above|below: m 9|11 cl 11|8
+     03: tr   11 (b8/s3) (i)m   +83 cl   -34 (ii)m   +65 cl   -50 ten/turn 10/0 slid above|below: m 5|15 cl 13|7
+     17: tr   11 (b3/s8) (i)m   +55 cl   -20 (ii)m   +35 cl   -39 ten/turn 10/0 slid above|below: m 0|20 cl 0|20
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2"] | prove False
+     02: tr    9 (b4/s5) (i)m   +75 cl   -21 (ii)m   +53 cl   -42 ten/turn 8/0 slid above|below: m 1|18 cl 1|19
+     03: tr   17 (b6/s11) (i)m   +41 cl   -47 (ii)m   +13 cl   -74 ten/turn 16/0 slid above|below: m 15|5 cl 12|7
+     17: tr   19 (b5/s14) (i)m   +40 cl   -26 (ii)m    +6 cl   -58 ten/turn 18/0 slid above|below: m 9|11 cl 8|12
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   25 (b16/s9) (i)m   -58 cl   -58 (ii)m  -104 cl  -104 ten/turn 25/0 slid above|below: m 19|1 cl 19|1
+     03: tr   15 (b9/s6) (i)m   +31 cl   -29 (ii)m    +6 cl   -53 ten/turn 14/0 slid above|below: m 13|7 cl 13|7
+     17: tr   17 (b7/s10) (i)m   -24 cl   -47 (ii)m   -57 cl   -78 ten/turn 16/0 slid above|below: m 5|15 cl 8|8
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   46 (b29/s17) (i)m   -86 cl   -88 (ii)m  -159 cl  -160 ten/turn 43/2
+     03: tr   22 (b16/s6) (i)m  +168 cl   +47 (ii)m  +137 cl   +17 ten/turn 13/8
+     17: tr   24 (b13/s11) (i)m   +93 cl   +18 (ii)m   +49 cl   -25 ten/turn 20/3
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [["dipole"]] | out ["b2"] | prove False
+     02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 ten/turn 10/0
+     03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 ten/turn 22/0
+     17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115 ten/turn 30/0
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   24 (b13/s11) (i)m   +22 cl   -48 (ii)m   -21 cl   -90 ten/turn 23/0 slid above|below: m 9|11 cl 11|8
+     03: tr   11 (b8/s3) (i)m   +83 cl   -34 (ii)m   +65 cl   -50 ten/turn 10/0 slid above|below: m 5|15 cl 13|7
+     17: tr   11 (b3/s8) (i)m   +55 cl   -20 (ii)m   +35 cl   -39 ten/turn 10/0 slid above|below: m 0|20 cl 0|20
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"]] | out ["b2"] | prove False
+     02: tr    9 (b4/s5) (i)m   +75 cl   -21 (ii)m   +53 cl   -42 ten/turn 8/0 slid above|below: m 1|18 cl 1|19
+     03: tr   17 (b6/s11) (i)m   +41 cl   -47 (ii)m   +13 cl   -74 ten/turn 16/0 slid above|below: m 15|5 cl 12|7
+     17: tr   19 (b5/s14) (i)m   +40 cl   -26 (ii)m    +6 cl   -58 ten/turn 18/0 slid above|below: m 9|11 cl 8|12
+       beside, no layer: 02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 t | 03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 | 17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count none | layers [] | out ["b2"] | prove False
+     02: tr   11 (b5/s6) (i)m   +64 cl   -32 (ii)m   +37 cl   -58 ten/turn 10/0
+     03: tr   23 (b12/s11) (i)m   +60 cl   -42 (ii)m   +21 cl   -79 ten/turn 22/0
+     17: tr   31 (b16/s15) (i)m    +9 cl   -57 (ii)m   -51 cl  -115 ten/turn 30/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +93 cl   -28 (ii)m   +71 cl   -49  | 17: tr    8 (b0/s8) (i)m   +63 cl   -12 (ii)m   +48 cl   -26 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   16 (b11/s5) (i)m   -28 cl   -28 (ii)m   -57 cl   -57 ten/turn 14/2 slid above|below: m 11|9 cl 11|9
+     03: tr    9 (b8/s1) (i)m   +55 cl    -5 (ii)m   +44 cl   -15 ten/turn 6/2 slid above|below: m 17|3 cl 15|5
+     17: tr   13 (b2/s11) (i)m   +48 cl   +10 (ii)m   +24 cl   -13 ten/turn 10/2 slid above|below: m 5|15 cl 3|17
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   23 (b16/s7) (i)m   -66 cl   -67 (ii)m  -105 cl  -104 ten/turn 20/2 slid above|below: m 16|4 cl 15|4
+     03: tr   12 (b10/s2) (i)m  +141 cl   +23 (ii)m  +125 cl    +8 ten/turn 6/5 slid above|below: m 8|12 cl 11|9
+     17: tr   10 (b2/s8) (i)m   +97 cl   +22 (ii)m   +78 cl    +4 ten/turn 7/2 slid above|below: m 1|19 cl 2|18
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   30 (b18/s12) (i)m   -57 cl   -61 (ii)m  -108 cl  -111 ten/turn 27/2 slid above|below: m 1|19 cl 1|19
+     03: tr   21 (b16/s5) (i)m  +162 cl   +41 (ii)m  +126 cl    +6 ten/turn 12/8 slid above|below: m 9|10 cl 10|7
+     17: tr   15 (b8/s7) (i)m   +95 cl   +28 (ii)m   +62 cl    -3 ten/turn 11/3 slid above|below: m 1|16 cl 0|20
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   16 (b11/s5) (i)m   -28 cl   -28 (ii)m   -57 cl   -57 ten/turn 14/2 slid above|below: m 11|9 cl 11|9
+     03: tr    9 (b8/s1) (i)m   +55 cl    -5 (ii)m   +44 cl   -15 ten/turn 6/2 slid above|below: m 17|3 cl 15|5
+     17: tr   13 (b2/s11) (i)m   +48 cl   +10 (ii)m   +24 cl   -13 ten/turn 10/2 slid above|below: m 5|15 cl 3|17
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    7 (b2/s5) (i)m   +65 cl   -21 (ii)m   +51 cl   -33 ten/turn 6/0 slid above|below: m 7|13 cl 6|14
+     03: tr   10 (b6/s4) (i)m   +11 cl   -49 (ii)m    -7 cl   -66 ten/turn 9/0 slid above|below: m 12|8 cl 12|8
+     17: tr   17 (b7/s10) (i)m   -43 cl   -66 (ii)m   -76 cl   -97 ten/turn 16/0 slid above|below: m 8|12 cl 13|7
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   31 (b19/s12) (i)m   -88 cl   -91 (ii)m  -139 cl  -141 ten/turn 28/2
+     03: tr   17 (b12/s5) (i)m  +162 cl   +41 (ii)m  +139 cl   +19 ten/turn 8/8
+     17: tr   16 (b8/s8) (i)m   +95 cl   +20 (ii)m   +63 cl   -11 ten/turn 12/3
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   23 (b16/s7) (i)m   -66 cl   -67 (ii)m  -105 cl  -104 ten/turn 20/2 slid above|below: m 16|4 cl 15|4
+     03: tr   12 (b10/s2) (i)m  +141 cl   +23 (ii)m  +125 cl    +8 ten/turn 6/5 slid above|below: m 8|12 cl 11|9
+     17: tr   10 (b2/s8) (i)m   +97 cl   +22 (ii)m   +78 cl    +4 ten/turn 7/2 slid above|below: m 1|19 cl 2|18
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b3", "turning"] | prove False
+     02: tr   30 (b18/s12) (i)m   -57 cl   -61 (ii)m  -108 cl  -111 ten/turn 27/2 slid above|below: m 1|19 cl 1|19
+     03: tr   21 (b16/s5) (i)m  +162 cl   +41 (ii)m  +126 cl    +6 ten/turn 12/8 slid above|below: m 9|10 cl 10|7
+     17: tr   15 (b8/s7) (i)m   +95 cl   +28 (ii)m   +62 cl    -3 ten/turn 11/3 slid above|below: m 1|16 cl 0|20
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   11 (b4/s7) (i)m   +54 cl   -32 (ii)m   +33 cl   -51 ten/turn 10/0 slid above|below: m 8|12 cl 8|12
+     03: tr   11 (b7/s4) (i)m   +67 cl   -35 (ii)m   +48 cl   -52 ten/turn 10/0 slid above|below: m 4|15 cl 5|14
+     17: tr    9 (b3/s6) (i)m   +50 cl   -25 (ii)m   +34 cl   -40 ten/turn 8/0 slid above|below: m 0|20 cl 0|20
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3"] | prove False
+     02: tr   28 (b15/s13) (i)m   -42 cl  -107 (ii)m   -98 cl  -161 ten/turn 27/0 slid above|below: m 15|5 cl 16|4
+     03: tr   15 (b7/s8) (i)m   +61 cl   -39 (ii)m   +34 cl   -65 ten/turn 14/0 slid above|below: m 4|14 cl 4|16
+     17: tr   13 (b3/s10) (i)m   +33 cl   -33 (ii)m   +12 cl   -52 ten/turn 12/0 slid above|below: m 9|11 cl 9|11
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    7 (b2/s5) (i)m   +65 cl   -21 (ii)m   +51 cl   -33 ten/turn 6/0 slid above|below: m 7|13 cl 6|14
+     03: tr   10 (b6/s4) (i)m   +11 cl   -49 (ii)m    -7 cl   -66 ten/turn 9/0 slid above|below: m 12|8 cl 12|8
+     17: tr   17 (b7/s10) (i)m   -43 cl   -66 (ii)m   -76 cl   -97 ten/turn 16/0 slid above|below: m 8|12 cl 13|7
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   31 (b19/s12) (i)m   -88 cl   -91 (ii)m  -139 cl  -141 ten/turn 28/2
+     03: tr   17 (b12/s5) (i)m  +162 cl   +41 (ii)m  +139 cl   +19 ten/turn 8/8
+     17: tr   16 (b8/s8) (i)m   +95 cl   +20 (ii)m   +63 cl   -11 ten/turn 12/3
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [["dipole"]] | out ["b3"] | prove False
+     02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173 ten/turn 23/0
+     03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 ten/turn 8/0
+     17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 ten/turn 15/0
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   11 (b4/s7) (i)m   +54 cl   -32 (ii)m   +33 cl   -51 ten/turn 10/0 slid above|below: m 8|12 cl 8|12
+     03: tr   11 (b7/s4) (i)m   +67 cl   -35 (ii)m   +48 cl   -52 ten/turn 10/0 slid above|below: m 4|15 cl 5|14
+     17: tr    9 (b3/s6) (i)m   +50 cl   -25 (ii)m   +34 cl   -40 ten/turn 8/0 slid above|below: m 0|20 cl 0|20
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"]] | out ["b3"] | prove False
+     02: tr   28 (b15/s13) (i)m   -42 cl  -107 (ii)m   -98 cl  -161 ten/turn 27/0 slid above|below: m 15|5 cl 16|4
+     03: tr   15 (b7/s8) (i)m   +61 cl   -39 (ii)m   +34 cl   -65 ten/turn 14/0 slid above|below: m 4|14 cl 4|16
+     17: tr   13 (b3/s10) (i)m   +33 cl   -33 (ii)m   +12 cl   -52 ten/turn 12/0 slid above|below: m 9|11 cl 9|11
+       beside, no layer: 02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173  | 03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 t | 17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["the flips of line60"] | count none | layers [] | out ["b3"] | prove False
+     02: tr   24 (b15/s9) (i)m   -84 cl  -130 (ii)m  -128 cl  -173 ten/turn 23/0
+     03: tr    9 (b3/s6) (i)m   +51 cl   -37 (ii)m   +37 cl   -50 ten/turn 8/0
+     17: tr   16 (b7/s9) (i)m    -3 cl   -69 (ii)m   -30 cl   -94 ten/turn 15/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m   +96 cl    +0 (ii)m   +95 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +98 cl   -23 (ii)m   +86 cl   -34 t | 17: tr    6 (b0/s6) (i)m   +62 cl   -13 (ii)m   +51 cl   -23 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   11 (b8/s3) (i)m   -16 cl   -16 (ii)m   -29 cl   -29 ten/turn 11/0 slid above|below: m 7|12 cl 7|12
+     03: tr    8 (b7/s1) (i)m   +51 cl   -10 (ii)m   +40 cl   -19 ten/turn 6/1 slid above|below: m 10|9 cl 13|7
+     17: tr   16 (b1/s15) (i)m   -29 cl   -29 (ii)m   -55 cl   -55 ten/turn 16/0 slid above|below: m 17|3 cl 15|5
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   29 (b20/s9) (i)m   -39 cl   -39 (ii)m   -82 cl   -82 ten/turn 29/0 slid above|below: m 10|9 cl 9|10
+     03: tr   12 (b10/s2) (i)m  +113 cl    -2 (ii)m   +91 cl   -22 ten/turn 9/2 slid above|below: m 6|14 cl 6|14
+     17: tr   30 (b3/s27) (i)m   -57 cl   -57 (ii)m  -106 cl  -106 ten/turn 30/0 slid above|below: m 20|0 cl 19|1
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   54 (b36/s18) (i)m   -44 cl   -45 (ii)m  -130 cl  -130 ten/turn 51/2 slid above|below: m 0|20 cl 0|20
+     03: tr   35 (b25/s10) (i)m  +153 cl   +32 (ii)m   +93 cl   -27 ten/turn 26/8 slid above|below: m 5|15 cl 5|15
+     17: tr   37 (b6/s31) (i)m   +45 cl   -17 (ii)m   -21 cl   -82 ten/turn 33/3 slid above|below: m 13|6 cl 15|5
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   48 (b30/s18) (i)m   -33 cl   -33 (ii)m  -110 cl  -110 ten/turn 47/1 slid above|below: m 12|8 cl 12|8
+     03: tr   23 (b22/s1) (i)m   +42 cl   -19 (ii)m   -12 cl   -71 ten/turn 20/2 slid above|below: m 15|4 cl 17|3
+     17: tr   30 (b5/s25) (i)m    +4 cl   -37 (ii)m   -50 cl   -89 ten/turn 29/0 slid above|below: m 14|5 cl 18|2
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   22 (b13/s9) (i)m   -32 cl   -32 (ii)m   -62 cl   -62 ten/turn 22/0 slid above|below: m 14|6 cl 11|9
+     03: tr   14 (b8/s6) (i)m   +34 cl   -27 (ii)m   +14 cl   -45 ten/turn 13/0 slid above|below: m 8|12 cl 11|9
+     17: tr   20 (b8/s12) (i)m   -41 cl   -41 (ii)m   -76 cl   -76 ten/turn 20/0 slid above|below: m 11|8 cl 11|8
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   78 (b51/s27) (i)m   -61 cl   -65 (ii)m  -187 cl  -190 ten/turn 75/2 slid above|below: m 0|19 cl 0|19
+     03: tr   51 (b37/s14) (i)m  +139 cl   +18 (ii)m   +48 cl   -72 ten/turn 42/8 slid above|below: m 17|2 cl 17|3
+     17: tr   38 (b11/s27) (i)m   +69 cl    -1 (ii)m    -1 cl   -70 ten/turn 34/3 slid above|below: m 13|7 cl 13|6
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   77 (b42/s35) (i)m   -67 cl   -67 (ii)m  -203 cl  -203 ten/turn 76/1 slid above|below: m 14|6 cl 14|6
+     03: tr   29 (b26/s3) (i)m  +150 cl   +35 (ii)m   +81 cl   -32 ten/turn 23/5 slid above|below: m 1|19 cl 1|19
+     17: tr   29 (b10/s19) (i)m   +61 cl   -14 (ii)m    +7 cl   -66 ten/turn 27/1 slid above|below: m 6|14 cl 10|10
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b2", "turning"] | prove False
+     02: tr  115 (b70/s45) (i)m   -89 cl   -93 (ii)m  -304 cl  -306 ten/turn 112/2 slid above|below: m 6|13 cl 6|13
+     03: tr   61 (b47/s14) (i)m  +134 cl   +12 (ii)m    -2 cl  -122 ten/turn 52/8 slid above|below: m 20|0 cl 20|0
+     17: tr   54 (b18/s36) (i)m   +66 cl    -4 (ii)m   -42 cl  -108 ten/turn 50/3 slid above|below: m 12|7 cl 12|8
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   51 (b32/s19) (i)m   -67 cl   -67 (ii)m  -145 cl  -145 ten/turn 51/0 slid above|below: m 15|5 cl 15|5
+     03: tr   12 (b9/s3) (i)m  +102 cl   -13 (ii)m   +82 cl   -31 ten/turn 11/0 slid above|below: m 3|17 cl 3|17
+     17: tr   40 (b21/s19) (i)m   -66 cl   -70 (ii)m  -138 cl  -140 ten/turn 39/0 slid above|below: m 13|7 cl 13|7
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2"] | prove False
+     02: tr   18 (b9/s9) (i)m   +59 cl   -24 (ii)m   +20 cl   -61 ten/turn 17/0 slid above|below: m 14|5 cl 13|7
+     03: tr   37 (b18/s19) (i)m   -14 cl   -75 (ii)m   -84 cl  -143 ten/turn 36/0 slid above|below: m 16|4 cl 10|10
+     17: tr   39 (b15/s24) (i)m    -2 cl   -54 (ii)m   -73 cl  -123 ten/turn 38/0 slid above|below: m 7|13 cl 6|14
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   19 (b1/s18) (i)m   +67 cl   -20 (ii)m   +35 cl   -50 ten/turn 18/0 slid above|below: m 0|20 cl 2|18
+     03: tr   26 (b19/s7) (i)m   +20 cl   -41 (ii)m   -42 cl  -101 ten/turn 25/0 slid above|below: m 9|10 cl 13|7
+     17: tr   31 (b10/s21) (i)m   -52 cl   -52 (ii)m  -111 cl  -111 ten/turn 31/0 slid above|below: m 14|5 cl 14|5
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr  112 (b70/s42) (i)m   -92 cl   -96 (ii)m  -305 cl  -307 ten/turn 109/2
+     03: tr   47 (b38/s9) (i)m  +155 cl   +33 (ii)m   +44 cl   -76 ten/turn 38/8
+     17: tr   44 (b24/s20) (i)m   +80 cl    +4 (ii)m   -12 cl   -85 ten/turn 40/3
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [["dipole"]] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +109 cl    +0 ten/turn 0/0 slid above|below: m 7|12 cl 0|12
+     03: tr   40 (b21/s19) (i)m    +2 cl   -71 (ii)m   -75 cl  -146 ten/turn 39/0 slid above|below: m 14|6 cl 8|12
+     17: tr  131 (b67/s64) (i)m  -196 cl  -200 (ii)m  -405 cl  -407 ten/turn 130/0 slid above|below: m 15|5 cl 14|6
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   97 (b55/s42) (i)m   -96 cl  -114 (ii)m  -253 cl  -270 ten/turn 96/0 slid above|below: m 17|3 cl 17|3
+     03: tr   32 (b26/s6) (i)m   +80 cl   -35 (ii)m    +4 cl  -109 ten/turn 31/0 slid above|below: m 3|17 cl 6|14
+     17: tr   21 (b14/s7) (i)m   +48 cl   -27 (ii)m    +3 cl   -70 ten/turn 20/0 slid above|below: m 1|19 cl 3|17
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"]] | out ["b2"] | prove False
+     02: tr   45 (b16/s29) (i)m   +39 cl   -56 (ii)m   -57 cl  -151 ten/turn 44/0 slid above|below: m 10|10 cl 11|8
+     03: tr   46 (b31/s15) (i)m   +59 cl   -63 (ii)m   -50 cl  -170 ten/turn 45/0 slid above|below: m 6|14 cl 12|7
+     17: tr  110 (b58/s52) (i)m  -119 cl  -142 (ii)m  -316 cl  -338 ten/turn 109/0 slid above|below: m 16|4 cl 15|5
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count none | layers [] | out ["b2"] | prove False
+     02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257 ten/turn 67/0
+     03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 ten/turn 73/0
+     17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121 ten/turn 38/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   10 (b7/s3) (i)m    -6 cl    -6 (ii)m   -18 cl   -18 ten/turn 9/1 slid above|below: m 3|17 cl 3|17
+     03: tr    8 (b7/s1) (i)m   +40 cl   -21 (ii)m   +29 cl   -30 ten/turn 6/1 slid above|below: m 17|3 cl 20|0
+     17: tr   18 (b1/s17) (i)m   -26 cl   -48 (ii)m   -55 cl   -76 ten/turn 17/0 slid above|below: m 15|5 cl 18|2
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   25 (b18/s7) (i)m   -45 cl   -45 (ii)m   -82 cl   -82 ten/turn 24/1 slid above|below: m 8|12 cl 7|12
+     03: tr   13 (b11/s2) (i)m  +130 cl   +15 (ii)m  +107 cl    -6 ten/turn 9/3 slid above|below: m 4|16 cl 4|15
+     17: tr   32 (b3/s29) (i)m   -56 cl   -78 (ii)m  -111 cl  -132 ten/turn 30/1 slid above|below: m 19|1 cl 19|1
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   35 (b22/s13) (i)m   -40 cl   -43 (ii)m   -93 cl   -95 ten/turn 32/2 slid above|below: m 0|20 cl 0|20
+     03: tr   23 (b17/s6) (i)m  +150 cl   +32 (ii)m  +111 cl    -5 ten/turn 14/8 slid above|below: m 9|10 cl 8|12
+     17: tr   17 (b4/s13) (i)m   +78 cl   +11 (ii)m   +48 cl   -17 ten/turn 13/3 slid above|below: m 8|11 cl 7|13
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   24 (b15/s9) (i)m   -41 cl   -41 (ii)m   -76 cl   -76 ten/turn 23/1 slid above|below: m 10|9 cl 10|10
+     03: tr   14 (b13/s1) (i)m   +36 cl   -25 (ii)m   +11 cl   -48 ten/turn 11/2 slid above|below: m 17|3 cl 20|0
+     17: tr   14 (b3/s11) (i)m    +2 cl   -36 (ii)m   -21 cl   -57 ten/turn 13/0 slid above|below: m 14|6 cl 16|4
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    4 (b1/s3) (i)m   +76 cl    -9 (ii)m   +71 cl   -13 ten/turn 3/0 slid above|below: m 0|20 cl 1|19
+     03: tr   13 (b8/s5) (i)m   +20 cl   -41 (ii)m    -1 cl   -60 ten/turn 12/0 slid above|below: m 7|13 cl 8|12
+     17: tr   17 (b6/s11) (i)m   -54 cl   -54 (ii)m   -84 cl   -84 ten/turn 17/0 slid above|below: m 15|5 cl 13|7
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   55 (b34/s21) (i)m   -94 cl   -98 (ii)m  -180 cl  -183 ten/turn 52/2 slid above|below: m 13|7 cl 12|7
+     03: tr   28 (b22/s6) (i)m  +150 cl   +32 (ii)m  +103 cl   -13 ten/turn 19/8 slid above|below: m 11|9 cl 9|10
+     17: tr   19 (b7/s12) (i)m   +74 cl    +4 (ii)m   +39 cl   -30 ten/turn 15/3 slid above|below: m 15|5 cl 14|5
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   42 (b24/s18) (i)m   -93 cl   -93 (ii)m  -164 cl  -164 ten/turn 41/1 slid above|below: m 18|2 cl 18|2
+     03: tr   16 (b13/s3) (i)m  +152 cl   +35 (ii)m  +119 cl    +4 ten/turn 10/5 slid above|below: m 2|18 cl 1|19
+     17: tr   14 (b5/s9) (i)m   +56 cl   -19 (ii)m   +31 cl   -42 ten/turn 12/1 slid above|below: m 11|9 cl 15|4
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b3", "turning"] | prove False
+     02: tr   50 (b31/s19) (i)m   -77 cl   -81 (ii)m  -171 cl  -173 ten/turn 47/2 slid above|below: m 1|19 cl 1|19
+     03: tr   29 (b23/s6) (i)m  +142 cl   +24 (ii)m   +82 cl   -34 ten/turn 20/8 slid above|below: m 18|2 cl 17|3
+     17: tr   18 (b8/s10) (i)m   +81 cl   +14 (ii)m   +45 cl   -20 ten/turn 14/3 slid above|below: m 7|12 cl 4|16
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   10 (b3/s7) (i)m   +64 cl   -21 (ii)m   +47 cl   -37 ten/turn 9/0 slid above|below: m 2|17 cl 4|16
+     03: tr    7 (b5/s2) (i)m   +91 cl   -11 (ii)m   +78 cl   -22 ten/turn 6/0 slid above|below: m 5|14 cl 1|19
+     17: tr   15 (b12/s3) (i)m   -16 cl   -44 (ii)m   -45 cl   -72 ten/turn 14/0 slid above|below: m 9|11 cl 6|13
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3"] | prove False
+     02: tr   13 (b5/s8) (i)m   +57 cl   -36 (ii)m   +30 cl   -62 ten/turn 12/0 slid above|below: m 14|6 cl 14|6
+     03: tr   28 (b13/s15) (i)m    -4 cl   -72 (ii)m   -53 cl  -120 ten/turn 27/0 slid above|below: m 16|4 cl 15|5
+     17: tr   30 (b16/s14) (i)m   -37 cl   -91 (ii)m   -96 cl  -149 ten/turn 29/0 slid above|below: m 9|10 cl 8|12
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   10 (b1/s9) (i)m   +63 cl   -22 (ii)m   +48 cl   -36 ten/turn 9/0 slid above|below: m 2|18 cl 2|18
+     03: tr   14 (b10/s4) (i)m   +25 cl   -36 (ii)m    -2 cl   -61 ten/turn 13/0 slid above|below: m 11|9 cl 11|9
+     17: tr   22 (b8/s14) (i)m   -65 cl   -65 (ii)m  -104 cl  -104 ten/turn 22/0 slid above|below: m 15|5 cl 13|7
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   50 (b33/s17) (i)m   -87 cl   -92 (ii)m  -177 cl  -181 ten/turn 47/2
+     03: tr   27 (b21/s6) (i)m  +154 cl   +34 (ii)m  +100 cl   -18 ten/turn 18/8
+     17: tr   21 (b11/s10) (i)m   +81 cl    +5 (ii)m   +37 cl   -36 ten/turn 17/3
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [["dipole"]] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +109 cl    +0 ten/turn 0/0 slid above|below: m 7|12 cl 0|12
+     03: tr   29 (b13/s16) (i)m    -5 cl   -78 (ii)m   -57 cl  -128 ten/turn 28/0 slid above|below: m 15|5 cl 12|8
+     17: tr   33 (b15/s18) (i)m   -44 cl   -98 (ii)m  -108 cl  -161 ten/turn 32/0 slid above|below: m 14|6 cl 14|6
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   24 (b8/s16) (i)m   +15 cl   -54 (ii)m   -27 cl   -94 ten/turn 23/0 slid above|below: m 4|16 cl 6|14
+     03: tr   21 (b14/s7) (i)m   +52 cl   -50 (ii)m   +10 cl   -90 ten/turn 20/0 slid above|below: m 12|8 cl 15|4
+     17: tr   12 (b7/s5) (i)m   +41 cl   -34 (ii)m   +15 cl   -58 ten/turn 11/0 slid above|below: m 4|16 cl 5|15
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [["brought", "line60", "a trade"]] | out ["b3"] | prove False
+     02: tr   14 (b6/s8) (i)m   +56 cl   -37 (ii)m   +20 cl   -69 ten/turn 13/0 slid above|below: m 7|12 cl 8|11
+     03: tr   19 (b14/s5) (i)m   +71 cl   -47 (ii)m   +23 cl   -93 ten/turn 18/0 slid above|below: m 1|19 cl 4|16
+     17: tr   44 (b31/s13) (i)m  -121 cl  -134 (ii)m  -200 cl  -212 ten/turn 43/0 slid above|below: m 16|4 cl 13|7
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count none | layers [] | out ["b3"] | prove False
+     02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176 ten/turn 31/0
+     03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203 ten/turn 43/0
+     17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 ten/turn 28/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   12 (b8/s4) (i)m   -17 cl   -17 (ii)m   -35 cl   -35 ten/turn 12/0 slid above|below: m 12|7 cl 12|7
+     03: tr    8 (b7/s1) (i)m   +55 cl    -6 (ii)m   +40 cl   -19 ten/turn 6/1 slid above|below: m 8|12 cl 11|8
+     17: tr   10 (b1/s9) (i)m   +10 cl   +10 (ii)m   -11 cl   -11 ten/turn 9/1 slid above|below: m 10|10 cl 0|19
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   29 (b21/s8) (i)m   -49 cl   -49 (ii)m   -90 cl   -90 ten/turn 29/0 slid above|below: m 19|1 cl 19|1
+     03: tr    8 (b7/s1) (i)m  +111 cl    -4 (ii)m   +95 cl   -18 ten/turn 5/2 slid above|below: m 6|14 cl 11|9
+     17: tr   17 (b1/s16) (i)m    -7 cl    -7 (ii)m   -39 cl   -39 ten/turn 16/1 slid above|below: m 10|10 cl 6|13
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   46 (b30/s16) (i)m   -23 cl   -28 (ii)m   -98 cl  -101 ten/turn 43/2 slid above|below: m 1|19 cl 1|19
+     03: tr   34 (b27/s7) (i)m  +144 cl   +23 (ii)m   +86 cl   -33 ten/turn 25/8 slid above|below: m 15|4 cl 15|4
+     17: tr   23 (b8/s15) (i)m   +87 cl   +25 (ii)m   +38 cl   -23 ten/turn 19/3 slid above|below: m 9|10 cl 3|17
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   33 (b22/s11) (i)m   -22 cl   -22 (ii)m   -73 cl   -73 ten/turn 32/1 slid above|below: m 11|9 cl 11|9
+     03: tr   17 (b16/s1) (i)m   +59 cl    -2 (ii)m   +24 cl   -35 ten/turn 14/2 slid above|below: m 15|5 cl 7|12
+     17: tr   14 (b1/s13) (i)m   +53 cl   +12 (ii)m   +23 cl   -15 ten/turn 12/1 slid above|below: m 7|13 cl 0|20
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   23 (b13/s10) (i)m   -31 cl   -31 (ii)m   -69 cl   -69 ten/turn 23/0 slid above|below: m 15|5 cl 14|6
+     03: tr   13 (b8/s5) (i)m   +37 cl   -24 (ii)m   +11 cl   -48 ten/turn 12/0 slid above|below: m 7|13 cl 9|11
+     17: tr    8 (b6/s2) (i)m   -27 cl   -27 (ii)m   -45 cl   -45 ten/turn 8/0 slid above|below: m 14|6 cl 11|9
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   64 (b40/s24) (i)m   -58 cl   -62 (ii)m  -158 cl  -161 ten/turn 61/2 slid above|below: m 9|11 cl 9|11
+     03: tr   37 (b31/s6) (i)m  +139 cl   +18 (ii)m   +77 cl   -42 ten/turn 28/8 slid above|below: m 20|0 cl 20|0
+     17: tr   23 (b10/s13) (i)m   +92 cl   +22 (ii)m   +45 cl   -23 ten/turn 19/3 slid above|below: m 7|12 cl 3|16
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   54 (b35/s19) (i)m   -53 cl   -53 (ii)m  -138 cl  -138 ten/turn 53/1 slid above|below: m 12|7 cl 12|7
+     03: tr   21 (b18/s3) (i)m  +162 cl   +47 (ii)m  +119 cl    +6 ten/turn 14/6 slid above|below: m 0|20 cl 0|20
+     17: tr   12 (b2/s10) (i)m   +92 cl   +17 (ii)m   +65 cl    -8 ten/turn 10/1 slid above|below: m 1|19 cl 2|18
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b2", "turning"] | prove False
+     02: tr   76 (b49/s27) (i)m   -52 cl   -56 (ii)m  -173 cl  -176 ten/turn 73/2 slid above|below: m 6|13 cl 6|13
+     03: tr   41 (b33/s8) (i)m  +151 cl   +29 (ii)m   +73 cl   -47 ten/turn 32/8 slid above|below: m 16|4 cl 16|3
+     17: tr   20 (b9/s11) (i)m  +100 cl   +31 (ii)m   +58 cl    -9 ten/turn 16/3 slid above|below: m 3|15 cl 0|19
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   47 (b30/s17) (i)m   -73 cl   -73 (ii)m  -148 cl  -148 ten/turn 47/0 slid above|below: m 20|0 cl 20|0
+     03: tr   10 (b7/s3) (i)m   +73 cl   -15 (ii)m   +51 cl   -35 ten/turn 9/0 slid above|below: m 6|14 cl 4|16
+     17: tr    6 (b6/s0) (i)m   +17 cl   -12 (ii)m    +4 cl   -24 ten/turn 5/0 slid above|below: m 5|15 cl 0|19
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2"] | prove False
+     02: tr    6 (b3/s3) (i)m   +87 cl    -7 (ii)m   +69 cl   -23 ten/turn 5/0 slid above|below: m 14|6 cl 13|7
+     03: tr   41 (b20/s21) (i)m    -9 cl   -70 (ii)m   -93 cl  -153 ten/turn 40/0 slid above|below: m 20|0 cl 20|0
+     17: tr   34 (b17/s17) (i)m    +7 cl   -55 (ii)m   -56 cl  -116 ten/turn 33/0 slid above|below: m 7|13 cl 8|11
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   13 (b2/s11) (i)m   +69 cl   -17 (ii)m   +45 cl   -39 ten/turn 12/0 slid above|below: m 3|17 cl 6|14
+     03: tr   21 (b15/s6) (i)m   +32 cl   -29 (ii)m   -14 cl   -73 ten/turn 20/0 slid above|below: m 12|8 cl 13|7
+     17: tr    9 (b5/s4) (i)m   -29 cl   -29 (ii)m   -52 cl   -52 ten/turn 9/0 slid above|below: m 12|8 cl 9|11
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   84 (b56/s28) (i)m   -64 cl   -68 (ii)m  -204 cl  -207 ten/turn 81/2
+     03: tr   31 (b24/s7) (i)m  +172 cl   +50 (ii)m  +109 cl   -11 ten/turn 22/8
+     17: tr   28 (b13/s15) (i)m   +95 cl   +19 (ii)m   +39 cl   -35 ten/turn 24/3
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [["dipole"]] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 11|8 cl 0|8
+     03: tr   43 (b19/s24) (i)m    +9 cl   -67 (ii)m   -75 cl  -150 ten/turn 42/0 slid above|below: m 15|4 cl 16|4
+     17: tr   34 (b20/s14) (i)m   +10 cl   -52 (ii)m   -55 cl  -115 ten/turn 33/0 slid above|below: m 7|13 cl 6|14
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   71 (b40/s31) (i)m   -79 cl   -97 (ii)m  -193 cl  -210 ten/turn 70/0 slid above|below: m 19|1 cl 20|0
+     03: tr   12 (b10/s2) (i)m  +107 cl    -8 (ii)m   +82 cl   -31 ten/turn 11/0 slid above|below: m 1|19 cl 1|19
+     17: tr   19 (b2/s17) (i)m   +50 cl   -25 (ii)m   +13 cl   -60 ten/turn 18/0 slid above|below: m 3|17 cl 4|16
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"]] | out ["b2"] | prove False
+     02: tr   15 (b8/s7) (i)m   +73 cl   -23 (ii)m   +32 cl   -62 ten/turn 14/0 slid above|below: m 11|9 cl 11|9
+     03: tr   36 (b21/s15) (i)m   +55 cl   -42 (ii)m   -17 cl  -113 ten/turn 35/0 slid above|below: m 8|12 cl 10|10
+     17: tr   75 (b51/s24) (i)m  -123 cl  -126 (ii)m  -241 cl  -242 ten/turn 74/0 slid above|below: m 18|2 cl 15|4
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count none | layers [] | out ["b2"] | prove False
+     02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 ten/turn 38/0
+     03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108 ten/turn 33/0
+     17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180 ten/turn 56/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   11 (b7/s4) (i)m    -7 cl    -7 (ii)m   -24 cl   -24 ten/turn 10/1 slid above|below: m 2|17 cl 1|17
+     03: tr    8 (b7/s1) (i)m   +47 cl   -14 (ii)m   +32 cl   -27 ten/turn 6/1 slid above|below: m 14|6 cl 17|3
+     17: tr   12 (b1/s11) (i)m   +23 cl    +0 (ii)m    +1 cl   -20 ten/turn 10/1 slid above|below: m 9|11 cl 3|17
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   26 (b20/s6) (i)m   -51 cl   -51 (ii)m   -87 cl   -87 ten/turn 25/1 slid above|below: m 17|3 cl 16|4
+     03: tr    8 (b7/s1) (i)m  +107 cl    -8 (ii)m   +91 cl   -22 ten/turn 5/2 slid above|below: m 9|11 cl 16|4
+     17: tr    5 (b1/s4) (i)m   +93 cl   +19 (ii)m   +82 cl    +9 ten/turn 3/1 slid above|below: m 1|19 cl 1|19
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   33 (b21/s12) (i)m   -40 cl   -45 (ii)m   -94 cl   -97 ten/turn 30/2 slid above|below: m 1|19 cl 1|19
+     03: tr   25 (b19/s6) (i)m  +143 cl   +25 (ii)m   +98 cl   -18 ten/turn 16/8 slid above|below: m 17|3 cl 16|3
+     17: tr   13 (b7/s6) (i)m   +94 cl   +22 (ii)m   +68 cl    -2 ten/turn 9/3 slid above|below: m 6|14 cl 5|15
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   22 (b15/s7) (i)m   -35 cl   -35 (ii)m   -70 cl   -70 ten/turn 21/1 slid above|below: m 13|7 cl 13|7
+     03: tr   13 (b12/s1) (i)m   +47 cl   -14 (ii)m   +22 cl   -37 ten/turn 10/2 slid above|below: m 18|2 cl 16|4
+     17: tr   12 (b1/s11) (i)m   +44 cl    +3 (ii)m   +18 cl   -20 ten/turn 10/1 slid above|below: m 8|11 cl 4|16
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    6 (b2/s4) (i)m   +70 cl   -15 (ii)m   +59 cl   -25 ten/turn 5/0 slid above|below: m 3|17 cl 4|16
+     03: tr   13 (b8/s5) (i)m   +25 cl   -36 (ii)m    -1 cl   -60 ten/turn 12/0 slid above|below: m 9|11 cl 10|10
+     17: tr    8 (b4/s4) (i)m   -29 cl   -29 (ii)m   -47 cl   -47 ten/turn 8/0 slid above|below: m 10|10 cl 9|11
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   43 (b26/s17) (i)m   -82 cl   -86 (ii)m  -145 cl  -148 ten/turn 40/2 slid above|below: m 12|8 cl 12|7
+     03: tr   27 (b22/s5) (i)m  +146 cl   +28 (ii)m  +100 cl   -16 ten/turn 18/8 slid above|below: m 17|3 cl 17|3
+     17: tr   16 (b8/s8) (i)m   +82 cl    +8 (ii)m   +53 cl   -20 ten/turn 12/3 slid above|below: m 14|6 cl 14|6
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   37 (b25/s12) (i)m   -79 cl   -79 (ii)m  -137 cl  -137 ten/turn 36/1 slid above|below: m 19|1 cl 19|1
+     03: tr   16 (b13/s3) (i)m  +153 cl   +36 (ii)m  +122 cl    +7 ten/turn 9/6 slid above|below: m 4|16 cl 2|16
+     17: tr    9 (b2/s7) (i)m   +84 cl   +10 (ii)m   +62 cl   -11 ten/turn 7/1 slid above|below: m 4|16 cl 4|16
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b3", "turning"] | prove False
+     02: tr   42 (b27/s15) (i)m   -61 cl   -65 (ii)m  -129 cl  -132 ten/turn 39/2 slid above|below: m 4|15 cl 4|16
+     03: tr   27 (b21/s6) (i)m  +145 cl   +27 (ii)m   +95 cl   -21 ten/turn 18/8 slid above|below: m 17|3 cl 16|4
+     17: tr   14 (b7/s7) (i)m   +89 cl   +21 (ii)m   +60 cl    -6 ten/turn 10/3 slid above|below: m 10|8 cl 6|14
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    9 (b3/s6) (i)m   +62 cl   -23 (ii)m   +45 cl   -39 ten/turn 8/0 slid above|below: m 6|14 cl 6|14
+     03: tr   11 (b8/s3) (i)m   +52 cl   -36 (ii)m   +28 cl   -58 ten/turn 10/0 slid above|below: m 9|11 cl 10|10
+     17: tr    6 (b6/s0) (i)m   +13 cl   -16 (ii)m    +0 cl   -28 ten/turn 5/0 slid above|below: m 6|14 cl 2|18
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3"] | prove False
+     02: tr    8 (b4/s4) (i)m   +65 cl   -29 (ii)m   +42 cl   -50 ten/turn 7/0 slid above|below: m 17|3 cl 17|3
+     03: tr   14 (b7/s7) (i)m   +57 cl   -36 (ii)m   +32 cl   -59 ten/turn 13/0 slid above|below: m 6|14 cl 6|13
+     17: tr   24 (b11/s13) (i)m   -24 cl   -77 (ii)m   -66 cl  -118 ten/turn 23/0 slid above|below: m 9|11 cl 8|12
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    9 (b2/s7) (i)m   +64 cl   -21 (ii)m   +46 cl   -38 ten/turn 8/0 slid above|below: m 3|17 cl 6|14
+     03: tr   18 (b12/s6) (i)m    +8 cl   -53 (ii)m   -28 cl   -87 ten/turn 17/0 slid above|below: m 12|8 cl 14|6
+     17: tr    9 (b4/s5) (i)m   -32 cl   -32 (ii)m   -52 cl   -52 ten/turn 9/0 slid above|below: m 10|10 cl 9|11
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   45 (b30/s15) (i)m   -72 cl   -76 (ii)m  -149 cl  -152 ten/turn 42/2
+     03: tr   19 (b14/s5) (i)m  +163 cl   +45 (ii)m  +128 cl   +12 ten/turn 10/8
+     17: tr   17 (b8/s9) (i)m   +88 cl   +16 (ii)m   +54 cl   -17 ten/turn 13/3
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [["dipole"]] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 11|8 cl 0|8
+     03: tr   12 (b8/s4) (i)m   +79 cl   -24 (ii)m   +53 cl   -48 ten/turn 11/0 slid above|below: m 2|18 cl 0|20
+     17: tr   26 (b13/s13) (i)m   -45 cl   -98 (ii)m   -92 cl  -144 ten/turn 25/0 slid above|below: m 8|12 cl 9|11
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   18 (b7/s11) (i)m   +21 cl   -48 (ii)m   -13 cl   -80 ten/turn 17/0 slid above|below: m 14|6 cl 14|6
+     03: tr   13 (b8/s5) (i)m   +70 cl   -31 (ii)m   +45 cl   -55 ten/turn 12/0 slid above|below: m 7|13 cl 10|10
+     17: tr    9 (b0/s9) (i)m   +50 cl   -24 (ii)m   +34 cl   -39 ten/turn 8/0 slid above|below: m 1|19 cl 2|17
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [["brought", "line60", "a trade"]] | out ["b3"] | prove False
+     02: tr   11 (b5/s6) (i)m   +58 cl   -38 (ii)m   +26 cl   -68 ten/turn 10/0 slid above|below: m 9|11 cl 9|10
+     03: tr   38 (b14/s24) (i)m   -37 cl   -97 (ii)m  -104 cl  -162 ten/turn 37/0 slid above|below: m 19|1 cl 19|1
+     17: tr   37 (b26/s11) (i)m  -116 cl  -120 (ii)m  -183 cl  -186 ten/turn 36/0 slid above|below: m 18|2 cl 12|7
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["above"] | count none | layers [] | out ["b3"] | prove False
+     02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110 ten/turn 16/0
+     03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 ten/turn 11/0
+     17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234 ten/turn 43/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr    4 (b4/s0) (i)m   -16 cl   -16 (ii)m   -22 cl   -22 ten/turn 3/1 slid above|below: m 5|14 cl 5|14
+     03: tr    2 (b2/s0) (i)m   +54 cl    -5 (ii)m   +52 cl    -6 ten/turn 1/0 slid above|below: m 8|12 cl 14|5
+     17: tr    4 (b1/s3) (i)m   +61 cl   +23 (ii)m   +51 cl   +14 ten/turn 2/1 slid above|below: m 3|17 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   12 (b9/s3) (i)m   -57 cl   -57 (ii)m   -75 cl   -75 ten/turn 11/1 slid above|below: m 18|1 cl 18|1
+     03: tr    3 (b3/s0) (i)m  +108 cl    -8 (ii)m  +102 cl   -12 ten/turn 1/1 slid above|below: m 2|18 cl 11|8
+     17: tr    5 (b1/s4) (i)m   +55 cl   +17 (ii)m   +44 cl    +7 ten/turn 3/1 slid above|below: m 4|16 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   20 (b15/s5) (i)m   -52 cl   -56 (ii)m   -79 cl   -81 ten/turn 17/2 slid above|below: m 5|15 cl 5|13
+     03: tr   14 (b9/s5) (i)m  +154 cl   +35 (ii)m  +129 cl   +12 ten/turn 5/8 slid above|below: m 9|11 cl 9|11
+     17: tr   10 (b4/s6) (i)m   +82 cl   +15 (ii)m   +61 cl    -4 ten/turn 6/3 slid above|below: m 9|11 cl 5|14
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr    7 (b7/s0) (i)m   -28 cl   -28 (ii)m   -39 cl   -39 ten/turn 6/1 slid above|below: m 13|7 cl 13|7
+     03: tr    4 (b4/s0) (i)m   +50 cl    -9 (ii)m   +41 cl   -17 ten/turn 3/0 slid above|below: m 12|8 cl 15|5
+     17: tr    6 (b1/s5) (i)m   +53 cl   +15 (ii)m   +40 cl    +3 ten/turn 4/1 slid above|below: m 2|18 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   10 (b8/s2) (i)m   -50 cl   -50 (ii)m   -66 cl   -66 ten/turn 10/0 slid above|below: m 19|1 cl 19|1
+     03: tr    4 (b3/s1) (i)m   +47 cl   -12 (ii)m   +40 cl   -18 ten/turn 3/0 slid above|below: m 4|16 cl 5|15
+     17: tr    4 (b3/s1) (i)m   -19 cl   -19 (ii)m   -28 cl   -28 ten/turn 4/0 slid above|below: m 6|14 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   24 (b16/s8) (i)m   -66 cl   -69 (ii)m  -106 cl  -107 ten/turn 21/2 slid above|below: m 5|15 cl 5|15
+     03: tr   12 (b7/s5) (i)m  +164 cl   +45 (ii)m  +143 cl   +26 ten/turn 3/8 slid above|below: m 2|17 cl 2|17
+     17: tr   11 (b5/s6) (i)m   +89 cl   +20 (ii)m   +66 cl    -2 ten/turn 7/3 slid above|below: m 3|15 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   20 (b15/s5) (i)m   -84 cl   -84 (ii)m  -116 cl  -116 ten/turn 19/1 slid above|below: m 19|1 cl 19|1
+     03: tr    6 (b5/s1) (i)m  +117 cl    +1 (ii)m  +103 cl   -11 ten/turn 3/2 slid above|below: m 3|17 cl 11|9
+     17: tr    8 (b1/s7) (i)m   +41 cl    +3 (ii)m   +25 cl   -12 ten/turn 6/1 slid above|below: m 6|13 cl 3|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b2", "turning"] | prove False
+     02: tr   26 (b20/s6) (i)m   -80 cl   -83 (ii)m  -120 cl  -121 ten/turn 23/2 slid above|below: m 13|7 cl 13|7
+     03: tr   17 (b12/s5) (i)m  +145 cl   +26 (ii)m  +112 cl    -5 ten/turn 8/8 slid above|below: m 18|2 cl 18|2
+     17: tr   11 (b4/s7) (i)m   +82 cl   +15 (ii)m   +59 cl    -6 ten/turn 7/3 slid above|below: m 14|5 cl 7|10
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   22 (b15/s7) (i)m  -113 cl  -113 (ii)m  -146 cl  -146 ten/turn 22/0 slid above|below: m 20|0 cl 20|0
+     03: tr    4 (b4/s0) (i)m  +100 cl   -16 (ii)m   +91 cl   -23 ten/turn 3/0 slid above|below: m 1|19 cl 6|14
+     17: tr    4 (b4/s0) (i)m   +12 cl   -16 (ii)m    +2 cl   -24 ten/turn 3/0 slid above|below: m 2|18 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2"] | prove False
+     02: tr    4 (b2/s2) (i)m   +81 cl   -13 (ii)m   +67 cl   -25 ten/turn 3/0 slid above|below: m 20|0 cl 20|0
+     03: tr   13 (b6/s7) (i)m   +49 cl   -46 (ii)m   +23 cl   -70 ten/turn 12/0 slid above|below: m 12|8 cl 12|8
+     17: tr   17 (b9/s8) (i)m   -29 cl   -91 (ii)m   -61 cl  -121 ten/turn 16/0 slid above|below: m 7|13 cl 10|9
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   13 (b10/s3) (i)m   -43 cl   -59 (ii)m   -63 cl   -78 ten/turn 12/0 slid above|below: m 16|4 cl 20|0
+     03: tr    7 (b5/s2) (i)m   +37 cl   -22 (ii)m   +21 cl   -37 ten/turn 6/0 slid above|below: m 7|13 cl 8|12
+     17: tr    4 (b3/s1) (i)m   -19 cl   -19 (ii)m   -28 cl   -28 ten/turn 4/0 slid above|below: m 5|15 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   30 (b22/s8) (i)m   -91 cl   -94 (ii)m  -141 cl  -142 ten/turn 27/2
+     03: tr   15 (b10/s5) (i)m  +161 cl   +42 (ii)m  +133 cl   +16 ten/turn 6/8
+     17: tr   12 (b5/s7) (i)m   +88 cl   +14 (ii)m   +64 cl    -8 ten/turn 8/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [["dipole"]] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 0|0 cl 0|0
+     03: tr    9 (b5/s4) (i)m   +62 cl   -38 (ii)m   +45 cl   -54 ten/turn 8/0 slid above|below: m 10|10 cl 9|11
+     17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 ten/turn 16/0 slid above|below: m 8|11 cl 8|11
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   26 (b16/s10) (i)m  -107 cl  -123 (ii)m  -146 cl  -161 ten/turn 25/0 slid above|below: m 20|0 cl 20|0
+     03: tr    7 (b7/s0) (i)m   +89 cl   -27 (ii)m   +71 cl   -43 ten/turn 6/0 slid above|below: m 3|17 cl 9|10
+     17: tr    5 (b5/s0) (i)m    +9 cl   -19 (ii)m    -3 cl   -29 ten/turn 4/0 slid above|below: m 4|16 cl 0|20
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"]] | out ["b2"] | prove False
+     02: tr    4 (b2/s2) (i)m   +81 cl   -13 (ii)m   +67 cl   -25 ten/turn 3/0 slid above|below: m 19|1 cl 19|1
+     03: tr   10 (b4/s6) (i)m   +59 cl   -36 (ii)m   +38 cl   -55 ten/turn 9/0 slid above|below: m 9|8 cl 8|12
+     17: tr   18 (b9/s9) (i)m   -32 cl   -94 (ii)m   -66 cl  -126 ten/turn 17/0 slid above|below: m 7|13 cl 13|7
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count none | layers [] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0
+     03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 ten/turn 7/0
+     17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 ten/turn 16/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr    4 (b4/s0) (i)m   -21 cl   -21 (ii)m   -27 cl   -27 ten/turn 3/1 slid above|below: m 8|12 cl 8|12
+     03: tr    2 (b2/s0) (i)m   +52 cl    -7 (ii)m   +50 cl    -8 ten/turn 1/0 slid above|below: m 9|10 cl 12|6
+     17: tr    4 (b1/s3) (i)m   +58 cl   +20 (ii)m   +48 cl   +11 ten/turn 2/1 slid above|below: m 4|16 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   11 (b8/s3) (i)m   -58 cl   -58 (ii)m   -75 cl   -75 ten/turn 9/2 slid above|below: m 18|2 cl 17|2
+     03: tr    3 (b3/s0) (i)m  +110 cl    -6 (ii)m  +104 cl   -10 ten/turn 1/1 slid above|below: m 4|16 cl 11|9
+     17: tr    5 (b1/s4) (i)m   +48 cl   +10 (ii)m   +37 cl    +0 ten/turn 3/1 slid above|below: m 5|14 cl 1|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   20 (b15/s5) (i)m   -83 cl   -87 (ii)m  -110 cl  -112 ten/turn 17/2 slid above|below: m 11|9 cl 11|9
+     03: tr   13 (b8/s5) (i)m  +154 cl   +35 (ii)m  +131 cl   +14 ten/turn 4/8 slid above|below: m 10|10 cl 10|10
+     17: tr    9 (b4/s5) (i)m   +77 cl   +10 (ii)m   +62 cl    -3 ten/turn 5/3 slid above|below: m 13|7 cl 9|11
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr    7 (b7/s0) (i)m   -37 cl   -37 (ii)m   -48 cl   -48 ten/turn 6/1 slid above|below: m 17|3 cl 17|3
+     03: tr    4 (b4/s0) (i)m   +43 cl   -16 (ii)m   +34 cl   -24 ten/turn 3/0 slid above|below: m 13|7 cl 16|3
+     17: tr    5 (b1/s4) (i)m   +51 cl   +13 (ii)m   +40 cl    +3 ten/turn 3/1 slid above|below: m 4|16 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    9 (b7/s2) (i)m   -57 cl   -57 (ii)m   -72 cl   -72 ten/turn 9/0 slid above|below: m 18|2 cl 18|2
+     03: tr    4 (b3/s1) (i)m   +40 cl   -19 (ii)m   +33 cl   -25 ten/turn 3/0 slid above|below: m 7|13 cl 8|12
+     17: tr    4 (b3/s1) (i)m   -25 cl   -25 (ii)m   -34 cl   -34 ten/turn 4/0 slid above|below: m 6|13 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   22 (b14/s8) (i)m   -80 cl   -84 (ii)m  -115 cl  -117 ten/turn 19/2 slid above|below: m 6|14 cl 6|14
+     03: tr   12 (b7/s5) (i)m  +161 cl   +42 (ii)m  +140 cl   +23 ten/turn 3/8 slid above|below: m 5|15 cl 5|15
+     17: tr   10 (b5/s5) (i)m   +82 cl   +13 (ii)m   +65 cl    -3 ten/turn 6/3 slid above|below: m 8|11 cl 7|13
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   18 (b13/s5) (i)m   -93 cl   -93 (ii)m  -122 cl  -122 ten/turn 16/2 slid above|below: m 19|1 cl 19|1
+     03: tr    6 (b5/s1) (i)m  +114 cl    -2 (ii)m  +100 cl   -14 ten/turn 3/2 slid above|below: m 6|13 cl 13|6
+     17: tr    7 (b1/s6) (i)m   +35 cl    -3 (ii)m   +21 cl   -16 ten/turn 5/1 slid above|below: m 9|11 cl 5|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b3", "turning"] | prove False
+     02: tr   25 (b19/s6) (i)m  -115 cl  -119 (ii)m  -153 cl  -155 ten/turn 22/2 slid above|below: m 18|2 cl 18|2
+     03: tr   15 (b10/s5) (i)m  +145 cl   +26 (ii)m  +115 cl    -2 ten/turn 6/8 slid above|below: m 18|2 cl 18|2
+     17: tr   10 (b4/s6) (i)m   +77 cl   +10 (ii)m   +60 cl    -5 ten/turn 6/3 slid above|below: m 15|4 cl 10|10
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   10 (b7/s3) (i)m    +8 cl   -54 (ii)m    -9 cl   -70 ten/turn 9/0 slid above|below: m 11|9 cl 13|6
+     03: tr    4 (b4/s0) (i)m   +98 cl   -18 (ii)m   +89 cl   -25 ten/turn 3/0 slid above|below: m 1|19 cl 7|12
+     17: tr    4 (b4/s0) (i)m    +5 cl   -23 (ii)m    -5 cl   -31 ten/turn 3/0 slid above|below: m 2|18 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3"] | prove False
+     02: tr    4 (b2/s2) (i)m   +78 cl   -16 (ii)m   +64 cl   -28 ten/turn 3/0 slid above|below: m 19|1 cl 19|1
+     03: tr    8 (b4/s4) (i)m   +49 cl   -46 (ii)m   +33 cl   -60 ten/turn 7/0 slid above|below: m 9|11 cl 7|11
+     17: tr   13 (b6/s7) (i)m   -41 cl   -91 (ii)m   -66 cl  -113 ten/turn 12/0 slid above|below: m 12|8 cl 13|7
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    9 (b6/s3) (i)m   -37 cl   -53 (ii)m   -51 cl   -66 ten/turn 8/0 slid above|below: m 14|5 cl 14|5
+     03: tr    7 (b5/s2) (i)m   +17 cl   -42 (ii)m    +1 cl   -57 ten/turn 6/0 slid above|below: m 9|11 cl 11|8
+     17: tr    4 (b3/s1) (i)m   -25 cl   -25 (ii)m   -34 cl   -34 ten/turn 4/0 slid above|below: m 8|12 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   26 (b18/s8) (i)m  -108 cl  -112 (ii)m  -149 cl  -151 ten/turn 23/2
+     03: tr   14 (b9/s5) (i)m  +157 cl   +38 (ii)m  +130 cl   +13 ten/turn 5/8
+     17: tr   11 (b5/s6) (i)m   +82 cl    +8 (ii)m   +64 cl    -8 ten/turn 7/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [["dipole"]] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 0|0 cl 0|0
+     03: tr    7 (b4/s3) (i)m   +62 cl   -46 (ii)m   +49 cl   -57 ten/turn 6/0 slid above|below: m 1|18 cl 12|7
+     17: tr   13 (b6/s7) (i)m   -41 cl   -91 (ii)m   -66 cl  -113 ten/turn 12/0 slid above|below: m 11|9 cl 10|10
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   11 (b7/s4) (i)m    +3 cl   -59 (ii)m   -16 cl   -77 ten/turn 10/0 slid above|below: m 12|8 cl 12|7
+     03: tr    7 (b7/s0) (i)m   +81 cl   -35 (ii)m   +63 cl   -51 ten/turn 6/0 slid above|below: m 4|16 cl 11|7
+     17: tr    5 (b5/s0) (i)m    +0 cl   -28 (ii)m   -12 cl   -38 ten/turn 4/0 slid above|below: m 3|17 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [["brought", "line60", "a trade"]] | out ["b3"] | prove False
+     02: tr    4 (b2/s2) (i)m   +78 cl   -16 (ii)m   +64 cl   -28 ten/turn 3/0 slid above|below: m 18|1 cl 18|1
+     03: tr    7 (b3/s4) (i)m   +49 cl   -41 (ii)m   +35 cl   -54 ten/turn 6/0 slid above|below: m 14|5 cl 7|12
+     17: tr   14 (b6/s8) (i)m   -45 cl   -95 (ii)m   -72 cl  -119 ten/turn 13/0 slid above|below: m 14|6 cl 14|5
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the low"] | count none | layers [] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0
+     03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 ten/turn 5/0
+     17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 ten/turn 16/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr    4 (b4/s0) (i)m   -13 cl   -13 (ii)m   -19 cl   -19 ten/turn 4/0 slid above|below: m 8|10 cl 8|10
+     03: tr    2 (b2/s0) (i)m   +54 cl    -5 (ii)m   +52 cl    -6 ten/turn 1/0 slid above|below: m 5|15 cl 9|11
+     17: tr    6 (b1/s5) (i)m   +37 cl   +14 (ii)m   +24 cl    +3 ten/turn 4/1 slid above|below: m 3|16 cl 0|20
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   12 (b9/s3) (i)m   -40 cl   -40 (ii)m   -58 cl   -58 ten/turn 12/0 slid above|below: m 20|0 cl 20|0
+     03: tr    3 (b3/s0) (i)m  +115 cl    -1 (ii)m  +109 cl    -5 ten/turn 1/1 slid above|below: m 0|19 cl 6|14
+     17: tr    8 (b1/s7) (i)m   +29 cl    +6 (ii)m   +14 cl    -7 ten/turn 6/1 slid above|below: m 5|15 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   27 (b21/s6) (i)m   -38 cl   -42 (ii)m   -80 cl   -82 ten/turn 24/2 slid above|below: m 6|14 cl 6|14
+     03: tr   22 (b16/s6) (i)m  +122 cl   +11 (ii)m   +82 cl   -27 ten/turn 15/6 slid above|below: m 11|9 cl 11|9
+     17: tr   17 (b5/s12) (i)m   +78 cl   +12 (ii)m   +44 cl   -20 ten/turn 13/3 slid above|below: m 7|13 cl 5|13
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr    7 (b7/s0) (i)m   -19 cl   -19 (ii)m   -30 cl   -30 ten/turn 7/0 slid above|below: m 12|7 cl 12|7
+     03: tr    5 (b5/s0) (i)m   +49 cl   -10 (ii)m   +38 cl   -20 ten/turn 4/0 slid above|below: m 8|12 cl 12|7
+     17: tr    9 (b1/s8) (i)m   +27 cl    +4 (ii)m    +9 cl   -12 ten/turn 7/1 slid above|below: m 5|15 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   12 (b8/s4) (i)m   -37 cl   -37 (ii)m   -56 cl   -56 ten/turn 12/0 slid above|below: m 16|2 cl 15|2
+     03: tr    4 (b3/s1) (i)m   +49 cl   -10 (ii)m   +42 cl   -16 ten/turn 3/0 slid above|below: m 4|16 cl 7|13
+     17: tr    4 (b3/s1) (i)m   -16 cl   -16 (ii)m   -25 cl   -25 ten/turn 4/0 slid above|below: m 8|12 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   32 (b24/s8) (i)m   -37 cl   -39 (ii)m   -91 cl   -92 ten/turn 29/2 slid above|below: m 0|20 cl 0|20
+     03: tr   23 (b14/s9) (i)m  +137 cl   +21 (ii)m   +95 cl   -19 ten/turn 14/8 slid above|below: m 6|14 cl 7|13
+     17: tr   15 (b7/s8) (i)m   +90 cl   +21 (ii)m   +60 cl    -8 ten/turn 11/3 slid above|below: m 1|18 cl 1|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   20 (b15/s5) (i)m   -55 cl   -55 (ii)m   -87 cl   -87 ten/turn 20/0 slid above|below: m 20|0 cl 20|0
+     03: tr    8 (b7/s1) (i)m  +120 cl    +4 (ii)m  +102 cl   -12 ten/turn 5/2 slid above|below: m 2|18 cl 7|13
+     17: tr   16 (b1/s15) (i)m    +6 cl   -17 (ii)m   -23 cl   -44 ten/turn 14/1 slid above|below: m 13|7 cl 10|9
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b2", "turning"] | prove False
+     02: tr   36 (b29/s7) (i)m   -61 cl   -65 (ii)m  -123 cl  -125 ten/turn 33/2 slid above|below: m 15|5 cl 16|4
+     03: tr   28 (b19/s9) (i)m  +119 cl    +8 (ii)m   +65 cl   -44 ten/turn 20/7 slid above|below: m 16|4 cl 14|6
+     17: tr   20 (b5/s15) (i)m   +71 cl    +5 (ii)m   +30 cl   -34 ten/turn 16/3 slid above|below: m 10|10 cl 9|11
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   25 (b15/s10) (i)m   -75 cl   -75 (ii)m  -113 cl  -113 ten/turn 25/0 slid above|below: m 20|0 cl 20|0
+     03: tr    4 (b4/s0) (i)m  +111 cl    -5 (ii)m  +102 cl   -12 ten/turn 3/0 slid above|below: m 0|20 cl 0|19
+     17: tr    4 (b4/s0) (i)m   +18 cl   -10 (ii)m    +8 cl   -18 ten/turn 3/0 slid above|below: m 2|18 cl 0|20
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2"] | prove False
+     02: tr    5 (b2/s3) (i)m   +84 cl    -4 (ii)m   +67 cl   -18 ten/turn 4/0 slid above|below: m 13|7 cl 13|7
+     03: tr   22 (b11/s11) (i)m    -2 cl   -68 (ii)m   -44 cl  -109 ten/turn 21/0 slid above|below: m 20|0 cl 18|2
+     17: tr   18 (b7/s11) (i)m    -1 cl   -52 (ii)m   -33 cl   -83 ten/turn 17/0 slid above|below: m 13|7 cl 14|5
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   15 (b10/s5) (i)m   -26 cl   -42 (ii)m   -49 cl   -64 ten/turn 14/0 slid above|below: m 12|8 cl 19|1
+     03: tr    8 (b6/s2) (i)m   +42 cl   -17 (ii)m   +24 cl   -34 ten/turn 7/0 slid above|below: m 8|12 cl 7|12
+     17: tr    4 (b3/s1) (i)m   -16 cl   -16 (ii)m   -25 cl   -25 ten/turn 4/0 slid above|below: m 8|12 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   44 (b35/s9) (i)m   -64 cl   -66 (ii)m  -142 cl  -143 ten/turn 41/2
+     03: tr   30 (b17/s13) (i)m  +133 cl   +17 (ii)m   +76 cl   -38 ten/turn 21/8
+     17: tr   18 (b6/s12) (i)m   +80 cl   +11 (ii)m   +45 cl   -23 ten/turn 14/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [["dipole"]] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 0|3 cl 0|2
+     03: tr   12 (b7/s5) (i)m   +68 cl   -28 (ii)m   +41 cl   -53 ten/turn 11/0 slid above|below: m 2|18 cl 1|19
+     17: tr   22 (b12/s10) (i)m    +4 cl   -58 (ii)m   -38 cl   -98 ten/turn 21/0 slid above|below: m 15|5 cl 16|4
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   32 (b19/s13) (i)m   -69 cl   -85 (ii)m  -118 cl  -133 ten/turn 31/0 slid above|below: m 19|1 cl 19|1
+     03: tr    9 (b8/s1) (i)m  +102 cl   -14 (ii)m   +80 cl   -34 ten/turn 8/0 slid above|below: m 1|19 cl 4|15
+     17: tr    5 (b5/s0) (i)m   +16 cl   -12 (ii)m    +4 cl   -22 ten/turn 4/0 slid above|below: m 2|18 cl 0|20
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"]] | out ["b2"] | prove False
+     02: tr    5 (b2/s3) (i)m   +84 cl    -4 (ii)m   +67 cl   -18 ten/turn 4/0 slid above|below: m 14|6 cl 14|6
+     03: tr   17 (b10/s7) (i)m   +45 cl   -50 (ii)m    +8 cl   -85 ten/turn 16/0 slid above|below: m 7|12 cl 5|11
+     17: tr   20 (b8/s12) (i)m   -10 cl   -58 (ii)m   -46 cl   -92 ten/turn 19/0 slid above|below: m 16|4 cl 15|4
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count none | layers [] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0
+     03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 ten/turn 17/0
+     17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106 ten/turn 23/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr    4 (b4/s0) (i)m   -20 cl   -20 (ii)m   -26 cl   -26 ten/turn 4/0 slid above|below: m 10|10 cl 10|10
+     03: tr    2 (b2/s0) (i)m   +55 cl    -4 (ii)m   +53 cl    -5 ten/turn 1/0 slid above|below: m 6|14 cl 8|11
+     17: tr    4 (b1/s3) (i)m   +58 cl   +20 (ii)m   +48 cl   +11 ten/turn 2/1 slid above|below: m 4|16 cl 0|20
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   12 (b9/s3) (i)m   -54 cl   -54 (ii)m   -72 cl   -72 ten/turn 11/1 slid above|below: m 20|0 cl 20|0
+     03: tr    3 (b3/s0) (i)m  +116 cl    +0 (ii)m  +110 cl    -4 ten/turn 1/1 slid above|below: m 0|20 cl 6|12
+     17: tr    5 (b1/s4) (i)m   +48 cl   +10 (ii)m   +37 cl    +0 ten/turn 3/1 slid above|below: m 5|15 cl 1|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   24 (b19/s5) (i)m   -58 cl   -62 (ii)m   -93 cl   -95 ten/turn 21/2 slid above|below: m 6|14 cl 6|13
+     03: tr   19 (b14/s5) (i)m  +135 cl   +24 (ii)m  +100 cl    -9 ten/turn 10/8 slid above|below: m 17|2 cl 14|6
+     17: tr    9 (b4/s5) (i)m   +81 cl   +14 (ii)m   +66 cl    +1 ten/turn 5/3 slid above|below: m 8|10 cl 4|14
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr    7 (b7/s0) (i)m   -30 cl   -30 (ii)m   -41 cl   -41 ten/turn 7/0 slid above|below: m 17|2 cl 17|3
+     03: tr    4 (b4/s0) (i)m   +51 cl    -8 (ii)m   +42 cl   -16 ten/turn 3/0 slid above|below: m 9|11 cl 10|9
+     17: tr    6 (b1/s5) (i)m   +51 cl   +13 (ii)m   +38 cl    +1 ten/turn 4/1 slid above|below: m 4|16 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   10 (b8/s2) (i)m   -47 cl   -47 (ii)m   -63 cl   -63 ten/turn 10/0 slid above|below: m 17|2 cl 16|3
+     03: tr    4 (b3/s1) (i)m   +50 cl    -9 (ii)m   +43 cl   -15 ten/turn 3/0 slid above|below: m 4|16 cl 3|16
+     17: tr    4 (b3/s1) (i)m   -16 cl   -16 (ii)m   -25 cl   -25 ten/turn 4/0 slid above|below: m 6|14 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   26 (b18/s8) (i)m   -60 cl   -63 (ii)m  -103 cl  -104 ten/turn 23/2 slid above|below: m 2|18 cl 1|18
+     03: tr   15 (b10/s5) (i)m  +164 cl   +45 (ii)m  +138 cl   +21 ten/turn 6/8 slid above|below: m 0|20 cl 0|20
+     17: tr   10 (b5/s5) (i)m   +86 cl   +17 (ii)m   +69 cl    +1 ten/turn 6/3 slid above|below: m 7|10 cl 4|13
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   20 (b15/s5) (i)m   -79 cl   -79 (ii)m  -111 cl  -111 ten/turn 19/1 slid above|below: m 20|0 cl 20|0
+     03: tr    6 (b5/s1) (i)m  +125 cl    +9 (ii)m  +111 cl    -3 ten/turn 3/2 slid above|below: m 3|17 cl 8|12
+     17: tr    8 (b1/s7) (i)m   +37 cl    -1 (ii)m   +21 cl   -16 ten/turn 6/1 slid above|below: m 7|13 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b3", "turning"] | prove False
+     02: tr   31 (b25/s6) (i)m   -86 cl   -90 (ii)m  -136 cl  -138 ten/turn 28/2 slid above|below: m 15|5 cl 15|5
+     03: tr   20 (b15/s5) (i)m  +145 cl   +25 (ii)m  +106 cl   -12 ten/turn 11/8 slid above|below: m 15|5 cl 15|3
+     17: tr   11 (b4/s7) (i)m   +80 cl   +13 (ii)m   +61 cl    -4 ten/turn 7/3 slid above|below: m 11|9 cl 4|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   10 (b7/s3) (i)m   +26 cl   -42 (ii)m    +9 cl   -58 ten/turn 9/0 slid above|below: m 10|10 cl 12|7
+     03: tr    4 (b4/s0) (i)m  +107 cl    -9 (ii)m   +98 cl   -16 ten/turn 3/0 slid above|below: m 0|20 cl 1|18
+     17: tr    4 (b4/s0) (i)m   +14 cl   -14 (ii)m    +4 cl   -22 ten/turn 3/0 slid above|below: m 1|19 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3"] | prove False
+     02: tr    4 (b2/s2) (i)m   +83 cl    -9 (ii)m   +69 cl   -21 ten/turn 3/0 slid above|below: m 14|6 cl 14|5
+     03: tr   19 (b8/s11) (i)m   -15 cl   -81 (ii)m   -58 cl  -123 ten/turn 18/0 slid above|below: m 16|4 cl 12|7
+     17: tr    8 (b2/s6) (i)m   +38 cl   -29 (ii)m   +23 cl   -42 ten/turn 7/0 slid above|below: m 1|19 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   13 (b10/s3) (i)m   -39 cl   -55 (ii)m   -59 cl   -74 ten/turn 12/0 slid above|below: m 14|6 cl 19|1
+     03: tr    8 (b5/s3) (i)m   +37 cl   -22 (ii)m   +19 cl   -39 ten/turn 7/0 slid above|below: m 7|12 cl 8|12
+     17: tr    5 (b3/s2) (i)m   -20 cl   -20 (ii)m   -31 cl   -31 ten/turn 5/0 slid above|below: m 8|12 cl 3|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   34 (b26/s8) (i)m   -89 cl   -93 (ii)m  -146 cl  -148 ten/turn 31/2
+     03: tr   18 (b13/s5) (i)m  +158 cl   +39 (ii)m  +126 cl    +9 ten/turn 9/8
+     17: tr   12 (b5/s7) (i)m   +85 cl   +11 (ii)m   +65 cl    -7 ten/turn 8/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [["dipole"]] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 0|3 cl 0|2
+     03: tr   20 (b9/s11) (i)m   -29 cl  -104 (ii)m   -75 cl  -147 ten/turn 19/0 slid above|below: m 15|4 cl 14|5
+     17: tr   17 (b8/s9) (i)m   -23 cl   -73 (ii)m   -56 cl  -103 ten/turn 16/0 slid above|below: m 14|6 cl 15|5
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   11 (b7/s4) (i)m   +24 cl   -44 (ii)m    +5 cl   -62 ten/turn 10/0 slid above|below: m 12|8 cl 13|7
+     03: tr    8 (b7/s1) (i)m   +96 cl   -20 (ii)m   +76 cl   -38 ten/turn 7/0 slid above|below: m 1|19 cl 4|16
+     17: tr    5 (b5/s0) (i)m    +9 cl   -19 (ii)m    -3 cl   -29 ten/turn 4/0 slid above|below: m 1|19 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"]] | out ["b3"] | prove False
+     02: tr    4 (b2/s2) (i)m   +83 cl    -9 (ii)m   +69 cl   -21 ten/turn 3/0 slid above|below: m 16|3 cl 15|4
+     03: tr   11 (b6/s5) (i)m   +38 cl   -57 (ii)m    +9 cl   -84 ten/turn 10/0 slid above|below: m 4|16 cl 4|16
+     17: tr    9 (b2/s7) (i)m   +34 cl   -33 (ii)m   +17 cl   -48 ten/turn 8/0 slid above|below: m 2|18 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["higher, under the higher low"] | count none | layers [] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0
+     03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 ten/turn 15/0
+     17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 ten/turn 11/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr    7 (b3/s4) (i)m   -16 cl   -16 (ii)m   -27 cl   -27 ten/turn 7/0 slid above|below: m 6|14 cl 6|14
+     03: tr    6 (b5/s1) (i)m   +57 cl    -3 (ii)m   +47 cl   -12 ten/turn 4/1 slid above|below: m 16|4 cl 7|13
+     17: tr    8 (b1/s7) (i)m   +51 cl   +13 (ii)m   +36 cl    -1 ten/turn 6/1 slid above|below: m 5|15 cl 3|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   21 (b12/s9) (i)m   -44 cl   -44 (ii)m   -75 cl   -75 ten/turn 20/1 slid above|below: m 11|9 cl 10|10
+     03: tr    7 (b6/s1) (i)m  +116 cl    +0 (ii)m  +102 cl   -12 ten/turn 4/2 slid above|below: m 8|10 cl 10|8
+     17: tr   11 (b1/s10) (i)m   +39 cl    +1 (ii)m   +20 cl   -17 ten/turn 9/1 slid above|below: m 10|10 cl 8|12
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   31 (b20/s11) (i)m   -57 cl   -62 (ii)m  -111 cl  -114 ten/turn 28/2 slid above|below: m 6|14 cl 6|14
+     03: tr   21 (b15/s6) (i)m  +158 cl   +38 (ii)m  +123 cl    +5 ten/turn 12/8 slid above|below: m 2|18 cl 2|18
+     17: tr   18 (b7/s11) (i)m   +89 cl   +23 (ii)m   +53 cl   -11 ten/turn 14/3 slid above|below: m 6|14 cl 3|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   24 (b13/s11) (i)m   -25 cl   -25 (ii)m   -61 cl   -61 ten/turn 23/1 slid above|below: m 6|14 cl 6|14
+     03: tr   15 (b14/s1) (i)m   +60 cl    +0 (ii)m   +30 cl   -29 ten/turn 12/2 slid above|below: m 18|2 cl 9|11
+     17: tr   12 (b1/s11) (i)m   +51 cl   +13 (ii)m   +30 cl    -7 ten/turn 10/1 slid above|below: m 5|15 cl 4|16
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   16 (b9/s7) (i)m   -36 cl   -36 (ii)m   -64 cl   -64 ten/turn 16/0 slid above|below: m 11|9 cl 8|10
+     03: tr    9 (b6/s3) (i)m   +40 cl   -20 (ii)m   +22 cl   -37 ten/turn 8/0 slid above|below: m 12|8 cl 9|11
+     17: tr    6 (b3/s3) (i)m    +0 cl   -23 (ii)m   -16 cl   -37 ten/turn 5/0 slid above|below: m 7|13 cl 5|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b2", "turning"] | prove False
+     02: tr   41 (b25/s16) (i)m   -78 cl   -81 (ii)m  -143 cl  -145 ten/turn 38/2 slid above|below: m 11|8 cl 12|8
+     03: tr   15 (b10/s5) (i)m  +164 cl   +44 (ii)m  +139 cl   +21 ten/turn 6/8 slid above|below: m 4|16 cl 4|16
+     17: tr   19 (b8/s11) (i)m   +95 cl   +23 (ii)m   +56 cl   -14 ten/turn 15/3 slid above|below: m 4|15 cl 4|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2", "turning"] | prove False
+     02: tr   46 (b27/s19) (i)m   -61 cl   -61 (ii)m  -132 cl  -132 ten/turn 45/1 slid above|below: m 15|5 cl 15|5
+     03: tr   18 (b16/s2) (i)m  +154 cl   +38 (ii)m  +116 cl    +2 ten/turn 12/5 slid above|below: m 0|20 cl 0|20
+     17: tr   11 (b2/s9) (i)m   +91 cl   +16 (ii)m   +70 cl    -3 ten/turn 9/1 slid above|below: m 1|19 cl 2|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b2", "turning"] | prove False
+     02: tr   67 (b45/s22) (i)m   -67 cl   -71 (ii)m  -170 cl  -173 ten/turn 64/2 slid above|below: m 12|8 cl 12|8
+     03: tr   34 (b28/s6) (i)m  +152 cl   +30 (ii)m   +88 cl   -32 ten/turn 25/8 slid above|below: m 13|7 cl 13|7
+     17: tr   17 (b8/s9) (i)m  +101 cl   +32 (ii)m   +68 cl    +1 ten/turn 13/3 slid above|below: m 1|19 cl 0|20
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   18 (b9/s9) (i)m   +32 cl   -37 (ii)m    -2 cl   -69 ten/turn 17/0 slid above|below: m 11|9 cl 11|9
+     03: tr    9 (b6/s3) (i)m   +64 cl   -23 (ii)m   +44 cl   -41 ten/turn 8/0 slid above|below: m 9|11 cl 8|12
+     17: tr    8 (b6/s2) (i)m   -13 cl   -36 (ii)m   -30 cl   -51 ten/turn 7/0 slid above|below: m 9|11 cl 8|12
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2"] | prove False
+     02: tr    5 (b3/s2) (i)m   +82 cl    -9 (ii)m   +66 cl   -23 ten/turn 4/0 slid above|below: m 11|9 cl 11|9
+     03: tr   16 (b8/s8) (i)m   +78 cl   -31 (ii)m   +41 cl   -65 ten/turn 15/0 slid above|below: m 7|13 cl 7|12
+     17: tr   27 (b15/s12) (i)m  -156 cl  -169 (ii)m  -199 cl  -211 ten/turn 26/0 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   12 (b1/s11) (i)m   +66 cl   -20 (ii)m   +45 cl   -39 ten/turn 11/0 slid above|below: m 4|16 cl 6|14
+     03: tr   18 (b13/s5) (i)m   +28 cl   -32 (ii)m   -12 cl   -71 ten/turn 17/0 slid above|below: m 15|5 cl 15|5
+     17: tr    6 (b3/s3) (i)m    +0 cl   -23 (ii)m   -16 cl   -37 ten/turn 5/0 slid above|below: m 8|12 cl 5|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   79 (b52/s27) (i)m   -62 cl   -66 (ii)m  -192 cl  -195 ten/turn 76/2
+     03: tr   31 (b24/s7) (i)m  +170 cl   +48 (ii)m  +107 cl   -13 ten/turn 22/8
+     17: tr   28 (b13/s15) (i)m   +93 cl   +17 (ii)m   +40 cl   -34 ten/turn 24/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [["dipole"]] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 0|10 cl 0|9
+     03: tr   11 (b6/s5) (i)m   +84 cl   -36 (ii)m   +59 cl   -59 ten/turn 10/0 slid above|below: m 4|16 cl 12|8
+     17: tr    9 (b5/s4) (i)m   +35 cl   -37 (ii)m   +18 cl   -52 ten/turn 8/0 slid above|below: m 7|13 cl 7|13
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+     02: tr   27 (b10/s17) (i)m   +21 cl   -48 (ii)m   -29 cl   -96 ten/turn 26/0 slid above|below: m 10|9 cl 12|8
+     03: tr   11 (b9/s2) (i)m   +98 cl   -18 (ii)m   +75 cl   -39 ten/turn 10/0 slid above|below: m 4|16 cl 3|17
+     17: tr   18 (b2/s16) (i)m   +44 cl   -31 (ii)m    +9 cl   -64 ten/turn 17/0 slid above|below: m 1|18 cl 6|14
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"]] | out ["b2"] | prove False
+     02: tr    9 (b5/s4) (i)m   +78 cl   -13 (ii)m   +49 cl   -40 ten/turn 8/0 slid above|below: m 14|6 cl 14|6
+     03: tr   18 (b9/s9) (i)m   +48 cl   -42 (ii)m   +12 cl   -77 ten/turn 17/0 slid above|below: m 10|9 cl 12|7
+     17: tr   26 (b17/s9) (i)m   -14 cl   -65 (ii)m   -66 cl  -115 ten/turn 25/0 slid above|below: m 6|14 cl 6|14
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count none | layers [] | out ["b2"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0
+     03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 ten/turn 8/0
+     17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 ten/turn 39/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr    7 (b3/s4) (i)m    -4 cl    -4 (ii)m   -15 cl   -15 ten/turn 6/1 slid above|below: m 3|17 cl 3|17
+     03: tr    6 (b5/s1) (i)m   +52 cl    -8 (ii)m   +42 cl   -17 ten/turn 4/1 slid above|below: m 17|3 cl 12|6
+     17: tr    8 (b1/s7) (i)m   +44 cl    +6 (ii)m   +29 cl    -8 ten/turn 6/1 slid above|below: m 7|13 cl 5|14
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   17 (b11/s6) (i)m   -35 cl   -35 (ii)m   -60 cl   -60 ten/turn 16/1 slid above|below: m 8|12 cl 7|13
+     03: tr    7 (b6/s1) (i)m  +112 cl    -4 (ii)m   +98 cl   -16 ten/turn 4/2 slid above|below: m 11|8 cl 13|5
+     17: tr    6 (b1/s5) (i)m   +90 cl   +16 (ii)m   +79 cl    +6 ten/turn 4/1 slid above|below: m 1|19 cl 1|19
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   25 (b16/s9) (i)m   -53 cl   -58 (ii)m   -94 cl   -97 ten/turn 22/2 slid above|below: m 2|18 cl 3|17
+     03: tr   19 (b13/s6) (i)m  +157 cl   +37 (ii)m  +124 cl    +6 ten/turn 10/8 slid above|below: m 3|16 cl 3|17
+     17: tr   10 (b6/s4) (i)m  +101 cl   +29 (ii)m   +81 cl   +11 ten/turn 6/3 slid above|below: m 2|18 cl 2|18
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   14 (b8/s6) (i)m   -27 cl   -27 (ii)m   -45 cl   -45 ten/turn 13/1 slid above|below: m 6|14 cl 6|14
+     03: tr   11 (b10/s1) (i)m   +52 cl    -8 (ii)m   +30 cl   -29 ten/turn 8/2 slid above|below: m 19|1 cl 14|5
+     17: tr    8 (b1/s7) (i)m   +46 cl    +8 (ii)m   +31 cl    -6 ten/turn 6/1 slid above|below: m 7|13 cl 5|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"], ["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    5 (b1/s4) (i)m   +68 cl   -17 (ii)m   +60 cl   -24 ten/turn 4/0 slid above|below: m 4|16 cl 4|16
+     03: tr    8 (b5/s3) (i)m   +33 cl   -27 (ii)m   +17 cl   -42 ten/turn 7/0 slid above|below: m 12|8 cl 11|8
+     17: tr    6 (b3/s3) (i)m    -7 cl   -30 (ii)m   -23 cl   -44 ten/turn 5/0 slid above|below: m 7|13 cl 5|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["dipole"]] | out ["b3", "turning"] | prove False
+     02: tr   29 (b17/s12) (i)m   -68 cl   -71 (ii)m  -112 cl  -114 ten/turn 26/2 slid above|below: m 2|18 cl 2|18
+     03: tr   14 (b9/s5) (i)m  +165 cl   +45 (ii)m  +141 cl   +23 ten/turn 5/8 slid above|below: m 2|16 cl 3|16
+     17: tr   15 (b7/s8) (i)m   +86 cl   +12 (ii)m   +57 cl   -16 ten/turn 11/3 slid above|below: m 12|8 cl 12|7
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+     02: tr   30 (b18/s12) (i)m   -75 cl   -75 (ii)m  -117 cl  -117 ten/turn 29/1 slid above|below: m 16|4 cl 16|4
+     03: tr   14 (b12/s2) (i)m  +145 cl   +29 (ii)m  +115 cl    +1 ten/turn 8/5 slid above|below: m 2|17 cl 1|18
+     17: tr    8 (b2/s6) (i)m   +88 cl   +14 (ii)m   +71 cl    -2 ten/turn 6/1 slid above|below: m 2|18 cl 3|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["brought", "line60", "a trade"]] | out ["b3", "turning"] | prove False
+     02: tr   39 (b26/s13) (i)m   -82 cl   -87 (ii)m  -142 cl  -145 ten/turn 36/2 slid above|below: m 14|6 cl 14|6
+     03: tr   24 (b18/s6) (i)m  +145 cl   +27 (ii)m  +101 cl   -15 ten/turn 15/8 slid above|below: m 15|5 cl 14|6
+     17: tr   12 (b6/s6) (i)m   +93 cl   +24 (ii)m   +69 cl    +2 ten/turn 8/3 slid above|below: m 3|16 cl 3|17
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    8 (b2/s6) (i)m   +62 cl   -23 (ii)m   +47 cl   -37 ten/turn 7/0 slid above|below: m 7|13 cl 6|14
+     03: tr    8 (b5/s3) (i)m   +53 cl   -34 (ii)m   +35 cl   -50 ten/turn 7/0 slid above|below: m 9|11 cl 9|11
+     17: tr    8 (b6/s2) (i)m   -24 cl   -47 (ii)m   -41 cl   -62 ten/turn 7/0 slid above|below: m 9|10 cl 5|15
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b3"] | prove False
+     02: tr   12 (b6/s6) (i)m   +17 cl   -55 (ii)m   -15 cl   -85 ten/turn 11/0 slid above|below: m 15|5 cl 15|5
+     03: tr    8 (b6/s2) (i)m   +99 cl   -19 (ii)m   +83 cl   -33 ten/turn 7/0 slid above|below: m 2|16 cl 4|14
+     17: tr   10 (b7/s3) (i)m    +0 cl   -51 (ii)m   -24 cl   -73 ten/turn 9/0 slid above|below: m 5|15 cl 6|14
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr    7 (b1/s6) (i)m   +62 cl   -23 (ii)m   +52 cl   -32 ten/turn 6/0 slid above|below: m 4|16 cl 5|15
+     03: tr   13 (b8/s5) (i)m    +9 cl   -51 (ii)m   -21 cl   -80 ten/turn 12/0 slid above|below: m 15|5 cl 15|5
+     17: tr    6 (b3/s3) (i)m    -7 cl   -30 (ii)m   -23 cl   -44 ten/turn 5/0 slid above|below: m 7|13 cl 3|16
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   43 (b28/s15) (i)m   -78 cl   -83 (ii)m  -145 cl  -148 ten/turn 40/2
+     03: tr   19 (b14/s5) (i)m  +161 cl   +43 (ii)m  +126 cl   +10 ten/turn 10/8
+     17: tr   17 (b8/s9) (i)m   +86 cl   +14 (ii)m   +55 cl   -16 ten/turn 13/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [["dipole"]] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0 slid above|below: m 0|10 cl 0|9
+     03: tr    9 (b6/s3) (i)m   +91 cl   -27 (ii)m   +70 cl   -46 ten/turn 8/0 slid above|below: m 4|16 cl 8|11
+     17: tr   29 (b19/s10) (i)m  -110 cl  -130 (ii)m  -158 cl  -175 ten/turn 28/0 slid above|below: m 17|3 cl 14|6
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+     02: tr   23 (b8/s15) (i)m   -17 cl   -79 (ii)m   -56 cl  -117 ten/turn 22/0 slid above|below: m 12|8 cl 12|8
+     03: tr   13 (b8/s5) (i)m   +68 cl   -33 (ii)m   +44 cl   -56 ten/turn 12/0 slid above|below: m 6|14 cl 8|12
+     17: tr    8 (b0/s8) (i)m   +55 cl   -19 (ii)m   +41 cl   -32 ten/turn 7/0 slid above|below: m 0|20 cl 0|20
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [["brought", "line60", "a trade"]] | out ["b3"] | prove False
+     02: tr    7 (b4/s3) (i)m   +67 cl   -17 (ii)m   +43 cl   -39 ten/turn 6/0 slid above|below: m 15|5 cl 15|5
+     03: tr    6 (b3/s3) (i)m   +89 cl   -29 (ii)m   +77 cl   -39 ten/turn 5/0 slid above|below: m 4|16 cl 8|12
+     17: tr   15 (b10/s5) (i)m   -11 cl   -62 (ii)m   -44 cl   -93 ten/turn 14/0 slid above|below: m 3|17 cl 4|16
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["back"] | count none | layers [] | out ["b3"] | prove False
+     02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 ten/turn 0/0
+     03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 ten/turn 4/0
+     17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 ten/turn 24/0
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+EXIT=0 2026-12-27T00:15:15Z
+```
+
+#### J.5 `out-a-lattice-layers.txt`: his lattice E1 (a) layer by layer: each of his four layers against the same stack without it; every stack's reading (i) in one table a trade day
+
+```
+======================================================================================================================================================
+THE LAYER: count. Stacks with it against the same stack without it (12 pairs of a start and a bail x 8 sets of the other three layers)
+   (i) with the mark   02: more 22 same  1 less 73 | 03: more 96 same  0 less  0 | 17: more 93 same  0 less  3
+   (i) closed          02: more 31 same  0 less 65 | 03: more 96 same  0 less  0 | 17: more 94 same  0 less  2
+   (ii) with the mark  02: more 21 same  0 less 75 | 03: more 96 same  0 less  0 | 17: more 93 same  0 less  3
+   (ii) closed         02: more 27 same  1 less 68 | 03: more 96 same  0 less  0 | 17: more 93 same  0 less  3
+======================================================================================================================================================
+THE LAYER: dipole. Stacks with it against the same stack without it (12 pairs of a start and a bail x 8 sets of the other three layers)
+   (i) with the mark   02: more 57 same 26 less 13 | 03: more 43 same 19 less 34 | 17: more 42 same 27 less 27
+   (i) closed          02: more 62 same 26 less  8 | 03: more 40 same 18 less 38 | 17: more 47 same 25 less 24
+   (ii) with the mark  02: more 60 same 27 less  9 | 03: more 56 same 16 less 24 | 17: more 52 same 22 less 22
+   (ii) closed         02: more 64 same 26 less  6 | 03: more 56 same 16 less 24 | 17: more 55 same 24 less 17
+======================================================================================================================================================
+THE LAYER: push. Stacks with it against the same stack without it (12 pairs of a start and a bail x 8 sets of the other three layers)
+   (i) with the mark   02: more 56 same  0 less 40 | 03: more 26 same  0 less 70 | 17: more 40 same  1 less 55
+   (i) closed          02: more 58 same  0 less 38 | 03: more 40 same  1 less 55 | 17: more 55 same  3 less 38
+   (ii) with the mark  02: more 63 same  0 less 33 | 03: more 40 same  1 less 55 | 17: more 51 same  0 less 45
+   (ii) closed         02: more 63 same  0 less 33 | 03: more 56 same  0 less 40 | 17: more 72 same  0 less 24
+======================================================================================================================================================
+THE LAYER: fresh. Stacks with it against the same stack without it (12 pairs of a start and a bail x 8 sets of the other three layers)
+   (i) with the mark   02: more 68 same  0 less 28 | 03: more 13 same  3 less 80 | 17: more 38 same  4 less 54
+   (i) closed          02: more 70 same  0 less 26 | 03: more 19 same  6 less 71 | 17: more 49 same  3 less 44
+   (ii) with the mark  02: more 72 same  0 less 24 | 03: more 12 same  0 less 84 | 17: more 38 same  2 less 56
+   (ii) closed         02: more 74 same  0 less 22 | 03: more 23 same  3 less 70 | 17: more 51 same  4 less 41
+pairs not found in the files: 0
+======================================================================================================================================================
+TRADE DAY 2023-10-02, reading (i) with the mark: rows a start and a bail; columns the set of his layers (c count, d dipole, p big push, f fresh trade; - none)
+                                            -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b2      +64   -86   +64   +22   +75   -86   -80   -39   +22   +75   -58   -80   -39   -34   -58   -34
+   the flips of line60            b3      -84   -88   -84   +54   -42   -88   -66   -57   +54   -42   +65   -66   -57   -28   +65   -28
+   at the low                     b2      -93   -92  +113   -96   +39   -61   -67   -89   -67   +59   +67   -39   -44   -33   -32   -16
+   at the low                     b3      -93   -87  +113   +15   +56   -94   -93   -77   +64   +57   +63   -45   -40   -41   +76    -6
+   above                          b2       +3   -64  +113   -79   +73   -58   -53   -52   -73   +87   +69   -49   -23   -22   -31   -17
+   above                          b3      +36   -72  +113   +21   +58   -82   -79   -61   +62   +65   +64   -51   -40   -35   +70    -7
+   higher, under the low          b2     +113   -91  +113  -107   +81   -66   -84   -80  -113   +81   -43   -57   -52   -28   -50   -16
+   higher, under the low          b3     +113  -108  +113    +3   +78   -80   -93  -115    +8   +78   -37   -58   -83   -37   -57   -21
+   higher, under the higher low   b2     +113   -64  +113   -69   +84   -37   -55   -61   -75   +84   -26   -40   -38   -19   -37   -13
+   higher, under the higher low   b3     +113   -89  +113   +24   +83   -60   -79   -86   +26   +83   -39   -54   -58   -30   -47   -20
+   back                           b2     +113   -62  +113   +21   +78   -78   -61   -67   +32   +82   +66   -44   -57   -25   -36   -16
+   back                           b3     +113   -78  +113   -17   +67   -68   -75   -82   +62   +17   +62   -35   -53   -27   +68    -4
+                               trades      -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b3       24    31    24    11    28    31    23    30    11    28     7    23    30    16     7    16
+   at the low                     b3       32    50     1    24    14    55    42    50    10    13    10    25    35    24     4    10
+   above                          b3       17    45     1    18    11    43    37    42     9     8     9    26    33    22     6    11
+   higher, under the low          b3        1    26     1    11     4    22    18    25    10     4     9    11    20     7     9     4
+   higher, under the higher low   b3        1    34     1    11     4    26    20    31    10     4    13    12    24     7    10     4
+   back                           b3        1    43     1    23     7    29    30    39     8    12     7    17    25    14     5     7
+======================================================================================================================================================
+TRADE DAY 2023-10-02, reading (i) closed: rows a start and a bail; columns the set of his layers (c count, d dipole, p big push, f fresh trade; - none)
+                                            -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b2      -32   -88   -32   -48   -21   -88   -81   -41   -48   -21   -58   -81   -41   -34   -58   -34
+   the flips of line60            b3     -130   -91  -130   -32  -107   -91   -67   -61   -32  -107   -21   -67   -61   -28   -21   -28
+   at the low                     b2      -97   -96    +0  -114   -56   -65   -67   -93   -67   -24   -20   -39   -45   -33   -32   -16
+   at the low                     b3      -98   -92    +0   -54   -37   -98   -93   -81   -21   -36   -22   -45   -43   -41    -9    -6
+   above                          b2      -67   -68    +0   -97   -23   -62   -53   -56   -73    -7   -17   -49   -28   -22   -31   -17
+   above                          b3      -60   -76    +0   -48   -38   -86   -79   -65   -23   -29   -21   -51   -45   -35   -15    -7
+   higher, under the low          b2       +0   -94    +0  -123   -13   -69   -84   -83  -113   -13   -59   -57   -56   -28   -50   -16
+   higher, under the low          b3       +0  -112    +0   -59   -16   -84   -93  -119   -54   -16   -53   -58   -87   -37   -57   -21
+   higher, under the higher low   b2       +0   -66    +0   -85    -4   -39   -55   -65   -75    -4   -42   -40   -42   -19   -37   -13
+   higher, under the higher low   b3       +0   -93    +0   -44    -9   -63   -79   -90   -42    -9   -55   -54   -62   -30   -47   -20
+   back                           b2       +0   -66    +0   -48   -13   -81   -61   -71   -37    -9   -20   -44   -62   -25   -36   -16
+   back                           b3       +0   -83    +0   -79   -17   -71   -75   -87   -23   -55   -23   -35   -58   -27   -17    -4
+                               trades      -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b3       24    31    24    11    28    31    23    30    11    28     7    23    30    16     7    16
+   at the low                     b3       32    50     1    24    14    55    42    50    10    13    10    25    35    24     4    10
+   above                          b3       17    45     1    18    11    43    37    42     9     8     9    26    33    22     6    11
+   higher, under the low          b3        1    26     1    11     4    22    18    25    10     4     9    11    20     7     9     4
+   higher, under the higher low   b3        1    34     1    11     4    26    20    31    10     4    13    12    24     7    10     4
+   back                           b3        1    43     1    23     7    29    30    39     8    12     7    17    25    14     5     7
+======================================================================================================================================================
+TRADE DAY 2023-10-03, reading (i) with the mark: rows a start and a bail; columns the set of his layers (c count, d dipole, p big push, f fresh trade; - none)
+                                            -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b2      +60  +168   +60   +83   +41  +168  +151  +157   +83   +41   +31  +151  +157   +66   +31   +66
+   the flips of line60            b3      +51  +162   +51   +67   +61  +162  +141  +162   +67   +61   +11  +141  +162   +55   +11   +55
+   at the low                     b2      -14  +155    +2   +80   +59  +139  +150  +134  +102   -14   +20  +113  +153   +42   +34   +51
+   at the low                     b3      -98  +154    -5   +52   +71  +150  +152  +142   +91    -4   +25  +130  +150   +36   +20   +40
+   above                          b2      +21  +172    +9  +107   +55  +139  +162  +151   +73    -9   +32  +111  +144   +59   +37   +55
+   above                          b3      +62  +163   +79   +70   -37  +146  +153  +145   +52   +57    +8  +107  +143   +47   +25   +47
+   higher, under the low          b2      +66  +161   +62   +89   +59  +164  +117  +145  +100   +49   +37  +108  +154   +50   +47   +54
+   higher, under the low          b3      +54  +157   +62   +81   +49  +161  +114  +145   +98   +49   +17  +110  +154   +43   +40   +52
+   higher, under the higher low   b2      +21  +133   +68  +102   +45  +137  +120  +119  +111    -2   +42  +115  +122   +49   +49   +54
+   higher, under the higher low   b3      -13  +158   -29   +96   +38  +164  +125  +145  +107   -15   +37  +116  +135   +51   +50   +55
+   back                           b2      +74  +170   +84   +98   +48  +164  +154  +152   +64   +78   +28  +116  +158   +60   +40   +57
+   back                           b3      +69  +161   +91   +68   +89  +165  +145  +145   +53   +99    +9  +112  +157   +52   +33   +52
+                               trades      -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b3        9    17     9    11    15    17    12    21    11    15    10    12    21     9    10     9
+   at the low                     b3       44    27    29    21    19    28    16    29     7    28    14    13    23    14    13     8
+   above                          b3       12    19    12    13    38    27    16    27    11    14    18     8    25    13    13     8
+   higher, under the low          b3        6    14     7     7     7    12     6    15     4     8     7     3    13     4     4     2
+   higher, under the higher low   b3       16    18    20     8    11    15     6    20     4    19     8     3    19     4     4     2
+   back                           b3        5    19     9    13     6    14    14    24     8     8    13     7    19    11     8     6
+======================================================================================================================================================
+TRADE DAY 2023-10-03, reading (i) closed: rows a start and a bail; columns the set of his layers (c count, d dipole, p big push, f fresh trade; - none)
+                                            -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b2      -42   +47   -42   -34   -47   +47   +33   +36   -34   -47   -29   +33   +36    +6   -29    +6
+   the flips of line60            b3      -37   +41   -37   -35   -39   +41   +23   +41   -35   -39   -49   +23   +41    -5   -49    -5
+   at the low                     b2      -77   +33   -71   -35   -63   +18   +35   +12   -13   -75   -41    -2   +32   -19   -27   -10
+   at the low                     b3     -119   +34   -78   -50   -47   +32   +35   +24   -11   -72   -36   +15   +32   -25   -41   -21
+   above                          b2      -50   +50   -67    -8   -42   +18   +47   +29   -15   -70   -29    -4   +23    -2   -24    -6
+   above                          b3      -35   +45   -24   -31   -97   +28   +36   +27   -36   -36   -53    -8   +25   -14   -36   -14
+   higher, under the low          b2      -34   +42   -38   -27   -36   +45    +1   +26   -16   -46   -22    -8   +35    -9   -12    -5
+   higher, under the low          b3      -36   +38   -46   -35   -41   +42    -2   +26   -18   -46   -42    -6   +35   -16   -19    -7
+   higher, under the higher low   b2      -59   +17   -28   -14   -50   +21    +4    +8    -5   -68   -17    -1   +11   -10   -10    -5
+   higher, under the higher low   b3      -93   +39  -104   -20   -57   +45    +9   +25    -9   -81   -22    +0   +24    -8    -9    -4
+   back                           b2       -9   +48   -36   -18   -42   +44   +38   +30   -23   -31   -32    +0   +38    +0   -20    -3
+   back                           b3      -14   +43   -27   -33   -29   +45   +29   +27   -34   -19   -51    -4   +37    -8   -27    -8
+                               trades      -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b3        9    17     9    11    15    17    12    21    11    15    10    12    21     9    10     9
+   at the low                     b3       44    27    29    21    19    28    16    29     7    28    14    13    23    14    13     8
+   above                          b3       12    19    12    13    38    27    16    27    11    14    18     8    25    13    13     8
+   higher, under the low          b3        6    14     7     7     7    12     6    15     4     8     7     3    13     4     4     2
+   higher, under the higher low   b3       16    18    20     8    11    15     6    20     4    19     8     3    19     4     4     2
+   back                           b3        5    19     9    13     6    14    14    24     8     8    13     7    19    11     8     6
+======================================================================================================================================================
+TRADE DAY 2023-10-17, reading (i) with the mark: rows a start and a bail; columns the set of his layers (c count, d dipole, p big push, f fresh trade; - none)
+                                            -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b2       +9   +93    +9   +55   +40   +93  +104   +95   +55   +40   -24  +104   +95   +60   -24   +60
+   the flips of line60            b3       -3   +95    -3   +50   +33   +95   +97   +95   +50   +33   -43   +97   +95   +48   -43   +48
+   at the low                     b2      +33   +80  -196   +48  -119   +69   +61   +66   -66    -2   -52   -57   +45    +4   -41   -29
+   at the low                     b3      -63   +81   -44   +41  -121   +74   +56   +81   -16   -37   -65   -56   +78    +2   -54   -26
+   above                          b2      -47   +95   +10   +50  -123   +92   +92  +100   +17    +7   -29    -7   +87   +53   -27   +10
+   above                          b3     -125   +88   -45   +50  -116   +82   +84   +89   +13   -24   -32   +93   +94   +44   -29   +23
+   higher, under the low          b2      -28   +88   -28    +9   -32   +89   +41   +82   +12   -29   -19   +55   +82   +53   -19   +61
+   higher, under the low          b3      -57   +82   -41    +0   -45   +82   +35   +77    +5   -41   -25   +48   +77   +51   -25   +58
+   higher, under the higher low   b2       -1   +80    +4   +16   -10   +90    +6   +71   +18    -1   -16   +29   +78   +27   -16   +37
+   higher, under the higher low   b3       +9   +85   -23    +9   +34   +86   +37   +80   +14   +38   -20   +48   +81   +51   -16   +58
+   back                           b2      -42   +93   +35   +44   -14   +95   +91  +101   -13  -156    +0   +39   +89   +51    +0   +51
+   back                           b3      -43   +86  -110   +55   -11   +86   +88   +93   -24    +0    -7   +90  +101   +46    -7   +44
+                               trades      -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b3       16    16    16     9    13    16    10    15     9    13    17    10    15    13    17    13
+   at the low                     b3       29    21    33    12    44    19    14    18    15    30    22    32    17    14    17    18
+   above                          b3       44    17    26     9    37    16     9    14     6    24     9     5    13    12     8    12
+   higher, under the low          b3       17    11    13     5    14    10     7    10     4    13     4     5     9     5     4     4
+   higher, under the higher low   b3       12    12    17     5     9    10     8    11     4     8     5     5     9     6     4     4
+   back                           b3       25    17    29     8    15    15     8    12     8    10     6     6    10     8     6     8
+======================================================================================================================================================
+TRADE DAY 2023-10-17, reading (i) closed: rows a start and a bail; columns the set of his layers (c count, d dipole, p big push, f fresh trade; - none)
+                                            -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b2      -57   +18   -57   -20   -26   +18   +29   +29   -20   -26   -47   +29   +29   +22   -47   +22
+   the flips of line60            b3      -69   +20   -69   -25   -33   +20   +22   +28   -25   -33   -66   +22   +28   +10   -66   +10
+   at the low                     b2      -43    +4  -200   -27  -142    -1   -14    -4   -70   -54   -52   -57   -17   -37   -41   -29
+   at the low                     b3     -100    +5   -98   -34  -134    +4   -19   +14   -44   -91   -65   -78   +11   -36   -54   -48
+   above                          b2      -84   +19   -52   -25  -126   +22   +17   +31   -12   -55   -29    -7   +25   +12   -27   +10
+   above                          b3     -156   +16   -98   -24  -120    +8   +10   +21   -16   -77   -32   +19   +22    +3   -29    +0
+   higher, under the low          b2      -90   +14   -90   -19   -94   +20    +3   +15   -16   -91   -19   +17   +15   +15   -19   +23
+   higher, under the low          b3     -119    +8   -91   -28   -95   +13    -3   +10   -23   -91   -25   +10   +10   +13   -25   +20
+   higher, under the higher low   b2      -63   +11   -58   -12   -58   +21   -17    +5   -10   -52   -16    +6   +12    +4   -16   +14
+   higher, under the higher low   b3      -51   +11   -73   -19   -33   +17    -1   +13   -14   -29   -20   +10   +14   +13   -16   +20
+   back                           b2      -79   +17   -37   -31   -65   +23   +16   +32   -36  -169   -23    +1   +23   +13   -23   +13
+   back                           b3      -74   +14  -130   -19   -62   +12   +14   +24   -47   -51   -30   +16   +29    +8   -30    +6
+                               trades      -     c     d     p     f    cd    cp    cf    dp    df    pf   cdp   cdf   cpf   dpf  cdpf
+   the flips of line60            b3       16    16    16     9    13    16    10    15     9    13    17    10    15    13    17    13
+   at the low                     b3       29    21    33    12    44    19    14    18    15    30    22    32    17    14    17    18
+   above                          b3       44    17    26     9    37    16     9    14     6    24     9     5    13    12     8    12
+   higher, under the low          b3       17    11    13     5    14    10     7    10     4    13     4     5     9     5     4     4
+   higher, under the higher low   b3       12    12    17     5     9    10     8    11     4     8     5     5     9     6     4     4
+   back                           b3       25    17    29     8    15    15     8    12     8    10     6     6    10     8     6     8
+EXIT=0 2026-12-27T00:15:39Z
+```
+
+#### J.6 `out-a-hole-and-count.txt`: his `hole` E1 (f); the count the only layer E1 (b); the count alone, held E1 (c)
+
+```
+==============================================================================================================================================================================================
+LAY: E1 (f)
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   30 (b22/s8) (i)m   -91 cl   -94 (ii)m  -141 cl  -142 ten/turn 27/2
+     03: tr   15 (b10/s5) (i)m  +161 cl   +42 (ii)m  +133 cl   +16 ten/turn 6/8
+     17: tr   12 (b5/s7) (i)m   +88 cl   +14 (ii)m   +64 cl    -8 ten/turn 8/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   26 (b18/s8) (i)m  -108 cl  -112 (ii)m  -149 cl  -151 ten/turn 23/2
+     03: tr   14 (b9/s5) (i)m  +157 cl   +38 (ii)m  +130 cl   +13 ten/turn 5/8
+     17: tr   11 (b5/s6) (i)m   +82 cl    +8 (ii)m   +64 cl    -8 ten/turn 7/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   34 (b26/s8) (i)m   -89 cl   -93 (ii)m  -146 cl  -148 ten/turn 31/2
+     03: tr   18 (b13/s5) (i)m  +158 cl   +39 (ii)m  +126 cl    +9 ten/turn 9/8
+     17: tr   12 (b5/s7) (i)m   +85 cl   +11 (ii)m   +65 cl    -7 ten/turn 8/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -82 cl   -16 (ii)m   -90 cl   -21 ten/turn 0/2
+     03: tr    9 (b5/s4) (i)m  +165 cl   +74 (ii)m  +148 cl   +59 ten/turn 0/8
+     17: tr    4 (b2/s2) (i)m   +84 cl   +27 (ii)m   +78 cl   +22 ten/turn 0/3
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"]] | out ["turning", ["flip against", "line60", "the_mean_of_the_four", 9]] | prove False
+     02: tr   34 (b20/s14) (i)m   -17 cl   -18 (ii)m   -74 cl   -72 ten/turn 0/0 slid above|below: m 4|16 cl 4|16
+     03: tr   46 (b41/s5) (i)m  +114 cl  +114 (ii)m   +36 cl   +36 ten/turn 0/0 slid above|below: m 15|5 cl 15|5
+     17: tr   35 (b7/s28) (i)m   +55 cl   +55 (ii)m    -9 cl    -6 ten/turn 0/0 slid above|below: m 15|5 cl 15|4
+       beside, no layer: 02: tr   61 (b32/s29) (i)m   -47 cl   -47 (ii)m  -166 cl  -163 | 03: tr   79 (b35/s44) (i)m  +113 cl  +113 (ii)m   -10 cl    -9 | 17: tr   61 (b22/s39) (i)m   +78 cl   +78 (ii)m   -22 cl   -19
+       beside, net way: 02: tr   68 (b0/s68) (i)m  +110 cl  +110 (ii)m   -18 cl   -15  | 03: tr   68 (b68/s0) (i)m  +112 cl  +115 (ii)m    +5 cl   +10  | 17: tr   65 (b0/s65) (i)m   +68 cl   +72 (ii)m   -44 cl   -38 
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["turning", "print across"] | prove False
+     02: tr    1 (b0/s1) (i)m    -4 cl    -4 (ii)m    -7 cl    -7 ten/turn 0/1 slid above|below: m 17|3 cl 17|3
+     03: tr   30 (b29/s1) (i)m  +108 cl    +9 (ii)m   +48 cl   -49 ten/turn 0/5 slid above|below: m 16|4 cl 18|2
+     17: tr   22 (b1/s21) (i)m   +50 cl   -12 (ii)m    +2 cl   -58 ten/turn 0/2 slid above|below: m 19|1 cl 19|1
+       beside, no layer: 02: tr    2 (b1/s1) (i)m  +115 cl    +0 (ii)m   +67 cl   -24 t | 03: tr  120 (b63/s57) (i)m   +18 cl   -81 (ii)m  -218 cl  -315 | 17: tr   98 (b55/s43) (i)m    -9 cl   -71 (ii)m  -201 cl  -261
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr 1277 (b1277/s0) (i)m   +87 cl   -12 (ii)m -2339 cl -243 | 17: tr  446 (b0/s446) (i)m   +70 cl    +8 (ii)m  -767 cl  -827
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"], ["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["turning", ["flip against", "line60", "the_mean_of_the_four", 9], "print across"] | prove False
+     02: tr   14 (b0/s14) (i)m   +14 cl   +14 (ii)m   -13 cl   -13 ten/turn 0/0 slid above|below: m 10|9 cl 10|9
+     03: tr   42 (b41/s1) (i)m   +90 cl   +90 (ii)m   +20 cl   +20 ten/turn 0/0 slid above|below: m 11|8 cl 11|8
+     17: tr   41 (b0/s41) (i)m   +32 cl   +32 (ii)m   -50 cl   -47 ten/turn 0/0 slid above|below: m 14|6 cl 15|5
+       beside, no layer: 02: tr  107 (b39/s68) (i)m  +108 cl  +108 (ii)m   -96 cl   -93 | 03: tr  253 (b139/s114) (i)m    -5 cl    -2 (ii)m  -449 cl  -4 | 17: tr  211 (b106/s105) (i)m    -1 cl    +4 (ii)m  -380 cl  -3
+       beside, net way: 02: tr   68 (b0/s68) (i)m  +110 cl  +110 (ii)m   -18 cl   -15  | 03: tr 1336 (b1336/s0) (i)m   +97 cl  +100 (ii)m -2413 cl -240 | 17: tr  506 (b0/s506) (i)m   +75 cl   +79 (ii)m  -863 cl  -857
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove True
+     02: tr    5 (b2/s3) (i)m   -36 cl   -36 (ii)m   -42 cl   -42 ten/turn 5/0
+     03: tr   15 (b10/s5) (i)m  +108 cl   +33 (ii)m   +80 cl    +8 ten/turn 6/8
+     17: tr   10 (b3/s7) (i)m   +38 cl   -13 (ii)m   +21 cl   -29 ten/turn 6/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   16 (b8/s8) (i)m   -15 cl   -77 (ii)m   -47 cl  -107 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +66 cl   -24 (ii)m   +53 cl   -36 t | 17: tr    8 (b0/s8) (i)m    +8 cl   -40 (ii)m    -8 cl   -54 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"]] | out ["b2", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]] | prove False
+     02: tr   63 (b42/s21) (i)m   -10 cl    -8 (ii)m  -108 cl  -105 ten/turn 32/0 slid above|below: m 17|3 cl 17|3
+     03: tr   72 (b67/s5) (i)m  +133 cl  +133 (ii)m   +21 cl   +21 ten/turn 29/0 slid above|below: m 9|11 cl 9|11
+     17: tr   71 (b8/s63) (i)m   +37 cl   +29 (ii)m   -83 cl   -89 ten/turn 38/0 slid above|below: m 19|1 cl 19|1
+       beside, no layer: 02: tr  173 (b86/s87) (i)m   +90 cl   +92 (ii)m  -193 cl  -190 | 03: tr  184 (b98/s86) (i)m  +173 cl  +171 (ii)m  -121 cl  -121 | 17: tr  181 (b91/s90) (i)m  +137 cl  +138 (ii)m  -160 cl  -157
+       beside, net way: 02: tr  125 (b0/s125) (i)m  +141 cl  +142 (ii)m   -59 cl   -56 | 03: tr  126 (b126/s0) (i)m  +173 cl  +172 (ii)m   -42 cl   -42 | 17: tr  129 (b0/s129) (i)m  +130 cl  +122 (ii)m   -80 cl   -86
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["b2", "turning", "print across"] | prove False
+     02: tr    8 (b0/s8) (i)m    -1 cl    -1 (ii)m   -15 cl   -15 ten/turn 7/1 slid above|below: m 19|1 cl 19|1
+     03: tr   16 (b15/s1) (i)m  +102 cl    +5 (ii)m   +74 cl   -22 ten/turn 1/5 slid above|below: m 18|2 cl 18|2
+     17: tr   13 (b1/s12) (i)m   +44 cl   -18 (ii)m   +19 cl   -41 ten/turn 0/2 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   30 (b15/s15) (i)m   +49 cl   -48 (ii)m    -9 cl  -105 | 17: tr   27 (b13/s14) (i)m    +1 cl   -61 (ii)m   -52 cl  -112
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   82 (b82/s0) (i)m   +99 cl    +2 (ii)m   -69 cl  -165  | 17: tr   34 (b0/s34) (i)m   +47 cl   -15 (ii)m   -19 cl   -79 
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"], ["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["b2", "turning", ["flip against", "line60", "the_mean_of_the_four", 9], "print across"] | prove False
+     02: tr   21 (b0/s21) (i)m   +12 cl   +12 (ii)m   -26 cl   -26 ten/turn 9/0 slid above|below: m 12|8 cl 12|8
+     03: tr   59 (b58/s1) (i)m  +112 cl  +112 (ii)m   +24 cl   +24 ten/turn 22/0 slid above|below: m 3|17 cl 2|17
+     17: tr   57 (b0/s57) (i)m   +14 cl    +6 (ii)m   -74 cl   -80 ten/turn 27/0 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr  356 (b231/s125) (i)m  +198 cl  +199 (ii)m  -392 cl  -3 | 03: tr  335 (b147/s188) (i)m  +194 cl  +193 (ii)m  -372 cl  -3 | 17: tr  380 (b240/s140) (i)m  +218 cl  +210 (ii)m  -424 cl  -4
+       beside, net way: 02: tr  125 (b0/s125) (i)m  +141 cl  +142 (ii)m   -59 cl   -56 | 03: tr  179 (b179/s0) (i)m  +169 cl  +168 (ii)m  -155 cl  -155 | 17: tr  144 (b0/s144) (i)m  +137 cl  +129 (ii)m  -103 cl  -109
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove True
+     02: tr    4 (b2/s2) (i)m   -41 cl   -41 (ii)m   -46 cl   -46 ten/turn 4/0
+     03: tr   14 (b9/s5) (i)m   +99 cl   +24 (ii)m   +72 cl    +0 ten/turn 5/8
+     17: tr   10 (b3/s7) (i)m   +34 cl   -17 (ii)m   +17 cl   -33 ten/turn 6/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   13 (b6/s7) (i)m   -41 cl   -91 (ii)m   -66 cl  -113 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m   +69 cl   -21 (ii)m   +60 cl   -29 t | 17: tr    7 (b0/s7) (i)m    +4 cl   -44 (ii)m   -10 cl   -56 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"]] | out ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]] | prove False
+     02: tr   59 (b39/s20) (i)m   -32 cl   -30 (ii)m  -123 cl  -120 ten/turn 28/0 slid above|below: m 19|1 cl 19|1
+     03: tr   63 (b58/s5) (i)m  +144 cl  +144 (ii)m   +47 cl   +47 ten/turn 19/0 slid above|below: m 7|13 cl 6|14
+     17: tr   60 (b8/s52) (i)m   +48 cl   +40 (ii)m   -53 cl   -59 ten/turn 25/0 slid above|below: m 18|2 cl 18|1
+       beside, no layer: 02: tr  147 (b72/s75) (i)m   +98 cl  +100 (ii)m  -142 cl  -139 | 03: tr  159 (b82/s77) (i)m  +150 cl  +148 (ii)m  -117 cl  -117 | 17: tr  171 (b87/s84) (i)m   +74 cl   +75 (ii)m  -213 cl  -210
+       beside, net way: 02: tr  111 (b0/s111) (i)m  +121 cl  +122 (ii)m   -58 cl   -55 | 03: tr  103 (b103/s0) (i)m  +183 cl  +183 (ii)m    +7 cl   +10 | 17: tr  114 (b0/s114) (i)m  +125 cl  +117 (ii)m   -62 cl   -68
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["b3", "turning", "print across"] | prove False
+     02: tr    8 (b0/s8) (i)m   -10 cl   -10 (ii)m   -24 cl   -24 ten/turn 7/1 slid above|below: m 19|1 cl 19|1
+     03: tr   16 (b15/s1) (i)m   +98 cl    +1 (ii)m   +70 cl   -26 ten/turn 1/5 slid above|below: m 19|1 cl 19|1
+     17: tr   13 (b1/s12) (i)m   +44 cl   -18 (ii)m   +19 cl   -41 ten/turn 0/2 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   30 (b15/s15) (i)m   +49 cl   -48 (ii)m    -9 cl  -105 | 17: tr   27 (b13/s14) (i)m    +1 cl   -61 (ii)m   -52 cl  -112
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   82 (b82/s0) (i)m   +99 cl    +2 (ii)m   -69 cl  -165  | 17: tr   34 (b0/s34) (i)m   +47 cl   -15 (ii)m   -19 cl   -79 
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"], ["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9], "print across"] | prove False
+     02: tr   20 (b0/s20) (i)m    +4 cl    +4 (ii)m   -32 cl   -32 ten/turn 8/0 slid above|below: m 15|5 cl 15|5
+     03: tr   51 (b50/s1) (i)m  +117 cl  +117 (ii)m   +42 cl   +42 ten/turn 14/0 slid above|below: m 4|15 cl 4|15
+     17: tr   48 (b0/s48) (i)m   +27 cl   +19 (ii)m   -50 cl   -56 ten/turn 18/0 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr  317 (b206/s111) (i)m  +173 cl  +174 (ii)m  -355 cl  -3 | 03: tr  287 (b124/s163) (i)m  +194 cl  +194 (ii)m  -297 cl  -2 | 17: tr  344 (b217/s127) (i)m  +191 cl  +183 (ii)m  -395 cl  -4
+       beside, net way: 02: tr  111 (b0/s111) (i)m  +121 cl  +122 (ii)m   -58 cl   -55 | 03: tr  161 (b161/s0) (i)m  +172 cl  +172 (ii)m  -122 cl  -119 | 17: tr  132 (b0/s132) (i)m  +124 cl  +116 (ii)m   -99 cl  -105
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove True
+     02: tr    4 (b2/s2) (i)m   -27 cl   -27 (ii)m   -32 cl   -32 ten/turn 4/0
+     03: tr   18 (b13/s5) (i)m   +97 cl   +26 (ii)m   +64 cl    -5 ten/turn 9/8
+     17: tr   14 (b6/s8) (i)m   +20 cl   -28 (ii)m    -3 cl   -49 ten/turn 10/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   13 (b6/s7) (i)m    +7 cl   -53 (ii)m   -18 cl   -76 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   11 (b11/s0) (i)m   +36 cl   -44 (ii)m   +18 cl   -61  | 17: tr    8 (b0/s8) (i)m   +21 cl   -27 (ii)m    +5 cl   -41 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"]] | out ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]] | prove False
+     02: tr   65 (b44/s21) (i)m    -9 cl    -9 (ii)m  -108 cl  -108 ten/turn 35/0 slid above|below: m 14|6 cl 14|6
+     03: tr   68 (b63/s5) (i)m  +154 cl  +154 (ii)m   +48 cl   +48 ten/turn 24/0 slid above|below: m 5|15 cl 4|15
+     17: tr   71 (b8/s63) (i)m   +39 cl   +31 (ii)m   -77 cl   -83 ten/turn 38/0 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr  186 (b91/s95) (i)m   +66 cl   +67 (ii)m  -239 cl  -236 | 03: tr  190 (b98/s92) (i)m  +197 cl  +195 (ii)m  -108 cl  -108 | 17: tr  199 (b103/s96) (i)m  +109 cl  +110 (ii)m  -206 cl  -20
+       beside, net way: 02: tr  132 (b0/s132) (i)m  +112 cl  +113 (ii)m   -99 cl   -96 | 03: tr  120 (b120/s0) (i)m  +196 cl  +195 (ii)m    -8 cl    -8 | 17: tr  126 (b0/s126) (i)m  +139 cl  +131 (ii)m   -65 cl   -71
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["b3", "turning", "print across"] | prove False
+     02: tr    8 (b0/s8) (i)m    +2 cl    +2 (ii)m   -12 cl   -12 ten/turn 7/1 slid above|below: m 19|1 cl 19|1
+     03: tr   16 (b15/s1) (i)m  +107 cl   +10 (ii)m   +79 cl   -17 ten/turn 2/5 slid above|below: m 19|1 cl 19|1
+     17: tr   13 (b1/s12) (i)m   +44 cl   -18 (ii)m   +19 cl   -41 ten/turn 0/2 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   31 (b15/s16) (i)m   +51 cl   -46 (ii)m    -9 cl  -105 | 17: tr   28 (b13/s15) (i)m    +5 cl   -57 (ii)m   -49 cl  -109
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   82 (b82/s0) (i)m  +101 cl    +4 (ii)m   -67 cl  -163  | 17: tr   34 (b0/s34) (i)m   +48 cl   -14 (ii)m   -18 cl   -78 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["last flip at or above", "line60", "the_mean_of_the_four", 9, "with the trade"], ["member", "start_steps_from_the_trade_days_first_print", "above zero"]] | out ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9], "print across"] | prove False
+     02: tr   21 (b0/s21) (i)m    +8 cl    +8 (ii)m   -29 cl   -29 ten/turn 9/0 slid above|below: m 12|8 cl 12|8
+     03: tr   55 (b54/s1) (i)m  +124 cl  +124 (ii)m   +42 cl   +42 ten/turn 18/0 slid above|below: m 4|16 cl 3|16
+     17: tr   58 (b0/s58) (i)m   +19 cl   +11 (ii)m   -71 cl   -77 ten/turn 30/0 slid above|below: m 20|0 cl 20|0
+       beside, no layer: 02: tr  384 (b252/s132) (i)m  +173 cl  +174 (ii)m  -460 cl  -4 | 03: tr  332 (b142/s190) (i)m  +215 cl  +214 (ii)m  -336 cl  -3 | 17: tr  402 (b263/s139) (i)m  +219 cl  +211 (ii)m  -459 cl  -4
+       beside, net way: 02: tr  132 (b0/s132) (i)m  +112 cl  +113 (ii)m   -99 cl   -96 | 03: tr  173 (b173/s0) (i)m  +188 cl  +187 (ii)m  -126 cl  -126 | 17: tr  144 (b0/s144) (i)m  +137 cl  +129 (ii)m  -103 cl  -109
+==============================================================================================================================================================================================
+LAY: E1 (b)
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr  112 (b70/s42) (i)m   -92 cl   -96 (ii)m  -305 cl  -307 ten/turn 109/2
+     03: tr   47 (b38/s9) (i)m  +155 cl   +33 (ii)m   +44 cl   -76 ten/turn 38/8
+     17: tr   44 (b24/s20) (i)m   +80 cl    +4 (ii)m   -12 cl   -85 ten/turn 40/3
+       beside, no layer: 02: tr   68 (b68/s0) (i)m   -93 cl   -97 (ii)m  -255 cl  -257  | 03: tr   74 (b22/s52) (i)m   -14 cl   -77 (ii)m  -138 cl  -200 | 17: tr   39 (b13/s26) (i)m   +33 cl   -43 (ii)m   -48 cl  -121
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   50 (b33/s17) (i)m   -87 cl   -92 (ii)m  -177 cl  -181 ten/turn 47/2
+     03: tr   27 (b21/s6) (i)m  +154 cl   +34 (ii)m  +100 cl   -18 ten/turn 18/8
+     17: tr   21 (b11/s10) (i)m   +81 cl    +5 (ii)m   +37 cl   -36 ten/turn 17/3
+       beside, no layer: 02: tr   32 (b32/s0) (i)m   -93 cl   -98 (ii)m  -172 cl  -176  | 03: tr   44 (b0/s44) (i)m   -98 cl  -119 (ii)m  -184 cl  -203  | 17: tr   29 (b29/s0) (i)m   -63 cl  -100 (ii)m  -126 cl  -157 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   84 (b56/s28) (i)m   -64 cl   -68 (ii)m  -204 cl  -207 ten/turn 81/2
+     03: tr   31 (b24/s7) (i)m  +172 cl   +50 (ii)m  +109 cl   -11 ten/turn 22/8
+     17: tr   28 (b13/s15) (i)m   +95 cl   +19 (ii)m   +39 cl   -35 ten/turn 24/3
+       beside, no layer: 02: tr   39 (b23/s16) (i)m    +3 cl   -67 (ii)m   -92 cl  -160 | 03: tr   34 (b9/s25) (i)m   +21 cl   -50 (ii)m   -39 cl  -108  | 17: tr   57 (b31/s26) (i)m   -47 cl   -84 (ii)m  -145 cl  -180
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   16 (b16/s0) (i)m   +98 cl   -24 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   45 (b30/s15) (i)m   -72 cl   -76 (ii)m  -149 cl  -152 ten/turn 42/2
+     03: tr   19 (b14/s5) (i)m  +163 cl   +45 (ii)m  +128 cl   +12 ten/turn 10/8
+     17: tr   17 (b8/s9) (i)m   +88 cl   +16 (ii)m   +54 cl   -17 ten/turn 13/3
+       beside, no layer: 02: tr   17 (b7/s10) (i)m   +36 cl   -60 (ii)m   -16 cl  -110  | 03: tr   12 (b6/s6) (i)m   +62 cl   -35 (ii)m   +39 cl   -57 t | 17: tr   44 (b33/s11) (i)m  -125 cl  -156 (ii)m  -204 cl  -234
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +102 cl   -20 (ii)m   +82 cl   -38 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +52 cl   -22 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   30 (b22/s8) (i)m   -91 cl   -94 (ii)m  -141 cl  -142 ten/turn 27/2
+     03: tr   15 (b10/s5) (i)m  +161 cl   +42 (ii)m  +133 cl   +16 ten/turn 6/8
+     17: tr   12 (b5/s7) (i)m   +88 cl   +14 (ii)m   +64 cl    -8 ten/turn 8/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +66 cl   -34 (ii)m   +50 cl   -49 t | 17: tr   17 (b9/s8) (i)m   -28 cl   -90 (ii)m   -60 cl  -120 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m   +98 cl   -21 (ii)m   +86 cl   -31 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   26 (b18/s8) (i)m  -108 cl  -112 (ii)m  -149 cl  -151 ten/turn 23/2
+     03: tr   14 (b9/s5) (i)m  +157 cl   +38 (ii)m  +130 cl   +13 ten/turn 5/8
+     17: tr   11 (b5/s6) (i)m   +82 cl    +8 (ii)m   +64 cl    -8 ten/turn 7/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b3/s3) (i)m   +54 cl   -36 (ii)m   +43 cl   -46 t | 17: tr   17 (b7/s10) (i)m   -57 cl  -119 (ii)m   -87 cl  -147 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    4 (b4/s0) (i)m  +106 cl   -13 (ii)m   +98 cl   -19 t | 17: tr    5 (b0/s5) (i)m   +55 cl   -19 (ii)m   +45 cl   -27 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   44 (b35/s9) (i)m   -64 cl   -66 (ii)m  -142 cl  -143 ten/turn 41/2
+     03: tr   30 (b17/s13) (i)m  +133 cl   +17 (ii)m   +76 cl   -38 ten/turn 21/8
+     17: tr   18 (b6/s12) (i)m   +80 cl   +11 (ii)m   +45 cl   -23 ten/turn 14/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   18 (b9/s9) (i)m   +21 cl   -59 (ii)m   -10 cl   -89 t | 17: tr   24 (b13/s11) (i)m    -1 cl   -63 (ii)m   -46 cl  -106
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +90 cl   -26 (ii)m   +68 cl   -46  | 17: tr   10 (b0/s10) (i)m   +50 cl   -19 (ii)m   +32 cl   -36 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   34 (b26/s8) (i)m   -89 cl   -93 (ii)m  -146 cl  -148 ten/turn 31/2
+     03: tr   18 (b13/s5) (i)m  +158 cl   +39 (ii)m  +126 cl    +9 ten/turn 9/8
+     17: tr   12 (b5/s7) (i)m   +85 cl   +11 (ii)m   +65 cl    -7 ten/turn 8/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b8/s8) (i)m   -13 cl   -93 (ii)m   -48 cl  -127 t | 17: tr   12 (b5/s7) (i)m    +9 cl   -51 (ii)m   -14 cl   -72 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +89 cl   -28 t | 17: tr    7 (b0/s7) (i)m   +54 cl   -20 (ii)m   +41 cl   -31 t
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   79 (b52/s27) (i)m   -62 cl   -66 (ii)m  -192 cl  -195 ten/turn 76/2
+     03: tr   31 (b24/s7) (i)m  +170 cl   +48 (ii)m  +107 cl   -13 ten/turn 22/8
+     17: tr   28 (b13/s15) (i)m   +93 cl   +17 (ii)m   +40 cl   -34 ten/turn 24/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   40 (b38/s2) (i)m   -42 cl   -79 (ii)m  -118 cl  -149 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   15 (b15/s0) (i)m  +100 cl   -22 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   43 (b28/s15) (i)m   -78 cl   -83 (ii)m  -145 cl  -148 ten/turn 40/2
+     03: tr   19 (b14/s5) (i)m  +161 cl   +43 (ii)m  +126 cl   +10 ten/turn 10/8
+     17: tr   17 (b8/s9) (i)m   +86 cl   +14 (ii)m   +55 cl   -16 ten/turn 13/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    5 (b1/s4) (i)m   +69 cl   -14 (ii)m   +54 cl   -24 t | 17: tr   25 (b25/s0) (i)m   -43 cl   -74 (ii)m   -86 cl  -116 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +99 cl   -19 (ii)m   +86 cl   -30 t | 17: tr    6 (b0/s6) (i)m   +61 cl   -15 (ii)m   +51 cl   -23 t
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -82 cl   -16 (ii)m   -90 cl   -21 ten/turn 0/2
+     03: tr    9 (b5/s4) (i)m  +165 cl   +74 (ii)m  +148 cl   +59 ten/turn 0/8
+     17: tr    4 (b2/s2) (i)m   +84 cl   +27 (ii)m   +78 cl   +22 ten/turn 0/3
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1", "turning"] | prove False
+     02: tr  103 (b62/s41) (i)m   -82 cl   -87 (ii)m  -272 cl  -276 ten/turn 100/2
+     03: tr   43 (b34/s9) (i)m  +165 cl   +43 (ii)m   +59 cl   -61 ten/turn 34/8
+     17: tr   41 (b22/s19) (i)m   +84 cl    +8 (ii)m    +1 cl   -72 ten/turn 37/3
+       beside, no layer: 02: tr   27 (b21/s6) (i)m   +37 cl   -38 (ii)m   -35 cl  -109  | 03: tr   35 (b20/s15) (i)m   +62 cl   -38 (ii)m    +0 cl   -97 | 17: tr  139 (b82/s57) (i)m  -236 cl  -242 (ii)m  -487 cl  -492
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   22 (b22/s0) (i)m  +100 cl   -22 (ii)m   +59 cl   -61  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq", "turning"] | prove False
+     02: tr  161 (b110/s51) (i)m  -142 cl  -147 (ii)m  -380 cl  -384 ten/turn 158/2
+     03: tr   63 (b48/s15) (i)m  +146 cl   +25 (ii)m   +22 cl   -97 ten/turn 54/8
+     17: tr   48 (b26/s22) (i)m   +80 cl    +6 (ii)m    -6 cl   -78 ten/turn 44/3
+       beside, no layer: 02: tr   19 (b13/s6) (i)m   +66 cl   -23 (ii)m    +6 cl   -81  | 03: tr   47 (b17/s30) (i)m   +28 cl   -56 (ii)m   -68 cl  -150 | 17: tr   39 (b30/s9) (i)m   -23 cl   -56 (ii)m  -103 cl  -134 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   32 (b32/s0) (i)m   +87 cl   -34 (ii)m   +34 cl   -85  | 17: tr   19 (b0/s19) (i)m   +53 cl   -21 (ii)m   +21 cl   -51 
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+     02: tr   99 (b60/s39) (i)m   -85 cl   -89 (ii)m  -266 cl  -268 ten/turn 96/2
+     03: tr   39 (b31/s8) (i)m  +166 cl   +44 (ii)m   +68 cl   -52 ten/turn 30/8
+     17: tr   40 (b21/s19) (i)m   +83 cl    +7 (ii)m    +1 cl   -72 ten/turn 36/3
+       beside, no layer: 02: tr   24 (b12/s12) (i)m   +41 cl   -46 (ii)m   -32 cl  -117 | 03: tr   33 (b20/s13) (i)m   +63 cl   -37 (ii)m    +3 cl   -94 | 17: tr   42 (b17/s25) (i)m   +22 cl   -54 (ii)m   -66 cl  -139
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   19 (b19/s0) (i)m  +100 cl   -22 (ii)m   +65 cl   -55  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+     02: tr   46 (b29/s17) (i)m   -82 cl   -87 (ii)m  -160 cl  -164 ten/turn 43/2
+     03: tr   22 (b16/s6) (i)m  +165 cl   +45 (ii)m  +116 cl    -2 ten/turn 13/8
+     17: tr   20 (b10/s10) (i)m   +84 cl    +8 (ii)m   +42 cl   -31 ten/turn 16/3
+       beside, no layer: 02: tr   23 (b13/s10) (i)m   -11 cl   -79 (ii)m   -79 cl  -146 | 03: tr   10 (b4/s6) (i)m   +41 cl   -54 (ii)m   +19 cl   -75 t | 17: tr   49 (b29/s20) (i)m  -132 cl  -158 (ii)m  -225 cl  -250
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr    9 (b9/s0) (i)m  +100 cl   -20 (ii)m   +83 cl   -35 t | 17: tr    6 (b0/s6) (i)m   +63 cl   -13 (ii)m   +48 cl   -25 t
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -87 cl   -17 (ii)m   -93 cl   -22 ten/turn 0/2
+     03: tr    9 (b5/s4) (i)m  +154 cl   +68 (ii)m  +139 cl   +54 ten/turn 0/8
+     17: tr    4 (b2/s2) (i)m   +81 cl   +24 (ii)m   +74 cl   +18 ten/turn 0/3
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1", "turning"] | prove False
+     02: tr  117 (b76/s41) (i)m   -87 cl   -92 (ii)m  -315 cl  -319 ten/turn 114/2
+     03: tr   53 (b42/s11) (i)m  +154 cl   +32 (ii)m   +29 cl   -91 ten/turn 44/8
+     17: tr   45 (b25/s20) (i)m   +81 cl    +5 (ii)m   -12 cl   -85 ten/turn 41/3
+       beside, no layer: 02: tr   70 (b70/s0) (i)m   -93 cl   -98 (ii)m  -258 cl  -262  | 03: tr  107 (b0/s107) (i)m   -98 cl  -120 (ii)m  -288 cl  -309 | 17: tr   69 (b69/s0) (i)m   -63 cl  -100 (ii)m  -200 cl  -231 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   22 (b22/s0) (i)m  +100 cl   -22 (ii)m   +59 cl   -61  | 17: tr   13 (b0/s13) (i)m   +63 cl   -13 (ii)m   +36 cl   -37 
+ starts ["at the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq", "turning"] | prove False
+     02: tr  216 (b160/s56) (i)m  -174 cl  -179 (ii)m  -492 cl  -496 ten/turn 213/2
+     03: tr   95 (b71/s24) (i)m  +110 cl    -9 (ii)m   -82 cl  -198 ten/turn 86/8
+     17: tr   73 (b28/s45) (i)m   +59 cl   -16 (ii)m   -70 cl  -143 ten/turn 69/3
+       beside, no layer: 02: tr   76 (b46/s30) (i)m    +6 cl   -77 (ii)m  -140 cl  -221 | 03: tr   85 (b41/s44) (i)m    +9 cl   -87 (ii)m  -130 cl  -222 | 17: tr  142 (b79/s63) (i)m   -93 cl  -143 (ii)m  -354 cl  -403
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +115 cl    +0 (ii)m   +91 cl    +0 t | 03: tr   48 (b48/s0) (i)m   +72 cl   -47 (ii)m   -13 cl  -129  | 17: tr   41 (b0/s41) (i)m   +35 cl   -40 (ii)m   -34 cl  -107 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -86 cl   -17 (ii)m   -90 cl   -20 ten/turn 0/2
+     03: tr    9 (b5/s4) (i)m  +165 cl   +74 (ii)m  +148 cl   +59 ten/turn 0/8
+     17: tr    4 (b2/s2) (i)m   +85 cl   +27 (ii)m   +75 cl   +21 ten/turn 0/3
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1", "turning"] | prove False
+     02: tr   89 (b59/s30) (i)m   -60 cl   -65 (ii)m  -210 cl  -213 ten/turn 86/2
+     03: tr   32 (b25/s7) (i)m  +174 cl   +52 (ii)m  +109 cl   -11 ten/turn 23/8
+     17: tr   32 (b15/s17) (i)m   +94 cl   +18 (ii)m   +30 cl   -44 ten/turn 28/3
+       beside, no layer: 02: tr   34 (b22/s12) (i)m   +20 cl   -52 (ii)m   -69 cl  -139 | 03: tr   33 (b16/s17) (i)m   +52 cl   -45 (ii)m    -7 cl  -103 | 17: tr   19 (b6/s13) (i)m   +51 cl   -25 (ii)m   +13 cl   -61 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   17 (b17/s0) (i)m  +100 cl   -22 (ii)m   +67 cl   -53  | 17: tr   11 (b0/s11) (i)m   +64 cl   -12 (ii)m   +44 cl   -30 
+ starts ["above"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq", "turning"] | prove False
+     02: tr  142 (b104/s38) (i)m  -107 cl  -112 (ii)m  -303 cl  -306 ten/turn 139/2
+     03: tr   44 (b35/s9) (i)m  +164 cl   +43 (ii)m   +88 cl   -31 ten/turn 35/8
+     17: tr   36 (b17/s19) (i)m   +91 cl   +16 (ii)m   +27 cl   -46 ten/turn 32/3
+       beside, no layer: 02: tr   57 (b34/s23) (i)m    -3 cl   -75 (ii)m  -124 cl  -195 | 03: tr   82 (b46/s36) (i)m    -5 cl  -101 (ii)m  -153 cl  -246 | 17: tr   75 (b43/s32) (i)m   -28 cl   -93 (ii)m  -162 cl  -225
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +114 cl    +0 (ii)m  +109 cl    +0 t | 03: tr   26 (b26/s0) (i)m   +91 cl   -30 (ii)m   +44 cl   -75  | 17: tr   18 (b0/s18) (i)m   +54 cl   -21 (ii)m   +24 cl   -49 
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -90 cl   -19 (ii)m   -94 cl   -22 ten/turn 0/2
+     03: tr    9 (b5/s4) (i)m  +153 cl   +68 (ii)m  +137 cl   +54 ten/turn 0/8
+     17: tr    4 (b2/s2) (i)m   +86 cl   +26 (ii)m   +78 cl   +20 ten/turn 0/3
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1", "turning"] | prove False
+     02: tr   32 (b24/s8) (i)m   -95 cl   -99 (ii)m  -148 cl  -150 ten/turn 29/2
+     03: tr   15 (b10/s5) (i)m  +165 cl   +46 (ii)m  +137 cl   +20 ten/turn 6/8
+     17: tr   13 (b6/s7) (i)m   +85 cl   +11 (ii)m   +60 cl   -12 ten/turn 9/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +63 cl   -37 (ii)m   +47 cl   -52 t | 17: tr   11 (b5/s6) (i)m    +9 cl   -53 (ii)m   -14 cl   -74 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    6 (b6/s0) (i)m  +102 cl   -17 (ii)m   +90 cl   -27 t | 17: tr    7 (b0/s7) (i)m   +49 cl   -25 (ii)m   +36 cl   -36 t
+ starts ["higher, under the low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq", "turning"] | prove False
+     02: tr   35 (b27/s8) (i)m   -99 cl  -103 (ii)m  -155 cl  -157 ten/turn 32/2
+     03: tr   20 (b13/s7) (i)m  +150 cl   +34 (ii)m  +112 cl    -2 ten/turn 11/8
+     17: tr   14 (b7/s7) (i)m   +84 cl   +10 (ii)m   +58 cl   -14 ten/turn 10/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b4/s4) (i)m   +65 cl   -35 (ii)m   +49 cl   -50 t | 17: tr   15 (b8/s7) (i)m    -6 cl   -68 (ii)m   -35 cl   -95 t
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    8 (b8/s0) (i)m   +94 cl   -22 (ii)m   +79 cl   -35 t | 17: tr    7 (b0/s7) (i)m   +52 cl   -22 (ii)m   +39 cl   -33 t
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -90 cl   -19 (ii)m   -94 cl   -22 ten/turn 0/2
+     03: tr    9 (b5/s4) (i)m  +153 cl   +68 (ii)m  +137 cl   +54 ten/turn 0/8
+     17: tr    4 (b2/s2) (i)m   +86 cl   +26 (ii)m   +78 cl   +20 ten/turn 0/3
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1", "turning"] | prove False
+     02: tr   47 (b38/s9) (i)m   -68 cl   -72 (ii)m  -150 cl  -152 ten/turn 45/1
+     03: tr   31 (b18/s13) (i)m  +136 cl   +20 (ii)m   +76 cl   -38 ten/turn 22/8
+     17: tr   19 (b7/s12) (i)m   +81 cl   +12 (ii)m   +45 cl   -23 ten/turn 15/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   25 (b11/s14) (i)m    +8 cl   -72 (ii)m   -35 cl  -114 | 17: tr   24 (b11/s13) (i)m    -1 cl   -63 (ii)m   -48 cl  -108
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b12/s0) (i)m   +95 cl   -21 (ii)m   +73 cl   -41  | 17: tr   11 (b0/s11) (i)m   +48 cl   -21 (ii)m   +27 cl   -41 
+ starts ["higher, under the higher low"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq", "turning"] | prove False
+     02: tr   48 (b39/s9) (i)m   -58 cl   -60 (ii)m  -140 cl  -141 ten/turn 46/1
+     03: tr   34 (b20/s14) (i)m  +132 cl   +16 (ii)m   +67 cl   -47 ten/turn 25/8
+     17: tr   21 (b7/s14) (i)m   +84 cl   +15 (ii)m   +44 cl   -24 ten/turn 17/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   12 (b6/s6) (i)m   +68 cl   -27 (ii)m   +43 cl   -50 t | 17: tr   30 (b13/s17) (i)m    -4 cl   -66 (ii)m   -59 cl  -119
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   14 (b14/s0) (i)m   +89 cl   -27 (ii)m   +64 cl   -50  | 17: tr   15 (b0/s15) (i)m   +42 cl   -27 (ii)m   +13 cl   -55 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -81 cl   -15 (ii)m   -88 cl   -19 ten/turn 0/2
+     03: tr    9 (b5/s4) (i)m  +163 cl   +72 (ii)m  +146 cl   +57 ten/turn 0/8
+     17: tr    4 (b2/s2) (i)m   +83 cl   +26 (ii)m   +76 cl   +20 ten/turn 0/3
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1", "turning"] | prove False
+     02: tr   83 (b54/s29) (i)m   -61 cl   -66 (ii)m  -197 cl  -200 ten/turn 80/2
+     03: tr   32 (b25/s7) (i)m  +172 cl   +50 (ii)m  +107 cl   -13 ten/turn 23/8
+     17: tr   31 (b14/s17) (i)m   +91 cl   +15 (ii)m   +32 cl   -42 ten/turn 27/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr    9 (b1/s8) (i)m   +74 cl    -9 (ii)m   +51 cl   -27 t | 17: tr   49 (b49/s0) (i)m   -40 cl   -77 (ii)m  -134 cl  -165 
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   16 (b16/s0) (i)m  +102 cl   -20 (ii)m   +72 cl   -48  | 17: tr   11 (b0/s11) (i)m   +63 cl   -13 (ii)m   +44 cl   -30 
+ starts ["back"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq", "turning"] | prove False
+     02: tr  104 (b73/s31) (i)m   -99 cl  -104 (ii)m  -244 cl  -247 ten/turn 101/2
+     03: tr   40 (b31/s9) (i)m  +158 cl   +42 (ii)m   +88 cl   -26 ten/turn 31/8
+     17: tr   31 (b15/s16) (i)m   +90 cl   +16 (ii)m   +32 cl   -40 ten/turn 27/3
+       beside, no layer: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   14 (b13/s1) (i)m   +90 cl   -26 (ii)m   +60 cl   -54  | 17: tr   46 (b35/s11) (i)m   -77 cl   -88 (ii)m  -161 cl  -171
+       beside, net way: 02: tr    1 (b0/s1) (i)m  +113 cl    +0 (ii)m  +108 cl    +0 t | 03: tr   21 (b21/s0) (i)m   +90 cl   -26 (ii)m   +51 cl   -63  | 17: tr   12 (b0/s12) (i)m   +57 cl   -17 (ii)m   +37 cl   -35 
+==============================================================================================================================================================================================
+LAY: E1 (c)
+ starts ["the flips of line60"] | count e_four_at_0_9", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+     02: tr    3 (b2/s1) (i)m   -80 cl   -14 (ii)m   -87 cl   -18 ten/turn 0/2 slid above|below: m 20|0 cl 17|3
+     03: tr    8 (b5/s3) (i)m  +151 cl   +61 (ii)m  +140 cl   +51 ten/turn 0/7 slid above|below: m 0|20 cl 0|20
+     17: tr    3 (b1/s2) (i)m   +78 cl   +22 (ii)m   +71 cl   +17 ten/turn 0/2 slid above|below: m 1|19 cl 1|19
+EXIT=0 2026-12-27T00:03:09Z
+```
+
+#### J.7 `out-c-counts.txt`: one change at a time from each base: by class, how many made more, the same, less on each trade day; the lists for the count and the members
+
+```
+========================================================================================================================================================================================================
+BASE F15 = F15, the flip stack | 02: tr 23 (i)m -66 cl -67 (ii)m -105 | 03: tr 12 (i)m +141 cl +23 (ii)m +125 | 17: tr 10 (i)m +97 cl +22 (ii)m +78
+  (a)    8 changes | 02: m more 1 same 0 less 7 nw 0 ; cl more 1 same 0 less 7 | 03: m more 6 same 0 less 2 nw 0 ; cl more 6 same 0 less 2 | 17: m more 1 same 0 less 7 nw 0 ; cl more 1 same 0 less 7
+        more on all three trade days: with the mark 1 ; closed 1 ; both 1 | less on all three with the mark 2
+  (b)  203 changes | 02: m more 198 same 0 less 5 nw 0 ; cl more 198 same 2 less 3 | 03: m more 18 same 1 less 184 nw 0 ; cl more 86 same 1 less 116 | 17: m more 48 same 2 less 153 nw 0 ; cl more 65 same 2 less 136
+        more on all three trade days: with the mark 2 ; closed 27 ; both 2 | less on all three with the mark 0
+      count: ["line20", "prints_at_0_6", "above zero"]
+          02: tr  33 (i)m  +53 [+119] cl  +52 [+119] (ii)m   +7 | 03: tr  21 (i)m +128 [ -13] cl +128 [+105] (ii)m +103 | 17: tr   9 (i)m +101 [  +4] cl  +26 [  +4] (ii)m  +83
+      count: ["line20", "prints_at_0_6", "its last side, kept through zero"]
+          02: tr  30 (i)m  +61 [+127] cl  +60 [+127] (ii)m  +18 | 03: tr  14 (i)m +135 [  -6] cl +135 [+112] (ii)m +119 | 17: tr   9 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +88
+      count: ["line20", "print_steps_at_0_3", "above zero"]
+          02: tr  32 (i)m  +77 [+143] cl  +77 [+144] (ii)m  +33 | 03: tr  11 (i)m +110 [ -31] cl +110 [ +87] (ii)m  +96 | 17: tr  23 (i)m  +94 [  -3] cl  +64 [ +42] (ii)m  +52
+      count: ["line20", "print_steps_at_0_3", "its last side, kept through zero"]
+          02: tr  29 (i)m  +98 [+164] cl  +98 [+165] (ii)m  +58 | 03: tr  11 (i)m +125 [ -16] cl +125 [+102] (ii)m +110 | 17: tr  19 (i)m  +59 [ -38] cl  +29 [  +7] (ii)m  +25
+      count: ["line20", "print_steps_at_0_4", "above zero"]
+          02: tr  10 (i)m +108 [+174] cl  +38 [+105] (ii)m  +92 | 03: tr  34 (i)m  +53 [ -88] cl  +32 [  +9] (ii)m   +7 | 17: tr  27 (i)m +173 [ +76] cl +169 [+147] (ii)m +124
+      count: ["line20", "print_steps_at_0_5", "above zero"]
+          02: tr  11 (i)m +102 [+168] cl +101 [+168] (ii)m  +84 | 03: tr  34 (i)m  +53 [ -88] cl  +32 [  +9] (ii)m   +7 | 17: tr  27 (i)m +173 [ +76] cl +169 [+147] (ii)m +124
+      count: ["line20", "print_steps_at_0_6", "above zero"]
+          02: tr  11 (i)m +106 [+172] cl +105 [+172] (ii)m  +88 | 03: tr  34 (i)m  +49 [ -92] cl  +28 [  +5] (ii)m   +5 | 17: tr  23 (i)m +113 [ +16] cl +109 [ +87] (ii)m  +72
+      count: ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"]
+          02: tr  36 (i)m  +96 [+162] cl  +96 [+163] (ii)m  +46 | 03: tr  23 (i)m +144 [  +3] cl +144 [+121] (ii)m +112 | 17: tr   8 (i)m +100 [  +3] cl  +25 [  +3] (ii)m  +86
+      count: ["line20", "fall_into_the_low_at_0_9", "above zero"]
+          02: tr  25 (i)m  -40 [ +26] cl  -41 [ +26] (ii)m  -81 | 03: tr  35 (i)m +180 [ +39] cl +180 [+157] (ii)m +132 | 17: tr  28 (i)m  +72 [ -25] cl  +49 [ +27] (ii)m  +24
+      count: ["line20", "the_mean_of_the_four_at_0_5", "above zero"]
+          02: tr  21 (i)m +127 [+193] cl  +81 [+148] (ii)m  +94 | 03: tr  41 (i)m  +95 [ -46] cl  +74 [ +51] (ii)m  +36 | 17: tr  11 (i)m +112 [ +15] cl  +37 [ +15] (ii)m  +92
+      count: ["line20", "the_mean_of_the_four_at_0_5", "its last side, kept through zero"]
+          02: tr  21 (i)m +151 [+217] cl +105 [+172] (ii)m +118 | 03: tr  35 (i)m  +98 [ -43] cl  +77 [ +54] (ii)m  +48 | 17: tr  11 (i)m +121 [ +24] cl  +46 [ +24] (ii)m +101
+      count: ["line20", "the_mean_of_the_four_at_0_6", "above zero"]
+          02: tr  12 (i)m +103 [+169] cl  +40 [+107] (ii)m  +84 | 03: tr  33 (i)m  +45 [ -96] cl  +24 [  +1] (ii)m   -1 | 17: tr  10 (i)m  +98 [  +1] cl  +23 [  +1] (ii)m  +79
+      count: ["line20", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"]
+          02: tr  12 (i)m +119 [+185] cl  +56 [+123] (ii)m +100 | 03: tr  29 (i)m  +72 [ -69] cl  +51 [ +28] (ii)m  +33 | 17: tr   9 (i)m +100 [  +3] cl  +25 [  +3] (ii)m  +83
+      count: ["line20", "the_mean_of_the_four_at_0_8", "above zero"]
+          02: tr  23 (i)m  -50 [ +16] cl  -51 [ +16] (ii)m  -87 | 03: tr  34 (i)m  +91 [ -50] cl  +70 [ +47] (ii)m  +45 | 17: tr  17 (i)m +184 [ +87] cl +146 [+124] (ii)m +155
+      count: ["line20", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"]
+          02: tr  23 (i)m  -50 [ +16] cl  -51 [ +16] (ii)m  -87 | 03: tr  32 (i)m  +96 [ -45] cl  +75 [ +52] (ii)m  +53 | 17: tr  16 (i)m +176 [ +79] cl +138 [+116] (ii)m +148
+      count: ["line60", "prints_at_0_9", "its last side, kept through zero"]
+          02: tr  28 (i)m  +11 [ +77] cl  -35 [ +32] (ii)m  -29 | 03: tr   7 (i)m +140 [  -1] cl  +52 [ +29] (ii)m +132 | 17: tr   9 (i)m +103 [  +6] cl  +28 [  +6] (ii)m  +86
+      count: ["line60", "contracts_at_0_2", "above zero"]
+          02: tr  23 (i)m  +12 [ +78] cl  -34 [ +33] (ii)m  -20 | 03: tr  14 (i)m +166 [ +25] cl  +49 [ +26] (ii)m +141 | 17: tr   9 (i)m  +98 [  +1] cl  +23 [  +1] (ii)m  +81
+      count: ["line60", "print_steps_at_0_8", "above zero"]
+          02: tr  44 (i)m  +88 [+154] cl  +88 [+155] (ii)m  +22 | 03: tr  10 (i)m +118 [ -23] cl +118 [ +95] (ii)m +106 | 17: tr  14 (i)m +101 [  +4] cl  +63 [ +41] (ii)m  +74
+      count: ["line60", "print_steps_at_0_8", "its last side, kept through zero"]
+          02: tr  33 (i)m +110 [+176] cl +110 [+177] (ii)m  +59 | 03: tr   7 (i)m +136 [  -5] cl +136 [+113] (ii)m +127 | 17: tr   8 (i)m  +74 [ -23] cl  +36 [ +14] (ii)m  +56
+      count: ["line60", "print_steps_at_0_9", "above zero"]
+          02: tr  35 (i)m +119 [+185] cl +119 [+186] (ii)m  +69 | 03: tr  36 (i)m  +50 [ -91] cl  +29 [  +6] (ii)m   +1 | 17: tr  26 (i)m  +82 [ -15] cl  +78 [ +56] (ii)m  +38
+      count: ["line60", "print_steps_at_0_9", "its last side, kept through zero"]
+          02: tr  26 (i)m +165 [+231] cl +119 [+186] (ii)m +125 | 03: tr  34 (i)m  +58 [ -83] cl  +37 [ +14] (ii)m  +13 | 17: tr  22 (i)m  +56 [ -41] cl  +52 [ +30] (ii)m  +15
+      count: ["line60", "fall_into_the_low_at_0_9", "above zero"]
+          02: tr  30 (i)m  -57 [  +9] cl  -58 [  +9] (ii)m -108 | 03: tr  32 (i)m +127 [ -14] cl +103 [ +80] (ii)m  +76 | 17: tr  15 (i)m +104 [  +7] cl  +66 [ +44] (ii)m  +78
+      count: ["line60", "the_mean_of_the_four_at_0_6", "above zero"]
+          02: tr  34 (i)m  +28 [ +94] cl  +28 [ +95] (ii)m  -22 | 03: tr  44 (i)m +106 [ -35] cl +106 [ +83] (ii)m  +46 | 17: tr   9 (i)m +100 [  +3] cl  +25 [  +3] (ii)m  +82
+      count: ["line60", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"]
+          02: tr  28 (i)m  +33 [ +99] cl  +33 [+100] (ii)m   -9 | 03: tr  37 (i)m  +95 [ -46] cl  +74 [ +51] (ii)m  +46 | 17: tr   9 (i)m +100 [  +3] cl  +25 [  +3] (ii)m  +82
+      count: ["line60", "the_mean_of_the_four_at_0_7", "above zero"]
+          02: tr  25 (i)m  +39 [+105] cl  +23 [ +90] (ii)m   +2 | 03: tr  22 (i)m +134 [  -7] cl +124 [+101] (ii)m +104 | 17: tr  21 (i)m +134 [ +37] cl  +96 [ +74] (ii)m  +97
+      count: ["line60", "the_mean_of_the_four_at_0_7", "its last side, kept through zero"]
+          02: tr  22 (i)m  +11 [ +77] cl  -35 [ +32] (ii)m  -22 | 03: tr  20 (i)m +135 [  -6] cl +125 [+102] (ii)m +108 | 17: tr  19 (i)m +114 [ +17] cl  +76 [ +54] (ii)m  +80
+      count: ["line60", "the_mean_of_the_four_at_0_8", "above zero"]
+          02: tr  33 (i)m +145 [+211] cl +145 [+212] (ii)m +100 | 03: tr  11 (i)m +135 [  -6] cl  +47 [ +24] (ii)m +120 | 17: tr  19 (i)m +106 [  +9] cl  +68 [ +46] (ii)m  +73
+  (c)   22 changes | 02: m more 18 same 0 less 4 nw 0 ; cl more 19 same 0 less 3 | 03: m more 4 same 0 less 18 nw 0 ; cl more 11 same 0 less 11 | 17: m more 4 same 0 less 18 nw 0 ; cl more 15 same 0 less 7
+        more on all three trade days: with the mark 0 ; closed 6 ; both 0 | less on all three with the mark 0
+  (d)   45 changes | 02: m more 5 same 1 less 39 nw 0 ; cl more 5 same 0 less 40 | 03: m more 43 same 1 less 1 nw 0 ; cl more 43 same 0 less 2 | 17: m more 0 same 1 less 44 nw 0 ; cl more 0 same 1 less 44
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+  (e)    4 changes | 02: m more 2 same 1 less 1 nw 0 ; cl more 2 same 1 less 1 | 03: m more 0 same 1 less 3 nw 0 ; cl more 0 same 1 less 3 | 17: m more 0 same 1 less 3 nw 0 ; cl more 0 same 1 less 3
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 1
+  (f)  812 changes | 02: m more 671 same 57 less 76 nw 8 ; cl more 671 same 57 less 76 | 03: m more 38 same 81 less 686 nw 7 ; cl more 105 same 74 less 626 | 17: m more 63 same 115 less 622 nw 12 ; cl more 122 same 115 less 563
+        more on all three trade days: with the mark 5 ; closed 37 ; both 5 | less on all three with the mark 46
+      layers: [["member", "count_at_the_origin_with_less_against_contracts_at_0_6", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   7 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -11 | 03: tr   8 (i)m  +30 [-111] cl  +30 [  +7] (ii)m  +16 | 17: tr   8 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +91
+      layers: [["member", "count_at_the_origin_with_less_against_contracts_at_0_7", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   7 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -11 | 03: tr   8 (i)m  +30 [-111] cl  +30 [  +7] (ii)m  +16 | 17: tr   8 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +91
+      layers: [["member", "count_at_the_origin_with_less_against_contracts_at_0_8", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  10 (i)m   -8 [ +58] cl   -8 [ +59] (ii)m  -26 | 03: tr   6 (i)m  +86 [ -55] cl  +42 [ +19] (ii)m  +77 | 17: tr   8 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +91
+      layers: [["member", "count_at_the_origin_with_less_against_contracts_weighted", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  20 (i)m  -59 [  +7] cl  -59 [  +8] (ii)m  -92 | 03: tr   6 (i)m +132 [  -9] cl  +30 [  +7] (ii)m +123 | 17: tr   8 (i)m +103 [  +6] cl  +28 [  +6] (ii)m  +89
+      layers: [["member", "count_at_the_origin_with_less_against_fall_into_the_low_at_0_4", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  20 (i)m  -61 [  +5] cl  -61 [  +6] (ii)m  -93 | 03: tr   7 (i)m +144 [  +3] cl  +26 [  +3] (ii)m +136 | 17: tr   8 (i)m +103 [  +6] cl  +28 [  +6] (ii)m  +89
+      layers: [["member", "count_at_the_origin_with_less_against_print_steps_at_0_4", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  17 (i)m  -35 [ +31] cl  -36 [ +31] (ii)m  -63 | 03: tr   4 (i)m  +39 [-102] cl  +39 [ +16] (ii)m  +33 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "count_at_the_origin_with_less_against_print_steps_at_0_5", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  19 (i)m  -55 [ +11] cl  -56 [ +11] (ii)m  -85 | 03: tr   4 (i)m  +39 [-102] cl  +39 [ +16] (ii)m  +33 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "count_at_the_origin_with_less_against_prints_at_0_6", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  16 (i)m  -54 [ +12] cl  -54 [ +13] (ii)m  -80 | 03: tr   5 (i)m  +30 [-111] cl  +30 [  +7] (ii)m  +23 | 17: tr   9 (i)m +101 [  +4] cl  +26 [  +4] (ii)m  +84
+      layers: [["member", "count_at_the_origin_with_less_against_prints_at_0_7", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  13 (i)m  -35 [ +31] cl  -35 [ +32] (ii)m  -58 | 03: tr   5 (i)m  +42 [ -99] cl  +42 [ +19] (ii)m  +34 | 17: tr   9 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +86
+      layers: [["member", "count_at_the_origin_with_less_against_prints_at_0_8", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  14 (i)m  -42 [ +24] cl  -42 [ +25] (ii)m  -66 | 03: tr   6 (i)m  +41 [-100] cl  +41 [ +18] (ii)m  +33 | 17: tr   9 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +86
+      layers: [["member", "count_at_the_origin_with_less_against_the_mean_of_the_four_weighted", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  20 (i)m  -61 [  +5] cl  -61 [  +6] (ii)m  -93 | 03: tr   7 (i)m +158 [ +17] cl  +41 [ +18] (ii)m +148 | 17: tr   9 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +86
+      layers: [["member", "count_with_less_against_contracts_at_0_6", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   7 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -11 | 03: tr   8 (i)m  +30 [-111] cl  +30 [  +7] (ii)m  +16 | 17: tr   8 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +91
+      layers: [["member", "count_with_less_against_contracts_at_0_7", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   7 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -11 | 03: tr   8 (i)m  +30 [-111] cl  +30 [  +7] (ii)m  +16 | 17: tr   8 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +91
+      layers: [["member", "count_with_less_against_contracts_at_0_8", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  10 (i)m   -8 [ +58] cl   -8 [ +59] (ii)m  -26 | 03: tr   6 (i)m  +86 [ -55] cl  +42 [ +19] (ii)m  +77 | 17: tr   8 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +91
+      layers: [["member", "count_with_less_against_contracts_weighted", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  20 (i)m  -59 [  +7] cl  -59 [  +8] (ii)m  -92 | 03: tr   6 (i)m +132 [  -9] cl  +30 [  +7] (ii)m +123 | 17: tr   8 (i)m +103 [  +6] cl  +28 [  +6] (ii)m  +89
+      layers: [["member", "count_with_less_against_fall_into_the_low_at_0_4", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  20 (i)m  -61 [  +5] cl  -61 [  +6] (ii)m  -93 | 03: tr   7 (i)m +144 [  +3] cl  +26 [  +3] (ii)m +136 | 17: tr   8 (i)m +103 [  +6] cl  +28 [  +6] (ii)m  +89
+      layers: [["member", "count_with_less_against_print_steps_at_0_4", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  17 (i)m  -35 [ +31] cl  -36 [ +31] (ii)m  -63 | 03: tr   4 (i)m  +39 [-102] cl  +39 [ +16] (ii)m  +33 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "count_with_less_against_print_steps_at_0_5", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  19 (i)m  -55 [ +11] cl  -56 [ +11] (ii)m  -85 | 03: tr   4 (i)m  +39 [-102] cl  +39 [ +16] (ii)m  +33 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "count_with_less_against_prints_at_0_6", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  16 (i)m  -54 [ +12] cl  -54 [ +13] (ii)m  -80 | 03: tr   5 (i)m  +30 [-111] cl  +30 [  +7] (ii)m  +23 | 17: tr   9 (i)m +101 [  +4] cl  +26 [  +4] (ii)m  +84
+      layers: [["member", "count_with_less_against_prints_at_0_7", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  13 (i)m  -35 [ +31] cl  -35 [ +32] (ii)m  -58 | 03: tr   5 (i)m  +42 [ -99] cl  +42 [ +19] (ii)m  +34 | 17: tr   9 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +86
+      layers: [["member", "count_with_less_against_prints_at_0_8", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  14 (i)m  -42 [ +24] cl  -42 [ +25] (ii)m  -66 | 03: tr   6 (i)m  +41 [-100] cl  +41 [ +18] (ii)m  +33 | 17: tr   9 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +86
+      layers: [["member", "count_with_less_against_the_mean_of_the_four_weighted", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  20 (i)m  -61 [  +5] cl  -61 [  +6] (ii)m  -93 | 03: tr   7 (i)m +158 [ +17] cl  +41 [ +18] (ii)m +148 | 17: tr   9 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +86
+      layers: [["member", "flips_buying_less_selling_contracts_at_0_2", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   6 (i)m  -34 [ +32] cl  -34 [ +33] (ii)m  -41 | 03: tr  10 (i)m +144 [  +3] cl  +27 [  +4] (ii)m +129 | 17: tr   2 (i)m  +26 [ -71] cl  +26 [  +4] (ii)m  +19
+      layers: [["member", "flips_buying_less_selling_contracts_weighted", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  13 (i)m  -62 [  +4] cl  -62 [  +5] (ii)m  -81 | 03: tr   6 (i)m +134 [  -7] cl  +32 [  +9] (ii)m +125 | 17: tr   2 (i)m  +26 [ -71] cl  +26 [  +4] (ii)m  +19
+      layers: [["member", "flips_buying_less_selling_prints_at_0_1", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   2 (i)m   -1 [ +65] cl   -1 [ +66] (ii)m   -6 | 03: tr  11 (i)m  +26 [-115] cl  +26 [  +3] (ii)m  +11 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "flips_buying_less_selling_prints_at_0_2", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   7 (i)m   -1 [ +65] cl   -1 [ +66] (ii)m  -15 | 03: tr  11 (i)m  +26 [-115] cl  +26 [  +3] (ii)m  +11 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "flips_buying_less_selling_prints_at_0_4", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  13 (i)m  -55 [ +11] cl  -55 [ +12] (ii)m  -76 | 03: tr   7 (i)m +112 [ -29] cl  +47 [ +24] (ii)m +103 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "flips_buying_less_selling_prints_at_0_5", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  14 (i)m  -61 [  +5] cl  -61 [  +6] (ii)m  -83 | 03: tr   7 (i)m  +50 [ -91] cl  +50 [ +27] (ii)m  +40 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "flips_buying_less_selling_prints_at_0_6", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  13 (i)m  -65 [  +1] cl  -65 [  +2] (ii)m  -84 | 03: tr   5 (i)m  +32 [-109] cl  +32 [  +9] (ii)m  +25 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "flips_buying_less_selling_prints_at_0_8", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  13 (i)m  -51 [ +15] cl  -51 [ +16] (ii)m  -73 | 03: tr   6 (i)m  +43 [ -98] cl  +43 [ +20] (ii)m  +35 | 17: tr   3 (i)m  +24 [ -73] cl  +24 [  +2] (ii)m  +14
+      layers: [["member", "flips_buying_less_selling_prints_weighted", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  13 (i)m  -55 [ +11] cl  -55 [ +12] (ii)m  -76 | 03: tr   8 (i)m  +46 [ -95] cl  +46 [ +23] (ii)m  +35 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "flips_buying_less_selling_the_mean_of_the_four_at_0_2", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   5 (i)m  -20 [ +46] cl  -20 [ +47] (ii)m  -30 | 03: tr   5 (i)m  +32 [-109] cl  +32 [  +9] (ii)m  +25 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "flips_buying_less_selling_the_mean_of_the_four_at_0_3", "above zero"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr   9 (i)m  -18 [ +48] cl  -18 [ +49] (ii)m  -35 | 03: tr   7 (i)m +165 [ +24] cl  +47 [ +24] (ii)m +156 | 17: tr   2 (i)m  +28 [ -69] cl  +28 [  +6] (ii)m  +20
+      layers: [["member", "origin_line20", "with the trade"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  21 (i)m  -58 [  +8] cl  -58 [  +9] (ii)m  -93 | 03: tr  11 (i)m +141 [  +0] cl  +24 [  +1] (ii)m +125 | 17: tr   9 (i)m +102 [  +5] cl  +27 [  +5] (ii)m  +84
+      layers: [["member", "origin_line_20s_side", "with the trade"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  21 (i)m  -58 [  +8] cl  -58 [  +9] (ii)m  -93 | 03: tr  11 (i)m +141 [  +0] cl  +24 [  +1] (ii)m +125 | 17: tr   9 (i)m +102 [  +5] cl  +27 [  +5] (ii)m  +84
+      layers: [["last flip at or above", "line20", "prints", 2, "with the trade"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  19 (i)m  -48 [ +18] cl  -48 [ +19] (ii)m  -80 | 03: tr  13 (i)m +141 [  +0] cl  +24 [  +1] (ii)m +121 | 17: tr  10 (i)m  +98 [  +1] cl  +23 [  +1] (ii)m  +78
+      layers: [["last flip at or above", "line20", "prints", 8, "with the trade"], ["push", "line60", "the_mean_of_the_four", 9]]
+          02: tr  20 (i)m  -52 [ +14] cl  -53 [ +14] (ii)m  -85 | 03: tr  11 (i)m +146 [  +5] cl  +28 [  +5] (ii)m +132 | 17: tr   9 (i)m +101 [  +4] cl  +26 [  +4] (ii)m  +84
+  (g)    1 changes | 02: m more 1 same 0 less 0 nw 0 ; cl more 1 same 0 less 0 | 03: m more 0 same 0 less 1 nw 0 ; cl more 0 same 0 less 1 | 17: m more 0 same 0 less 1 nw 0 ; cl more 0 same 0 less 1
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+  (h)    8 changes | 02: m more 7 same 0 less 1 nw 0 ; cl more 6 same 0 less 2 | 03: m more 1 same 0 less 7 nw 0 ; cl more 4 same 0 less 4 | 17: m more 1 same 0 less 7 nw 0 ; cl more 1 same 0 less 7
+        more on all three trade days: with the mark 1 ; closed 1 ; both 1 | less on all three with the mark 1
+========================================================================================================================================================================================================
+BASE F16b3 = F16, the higher-low stack, bail 3 | 02: tr 26 (i)m -108 cl -112 (ii)m -149 | 03: tr 14 (i)m +157 cl +38 (ii)m +130 | 17: tr 11 (i)m +82 cl +8 (ii)m +64
+  (a)    8 changes | 02: m more 8 same 0 less 0 nw 0 ; cl more 8 same 0 less 0 | 03: m more 7 same 0 less 1 nw 0 ; cl more 7 same 0 less 1 | 17: m more 7 same 0 less 1 nw 0 ; cl more 5 same 2 less 1
+        more on all three trade days: with the mark 7 ; closed 5 ; both 5 | less on all three with the mark 0
+  (b)  203 changes | 02: m more 202 same 0 less 1 nw 0 ; cl more 202 same 0 less 1 | 03: m more 16 same 1 less 186 nw 0 ; cl more 72 same 3 less 128 | 17: m more 22 same 0 less 181 nw 0 ; cl more 29 same 1 less 173
+        more on all three trade days: with the mark 3 ; closed 10 ; both 3 | less on all three with the mark 0
+      count: ["line20", "every_flip", "above zero"]
+          02: tr 275 (i)m +130 [+238] cl +130 [+242] (ii)m -338 | 03: tr 278 (i)m +134 [ -23] cl +134 [ +96] (ii)m -282 | 17: tr 301 (i)m +199 [+117] cl +199 [+191] (ii)m -285
+      count: ["line20", "prints_at_0_6", "above zero"]
+          02: tr  66 (i)m +101 [+209] cl +103 [+215] (ii)m   -4 | 03: tr  25 (i)m +113 [ -44] cl +113 [ +75] (ii)m  +69 | 17: tr  18 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +50
+      count: ["line20", "fall_into_the_low_at_0_1", "above zero"]
+          02: tr 275 (i)m +130 [+238] cl +130 [+242] (ii)m -338 | 03: tr 289 (i)m +212 [ +55] cl +212 [+174] (ii)m -256 | 17: tr 286 (i)m +233 [+151] cl +233 [+225] (ii)m -256
+      count: ["line20", "the_mean_of_the_four_at_0_8", "above zero"]
+          02: tr  28 (i)m -102 [  +6] cl -106 [  +6] (ii)m -149 | 03: tr  47 (i)m +127 [ -30] cl +107 [ +69] (ii)m  +56 | 17: tr  36 (i)m +168 [ +86] cl +130 [+122] (ii)m +111
+      count: ["line20", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"]
+          02: tr  28 (i)m  -95 [ +13] cl  -99 [ +13] (ii)m -142 | 03: tr  36 (i)m +113 [ -44] cl  +93 [ +55] (ii)m  +56 | 17: tr  30 (i)m +148 [ +66] cl +110 [+102] (ii)m  +98
+      count: ["line60", "every_flip", "above zero"]
+          02: tr 205 (i)m +103 [+211] cl +103 [+215] (ii)m -249 | 03: tr 203 (i)m  +67 [ -90] cl  +67 [ +29] (ii)m -239 | 17: tr 224 (i)m +114 [ +32] cl +114 [+106] (ii)m -251
+      count: ["line60", "fall_into_the_low_at_0_1", "above zero"]
+          02: tr 205 (i)m +111 [+219] cl +111 [+223] (ii)m -237 | 03: tr 207 (i)m +164 [  +7] cl +164 [+126] (ii)m -189 | 17: tr 191 (i)m +150 [ +68] cl +150 [+142] (ii)m -184
+      count: ["line60", "fall_into_the_low_at_0_9", "its last side, kept through zero"]
+          02: tr  26 (i)m  -92 [ +16] cl  -96 [ +16] (ii)m -137 | 03: tr  23 (i)m +110 [ -47] cl  +51 [ +13] (ii)m  +71 | 17: tr  20 (i)m  +80 [  -2] cl  +14 [  +6] (ii)m  +47
+      count: ["line60", "the_mean_of_the_four_at_0_7", "above zero"]
+          02: tr  39 (i)m  +30 [+138] cl   +9 [+121] (ii)m  -32 | 03: tr  31 (i)m +143 [ -14] cl +134 [ +96] (ii)m  +90 | 17: tr  38 (i)m +134 [ +52] cl  +96 [ +88] (ii)m  +72
+      count: ["line60", "the_mean_of_the_four_at_0_7", "its last side, kept through zero"]
+          02: tr  30 (i)m   -7 [+101] cl  -55 [ +57] (ii)m  -57 | 03: tr  26 (i)m +161 [  +4] cl +152 [+114] (ii)m +115 | 17: tr  26 (i)m +107 [ +25] cl  +41 [ +33] (ii)m  +67
+  (c)   22 changes | 02: m more 22 same 0 less 0 nw 0 ; cl more 22 same 0 less 0 | 03: m more 13 same 0 less 9 nw 0 ; cl more 16 same 0 less 6 | 17: m more 17 same 0 less 5 nw 0 ; cl more 18 same 0 less 4
+        more on all three trade days: with the mark 13 ; closed 16 ; both 13 | less on all three with the mark 0
+  (d)   45 changes | 02: m more 35 same 3 less 7 nw 0 ; cl more 36 same 2 less 7 | 03: m more 0 same 7 less 38 nw 0 ; cl more 0 same 7 less 38 | 17: m more 27 same 6 less 12 nw 0 ; cl more 27 same 6 less 12
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 2
+  (e)    4 changes | 02: m more 3 same 0 less 1 nw 0 ; cl more 3 same 0 less 1 | 03: m more 2 same 0 less 2 nw 0 ; cl more 2 same 0 less 2 | 17: m more 0 same 1 less 3 nw 0 ; cl more 2 same 0 less 2
+        more on all three trade days: with the mark 0 ; closed 1 ; both 0 | less on all three with the mark 1
+  (f)  792 changes | 02: m more 706 same 17 less 66 nw 3 ; cl more 710 same 25 less 54 | 03: m more 99 same 15 less 572 nw 106 ; cl more 118 same 16 less 552 | 17: m more 98 same 49 less 536 nw 109 ; cl more 201 same 62 less 420
+        more on all three trade days: with the mark 22 ; closed 39 ; both 22 | less on all three with the mark 35
+      layers: [["member", "dipole_with_at_the_origin", "true"]]
+          02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  10 (i)m  +82 [  +0] cl  +13 [  +5] (ii)m  +65
+      layers: [["member", "later_extreme_so_far", "the low"]]
+          02: tr  18 (i)m  -98 [ +10] cl -102 [ +10] (ii)m -125 | 03: tr   9 (i)m +164 [  +7] cl  +45 [  +7] (ii)m +149 | 17: tr  10 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +72
+      layers: [["member", "line60_last_call_came_from", "zero or empty"]]
+          02: tr  22 (i)m  -79 [ +29] cl  -79 [ +33] (ii)m -117 | 03: tr  13 (i)m +159 [  +2] cl  +40 [  +2] (ii)m +136 | 17: tr  11 (i)m  +77 [  -5] cl   +9 [  +1] (ii)m  +59
+      layers: [["member", "line60_last_call_in_four_words", "with the trade and still standing"]]
+          02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  10 (i)m  +82 [  +0] cl  +13 [  +5] (ii)m  +65
+      layers: [["member", "line60_last_call_is", "with the trade"]]
+          02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  11 (i)m  +78 [  -4] cl   +9 [  +1] (ii)m  +59
+      layers: [["member", "line60_last_call_is_a_flip", "false"]]
+          02: tr  15 (i)m  -21 [ +87] cl  -24 [ +88] (ii)m  -49 | 03: tr  13 (i)m +164 [  +7] cl  +49 [ +11] (ii)m +140 | 17: tr   8 (i)m  +86 [  +4] cl  +18 [ +10] (ii)m  +71
+      layers: [["member", "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_7", "above zero"]]
+          02: tr   8 (i)m  -10 [ +98] cl  -10 [+102] (ii)m  -24 | 03: tr   8 (i)m +158 [  +1] cl  +42 [  +4] (ii)m +146 | 17: tr   7 (i)m  +90 [  +8] cl  +16 [  +8] (ii)m  +78
+      layers: [["member", "origin_line60", "with the trade"]]
+          02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  10 (i)m  +82 [  +0] cl  +13 [  +5] (ii)m  +65
+      layers: [["member", "origin_line60_flips_with_less_against_print_steps_at_0_4", "above zero"]]
+          02: tr  19 (i)m  -55 [ +53] cl  -59 [ +53] (ii)m  -87 | 03: tr   6 (i)m  +45 [-112] cl  +45 [  +7] (ii)m  +36 | 17: tr   5 (i)m  +17 [ -65] cl  +17 [  +9] (ii)m   +9
+      layers: [["member", "origin_line60_flips_with_less_against_print_steps_at_0_5", "above zero"]]
+          02: tr  20 (i)m  -66 [ +42] cl  -70 [ +42] (ii)m  -98 | 03: tr   6 (i)m  +45 [-112] cl  +45 [  +7] (ii)m  +36 | 17: tr   5 (i)m  +17 [ -65] cl  +17 [  +9] (ii)m   +9
+      layers: [["member", "origin_line60_flips_with_less_against_print_steps_at_0_6", "above zero"]]
+          02: tr  20 (i)m  -67 [ +41] cl  -71 [ +41] (ii)m  -98 | 03: tr   6 (i)m  +45 [-112] cl  +45 [  +7] (ii)m  +36 | 17: tr   5 (i)m  +17 [ -65] cl  +17 [  +9] (ii)m   +9
+      layers: [["member", "origin_line60_flips_with_less_against_prints_at_0_8", "above zero"]]
+          02: tr  20 (i)m  -83 [ +25] cl  -83 [ +29] (ii)m -115 | 03: tr   6 (i)m  +49 [-108] cl  +49 [ +11] (ii)m  +39 | 17: tr  11 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +65
+      layers: [["member", "origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_6", "above zero"]]
+          02: tr  24 (i)m  -94 [ +14] cl  -98 [ +14] (ii)m -132 | 03: tr  11 (i)m +158 [  +1] cl  +39 [  +1] (ii)m +137 | 17: tr  11 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +65
+      layers: [["member", "origin_line60_flips_with_less_against_the_mean_of_the_four_weighted", "above zero"]]
+          02: tr  25 (i)m -100 [  +8] cl -104 [  +8] (ii)m -140 | 03: tr  10 (i)m +164 [  +7] cl  +48 [ +10] (ii)m +148 | 17: tr  11 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +65
+      layers: [["member", "origin_line_60s_side", "with the trade"]]
+          02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  10 (i)m  +82 [  +0] cl  +13 [  +5] (ii)m  +65
+      layers: [["member", "origin_line_60s_turn", "no reading"]]
+          02: tr   5 (i)m  +22 [+130] cl  +22 [+134] (ii)m  +10 | 03: tr   9 (i)m +149 [  -8] cl  +52 [ +14] (ii)m +135 | 17: tr   6 (i)m  +15 [ -67] cl  +15 [  +7] (ii)m   +3
+      layers: [["last flip at or above", "line20", "prints", 2, "with the trade"]]
+          02: tr  23 (i)m  -82 [ +26] cl  -86 [ +26] (ii)m -121 | 03: tr  13 (i)m +160 [  +3] cl  +41 [  +3] (ii)m +134 | 17: tr  10 (i)m  +81 [  -1] cl  +12 [  +4] (ii)m  +59
+      layers: [["last flip at or above", "line20", "prints", 6, "against the trade"]]
+          02: tr  24 (i)m  -94 [ +14] cl  -97 [ +15] (ii)m -139 | 03: tr  11 (i)m +159 [  +2] cl  +40 [  +2] (ii)m +140 | 17: tr   9 (i)m  +91 [  +9] cl  +17 [  +9] (ii)m  +75
+      layers: [["last flip at or above", "line20", "prints", 7, "against the trade"]]
+          02: tr  24 (i)m  -93 [ +15] cl  -95 [ +17] (ii)m -139 | 03: tr  12 (i)m +160 [  +3] cl  +41 [  +3] (ii)m +139 | 17: tr   9 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +66
+      layers: [["last flip at or above", "line20", "prints", 8, "against the trade"]]
+          02: tr  24 (i)m  -95 [ +13] cl  -99 [ +13] (ii)m -139 | 03: tr  13 (i)m +162 [  +5] cl  +43 [  +5] (ii)m +139 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +79
+      layers: [["last flip at or above", "line20", "prints", 9, "with the trade"]]
+          02: tr  27 (i)m -105 [  +3] cl -103 [  +9] (ii)m -149 | 03: tr  13 (i)m +167 [ +10] cl  +48 [ +10] (ii)m +141 | 17: tr  10 (i)m  +87 [  +5] cl  +13 [  +5] (ii)m  +70
+      layers: [["last flip at or above", "line20", "contracts", 3, "with the trade"]]
+          02: tr  22 (i)m  -69 [ +39] cl  -73 [ +39] (ii)m -109 | 03: tr  13 (i)m +160 [  +3] cl  +41 [  +3] (ii)m +134 | 17: tr  10 (i)m  +78 [  -4] cl  +10 [  +2] (ii)m  +62
+      layers: [["last flip at or above", "line20", "print_steps", 7, "with the trade"]]
+          02: tr  23 (i)m  -61 [ +47] cl  -65 [ +47] (ii)m -101 | 03: tr  12 (i)m +158 [  +1] cl  +39 [  +1] (ii)m +133 | 17: tr   8 (i)m  +86 [  +4] cl  +12 [  +4] (ii)m  +72
+      layers: [["last flip at or above", "line20", "print_steps", 8, "with the trade"]]
+          02: tr  23 (i)m  -66 [ +42] cl  -68 [ +44] (ii)m -104 | 03: tr  12 (i)m +158 [  +1] cl  +39 [  +1] (ii)m +133 | 17: tr   8 (i)m  +86 [  +4] cl  +12 [  +4] (ii)m  +72
+      layers: [["last flip at or above", "line20", "fall_into_the_low", 3, "against the trade"]]
+          02: tr  27 (i)m -107 [  +1] cl -110 [  +2] (ii)m -155 | 03: tr   9 (i)m +159 [  +2] cl  +40 [  +2] (ii)m +145 | 17: tr   7 (i)m  +85 [  +3] cl  +16 [  +8] (ii)m  +73
+      layers: [["last flip at or above", "line20", "fall_into_the_low", 4, "against the trade"]]
+          02: tr  27 (i)m -107 [  +1] cl -110 [  +2] (ii)m -155 | 03: tr   9 (i)m +159 [  +2] cl  +40 [  +2] (ii)m +145 | 17: tr   7 (i)m  +85 [  +3] cl  +16 [  +8] (ii)m  +73
+      layers: [["last flip at or above", "line20", "the_mean_of_the_four", 6, "against the trade"]]
+          02: tr  21 (i)m  -91 [ +17] cl  -93 [ +19] (ii)m -127 | 03: tr  11 (i)m +159 [  +2] cl  +40 [  +2] (ii)m +140 | 17: tr   9 (i)m  +84 [  +2] cl  +15 [  +7] (ii)m  +69
+      layers: [["last flip at or above", "line20", "the_mean_of_the_four", 7, "against the trade"]]
+          02: tr  23 (i)m  -98 [ +10] cl -101 [ +11] (ii)m -139 | 03: tr  11 (i)m +160 [  +3] cl  +41 [  +3] (ii)m +142 | 17: tr   8 (i)m  +85 [  +3] cl  +16 [  +8] (ii)m  +71
+      layers: [["last flip at or above", "line60", "prints", 8, "with the trade"]]
+          02: tr  24 (i)m  -98 [ +10] cl  -96 [ +16] (ii)m -141 | 03: tr  11 (i)m +160 [  +3] cl  +41 [  +3] (ii)m +142 | 17: tr  10 (i)m  +87 [  +5] cl  +13 [  +5] (ii)m  +70
+      layers: [["last flip at or above", "line60", "contracts", 2, "with the trade"]]
+          02: tr  21 (i)m  -75 [ +33] cl  -77 [ +35] (ii)m -109 | 03: tr  12 (i)m +164 [  +7] cl  +45 [  +7] (ii)m +143 | 17: tr   9 (i)m  +81 [  -1] cl  +12 [  +4] (ii)m  +65
+      layers: [["last flip at or above", "line60", "contracts", 3, "with the trade"]]
+          02: tr  24 (i)m  -89 [ +19] cl  -93 [ +19] (ii)m -128 | 03: tr  12 (i)m +164 [  +7] cl  +45 [  +7] (ii)m +143 | 17: tr   9 (i)m  +86 [  +4] cl  +12 [  +4] (ii)m  +69
+      layers: [["last flip at or above", "line60", "contracts", 4, "with the trade"]]
+          02: tr  24 (i)m  -89 [ +19] cl  -93 [ +19] (ii)m -128 | 03: tr  12 (i)m +164 [  +7] cl  +45 [  +7] (ii)m +143 | 17: tr   9 (i)m  +86 [  +4] cl  +12 [  +4] (ii)m  +69
+      layers: [["last flip at or above", "line60", "contracts", 5, "with the trade"]]
+          02: tr  26 (i)m  -91 [ +17] cl  -95 [ +17] (ii)m -136 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +139 | 17: tr   9 (i)m  +87 [  +5] cl  +13 [  +5] (ii)m  +71
+      layers: [["last flip at or above", "line60", "contracts", 6, "with the trade"]]
+          02: tr  29 (i)m -102 [  +6] cl -106 [  +6] (ii)m -153 | 03: tr  12 (i)m +162 [  +5] cl  +43 [  +5] (ii)m +141 | 17: tr   8 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +74
+      layers: [["last flip at or above", "line60", "fall_into_the_low", 1, "with the trade"]]
+          02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  11 (i)m  +78 [  -4] cl   +9 [  +1] (ii)m  +59
+      layers: [["last flip at or above", "line60", "fall_into_the_low", 2, "with the trade"]]
+          02: tr  23 (i)m  -81 [ +27] cl  -85 [ +27] (ii)m -121 | 03: tr  11 (i)m +160 [  +3] cl  +41 [  +3] (ii)m +141 | 17: tr  11 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +63
+      layers: [["last flip at or above", "line60", "fall_into_the_low", 5, "with the trade"]]
+          02: tr  25 (i)m  -82 [ +26] cl  -86 [ +26] (ii)m -125 | 03: tr  11 (i)m +160 [  +3] cl  +41 [  +3] (ii)m +141 | 17: tr   9 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +72
+      layers: [["last flip at or above", "line60", "fall_into_the_low", 7, "against the trade"]]
+          02: tr  23 (i)m  -92 [ +16] cl  -94 [ +18] (ii)m -127 | 03: tr  13 (i)m +158 [  +1] cl  +39 [  +1] (ii)m +136 | 17: tr   7 (i)m  +77 [  -5] cl  +10 [  +2] (ii)m  +66
+      layers: [["last flip at or above", "line60", "the_mean_of_the_four", 1, "with the trade"]]
+          02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  11 (i)m  +78 [  -4] cl   +9 [  +1] (ii)m  +59
+  (g)    1 changes | 02: m more 1 same 0 less 0 nw 0 ; cl more 1 same 0 less 0 | 03: m more 0 same 0 less 1 nw 0 ; cl more 0 same 0 less 1 | 17: m more 0 same 0 less 1 nw 0 ; cl more 0 same 0 less 1
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+========================================================================================================================================================================================================
+BASE F16b2 = F16, the higher-low stack, bail 2 | 02: tr 30 (i)m -91 cl -94 (ii)m -141 | 03: tr 15 (i)m +161 cl +42 (ii)m +133 | 17: tr 12 (i)m +88 cl +14 (ii)m +64
+  (a)    8 changes | 02: m more 7 same 0 less 1 nw 0 ; cl more 7 same 0 less 1 | 03: m more 5 same 0 less 3 nw 0 ; cl more 4 same 1 less 3 | 17: m more 3 same 0 less 5 nw 0 ; cl more 3 same 0 less 5
+        more on all three trade days: with the mark 3 ; closed 3 ; both 3 | less on all three with the mark 1
+  (b)  203 changes | 02: m more 202 same 0 less 1 nw 0 ; cl more 202 same 0 less 1 | 03: m more 17 same 0 less 186 nw 0 ; cl more 69 same 0 less 134 | 17: m more 29 same 0 less 174 nw 0 ; cl more 34 same 1 less 168
+        more on all three trade days: with the mark 3 ; closed 14 ; both 3 | less on all three with the mark 1
+      count: ["line20", "every_flip", "above zero"]
+          02: tr 275 (i)m +130 [+221] cl +130 [+224] (ii)m -338 | 03: tr 278 (i)m +134 [ -27] cl +134 [ +92] (ii)m -282 | 17: tr 301 (i)m +197 [+109] cl +197 [+183] (ii)m -287
+      count: ["line20", "prints_at_0_6", "above zero"]
+          02: tr  73 (i)m +100 [+191] cl +102 [+196] (ii)m  -17 | 03: tr  30 (i)m +116 [ -45] cl +116 [ +74] (ii)m  +65 | 17: tr  19 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +51
+      count: ["line20", "print_steps_at_0_6", "above zero"]
+          02: tr  18 (i)m  +98 [+189] cl +100 [+194] (ii)m  +66 | 03: tr  54 (i)m  +76 [ -85] cl  +56 [ +14] (ii)m  -16 | 17: tr  47 (i)m +113 [ +25] cl +111 [ +97] (ii)m  +32
+      count: ["line20", "print_steps_at_0_6", "its last side, kept through zero"]
+          02: tr  20 (i)m  +95 [+186] cl  +97 [+191] (ii)m  +56 | 03: tr  44 (i)m  +66 [ -95] cl  +46 [  +4] (ii)m   -8 | 17: tr  43 (i)m +101 [ +13] cl  +99 [ +85] (ii)m  +24
+      count: ["line20", "fall_into_the_low_at_0_1", "above zero"]
+          02: tr 275 (i)m +130 [+221] cl +130 [+224] (ii)m -338 | 03: tr 289 (i)m +212 [ +51] cl +212 [+170] (ii)m -256 | 17: tr 286 (i)m +233 [+145] cl +233 [+219] (ii)m -256
+      count: ["line20", "the_mean_of_the_four_at_0_5", "above zero"]
+          02: tr  60 (i)m +171 [+262] cl +123 [+217] (ii)m  +73 | 03: tr  99 (i)m  +90 [ -71] cl  +70 [ +28] (ii)m  -63 | 17: tr  20 (i)m  +91 [  +3] cl  +17 [  +3] (ii)m  +55
+      count: ["line20", "the_mean_of_the_four_at_0_8", "above zero"]
+          02: tr  32 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -131 | 03: tr  49 (i)m +148 [ -13] cl +128 [ +86] (ii)m  +74 | 17: tr  41 (i)m +175 [ +87] cl +137 [+123] (ii)m +105
+      count: ["line20", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"]
+          02: tr  32 (i)m  -70 [ +21] cl  -73 [ +21] (ii)m -124 | 03: tr  41 (i)m +125 [ -36] cl +105 [ +63] (ii)m  +61 | 17: tr  36 (i)m +156 [ +68] cl +118 [+104] (ii)m  +92
+      count: ["line60", "every_flip", "above zero"]
+          02: tr 205 (i)m  +99 [+190] cl  +99 [+193] (ii)m -253 | 03: tr 201 (i)m  +61 [-100] cl  +61 [ +19] (ii)m -240 | 17: tr 223 (i)m +109 [ +21] cl +109 [ +95] (ii)m -254
+      count: ["line60", "print_steps_at_0_9", "above zero"]
+          02: tr  57 (i)m +144 [+235] cl +144 [+238] (ii)m  +39 | 03: tr  45 (i)m  +69 [ -92] cl  +49 [  +7] (ii)m  -11 | 17: tr  46 (i)m  +49 [ -39] cl  +47 [ +33] (ii)m  -24
+      count: ["line60", "fall_into_the_low_at_0_1", "above zero"]
+          02: tr 205 (i)m +107 [+198] cl +107 [+201] (ii)m -241 | 03: tr 207 (i)m +163 [  +2] cl +163 [+121] (ii)m -190 | 17: tr 191 (i)m +150 [ +62] cl +150 [+136] (ii)m -184
+      count: ["line60", "fall_into_the_low_at_0_9", "above zero"]
+          02: tr  41 (i)m  -34 [ +57] cl  -37 [ +57] (ii)m -111 | 03: tr  45 (i)m +132 [ -29] cl +110 [ +68] (ii)m  +54 | 17: tr  25 (i)m  +84 [  -4] cl  +18 [  +4] (ii)m  +35
+      count: ["line60", "the_mean_of_the_four_at_0_7", "above zero"]
+          02: tr  45 (i)m  +47 [+138] cl  +26 [+120] (ii)m  -26 | 03: tr  34 (i)m +152 [  -9] cl +143 [+101] (ii)m  +93 | 17: tr  42 (i)m +148 [ +60] cl +110 [ +96] (ii)m  +74
+      count: ["line60", "the_mean_of_the_four_at_0_7", "its last side, kept through zero"]
+          02: tr  35 (i)m  +13 [+104] cl  -35 [ +59] (ii)m  -45 | 03: tr  31 (i)m +164 [  +3] cl +155 [+113] (ii)m +107 | 17: tr  32 (i)m +119 [ +31] cl  +53 [ +39] (ii)m  +64
+  (c)   22 changes | 02: m more 19 same 0 less 3 nw 0 ; cl more 19 same 0 less 3 | 03: m more 12 same 0 less 10 nw 0 ; cl more 15 same 0 less 7 | 17: m more 12 same 0 less 10 nw 0 ; cl more 15 same 0 less 7
+        more on all three trade days: with the mark 11 ; closed 14 ; both 11 | less on all three with the mark 2
+  (d)   45 changes | 02: m more 37 same 2 less 6 nw 0 ; cl more 37 same 2 less 6 | 03: m more 0 same 4 less 41 nw 0 ; cl more 0 same 4 less 41 | 17: m more 24 same 10 less 11 nw 0 ; cl more 24 same 10 less 11
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 3
+  (e)    4 changes | 02: m more 4 same 0 less 0 nw 0 ; cl more 4 same 0 less 0 | 03: m more 2 same 0 less 2 nw 0 ; cl more 2 same 0 less 2 | 17: m more 1 same 0 less 3 nw 0 ; cl more 2 same 0 less 2
+        more on all three trade days: with the mark 1 ; closed 1 ; both 1 | less on all three with the mark 0
+  (f)  792 changes | 02: m more 734 same 18 less 37 nw 3 ; cl more 736 same 17 less 36 | 03: m more 66 same 15 less 605 nw 106 ; cl more 83 same 15 less 588 | 17: m more 62 same 36 less 585 nw 109 ; cl more 117 same 49 less 517
+        more on all three trade days: with the mark 12 ; closed 23 ; both 12 | less on all three with the mark 27
+      layers: [["member", "dipole_with_at_the_origin", "true"]]
+          02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  11 (i)m  +89 [  +1] cl  +20 [  +6] (ii)m  +66
+      layers: [["member", "later_extreme_so_far", "the low"]]
+          02: tr  22 (i)m  -90 [  +1] cl  -93 [  +1] (ii)m -126 | 03: tr   9 (i)m +163 [  +2] cl  +44 [  +2] (ii)m +148 | 17: tr  11 (i)m  +94 [  +6] cl  +20 [  +6] (ii)m  +72
+      layers: [["member", "line60_last_call_in_four_words", "with the trade and still standing"]]
+          02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  11 (i)m  +89 [  +1] cl  +20 [  +6] (ii)m  +66
+      layers: [["member", "line60_last_call_is", "with the trade"]]
+          02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  12 (i)m  +86 [  -2] cl  +17 [  +3] (ii)m  +61
+      layers: [["member", "origin_line20_flips_with_less_against_prints_at_0_7", "above zero"]]
+          02: tr  20 (i)m  -40 [ +51] cl  -43 [ +51] (ii)m  -72 | 03: tr   7 (i)m  +47 [-114] cl  +47 [  +5] (ii)m  +36 | 17: tr  13 (i)m  +89 [  +1] cl  +15 [  +1] (ii)m  +63
+      layers: [["member", "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_9", "above zero"]]
+          02: tr  30 (i)m  -89 [  +2] cl  -92 [  +2] (ii)m -140 | 03: tr   6 (i)m  +50 [-111] cl  +50 [  +8] (ii)m  +41 | 17: tr  12 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +65
+      layers: [["member", "origin_line60", "with the trade"]]
+          02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  11 (i)m  +89 [  +1] cl  +20 [  +6] (ii)m  +66
+      layers: [["member", "origin_line60_flips_with_less_against_print_steps_at_0_4", "above zero"]]
+          02: tr  21 (i)m  -36 [ +55] cl  -39 [ +55] (ii)m  -72 | 03: tr   6 (i)m  +46 [-115] cl  +46 [  +4] (ii)m  +37 | 17: tr   5 (i)m  +27 [ -61] cl  +27 [ +13] (ii)m  +15
+      layers: [["member", "origin_line60_flips_with_less_against_print_steps_at_0_5", "above zero"]]
+          02: tr  24 (i)m  -59 [ +32] cl  -62 [ +32] (ii)m -100 | 03: tr   6 (i)m  +46 [-115] cl  +46 [  +4] (ii)m  +37 | 17: tr   5 (i)m  +27 [ -61] cl  +27 [ +13] (ii)m  +15
+      layers: [["member", "origin_line60_flips_with_less_against_print_steps_at_0_6", "above zero"]]
+          02: tr  24 (i)m  -59 [ +32] cl  -62 [ +32] (ii)m  -99 | 03: tr   6 (i)m  +46 [-115] cl  +46 [  +4] (ii)m  +37 | 17: tr   5 (i)m  +27 [ -61] cl  +27 [ +13] (ii)m  +15
+      layers: [["member", "origin_line60_flips_with_less_against_prints_at_0_8", "above zero"]]
+          02: tr  24 (i)m  -72 [ +19] cl  -72 [ +22] (ii)m -113 | 03: tr   6 (i)m  +50 [-111] cl  +50 [  +8] (ii)m  +40 | 17: tr  12 (i)m  +91 [  +3] cl  +17 [  +3] (ii)m  +67
+      layers: [["member", "origin_line60_flips_with_less_against_the_mean_of_the_four_weighted", "above zero"]]
+          02: tr  29 (i)m  -85 [  +6] cl  -88 [  +6] (ii)m -134 | 03: tr  11 (i)m +164 [  +3] cl  +48 [  +6] (ii)m +147 | 17: tr  12 (i)m  +91 [  +3] cl  +17 [  +3] (ii)m  +67
+      layers: [["member", "origin_line_60s_side", "with the trade"]]
+          02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  11 (i)m  +89 [  +1] cl  +20 [  +6] (ii)m  +66
+      layers: [["member", "origin_line_60s_turn", "no reading"]]
+          02: tr   5 (i)m  +27 [+118] cl  +27 [+121] (ii)m  +15 | 03: tr  10 (i)m  +46 [-115] cl  +46 [  +4] (ii)m  +30 | 17: tr   6 (i)m  +18 [ -70] cl  +18 [  +4] (ii)m   +6
+      layers: [["last flip at or above", "line20", "prints", 1, "with the trade"]]
+          02: tr  24 (i)m  -54 [ +37] cl  -57 [ +37] (ii)m  -94 | 03: tr  13 (i)m +165 [  +4] cl  +46 [  +4] (ii)m +139 | 17: tr  12 (i)m  +84 [  -4] cl  +15 [  +1] (ii)m  +59
+      layers: [["last flip at or above", "line20", "prints", 8, "against the trade"]]
+          02: tr  28 (i)m  -83 [  +8] cl  -86 [  +8] (ii)m -133 | 03: tr  13 (i)m +165 [  +4] cl  +46 [  +4] (ii)m +142 | 17: tr   8 (i)m  +92 [  +4] cl  +18 [  +4] (ii)m  +75
+      layers: [["last flip at or above", "line20", "prints", 9, "with the trade"]]
+          02: tr  30 (i)m  -75 [ +16] cl  -73 [ +21] (ii)m -125 | 03: tr  13 (i)m +171 [ +10] cl  +52 [ +10] (ii)m +145 | 17: tr  12 (i)m  +93 [  +5] cl  +19 [  +5] (ii)m  +68
+      layers: [["last flip at or above", "line60", "prints", 8, "with the trade"]]
+          02: tr  27 (i)m  -73 [ +18] cl  -76 [ +18] (ii)m -121 | 03: tr  11 (i)m +163 [  +2] cl  +44 [  +2] (ii)m +145 | 17: tr  12 (i)m  +93 [  +5] cl  +19 [  +5] (ii)m  +68
+      layers: [["last flip at or above", "line60", "print_steps", 9, "with the trade"]]
+          02: tr  28 (i)m  -78 [ +13] cl  -81 [ +13] (ii)m -123 | 03: tr  14 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +137 | 17: tr  12 (i)m  +94 [  +6] cl  +20 [  +6] (ii)m  +70
+      layers: [["last flip at or above", "line60", "fall_into_the_low", 1, "with the trade"]]
+          02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  12 (i)m  +86 [  -2] cl  +17 [  +3] (ii)m  +61
+      layers: [["last flip at or above", "line60", "fall_into_the_low", 8, "with the trade"]]
+          02: tr  29 (i)m  -80 [ +11] cl  -83 [ +11] (ii)m -128 | 03: tr  14 (i)m +162 [  +1] cl  +43 [  +1] (ii)m +135 | 17: tr  13 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +64
+      layers: [["last flip at or above", "line60", "fall_into_the_low", 9, "with the trade"]]
+          02: tr  28 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -122 | 03: tr  14 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +137 | 17: tr  13 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +64
+      layers: [["last flip at or above", "line60", "the_mean_of_the_four", 1, "with the trade"]]
+          02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  12 (i)m  +86 [  -2] cl  +17 [  +3] (ii)m  +61
+  (g)    1 changes | 02: m more 1 same 0 less 0 nw 0 ; cl more 1 same 0 less 0 | 03: m more 0 same 0 less 1 nw 0 ; cl more 0 same 0 less 1 | 17: m more 0 same 0 less 1 nw 0 ; cl more 0 same 0 less 1
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+========================================================================================================================================================================================================
+BASE FIVE = the five kinds with the count, held to its turning | 02: tr 3 (i)m -82 cl -16 (ii)m -90 | 03: tr 9 (i)m +165 cl +74 (ii)m +148 | 17: tr 4 (i)m +84 cl +27 (ii)m +78
+  (a)    8 changes | 02: m more 4 same 0 less 4 nw 0 ; cl more 4 same 0 less 4 | 03: m more 0 same 2 less 6 nw 0 ; cl more 1 same 3 less 4 | 17: m more 3 same 3 less 2 nw 0 ; cl more 3 same 1 less 4
+        more on all three trade days: with the mark 0 ; closed 1 ; both 0 | less on all three with the mark 1
+  (b)  203 changes | 02: m more 182 same 1 less 20 nw 0 ; cl more 166 same 1 less 36 | 03: m more 23 same 0 less 180 nw 0 ; cl more 74 same 2 less 127 | 17: m more 23 same 2 less 178 nw 0 ; cl more 38 same 1 less 164
+        more on all three trade days: with the mark 5 ; closed 17 ; both 4 | less on all three with the mark 16
+      count: ["line20", "every_flip", "above zero"]
+          02: tr 1023 (i)m +272 [+354] cl +271 [+287] (ii)m -1304 | 03: tr 1040 (i)m +253 [ +88] cl +253 [+179] (ii)m -1303 | 17: tr 1000 (i)m +486 [+402] cl +486 [+459] (ii)m -1165
+      count: ["line20", "print_steps_at_0_3", "above zero"]
+          02: tr 134 (i)m +137 [+219] cl +137 [+153] (ii)m  -63 | 03: tr  90 (i)m +133 [ -32] cl +132 [ +58] (ii)m   +0 | 17: tr  83 (i)m  +23 [ -61] cl  +86 [ +59] (ii)m -135
+      count: ["line20", "print_steps_at_0_4", "above zero"]
+          02: tr  13 (i)m  +55 [+137] cl   +7 [ +23] (ii)m  +26 | 03: tr  60 (i)m  +34 [-131] cl  +78 [  +4] (ii)m  -73 | 17: tr  60 (i)m +144 [ +60] cl +149 [+122] (ii)m  +36
+      count: ["line20", "print_steps_at_0_5", "above zero"]
+          02: tr  19 (i)m  +46 [+128] cl  +49 [ +65] (ii)m   +8 | 03: tr  60 (i)m  +34 [-131] cl  +78 [  +4] (ii)m  -73 | 17: tr  60 (i)m +144 [ +60] cl +149 [+122] (ii)m  +36
+      count: ["line20", "print_steps_at_0_6", "above zero"]
+          02: tr  19 (i)m  +58 [+140] cl  +66 [ +82] (ii)m  +20 | 03: tr  47 (i)m  +40 [-125] cl  +84 [ +10] (ii)m  -36 | 17: tr  50 (i)m +116 [ +32] cl +122 [ +95] (ii)m  +22
+      count: ["line20", "print_steps_weighted", "above zero"]
+          02: tr 140 (i)m +141 [+223] cl +154 [+170] (ii)m  -71 | 03: tr  29 (i)m  +11 [-154] cl  +80 [  +6] (ii)m  -42 | 17: tr  71 (i)m  +97 [ +13] cl +147 [+120] (ii)m  -36
+      count: ["line20", "print_steps_weighted", "its last side, kept through zero"]
+          02: tr 140 (i)m +141 [+223] cl +154 [+170] (ii)m  -71 | 03: tr  29 (i)m  +11 [-154] cl  +80 [  +6] (ii)m  -42 | 17: tr  71 (i)m  +97 [ +13] cl +147 [+120] (ii)m  -36
+      count: ["line20", "fall_into_the_low_at_0_1", "above zero"]
+          02: tr 1022 (i)m +274 [+356] cl +273 [+289] (ii)m -1301 | 03: tr 1048 (i)m +373 [+208] cl +372 [+298] (ii)m -1207 | 17: tr 918 (i)m +507 [+423] cl +507 [+480] (ii)m -968
+      count: ["line20", "the_mean_of_the_four_at_0_1", "above zero"]
+          02: tr 1022 (i)m +274 [+356] cl +273 [+289] (ii)m -1301 | 03: tr 1039 (i)m +251 [ +86] cl +251 [+177] (ii)m -1303 | 17: tr 133 (i)m  +32 [ -52] cl  +86 [ +59] (ii)m -239
+      count: ["line20", "the_mean_of_the_four_at_0_5", "above zero"]
+          02: tr  76 (i)m +165 [+247] cl +144 [+160] (ii)m  +38 | 03: tr 104 (i)m  +93 [ -72] cl  +96 [ +22] (ii)m  -76 | 17: tr  27 (i)m  +84 [  +0] cl  +36 [  +9] (ii)m  +32
+      count: ["line20", "the_mean_of_the_four_at_0_7", "above zero"]
+          02: tr  10 (i)m  +82 [+164] cl  +46 [ +62] (ii)m  +60 | 03: tr  30 (i)m  +12 [-153] cl +105 [ +31] (ii)m  -45 | 17: tr  34 (i)m  +77 [  -7] cl  +72 [ +45] (ii)m  +19
+      count: ["line60", "every_flip", "above zero"]
+          02: tr 623 (i)m +174 [+256] cl +174 [+190] (ii)m -815 | 03: tr 611 (i)m +133 [ -32] cl +133 [ +59] (ii)m -782 | 17: tr 601 (i)m +222 [+138] cl +222 [+195] (ii)m -788
+      count: ["line60", "contracts_at_0_1", "above zero"]
+          02: tr  70 (i)m  -76 [  +6] cl   +5 [ +21] (ii)m -213 | 03: tr 106 (i)m +211 [ +46] cl +126 [ +52] (ii)m  +35 | 17: tr  63 (i)m  +89 [  +5] cl  +37 [ +10] (ii)m  -32
+      count: ["line60", "print_steps_at_0_9", "above zero"]
+          02: tr  25 (i)m +116 [+198] cl +116 [+132] (ii)m  +68 | 03: tr  18 (i)m  +50 [-115] cl  +92 [ +18] (ii)m  +18 | 17: tr  19 (i)m  +30 [ -54] cl  +31 [  +4] (ii)m   -1
+      count: ["line60", "fall_into_the_low_at_0_1", "above zero"]
+          02: tr 621 (i)m +191 [+273] cl +191 [+207] (ii)m -783 | 03: tr 624 (i)m +241 [ +76] cl +241 [+167] (ii)m -732 | 17: tr 553 (i)m +276 [+192] cl +277 [+250] (ii)m -627
+      count: ["line60", "fall_into_the_low_at_0_9", "above zero"]
+          02: tr  12 (i)m  -61 [ +21] cl  +22 [ +38] (ii)m  -80 | 03: tr  28 (i)m +136 [ -29] cl +120 [ +46] (ii)m  +90 | 17: tr   8 (i)m  +71 [ -13] cl  +41 [ +14] (ii)m  +57
+      count: ["line60", "the_mean_of_the_four_at_0_7", "above zero"]
+          02: tr  17 (i)m  +21 [+103] cl   -1 [ +15] (ii)m   -5 | 03: tr  26 (i)m +155 [ -10] cl +153 [ +79] (ii)m +113 | 17: tr  22 (i)m +122 [ +38] cl  +91 [ +64] (ii)m  +77
+      count: ["line60", "the_mean_of_the_four_at_0_7", "its last side, kept through zero"]
+          02: tr   7 (i)m  -20 [ +62] cl  -43 [ -27] (ii)m  -31 | 03: tr  15 (i)m +173 [  +8] cl +166 [ +92] (ii)m +149 | 17: tr   8 (i)m  +99 [ +15] cl  +73 [ +46] (ii)m  +84
+  (c)   22 changes | 02: m more 13 same 3 less 6 nw 0 ; cl more 5 same 1 less 16 | 03: m more 9 same 3 less 10 nw 0 ; cl more 11 same 0 less 11 | 17: m more 10 same 4 less 8 nw 0 ; cl more 12 same 0 less 10
+        more on all three trade days: with the mark 7 ; closed 4 ; both 3 | less on all three with the mark 3
+  (d)   45 changes | 02: m more 31 same 10 less 4 nw 0 ; cl more 31 same 10 less 4 | 03: m more 20 same 22 less 3 nw 0 ; cl more 20 same 22 less 3 | 17: m more 1 same 6 less 38 nw 0 ; cl more 1 same 6 less 38
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+  (e)    3 changes | 02: m more 1 same 1 less 1 nw 0 ; cl more 1 same 2 less 0 | 03: m more 0 same 0 less 3 nw 0 ; cl more 1 same 0 less 2 | 17: m more 2 same 0 less 1 nw 0 ; cl more 0 same 2 less 1
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 1
+  (f)  824 changes | 02: m more 586 same 133 less 102 nw 3 ; cl more 576 same 166 less 79 | 03: m more 53 same 55 less 708 nw 8 ; cl more 47 same 61 less 708 | 17: m more 101 same 114 less 607 nw 2 ; cl more 35 same 169 less 618
+        more on all three trade days: with the mark 6 ; closed 0 ; both 0 | less on all three with the mark 58
+      layers: [["member", "later_extreme_so_far", "the low"]]
+          02: tr   2 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -83 | 03: tr   7 (i)m +174 [  +9] cl  +57 [ -17] (ii)m +161 | 17: tr   4 (i)m  +93 [  +9] cl  +27 [  +0] (ii)m  +86
+      layers: [["member", "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_7", "above zero"]]
+          02: tr   2 (i)m  -16 [ +66] cl  -16 [  +0] (ii)m  -21 | 03: tr   6 (i)m +168 [  +3] cl  +55 [ -19] (ii)m +158 | 17: tr   4 (i)m  +99 [ +15] cl  +27 [  +0] (ii)m  +92
+      layers: [["member", "origin_line60_flips_with_less_against_contracts_at_0_2", "above zero"]]
+          02: tr   3 (i)m  -76 [  +6] cl  -23 [  -7] (ii)m  -80 | 03: tr   7 (i)m +167 [  +2] cl  +56 [ -18] (ii)m +155 | 17: tr   4 (i)m  +88 [  +4] cl  +27 [  +0] (ii)m  +82
+      layers: [["member", "origin_line60_flips_with_less_against_fall_into_the_low_at_0_4", "above zero"]]
+          02: tr   3 (i)m  -73 [  +9] cl   -7 [  +9] (ii)m  -80 | 03: tr   7 (i)m +170 [  +5] cl  +59 [ -15] (ii)m +159 | 17: tr   4 (i)m  +88 [  +4] cl  +30 [  +3] (ii)m  +81
+      layers: [["member", "origin_line60_flips_with_less_against_the_mean_of_the_four_weighted", "above zero"]]
+          02: tr   3 (i)m  -73 [  +9] cl   -7 [  +9] (ii)m  -80 | 03: tr   8 (i)m +172 [  +7] cl  +63 [ -11] (ii)m +158 | 17: tr   4 (i)m  +87 [  +3] cl  +27 [  +0] (ii)m  +80
+      layers: [["member", "start_steps_from_the_trade_days_first_print", "below zero"]]
+          02: tr   2 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -83 | 03: tr   8 (i)m +166 [  +1] cl  +65 [  -9] (ii)m +150 | 17: tr   4 (i)m  +90 [  +6] cl  +27 [  +0] (ii)m  +83
+========================================================================================================================================================================================================
+BASE ALONE = the count alone, held | 02: tr 3 (i)m -80 cl -14 (ii)m -87 | 03: tr 8 (i)m +151 cl +61 (ii)m +140 | 17: tr 3 (i)m +78 cl +22 (ii)m +71
+  (b)  101 changes | 02: m more 91 same 0 less 10 nw 0 ; cl more 76 same 3 less 22 | 03: m more 8 same 1 less 92 nw 0 ; cl more 30 same 1 less 70 | 17: m more 6 same 1 less 94 nw 0 ; cl more 11 same 2 less 88
+        more on all three trade days: with the mark 3 ; closed 5 ; both 3 | less on all three with the mark 8
+      count: ["line60", "every_flip", "above zero"]
+          02: tr 844 (i)m +290 [+370] cl +290 [+304] (ii)m -996 | 03: tr 857 (i)m +251 [+100] cl +251 [+190] (ii)m -1002 | 17: tr 774 (i)m +341 [+263] cl +341 [+319] (ii)m -864
+      count: ["line60", "contracts_at_0_1", "above zero"]
+          02: tr  79 (i)m  -72 [  +8] cl  +10 [ +24] (ii)m -211 | 03: tr 128 (i)m +200 [ +49] cl +116 [ +55] (ii)m  -18 | 17: tr  71 (i)m  +97 [ +19] cl  +45 [ +23] (ii)m  -39
+      count: ["line60", "fall_into_the_low_at_0_1", "above zero"]
+          02: tr 839 (i)m +308 [+388] cl +308 [+322] (ii)m -957 | 03: tr 833 (i)m +353 [+202] cl +353 [+292] (ii)m -884 | 17: tr 755 (i)m +381 [+303] cl +382 [+360] (ii)m -777
+      count: ["line60", "fall_into_the_low_at_0_9", "above zero"]
+          02: tr   9 (i)m  -66 [ +14] cl  +18 [ +32] (ii)m  -79 | 03: tr  23 (i)m +122 [ -29] cl +107 [ +46] (ii)m  +83 | 17: tr   7 (i)m  +76 [  -2] cl  +46 [ +24] (ii)m  +63
+      count: ["line60", "the_mean_of_the_four_at_0_7", "above zero"]
+          02: tr  17 (i)m  +52 [+132] cl  +30 [ +44] (ii)m  +30 | 03: tr  24 (i)m +148 [  -3] cl +146 [ +85] (ii)m +112 | 17: tr  18 (i)m  +90 [ +12] cl  +58 [ +36] (ii)m  +53
+  (c)   22 changes | 02: m more 22 same 0 less 0 nw 0 ; cl more 14 same 0 less 8 | 03: m more 0 same 0 less 22 nw 0 ; cl more 0 same 0 less 22 | 17: m more 0 same 0 less 22 nw 0 ; cl more 0 same 0 less 22
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+  (d)   45 changes | 02: m more 39 same 6 less 0 nw 0 ; cl more 39 same 6 less 0 | 03: m more 0 same 7 less 38 nw 0 ; cl more 0 same 7 less 38 | 17: m more 0 same 44 less 1 nw 0 ; cl more 0 same 45 less 0
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+  (e)    4 changes | 02: m more 2 same 2 less 0 nw 0 ; cl more 1 same 3 less 0 | 03: m more 1 same 1 less 2 nw 0 ; cl more 1 same 1 less 2 | 17: m more 1 same 1 less 2 nw 0 ; cl more 1 same 2 less 1
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+  (f)  869 changes | 02: m more 717 same 140 less 0 nw 12 ; cl more 693 same 164 less 0 | 03: m more 0 same 69 less 791 nw 9 ; cl more 0 same 71 less 789 | 17: m more 0 same 125 less 732 nw 12 ; cl more 0 same 156 less 701
+        more on all three trade days: with the mark 0 ; closed 0 ; both 0 | less on all three with the mark 0
+EXIT=0 2026-12-27T00:05:01Z
+```
+
+#### J.8 `out-c-small.txt`: one change at a time from each base: the classes (a), (c), (d), (e), (g), (h) whole
+
+```
+stacks that are one change from a base, by base and class (a stack can be a change from more than one base):
+cls    (a)  (b)  (c)  (d)  (e)  (f)  (g)  (h)
+base                                         
+ALONE    1  101   22   45    4  869    0    0
+F15      9  203   22   45    4  812    1    8
+F16b2    9  203   22   45    4  792    1    0
+F16b3    9  203   22   45    4  792    1    0
+FIVE     9  203   22   45    3  824    0    0
+
+READ: on each trade day: trades | (i)m = reading (i) with the open mark [its change from the base] | cl = reading (i) over the closed trades [change] | (ii)m = reading (ii) with the mark
+========================================================================================================================================================================================================
+BASE F15 = F15, the flip stack | 02: tr 23 (i)m -66 cl -67 (ii)m -105 | 03: tr 12 (i)m +141 cl +23 (ii)m +125 | 17: tr 10 (i)m +97 cl +22 (ii)m +78
+  --- (a): 9 changes
+   (a) the starts                                                                                                                                                             
+        02: tr  23 (i)m  -66 [  +0] cl  -67 [  +0] (ii)m -105 | 03: tr  12 (i)m +141 [  +0] cl  +23 [  +0] (ii)m +125 | 17: tr  10 (i)m  +97 [  +0] cl  +22 [  +0] (ii)m  +78
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr  42 (i)m  -93 [ -27] cl  -93 [ -26] (ii)m -164 | 03: tr  16 (i)m +152 [ +11] cl  +35 [ +12] (ii)m +119 | 17: tr  14 (i)m  +56 [ -41] cl  -19 [ -41] (ii)m  +31
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr  37 (i)m  -79 [ -13] cl  -79 [ -12] (ii)m -137 | 03: tr  16 (i)m +153 [ +12] cl  +36 [ +13] (ii)m +122 | 17: tr   9 (i)m  +84 [ -13] cl  +10 [ -12] (ii)m  +62
+   (a) the starts                                               starts: ["higher, under the low"]                                                                             
+        02: tr  18 (i)m  -93 [ -27] cl  -93 [ -26] (ii)m -122 | 03: tr   6 (i)m +114 [ -27] cl   -2 [ -25] (ii)m +100 | 17: tr   7 (i)m  +35 [ -62] cl   -3 [ -25] (ii)m  +21
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr  20 (i)m  -79 [ -13] cl  -79 [ -12] (ii)m -111 | 03: tr   6 (i)m +125 [ -16] cl   +9 [ -14] (ii)m +111 | 17: tr   8 (i)m  +37 [ -60] cl   -1 [ -23] (ii)m  +21
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr  30 (i)m  -75 [  -9] cl  -75 [  -8] (ii)m -117 | 03: tr  14 (i)m +145 [  +4] cl  +29 [  +6] (ii)m +115 | 17: tr   8 (i)m  +88 [  -9] cl  +14 [  -8] (ii)m  +71
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"]              
+        02: tr  40 (i)m  -90 [ -24] cl  -90 [ -23] (ii)m -160 | 03: tr  15 (i)m +150 [  +9] cl  +33 [ +10] (ii)m +119 | 17: tr  10 (i)m  +80 [ -17] cl   +6 [ -16] (ii)m  +62
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr  28 (i)m  -64 [  +2] cl  -64 [  +3] (ii)m -111 | 03: tr  12 (i)m +146 [  +5] cl  +30 [  +7] (ii)m +125 | 17: tr   8 (i)m  +99 [  +2] cl  +26 [  +4] (ii)m  +83
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr  34 (i)m -100 [ -34] cl -101 [ -34] (ii)m -158 | 03: tr  15 (i)m +152 [ +11] cl  +34 [ +11] (ii)m +127 | 17: tr  11 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +74
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  12 (i)m  +47 [+113] cl  -23 [ +44] (ii)m  +25 | 03: tr   5 (i)m +106 [ -35] cl  -12 [ -35] (ii)m +100 | 17: tr   7 (i)m  +66 [ -31] cl   -9 [ -31] (ii)m  +54
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  12 (i)m  +47 [+113] cl  -23 [ +44] (ii)m  +26 | 03: tr   5 (i)m +106 [ -35] cl  -12 [ -35] (ii)m  +99 | 17: tr   8 (i)m  +65 [ -32] cl  -10 [ -32] (ii)m  +52
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  12 (i)m  +46 [+112] cl  -24 [ +43] (ii)m  +24 | 03: tr   5 (i)m +102 [ -39] cl  -16 [ -39] (ii)m  +96 | 17: tr   7 (i)m  +66 [ -31] cl   -9 [ -31] (ii)m  +54
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr   8 (i)m  +65 [+131] cl  -21 [ +46] (ii)m  +49 | 03: tr   4 (i)m +109 [ -32] cl   -9 [ -32] (ii)m +104 | 17: tr   6 (i)m  +62 [ -35] cl  -13 [ -35] (ii)m  +52
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr  47 (i)m   -6 [ +60] cl   -6 [ +61] (ii)m  -80 | 03: tr  33 (i)m  +81 [ -60] cl  +39 [ +16] (ii)m  +36 | 17: tr  52 (i)m  +12 [ -85] cl  +12 [ -10] (ii)m  -66
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr  49 (i)m   -3 [ +63] cl   -3 [ +64] (ii)m  -81 | 03: tr  63 (i)m +105 [ -36] cl +105 [ +82] (ii)m  +12 | 17: tr  54 (i)m  +68 [ -29] cl  +68 [ +46] (ii)m  -19
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr  45 (i)m  -29 [ +37] cl  -29 [ +38] (ii)m  -98 | 03: tr  56 (i)m  +65 [ -76] cl  +65 [ +42] (ii)m  -17 | 17: tr  49 (i)m  +56 [ -41] cl  +56 [ +34] (ii)m  -21
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr  49 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -75 | 03: tr  65 (i)m  +14 [-127] cl  +14 [  -9] (ii)m  -81 | 17: tr  54 (i)m  +66 [ -31] cl  +66 [ +44] (ii)m  -21
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr  33 (i)m  -80 [ -14] cl  -81 [ -14] (ii)m -133 | 03: tr  12 (i)m +151 [ +10] cl  +33 [ +10] (ii)m +135 | 17: tr  12 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +81
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr  34 (i)m  -77 [ -11] cl  -78 [ -11] (ii)m -132 | 03: tr  12 (i)m +155 [ +14] cl  +37 [ +14] (ii)m +139 | 17: tr  12 (i)m +104 [  +7] cl  +29 [  +7] (ii)m  +81
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr  36 (i)m  -86 [ -20] cl  -86 [ -19] (ii)m -142 | 03: tr  11 (i)m +145 [  +4] cl  +27 [  +4] (ii)m +129 | 17: tr  12 (i)m +106 [  +9] cl  +31 [  +9] (ii)m  +83
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr  47 (i)m   -6 [ +60] cl   -6 [ +61] (ii)m  -80 | 03: tr  34 (i)m  +85 [ -56] cl  +43 [ +20] (ii)m  +39 | 17: tr  53 (i)m   +8 [ -89] cl   +8 [ -14] (ii)m  -75
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr  49 (i)m   -3 [ +63] cl   -3 [ +64] (ii)m  -81 | 03: tr  64 (i)m +120 [ -21] cl +120 [ +97] (ii)m  +26 | 17: tr  54 (i)m  +68 [ -29] cl  +68 [ +46] (ii)m  -19
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr  45 (i)m  -29 [ +37] cl  -29 [ +38] (ii)m  -98 | 03: tr  57 (i)m  +68 [ -73] cl  +68 [ +45] (ii)m  -15 | 17: tr  49 (i)m  +56 [ -41] cl  +56 [ +34] (ii)m  -21
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr  49 (i)m   +3 [ +69] cl   +3 [ +70] (ii)m  -75 | 03: tr  65 (i)m  +14 [-127] cl  +14 [  -9] (ii)m  -81 | 17: tr  54 (i)m  +66 [ -31] cl  +66 [ +44] (ii)m  -21
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr  48 (i)m   +0 [ +66] cl   +0 [ +67] (ii)m  -77 | 03: tr  65 (i)m  +10 [-131] cl  +10 [ -13] (ii)m  -85 | 17: tr  54 (i)m  +74 [ -23] cl  +74 [ +52] (ii)m  -13
+   (c) the way out: the next big flip against the trade joined  way out: ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                             
+        02: tr  42 (i)m   +3 [ +69] cl   +2 [ +69] (ii)m  -64 | 03: tr  64 (i)m +104 [ -37] cl +104 [ +81] (ii)m  +10 | 17: tr  47 (i)m  +67 [ -30] cl  +67 [ +45] (ii)m  -10
+   (c) the way out: the print across the trade day's first prin way out: ["b3", "turning", "print across"]                                                                    
+        02: tr  42 (i)m   +6 [ +72] cl   +6 [ +73] (ii)m  -60 | 03: tr  26 (i)m  +70 [ -71] cl  -18 [ -41] (ii)m  +32 | 17: tr  27 (i)m   -1 [ -98] cl  -39 [ -61] (ii)m  -50
+   (c) the way out: the turning alone                           way out: ["turning"]                                                                                          
+        02: tr   3 (i)m  -73 [  -7] cl   -7 [ +60] (ii)m  -81 | 03: tr   7 (i)m +148 [  +7] cl  +58 [ +35] (ii)m +138 | 17: tr   4 (i)m +108 [ +11] cl  +52 [ +30] (ii)m  +96
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr  33 (i)m  -84 [ -18] cl  -87 [ -20] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr  32 (i)m  -80 [ -14] cl  -83 [ -16] (ii)m -131 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +89 [  -8] cl  +14 [  -8] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr  31 (i)m  -79 [ -13] cl  -82 [ -15] (ii)m -129 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  14 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr  32 (i)m  -84 [ -18] cl  -88 [ -21] (ii)m -136 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  14 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr  32 (i)m  -86 [ -20] cl  -88 [ -21] (ii)m -139 | 03: tr  17 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +143 | 17: tr  13 (i)m  +83 [ -14] cl   +8 [ -14] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr  31 (i)m  -83 [ -17] cl  -85 [ -18] (ii)m -135 | 03: tr  16 (i)m +169 [ +28] cl  +48 [ +25] (ii)m +146 | 17: tr  13 (i)m  +83 [ -14] cl   +8 [ -14] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr  32 (i)m  -88 [ -22] cl  -90 [ -23] (ii)m -142 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +144 | 17: tr  13 (i)m  +86 [ -11] cl  +11 [ -11] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr  31 (i)m  -86 [ -20] cl  -87 [ -20] (ii)m -141 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +144 | 17: tr  11 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +72
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr  35 (i)m -131 [ -65] cl -132 [ -65] (ii)m -191 | 03: tr  15 (i)m +155 [ +14] cl  +36 [ +13] (ii)m +133 | 17: tr  10 (i)m  +97 [  +0] cl  +22 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr  30 (i)m  -82 [ -16] cl  -86 [ -19] (ii)m -132 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr  29 (i)m  -77 [ -11] cl  -81 [ -14] (ii)m -125 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr  32 (i)m  -77 [ -11] cl  -79 [ -12] (ii)m -129 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr  32 (i)m  -77 [ -11] cl  -79 [ -12] (ii)m -129 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +67
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr  32 (i)m  -77 [ -11] cl  -79 [ -12] (ii)m -131 | 03: tr  17 (i)m +164 [ +23] cl  +43 [ +20] (ii)m +140 | 17: tr  15 (i)m  +96 [  -1] cl  +21 [  -1] (ii)m  +67
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr  29 (i)m  -66 [  +0] cl  -68 [  -1] (ii)m -116 | 03: tr  17 (i)m +163 [ +22] cl  +44 [ +21] (ii)m +139 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr  27 (i)m  -55 [ +11] cl  -57 [ +10] (ii)m -102 | 03: tr  17 (i)m +160 [ +19] cl  +41 [ +18] (ii)m +137 | 17: tr  13 (i)m  +87 [ -10] cl  +12 [ -10] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr  28 (i)m  -72 [  -6] cl  -74 [  -7] (ii)m -120 | 03: tr  14 (i)m +150 [  +9] cl  +31 [  +8] (ii)m +131 | 17: tr  13 (i)m  +78 [ -19] cl  +11 [ -11] (ii)m  +51
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr  28 (i)m  -73 [  -7] cl  -74 [  -7] (ii)m -120 | 03: tr  12 (i)m +141 [  +0] cl  +22 [  -1] (ii)m +124 | 17: tr  10 (i)m  +88 [  -9] cl  +21 [  -1] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr  31 (i)m  -85 [ -19] cl  -88 [ -21] (ii)m -136 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr  31 (i)m  -86 [ -20] cl  -90 [ -23] (ii)m -138 | 03: tr  16 (i)m +166 [ +25] cl  +45 [ +22] (ii)m +144 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr  31 (i)m  -86 [ -20] cl  -90 [ -23] (ii)m -138 | 03: tr  16 (i)m +166 [ +25] cl  +45 [ +22] (ii)m +144 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr  29 (i)m  -68 [  -2] cl  -72 [  -5] (ii)m -115 | 03: tr  17 (i)m +162 [ +21] cl  +44 [ +21] (ii)m +138 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr  38 (i)m  -90 [ -24] cl  -94 [ -27] (ii)m -154 | 03: tr  17 (i)m +162 [ +21] cl  +44 [ +21] (ii)m +138 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr  38 (i)m  -90 [ -24] cl  -94 [ -27] (ii)m -154 | 03: tr  17 (i)m +162 [ +21] cl  +44 [ +21] (ii)m +138 | 17: tr  15 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr  31 (i)m  -58 [  +8] cl  -62 [  +5] (ii)m -111 | 03: tr  19 (i)m +159 [ +18] cl  +41 [ +18] (ii)m +131 | 17: tr  12 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr  33 (i)m  -65 [  +1] cl  -66 [  +1] (ii)m -121 | 03: tr  17 (i)m +153 [ +12] cl  +35 [ +12] (ii)m +129 | 17: tr  11 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr  25 (i)m  -48 [ +18] cl  -49 [ +18] (ii)m  -90 | 03: tr  14 (i)m +131 [ -10] cl  +13 [ -10] (ii)m +112 | 17: tr  10 (i)m  +94 [  -3] cl  +19 [  -3] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr  31 (i)m  -88 [ -22] cl  -91 [ -24] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr  31 (i)m  -83 [ -17] cl  -86 [ -19] (ii)m -133 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +90 [  -7] cl  +15 [  -7] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr  30 (i)m  -81 [ -15] cl  -85 [ -18] (ii)m -130 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +90 [  -7] cl  +15 [  -7] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr  30 (i)m  -81 [ -15] cl  -85 [ -18] (ii)m -130 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +90 [  -7] cl  +15 [  -7] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr  30 (i)m  -73 [  -7] cl  -77 [ -10] (ii)m -124 | 03: tr  16 (i)m +159 [ +18] cl  +40 [ +17] (ii)m +136 | 17: tr  14 (i)m  +93 [  -4] cl  +18 [  -4] (ii)m  +65
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr  31 (i)m  -78 [ -12] cl  -79 [ -12] (ii)m -132 | 03: tr  16 (i)m +159 [ +18] cl  +40 [ +17] (ii)m +136 | 17: tr  13 (i)m  +84 [ -13] cl   +9 [ -13] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr  27 (i)m  -59 [  +7] cl  -60 [  +7] (ii)m -106 | 03: tr  16 (i)m +159 [ +18] cl  +40 [ +17] (ii)m +136 | 17: tr  13 (i)m  +83 [ -14] cl   +8 [ -14] (ii)m  +58
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr  33 (i)m  -78 [ -12] cl  -79 [ -12] (ii)m -135 | 03: tr  15 (i)m +160 [ +19] cl  +41 [ +18] (ii)m +141 | 17: tr  11 (i)m  +92 [  -5] cl  +17 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr  25 (i)m  -78 [ -12] cl  -79 [ -12] (ii)m -121 | 03: tr  14 (i)m +166 [ +25] cl  +48 [ +25] (ii)m +148 | 17: tr  11 (i)m  +92 [  -5] cl  +17 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr  31 (i)m  -88 [ -22] cl  -91 [ -24] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr  32 (i)m  -82 [ -16] cl  -85 [ -18] (ii)m -136 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr  32 (i)m  -83 [ -17] cl  -87 [ -20] (ii)m -135 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr  32 (i)m  -78 [ -12] cl  -82 [ -15] (ii)m -131 | 03: tr  16 (i)m +167 [ +26] cl  +46 [ +23] (ii)m +145 | 17: tr  15 (i)m  +91 [  -6] cl  +16 [  -6] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr  31 (i)m  -79 [ -13] cl  -83 [ -16] (ii)m -130 | 03: tr  16 (i)m +169 [ +28] cl  +48 [ +25] (ii)m +146 | 17: tr  15 (i)m  +89 [  -8] cl  +14 [  -8] (ii)m  +61
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr  30 (i)m  -72 [  -6] cl  -73 [  -6] (ii)m -124 | 03: tr  16 (i)m +166 [ +25] cl  +47 [ +24] (ii)m +142 | 17: tr  13 (i)m  +87 [ -10] cl  +12 [ -10] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr  36 (i)m  -93 [ -27] cl  -94 [ -27] (ii)m -155 | 03: tr  15 (i)m +153 [ +12] cl  +34 [ +11] (ii)m +131 | 17: tr  13 (i)m  +86 [ -11] cl  +11 [ -11] (ii)m  +60
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr  34 (i)m -104 [ -38] cl -105 [ -38] (ii)m -165 | 03: tr  15 (i)m +161 [ +20] cl  +43 [ +20] (ii)m +141 | 17: tr  12 (i)m  +88 [  -9] cl  +13 [  -9] (ii)m  +65
+   (d) the big push: none                                       layers: []                                                                                                    
+        02: tr  31 (i)m  -88 [ -22] cl  -91 [ -24] (ii)m -139 | 03: tr  17 (i)m +162 [ +21] cl  +41 [ +18] (ii)m +139 | 17: tr  16 (i)m  +95 [  -2] cl  +20 [  -2] (ii)m  +63
+  --- (e): 4 changes
+   (e) one of his other layers added                            layers: [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]]                                           
+        02: tr  23 (i)m  -66 [  +0] cl  -67 [  +0] (ii)m -105 | 03: tr  12 (i)m +141 [  +0] cl  +23 [  +0] (ii)m +125 | 17: tr  10 (i)m  +97 [  +0] cl  +22 [  +0] (ii)m  +78
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"], ["push", "line60", "the_mean_of_the_four", 9]]                     
+        02: tr  16 (i)m  -28 [ +38] cl  -28 [ +39] (ii)m  -57 | 03: tr   9 (i)m  +55 [ -86] cl   -5 [ -28] (ii)m  +44 | 17: tr  13 (i)m  +48 [ -49] cl  +10 [ -12] (ii)m  +24
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"], ["push", "line60", "the_mean_of_the_four", 9]]              
+        02: tr  21 (i)m  -73 [  -7] cl  -74 [  -7] (ii)m -106 | 03: tr   7 (i)m +132 [  -9] cl  +14 [  -9] (ii)m +123 | 17: tr   7 (i)m  +48 [ -49] cl  -27 [ -49] (ii)m  +37
+   (e) the count taken out                                      count: null; way out: ["b3"]                                                                                  
+        02: tr  11 (i)m  +54 [+120] cl  -32 [ +35] (ii)m  +33 | 03: tr  11 (i)m  +67 [ -74] cl  -35 [ -58] (ii)m  +48 | 17: tr   9 (i)m  +50 [ -47] cl  -25 [ -47] (ii)m  +34
+  --- (g): 1 changes
+   (g) the rule of the run 'prove'                              prove: true                                                                                                   
+        02: tr   4 (i)m  -10 [ +56] cl  -10 [ +57] (ii)m  -20 | 03: tr  10 (i)m  +74 [ -67] cl   +9 [ -14] (ii)m  +61 | 17: tr   8 (i)m  +12 [ -85] cl  +12 [ -10] (ii)m   -7
+  --- (h): 8 changes
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_1", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  21 (i)m  -93 [ -27] cl  -96 [ -29] (ii)m -133 | 03: tr  30 (i)m -119 [-260] cl -140 [-163] (ii)m -161 | 17: tr  21 (i)m  -64 [-161] cl  -94 [-116] (ii)m -104
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_2", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  41 (i)m  +21 [ +87] cl  -46 [ +21] (ii)m  -62 | 03: tr  41 (i)m  -95 [-236] cl -116 [-139] (ii)m -154 | 17: tr  19 (i)m  +51 [ -46] cl  -24 [ -46] (ii)m  +15
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_3", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  55 (i)m  -11 [ +55] cl  -78 [ -11] (ii)m -107 | 03: tr  62 (i)m +104 [ -37] cl +102 [ +79] (ii)m  +10 | 17: tr  20 (i)m  +44 [ -53] cl  -31 [ -53] (ii)m   +6
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_4", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  55 (i)m  -60 [  +6] cl  -61 [  +6] (ii)m -148 | 03: tr  65 (i)m  -11 [-152] cl   -8 [ -31] (ii)m -103 | 17: tr  13 (i)m  +76 [ -21] cl   +1 [ -21] (ii)m  +49
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_5", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  47 (i)m  +45 [+111] cl  +44 [+111] (ii)m  -28 | 03: tr  36 (i)m  -92 [-233] cl -113 [-136] (ii)m -144 | 17: tr  28 (i)m  +63 [ -34] cl   -3 [ -25] (ii)m  +17
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  42 (i)m  +69 [+135] cl  +55 [+122] (ii)m   +2 | 03: tr  60 (i)m  +97 [ -44] cl  +76 [ +53] (ii)m  +14 | 17: tr  16 (i)m  +75 [ -22] cl   +0 [ -22] (ii)m  +41
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_7", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  36 (i)m   -6 [ +60] cl  -52 [ +15] (ii)m  -62 | 03: tr  28 (i)m +164 [ +23] cl +154 [+131] (ii)m +123 | 17: tr  30 (i)m +113 [ +16] cl  +47 [ +25] (ii)m  +58
+   (h) the dial: the count and the big push moved together      count: ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"]; layers: [["push", "line6
+        02: tr  35 (i)m +100 [+166] cl  +94 [+161] (ii)m  +48 | 03: tr  15 (i)m +119 [ -22] cl  +26 [  +3] (ii)m  +95 | 17: tr  24 (i)m  +40 [ -57] cl   +2 [ -20] (ii)m   -3
+========================================================================================================================================================================================================
+BASE F16b3 = F16, the higher-low stack, bail 3 | 02: tr 26 (i)m -108 cl -112 (ii)m -149 | 03: tr 14 (i)m +157 cl +38 (ii)m +130 | 17: tr 11 (i)m +82 cl +8 (ii)m +64
+  --- (a): 9 changes
+   (a) the starts                                               starts: ["the flips of line60"]                                                                               
+        02: tr  31 (i)m  -88 [ +20] cl  -91 [ +21] (ii)m -139 | 03: tr  17 (i)m +162 [  +5] cl  +41 [  +3] (ii)m +139 | 17: tr  16 (i)m  +95 [ +13] cl  +20 [ +12] (ii)m  +63
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr  50 (i)m  -87 [ +21] cl  -92 [ +20] (ii)m -177 | 03: tr  27 (i)m +154 [  -3] cl  +34 [  -4] (ii)m +100 | 17: tr  21 (i)m  +81 [  -1] cl   +5 [  -3] (ii)m  +37
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr  45 (i)m  -72 [ +36] cl  -76 [ +36] (ii)m -149 | 03: tr  19 (i)m +163 [  +6] cl  +45 [  +7] (ii)m +128 | 17: tr  17 (i)m  +88 [  +6] cl  +16 [  +8] (ii)m  +54
+   (a) the starts                                                                                                                                                             
+        02: tr  26 (i)m -108 [  +0] cl -112 [  +0] (ii)m -149 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr  34 (i)m  -89 [ +19] cl  -93 [ +19] (ii)m -146 | 03: tr  18 (i)m +158 [  +1] cl  +39 [  +1] (ii)m +126 | 17: tr  12 (i)m  +85 [  +3] cl  +11 [  +3] (ii)m  +65
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr  43 (i)m  -78 [ +30] cl  -83 [ +29] (ii)m -145 | 03: tr  19 (i)m +161 [  +4] cl  +43 [  +5] (ii)m +126 | 17: tr  17 (i)m  +86 [  +4] cl  +14 [  +6] (ii)m  +55
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"]              
+        02: tr  46 (i)m  -82 [ +26] cl  -87 [ +25] (ii)m -160 | 03: tr  22 (i)m +165 [  +8] cl  +45 [  +7] (ii)m +116 | 17: tr  20 (i)m  +84 [  +2] cl   +8 [  +0] (ii)m  +42
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr  37 (i)m  -90 [ +18] cl  -92 [ +20] (ii)m -145 | 03: tr  20 (i)m +161 [  +4] cl  +40 [  +2] (ii)m +126 | 17: tr  15 (i)m  +91 [  +9] cl  +19 [ +11] (ii)m  +62
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr  45 (i)m  -80 [ +28] cl  -85 [ +27] (ii)m -155 | 03: tr  21 (i)m +164 [  +7] cl  +44 [  +6] (ii)m +121 | 17: tr  20 (i)m  +84 [  +2] cl   +8 [  +0] (ii)m  +39
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  10 (i)m  +48 [+156] cl  -55 [ +57] (ii)m  +29 | 03: tr   7 (i)m  +93 [ -64] cl  -26 [ -64] (ii)m  +77 | 17: tr  10 (i)m  +29 [ -53] cl  -45 [ -53] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr  10 (i)m  +36 [+144] cl  -67 [ +45] (ii)m  +16 | 03: tr   7 (i)m  +85 [ -72] cl  -34 [ -72] (ii)m  +69 | 17: tr   9 (i)m  +30 [ -52] cl  -44 [ -52] (ii)m  +15
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  10 (i)m  +49 [+157] cl  -54 [ +58] (ii)m  +30 | 03: tr   7 (i)m  +97 [ -60] cl  -22 [ -60] (ii)m  +81 | 17: tr  10 (i)m  +29 [ -53] cl  -45 [ -53] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  10 (i)m  +53 [+161] cl  -50 [ +62] (ii)m  +34 | 03: tr  10 (i)m  +87 [ -70] cl  -29 [ -67] (ii)m  +66 | 17: tr   9 (i)m  +36 [ -46] cl  -38 [ -46] (ii)m  +21
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr 269 (i)m  +49 [+157] cl  +49 [+161] (ii)m -380 | 03: tr 333 (i)m +201 [ +44] cl +201 [+163] (ii)m -329 | 17: tr 294 (i)m +268 [+186] cl +268 [+260] (ii)m -225
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr 114 (i)m   -3 [+105] cl   -3 [+109] (ii)m -191 | 03: tr  54 (i)m +121 [ -36] cl  +75 [ +37] (ii)m  +26 | 17: tr  86 (i)m  +67 [ -15] cl  +59 [ +51] (ii)m  -83
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr 152 (i)m   +3 [+111] cl   +5 [+117] (ii)m -243 | 03: tr 162 (i)m +195 [ +38] cl +195 [+157] (ii)m  -66 | 17: tr 170 (i)m +202 [+120] cl +202 [+194] (ii)m  -86
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr 181 (i)m  -53 [ +55] cl  -53 [ +59] (ii)m -349 | 03: tr 186 (i)m +174 [ +17] cl +174 [+136] (ii)m -138 | 17: tr 201 (i)m +158 [ +76] cl +158 [+150] (ii)m -187
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr 282 (i)m  +72 [+180] cl  +72 [+184] (ii)m -382 | 03: tr 344 (i)m +213 [ +56] cl +213 [+175] (ii)m -335 | 17: tr 315 (i)m +257 [+175] cl +257 [+249] (ii)m -270
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr 275 (i)m  +61 [+169] cl  +61 [+173] (ii)m -379 | 03: tr 342 (i)m +210 [ +53] cl +210 [+172] (ii)m -336 | 17: tr 307 (i)m +255 [+173] cl +255 [+247] (ii)m -260
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr  30 (i)m  -91 [ +17] cl  -94 [ +18] (ii)m -141 | 03: tr  15 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +133 | 17: tr  12 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +64
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr  32 (i)m  -95 [ +13] cl  -99 [ +13] (ii)m -148 | 03: tr  15 (i)m +165 [  +8] cl  +46 [  +8] (ii)m +137 | 17: tr  13 (i)m  +85 [  +3] cl  +11 [  +3] (ii)m  +60
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr  35 (i)m  -99 [  +9] cl -103 [  +9] (ii)m -155 | 03: tr  20 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +112 | 17: tr  14 (i)m  +84 [  +2] cl  +10 [  +2] (ii)m  +58
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr 269 (i)m  +49 [+157] cl  +49 [+161] (ii)m -380 | 03: tr 333 (i)m +208 [ +51] cl +208 [+170] (ii)m -322 | 17: tr 294 (i)m +243 [+161] cl +243 [+235] (ii)m -250
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr 114 (i)m   +1 [+109] cl   +1 [+113] (ii)m -187 | 03: tr  66 (i)m +153 [  -4] cl +107 [ +69] (ii)m  +36 | 17: tr  75 (i)m +110 [ +28] cl +102 [ +94] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr 153 (i)m  +13 [+121] cl  +15 [+127] (ii)m -233 | 03: tr 166 (i)m +203 [ +46] cl +203 [+165] (ii)m  -66 | 17: tr 172 (i)m +193 [+111] cl +193 [+185] (ii)m  -98
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr 182 (i)m  -44 [ +64] cl  -44 [ +68] (ii)m -341 | 03: tr 192 (i)m +169 [ +12] cl +169 [+131] (ii)m -154 | 17: tr 203 (i)m +151 [ +69] cl +151 [+143] (ii)m -197
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr 282 (i)m  +72 [+180] cl  +72 [+184] (ii)m -382 | 03: tr 344 (i)m +220 [ +63] cl +220 [+182] (ii)m -328 | 17: tr 317 (i)m +240 [+158] cl +240 [+232] (ii)m -290
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr 275 (i)m  +61 [+169] cl  +61 [+173] (ii)m -379 | 03: tr 342 (i)m +217 [ +60] cl +217 [+179] (ii)m -329 | 17: tr 307 (i)m +230 [+148] cl +230 [+222] (ii)m -285
+   (c) the way out: the next big flip against the trade joined  way out: ["b3", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                             
+        02: tr 111 (i)m   -8 [+100] cl   -6 [+106] (ii)m -179 | 03: tr 108 (i)m +215 [ +58] cl +215 [+177] (ii)m  +31 | 17: tr 114 (i)m +155 [ +73] cl +147 [+139] (ii)m  -28
+   (c) the way out: the print across the trade day's first prin way out: ["b3", "turning", "print across"]                                                                    
+        02: tr 314 (i)m  +68 [+176] cl  +68 [+180] (ii)m -413 | 03: tr 103 (i)m +128 [ -29] cl  +31 [  -7] (ii)m  -78 | 17: tr  87 (i)m  +84 [  +2] cl  +22 [ +14] (ii)m  -85
+   (c) the way out: the turning alone                           way out: ["turning"]                                                                                          
+        02: tr   3 (i)m  -90 [ +18] cl  -19 [ +93] (ii)m  -94 | 03: tr   9 (i)m +153 [  -4] cl  +68 [ +30] (ii)m +137 | 17: tr   4 (i)m  +86 [  +4] cl  +26 [ +18] (ii)m  +78
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 9]]                                                       
+        02: tr  18 (i)m  -93 [ +15] cl  -93 [ +19] (ii)m -122 | 03: tr   6 (i)m +114 [ -43] cl   -2 [ -40] (ii)m +100 | 17: tr   7 (i)m  +35 [ -47] cl   -3 [ -11] (ii)m  +21
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr  25 (i)m -103 [  +5] cl -107 [  +5] (ii)m -142 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr  25 (i)m -103 [  +5] cl -107 [  +5] (ii)m -144 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr  26 (i)m -110 [  -2] cl -114 [  -2] (ii)m -152 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr  26 (i)m  -89 [ +19] cl  -89 [ +23] (ii)m -137 | 03: tr  14 (i)m +152 [  -5] cl  +33 [  -5] (ii)m +126 | 17: tr   9 (i)m  +87 [  +5] cl  +13 [  +5] (ii)m  +69
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr  24 (i)m  -76 [ +32] cl  -76 [ +36] (ii)m -123 | 03: tr  14 (i)m +154 [  -3] cl  +35 [  -3] (ii)m +128 | 17: tr   7 (i)m  +89 [  +7] cl  +15 [  +7] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr  23 (i)m  -79 [ +29] cl  -79 [ +33] (ii)m -122 | 03: tr  12 (i)m +124 [ -33] cl   +5 [ -33] (ii)m +100 | 17: tr   7 (i)m  +89 [  +7] cl  +15 [  +7] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr  21 (i)m  -94 [ +14] cl  -94 [ +18] (ii)m -135 | 03: tr  10 (i)m +116 [ -41] cl   -3 [ -41] (ii)m  +95 | 17: tr   6 (i)m  +84 [  +2] cl  +10 [  +2] (ii)m  +69
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr  20 (i)m -104 [  +4] cl -104 [  +8] (ii)m -140 | 03: tr  10 (i)m +116 [ -41] cl   -3 [ -41] (ii)m  +95 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr  25 (i)m -130 [ -22] cl -130 [ -18] (ii)m -170 | 03: tr   7 (i)m +114 [ -43] cl   -5 [ -43] (ii)m  +98 | 17: tr   8 (i)m  +26 [ -56] cl  -12 [ -20] (ii)m  +10
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr  26 (i)m -108 [  +0] cl -110 [  +2] (ii)m -150 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr  26 (i)m -104 [  +4] cl -106 [  +6] (ii)m -149 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr  27 (i)m  -95 [ +13] cl  -95 [ +17] (ii)m -143 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr  27 (i)m  -95 [ +13] cl  -95 [ +17] (ii)m -143 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr  25 (i)m  -96 [ +12] cl  -96 [ +16] (ii)m -141 | 03: tr  13 (i)m +134 [ -23] cl  +15 [ -23] (ii)m +108 | 17: tr   7 (i)m  +93 [ +11] cl  +19 [ +11] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr  26 (i)m  -86 [ +22] cl  -89 [ +23] (ii)m -135 | 03: tr  12 (i)m +132 [ -25] cl  +13 [ -25] (ii)m +108 | 17: tr   7 (i)m  +93 [ +11] cl  +19 [ +11] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr  22 (i)m  -66 [ +42] cl  -69 [ +43] (ii)m -106 | 03: tr  12 (i)m +132 [ -25] cl  +13 [ -25] (ii)m +108 | 17: tr   6 (i)m  +90 [  +8] cl  +16 [  +8] (ii)m  +76
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr  22 (i)m -113 [  -5] cl -113 [  -1] (ii)m -151 | 03: tr  11 (i)m +132 [ -25] cl  +13 [ -25] (ii)m +108 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr  24 (i)m -123 [ -15] cl -123 [ -11] (ii)m -163 | 03: tr   6 (i)m +117 [ -40] cl   -2 [ -40] (ii)m +103 | 17: tr   5 (i)m  +56 [ -26] cl  -11 [ -19] (ii)m  +45
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr  26 (i)m -104 [  +4] cl -108 [  +4] (ii)m -146 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr  28 (i)m  -97 [ +11] cl  -99 [ +13] (ii)m -145 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr  28 (i)m  -97 [ +11] cl  -99 [ +13] (ii)m -145 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +77 [  -5] cl   +3 [  -5] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr  27 (i)m  -92 [ +16] cl  -94 [ +18] (ii)m -141 | 03: tr  14 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +123 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr  29 (i)m -116 [  -8] cl -116 [  -4] (ii)m -168 | 03: tr  14 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +123 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr  29 (i)m -116 [  -8] cl -116 [  -4] (ii)m -168 | 03: tr  14 (i)m +150 [  -7] cl  +34 [  -4] (ii)m +123 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr  23 (i)m  -80 [ +28] cl  -80 [ +32] (ii)m -117 | 03: tr  10 (i)m +112 [ -45] cl   -4 [ -42] (ii)m  +91 | 17: tr   6 (i)m +105 [ +23] cl  +31 [ +23] (ii)m  +90
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr  20 (i)m  -49 [ +59] cl  -52 [ +60] (ii)m  -83 | 03: tr   9 (i)m +118 [ -39] cl   +2 [ -36] (ii)m  +98 | 17: tr  10 (i)m  +43 [ -39] cl   +7 [  -1] (ii)m  +22
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr  15 (i)m  -48 [ +60] cl  -51 [ +61] (ii)m  -73 | 03: tr   7 (i)m +125 [ -32] cl   +9 [ -29] (ii)m +108 | 17: tr   7 (i)m  +31 [ -51] cl   -1 [  -9] (ii)m  +16
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr  26 (i)m -108 [  +0] cl -112 [  +0] (ii)m -149 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr  23 (i)m  -86 [ +22] cl  -90 [ +22] (ii)m -132 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr  23 (i)m  -96 [ +12] cl  -96 [ +16] (ii)m -142 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr  23 (i)m  -96 [ +12] cl  -96 [ +16] (ii)m -142 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr  23 (i)m  -80 [ +28] cl  -80 [ +32] (ii)m -126 | 03: tr  11 (i)m +125 [ -32] cl   +6 [ -32] (ii)m +103 | 17: tr   7 (i)m +101 [ +19] cl  +27 [ +19] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr  28 (i)m -101 [  +7] cl -104 [  +8] (ii)m -154 | 03: tr  11 (i)m +125 [ -32] cl   +6 [ -32] (ii)m +103 | 17: tr   6 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr  23 (i)m  -92 [ +16] cl  -95 [ +17] (ii)m -130 | 03: tr  11 (i)m +125 [ -32] cl   +6 [ -32] (ii)m +103 | 17: tr   6 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr  24 (i)m  -95 [ +13] cl  -98 [ +14] (ii)m -135 | 03: tr  10 (i)m +133 [ -24] cl  +14 [ -24] (ii)m +112 | 17: tr   4 (i)m  +92 [ +10] cl  +18 [ +10] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr  18 (i)m  -88 [ +20] cl  -91 [ +21] (ii)m -120 | 03: tr  10 (i)m +130 [ -27] cl  +14 [ -24] (ii)m +109 | 17: tr   8 (i)m  +26 [ -56] cl  -12 [ -20] (ii)m  +11
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr  26 (i)m -108 [  +0] cl -112 [  +0] (ii)m -149 | 03: tr  14 (i)m +157 [  +0] cl  +38 [  +0] (ii)m +130 | 17: tr  11 (i)m  +82 [  +0] cl   +8 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr  26 (i)m -106 [  +2] cl -110 [  +2] (ii)m -149 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +83 [  +1] cl   +9 [  +1] (ii)m  +66
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr  25 (i)m  -90 [ +18] cl  -90 [ +22] (ii)m -134 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr  10 (i)m  +81 [  -1] cl   +7 [  -1] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr  23 (i)m  -76 [ +32] cl  -76 [ +36] (ii)m -124 | 03: tr  14 (i)m +156 [  -1] cl  +37 [  -1] (ii)m +129 | 17: tr   8 (i)m  +90 [  +8] cl  +16 [  +8] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr  27 (i)m  -93 [ +15] cl  -93 [ +19] (ii)m -146 | 03: tr  13 (i)m +135 [ -22] cl  +16 [ -22] (ii)m +109 | 17: tr   7 (i)m  +94 [ +12] cl  +20 [ +12] (ii)m  +81
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr  27 (i)m -103 [  +5] cl -106 [  +6] (ii)m -155 | 03: tr  12 (i)m +133 [ -24] cl  +14 [ -24] (ii)m +109 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr  25 (i)m -107 [  +1] cl -110 [  +2] (ii)m -148 | 03: tr  11 (i)m +122 [ -35] cl   +3 [ -35] (ii)m +100 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr  23 (i)m -111 [  -3] cl -114 [  -2] (ii)m -148 | 03: tr  10 (i)m +122 [ -35] cl   +6 [ -32] (ii)m +102 | 17: tr   5 (i)m  +88 [  +6] cl  +14 [  +6] (ii)m  +75
+  --- (e): 4 changes
+   (e) one of his other layers added                            layers: [["dipole"]]                                                                                          
+        02: tr  22 (i)m  -80 [ +28] cl  -84 [ +28] (ii)m -115 | 03: tr  12 (i)m +161 [  +4] cl  +42 [  +4] (ii)m +140 | 17: tr  10 (i)m  +82 [  +0] cl  +13 [  +5] (ii)m  +65
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"]]                                                                    
+        02: tr  25 (i)m -115 [  -7] cl -119 [  -7] (ii)m -153 | 03: tr  15 (i)m +145 [ -12] cl  +26 [ -12] (ii)m +115 | 17: tr  10 (i)m  +77 [  -5] cl  +10 [  +2] (ii)m  +60
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"]]                                                             
+        02: tr  22 (i)m  -69 [ +39] cl  -69 [ +43] (ii)m -113 | 03: tr  12 (i)m +166 [  +9] cl  +47 [  +9] (ii)m +146 | 17: tr   8 (i)m  +80 [  -2] cl   +6 [  -2] (ii)m  +66
+   (e) the count taken out                                      count: null; way out: ["b3"]                                                                                  
+        02: tr   1 (i)m +113 [+221] cl   +0 [+112] (ii)m +108 | 03: tr   6 (i)m  +54 [-103] cl  -36 [ -74] (ii)m  +43 | 17: tr  17 (i)m  -57 [-139] cl -119 [-127] (ii)m  -87
+  --- (g): 1 changes
+   (g) the rule of the run 'prove'                              prove: true                                                                                                   
+        02: tr   4 (i)m  -41 [ +67] cl  -41 [ +71] (ii)m  -46 | 03: tr  14 (i)m  +99 [ -58] cl  +24 [ -14] (ii)m  +72 | 17: tr  10 (i)m  +34 [ -48] cl  -17 [ -25] (ii)m  +17
+========================================================================================================================================================================================================
+BASE F16b2 = F16, the higher-low stack, bail 2 | 02: tr 30 (i)m -91 cl -94 (ii)m -141 | 03: tr 15 (i)m +161 cl +42 (ii)m +133 | 17: tr 12 (i)m +88 cl +14 (ii)m +64
+  --- (a): 9 changes
+   (a) the starts                                               starts: ["the flips of line60"]                                                                               
+        02: tr  46 (i)m  -86 [  +5] cl  -88 [  +6] (ii)m -159 | 03: tr  22 (i)m +168 [  +7] cl  +47 [  +5] (ii)m +137 | 17: tr  24 (i)m  +93 [  +5] cl  +18 [  +4] (ii)m  +49
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr 112 (i)m  -92 [  -1] cl  -96 [  -2] (ii)m -305 | 03: tr  47 (i)m +155 [  -6] cl  +33 [  -9] (ii)m  +44 | 17: tr  44 (i)m  +80 [  -8] cl   +4 [ -10] (ii)m  -12
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr  84 (i)m  -64 [ +27] cl  -68 [ +26] (ii)m -204 | 03: tr  31 (i)m +172 [ +11] cl  +50 [  +8] (ii)m +109 | 17: tr  28 (i)m  +95 [  +7] cl  +19 [  +5] (ii)m  +39
+   (a) the starts                                                                                                                                                             
+        02: tr  30 (i)m  -91 [  +0] cl  -94 [  +0] (ii)m -141 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr  44 (i)m  -64 [ +27] cl  -66 [ +28] (ii)m -142 | 03: tr  30 (i)m +133 [ -28] cl  +17 [ -25] (ii)m  +76 | 17: tr  18 (i)m  +80 [  -8] cl  +11 [  -3] (ii)m  +45
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr  79 (i)m  -62 [ +29] cl  -66 [ +28] (ii)m -192 | 03: tr  31 (i)m +170 [  +9] cl  +48 [  +6] (ii)m +107 | 17: tr  28 (i)m  +93 [  +5] cl  +17 [  +3] (ii)m  +40
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back"]              
+        02: tr  99 (i)m  -85 [  +6] cl  -89 [  +5] (ii)m -266 | 03: tr  39 (i)m +166 [  +5] cl  +44 [  +2] (ii)m  +68 | 17: tr  40 (i)m  +83 [  -5] cl   +7 [  -7] (ii)m   +1
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr  58 (i)m  -80 [ +11] cl  -84 [ +10] (ii)m -166 | 03: tr  33 (i)m +159 [  -2] cl  +39 [  -3] (ii)m +101 | 17: tr  26 (i)m  +87 [  -1] cl  +13 [  -1] (ii)m  +40
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr  97 (i)m  -83 [  +8] cl  -87 [  +7] (ii)m -258 | 03: tr  37 (i)m +164 [  +3] cl  +42 [  +0] (ii)m  +76 | 17: tr  39 (i)m  +83 [  -5] cl   +7 [  -7] (ii)m   +0
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  10 (i)m  +48 [+139] cl  -55 [ +39] (ii)m  +29 | 03: tr   7 (i)m  +93 [ -68] cl  -26 [ -68] (ii)m  +77 | 17: tr  10 (i)m  +29 [ -59] cl  -45 [ -59] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr  10 (i)m  +36 [+127] cl  -67 [ +27] (ii)m  +16 | 03: tr   7 (i)m  +85 [ -76] cl  -34 [ -76] (ii)m  +69 | 17: tr   9 (i)m  +30 [ -58] cl  -44 [ -58] (ii)m  +15
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  10 (i)m  +49 [+140] cl  -54 [ +40] (ii)m  +30 | 03: tr   7 (i)m  +97 [ -64] cl  -22 [ -64] (ii)m  +81 | 17: tr  10 (i)m  +29 [ -59] cl  -45 [ -59] (ii)m  +14
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  10 (i)m  +53 [+144] cl  -50 [ +44] (ii)m  +34 | 03: tr  10 (i)m  +87 [ -74] cl  -29 [ -71] (ii)m  +66 | 17: tr   9 (i)m  +36 [ -52] cl  -38 [ -52] (ii)m  +21
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr 269 (i)m  +49 [+140] cl  +49 [+143] (ii)m -380 | 03: tr 333 (i)m +201 [ +40] cl +201 [+159] (ii)m -329 | 17: tr 294 (i)m +268 [+180] cl +268 [+254] (ii)m -225
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr 114 (i)m   -3 [ +88] cl   -3 [ +91] (ii)m -191 | 03: tr  54 (i)m +121 [ -40] cl  +75 [ +33] (ii)m  +26 | 17: tr  86 (i)m  +67 [ -21] cl  +59 [ +45] (ii)m  -83
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr 152 (i)m   +3 [ +94] cl   +5 [ +99] (ii)m -243 | 03: tr 162 (i)m +195 [ +34] cl +195 [+153] (ii)m  -66 | 17: tr 170 (i)m +202 [+114] cl +202 [+188] (ii)m  -86
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr 181 (i)m  -53 [ +38] cl  -53 [ +41] (ii)m -349 | 03: tr 186 (i)m +174 [ +13] cl +174 [+132] (ii)m -138 | 17: tr 201 (i)m +158 [ +70] cl +158 [+144] (ii)m -187
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr 282 (i)m  +72 [+163] cl  +72 [+166] (ii)m -382 | 03: tr 344 (i)m +213 [ +52] cl +213 [+171] (ii)m -335 | 17: tr 315 (i)m +257 [+169] cl +257 [+243] (ii)m -270
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr 275 (i)m  +61 [+152] cl  +61 [+155] (ii)m -379 | 03: tr 342 (i)m +210 [ +49] cl +210 [+168] (ii)m -336 | 17: tr 307 (i)m +255 [+167] cl +255 [+241] (ii)m -260
+   (c) the way out: the first of one of the ten and the turning way out: ["b3", "turning"]                                                                                    
+        02: tr  26 (i)m -108 [ -17] cl -112 [ -18] (ii)m -149 | 03: tr  14 (i)m +157 [  -4] cl  +38 [  -4] (ii)m +130 | 17: tr  11 (i)m  +82 [  -6] cl   +8 [  -6] (ii)m  +64
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr  32 (i)m  -95 [  -4] cl  -99 [  -5] (ii)m -148 | 03: tr  15 (i)m +165 [  +4] cl  +46 [  +4] (ii)m +137 | 17: tr  13 (i)m  +85 [  -3] cl  +11 [  -3] (ii)m  +60
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr  35 (i)m  -99 [  -8] cl -103 [  -9] (ii)m -155 | 03: tr  20 (i)m +150 [ -11] cl  +34 [  -8] (ii)m +112 | 17: tr  14 (i)m  +84 [  -4] cl  +10 [  -4] (ii)m  +58
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr 269 (i)m  +49 [+140] cl  +49 [+143] (ii)m -380 | 03: tr 333 (i)m +208 [ +47] cl +208 [+166] (ii)m -322 | 17: tr 294 (i)m +243 [+155] cl +243 [+229] (ii)m -250
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr 114 (i)m   +1 [ +92] cl   +1 [ +95] (ii)m -187 | 03: tr  66 (i)m +153 [  -8] cl +107 [ +65] (ii)m  +36 | 17: tr  75 (i)m +110 [ +22] cl +102 [ +88] (ii)m  -13
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr 153 (i)m  +13 [+104] cl  +15 [+109] (ii)m -233 | 03: tr 166 (i)m +203 [ +42] cl +203 [+161] (ii)m  -66 | 17: tr 172 (i)m +193 [+105] cl +193 [+179] (ii)m  -98
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr 182 (i)m  -44 [ +47] cl  -44 [ +50] (ii)m -341 | 03: tr 192 (i)m +169 [  +8] cl +169 [+127] (ii)m -154 | 17: tr 203 (i)m +151 [ +63] cl +151 [+137] (ii)m -197
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr 282 (i)m  +72 [+163] cl  +72 [+166] (ii)m -382 | 03: tr 344 (i)m +220 [ +59] cl +220 [+178] (ii)m -328 | 17: tr 317 (i)m +240 [+152] cl +240 [+226] (ii)m -290
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr 275 (i)m  +61 [+152] cl  +61 [+155] (ii)m -379 | 03: tr 342 (i)m +217 [ +56] cl +217 [+175] (ii)m -329 | 17: tr 307 (i)m +230 [+142] cl +230 [+216] (ii)m -285
+   (c) the way out: the next big flip against the trade joined  way out: ["b2", "turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                             
+        02: tr 128 (i)m   +2 [ +93] cl   +4 [ +98] (ii)m -200 | 03: tr 129 (i)m +201 [ +40] cl +200 [+158] (ii)m  -16 | 17: tr 131 (i)m +163 [ +75] cl +155 [+141] (ii)m  -52
+   (c) the way out: the print across the trade day's first prin way out: ["b2", "turning", "print across"]                                                                    
+        02: tr 314 (i)m  +77 [+168] cl  +77 [+171] (ii)m -404 | 03: tr 103 (i)m +132 [ -29] cl  +35 [  -7] (ii)m  -74 | 17: tr  87 (i)m  +84 [  -4] cl  +22 [  +8] (ii)m  -85
+   (c) the way out: the turning alone                           way out: ["turning"]                                                                                          
+        02: tr   3 (i)m  -90 [  +1] cl  -19 [ +75] (ii)m  -94 | 03: tr   9 (i)m +153 [  -8] cl  +68 [ +26] (ii)m +137 | 17: tr   4 (i)m  +86 [  -2] cl  +26 [ +12] (ii)m  +78
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 9]]                                                       
+        02: tr  20 (i)m  -84 [  +7] cl  -84 [ +10] (ii)m -116 | 03: tr   6 (i)m +117 [ -44] cl   +1 [ -41] (ii)m +103 | 17: tr   8 (i)m  +41 [ -47] cl   +3 [ -11] (ii)m  +25
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr  29 (i)m  -89 [  +2] cl  -92 [  +2] (ii)m -137 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr  29 (i)m  -89 [  +2] cl  -92 [  +2] (ii)m -139 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr  30 (i)m  -94 [  -3] cl  -97 [  -3] (ii)m -145 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +82 [  -6] cl   +8 [  -6] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr  30 (i)m  -70 [ +21] cl  -73 [ +21] (ii)m -124 | 03: tr  14 (i)m +151 [ -10] cl  +32 [ -10] (ii)m +125 | 17: tr  11 (i)m  +85 [  -3] cl  +11 [  -3] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr  29 (i)m  -65 [ +26] cl  -68 [ +26] (ii)m -120 | 03: tr  14 (i)m +153 [  -8] cl  +34 [  -8] (ii)m +127 | 17: tr   8 (i)m  +92 [  +4] cl  +18 [  +4] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr  27 (i)m  -65 [ +26] cl  -68 [ +26] (ii)m -114 | 03: tr  12 (i)m +123 [ -38] cl   +4 [ -38] (ii)m  +99 | 17: tr   8 (i)m  +92 [  +4] cl  +18 [  +4] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr  24 (i)m  -72 [ +19] cl  -75 [ +19] (ii)m -117 | 03: tr  10 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +103 | 17: tr   7 (i)m  +87 [  -1] cl  +13 [  -1] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr  23 (i)m  -84 [  +7] cl  -87 [  +7] (ii)m -125 | 03: tr  10 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +103 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr  30 (i)m -114 [ -23] cl -117 [ -23] (ii)m -163 | 03: tr   7 (i)m +118 [ -43] cl   -1 [ -43] (ii)m +102 | 17: tr  10 (i)m  +28 [ -60] cl  -10 [ -24] (ii)m   +8
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr  30 (i)m  -88 [  +3] cl  -91 [  +3] (ii)m -140 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr  31 (i)m  -86 [  +5] cl  -89 [  +5] (ii)m -143 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr   9 (i)m  +98 [ +10] cl  +24 [ +10] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr  32 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -136 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr   9 (i)m  +98 [ +10] cl  +24 [ +10] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr  32 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -136 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr   9 (i)m  +98 [ +10] cl  +24 [ +10] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr  30 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -131 | 03: tr  13 (i)m +133 [ -28] cl  +14 [ -28] (ii)m +107 | 17: tr   9 (i)m  +97 [  +9] cl  +23 [  +9] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr  29 (i)m  -64 [ +27] cl  -67 [ +27] (ii)m -118 | 03: tr  12 (i)m +131 [ -30] cl  +12 [ -30] (ii)m +107 | 17: tr   9 (i)m  +97 [  +9] cl  +23 [  +9] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr  24 (i)m  -48 [ +43] cl  -51 [ +43] (ii)m  -91 | 03: tr  12 (i)m +131 [ -30] cl  +12 [ -30] (ii)m +107 | 17: tr   8 (i)m  +80 [  -8] cl   +6 [  -8] (ii)m  +62
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr  24 (i)m  -99 [  -8] cl  -99 [  -5] (ii)m -140 | 03: tr  11 (i)m +138 [ -23] cl  +19 [ -23] (ii)m +114 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr  26 (i)m -106 [ -15] cl -106 [ -12] (ii)m -149 | 03: tr   6 (i)m +120 [ -41] cl   +1 [ -41] (ii)m +106 | 17: tr   6 (i)m  +50 [ -38] cl  -17 [ -31] (ii)m  +37
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr  30 (i)m  -87 [  +4] cl  -90 [  +4] (ii)m -138 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr  31 (i)m  -76 [ +15] cl  -79 [ +15] (ii)m -133 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr  31 (i)m  -76 [ +15] cl  -79 [ +15] (ii)m -133 | 03: tr  15 (i)m +160 [  -1] cl  +41 [  -1] (ii)m +132 | 17: tr  12 (i)m  +83 [  -5] cl   +9 [  -5] (ii)m  +59
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr  29 (i)m  -69 [ +22] cl  -72 [ +22] (ii)m -123 | 03: tr  14 (i)m +149 [ -12] cl  +33 [  -9] (ii)m +122 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr  31 (i)m  -83 [  +8] cl  -86 [  +8] (ii)m -139 | 03: tr  14 (i)m +149 [ -12] cl  +33 [  -9] (ii)m +122 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr  31 (i)m  -83 [  +8] cl  -86 [  +8] (ii)m -139 | 03: tr  14 (i)m +149 [ -12] cl  +33 [  -9] (ii)m +122 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr  24 (i)m  -48 [ +43] cl  -51 [ +43] (ii)m  -88 | 03: tr  10 (i)m +111 [ -50] cl   -5 [ -47] (ii)m  +90 | 17: tr   7 (i)m +106 [ +18] cl  +32 [ +18] (ii)m  +89
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr  21 (i)m  -29 [ +62] cl  -32 [ +62] (ii)m  -65 | 03: tr   9 (i)m +118 [ -43] cl   +2 [ -40] (ii)m  +98 | 17: tr  13 (i)m  +44 [ -44] cl   +6 [  -8] (ii)m  +19
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr  15 (i)m  -30 [ +61] cl  -33 [ +61] (ii)m  -55 | 03: tr   7 (i)m +123 [ -38] cl   +7 [ -35] (ii)m +106 | 17: tr   7 (i)m  +38 [ -50] cl   +6 [  -8] (ii)m  +23
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr  30 (i)m  -91 [  +0] cl  -94 [  +0] (ii)m -141 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr  27 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +95 [  +7] cl  +21 [  +7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr  27 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr  27 (i)m  -75 [ +16] cl  -78 [ +16] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr  26 (i)m  -57 [ +34] cl  -60 [ +34] (ii)m -107 | 03: tr  11 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +102 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr  31 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -135 | 03: tr  11 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +102 | 17: tr   7 (i)m  +96 [  +8] cl  +22 [  +8] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr  26 (i)m  -77 [ +14] cl  -80 [ +14] (ii)m -120 | 03: tr  11 (i)m +124 [ -37] cl   +5 [ -37] (ii)m +102 | 17: tr   7 (i)m  +96 [  +8] cl  +22 [  +8] (ii)m  +79
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr  27 (i)m  -80 [ +11] cl  -83 [ +11] (ii)m -125 | 03: tr  10 (i)m +129 [ -32] cl  +10 [ -32] (ii)m +108 | 17: tr   5 (i)m  +93 [  +5] cl  +19 [  +5] (ii)m  +80
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr  20 (i)m  -82 [  +9] cl  -85 [  +9] (ii)m -116 | 03: tr  10 (i)m +126 [ -35] cl  +10 [ -32] (ii)m +105 | 17: tr  10 (i)m  +29 [ -59] cl   -9 [ -23] (ii)m  +11
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr  30 (i)m  -91 [  +0] cl  -94 [  +0] (ii)m -141 | 03: tr  15 (i)m +161 [  +0] cl  +42 [  +0] (ii)m +133 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr  30 (i)m  -88 [  +3] cl  -91 [  +3] (ii)m -140 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +65
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr  29 (i)m  -74 [ +17] cl  -77 [ +17] (ii)m -127 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  12 (i)m  +88 [  +0] cl  +14 [  +0] (ii)m  +63
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr  26 (i)m  -50 [ +41] cl  -53 [ +41] (ii)m -103 | 03: tr  14 (i)m +155 [  -6] cl  +36 [  -6] (ii)m +128 | 17: tr  10 (i)m  +95 [  +7] cl  +21 [  +7] (ii)m  +72
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr  29 (i)m  -58 [ +33] cl  -61 [ +33] (ii)m -114 | 03: tr  13 (i)m +134 [ -27] cl  +15 [ -27] (ii)m +108 | 17: tr   8 (i)m +103 [ +15] cl  +29 [ +15] (ii)m  +84
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr  30 (i)m  -84 [  +7] cl  -87 [  +7] (ii)m -141 | 03: tr  12 (i)m +132 [ -29] cl  +13 [ -29] (ii)m +108 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr  28 (i)m  -92 [  -1] cl  -95 [  -1] (ii)m -138 | 03: tr  11 (i)m +121 [ -40] cl   +2 [ -40] (ii)m  +99 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr  27 (i)m -102 [ -11] cl -105 [ -11] (ii)m -146 | 03: tr  10 (i)m +120 [ -41] cl   +4 [ -38] (ii)m +100 | 17: tr   6 (i)m  +90 [  +2] cl  +16 [  +2] (ii)m  +75
+  --- (e): 4 changes
+   (e) one of his other layers added                            layers: [["dipole"]]                                                                                          
+        02: tr  24 (i)m  -66 [ +25] cl  -69 [ +25] (ii)m -106 | 03: tr  12 (i)m +164 [  +3] cl  +45 [  +3] (ii)m +143 | 17: tr  11 (i)m  +89 [  +1] cl  +20 [  +6] (ii)m  +66
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"]]                                                                    
+        02: tr  26 (i)m  -80 [ +11] cl  -83 [ +11] (ii)m -120 | 03: tr  17 (i)m +145 [ -16] cl  +26 [ -16] (ii)m +112 | 17: tr  11 (i)m  +82 [  -6] cl  +15 [  +1] (ii)m  +59
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"]]                                                             
+        02: tr  24 (i)m  -49 [ +42] cl  -52 [ +42] (ii)m  -97 | 03: tr  13 (i)m +163 [  +2] cl  +44 [  +2] (ii)m +142 | 17: tr  10 (i)m  +76 [ -12] cl   +2 [ -12] (ii)m  +58
+   (e) the count taken out                                      count: null; way out: ["b2"]                                                                                  
+        02: tr   1 (i)m +113 [+204] cl   +0 [ +94] (ii)m +108 | 03: tr   8 (i)m  +66 [ -95] cl  -34 [ -76] (ii)m  +50 | 17: tr  17 (i)m  -28 [-116] cl  -90 [-104] (ii)m  -60
+  --- (g): 1 changes
+   (g) the rule of the run 'prove'                              prove: true                                                                                                   
+        02: tr   5 (i)m  -36 [ +55] cl  -36 [ +58] (ii)m  -42 | 03: tr  15 (i)m +108 [ -53] cl  +33 [  -9] (ii)m  +80 | 17: tr  10 (i)m  +38 [ -50] cl  -13 [ -27] (ii)m  +21
+========================================================================================================================================================================================================
+BASE FIVE = the five kinds with the count, held to its turning | 02: tr 3 (i)m -82 cl -16 (ii)m -90 | 03: tr 9 (i)m +165 cl +74 (ii)m +148 | 17: tr 4 (i)m +84 cl +27 (ii)m +78
+  --- (a): 9 changes
+   (a) the starts                                                                                                                                                             
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (a) the starts                                               starts: ["at the low"]                                                                                        
+        02: tr   3 (i)m  -87 [  -5] cl  -17 [  -1] (ii)m  -93 | 03: tr   9 (i)m +154 [ -11] cl  +68 [  -6] (ii)m +139 | 17: tr   4 (i)m  +81 [  -3] cl  +24 [  -3] (ii)m  +74
+   (a) the starts                                               starts: ["above"]                                                                                             
+        02: tr   3 (i)m  -86 [  -4] cl  -17 [  -1] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +85 [  +1] cl  +27 [  +0] (ii)m  +75
+   (a) the starts                                               starts: ["higher, under the low"]                                                                             
+        02: tr   3 (i)m  -90 [  -8] cl  -19 [  -3] (ii)m  -94 | 03: tr   9 (i)m +153 [ -12] cl  +68 [  -6] (ii)m +137 | 17: tr   4 (i)m  +86 [  +2] cl  +26 [  -1] (ii)m  +78
+   (a) the starts                                               starts: ["higher, under the higher low"]                                                                      
+        02: tr   3 (i)m  -90 [  -8] cl  -19 [  -3] (ii)m  -94 | 03: tr   9 (i)m +153 [ -12] cl  +68 [  -6] (ii)m +137 | 17: tr   4 (i)m  +86 [  +2] cl  +26 [  -1] (ii)m  +78
+   (a) the starts                                               starts: ["back"]                                                                                              
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +163 [  -2] cl  +72 [  -2] (ii)m +146 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +76
+   (a) the starts                                               starts: ["the flips of line60"]                                                                               
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +164 [  -1] cl  +74 [  +0] (ii)m +152 | 17: tr   4 (i)m  +84 [  +0] cl  +28 [  +1] (ii)m  +75
+   (a) the starts                                               starts: ["the flips of line20"]                                                                               
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +75 [  +1] (ii)m +150 | 17: tr   4 (i)m  +84 [  +0] cl  +28 [  +1] (ii)m  +77
+   (a) the starts                                               starts: ["at the low", "above", "higher, under the low", "higher, under the higher low", "back", "the flips of
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +164 [  -1] cl  +74 [  +0] (ii)m +152 | 17: tr   4 (i)m  +84 [  +0] cl  +28 [  +1] (ii)m  +75
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr  45 (i)m  +41 [+123] cl  -63 [ -47] (ii)m  -56 | 03: tr  19 (i)m  +96 [ -69] cl  -26 [-100] (ii)m  +48 | 17: tr  35 (i)m  +36 [ -48] cl  -40 [ -67] (ii)m  -32
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr  59 (i)m  +27 [+109] cl  -76 [ -60] (ii)m  -79 | 03: tr  29 (i)m  +87 [ -78] cl  -34 [-108] (ii)m  +34 | 17: tr  32 (i)m  +40 [ -44] cl  -34 [ -61] (ii)m  -10
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr  43 (i)m  +39 [+121] cl  -65 [ -49] (ii)m  -52 | 03: tr  16 (i)m  +96 [ -69] cl  -26 [-100] (ii)m  +54 | 17: tr  32 (i)m  +42 [ -42] cl  -34 [ -61] (ii)m  -19
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr  19 (i)m  +40 [+122] cl  -63 [ -47] (ii)m   +1 | 03: tr   9 (i)m  +86 [ -79] cl  -34 [-108] (ii)m  +67 | 17: tr  18 (i)m  +35 [ -49] cl  -41 [ -68] (ii)m   -3
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr 1643 (i)m  -27 [ +55] cl  -28 [ -12] (ii)m -2452 | 03: tr 1609 (i)m +228 [ +63] cl +227 [+153] (ii)m -2176 | 17: tr 1414 (i)m +230 [+146] cl +230 [+203] (ii)m -1975
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr  96 (i)m  -32 [ +50] cl  +32 [ +48] (ii)m -204 | 03: tr 311 (i)m +123 [ -42] cl +143 [ +69] (ii)m -331 | 17: tr 153 (i)m  +94 [ +10] cl +119 [ +92] (ii)m -158
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr 758 (i)m  -97 [ -15] cl  -98 [ -82] (ii)m -1317 | 03: tr 684 (i)m +125 [ -40] cl +124 [ +50] (ii)m -951 | 17: tr 818 (i)m +114 [ +30] cl +115 [ +88] (ii)m -1260
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr 1074 (i)m -414 [-332] cl -415 [-399] (ii)m -1888 | 03: tr 932 (i)m -133 [-298] cl -134 [-208] (ii)m -1444 | 17: tr 1051 (i)m -122 [-206] cl -122 [-149] (ii)m -1707
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr 2259 (i)m  -13 [ +69] cl  -14 [  +2] (ii)m -3456 | 03: tr 2207 (i)m +234 [ +69] cl +233 [+159] (ii)m -3118 | 17: tr 2156 (i)m +242 [+158] cl +242 [+215] (ii)m -3207
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr 2017 (i)m  -22 [ +60] cl  -23 [  -7] (ii)m -3039 | 03: tr 1994 (i)m +237 [ +72] cl +236 [+162] (ii)m -2762 | 17: tr 1860 (i)m +236 [+152] cl +236 [+209] (ii)m -2727
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr 103 (i)m  -82 [  +0] cl  -87 [ -71] (ii)m -272 | 03: tr  43 (i)m +165 [  +0] cl  +43 [ -31] (ii)m  +59 | 17: tr  41 (i)m  +84 [  +0] cl   +8 [ -19] (ii)m   +1
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr 161 (i)m -142 [ -60] cl -147 [-131] (ii)m -380 | 03: tr  63 (i)m +146 [ -19] cl  +25 [ -49] (ii)m  +22 | 17: tr  48 (i)m  +80 [  -4] cl   +6 [ -21] (ii)m   -6
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr  99 (i)m  -85 [  -3] cl  -89 [ -73] (ii)m -266 | 03: tr  39 (i)m +166 [  +1] cl  +44 [ -30] (ii)m  +68 | 17: tr  40 (i)m  +83 [  -1] cl   +7 [ -20] (ii)m   +1
+   (c) the way out: the first of one of the ten and the turning way out: ["b3", "turning"]                                                                                    
+        02: tr  46 (i)m  -82 [  +0] cl  -87 [ -71] (ii)m -160 | 03: tr  22 (i)m +165 [  +0] cl  +45 [ -29] (ii)m +116 | 17: tr  20 (i)m  +84 [  +0] cl   +8 [ -19] (ii)m  +42
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr 1651 (i)m  -20 [ +62] cl  -21 [  -5] (ii)m -2459 | 03: tr 1613 (i)m +235 [ +70] cl +234 [+160] (ii)m -2174 | 17: tr 1414 (i)m +208 [+124] cl +208 [+181] (ii)m -1997
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr  70 (i)m  -79 [  +3] cl  -14 [  +2] (ii)m -224 | 03: tr 356 (i)m +184 [ +19] cl +204 [+130] (ii)m -355 | 17: tr 151 (i)m  +86 [  +2] cl +111 [ +84] (ii)m -163
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr 762 (i)m  -82 [  +0] cl  -83 [ -67] (ii)m -1313 | 03: tr 706 (i)m +165 [  +0] cl +164 [ +90] (ii)m -956 | 17: tr 842 (i)m  +84 [  +0] cl  +85 [ +58] (ii)m -1337
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr 1074 (i)m -407 [-325] cl -408 [-392] (ii)m -1883 | 03: tr 964 (i)m -118 [-283] cl -119 [-193] (ii)m -1491 | 17: tr 1068 (i)m -145 [-229] cl -145 [-172] (ii)m -1762
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr 2259 (i)m  -13 [ +69] cl  -14 [  +2] (ii)m -3456 | 03: tr 2208 (i)m +244 [ +79] cl +243 [+169] (ii)m -3107 | 17: tr 2163 (i)m +219 [+135] cl +219 [+192] (ii)m -3247
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr 2025 (i)m  -15 [ +67] cl  -16 [  +0] (ii)m -3046 | 03: tr 1995 (i)m +244 [ +79] cl +243 [+169] (ii)m -2755 | 17: tr 1859 (i)m +214 [+130] cl +214 [+187] (ii)m -2748
+   (c) the way out: the next big flip against the trade joined  way out: ["turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                                   
+        02: tr  66 (i)m  -84 [  -2] cl  -72 [ -56] (ii)m -188 | 03: tr  76 (i)m +173 [  +8] cl +176 [+102] (ii)m  +53 | 17: tr  68 (i)m  +84 [  +0] cl  +88 [ +61] (ii)m  -23
+   (c) the way out: the print across the trade day's first prin way out: ["turning", "print across"]                                                                          
+        02: tr 6146 (i)m  +73 [+155] cl  +72 [ +88] (ii)m -8559 | 03: tr 1438 (i)m +125 [ -40] cl  +26 [ -48] (ii)m -2626 | 17: tr 1117 (i)m +102 [ +18] cl  +40 [ +13] (ii)m -2159
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 1]]                                                                     
+        02: tr   3 (i)m  -77 [  +5] cl  -11 [  +5] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 2]]                                                                     
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 3]]                                                                     
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +77
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 4]]                                                                     
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 5]]                                                                     
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 6]]                                                                     
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -85 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 7]]                                                                     
+        02: tr   3 (i)m  -75 [  +7] cl   -9 [  +7] (ii)m  -82 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +76
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 8]]                                                                     
+        02: tr   3 (i)m  -87 [  -5] cl  -21 [  -5] (ii)m  -96 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +89 [  +5] cl  +32 [  +5] (ii)m  +82
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "prints", 9]]                                                                     
+        02: tr   3 (i)m  -83 [  -1] cl  -17 [  -1] (ii)m  -92 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   3 (i)m  +82 [  -2] cl  +21 [  -6] (ii)m  +76
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 1]]                                                                  
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 2]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +79 [  -5] cl  +22 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 3]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +79 [  -5] cl  +22 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 4]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +79 [  -5] cl  +22 [  -5] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 5]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 6]]                                                                  
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 7]]                                                                  
+        02: tr   3 (i)m  -75 [  +7] cl   -9 [  +7] (ii)m  -82 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 8]]                                                                  
+        02: tr   3 (i)m  -87 [  -5] cl  -21 [  -5] (ii)m  -96 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "contracts", 9]]                                                                  
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -84 | 03: tr   7 (i)m +150 [ -15] cl  +59 [ -15] (ii)m +136 | 17: tr   3 (i)m  +78 [  -6] cl  +21 [  -6] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 1]]                                                                
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 2]]                                                                
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 3]]                                                                
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +81 [  -3] cl  +24 [  -3] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 4]]                                                                
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -89 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 5]]                                                                
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 6]]                                                                
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -87 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 7]]                                                                
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -84 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 8]]                                                                
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -84 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "print_steps", 9]]                                                                
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   8 (i)m +159 [  -6] cl  +70 [  -4] (ii)m +145 | 17: tr   3 (i)m  +69 [ -15] cl  +12 [ -15] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 1]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 2]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 3]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 4]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +77 [  -7] cl  +20 [  -7] (ii)m  +70
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 5]]                                                          
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -86 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 6]]                                                          
+        02: tr   3 (i)m  -80 [  +2] cl  -14 [  +2] (ii)m  -86 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 7]]                                                          
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 8]]                                                          
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   9 (i)m +168 [  +3] cl  +77 [  +3] (ii)m +152 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "fall_into_the_low", 9]]                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +166 [  +1] cl  +77 [  +3] (ii)m +151 | 17: tr   3 (i)m  +69 [ -15] cl  +12 [ -15] (ii)m  +64
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 1]]                                                       
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +84 [  +0] cl  +27 [  +0] (ii)m  +78
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 2]]                                                       
+        02: tr   3 (i)m  -76 [  +6] cl  -10 [  +6] (ii)m  -85 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +148 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +74
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 3]]                                                       
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 4]]                                                       
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +165 [  +0] cl  +74 [  +0] (ii)m +149 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 5]]                                                       
+        02: tr   3 (i)m  -79 [  +3] cl  -13 [  +3] (ii)m  -85 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 6]]                                                       
+        02: tr   3 (i)m  -75 [  +7] cl   -9 [  +7] (ii)m  -82 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 7]]                                                       
+        02: tr   3 (i)m  -78 [  +4] cl  -12 [  +4] (ii)m  -86 | 03: tr   9 (i)m +167 [  +2] cl  +76 [  +2] (ii)m +150 | 17: tr   4 (i)m  +80 [  -4] cl  +23 [  -4] (ii)m  +73
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 8]]                                                       
+        02: tr   3 (i)m  -87 [  -5] cl  -21 [  -5] (ii)m  -93 | 03: tr   9 (i)m +168 [  +3] cl  +77 [  +3] (ii)m +152 | 17: tr   4 (i)m  +78 [  -6] cl  +21 [  -6] (ii)m  +72
+   (d) the big push: a standing and a tenth                     layers: [["push", "line60", "the_mean_of_the_four", 9]]                                                       
+        02: tr   3 (i)m  -73 [  +9] cl   -7 [  +9] (ii)m  -81 | 03: tr   8 (i)m +161 [  -4] cl  +70 [  -4] (ii)m +146 | 17: tr   3 (i)m  +78 [  -6] cl  +21 [  -6] (ii)m  +73
+  --- (e): 3 changes
+   (e) one of his other layers added                            layers: [["dipole"]]                                                                                          
+        02: tr   3 (i)m  -82 [  +0] cl  -16 [  +0] (ii)m  -90 | 03: tr   9 (i)m +163 [  -2] cl  +75 [  +1] (ii)m +146 | 17: tr   4 (i)m  +85 [  +1] cl  +27 [  +0] (ii)m  +78
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"]]                                                                    
+        02: tr   3 (i)m  -81 [  +1] cl  -15 [  +1] (ii)m  -88 | 03: tr   9 (i)m +160 [  -5] cl  +72 [  -2] (ii)m +145 | 17: tr   4 (i)m  +90 [  +6] cl  +27 [  +0] (ii)m  +82
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"]]                                                             
+        02: tr   3 (i)m  -83 [  -1] cl  -16 [  +0] (ii)m  -89 | 03: tr   9 (i)m +158 [  -7] cl  +67 [  -7] (ii)m +141 | 17: tr   4 (i)m  +83 [  -1] cl  +26 [  -1] (ii)m  +78
+========================================================================================================================================================================================================
+BASE ALONE = the count alone, held | 02: tr 3 (i)m -80 cl -14 (ii)m -87 | 03: tr 8 (i)m +151 cl +61 (ii)m +140 | 17: tr 3 (i)m +78 cl +22 (ii)m +71
+  --- (a): 1 changes
+   (a) the starts                                                                                                                                                             
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+  --- (c): 22 changes
+   (c) the way out: one of the ten alone                        way out: ["b1"]                                                                                               
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   5 (i)m  -14 [-165] cl  -14 [ -75] (ii)m  -21 | 17: tr   2 (i)m   -2 [ -80] cl   -2 [ -24] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["bq"]                                                                                               
+        02: tr   3 (i)m  -15 [ +65] cl  -15 [  -1] (ii)m  -22 | 03: tr   4 (i)m  -11 [-162] cl  -11 [ -72] (ii)m  -17 | 17: tr   2 (i)m   -2 [ -80] cl   -2 [ -24] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["b2"]                                                                                               
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   5 (i)m  -14 [-165] cl  -14 [ -75] (ii)m  -21 | 17: tr   2 (i)m   -2 [ -80] cl   -2 [ -24] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["b3"]                                                                                               
+        02: tr   3 (i)m  -24 [ +56] cl  -24 [ -10] (ii)m  -31 | 03: tr   4 (i)m  -19 [-170] cl  -19 [ -80] (ii)m  -25 | 17: tr   2 (i)m   -5 [ -83] cl   -5 [ -27] (ii)m  -10
+   (c) the way out: one of the ten alone                        way out: ["x1"]                                                                                               
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["x2"]                                                                                               
+        02: tr   3 (i)m   -5 [ +75] cl   -5 [  +9] (ii)m  -12 | 03: tr   7 (i)m   +5 [-146] cl   +5 [ -56] (ii)m   -5 | 17: tr   3 (i)m  +17 [ -61] cl  +17 [  -5] (ii)m  +10
+   (c) the way out: one of the ten alone                        way out: ["x3p"]                                                                                              
+        02: tr   3 (i)m   -4 [ +76] cl   -4 [ +10] (ii)m  -11 | 03: tr   7 (i)m   +0 [-151] cl   +0 [ -61] (ii)m  -10 | 17: tr   3 (i)m   +6 [ -72] cl   +6 [ -16] (ii)m   -1
+   (c) the way out: one of the ten alone                        way out: ["x3q"]                                                                                              
+        02: tr   3 (i)m   -1 [ +79] cl   -1 [ +13] (ii)m   -8 | 03: tr   5 (i)m   +2 [-149] cl   +2 [ -59] (ii)m   -6 | 17: tr   3 (i)m   +7 [ -71] cl   +7 [ -15] (ii)m   +0
+   (c) the way out: one of the ten alone                        way out: ["j1"]                                                                                               
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: one of the ten alone                        way out: ["j2"]                                                                                               
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the first of one of the ten and the turning way out: ["b1", "turning"]                                                                                    
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   8 (i)m  +21 [-130] cl  +21 [ -40] (ii)m  +10 | 17: tr   3 (i)m  +12 [ -66] cl  +12 [ -10] (ii)m   +5
+   (c) the way out: the first of one of the ten and the turning way out: ["bq", "turning"]                                                                                    
+        02: tr   3 (i)m  -15 [ +65] cl  -15 [  -1] (ii)m  -22 | 03: tr   6 (i)m  +11 [-140] cl  +11 [ -50] (ii)m   +2 | 17: tr   3 (i)m  +12 [ -66] cl  +12 [ -10] (ii)m   +5
+   (c) the way out: the first of one of the ten and the turning way out: ["b2", "turning"]                                                                                    
+        02: tr   3 (i)m  -16 [ +64] cl  -16 [  -2] (ii)m  -23 | 03: tr   8 (i)m  +21 [-130] cl  +21 [ -40] (ii)m  +10 | 17: tr   3 (i)m  +11 [ -67] cl  +11 [ -11] (ii)m   +4
+   (c) the way out: the first of one of the ten and the turning way out: ["b3", "turning"]                                                                                    
+        02: tr   3 (i)m  -24 [ +56] cl  -24 [ -10] (ii)m  -31 | 03: tr   8 (i)m  +13 [-138] cl  +13 [ -48] (ii)m   +2 | 17: tr   3 (i)m   +9 [ -69] cl   +9 [ -13] (ii)m   +2
+   (c) the way out: the first of one of the ten and the turning way out: ["x1", "turning"]                                                                                    
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the first of one of the ten and the turning way out: ["x2", "turning"]                                                                                    
+        02: tr   3 (i)m   -5 [ +75] cl   -5 [  +9] (ii)m  -12 | 03: tr   8 (i)m   +9 [-142] cl   +9 [ -52] (ii)m   -2 | 17: tr   3 (i)m  +12 [ -66] cl  +12 [ -10] (ii)m   +5
+   (c) the way out: the first of one of the ten and the turning way out: ["x3p", "turning"]                                                                                   
+        02: tr   3 (i)m   -4 [ +76] cl   -4 [ +10] (ii)m  -11 | 03: tr   8 (i)m  +15 [-136] cl  +15 [ -46] (ii)m   +4 | 17: tr   3 (i)m   +6 [ -72] cl   +6 [ -16] (ii)m   -1
+   (c) the way out: the first of one of the ten and the turning way out: ["x3q", "turning"]                                                                                   
+        02: tr   3 (i)m   -1 [ +79] cl   -1 [ +13] (ii)m   -8 | 03: tr   6 (i)m   +5 [-146] cl   +5 [ -56] (ii)m   -4 | 17: tr   3 (i)m   +7 [ -71] cl   +7 [ -15] (ii)m   +0
+   (c) the way out: the first of one of the ten and the turning way out: ["j1", "turning"]                                                                                    
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the first of one of the ten and the turning way out: ["j2", "turning"]                                                                                    
+        02: tr   3 (i)m   +0 [ +80] cl   +0 [ +14] (ii)m   -7 | 03: tr   8 (i)m   +6 [-145] cl   +6 [ -55] (ii)m   -5 | 17: tr   3 (i)m   +0 [ -78] cl   +0 [ -22] (ii)m   -7
+   (c) the way out: the next big flip against the trade joined  way out: ["turning", ["flip against", "line60", "the_mean_of_the_four", 9]]                                   
+        02: tr   3 (i)m   +2 [ +82] cl   +2 [ +16] (ii)m   -5 | 03: tr   8 (i)m  +36 [-115] cl  +36 [ -25] (ii)m  +25 | 17: tr   3 (i)m   -3 [ -81] cl   -3 [ -25] (ii)m  -10
+   (c) the way out: the print across the trade day's first prin way out: ["turning", "print across"]                                                                          
+        02: tr   3 (i)m   -1 [ +79] cl   -1 [ +13] (ii)m   -8 | 03: tr   8 (i)m   -2 [-153] cl   -2 [ -63] (ii)m  -13 | 17: tr   3 (i)m   -6 [ -84] cl   -6 [ -28] (ii)m  -13
+  --- (d): 45 changes
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 1]]                                                      
+        02: tr   2 (i)m  -69 [ +11] cl   -3 [ +11] (ii)m  -73 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 2]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 3]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 4]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 5]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 6]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 7]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 8]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "prints", 9]]                                                      
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   2 (i)m  +22 [ -56] cl  +22 [  +0] (ii)m  +17
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 1]]                                                   
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 2]]                                                   
+        02: tr   2 (i)m  -77 [  +3] cl  -11 [  +3] (ii)m  -83 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 3]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 4]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 5]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 6]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 7]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 8]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "contracts", 9]]                                                   
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   6 (i)m +137 [ -14] cl  +47 [ -14] (ii)m +128 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 1]]                                                 
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 2]]                                                 
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 3]]                                                 
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 4]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 5]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 6]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 7]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 8]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "print_steps", 9]]                                                 
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   6 (i)m  +58 [ -93] cl  +58 [  -3] (ii)m  +49 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 1]]                                           
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 2]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 3]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 4]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 5]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 6]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 7]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 8]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "fall_into_the_low", 9]]                                           
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   6 (i)m  +58 [ -93] cl  +58 [  -3] (ii)m  +49 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 1]]                                        
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 2]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 3]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 4]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 5]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 6]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 7]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 8]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (d) the big push: a standing and a tenth                     layers: [["came over"], ["push", "line60", "the_mean_of_the_four", 9]]                                        
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   7 (i)m +148 [  -3] cl  +58 [  -3] (ii)m +138 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+  --- (e): 4 changes
+   (e) a layer taken out                                        layers: []                                                                                                    
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   9 (i)m +164 [ +13] cl  +74 [ +13] (ii)m +152 | 17: tr   4 (i)m  +84 [  +6] cl  +28 [  +6] (ii)m  +75
+   (e) one of his other layers added                            layers: [["came over"], ["dipole"]]                                                                           
+        02: tr   3 (i)m  -80 [  +0] cl  -14 [  +0] (ii)m  -87 | 03: tr   8 (i)m +151 [  +0] cl  +61 [  +0] (ii)m +140 | 17: tr   3 (i)m  +78 [  +0] cl  +22 [  +0] (ii)m  +71
+   (e) one of his other layers added                            layers: [["brought", "line60", "a trade"], ["came over"]]                                                     
+        02: tr   1 (i)m  -66 [ +14] cl   +0 [ +14] (ii)m  -69 | 03: tr   4 (i)m  +46 [-105] cl  +46 [ -15] (ii)m  +41 | 17: tr   2 (i)m  +22 [ -56] cl  +22 [  +0] (ii)m  +17
+   (e) one of his other layers added                            layers: [["brought", "line60", "trades leaving"], ["came over"]]                                              
+        02: tr   2 (i)m  -14 [ +66] cl  -14 [  +0] (ii)m  -18 | 03: tr   4 (i)m +105 [ -46] cl  +15 [ -46] (ii)m  +99 | 17: tr   1 (i)m  +56 [ -22] cl   +0 [ -22] (ii)m  +54
+EXIT=0 2026-12-27T00:01:59Z
+```
+
+#### J.9 `out-c-carry.txt`: one change at a time: every change that made more on all three trade days with the mark (found after the sums were seen)
+
+```
+======================================================================================================================================================
+BASE F15 = F15, the flip stack
+ (a) 1 of 8 changes made more on all three trade days with the mark
+   starts: [flips20]                                                                                                      02:   +2/  +3 tr   28 (ii)m  -111 | 03:   +5/  +7 tr   12 (ii)m  +125 | 17:   +2/  +4 tr    8 (ii)m   +83
+ (b) 2 of 203 changes made more on all three trade days with the mark
+   count: ["line20", "fall_at_0_8", KEPT]                                                                                 02: +162/+163 tr   36 (ii)m   +46 | 03:   +3/+121 tr   23 (ii)m  +112 | 17:   +3/  +3 tr    8 (ii)m   +86
+   count: ["line60", "contracts_at_0_2", ABOVE0]                                                                          02:  +78/ +33 tr   23 (ii)m   -20 | 03:  +25/ +26 tr   14 (ii)m  +141 | 17:   +1/  +1 tr    9 (ii)m   +81
+ (c) 0 of 22 changes made more on all three trade days with the mark
+ (d) 0 of 45 changes made more on all three trade days with the mark
+ (e) 0 of 4 changes made more on all three trade days with the mark
+ (f) 5 of 812 changes made more on all three trade days with the mark
+   layers: [["count_at_the_origin_with_less_against_fall_at_0_4", ABOVE0], PUSH9]                                         02:   +5/  +6 tr   20 (ii)m   -93 | 03:   +3/  +3 tr    7 (ii)m  +136 | 17:   +6/  +6 tr    8 (ii)m   +89
+   layers: [["count_at_the_origin_with_less_against_mean4_weighted", ABOVE0], PUSH9]                                      02:   +5/  +6 tr   20 (ii)m   -93 | 03:  +17/ +18 tr    7 (ii)m  +148 | 17:   +7/  +7 tr    9 (ii)m   +86
+   layers: [["count_with_less_against_fall_at_0_4", ABOVE0], PUSH9]                                                       02:   +5/  +6 tr   20 (ii)m   -93 | 03:   +3/  +3 tr    7 (ii)m  +136 | 17:   +6/  +6 tr    8 (ii)m   +89
+   layers: [["count_with_less_against_mean4_weighted", ABOVE0], PUSH9]                                                    02:   +5/  +6 tr   20 (ii)m   -93 | 03:  +17/ +18 tr    7 (ii)m  +148 | 17:   +7/  +7 tr    9 (ii)m   +86
+   layers: [["last flip at or above", "line20", "prints", 8, "with the trade"], PUSH9]                                    02:  +14/ +14 tr   20 (ii)m   -85 | 03:   +5/  +5 tr   11 (ii)m  +132 | 17:   +4/  +4 tr    9 (ii)m   +84
+ (g) 0 of 1 changes made more on all three trade days with the mark
+ (h) 1 of 8 changes made more on all three trade days with the mark
+   count: ["line60", "mean4_at_0_7", KEPT]; layers: [["push", "line60", "mean4", 7]]                                      02:  +60/ +15 tr   36 (ii)m   -62 | 03:  +23/+131 tr   28 (ii)m  +123 | 17:  +16/ +25 tr   30 (ii)m   +58
+======================================================================================================================================================
+BASE F16b3 = F16, the higher-low stack, bail 3
+ (a) 7 of 8 changes made more on all three trade days with the mark
+   starts: [flips60]                                                                                                      02:  +20/ +21 tr   31 (ii)m  -139 | 03:   +5/  +3 tr   17 (ii)m  +139 | 17:  +13/ +12 tr   16 (ii)m   +63
+   starts: ["above"]                                                                                                      02:  +36/ +36 tr   45 (ii)m  -149 | 03:   +6/  +7 tr   19 (ii)m  +128 | 17:   +6/  +8 tr   17 (ii)m   +54
+   starts: ["higher, under the higher low"]                                                                               02:  +19/ +19 tr   34 (ii)m  -146 | 03:   +1/  +1 tr   18 (ii)m  +126 | 17:   +3/  +3 tr   12 (ii)m   +65
+   starts: ["back"]                                                                                                       02:  +30/ +29 tr   43 (ii)m  -145 | 03:   +4/  +5 tr   19 (ii)m  +126 | 17:   +4/  +6 tr   17 (ii)m   +55
+   starts: [FIVE]                                                                                                         02:  +26/ +25 tr   46 (ii)m  -160 | 03:   +8/  +7 tr   22 (ii)m  +116 | 17:   +2/  +0 tr   20 (ii)m   +42
+   starts: [flips20]                                                                                                      02:  +18/ +20 tr   37 (ii)m  -145 | 03:   +4/  +2 tr   20 (ii)m  +126 | 17:   +9/ +11 tr   15 (ii)m   +62
+   starts: [FIVE, flips60]                                                                                                02:  +28/ +27 tr   45 (ii)m  -155 | 03:   +7/  +6 tr   21 (ii)m  +121 | 17:   +2/  +0 tr   20 (ii)m   +39
+ (b) 3 of 203 changes made more on all three trade days with the mark
+   count: ["line20", "fall_at_0_1", ABOVE0]                                                                               02: +238/+242 tr  275 (ii)m  -338 | 03:  +55/+174 tr  289 (ii)m  -256 | 17: +151/+225 tr  286 (ii)m  -256
+   count: ["line60", "fall_at_0_1", ABOVE0]                                                                               02: +219/+223 tr  205 (ii)m  -237 | 03:   +7/+126 tr  207 (ii)m  -189 | 17:  +68/+142 tr  191 (ii)m  -184
+   count: ["line60", "mean4_at_0_7", KEPT]                                                                                02: +101/ +57 tr   30 (ii)m   -57 | 03:   +4/+114 tr   26 (ii)m  +115 | 17:  +25/ +33 tr   26 (ii)m   +67
+ (c) 13 of 22 changes made more on all three trade days with the mark
+   way out: ["b2", "turning"]                                                                                             02:  +17/ +18 tr   30 (ii)m  -141 | 03:   +4/  +4 tr   15 (ii)m  +133 | 17:   +6/  +6 tr   12 (ii)m   +64
+   way out: ["b1", "turning"]                                                                                             02:  +13/ +13 tr   32 (ii)m  -148 | 03:   +8/  +8 tr   15 (ii)m  +137 | 17:   +3/  +3 tr   13 (ii)m   +60
+   way out: ["x1"]                                                                                                        02: +157/+161 tr  269 (ii)m  -380 | 03:  +44/+163 tr  333 (ii)m  -329 | 17: +186/+260 tr  294 (ii)m  -225
+   way out: ["x1", "turning"]                                                                                             02: +157/+161 tr  269 (ii)m  -380 | 03:  +51/+170 tr  333 (ii)m  -322 | 17: +161/+235 tr  294 (ii)m  -250
+   way out: ["x3p"]                                                                                                       02: +111/+117 tr  152 (ii)m  -243 | 03:  +38/+157 tr  162 (ii)m   -66 | 17: +120/+194 tr  170 (ii)m   -86
+   way out: ["x3p", "turning"]                                                                                            02: +121/+127 tr  153 (ii)m  -233 | 03:  +46/+165 tr  166 (ii)m   -66 | 17: +111/+185 tr  172 (ii)m   -98
+   way out: ["x3q"]                                                                                                       02:  +55/ +59 tr  181 (ii)m  -349 | 03:  +17/+136 tr  186 (ii)m  -138 | 17:  +76/+150 tr  201 (ii)m  -187
+   way out: ["x3q", "turning"]                                                                                            02:  +64/ +68 tr  182 (ii)m  -341 | 03:  +12/+131 tr  192 (ii)m  -154 | 17:  +69/+143 tr  203 (ii)m  -197
+   way out: ["j1"]                                                                                                        02: +180/+184 tr  282 (ii)m  -382 | 03:  +56/+175 tr  344 (ii)m  -335 | 17: +175/+249 tr  315 (ii)m  -270
+   way out: ["j1", "turning"]                                                                                             02: +180/+184 tr  282 (ii)m  -382 | 03:  +63/+182 tr  344 (ii)m  -328 | 17: +158/+232 tr  317 (ii)m  -290
+   way out: ["j2"]                                                                                                        02: +169/+173 tr  275 (ii)m  -379 | 03:  +53/+172 tr  342 (ii)m  -336 | 17: +173/+247 tr  307 (ii)m  -260
+   way out: ["j2", "turning"]                                                                                             02: +169/+173 tr  275 (ii)m  -379 | 03:  +60/+179 tr  342 (ii)m  -329 | 17: +148/+222 tr  307 (ii)m  -285
+   way out: ["b3", "turning", ["flip against", "line60", "mean4", 9]]                                                     02: +100/+106 tr  111 (ii)m  -179 | 03:  +58/+177 tr  108 (ii)m   +31 | 17:  +73/+139 tr  114 (ii)m   -28
+ (d) 0 of 45 changes made more on all three trade days with the mark
+ (e) 0 of 4 changes made more on all three trade days with the mark
+ (f) 22 of 792 changes made more on all three trade days with the mark
+   layers: [["later_extreme_so_far", "the low"]]                                                                          02:  +10/ +10 tr   18 (ii)m  -125 | 03:   +7/  +7 tr    9 (ii)m  +149 | 17:   +6/  +6 tr   10 (ii)m   +72
+   layers: [["line60_last_call_is_a_flip", "false"]]                                                                      02:  +87/ +88 tr   15 (ii)m   -49 | 03:   +7/ +11 tr   13 (ii)m  +140 | 17:   +4/ +10 tr    8 (ii)m   +71
+   layers: [["o20:mean4_at_0_7", ABOVE0]]                                                                                 02:  +98/+102 tr    8 (ii)m   -24 | 03:   +1/  +4 tr    8 (ii)m  +146 | 17:   +8/  +8 tr    7 (ii)m   +78
+   layers: [["o60:mean4_at_0_6", ABOVE0]]                                                                                 02:  +14/ +14 tr   24 (ii)m  -132 | 03:   +1/  +1 tr   11 (ii)m  +137 | 17:   +1/  +1 tr   11 (ii)m   +65
+   layers: [["o60:mean4_weighted", ABOVE0]]                                                                               02:   +8/  +8 tr   25 (ii)m  -140 | 03:   +7/ +10 tr   10 (ii)m  +148 | 17:   +1/  +1 tr   11 (ii)m   +65
+   layers: [["last flip at or above", "line20", "prints", 6, "against the trade"]]                                        02:  +14/ +15 tr   24 (ii)m  -139 | 03:   +2/  +2 tr   11 (ii)m  +140 | 17:   +9/  +9 tr    9 (ii)m   +75
+   layers: [["last flip at or above", "line20", "prints", 7, "against the trade"]]                                        02:  +15/ +17 tr   24 (ii)m  -139 | 03:   +3/  +3 tr   12 (ii)m  +139 | 17:   +1/  +1 tr    9 (ii)m   +66
+   layers: [["last flip at or above", "line20", "prints", 8, "against the trade"]]                                        02:  +13/ +13 tr   24 (ii)m  -139 | 03:   +5/  +5 tr   13 (ii)m  +139 | 17:  +12/ +12 tr    7 (ii)m   +79
+   layers: [["last flip at or above", "line20", "prints", 9, "with the trade"]]                                           02:   +3/  +9 tr   27 (ii)m  -149 | 03:  +10/ +10 tr   13 (ii)m  +141 | 17:   +5/  +5 tr   10 (ii)m   +70
+   layers: [["last flip at or above", "line20", "print_steps", 7, "with the trade"]]                                      02:  +47/ +47 tr   23 (ii)m  -101 | 03:   +1/  +1 tr   12 (ii)m  +133 | 17:   +4/  +4 tr    8 (ii)m   +72
+   layers: [["last flip at or above", "line20", "print_steps", 8, "with the trade"]]                                      02:  +42/ +44 tr   23 (ii)m  -104 | 03:   +1/  +1 tr   12 (ii)m  +133 | 17:   +4/  +4 tr    8 (ii)m   +72
+   layers: [["last flip at or above", "line20", "fall", 3, "against the trade"]]                                          02:   +1/  +2 tr   27 (ii)m  -155 | 03:   +2/  +2 tr    9 (ii)m  +145 | 17:   +3/  +8 tr    7 (ii)m   +73
+   layers: [["last flip at or above", "line20", "fall", 4, "against the trade"]]                                          02:   +1/  +2 tr   27 (ii)m  -155 | 03:   +2/  +2 tr    9 (ii)m  +145 | 17:   +3/  +8 tr    7 (ii)m   +73
+   layers: [["last flip at or above", "line20", "mean4", 6, "against the trade"]]                                         02:  +17/ +19 tr   21 (ii)m  -127 | 03:   +2/  +2 tr   11 (ii)m  +140 | 17:   +2/  +7 tr    9 (ii)m   +69
+   layers: [["last flip at or above", "line20", "mean4", 7, "against the trade"]]                                         02:  +10/ +11 tr   23 (ii)m  -139 | 03:   +3/  +3 tr   11 (ii)m  +142 | 17:   +3/  +8 tr    8 (ii)m   +71
+   layers: [["last flip at or above", "line60", "prints", 8, "with the trade"]]                                           02:  +10/ +16 tr   24 (ii)m  -141 | 03:   +3/  +3 tr   11 (ii)m  +142 | 17:   +5/  +5 tr   10 (ii)m   +70
+   layers: [["last flip at or above", "line60", "contracts", 3, "with the trade"]]                                        02:  +19/ +19 tr   24 (ii)m  -128 | 03:   +7/  +7 tr   12 (ii)m  +143 | 17:   +4/  +4 tr    9 (ii)m   +69
+   layers: [["last flip at or above", "line60", "contracts", 4, "with the trade"]]                                        02:  +19/ +19 tr   24 (ii)m  -128 | 03:   +7/  +7 tr   12 (ii)m  +143 | 17:   +4/  +4 tr    9 (ii)m   +69
+   layers: [["last flip at or above", "line60", "contracts", 5, "with the trade"]]                                        02:  +17/ +17 tr   26 (ii)m  -136 | 03:   +4/  +4 tr   12 (ii)m  +139 | 17:   +5/  +5 tr    9 (ii)m   +71
+   layers: [["last flip at or above", "line60", "contracts", 6, "with the trade"]]                                        02:   +6/  +6 tr   29 (ii)m  -153 | 03:   +5/  +5 tr   12 (ii)m  +141 | 17:   +6/  +6 tr    8 (ii)m   +74
+   layers: [["last flip at or above", "line60", "fall", 2, "with the trade"]]                                             02:  +27/ +27 tr   23 (ii)m  -121 | 03:   +3/  +3 tr   11 (ii)m  +141 | 17:   +1/  +1 tr   11 (ii)m   +63
+   layers: [["last flip at or above", "line60", "fall", 5, "with the trade"]]                                             02:  +26/ +26 tr   25 (ii)m  -125 | 03:   +3/  +3 tr   11 (ii)m  +141 | 17:   +6/  +6 tr    9 (ii)m   +72
+ (g) 0 of 1 changes made more on all three trade days with the mark
+======================================================================================================================================================
+BASE F16b2 = F16, the higher-low stack, bail 2
+ (a) 3 of 8 changes made more on all three trade days with the mark
+   starts: [flips60]                                                                                                      02:   +5/  +6 tr   46 (ii)m  -159 | 03:   +7/  +5 tr   22 (ii)m  +137 | 17:   +5/  +4 tr   24 (ii)m   +49
+   starts: ["above"]                                                                                                      02:  +27/ +26 tr   84 (ii)m  -204 | 03:  +11/  +8 tr   31 (ii)m  +109 | 17:   +7/  +5 tr   28 (ii)m   +39
+   starts: ["back"]                                                                                                       02:  +29/ +28 tr   79 (ii)m  -192 | 03:   +9/  +6 tr   31 (ii)m  +107 | 17:   +5/  +3 tr   28 (ii)m   +40
+ (b) 3 of 203 changes made more on all three trade days with the mark
+   count: ["line20", "fall_at_0_1", ABOVE0]                                                                               02: +221/+224 tr  275 (ii)m  -338 | 03:  +51/+170 tr  289 (ii)m  -256 | 17: +145/+219 tr  286 (ii)m  -256
+   count: ["line60", "fall_at_0_1", ABOVE0]                                                                               02: +198/+201 tr  205 (ii)m  -241 | 03:   +2/+121 tr  207 (ii)m  -190 | 17:  +62/+136 tr  191 (ii)m  -184
+   count: ["line60", "mean4_at_0_7", KEPT]                                                                                02: +104/ +59 tr   35 (ii)m   -45 | 03:   +3/+113 tr   31 (ii)m  +107 | 17:  +31/ +39 tr   32 (ii)m   +64
+ (c) 11 of 22 changes made more on all three trade days with the mark
+   way out: ["x1"]                                                                                                        02: +140/+143 tr  269 (ii)m  -380 | 03:  +40/+159 tr  333 (ii)m  -329 | 17: +180/+254 tr  294 (ii)m  -225
+   way out: ["x1", "turning"]                                                                                             02: +140/+143 tr  269 (ii)m  -380 | 03:  +47/+166 tr  333 (ii)m  -322 | 17: +155/+229 tr  294 (ii)m  -250
+   way out: ["x3p"]                                                                                                       02:  +94/ +99 tr  152 (ii)m  -243 | 03:  +34/+153 tr  162 (ii)m   -66 | 17: +114/+188 tr  170 (ii)m   -86
+   way out: ["x3p", "turning"]                                                                                            02: +104/+109 tr  153 (ii)m  -233 | 03:  +42/+161 tr  166 (ii)m   -66 | 17: +105/+179 tr  172 (ii)m   -98
+   way out: ["x3q"]                                                                                                       02:  +38/ +41 tr  181 (ii)m  -349 | 03:  +13/+132 tr  186 (ii)m  -138 | 17:  +70/+144 tr  201 (ii)m  -187
+   way out: ["x3q", "turning"]                                                                                            02:  +47/ +50 tr  182 (ii)m  -341 | 03:   +8/+127 tr  192 (ii)m  -154 | 17:  +63/+137 tr  203 (ii)m  -197
+   way out: ["j1"]                                                                                                        02: +163/+166 tr  282 (ii)m  -382 | 03:  +52/+171 tr  344 (ii)m  -335 | 17: +169/+243 tr  315 (ii)m  -270
+   way out: ["j1", "turning"]                                                                                             02: +163/+166 tr  282 (ii)m  -382 | 03:  +59/+178 tr  344 (ii)m  -328 | 17: +152/+226 tr  317 (ii)m  -290
+   way out: ["j2"]                                                                                                        02: +152/+155 tr  275 (ii)m  -379 | 03:  +49/+168 tr  342 (ii)m  -336 | 17: +167/+241 tr  307 (ii)m  -260
+   way out: ["j2", "turning"]                                                                                             02: +152/+155 tr  275 (ii)m  -379 | 03:  +56/+175 tr  342 (ii)m  -329 | 17: +142/+216 tr  307 (ii)m  -285
+   way out: ["b2", "turning", ["flip against", "line60", "mean4", 9]]                                                     02:  +93/ +98 tr  128 (ii)m  -200 | 03:  +40/+158 tr  129 (ii)m   -16 | 17:  +75/+141 tr  131 (ii)m   -52
+ (d) 0 of 45 changes made more on all three trade days with the mark
+ (e) 1 of 4 changes made more on all three trade days with the mark
+   layers: [["dipole"]]                                                                                                   02:  +25/ +25 tr   24 (ii)m  -106 | 03:   +3/  +3 tr   12 (ii)m  +143 | 17:   +1/  +6 tr   11 (ii)m   +66
+ (f) 12 of 792 changes made more on all three trade days with the mark
+   layers: [["dipole_with_at_the_origin", "true"]]                                                                        02:  +25/ +25 tr   24 (ii)m  -106 | 03:   +3/  +3 tr   12 (ii)m  +143 | 17:   +1/  +6 tr   11 (ii)m   +66
+   layers: [["later_extreme_so_far", "the low"]]                                                                          02:   +1/  +1 tr   22 (ii)m  -126 | 03:   +2/  +2 tr    9 (ii)m  +148 | 17:   +6/  +6 tr   11 (ii)m   +72
+   layers: [["line60_last_call_in_four_words", "with the trade and still standing"]]                                      02:  +25/ +25 tr   24 (ii)m  -106 | 03:   +3/  +3 tr   12 (ii)m  +143 | 17:   +1/  +6 tr   11 (ii)m   +66
+   layers: [["origin_line60", "with the trade"]]                                                                          02:  +25/ +25 tr   24 (ii)m  -106 | 03:   +3/  +3 tr   12 (ii)m  +143 | 17:   +1/  +6 tr   11 (ii)m   +66
+   layers: [["o60:mean4_weighted", ABOVE0]]                                                                               02:   +6/  +6 tr   29 (ii)m  -134 | 03:   +3/  +6 tr   11 (ii)m  +147 | 17:   +3/  +3 tr   12 (ii)m   +67
+   layers: [["origin_line_60s_side", "with the trade"]]                                                                   02:  +25/ +25 tr   24 (ii)m  -106 | 03:   +3/  +3 tr   12 (ii)m  +143 | 17:   +1/  +6 tr   11 (ii)m   +66
+   layers: [["last flip at or above", "line20", "prints", 8, "against the trade"]]                                        02:   +8/  +8 tr   28 (ii)m  -133 | 03:   +4/  +4 tr   13 (ii)m  +142 | 17:   +4/  +4 tr    8 (ii)m   +75
+   layers: [["last flip at or above", "line20", "prints", 9, "with the trade"]]                                           02:  +16/ +21 tr   30 (ii)m  -125 | 03:  +10/ +10 tr   13 (ii)m  +145 | 17:   +5/  +5 tr   12 (ii)m   +68
+   layers: [["last flip at or above", "line60", "prints", 8, "with the trade"]]                                           02:  +18/ +18 tr   27 (ii)m  -121 | 03:   +2/  +2 tr   11 (ii)m  +145 | 17:   +5/  +5 tr   12 (ii)m   +68
+   layers: [["last flip at or above", "line60", "print_steps", 9, "with the trade"]]                                      02:  +13/ +13 tr   28 (ii)m  -123 | 03:   +3/  +3 tr   14 (ii)m  +137 | 17:   +6/  +6 tr   12 (ii)m   +70
+   layers: [["last flip at or above", "line60", "fall", 8, "with the trade"]]                                             02:  +11/ +11 tr   29 (ii)m  -128 | 03:   +1/  +1 tr   14 (ii)m  +135 | 17:   +2/  +2 tr   13 (ii)m   +64
+   layers: [["last flip at or above", "line60", "fall", 9, "with the trade"]]                                             02:  +16/ +16 tr   28 (ii)m  -122 | 03:   +3/  +3 tr   14 (ii)m  +137 | 17:   +2/  +2 tr   13 (ii)m   +64
+ (g) 0 of 1 changes made more on all three trade days with the mark
+======================================================================================================================================================
+BASE FIVE = the five kinds with the count, held to its turning
+ (a) 0 of 8 changes made more on all three trade days with the mark
+ (b) 5 of 203 changes made more on all three trade days with the mark
+   count: ["line20", "every_flip", ABOVE0]                                                                                02: +354/+287 tr 1023 (ii)m -1304 | 03:  +88/+179 tr 1040 (ii)m -1303 | 17: +402/+459 tr 1000 (ii)m -1165
+   count: ["line20", "fall_at_0_1", ABOVE0]                                                                               02: +356/+289 tr 1022 (ii)m -1301 | 03: +208/+298 tr 1048 (ii)m -1207 | 17: +423/+480 tr  918 (ii)m  -968
+   count: ["line60", "contracts_at_0_1", ABOVE0]                                                                          02:   +6/ +21 tr   70 (ii)m  -213 | 03:  +46/ +52 tr  106 (ii)m   +35 | 17:   +5/ +10 tr   63 (ii)m   -32
+   count: ["line60", "fall_at_0_1", ABOVE0]                                                                               02: +273/+207 tr  621 (ii)m  -783 | 03:  +76/+167 tr  624 (ii)m  -732 | 17: +192/+250 tr  553 (ii)m  -627
+   count: ["line60", "mean4_at_0_7", KEPT]                                                                                02:  +62/ -27 tr    7 (ii)m   -31 | 03:   +8/ +92 tr   15 (ii)m  +149 | 17:  +15/ +46 tr    8 (ii)m   +84
+ (c) 7 of 22 changes made more on all three trade days with the mark
+   way out: ["x1"]                                                                                                        02:  +55/ -12 tr 1643 (ii)m -2452 | 03:  +63/+153 tr 1609 (ii)m -2176 | 17: +146/+203 tr 1414 (ii)m -1975
+   way out: ["x1", "turning"]                                                                                             02:  +62/  -5 tr 1651 (ii)m -2459 | 03:  +70/+160 tr 1613 (ii)m -2174 | 17: +124/+181 tr 1414 (ii)m -1997
+   way out: ["x2", "turning"]                                                                                             02:   +3/  +2 tr   70 (ii)m  -224 | 03:  +19/+130 tr  356 (ii)m  -355 | 17:   +2/ +84 tr  151 (ii)m  -163
+   way out: ["j1"]                                                                                                        02:  +69/  +2 tr 2259 (ii)m -3456 | 03:  +69/+159 tr 2207 (ii)m -3118 | 17: +158/+215 tr 2156 (ii)m -3207
+   way out: ["j1", "turning"]                                                                                             02:  +69/  +2 tr 2259 (ii)m -3456 | 03:  +79/+169 tr 2208 (ii)m -3107 | 17: +135/+192 tr 2163 (ii)m -3247
+   way out: ["j2"]                                                                                                        02:  +60/  -7 tr 2017 (ii)m -3039 | 03:  +72/+162 tr 1994 (ii)m -2762 | 17: +152/+209 tr 1860 (ii)m -2727
+   way out: ["j2", "turning"]                                                                                             02:  +67/  +0 tr 2025 (ii)m -3046 | 03:  +79/+169 tr 1995 (ii)m -2755 | 17: +130/+187 tr 1859 (ii)m -2748
+ (d) 0 of 45 changes made more on all three trade days with the mark
+ (e) 0 of 3 changes made more on all three trade days with the mark
+ (f) 6 of 824 changes made more on all three trade days with the mark
+   layers: [["later_extreme_so_far", "the low"]]                                                                          02:   +4/  +4 tr    2 (ii)m   -83 | 03:   +9/ -17 tr    7 (ii)m  +161 | 17:   +9/  +0 tr    4 (ii)m   +86
+   layers: [["o20:mean4_at_0_7", ABOVE0]]                                                                                 02:  +66/  +0 tr    2 (ii)m   -21 | 03:   +3/ -19 tr    6 (ii)m  +158 | 17:  +15/  +0 tr    4 (ii)m   +92
+   layers: [["o60:contracts_at_0_2", ABOVE0]]                                                                             02:   +6/  -7 tr    3 (ii)m   -80 | 03:   +2/ -18 tr    7 (ii)m  +155 | 17:   +4/  +0 tr    4 (ii)m   +82
+   layers: [["o60:fall_at_0_4", ABOVE0]]                                                                                  02:   +9/  +9 tr    3 (ii)m   -80 | 03:   +5/ -15 tr    7 (ii)m  +159 | 17:   +4/  +3 tr    4 (ii)m   +81
+   layers: [["o60:mean4_weighted", ABOVE0]]                                                                               02:   +9/  +9 tr    3 (ii)m   -80 | 03:   +7/ -11 tr    8 (ii)m  +158 | 17:   +3/  +0 tr    4 (ii)m   +80
+   layers: [["start_steps_from_the_trade_days_first_print", "below zero"]]                                                02:   +4/  +4 tr    2 (ii)m   -83 | 03:   +1/  -9 tr    8 (ii)m  +150 | 17:   +6/  +0 tr    4 (ii)m   +83
+======================================================================================================================================================
+BASE ALONE = the count alone, held
+ (b) 3 of 101 changes made more on all three trade days with the mark
+   count: ["line60", "every_flip", ABOVE0]                                                                                02: +370/+304 tr  844 (ii)m  -996 | 03: +100/+190 tr  857 (ii)m -1002 | 17: +263/+319 tr  774 (ii)m  -864
+   count: ["line60", "contracts_at_0_1", ABOVE0]                                                                          02:   +8/ +24 tr   79 (ii)m  -211 | 03:  +49/ +55 tr  128 (ii)m   -18 | 17:  +19/ +23 tr   71 (ii)m   -39
+   count: ["line60", "fall_at_0_1", ABOVE0]                                                                               02: +388/+322 tr  839 (ii)m  -957 | 03: +202/+292 tr  833 (ii)m  -884 | 17: +303/+360 tr  755 (ii)m  -777
+ (c) 0 of 22 changes made more on all three trade days with the mark
+ (d) 0 of 45 changes made more on all three trade days with the mark
+ (e) 0 of 4 changes made more on all three trade days with the mark
+ (f) 0 of 869 changes made more on all three trade days with the mark
+EXIT=0 2026-12-27T00:07:32Z
+```
+
+#### J.10 `out-d-claims.txt`: the three claims W-1, W-2, W-3, cell by cell
+
+```
+==========================================================================================================================================================================
+W-1  THE COUNT AS A LAYER MAKES A TRADE DAY MORE. Read on E1 (d): six starts, the count the only layer, under b2 alone and b3 alone.
+     a cell is SO where reading (i) is above the sum with no layer AND above more of its slid sums than it is below; said with the open mark (m) and closed (cl).
+  b2 at the low                     02: m   +37 vs no layer   -93, slid below|above 5|15 NOT SO ; cl   -67 vs   -97, 4|16 NOT SO ; tr 56/68 | 03: m   +98 vs no layer   -14, slid below|above 20|0 SO     ; cl   -24 vs   -77, 20|0 SO     ; tr 19/74 | 17: m   +43 vs no layer   +33, slid below|above 19|1 SO     ; cl   -33 vs   -43, 19|1 SO     ; tr 33/39
+  b2 above                          02: m   +53 vs no layer    +3, slid below|above 9|11 NOT SO ; cl   -52 vs   -67, 6|14 NOT SO ; tr 36/39 | 03: m  +103 vs no layer   +21, slid below|above 20|0 SO     ; cl   -19 vs   -50, 20|0 SO     ; tr 13/34 | 17: m   +50 vs no layer   -47, slid below|above 12|8 SO     ; cl   -26 vs   -84, 12|8 SO     ; tr 25/57
+  b2 higher, under the low          02: m   +48 vs no layer  +113, slid below|above 2|18 NOT SO ; cl   -55 vs    +0, 1|19 NOT SO ; tr 10/1 | 03: m   +93 vs no layer   +66, slid below|above 20|0 SO     ; cl   -26 vs   -34, 20|0 SO     ; tr 7/8 | 17: m   +29 vs no layer   -28, slid below|above 20|0 SO     ; cl   -45 vs   -90, 19|1 SO     ; tr 10/17
+  b2 higher, under the higher low   02: m   +61 vs no layer  +113, slid below|above 3|16 NOT SO ; cl   -42 vs    +0, 2|18 NOT SO ; tr 15/1 | 03: m   +88 vs no layer   +21, slid below|above 18|2 SO     ; cl   -28 vs   -59, 18|2 SO     ; tr 14/18 | 17: m   +37 vs no layer    -1, slid below|above 19|1 SO     ; cl   -32 vs   -63, 18|2 SO     ; tr 14/24
+  b2 back                           02: m   +52 vs no layer  +113, slid below|above 6|14 NOT SO ; cl   -53 vs    +0, 6|14 NOT SO ; tr 33/1 | 03: m   +98 vs no layer   +74, slid below|above 16|3 SO     ; cl   -24 vs    -9, 11|8 NOT SO ; tr 5/9 | 17: m   +41 vs no layer   -42, slid below|above 16|4 SO     ; cl   -35 vs   -79, 16|4 SO     ; tr 18/40
+  b2 the five together              02: m   +39 vs no layer   +41, slid below|above 4|16 NOT SO ; cl   -65 vs   -46, 1|19 NOT SO ; tr 43/24 | 03: m   +96 vs no layer   +63, slid below|above 20|0 SO     ; cl   -26 vs   -37, 13|7 SO     ; tr 16/33 | 17: m   +42 vs no layer   +22, slid below|above 15|4 SO     ; cl   -34 vs   -54, 12|6 SO     ; tr 32/42
+  b3 at the low                     02: m   +38 vs no layer   -93, slid below|above 7|13 NOT SO ; cl   -65 vs   -98, 6|14 NOT SO ; tr 24/32 | 03: m   +98 vs no layer   -98, slid below|above 19|0 SO     ; cl   -22 vs  -119, 19|1 SO     ; tr 9/44 | 17: m   +33 vs no layer   -63, slid below|above 16|4 SO     ; cl   -43 vs  -100, 14|6 SO     ; tr 20/29
+  b3 above                          02: m   +39 vs no layer   +36, slid below|above 9|11 NOT SO ; cl   -66 vs   -60, 3|15 NOT SO ; tr 21/17 | 03: m  +101 vs no layer   +62, slid below|above 20|0 SO     ; cl   -21 vs   -35, 20|0 SO     ; tr 8/12 | 17: m   +34 vs no layer  -125, slid below|above 12|8 SO     ; cl   -38 vs  -156, 12|8 SO     ; tr 15/44
+  b3 higher, under the low          02: m   +36 vs no layer  +113, slid below|above 2|18 NOT SO ; cl   -67 vs    +0, 1|19 NOT SO ; tr 10/1 | 03: m   +85 vs no layer   +54, slid below|above 20|0 SO     ; cl   -34 vs   -36, 19|1 SO     ; tr 7/6 | 17: m   +30 vs no layer   -57, slid below|above 18|2 SO     ; cl   -44 vs  -119, 18|2 SO     ; tr 9/17
+  b3 higher, under the higher low   02: m   +51 vs no layer  +113, slid below|above 2|18 NOT SO ; cl   -52 vs    +0, 0|20 NOT SO ; tr 11/1 | 03: m   +91 vs no layer   -13, slid below|above 20|0 SO     ; cl   -28 vs   -93, 20|0 SO     ; tr 10/16 | 17: m   +40 vs no layer    +9, slid below|above 19|1 SO     ; cl   -34 vs   -51, 17|2 SO     ; tr 10/12
+  b3 back                           02: m   +40 vs no layer  +113, slid below|above 6|14 NOT SO ; cl   -65 vs    +0, 6|14 NOT SO ; tr 19/1 | 03: m  +101 vs no layer   +69, slid below|above 18|1 SO     ; cl   -17 vs   -14, 15|4 NOT SO ; tr 7/5 | 17: m   +30 vs no layer   -43, slid below|above 18|2 SO     ; cl   -42 vs   -74, 17|3 SO     ; tr 10/25
+  b3 the five together              02: m   +40 vs no layer   -11, slid below|above 9|11 NOT SO ; cl   -63 vs   -79, 5|15 NOT SO ; tr 19/23 | 03: m   +86 vs no layer   +41, slid below|above 20|0 SO     ; cl   -34 vs   -54, 15|5 SO     ; tr 9/10 | 17: m   +35 vs no layer  -132, slid below|above 17|3 SO     ; cl   -41 vs  -158, 14|6 SO     ; tr 18/49
+  NOTE: 'slid below|above' = how many of the 20 slid sums stood BELOW | ABOVE the stack's own sum (below = the stack's sum is above that slid sum).
+==========================================================================================================================================================================
+W-2  A BAIL TAKES FROM THE COUNT HELD. The five kinds together with the count: held to the turning alone, against the first of a bail and the turning.
+  b1  02: held m   -82 cl   -16 (3 tr) ; with b1 m   -82 cl   -87 (103 tr, 100 bails) m NOT SO cl SO     | 03: held m  +165 cl   +74 (9 tr) ; with b1 m  +165 cl   +43 (43 tr, 34 bails) m NOT SO cl SO     | 17: held m   +84 cl   +27 (4 tr) ; with b1 m   +84 cl    +8 (41 tr, 37 bails) m NOT SO cl SO    
+  bq  02: held m   -82 cl   -16 (3 tr) ; with bq m  -142 cl  -147 (161 tr, 158 bails) m SO     cl SO     | 03: held m  +165 cl   +74 (9 tr) ; with bq m  +146 cl   +25 (63 tr, 54 bails) m SO     cl SO     | 17: held m   +84 cl   +27 (4 tr) ; with bq m   +80 cl    +6 (48 tr, 44 bails) m SO     cl SO    
+  b2  02: held m   -82 cl   -16 (3 tr) ; with b2 m   -85 cl   -89 (99 tr, 96 bails) m SO     cl SO     | 03: held m  +165 cl   +74 (9 tr) ; with b2 m  +166 cl   +44 (39 tr, 30 bails) m NOT SO cl SO     | 17: held m   +84 cl   +27 (4 tr) ; with b2 m   +83 cl    +7 (40 tr, 36 bails) m SO     cl SO    
+  b3  02: held m   -82 cl   -16 (3 tr) ; with b3 m   -82 cl   -87 (46 tr, 43 bails) m NOT SO cl SO     | 03: held m  +165 cl   +74 (9 tr) ; with b3 m  +165 cl   +45 (22 tr, 13 bails) m NOT SO cl SO     | 17: held m   +84 cl   +27 (4 tr) ; with b3 m   +84 cl    +8 (20 tr, 16 bails) m NOT SO cl SO    
+==========================================================================================================================================================================
+W-3  A WAY OUT THAT WAITS FOR THE LINES MAKES MORE THAN A BAIL (reading (i) only). Read on E1 (e): each of the five kinds and the five together, with the count;
+     the exit state (x1), the ride exit (x2), the guard (x3p, x3q) as the first of it and the turning, against the same stack's under b2 and under b3 (the first of the bail and the turning).
+  at the low
+    x1   02: m  -253 (b2   -92, b3   -87) NOT SO ; cl  -254 (b2   -96, b3   -92) NOT SO ; tr 1185 ; (ii)m  -2006 | 03: m    +0 (b2  +155, b3  +154) NOT SO ; cl    -1 (b2   +33, b3   +34) NOT SO ; tr 1156 ; (ii)m  -1713 | 17: m   +33 (b2   +80, b3   +81) NOT SO ; cl   +33 (b2    +4, b3    +5) SO     ; tr 1027 ; (ii)m  -1570
+    x2   02: m   -89 (b2   -92, b3   -87) SO b?  ; cl   -19 (b2   -96, b3   -92) SO     ; tr   55 ; (ii)m   -208 | 03: m  +157 (b2  +155, b3  +154) SO     ; cl  +177 (b2   +33, b3   +34) SO     ; tr  339 ; (ii)m   -357 | 17: m   +79 (b2   +80, b3   +81) NOT SO ; cl  +104 (b2    +4, b3    +5) SO     ; tr  163 ; (ii)m   -197
+    x3p  02: m   -87 (b2   -92, b3   -87) SO b?  ; cl   -88 (b2   -96, b3   -92) SO     ; tr  776 ; (ii)m  -1357 | 03: m  +154 (b2  +155, b3  +154) NOT SO ; cl  +153 (b2   +33, b3   +34) SO     ; tr  711 ; (ii)m   -976 | 17: m   +81 (b2   +80, b3   +81) SO b?  ; cl   +82 (b2    +4, b3    +5) SO     ; tr  843 ; (ii)m  -1343
+    x3q  02: m  -654 (b2   -92, b3   -87) NOT SO ; cl  -655 (b2   -96, b3   -92) NOT SO ; tr 1164 ; (ii)m  -2258 | 03: m  -343 (b2  +155, b3  +154) NOT SO ; cl  -344 (b2   +33, b3   +34) NOT SO ; tr 1078 ; (ii)m  -1877 | 17: m  -466 (b2   +80, b3   +81) NOT SO ; cl  -466 (b2    +4, b3    +5) NOT SO ; tr 1193 ; (ii)m  -2202
+    j1   02: m  -251 (b2   -92, b3   -87) NOT SO ; cl  -252 (b2   -96, b3   -92) NOT SO ; tr 1831 ; (ii)m  -3068 | 03: m    +0 (b2  +155, b3  +154) NOT SO ; cl    -1 (b2   +33, b3   +34) NOT SO ; tr 1809 ; (ii)m  -2747 | 17: m   +49 (b2   +80, b3   +81) NOT SO ; cl   +49 (b2    +4, b3    +5) SO     ; tr 1829 ; (ii)m  -2890
+    j2   02: m  -251 (b2   -92, b3   -87) NOT SO ; cl  -252 (b2   -96, b3   -92) NOT SO ; tr 1590 ; (ii)m  -2649 | 03: m    +5 (b2  +155, b3  +154) NOT SO ; cl    +4 (b2   +33, b3   +34) NOT SO ; tr 1603 ; (ii)m  -2396 | 17: m   +40 (b2   +80, b3   +81) NOT SO ; cl   +40 (b2    +4, b3    +5) SO     ; tr 1520 ; (ii)m  -2396
+  above
+    x1   02: m  +109 (b2   -64, b3   -72) SO     ; cl  +108 (b2   -68, b3   -76) SO     ; tr  921 ; (ii)m  -1227 | 03: m  +352 (b2  +172, b3  +163) SO     ; cl  +351 (b2   +50, b3   +45) SO     ; tr  921 ; (ii)m  -1007 | 17: m  +378 (b2   +95, b3   +88) SO     ; cl  +378 (b2   +19, b3   +16) SO     ; tr  768 ; (ii)m   -858
+    x2   02: m  +202 (b2   -64, b3   -72) SO     ; cl  +201 (b2   -68, b3   -76) SO     ; tr  742 ; (ii)m   -920 | 03: m  +268 (b2  +172, b3  +163) SO     ; cl  +221 (b2   +50, b3   +45) SO     ; tr  295 ; (ii)m   -262 | 17: m  +241 (b2   +95, b3   +88) SO     ; cl  +231 (b2   +19, b3   +16) SO     ; tr  348 ; (ii)m   -358
+    x3p  02: m  +176 (b2   -64, b3   -72) SO     ; cl  +175 (b2   -68, b3   -76) SO     ; tr  496 ; (ii)m   -582 | 03: m  +379 (b2  +172, b3  +163) SO     ; cl  +378 (b2   +50, b3   +45) SO     ; tr  458 ; (ii)m   -311 | 17: m  +365 (b2   +95, b3   +88) SO     ; cl  +366 (b2   +19, b3   +16) SO     ; tr  519 ; (ii)m   -496
+    x3q  02: m   -96 (b2   -64, b3   -72) NOT SO ; cl   -97 (b2   -68, b3   -76) NOT SO ; tr  726 ; (ii)m  -1043 | 03: m  +128 (b2  +172, b3  +163) NOT SO ; cl  +127 (b2   +50, b3   +45) SO     ; tr  668 ; (ii)m   -781 | 17: m  +175 (b2   +95, b3   +88) SO     ; cl  +175 (b2   +19, b3   +16) SO     ; tr  697 ; (ii)m   -871
+    j1   02: m  +256 (b2   -64, b3   -72) SO     ; cl  +255 (b2   -68, b3   -76) SO     ; tr 1220 ; (ii)m  -1540 | 03: m  +494 (b2  +172, b3  +163) SO     ; cl  +493 (b2   +50, b3   +45) SO     ; tr 1222 ; (ii)m  -1312 | 17: m  +560 (b2   +95, b3   +88) SO     ; cl  +560 (b2   +19, b3   +16) SO     ; tr 1121 ; (ii)m  -1244
+    j2   02: m  +207 (b2   -64, b3   -72) SO     ; cl  +206 (b2   -68, b3   -76) SO     ; tr 1107 ; (ii)m  -1411 | 03: m  +445 (b2  +172, b3  +163) SO     ; cl  +444 (b2   +50, b3   +45) SO     ; tr 1097 ; (ii)m  -1177 | 17: m  +487 (b2   +95, b3   +88) SO     ; cl  +487 (b2   +19, b3   +16) SO     ; tr  984 ; (ii)m  -1088
+  higher, under the low
+    x1   02: m   +49 (b2   -91, b3  -108) SO     ; cl   +49 (b2   -94, b3  -112) SO     ; tr  269 ; (ii)m   -380 | 03: m  +208 (b2  +161, b3  +157) SO     ; cl  +208 (b2   +42, b3   +38) SO     ; tr  333 ; (ii)m   -322 | 17: m  +243 (b2   +88, b3   +82) SO     ; cl  +243 (b2   +14, b3    +8) SO     ; tr  294 ; (ii)m   -250
+    x2   02: m    +1 (b2   -91, b3  -108) SO     ; cl    +1 (b2   -94, b3  -112) SO     ; tr  114 ; (ii)m   -187 | 03: m  +153 (b2  +161, b3  +157) NOT SO ; cl  +107 (b2   +42, b3   +38) SO     ; tr   66 ; (ii)m    +36 | 17: m  +110 (b2   +88, b3   +82) SO     ; cl  +102 (b2   +14, b3    +8) SO     ; tr   75 ; (ii)m    -13
+    x3p  02: m   +13 (b2   -91, b3  -108) SO     ; cl   +15 (b2   -94, b3  -112) SO     ; tr  153 ; (ii)m   -233 | 03: m  +203 (b2  +161, b3  +157) SO     ; cl  +203 (b2   +42, b3   +38) SO     ; tr  166 ; (ii)m    -66 | 17: m  +193 (b2   +88, b3   +82) SO     ; cl  +193 (b2   +14, b3    +8) SO     ; tr  172 ; (ii)m    -98
+    x3q  02: m   -44 (b2   -91, b3  -108) SO     ; cl   -44 (b2   -94, b3  -112) SO     ; tr  182 ; (ii)m   -341 | 03: m  +169 (b2  +161, b3  +157) SO     ; cl  +169 (b2   +42, b3   +38) SO     ; tr  192 ; (ii)m   -154 | 17: m  +151 (b2   +88, b3   +82) SO     ; cl  +151 (b2   +14, b3    +8) SO     ; tr  203 ; (ii)m   -197
+    j1   02: m   +72 (b2   -91, b3  -108) SO     ; cl   +72 (b2   -94, b3  -112) SO     ; tr  282 ; (ii)m   -382 | 03: m  +220 (b2  +161, b3  +157) SO     ; cl  +220 (b2   +42, b3   +38) SO     ; tr  344 ; (ii)m   -328 | 17: m  +240 (b2   +88, b3   +82) SO     ; cl  +240 (b2   +14, b3    +8) SO     ; tr  317 ; (ii)m   -290
+    j2   02: m   +61 (b2   -91, b3  -108) SO     ; cl   +61 (b2   -94, b3  -112) SO     ; tr  275 ; (ii)m   -379 | 03: m  +217 (b2  +161, b3  +157) SO     ; cl  +217 (b2   +42, b3   +38) SO     ; tr  342 ; (ii)m   -329 | 17: m  +230 (b2   +88, b3   +82) SO     ; cl  +230 (b2   +14, b3    +8) SO     ; tr  307 ; (ii)m   -285
+  higher, under the higher low
+    x1   02: m   +49 (b2   -64, b3   -89) SO     ; cl   +49 (b2   -66, b3   -93) SO     ; tr  269 ; (ii)m   -380 | 03: m  +208 (b2  +133, b3  +158) SO     ; cl  +208 (b2   +17, b3   +39) SO     ; tr  333 ; (ii)m   -322 | 17: m  +243 (b2   +80, b3   +85) SO     ; cl  +243 (b2   +11, b3   +11) SO     ; tr  294 ; (ii)m   -250
+    x2   02: m   +36 (b2   -64, b3   -89) SO     ; cl   +36 (b2   -66, b3   -93) SO     ; tr  156 ; (ii)m   -221 | 03: m  +172 (b2  +133, b3  +158) SO     ; cl  +126 (b2   +17, b3   +39) SO     ; tr   89 ; (ii)m    +14 | 17: m   +96 (b2   +80, b3   +85) SO     ; cl   +90 (b2   +11, b3   +11) SO     ; tr  128 ; (ii)m   -132
+    x3p  02: m   +40 (b2   -64, b3   -89) SO     ; cl   +40 (b2   -66, b3   -93) SO     ; tr  176 ; (ii)m   -244 | 03: m  +201 (b2  +133, b3  +158) SO     ; cl  +201 (b2   +17, b3   +39) SO     ; tr  196 ; (ii)m   -115 | 17: m  +178 (b2   +80, b3   +85) SO     ; cl  +178 (b2   +11, b3   +11) SO     ; tr  199 ; (ii)m   -160
+    x3q  02: m   -10 (b2   -64, b3   -89) SO     ; cl   -10 (b2   -66, b3   -93) SO     ; tr  205 ; (ii)m   -335 | 03: m  +141 (b2  +133, b3  +158) SO b?  ; cl  +141 (b2   +17, b3   +39) SO     ; tr  225 ; (ii)m   -214 | 17: m  +130 (b2   +80, b3   +85) SO     ; cl  +130 (b2   +11, b3   +11) SO     ; tr  236 ; (ii)m   -264
+    j1   02: m   +84 (b2   -64, b3   -89) SO     ; cl   +84 (b2   -66, b3   -93) SO     ; tr  288 ; (ii)m   -378 | 03: m  +220 (b2  +133, b3  +158) SO     ; cl  +220 (b2   +17, b3   +39) SO     ; tr  353 ; (ii)m   -343 | 17: m  +214 (b2   +80, b3   +85) SO     ; cl  +214 (b2   +11, b3   +11) SO     ; tr  331 ; (ii)m   -343
+    j2   02: m   +75 (b2   -64, b3   -89) SO     ; cl   +75 (b2   -66, b3   -93) SO     ; tr  277 ; (ii)m   -369 | 03: m  +225 (b2  +133, b3  +158) SO     ; cl  +225 (b2   +17, b3   +39) SO     ; tr  346 ; (ii)m   -327 | 17: m  +230 (b2   +80, b3   +85) SO     ; cl  +230 (b2   +11, b3   +11) SO     ; tr  311 ; (ii)m   -294
+  back
+    x1   02: m  +135 (b2   -62, b3   -78) SO     ; cl  +134 (b2   -66, b3   -83) SO     ; tr  690 ; (ii)m   -920 | 03: m  +299 (b2  +170, b3  +161) SO     ; cl  +298 (b2   +48, b3   +43) SO     ; tr  628 ; (ii)m   -651 | 17: m  +373 (b2   +93, b3   +86) SO     ; cl  +373 (b2   +17, b3   +14) SO     ; tr  603 ; (ii)m   -628
+    x2   02: m  +115 (b2   -62, b3   -78) SO     ; cl  +114 (b2   -66, b3   -83) SO     ; tr  510 ; (ii)m   -683 | 03: m  +230 (b2  +170, b3  +161) SO     ; cl  +183 (b2   +48, b3   +43) SO     ; tr  235 ; (ii)m   -193 | 17: m  +218 (b2   +93, b3   +86) SO     ; cl  +208 (b2   +17, b3   +14) SO     ; tr  276 ; (ii)m   -247
+    x3p  02: m  +176 (b2   -62, b3   -78) SO     ; cl  +175 (b2   -66, b3   -83) SO     ; tr  487 ; (ii)m   -563 | 03: m  +378 (b2  +170, b3  +161) SO     ; cl  +377 (b2   +48, b3   +43) SO     ; tr  456 ; (ii)m   -309 | 17: m  +361 (b2   +93, b3   +86) SO     ; cl  +362 (b2   +17, b3   +14) SO     ; tr  517 ; (ii)m   -495
+    x3q  02: m   -21 (b2   -62, b3   -78) SO     ; cl   -22 (b2   -66, b3   -83) SO     ; tr  569 ; (ii)m   -806 | 03: m  +158 (b2  +170, b3  +161) NOT SO ; cl  +159 (b2   +48, b3   +43) SO     ; tr  554 ; (ii)m   -625 | 17: m  +221 (b2   +93, b3   +86) SO     ; cl  +221 (b2   +17, b3   +14) SO     ; tr  601 ; (ii)m   -700
+    j1   02: m  +263 (b2   -62, b3   -78) SO     ; cl  +262 (b2   -66, b3   -83) SO     ; tr  930 ; (ii)m  -1160 | 03: m  +414 (b2  +170, b3  +161) SO     ; cl  +413 (b2   +48, b3   +43) SO     ; tr  873 ; (ii)m   -903 | 17: m  +527 (b2   +93, b3   +86) SO     ; cl  +527 (b2   +17, b3   +14) SO     ; tr  903 ; (ii)m   -961
+    j2   02: m  +228 (b2   -62, b3   -78) SO     ; cl  +227 (b2   -66, b3   -83) SO     ; tr  852 ; (ii)m  -1069 | 03: m  +398 (b2  +170, b3  +161) SO     ; cl  +397 (b2   +48, b3   +43) SO     ; tr  806 ; (ii)m   -815 | 17: m  +474 (b2   +93, b3   +86) SO     ; cl  +474 (b2   +17, b3   +14) SO     ; tr  815 ; (ii)m   -866
+  the five together
+    x1   02: m   -20 (b2   -85, b3   -82) SO     ; cl   -21 (b2   -89, b3   -87) SO     ; tr 1651 ; (ii)m  -2459 | 03: m  +235 (b2  +166, b3  +165) SO     ; cl  +234 (b2   +44, b3   +45) SO     ; tr 1613 ; (ii)m  -2174 | 17: m  +208 (b2   +83, b3   +84) SO     ; cl  +208 (b2    +7, b3    +8) SO     ; tr 1414 ; (ii)m  -1997
+    x2   02: m   -79 (b2   -85, b3   -82) SO     ; cl   -14 (b2   -89, b3   -87) SO     ; tr   70 ; (ii)m   -224 | 03: m  +184 (b2  +166, b3  +165) SO     ; cl  +204 (b2   +44, b3   +45) SO     ; tr  356 ; (ii)m   -355 | 17: m   +86 (b2   +83, b3   +84) SO     ; cl  +111 (b2    +7, b3    +8) SO     ; tr  151 ; (ii)m   -163
+    x3p  02: m   -82 (b2   -85, b3   -82) SO b?  ; cl   -83 (b2   -89, b3   -87) SO     ; tr  762 ; (ii)m  -1313 | 03: m  +165 (b2  +166, b3  +165) NOT SO ; cl  +164 (b2   +44, b3   +45) SO     ; tr  706 ; (ii)m   -956 | 17: m   +84 (b2   +83, b3   +84) SO b?  ; cl   +85 (b2    +7, b3    +8) SO     ; tr  842 ; (ii)m  -1337
+    x3q  02: m  -407 (b2   -85, b3   -82) NOT SO ; cl  -408 (b2   -89, b3   -87) NOT SO ; tr 1074 ; (ii)m  -1883 | 03: m  -118 (b2  +166, b3  +165) NOT SO ; cl  -119 (b2   +44, b3   +45) NOT SO ; tr  964 ; (ii)m  -1491 | 17: m  -145 (b2   +83, b3   +84) NOT SO ; cl  -145 (b2    +7, b3    +8) NOT SO ; tr 1068 ; (ii)m  -1762
+    j1   02: m   -13 (b2   -85, b3   -82) SO     ; cl   -14 (b2   -89, b3   -87) SO     ; tr 2259 ; (ii)m  -3456 | 03: m  +244 (b2  +166, b3  +165) SO     ; cl  +243 (b2   +44, b3   +45) SO     ; tr 2208 ; (ii)m  -3107 | 17: m  +219 (b2   +83, b3   +84) SO     ; cl  +219 (b2    +7, b3    +8) SO     ; tr 2163 ; (ii)m  -3247
+    j2   02: m   -15 (b2   -85, b3   -82) SO     ; cl   -16 (b2   -89, b3   -87) SO     ; tr 2025 ; (ii)m  -3046 | 03: m  +244 (b2  +166, b3  +165) SO     ; cl  +243 (b2   +44, b3   +45) SO     ; tr 1995 ; (ii)m  -2755 | 17: m  +214 (b2   +83, b3   +84) SO     ; cl  +214 (b2    +7, b3    +8) SO     ; tr 1859 ; (ii)m  -2748
+  NOTE: 'SO b?' = above one of the two bails' sums and not the other. j1 and j2 are not named in the claim and are shown beside.
+EXIT=0 2026-12-27T00:03:54Z
+```
+
+#### J.11 `out-f-two-readings.txt`: the two readings over every stack of the first lays; the stacks above zero on all three trade days in reading (ii)
+
+```
+stacks walked: {'2023-10-02': 5774, '2023-10-03': 5567, '2023-10-17': 5559} | walked on all three trade days (same key): 5527
+of them not known only afterwards: 5433 | yardsticks with no layer among them: 82
+  above zero on all three trade days, reading (i), with the open mark: 647 of 5433  | on each: 02: 960 | 03: 4140 | 17: 3892
+  above zero on all three trade days, reading (i), closed trades: 374 of 5433  | on each: 02: 764 | 03: 3542 | 17: 3071
+  above zero on all three trade days, reading (ii), with the open mark: 204 of 5433  | on each: 02: 456 | 03: 3691 | 17: 3514
+  above zero on all three trade days, reading (ii), closed trades: 68 of 5433  | on each: 02: 268 | 03: 2672 | 17: 1893
+
+BY HOW MANY TRADES A STACK TOOK (the most on any of the three trade days): how many stacks stood above zero on all three, in each reading (with the open mark)
+      0 to    10 trades:  2738 stacks | (i) above zero on all three:    89 | (ii) above zero on all three:    30
+     11 to    30 trades:  1730 stacks | (i) above zero on all three:   161 | (ii) above zero on all three:   104
+     31 to   100 trades:   762 stacks | (i) above zero on all three:   273 | (ii) above zero on all three:    70
+    101 to   300 trades:    91 stacks | (i) above zero on all three:    56 | (ii) above zero on all three:     0
+    301 to  1000 trades:    80 stacks | (i) above zero on all three:    57 | (ii) above zero on all three:     0
+   1001 to  more trades:    32 stacks | (i) above zero on all three:    11 | (ii) above zero on all three:     0
+
+ABOVE ZERO ON ALL THREE TRADE DAYS IN READING (ii), WITH THE MARK AND CLOSED: 38 stacks (found after their sums were seen, among 5433 looked at)
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   24 (i)m  +117 cl  +119 (ii)m   +84 cl   +87 | 03: tr   16 (i)m  +157 cl  +153 (ii)m  +135 cl  +133 | 17: tr    3 (i)m   +66 cl    +6 (ii)m   +59 cl    +1
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "print_steps_at_0_6", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   11 (i)m   +61 cl   +69 (ii)m   +40 cl   +49 | 03: tr   16 (i)m   +30 cl   +74 (ii)m    +3 cl   +48 | 17: tr   21 (i)m  +106 cl  +111 (ii)m   +67 cl   +73
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "contracts_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   12 (i)m   +59 cl   +48 (ii)m   +35 cl   +28 | 03: tr    5 (i)m  +120 cl   +34 (ii)m  +112 cl   +27 | 17: tr    3 (i)m   +58 cl    +7 (ii)m   +51 cl    +2
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   18 (i)m  +118 cl  +101 (ii)m   +85 cl   +70 | 03: tr    6 (i)m  +130 cl   +39 (ii)m  +118 cl   +29 | 17: tr    5 (i)m   +79 cl   +22 (ii)m   +69 cl   +14
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   18 (i)m  +135 cl  +118 (ii)m  +103 cl   +88 | 03: tr    8 (i)m  +151 cl   +36 (ii)m  +132 cl   +20 | 17: tr    3 (i)m   +66 cl    +6 (ii)m   +59 cl    +1
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "the_mean_of_the_four_at_0_8", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   19 (i)m   +87 cl   +83 (ii)m   +61 cl   +58 | 03: tr   14 (i)m  +139 cl   +57 (ii)m  +111 cl   +31 | 17: tr   14 (i)m   +75 cl   +49 (ii)m   +49 cl   +24
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   12 (i)m  +123 cl  +119 (ii)m  +106 cl  +103 | 03: tr    5 (i)m  +114 cl   +22 (ii)m  +103 cl   +13 | 17: tr    6 (i)m   +52 cl   +33 (ii)m   +41 cl   +23
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line60_flips_with_less_against_fall_into_the_low_at_0_9", "zero"]] | out ["turning"] | prove False
+      02: tr    1 (i)m    +5 cl    +5 (ii)m    +3 cl    +3 | 03: tr    6 (i)m  +132 cl   +47 (ii)m  +120 cl   +38 | 17: tr    3 (i)m   +76 cl   +15 (ii)m   +70 cl   +11
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line20_flips_with_less_against_fall_into_the_low_at_0_1", "below zero"]] | out ["b2", "turning"] | prove False
+      02: tr    6 (i)m   +22 cl   +22 (ii)m    +8 cl    +8 | 03: tr    3 (i)m   +28 cl   +28 (ii)m   +24 cl   +24 | 17: tr    2 (i)m   +13 cl   +13 (ii)m    +9 cl    +9
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line60_flips_with_less_against_print_steps_at_0_6", "zero"]] | out ["b2", "turning"] | prove False
+      02: tr    2 (i)m   +10 cl   +10 (ii)m    +7 cl    +7 | 03: tr    3 (i)m   +23 cl   +23 (ii)m   +17 cl   +17 | 17: tr    1 (i)m   +13 cl   +13 (ii)m   +11 cl   +11
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line60_flips_with_less_against_print_steps_at_0_6", "zero"]] | out ["b3", "turning"] | prove False
+      02: tr    2 (i)m    +9 cl    +9 (ii)m    +6 cl    +6 | 03: tr    3 (i)m   +23 cl   +23 (ii)m   +17 cl   +17 | 17: tr    1 (i)m   +13 cl   +13 (ii)m   +11 cl   +11
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line_60s_turn", "no reading"]] | out ["b2", "turning"] | prove False
+      02: tr    5 (i)m   +27 cl   +27 (ii)m   +15 cl   +15 | 03: tr   10 (i)m   +46 cl   +46 (ii)m   +30 cl   +30 | 17: tr    6 (i)m   +18 cl   +18 (ii)m    +6 cl    +6
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line_60s_turn", "no reading"]] | out ["b3", "turning"] | prove False
+      02: tr    5 (i)m   +22 cl   +22 (ii)m   +10 cl   +10 | 03: tr    9 (i)m  +149 cl   +52 (ii)m  +135 cl   +39 | 17: tr    6 (i)m   +15 cl   +15 (ii)m    +3 cl    +3
+ starts ["the flips of line60"] | count ["line20", "fall_into_the_low_at_0_8", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   38 (i)m   +79 cl   +79 (ii)m   +26 cl   +26 | 03: tr   25 (i)m  +119 cl  +119 (ii)m   +84 cl   +84 | 17: tr    8 (i)m   +95 cl   +20 (ii)m   +81 cl    +7
+ starts ["the flips of line60"] | count ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   36 (i)m   +96 cl   +96 (ii)m   +46 cl   +46 | 03: tr   23 (i)m  +144 cl  +144 (ii)m  +112 cl  +112 | 17: tr    8 (i)m  +100 cl   +25 (ii)m   +86 cl   +12
+ starts ["the flips of line60"] | count ["line20", "print_steps_at_0_3", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   32 (i)m   +77 cl   +77 (ii)m   +33 cl   +33 | 03: tr   11 (i)m  +110 cl  +110 (ii)m   +96 cl   +96 | 17: tr   23 (i)m   +94 cl   +64 (ii)m   +52 cl   +24
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_6", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   33 (i)m   +53 cl   +52 (ii)m    +7 cl    +8 | 03: tr   21 (i)m  +128 cl  +128 (ii)m  +103 cl  +103 | 17: tr    9 (i)m  +101 cl   +26 (ii)m   +83 cl    +9
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_6", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   30 (i)m   +61 cl   +60 (ii)m   +18 cl   +19 | 03: tr   14 (i)m  +135 cl  +135 (ii)m  +119 cl  +119 | 17: tr    9 (i)m  +106 cl   +31 (ii)m   +88 cl   +14
+ starts ["the flips of line60"] | count ["line20", "the_mean_of_the_four_at_0_5", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   21 (i)m  +127 cl   +81 (ii)m   +94 cl   +49 | 03: tr   41 (i)m   +95 cl   +74 (ii)m   +36 cl   +16 | 17: tr   11 (i)m  +112 cl   +37 (ii)m   +92 cl   +18
+ starts ["the flips of line60"] | count ["line20", "the_mean_of_the_four_at_0_5", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   21 (i)m  +151 cl  +105 (ii)m  +118 cl   +73 | 03: tr   35 (i)m   +98 cl   +77 (ii)m   +48 cl   +28 | 17: tr   11 (i)m  +121 cl   +46 (ii)m  +101 cl   +27
+ starts ["the flips of line60"] | count ["line20", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   12 (i)m  +119 cl   +56 (ii)m  +100 cl   +38 | 03: tr   29 (i)m   +72 cl   +51 (ii)m   +33 cl   +13 | 17: tr    9 (i)m  +100 cl   +25 (ii)m   +83 cl    +9
+ starts ["the flips of line60"] | count ["line60", "contracts_at_0_9", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   11 (i)m   +62 cl   +51 (ii)m   +42 cl   +35 | 03: tr    4 (i)m  +110 cl   +24 (ii)m  +104 cl   +19 | 17: tr    2 (i)m   +62 cl    +7 (ii)m   +57 cl    +4
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   15 (i)m   +77 cl   +77 (ii)m   +54 cl   +54 | 03: tr    6 (i)m  +127 cl   +37 (ii)m  +117 cl   +28 | 17: tr    4 (i)m   +74 cl   +17 (ii)m   +67 cl   +11
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_8", "above zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   25 (i)m   +78 cl   +61 (ii)m   +40 cl   +25 | 03: tr   15 (i)m  +143 cl   +35 (ii)m  +117 cl   +10 | 17: tr    4 (i)m   +66 cl    +9 (ii)m   +57 cl    +2
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   16 (i)m  +114 cl   +97 (ii)m   +89 cl   +74 | 03: tr    7 (i)m  +142 cl   +28 (ii)m  +128 cl   +15 | 17: tr    3 (i)m   +68 cl    +7 (ii)m   +61 cl    +2
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   32 (i)m  +197 cl  +151 (ii)m  +153 cl  +108 | 03: tr   12 (i)m  +139 cl   +21 (ii)m  +121 cl    +4 | 17: tr    8 (i)m  +103 cl   +28 (ii)m   +88 cl   +14
+ starts ["the flips of line60"] | count ["line60", "print_steps_at_0_8", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   44 (i)m   +88 cl   +88 (ii)m   +22 cl   +22 | 03: tr   10 (i)m  +118 cl  +118 (ii)m  +106 cl  +106 | 17: tr   14 (i)m  +101 cl   +63 (ii)m   +74 cl   +37
+ starts ["the flips of line60"] | count ["line60", "print_steps_at_0_8", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   33 (i)m  +110 cl  +110 (ii)m   +59 cl   +59 | 03: tr    7 (i)m  +136 cl  +136 (ii)m  +127 cl  +127 | 17: tr    8 (i)m   +74 cl   +36 (ii)m   +56 cl   +19
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_7", "above zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   17 (i)m   +52 cl   +30 (ii)m   +30 cl    +9 | 03: tr   24 (i)m  +148 cl  +146 (ii)m  +112 cl  +111 | 17: tr   18 (i)m   +90 cl   +58 (ii)m   +53 cl   +23
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_8", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   33 (i)m  +145 cl  +145 (ii)m  +100 cl  +100 | 03: tr   11 (i)m  +135 cl   +47 (ii)m  +120 cl   +33 | 17: tr   19 (i)m  +106 cl   +68 (ii)m   +73 cl   +36
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   10 (i)m  +101 cl   +98 (ii)m   +87 cl   +85 | 03: tr    5 (i)m  +114 cl   +23 (ii)m  +105 cl   +15 | 17: tr    6 (i)m   +53 cl   +34 (ii)m   +41 cl   +23
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   26 (i)m  +116 cl  +116 (ii)m   +81 cl   +81 | 03: tr   10 (i)m  +103 cl   +15 (ii)m   +90 cl    +3 | 17: tr   16 (i)m   +73 cl   +35 (ii)m   +45 cl    +8
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "count_at_the_origin_with_less_against_fall_into_the_low_at_0_3", "zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    2 (i)m   +17 cl   +17 (ii)m   +14 cl   +14 | 03: tr    1 (i)m    +7 cl    +7 (ii)m    +5 cl    +5 | 17: tr    2 (i)m   +13 cl   +13 (ii)m    +8 cl    +8
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "count_at_the_origin_with_less_against_print_steps_at_0_6", "zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    1 (i)m   +19 cl   +19 (ii)m   +17 cl   +17 | 03: tr    1 (i)m    +3 cl    +3 (ii)m    +1 cl    +1 | 17: tr    1 (i)m   +15 cl   +15 (ii)m   +13 cl   +13
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "count_with_less_against_fall_into_the_low_at_0_3", "zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    2 (i)m   +17 cl   +17 (ii)m   +14 cl   +14 | 03: tr    1 (i)m    +7 cl    +7 (ii)m    +5 cl    +5 | 17: tr    2 (i)m   +13 cl   +13 (ii)m    +8 cl    +8
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "count_with_less_against_print_steps_at_0_6", "zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    1 (i)m   +19 cl   +19 (ii)m   +17 cl   +17 | 03: tr    1 (i)m    +3 cl    +3 (ii)m    +1 cl    +1 | 17: tr    1 (i)m   +15 cl   +15 (ii)m   +13 cl   +13
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "flips_buying_less_selling_fall_into_the_low_at_0_3", "zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    2 (i)m   +17 cl   +17 (ii)m   +14 cl   +14 | 03: tr    1 (i)m    +7 cl    +7 (ii)m    +5 cl    +5 | 17: tr    2 (i)m   +13 cl   +13 (ii)m    +8 cl    +8
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "flips_buying_less_selling_print_steps_at_0_6", "zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    1 (i)m   +19 cl   +19 (ii)m   +17 cl   +17 | 03: tr    1 (i)m    +3 cl    +3 (ii)m    +1 cl    +1 | 17: tr    1 (i)m   +15 cl   +15 (ii)m   +13 cl   +13
+
+ABOVE ZERO ON ALL THREE IN READING (ii) WITH THE MARK, NOT CLOSED: 166 stacks
+ starts ["above"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3"] | prove False
+      02: tr   21 (i)m   +39 cl   -66 (ii)m    +2 cl  -101 | 03: tr    8 (i)m  +101 cl   -21 (ii)m   +84 cl   -36 | 17: tr   15 (i)m   +34 cl   -38 (ii)m    +4 cl   -67
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_2", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   48 (i)m  +109 cl   +94 (ii)m   +10 cl    -4 | 03: tr   51 (i)m  +167 cl   +75 (ii)m   +83 cl    -7 | 17: tr   23 (i)m   +64 cl   +11 (ii)m   +22 cl   -29
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_2", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr    8 (i)m  +114 cl   +98 (ii)m   +99 cl   +84 | 03: tr   11 (i)m  +139 cl   +47 (ii)m  +121 cl   +31 | 17: tr    5 (i)m   +52 cl    -2 (ii)m   +42 cl   -10
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_3", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr    3 (i)m   +96 cl    +1 (ii)m   +86 cl    -5 | 03: tr   54 (i)m  +166 cl   +74 (ii)m   +77 cl   -13 | 17: tr   19 (i)m   +75 cl   +19 (ii)m   +37 cl   -17
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_3", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr    2 (i)m   +96 cl    +0 (ii)m   +90 cl    -5 | 03: tr   13 (i)m  +137 cl   +45 (ii)m  +115 cl   +25 | 17: tr    7 (i)m   +78 cl   +22 (ii)m   +63 cl    +9
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_4", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   10 (i)m   +94 cl   +28 (ii)m   +74 cl   +11 | 03: tr   21 (i)m  +110 cl   +16 (ii)m   +75 cl   -18 | 17: tr   14 (i)m   +53 cl    -2 (ii)m   +29 cl   -25
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_4", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr    6 (i)m   +93 cl   +19 (ii)m   +79 cl    +7 | 03: tr    9 (i)m   +99 cl    +9 (ii)m   +81 cl    -7 | 17: tr    7 (i)m   +57 cl    +2 (ii)m   +45 cl    -9
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_5", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   21 (i)m   +74 cl   +11 (ii)m   +21 cl   -40 | 03: tr   18 (i)m  +126 cl   +41 (ii)m   +95 cl   +11 | 17: tr   14 (i)m   +59 cl    +3 (ii)m   +29 cl   -25
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_5", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr    8 (i)m   +58 cl   -14 (ii)m   +35 cl   -36 | 03: tr   11 (i)m  +128 cl   +33 (ii)m  +108 cl   +14 | 17: tr    7 (i)m   +57 cl    +1 (ii)m   +42 cl   -12
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_9", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   15 (i)m   +68 cl   +54 (ii)m   +40 cl   +27 | 03: tr   40 (i)m  +151 cl  +109 (ii)m   +84 cl   +44 | 17: tr    5 (i)m   +53 cl    -2 (ii)m   +44 cl   -10
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_at_0_9", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr    7 (i)m   +48 cl   +25 (ii)m   +33 cl   +11 | 03: tr   19 (i)m  +109 cl   +68 (ii)m   +79 cl   +39 | 17: tr    5 (i)m   +58 cl    +3 (ii)m   +49 cl    -5
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_weighted", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   29 (i)m   +70 cl   +27 (ii)m    +5 cl   -36 | 03: tr   92 (i)m  +179 cl  +126 (ii)m   +26 cl   -26 | 17: tr   11 (i)m   +46 cl    -7 (ii)m   +26 cl   -25
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "contracts_weighted", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   29 (i)m   +70 cl   +27 (ii)m    +5 cl   -36 | 03: tr   92 (i)m  +179 cl  +126 (ii)m   +26 cl   -26 | 17: tr   10 (i)m   +48 cl    -5 (ii)m   +30 cl   -21
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "fall_into_the_low_at_0_8", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   50 (i)m  +127 cl  +129 (ii)m   +53 cl   +56 | 03: tr   29 (i)m  +139 cl  +135 (ii)m   +97 cl   +95 | 17: tr    4 (i)m   +58 cl    -2 (ii)m   +50 cl    -8
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "prints_at_0_1", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   22 (i)m   +48 cl    -1 (ii)m    +2 cl   -46 | 03: tr    1 (i)m  +101 cl    +0 (ii)m   +99 cl    +0 | 17: tr    8 (i)m   +40 cl    -6 (ii)m   +27 cl   -17
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "prints_at_0_3", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   33 (i)m   +84 cl   +87 (ii)m    +6 cl   +11 | 03: tr   23 (i)m  +110 cl   +20 (ii)m   +72 cl   -16 | 17: tr    9 (i)m   +53 cl    -1 (ii)m   +39 cl   -14
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "prints_at_0_3", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   13 (i)m   +89 cl   +92 (ii)m   +62 cl   +67 | 03: tr    9 (i)m  +104 cl   +14 (ii)m   +90 cl    +2 | 17: tr    4 (i)m   +48 cl    -6 (ii)m   +42 cl   -11
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "prints_at_0_4", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   25 (i)m  +123 cl  +134 (ii)m   +77 cl   +90 | 03: tr   22 (i)m   +67 cl   +68 (ii)m   +34 cl   +37 | 17: tr    4 (i)m   +58 cl    +3 (ii)m   +51 cl    -3
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "the_mean_of_the_four_at_0_3", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   42 (i)m  +110 cl   +62 (ii)m   +11 cl   -36 | 03: tr   65 (i)m  +156 cl   +39 (ii)m   +50 cl   -65 | 17: tr   16 (i)m   +60 cl    +7 (ii)m   +32 cl   -19
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "the_mean_of_the_four_at_0_3", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   10 (i)m   +66 cl    +0 (ii)m   +40 cl   -25 | 03: tr   15 (i)m  +125 cl    +7 (ii)m   +99 cl   -18 | 17: tr    6 (i)m   +50 cl    -1 (ii)m   +41 cl    -8
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line20", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr    6 (i)m   +57 cl    +5 (ii)m   +45 cl    -6 | 03: tr   14 (i)m   +30 cl   +32 (ii)m    +8 cl   +11 | 17: tr    4 (i)m   +77 cl   +15 (ii)m   +70 cl   +10
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "contracts_at_0_9", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   22 (i)m   +56 cl   +36 (ii)m   +17 cl    -1 | 03: tr   10 (i)m  +112 cl   +26 (ii)m   +95 cl   +10 | 17: tr    4 (i)m   +52 cl    +1 (ii)m   +44 cl    -5
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "fall_into_the_low_at_0_6", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr    9 (i)m   +28 cl    +5 (ii)m   +13 cl    -9 | 03: tr    3 (i)m  +121 cl   +13 (ii)m  +115 cl    +8 | 17: tr    5 (i)m   +79 cl   +22 (ii)m   +69 cl   +14
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "fall_into_the_low_at_0_7", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   32 (i)m   +81 cl   +64 (ii)m   +29 cl   +13 | 03: tr   15 (i)m  +136 cl   +48 (ii)m  +109 cl   +22 | 17: tr   10 (i)m   +66 cl    +9 (ii)m   +49 cl    -6
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "fall_into_the_low_at_0_8", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   31 (i)m   +94 cl   +77 (ii)m   +44 cl   +29 | 03: tr   18 (i)m  +157 cl   +49 (ii)m  +118 cl   +12 | 17: tr    5 (i)m   +63 cl    +5 (ii)m   +53 cl    -3
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "print_steps_at_0_8", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   33 (i)m   +98 cl   +92 (ii)m   +41 cl   +37 | 03: tr    5 (i)m  +108 cl  +108 (ii)m  +101 cl  +101 | 17: tr   10 (i)m   +30 cl    -8 (ii)m   +16 cl   -21
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "print_steps_at_0_8", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   18 (i)m   +99 cl   +93 (ii)m   +67 cl   +63 | 03: tr    3 (i)m  +120 cl  +133 (ii)m  +115 cl  +130 | 17: tr    4 (i)m   +35 cl    -3 (ii)m   +30 cl    -7
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "the_mean_of_the_four_at_0_6", "above zero"] | layers [] | out ["turning"] | prove False
+      02: tr   33 (i)m   +57 cl   +51 (ii)m    +1 cl    -3 | 03: tr   66 (i)m  +111 cl  +115 (ii)m    +4 cl    +9 | 17: tr   13 (i)m   +60 cl    +9 (ii)m   +36 cl   -13
+ starts ["at the low", "above", "higher, under the low", "higher, under the hi | count ["line60", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] | layers [] | out ["turning"] | prove False
+      02: tr   13 (i)m   +50 cl   +46 (ii)m   +26 cl   +23 | 03: tr   26 (i)m   +68 cl  +111 (ii)m   +23 cl   +68 | 17: tr    4 (i)m   +58 cl    -2 (ii)m   +52 cl    -6
+ starts ["back"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3"] | prove False
+      02: tr   19 (i)m   +40 cl   -65 (ii)m    +7 cl   -96 | 03: tr    7 (i)m  +101 cl   -17 (ii)m   +85 cl   -31 | 17: tr   10 (i)m   +30 cl   -42 (ii)m    +8 cl   -63
+ starts ["back"] | count none | layers [["dipole"]] | out ["b2"] | prove False
+      02: tr    1 (i)m  +113 cl    +0 (ii)m  +108 cl    +0 | 03: tr   11 (i)m   +84 cl   -36 (ii)m   +59 cl   -59 | 17: tr    9 (i)m   +35 cl   -37 (ii)m   +18 cl   -52
+ starts ["higher, under the higher low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1"] | prove False
+      02: tr   15 (i)m   +62 cl   -41 (ii)m   +28 cl   -73 | 03: tr   14 (i)m   +93 cl   -23 (ii)m   +64 cl   -50 | 17: tr   14 (i)m   +37 cl   -32 (ii)m   +12 cl   -56
+ starts ["higher, under the higher low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2"] | prove False
+      02: tr   15 (i)m   +61 cl   -42 (ii)m   +27 cl   -74 | 03: tr   14 (i)m   +88 cl   -28 (ii)m   +59 cl   -55 | 17: tr   14 (i)m   +37 cl   -32 (ii)m   +12 cl   -56
+ starts ["higher, under the higher low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3"] | prove False
+      02: tr   11 (i)m   +51 cl   -52 (ii)m   +28 cl   -73 | 03: tr   10 (i)m   +91 cl   -28 (ii)m   +70 cl   -47 | 17: tr   10 (i)m   +40 cl   -34 (ii)m   +23 cl   -49
+ starts ["higher, under the higher low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq"] | prove False
+      02: tr   14 (i)m   +67 cl   -36 (ii)m   +36 cl   -65 | 03: tr   16 (i)m   +89 cl   -27 (ii)m   +57 cl   -57 | 17: tr   16 (i)m   +39 cl   -30 (ii)m   +10 cl   -58
+ starts ["higher, under the higher low"] | count none | layers [["brought", "line60", "a trade"]] | out ["b3"] | prove False
+      02: tr    4 (i)m   +83 cl    -9 (ii)m   +69 cl   -21 | 03: tr   11 (i)m   +38 cl   -57 (ii)m    +9 cl   -84 | 17: tr    9 (i)m   +34 cl   -33 (ii)m   +17 cl   -48
+ starts ["higher, under the higher low"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+      02: tr   10 (i)m   +26 cl   -42 (ii)m    +9 cl   -58 | 03: tr    4 (i)m  +107 cl    -9 (ii)m   +98 cl   -16 | 17: tr    4 (i)m   +14 cl   -14 (ii)m    +4 cl   -22
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_2", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   43 (i)m   +90 cl   +42 (ii)m    +3 cl   -43 | 03: tr   38 (i)m  +131 cl   +40 (ii)m   +60 cl   -29 | 17: tr   18 (i)m   +71 cl    -3 (ii)m   +31 cl   -41
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_2", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   38 (i)m  +100 cl   +52 (ii)m   +20 cl   -26 | 03: tr   31 (i)m  +143 cl   +52 (ii)m   +85 cl    -4 | 17: tr   16 (i)m   +64 cl   -10 (ii)m   +32 cl   -40
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_2", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   23 (i)m   +97 cl   +49 (ii)m   +56 cl   +10 | 03: tr   25 (i)m  +125 cl   +34 (ii)m   +82 cl    -7 | 17: tr   17 (i)m   +56 cl   -18 (ii)m   +21 cl   -51
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_2", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   19 (i)m  +105 cl   +57 (ii)m   +70 cl   +24 | 03: tr   18 (i)m  +131 cl   +40 (ii)m  +101 cl   +12 | 17: tr   15 (i)m   +48 cl   -26 (ii)m   +21 cl   -51
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_3", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr    3 (i)m   +99 cl    -4 (ii)m   +90 cl   -11 | 03: tr   38 (i)m  +129 cl   +38 (ii)m   +59 cl   -30 | 17: tr   19 (i)m   +60 cl   -14 (ii)m   +18 cl   -54
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_3", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr    3 (i)m   +99 cl    -4 (ii)m   +90 cl   -11 | 03: tr   31 (i)m  +141 cl   +50 (ii)m   +84 cl    -5 | 17: tr   17 (i)m   +52 cl   -22 (ii)m   +18 cl   -54
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_3", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr    2 (i)m   +97 cl    +1 (ii)m   +88 cl    -5 | 03: tr   25 (i)m  +123 cl   +32 (ii)m   +81 cl    -8 | 17: tr   19 (i)m   +72 cl    -2 (ii)m   +30 cl   -42
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_3", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr    2 (i)m   +97 cl    +1 (ii)m   +88 cl    -5 | 03: tr   18 (i)m  +129 cl   +38 (ii)m  +100 cl   +11 | 17: tr   17 (i)m   +64 cl   -10 (ii)m   +30 cl   -42
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_4", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   15 (i)m   +92 cl   -11 (ii)m   +51 cl   -50 | 03: tr   18 (i)m  +116 cl    -3 (ii)m   +80 cl   -37 | 17: tr   19 (i)m   +49 cl   -25 (ii)m   +10 cl   -62
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_4", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   15 (i)m   +84 cl   -19 (ii)m   +43 cl   -58 | 03: tr   15 (i)m  +115 cl    -4 (ii)m   +84 cl   -33 | 17: tr   16 (i)m   +43 cl   -31 (ii)m   +14 cl   -58
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_4", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   11 (i)m   +91 cl   -12 (ii)m   +62 cl   -39 | 03: tr   14 (i)m  +106 cl   -13 (ii)m   +79 cl   -38 | 17: tr   19 (i)m   +56 cl   -18 (ii)m   +17 cl   -55
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_4", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   11 (i)m   +85 cl   -18 (ii)m   +56 cl   -45 | 03: tr   11 (i)m  +107 cl   -12 (ii)m   +85 cl   -32 | 17: tr   16 (i)m   +50 cl   -24 (ii)m   +21 cl   -51
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_5", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   17 (i)m   +72 cl   -31 (ii)m   +22 cl   -79 | 03: tr   20 (i)m  +122 cl    +3 (ii)m   +83 cl   -34 | 17: tr   18 (i)m   +57 cl   -17 (ii)m   +17 cl   -55
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_5", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   17 (i)m   +64 cl   -39 (ii)m   +14 cl   -87 | 03: tr   15 (i)m  +118 cl    -1 (ii)m   +88 cl   -29 | 17: tr   16 (i)m   +49 cl   -25 (ii)m   +17 cl   -55
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_5", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   15 (i)m   +63 cl   -40 (ii)m   +19 cl   -82 | 03: tr   18 (i)m  +120 cl    +1 (ii)m   +84 cl   -33 | 17: tr   18 (i)m   +56 cl   -18 (ii)m   +19 cl   -53
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_5", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   14 (i)m   +61 cl   -42 (ii)m   +19 cl   -82 | 03: tr   14 (i)m  +117 cl    -2 (ii)m   +88 cl   -29 | 17: tr   16 (i)m   +48 cl   -26 (ii)m   +19 cl   -53
+ starts ["higher, under the low"] | count ["line20", "contracts_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   36 (i)m   +64 cl   +16 (ii)m    +4 cl   -42 | 03: tr   34 (i)m  +126 cl   +67 (ii)m   +68 cl   +10 | 17: tr   15 (i)m   +62 cl   -12 (ii)m   +31 cl   -41
+ starts ["higher, under the low"] | count ["line20", "contracts_weighted", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   25 (i)m   +92 cl   +28 (ii)m   +31 cl   -32 | 03: tr   52 (i)m  +130 cl   +71 (ii)m   +39 cl   -19 | 17: tr   17 (i)m   +56 cl   -18 (ii)m   +22 cl   -50
+ starts ["higher, under the low"] | count ["line20", "contracts_weighted", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   24 (i)m   +87 cl   +23 (ii)m   +27 cl   -36 | 03: tr   46 (i)m  +126 cl   +67 (ii)m   +47 cl   -11 | 17: tr   15 (i)m   +49 cl   -25 (ii)m   +23 cl   -49
+ starts ["higher, under the low"] | count ["line20", "contracts_weighted", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   25 (i)m   +92 cl   +28 (ii)m   +31 cl   -32 | 03: tr   52 (i)m  +130 cl   +71 (ii)m   +39 cl   -19 | 17: tr   17 (i)m   +59 cl   -15 (ii)m   +25 cl   -47
+ starts ["higher, under the low"] | count ["line20", "contracts_weighted", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   24 (i)m   +87 cl   +23 (ii)m   +27 cl   -36 | 03: tr   46 (i)m  +126 cl   +67 (ii)m   +47 cl   -11 | 17: tr   15 (i)m   +52 cl   -22 (ii)m   +26 cl   -46
+ starts ["higher, under the low"] | count ["line20", "fall_into_the_low_at_0_8", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   78 (i)m  +140 cl  +128 (ii)m   +21 cl   +11 | 03: tr   36 (i)m  +120 cl  +117 (ii)m   +60 cl   +59 | 17: tr   14 (i)m   +65 cl    -9 (ii)m   +37 cl   -35
+ starts ["higher, under the low"] | count ["line20", "fall_into_the_low_at_0_8", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   71 (i)m  +135 cl  +123 (ii)m   +29 cl   +19 | 03: tr   33 (i)m  +113 cl  +110 (ii)m   +57 cl   +56 | 17: tr   12 (i)m   +56 cl   -18 (ii)m   +36 cl   -36
+ starts ["higher, under the low"] | count ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   60 (i)m  +159 cl  +147 (ii)m   +63 cl   +53 | 03: tr   35 (i)m  +148 cl  +145 (ii)m   +90 cl   +89 | 17: tr   13 (i)m   +71 cl    -3 (ii)m   +44 cl   -28
+ starts ["higher, under the low"] | count ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   55 (i)m  +142 cl  +130 (ii)m   +57 cl   +47 | 03: tr   30 (i)m  +145 cl  +142 (ii)m   +93 cl   +92 | 17: tr   11 (i)m   +62 cl   -12 (ii)m   +43 cl   -29
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_3", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   22 (i)m   +94 cl   +96 (ii)m   +44 cl   +47 | 03: tr   16 (i)m  +111 cl    -8 (ii)m   +81 cl   -36 | 17: tr   19 (i)m   +46 cl   -28 (ii)m    +9 cl   -63
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_3", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   22 (i)m   +86 cl   +88 (ii)m   +36 cl   +39 | 03: tr   14 (i)m  +111 cl    -8 (ii)m   +83 cl   -34 | 17: tr   16 (i)m   +40 cl   -34 (ii)m   +13 cl   -59
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_3", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   18 (i)m  +106 cl  +108 (ii)m   +66 cl   +69 | 03: tr   13 (i)m  +111 cl    -8 (ii)m   +86 cl   -31 | 17: tr   16 (i)m   +50 cl   -24 (ii)m   +18 cl   -54
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_3", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   18 (i)m   +98 cl  +100 (ii)m   +58 cl   +61 | 03: tr   10 (i)m  +112 cl    -7 (ii)m   +92 cl   -25 | 17: tr   14 (i)m   +42 cl   -32 (ii)m   +18 cl   -54
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_4", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   51 (i)m   +98 cl  +100 (ii)m    +2 cl    +5 | 03: tr   56 (i)m   +89 cl   +69 (ii)m    +8 cl   -11 | 17: tr   20 (i)m   +51 cl   -23 (ii)m   +12 cl   -60
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_4", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   44 (i)m  +115 cl  +117 (ii)m   +35 cl   +38 | 03: tr   38 (i)m   +75 cl   +55 (ii)m   +18 cl    -1 | 17: tr   15 (i)m   +53 cl   -21 (ii)m   +22 cl   -50
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_4", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   40 (i)m  +116 cl  +118 (ii)m   +42 cl   +45 | 03: tr   32 (i)m   +73 cl   +53 (ii)m   +24 cl    +5 | 17: tr   13 (i)m   +42 cl   -32 (ii)m   +19 cl   -53
+ starts ["higher, under the low"] | count ["line20", "prints_at_0_6", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   51 (i)m   +85 cl   +87 (ii)m    +3 cl    +6 | 03: tr   15 (i)m  +125 cl  +127 (ii)m  +102 cl  +106 | 17: tr   11 (i)m   +71 cl    -3 (ii)m   +53 cl   -19
+ starts ["higher, under the low"] | count ["line20", "the_mean_of_the_four_at_0_3", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   23 (i)m  +119 cl   +47 (ii)m   +65 cl    -6 | 03: tr   30 (i)m  +142 cl   +22 (ii)m   +84 cl   -34 | 17: tr   19 (i)m   +60 cl   -14 (ii)m   +23 cl   -49
+ starts ["higher, under the low"] | count ["line20", "the_mean_of_the_four_at_0_3", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   23 (i)m  +112 cl   +40 (ii)m   +58 cl   -13 | 03: tr   27 (i)m  +143 cl   +23 (ii)m   +90 cl   -28 | 17: tr   18 (i)m   +53 cl   -21 (ii)m   +22 cl   -50
+ starts ["higher, under the low"] | count ["line20", "the_mean_of_the_four_at_0_3", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   20 (i)m   +84 cl   +12 (ii)m   +35 cl   -36 | 03: tr   22 (i)m  +132 cl   +13 (ii)m   +88 cl   -29 | 17: tr   18 (i)m   +48 cl   -26 (ii)m   +12 cl   -60
+ starts ["higher, under the low"] | count ["line20", "the_mean_of_the_four_at_0_3", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   19 (i)m   +73 cl    +1 (ii)m   +26 cl   -45 | 03: tr   18 (i)m  +125 cl    +6 (ii)m   +88 cl   -29 | 17: tr   15 (i)m   +44 cl   -30 (ii)m   +18 cl   -54
+ starts ["higher, under the low"] | count ["line60", "contracts_at_0_9", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   43 (i)m   +78 cl   +30 (ii)m   +11 cl   -35 | 03: tr   18 (i)m  +122 cl    +3 (ii)m   +86 cl   -31 | 17: tr   17 (i)m   +53 cl   -21 (ii)m   +17 cl   -55
+ starts ["higher, under the low"] | count ["line60", "contracts_at_0_9", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   39 (i)m   +71 cl   +23 (ii)m    +9 cl   -37 | 03: tr   15 (i)m  +116 cl    -3 (ii)m   +86 cl   -31 | 17: tr   15 (i)m   +42 cl   -32 (ii)m   +14 cl   -58
+ starts ["higher, under the low"] | count ["line60", "contracts_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   33 (i)m   +97 cl   +49 (ii)m   +47 cl    +1 | 03: tr   13 (i)m  +129 cl   +10 (ii)m  +102 cl   -15 | 17: tr   16 (i)m   +56 cl   -18 (ii)m   +21 cl   -51
+ starts ["higher, under the low"] | count ["line60", "contracts_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   29 (i)m   +85 cl   +37 (ii)m   +40 cl    -6 | 03: tr   11 (i)m  +122 cl    +3 (ii)m  +100 cl   -17 | 17: tr   14 (i)m   +45 cl   -29 (ii)m   +18 cl   -54
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_7", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   53 (i)m  +128 cl   +80 (ii)m   +45 cl    -1 | 03: tr   14 (i)m  +132 cl   +13 (ii)m  +105 cl   -12 | 17: tr   17 (i)m   +66 cl    -8 (ii)m   +31 cl   -41
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_7", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   49 (i)m  +111 cl   +63 (ii)m   +33 cl   -13 | 03: tr   13 (i)m  +128 cl    +9 (ii)m  +102 cl   -15 | 17: tr   15 (i)m   +59 cl   -15 (ii)m   +32 cl   -40
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   41 (i)m  +139 cl   +91 (ii)m   +73 cl   +27 | 03: tr   13 (i)m  +128 cl    +9 (ii)m  +103 cl   -14 | 17: tr   17 (i)m   +69 cl    -5 (ii)m   +34 cl   -38
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   36 (i)m  +142 cl   +94 (ii)m   +83 cl   +37 | 03: tr   12 (i)m  +124 cl    +5 (ii)m  +100 cl   -17 | 17: tr   15 (i)m   +62 cl   -12 (ii)m   +35 cl   -37
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_8", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   57 (i)m  +130 cl   +82 (ii)m   +42 cl    -4 | 03: tr   24 (i)m  +148 cl   +32 (ii)m  +103 cl   -11 | 17: tr   15 (i)m   +75 cl    +1 (ii)m   +44 cl   -28
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_8", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   52 (i)m  +116 cl   +68 (ii)m   +34 cl   -12 | 03: tr   20 (i)m  +156 cl   +40 (ii)m  +116 cl    +3 | 17: tr   13 (i)m   +63 cl   -11 (ii)m   +40 cl   -32
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   48 (i)m  +161 cl  +113 (ii)m   +86 cl   +40 | 03: tr   18 (i)m  +142 cl   +22 (ii)m  +109 cl    -9 | 17: tr   13 (i)m   +73 cl    -1 (ii)m   +45 cl   -27
+ starts ["higher, under the low"] | count ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   41 (i)m  +160 cl  +112 (ii)m   +94 cl   +48 | 03: tr   15 (i)m  +143 cl   +23 (ii)m  +114 cl    -4 | 17: tr   11 (i)m   +62 cl   -12 (ii)m   +42 cl   -30
+ starts ["higher, under the low"] | count ["line60", "print_steps_at_0_8", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   56 (i)m  +118 cl  +106 (ii)m   +23 cl   +13 | 03: tr   14 (i)m  +114 cl  +113 (ii)m   +86 cl   +86 | 17: tr   19 (i)m   +37 cl    -1 (ii)m    +1 cl   -36
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_8", "above zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   49 (i)m  +132 cl  +120 (ii)m   +56 cl   +46 | 03: tr   22 (i)m  +125 cl   +34 (ii)m   +83 cl    -6 | 17: tr   31 (i)m   +86 cl   +20 (ii)m   +31 cl   -33
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_8", "above zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   47 (i)m  +101 cl   +89 (ii)m   +29 cl   +19 | 03: tr   18 (i)m  +136 cl   +45 (ii)m  +101 cl   +12 | 17: tr   26 (i)m   +73 cl    +7 (ii)m   +32 cl   -32
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] | layers [] | out ["b2", "turning"] | prove False
+      02: tr   37 (i)m  +156 cl  +144 (ii)m   +97 cl   +87 | 03: tr   19 (i)m   +93 cl    +2 (ii)m   +57 cl   -32 | 17: tr   28 (i)m   +61 cl    -5 (ii)m   +12 cl   -52
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] | layers [] | out ["b3", "turning"] | prove False
+      02: tr   36 (i)m  +132 cl  +120 (ii)m   +75 cl   +65 | 03: tr   13 (i)m  +101 cl   +10 (ii)m   +76 cl   -13 | 17: tr   23 (i)m   +51 cl   -15 (ii)m   +16 cl   -48
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line20_flips_with_less_against_every_flip", "below zero"]] | out ["b2", "turning"] | prove False
+      02: tr    6 (i)m   +22 cl   +22 (ii)m    +8 cl    +8 | 03: tr    4 (i)m  +112 cl    -7 (ii)m  +102 cl   -15 | 17: tr    5 (i)m   +58 cl   -16 (ii)m   +48 cl   -24
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line20_flips_with_less_against_fall_into_the_low_at_0_9", "zero"]] | out ["b2", "turning"] | prove False
+      02: tr    6 (i)m   +14 cl   +14 (ii)m    +2 cl    +2 | 03: tr   14 (i)m   +34 cl   +14 (ii)m    +7 cl   -11 | 17: tr    6 (i)m   +58 cl   -16 (ii)m   +44 cl   -28
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line20_flips_with_less_against_the_mean_of_the_four_at_0_1", "below zero"]] | out ["b2", "turning"] | prove False
+      02: tr    6 (i)m   +22 cl   +22 (ii)m    +8 cl    +8 | 03: tr    4 (i)m  +112 cl    -7 (ii)m  +102 cl   -15 | 17: tr    6 (i)m   +48 cl   -26 (ii)m   +38 cl   -34
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line60_flips_with_less_against_prints_at_0_2", "above zero"]] | out ["b2", "turning"] | prove False
+      02: tr    6 (i)m   +14 cl   +14 (ii)m    +2 cl    +2 | 03: tr   10 (i)m   +30 cl   +30 (ii)m   +15 cl   +15 | 17: tr   10 (i)m   +76 cl    +2 (ii)m   +55 cl   -17
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line60_flips_with_less_against_prints_at_0_2", "above zero"]] | out ["b3", "turning"] | prove False
+      02: tr    5 (i)m   +15 cl   +15 (ii)m    +6 cl    +6 | 03: tr    9 (i)m   +29 cl   +29 (ii)m   +15 cl   +15 | 17: tr    9 (i)m   +73 cl    -1 (ii)m   +58 cl   -14
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line60_flips_with_less_against_prints_at_0_2", "zero"]] | out ["b2", "turning"] | prove False
+      02: tr    4 (i)m   +23 cl   +23 (ii)m   +15 cl   +15 | 03: tr   11 (i)m   +48 cl   -11 (ii)m   +26 cl   -32 | 17: tr    5 (i)m   +20 cl   +20 (ii)m   +13 cl   +13
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "origin_line60_flips_with_less_against_prints_at_0_2", "zero"]] | out ["b3", "turning"] | prove False
+      02: tr    4 (i)m   +21 cl   +21 (ii)m   +13 cl   +13 | 03: tr    9 (i)m  +111 cl    -4 (ii)m   +91 cl   -23 | 17: tr    5 (i)m   +17 cl   +17 (ii)m   +10 cl   +10
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b1"] | prove False
+      02: tr   10 (i)m   +49 cl   -54 (ii)m   +30 cl   -71 | 03: tr    7 (i)m   +97 cl   -22 (ii)m   +81 cl   -36 | 17: tr   10 (i)m   +29 cl   -45 (ii)m   +14 cl   -58
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b2"] | prove False
+      02: tr   10 (i)m   +48 cl   -55 (ii)m   +29 cl   -72 | 03: tr    7 (i)m   +93 cl   -26 (ii)m   +77 cl   -40 | 17: tr   10 (i)m   +29 cl   -45 (ii)m   +14 cl   -58
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3"] | prove False
+      02: tr   10 (i)m   +36 cl   -67 (ii)m   +16 cl   -85 | 03: tr    7 (i)m   +85 cl   -34 (ii)m   +69 cl   -48 | 17: tr    9 (i)m   +30 cl   -44 (ii)m   +15 cl   -57
+ starts ["higher, under the low"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["bq"] | prove False
+      02: tr   10 (i)m   +53 cl   -50 (ii)m   +34 cl   -67 | 03: tr   10 (i)m   +87 cl   -29 (ii)m   +66 cl   -48 | 17: tr    9 (i)m   +36 cl   -38 (ii)m   +21 cl   -51
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_1", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   22 (i)m  +101 cl   +55 (ii)m   +65 cl   +20 | 03: tr   11 (i)m   +38 cl   -18 (ii)m   +23 cl   -32 | 17: tr   15 (i)m   +40 cl   +17 (ii)m   +12 cl    -9
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_2", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   16 (i)m   +97 cl   +51 (ii)m   +71 cl   +26 | 03: tr   15 (i)m   +76 cl   -12 (ii)m   +52 cl   -35 | 17: tr   12 (i)m   +95 cl   +20 (ii)m   +72 cl    -2
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_2", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   14 (i)m   +88 cl   +42 (ii)m   +64 cl   +19 | 03: tr   13 (i)m  +110 cl   +22 (ii)m   +89 cl    +2 | 17: tr   11 (i)m   +84 cl    +9 (ii)m   +64 cl   -10
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_3", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    7 (i)m   +70 cl   -16 (ii)m   +56 cl   -28 | 03: tr   15 (i)m   +76 cl   -12 (ii)m   +52 cl   -35 | 17: tr   12 (i)m   +89 cl   +14 (ii)m   +66 cl    -8
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_3", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    7 (i)m   +70 cl   -16 (ii)m   +56 cl   -28 | 03: tr   13 (i)m  +110 cl   +22 (ii)m   +89 cl    +2 | 17: tr   12 (i)m   +94 cl   +19 (ii)m   +71 cl    -3
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_4", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    7 (i)m   +70 cl   -16 (ii)m   +56 cl   -28 | 03: tr   10 (i)m  +107 cl   -11 (ii)m   +92 cl   -25 | 17: tr   15 (i)m   +72 cl    -3 (ii)m   +43 cl   -31
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_4", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    7 (i)m   +70 cl   -16 (ii)m   +56 cl   -28 | 03: tr   10 (i)m  +106 cl   -12 (ii)m   +91 cl   -26 | 17: tr   13 (i)m   +83 cl    +8 (ii)m   +59 cl   -15
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_5", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    7 (i)m   +70 cl   -16 (ii)m   +56 cl   -28 | 03: tr   14 (i)m  +120 cl    +2 (ii)m   +99 cl   -18 | 17: tr   13 (i)m   +90 cl   +15 (ii)m   +65 cl    -9
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_5", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    7 (i)m   +70 cl   -16 (ii)m   +56 cl   -28 | 03: tr   10 (i)m  +118 cl    +0 (ii)m  +104 cl   -13 | 17: tr   12 (i)m   +83 cl    +8 (ii)m   +61 cl   -13
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_6", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    8 (i)m   +72 cl   -14 (ii)m   +55 cl   -29 | 03: tr   24 (i)m   +42 cl   -11 (ii)m    +5 cl   -47 | 17: tr   12 (i)m   +81 cl    +6 (ii)m   +59 cl   -15
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_9", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   24 (i)m   +87 cl   +41 (ii)m   +49 cl    +4 | 03: tr   24 (i)m   +89 cl   +33 (ii)m   +53 cl    -2 | 17: tr    9 (i)m   +90 cl   +15 (ii)m   +75 cl    +1
+ starts ["the flips of line60"] | count ["line20", "contracts_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   21 (i)m   +81 cl   +35 (ii)m   +46 cl    +1 | 03: tr   21 (i)m   +81 cl   +25 (ii)m   +51 cl    -4 | 17: tr    9 (i)m   +91 cl   +16 (ii)m   +76 cl    +2
+ starts ["the flips of line60"] | count ["line20", "contracts_weighted", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   11 (i)m   +75 cl   +12 (ii)m   +57 cl    -5 | 03: tr   23 (i)m   +70 cl   +14 (ii)m   +37 cl   -18 | 17: tr   11 (i)m   +84 cl    +9 (ii)m   +64 cl   -10
+ starts ["the flips of line60"] | count ["line20", "contracts_weighted", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   11 (i)m   +75 cl   +12 (ii)m   +57 cl    -5 | 03: tr   23 (i)m   +70 cl   +14 (ii)m   +37 cl   -18 | 17: tr   11 (i)m   +84 cl    +9 (ii)m   +64 cl   -10
+ starts ["the flips of line60"] | count ["line20", "fall_into_the_low_at_0_3", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   35 (i)m   +89 cl   +43 (ii)m   +33 cl   -12 | 03: tr   35 (i)m   +73 cl   +52 (ii)m   +18 cl    -2 | 17: tr   12 (i)m   +82 cl    +7 (ii)m   +59 cl   -15
+ starts ["the flips of line60"] | count ["line20", "fall_into_the_low_at_0_3", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   30 (i)m   +86 cl   +40 (ii)m   +39 cl    -6 | 03: tr   31 (i)m   +64 cl   +43 (ii)m   +17 cl    -3 | 17: tr   11 (i)m   +74 cl    -1 (ii)m   +54 cl   -20
+ starts ["the flips of line60"] | count ["line20", "print_steps_at_0_3", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   29 (i)m   +98 cl   +98 (ii)m   +58 cl   +58 | 03: tr   11 (i)m  +125 cl  +125 (ii)m  +110 cl  +110 | 17: tr   19 (i)m   +59 cl   +29 (ii)m   +25 cl    -3
+ starts ["the flips of line60"] | count ["line20", "print_steps_at_0_4", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   10 (i)m  +108 cl   +38 (ii)m   +92 cl   +23 | 03: tr   34 (i)m   +53 cl   +32 (ii)m    +7 cl   -13 | 17: tr   27 (i)m  +173 cl  +169 (ii)m  +124 cl  +122
+ starts ["the flips of line60"] | count ["line20", "print_steps_at_0_5", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   11 (i)m  +102 cl  +101 (ii)m   +84 cl   +85 | 03: tr   34 (i)m   +53 cl   +32 (ii)m    +7 cl   -13 | 17: tr   27 (i)m  +173 cl  +169 (ii)m  +124 cl  +122
+ starts ["the flips of line60"] | count ["line20", "print_steps_at_0_6", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   11 (i)m  +106 cl  +105 (ii)m   +88 cl   +89 | 03: tr   34 (i)m   +49 cl   +28 (ii)m    +5 cl   -15 | 17: tr   23 (i)m  +113 cl  +109 (ii)m   +72 cl   +70
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_1", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   21 (i)m   +43 cl   -20 (ii)m   +11 cl   -51 | 03: tr    4 (i)m  +115 cl    -3 (ii)m  +110 cl    -7 | 17: tr   13 (i)m   +58 cl   -17 (ii)m   +33 cl   -41
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_1", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   19 (i)m   +72 cl    +9 (ii)m   +42 cl   -20 | 03: tr    4 (i)m  +109 cl    -9 (ii)m  +104 cl   -13 | 17: tr   13 (i)m   +62 cl   -13 (ii)m   +37 cl   -37
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_3", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   10 (i)m   +99 cl   +98 (ii)m   +81 cl   +82 | 03: tr    9 (i)m  +118 cl    +0 (ii)m  +104 cl   -13 | 17: tr   12 (i)m   +83 cl    +8 (ii)m   +61 cl   -13
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_3", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   10 (i)m  +102 cl  +101 (ii)m   +84 cl   +85 | 03: tr    9 (i)m  +116 cl    -2 (ii)m  +102 cl   -15 | 17: tr   11 (i)m   +82 cl    +7 (ii)m   +61 cl   -13
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_4", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   22 (i)m   +94 cl   +93 (ii)m   +59 cl   +60 | 03: tr   36 (i)m   +83 cl   +62 (ii)m   +33 cl   +13 | 17: tr   12 (i)m   +88 cl   +13 (ii)m   +66 cl    -8
+ starts ["the flips of line60"] | count ["line20", "prints_at_0_4", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   22 (i)m  +104 cl  +103 (ii)m   +71 cl   +72 | 03: tr   30 (i)m   +67 cl   +46 (ii)m   +23 cl    +3 | 17: tr   11 (i)m   +87 cl   +12 (ii)m   +66 cl    -8
+ starts ["the flips of line60"] | count ["line20", "prints_weighted", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   44 (i)m   +99 cl   +98 (ii)m   +38 cl   +39 | 03: tr   36 (i)m  +127 cl  +127 (ii)m   +82 cl   +82 | 17: tr   12 (i)m   +88 cl   +13 (ii)m   +66 cl    -8
+ starts ["the flips of line60"] | count ["line20", "prints_weighted", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   44 (i)m   +99 cl   +98 (ii)m   +38 cl   +39 | 03: tr   36 (i)m  +127 cl  +127 (ii)m   +82 cl   +82 | 17: tr   12 (i)m   +88 cl   +13 (ii)m   +66 cl    -8
+ starts ["the flips of line60"] | count ["line20", "the_mean_of_the_four_at_0_3", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   13 (i)m  +103 cl   +33 (ii)m   +81 cl   +12 | 03: tr   15 (i)m  +147 cl   +29 (ii)m  +123 cl    +6 | 17: tr   12 (i)m   +84 cl    +9 (ii)m   +60 cl   -14
+ starts ["the flips of line60"] | count ["line20", "the_mean_of_the_four_at_0_3", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   13 (i)m   +97 cl   +27 (ii)m   +75 cl    +6 | 03: tr   14 (i)m  +125 cl    +7 (ii)m  +103 cl   -14 | 17: tr   11 (i)m   +79 cl    +4 (ii)m   +58 cl   -16
+ starts ["the flips of line60"] | count ["line20", "the_mean_of_the_four_weighted", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   27 (i)m  +106 cl   +60 (ii)m   +66 cl   +21 | 03: tr   52 (i)m  +163 cl  +163 (ii)m   +95 cl   +95 | 17: tr   12 (i)m   +83 cl    +8 (ii)m   +61 cl   -13
+ starts ["the flips of line60"] | count ["line20", "the_mean_of_the_four_weighted", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   27 (i)m  +106 cl   +60 (ii)m   +66 cl   +21 | 03: tr   52 (i)m  +163 cl  +163 (ii)m   +95 cl   +95 | 17: tr   12 (i)m   +83 cl    +8 (ii)m   +61 cl   -13
+ starts ["the flips of line60"] | count ["line60", "contracts_at_0_4", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   19 (i)m   +33 cl   +29 (ii)m    +2 cl    -1 | 03: tr    7 (i)m  +126 cl   +32 (ii)m  +114 cl   +21 | 17: tr    6 (i)m   +19 cl   -33 (ii)m    +6 cl   -44
+ starts ["the flips of line60"] | count ["line60", "contracts_at_0_9", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   25 (i)m   +85 cl   +39 (ii)m   +50 cl    +5 | 03: tr   11 (i)m  +113 cl    -5 (ii)m   +96 cl   -21 | 17: tr   10 (i)m   +86 cl   +11 (ii)m   +69 cl    -5
+ starts ["the flips of line60"] | count ["line60", "contracts_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   20 (i)m  +115 cl   +69 (ii)m   +86 cl   +41 | 03: tr    8 (i)m  +118 cl    +0 (ii)m  +108 cl    -9 | 17: tr   10 (i)m   +89 cl   +14 (ii)m   +72 cl    -2
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_6", "above zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   20 (i)m   +32 cl    +9 (ii)m    +3 cl   -18 | 03: tr    9 (i)m  +116 cl   +27 (ii)m  +101 cl   +13 | 17: tr    7 (i)m   +65 cl    +8 (ii)m   +53 cl    -3
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_7", "above zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   25 (i)m   +68 cl   +51 (ii)m   +33 cl   +17 | 03: tr   14 (i)m  +134 cl   +47 (ii)m  +110 cl   +25 | 17: tr    7 (i)m   +65 cl    +8 (ii)m   +53 cl    -3
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_7", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   30 (i)m  +139 cl   +93 (ii)m   +97 cl   +52 | 03: tr    9 (i)m  +141 cl   +23 (ii)m  +130 cl   +13 | 17: tr   11 (i)m   +81 cl    +6 (ii)m   +63 cl   -11
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   25 (i)m  +184 cl  +138 (ii)m  +149 cl  +104 | 03: tr    9 (i)m  +130 cl   +12 (ii)m  +119 cl    +2 | 17: tr   11 (i)m   +90 cl   +15 (ii)m   +72 cl    -2
+ starts ["the flips of line60"] | count ["line60", "fall_into_the_low_at_0_8", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   34 (i)m  +135 cl   +89 (ii)m   +87 cl   +42 | 03: tr   18 (i)m  +136 cl   +19 (ii)m  +107 cl    -8 | 17: tr    8 (i)m  +102 cl   +27 (ii)m   +87 cl   +13
+ starts ["the flips of line60"] | count ["line60", "print_steps_at_0_8", "above zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   33 (i)m  +106 cl  +101 (ii)m   +53 cl   +49 | 03: tr    4 (i)m   +80 cl   +80 (ii)m   +74 cl   +74 | 17: tr    9 (i)m   +32 cl    -6 (ii)m   +18 cl   -19
+ starts ["the flips of line60"] | count ["line60", "print_steps_at_0_8", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   18 (i)m  +102 cl   +97 (ii)m   +71 cl   +67 | 03: tr    3 (i)m  +120 cl  +133 (ii)m  +115 cl  +130 | 17: tr    4 (i)m   +37 cl    -1 (ii)m   +31 cl    -6
+ starts ["the flips of line60"] | count ["line60", "print_steps_at_0_9", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   35 (i)m  +119 cl  +119 (ii)m   +69 cl   +69 | 03: tr   36 (i)m   +50 cl   +29 (ii)m    +1 cl   -19 | 17: tr   26 (i)m   +82 cl   +78 (ii)m   +38 cl   +36
+ starts ["the flips of line60"] | count ["line60", "print_steps_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   26 (i)m  +165 cl  +119 (ii)m  +125 cl   +80 | 03: tr   34 (i)m   +58 cl   +37 (ii)m   +13 cl    -7 | 17: tr   22 (i)m   +56 cl   +52 (ii)m   +15 cl   +13
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_3", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   25 (i)m   +41 cl   -22 (ii)m    +3 cl   -59 | 03: tr   28 (i)m  +124 cl  +124 (ii)m   +83 cl   +83 | 17: tr   12 (i)m   +75 cl    +0 (ii)m   +53 cl   -21
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr    7 (i)m   +48 cl   +48 (ii)m   +35 cl   +35 | 03: tr   24 (i)m   +74 cl  +117 (ii)m   +37 cl   +81 | 17: tr    3 (i)m   +58 cl    -2 (ii)m   +51 cl    -7
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 6]] | out ["b3", "turning"] | prove False
+      02: tr   42 (i)m   +69 cl   +55 (ii)m    +2 cl   -10 | 03: tr   60 (i)m   +97 cl   +76 (ii)m   +14 cl    -6 | 17: tr   16 (i)m   +75 cl    +0 (ii)m   +41 cl   -33
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_7", "above zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr   25 (i)m   +39 cl   +23 (ii)m    +2 cl   -12 | 03: tr   22 (i)m  +134 cl  +124 (ii)m  +104 cl   +95 | 17: tr   21 (i)m  +134 cl   +96 (ii)m   +97 cl   +60
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_7", "its last side, kept through zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr    6 (i)m    +9 cl   -14 (ii)m    +1 cl   -20 | 03: tr   14 (i)m  +165 cl  +158 (ii)m  +144 cl  +138 | 17: tr    7 (i)m   +78 cl   +52 (ii)m   +65 cl   +40
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_8", "above zero"] | layers [["came over"]] | out ["turning"] | prove False
+      02: tr   17 (i)m   +83 cl   +80 (ii)m   +57 cl   +55 | 03: tr   11 (i)m  +112 cl   +32 (ii)m   +94 cl   +15 | 17: tr   13 (i)m   +48 cl   +22 (ii)m   +25 cl    +0
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "count_at_the_origin_with_less_against_contracts_at_0_1", "below zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    3 (i)m   +13 cl   +13 (ii)m    +6 cl    +6 | 03: tr    6 (i)m   +92 cl   -26 (ii)m   +84 cl   -33 | 17: tr    1 (i)m   +30 cl   +30 (ii)m   +25 cl   +25
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "count_with_less_against_contracts_at_0_1", "below zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    3 (i)m   +13 cl   +13 (ii)m    +6 cl    +6 | 03: tr    6 (i)m   +92 cl   -26 (ii)m   +84 cl   -33 | 17: tr    1 (i)m   +30 cl   +30 (ii)m   +25 cl   +25
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "flips_buying_less_selling_fall_into_the_low_at_0_5", "below zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    3 (i)m   +17 cl   +16 (ii)m   +11 cl   +12 | 03: tr    2 (i)m   +41 cl    -3 (ii)m   +38 cl    -5 | 17: tr    7 (i)m   +76 cl    +1 (ii)m   +66 cl    -8
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["member", "flips_buying_less_selling_fall_into_the_low_at_0_9", "below zero"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3", "turning"] | prove False
+      02: tr    4 (i)m   +11 cl   +11 (ii)m    +3 cl    +3 | 03: tr    1 (i)m  +118 cl    +0 (ii)m  +117 cl    +0 | 17: tr    7 (i)m   +76 cl    +1 (ii)m   +66 cl    -8
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b1"] | prove False
+      02: tr   12 (i)m   +47 cl   -23 (ii)m   +25 cl   -44 | 03: tr    5 (i)m  +106 cl   -12 (ii)m  +100 cl   -17 | 17: tr    7 (i)m   +66 cl    -9 (ii)m   +54 cl   -20
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b2"] | prove False
+      02: tr   12 (i)m   +46 cl   -24 (ii)m   +24 cl   -45 | 03: tr    5 (i)m  +102 cl   -16 (ii)m   +96 cl   -21 | 17: tr    7 (i)m   +66 cl    -9 (ii)m   +54 cl   -20
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+      02: tr    8 (i)m   +65 cl   -21 (ii)m   +49 cl   -35 | 03: tr    4 (i)m  +109 cl    -9 (ii)m  +104 cl   -13 | 17: tr    6 (i)m   +62 cl   -13 (ii)m   +52 cl   -22
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["bq"] | prove False
+      02: tr   12 (i)m   +47 cl   -23 (ii)m   +26 cl   -43 | 03: tr    5 (i)m  +106 cl   -12 (ii)m   +99 cl   -18 | 17: tr    8 (i)m   +65 cl   -10 (ii)m   +52 cl   -22
+ starts ["the flips of line60"] | count ["line60", "the_mean_of_the_four_at_0_9", "its last side, kept through zero"] | layers [] | out ["b3"] | prove False
+      02: tr   16 (i)m   +31 cl   -72 (ii)m    +3 cl   -98 | 03: tr    8 (i)m   +90 cl   -31 (ii)m   +78 cl   -42 | 17: tr   12 (i)m   +45 cl   -30 (ii)m   +22 cl   -52
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"], ["dipole"]] | out ["b2"] | prove False
+      02: tr    9 (i)m   +75 cl   -21 (ii)m   +53 cl   -42 | 03: tr   17 (i)m   +41 cl   -47 (ii)m   +13 cl   -74 | 17: tr   19 (i)m   +40 cl   -26 (ii)m    +6 cl   -58
+ starts ["the flips of line60"] | count none | layers [["brought", "line60", "a trade"]] | out ["b2"] | prove False
+      02: tr    9 (i)m   +75 cl   -21 (ii)m   +53 cl   -42 | 03: tr   17 (i)m   +41 cl   -47 (ii)m   +13 cl   -74 | 17: tr   19 (i)m   +40 cl   -26 (ii)m    +6 cl   -58
+ starts ["the flips of line60"] | count none | layers [["dipole"], ["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+      02: tr   11 (i)m   +54 cl   -32 (ii)m   +33 cl   -51 | 03: tr   11 (i)m   +67 cl   -35 (ii)m   +48 cl   -52 | 17: tr    9 (i)m   +50 cl   -25 (ii)m   +34 cl   -40
+ starts ["the flips of line60"] | count none | layers [["push", "line60", "the_mean_of_the_four", 9]] | out ["b3"] | prove False
+      02: tr   11 (i)m   +54 cl   -32 (ii)m   +33 cl   -51 | 03: tr   11 (i)m   +67 cl   -35 (ii)m   +48 cl   -52 | 17: tr    9 (i)m   +50 cl   -25 (ii)m   +34 cl   -40
+ starts ["the flips of line60"] | count none | layers [] | out ["b1"] | prove False
+      02: tr   12 (i)m   +65 cl   -31 (ii)m   +36 cl   -59 | 03: tr   24 (i)m   +58 cl   -42 (ii)m   +16 cl   -82 | 17: tr   10 (i)m   +61 cl   -14 (ii)m   +43 cl   -31
+EXIT=0 2026-12-27T00:05:43Z
+```
+
+#### J.12 `out-e-second-lay.txt`: the second lay: each shape and way out over the 204 forms of the count; W-4 and W-5 cell by cell; the count alone on the 20-second line; the 74 stacks above zero in both readings
+
+```
+{'2023-10-02': (5864, 2045692), '2023-10-03': (5864, 2196296), '2023-10-17': (5864, 2043066)} (stacks walked, trade lines)
+204 forms of the count in the lay
+===============================================================================================================================================================================
+his flip stack | way out ["turning"]
+   his form of the count:           02: tr     3 (i)m    -73 cl     -7 (ii)m    -81 cl    -12 | 03: tr     7 (i)m   +148 cl    +58 (ii)m   +138 cl    +49 | 17: tr     4 (i)m   +108 cl    +52 (ii)m    +96 cl    +42
+   the count on our low at 0.8:     02: tr    15 (i)m   +185 cl   +161 (ii)m   +167 cl   +144 | 03: tr     7 (i)m   +145 cl    +27 (ii)m   +135 cl    +18 | 17: tr     3 (i)m    +98 cl    +42 (ii)m    +89 cl    +35
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 147 | 03 144 | 17 176 | all three 103   ; more than his form 02 202 | 03  14 | 17  23 | all three   0   ; lowest to highest 02 -73 to +185 | 03 -109 to +253 | 17 -67 to +185
+   of 204 forms, (i) closed         : above zero 02 144 | 03 161 | 17 167 | all three 105   ; more than his form 02 175 | 03  71 | 17  30 | all three  14   ; lowest to highest 02 -60 to +161 | 03 -109 to +266 | 17 -19 to +163
+   of 204 forms, (ii) with the mark : above zero 02 121 | 03 119 | 17 167 | all three  69   ; more than his form 02 202 | 03  12 | 17  21 | all three   0   ; lowest to highest 02 -85 to +167 | 03 -119 to +227 | 17 -80 to +166
+   of 204 forms, (ii) closed        : above zero 02 120 | 03 146 | 17 145 | all three  74   ; more than his form 02 161 | 03  64 | 17  28 | all three  13   ; lowest to highest 02 -71 to +144 | 03 -119 to +242 | 17 -60 to +129
+===============================================================================================================================================================================
+his flip stack | way out ["b3", "turning"]
+   his form of the count:           02: tr    23 (i)m    -66 cl    -67 (ii)m   -105 cl   -104 | 03: tr    12 (i)m   +141 cl    +23 (ii)m   +125 cl     +8 | 17: tr    10 (i)m    +97 cl    +22 (ii)m    +78 cl     +4
+   the count on our low at 0.8:     02: tr    32 (i)m   +197 cl   +151 (ii)m   +153 cl   +108 | 03: tr    12 (i)m   +139 cl    +21 (ii)m   +121 cl     +4 | 17: tr     8 (i)m   +103 cl    +28 (ii)m    +88 cl    +14
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 SO | closed: 02 SO 03 NOT SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02 143 | 03 147 | 17 183 | all three 103   ; more than his form 02 198 | 03  18 | 17  48 | all three   2   ; lowest to highest 02 -70 to +197 | 03 -74 to +238 | 17 -15 to +184
+   of 204 forms, (i) closed         : above zero 02 107 | 03 118 | 17 152 | all three  58   ; more than his form 02 198 | 03  86 | 17  65 | all three  27   ; lowest to highest 02 -71 to +151 | 03 -95 to +238 | 17 -45 to +169
+   of 204 forms, (ii) with the mark : above zero 02  96 | 03 111 | 17 172 | all three  54   ; more than his form 02 192 | 03  16 | 17  47 | all three   3   ; lowest to highest 02 -118 to +153 | 03 -121 to +201 | 17 -60 to +155
+   of 204 forms, (ii) closed        : above zero 02  61 | 03  68 | 17  74 | all three  13   ; more than his form 02 192 | 03  57 | 17  64 | all three  22   ; lowest to highest 02 -117 to +108 | 03 -126 to +201 | 17 -79 to +122
+===============================================================================================================================================================================
+his flip stack | way out ["b3", "turning", C14]
+   his form of the count:           02: tr    42 (i)m     +3 cl     +2 (ii)m    -64 cl    -63 | 03: tr    64 (i)m   +104 cl   +104 (ii)m    +10 cl    +10 | 17: tr    47 (i)m    +67 cl    +67 (ii)m    -10 cl    -10
+   the count on our low at 0.8:     02: tr    45 (i)m    +91 cl    +91 (ii)m    +28 cl    +28 | 03: tr    65 (i)m   +103 cl   +103 (ii)m     +6 cl     +6 | 17: tr    45 (i)m    +76 cl    +76 (ii)m     +3 cl     +3
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 SO | closed: 02 SO 03 NOT SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02 174 | 03 151 | 17 204 | all three 130   ; more than his form 02 167 | 03  15 | 17  73 | all three   3   ; lowest to highest 02 -21 to +102 | 03 -34 to +132 | 17 +21 to +122
+   of 204 forms, (i) closed         : above zero 02 174 | 03 151 | 17 204 | all three 130   ; more than his form 02 171 | 03  15 | 17  73 | all three   3   ; lowest to highest 02 -22 to +101 | 03 -34 to +132 | 17 +21 to +122
+   of 204 forms, (ii) with the mark : above zero 02  25 | 03  29 | 17  33 | all three   1   ; more than his form 02 163 | 03  14 | 17  96 | all three   3   ; lowest to highest 02 -95 to +36 | 03 -111 to +38 | 17 -60 to +45
+   of 204 forms, (ii) closed        : above zero 02  25 | 03  29 | 17  33 | all three   1   ; more than his form 02 162 | 03  14 | 17  96 | all three   3   ; lowest to highest 02 -94 to +36 | 03 -111 to +38 | 17 -60 to +45
+===============================================================================================================================================================================
+his flip stack | way out ["x1", "turning"]
+   his form of the count:           02: tr    48 (i)m     +0 cl     +0 (ii)m    -77 cl    -77 | 03: tr    65 (i)m    +10 cl    +10 (ii)m    -85 cl    -85 | 17: tr    54 (i)m    +74 cl    +74 (ii)m    -13 cl    -13
+   the count on our low at 0.8:     02: tr    49 (i)m    +26 cl    +26 (ii)m    -44 cl    -44 | 03: tr    67 (i)m    +11 cl    +11 (ii)m    -88 cl    -88 | 17: tr    51 (i)m    +75 cl    +75 (ii)m     -6 cl     -6
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 SO 17 SO | closed: 02 SO 03 SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02 198 | 03 204 | 17 204 | all three 198   ; more than his form 02 198 | 03 176 | 17  61 | all three  54   ; lowest to highest 02 -2 to +51 | 03 +3 to +38 | 17 +10 to +91
+   of 204 forms, (i) closed         : above zero 02 198 | 03 204 | 17 204 | all three 198   ; more than his form 02 198 | 03 176 | 17  61 | all three  54   ; lowest to highest 02 -2 to +51 | 03 +3 to +38 | 17 +10 to +91
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   6 | all three   0   ; more than his form 02 181 | 03 154 | 17  70 | all three  45   ; lowest to highest 02 -82 to -24 | 03 -98 to -48 | 17 -70 to +6
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   6 | all three   0   ; more than his form 02 181 | 03 154 | 17  70 | all three  45   ; lowest to highest 02 -82 to -24 | 03 -98 to -48 | 17 -70 to +6
+===============================================================================================================================================================================
+his flip stack | way out ["x2", "turning"]
+   his form of the count:           02: tr    47 (i)m     -6 cl     -6 (ii)m    -80 cl    -80 | 03: tr    34 (i)m    +85 cl    +43 (ii)m    +39 cl     -2 | 17: tr    53 (i)m     +8 cl     +8 (ii)m    -75 cl    -75
+   the count on our low at 0.8:     02: tr    39 (i)m    +58 cl    +12 (ii)m     +1 cl    -44 | 03: tr    36 (i)m    +70 cl    +28 (ii)m    +20 cl    -21 | 17: tr    50 (i)m     +5 cl     +5 (ii)m    -72 cl    -72
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 179 | 03 193 | 17 120 | all three  99   ; more than his form 02 192 | 03  37 | 17  62 | all three   4   ; lowest to highest 02 -10 to +94 | 03 -15 to +133 | 17 -17 to +83
+   of 204 forms, (i) closed         : above zero 02 165 | 03 153 | 17 120 | all three  65   ; more than his form 02 183 | 03  69 | 17  62 | all three  10   ; lowest to highest 02 -14 to +94 | 03 -16 to +133 | 17 -17 to +83
+   of 204 forms, (ii) with the mark : above zero 02  74 | 03  80 | 17   0 | all three   0   ; more than his form 02 176 | 03  11 | 17  78 | all three   2   ; lowest to highest 02 -98 to +39 | 03 -93 to +66 | 17 -106 to -1
+   of 204 forms, (ii) closed        : above zero 02  19 | 03  26 | 17   0 | all three   0   ; more than his form 02 176 | 03  26 | 17  78 | all three   6   ; lowest to highest 02 -98 to +31 | 03 -95 to +55 | 17 -106 to -1
+===============================================================================================================================================================================
+his flip stack | way out ["x3p", "turning"]
+   his form of the count:           02: tr    49 (i)m     -3 cl     -3 (ii)m    -81 cl    -81 | 03: tr    64 (i)m   +120 cl   +120 (ii)m    +26 cl    +26 | 17: tr    54 (i)m    +68 cl    +68 (ii)m    -19 cl    -19
+   the count on our low at 0.8:     02: tr    49 (i)m    +29 cl    +29 (ii)m    -41 cl    -41 | 03: tr    66 (i)m   +109 cl   +109 (ii)m    +11 cl    +11 | 17: tr    51 (i)m    +71 cl    +71 (ii)m    -10 cl    -10
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 SO | closed: 02 SO 03 NOT SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02 150 | 03 201 | 17 204 | all three 147   ; more than his form 02 163 | 03  28 | 17  52 | all three  10   ; lowest to highest 02 -28 to +47 | 03 -7 to +151 | 17 +23 to +99
+   of 204 forms, (i) closed         : above zero 02 150 | 03 201 | 17 204 | all three 147   ; more than his form 02 163 | 03  28 | 17  52 | all three  10   ; lowest to highest 02 -28 to +47 | 03 -7 to +151 | 17 +23 to +99
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03  78 | 17   3 | all three   0   ; more than his form 02 142 | 03  26 | 17  72 | all three  10   ; lowest to highest 02 -119 to -26 | 03 -95 to +55 | 17 -52 to +14
+   of 204 forms, (ii) closed        : above zero 02   0 | 03  78 | 17   3 | all three   0   ; more than his form 02 142 | 03  26 | 17  72 | all three  10   ; lowest to highest 02 -119 to -26 | 03 -95 to +55 | 17 -52 to +14
+===============================================================================================================================================================================
+his flip stack | way out ["x3q", "turning"]
+   his form of the count:           02: tr    45 (i)m    -29 cl    -29 (ii)m    -98 cl    -98 | 03: tr    57 (i)m    +68 cl    +68 (ii)m    -15 cl    -15 | 17: tr    49 (i)m    +56 cl    +56 (ii)m    -21 cl    -21
+   the count on our low at 0.8:     02: tr    45 (i)m     +3 cl     +3 (ii)m    -61 cl    -61 | 03: tr    58 (i)m    +54 cl    +54 (ii)m    -29 cl    -29 | 17: tr    46 (i)m    +58 cl    +58 (ii)m    -13 cl    -13
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 SO | closed: 02 SO 03 NOT SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02  77 | 03 128 | 17 204 | all three  55   ; more than his form 02 165 | 03  13 | 17  38 | all three   3   ; lowest to highest 02 -43 to +27 | 03 -40 to +75 | 17 +14 to +83
+   of 204 forms, (i) closed         : above zero 02  77 | 03 128 | 17 204 | all three  55   ; more than his form 02 165 | 03  13 | 17  38 | all three   3   ; lowest to highest 02 -43 to +27 | 03 -40 to +75 | 17 +14 to +83
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   3 | all three   0   ; more than his form 02 140 | 03  14 | 17  51 | all three   3   ; lowest to highest 02 -130 to -35 | 03 -104 to -5 | 17 -59 to +8
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   3 | all three   0   ; more than his form 02 140 | 03  14 | 17  51 | all three   3   ; lowest to highest 02 -130 to -35 | 03 -104 to -5 | 17 -59 to +8
+===============================================================================================================================================================================
+his flip stack | way out ["j1", "turning"]
+   his form of the count:           02: tr    49 (i)m     +3 cl     +3 (ii)m    -75 cl    -75 | 03: tr    65 (i)m    +14 cl    +14 (ii)m    -81 cl    -81 | 17: tr    54 (i)m    +66 cl    +66 (ii)m    -21 cl    -21
+   the count on our low at 0.8:     02: tr    49 (i)m    +27 cl    +27 (ii)m    -43 cl    -43 | 03: tr    67 (i)m    +15 cl    +15 (ii)m    -84 cl    -84 | 17: tr    51 (i)m    +67 cl    +67 (ii)m    -14 cl    -14
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 SO 17 SO | closed: 02 SO 03 SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02 200 | 03 204 | 17 204 | all three 200   ; more than his form 02 192 | 03 129 | 17  61 | all three  40   ; lowest to highest 02 +0 to +50 | 03 +2 to +35 | 17 +23 to +83
+   of 204 forms, (i) closed         : above zero 02 200 | 03 204 | 17 204 | all three 200   ; more than his form 02 192 | 03 129 | 17  61 | all three  40   ; lowest to highest 02 +0 to +50 | 03 +2 to +35 | 17 +23 to +83
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 177 | 03 140 | 17  72 | all three  43   ; lowest to highest 02 -81 to -24 | 03 -96 to -50 | 17 -56 to -2
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 177 | 03 140 | 17  72 | all three  43   ; lowest to highest 02 -81 to -24 | 03 -96 to -50 | 17 -56 to -2
+===============================================================================================================================================================================
+his flip stack | way out ["j2", "turning"]
+   his form of the count:           02: tr    48 (i)m     +0 cl     +0 (ii)m    -77 cl    -77 | 03: tr    65 (i)m    +10 cl    +10 (ii)m    -85 cl    -85 | 17: tr    54 (i)m    +74 cl    +74 (ii)m    -13 cl    -13
+   the count on our low at 0.8:     02: tr    49 (i)m    +26 cl    +26 (ii)m    -44 cl    -44 | 03: tr    67 (i)m    +11 cl    +11 (ii)m    -88 cl    -88 | 17: tr    51 (i)m    +75 cl    +75 (ii)m     -6 cl     -6
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 SO 17 SO | closed: 02 SO 03 SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02 198 | 03 204 | 17 204 | all three 198   ; more than his form 02 198 | 03 176 | 17  61 | all three  54   ; lowest to highest 02 -2 to +51 | 03 +3 to +38 | 17 +10 to +91
+   of 204 forms, (i) closed         : above zero 02 198 | 03 204 | 17 204 | all three 198   ; more than his form 02 198 | 03 176 | 17  61 | all three  54   ; lowest to highest 02 -2 to +51 | 03 +3 to +38 | 17 +10 to +91
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   6 | all three   0   ; more than his form 02 181 | 03 154 | 17  70 | all three  45   ; lowest to highest 02 -82 to -24 | 03 -98 to -48 | 17 -70 to +6
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   6 | all three   0   ; more than his form 02 181 | 03 154 | 17  70 | all three  45   ; lowest to highest 02 -82 to -24 | 03 -98 to -48 | 17 -70 to +6
+===============================================================================================================================================================================
+his higher-low stack | way out ["turning"]
+   his form of the count:           02: tr     3 (i)m    -90 cl    -19 (ii)m    -94 cl    -22 | 03: tr     9 (i)m   +153 cl    +68 (ii)m   +137 cl    +54 | 17: tr     4 (i)m    +86 cl    +26 (ii)m    +78 cl    +20
+   the count on our low at 0.8:     02: tr    17 (i)m   +156 cl   +139 (ii)m   +128 cl   +113 | 03: tr     8 (i)m   +145 cl    +25 (ii)m   +129 cl    +11 | 17: tr     3 (i)m    +67 cl     +7 (ii)m    +59 cl     +2
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 135 | 03 144 | 17 171 | all three  91   ; more than his form 02 189 | 03  20 | 17  20 | all three   3   ; lowest to highest 02 -101 to +164 | 03 -119 to +233 | 17 -64 to +233
+   of 204 forms, (i) closed         : above zero 02 136 | 03 170 | 17 133 | all three  79   ; more than his form 02 169 | 03  74 | 17  38 | all three  11   ; lowest to highest 02 -95 to +169 | 03 -114 to +241 | 17 -55 to +233
+   of 204 forms, (ii) with the mark : above zero 02  91 | 03 105 | 17 159 | all three  40   ; more than his form 02 169 | 03   9 | 17   5 | all three   0   ; lowest to highest 02 -338 to +128 | 03 -282 to +200 | 17 -287 to +125
+   of 204 forms, (ii) closed        : above zero 02  72 | 03 136 | 17  65 | all three  23   ; more than his form 02 121 | 03  43 | 17  22 | all three   2   ; lowest to highest 02 -338 to +118 | 03 -282 to +210 | 17 -287 to +88
+===============================================================================================================================================================================
+his higher-low stack | way out ["b2", "turning"]
+   his form of the count:           02: tr    30 (i)m    -91 cl    -94 (ii)m   -141 cl   -142 | 03: tr    15 (i)m   +161 cl    +42 (ii)m   +133 cl    +16 | 17: tr    12 (i)m    +88 cl    +14 (ii)m    +64 cl     -8
+   the count on our low at 0.8:     02: tr    48 (i)m   +161 cl   +113 (ii)m    +86 cl    +40 | 03: tr    18 (i)m   +142 cl    +22 (ii)m   +109 cl     -9 | 17: tr    13 (i)m    +73 cl     -1 (ii)m    +45 cl    -27
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 149 | 03 150 | 17 168 | all three 100   ; more than his form 02 202 | 03  17 | 17  29 | all three   3   ; lowest to highest 02 -93 to +171 | 03 -93 to +237 | 17 -40 to +233
+   of 204 forms, (i) closed         : above zero 02 113 | 03 131 | 17  53 | all three  25   ; more than his form 02 202 | 03  69 | 17  34 | all three  14   ; lowest to highest 02 -96 to +147 | 03 -111 to +236 | 17 -74 to +233
+   of 204 forms, (ii) with the mark : above zero 02  64 | 03  83 | 17 152 | all three  28   ; more than his form 02 188 | 03   6 | 17   8 | all three   0   ; lowest to highest 02 -338 to +97 | 03 -282 to +163 | 17 -287 to +105
+   of 204 forms, (ii) closed        : above zero 02  27 | 03  45 | 17  10 | all three   0   ; more than his form 02 182 | 03  33 | 17  14 | all three   4   ; lowest to highest 02 -338 to +87 | 03 -282 to +163 | 17 -287 to +76
+===============================================================================================================================================================================
+his higher-low stack | way out ["b3", "turning"]
+   his form of the count:           02: tr    26 (i)m   -108 cl   -112 (ii)m   -149 cl   -151 | 03: tr    14 (i)m   +157 cl    +38 (ii)m   +130 cl    +13 | 17: tr    11 (i)m    +82 cl     +8 (ii)m    +64 cl     -8
+   the count on our low at 0.8:     02: tr    41 (i)m   +160 cl   +112 (ii)m    +94 cl    +48 | 03: tr    15 (i)m   +143 cl    +23 (ii)m   +114 cl     -4 | 17: tr    11 (i)m    +62 cl    -12 (ii)m    +42 cl    -30
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 137 | 03 147 | 17 167 | all three  89   ; more than his form 02 202 | 03  16 | 17  22 | all three   3   ; lowest to highest 02 -111 to +161 | 03 -125 to +233 | 17 -68 to +233
+   of 204 forms, (i) closed         : above zero 02  99 | 03 116 | 17  38 | all three  15   ; more than his form 02 202 | 03  72 | 17  29 | all three  10   ; lowest to highest 02 -115 to +141 | 03 -133 to +233 | 17 -102 to +233
+   of 204 forms, (ii) with the mark : above zero 02  61 | 03  86 | 17 153 | all three  26   ; more than his form 02 187 | 03   8 | 17   9 | all three   0   ; lowest to highest 02 -338 to +95 | 03 -282 to +170 | 17 -285 to +111
+   of 204 forms, (ii) closed        : above zero 02  26 | 03  58 | 17  11 | all three   0   ; more than his form 02 183 | 03  38 | 17  14 | all three   3   ; lowest to highest 02 -338 to +65 | 03 -282 to +173 | 17 -285 to +74
+===============================================================================================================================================================================
+his higher-low stack | way out ["b2", "turning", C14]
+   his form of the count:           02: tr   128 (i)m     +2 cl     +4 (ii)m   -200 cl   -197 | 03: tr   129 (i)m   +201 cl   +200 (ii)m    -16 cl    -16 | 17: tr   131 (i)m   +163 cl   +155 (ii)m    -52 cl    -58
+   the count on our low at 0.8:     02: tr   133 (i)m   +150 cl   +151 (ii)m    -65 cl    -62 | 03: tr   128 (i)m   +200 cl   +199 (ii)m    -13 cl    -13 | 17: tr   134 (i)m   +151 cl   +143 (ii)m    -72 cl    -78
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 172 | 03 164 | 17 204 | all three 143   ; more than his form 02 171 | 03   5 | 17  11 | all three   1   ; lowest to highest 02 -62 to +163 | 03 -42 to +271 | 17 +31 to +233
+   of 204 forms, (i) closed         : above zero 02 173 | 03 164 | 17 204 | all three 144   ; more than his form 02 171 | 03   5 | 17  14 | all three   1   ; lowest to highest 02 -60 to +164 | 03 -40 to +270 | 17 +26 to +233
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   3 | 17   0 | all three   0   ; more than his form 02 142 | 03   5 | 17   6 | all three   0   ; lowest to highest 02 -338 to -59 | 03 -297 to +40 | 17 -293 to -21
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   3 | 17   0 | all three   0   ; more than his form 02 142 | 03   5 | 17   6 | all three   0   ; lowest to highest 02 -338 to -56 | 03 -293 to +40 | 17 -293 to -18
+===============================================================================================================================================================================
+his higher-low stack | way out ["b3", "turning", C14]
+   his form of the count:           02: tr   111 (i)m     -8 cl     -6 (ii)m   -179 cl   -176 | 03: tr   108 (i)m   +215 cl   +215 (ii)m    +31 cl    +34 | 17: tr   114 (i)m   +155 cl   +147 (ii)m    -28 cl    -34
+   the count on our low at 0.8:     02: tr   123 (i)m   +117 cl   +118 (ii)m    -80 cl    -77 | 03: tr   107 (i)m   +215 cl   +215 (ii)m    +34 cl    +37 | 17: tr   116 (i)m   +136 cl   +128 (ii)m    -53 cl    -59
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 165 | 03 164 | 17 180 | all three 138   ; more than his form 02 169 | 03   5 | 17   9 | all three   1   ; lowest to highest 02 -84 to +149 | 03 -50 to +287 | 17 -19 to +233
+   of 204 forms, (i) closed         : above zero 02 165 | 03 164 | 17 179 | all three 138   ; more than his form 02 167 | 03   5 | 17  10 | all three   1   ; lowest to highest 02 -82 to +150 | 03 -45 to +287 | 17 -18 to +233
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03  45 | 17   2 | all three   0   ; more than his form 02 132 | 03   6 | 17   6 | all three   0   ; lowest to highest 02 -338 to -61 | 03 -284 to +86 | 17 -291 to +6
+   of 204 forms, (ii) closed        : above zero 02   0 | 03  47 | 17   2 | all three   0   ; more than his form 02 132 | 03   6 | 17   6 | all three   0   ; lowest to highest 02 -338 to -58 | 03 -284 to +89 | 17 -291 to +9
+===============================================================================================================================================================================
+his higher-low stack | way out ["x1", "turning"]
+   his form of the count:           02: tr   269 (i)m    +49 cl    +49 (ii)m   -380 cl   -380 | 03: tr   333 (i)m   +208 cl   +208 (ii)m   -322 cl   -322 | 17: tr   294 (i)m   +243 cl   +243 (ii)m   -250 cl   -250
+   the count on our low at 0.8:     02: tr   289 (i)m   +213 cl   +213 (ii)m   -237 cl   -237 | 03: tr   330 (i)m   +198 cl   +198 (ii)m   -321 cl   -321 | 17: tr   298 (i)m   +218 cl   +218 (ii)m   -287 cl   -287
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 204 | 03 204 | 17 204 | all three 204   ; more than his form 02 202 | 03  12 | 17  12 | all three   1   ; lowest to highest 02 +49 to +227 | 03 +107 to +262 | 17 +150 to +289
+   of 204 forms, (i) closed         : above zero 02 204 | 03 204 | 17 204 | all three 204   ; more than his form 02 202 | 03  12 | 17  12 | all three   1   ; lowest to highest 02 +49 to +227 | 03 +107 to +262 | 17 +150 to +289
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 177 | 03 125 | 17  19 | all three  13   ; lowest to highest 02 -409 to -218 | 03 -359 to -222 | 17 -329 to -182
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 177 | 03 125 | 17  19 | all three  13   ; lowest to highest 02 -409 to -218 | 03 -359 to -222 | 17 -329 to -182
+===============================================================================================================================================================================
+his higher-low stack | way out ["x2", "turning"]
+   his form of the count:           02: tr   114 (i)m     +1 cl     +1 (ii)m   -187 cl   -187 | 03: tr    66 (i)m   +153 cl   +107 (ii)m    +36 cl     -8 | 17: tr    75 (i)m   +110 cl   +102 (ii)m    -13 cl    -19
+   the count on our low at 0.8:     02: tr   105 (i)m   +178 cl   +130 (ii)m     -2 cl    -48 | 03: tr    60 (i)m   +143 cl    +97 (ii)m    +43 cl     -1 | 17: tr    71 (i)m   +112 cl   +104 (ii)m     -5 cl    -11
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 SO | closed: 02 SO 03 NOT SO 17 SO
+   of 204 forms, (i) with the mark  : above zero 02 189 | 03 174 | 17 204 | all three 164   ; more than his form 02 187 | 03  24 | 17  30 | all three   4   ; lowest to highest 02 -26 to +195 | 03 -23 to +233 | 17 +11 to +233
+   of 204 forms, (i) closed         : above zero 02 182 | 03 167 | 17 204 | all three 151   ; more than his form 02 180 | 03  46 | 17  31 | all three  10   ; lowest to highest 02 -26 to +168 | 03 -43 to +235 | 17 +10 to +233
+   of 204 forms, (ii) with the mark : above zero 02   6 | 03  48 | 17   4 | all three   0   ; more than his form 02 147 | 03  21 | 17  14 | all three   2   ; lowest to highest 02 -338 to +33 | 03 -282 to +89 | 17 -287 to +36
+   of 204 forms, (ii) closed        : above zero 02   0 | 03  21 | 17   3 | all three   0   ; more than his form 02 135 | 03  28 | 17  14 | all three   3   ; lowest to highest 02 -338 to -13 | 03 -282 to +45 | 17 -287 to +30
+===============================================================================================================================================================================
+his higher-low stack | way out ["x3p", "turning"]
+   his form of the count:           02: tr   153 (i)m    +13 cl    +15 (ii)m   -233 cl   -230 | 03: tr   166 (i)m   +203 cl   +203 (ii)m    -66 cl    -66 | 17: tr   172 (i)m   +193 cl   +193 (ii)m    -98 cl    -98
+   the count on our low at 0.8:     02: tr   144 (i)m   +171 cl   +172 (ii)m    -61 cl    -58 | 03: tr   167 (i)m   +179 cl   +179 (ii)m    -90 cl    -90 | 17: tr   174 (i)m   +173 cl   +173 (ii)m   -121 cl   -121
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 195 | 03 204 | 17 204 | all three 195   ; more than his form 02 190 | 03  14 | 17  15 | all three   1   ; lowest to highest 02 -7 to +171 | 03 +30 to +239 | 17 +74 to +239
+   of 204 forms, (i) closed         : above zero 02 203 | 03 204 | 17 204 | all three 203   ; more than his form 02 190 | 03  14 | 17  15 | all three   1   ; lowest to highest 02 -5 to +172 | 03 +32 to +239 | 17 +74 to +238
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 166 | 03  19 | 17  11 | all three   3   ; lowest to highest 02 -337 to -61 | 03 -278 to -40 | 17 -297 to -59
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 166 | 03  19 | 17  11 | all three   3   ; lowest to highest 02 -337 to -58 | 03 -278 to -40 | 17 -297 to -58
+===============================================================================================================================================================================
+his higher-low stack | way out ["x3q", "turning"]
+   his form of the count:           02: tr   182 (i)m    -44 cl    -44 (ii)m   -341 cl   -341 | 03: tr   192 (i)m   +169 cl   +169 (ii)m   -154 cl   -154 | 17: tr   203 (i)m   +151 cl   +151 (ii)m   -197 cl   -197
+   the count on our low at 0.8:     02: tr   164 (i)m   +131 cl   +132 (ii)m   -137 cl   -134 | 03: tr   192 (i)m   +150 cl   +150 (ii)m   -169 cl   -169 | 17: tr   205 (i)m   +135 cl   +135 (ii)m   -216 cl   -216
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 153 | 03 163 | 17 204 | all three 126   ; more than his form 02 179 | 03   8 | 17  13 | all three   1   ; lowest to highest 02 -87 to +131 | 03 -40 to +210 | 17 +25 to +230
+   of 204 forms, (i) closed         : above zero 02 153 | 03 166 | 17 204 | all three 129   ; more than his form 02 179 | 03   8 | 17  13 | all three   1   ; lowest to highest 02 -87 to +132 | 03 -38 to +210 | 17 +24 to +230
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 167 | 03  11 | 17   8 | all three   2   ; lowest to highest 02 -411 to -137 | 03 -365 to -127 | 17 -346 to -146
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 169 | 03  11 | 17  10 | all three   2   ; lowest to highest 02 -411 to -134 | 03 -361 to -127 | 17 -345 to -146
+===============================================================================================================================================================================
+his higher-low stack | way out ["j1", "turning"]
+   his form of the count:           02: tr   282 (i)m    +72 cl    +72 (ii)m   -382 cl   -382 | 03: tr   344 (i)m   +220 cl   +220 (ii)m   -328 cl   -328 | 17: tr   317 (i)m   +240 cl   +240 (ii)m   -290 cl   -290
+   the count on our low at 0.8:     02: tr   301 (i)m   +215 cl   +215 (ii)m   -257 cl   -257 | 03: tr   343 (i)m   +204 cl   +204 (ii)m   -335 cl   -335 | 17: tr   321 (i)m   +221 cl   +221 (ii)m   -320 cl   -320
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 204 | 03 204 | 17 204 | all three 204   ; more than his form 02 186 | 03   5 | 17  13 | all three   0   ; lowest to highest 02 +63 to +215 | 03 +112 to +248 | 17 +162 to +266
+   of 204 forms, (i) closed         : above zero 02 204 | 03 204 | 17 204 | all three 204   ; more than his form 02 186 | 03   5 | 17  13 | all three   0   ; lowest to highest 02 +63 to +215 | 03 +112 to +248 | 17 +162 to +266
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 157 | 03  97 | 17  31 | all three  19   ; lowest to highest 02 -439 to -238 | 03 -379 to -244 | 17 -339 to -234
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 157 | 03  97 | 17  31 | all three  19   ; lowest to highest 02 -439 to -238 | 03 -379 to -244 | 17 -339 to -234
+===============================================================================================================================================================================
+his higher-low stack | way out ["j2", "turning"]
+   his form of the count:           02: tr   275 (i)m    +61 cl    +61 (ii)m   -379 cl   -379 | 03: tr   342 (i)m   +217 cl   +217 (ii)m   -329 cl   -329 | 17: tr   307 (i)m   +230 cl   +230 (ii)m   -285 cl   -285
+   the count on our low at 0.8:     02: tr   297 (i)m   +203 cl   +203 (ii)m   -261 cl   -261 | 03: tr   340 (i)m   +204 cl   +204 (ii)m   -332 cl   -332 | 17: tr   311 (i)m   +205 cl   +205 (ii)m   -322 cl   -322
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 204 | 03 204 | 17 204 | all three 204   ; more than his form 02 199 | 03  11 | 17  12 | all three   1   ; lowest to highest 02 +52 to +209 | 03 +112 to +254 | 17 +144 to +265
+   of 204 forms, (i) closed         : above zero 02 204 | 03 204 | 17 204 | all three 204   ; more than his form 02 199 | 03  11 | 17  12 | all three   1   ; lowest to highest 02 +52 to +209 | 03 +112 to +254 | 17 +144 to +265
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 165 | 03 142 | 17  23 | all three  15   ; lowest to highest 02 -424 to -241 | 03 -362 to -235 | 17 -345 to -221
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 165 | 03 142 | 17  23 | all three  15   ; lowest to highest 02 -424 to -241 | 03 -362 to -235 | 17 -345 to -221
+===============================================================================================================================================================================
+the five kinds | way out ["turning"]
+   his form of the count:           02: tr     3 (i)m    -82 cl    -16 (ii)m    -90 cl    -21 | 03: tr     9 (i)m   +165 cl    +74 (ii)m   +148 cl    +59 | 17: tr     4 (i)m    +84 cl    +27 (ii)m    +78 cl    +22
+   the count on our low at 0.8:     02: tr    18 (i)m   +135 cl   +118 (ii)m   +103 cl    +88 | 03: tr     8 (i)m   +151 cl    +36 (ii)m   +132 cl    +20 | 17: tr     3 (i)m    +66 cl     +6 (ii)m    +59 cl     +1
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 131 | 03 142 | 17 174 | all three  90   ; more than his form 02 182 | 03  23 | 17  23 | all three   5   ; lowest to highest 02 -104 to +274 | 03 -119 to +373 | 17 -62 to +507
+   of 204 forms, (i) closed         : above zero 02 134 | 03 170 | 17 139 | all three  85   ; more than his form 02 166 | 03  74 | 17  38 | all three  17   ; lowest to highest 02 -86 to +273 | 03 -116 to +372 | 17 -68 to +507
+   of 204 forms, (ii) with the mark : above zero 02  74 | 03  87 | 17 154 | all three  35   ; more than his form 02 142 | 03   6 | 17   7 | all three   1   ; lowest to highest 02 -1304 to +122 | 03 -1303 to +194 | 17 -1165 to +147
+   of 204 forms, (ii) closed        : above zero 02  63 | 03 104 | 17  51 | all three  19   ; more than his form 02 100 | 03  29 | 17  22 | all three   1   ; lowest to highest 02 -1302 to +125 | 03 -1303 to +210 | 17 -1165 to +109
+===============================================================================================================================================================================
+the five kinds | way out ["turning", C14]
+   his form of the count:           02: tr    66 (i)m    -84 cl    -72 (ii)m   -188 cl   -175 | 03: tr    76 (i)m   +173 cl   +176 (ii)m    +53 cl    +58 | 17: tr    68 (i)m    +84 cl    +88 (ii)m    -23 cl    -17
+   the count on our low at 0.8:     02: tr    84 (i)m   +132 cl   +132 (ii)m     -5 cl     -2 | 03: tr    75 (i)m   +161 cl   +164 (ii)m    +39 cl    +44 | 17: tr    69 (i)m    +64 cl    +68 (ii)m    -48 cl    -42
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 130 | 03 147 | 17 175 | all three  92   ; more than his form 02 187 | 03  23 | 17  23 | all three   5   ; lowest to highest 02 -100 to +274 | 03 -114 to +375 | 17 -51 to +509
+   of 204 forms, (i) closed         : above zero 02 136 | 03 147 | 17 175 | all three  97   ; more than his form 02 187 | 03  23 | 17  23 | all three   5   ; lowest to highest 02 -88 to +273 | 03 -111 to +374 | 17 -48 to +509
+   of 204 forms, (ii) with the mark : above zero 02   4 | 03  48 | 17   3 | all three   0   ; more than his form 02 154 | 03   5 | 17   9 | all three   0   ; lowest to highest 02 -1306 to +22 | 03 -1312 to +95 | 17 -1180 to +51
+   of 204 forms, (ii) closed        : above zero 02   4 | 03  49 | 17   3 | all three   0   ; more than his form 02 150 | 03   5 | 17   7 | all three   0   ; lowest to highest 02 -1304 to +25 | 03 -1312 to +100 | 17 -1180 to +57
+===============================================================================================================================================================================
+the five kinds | way out ["x1", "turning"]
+   his form of the count:           02: tr  1651 (i)m    -20 cl    -21 (ii)m  -2459 cl  -2457 | 03: tr  1613 (i)m   +235 cl   +234 (ii)m  -2174 cl  -2173 | 17: tr  1414 (i)m   +208 cl   +208 (ii)m  -1997 cl  -1997
+   the count on our low at 0.8:     02: tr  1702 (i)m   +216 cl   +216 (ii)m  -2262 cl  -2262 | 03: tr  1626 (i)m   +214 cl   +213 (ii)m  -2223 cl  -2222 | 17: tr  1421 (i)m   +192 cl   +192 (ii)m  -2040 cl  -2040
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 180 | 03 204 | 17 204 | all three 180   ; more than his form 02 201 | 03  17 | 17  22 | all three   4   ; lowest to highest 02 -37 to +279 | 03 +21 to +373 | 17 +87 to +507
+   of 204 forms, (i) closed         : above zero 02 179 | 03 204 | 17 204 | all three 179   ; more than his form 02 201 | 03  17 | 17  22 | all three   4   ; lowest to highest 02 -37 to +279 | 03 +22 to +372 | 17 +87 to +507
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 198 | 03  35 | 17  50 | all three  11   ; lowest to highest 02 -2497 to -1301 | 03 -2779 to -1207 | 17 -2663 to -968
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 198 | 03  35 | 17  50 | all three  11   ; lowest to highest 02 -2495 to -1299 | 03 -2775 to -1206 | 17 -2662 to -968
+===============================================================================================================================================================================
+the five kinds | way out ["x2", "turning"]
+   his form of the count:           02: tr    70 (i)m    -79 cl    -14 (ii)m   -224 cl   -158 | 03: tr   356 (i)m   +184 cl   +204 (ii)m   -355 cl   -333 | 17: tr   151 (i)m    +86 cl   +111 (ii)m   -163 cl   -137
+   the count on our low at 0.8:     02: tr   199 (i)m   +139 cl   +139 (ii)m   -182 cl   -181 | 03: tr   374 (i)m   +173 cl   +193 (ii)m   -423 cl   -401 | 17: tr   148 (i)m    +71 cl    +96 (ii)m   -169 cl   -143
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 139 | 03 146 | 17 175 | all three 102   ; more than his form 02 182 | 03  24 | 17  28 | all three   5   ; lowest to highest 02 -104 to +274 | 03 -111 to +373 | 17 -59 to +507
+   of 204 forms, (i) closed         : above zero 02 166 | 03 190 | 17 200 | all three 151   ; more than his form 02 185 | 03  23 | 17  26 | all three   5   ; lowest to highest 02 -85 to +273 | 03 -110 to +372 | 17 -46 to +507
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 108 | 03 110 | 17  61 | all three  40   ; lowest to highest 02 -1304 to -69 | 03 -1303 to -150 | 17 -1165 to -67
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02  59 | 03 106 | 17  64 | all three  33   ; lowest to highest 02 -1302 to -11 | 03 -1303 to -39 | 17 -1165 to -20
+===============================================================================================================================================================================
+the five kinds | way out ["x3p", "turning"]
+   his form of the count:           02: tr   762 (i)m    -82 cl    -83 (ii)m  -1313 cl  -1312 | 03: tr   706 (i)m   +165 cl   +164 (ii)m   -956 cl   -955 | 17: tr   842 (i)m    +84 cl    +85 (ii)m  -1337 cl  -1334
+   the count on our low at 0.8:     02: tr   675 (i)m   +135 cl   +135 (ii)m   -943 cl   -940 | 03: tr   705 (i)m   +151 cl   +150 (ii)m   -989 cl   -988 | 17: tr   847 (i)m    +66 cl    +67 (ii)m  -1366 cl  -1363
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 131 | 03 142 | 17 174 | all three  90   ; more than his form 02 182 | 03  23 | 17  23 | all three   5   ; lowest to highest 02 -104 to +274 | 03 -119 to +373 | 17 -62 to +507
+   of 204 forms, (i) closed         : above zero 02 131 | 03 142 | 17 174 | all three  90   ; more than his form 02 182 | 03  23 | 17  23 | all three   5   ; lowest to highest 02 -105 to +273 | 03 -120 to +372 | 17 -65 to +507
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 177 | 03  27 | 17  25 | all three   7   ; lowest to highest 02 -1560 to -864 | 03 -1566 to -811 | 17 -1649 to -900
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 177 | 03  27 | 17  25 | all three   7   ; lowest to highest 02 -1558 to -864 | 03 -1566 to -810 | 17 -1650 to -898
+===============================================================================================================================================================================
+the five kinds | way out ["x3q", "turning"]
+   his form of the count:           02: tr  1074 (i)m   -407 cl   -408 (ii)m  -1883 cl  -1882 | 03: tr   964 (i)m   -118 cl   -119 (ii)m  -1491 cl  -1491 | 17: tr  1068 (i)m   -145 cl   -145 (ii)m  -1762 cl  -1762
+   the count on our low at 0.8:     02: tr   923 (i)m   -154 cl   -154 (ii)m  -1429 cl  -1426 | 03: tr   957 (i)m   -127 cl   -128 (ii)m  -1505 cl  -1505 | 17: tr  1080 (i)m   -174 cl   -174 (ii)m  -1808 cl  -1808
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02   3 | 03   4 | 17   3 | all three   2   ; more than his form 02 179 | 03  12 | 17  16 | all three   4   ; lowest to highest 02 -443 to +103 | 03 -558 to +202 | 17 -362 to +353
+   of 204 forms, (i) closed         : above zero 02   3 | 03   4 | 17   3 | all three   2   ; more than his form 02 179 | 03  12 | 17  16 | all three   4   ; lowest to highest 02 -444 to +103 | 03 -558 to +201 | 17 -365 to +353
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 163 | 03  17 | 17  40 | all three   6   ; lowest to highest 02 -2040 to -1269 | 03 -2212 to -1167 | 17 -2174 to -912
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 163 | 03  17 | 17  40 | all three   6   ; lowest to highest 02 -2039 to -1269 | 03 -2212 to -1167 | 17 -2175 to -912
+===============================================================================================================================================================================
+the five kinds | way out ["j1", "turning"]
+   his form of the count:           02: tr  2259 (i)m    -13 cl    -14 (ii)m  -3456 cl  -3455 | 03: tr  2208 (i)m   +244 cl   +243 (ii)m  -3107 cl  -3106 | 17: tr  2163 (i)m   +219 cl   +219 (ii)m  -3247 cl  -3247
+   the count on our low at 0.8:     02: tr  2257 (i)m   +217 cl   +217 (ii)m  -3160 cl  -3160 | 03: tr  2230 (i)m   +223 cl   +222 (ii)m  -3185 cl  -3184 | 17: tr  2169 (i)m   +204 cl   +204 (ii)m  -3283 cl  -3283
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 196 | 03 204 | 17 204 | all three 196   ; more than his form 02 201 | 03  16 | 17  21 | all three   4   ; lowest to highest 02 -32 to +280 | 03 +24 to +373 | 17 +109 to +507
+   of 204 forms, (i) closed         : above zero 02 196 | 03 204 | 17 204 | all three 196   ; more than his form 02 201 | 03  16 | 17  21 | all three   4   ; lowest to highest 02 -32 to +280 | 03 +25 to +372 | 17 +109 to +507
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 201 | 03  41 | 17  36 | all three  10   ; lowest to highest 02 -3483 to -1310 | 03 -3788 to -1215 | 17 -3676 to -975
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 201 | 03  41 | 17  36 | all three  10   ; lowest to highest 02 -3483 to -1308 | 03 -3784 to -1214 | 17 -3675 to -975
+===============================================================================================================================================================================
+the five kinds | way out ["j2", "turning"]
+   his form of the count:           02: tr  2025 (i)m    -15 cl    -16 (ii)m  -3046 cl  -3045 | 03: tr  1995 (i)m   +244 cl   +243 (ii)m  -2755 cl  -2754 | 17: tr  1859 (i)m   +214 cl   +214 (ii)m  -2748 cl  -2748
+   the count on our low at 0.8:     02: tr  2032 (i)m   +213 cl   +213 (ii)m  -2747 cl  -2747 | 03: tr  2016 (i)m   +223 cl   +222 (ii)m  -2818 cl  -2817 | 17: tr  1854 (i)m   +198 cl   +198 (ii)m  -2768 cl  -2768
+   W-4 (said of 2023-10-02; the other two beside): with the mark: 02 SO 03 NOT SO 17 NOT SO | closed: 02 SO 03 NOT SO 17 NOT SO
+   of 204 forms, (i) with the mark  : above zero 02 192 | 03 204 | 17 204 | all three 192   ; more than his form 02 201 | 03  16 | 17  22 | all three   4   ; lowest to highest 02 -35 to +279 | 03 +23 to +373 | 17 +99 to +507
+   of 204 forms, (i) closed         : above zero 02 192 | 03 204 | 17 204 | all three 192   ; more than his form 02 201 | 03  16 | 17  22 | all three   4   ; lowest to highest 02 -35 to +279 | 03 +24 to +372 | 17 +99 to +507
+   of 204 forms, (ii) with the mark : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 194 | 03  43 | 17  60 | all three  18   ; lowest to highest 02 -3066 to -1304 | 03 -3390 to -1208 | 17 -3287 to -974
+   of 204 forms, (ii) closed        : above zero 02   0 | 03   0 | 17   0 | all three   0   ; more than his form 02 194 | 03  43 | 17  60 | all three  18   ; lowest to highest 02 -3066 to -1302 | 03 -3386 to -1207 | 17 -3286 to -974
+===============================================================================================================================================================================
+W-5: the range of reading (i) with the mark across the forms (highest less lowest), under x1, x3p and j1 against held to the turning alone
+   his flip stack         02: held 258, under x1 53 SO | 03: held 362, under x1 35 SO | 17: held 252, under x1 81 SO
+   his flip stack         02: held 258, under x3p 75 SO | 03: held 362, under x3p 158 SO | 17: held 252, under x3p 76 SO
+   his flip stack         02: held 258, under j1 50 SO | 03: held 362, under j1 33 SO | 17: held 252, under j1 60 SO
+   his higher-low stack   02: held 265, under x1 178 SO | 03: held 352, under x1 155 SO | 17: held 297, under x1 139 SO
+   his higher-low stack   02: held 265, under x3p 178 SO | 03: held 352, under x3p 209 SO | 17: held 297, under x3p 165 SO
+   his higher-low stack   02: held 265, under j1 152 SO | 03: held 352, under j1 136 SO | 17: held 297, under j1 104 SO
+   the five kinds         02: held 378, under x1 316 SO | 03: held 492, under x1 352 SO | 17: held 569, under x1 420 SO
+   the five kinds         02: held 378, under x3p 378 NOT SO | 03: held 492, under x3p 492 NOT SO | 17: held 569, under x3p 569 NOT SO
+   the five kinds         02: held 378, under j1 312 SO | 03: held 492, under j1 349 SO | 17: held 569, under j1 398 SO
+===============================================================================================================================================================================
+E3 (a): THE COUNT ALONE, HELD, ON THE 20-SECOND LINE (102 stacks)
+   of 102 forms, (i) with the mark  : above zero 02  79 | 03  74 | 17  89 | all three  56   ; lowest to highest 02 -105 to +501 | 03 -102 to +533 | 17 -62 to +622
+   of 102 forms, (i) closed         : above zero 02  79 | 03  84 | 17  79 | all three  55   ; lowest to highest 02 -52 to +500 | 03 -57 to +532 | 17 -67 to +622
+   of 102 forms, (ii) with the mark : above zero 02  46 | 03  37 | 17  60 | all three  16   ; lowest to highest 02 -1562 to +153 | 03 -1730 to +149 | 17 -1399 to +121
+   of 102 forms, (ii) closed        : above zero 02  40 | 03  40 | 17  30 | all three  11   ; lowest to highest 02 -1560 to +156 | 03 -1730 to +149 | 17 -1397 to +85
+   every form above zero on all three trade days in reading (ii), with the mark and closed:
+      ["fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    17 (i)m  +132 cl  +132 (ii)m  +110 cl  +110 | 03: tr    10 (i)m  +130 cl  +130 (ii)m  +112 cl  +112 | 17: tr     3 (i)m   +67 cl    +8 (ii)m   +61 cl    +3
+      ["the_mean_of_the_four_at_0_6", "its last side, kept through zero"] 02: tr     3 (i)m   +64 cl   +12 (ii)m   +61 cl   +10 | 03: tr    13 (i)m   +21 cl   +22 (ii)m    +3 cl    +5 | 17: tr     4 (i)m   +75 cl   +13 (ii)m   +68 cl    +8
+   the 20-second line's form at his setting (the mean of the four at 0.9), both readings of its side:
+      ["the_mean_of_the_four_at_0_9", "above zero"]                  02: tr     4 (i)m   -60 cl    +3 (ii)m   -69 cl    -4 | 03: tr     3 (i)m   -80 cl   +15 (ii)m   -86 cl   +12 | 17: tr    11 (i)m  +107 cl   +71 (ii)m   +90 cl   +56
+      ["the_mean_of_the_four_at_0_9", "its last side, kept through zero"] 02: tr     1 (i)m   -63 cl    +0 (ii)m   -65 cl    +0 | 03: tr     2 (i)m   -83 cl   +12 (ii)m   -87 cl   +11 | 17: tr     6 (i)m  +120 cl   +84 (ii)m  +108 cl   +74
+===============================================================================================================================================================================
+E3 (b): ABOVE ZERO ON ALL THREE TRADE DAYS IN READING (ii), WITH THE MARK AND CLOSED: 74 of 5712 stacks (found after their sums were seen). By shape and way out:
+shape                 way                   
+his flip stack        ["b3", "turning", C14]     1
+                      ["b3", "turning"]         13
+                      ["turning"]               43
+his higher-low stack  ["turning"]               10
+the five kinds        ["turning"]                7
+   his flip stack         ["turning"]                  ["line20", "contracts_at_0_2", "its last side, kept through zero"]       02: tr     3 (i)m   +73 cl   +56 (ii)m   +66 cl   +52 | 03: tr     8 (i)m   +98 cl   +20 (ii)m   +85 cl    +8 | 17: tr     4 (i)m   +91 cl   +35 (ii)m   +79 cl   +25
+   his flip stack         ["turning"]                  ["line20", "contracts_at_0_9", "above zero"]                             02: tr     9 (i)m   +51 cl   +37 (ii)m   +36 cl   +23 | 03: tr    19 (i)m  +119 cl   +63 (ii)m   +91 cl   +36 | 17: tr     3 (i)m   +93 cl   +37 (ii)m   +85 cl   +30
+   his flip stack         ["turning"]                  ["line20", "fall_into_the_low_at_0_8", "above zero"]                     02: tr    21 (i)m  +106 cl  +103 (ii)m   +78 cl   +76 | 03: tr    13 (i)m  +125 cl  +125 (ii)m  +105 cl  +105 | 17: tr     3 (i)m   +98 cl   +37 (ii)m   +90 cl   +30
+   his flip stack         ["turning"]                  ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    17 (i)m  +122 cl  +119 (ii)m   +99 cl   +97 | 03: tr    11 (i)m  +157 cl  +157 (ii)m  +140 cl  +140 | 17: tr     3 (i)m  +103 cl   +42 (ii)m   +95 cl   +35
+   his flip stack         ["turning"]                  ["line20", "fall_into_the_low_weighted", "above zero"]                   02: tr    20 (i)m   +80 cl   +80 (ii)m   +49 cl   +49 | 03: tr    25 (i)m   +57 cl   +79 (ii)m   +20 cl   +43 | 17: tr     5 (i)m   +90 cl   +38 (ii)m   +76 cl   +25
+   his flip stack         ["turning"]                  ["line20", "fall_into_the_low_weighted", "its last side, kept through zero"] 02: tr    20 (i)m   +80 cl   +80 (ii)m   +49 cl   +49 | 03: tr    25 (i)m   +57 cl   +79 (ii)m   +20 cl   +43 | 17: tr     5 (i)m   +90 cl   +38 (ii)m   +76 cl   +25
+   his flip stack         ["turning"]                  ["line20", "print_steps_at_0_3", "above zero"]                           02: tr    21 (i)m   +87 cl   +87 (ii)m   +57 cl   +57 | 03: tr     6 (i)m  +111 cl  +111 (ii)m  +104 cl  +104 | 17: tr    14 (i)m   +51 cl   +83 (ii)m   +21 cl   +55
+   his flip stack         ["turning"]                  ["line20", "print_steps_at_0_3", "its last side, kept through zero"]     02: tr    14 (i)m   +86 cl   +86 (ii)m   +67 cl   +67 | 03: tr     6 (i)m  +124 cl  +124 (ii)m  +116 cl  +116 | 17: tr     8 (i)m   +32 cl   +59 (ii)m   +14 cl   +43
+   his flip stack         ["turning"]                  ["line20", "print_steps_at_0_4", "above zero"]                           02: tr     3 (i)m  +107 cl   +37 (ii)m  +103 cl   +34 | 03: tr    14 (i)m   +43 cl   +88 (ii)m   +21 cl   +67 | 17: tr    17 (i)m  +158 cl  +163 (ii)m  +122 cl  +128
+   his flip stack         ["turning"]                  ["line20", "print_steps_at_0_5", "above zero"]                           02: tr     4 (i)m  +101 cl  +100 (ii)m   +95 cl   +96 | 03: tr    14 (i)m   +43 cl   +88 (ii)m   +21 cl   +67 | 17: tr    17 (i)m  +158 cl  +163 (ii)m  +122 cl  +128
+   his flip stack         ["turning"]                  ["line20", "print_steps_at_0_6", "its last side, kept through zero"]     02: tr     4 (i)m  +107 cl  +106 (ii)m  +101 cl  +102 | 03: tr    12 (i)m   +33 cl   +78 (ii)m   +17 cl   +63 | 17: tr    13 (i)m  +150 cl  +155 (ii)m  +120 cl  +126
+   his flip stack         ["turning"]                  ["line20", "print_steps_weighted", "above zero"]                         02: tr    25 (i)m  +147 cl  +153 (ii)m  +109 cl  +116 | 03: tr     6 (i)m   +14 cl   +69 (ii)m    +7 cl   +64 | 17: tr    22 (i)m  +107 cl  +158 (ii)m   +63 cl  +115
+   his flip stack         ["turning"]                  ["line20", "print_steps_weighted", "its last side, kept through zero"]   02: tr    25 (i)m  +147 cl  +153 (ii)m  +109 cl  +116 | 03: tr     6 (i)m   +14 cl   +69 (ii)m    +7 cl   +64 | 17: tr    22 (i)m  +107 cl  +158 (ii)m   +63 cl  +115
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_3", "above zero"]                                02: tr     5 (i)m  +102 cl  +101 (ii)m   +94 cl   +95 | 03: tr     3 (i)m  +118 cl   +24 (ii)m  +112 cl   +21 | 17: tr     5 (i)m   +89 cl   +34 (ii)m   +75 cl   +23
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_3", "its last side, kept through zero"]          02: tr     5 (i)m  +105 cl  +104 (ii)m   +97 cl   +98 | 03: tr     3 (i)m  +116 cl   +22 (ii)m  +110 cl   +19 | 17: tr     4 (i)m   +89 cl   +34 (ii)m   +76 cl   +24
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_4", "above zero"]                                02: tr    13 (i)m  +101 cl  +100 (ii)m   +81 cl   +82 | 03: tr    17 (i)m   +77 cl   +76 (ii)m   +50 cl   +50 | 17: tr     5 (i)m   +94 cl   +39 (ii)m   +80 cl   +28
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_4", "its last side, kept through zero"]          02: tr    10 (i)m   +99 cl   +98 (ii)m   +84 cl   +85 | 03: tr    12 (i)m   +92 cl   +91 (ii)m   +72 cl   +72 | 17: tr     4 (i)m   +93 cl   +38 (ii)m   +80 cl   +28
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_5", "its last side, kept through zero"]          02: tr    13 (i)m   +28 cl   +78 (ii)m    +9 cl   +60 | 03: tr    10 (i)m  +155 cl  +155 (ii)m  +143 cl  +143 | 17: tr     4 (i)m   +88 cl   +32 (ii)m   +76 cl   +22
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_6", "above zero"]                                02: tr    23 (i)m   +46 cl   +45 (ii)m   +17 cl   +18 | 03: tr     8 (i)m  +123 cl  +123 (ii)m  +114 cl  +114 | 17: tr     4 (i)m   +98 cl   +42 (ii)m   +86 cl   +32
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_6", "its last side, kept through zero"]          02: tr    16 (i)m   +48 cl   +47 (ii)m   +26 cl   +27 | 03: tr     6 (i)m  +133 cl  +133 (ii)m  +127 cl  +127 | 17: tr     4 (i)m  +102 cl   +46 (ii)m   +90 cl   +36
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_8", "above zero"]                                02: tr     9 (i)m   +35 cl   +28 (ii)m   +18 cl   +12 | 03: tr    25 (i)m   +57 cl   +65 (ii)m   +20 cl   +30 | 17: tr     4 (i)m   +86 cl   +30 (ii)m   +74 cl   +20
+   his flip stack         ["turning"]                  ["line20", "prints_at_0_8", "its last side, kept through zero"]          02: tr     8 (i)m   +38 cl   +31 (ii)m   +23 cl   +17 | 03: tr    22 (i)m   +87 cl   +95 (ii)m   +54 cl   +64 | 17: tr     4 (i)m   +94 cl   +38 (ii)m   +82 cl   +28
+   his flip stack         ["turning"]                  ["line20", "prints_weighted", "above zero"]                              02: tr    31 (i)m   +94 cl   +93 (ii)m   +53 cl   +54 | 03: tr    19 (i)m  +131 cl  +131 (ii)m  +108 cl  +108 | 17: tr     5 (i)m   +95 cl   +39 (ii)m   +81 cl   +27
+   his flip stack         ["turning"]                  ["line20", "prints_weighted", "its last side, kept through zero"]        02: tr    31 (i)m   +94 cl   +93 (ii)m   +53 cl   +54 | 03: tr    19 (i)m  +131 cl  +131 (ii)m  +108 cl  +108 | 17: tr     5 (i)m   +95 cl   +39 (ii)m   +81 cl   +27
+   his flip stack         ["turning"]                  ["line20", "the_mean_of_the_four_at_0_3", "above zero"]                  02: tr     7 (i)m  +119 cl   +49 (ii)m  +108 cl   +39 | 03: tr    13 (i)m  +147 cl   +29 (ii)m  +125 cl    +8 | 17: tr     5 (i)m   +92 cl   +37 (ii)m   +76 cl   +24
+   his flip stack         ["turning"]                  ["line20", "the_mean_of_the_four_at_0_5", "its last side, kept through zero"] 02: tr    13 (i)m  +134 cl  +112 (ii)m  +114 cl   +93 | 03: tr    18 (i)m   +93 cl   +92 (ii)m   +67 cl   +67 | 17: tr     4 (i)m   +82 cl   +19 (ii)m   +75 cl   +13
+   his flip stack         ["turning"]                  ["line20", "the_mean_of_the_four_at_0_6", "above zero"]                  02: tr     5 (i)m  +100 cl   +37 (ii)m   +93 cl   +31 | 03: tr    13 (i)m   +34 cl   +33 (ii)m   +13 cl   +13 | 17: tr     5 (i)m   +93 cl   +37 (ii)m   +80 cl   +26
+   his flip stack         ["turning"]                  ["line20", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] 02: tr     5 (i)m  +116 cl   +53 (ii)m  +109 cl   +47 | 03: tr    10 (i)m   +56 cl   +55 (ii)m   +42 cl   +42 | 17: tr     4 (i)m  +110 cl   +49 (ii)m   +99 cl   +39
+   his flip stack         ["turning"]                  ["line20", "the_mean_of_the_four_weighted", "above zero"]                02: tr    15 (i)m   +87 cl   +66 (ii)m   +66 cl   +46 | 03: tr    33 (i)m  +134 cl  +134 (ii)m   +93 cl   +93 | 17: tr     5 (i)m   +96 cl   +40 (ii)m   +82 cl   +28
+   his flip stack         ["turning"]                  ["line20", "the_mean_of_the_four_weighted", "its last side, kept through zero"] 02: tr    15 (i)m   +87 cl   +66 (ii)m   +66 cl   +46 | 03: tr    33 (i)m  +134 cl  +134 (ii)m   +93 cl   +93 | 17: tr     5 (i)m   +96 cl   +40 (ii)m   +82 cl   +28
+   his flip stack         ["turning"]                  ["line60", "contracts_at_0_9", "above zero"]                             02: tr    10 (i)m   +58 cl   +34 (ii)m   +45 cl   +22 | 03: tr     5 (i)m  +118 cl   +29 (ii)m  +108 cl   +20 | 17: tr     3 (i)m   +91 cl   +36 (ii)m   +82 cl   +29
+   his flip stack         ["turning"]                  ["line60", "contracts_at_0_9", "its last side, kept through zero"]       02: tr     9 (i)m   +93 cl   +76 (ii)m   +81 cl   +65 | 03: tr     3 (i)m  +117 cl   +28 (ii)m  +113 cl   +25 | 17: tr     3 (i)m   +94 cl   +39 (ii)m   +85 cl   +32
+   his flip stack         ["turning"]                  ["line60", "fall_into_the_low_at_0_7", "above zero"]                     02: tr    17 (i)m  +123 cl  +106 (ii)m  +101 cl   +85 | 03: tr     5 (i)m  +141 cl   +42 (ii)m  +134 cl   +37 | 17: tr     3 (i)m   +86 cl   +34 (ii)m   +78 cl   +27
+   his flip stack         ["turning"]                  ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] 02: tr    12 (i)m  +159 cl  +138 (ii)m  +144 cl  +124 | 03: tr     4 (i)m  +128 cl   +38 (ii)m  +123 cl   +34 | 17: tr     3 (i)m   +95 cl   +43 (ii)m   +87 cl   +36
+   his flip stack         ["turning"]                  ["line60", "fall_into_the_low_at_0_8", "above zero"]                     02: tr    18 (i)m  +124 cl  +100 (ii)m  +100 cl   +77 | 03: tr    11 (i)m  +142 cl   +36 (ii)m  +125 cl   +21 | 17: tr     3 (i)m   +97 cl   +41 (ii)m   +88 cl   +34
+   his flip stack         ["turning"]                  ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    15 (i)m  +185 cl  +161 (ii)m  +167 cl  +144 | 03: tr     7 (i)m  +145 cl   +27 (ii)m  +135 cl   +18 | 17: tr     3 (i)m   +98 cl   +42 (ii)m   +89 cl   +35
+   his flip stack         ["turning"]                  ["line60", "print_steps_at_0_8", "its last side, kept through zero"]     02: tr    15 (i)m  +136 cl  +125 (ii)m  +112 cl  +102 | 03: tr     3 (i)m  +120 cl  +133 (ii)m  +115 cl  +130 | 17: tr     4 (i)m   +58 cl   +20 (ii)m   +51 cl   +14
+   his flip stack         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_3", "above zero"]                  02: tr    16 (i)m   +70 cl   +53 (ii)m   +44 cl   +30 | 03: tr    23 (i)m   +92 cl  +105 (ii)m   +55 cl   +70 | 17: tr     6 (i)m   +85 cl   +29 (ii)m   +68 cl   +14
+   his flip stack         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_6", "above zero"]                  02: tr    12 (i)m   +57 cl   +46 (ii)m   +39 cl   +29 | 03: tr    28 (i)m  +135 cl  +135 (ii)m   +95 cl   +95 | 17: tr     4 (i)m   +96 cl   +40 (ii)m   +84 cl   +30
+   his flip stack         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] 02: tr     9 (i)m   +48 cl   +37 (ii)m   +35 cl   +25 | 03: tr    16 (i)m   +93 cl  +131 (ii)m   +70 cl  +110 | 17: tr     4 (i)m   +96 cl   +40 (ii)m   +84 cl   +30
+   his flip stack         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_7", "above zero"]                  02: tr     9 (i)m   +45 cl   +33 (ii)m   +32 cl   +21 | 03: tr    14 (i)m  +141 cl  +136 (ii)m  +121 cl  +117 | 17: tr    13 (i)m  +128 cl   +90 (ii)m  +102 cl   +65
+   his flip stack         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_8", "above zero"]                  02: tr    17 (i)m  +135 cl  +132 (ii)m  +111 cl  +109 | 03: tr     8 (i)m  +128 cl   +50 (ii)m  +116 cl   +39 | 17: tr     9 (i)m  +114 cl   +88 (ii)m   +94 cl   +69
+   his flip stack         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] 02: tr    11 (i)m  +144 cl  +141 (ii)m  +129 cl  +127 | 03: tr     5 (i)m  +116 cl   +25 (ii)m  +108 cl   +18 | 17: tr     6 (i)m   +97 cl   +71 (ii)m   +82 cl   +57
+   his flip stack         ["b3", "turning"]            ["line20", "fall_into_the_low_at_0_8", "above zero"]                     02: tr    38 (i)m   +79 cl   +79 (ii)m   +26 cl   +26 | 03: tr    25 (i)m  +119 cl  +119 (ii)m   +84 cl   +84 | 17: tr     8 (i)m   +95 cl   +20 (ii)m   +81 cl    +7
+   his flip stack         ["b3", "turning"]            ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    36 (i)m   +96 cl   +96 (ii)m   +46 cl   +46 | 03: tr    23 (i)m  +144 cl  +144 (ii)m  +112 cl  +112 | 17: tr     8 (i)m  +100 cl   +25 (ii)m   +86 cl   +12
+   his flip stack         ["b3", "turning"]            ["line20", "print_steps_at_0_3", "above zero"]                           02: tr    32 (i)m   +77 cl   +77 (ii)m   +33 cl   +33 | 03: tr    11 (i)m  +110 cl  +110 (ii)m   +96 cl   +96 | 17: tr    23 (i)m   +94 cl   +64 (ii)m   +52 cl   +24
+   his flip stack         ["b3", "turning"]            ["line20", "prints_at_0_6", "above zero"]                                02: tr    33 (i)m   +53 cl   +52 (ii)m    +7 cl    +8 | 03: tr    21 (i)m  +128 cl  +128 (ii)m  +103 cl  +103 | 17: tr     9 (i)m  +101 cl   +26 (ii)m   +83 cl    +9
+   his flip stack         ["b3", "turning"]            ["line20", "prints_at_0_6", "its last side, kept through zero"]          02: tr    30 (i)m   +61 cl   +60 (ii)m   +18 cl   +19 | 03: tr    14 (i)m  +135 cl  +135 (ii)m  +119 cl  +119 | 17: tr     9 (i)m  +106 cl   +31 (ii)m   +88 cl   +14
+   his flip stack         ["b3", "turning"]            ["line20", "the_mean_of_the_four_at_0_5", "above zero"]                  02: tr    21 (i)m  +127 cl   +81 (ii)m   +94 cl   +49 | 03: tr    41 (i)m   +95 cl   +74 (ii)m   +36 cl   +16 | 17: tr    11 (i)m  +112 cl   +37 (ii)m   +92 cl   +18
+   his flip stack         ["b3", "turning"]            ["line20", "the_mean_of_the_four_at_0_5", "its last side, kept through zero"] 02: tr    21 (i)m  +151 cl  +105 (ii)m  +118 cl   +73 | 03: tr    35 (i)m   +98 cl   +77 (ii)m   +48 cl   +28 | 17: tr    11 (i)m  +121 cl   +46 (ii)m  +101 cl   +27
+   his flip stack         ["b3", "turning"]            ["line20", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] 02: tr    12 (i)m  +119 cl   +56 (ii)m  +100 cl   +38 | 03: tr    29 (i)m   +72 cl   +51 (ii)m   +33 cl   +13 | 17: tr     9 (i)m  +100 cl   +25 (ii)m   +83 cl    +9
+   his flip stack         ["b3", "turning"]            ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    32 (i)m  +197 cl  +151 (ii)m  +153 cl  +108 | 03: tr    12 (i)m  +139 cl   +21 (ii)m  +121 cl    +4 | 17: tr     8 (i)m  +103 cl   +28 (ii)m   +88 cl   +14
+   his flip stack         ["b3", "turning"]            ["line60", "print_steps_at_0_8", "above zero"]                           02: tr    44 (i)m   +88 cl   +88 (ii)m   +22 cl   +22 | 03: tr    10 (i)m  +118 cl  +118 (ii)m  +106 cl  +106 | 17: tr    14 (i)m  +101 cl   +63 (ii)m   +74 cl   +37
+   his flip stack         ["b3", "turning"]            ["line60", "print_steps_at_0_8", "its last side, kept through zero"]     02: tr    33 (i)m  +110 cl  +110 (ii)m   +59 cl   +59 | 03: tr     7 (i)m  +136 cl  +136 (ii)m  +127 cl  +127 | 17: tr     8 (i)m   +74 cl   +36 (ii)m   +56 cl   +19
+   his flip stack         ["b3", "turning"]            ["line60", "the_mean_of_the_four_at_0_8", "above zero"]                  02: tr    33 (i)m  +145 cl  +145 (ii)m  +100 cl  +100 | 03: tr    11 (i)m  +135 cl   +47 (ii)m  +120 cl   +33 | 17: tr    19 (i)m  +106 cl   +68 (ii)m   +73 cl   +36
+   his flip stack         ["b3", "turning"]            ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] 02: tr    26 (i)m  +116 cl  +116 (ii)m   +81 cl   +81 | 03: tr    10 (i)m  +103 cl   +15 (ii)m   +90 cl    +3 | 17: tr    16 (i)m   +73 cl   +35 (ii)m   +45 cl    +8
+   his flip stack         ["b3", "turning", C14]       ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    45 (i)m   +91 cl   +91 (ii)m   +28 cl   +28 | 03: tr    65 (i)m  +103 cl  +103 (ii)m    +6 cl    +6 | 17: tr    45 (i)m   +76 cl   +76 (ii)m    +3 cl    +3
+   his higher-low stack   ["turning"]                  ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    24 (i)m  +141 cl  +137 (ii)m  +103 cl  +101 | 03: tr    16 (i)m  +150 cl  +147 (ii)m  +118 cl  +117 | 17: tr     3 (i)m   +67 cl    +7 (ii)m   +60 cl    +2
+   his higher-low stack   ["turning"]                  ["line20", "print_steps_at_0_6", "its last side, kept through zero"]     02: tr    10 (i)m   +84 cl   +91 (ii)m   +63 cl   +71 | 03: tr    16 (i)m   +32 cl   +70 (ii)m    +1 cl   +41 | 17: tr    18 (i)m   +76 cl   +83 (ii)m   +41 cl   +50
+   his higher-low stack   ["turning"]                  ["line20", "prints_at_0_6", "above zero"]                                02: tr    48 (i)m  +110 cl  +117 (ii)m   +32 cl   +40 | 03: tr    13 (i)m  +117 cl  +117 (ii)m   +92 cl   +92 | 17: tr    10 (i)m   +80 cl   +27 (ii)m   +59 cl    +8
+   his higher-low stack   ["turning"]                  ["line20", "prints_at_0_6", "its last side, kept through zero"]          02: tr    27 (i)m   +69 cl   +76 (ii)m   +24 cl   +32 | 03: tr     8 (i)m  +129 cl  +131 (ii)m  +115 cl  +119 | 17: tr     4 (i)m   +74 cl   +13 (ii)m   +66 cl    +7
+   his higher-low stack   ["turning"]                  ["line20", "the_mean_of_the_four_at_0_6", "its last side, kept through zero"] 02: tr     5 (i)m   +71 cl   +17 (ii)m   +58 cl    +6 | 03: tr    12 (i)m   +60 cl   +62 (ii)m   +39 cl   +42 | 17: tr     4 (i)m   +73 cl   +13 (ii)m   +66 cl    +8
+   his higher-low stack   ["turning"]                  ["line60", "fall_into_the_low_at_0_7", "above zero"]                     02: tr    28 (i)m  +112 cl   +90 (ii)m   +69 cl   +48 | 03: tr     9 (i)m  +122 cl   +37 (ii)m  +106 cl   +23 | 17: tr     6 (i)m   +67 cl   +12 (ii)m   +56 cl    +3
+   his higher-low stack   ["turning"]                  ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] 02: tr    16 (i)m  +145 cl  +123 (ii)m  +119 cl   +99 | 03: tr     6 (i)m  +122 cl   +37 (ii)m  +110 cl   +27 | 17: tr     5 (i)m   +73 cl   +18 (ii)m   +63 cl   +10
+   his higher-low stack   ["turning"]                  ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    17 (i)m  +156 cl  +139 (ii)m  +128 cl  +113 | 03: tr     8 (i)m  +145 cl   +25 (ii)m  +129 cl   +11 | 17: tr     3 (i)m   +67 cl    +7 (ii)m   +59 cl    +2
+   his higher-low stack   ["turning"]                  ["line60", "the_mean_of_the_four_at_0_8", "above zero"]                  02: tr    19 (i)m  +101 cl   +97 (ii)m   +73 cl   +71 | 03: tr    13 (i)m  +143 cl   +52 (ii)m  +116 cl   +27 | 17: tr    11 (i)m   +66 cl   +41 (ii)m   +47 cl   +23
+   his higher-low stack   ["turning"]                  ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] 02: tr    12 (i)m  +140 cl  +136 (ii)m  +120 cl  +118 | 03: tr     5 (i)m  +111 cl   +25 (ii)m   +99 cl   +15 | 17: tr     6 (i)m   +43 cl   +28 (ii)m   +33 cl   +19
+   the five kinds         ["turning"]                  ["line20", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    24 (i)m  +117 cl  +119 (ii)m   +84 cl   +87 | 03: tr    16 (i)m  +157 cl  +153 (ii)m  +135 cl  +133 | 17: tr     3 (i)m   +66 cl    +6 (ii)m   +59 cl    +1
+   the five kinds         ["turning"]                  ["line20", "print_steps_at_0_6", "its last side, kept through zero"]     02: tr    11 (i)m   +61 cl   +69 (ii)m   +40 cl   +49 | 03: tr    16 (i)m   +30 cl   +74 (ii)m    +3 cl   +48 | 17: tr    21 (i)m  +106 cl  +111 (ii)m   +67 cl   +73
+   the five kinds         ["turning"]                  ["line60", "contracts_at_0_9", "its last side, kept through zero"]       02: tr    12 (i)m   +59 cl   +48 (ii)m   +35 cl   +28 | 03: tr     5 (i)m  +120 cl   +34 (ii)m  +112 cl   +27 | 17: tr     3 (i)m   +58 cl    +7 (ii)m   +51 cl    +2
+   the five kinds         ["turning"]                  ["line60", "fall_into_the_low_at_0_7", "its last side, kept through zero"] 02: tr    18 (i)m  +118 cl  +101 (ii)m   +85 cl   +70 | 03: tr     6 (i)m  +130 cl   +39 (ii)m  +118 cl   +29 | 17: tr     5 (i)m   +79 cl   +22 (ii)m   +69 cl   +14
+   the five kinds         ["turning"]                  ["line60", "fall_into_the_low_at_0_8", "its last side, kept through zero"] 02: tr    18 (i)m  +135 cl  +118 (ii)m  +103 cl   +88 | 03: tr     8 (i)m  +151 cl   +36 (ii)m  +132 cl   +20 | 17: tr     3 (i)m   +66 cl    +6 (ii)m   +59 cl    +1
+   the five kinds         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_8", "above zero"]                  02: tr    19 (i)m   +87 cl   +83 (ii)m   +61 cl   +58 | 03: tr    14 (i)m  +139 cl   +57 (ii)m  +111 cl   +31 | 17: tr    14 (i)m   +75 cl   +49 (ii)m   +49 cl   +24
+   the five kinds         ["turning"]                  ["line60", "the_mean_of_the_four_at_0_8", "its last side, kept through zero"] 02: tr    12 (i)m  +123 cl  +119 (ii)m  +106 cl  +103 | 03: tr     5 (i)m  +114 cl   +22 (ii)m  +103 cl   +13 | 17: tr     6 (i)m   +52 cl   +33 (ii)m   +41 cl   +23
+EXIT=0 2026-12-27T00:14:35Z
+```
 
 ## OWED (what is still to be copied into this file so that no other file is read for a result)
 

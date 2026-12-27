@@ -1143,7 +1143,7 @@ ONCE, in `ALL_RESEARCH_IN_ONE_PLACE.md` (N-27); the figures below are only what 
   and to buying from Mon 08:44 to the end (the print fell from 2.908 to 2.835): the five kinds held to its turning closed -12 and -4 and ended with an open
   mark of -66. On his bailed stacks, on ALL THREE trade days, every closed trade that stood below zero was closed by the bail and every closed trade that stood
   above zero by the count turning (the flip stack: 20 | 6 | 7 below, 2 | 5 | 2 above; the higher-low stack under bail 3: 23 | 5 | 7 and 2 | 8 | 3; under bail 2:
-  27 | 6 | 8 and 2 | 8 | 3); on 2023-10-02, 14 to 20 of those below were buys taken with the count between 08:00 and 15:00 ET, in the fall. IN THE ONE-CHANGE
+  27 | 6 | 8 and 2 | 8 | 3); on 2023-10-02, 14 to 19 of those below were buys taken with the count between 08:00 and 15:00 ET, in the fall. IN THE ONE-CHANGE
   LAY E2 (b), of the 203 other forms of the count, 198 to 202 made 2023-10-02 more than his on the flip stack and the higher-low stacks (182 on the five kinds
   held, 91 of 101 on the count alone), and 180 to 186 made 2023-10-03 less with the mark (153 to 181 on 2023-10-17): his form stands near the top of the forms
   on two trade days and near the bottom on the third.
@@ -1163,12 +1163,14 @@ ONCE, in `ALL_RESEARCH_IN_ONE_PLACE.md` (N-27); the figures below are only what 
   `print_steps`. SEEN (203 forms looked at on each of five bases): the five kinds held, with the count on `fall_into_the_low_at_0_8` of the 60-second line,
   its last side kept: 18 | 8 | 3 trades; reading (i) with the mark +135 | +151 | +66, closed +118 | +36 | +6; reading (ii) with the mark +103 | +132 | +59
   (his form: -82 | +165 | +84; -16 | +74 | +27; -90 | +148 | +78). His flip stack with the same count: 32 | 12 | 8 trades; +197 | +139 | +103, closed
-  +151 | +21 | +28; reading (ii) +153 | +121 | +88 (his form: -66 | +141 | +97). It gives 2023-10-02 +217 and +263 and takes 14 and 18, 2 and (adds) 6 from
-  the other two: it is KEPT for 2023-10-02 and is NOT "more on all three" on the five kinds held.
+  +151 | +21 | +28; reading (ii) +153 | +121 | +88 (his form: -66 | +141 | +97). It gives 2023-10-02 +217 on the five kinds held and takes 14 and 18
+  from the other two; on the flip stack it gives 2023-10-02 +263, takes 2 from 2023-10-03 and adds 6 to 2023-10-17: it is KEPT for 2023-10-02 and is NOT
+  "more on all three" on either.
 - INTO H2 AND H3: OUR WAYS OUT THAT WAIT FOR THE LINES (the exit state x1, the ride exit x2, the guard x3p and x3q, the exit state at the next tick j1 and
   j2), with the next start taken again. SEEN on his higher-low stack (22 ways out looked at on each base): 13 of 22 made more on all three trade days in
   reading (i), with the mark and closed (x1 and the turning: 269 | 333 | 294 trades, +49 | +208 | +243 against -108 | +157 | +82 under bail 3); and in reading
-  (ii) every one of those thirteen but one stood below the base on all three (x1: -380 | -322 | -250 against -149 | +130 | +64). THE TWO READINGS PART HERE:
+  (ii) eleven of those thirteen stood below the base on all three (x1: -380 | -322 | -250 against -149 | +130 | +64); the two that did not are his own other
+  bails, b1 and b2 (CORRECTED in the commit after this note's first: it first read "every one of those thirteen but one"). THE TWO READINGS PART HERE:
   (f) of his page.
 - INTO H4: OUR STARTS. SEEN on his higher-low stack under bail 3: 7 of the 8 other sets of starts made more on all three trade days, by 1 to 36 steps.
 - THE OTHER WAY (his pieces into ours): his count as the only layer on our six starts, W-1, is read in N-27.
