@@ -1,0 +1,44 @@
+
+[20231003] walked 878671 rows in 26.6 s; reads line20 78454 (0 after the last tick), line60 78446 (0 after the last tick); prints 41410; counted (c) 0, (d) 0; memory at most so far 1204 MB
+
+[20231003] (1) reads against the whole-day call line20: 78454 compared, 0 differences; memory at most so far 1204 MB
+
+[20231003] (1) reads against the whole-day call line60: 78446 compared, 0 differences; memory at most so far 1204 MB
+.
+[20231003] (2) reads against the stored line file line20: 78454 compared, 0 differences; memory at most so far 1204 MB
+
+[20231003] (2) reads against the stored line file line60: 78446 compared, 0 differences; memory at most so far 1204 MB
+.
+[20231003] (3) value of line20 at every tick against exhaustion_20s: 878671 compared, 0 differences; memory at most so far 1204 MB
+
+[20231003] (3) value of line60 at every tick against dipole_60s: 878671 compared, 0 differences; memory at most so far 1204 MB
+.
+[20231003] (4) humps of line20: 4579 held to humps_of and by_tape_place and to 7 columns of the stored table, 0 differences; 0 seen by no tick; memory at most so far 1204 MB
+
+[20231003] (4) humps of line60: 2579 held to humps_of and by_tape_place and to 7 columns of the stored table, 0 differences; 0 seen by no tick; memory at most so far 1204 MB
+.
+[20231003] (5) lows: 10572 compared, 0 differences; memory at most so far 1204 MB
+.
+[20231003] (6) starts against the join table: 23501 lines, 10 columns, 0 differences; memory at most so far 1204 MB
+.
+[20231003] (7) rows given back against table 0 of stack-lines: 23501 rows, 11 columns, 0 differences, each given at its own origin's tick; memory at most so far 1204 MB
+.
+[20231003] (8) prefix up to row 0 (the first row): 0 rows given back and 0 reads of line20, 0 reads of line60, 0 differences; memory at most so far 1683 MB
+
+[20231003] (8) prefix up to row 109848 (inside an exchange event): 4824 rows given back and 8126 reads of line20, 8120 reads of line60, 0 differences; memory at most so far 1683 MB
+
+[20231003] (8) prefix up to row 175758 (between two rows that share a nanosecond): 6930 rows given back and 12740 reads of line20, 12715 reads of line60, 0 differences; memory at most so far 1683 MB
+
+[20231003] (8) prefix up to row 292942 (just before an origin): 10371 rows given back and 23761 reads of line20, 23700 reads of line60, 0 differences; memory at most so far 1683 MB
+
+[20231003] (8) prefix up to row 439407 (at an origin): 14197 rows given back and 37563 reads of line20, 37529 reads of line60, 0 differences; memory at most so far 1683 MB
+
+[20231003] (8) prefix up to row 585817 (just after an origin): 18273 rows given back and 51287 reads of line20, 51231 reads of line60, 0 differences; memory at most so far 1683 MB
+
+[20231003] (8) prefix up to row 768865 (inside an event, later): 22940 rows given back and 70305 reads of line20, 69717 reads of line60, 0 differences; memory at most so far 1683 MB
+.
+[20231003] the door refused a row handed twice and a row lacking a column; memory at most so far 1793 MB
+.
+9 passed in 57.80s
+PEAK seconds=58.3 mb=1794 rc=0
+EXIT=0 2026-12-27T06:31:53Z

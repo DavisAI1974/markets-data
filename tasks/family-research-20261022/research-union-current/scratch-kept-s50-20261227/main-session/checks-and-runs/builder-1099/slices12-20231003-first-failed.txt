@@ -1,0 +1,240 @@
+EEEEEEEE
+[20231003] the door refused a row handed twice and a row lacking a column; memory at most so far 1610 MB
+.
+==================================== ERRORS ====================================
+_________ ERROR at setup of test_1_the_reads_equal_one_whole_day_call __________
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+________ ERROR at setup of test_2_the_reads_equal_the_stored_line_files ________
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+_ ERROR at setup of test_3_the_value_at_every_tick_equals_the_research_columns _
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+________________ ERROR at setup of test_4_the_humps_beginnings _________________
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+______________________ ERROR at setup of test_5_the_lows _______________________
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+___________ ERROR at setup of test_6_the_starts_equal_the_join_table ___________
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+__ ERROR at setup of test_7_the_rows_given_back_equal_the_placed_stack_lines ___
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+_ ERROR at setup of test_8_a_second_one_handed_only_the_rows_up_to_a_row_gives_the_same _
+
+    @pytest.fixture(scope="module")
+    def day():
+        """One walk of the whole trade day, a row at a time; beside it what the test itself keeps of each row."""
+        began = time.monotonic()
+        real = fresh()
+        kept = {name: [] for name in ("position", "received", "ends", "action", "side", "size", "line20", "line60")}
+        given = []                                         # (the row's place in the walk, the row given back)
+        for k, (row, out) in enumerate(walk(real)):
+            assert set(out) == {"stack-lines", "stack-calls", "stack-closes"} and not out["stack-closes"]
+            assert all(c["tick_position_on_tape"] == row["position_on_tape"] for c in out["stack-calls"])
+            given += [(k, line) for line in out["stack-lines"]]
+            for name, column in (("position", "position_on_tape"), ("received", "received_time_ns"), ("ends", "ends_exchange_event"),
+                                 ("action", "action"), ("side", "side"), ("size", "size")):
+                kept[name].append(row[column])
+            for name in ("line20", "line60"):
+                kept[name].append(real.value(name))
+        at_the_last_tick = {name: len(own.reads) for name, own in real.lines.items()}
+        real.end()
+        seconds = time.monotonic() - began
+        said(f"walked {len(kept['position'])} rows in {seconds:.1f} s; reads "
+             + ", ".join(f"{n} {len(own.reads)} ({len(own.reads) - at_the_last_tick[n]} after the last tick)" for n, own in real.lines.items())
+>            + f"; prints {len(real.print_times)}; counted (c) {len(real.counted['c'])}, (d) {len(real.counted['d'])}")
+                               ^^^^^^^^^^^^^^^^
+E       AttributeError: 'RealTimeRoot' object has no attribute 'print_times'
+
+tests/root_real_time/test_slices_1_2.py:103: AttributeError
+=========================== short test summary info ============================
+ERROR tests/root_real_time/test_slices_1_2.py::test_1_the_reads_equal_one_whole_day_call
+ERROR tests/root_real_time/test_slices_1_2.py::test_2_the_reads_equal_the_stored_line_files
+ERROR tests/root_real_time/test_slices_1_2.py::test_3_the_value_at_every_tick_equals_the_research_columns
+ERROR tests/root_real_time/test_slices_1_2.py::test_4_the_humps_beginnings - ...
+ERROR tests/root_real_time/test_slices_1_2.py::test_5_the_lows - AttributeErr...
+ERROR tests/root_real_time/test_slices_1_2.py::test_6_the_starts_equal_the_join_table
+ERROR tests/root_real_time/test_slices_1_2.py::test_7_the_rows_given_back_equal_the_placed_stack_lines
+ERROR tests/root_real_time/test_slices_1_2.py::test_8_a_second_one_handed_only_the_rows_up_to_a_row_gives_the_same
+1 passed, 8 errors in 32.14s
+PEAK seconds=32.9 mb=1611 rc=1
+EXIT=1 2026-12-27T06:30:18Z
