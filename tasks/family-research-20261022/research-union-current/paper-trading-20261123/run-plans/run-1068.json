@@ -3,7 +3,7 @@
  "session": "session_017eY1WSZAYd7FFKt9vMC25L",
  "agent": "builder",
  "model": "sonnet (the builder's agent file)",
- "task": "DRAFT UNTIL RUNS 1066 AND 1067 HAVE HANDED BACK. The plan's B4 and the second and third points of its B5, as its dated note (section 7: M5, N3, N5, N6, N7) changes them: tools/decider/stack_trader.py (the stacks traded at the tick, one trade at a time, from what the feed hands; its records; U1 and U6 as the plan says; the trader over the feed alone, refused without a go file), tools/decider/stack_compare.py (the run's stack trades against the walk, line by line, with the walk's counts), and their check on real rows under a check's go of at most 50 rows",
+ "task": "The plan's B4 and the second and third points of its B5, as its dated note (section 7: M5, N3, N5, N6, N7) changes them: tools/decider/stack_trader.py (the stacks traded at the tick, one trade at a time, from what the feed hands; its records; U1 and U6 as the plan says; the trader over the feed alone, refused without a go file), tools/decider/stack_compare.py (the run's stack trades against the walk, line by line, with the walk's counts), and their check on real rows under a check's go of at most 50 rows",
  "written_before_the_run_started": true,
  "max_model_calls": 220,
  "max_sub_agents": 0,
@@ -17,7 +17,7 @@
  "max_graph_writes_is": "writes into the real graph of markets-data",
  "max_tokens_is": "the transcript's sum (every model reply's usage record, cache reads included), by the rule of the forty-first session's audit",
  "on_reaching_a_limit": "each figure is reported against and the run goes on to its end (Greg, 2026-11-30: a limit is gone through, not stopped at); a check that fails twice for the same cause is handed back with the cause",
- "note": "it writes only its own named files (tools/decider/stack_trader.py, tools/decider/stack_compare.py, tests/agent_program/test_stack_trader.py) and commits them by name, no push; it starts after builder runs 1066 and 1067 have handed back; root/, feed_rows.py, feed_counts.py, known_at.py, paper_from_rows.py and row_deciders.py are not changed, the platform checkout is not written; NO PAPER RUN and no run of the trader beyond a check under a check's go file of at most 50 rows; it prints no result of the walk; the compare builds the walk's Day (about 2,100 MB): the heavy lock",
+ "note": "it writes only its own named files (tools/decider/stack_trader.py, tools/decider/stack_compare.py, tests/agent_program/test_stack_trader.py) and commits them by name, no push; it starts after builder runs 1066, 1067 and 1069 have handed back (Markets 1093767); reviewer run 1070 reads the layers and the known-at entries at the same time and writes nothing; root/, feed_rows.py, feed_counts.py, known_at.py, paper_from_rows.py and row_deciders.py are not changed, the platform checkout is not written; NO PAPER RUN and no run of the trader beyond a check under a check's go file of at most 50 rows; it prints no result of the walk; the compare builds the walk's Day (about 2,100 MB): the heavy lock",
  "tickets": [
   "48",
   "50"
