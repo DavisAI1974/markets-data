@@ -1,0 +1,96 @@
+{
+ "program": "tools.decider.real_time_feed",
+ "program_sha256": "9936fa5dd19edd49472a09cc0d31ad9e5fb6dd0da578493910d80a6518fac801",
+ "package": {
+  "__init__.py": "7364eaa1370bc2b390c0c157aacebe8603638ab4b1c8379abc0c2403d0ddaeae",
+  "book.py": "d32598f39d112f0f80dc3f4da55679c528434457fd2e932e4dc1911254a3bf2b",
+  "calls.py": "563a3ce8513d885e63aafe4d2f5d234b3dc025177fb352e985075c265753362e",
+  "door.py": "d49877e541e1443edc7cbcb21162d7f76f017d5049d6d56537639121b27fe83f",
+  "errors.py": "67c2af7dd14cf253b3a2e0be9dac037bd5adb4cf4275b816578785d4dba26ab2",
+  "lines.py": "4ca54e31b374ec603b9a3a805ef462ab2aae6f1a375c1ba2d6078e1f28900dab",
+  "members.py": "40d300c7a1c65c82bc9022a365c28787ec3ff221bbcfb68db324d6b6dc9211c3",
+  "names.py": "ab6851d7a352a588f0e868f5e97380a7c7e49acff92d6c4245caceabd13bb938",
+  "prints.py": "2945d9602dc3697f6e041c1f4a8cd21959bb6596280274fc65cd545862d13516",
+  "starts.py": "3883926b49771fae6073fe65c1ec99eba7f598ddf52e50ec0a0f6136c12c7c42",
+  "ways.py": "51b4bdddac86194290fd55d06ed2575e262025617a221eb6bae349c5a59f96cf"
+ },
+ "trade_day": "2023-10-03",
+ "rows_folder": "/home/user/out/r1101/wall/20231003",
+ "folder_files": {
+  "book-pictures-20231003-part000.parquet": "e8540de6eee5c4607654dc8933d78aec236754e272a93b353aa1e2675191556c",
+  "book-pictures-20231003-part001.parquet": "8468695df9b90caccf96f1cad87cd115201e577211aa1ef31777913f7bf3d070",
+  "book-pictures-20231003-part002.parquet": "a5e146e665784c726c31bc6ef4a13a22eb23c3d1ab3463c0e94148390341cda3",
+  "book-pictures-20231003-part003.parquet": "6f322a3c6d2bf4bd0d31ca6aa7a5f69b4e9196166ccf870e607f8b2865a7c234",
+  "book-pictures-20231003-part004.parquet": "580d97d5a920adca07ccbcf4fe66aa311b8a0c1c1732c89dca1a72a689e729b4",
+  "book-pictures-20231003-part005.parquet": "1730c34f1b071cc85e54053d27bc578daa19401e9f4c1efae9bc6b4d400efd26",
+  "book-pictures-20231003-part006.parquet": "60bd49e24099e6b747db39004ffbe1a07683e2a08c985b0805f00c35e5ad164c",
+  "book-pictures-20231003-part007.parquet": "4bf6f72e541263675e014fa9b8ea52c39ccb83ae5818476d1d37ed1f9a853e33",
+  "book-pictures-20231003-part008.parquet": "8cbac7d164a8ebdb3e006b70a8894e5bcbdcb9e42c394eebeaaf53d4921269a0",
+  "book-pictures-20231003-part009.parquet": "43a2ca2ef027647bb4a909ce5b5c6245bbc18bc6093d101cf4ba1b82cd75608a",
+  "book-pictures-20231003-part010.parquet": "687f0522e2ac16d6c6cc6d717963eab651f17c3b63f0e0fc6f5bec4ca11d3dfb",
+  "book-pictures-20231003-part011.parquet": "a65610a119d6c989b33167bd63ac2307b636251a881f6b8d42ba3c009f35b220",
+  "book-pictures-20231003-part012.parquet": "2efbaf418f271dee1b2a58fe275eadf0de1a1a58a3492a2ad5371a588aa656a9",
+  "rows-20231003-part000.parquet": "6011219f56c25a86847290bf8f9ef3268f7184077d340efbea5f1b9cd82c6374",
+  "rows-20231003-part001.parquet": "4e74a326183a17fd80cb492d6d709b791a841056f3eaf5e6d9a23a0c21c7d14e",
+  "rows-20231003-part002.parquet": "20af2d63378a0e7027d93a1c5458297474145930cf9115e9395b7497ddabf436",
+  "rows-20231003-part003.parquet": "9162ca8b862f46e0f0b1c0cc7549549d664aa2b4b7605472366e69c8bd9e209e"
+ },
+ "mode": "with-the-trader",
+ "from_ns": 1696284000000000000,
+ "to_ns": 1696366800000000000,
+ "go": {
+  "go_id": "go-the-stack-trader-on-the-real-time-root-trade-day-20231003-20261227-session50",
+  "sha256": "c4a8b1e7482b0e469846b60129e2e348f49068ce3551b17a502612bfdda2f436"
+ },
+ "rows_in_the_files": 879497,
+ "seat": "the book picture of the first stored row",
+ "book_seat": "a book picture that stands after the first stored row's own change",
+ "rows_walked_of_the_trade_day": 878671,
+ "rows_walked_outside_it": 826,
+ "warm_ticks_of_the_walk": 0,
+ "given": {
+  "stack-lines": 25467,
+  "stack-calls": 7158,
+  "stack-closes": 121165
+ },
+ "counts": {
+  "tallies": {
+   "clears_inside_the_trade_day": 0,
+   "ticks_with_a_side_of_the_book_empty": 0,
+   "most_starts_waiting": 13,
+   "most_calls_waiting": 9,
+   "most_lines_open": 2614,
+   "ways_open_at_the_end": {
+    "b2": 1155,
+    "b3": 2099,
+    "x1": 5,
+    "x2": 245,
+    "x3p": 21
+   }
+  },
+  "the_second_thing": {
+   "c": [],
+   "d": []
+  },
+  "reads": {
+   "line20": 78454,
+   "line60": 78446
+  },
+  "reads_after_the_last_tick": {
+   "line20": 0,
+   "line60": 0
+  },
+  "humps": {
+   "line20": 4579,
+   "line60": 2579
+  },
+  "starts": 23501,
+  "calls": {
+   "line20": 4579,
+   "line60": 2579
+  },
+  "lines_added_to_the_ways": 24938
+ },
+ "seconds": 164.481,
+ "memory_at_most_mb": 1617.9
+}
