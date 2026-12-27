@@ -177,7 +177,9 @@ THE WORK, IN ORDER:
    `ALL_RESEARCH_IN_ONE_PLACE.md` in the same commit as its line in the decisions file and the ledger; every stack reached after sums were seen is
    said to be fitted, with how many were looked at. THE TIME: ONE LAY AND ONE READING. No program is built, no check is added, no agent is needed.
    What it leaves open is entered as open and NOT chased; the work moves on to job 1.
-1. THE PAPER TRADES WITH THEM. PUT TO ME AT THE START OF THE SESSION, in plain words, THE SHORTEST PATH from the stacks to a paper run: only the
+1. THE PAPER TRADES WITH THEM. WHICH RUN IS FIRST IS ANSWERED (my word of 2026-12-27, to the question whether it is the paper runner over a stored
+   research trade day or ticket 42's real paced run): "Paper runner first is fine": THE FIRST PAPER RUN IS THE PAPER RUNNER WITH THE DECIDERS OVER
+   A STORED RESEARCH TRADE DAY; ticket 42's paced run comes after it and stays mine. PUT TO ME AT THE START OF THE SESSION, in plain words, THE SHORTEST PATH from the stacks to a paper run: only the
    steps a run cannot be made without, what each is for and how long each takes. WHAT IS KNOWN TO STAND BETWEEN: the stacks and their pieces as
    entries the deciders are offered, each with its known-at word (nothing known only afterwards is handed to a decider): the part of the earlier
    pages' jobs 1 and 2 that a run needs, and no more; the builder's short runs the forty-seventh session's page lists under its job 3; MEASURE
@@ -200,9 +202,6 @@ PUT TO ME AND NOT ANSWERED AT THIS PAGE'S WRITING (each is mine; none is taken u
 - HIS F17 (the size of a trade by its layers) and F18 (orders rested in line, his F9 measured). WHY THEY ARE MINE: how a decider sizes and picks, and
   every fill question, are mine. THE RECOMMENDATION: both wait for the paper runs; neither enters a research figure.
 - HIS D9 (fetch and build trade days 2023-10-04 to 2023-10-13) stays as I left it: not taken now.
-- WHAT "REAL PAPER TRADE" IS TO BE FIRST: a run of the paper runner with the deciders over a stored research trade day, or ticket 42's real paced
-  run. WHY IT IS MINE: every run is on my go, and ticket 42's run, its token and the Pushover keys are mine. THE RECOMMENDATION: the paper runner
-  over a stored research trade day first, since it waits on nothing of mine but the go; ticket 42's paced run after it.
 A new question is put to me in plain words, with what it is, why it is mine, and your recommendation.
 
 Stop after reading so we can discuss. I want to make sure we stay focused and efficient: two things, short, then the paper trades. Tell me before
