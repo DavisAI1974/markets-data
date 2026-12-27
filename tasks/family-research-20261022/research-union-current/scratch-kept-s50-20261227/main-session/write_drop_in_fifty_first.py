@@ -93,7 +93,7 @@ trade day each): `tools.decider.real_time_feed` in `the-book-alone` 9 to 13 s, 3
 `with-the-trader` 144 to 165 s, 1,558 to 1,618 MB; `tools.decider.real_time_compare` 5 to 6 s, 875 MB at most; `tools.decider.stack_compare` 5 to 6 s,
 1,305 MB at most (all: NO LOCK by the rule); `tests/root_real_time/test_slices_1_2.py`, `test_slices_3_4.py`, `test_slice_5.py` 52 to 82 s, 1,779 MB
 at most; `tests/agent_program/test_real_time_feed.py` 269 to 291 s, 2,575 MB and `test_real_time_cut_tape.py` 435 to 444 s, 2,425 MB (the heavy
-lock). The earlier sessions' figures: their pages. EVERY BRIEF SAYS what the common head `paper-trading-20261123/run-plans/briefs-s50-20261227/head.md`
+lock).{S["measured_more"]} The earlier sessions' figures: their pages. EVERY BRIEF SAYS what the common head `paper-trading-20261123/run-plans/briefs-s50-20261227/head.md`
 holds (the lines of every auditor run up to 1104 are in it){S["head_note"]}. A LONG JOB IS SEVERAL SHORT RUNS. A RUN WHOSE TRANSCRIPT IS KEPT IS NOT
 RESUMED. A PLAN'S TOKEN LIMIT IS ON THE TRANSCRIPT'S SUM. NEVER MORE THAN FOUR AGENTS AT ONCE. A plan and a brief are committed before an agent
 starts. {S["audit_state"]} THE NEXT FREE RUN NUMBER IS {S["next_run"]}. AN AUDIT IS A NEW AUDITOR RUN. A REVIEWER'S COMMAND THAT THE SESSION'S
