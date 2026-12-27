@@ -1,0 +1,74 @@
+..count proved before the start: 50 rows in the stretch
+{"ticks": 4288, "rows_in_stretch": 50, "warm_ticks": 4238, "records_taken": 0, "records_ended": 0, "seconds": 2.565, "peak_mb": 1111.8}
+FF.
+{"stacks": 86, "equal": 86, "differs": 0, "not_walked": 0, "all_equal": true}
+Fcount proved before the start: 50 rows in the stretch
+{"ticks": 4288, "rows_in_stretch": 50, "warm_ticks": 4238, "records_taken": 0, "records_ended": 0, "seconds": 2.347, "peak_mb": 1269.7}
+count proved before the start: 50 rows in the stretch
+count proved before the start: 50 rows in the stretch
+count proved before the start: 50 rows in the stretch
+.
+=================================== FAILURES ===================================
+____ test_the_run_takes_no_trade_before_the_stretch_and_writes_its_records _____
+
+ran = (PosixPath('/home/user/out/r1068/pytest/unbroken0/run'), [], {'what': 'the stacks traded at the tick by the feed alone... 'program_sha256': '394fda9dae69a17fb0644dbf32fd6ef5a30afeee75f15f27cd14eac28589f65f', 'trade_day': '2023-10-02', ...})
+ticks = [Tick(position=469, received_ns=1696197600265103792, exchange_ns=1696197600000000000, in_stretch=False, row={'exchange... 'x06_last_expired_symbol': 'NGV23', 'x06_last_expiry_date': '2023-09-27'}, per_tick={}, facts=[], carried_in={}), ...]
+stretch = {'from_ns': 1696198276151129582, 'to_ns': 1696198347330278790, 'rows': 50}
+
+    def test_the_run_takes_no_trade_before_the_stretch_and_writes_its_records(ran, ticks, stretch):
+        out, recs, header = ran
+        taken = [r for r in recs if r["record"] == "taken"]
+        ended = [r for r in recs if r["record"] == "ended"]
+        before = [line for t in ticks if not t.in_stretch for layer, line in t.facts if layer == "stack-lines" and line["kind"] in BASE_KINDS]
+        assert before, "no line of a base's kind before the stretch: the check says nothing"
+>       assert taken and len(taken) == len(ended) == header["records_taken"] == header["records_ended"]
+E       assert ([])
+
+tests/agent_program/test_stack_trader.py:178: AssertionError
+____________ test_the_word_for_an_open_trade_at_the_trade_days_end _____________
+
+ran = (PosixPath('/home/user/out/r1068/pytest/unbroken0/run'), [], {'what': 'the stacks traded at the tick by the feed alone... 'program_sha256': '394fda9dae69a17fb0644dbf32fd6ef5a30afeee75f15f27cd14eac28589f65f', 'trade_day': '2023-10-02', ...})
+ticks = [Tick(position=469, received_ns=1696197600265103792, exchange_ns=1696197600000000000, in_stretch=False, row={'exchange... 'x06_last_expired_symbol': 'NGV23', 'x06_last_expiry_date': '2023-09-27'}, per_tick={}, facts=[], carried_in={}), ...]
+
+    def test_the_word_for_an_open_trade_at_the_trade_days_end(ran, ticks):
+        """The same real ticks, ended as a run whose stretch reaches the trade day's end is ended (the word; the mark)."""
+        trader = st.Trader(st.load_stacks(STACKS))
+        for tick in ticks:
+            trader.tick(tick)
+        last = trader.finish(st.CUT_DAY)
+>       assert last and {r["record_ends"] for r in last} == {st.CUT_DAY}
+E       assert ([])
+
+tests/agent_program/test_stack_trader.py:209: AssertionError
+___________________ test_the_compare_gives_every_stack_equal ___________________
+
+ran = (PosixPath('/home/user/out/r1068/pytest/unbroken0/run'), [], {'what': 'the stacks traded at the tick by the feed alone... 'program_sha256': '394fda9dae69a17fb0644dbf32fd6ef5a30afeee75f15f27cd14eac28589f65f', 'trade_day': '2023-10-02', ...})
+tmp_path = PosixPath('/home/user/out/r1068/pytest/test_the_compare_gives_every_s0')
+
+    def test_the_compare_gives_every_stack_equal(ran, tmp_path):
+        out, recs, _ = ran
+        said = tmp_path / "compare.json"
+        r = subprocess.run([sys.executable, "-m", "tools.decider.stack_compare", "--rows", str(REAL), "--trade-day", DAY_TEXT,
+                            "--run", str(out), "--out", str(said)], cwd=REPO, env=dict(os.environ, PYTHONPATH=str(REPO)), capture_output=True, text=True)
+        print("\n" + r.stdout.strip())
+        assert said.exists(), r.stderr[-2000:]
+        doc = json.loads(said.read_text())
+        assert [(x["stack"], x["verdict"]) for x in doc["stacks"] if x["verdict"] != "equal"] == []
+        assert len(doc["stacks"]) == 86 and doc["all_equal"] and r.returncode == 0
+        lines = [x for x in recs if x["record"] == "ended" and x["stack"] == recs[0]["stack"]]
+        assert sc.differing(lines, lines) == []
+>       assert len(sc.differing(lines, lines[:-1])) == 1          # a line that is missing is said whole
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert 0 == 1
+E        +  where 0 = len([])
+E        +    where [] = <function differing at 0x7f609a9671a0>([], [])
+E        +      where <function differing at 0x7f609a9671a0> = sc.differing
+
+tests/agent_program/test_stack_trader.py:243: AssertionError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_stack_trader.py::test_the_run_takes_no_trade_before_the_stretch_and_writes_its_records
+FAILED tests/agent_program/test_stack_trader.py::test_the_word_for_an_open_trade_at_the_trade_days_end
+FAILED tests/agent_program/test_stack_trader.py::test_the_compare_gives_every_stack_equal
+3 failed, 4 passed in 52.44s
+PEAK seconds=53.0 mb=1580 rc=1
+EXIT=1 02:58:29Z

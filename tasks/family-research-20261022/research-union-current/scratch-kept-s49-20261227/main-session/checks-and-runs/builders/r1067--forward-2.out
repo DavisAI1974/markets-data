@@ -1,0 +1,103 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/user/Markets
+plugins: anyio-4.15.1
+collecting ... collected 12 items
+
+tests/agent_program/test_feed_rows_forward.py::test_the_new_walk_over_the_kept_span_equals_the_old[many-borders] old, kept span: PEAK seconds=10.0 mb=2938 rc=0
+new, kept span, {'part_rows': 400, 'window_ticks': 300, 'batch_rows': 700}: PEAK seconds=11.2 mb=638 rc=0
+parts of the rows: 24 windows: 31 read whole: {'peak-lives': 'not in the order of its placing key', 'research-moves': 'not in the order of its placing key'}
+rows handed, per tick: {'book-pictures': 258197, 'calc-book_totals': 9230, 'calc-chain_peaks': 9230, 'calc-flow_peak': 9230, 'calc-leg_peaks': 9230, 'calc-move_steps': 9230, 'calc-open_stories': 9230, 'calc-outside_changes': 9230, 'calc-peak_links': 9230, 'calc-peak_story': 9230, 'calc-quote_peaks': 9230, 'calc-quote_runs': 9230, 'calc-refills': 9230, 'calc-research_columns': 9230, 'calc-resting': 9230, 'calc-sweeps': 9230, 'calc-together': 9230, 'calc-turn_peaks': 9230, 'crypto-ng-tick-tape-trades': 373, 'dipole-peaks': 9230, 'crypto-ng-tick-program-trades': 22}
+rows handed, facts: {'calc-sweeps-facts': 332, 'calc-move_steps-facts': 1644, 'calc-quote_peaks-facts': 1324, 'calc-quote_runs-facts': 1324, 'calc-resting-facts': 1692, 'trade-legs-6pm-to-8pm-trades': 373, 'calc-together-facts': 259, 'research-moves': 552, 'calc-leg_peaks-facts': 320, 'calc-outside_changes-facts': 1493, 'crypto-ng-tick-lean-60s': 631, 'crypto-ng-tick-line-20s': 631, 'info-measure': 631, 'crypto-ng-tick-turns': 135, 'calc-peak_links-facts': 242, 'calc-peak_story-facts': 509, 'calc-turn_peaks-facts': 957, 'dipole-peaks-facts': 122, 'leg-renders-index': 93, 'peak-lives': 239, 'crypto-ng-tick-humps': 104, 'research-humps': 104, 'calc-chain_peaks-facts': 120, 'calc-chain_peaks-before': 696, 'research-trace-first-steps': 8, 'calc-refills-facts': 4, 'calc-resting-ahead': 16}
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_the_new_walk_over_the_kept_span_equals_the_old[a-runs-sizes] new, kept span, default sizes: PEAK seconds=6.5 mb=1420 rc=0
+parts of the rows: 1 windows: 5 read whole: {'peak-lives': 'not in the order of its placing key', 'research-moves': 'not in the order of its placing key'}
+rows handed, per tick: {'book-pictures': 258197, 'calc-book_totals': 9230, 'calc-chain_peaks': 9230, 'calc-flow_peak': 9230, 'calc-leg_peaks': 9230, 'calc-move_steps': 9230, 'calc-open_stories': 9230, 'calc-outside_changes': 9230, 'calc-peak_links': 9230, 'calc-peak_story': 9230, 'calc-quote_peaks': 9230, 'calc-quote_runs': 9230, 'calc-refills': 9230, 'calc-research_columns': 9230, 'calc-resting': 9230, 'calc-sweeps': 9230, 'calc-together': 9230, 'calc-turn_peaks': 9230, 'crypto-ng-tick-tape-trades': 373, 'dipole-peaks': 9230, 'crypto-ng-tick-program-trades': 22}
+rows handed, facts: {'calc-sweeps-facts': 332, 'calc-move_steps-facts': 1644, 'calc-quote_peaks-facts': 1324, 'calc-quote_runs-facts': 1324, 'calc-resting-facts': 1692, 'trade-legs-6pm-to-8pm-trades': 373, 'calc-together-facts': 259, 'research-moves': 552, 'calc-leg_peaks-facts': 320, 'calc-outside_changes-facts': 1493, 'crypto-ng-tick-lean-60s': 631, 'crypto-ng-tick-line-20s': 631, 'info-measure': 631, 'crypto-ng-tick-turns': 135, 'calc-peak_links-facts': 242, 'calc-peak_story-facts': 509, 'calc-turn_peaks-facts': 957, 'dipole-peaks-facts': 122, 'leg-renders-index': 93, 'peak-lives': 239, 'crypto-ng-tick-humps': 104, 'research-humps': 104, 'calc-chain_peaks-facts': 120, 'calc-chain_peaks-before': 696, 'research-trace-first-steps': 8, 'calc-refills-facts': 4, 'calc-resting-ahead': 16}
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_the_new_walk_equals_the_old_across_each_stored_border_and_over_the_last_rows[border-0-1] old, window 0: PEAK seconds=9.6 mb=2590 rc=0
+new, window 0: PEAK seconds=21.5 mb=1085 rc=0
+window 0: from 1696252701226857294 to 1696252726175673612, 402 rows, positions 261942 to 262343, parts 4, windows 7, border 262144
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_the_new_walk_equals_the_old_across_each_stored_border_and_over_the_last_rows[border-1-2] old, window 1: PEAK seconds=12.0 mb=2701 rc=0
+new, window 1: PEAK seconds=31.8 mb=1603 rc=0
+window 1: from 1696261191599878462 to 1696261213451768502, 400 rows, positions 524088 to 524487, parts 4, windows 7, border 524288
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_the_new_walk_equals_the_old_across_each_stored_border_and_over_the_last_rows[border-2-3] old, window 2: PEAK seconds=13.3 mb=2833 rc=0
+new, window 2: PEAK seconds=38.8 mb=2077 rc=0
+window 2: from 1696275959618481960 to 1696275989696231606, 400 rows, positions 786232 to 786631, parts 4, windows 7, border 786432
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_the_new_walk_equals_the_old_across_each_stored_border_and_over_the_last_rows[last-rows] old, window 3: PEAK seconds=12.6 mb=2796 rc=0
+new, window 3: PEAK seconds=36.3 mb=2028 rc=0
+window 3: from 1696280393071375361 to 1696280399697648658, 200 rows, positions 820052 to 820251, parts 2, windows 4, border None
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_feed_counts_over_the_kept_span_gives_equal_counts_for_every_layer feed_counts, kept span: PEAK seconds=6.2 mb=1426 rc=0
+ticks 9230; layers 50; layers whose counts differ 0; walk 4.397 s, 1426 MB; with the count 6.069 s, 1426 MB
+
+rows {'kind': 'rows', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+book-pictures {'kind': 'tick', 'rows_handed': 258197, 'rows_in_the_files': 258197, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 0}
+calc-book_totals {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-chain_peaks {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-chain_peaks-before {'kind': 'known', 'rows_handed': 696, 'rows_in_the_files': 696, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-chain_peaks-facts {'kind': 'known', 'rows_handed': 120, 'rows_in_the_files': 120, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-flow_peak {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-leg_peaks {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-leg_peaks-facts {'kind': 'known', 'rows_handed': 320, 'rows_in_the_files': 320, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-move_steps {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-move_steps-facts {'kind': 'known', 'rows_handed': 1644, 'rows_in_the_files': 1644, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-open_stories {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-outside_changes {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-outside_changes-facts {'kind': 'known', 'rows_handed': 1493, 'rows_in_the_files': 1493, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-peak_links {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-peak_links-facts {'kind': 'known', 'rows_handed': 242, 'rows_in_the_files': 242, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-peak_story {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-peak_story-facts {'kind': 'known', 'rows_handed': 509, 'rows_in_the_files': 509, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-quote_peaks {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-quote_peaks-facts {'kind': 'known', 'rows_handed': 1324, 'rows_in_the_files': 1324, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-quote_runs {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-quote_runs-facts {'kind': 'known', 'rows_handed': 1324, 'rows_in_the_files': 1324, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-refills {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-refills-facts {'kind': 'known', 'rows_handed': 4, 'rows_in_the_files': 4, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-research_columns {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-resting {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-resting-ahead {'kind': 'known', 'rows_handed': 16, 'rows_in_the_files': 16, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-resting-facts {'kind': 'known', 'rows_handed': 1692, 'rows_in_the_files': 1692, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-sweeps {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-sweeps-facts {'kind': 'known', 'rows_handed': 332, 'rows_in_the_files': 332, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-together {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-together-facts {'kind': 'known', 'rows_handed': 259, 'rows_in_the_files': 259, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+calc-turn_peaks {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+calc-turn_peaks-facts {'kind': 'known', 'rows_handed': 957, 'rows_in_the_files': 957, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+crypto-ng-tick-humps {'kind': 'end', 'rows_handed': 104, 'rows_in_the_files': 104, 'rows_with_no_time_named': 1, 'rows_with_no_time_in_the_files': 1, 'equal': True}
+crypto-ng-tick-lean-60s {'kind': 'moment', 'rows_handed': 631, 'rows_in_the_files': 631, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+crypto-ng-tick-line-20s {'kind': 'moment', 'rows_handed': 631, 'rows_in_the_files': 631, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+crypto-ng-tick-program-trades {'kind': 'tick', 'rows_handed': 22, 'rows_in_the_files': 22, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 0}
+crypto-ng-tick-tape-trades {'kind': 'tick', 'rows_handed': 373, 'rows_in_the_files': 373, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 0}
+crypto-ng-tick-turns {'kind': 'end', 'rows_handed': 135, 'rows_in_the_files': 135, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+dipole-peaks {'kind': 'tick', 'rows_handed': 9230, 'rows_in_the_files': 9230, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True, 'rows_up_to_the_last_tick_at_no_gate_tick': 469}
+dipole-peaks-facts {'kind': 'known', 'rows_handed': 122, 'rows_in_the_files': 122, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+info-measure {'kind': 'moment', 'rows_handed': 631, 'rows_in_the_files': 631, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+leg-renders-index {'kind': 'end', 'rows_handed': 93, 'rows_in_the_files': 93, 'rows_with_no_time_named': 1, 'rows_with_no_time_in_the_files': 1, 'equal': True}
+peak-lives {'kind': 'end', 'rows_handed': 239, 'rows_in_the_files': 239, 'rows_with_no_time_named': 1, 'rows_with_no_time_in_the_files': 1, 'equal': True}
+research-humps {'kind': 'end', 'rows_handed': 104, 'rows_in_the_files': 104, 'rows_with_no_time_named': 1, 'rows_with_no_time_in_the_files': 1, 'equal': True}
+research-moves {'kind': 'end', 'rows_handed': 552, 'rows_in_the_files': 552, 'rows_with_no_time_named': 3, 'rows_with_no_time_in_the_files': 3, 'equal': True}
+research-trace-first-steps {'kind': 'end', 'rows_handed': 8, 'rows_in_the_files': 8, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+trade-legs-6pm-to-8pm-trades {'kind': 'known', 'rows_handed': 373, 'rows_in_the_files': 373, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+vendor-restatements {'kind': 'end', 'rows_handed': 0, 'rows_in_the_files': 0, 'rows_with_no_time_named': 0, 'rows_with_no_time_in_the_files': 0, 'equal': True}
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_feed_counts_refuses_the_test_day_and_2023_10_16_before_anything_is_read PASSED
+tests/agent_program/test_feed_rows_forward.py::test_only_layers_hands_exactly_the_named_layers_and_names_the_others new, 300 rows, every layer: PEAK seconds=3.4 mb=1122 rc=0
+new, 300 rows, only_layers: PEAK seconds=1.0 mb=622 rc=0
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_a_name_that_is_not_stored_is_refused_and_leaves_no_folder PASSED
+tests/agent_program/test_feed_rows_forward.py::test_without_being_asked_the_three_stack_layers_change_nothing_but_their_names new, kept span, the stack files beside, not asked: PEAK seconds=6.2 mb=1431 rc=0
+PASSED
+tests/agent_program/test_feed_rows_forward.py::test_asked_for_the_stack_rows_are_each_handed_at_the_first_tick_at_or_after_its_key new, kept span, the stack layers asked: PEAK seconds=7.6 mb=2205 rc=0
+stack-lines rows handed 633 of 28954 stored
+stack-calls rows handed 167 of 7005 stored
+stack-closes rows handed 4067 of 258286 stored
+PASSED
+
+======================== 12 passed in 238.50s (0:03:58) ========================
+PEAK seconds=238.8 mb=3205 rc=0
+EXIT=0 2026-12-27T02:35:22Z

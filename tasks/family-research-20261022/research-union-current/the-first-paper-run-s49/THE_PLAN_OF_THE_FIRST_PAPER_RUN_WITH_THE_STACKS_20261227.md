@@ -350,3 +350,37 @@ THE ORDER NOW: builder runs 1066 (done: the three layers), 1067 (the feed) and 1
 `afterwards/`); then builder run 1068 (the stack trader, the trader over the feed alone, the compare); the reviewer's read of all
 of it and of the known-at entries on the real rows; the performance auditor; the three layers placed on the daily files; then
 THE FIRST PAPER RUN on his go.
+
+## 9. DATED NOTE (2026-12-27 UTC): A COUNT CORRECTED, THE LAYERS PLACED, HIS GO, AND WHAT STILL STANDS BEFORE THE RUN
+
+A COUNT OF THIS PLAN CORRECTED (auditor run 1071, the fourth of its lines; builder run 1067 found it): where sections 1 to 7 say
+"9,699 rows" of the kept half hour's run, those are the PLACES FED, 0 to 9,698; the rows gate passes 9,230 of them as ticks (places
+469 to 9,698: the 469 places before are no tick of the gate), 2,271 of those in the stretch. A walk of the feed over that span
+yields 9,230 ticks.
+
+REVIEWER RUN 1070 read the three layers as built and made, on the real stored rows of the three research trade days, and the
+known-at entries, BEFORE THE PLACING: nothing in the layers to mend; one must in words (a sentence of the 25 afterwards entries),
+taken by one added line of the source file (markets-data `663db103`) and the table's note (Markets `efd71d1`). THE THREE LAYERS AND
+THEIR RECEIPT ARE PLACED beside the rows, one new commit a branch: `root-rows-20231002` `16990a8`, `root-rows-20231003` `b0c7be8`,
+`root-rows-20231017` `9a7fc2e` (the placing script and its outputs: `scratch-kept-s49-20261227/main-session/first-paper-run/`).
+The list `NOT_PLACED_YET` is empty and the known-at check passes whole on the new tips (15 passed, 2026-12-27T03:00:45Z).
+ITS NOTES, NOT TAKEN INTO A PROGRAM (each kept here so that it is not lost): the comment at `root/stack_layers.py:48` is not exact
+(four members' source words are later than the origin; their values are known at the origin) and is left, because changing the
+program's text would make the receipts name another text; the layers' check holds 307 of the 317 members and the whole choice of
+the closes only against the walk's own arrays (the reviewer's own second reading covers these three trade days); the planes path
+of the decider door would now put the three stack layers in every packet it builds, and `root/research_steps.py` run again would
+lay them beside every step (nothing in them is later than the tick; neither is run for the first paper run); a figure check of
+`tests/agent_program/test_decider.py` (lines 675 to 679) was behind the branches before this session and is brought up after the
+trader is built.
+
+HIS GO: "Yes go", to the question whether the first paper run may be made as soon as the reviewer has read what is built and has
+nothing left to mend (the go file: markets-data `paper-trading/go/go-20261227-first-paper-run-the-stacks-by-the-feed-alone.json`;
+one run).
+
+WHAT STILL STANDS BEFORE THE RUN, in order: builder run 1068 ends (it stopped once: its check's own stretch of 50 rows held no
+trade; three stretches were chosen on the research side by a kept script and given to it); the unpacked daily files of this
+machine are brought to the new tips and the feed's checks are run once on them (the daily files changed); ONE READ BY THE REVIEWER
+of the feed's mend (Markets `1093767`), the trader, the compare and their check: his condition names it, and auditor run 1071 says
+it too; the audit of runs 1068, 1070 and that reviewer; then the run. A WHOLE TRADE DAY HAS NOT BEEN WALKED BY THE NEW FEED: its
+time and memory have no measure yet (auditor run 1071); the run itself is the first measure, and it is started in the background
+under the two locks with its peak read.

@@ -1,0 +1,198 @@
+FFFFFF.F....                                                             [100%]
+=================================== FAILURES ===================================
+______ test_every_layer_of_the_branch_has_entries_and_no_other_layer_does ______
+
+footers = {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'af...POSITIONS_20231002_WHOLE_TRADE_DAY.csv': ['column', 'type', 'disposition', 'read_as', 'distinct_readings', 'why'], ...}
+three_days = {'2023-10-02': {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterward...ID_20231017_WHOLE_TRADE_DAY.csv.gz': ['column', 'read_as', 'kind', 'direction', 'reading', 'lines_went_on', ...], ...}}
+
+    def test_every_layer_of_the_branch_has_entries_and_no_other_layer_does(footers, three_days):
+>       assert len(footers) == 622 and set(footers) == set(SPLIT) and set(footers) <= set(ka.layers())
+E       AssertionError: assert (647 == 622)
+E        +  where 647 = len({'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'af...POSITIONS_20231002_WHOLE_TRADE_DAY.csv': ['column', 'type', 'disposition', 'read_as', 'distinct_readings', 'why'], ...})
+
+tests/agent_program/test_known_at.py:337: AssertionError
+___ test_every_column_of_every_layer_of_the_three_trade_days_is_placed_once ____
+
+three_days = {'2023-10-02': {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterward...ID_20231017_WHOLE_TRADE_DAY.csv.gz': ['column', 'read_as', 'kind', 'direction', 'reading', 'lines_went_on', ...], ...}}
+
+    def test_every_column_of_every_layer_of_the_three_trade_days_is_placed_once(three_days):
+        for day, layers in three_days.items():
+            for layer, cols in layers.items():
+>               assert list(ka.resolve(layer, cols)) == cols, (day, layer)
+                            ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:346: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:803: KnownAtError
+_ test_every_column_of_every_layer_is_in_exactly_one_place_and_none_is_in_no_place _
+
+footers = {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'af...POSITIONS_20231002_WHOLE_TRADE_DAY.csv': ['column', 'type', 'disposition', 'read_as', 'distinct_readings', 'why'], ...}
+
+    def test_every_column_of_every_layer_is_in_exactly_one_place_and_none_is_in_no_place(footers):
+        in_no_place = []
+        for layer, cols in footers.items():
+>           got = ka.resolve(layer, cols)               # raises, naming the layer and the column, for none or for two
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:353: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:803: KnownAtError
+______ test_the_split_of_each_layer_and_the_three_totals_are_the_figures _______
+
+footers = {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'af...POSITIONS_20231002_WHOLE_TRADE_DAY.csv': ['column', 'type', 'disposition', 'read_as', 'distinct_readings', 'why'], ...}
+
+    def test_the_split_of_each_layer_and_the_three_totals_are_the_figures(footers):
+        got = {}
+        for layer, cols in footers.items():
+>           by = ka.split(layer, cols)
+                 ^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:363: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/known_at.py:818: in split
+    for c, e in resolve(layer, columns).items():
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:803: KnownAtError
+________ test_the_totals_of_each_research_trade_day_are_its_own_figures ________
+
+three_days = {'2023-10-02': {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterward...ID_20231017_WHOLE_TRADE_DAY.csv.gz': ['column', 'read_as', 'kind', 'direction', 'reading', 'lines_went_on', ...], ...}}
+
+    def test_the_totals_of_each_research_trade_day_are_its_own_figures(three_days):
+        for day, layers in three_days.items():
+            tot = [0, 0, 0]
+            for layer, cols in layers.items():
+>               by = ka.split(layer, cols)
+                     ^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:375: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/known_at.py:818: in split
+    for c, e in resolve(layer, columns).items():
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:803: KnownAtError
+_ test_the_columns_in_the_packet_that_are_stored_under_afterwards_are_exactly_these _
+
+footers = {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'af...POSITIONS_20231002_WHOLE_TRADE_DAY.csv': ['column', 'type', 'disposition', 'read_as', 'distinct_readings', 'why'], ...}
+
+    def test_the_columns_in_the_packet_that_are_stored_under_afterwards_are_exactly_these(footers):
+        """A column known at its tick although its file is stored under afterwards/: each is here by name (the two long lists by the
+        count and the sha256 of the names in the file's order), so none can be added or moved without this list changing."""
+        cands = [os.environ.get("MARKETS_PLANES_GIT"), str(Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data")) / ".git")]
+        src = next(s for s in (sp.PlaneSource(c) for c in cands if c and Path(c).exists()) if s.commit(DAY))
+        _, groups, _ = sp.plane_catalog(src, DAY)
+        got = {}
+        for layer, paths in groups.items():
+            if all(p.startswith("afterwards/") for p in paths):
+>               by = ka.split(layer, footers[layer])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:394: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/known_at.py:818: in split
+    for c, e in resolve(layer, columns).items():
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-look-ahead-moves'
+columns = ['trade_day', 'kind', 'way', 'position_on_tape', 'received_ns', 'event_began_received_ns', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: research-look-ahead-moves: no entry names this layer
+
+tools/kgraph/known_at.py:803: KnownAtError
+______ test_the_columns_out_are_those_made_with_the_fill_rule_or_the_fees ______
+
+footers = {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterwards_columns', 'af...POSITIONS_20231002_WHOLE_TRADE_DAY.csv': ['column', 'type', 'disposition', 'read_as', 'distinct_readings', 'why'], ...}
+three_days = {'2023-10-02': {'READ-FIRST-ADDED-points-4-and-5.txt': [], 'READ-FIRST.txt': [], 'RESEARCH-STEPS.json.gz': ['afterward...ID_20231017_WHOLE_TRADE_DAY.csv.gz': ['column', 'read_as', 'kind', 'direction', 'reading', 'lines_went_on', ...], ...}}
+
+    def test_the_columns_out_are_those_made_with_the_fill_rule_or_the_fees(footers, three_days):
+        price = ["program_open_px", "program_close_px", "program_close_maker", "program_gross_bps", "program_net_bps"]
+        for day, layers in three_days.items():
+>           out = {l: ka.split(l, c)["out"] for l, c in layers.items() if ka.split(l, c)["out"]}
+                                                                          ^^^^^^^^^^^^^^
+
+tests/agent_program/test_known_at.py:435: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/known_at.py:818: in split
+    for c, e in resolve(layer, columns).items():
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+    def resolve(layer: str, columns) -> dict:
+        """{column: entry} for a layer and its real column names (from the stored footer). A column no entry names, or two
+        entries naming one column, raises KnownAtError naming the layer and the column; so does a layer with no entry."""
+        es = entries_of(layer)
+        if not es:
+>           raise KnownAtError(f"{layer}: no entry names this layer")
+E           tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:803: KnownAtError
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_known_at.py::test_every_layer_of_the_branch_has_entries_and_no_other_layer_does
+FAILED tests/agent_program/test_known_at.py::test_every_column_of_every_layer_of_the_three_trade_days_is_placed_once
+FAILED tests/agent_program/test_known_at.py::test_every_column_of_every_layer_is_in_exactly_one_place_and_none_is_in_no_place
+FAILED tests/agent_program/test_known_at.py::test_the_split_of_each_layer_and_the_three_totals_are_the_figures
+FAILED tests/agent_program/test_known_at.py::test_the_totals_of_each_research_trade_day_are_its_own_figures
+FAILED tests/agent_program/test_known_at.py::test_the_columns_in_the_packet_that_are_stored_under_afterwards_are_exactly_these
+FAILED tests/agent_program/test_known_at.py::test_the_columns_out_are_those_made_with_the_fill_rule_or_the_fees
+7 failed, 5 passed in 52.67s
+PEAK seconds=52.9 mb=256 rc=1
+EXIT=1 2026-12-27T02:31:24Z

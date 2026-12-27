@@ -1,0 +1,358 @@
+.......FFFF.....FFF..F                                                   [100%]
+=================================== FAILURES ===================================
+_ test_every_id_handed_at_a_tick_is_below_the_count_placed_at_that_tick[2023-10-02] _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+day = '2023-10-02'
+
+    @pytest.mark.parametrize("day", DAYS)
+    def test_every_id_handed_at_a_tick_is_below_the_count_placed_at_that_tick(planes, day):
+        import numpy as np
+        recv, pos, rp = _last(planes, day)
+        ds = np.flatnonzero(rp.in_day)
+        ticks_ = [(int(rp.recv[i]), int(rp.pos[i])) for i in (ds[0], ds[len(ds) // 3], ds[len(ds) // 2], ds[-1])]
+        commit, groups, _ = sp.plane_catalog(planes, day)
+        wrong = []
+        for key, paths in groups.items():
+>           lay = sp.plane_layer(planes, commit, key, paths)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-look-ahead-moves'
+columns = ['trade_day', 'kind', 'way', 'position_on_tape', 'received_ns', 'event_began_received_ns', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-look-ahead-moves: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+_ test_every_id_handed_at_a_tick_is_below_the_count_placed_at_that_tick[2023-10-03] _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+day = '2023-10-03'
+
+    @pytest.mark.parametrize("day", DAYS)
+    def test_every_id_handed_at_a_tick_is_below_the_count_placed_at_that_tick(planes, day):
+        import numpy as np
+        recv, pos, rp = _last(planes, day)
+        ds = np.flatnonzero(rp.in_day)
+        ticks_ = [(int(rp.recv[i]), int(rp.pos[i])) for i in (ds[0], ds[len(ds) // 3], ds[len(ds) // 2], ds[-1])]
+        commit, groups, _ = sp.plane_catalog(planes, day)
+        wrong = []
+        for key, paths in groups.items():
+>           lay = sp.plane_layer(planes, commit, key, paths)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-look-ahead-moves'
+columns = ['trade_day', 'kind', 'way', 'position_on_tape', 'received_ns', 'event_began_received_ns', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-look-ahead-moves: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+_ test_every_id_handed_at_a_tick_is_below_the_count_placed_at_that_tick[2023-10-17] _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+day = '2023-10-17'
+
+    @pytest.mark.parametrize("day", DAYS)
+    def test_every_id_handed_at_a_tick_is_below_the_count_placed_at_that_tick(planes, day):
+        import numpy as np
+        recv, pos, rp = _last(planes, day)
+        ds = np.flatnonzero(rp.in_day)
+        ticks_ = [(int(rp.recv[i]), int(rp.pos[i])) for i in (ds[0], ds[len(ds) // 3], ds[len(ds) // 2], ds[-1])]
+        commit, groups, _ = sp.plane_catalog(planes, day)
+        wrong = []
+        for key, paths in groups.items():
+>           lay = sp.plane_layer(planes, commit, key, paths)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-look-ahead-moves'
+columns = ['trade_day', 'kind', 'way', 'position_on_tape', 'received_ns', 'event_began_received_ns', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-look-ahead-moves: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+_ test_every_id_still_names_its_stored_row_in_the_afterwards_file_and_nowhere_in_the_packets_part _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+
+    def test_every_id_still_names_its_stored_row_in_the_afterwards_file_and_nowhere_in_the_packets_part(planes):
+        day = DAYS[0]
+        recv, pos, rp = _last(planes, day)
+>       ps = _state(planes, day, recv, pos)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:215: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/agent_program/test_packet_by_place.py:184: in _state
+    return sp.plane_state(planes, day, moment, position)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:912: in plane_state
+    lay = plane_layer(src, commit, key, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+_ test_the_newest_row_of_every_layer_passes_the_check_at_real_ticks[2023-10-02] _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+day = '2023-10-02'
+
+    @pytest.mark.parametrize("day", DAYS)
+    def test_the_newest_row_of_every_layer_passes_the_check_at_real_ticks(planes, day):
+        """No false alarm and no breach: at the first, a third, the middle and the last tick of the trade day."""
+        import numpy as np
+        recv, pos, rp = _last(planes, day)
+        ds = np.flatnonzero(rp.in_day)
+        commit, groups, _ = sp.plane_catalog(planes, day)
+        wrong = []
+        for k in (ds[0], ds[len(ds) // 3], ds[len(ds) // 2], ds[-1]):
+            m, p = int(rp.recv[k]), int(rp.pos[k])
+>           ps = sp.plane_state(planes, day, m, p)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:333: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:912: in plane_state
+    lay = plane_layer(src, commit, key, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+_ test_the_newest_row_of_every_layer_passes_the_check_at_real_ticks[2023-10-03] _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+day = '2023-10-03'
+
+    @pytest.mark.parametrize("day", DAYS)
+    def test_the_newest_row_of_every_layer_passes_the_check_at_real_ticks(planes, day):
+        """No false alarm and no breach: at the first, a third, the middle and the last tick of the trade day."""
+        import numpy as np
+        recv, pos, rp = _last(planes, day)
+        ds = np.flatnonzero(rp.in_day)
+        commit, groups, _ = sp.plane_catalog(planes, day)
+        wrong = []
+        for k in (ds[0], ds[len(ds) // 3], ds[len(ds) // 2], ds[-1]):
+            m, p = int(rp.recv[k]), int(rp.pos[k])
+>           ps = sp.plane_state(planes, day, m, p)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:333: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:912: in plane_state
+    lay = plane_layer(src, commit, key, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+_ test_the_newest_row_of_every_layer_passes_the_check_at_real_ticks[2023-10-17] _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+day = '2023-10-17'
+
+    @pytest.mark.parametrize("day", DAYS)
+    def test_the_newest_row_of_every_layer_passes_the_check_at_real_ticks(planes, day):
+        """No false alarm and no breach: at the first, a third, the middle and the last tick of the trade day."""
+        import numpy as np
+        recv, pos, rp = _last(planes, day)
+        ds = np.flatnonzero(rp.in_day)
+        commit, groups, _ = sp.plane_catalog(planes, day)
+        wrong = []
+        for k in (ds[0], ds[len(ds) // 3], ds[len(ds) // 2], ds[-1]):
+            m, p = int(rp.recv[k]), int(rp.pos[k])
+>           ps = sp.plane_state(planes, day, m, p)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:333: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:912: in plane_state
+    lay = plane_layer(src, commit, key, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+_ test_a_rounded_end_time_of_a_peak_life_is_no_breach_and_a_truly_later_value_still_is _
+
+planes = <tools.kgraph.signal_packet.PlaneSource object at 0x7fa4bb56fcb0>
+
+    def test_a_rounded_end_time_of_a_peak_life_is_no_breach_and_a_truly_later_value_still_is(planes):
+        import numpy as np
+        day = DAYS[0]
+        _, _, rp = _last(planes, day)
+        position = int(rp.pos[np.flatnonzero(rp.in_day & (rp.recv <= ASKED))[-1]])
+>       ps = sp.plane_state(planes, day, ASKED, position)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/agent_program/test_packet_by_place.py:375: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/kgraph/signal_packet.py:912: in plane_state
+    lay = plane_layer(src, commit, key, paths)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:886: in plane_layer
+    _PLANES[ck] = PlaneLayer(src, commit, key, paths, rows_plane(src, commit))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/signal_packet.py:702: in __init__
+    by = ka.split(key, names)                      # raises, naming the layer and the column, for a column no entry names
+         ^^^^^^^^^^^^^^^^^^^^
+tools/kgraph/known_at.py:829: in split
+    """A column no entry names, or one named by two entries; the message names the layer and the column."""
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+layer = 'research-fitting-calls'
+columns = ['trade_day', 'call_line', 'candidate_line', 'line', 'hump', 'direction', ...]
+
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-rides/research-swing-rides-20231002.parquet; on root-rows-20231003: afterwards/swing-rides/research-swing-rides-20231003.parquet; on root-rows-20231017: afterwards/swing-rides/research-swing-rides-20231017.parquet; the receipt beside it: afterwards/swing-rides/SWING-RIDES-20231002.json, afterwards/swing-rides/SWING-RIDES-20231003.json, afterwards/swing-rides/SWING-RIDES-20231017.json"),
+        ('research-swing-trades',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-trades/research-swing-trades-20231002.parquet; on root-rows-20231003: afterwards/swing-trades/research-swing-trades-20231003.parquet; on root-rows-20231017: afterwards/swing-trades/research-swing-trades-20231017.parquet; the receipt beside it: afterwards/swing-trades/SWING-TRADES-20231002.json, afterwards/swing-trades/SWING-TRADES-20231003.json, afterwards/swing-trades/SWING-TRADES-20231017.json"),
+        ('research-swing-turns',
+         "builder run 1069 (2026-12-27): the layer's files on root-rows-20231002: afterwards/swing-turns/research-swing-turns-20231002.parquet; on root-rows-20231003: afterwards/swing-turns/research-swing-turns-20231003.parquet; on root-rows-20231017: afterwards/swing-turns/research-swing-turns-20231017.parquet; the receipt beside it: afterwards/swing-turns/SWING-TURNS-20231002.json, afterwards/swing-turns/SWING-TURNS-20231003.json, afterwards/swing-turns/SWING-TURNS-20231017.json"),
+>   ))
+       
+E   tools.kgraph.known_at.KnownAtError: research-fitting-calls: no entry names this layer
+
+tools/kgraph/known_at.py:814: KnownAtError
+8 failed, 14 passed in 137.48s (0:02:17)
+PEAK seconds=144.5 mb=5001 rc=1
+EXIT=1 2026-12-27T02:42:34Z

@@ -1,0 +1,282 @@
+.EEEEEE
+==================================== ERRORS ====================================
+_ ERROR at setup of test_it_is_refused_without_a_go_and_with_a_checks_go_of_more_than_50_rows _
+
+gate = (array([ 469,  470,  471, ..., 9696, 9697, 9698], shape=(9230,)), array([1696197600265103792, 1696197600265103792, 169...664, 1696201195086056846],
+      shape=(9230,)), array([False, False, False, ...,  True,  True,  True], shape=(9230,)))
+
+    @pytest.fixture(scope="module")
+    def stretch(gate):
+        """A stretch of at most 50 rows in the second half of the first hour that holds a line of a base's kind whose b2 or b3 close
+        ends inside it and a line of a base's kind with no such close inside it: of those, the one with the most lines of the five
+        kinds closed so inside it, the latest of equals. Read: origins, kinds, closing ticks; no result."""
+        position, received, ends = gate
+        lines = pq.read_table(layer_path(ROWS, "stack-lines"), columns=["table", "key", "kind", "origin_position_on_tape"]).to_pydict()
+        closes = pq.read_table(layer_path(ROWS, "stack-closes"), columns=["table", "key", "way", "close_position_on_tape"]).to_pydict()
+        index = {int(p): i for i, p in enumerate(position)}
+        event_end = np.flatnonzero(ends)
+        closed_at = {}                               # {(table, key): the gate index of the first event end at which b2 or b3 closed it}
+        for table, key, way, place in zip(closes["table"], closes["key"], closes["way"], closes["close_position_on_tape"]):
+            if way in BASE_WAYS and place in index:
+                j = int(np.searchsorted(event_end, index[place], "left"))
+                if j < len(event_end):
+                    got = int(event_end[j])
+                    closed_at[(table, key)] = min(got, closed_at.get((table, key), got))
+        base = sorted((index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                      if kind in BASE_KINDS and p in index)
+        five = [(index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                if kind in FW.KINDS and p in index]
+        found = []
+        for o, table, key in base:
+            if received[o] < OPENS_NS + 1_800_000_000_000:
+                continue
+            first, last = max(o - 2, 0), max(o - 2, 0) + 50
+            if last >= len(position) or closed_at.get((table, key), last) >= last:
+                continue
+            if not any(first <= i < last and closed_at.get((t, k), last) >= last for i, t, k in base):
+                continue
+            from_ns, to_ns = int(received[first]), int(received[last])
+            rows = int(np.searchsorted(received, to_ns, "left") - np.searchsorted(received, from_ns, "left"))
+            if 0 < rows <= fr.CHECK_ROWS:
+                closed = sum(1 for i, t, k in five if first <= i < last and closed_at.get((t, k), last) < last)
+                found.append((closed, from_ns, to_ns, rows))
+>       assert found, "no such stretch in the first hour"
+E       AssertionError: no such stretch in the first hour
+E       assert []
+
+tests/agent_program/test_stack_trader.py:103: AssertionError
+_ ERROR at setup of test_the_run_takes_no_trade_before_the_stretch_and_writes_its_records _
+
+gate = (array([ 469,  470,  471, ..., 9696, 9697, 9698], shape=(9230,)), array([1696197600265103792, 1696197600265103792, 169...664, 1696201195086056846],
+      shape=(9230,)), array([False, False, False, ...,  True,  True,  True], shape=(9230,)))
+
+    @pytest.fixture(scope="module")
+    def stretch(gate):
+        """A stretch of at most 50 rows in the second half of the first hour that holds a line of a base's kind whose b2 or b3 close
+        ends inside it and a line of a base's kind with no such close inside it: of those, the one with the most lines of the five
+        kinds closed so inside it, the latest of equals. Read: origins, kinds, closing ticks; no result."""
+        position, received, ends = gate
+        lines = pq.read_table(layer_path(ROWS, "stack-lines"), columns=["table", "key", "kind", "origin_position_on_tape"]).to_pydict()
+        closes = pq.read_table(layer_path(ROWS, "stack-closes"), columns=["table", "key", "way", "close_position_on_tape"]).to_pydict()
+        index = {int(p): i for i, p in enumerate(position)}
+        event_end = np.flatnonzero(ends)
+        closed_at = {}                               # {(table, key): the gate index of the first event end at which b2 or b3 closed it}
+        for table, key, way, place in zip(closes["table"], closes["key"], closes["way"], closes["close_position_on_tape"]):
+            if way in BASE_WAYS and place in index:
+                j = int(np.searchsorted(event_end, index[place], "left"))
+                if j < len(event_end):
+                    got = int(event_end[j])
+                    closed_at[(table, key)] = min(got, closed_at.get((table, key), got))
+        base = sorted((index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                      if kind in BASE_KINDS and p in index)
+        five = [(index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                if kind in FW.KINDS and p in index]
+        found = []
+        for o, table, key in base:
+            if received[o] < OPENS_NS + 1_800_000_000_000:
+                continue
+            first, last = max(o - 2, 0), max(o - 2, 0) + 50
+            if last >= len(position) or closed_at.get((table, key), last) >= last:
+                continue
+            if not any(first <= i < last and closed_at.get((t, k), last) >= last for i, t, k in base):
+                continue
+            from_ns, to_ns = int(received[first]), int(received[last])
+            rows = int(np.searchsorted(received, to_ns, "left") - np.searchsorted(received, from_ns, "left"))
+            if 0 < rows <= fr.CHECK_ROWS:
+                closed = sum(1 for i, t, k in five if first <= i < last and closed_at.get((t, k), last) < last)
+                found.append((closed, from_ns, to_ns, rows))
+>       assert found, "no such stretch in the first hour"
+E       AssertionError: no such stretch in the first hour
+E       assert []
+
+tests/agent_program/test_stack_trader.py:103: AssertionError
+___ ERROR at setup of test_the_word_for_an_open_trade_at_the_trade_days_end ____
+
+gate = (array([ 469,  470,  471, ..., 9696, 9697, 9698], shape=(9230,)), array([1696197600265103792, 1696197600265103792, 169...664, 1696201195086056846],
+      shape=(9230,)), array([False, False, False, ...,  True,  True,  True], shape=(9230,)))
+
+    @pytest.fixture(scope="module")
+    def stretch(gate):
+        """A stretch of at most 50 rows in the second half of the first hour that holds a line of a base's kind whose b2 or b3 close
+        ends inside it and a line of a base's kind with no such close inside it: of those, the one with the most lines of the five
+        kinds closed so inside it, the latest of equals. Read: origins, kinds, closing ticks; no result."""
+        position, received, ends = gate
+        lines = pq.read_table(layer_path(ROWS, "stack-lines"), columns=["table", "key", "kind", "origin_position_on_tape"]).to_pydict()
+        closes = pq.read_table(layer_path(ROWS, "stack-closes"), columns=["table", "key", "way", "close_position_on_tape"]).to_pydict()
+        index = {int(p): i for i, p in enumerate(position)}
+        event_end = np.flatnonzero(ends)
+        closed_at = {}                               # {(table, key): the gate index of the first event end at which b2 or b3 closed it}
+        for table, key, way, place in zip(closes["table"], closes["key"], closes["way"], closes["close_position_on_tape"]):
+            if way in BASE_WAYS and place in index:
+                j = int(np.searchsorted(event_end, index[place], "left"))
+                if j < len(event_end):
+                    got = int(event_end[j])
+                    closed_at[(table, key)] = min(got, closed_at.get((table, key), got))
+        base = sorted((index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                      if kind in BASE_KINDS and p in index)
+        five = [(index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                if kind in FW.KINDS and p in index]
+        found = []
+        for o, table, key in base:
+            if received[o] < OPENS_NS + 1_800_000_000_000:
+                continue
+            first, last = max(o - 2, 0), max(o - 2, 0) + 50
+            if last >= len(position) or closed_at.get((table, key), last) >= last:
+                continue
+            if not any(first <= i < last and closed_at.get((t, k), last) >= last for i, t, k in base):
+                continue
+            from_ns, to_ns = int(received[first]), int(received[last])
+            rows = int(np.searchsorted(received, to_ns, "left") - np.searchsorted(received, from_ns, "left"))
+            if 0 < rows <= fr.CHECK_ROWS:
+                closed = sum(1 for i, t, k in five if first <= i < last and closed_at.get((t, k), last) < last)
+                found.append((closed, from_ns, to_ns, rows))
+>       assert found, "no such stretch in the first hour"
+E       AssertionError: no such stretch in the first hour
+E       assert []
+
+tests/agent_program/test_stack_trader.py:103: AssertionError
+________ ERROR at setup of test_a_layer_with_no_reading_says_which_kind ________
+
+gate = (array([ 469,  470,  471, ..., 9696, 9697, 9698], shape=(9230,)), array([1696197600265103792, 1696197600265103792, 169...664, 1696201195086056846],
+      shape=(9230,)), array([False, False, False, ...,  True,  True,  True], shape=(9230,)))
+
+    @pytest.fixture(scope="module")
+    def stretch(gate):
+        """A stretch of at most 50 rows in the second half of the first hour that holds a line of a base's kind whose b2 or b3 close
+        ends inside it and a line of a base's kind with no such close inside it: of those, the one with the most lines of the five
+        kinds closed so inside it, the latest of equals. Read: origins, kinds, closing ticks; no result."""
+        position, received, ends = gate
+        lines = pq.read_table(layer_path(ROWS, "stack-lines"), columns=["table", "key", "kind", "origin_position_on_tape"]).to_pydict()
+        closes = pq.read_table(layer_path(ROWS, "stack-closes"), columns=["table", "key", "way", "close_position_on_tape"]).to_pydict()
+        index = {int(p): i for i, p in enumerate(position)}
+        event_end = np.flatnonzero(ends)
+        closed_at = {}                               # {(table, key): the gate index of the first event end at which b2 or b3 closed it}
+        for table, key, way, place in zip(closes["table"], closes["key"], closes["way"], closes["close_position_on_tape"]):
+            if way in BASE_WAYS and place in index:
+                j = int(np.searchsorted(event_end, index[place], "left"))
+                if j < len(event_end):
+                    got = int(event_end[j])
+                    closed_at[(table, key)] = min(got, closed_at.get((table, key), got))
+        base = sorted((index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                      if kind in BASE_KINDS and p in index)
+        five = [(index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                if kind in FW.KINDS and p in index]
+        found = []
+        for o, table, key in base:
+            if received[o] < OPENS_NS + 1_800_000_000_000:
+                continue
+            first, last = max(o - 2, 0), max(o - 2, 0) + 50
+            if last >= len(position) or closed_at.get((table, key), last) >= last:
+                continue
+            if not any(first <= i < last and closed_at.get((t, k), last) >= last for i, t, k in base):
+                continue
+            from_ns, to_ns = int(received[first]), int(received[last])
+            rows = int(np.searchsorted(received, to_ns, "left") - np.searchsorted(received, from_ns, "left"))
+            if 0 < rows <= fr.CHECK_ROWS:
+                closed = sum(1 for i, t, k in five if first <= i < last and closed_at.get((t, k), last) < last)
+                found.append((closed, from_ns, to_ns, rows))
+>       assert found, "no such stretch in the first hour"
+E       AssertionError: no such stretch in the first hour
+E       assert []
+
+tests/agent_program/test_stack_trader.py:103: AssertionError
+__________ ERROR at setup of test_the_compare_gives_every_stack_equal __________
+
+gate = (array([ 469,  470,  471, ..., 9696, 9697, 9698], shape=(9230,)), array([1696197600265103792, 1696197600265103792, 169...664, 1696201195086056846],
+      shape=(9230,)), array([False, False, False, ...,  True,  True,  True], shape=(9230,)))
+
+    @pytest.fixture(scope="module")
+    def stretch(gate):
+        """A stretch of at most 50 rows in the second half of the first hour that holds a line of a base's kind whose b2 or b3 close
+        ends inside it and a line of a base's kind with no such close inside it: of those, the one with the most lines of the five
+        kinds closed so inside it, the latest of equals. Read: origins, kinds, closing ticks; no result."""
+        position, received, ends = gate
+        lines = pq.read_table(layer_path(ROWS, "stack-lines"), columns=["table", "key", "kind", "origin_position_on_tape"]).to_pydict()
+        closes = pq.read_table(layer_path(ROWS, "stack-closes"), columns=["table", "key", "way", "close_position_on_tape"]).to_pydict()
+        index = {int(p): i for i, p in enumerate(position)}
+        event_end = np.flatnonzero(ends)
+        closed_at = {}                               # {(table, key): the gate index of the first event end at which b2 or b3 closed it}
+        for table, key, way, place in zip(closes["table"], closes["key"], closes["way"], closes["close_position_on_tape"]):
+            if way in BASE_WAYS and place in index:
+                j = int(np.searchsorted(event_end, index[place], "left"))
+                if j < len(event_end):
+                    got = int(event_end[j])
+                    closed_at[(table, key)] = min(got, closed_at.get((table, key), got))
+        base = sorted((index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                      if kind in BASE_KINDS and p in index)
+        five = [(index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                if kind in FW.KINDS and p in index]
+        found = []
+        for o, table, key in base:
+            if received[o] < OPENS_NS + 1_800_000_000_000:
+                continue
+            first, last = max(o - 2, 0), max(o - 2, 0) + 50
+            if last >= len(position) or closed_at.get((table, key), last) >= last:
+                continue
+            if not any(first <= i < last and closed_at.get((t, k), last) >= last for i, t, k in base):
+                continue
+            from_ns, to_ns = int(received[first]), int(received[last])
+            rows = int(np.searchsorted(received, to_ns, "left") - np.searchsorted(received, from_ns, "left"))
+            if 0 < rows <= fr.CHECK_ROWS:
+                closed = sum(1 for i, t, k in five if first <= i < last and closed_at.get((t, k), last) < last)
+                found.append((closed, from_ns, to_ns, rows))
+>       assert found, "no such stretch in the first hour"
+E       AssertionError: no such stretch in the first hour
+E       assert []
+
+tests/agent_program/test_stack_trader.py:103: AssertionError
+______ ERROR at setup of test_a_row_handed_at_another_tick_stops_the_run _______
+
+gate = (array([ 469,  470,  471, ..., 9696, 9697, 9698], shape=(9230,)), array([1696197600265103792, 1696197600265103792, 169...664, 1696201195086056846],
+      shape=(9230,)), array([False, False, False, ...,  True,  True,  True], shape=(9230,)))
+
+    @pytest.fixture(scope="module")
+    def stretch(gate):
+        """A stretch of at most 50 rows in the second half of the first hour that holds a line of a base's kind whose b2 or b3 close
+        ends inside it and a line of a base's kind with no such close inside it: of those, the one with the most lines of the five
+        kinds closed so inside it, the latest of equals. Read: origins, kinds, closing ticks; no result."""
+        position, received, ends = gate
+        lines = pq.read_table(layer_path(ROWS, "stack-lines"), columns=["table", "key", "kind", "origin_position_on_tape"]).to_pydict()
+        closes = pq.read_table(layer_path(ROWS, "stack-closes"), columns=["table", "key", "way", "close_position_on_tape"]).to_pydict()
+        index = {int(p): i for i, p in enumerate(position)}
+        event_end = np.flatnonzero(ends)
+        closed_at = {}                               # {(table, key): the gate index of the first event end at which b2 or b3 closed it}
+        for table, key, way, place in zip(closes["table"], closes["key"], closes["way"], closes["close_position_on_tape"]):
+            if way in BASE_WAYS and place in index:
+                j = int(np.searchsorted(event_end, index[place], "left"))
+                if j < len(event_end):
+                    got = int(event_end[j])
+                    closed_at[(table, key)] = min(got, closed_at.get((table, key), got))
+        base = sorted((index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                      if kind in BASE_KINDS and p in index)
+        five = [(index[p], t, k) for t, k, kind, p in zip(lines["table"], lines["key"], lines["kind"], lines["origin_position_on_tape"])
+                if kind in FW.KINDS and p in index]
+        found = []
+        for o, table, key in base:
+            if received[o] < OPENS_NS + 1_800_000_000_000:
+                continue
+            first, last = max(o - 2, 0), max(o - 2, 0) + 50
+            if last >= len(position) or closed_at.get((table, key), last) >= last:
+                continue
+            if not any(first <= i < last and closed_at.get((t, k), last) >= last for i, t, k in base):
+                continue
+            from_ns, to_ns = int(received[first]), int(received[last])
+            rows = int(np.searchsorted(received, to_ns, "left") - np.searchsorted(received, from_ns, "left"))
+            if 0 < rows <= fr.CHECK_ROWS:
+                closed = sum(1 for i, t, k in five if first <= i < last and closed_at.get((t, k), last) < last)
+                found.append((closed, from_ns, to_ns, rows))
+>       assert found, "no such stretch in the first hour"
+E       AssertionError: no such stretch in the first hour
+E       assert []
+
+tests/agent_program/test_stack_trader.py:103: AssertionError
+=========================== short test summary info ============================
+ERROR tests/agent_program/test_stack_trader.py::test_it_is_refused_without_a_go_and_with_a_checks_go_of_more_than_50_rows
+ERROR tests/agent_program/test_stack_trader.py::test_the_run_takes_no_trade_before_the_stretch_and_writes_its_records
+ERROR tests/agent_program/test_stack_trader.py::test_the_word_for_an_open_trade_at_the_trade_days_end
+ERROR tests/agent_program/test_stack_trader.py::test_a_layer_with_no_reading_says_which_kind
+ERROR tests/agent_program/test_stack_trader.py::test_the_compare_gives_every_stack_equal
+ERROR tests/agent_program/test_stack_trader.py::test_a_row_handed_at_another_tick_stops_the_run
+1 passed, 6 errors in 0.68s
+PEAK seconds=1.2 mb=211 rc=1
+EXIT=1 02:58:57Z
