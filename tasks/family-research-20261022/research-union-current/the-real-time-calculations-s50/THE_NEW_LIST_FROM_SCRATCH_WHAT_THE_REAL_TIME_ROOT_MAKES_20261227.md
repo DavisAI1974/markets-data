@@ -204,3 +204,5 @@ Handed: the row's columns of section 0, one row at a time in tape order (a store
 alone), and once at the start the book as it stands when the trade day's rows begin. Never handed and never opened: anything
 under `afterwards/`, the three stack layers, the swing tables, the fitting's tables, the stored lines, the research columns,
 or any other column made from the rows.
+
+CORRECTED 2026-12-27 UTC, WHERE TWO FUNCTIONS ARE (a numbered search of the byte copies by the main session, before the third builder's brief was written; the item's own text stays as written above). Item 12 names `ride_exit` (349 to 362) and `the_guard` (365 to 401) as functions of `root/swing_fitting.py`: THEY ARE IN `root/swing_trades.py`, beginning at 349 and 365, and `trades` of that program begins at 404 (not 488). `ways_out` is in `root/swing_fitting.py`, beginning at 468, the next function (`hold_state`) at 572. In item 11, `_look_ahead_at` begins at 433 and the next function at 468. The closes layer (`root/stack_layers.py` `closes_layer`, 191 to 225) orders its rows by the close's received time, its tick, the line's table, its key, then the way's name as text.
