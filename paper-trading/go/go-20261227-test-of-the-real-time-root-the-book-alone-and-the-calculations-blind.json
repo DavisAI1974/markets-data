@@ -1,0 +1,26 @@
+{
+ "go_id": "go-test-of-the-real-time-root-the-book-alone-and-the-calculations-blind-20261227-session50",
+ "given_by": "Greg",
+ "his_words": "Correct a real time version of root that only does necessary calcs and not the full list that he did before. This would be a new list that starts from scratch. And let's test root on 1 of the 4 days that we already have calc so we can test against it. Just make the old calcs blind to him.",
+ "his_words_beside_it": [
+  "Yes carry on with the second builder run here and use whichever of our test days you want as long as we have the calcs we need already done to grade against what we do iin real time",
+  "Yes go ahead with the reviewer and then the test",
+  "And we need to remember that whatever doesn't work right or doesn't work or do what we want it to doesn't make it wrong or killed, it just means we have to adjust things. I would be surprised if everything works perfectly and that's ok. It just highlights what needs attention. We won't stop the run for things like that unless it completely malfunctions"
+ ],
+ "given_at": "2026-12-27 (UTC)",
+ "what_it_is_for": "THE TEST OF THE REAL-TIME ROOT ON TRADE DAY 2023-10-02 (the main session's choice of trade day on his word), ITS FIRST TWO STEPS, each ONE run of tools.decider.real_time_feed (Markets 4c37c5e) on the session's machine over the whole trade day (18:00 Eastern of 2023-10-01 to 17:00 Eastern of 2023-10-02; 819,783 rows of the gate): (1) mode the-book-alone: the book walked from its seat over every stored row and held to each row's own totals; no calculation; (2) mode facts-only: the calculations of the new list made row by row from a folder that holds only the trade day's row files and book picture files, the old calculations blind to it; NO TRADER, NO TRADE, no decider, no order, no result figure. After (2), tools.decider.real_time_compare: everything made against the calculations already made and placed (stack-lines, stack-calls, stack-closes, the two lines, the humps, the starts, the fitting's calls). Made after the build was audited (runs 1098, 1100, 1102) and the reviewer read the whole diff with nothing that must be mended before the test (run 1103). NOT in this go: the mode with-the-trader (its own go file); a second run of either mode; any other trade day; trade day 2023-10-18 or 2023-10-16; a decider; AWS, Frankie, Granite, a pod, the swarm, the token test; anything to the trunk.",
+ "allows": {
+  "program": "tools.decider.real_time_feed",
+  "trade_day": "2023-10-02",
+  "stretch": {
+   "from_ns": 1696197600000000000,
+   "to_ns": 1696280400000000000
+  },
+  "answers": false
+ },
+ "runs_allowed_by_mode": {
+  "the-book-alone": 1,
+  "facts-only": 1
+ },
+ "written_by": "the main session (session_017eY1WPr2UHKgRToGLGXR9K), on his words above; record: tasks/family-research-20261022/research-union-current/root-redesign-20261116/ROOT_GAMEPLAN_DECISIONS.md, fiftieth session; the plan: tasks/family-research-20261022/research-union-current/the-real-time-calculations-s50/PLAN_THE_REAL_TIME_ROOT_AND_ITS_BLIND_TEST_20261227.md, section F and its dated lines at the foot"
+}
