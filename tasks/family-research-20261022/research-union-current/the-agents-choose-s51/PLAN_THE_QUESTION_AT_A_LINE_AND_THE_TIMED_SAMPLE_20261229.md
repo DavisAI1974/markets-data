@@ -121,3 +121,34 @@ SHOULD, taken into the plan:
 NOT SETTLED BY HIS WORD (the review's (C) 14): his answer was given to "asked at every tick with a call"; asking wherever a line begins is PUT TO HIM and nothing is built on it before he answers.
 THE SAMPLE'S COST was told him as about 8 dollars; this plan says about 10 with a stop at 25: told him with the correction.
 SETTLED BY HIS WORD, 2026-12-29 UTC ("Do your recommendation for 1"; the decisions file, the entry of that name): THE AGENT IS ASKED WHEREVER A LINE BEGINS. The line "NOT SETTLED BY HIS WORD" above is answered by it; the build of sections 2, 3, 5 and 6 as this section corrects them may be planned. Still his: the key's place; earlier lines' closes (B-5); the settlement window; the model.
+
+## 8. SETTLED BY HIS WORDS IN THE FIFTY-SECOND SESSION (2026-12-29 UTC; the decisions file, "## Fifty-second session"). WHERE THIS SECTION AND THE SECTIONS ABOVE DIFFER, THIS SECTION STANDS.
+
+His words: "Go with your recommendations on all three, start the builder." THE THREE, as they were put to him at 12:38 UTC:
+- THE KEY'S PLACE: the environment variable `ANTHROPIC_API_KEY` of the "Markets" cloud environment, typed by him in its settings. A new session picks it up: this session builds and reads, and the sample is sent in the
+  next. The one risk said to him: the environment's documentation says the Claude API can refuse a key sent from a cloud session with limited network access; the sample's first request shows it; the fallback is a GitHub
+  Actions secret and a workflow he starts. See `paper-trading-20261123/KEYS_WHERE_THEY_ARE.md`.
+- EARLIER LINES' CLOSES ARE HANDED, EACH ONCE (it answers B-5 of section 7 and replaces "NOT HANDED: any row of `stack-closes`" of section 2): every row of `stack-closes` the feed hands at a tick is put into THE FIRST
+  QUESTION AT OR AFTER THAT TICK and into no other: a question holds the closes handed at the ticks after the question before it, up to and at its own tick. Each is handed as its row whole (table, key, way, the place and
+  the received time of the close) with what the question's own memory holds of that line from its row of `stack-lines` (kind, side, the origin's place, its two quotes at the origin). The fixed part says what they are: the
+  place at which a way out of an EARLIER line fired, never a result of the agent's own trades; no result in price is given with them. A close handed after the trade day's last question stands in no question and is counted.
+  THE WHOLE HISTORY of the trade day so far is not handed: it waits for the intraday piece (N-29). CHECKS: every close handed at or before the last question's tick stands in exactly one question; none has a place later
+  than its question's tick; the prefix check holds them as it holds the rest. THE DRY RUN COUNTS how many closes each question holds (the spread: "about 19 a question" was plain division, 273,065 by 14,565).
+- THE SETTLEMENT WINDOW (it answers section 4's last line; for the trader and the run of section 4: nothing of it is built now): 2:28 pm to 2:30 pm Eastern (`root/calendar.py`, `SETTLE_FROM_EASTERN`, `SETTLE_TO_EASTERN`),
+  AS A MARK, NOT A DROP: the agent is still asked there; each trade carries one of three marks (it begins inside the window; it is open across it; it is clear of it); every sum is said both ways, with and without the
+  marked trades, beside the two readings (`own`; `across`); nothing is closed at 2:28 pm by a rule. Whether "exclude" also means no new trade inside it, or closing an open one, is his after the first whole-day run.
+
+HIS WORD ON THE CHARGE, the same day: "I'm just thinking, we have to use the cheapest option as possible. If our api charge is over $100 day then that is the profit for the day". TAKEN INTO THE BUILD; it names no model and cuts no piece (both stay his):
+- THE FIXED PART COMES FIRST AND IS THE SAME BYTES IN EVERY QUESTION of a run, sent so that it is read from cache; everything that is the same in every question stands there and nowhere else.
+- TWO WAYS OF WRITING THE SAME QUESTION, both built, checked equal in content: `named` (every value under its own name, as section 2 says) and `tables` (a family of values that share a fixed list of names, the 51 forms of
+  a count, the members of a line's row, the standings, is written as a row of values in that list's order, and the list of names stands once in the fixed part). Neither drops a value; which one is sent is said when the
+  sample is sent.
+- THE DRY RUN WRITES THE SIZE OF EVERY QUESTION OF THE WHOLE TRADE DAY, BY PART (the fixed part; the lines' rows; the calls; the state; the base stacks' readings; the closes), in both ways, in bytes and characters. Tokens
+  are not known without the key and are not guessed into a record.
+- THE SAMPLE'S REPORT GIVES, PER MODEL, THE CHARGE OF A WHOLE TRADE DAY at list price from the measured `usage` (fresh, cache-written and cache-read input, output), beside the seconds. THE MODELS ARE AN ARGUMENT, cheapest
+  first: the sample can be sent to one model, and to the next only on his word.
+- THE API CHARGE IS SAID BESIDE A RUN'S GROSS FIGURES, NEVER INSIDE THEM (the main session's reading of his standing rule that no cost enters a research figure; his to correct).
+THE CHARGE OF A WHOLE TRADE DAY BY THIS PLAN'S OWN GUESSES (section 5: about 15,000 tokens of fixed part read from cache, about 4,700 fresh and about 600 of answer for each of 14,565 questions, before the closes are added;
+list prices of the bundled reference, one request a question): about 13 dollars on `claude-haiku-5-5`, about 246 on `claude-sonnet-5-6`, about 492 on `claude-opus-5-6`. GUESSES
+FROM CHARACTER COUNTS, said to him as such: the dry run's sizes and the sample's `usage` replace them.
+BUILT BY: builder run 1122 (its plan `paper-trading-20261123/run-plans/run-1122.json`, its brief `run-plans/briefs-s52-20261229/run-1122.md`): sections 2, 3, 5 and 6 as sections 7 and 8 correct them; `--dry` only.
