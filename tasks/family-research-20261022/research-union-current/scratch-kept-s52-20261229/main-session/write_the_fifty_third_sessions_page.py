@@ -28,15 +28,15 @@ lines, whole, and the entry "N-29, ... THE INTRADAY PIECE"; other entries by the
 session", whole: my words and what I decided. (6) THE PLAN OF THE QUESTION, whole (154 lines; its sections 7 and 8 stand over the sections above them):
 `research-union-current/the-agents-choose-s51/PLAN_THE_QUESTION_AT_A_LINE_AND_THE_TIMED_SAMPLE_20261229.md`. (7) BEFORE THE SAMPLE IS SENT: the docstring of `tools/decider/agent_sample.py` (its
 first 16 lines: the command and what it refuses) and `paper-trading-20261123/KEYS_WHERE_THEY_ARE.md`. (8) ONLY WHEN THE TRADER IS PLANNED: reviewer run 1128's report, its section (B)
-(`paper-trading-20261123/reviews-20261124/REVIEW_RUN_1128_THE_LAST_MENDS_BEFORE_THE_TIMED_SAMPLE.md`: the six should-mends carried), reviewer run 1123's answers 3, 4 and 13 (what the checks do not
-hold), and `tools/decider/stack_trader.py` (524 lines). The architect's pages are NOT read again."""), ""]
+(`paper-trading-20261123/reviews-20261124/REVIEW_RUN_1128_THE_LAST_MENDS_BEFORE_THE_TIMED_SAMPLE.md`: the six should-mends carried), reviewer run 1123's report, its lines 118 to 123 and its row Q-4 (what no check
+holds), and `tools/decider/stack_trader.py` (524 lines). The architect's pages are NOT read again."""), ""]
 P += how + [""]
 P += [W("""NO SCRATCH COPIES OF THE GRAPH (my word of 2026-12-26: "No scratch copies, just register it to the graphs"): what is to be registered is registered in the real graph, once. AND NOTHING LIVES ONLY
 ON A MACHINE: a script that made an entry's figures, an agent's own scripts and outputs, and anything a later session will need go into git or the daily files IN THE SESSION THAT MAKES THEM. The
 fifty-second session's are in `research-union-current/scratch-kept-s52-20261229/main-session/` (`keep_run.py` and `line_run.py`, which keep a run and write its line; `make_review_copies_<run>.sh`,
-which make a reviewer's byte copies; the scripts that kept each run, entered my answers and wrote this page; `setup/`: how the machine and the walls were made; `checks-and-runs/builder-1122/`,
+which make a reviewer's byte copies; `search_for_the_why_texts.py`, which counts and never prints; the scripts that kept each run, took the audit, entered my answers and wrote this page; `setup/`: how the machine and the walls were made; `checks-and-runs/builder-1122/`,
 `builder-1125/` and `builder-1127/`: every output a hand-back or the ledger cites, and of each dry run of the sample its header, both fixed parts as written, the size of every question and the
-sample's questions in both ways). The session made no paper run and used no scratch copy of the graph."""), ""]
+sample's questions in both ways; `checks-and-runs/the-guess-of-a-trade-days-charge.txt`). The session made no paper run and used no scratch copy of the graph."""), ""]
 P += [W("""NOTHING TESTED, READ OR RUN IN THE FORTY-SECOND TO THE FIFTY-SECOND SESSION IS DONE AGAIN UNLESS IT CHANGES (`git diff <the ledger's commit>..HEAD -- <the file>`). NOT MADE AGAIN: everything the
 fifty-second session's page lists; THE QUESTION AND THE SENDER OF ITS SAMPLE (builder run 1122) and THEIR MENDS (builder runs 1125 and 1127) with every check of theirs on both build days and the dry
 runs of the sample on both build days. NOT READ AGAIN: the diff `87dca37` to `b385bf5` with the stack trader, the walk's state and the feed (reviewer run 1123); the diff `b385bf5` to `10e3690`
@@ -88,14 +88,16 @@ for b in [
  """CARRIED INTO THE BUILD OF THE TRADER (reviewer run 1128, its section (B); none changes what the sample measures): B-1 one stored sentence of the fixed part ("no way out is read on it", written of
  the starts' table) is not so for a call's line whose level broke in its own event (one line of the 2023-10-17 sample's 392, none of 2023-10-03's 420): a one-clause mend, FIRST; B-2 a stack's whole
  way-out phrase is listed as a name and refused; B-3 a member written without `m__` can be the same word as a column of a call's row (53 names); B-4 words that point at something not handed; B-5
- the list of typed sentences with no stored source is not complete; and of reviewer run 1123: what the checks do not hold (the last flip to the way against the line, the empty-cell marks, the rows
- of own call, last call and last flip, `of_the_line` of a close, a reading's `kind` word).""",
+ the list of typed sentences with no stored source is not complete; and what reviewer run 1123 listed as held by no check, which no later run says it built (the last flip to the way against the line, the empty-cell marks,
+ the rows of own call, last call and last flip, `of_the_line` of a close, a reading's `kind` word).""",
  """NEVER EXERCISED: A REAL REQUEST (the SDK's real failures, the stream, the request's id, whether the cache is read, the seconds); in the sender's `main()` only a stand-in client has answered, in
  the short way, with no failure, no stop at dollars and no cache figures. NOTHING HAS BEEN SENT TO A MODEL. NO KEY WAS IN THE FIFTY-SECOND SESSION (looked at by name at its start and its close).""",
- """WHAT A TRADE DAY OF QUESTIONS COSTS, STILL A GUESS (characters turned to tokens at 2.35 to 3.5 characters a token, the plan's guess of 600 tokens an answer, list prices, the fixed part read
- from cache; the thinking of the two larger models is charged as answer and is not in the guess): at 14,565 questions in the short way about 12 to 17 dollars on `claude-haiku-5-5`, 220 to 290 on
- `claude-sonnet-5-6`, 440 to 580 on `claude-opus-5-6`. THE SAMPLE (203 questions): about 20 to 25 cents on the cheapest model, about 3 to 4 dollars on the middle one, 6 to 8 on the largest. The
- sample replaces every one of these with measured tokens and seconds.""",
+ """WHAT A TRADE DAY OF QUESTIONS COSTS, STILL A GUESS (computed by a kept script from the kept headers:
+ `scratch-kept-s52-20261229/main-session/checks-and-runs/the-guess-of-a-trade-days-charge.txt`; characters turned to tokens at 3.5 to 2.35 characters a token, the plan's guess of 600 tokens an
+ answer, list prices, the fixed part read from cache; the thinking of the two larger models is charged as answer and is not in the guess): 14,565 questions the short way about 12 to 16 dollars on
+ `claude-haiku-5-5`, 222 to 288 on `claude-sonnet-5-6`, 444 to 576 on `claude-opus-5-6` (the long way about four times that). THE SAMPLE (203 questions): about 17 to 23 cents on the cheapest
+ model, about 3 to 4 dollars on the middle one, 6 to 8 on the largest. The sample replaces every one of these with measured tokens and seconds. EVERY FIGURE TOLD TO ME BEFORE THIS ONE IS REPLACED
+ BY IT (one was told wrongly at 18:06 UTC: the reviewer's 19 / 365 / 730 dollars were above the range given me before, not in its upper half).""",
  """THE WIDENED REAL-TIME ROOT, THE FEED AND THE STACK TRADER ARE AS THE FIFTY-SECOND PAGE SAYS (unchanged; `stack_trader.py` is byte for byte the pinned file). Open on them, none changing a value:
  reviewer run 1120's B-8 to B-14. NO AGENT CHOOSES YET. UNCHANGED: THE FITTING'S CLAIMS AND EVERYTHING OF THE FORTY-NINTH TO THE FIFTY-SECOND SESSIONS ARE IN GIT AND NOT YET IN THE GRAPH (ticket 28).""",
 ]:
@@ -108,7 +110,7 @@ for b in [
  """1. THE TIMED SAMPLE, where the key is. Unpack trade day 2023-10-03 and make its wall; no agent is needed. BEFORE IT IS SENT say in one line what it sends and what it can show that is not already
  shown. THE COMMAND is in the docstring of `tools/decider/agent_sample.py` and its arguments as `tests/agent_program/test_agent_sample.py` builds them (the trade day's bounds 1696284000000000000 to
  1696366800000000000; `--expect-rows` the wall's row count; `--every 72`; `--layout tables`; `--out` a folder outside git); it begins `env -u ANTHROPIC_BASE_URL`; it runs under `peak`, one request at
- a time. FIRST TO `claude-haiku-5-5` ALONE (`--models claude-haiku-5-5 --stop-at-dollars 2`): 203 questions, about 20 to 25 cents by the guess. If its first request fails the run stops there: say
+ a time. FIRST TO `claude-haiku-5-5` ALONE (`--models claude-haiku-5-5 --stop-at-dollars 2`): 203 questions, about 20 cents by the guess. If its first request fails the run stops there: say
  what the record holds (the error's class and status; never a key). Then put to me, short: the measured seconds an answer (least, middle, most) beside how fast the tape moves; the measured tokens
  and the charge of a whole trade day; how many answers could be read; whether the cache was read. THE OTHER TWO MODELS ARE SENT ONLY ON MY WORD (about 10 dollars more by the guess, stopped at 25).
  Which model the decider runs on is mine. The sample's records and header are kept in git the same session (they hold questions and answers, no key).""",
@@ -138,6 +140,11 @@ for b in [
  """THE ARCHITECT'S D10 (bring trade day 2023-10-16 into the swing tables), HIS D9 (fetch and build trade days 2023-10-04 to 2023-10-13) and my answer 5: ready for my word whenever I take them up. It
  would be the first trade day the 86 stacks are not fitted to, short of 2023-10-18.""",
  """HIS F17 (the size of a trade by its layers) and F18 (orders rested in line): both wait for the paper runs; neither enters a research figure.""",
+ """ONE STACK'S `why` TEXT IN A KEPT TRANSCRIPT. A check's output printed the whole text of one stack (52 characters); the copy in the kept outputs was cut the same hour; the same text stands in
+ reviewer run 1126's kept transcript (`paper-trading-20261123/transcripts/run-1126.jsonl.gz`), in git. No decider is handed a transcript. THE RECOMMENDATION: leave the transcript as it is (a run's
+ record is kept byte for byte); say if you want it cut.""",
+ """WHETHER THE SIX SHOULD-MENDS OF REVIEW 1128 WAIT FOR THE TRADER'S BUILD. The main session carried them there instead of making a fourth mend run (they touch one line in 392 of a sample and no
+ figure the sample measures). If you want them built before the sample is sent, say so.""",
  """THE LOCK WHEN SEVERAL BUILDERS WORK SIDE BY SIDE: the recommendation stands (a lock a builder for checks measured under 3,000 MB, the shared locks for anything over 4,000 MB).""",
 ]:
     P += [W("- " + b, "  ")]
