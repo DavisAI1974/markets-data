@@ -1,0 +1,40 @@
+
+==================================== ERRORS ====================================
+_________ ERROR collecting tests/agent_program/test_agent_question.py __________
+ImportError while importing test module '/home/user/Markets/tests/agent_program/test_agent_question.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/agent_program/test_agent_question.py:28: in <module>
+    from tools.decider import agent_question as aq
+E   ImportError: cannot import name 'agent_question' from 'tools.decider' (/home/user/Markets/tools/decider/__init__.py)
+_____ ERROR collecting tests/agent_program/test_agent_question_cut_tape.py _____
+ImportError while importing test module '/home/user/Markets/tests/agent_program/test_agent_question_cut_tape.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/agent_program/test_agent_question_cut_tape.py:15: in <module>
+    from tools.decider import agent_question as aq
+E   ImportError: cannot import name 'agent_question' from 'tools.decider' (/home/user/Markets/tools/decider/__init__.py)
+__________ ERROR collecting tests/agent_program/test_agent_sample.py ___________
+ImportError while importing test module '/home/user/Markets/tests/agent_program/test_agent_sample.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/agent_program/test_agent_sample.py:21: in <module>
+    from tools.decider import agent_question as aq
+E   ImportError: cannot import name 'agent_question' from 'tools.decider' (/home/user/Markets/tools/decider/__init__.py)
+=========================== short test summary info ============================
+ERROR tests/agent_program/test_agent_question.py
+ERROR tests/agent_program/test_agent_question_cut_tape.py
+ERROR tests/agent_program/test_agent_sample.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
+3 errors in 2.18s
+PEAK seconds=3.0 mb=132 rc=2
+EXIT=2 2026-12-29T17:33:32Z
