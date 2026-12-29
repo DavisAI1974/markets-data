@@ -120,3 +120,4 @@ SHOULD, taken into the plan:
 - the sample takes every 72nd tick and ALL 203 it gives (not the first 200: the last three are the end of the trade day).
 NOT SETTLED BY HIS WORD (the review's (C) 14): his answer was given to "asked at every tick with a call"; asking wherever a line begins is PUT TO HIM and nothing is built on it before he answers.
 THE SAMPLE'S COST was told him as about 8 dollars; this plan says about 10 with a stop at 25: told him with the correction.
+SETTLED BY HIS WORD, 2026-12-29 UTC ("Do your recommendation for 1"; the decisions file, the entry of that name): THE AGENT IS ASKED WHEREVER A LINE BEGINS. The line "NOT SETTLED BY HIS WORD" above is answered by it; the build of sections 2, 3, 5 and 6 as this section corrects them may be planned. Still his: the key's place; earlier lines' closes (B-5); the settlement window; the model.
