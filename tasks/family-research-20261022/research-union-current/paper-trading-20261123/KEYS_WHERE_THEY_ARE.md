@@ -56,3 +56,11 @@ minute: the runner refuses to start and says which name.
 
 A session reaches Render through the Render connector on Greg's Claude account (render.com itself is blocked from
 the session's network). State at the time of writing: the service is live; the two GitHub entries are not in yet.
+
+## The model API key for a decider (added 2026-12-29 UTC, fifty-first session)
+
+| Key | Name it is read by | Where it is kept | Who reads it |
+| --- | --- | --- | --- |
+| Anthropic API key | `ANTHROPIC_API_KEY` | NOWHERE YET (checked by name in the session: not set; no GitHub secret of that name is recorded) | the timed sample of the decider's question (`tools/decider/agent_sample.py`, planned); later a live decider |
+
+What the session found on 2026-12-29: the session's secure form for a credential REFUSES Anthropic's own hosts (called once for `api.anthropic.com`; he was not asked), so the key cannot be a network secret of the environment. The host itself is reachable from the "Markets" environment (one request with no key: HTTP 401 from the site, "x-api-key header is required"). The environment's own documentation: a Claude API key can go only in an ENVIRONMENT VARIABLE of the environment, typed by him in its settings, readable by every command of its sessions, picked up by a NEW session; and in a session with limited network access the Claude API can refuse the key, so a program that needs it is better run outside cloud sessions. THE THREE PLACES IT CAN GO, his to choose: (1) the "Markets" environment, as the variable `ANTHROPIC_API_KEY` (as the two Pushover names are kept), used from the next session; (2) a GitHub Actions secret of that name on paper-trading-platform, beside his other keys, with the sample run by a workflow he starts; (3) his own computer, where he runs the sample's one command himself. A session never asks him to paste it into the chat and never writes its value.

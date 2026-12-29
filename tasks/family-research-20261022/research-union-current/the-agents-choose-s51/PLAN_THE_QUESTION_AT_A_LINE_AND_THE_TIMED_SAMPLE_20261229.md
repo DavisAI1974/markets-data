@@ -1,0 +1,89 @@
+# Plan: the question put to an agent where a line begins, and the timed sample (work 1 of the fifty-first session; entry N-28's next step)
+
+Written 2026-12-29 UTC by the main session. NOT BUILT, NOT RUN. Provisional. Gross only. Each trade day its own. No piece, way out, stack or model is set over another.
+His word: "Make mend run. Go with your recommendations" (the decisions file, fifty-first session, with what it does and does not answer). THE FOUR JOBS: this question serves START and DIRECTION
+(a line is taken or not; its side is the line's own) and EXIT (which way out); HOLD is not asked here (the way out chosen at the start holds the trade; a hold call at the tick is a later step).
+STANDS ON: entry N-28 (the real-time ROOT makes every row and column of the three stack layers at the tick; 0 differences on three trade days); the stack trader
+(`tools/decider/stack_trader.py`, sha256 `59adbf49...`, read whole by the main session from its byte copy at Markets `a186b1e`: every line number below is of that copy);
+scout run 1117 (no decider is set to a model; the door `MailboxDecider` and `tools.decider.serve`).
+
+## 1. A CORRECTION OF WHAT WAS PUT TO HIM (the main session's own fault, found while this plan was written)
+
+The message he answered said: "asking at every tick with a call ... 5,777 questions on 2023-10-03 and 5,213 on 2023-10-17 ... handed that call's forms and standings, the lines that begin there".
+THAT DOES NOT OFFER EVERY PIECE. Counted on the stored layers (`scratch-kept-s51-20261229/main-session/work-1-figures/the_ticks_at_which_a_line_begins.json`), 2023-10-03 | 2023-10-17:
+- a line is handed at ITS ORIGIN'S place (stack_trader.py line 249), not at a call's tick. Lines: 30,659 | 28,593. TICKS AT WHICH ONE LINE OR MORE BEGINS: 14,565 | 13,345.
+- of those ticks, 10,277 | 9,503 hold a start of table 0 (the five kinds: at the low, above, back, higher under the low, higher under the higher low: 23,501 | 22,180 lines) and
+  5,774 | 5,211 hold a line of table 1 (the flips and the calls that are not flips: 7,158 | 6,413 lines); 1,486 | 1,369 hold both.
+- of the ticks at which a call is made (5,788 | 5,224 by place; the 5,777 | 5,213 said to him counted by received nanosecond, eleven pairs of ticks on each trade day share one), 3,657 | 3,303 begin no line at all;
+  no start of table 0 begins at a tick at which a call is made.
+- of the 86 base stacks, 14 start on the flips of line60, 47 on "higher, under the low" and 25 on the five kinds of start: 72 of the 86 read a start of table 0.
+SO: asked only at ticks with a call, the agent would never be asked at 72 of the base stacks' starts nor at any start of table 0. His rule ("no possible layer or strategy gets dropped. Everything should be
+available and the agents decide which to chose") gives the measure: THE AGENT IS ASKED WHEREVER A LINE BEGINS. That is 14,565 | 13,345 questions a trade day, not 5,777 | 5,213; the cost and the hours of
+the message grow by about two and a half. PUT TO HIM WITH THE NEW FIGURES before the whole-day run; the timed sample is the same 200 questions either way.
+
+## 2. When the agent is asked, and what it is handed (everything known at the tick; nothing later)
+
+ONE QUESTION AT EACH TICK AT WHICH ONE LINE OR MORE IS HANDED (1 line at 4,899 | 4,655 of those ticks, 2 at 5,231 | 4,292, 3 at 3,196 | 3,052, 4 to 6 at 1,172 | 1,269, 7 and more at 67 | 77; the most 13 | 15).
+The question is built from WHAT THE FEED HAS HANDED UP TO AND AT THAT TICK and nothing else (the same `feed_rows.Tick` objects the stack trader is handed; no file opened; nothing under `afterwards/`):
+(a) FOR EACH LINE THAT BEGINS AT THE TICK, its row of `stack-lines` whole: table, key, kind, side, apart, apart_free, the dipole at the origin, its own-side and other-side quote in steps and the gap,
+    the ten `at_the_origin__<way>` words, and ALL 317 members, each under its own name (the 250 of the count as five tables of 51 forms; the other 67 name by name). A member that is empty or "not on this
+    table" is said so, never left out.
+(b) THE CALLS: every row of `stack-calls` handed at this tick, whole (line, way, is a flip, began by, seen at its tick, the 51 forms of the count as numbers, the five standings as numbers).
+(c) THE PIECES THE STACK TRADER MAKES FROM THE CALLS HANDED SO FAR, for both lines and for the line's own side (stack_trader.py `_call` 113 to 139 and `read` 147 to 191), each as its own named value so a
+    new stack can be made of them: the count's sign and its last side kept through zero for every form (2 lines by 51 forms); the five standings and `began_by` of the last flip to the trade's side on each
+    line (the push; brought); for each line, standing and tenth, whether the last flip at or above it was with or against the trade or none yet; for every count, whether it came over at this call.
+    THESE ARE FIGURES AND WORDS, not only signs: the standings are numbers from 0 to 1.
+(d) THE BASE STACKS AS OPTIONS, NEVER ANSWERS: for each stack of the run's file of stacks that names the line's kind as a start, the trader's own reading of it on this line (`Trader.read`): passes or not,
+    and every layer with its words, its reading and why it has none; with the stack's `why`, its count, its layers and its way out. A stack that does not pass is shown as not passing with the layer that
+    fails: it is still an option to build from.
+(e) THE FIXED PART, the same in every question (sent once and read from cache after): the brief; what every member family, form, layer kind and way out IS, in the walk's own words (`root.fitting_walk`
+    `layer_words`, `part_words`; the known-at entry of each column); the file of stacks whole. His frames stand in the brief word for word: the stacks are the base, options never answers; every piece
+    apart too; gross; nothing known later.
+NOT HANDED: any row of `stack-closes` (a line's close lies after its origin: for a new line it is always later than the question); any result of any trade, the agent's own earlier ones among them; any
+count over a trade day; anything of another trade day; a fee, a fill, a mid price. THE GUARD IS A CHECK, not a promise: the question built at a tick equals, byte for byte, the question a run that STOPS at that
+tick builds (the prefix check the widening's checks already make for the layers).
+
+## 3. What the agent answers
+
+For EACH line of the question, one entry: `{"line": [table, key], "action": "take" | "skip", "out": [...], "rests_on": [...], "why": "<one sentence>"}`.
+- `out` (only with take) is a way out IN THE WALK'S OWN FORM, the form a stack's `out` has: one or more of the ten (`b1 b2 b3 bq x1 x2 x3p x3q j1 j2`), `turning` (with the count it turns on: line, form,
+  reading), a flip against (`["flip against", line, standing, tenth]`), the print across. SO AN ANSWER IS A STACK OF ONE LINE and is closed by the trader's own closing statements (stack_trader.py 210 to 245,
+  303 to 324): no new rule of closing is written.
+- `rests_on` names the pieces or the base stacks it rested on (names that stand in the question; one at least); `why` is one line.
+- an answer that cannot be read (a name not in the question, an `out` the walk refuses, a line not asked, a line left out) is KEPT as it came and that line is counted as not answered; it is never mended.
+NO FIXED COUNT OF TICKS, TRADES OR SECONDS is a start, a hold or an exit anywhere in the question or the answer.
+
+## 4. How an answer becomes a trade (the whole-day run; needs his go and its own go file; not in the sample)
+
+EVERY TAKE IS LAID AS ITS OWN TRADE, at its line's origin, at the quote, in both readings (`own`; `across`), closed by its own `out`; many may be open at once (most lines open at once in the stored layers:
+2,051 on 2023-10-02). BESIDE IT, FROM THE SAME ANSWERS AND WITHOUT ASKING AGAIN: the reading in which a take is passed over while the agent has a trade open (one trade at a time, as each stack trades).
+Both are kept; which one is "the" trader is HIS (how the decider picks). BECAUSE NO ANSWER IS TOLD HOW AN EARLIER TRADE ENDED, THE QUESTIONS OF A TRADE DAY DO NOT DEPEND ON ONE ANOTHER: they can be sent side
+by side (or as one batch at half price), and the run's hours are not 14,565 answers one after another. THE SECONDS AN ANSWER TAKES ARE RECORDED ON EVERY ANSWER, and beside the entry at the origin (the tape
+waiting) stands the entry at the first tick after the answer's own seconds (what a live feed would have given): both, neither a verdict. The 86 stacks' own trades of the same trade day stand beside it.
+THE SETTLEMENT WINDOW is his and not answered: nothing here leaves it out or keeps it in on its own; the run's lines carry their times so either reading can be made.
+
+## 5. The timed sample (his go: the recommendation he answered; billed to the key he gives; no trade is made)
+
+WHAT IT CAN SHOW THAT IS NOT ALREADY SHOWN: how many seconds one answer takes on each model and how many tokens one question truly is (today both are guesses from character counts), and whether each
+model's answers can be read. IT MAKES A LINE FOR NO TRADE: nothing is laid, no answer is held to how any line ended.
+- THE 200 QUESTIONS: of trade day 2023-10-03, every 72nd tick at which a line begins, by place, from the first (14,565 // 200 = 72; the first 200 of the 203 it gives): all hours of the trade day, starts and
+  calls as they come. A way of taking a sample for a measurement, never a rule of trading.
+- THE MODELS: `claude-haiku-5-5`, `claude-sonnet-5-6`, `claude-opus-5-6`, each of the 200 once: 600 requests. ONE REQUEST AT A TIME on a model (a lone request's seconds), streamed; recorded for each:
+  the seconds to the first word and to the end, the `usage` record whole (fresh, cache-written and cache-read input, output), the stop reason, the answer as it came, whether it can be read. Effort `low`
+  (the setting for a fast answer; thinking cannot be turned off on two of the three, so none is asked to turn it off); the setting is written in the record and is his to change. NO FALLBACK MODEL: an
+  answer by another model would spoil the measure; a refusal or a schema failure is recorded as what it is. No retry by the SDK (`max_retries=0`); a request that fails is recorded and not sent again.
+- ITS LIMITS, written before it starts: 600 requests; it stops when the cost counted from the `usage` records at list price passes 25 dollars; every figure reported against. THE ESTIMATE: about 10 dollars
+  (about 15,000 tokens of fixed part read from cache, about 4,700 of that tick's values with two lines, about 600 of answer: an estimate from character counts, which the sample replaces).
+- WHERE IT RUNS: where the key is. The program reads the key from the environment by the SDK's own way, never prints it, writes it nowhere. See `paper-trading-20261123/KEYS_WHERE_THEY_ARE.md`.
+- WITHOUT A KEY NOTHING IS SENT AND NO ANSWER IS STOOD IN FOR: `--dry` writes the 200 questions and their sizes and sends nothing.
+
+## 6. What is built, in which order
+
+1. `tools/decider/agent_question.py` (Markets; code only): the question at a tick from the feed's handed facts and the trader's state (it holds a `stack_trader.Trader` and reads its state and its `read`;
+   `stack_trader.py` is not changed). ITS CHECKS, on real rows of both build days, the failing check first: the count of questions over the whole trade day equals the count above; every line of
+   `stack-lines` is in exactly one question, at its origin; the prefix check; no column of `stack-closes` and no later row in any question; each base stack's reading in a question equals what the stack
+   trader's own run of that trade day recorded for the lines it took (the kept records of the 86 stacks on 2023-10-03).
+2. `tools/decider/agent_sample.py`: the sender of section 5, by the official `anthropic` SDK as the bundled `claude-api` reference gives it (the builder reads its python pages; no call is guessed);
+   `--dry` checked here; the sending itself cannot be checked without a key and is said so.
+3. AFTER THE SAMPLE AND HIS CHOICE OF MODEL: the trader of section 4 and the whole-day run under its own go file. Not in this build.
+ONE builder run for 1 and 2 after reviewer run 1120's read of this plan; one reviewer's read of its diff; one audit.
