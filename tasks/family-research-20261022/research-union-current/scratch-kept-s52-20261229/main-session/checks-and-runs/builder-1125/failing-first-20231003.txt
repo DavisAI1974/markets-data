@@ -130,7 +130,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 entry = {'line': [0, 2921], 'action': 'take', 'rests_on': [0, 'line20'], 'why': 'a form written by the check', ...}
 kind = 'at the low', names = {'-1', '1', '2', '3', '4', '5', ...}
-n_stacks = [('1, his five bases as they stand: F15, the flip stack', {'starts': ('the flips of line60',), 'count': ('line60', 'th... kept through zero'), 'layers': (('push', 'line60', 'the_mean_of_the_four', 9),), 'out': ('b3', 'turning'), ...}), ...]
+n_stacks = [CUT BY THE MAIN SESSION 2026-12-29 UTC (review 1126, B-7): pytest's own dump of this variable printed the beginning of one stack's `why` text; the line's other 200 characters held nothing else]
 
     def _why_not_entry(entry: dict, kind: str, names: set, n_stacks: int):
         extra = [k for k in entry if k not in ENTRY_KEYS]
