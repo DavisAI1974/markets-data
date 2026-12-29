@@ -1,0 +1,40 @@
+
+[20231003] the walk: 14565 questions, 30659 lines, 232.7 s; memory at most so far 2995 MB
+
+[20231003] (Q-1) 14565 questions, 30659 lines, each in exactly one question at its origin's place; memory at most so far 2995 MB
+.
+[20231003] (Q-2) 86 whys, 86 texts (whole and sentences) in no fixed part and in none of 565 distinct strings of all the questions; memory at most so far 2995 MB
+.
+[20231003] (Q-3) state held on 30659 lines, 0 unmatched, 0 differences; keys no stack of the file uses among them: 202 counts of 204, 89 at-or-above keys of 90; memory at most so far 2995 MB
+.
+[20231003] (Q-4) 671637 stack-on-line readings held, 202939 passing; by stack (lines held): [1966, 1204, 1204, 23501, 1966, 1966, 1204, 1204, 23501, 1966, 1966, 1966, 1966, 1966, 1204, 1204, 1204, 1204, 1204, 1204, 23501, 23501, 23501, 23501, 23501, 23501, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 23501, 23501, 23501, 23501, 23501, 23501, 23501, 23501, 23501, 23501, 1966, 1966, 1966, 1966, 1966, 1966, 1204, 1204, 1204, 23501, 23501, 23501, 23501, 23501, 23501, 23501]; memory at most so far 2995 MB
+.
+[20231003] (Q-5) 273052 closes in the questions, 13 handed after the last; per question least 0, middle 5, most 650; memory at most so far 2995 MB
+.
+[20231003] (Q-6) 14565 questions read back the same from both ways; fixed parts the same bytes: {'named': 60805, 'tables': 65319}; memory at most so far 2995 MB
+.F
+[20231003] (A-2) over 14565 questions the dipole, the members and the none-yet values take 45 words, each named in both fixed parts: ['H1', 'a trade', 'above', 'above zero', 'after it', 'against the trade', 'at zero or empty', 'back', "bail 2 of its low's start at the low had closed before", "bail 2 of its low's start at the low had not closed by this origin", 'below zero', 'broke inside the event', 'empty', 'false', 'higher, under the higher low', 'higher, under the low', 'in the first second after 18:00', 'in the old stretch', "its low is the trade day's opening stay: no print stood before it, so no line of this table is its low", 'level gone', 'life at the quote', 'no life at the quote', 'no own-side level at the print', 'no reading', 'none of them', 'none yet', 'not on this table', 'price came up into the low the line came out of: no lower print made it, so no line of this table is its low', 'still standing', 'that start is no start', "the call's own print", 'the first read', 'the high', 'the low', 'the other side', 'the print standing before the stretch', "the ride exit's state", 'to selling', 'trades leaving', 'true', 'with the trade', 'with the trade and gone', 'with the trade and still standing', 'zero', 'zero or empty']; memory at most so far 2995 MB
+.
+[20231003] (B-8) over all the questions: 84819 family values written as one word and 56752 rows written as a word that names a row (held equal from both ways by Q-6); memory at most so far 2995 MB
+.
+[20231003] (B-10) a real call row and a real close row, each handed at a later tick, stop the run; memory at most so far 2995 MB
+..
+[20231003] (B-2) both tables' words handed for ['start_steps_from_the_bail_level', 'origin_own_quote_steps_from_the_bail_level', 'start_steps_above_the_trade_days_low_so_far', 'start_place_in_the_trade_days_range_so_far']; memory at most so far 2995 MB
+...
+[20231003] (B-8, review 1126) 21 typed sentences and 11 typed words held to their stored lines; 13 listed with no stored source; memory at most so far 2995 MB
+.
+[20231003] (Q-9) on one real question of 2 lines: the answers are FORMS written by this check from the question's own names (no market data, nothing laid): 10 readable forms and 31 faults each said and none mended; memory at most so far 2995 MB
+.
+=================================== FAILURES ===================================
+_______________ test_a1_the_fixed_part_says_what_each_family_is ________________
+tests/agent_program/test_agent_question.py:360: in test_a1_the_fixed_part_says_what_each_family_is
+    assert "; empty: " + FW.SL.NO_LOW in fixed, f"a call with no low is not said ({layout})"
+E   AssertionError: a call with no low is not said (named)
+E   assert ('; empty: ' + 'price came up into the low the line came out of: no lower print made it, so no line of this table is its low') in "WHAT YOU ARE ASKED. A question is put to you at a tick at which one line or more begins (a line: a start of a trade t...urning | after a trade closed by its one of the ten, a start on that side must first stand beyond that trade's start\n"
+E    +  where 'price came up into the low the line came out of: no lower print made it, so no line of this table is its low' = <module 'root.swing_lows' from '/home/user/Markets/root/swing_lows.py'>.NO_LOW
+E    +    where <module 'root.swing_lows' from '/home/user/Markets/root/swing_lows.py'> = FW.SL
+=========================== short test summary info ============================
+FAILED tests/agent_program/test_agent_question.py::test_a1_the_fixed_part_says_what_each_family_is
+1 failed, 15 passed in 237.29s (0:03:57)
+PEAK seconds=238.0 mb=2995 rc=1
+EXIT=1 2026-12-29T19:15:31Z
