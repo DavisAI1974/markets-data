@@ -1,9 +1,9 @@
 """Fifty-second session's close: the fifty-third session's drop-in page is written. His standing frames are taken word for word from the fifty-second session's page
-(its lines 7 to 78, 93 to 100 and 150 to 154). usage: write_the_fifty_third_sessions_page.py <file of the audit's own lines for the page>. Run once."""
+(its lines 7 to 78, 94 to 101 and 155 to 159). usage: write_the_fifty_third_sessions_page.py <file of the audit's own lines for the page>. Run once."""
 import pathlib, sys, textwrap
 U = pathlib.Path(__file__).resolve().parents[2]
 old = (U / "DROP_IN_FIFTY_SECOND_SESSION_20261229.md").read_text().split("\n")
-frames, how, holds = old[6:78], old[92:100], old[149:154]
+frames, how, holds = old[6:78], old[93:101], old[154:159]
 assert frames[0].startswith("WE BUILD, WE DO NOT PICK A WINNER") and frames[-1].startswith("asked one among them: every run that offers them says so"), (frames[0][:40], frames[-1][:40])
 assert how[0].startswith("HOW THE RESEARCH IS READ") and how[-1].startswith("back (the last known value"), (how[0][:40], how[-1][:40])
 assert holds[0].startswith("HOLDS: no paper run without my go") and holds[-1].startswith("more trade days are brought in."), (holds[0][:40], holds[-1][:40])
