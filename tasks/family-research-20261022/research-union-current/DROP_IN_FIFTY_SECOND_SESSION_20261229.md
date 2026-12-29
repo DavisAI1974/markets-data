@@ -141,7 +141,7 @@ once, one a build day, each under its own lock (`heavy-20231003.lock`, `heavy-20
 2,880 MB; `test_widening_2.py` 1,641 | 1,622 MB; `test_widening_3a.py` 2,175 | 2,103 MB; `test_widening_3b.py` 2,020 | 1,947 MB; `test_slices_1_2.py`
 2,504 | 2,256 MB; `test_slices_3_4.py` 2,278 | 2,163 MB; `test_slice_5.py` 2,195 | 2,164 MB (each 65 to 107 s);
 `tests/agent_program/test_real_time_feed.py` 649.8 | 591.6 s, 5,461 | 5,049 MB; `test_real_time_cut_tape.py` 542.2 | 525.5 s, 2,978 | 2,806 MB; a
-builder's whole pass on both build days about 50 minutes. The main session's count scripts over the place columns of the stack layers: 0.5 s, 76 to
+builder's whole pass on both build days about 35 minutes. The main session's count scripts over the place columns of the stack layers: 0.5 s, 76 to
 168 MB (no lock). The earlier sessions' figures: their pages. EVERY BRIEF SAYS what the common head
 `paper-trading-20261123/run-plans/briefs-s51-20261229/head.md` holds (the lines of every auditor run up to 1121 are in it; its last block of what the
 machine holds names Markets `a186b1e` and is brought to `87dca37` and to the new machine before the first brief). A LONG JOB IS SEVERAL SHORT RUNS. A
